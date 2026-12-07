@@ -1,0 +1,13 @@
+{
+  "name": "alps-snow",
+  "private": true,
+  "type": "module",
+  "description": "Snow, weather and ski-run statistics for Alpine resorts, from free and open data",
+  "scripts": {
+    "pages": "node scripts/build-pages.mjs",
+    "catalogue": "node scripts/i18n-catalogue.mjs"
+  },
+  "devDependencies": {
+    "geotiff": "2.1.3"
+  }
+}

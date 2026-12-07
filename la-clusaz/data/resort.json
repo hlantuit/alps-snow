@@ -1,0 +1,35 @@
+{
+ "fetched": "2026-12-07T20:21:33.788Z",
+ "updated": "2026-12-07T21:21",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=la-clusaz&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Col Balme",
+   "z": 2500,
+   "total": 100,
+   "quality": "Fraîche",
+   "lastSnowfall": 10,
+   "lastSnowfallDate": "05/12/2026",
+   "avalancheLevel": 1
+  },
+  {
+   "name": "Bergerie",
+   "z": 1800,
+   "total": 70,
+   "quality": "Douce",
+   "lastSnowfall": 10,
+   "lastSnowfallDate": "05/12/2026",
+   "avalancheLevel": 1
+  },
+  {
+   "name": "La Clusaz",
+   "z": 1040,
+   "total": 0,
+   "quality": "Absence de neige",
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "05/12/2026",
+   "avalancheLevel": 1
+  }
+ ],
+ "pistes": {}
+}

@@ -1,0 +1,46 @@
+# CLAUDE.md — alps-snow
+
+Snow, weather and ski-run statistics for Alpine resorts, from free and open data, on GitHub Pages.
+
+- Site: https://hlantuit.github.io/alps-snow/ · Repo: https://github.com/hlantuit/alps-snow (`main`, Pages from root)
+- Local: `C:\Users\hlantuit\Desktop\Projects\alps-snow`
+- Merges clusaz-meteo (weather) and clusaz-pistes (runs), 7 Dec 2026. Their old CLAUDE.md files are in
+  `docs/CLAUDE-clusaz-*.md` and still describe the methods, data sources and stations. Plan of the next phases:
+  `docs/plan-merge-and-languages.md` (2b shared header/map, 3 Le Corbier & Sybelles, 4 DE/IT/NL, 5 old sites redirect).
+
+The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep messages short, ask before big redesigns.
+
+## Non-negotiables
+
+- Free and open data only; no keys in the page. Secrets: `ECMWF_DATASTORE_KEY` (C3S seasonal), `AI_API_KEY` —
+  never print them, never suggest rotating keys.
+- Dark alpine look. French by default; every user-facing string in FR + EN (DE / IT / NL dictionaries later).
+
+## Layout
+
+- `templates/meteo.html`, `templates/pistes.html` → `scripts/build-pages.mjs` writes one static page per
+  area × mode × language: `/<area>/` (weather, FR), `/<area>/pistes/` (runs, FR), `/en/<area>/…`, plus the landing
+  pages, `sitemap.xml`, `robots.txt`, `manifest.webmanifest`. Each page has its own title, description, canonical,
+  hreflang (incl. x-default), Open Graph, JSON-LD and a pre-rendered summary (removed by the app on start) for
+  search engines. **Never edit the generated `index.html` files: edit the templates and rerun the build.**
+- `assets/js/` weather app; `assets/pistes/` runs app; `assets/js/site.js` reads area / mode / language from
+  `<html lang data-area data-mode>` and gives the data folder (`dataUrl()`). Switching language follows the
+  hreflang link (one URL per language).
+- Data: `<area>/data/` (weather, written by `scripts/*`), `<area>/pistes/data/` (runs, `scripts/pistes/*`;
+  `<area>/pistes/cache/` is gitignored, cached in Actions). Scripts read and write relative to the working
+  directory: run weather scripts from `<area>/`, runs scripts from `<area>/pistes/`.
+- Workflows: `heartbeat.yml` (hourly) → `update-data.yml`; `update-pistes.yml` monthly. Both rebuild the pages.
+
+## Working rules
+
+1. `git pull --rebase` before starting and before every push (a bot commits data and pages).
+2. After changing `assets/`, `templates/` or `vendor/`: `node scripts/build-pages.mjs` (the version stamp is a hash
+   of those folders; no bump script).
+3. `node --check` the changed JS.
+4. Render tests (offline fixtures for the forecasts in the weather test):
+   `cd tests/meteo && NODE_PATH=$(npm root -g) node run.mjs ../.. <out>` (env `LANG_EN=1`, `TEXT=1`) and
+   `NODE_PATH=$(npm root -g) node tests/pistes/run.mjs . <out>`. "ERRORS:" may only show 404s of baked files not yet
+   produced (bulletin.json, seasonal-c3s.json); "MISSES:" empty.
+5. Commit, `git pull --rebase && git push`, check the live pages for console errors.
+6. Text: `L('fr', 'en', ...args)` with constant strings and `{0}` placeholders; `node scripts/i18n-catalogue.mjs`.
+7. Long jobs (`s2_snow_archive.py`, `calibrate-snowpack.mjs`): run detached (PowerShell `Start-Process`), logs in `.work/`.

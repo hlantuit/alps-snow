@@ -1,0 +1,569 @@
+{
+ "generated": "2026-12-07T14:29:05.202Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at La Clusaz 1100 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), Savoie daily climatological files, data.gouv.fr",
+ "stations": [
+  {
+   "id": "74080404",
+   "name": "La Clusaz",
+   "z": 1965,
+   "slope": 31,
+   "aspect": 304,
+   "km": 4.9,
+   "weight": 0.67
+  },
+  {
+   "id": "74136005",
+   "name": "Le Grand-Bornand",
+   "z": 1430,
+   "slope": 11,
+   "aspect": 350,
+   "km": 8.5,
+   "weight": 0.49
+  },
+  {
+   "id": "74136003",
+   "name": "Grand-Bornand 1 300 m",
+   "z": 1300,
+   "slope": 12,
+   "aspect": 127,
+   "km": 7.5,
+   "weight": 0.53
+  },
+  {
+   "id": "74136403",
+   "name": "Le Chinaillon",
+   "z": 1447,
+   "slope": 9,
+   "aspect": 2,
+   "km": 6.5,
+   "weight": 0.58
+  },
+  {
+   "id": "74045001",
+   "name": "Le Bouchet",
+   "z": 925,
+   "slope": 13,
+   "aspect": 165,
+   "km": 12.5,
+   "weight": 0.35
+  },
+  {
+   "id": "73123402",
+   "name": "La Giettaz",
+   "z": 1217,
+   "slope": 3,
+   "aspect": 212,
+   "km": 8.5,
+   "weight": 0.49
+  },
+  {
+   "id": "74173402",
+   "name": "Megève",
+   "z": 1080,
+   "slope": 4,
+   "aspect": 139,
+   "km": 15.5,
+   "weight": 0.28
+  },
+  {
+   "id": "73132003",
+   "name": "Col des Saisies",
+   "z": 1614,
+   "slope": 4,
+   "aspect": 141,
+   "km": 18.8,
+   "weight": 0.21
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1206,
+   "stations": 7
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1465,
+   "stations": 8
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1530,
+   "stations": 8
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1559,
+   "stations": 8
+  },
+  {
+   "winter": "2026-27",
+   "observations": 263,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 36.6,
+    "calibrated": 42.6
+   },
+   "live": {
+    "default": 20.6,
+    "calibrated": 20.4
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1206,
+    "free": {
+     "default": 20.7,
+     "calibrated": 13.9
+    },
+    "live": {
+     "default": 15.3,
+     "calibrated": 13.5
+    },
+    "params": {
+     "k": 0.725,
+     "dT": -1.25,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.125,
+     "twMid": -0.375,
+     "tauCold": 202.5,
+     "rhoCold": 267.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1465,
+    "free": {
+     "default": 45,
+     "calibrated": 67.6
+    },
+    "live": {
+     "default": 20.1,
+     "calibrated": 16.9
+    },
+    "params": {
+     "k": 1.137,
+     "dT": -0.125,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.5,
+     "twMid": 0.656,
+     "tauCold": 116.25,
+     "rhoCold": 425
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1530,
+    "free": {
+     "default": 24.6,
+     "calibrated": 20.3
+    },
+    "live": {
+     "default": 19.2,
+     "calibrated": 19.2
+    },
+    "params": {
+     "k": 0.7,
+     "dT": -1.5,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.875,
+     "twMid": -0.75,
+     "tauCold": 210,
+     "rhoCold": 250
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1559,
+    "free": {
+     "default": 48.3,
+     "calibrated": 46.4
+    },
+    "live": {
+     "default": 26.7,
+     "calibrated": 29
+    },
+    "params": {
+     "k": 0.637,
+     "dT": -1.563,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.625,
+     "twMid": -0.688,
+     "tauCold": 206.25,
+     "rhoCold": 262.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 263,
+    "free": {
+     "default": 3.6,
+     "calibrated": 3.1
+    },
+    "live": {
+     "default": 2.9,
+     "calibrated": 3
+    },
+    "params": {
+     "k": 0.725,
+     "dT": -1.188,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": -0.313,
+     "tauCold": 213.75,
+     "rhoCold": 272.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand",
+     "z": 1430,
+     "n": 218,
+     "rmse": 13.9,
+     "bias": -9.4
+    },
+    {
+     "id": "74136003",
+     "name": "Grand-Bornand 1 300 m",
+     "z": 1300,
+     "n": 204,
+     "rmse": 5.7,
+     "bias": -2.5
+    },
+    {
+     "id": "74136403",
+     "name": "Le Chinaillon",
+     "z": 1447,
+     "n": 77,
+     "rmse": 21.1,
+     "bias": -16.5
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 218,
+     "rmse": 2.9,
+     "bias": -1.1
+    },
+    {
+     "id": "73123402",
+     "name": "La Giettaz",
+     "z": 1217,
+     "n": 53,
+     "rmse": 38.2,
+     "bias": -37.7
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 218,
+     "rmse": 11.4,
+     "bias": -5.9
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 218,
+     "rmse": 24.9,
+     "bias": -16.7
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "74080404",
+     "name": "La Clusaz",
+     "z": 1965,
+     "n": 58,
+     "rmse": 91.5,
+     "bias": 90.1
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand",
+     "z": 1430,
+     "n": 258,
+     "rmse": 11.7,
+     "bias": -5.1
+    },
+    {
+     "id": "74136003",
+     "name": "Grand-Bornand 1 300 m",
+     "z": 1300,
+     "n": 258,
+     "rmse": 5.7,
+     "bias": -2.8
+    },
+    {
+     "id": "74136403",
+     "name": "Le Chinaillon",
+     "z": 1447,
+     "n": 66,
+     "rmse": 10,
+     "bias": 6.8
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 258,
+     "rmse": 2.5,
+     "bias": -0.6
+    },
+    {
+     "id": "73123402",
+     "name": "La Giettaz",
+     "z": 1217,
+     "n": 51,
+     "rmse": 53.7,
+     "bias": -53.1
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 258,
+     "rmse": 5.9,
+     "bias": -2.4
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 258,
+     "rmse": 26,
+     "bias": 18.9
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "74080404",
+     "name": "La Clusaz",
+     "z": 1965,
+     "n": 132,
+     "rmse": 16.7,
+     "bias": 0.3
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand",
+     "z": 1430,
+     "n": 257,
+     "rmse": 17.6,
+     "bias": -11.3
+    },
+    {
+     "id": "74136003",
+     "name": "Grand-Bornand 1 300 m",
+     "z": 1300,
+     "n": 257,
+     "rmse": 11.6,
+     "bias": -6.4
+    },
+    {
+     "id": "74136403",
+     "name": "Le Chinaillon",
+     "z": 1447,
+     "n": 52,
+     "rmse": 17.9,
+     "bias": -13.4
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 257,
+     "rmse": 3,
+     "bias": -0.9
+    },
+    {
+     "id": "73123402",
+     "name": "La Giettaz",
+     "z": 1217,
+     "n": 62,
+     "rmse": 55.1,
+     "bias": -54.2
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 257,
+     "rmse": 16.2,
+     "bias": -7.8
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 256,
+     "rmse": 7.3,
+     "bias": 0.5
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "74080404",
+     "name": "La Clusaz",
+     "z": 1965,
+     "n": 104,
+     "rmse": 47.9,
+     "bias": -37.9
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand",
+     "z": 1430,
+     "n": 254,
+     "rmse": 49,
+     "bias": -35.7
+    },
+    {
+     "id": "74136003",
+     "name": "Grand-Bornand 1 300 m",
+     "z": 1300,
+     "n": 257,
+     "rmse": 31.6,
+     "bias": -20.5
+    },
+    {
+     "id": "74136403",
+     "name": "Le Chinaillon",
+     "z": 1447,
+     "n": 112,
+     "rmse": 34,
+     "bias": -24.8
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 256,
+     "rmse": 6.9,
+     "bias": -2.8
+    },
+    {
+     "id": "73123402",
+     "name": "La Giettaz",
+     "z": 1217,
+     "n": 65,
+     "rmse": 89.3,
+     "bias": -84.9
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 257,
+     "rmse": 30.2,
+     "bias": -18.9
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 254,
+     "rmse": 37.1,
+     "bias": -25.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand",
+     "z": 1430,
+     "n": 66,
+     "rmse": 5.9,
+     "bias": -2.1
+    },
+    {
+     "id": "74136403",
+     "name": "Le Chinaillon",
+     "z": 1447,
+     "n": 31,
+     "rmse": 0.5,
+     "bias": 0.1
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 66,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 35,
+     "rmse": 0.6,
+     "bias": -0.1
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 65,
+     "rmse": 6.1,
+     "bias": -2.3
+    }
+   ]
+  }
+ ]
+}
