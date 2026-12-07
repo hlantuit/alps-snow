@@ -132,6 +132,8 @@ export const PISTE_COLOUR = ['match', ['get', 'c'], 'green', '#2fc46b', 'blue', 
 export function createBaseMap(container, opts = {}) {
   const { center, zoom, bounds, pad = [0.05, 0.04], mini = false, lidar = 'auto', under = [], over = [], sources = {}, gestures = null } = opts;
   addProtocol('igndem', demTile);
+  // terrain tiles cover the whole pannable area, not just the data extent (else wide screens show a cut-out box)
+  const tileBounds = [bounds[0] - pad[0], bounds[1] - pad[1], bounds[2] + pad[0], bounds[3] + pad[1]];
   const lidarUrl = `${WMTS}?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/png`;
   const lidarLayer = lidar === 'toggle'
     // IGN LiDAR HD shading is served from zoom 10; limited to zoom ≥ 13 it was invisible at the opening view
@@ -146,8 +148,8 @@ export function createBaseMap(container, opts = {}) {
     style: {
       version: 8,
       sources: {
-        dem: { type: 'raster-dem', tiles: ['igndem://{z}/{x}/{y}'], tileSize: DEM_SIZE, encoding: 'mapbox', minzoom: 10, maxzoom: 14, bounds },
-        lidar: { type: 'raster', tiles: [lidarUrl], tileSize: 256, minzoom: 10, maxzoom: 17, bounds },
+        dem: { type: 'raster-dem', tiles: ['igndem://{z}/{x}/{y}'], tileSize: DEM_SIZE, encoding: 'mapbox', minzoom: 10, maxzoom: 14, bounds: tileBounds },
+        lidar: { type: 'raster', tiles: [lidarUrl], tileSize: 256, minzoom: 10, maxzoom: 17, bounds: tileBounds },
         buildings: EMPTY(), lifts: EMPTY(), pistes: EMPTY(),
         ...sources,
       },
