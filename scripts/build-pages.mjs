@@ -11,9 +11,10 @@ import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node
 export const BASE = 'https://hlantuit.github.io/alps-snow/';
 const LANGS = ['fr', 'en']; // DE / IT / NL join here once translated (phase 4)
 const AREAS = ['la-clusaz'];
-// Version stamp for cache busting: a hash of the code and templates, so pages only change when code or data change
+// Version stamp for cache busting: a hash of the code and templates (line endings and path separators normalised, so a
+// Windows checkout and the Actions runner agree), so pages only change when code or data change
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
-const V = (() => { const h = crypto.createHash('sha1'); for (const f of ['assets', 'templates', 'vendor'].flatMap(walk).sort()) h.update(f).update(fs.readFileSync(f)); return h.digest('hex').slice(0, 10); })();
+const V = (() => { const h = crypto.createHash('sha1'); for (const f of ['assets', 'templates', 'vendor'].flatMap(walk).map(f => f.split(path.sep).join('/')).sort()) h.update(f).update(fs.readFileSync(f).toString('latin1').replace(/\r\n/g, '\n')); return h.digest('hex').slice(0, 10); })();
 const today = new Date().toISOString().slice(0, 10);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const readJson = p => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
