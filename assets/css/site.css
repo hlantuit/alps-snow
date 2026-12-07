@@ -38,3 +38,7 @@
   .sitebar .modes a { padding: 5px 9px; font-size: 12px; }
   .sitebar .langs a { padding: 4px 8px; }
 }
+
+/* A run's name under the pointer on the weather map (a click opens the run's page) */
+.maplibregl-popup.run-tip .maplibregl-popup-content { background: rgba(8, 13, 24, 0.92); color: var(--ink); border: 1px solid var(--line-2); border-radius: 8px; padding: 5px 9px; font: 600 12px var(--font); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4); }
+.maplibregl-popup.run-tip .maplibregl-popup-tip { display: none; }

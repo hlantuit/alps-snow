@@ -27,6 +27,10 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 - One header for every page (`header()` in build-pages, styles in `assets/css/site.css`): area, Weather / Runs tabs,
   the mode's sections (weather: static anchors; runs: written by the app into `#nav`), FR / EN as plain links.
   Inside the runs app the other views stay hash routes of `/<area>/pistes/`; on a run page they forward there.
+- One map for both modes: `assets/js/basemap.js` (IGN relief decoded in the browser, hillshade, LiDAR, 3D, IGN lifts,
+  buildings loaded only from zoom 12.5 and never on mini maps, the runs from `<area>/pistes/data/pistes.geojson`,
+  hover halo, click). `assets/js/map.js` adds the snow layers (a run click opens its page); `assets/pistes/js/map.js`
+  adds routes, marks and "locate me".
 - `assets/js/` weather app; `assets/pistes/` runs app; `assets/js/site.js` reads area / mode / language from
   `<html lang data-area data-mode>` and gives the data folder (`dataUrl()`). Switching language follows the
   hreflang link (one URL per language).
