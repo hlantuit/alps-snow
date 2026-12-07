@@ -2,7 +2,7 @@
 import { L, fmt, len, deg, dur, colourName, colourPlural, aspectName, liftType, getLang } from './i18n.js';
 
 const V = document.querySelector('meta[name=data-version]')?.content || '';
-import { dataUrl } from '../../js/site.js';
+import { dataUrl, pageUrl } from '../../js/site.js';
 const get = f => fetch(`${dataUrl('pistes')}${f}${V ? '?v=' + V : ''}`).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
 const cache = {};
 export const load = f => (cache[f] ??= get(f));
@@ -82,6 +82,7 @@ export function similar(r, pool = D.named, k = 5) {
   return pool.filter(x => x.id !== r.id && x.len >= 150).map(x => [x, Math.hypot(...f(x).map((v, i) => v - a[i]))]).sort((p, q) => p[1] - q[1]).slice(0, k).map(p => p[0]);
 }
 export const timeWord = r => `${dur(r.time.relax)}`;
-export const runUrl = id => `#/piste/${encodeURIComponent(id)}`;
+// Each run has its own page (for search engines and sharing): /<area>/pistes/<id>/
+export const runUrl = id => pageUrl('pistes', id);
 export const lang = getLang;
 export { deg, aspectName };

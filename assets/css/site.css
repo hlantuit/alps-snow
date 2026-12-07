@@ -1,0 +1,40 @@
+/* The header shared by every page of an area (weather and runs), written by scripts/build-pages.mjs:
+   brand (area, region) · mode tabs (Weather / Runs) · the mode's own sections · language links.
+   Loaded after each app's own stylesheet; uses the variables both define (--ink, --line, --font…). */
+.sitebar {
+  position: sticky; top: 0; z-index: 60; display: flex; align-items: center; gap: 16px;
+  padding: 10px clamp(16px, 3vw, 36px); padding-top: calc(10px + env(safe-area-inset-top, 0px));
+  background: rgba(5, 8, 15, 0.72); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid var(--line); font-family: var(--font);
+}
+.sitebar a { text-decoration: none; }
+.sitebar a:focus-visible { outline: 2px solid var(--glacier); outline-offset: 2px; }
+.sitebar .brand { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--ink); }
+.sitebar .brand svg { width: 32px; height: 32px; flex: none; }
+.sitebar .brand b { display: block; font-weight: 800; letter-spacing: 0.18em; font-size: 13px; text-transform: uppercase; line-height: 1.25; }
+.sitebar .brand small { display: block; margin: 0; text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 11px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sitebar .modes { display: flex; padding: 3px; border: 1px solid var(--line-2); border-radius: 999px; flex: none; }
+.sitebar .modes a { padding: 6px 13px; border-radius: 999px; font-size: 13px; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
+.sitebar .modes a:hover { color: var(--ink); }
+.sitebar .modes a[aria-current] { color: var(--ink); background: rgba(127, 212, 255, 0.14); box-shadow: inset 0 0 0 1px rgba(127, 212, 255, 0.28); }
+.sitebar .nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+.sitebar .nav::-webkit-scrollbar { display: none; }
+.sitebar .nav a { padding: 7px 11px; border-radius: 999px; color: var(--ink-2); font-weight: 600; font-size: 13px; white-space: nowrap; box-shadow: none; }
+.sitebar .nav a:hover, .sitebar .nav a.active, .sitebar .nav a.on { color: var(--ink); background: rgba(148, 180, 255, 0.10); }
+.sitebar .langs { display: flex; border: 1px solid var(--line-2); border-radius: 999px; padding: 3px; flex: none; }
+.sitebar .langs a { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; padding: 5px 10px; border-radius: 999px; color: var(--ink-2); }
+.sitebar .langs a:hover { color: var(--ink); }
+.sitebar .langs a[aria-current] { background: var(--ink); color: #071020; }
+@media (max-width: 1180px) {
+  .sitebar { flex-wrap: wrap; row-gap: 6px; }
+  .sitebar .nav { order: 3; width: 100%; margin: 0 -6px; }
+  .sitebar .langs { margin-left: auto; }
+}
+@media (max-width: 560px) {
+  .sitebar { gap: 8px; padding-left: 12px; padding-right: 12px; }
+  .sitebar .brand svg { display: none; }
+  .sitebar .brand small { display: none; }
+  .sitebar .brand b { letter-spacing: 0.1em; }
+  .sitebar .modes a { padding: 5px 9px; font-size: 12px; }
+  .sitebar .langs a { padding: 4px 8px; }
+}

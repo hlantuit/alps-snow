@@ -33,17 +33,25 @@ if (!live) await page.route('**/*', async route => {
   misses.add(url.slice(0, 120)); return route.fulfill({ status: 404, body: '' });
 });
 const run = JSON.parse(fs.readFileSync(path.join(dataDir, 'runs.json'))).runs.filter(r => !r.liaison).sort((a, b) => b.len - a.len)[0];
-const pages = [['home', ''], ['run', '#/piste/' + run.id], ['rankings', '#/classements'], ['rankings-sun', '#/classements?t=sunny&c=blue'], ['routes', '#/itineraires'], ['resorts', '#/stations?r=balme'], ['compare', '#/comparer'], ['finder', '#/trouver'], ['method', '#/methode']];
+// a run has its own page (/<area>/pistes/<id>/); 'run-old' checks that old links #/piste/<id> forward to it
+const pages = [['home', ''], ['run', encodeURIComponent(run.id) + '/'], ['run-old', '#/piste/' + run.id], ['rankings', '#/classements'], ['rankings-sun', '#/classements?t=sunny&c=blue'], ['routes', '#/itineraires'], ['resorts', '#/stations?r=balme'], ['compare', '#/comparer'], ['finder', '#/trouver'], ['method', '#/methode']];
 for (const lang of ['fr', 'en']) {
   for (const [name, hash] of pages) {
     await page.goto(base(lang) + hash, { waitUntil: 'load' });
-    await page.waitForTimeout(+(process.env.WAIT || (name === 'home' || name === 'routes' || name === 'run' ? 5000 : 1500)));
+    await page.waitForTimeout(+(process.env.WAIT || (name === 'home' || name === 'routes' || name.startsWith('run') ? 5000 : 1500)));
     const h1 = await page.$eval('h1', e => e.textContent).catch(() => '(no h1)');
     console.log(lang, name.padEnd(13), h1.slice(0, 70));
     if (process.env.TEXT) fs.writeFileSync(`${out}/${lang}-${name}.txt`, await page.evaluate(() => [document.title, document.body.innerText].join('\n')));
     if (lang === 'fr' || name === 'run') await page.screenshot({ path: `${out}/${lang}-${name}.png`, fullPage: true, timeout: 60000 });
   }
 }
+// from a run page, a section of the header (hash route) must open on the runs page, and EN must keep the run
+await page.goto(base() + encodeURIComponent(run.id) + '/', { waitUntil: 'load' }); await page.waitForTimeout(2500);
+await page.click('#nav a[data-k="classements"]'); await page.waitForTimeout(2500);
+console.log('NAV from run ->', page.url().replace(/^https?:\/\/[^/]+/, ''), '|', await page.$eval('h1', e => e.textContent).catch(() => '(no h1)'));
+await page.goto(base() + encodeURIComponent(run.id) + '/', { waitUntil: 'load' }); await page.waitForTimeout(1500);
+await page.click('.langs a[data-lang="en"]'); await page.waitForTimeout(3000);
+console.log('LANG from run ->', page.url().replace(/^https?:\/\/[^/]+/, ''), '|', await page.$eval('h1', e => e.textContent).catch(() => '(no h1)'));
 await page.goto(base(), { waitUntil: 'load' }); await page.waitForTimeout(4000);
 await page.click('.maplibregl-ctrl-geolocate').catch(e => errors.push('[locate] no button: ' + e.message)); await page.waitForTimeout(2500);
 console.log('LOCATE expected', longest.name, '->', await page.$eval('.here', e => (e.hidden ? '(hidden) ' : '') + e.textContent).catch(() => '(no pill)'));

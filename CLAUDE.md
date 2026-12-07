@@ -19,10 +19,14 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 ## Layout
 
 - `templates/meteo.html`, `templates/pistes.html` → `scripts/build-pages.mjs` writes one static page per
-  area × mode × language: `/<area>/` (weather, FR), `/<area>/pistes/` (runs, FR), `/en/<area>/…`, plus the landing
+  area × mode × language: `/<area>/` (weather, FR), `/<area>/pistes/` (runs, FR), `/<area>/pistes/<run-id>/` (one page
+  per named run, `<html data-run>`; old `#/piste/<id>` links forward there), `/en/<area>/…`, plus the landing
   pages, `sitemap.xml`, `robots.txt`, `manifest.webmanifest`. Each page has its own title, description, canonical,
   hreflang (incl. x-default), Open Graph, JSON-LD and a pre-rendered summary (removed by the app on start) for
   search engines. **Never edit the generated `index.html` files: edit the templates and rerun the build.**
+- One header for every page (`header()` in build-pages, styles in `assets/css/site.css`): area, Weather / Runs tabs,
+  the mode's sections (weather: static anchors; runs: written by the app into `#nav`), FR / EN as plain links.
+  Inside the runs app the other views stay hash routes of `/<area>/pistes/`; on a run page they forward there.
 - `assets/js/` weather app; `assets/pistes/` runs app; `assets/js/site.js` reads area / mode / language from
   `<html lang data-area data-mode>` and gives the data folder (`dataUrl()`). Switching language follows the
   hreflang link (one URL per language).

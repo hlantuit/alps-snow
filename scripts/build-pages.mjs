@@ -4,6 +4,8 @@
 // before the app replaces it. Also writes the landing pages, sitemap.xml, robots.txt and manifest.webmanifest.
 //   /<area>/            weather, French        /<lang>/<area>/          weather, other languages
 //   /<area>/pistes/     runs, French           /<lang>/<area>/pistes/   runs, other languages
+//   /<area>/pistes/<run>/  one page per named run (its card)
+// Every page gets the same header (area, Weather / Runs tabs, the mode's sections, language links).
 // Run from the repo root after any change to templates/ or assets/, and by the data workflows after new data.
 // Usage: node scripts/build-pages.mjs
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
@@ -19,7 +21,8 @@ const today = new Date().toISOString().slice(0, 10);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const readJson = p => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
 const fmtN = (v, lang, d = 0) => new Intl.NumberFormat(lang === 'fr' ? 'fr-FR' : 'en-GB', { maximumFractionDigits: d, minimumFractionDigits: d }).format(v).replace(/ /g, ' ');
-const pagePath = (area, mode, lang) => `${lang === 'fr' ? '' : lang + '/'}${area}/${mode === 'pistes' ? 'pistes/' : ''}`;
+const pagePath = (area, mode, lang, run = null) => `${lang === 'fr' ? '' : lang + '/'}${area}/${mode === 'pistes' ? 'pistes/' : ''}${run ? encodeURIComponent(run) + '/' : ''}`;
+const ASPECT = { fr: { N: 'nord', NE: 'nord-est', E: 'est', SE: 'sud-est', S: 'sud', SW: 'sud-ouest', W: 'ouest', NW: 'nord-ouest' }, en: { N: 'north', NE: 'north-east', E: 'east', SE: 'south-east', S: 'south', SW: 'south-west', W: 'west', NW: 'north-west' } };
 const T = { meteo: fs.readFileSync('templates/meteo.html', 'utf8'), pistes: fs.readFileSync('templates/pistes.html', 'utf8') };
 const COLOUR = { fr: { green: 'verte', blue: 'bleue', red: 'rouge', black: 'noire', off: 'itinéraire' }, en: { green: 'green', blue: 'blue', red: 'red', black: 'black', off: 'route' } };
 const pages = [];
@@ -30,8 +33,17 @@ async function areaInfo(area) {
   return SITE;
 }
 
-function text(area, S, mode, lang) {
+function text(area, S, mode, lang, run = null, sector = '') {
   const fr = lang === 'fr'; const region = S.region[lang] || S.region.fr;
+  if (run) {
+    const col = COLOUR[lang][run.colour] || run.colour; const n = v => fmtN(v, lang); const asp = ASPECT[lang][run.aspect8] || '';
+    return {
+      title: fr ? `${run.name} — piste ${col} de ${S.name} : ${n(run.len)} m, ${n(run.drop)} m de dénivelé` : `${run.name} — ${col} run at ${S.name}: ${n(run.len)} m long, ${n(run.drop)} m drop`,
+      desc: fr ? `La piste ${run.name} (${col}, ${sector}) à ${S.name} : ${n(run.len)} m de long, ${n(run.drop)} m de dénivelé de ${n(run.zmax)} à ${n(run.zmin)} m, passage le plus raide ${fmtN(run.slope.s100, lang)}° sur 100 m${asp ? `, orientée ${asp}` : ''}. Mesurée sur le relief LiDAR de l’IGN.`
+        : `The ${run.name} run (${col}, ${sector}) at ${S.name}: ${n(run.len)} m long, ${n(run.drop)} m drop from ${n(run.zmax)} to ${n(run.zmin)} m, steepest 100 m at ${fmtN(run.slope.s100, lang)}°${asp ? `, facing ${asp}` : ''}. Measured on the IGN LiDAR terrain.`,
+      h1: fr ? `${run.name}, piste ${col} de ${S.name}` : `${run.name}, ${col} run at ${S.name}`,
+    };
+  }
   if (mode === 'meteo') return {
     title: fr ? `${S.name} — neige et météo : prévisions vérifiées, hauteur de neige, webcams` : `${S.name} snow and weather: verified forecasts, snow depth, webcams`,
     desc: fr ? `Prévisions neige et météo pour ${S.name} (${region}) : dix modèles corrigés et vérifiés sur place, neige fraîche par altitude, limite pluie-neige, hauteur de neige, risque d’avalanche, webcams et archives depuis 1950.`
@@ -46,9 +58,10 @@ function text(area, S, mode, lang) {
   };
 }
 
-function prerender(area, S, mode, lang, tx) {
+function prerender(area, S, mode, lang, tx, run = null) {
   const fr = lang === 'fr'; const out = [`<h1>${esc(tx.h1)}</h1>`, `<p>${esc(tx.desc)}</p>`];
-  if (mode === 'meteo') {
+  if (run) out.push(`<p><a href="../">${fr ? `Toutes les pistes de ${esc(S.name)}` : `All runs of ${esc(S.name)}`}</a></p>`);
+  else if (mode === 'meteo') {
     const b = readJson(`${area}/data/bulletin.json`);
     if (b && b[lang]) out.push(`<p>${esc(b[lang])}</p>`);
     const r = readJson(`${area}/data/resort.json`);
@@ -67,7 +80,7 @@ function prerender(area, S, mode, lang, tx) {
       for (const s of j.resorts) {
         const rs = runs.filter(x => x.resort === s.id).sort((a, b) => b.len - a.len);
         if (!rs.length) continue;
-        out.push(`<h2>${esc(s.name)}</h2><ul>` + rs.map(x => `<li>${esc(x.name)} — ${COLOUR[lang][x.colour] || x.colour}, ${fmtN(x.len, lang)} m, ${fmtN(x.drop, lang)} m ${fr ? 'de dénivelé' : 'drop'}</li>`).join('') + '</ul>');
+        out.push(`<h2>${esc(s.name)}</h2><ul>` + rs.map(x => `<li>${x.name ? `<a href="${encodeURIComponent(x.id)}/">${esc(x.name)}</a>` : esc(x.name)} — ${COLOUR[lang][x.colour] || x.colour}, ${fmtN(x.len, lang)} m, ${fmtN(x.drop, lang)} m ${fr ? 'de dénivelé' : 'drop'}</li>`).join('') + '</ul>');
       }
     }
   }
@@ -75,33 +88,66 @@ function prerender(area, S, mode, lang, tx) {
   return `  <${tag}>\n    ${out.join('\n    ')}\n  </${tag.split(' ')[0]}>`;
 }
 
-function head(area, S, mode, lang, tx) {
-  const url = BASE + pagePath(area, mode, lang);
-  const alt = LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pagePath(area, mode, l)}">`).join('\n');
+function head(area, S, mode, lang, tx, run = null) {
+  const url = BASE + pagePath(area, mode, lang, run);
+  const alt = LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pagePath(area, mode, l, run)}">`).join('\n');
   const ld = { '@context': 'https://schema.org', '@type': 'WebPage', name: tx.title, description: tx.desc, url, inLanguage: lang,
     about: { '@type': 'SkiResort', name: S.name, address: { '@type': 'PostalAddress', addressRegion: S.region.fr, addressCountry: 'FR' },
       geo: { '@type': 'GeoCoordinates', latitude: S.lat, longitude: S.lon, elevation: S.base.z } } };
   return [
-    `  <link rel="canonical" href="${url}">`, alt, `  <link rel="alternate" hreflang="x-default" href="${BASE}${pagePath(area, mode, 'fr')}">`,
+    `  <link rel="canonical" href="${url}">`, alt, `  <link rel="alternate" hreflang="x-default" href="${BASE}${pagePath(area, mode, 'fr', run)}">`,
     `  <meta property="og:type" content="website">`, `  <meta property="og:title" content="${esc(tx.title)}">`, `  <meta property="og:description" content="${esc(tx.desc)}">`,
     `  <meta property="og:url" content="${url}">`, `  <meta property="og:locale" content="${lang === 'fr' ? 'fr_FR' : 'en_GB'}">`,
     `  <script type="application/ld+json">${JSON.stringify(ld)}</script>`,
   ].join('\n');
 }
 
+// The header every page of an area shares; R is the relative path back to the site root
+function header(area, S, mode, lang, run, R) {
+  const fr = lang === 'fr'; const here = l => R + pagePath(area, mode, l, run);
+  const sections = mode === 'meteo'
+    ? [['now', 'Maintenant', 'Now'], ['h48', '48 h', '48 h'], ['d15', '15 jours', '15 days'], ['models', 'Modèles', 'Models'], ['season', 'Saison', 'Season'], ['cams', 'Webcams', 'Webcams'], ['archive', 'Archives', 'Archive']]
+      .map(([id, f, e]) => `<a href="#${id}">${fr ? f : e}</a>`).join('')
+    : ''; // the runs app writes its own sections
+  return `  <header class="sitebar">
+    <a class="brand" id="brand" href="${R}${pagePath(area, 'meteo', lang)}" aria-label="${esc(S.name)}">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg>
+      <span><b id="brand-name">${esc(S.name)}</b><small>${esc(S.region[lang] || S.region.fr)}</small></span>
+    </a>
+    <nav class="modes" aria-label="${fr ? 'Rubriques' : 'Sections'}">
+      <a href="${R}${pagePath(area, 'meteo', lang)}"${mode === 'meteo' ? ' aria-current="page"' : ''}>${fr ? 'Neige &amp; météo' : 'Snow &amp; weather'}</a>
+      <a href="${R}${pagePath(area, 'pistes', lang)}"${mode === 'pistes' ? ' aria-current="page"' : ''}>${fr ? 'Pistes' : 'Runs'}</a>
+    </nav>
+    <nav class="nav" id="nav" aria-label="${fr ? 'Dans cette page' : 'On this page'}">${sections}</nav>
+    <div class="langs" role="group" aria-label="Langue / Language">${LANGS.map(l => `<a href="${here(l)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()}</a>`).join('')}</div>
+  </header>`;
+}
+
+function writePage(area, S, mode, lang, run = null, sector = '') {
+  const p = pagePath(area, mode, lang, run?.id); const R = '../'.repeat(p.split('/').filter(Boolean).length);
+  const tx = text(area, S, mode, lang, run, sector);
+  const html = T[mode].replace(/\{\{(\w+)\}\}/g, (_, k) => ({
+    R, V, LANG: lang, AREA: area, TITLE: esc(tx.title), DESC: esc(tx.desc), HEAD: head(area, S, mode, lang, tx, run?.id),
+    PRE: prerender(area, S, mode, lang, tx, run), HEADER: header(area, S, mode, lang, run?.id, R),
+    RUNATTR: run ? ` data-run="${esc(run.id)}"` : '',
+  })[k] ?? `{{${k}}}`);
+  if (/\{\{\w+\}\}/.test(html)) throw new Error(`unfilled placeholder in ${p}: ${html.match(/\{\{\w+\}\}/)[0]}`);
+  fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), html);
+  pages.push({ p, area, mode, lang, run: run?.id });
+}
+
 for (const area of AREAS) {
   const S = await areaInfo(area);
-  for (const mode of ['meteo', 'pistes']) for (const lang of LANGS) {
-    const p = pagePath(area, mode, lang); const R = '../'.repeat(p.split('/').filter(Boolean).length);
-    const tx = text(area, S, mode, lang);
-    const other = pagePath(area, mode === 'meteo' ? 'pistes' : 'meteo', lang);
-    const html = T[mode].replace(/\{\{(\w+)\}\}/g, (_, k) => ({
-      R, V, LANG: lang, AREA: area, TITLE: esc(tx.title), DESC: esc(tx.desc), HEAD: head(area, S, mode, lang, tx),
-      PRE: prerender(area, S, mode, lang, tx), OTHER: R + other, HOME: R + pagePath(area, 'meteo', lang),
-    })[k] ?? `{{${k}}}`);
-    if (/\{\{\w+\}\}/.test(html)) throw new Error(`unfilled placeholder in ${p}: ${html.match(/\{\{\w+\}\}/)[0]}`);
-    fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), html);
-    pages.push({ p, area, mode, lang });
+  for (const mode of ['meteo', 'pistes']) for (const lang of LANGS) writePage(area, S, mode, lang);
+  // one page per named run; pages of runs that no longer exist are removed
+  const j = readJson(`${area}/pistes/data/runs.json`);
+  const runs = (j?.runs || []).filter(r => r.name);
+  const sectors = Object.fromEntries((j?.resorts || []).map(s => [s.id, s.name]));
+  for (const lang of LANGS) {
+    const dir = pagePath(area, 'pistes', lang); const keep = new Set(runs.map(r => r.id));
+    if (fs.existsSync(dir)) for (const e of fs.readdirSync(dir, { withFileTypes: true }))
+      if (e.isDirectory() && fs.existsSync(path.join(dir, e.name, 'index.html')) && !keep.has(decodeURIComponent(e.name))) fs.rmSync(path.join(dir, e.name), { recursive: true });
+    for (const r of runs) writePage(area, S, 'pistes', lang, r, sectors[r.resort] || '');
   }
 }
 
@@ -144,7 +190,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
 
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${pages.map(x => `  <url><loc>${BASE}${x.p}</loc><lastmod>${today}</lastmod>${x.area ? LANGS.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${pagePath(x.area, x.mode, l)}"/>`).join('') : ''}</url>`).join('\n')}
+${pages.map(x => `  <url><loc>${BASE}${x.p}</loc><lastmod>${today}</lastmod>${x.area ? LANGS.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${pagePath(x.area, x.mode, l, x.run)}"/>`).join('') : ''}</url>`).join('\n')}
 </urlset>
 `);
 fs.writeFileSync('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${BASE}sitemap.xml\n`);

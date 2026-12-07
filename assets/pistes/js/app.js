@@ -1,8 +1,11 @@
-// Router and pages. Hash routes: #/ (map), #/piste/<id>, #/classements, #/itineraires, #/stations, #/comparer, #/trouver, #/methode
+// Router and pages. Each run has its own page /<area>/pistes/<id>/ (RUN, from <html data-run>); the other views are hash
+// routes of /<area>/pistes/: #/ (map), #/classements, #/itineraires, #/stations, #/comparer, #/trouver, #/methode
 import { L, getLang, setLang, fmt, m, len, deg, pct, degPct, dur, monthName, doyDate, colourName, colourPlural, aspectName, liftType, COLOURS } from './i18n.js';
 import { D, init, load, runName, resortName, liftName, liftLabel, sunWord, winterSun, summary, slopeFeel, similar, runUrl } from './data.js';
 import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
+import { RUN, pageUrl } from '../../js/site.js';
+const TITLE = document.title; // the page's own title (written by scripts/build-pages.mjs for search engines)
 
 const $ = (s, r = document) => r.querySelector(s); const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const app = $('#app');
@@ -20,20 +23,21 @@ let mapApi = null; // the home map is kept alive between visits
 // ---------- shell ----------
 const NAV = [['', () => L('Carte', 'Map')], ['classements', () => L('Classements', 'Rankings')], ['itineraires', () => L('Itinéraires', 'Routes')], ['stations', () => L('Secteurs', 'Sectors')], ['comparer', () => L('Comparer', 'Compare')], ['trouver', () => L('Trouve-moi une piste', 'Find me a run')], ['methode', () => L('Méthode', 'Method')]];
 function shell() {
-  $('#nav').innerHTML = NAV.map(([k, t]) => `<a href="#/${k}" data-k="${k}">${t()}</a>`).join('');
+  $('#nav').innerHTML = NAV.map(([k, t]) => `<a href="${RUN ? pageUrl('pistes') : ''}#/${k}" data-k="${k}">${t()}</a>`).join('');
   $$('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === getLang()));
-  $('#brand-sub').textContent = L('Les pistes en chiffres', 'Every run, in numbers');
-  $('#xsite').textContent = L('Neige & météo', 'Snow & weather'); $('#xsite').title = L('Prévisions neige et météo à La Clusaz', 'Snow and weather forecast for La Clusaz');
   $('#foot').innerHTML = L('Données libres : liste officielle des pistes <a href="https://www.laclusaz.com/ski/plan-des-pistes">laclusaz.com</a> (Lumiplan), tracés et remontées <a href="https://www.openstreetmap.org/copyright">© contributeurs OpenStreetMap</a> (ODbL), relief <a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD et RGE ALTI (Licence ouverte), neige Copernicus Sentinel-2. Site indépendant, sans lien avec les stations. Valeurs calculées : elles ne remplacent ni le plan officiel ni le balisage. <a href="https://hlantuit.github.io/clusaz-meteo/">Neige &amp; météo à La Clusaz →</a>', 'Data: official run list <a href="https://www.laclusaz.com/ski/plan-des-pistes">laclusaz.com</a> (Lumiplan), lines and lifts <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL), terrain <a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD and RGE ALTI (Etalab Open Licence), snow Copernicus Sentinel-2. Independent site, not affiliated with the resorts. Computed values: they do not replace the official map or the markers on the slopes. <a href="https://hlantuit.github.io/clusaz-meteo/">Snow &amp; weather at La Clusaz →</a>');
 }
 function setNav(k) { $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.k === k)); }
 
 // ---------- router ----------
 async function route() {
-  const h = decodeURIComponent(location.hash.replace(/^#\/?/, '')); const [page, arg] = [h.split('/')[0].split('?')[0], h.split('/').slice(1).join('/')];
+  // A run page shows its run; any other view lives on the runs page. Old links #/piste/<id> go to the run's page.
+  if (RUN && location.hash.length > 1) return location.replace(pageUrl('pistes') + location.hash);
+  if (!RUN && location.hash.startsWith('#/piste/')) return location.replace(runUrl(decodeURIComponent(location.hash.slice(8))));
+  const h = RUN ? `piste/${RUN}` : decodeURIComponent(location.hash.replace(/^#\/?/, '')); const [page, arg] = [h.split('/')[0].split('?')[0], h.split('/').slice(1).join('/')];
   const q = new URLSearchParams(h.split('?')[1] || '');
   shell(); setNav(page === 'piste' ? '' : page); $('.tip')?.setAttribute('hidden', '');
-  document.title = L('La Clusaz — les pistes en chiffres', 'La Clusaz — every run in numbers');
+  document.title = TITLE;
   const views = { '': home, piste: () => runPage(arg), classements: () => rankings(q), itineraires: routesPage, stations: () => stations(q), comparer: () => compare(q), trouver: finder, methode: method };
   const v = views[page] || home;
   if (v !== home) { if (mapApi) { mapApi.map.remove(); mapApi = null; } window.scrollTo(0, 0); }
@@ -110,7 +114,7 @@ function searchBox(input, box, pick) {
     const lifts = D.lifts.filter(l => l.name && norm(l.name).includes(s)).slice(0, 3).map(l => ({ name: l.name, href: '#/stations?r=' + l.resort, ico: liftIco, sub: liftType(l.type) }));
     items = [...runs, ...lifts]; draw();
   };
-  input.onkeydown = e => { if (!items.length) return; if (e.key === 'ArrowDown') { k = (k + 1) % items.length; draw(); e.preventDefault(); } else if (e.key === 'ArrowUp') { k = (k - 1 + items.length) % items.length; draw(); e.preventDefault(); } else if (e.key === 'Enter') { const it = items[Math.max(0, k)]; if (it.run && pick) { pick(it.run); box.hidden = true; } else location.hash = it.href; } else if (e.key === 'Escape') { items = []; draw(); } };
+  input.onkeydown = e => { if (!items.length) return; if (e.key === 'ArrowDown') { k = (k + 1) % items.length; draw(); e.preventDefault(); } else if (e.key === 'ArrowUp') { k = (k - 1 + items.length) % items.length; draw(); e.preventDefault(); } else if (e.key === 'Enter') { const it = items[Math.max(0, k)]; if (it.run && pick) { pick(it.run); box.hidden = true; } else location.href = it.href; } else if (e.key === 'Escape') { items = []; draw(); } };
   input.onblur = () => setTimeout(() => { box.hidden = true; }, 200);
 }
 
@@ -118,7 +122,6 @@ function searchBox(input, box, pick) {
 const pctRank = (r, f) => { const pool = D.named.filter(x => x.colour === r.colour && x.len >= 150); return Math.round(pool.filter(x => f(x) < f(r)).length / Math.max(1, pool.length - 1) * 100); };
 async function runPage(id) {
   const r = D.byId.get(id); if (!r) throw new Error('no run ' + id);
-  document.title = `${runName(r)} — La Clusaz`;
   const [profiles, famous] = await Promise.all([load('profiles.json'), load('famous.json')]);
   const P = profiles[r.id];
   const cs = D.colourStats[r.colour];
@@ -195,7 +198,7 @@ async function runPage(id) {
     C.bars($('#c-fam1'), [{ label: runName(r), v: r.drop, hl: true }, ...fam.map(f => ({ label: `${f.name} (${f.resort})`, v: f.drop }))]);
     C.bars($('#c-fam2'), [{ label: runName(r), v: r.slope.s100, hl: true }, ...fam.map(f => ({ label: `${f.name} (${f.resort})`, v: f.slope.s100 }))], { unit: '°' });
   }
-  const mini = createMap($('#mini'), { mini: true, onClick: x => { location.hash = runUrl(x); }, onReady: api => { api.focus(r.id, 40); api.filter(p => p.id === r.id || true); } });
+  const mini = createMap($('#mini'), { mini: true, onClick: x => { location.href = runUrl(x); }, onReady: api => { api.focus(r.id, 40); api.filter(p => p.id === r.id || true); } });
   mapApi = mini;
 }
 
@@ -231,9 +234,9 @@ function rankings(q) {
   <div class="grid g4" style="margin-top:14px">${surprise.map(s => `<div class="card"><div class="caps">${dot(s.c)} ${colourPlural(s.c)}</div>
     ${s.hard ? `<p style="margin:10px 0 4px">${L('La {0} la plus dure', 'The hardest {0}', colourName(s.c))}</p><div style="font-weight:800">${runA(s.hard)}</div><div class="muted num" style="font-size:13px">${rs(s.hard.resort)} · ${fmt(s.hard.score, 1)}/10 · ${deg(s.hard.slope.s100)}</div>` : ''}
     ${s.easy && s.easy !== s.hard ? `<p style="margin:12px 0 4px">${L('La {0} la plus facile', 'The easiest {0}', colourName(s.c))}</p><div style="font-weight:800">${runA(s.easy)}</div><div class="muted num" style="font-size:13px">${rs(s.easy.resort)} · ${fmt(s.easy.score, 1)}/10 · ${deg(s.easy.slope.s100)}</div>` : ''}</div>`).join('')}</div></section>`;
-  $$('.tabs button').forEach(b => b.onclick = () => { location.hash = url({ t: b.dataset.k }); });
-  $$('#fc button').forEach(b => b.onclick = () => { location.hash = url({ c: b.dataset.c }); });
-  $('#fr').onchange = e => { location.hash = url({ r: e.target.value }); };
+  $$('.tabs button').forEach(b => b.onclick = () => { location.href = url({ t: b.dataset.k }); });
+  $$('#fc button').forEach(b => b.onclick = () => { location.href = url({ c: b.dataset.c }); });
+  $('#fr').onchange = e => { location.href = url({ r: e.target.value }); };
 }
 
 // ---------- routes ----------
@@ -285,7 +288,7 @@ async function routesPage() {
   <section class="wrap section"><div class="kicker blue">${L('Retour en bas', 'Back down')}</div><h2>${L('Du sommet au bas de chaque secteur', 'From the top to the bottom of each sector')}</h2><div class="grid g2" style="margin-top:12px">${vcards}</div></section>`;
   const q = await load('quality.json');
   const looseMarks = q.loose.filter(l => l.end).map(l => ({ type: 'Feature', properties: { k: 'loose' }, geometry: { type: 'Point', coordinates: l.at } }));
-  const map = createMap($('#rmap'), { mini: true, onClick: x => { location.hash = runUrl(x); }, onReady: api => { api.marks(looseMarks); show('longest', false); } });
+  const map = createMap($('#rmap'), { mini: true, onClick: x => { location.href = runUrl(x); }, onReady: api => { api.marks(looseMarks); show('longest', false); } });
   mapApi = map;
   const show = (id, scroll = true) => {
     const rt = R[id]; if (!rt || !map.ready) return; const f = routeFeatures(rt); const all = f.flatMap(x => x.geometry.coordinates);
@@ -346,8 +349,8 @@ function stations(q) {
   <div class="card" style="margin-top:16px"><h3>${L('Remontées', 'Lifts')}</h3><div class="tablewrap"><table class="data"><thead><tr><th>${L('Nom', 'Name')}</th><th>${L('Type', 'Type')}</th><th>${L('Longueur', 'Length')}</th><th>${L('Dénivelé', 'Rise')}</th><th>${L('Haut', 'Top')}</th><th>${L('Durée', 'Ride')}</th></tr></thead><tbody>
   ${ls.sort((a, b) => b.zt - a.zt).map(l => `<tr><td>${liftIco} ${esc(l.name || '–')}</td><td>${liftType(l.type)}</td><td>${len(l.len)}</td><td>${fmt(l.zt - l.zb)} m</td><td>${fmt(l.zt)} m</td><td>${dur(l.time)}${l.dur ? '' : ' ≈'}</td></tr>`).join('')}</tbody></table></div><p class="note">${L('≈ : durée estimée (vitesse type), sinon durée indiquée sur OSM.', '≈: estimated ride time (typical speed), otherwise the OSM value.')}</p></div></div>`;
   C.colourBar($('#rbar'), r.byColour, r.km);
-  $$('.tabs button').forEach(b => b.onclick = () => { location.hash = '#/stations?r=' + b.dataset.r; });
-  $$('th[data-s]').forEach(th => th.onclick = () => { location.hash = `#/stations?r=${r.id}&s=${th.dataset.s}`; });
+  $$('.tabs button').forEach(b => b.onclick = () => { location.href = '#/stations?r=' + b.dataset.r; });
+  $$('th[data-s]').forEach(th => th.onclick = () => { location.href = `#/stations?r=${r.id}&s=${th.dataset.s}`; });
 }
 
 // ---------- compare ----------
@@ -356,7 +359,7 @@ async function compare(q) {
   let ids = (q.get('ids') || '').split(',').filter(i => D.byId.has(i) || famous.some(f => 'f:' + f.id === i));
   if (!ids.length) { const l = [...D.named].sort((a, b) => b.len - a.len); ids = [l[0].id, D.named.filter(r => r.colour === 'red').sort((a, b) => b.drop - a.drop)[0].id]; }
   const items = ids.map(i => (i.startsWith('f:') ? (() => { const f = famous.find(x => 'f:' + x.id === i); return { id: i, name: `${f.name} (${f.resort})`, colour: 'black', r: f, P: f.profile, famous: true }; })() : { id: i, name: runName(D.byId.get(i)), colour: D.byId.get(i).colour, r: D.byId.get(i), P: profiles[i] }));
-  const setIds = a => { location.hash = '#/comparer?ids=' + a.join(','); };
+  const setIds = a => { location.href = '#/comparer?ids=' + a.join(','); };
   const rows = [[L('Longueur', 'Length'), x => len(x.len)], [L('Dénivelé', 'Drop'), x => `${fmt(x.drop)} m`], [L('Départ', 'Top'), x => `${fmt(x.top)} m`], [L('Arrivée', 'Bottom'), x => `${fmt(x.bottom)} m`], [L('Pente moyenne', 'Mean slope'), x => deg(x.slope.mean)], [L('Max 100 m', 'Max 100 m'), x => deg(x.slope.s100)], [L('Max 50 m', 'Max 50 m'), x => deg(x.slope.s50)], [L('> 30°', '> 30°'), x => pct(x.share[30])], [L('Indice', 'Index'), x => `${fmt(x.score, 1)}/10`], [L('Soleil (déc.–fév.)', 'Sun (Dec–Feb)'), x => (x.sun ? `${fmt(winterSun(x), 1)} h` : '–')], [L('Orientation', 'Aspect'), x => aspectName(x.aspect8)]];
   app.innerHTML = `<div class="wrap section"><div class="kicker">${L('Comparer', 'Compare')}</div><h1>${L('Face à face', 'Head to head')}</h1>
   <p class="lead">${L('Jusqu’à quatre pistes côte à côte, y compris des pistes célèbres d’autres stations.', 'Up to four runs side by side, including famous runs from other resorts.')}</p>
