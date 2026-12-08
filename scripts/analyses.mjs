@@ -27,7 +27,7 @@ function rideAll(x, readJson) {
   for (const r of runs) {
     const ds = (r.access || []).map(([id, t]) => { const l = L.get(id); return l ? (l.dur || l.time || 0) + (t || 0) : null; }).filter(v => v != null);
     s += (r.time?.sport || 0) + (ds.length ? Math.min(...ds) : NO_LIFT_S) + QUEUE_S;
-    if (km[r.colour] != null) km[r.colour] += r.len / 1000;
+    if (km[r.colour] != null) km[r.colour] += (r.lenAll ?? r.len) / 1000;
   }
   const tot = km.green + km.blue + km.red + km.black;
   return { hours: s / 3600, runs: runs.length, easyKm: km.green + km.blue, hardShare: tot ? (km.red + km.black) / tot * 100 : null };

@@ -86,7 +86,7 @@ if (OFFICIAL) {
       if (c.length === 1) t = c[0];
     }
     const len = P.length * 10;
-    if (!t) { if (!w.name && len < 400) { keep.push(w); continue; } officialReport.dropped.push({ name: w.name || null, colour: w.colour, osm: w.osm, len }); continue; }
+    if (!t) { if (!w.name && len < 400) { keep.push(w); continue; } officialReport.dropped.push({ name: w.name || null, colour: w.colour, osm: w.osm, len, at: w.coords[Math.floor(w.coords.length / 2)] }); continue; }
     // an OSM way without "haut"/"bas" in its name that stands for both official halves (it covers the other half's line,
     // or the halves have no line) keeps the shared name: "Boulevards", not "Boulevards Bas"
     // (only halves of the same colour: Chardon Haut is black and Chardon Bas red, they stay two runs)
@@ -236,6 +236,8 @@ for (const [r, wis] of groups) {
   si.forEach(i => { segs[i].run = id; });
   runs.push(run);
 }
+// lenAll: every piece of the run counted once (side branches and variants too); len (below) is its longest descent
+runs.forEach(r => { r.lenAll = r0(r.segs.reduce((t, i) => t + segs[i].len, 0)); });
 log('runs', runs.length, 'named', runs.filter(r => !r.liaison).length);
 
 // ---------- 5. per-run statistics ----------
@@ -493,11 +495,16 @@ log('famous', famous.map(f => `${f.name} ${f.len} m`).join(', '));
 
 // ---------- 11. resorts, quality, outputs ----------
 const named = runs.filter(r => !r.liaison);
+const offMap = officialReport.dropped.map(x => ({ name: x.name, colour: x.colour, osm: x.osm, len: r0(x.len), resort: nearestResort(x.at).id }));
 const resorts = RESORTS.map(r => {
   const rs = named.filter(x => x.resort === r.id); const ls = lifts.filter(l => liftRes(l).id === r.id);
-  const byC = {}; rs.forEach(x => { byC[x.colour] ??= { n: 0, km: 0 }; byC[x.colour].n++; byC[x.colour].km += x.len / 1000; });
+  const byC = {}; rs.forEach(x => { byC[x.colour] ??= { n: 0, km: 0 }; byC[x.colour].n++; byC[x.colour].km += x.lenAll / 1000; });
   Object.values(byC).forEach(v => { v.km = r1(v.km); });
-  return { id: r.id, name: r.name, village: r.village, runs: rs.length, km: r1(rs.reduce((t, x) => t + x.len, 0) / 1000), byColour: byC, lifts: ls.length,
+  // km: the named runs, every piece once (centre line, horizontal); linksKm: unnamed links plus the OSM pistes that the
+  // resort's official map does not list (catwalks, "boulevards", parks, race courses), so km + linksKm is all the piste
+  // network once, the measure of independent piste-length audits (Schrahe)
+  const links = runs.filter(x => x.liaison && x.resort === r.id).reduce((t, x) => t + x.lenAll, 0) + offMap.filter(x => x.resort === r.id).reduce((t, x) => t + x.len, 0);
+  return { id: r.id, name: r.name, village: r.village, runs: rs.length, km: r1(rs.reduce((t, x) => t + x.lenAll, 0) / 1000), linksKm: r1(links / 1000), byColour: byC, lifts: ls.length,
     top: r0(Math.max(0, ...rs.map(x => x.zmax), ...ls.map(l => l.zt))), bottom: r0(Math.min(...rs.map(x => x.zmin))) };
 });
 const quality = {
@@ -512,7 +519,7 @@ const quality = {
 const meta = { built: new Date().toISOString(), osm: osm.osm3s?.timestamp_osm_base, dem: 'IGN LiDAR HD MNT (RGE ALTI where missing), Géoplateforme WMS-R, sampled ≈ 1.8 m', colourRange: COLOUR_RANGE, months: MONTHS.map(m => m.m), hours: HOURS };
 const melt = fs.existsSync('data/meltout.json') ? JSON.parse(fs.readFileSync('data/meltout.json')) : null;
 runs.forEach(r => { if (melt?.runs?.[r.id]) r.melt = melt.runs[r.id]; delete r.segs; delete r.path; });
-writeJSON('data/runs.json', { meta, resorts, runs, lifts: lifts.map(l => ({ id: l.id, name: l.name, type: l.type, len: r0(l.len), zb: r0(l.zb), zt: r0(l.zt), time: r0(l.time), dur: l.dur, cap: l.cap, seats: l.seats, bubble: l.bubble, heated: l.heated, resort: liftRes(l).id, bottom: l.bottom, top: l.top, osm: l.osm })) });
+writeJSON('data/runs.json', { meta, resorts, runs, offMap, lifts: lifts.map(l => ({ id: l.id, name: l.name, type: l.type, len: r0(l.len), zb: r0(l.zb), zt: r0(l.zt), time: r0(l.time), dur: l.dur, cap: l.cap, seats: l.seats, bubble: l.bubble, heated: l.heated, resort: liftRes(l).id, bottom: l.bottom, top: l.top, osm: l.osm })) });
 writeJSON('data/profiles.json', profiles);
 writeJSON('data/graph.json', { nodes: nodesOut, edges, geom: edgeGeom });
 writeJSON('data/routes.json', routes);

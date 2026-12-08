@@ -312,7 +312,7 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
 
 // Value for money (/forfaits/, /en/forfaits/, …): the adult 1-day pass price of each domain (assets/data/pass-prices.json,
 // read by hand on each resort's own tariff page) against the size of what the pass covers, measured by the runs
-// pipeline: km of runs (liaisons excluded) and vertical drop (highest run top − lowest run bottom) of the sectors the
+// pipeline: km of pistes (every piece once, links included) and vertical drop (highest run top − lowest run bottom) of the sectors the
 // pass covers. A static page: the table (sorted by assets/js/passes.js) and an SVG scatter, baked here.
 // A 10 × 7 flag at (x, y), for the value-for-money scatter (Alpine countries; any other: a grey box)
 function flagSvg(c, x, y) {
@@ -328,9 +328,12 @@ function passFacts() {
   return (P?.passes || []).map(e => {
     const d = ALL_DOMAINS.find(x => x.id === e.id); if (!d) return null;
     const j = readJson(`${d.id}/pistes/data/runs.json`);
-    const runs = (j?.runs || []).filter(x => !x.liaison && (!e.sectors || e.sectors.includes(x.resort)));
+    const inSec = x => !e.sectors || e.sectors.includes(x.resort);
+    const all = (j?.runs || []).filter(inSec), runs = all.filter(x => !x.liaison);
     const ok = runs.length && !e.noSize;
-    const km = ok ? runs.reduce((t, x) => t + x.len, 0) / 1000 : null;
+    // the whole piste network once (named runs with their side branches, links, OSM pistes off the official map), as
+    // independent audits measure it; lenAll / offMap come from the runs pipeline (len alone in older runs.json)
+    const km = ok ? (all.reduce((t, x) => t + (x.lenAll ?? x.len), 0) + (j.offMap || []).filter(inSec).reduce((t, x) => t + x.len, 0)) / 1000 : null;
     const vert = ok ? Math.max(...runs.map(x => x.zmax)) - Math.min(...runs.map(x => x.zmin)) : null;
     const secNames = e.sectors ? e.sectors.map(s => (j?.resorts || []).find(r => r.id === s)?.name || s) : null;
     return { ...e, d, km, vert, secNames, perKm: e.price != null && km ? e.price / km : null, per100: e.price != null && vert ? e.price / vert * 100 : null };
@@ -439,8 +442,8 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
     <div class="wrap">${table}</div>
     ${miss}
     <h2>${esc(L('Méthode', 'Method'))}</h2>
-    <p>${esc(L('Prix : forfait adulte 1 jour plein tarif, haute saison, lu sur le site de chaque station ou de son exploitant (lien « tarifs »), à la date indiquée. Les prix en ligne varient parfois selon la date et la réservation à l’avance. Taille : longueur des pistes cartographiées dans OpenStreetMap (liaisons exclues) et dénivelé entre le haut de la piste la plus haute et le bas de la plus basse, mesurés sur le relief LiDAR de l’IGN, pour les secteurs couverts par le forfait. Pour les domaines transfrontaliers seul le côté français est mesuré.',
-      'Price: full-price adult 1-day pass, high season, read on each resort’s or lift operator’s own website (“prices” link) on the date shown. Online prices sometimes vary with the date and advance booking. Size: length of the runs mapped in OpenStreetMap (liaisons excluded) and vertical drop from the top of the highest run to the bottom of the lowest, measured on the IGN LiDAR terrain, for the sectors the pass covers. For cross-border areas only the French side is measured.'))}</p>
+    <p>${esc(L('Prix : forfait adulte 1 jour plein tarif, haute saison, lu sur le site de chaque station ou de son exploitant (lien « tarifs »), à la date indiquée. Les prix en ligne varient parfois selon la date et la réservation à l’avance. Taille : longueur des pistes cartographiées dans OpenStreetMap (chaque tronçon compté une fois le long de l’axe de la piste, liaisons comprises) et dénivelé entre le haut de la piste la plus haute et le bas de la plus basse, mesurés sur le relief LiDAR de l’IGN, pour les secteurs couverts par le forfait. Pour les domaines transfrontaliers seul le côté français est mesuré.',
+      'Price: full-price adult 1-day pass, high season, read on each resort’s or lift operator’s own website (“prices” link) on the date shown. Online prices sometimes vary with the date and advance booking. Size: length of the runs mapped in OpenStreetMap (every section counted once along the centre line of the run, links included) and vertical drop from the top of the highest run to the bottom of the lowest, measured on the IGN LiDAR terrain, for the sectors the pass covers. For cross-border areas only the French side is measured.'))}</p>
     <p><a href="${R}${lang === 'fr' ? '' : lang + '/'}">← Alps Snow</a></p>
   </main>
   <script type="module" src="${R}assets/js/passes.js?v=${V}"></script>
