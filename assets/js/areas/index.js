@@ -11,4 +11,6 @@ export const AREA_IDS = ['la-clusaz', 'les-sybelles', 'les-3-vallees',
   'grand-domaine-alpe-d-huez', 'les-2-alpes', 'les-7-laux', 'chamrousse', 'villard-de-lans-correncon', 'autrans-meaudre',
   // Hautes-Alpes, Alpes-de-Haute-Provence, Alpes-Maritimes
   'serre-chevalier', 'montgenevre', 'puy-saint-vincent', 'la-foret-blanche', 'les-orres', 'orcieres-merlette', 'superdevoluy',
-  'espace-lumiere', 'le-sauze', 'isola-2000', 'auron', 'valberg'];
+  'espace-lumiere', 'le-sauze', 'isola-2000', 'auron', 'valberg',
+  // Switzerland (docs/plan-countries.md)
+  'zermatt'];

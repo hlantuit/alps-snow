@@ -1,6 +1,6 @@
 // Strings in French (default) and English. Keys are used through t('key') and data-i18n attributes.
 // {site} {at} {base} {top} {topName} are replaced with the selected resort's values (config.js SITE).
-import { SITE } from './config.js';
+import { SITE, COUNTRY } from './config.js';
 import { srcName } from './obs.js';
 import { PAGE_LANG, goLang } from './site.js';
 const STR = {
@@ -14,7 +14,7 @@ const STR = {
     'now.updated': 'mesure de', 'now.none7d': 'rien de significatif sur 7 jours',
     'map.layers': 'Couches', 'map.relief': 'Relief LiDAR', 'map.snowNow': 'Neige au sol', 'map.snowFc': 'Neige fraîche prévue', 'map.snowline': 'Limite pluie-neige',
     'map.buildings': 'Bâtiments', 'map.lifts': 'Remontées', 'map.pistes': 'Pistes', 'map.3d': '3D', 'map.2d': '2D', 'map.orbit': 'Survol',
-    'map.horizon': 'Cumul', 'map.hour': 'Heure', 'map.loading': 'Chargement du relief IGN…',
+    'map.horizon': 'Cumul', 'map.hour': 'Heure', 'map.loading': 'Chargement du relief {terrain}…',
     'map.snowNowNote': 'MODIS/VIIRS (NASA), 500 m, dernière image sans nuages', 'map.s2Note': 'Sentinel-2, 20 m',
     'h48.title': 'Les 48 prochaines heures', 'h48.lead': 'Dix modèles corrigés de leur biais local et pondérés selon leur score ici : les modèles à maille kilométrique (AROME HD, ICON-CH, ICON-D2, ICON-2I) pèsent le plus sur ces deux jours.',
     'h48.temp': 'Température', 'h48.precip': 'Précipitations à {base}', 'h48.snowline': 'Limite pluie-neige et isotherme 0 °C', 'h48.wind': 'Vent et rafales à {base}', 'h48.cloud': 'Nuages',
@@ -46,7 +46,7 @@ const STR = {
     'now.updated': 'measured', 'now.none7d': 'nothing significant within 7 days',
     'map.layers': 'Layers', 'map.relief': 'LiDAR relief', 'map.snowNow': 'Snow on the ground', 'map.snowFc': 'Forecast fresh snow', 'map.snowline': 'Rain–snow line',
     'map.buildings': 'Buildings', 'map.lifts': 'Lifts', 'map.pistes': 'Pistes', 'map.3d': '3D', 'map.2d': '2D', 'map.orbit': 'Fly around',
-    'map.horizon': 'Total', 'map.hour': 'Time', 'map.loading': 'Loading IGN terrain…',
+    'map.horizon': 'Total', 'map.hour': 'Time', 'map.loading': 'Loading {terrain} terrain…',
     'map.snowNowNote': 'MODIS/VIIRS (NASA), 500 m, latest cloud-free image', 'map.s2Note': 'Sentinel-2, 20 m',
     'h48.title': 'The next 48 hours', 'h48.lead': 'Ten models, each corrected for its local bias and weighted by its score here: the kilometre-scale models (AROME HD, ICON-CH, ICON-D2, ICON-2I) carry the most weight over these two days.',
     'h48.temp': 'Temperature', 'h48.precip': 'Precipitation at {base}', 'h48.snowline': 'Rain–snow line and freezing level', 'h48.wind': 'Wind and gusts at {base}', 'h48.cloud': 'Clouds',
@@ -94,8 +94,8 @@ export function setLang(l) {
 }
 // Elevation as text: '1 550 m' / '1,550 m'
 export const zm = z => `${fmt(z, 0)} m`;
-const fill = s => s.replace(/\{(obs|obsAll|site|at|base|top|topName|region|nivoAt|nivoOf|nivoZ|auto|autoOf|autoZ|autoKm)\}/g, (_, k) => ({
-  obs: P(srcName(SITE.nivo)), obsAll: [...new Set(SITE.snowStations.map(s => P(srcName(s))))].join(', '),
+const fill = s => s.replace(/\{(terrain|obs|obsAll|site|at|base|top|topName|region|nivoAt|nivoOf|nivoZ|auto|autoOf|autoZ|autoKm)\}/g, (_, k) => ({
+  terrain: COUNTRY === 'FR' ? 'IGN' : 'Mapterhorn', obs: P(srcName(SITE.nivo)), obsAll: [...new Set(SITE.snowStations.map(s => P(srcName(s))))].join(', '),
   site: SITE.name, at: P(SITE.at), base: zm(SITE.base.z), top: zm(SITE.top.z), topName: SITE.top.name, region: P(SITE.region),
   nivoAt: P(SITE.nivo.at), nivoOf: SITE.nivo.of.fr, nivoZ: zm(SITE.nivo.elev), auto: SITE.auto.name, autoOf: SITE.auto.of.fr, autoZ: zm(SITE.auto.elev), autoKm: SITE.auto.km,
 })[k]);

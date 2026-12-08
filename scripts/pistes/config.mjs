@@ -11,6 +11,7 @@ if (process.env.DOMAIN ? process.env.DOMAIN !== DOMAIN_INFO.id : !process.cwd().
   throw new Error(`runs pipeline resolved domain ${DOMAIN_INFO.id}, but runs from ${process.cwd()} (env DOMAIN=${process.env.DOMAIN || ''}): is the area in assets/js/areas/index.js?`);
 export const BBOX = DOMAIN_INFO.bbox;
 export const { KEEP, OTHER_AREAS, EXCLUDE_NAMES, RESORTS, OFFICIAL, MELT_POINT } = DOMAIN_INFO.runs;
+export const SECTOR_OF = DOMAIN_INFO.runs.SECTOR_OF || {}; // run name -> sector id, where the nearest reference point is wrong
 // Left out on purpose everywhere: off-piste routes (OSM piste:difficulty=freeride, shown orange).
 export const EXCLUDE_DIFFICULTY = new Set(['freeride', 'extreme']);
 
@@ -22,8 +23,11 @@ export const FAMOUS = [
   { id: 'grand-couloir', name: 'Le Grand Couloir', resort: 'Courchevel', match: 'grand couloir', bbox: [45.36, 6.60, 45.42, 6.67], d: 'advanced' },
 ];
 
-// French colour order (OSM in France: novice = green, easy = blue, intermediate = red, advanced/expert = black)
-export const COLOUR = { novice: 'green', easy: 'blue', intermediate: 'red', advanced: 'black', expert: 'black', freeride: 'off', '': 'unknown' };
+// The area's country: terrain models and colour norms differ (docs/plan-countries.md)
+export const COUNTRY = DOMAIN_INFO.country || 'FR';
+// French colour order (OSM in France: novice = green, easy = blue, intermediate = red, advanced/expert = black);
+// Switzerland, Austria, Italy and Germany have no green runs: OSM novice runs are blue there
+export const COLOUR = { novice: COUNTRY === 'FR' ? 'green' : 'blue', easy: 'blue', intermediate: 'red', advanced: 'black', expert: 'black', freeride: 'off', '': 'unknown' };
 export const RANK = { green: 1, blue: 2, red: 3, black: 4, off: 5, unknown: 2 };
 
 // Snapping and sampling

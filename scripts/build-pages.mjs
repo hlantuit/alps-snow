@@ -48,9 +48,9 @@ function text(area, S, mode, lang, run = null, sector = '') {
     const kind = RUN_KIND(run.colour, l), col = COLOUR(run.colour, l); const n = v => fmtN(v, l);
     return {
       title: Lin(l, '{0} — {1} {2} : {3} m, {4} m de dénivelé', '{0} — {1} at {5}: {3} m long, {4} m drop', run.name, kind, dof, n(run.len), n(run.drop), dn),
-      desc: Lin(l, 'La piste {0} ({1}, {2}) {3} : {4} m de long, {5} m de dénivelé de {6} à {7} m, passage le plus raide {8}° sur 100 m{9}. Mesurée sur le relief LiDAR de l’IGN.',
+      desc: ((S.D.country || 'FR') === 'FR' ? Lin(l, 'La piste {0} ({1}, {2}) {3} : {4} m de long, {5} m de dénivelé de {6} à {7} m, passage le plus raide {8}° sur 100 m{9}. Mesurée sur le relief LiDAR de l’IGN.',
         'The {0} run ({1}, {2}) at {10}: {4} m long, {5} m drop from {6} to {7} m, steepest 100 m at {8}°{9}. Measured on the IGN LiDAR terrain.',
-        run.name, col, sector, S.D.at.fr, n(run.len), n(run.drop), n(run.zmax), n(run.zmin), fmtN(run.slope.s100, l), FACING(run.aspect8, l), dn),
+        run.name, col, sector, S.D.at.fr, n(run.len), n(run.drop), n(run.zmax), n(run.zmin), fmtN(run.slope.s100, l), FACING(run.aspect8, l), dn) : Lin(l, 'La piste {0} ({1}, {2}) {3} : {4} m de long, {5} m de dénivelé de {6} à {7} m, passage le plus raide {8}° sur 100 m{9}. Mesurée sur le relief swissALTI3D de swisstopo.', 'The {0} run ({1}, {2}) at {10}: {4} m long, {5} m drop from {6} to {7} m, steepest 100 m at {8}°{9}. Measured on swisstopo’s swissALTI3D terrain.', run.name, col, sector, S.D.at.fr, n(run.len), n(run.drop), n(run.zmax), n(run.zmin), fmtN(run.slope.s100, l), FACING(run.aspect8, l), dn)),
       h1: Lin(l, '{0}, {1} {2}', '{0}, {1} at {3}', run.name, kind, dof, dn),
     };
   }
@@ -62,8 +62,8 @@ function text(area, S, mode, lang, run = null, sector = '') {
   };
   return {
     title: Lin(l, 'Pistes {0} en chiffres : longueur, pente, dénivelé, soleil', '{1} ski runs in numbers: length, slope, drop, sun', dof, dn),
-    desc: Lin(l, 'Chaque piste {0} mesurée sur le relief LiDAR de l’IGN : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.',
-      'Every ski run of {1} measured on the IGN LiDAR terrain: length, drop, steepest pitch, sunshine, snow, rankings and routes.', dof, dn),
+    desc: ((S.D.country || 'FR') === 'FR' ? Lin(l, 'Chaque piste {0} mesurée sur le relief LiDAR de l’IGN : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.',
+      'Every ski run of {1} measured on the IGN LiDAR terrain: length, drop, steepest pitch, sunshine, snow, rankings and routes.', dof, dn) : Lin(l, 'Chaque piste {0} mesurée sur le relief swissALTI3D de swisstopo : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.', 'Every ski run of {1} measured on swisstopo’s swissALTI3D terrain: length, drop, steepest pitch, sunshine, snow, rankings and routes.', dof, dn)),
     h1: Lin(l, 'Les pistes {0} en chiffres', '{1} ski runs in numbers', dof, dn),
   };
 }
@@ -162,9 +162,14 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
     RUNATTR: run ? ` data-run="${esc(run.id)}"` : '',
     DOMATTR: ((d) => ` data-domain="${d.id}" data-village="${d.villages[0].id}" data-villages="${d.villages.map(v => v.id).join(' ')}"`)(ALL_DOMAINS.find(d => d.id === S.domain)),
     APPNAME: esc(S.app || S.name), TOPLABEL: esc(`${S.top.name} ${fmtN(S.top.z, lang)} m`), BASEZ: `${fmtN(S.base.z, lang)} m`, SITENAME: esc(S.name), MAPLABEL: esc(S.D.mapLabel || ''), CREDITS: Pin(lang, S.D.credits) || '',
-    MAPATTRIB: Lin(lang, 'Relief, bâtiments, remontées © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>',
-      'Terrain, buildings, lifts © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>'),
-    SRCCLIMATE: esc(Lin(lang, 'Météo-France, données climatologiques', 'Météo-France, climate records')), SRCRUNS: esc(Lin(lang, 'pistes', 'runs')),
+    MAPATTRIB: ((S.D.country || 'FR') === 'FR' ? Lin(lang, 'Relief, bâtiments, remontées © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>',
+      'Terrain, buildings, lifts © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, ombrage © <a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, shading © <a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>')),
+    SRCNATIONAL: (S.D.country || 'FR') === 'FR'
+      ? `<li><a href="https://meteo.data.gouv.fr/" target="_blank" rel="noopener">${esc(Lin(lang, 'Météo-France, données climatologiques', 'Météo-France, climate records'))}</a> via data.gouv.fr (Licence Ouverte 2.0)</li>
+          <li><a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN Géoplateforme</a> — RGE ALTI, LiDAR HD, BD TOPO (Licence Ouverte 2.0)</li>`
+      : `<li><a href="https://opendata.swiss/" target="_blank" rel="noopener">${esc(Lin(lang, 'MétéoSuisse', 'MeteoSwiss'))}</a> — SwissMetNet (CC BY 4.0)</li>
+          <li><a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> — ${esc(Lin(lang, 'stations IMIS, bulletin d’avalanches', 'IMIS stations, avalanche bulletin'))} (CC BY 4.0)</li>
+          <li><a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> — swissALTI3D, ${esc(Lin(lang, 'ombrage', 'hillshade'))} · <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a></li>`, SRCRUNS: esc(Lin(lang, 'pistes', 'runs')),
   })[k] ?? `{{${k}}}`);
   if (/\{\{\w+\}\}/.test(html)) throw new Error(`unfilled placeholder in ${p}: ${html.match(/\{\{\w+\}\}/)[0]}`);
   fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), stats(html));

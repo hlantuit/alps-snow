@@ -148,3 +148,20 @@ export function overpass() {
 }
 export const transparentPng = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==', 'base64');
 void zlib;
+
+// Terrarium-encoded elevation tile (Mapterhorn fixture), 512 × 512: a smooth slope from 1,600 m (south-west) to 3,200 m
+// (north-east), so relief and hillshade have something to draw. PNG (the browser decodes it whatever the extension says).
+const crc = (() => { const t = new Int32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c; } return b => { let c = -1; for (const x of b) c = t[(c ^ x) & 255] ^ (c >>> 8); return (c ^ -1) >>> 0; }; })();
+const chunk = (type, data) => { const len = Buffer.alloc(4); len.writeUInt32BE(data.length); const td = Buffer.concat([Buffer.from(type), data]); const c = Buffer.alloc(4); c.writeUInt32BE(crc(td)); return Buffer.concat([len, td, c]); };
+export const terrariumPng = (() => {
+  const S = 512, raw = Buffer.alloc(S * (S * 3 + 1));
+  for (let y = 0; y < S; y++) {
+    raw[y * (S * 3 + 1)] = 0;
+    for (let x = 0; x < S; x++) {
+      const h = 1600 + 1600 * (x + (S - y)) / (2 * S) + 32768; const o = y * (S * 3 + 1) + 1 + x * 3;
+      raw[o] = Math.floor(h / 256); raw[o + 1] = Math.floor(h) % 256; raw[o + 2] = Math.floor((h % 1) * 256);
+    }
+  }
+  const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(S, 0); ihdr.writeUInt32BE(S, 4); ihdr[8] = 8; ihdr[9] = 2;
+  return Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), chunk('IHDR', ihdr), chunk('IDAT', zlib.deflateSync(raw)), chunk('IEND', Buffer.alloc(0))]);
+})();

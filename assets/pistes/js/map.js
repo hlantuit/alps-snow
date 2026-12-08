@@ -2,7 +2,7 @@
 // route and marks, and "locate me".
 import { L, getLang, locale } from './i18n.js';
 import { createBaseMap, PISTE_COLOUR } from '../../js/basemap.js';
-import { A } from './area.js';
+import { A, COUNTRY } from './area.js';
 
 export { PISTE_COLOUR };
 const maplibregl = window.maplibregl;
@@ -22,7 +22,7 @@ export function createMap(container, { mini = false, center = A.center, zoom = A
     onRunClick: onClick,
   });
   const map = api.map;
-  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: '© IGN · © OpenStreetMap' }), 'bottom-right');
+  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: COUNTRY === 'FR' ? '© IGN · © OpenStreetMap' : '© swisstopo · © Mapterhorn · © OpenStreetMap' }), 'bottom-right');
   locate(map, api, container, onClick);
   api.loaded.then(() => { if (onReady) onReady(api); });
   api.route = (feats, marks = []) => { map.getSource('route').setData({ type: 'FeatureCollection', features: feats }); map.getSource('marks').setData({ type: 'FeatureCollection', features: marks }); };
@@ -69,4 +69,4 @@ function locate(map, api, container, onClick) {
   geo.on('outofmaxbounds', () => show(L('Vous êtes hors du domaine', 'You are outside the ski area')));
   geo.on('error', () => show(L('Position indisponible (autorisez la localisation)', 'Position unavailable (allow location access)')));
 }
-export const mapNote = () => L('Carte : relief IGN (RGE ALTI, LiDAR HD), remontées et bâtiments IGN (BD TOPO), pistes OpenStreetMap.', 'Map: IGN relief (RGE ALTI, LiDAR HD), lifts and buildings from IGN (BD TOPO), runs from OpenStreetMap.');
+export const mapNote = () => (COUNTRY === 'FR' ? L('Carte : relief IGN (RGE ALTI, LiDAR HD), remontées et bâtiments IGN (BD TOPO), pistes OpenStreetMap.', 'Map: IGN relief (RGE ALTI, LiDAR HD), lifts and buildings from IGN (BD TOPO), runs from OpenStreetMap.') : L('Carte : relief Mapterhorn et ombrage swisstopo, remontées, bâtiments et pistes OpenStreetMap.', 'Map: Mapterhorn terrain and swisstopo shading, lifts, buildings and runs from OpenStreetMap.'));

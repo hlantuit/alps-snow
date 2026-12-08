@@ -74,6 +74,144 @@ async function fetchTiff(bbox, W, H, cacheFile, layer = RGEALTI) {
   throw new Error('DEM failed ' + bbox.join(','));
 }
 
+// ---------- swissALTI3D (swisstopo, open government data): 1 km × 1 km cloud-optimised GeoTIFFs at 2 m in LV95,
+// listed by the STAC API. A Web-Mercator tile is filled by sampling them (bilinear) at its pixel centres.
+export const SWISSALTI3D = 'swissalti3d';
+// WGS84 -> LV95 (swisstopo's approximate formulas, about 1 m)
+export function toLV95(lon, lat) {
+  const p = (lat * 3600 - 169028.66) / 10000, l = (lon * 3600 - 26782.5) / 10000;
+  return [2600072.37 + 211455.93 * l - 10938.51 * l * p - 0.36 * l * p * p - 44.54 * l ** 3,
+    1200147.07 + 308807.95 * p + 3745.25 * l * l + 76.63 * p * p - 194.56 * l * l * p + 119.79 * p ** 3];
+}
+const STAC = 'https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items';
+let saltiIdx = null; const saltiTiles = new Map();
+async function saltiIndex(wgs /* [w, s, e, n] */, log) {
+  const idx = new Map(); let url = `${STAC}?bbox=${wgs.join(',')}&limit=100`;
+  while (url) {
+    const r = await fetch(url, { headers: { 'user-agent': 'alps-snow (open data pipeline)' } }); if (!r.ok) throw new Error('STAC HTTP ' + r.status);
+    const j = await r.json();
+    for (const f of j.features) {
+      const m = f.id.match(/_(\d{4})_(\d{4})-(\d{4})$/); if (!m) continue;
+      const a = Object.values(f.assets).find(x => x['eo:gsd'] === 2 && /geotiff/.test(x.type)); if (!a) continue;
+      const k = `${m[2]}-${m[3]}`; if (!idx.has(k) || idx.get(k).year < +m[1]) idx.set(k, { year: +m[1], href: a.href });
+    }
+    url = j.links.find(l => l.rel === 'next')?.href || null;
+  }
+  log(`  swissALTI3D: ${idx.size} km² tiles listed`);
+  return idx;
+}
+function saltiTile(k, cacheDir) {
+  if (!saltiTiles.has(k)) saltiTiles.set(k, (async () => {
+    const e = saltiIdx.get(k); if (!e) return null;
+    const f = path.join(cacheDir, 'swissalti3d', path.basename(e.href)); let buf;
+    if (fs.existsSync(f)) buf = fs.readFileSync(f);
+    else {
+      for (let t = 0; t < 4 && !buf; t++) {
+        try { const r = await fetch(e.href); if (!r.ok) throw new Error('HTTP ' + r.status); buf = Buffer.from(await r.arrayBuffer()); }
+        catch (err) { console.log('  swissALTI3D retry', k, err.message); await sleep(2000 * (t + 1)); }
+      }
+      if (!buf) throw new Error('swissALTI3D failed ' + k);
+      fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, buf);
+    }
+    const { fromArrayBuffer } = await import('geotiff');
+    const img = await (await fromArrayBuffer(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength))).getImage();
+    const [data] = await img.readRasters(); const [E0, , , N1] = img.getBoundingBox();
+    return { W: img.getWidth(), H: img.getHeight(), data, E0, N1, res: (img.getBoundingBox()[2] - E0) / img.getWidth() };
+  })());
+  return saltiTiles.get(k);
+}
+async function saltiAt(E, N, cacheDir) {
+  const t = await saltiTile(`${Math.floor(E / 1000)}-${Math.floor(N / 1000)}`, cacheDir); if (!t) return NaN;
+  const px = (E - t.E0) / t.res - 0.5, py = (t.N1 - N) / t.res - 0.5;
+  const x0 = Math.max(0, Math.min(t.W - 2, Math.floor(px))), y0 = Math.max(0, Math.min(t.H - 2, Math.floor(py)));
+  const fx = Math.max(0, Math.min(1, px - x0)), fy = Math.max(0, Math.min(1, py - y0)); const d = t.data, W = t.W;
+  const v = (d[y0 * W + x0] * (1 - fx) + d[y0 * W + x0 + 1] * fx) * (1 - fy) + (d[(y0 + 1) * W + x0] * (1 - fx) + d[(y0 + 1) * W + x0 + 1] * fx) * fy;
+  return v > -100 && v < 6000 ? v : NaN;
+}
+// a size × size grid over the mercator bbox, cached as raw float32 (row 0 = north)
+async function saltiGrid(bbox, size, cacheFile, log) {
+  if (fs.existsSync(cacheFile)) return { W: size, H: size, data: new Float32Array(new Uint8Array(fs.readFileSync(cacheFile)).buffer) };
+  if (!saltiIdx) {
+    const [w, s] = fromMerc(bbox[0], bbox[1]), [e, n] = fromMerc(bbox[2], bbox[3]);
+    saltiIdx = await saltiIndex([w, s, e, n].map(v => +v.toFixed(5)), log);
+  } else {
+    // tiles outside the first index: list them too
+    const [w, s] = fromMerc(bbox[0], bbox[1]), [e, n] = fromMerc(bbox[2], bbox[3]);
+    const [E1, N1] = toLV95(w, s), [E2, N2] = toLV95(e, n);
+    const miss = []; for (let x = Math.floor(Math.min(E1, E2) / 1000); x <= Math.floor(Math.max(E1, E2) / 1000); x++) for (let y = Math.floor(Math.min(N1, N2) / 1000); y <= Math.floor(Math.max(N1, N2) / 1000); y++) if (!saltiIdx.has(`${x}-${y}`)) miss.push(1);
+    if (miss.length) for (const [k, v] of await saltiIndex([w, s, e, n].map(v => +v.toFixed(5)), log)) saltiIdx.set(k, v);
+  }
+  const res = (bbox[2] - bbox[0]) / size; const data = new Float32Array(size * size);
+  for (let j = 0; j < size; j++) {
+    const y = bbox[3] - (j + 0.5) * res;
+    for (let i = 0; i < size; i++) { const [lon, lat] = fromMerc(bbox[0] + (i + 0.5) * res, y); const [E, N] = toLV95(lon, lat); data[j * size + i] = await saltiAt(E, N, path.dirname(path.dirname(cacheFile))); }
+  }
+  fs.mkdirSync(path.dirname(cacheFile), { recursive: true }); fs.writeFileSync(cacheFile, Buffer.from(data.buffer));
+  return { W: size, H: size, data };
+}
+
+// ---------- Terrain Tiles on AWS (Tilezen/Mapzen, open data, Terrarium-encoded PNG, 256 px, global; ~10-30 m in the Alps):
+// for the coarse horizon DEM outside France. Minimal PNG decoder (8-bit RGB/RGBA, non-interlaced) on node:zlib.
+export const TERRARIUM = 'terrarium';
+async function decodePng(buf) {
+  const zlib = await import('node:zlib');
+  let p = 8, W = 0, H = 0, ct = 0; const idat = [];
+  while (p < buf.length) {
+    const len = buf.readUInt32BE(p), type = buf.toString('ascii', p + 4, p + 8), d = buf.subarray(p + 8, p + 8 + len);
+    if (type === 'IHDR') { W = d.readUInt32BE(0); H = d.readUInt32BE(4); if (d[8] !== 8 || d[12]) throw new Error('PNG: unsupported'); ct = d[9]; }
+    else if (type === 'IDAT') idat.push(d); else if (type === 'IEND') break;
+    p += 12 + len;
+  }
+  const bpp = ct === 6 ? 4 : ct === 2 ? 3 : 0; if (!bpp) throw new Error('PNG: colour type ' + ct);
+  const raw = zlib.inflateSync(Buffer.concat(idat)); const stride = W * bpp; const out = Buffer.alloc(H * stride);
+  for (let y = 0; y < H; y++) {
+    const f = raw[y * (stride + 1)], src = y * (stride + 1) + 1, o = y * stride;
+    for (let x = 0; x < stride; x++) {
+      const a = x >= bpp ? out[o + x - bpp] : 0, b = y ? out[o - stride + x] : 0, c = x >= bpp && y ? out[o - stride + x - bpp] : 0; let v = raw[src + x];
+      if (f === 1) v += a; else if (f === 2) v += b; else if (f === 3) v += (a + b) >> 1;
+      else if (f === 4) { const q = a + b - c, pa = Math.abs(q - a), pb = Math.abs(q - b), pc = Math.abs(q - c); v += pa <= pb && pa <= pc ? a : pb <= pc ? b : c; }
+      out[o + x] = v & 255;
+    }
+  }
+  return { W, H, bpp, px: out };
+}
+const terrTiles = new Map();
+function terrTile(z, x, y, cacheDir) {
+  const k = `${z}/${x}/${y}`;
+  if (!terrTiles.has(k)) terrTiles.set(k, (async () => {
+    const f = path.join(cacheDir, 'terrarium', `${z}_${x}_${y}.png`); let buf = fs.existsSync(f) ? fs.readFileSync(f) : null;
+    for (let t = 0; t < 4 && !buf; t++) {
+      try { const r = await fetch(`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${k}.png`); if (!r.ok) throw new Error('HTTP ' + r.status); buf = Buffer.from(await r.arrayBuffer()); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, buf); }
+      catch (e) { console.log('  terrain tile retry', k, e.message); await sleep(2000 * (t + 1)); }
+    }
+    if (!buf) throw new Error('terrain tile failed ' + k);
+    const { W, bpp, px } = await decodePng(buf); const h = new Float32Array(W * W);
+    for (let q = 0; q < W * W; q++) h[q] = px[q * bpp] * 256 + px[q * bpp + 1] + px[q * bpp + 2] / 256 - 32768;
+    return { W, h };
+  })());
+  return terrTiles.get(k);
+}
+async function terrGrid(bbox, size, cacheFile) {
+  if (fs.existsSync(cacheFile)) return { W: size, H: size, data: new Float32Array(new Uint8Array(fs.readFileSync(cacheFile)).buffer) };
+  const res = (bbox[2] - bbox[0]) / size, C = 2 * Math.PI * R_EARTH;
+  const z = Math.min(14, Math.ceil(Math.log2(C / 256 / res))); const n = 2 ** z, tpx = C / n / 256; // tile pixel, mercator m
+  const data = new Float32Array(size * size); const cacheDir = path.dirname(path.dirname(cacheFile));
+  for (let j = 0; j < size; j++) {
+    const my = bbox[3] - (j + 0.5) * res; const gy = (C / 2 - my) / tpx - 0.5;
+    for (let i = 0; i < size; i++) {
+      const gx = (bbox[0] + (i + 0.5) * res + C / 2) / tpx - 0.5;
+      const x0 = Math.floor(gx), y0 = Math.floor(gy), fx = gx - x0, fy = gy - y0; let v = 0;
+      for (const [dx, dy, w] of [[0, 0, (1 - fx) * (1 - fy)], [1, 0, fx * (1 - fy)], [0, 1, (1 - fx) * fy], [1, 1, fx * fy]]) {
+        const X = x0 + dx, Y = y0 + dy; const t = await terrTile(z, Math.floor(X / 256), Math.floor(Y / 256), cacheDir);
+        v += w * t.h[(Y % 256) * 256 + (X % 256)];
+      }
+      data[j * size + i] = v;
+    }
+  }
+  fs.mkdirSync(path.dirname(cacheFile), { recursive: true }); fs.writeFileSync(cacheFile, Buffer.from(data.buffer));
+  return { W: size, H: size, data };
+}
+
 // A DEM made of square Web-Mercator tiles of `size` px at `res` mercator metres/px, fetched on demand.
 // Tile (i, j) covers x ∈ [i·S, (i+1)·S), y ∈ [j·S, (j+1)·S) with S = size·res. Samples are bilinear.
 // layers: first one wins, later ones fill its gaps (LiDAR HD first, RGE ALTI where LiDAR is missing)
@@ -98,7 +236,9 @@ export function tiledDem({ res, size = 1000, cacheDir, layers = [RGEALTI] }) {
         let t = null;
         for (const layer of layers) {
           const tag = layer === RGEALTI ? '' : 'lidar_';
-          const u = await fetchTiff(bbox, size, size, path.join(cacheDir, `${tag}${res}_${kk}.tif`), layer).catch(e => { log('  ' + e.message); return null; });
+          const u = await (layer === SWISSALTI3D ? saltiGrid(bbox, size, path.join(cacheDir, 'swissalti3d', `grid_${res}_${kk}.f32`), log)
+            : layer === TERRARIUM ? terrGrid(bbox, size, path.join(cacheDir, 'terrarium', `grid_${res}_${kk}.f32`))
+            : fetchTiff(bbox, size, size, path.join(cacheDir, `${tag}${res}_${kk}.tif`), layer)).catch(e => { log('  ' + e.message); return null; });
           if (!u) continue;
           // Clean nodata (IGN uses very negative values outside its coverage)
           let gaps = 0; for (let q = 0; q < u.data.length; q++) if (!(u.data[q] > -100 && u.data[q] < 6000)) { u.data[q] = NaN; gaps++; }

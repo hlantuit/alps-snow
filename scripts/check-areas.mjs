@@ -65,7 +65,7 @@ for (const id of AREA_IDS) {
   if (!Array.isArray(C.snowStations) || !C.snowStations.length) E('COMMON.snowStations (snow-depth stations for the snowpack calibration)');
   if (!Array.isArray(C.bounds) || C.bounds.length !== 2) E('COMMON.bounds [[w, s], [e, n]] (pannable map)');
   if (!Array.isArray(C.places)) W('COMMON.places (map labels) missing');
-  if (!A.MF || !A.MF.latest || !A.MF.previous) E('MF { latest, previous }: data.gouv.fr hourly resource ids of the département');
+  if ((D.country || 'FR') === 'FR' && (!A.MF || !A.MF.latest || !A.MF.previous)) E('MF { latest, previous }: data.gouv.fr hourly resource ids of the département');
   if (typeof A.cams !== 'function') E('cams(villageId) function missing (return [] for none)');
   if (!fs.existsSync(id)) W(`folder ${id}/ does not exist yet (mkdir ${id}/data ${id}/pistes/data)`);
 }

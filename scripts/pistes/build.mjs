@@ -1,8 +1,8 @@
 // Builds every statistic of the site from cache/osm.json (OpenStreetMap) and the IGN RGE ALTI (fetched and cached in
 // cache/dem). Writes data/*.json. Usage: node scripts/fetch-osm.mjs && node scripts/build.mjs
 import fs from 'node:fs';
-import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S } from './config.mjs';
-import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI } from './lib/geo.mjs';
+import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF } from './config.mjs';
+import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM } from './lib/geo.mjs';
 
 const t0 = Date.now(); const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0)} s]`, ...a);
 const osm = JSON.parse(fs.readFileSync('cache/osm.json'));
@@ -117,8 +117,11 @@ if (OFFICIAL) {
 } else log('::warning:: no official run list (data/sources/official.json): using OSM as is');
 
 // ---------- 2. DEM ----------
-const dem = tiledDem({ res: DEM_RES, size: 1000, cacheDir: 'cache/dem', layers: [LIDAR, RGEALTI] });
-const coarse = tiledDem({ res: COARSE_RES, size: 1000, cacheDir: 'cache/dem' });
+// fine DEM: IGN LiDAR HD then RGE ALTI (France); swissALTI3D 2 m (Switzerland), IGN still filling the famous French
+// runs. Horizon DEM: IGN RGE ALTI in France, AWS Terrain Tiles elsewhere (2 m tiles over 30 km would be gigabytes).
+const FINE = { CH: [SWISSALTI3D, LIDAR, RGEALTI] }[COUNTRY] || [LIDAR, RGEALTI];
+const dem = tiledDem({ res: DEM_RES, size: 1000, cacheDir: 'cache/dem', layers: FINE });
+const coarse = tiledDem({ res: COARSE_RES, size: 1000, cacheDir: 'cache/dem', layers: COUNTRY === 'FR' ? [RGEALTI] : [TERRARIUM] });
 const famousWays = famousOsm.elements.filter(e => e.type === 'way' && e.geometry && e.tags.area !== 'yes' && e.nodes[0] !== e.nodes.at(-1)).map(e => ({ osm: e.id, name: e.tags.name, d: e.tags['piste:difficulty'] || '', coords: coordsOf(e), nodes: e.nodes }));
 for (const w of [...ways, ...lifts, ...famousWays]) for (const [lon, lat] of w.coords) dem.want(lon, lat, 30);
 // horizon DEM: the area plus HORIZON_KM all round
@@ -229,7 +232,7 @@ for (const [r, wis] of groups) {
   const si = segsOf.get(r) || []; if (!si.length) continue;
   const w0 = ways[wis[0]]; const path = longestPath(si); if (!path.length) continue;
   const coords = []; path.forEach(i => { const c = segs[i].coords; coords.push(...(coords.length ? c.slice(1) : c)); });
-  const lower = coords.slice(Math.floor(coords.length / 2)); const resort = nearestResort([lower.reduce((s, p) => s + p[0], 0) / lower.length, lower.reduce((s, p) => s + p[1], 0) / lower.length]);
+  const lower = coords.slice(Math.floor(coords.length / 2)); const resort = RESORTS.find(r => r.id === SECTOR_OF[w0.name]) || nearestResort([lower.reduce((s, p) => s + p[0], 0) / lower.length, lower.reduce((s, p) => s + p[1], 0) / lower.length]);
   let id = slug(`${w0.name || 'liaison'}-${resort.id}-${w0.colour}`); let k = 2; while (usedIds.has(id)) id = slug(`${w0.name || 'liaison'}-${resort.id}-${w0.colour}`) + '-' + k++; usedIds.add(id);
   const run = { id, name: w0.name, liaison: !w0.name, d: w0.d, colour: w0.colour, resort: resort.id, segs: si, path, coords, start: segs[path[0]].a, end: segs[path.at(-1)].b,
     osm: [...new Set(wis.map(i => ways[i].osm).filter(Boolean))], official: wis.some(i => ways[i].source === 'lumiplan') ? 'line' : wis.some(i => ways[i].official) ? 'matched' : null, groomed: wis.some(i => ways[i].groomed && ways[i].groomed !== 'backcountry'), lit: wis.some(i => ways[i].lit), parts: wis.length };
@@ -516,7 +519,7 @@ const quality = {
   official: OFFICIAL ? { fetched: OFFICIAL.fetched, source: OFFICIAL.source, ...officialReport } : null,
   liftsUnlinked: lifts.filter(l => !walk.some(w => w.a === l.nt) || !walk.some(w => w.b === l.nb)).map(l => ({ id: l.id, name: l.name, bottom: !walk.some(w => w.b === l.nb), top: !walk.some(w => w.a === l.nt) })),
 };
-const meta = { built: new Date().toISOString(), osm: osm.osm3s?.timestamp_osm_base, dem: 'IGN LiDAR HD MNT (RGE ALTI where missing), Géoplateforme WMS-R, sampled ≈ 1.8 m', colourRange: COLOUR_RANGE, months: MONTHS.map(m => m.m), hours: HOURS };
+const meta = { built: new Date().toISOString(), osm: osm.osm3s?.timestamp_osm_base, dem: COUNTRY === 'CH' ? 'swisstopo swissALTI3D 2 m, sampled ≈ 1.8 m; horizon: Terrain Tiles on AWS' : 'IGN LiDAR HD MNT (RGE ALTI where missing), Géoplateforme WMS-R, sampled ≈ 1.8 m', colourRange: COLOUR_RANGE, months: MONTHS.map(m => m.m), hours: HOURS };
 const melt = fs.existsSync('data/meltout.json') ? JSON.parse(fs.readFileSync('data/meltout.json')) : null;
 runs.forEach(r => { if (melt?.runs?.[r.id]) r.melt = melt.runs[r.id]; delete r.segs; delete r.path; });
 writeJSON('data/runs.json', { meta, resorts, runs, offMap, lifts: lifts.map(l => ({ id: l.id, name: l.name, type: l.type, len: r0(l.len), zb: r0(l.zb), zt: r0(l.zt), time: r0(l.time), dur: l.dur, cap: l.cap, seats: l.seats, bubble: l.bubble, heated: l.heated, resort: liftRes(l).id, bottom: l.bottom, top: l.top, osm: l.osm })) });

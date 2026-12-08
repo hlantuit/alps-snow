@@ -28,7 +28,9 @@ await page.route('**/*', async route => {
   if (url.includes('data.geopf.fr/wfs')) return json(F.wfs(url));
   if (url.includes('overpass-api.de')) return json(F.overpass());
   if (url.includes('skaping.s3') || url.includes('quanteec') || url.includes('trinum.com')) return route.fulfill({ status: 200, contentType: 'image/jpeg', body: fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), url.includes('quanteec') ? 'cam-live.jpg' : 'cam-pano.jpg')) });
-  if (url.includes('data.geopf.fr/wmts') || url.includes('gibs.earthdata')) return route.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, body: F.transparentPng });
+  if (url.includes('data.geo.admin.ch/ch.meteoschweiz')) return route.fulfill({ status: 200, contentType: 'text/csv', headers: { 'access-control-allow-origin': '*' }, body: 'station_abbr;reference_timestamp;tre200s0;rre150z0;htoauts0\n' }); // MeteoSwiss live 10-min file: none offline
+  if (url.includes('tiles.mapterhorn.com')) return route.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, body: F.terrariumPng });
+  if (url.includes('data.geopf.fr/wmts') || url.includes('gibs.earthdata') || url.includes('wmts.geo.admin.ch')) return route.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, body: F.transparentPng });
   if (url.includes('www.skaping.com/')) return route.fulfill({ status: 200, contentType: 'text/html', body: '<body style="margin:0;background:#123"><p style="color:#fff">skaping live fixture</p></body>' });
   if (url.includes('gc.zgo.at') || url.includes('goatcounter.com')) return route.fulfill({ status: 200, contentType: 'text/javascript', body: '' }); // visit counter: not part of the test
   misses.add(url.slice(0, 120)); return route.fulfill({ status: 404, body: '' });

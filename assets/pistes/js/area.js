@@ -6,3 +6,6 @@ import { DOMAIN_INFO } from '../../js/config.js';
 const b = DOMAIN_INFO.bbox;
 export const A = { ...DOMAIN_INFO.runsApp, bounds: [b.w, b.s, b.e, b.n] };
 export const RES = A.unit === 'resort';
+// the area's country (terrain and map sources) and whether it has an official run list (Lumiplan)
+export const COUNTRY = DOMAIN_INFO.country || 'FR';
+export const OFFICIAL_LIST = !!DOMAIN_INFO.runs?.OFFICIAL;
