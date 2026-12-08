@@ -27,9 +27,15 @@ a:hover { text-decoration: underline; }
 
 .city { color: rgba(220, 230, 245, 0.55); font: 500 11px var(--font); letter-spacing: 0.04em; pointer-events: none; text-shadow: 0 1px 3px #000; white-space: nowrap; }
 .area { --r: 14px; position: relative; display: flex; align-items: center; gap: 7px; padding: 0; border: 0; background: none; cursor: pointer; font: 700 12px var(--font); color: var(--ink); }
-.area i { width: var(--r); height: var(--r); border-radius: 50%; background: radial-gradient(circle at 35% 35%, #ffffff, #7fd4ff 55%, #2b7bd6); box-shadow: 0 0 0 3px rgba(127, 212, 255, 0.25), 0 0 18px rgba(127, 212, 255, 0.55); transition: transform 0.15s; }
-.area span { position: absolute; left: calc(var(--r) + 8px); top: 50%; transform: translateY(-50%); white-space: nowrap; text-shadow: 0 1px 4px #000, 0 0 2px #000; }
-.area:hover i, .area.on i { transform: scale(1.25); }
+/* flat marker: white dot, thin dark ring; the name in a small dark label */
+.area i { width: var(--r); height: var(--r); border-radius: 50%; background: #fff; border: 2px solid #0b1220; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); transition: transform 0.15s, background 0.15s; }
+.area span { position: absolute; left: calc(var(--r) + 6px); top: 50%; transform: translateY(-50%); white-space: nowrap; padding: 2px 8px; border-radius: 6px;
+  background: rgba(8, 13, 24, 0.82); border: 1px solid rgba(148, 180, 255, 0.22); font: 600 12px/1.4 var(--font); letter-spacing: 0.01em; color: var(--ink); transition: border-color 0.15s; }
+.area:hover i, .area.on i { transform: scale(1.2); background: var(--accent); }
+.area:hover span, .area.on span { border-color: var(--accent); }
+.area.left span { left: auto; right: calc(var(--r) + 6px); }
+.area.nolabel span { display: none; }
+.area.nolabel:hover span, .area.nolabel.on span { display: block; z-index: 2; }
 .area:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
 
 .area-pop .maplibregl-popup-content { background: rgba(8, 13, 24, 0.96); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px 12px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5); font: 14px/1.45 var(--font); }

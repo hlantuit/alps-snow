@@ -354,6 +354,6 @@ export async function fetchHistory(start, now = Date.now()) {
 // Files that differ between resorts live in data/<resort>/ (SITE.dataDir); the others are shared by Les Sybelles
 const PER_SITE = new Set(['climate.json', 'bulletin.json']);
 export async function fetchBaked(name) {
-  const path = PER_SITE.has(name) ? `${SITE.dataDir}${name}` : name;
+  const path = PER_SITE.has(name) || (name === 'resort.json' && SITE.report) ? `${SITE.dataDir}${name}` : name;
   try { const r = await fetch(`${dataUrl()}${path}`, { cache: 'no-cache' }); if (!r.ok) return null; return await r.json(); } catch (e) { return null; }
 }

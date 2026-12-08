@@ -2,7 +2,8 @@
 // needs are there and consistent (positions inside the box, unique village ids, a scraper for the report source).
 // Run after adding or editing an area: node scripts/check-areas.mjs   (exit 1 on any error)
 import fs from 'node:fs';
-const { AREA_IDS } = await import('../assets/js/areas/index.js');
+// env AREAS=id1,id2 checks area files not yet listed in areas/index.js
+const AREA_IDS = process.env.AREAS ? process.env.AREAS.split(',') : (await import('../assets/js/areas/index.js')).AREA_IDS;
 const errors = [], warns = [];
 const seenVillages = new Set();
 const txt = o => o && typeof o === 'object' && typeof o.fr === 'string' && typeof o.en === 'string';
@@ -21,7 +22,7 @@ for (const id of AREA_IDS) {
   else if ((b.n - b.s) * (b.e - b.w) > 0.25) W(`bbox is large (${((b.n - b.s) * 111).toFixed(0)} × ${((b.e - b.w) * 78).toFixed(0)} km): the runs pipeline and IGN vectors get slow`);
   if (D.snowAoi && !(Array.isArray(D.snowAoi) && D.snowAoi.length === 4)) E('DOMAIN.snowAoi must be [W, S, E, N]');
   if (D.report) { if (!fs.existsSync(`scripts/resort-${D.report.source}.mjs`)) E(`no scripts/resort-${D.report.source}.mjs for DOMAIN.report.source`); if (D.report.source === 'lumiplan' && !D.report.station) E('report.station (Lumiplan station slug) missing'); }
-  else W('no DOMAIN.report: no resort snow report');
+  else if (!Object.values(A.RESORTS || {}).some(r => r.report)) W('no DOMAIN.report (nor village reports): no resort snow report');
   const R = D.runs;
   if (!R) E('DOMAIN.runs missing'); else {
     if (!(R.OTHER_AREAS instanceof RegExp) || !(R.EXCLUDE_NAMES instanceof RegExp)) E('runs.OTHER_AREAS and runs.EXCLUDE_NAMES must be RegExps');
@@ -53,6 +54,8 @@ for (const id of AREA_IDS) {
     if (!Array.isArray(r.levels) || r.levels.length < 2) e('levels (elevations for the fresh-snow profile)');
     if (!r.map || !Array.isArray(r.map.center) || !num(r.map.zoom)) e('map { center, zoom, view3d }');
     if (!('avaMassif' in r)) e('avaMassif (Météo-France massif name, or null)');
+    if (r.report && (!fs.existsSync(`scripts/resort-${r.report.source}.mjs`) || (r.report.source === 'lumiplan' && !r.report.station))) e('report { source, station }: no scraper or no Lumiplan station');
+    for (const k of ['nivo', 'auto']) if (r[k] && (!r[k].id || !num(r[k].elev) || !txt(r[k].at))) e(`${k}: Météo-France station { id, name, elev, lat, lon, at, of }`);
     if (typeof r.dataDir !== 'string') e("dataDir ('' for the first village, '<name>/' for the others)");
     if (typeof r.dataDir === 'string' && !fs.existsSync(`${id}/data/${r.dataDir}`)) W(`village ${r.id}: ${id}/data/${r.dataDir} does not exist yet (the first data run creates it)`);
   }

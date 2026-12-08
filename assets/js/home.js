@@ -50,12 +50,12 @@ for (const [name, lon, lat] of CITIES) {
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([lon, lat]).addTo(map);
 }
 
-let open = null;
+let open = null; const marks = [];
 const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '300px', offset: 14, className: 'area-pop' });
 popup.on('close', () => { open?.classList.remove('on'); open = null; });
 for (const a of DATA.areas) {
   const el = document.createElement('button'); el.type = 'button'; el.className = 'area';
-  const r = Math.round(9 + Math.min(16, Math.sqrt(a.km || 20) * 1.4)); el.style.setProperty('--r', `${r}px`);
+  const r = Math.round(9 + Math.min(7, Math.sqrt(a.km || 20) * 0.45)); el.style.setProperty('--r', `${r}px`);
   el.innerHTML = `<i></i><span>${a.name.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]))}</span>`;
   el.setAttribute('aria-label', a.name);
   el.addEventListener('click', e => {
@@ -63,4 +63,21 @@ for (const a of DATA.areas) {
     popup.setLngLat([a.lon, a.lat]).setHTML(a.card).addTo(map);
   });
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([a.lon, a.lat]).addTo(map);
+  marks.push({ el, km: a.km || 0 });
 }
+// labels never cover a dot or another label: the larger area places its name first, to the right of its dot, else
+// to the left; with no room the name shows on hover only (until zoomed in)
+function declutter() {
+  const box = (el) => el.getBoundingClientRect();
+  const hits = (r, list) => list.some(s => !(r.right + 4 < s.left || r.left - 4 > s.right || r.bottom + 2 < s.top || r.top - 2 > s.bottom));
+  const taken = marks.map(m => box(m.el.querySelector('i')));
+  for (const m of [...marks].sort((a, b) => b.km - a.km)) {
+    const span = m.el.querySelector('span'), own = box(m.el.querySelector('i')), others = taken.filter(t => t.x !== own.x || t.y !== own.y);
+    m.el.classList.remove('nolabel', 'left');
+    if (!hits(box(span), others)) { taken.push(box(span)); continue; }
+    m.el.classList.add('left');
+    if (!hits(box(span), others)) { taken.push(box(span)); continue; }
+    m.el.classList.remove('left'); m.el.classList.add('nolabel');
+  }
+}
+map.on('load', declutter); map.on('moveend', declutter);

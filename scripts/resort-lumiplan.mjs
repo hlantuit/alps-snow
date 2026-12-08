@@ -5,9 +5,10 @@
 // Written to data/resort.json; on any parsing doubt the old file is kept.
 // Open runs are not parsed yet: the run list is empty until the resort opens (12 Dec 2026), so its layout is unknown.
 import fs from 'node:fs';
-import { DOMAIN_INFO } from '../assets/js/config.js';
+import { DOMAIN_INFO, SITE } from '../assets/js/config.js';
+const OUT = process.env.RESORT_OUT || 'data/resort.json';
 
-const URL = `https://bulletinv3.lumiplan.pro/bulletin.php?station=${encodeURIComponent(DOMAIN_INFO.report.station)}&lang=fr&isSoir=false`;
+const URL = `https://bulletinv3.lumiplan.pro/bulletin.php?station=${encodeURIComponent((SITE.report || DOMAIN_INFO.report).station)}&lang=fr&isSoir=false`;
 const log = (...a) => console.log('[resort]', ...a);
 
 const r = await fetch(URL, { headers: { 'User-Agent': 'alps-snow (personal snow dashboard)' } });
@@ -35,8 +36,8 @@ for (let i = 0; i < lines.length - 1; i++) {
 }
 
 const ok = stations.length >= 1 && stations.some(s => s.total !== null || s.avalancheLevel !== null);
-if (!ok) { log('could not parse the report: data/resort.json left unchanged'); log(lines.slice(0, 60).join(' | ')); process.exit(1); }
+if (!ok) { log(`could not parse the report: ${OUT} left unchanged`); log(lines.slice(0, 60).join(' | ')); process.exit(1); }
 const out = { fetched: new Date().toISOString(), updated, source: URL, stations, pistes: {} };
-fs.mkdirSync('data', { recursive: true });
-fs.writeFileSync('data/resort.json', JSON.stringify(out, null, 1));
+fs.mkdirSync(OUT.replace(/[^/]*$/, ''), { recursive: true });
+fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
 log(JSON.stringify(out));

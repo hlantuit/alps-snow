@@ -75,8 +75,8 @@ function prerender(area, S, mode, lang, tx, run = null) {
   else if (mode === 'meteo') {
     const b = readJson(`${dom}/data/${S.dataDir || ''}bulletin.json`);
     if (b && b[lang]) out.push(`<p>${esc(b[lang])}</p>`); // DE / IT / NL: the browser writes the bulletin
-    const r = readJson(`${dom}/data/resort.json`);
-    if (r && r.stations?.length && (S.feedRuns || dom === S.id)) {
+    const r = readJson(`${dom}/data/${S.report ? S.dataDir || '' : ''}resort.json`);
+    if (r && r.stations?.length && (S.report || S.feedRuns || dom === S.id)) {
       out.push(`<h2>${esc(Lin(l, 'Hauteur de neige', 'Snow depth'))}${r.updated ? ` (${esc(r.updated.slice(0, 10))})` : ''}</h2><ul>`
         + r.stations.map(s => `<li>${esc(Lin(l, '{0} ({1} m) : {2} cm', '{0} ({1} m): {2} cm', s.name, fmtN(s.z, l), s.total))}${typeof s.lastSnowfall === "number" ? esc(Lin(l, ', dernière chute {0} cm', ', last snowfall {0} cm', s.lastSnowfall)) : ''}</li>`).join('') + '</ul>');
       const lvl = r.stations.find(s => s.avalancheLevel)?.avalancheLevel;
@@ -235,7 +235,10 @@ function areaFacts(d, lang) {
   const j = readJson(`${d.id}/pistes/data/runs.json`); const runs = (j?.runs || []).filter(x => !x.liaison);
   const km = runs.reduce((t, x) => t + x.len, 0) / 1000;
   const zmin = Math.min(...d.villages.map(v => v.base)), zmax = Math.max(...d.villages.map(v => v.top));
-  const r = readJson(`${d.id}/data/resort.json`); const st = (r?.stations || []).filter(x => typeof x.total === 'number').sort((a, b) => b.z - a.z);
+  // the resort report: the domain's, else every village's own (Les 3 Vallées), merged
+  const reps = d.villages.some(v => v.report) ? d.villages.filter(v => v.report).map(v => readJson(`${d.id}/data/${v.dataDir}resort.json`)).filter(Boolean) : [readJson(`${d.id}/data/resort.json`)].filter(Boolean);
+  const r = reps.sort((a, b) => String(b.updated || b.fetched).localeCompare(String(a.updated || a.fetched)))[0];
+  const st = reps.flatMap(x => x.stations || []).filter(x => typeof x.total === 'number').sort((a, b) => b.z - a.z);
   const when = r?.updated || r?.fetched;
   const snow = st.length ? Lin(lang, 'Neige : {0} cm en haut, {1} cm en bas ({2})', 'Snow: {0} cm at the top, {1} cm at the bottom ({2})', st[0].total, st[st.length - 1].total,
     when ? new Intl.DateTimeFormat(LOCALE[lang], { day: 'numeric', month: 'short' }).format(new Date(when)) : '') : '';

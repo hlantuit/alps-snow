@@ -27,7 +27,7 @@ const km = (a, b) => Math.hypot((a.lat - b.lat) * 111.2, (a.lon - b.lon) * 111.2
 export const DOMAIN_INFO = D.DOMAIN;
 // the villages of this domain (the workflows loop over them for the per-village files)
 export const SITE_IDS = Object.keys(D.RESORTS);
-export const ALL_DOMAINS = DOMAINS.map(d => ({ ...d.DOMAIN, villages: Object.values(d.RESORTS).map(r => ({ id: r.id, name: r.name, short: r.short || r.name, lat: r.lat, lon: r.lon, base: r.base.z, top: r.top.z })) }));
+export const ALL_DOMAINS = DOMAINS.map(d => ({ ...d.DOMAIN, villages: Object.values(d.RESORTS).map(r => ({ id: r.id, name: r.name, short: r.short || r.name, lat: r.lat, lon: r.lon, base: r.base.z, top: r.top.z, dataDir: r.dataDir || '', report: !!r.report })) }));
 export const SITE = {
   ...D.COMMON,
   ...R,
@@ -35,7 +35,8 @@ export const SITE = {
   region: R.region || D.DOMAIN.region,
   tz: 'Europe/Paris',
   // distance from the village to the automatic station, as quoted in the texts ("à 4 km")
-  auto: { ...D.COMMON.auto, km: D.COMMON.auto.km ?? Math.max(1, Math.round(km(R, D.COMMON.auto))) },
+  // a village may name its own Météo-France stations (nivo, auto, stations), else the domain's
+  auto: ((a) => ({ ...a, km: a.km ?? Math.max(1, Math.round(km(R, a))) }))(R.auto || D.COMMON.auto),
   map: { ...R.map, bounds: D.COMMON.bounds },
 };
 export const MF_RESOURCES = D.MF;
