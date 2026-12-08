@@ -2,10 +2,13 @@
 // ski area"); adding one = writing that file and adding its id here. la-clusaz stays first (DOMAINS[0] is the fallback).
 export const AREA_IDS = ['la-clusaz', 'les-sybelles', 'les-3-vallees',
   // Haute-Savoie
-  'portes-du-soleil', 'grand-massif', 'evasion-mont-blanc', 'vallee-de-chamonix',
+  'portes-du-soleil', 'grand-massif', 'evasion-mont-blanc', 'vallee-de-chamonix', 'le-grand-bornand', 'les-contamines',
+  'praz-de-lys-sommand',
   // Savoie
-  'paradiski', 'espace-killy', 'la-rosiere', 'espace-diamant', 'grand-domaine', 'val-cenis', 'galibier-thabor',
+  'paradiski', 'espace-killy', 'la-rosiere', 'sainte-foy-tarentaise', 'espace-diamant', 'areches-beaufort', 'grand-domaine',
+  'val-cenis', 'galibier-thabor', 'valfrejus', 'la-norma', 'aussois', 'les-karellis',
   // Isère
-  'grand-domaine-alpe-d-huez', 'les-2-alpes',
+  'grand-domaine-alpe-d-huez', 'les-2-alpes', 'les-7-laux', 'chamrousse', 'villard-de-lans-correncon', 'autrans-meaudre',
   // Hautes-Alpes, Alpes-de-Haute-Provence, Alpes-Maritimes
-  'serre-chevalier', 'montgenevre', 'la-foret-blanche', 'isola-2000', 'auron'];
+  'serre-chevalier', 'montgenevre', 'puy-saint-vincent', 'la-foret-blanche', 'les-orres', 'orcieres-merlette', 'superdevoluy',
+  'espace-lumiere', 'le-sauze', 'isola-2000', 'auron', 'valberg'];

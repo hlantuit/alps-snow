@@ -1,0 +1,17 @@
+{
+ "fetched": "2026-12-08T17:29:05.735Z",
+ "updated": "2026-12-08T18:29",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valfrejus&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Valfréjus Village",
+   "z": 1550,
+   "total": 20,
+   "quality": "De culture",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": null
+  }
+ ],
+ "pistes": {}
+}
