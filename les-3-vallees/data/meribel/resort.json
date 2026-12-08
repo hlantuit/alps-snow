@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-08T10:13:41.347Z",
- "updated": "2026-12-08T11:13",
+ "fetched": "2026-12-08T11:17:00.469Z",
+ "updated": "2026-12-08T12:16",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=meribel&lang=fr&isSoir=false",
  "stations": [
   {
@@ -20,24 +20,6 @@
    "lastSnowfall": 10,
    "lastSnowfallDate": "26/11/2026",
    "avalancheLevel": 2
-  },
-  {
-   "name": "STATION",
-   "z": 1450,
-   "total": 0,
-   "quality": "Meribel-Alpina -",
-   "lastSnowfall": null,
-   "lastSnowfallDate": null,
-   "avalancheLevel": null
-  },
-  {
-   "name": "ALTITUDE",
-   "z": 2952,
-   "total": 0,
-   "quality": "Prévisions et tendances",
-   "lastSnowfall": null,
-   "lastSnowfallDate": null,
-   "avalancheLevel": null
   }
  ],
  "pistes": {}
