@@ -21,10 +21,18 @@
 .sitebar .nav::-webkit-scrollbar { display: none; }
 .sitebar .nav a { padding: 7px 11px; border-radius: 999px; color: var(--ink-2); font-weight: 600; font-size: 13px; white-space: nowrap; box-shadow: none; }
 .sitebar .nav a:hover, .sitebar .nav a.active, .sitebar .nav a.on { color: var(--ink); background: rgba(148, 180, 255, 0.10); }
-.sitebar .langs { display: flex; border: 1px solid var(--line-2); border-radius: 999px; padding: 3px; flex: none; }
-.sitebar .langs a { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; padding: 5px 10px; border-radius: 999px; color: var(--ink-2); }
-.sitebar .langs a:hover { color: var(--ink); }
-.sitebar .langs a[aria-current] { background: var(--ink); color: #071020; }
+/* Languages: a small menu (current language, then the five with their names), plain links for search engines */
+.sitebar .langs { position: relative; flex: none; }
+.sitebar .langs summary { list-style: none; cursor: pointer; padding: 6px 12px; border: 1px solid var(--line-2); border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-2); white-space: nowrap; }
+.sitebar .langs summary::-webkit-details-marker { display: none; }
+.sitebar .langs summary::after { content: ' ▾'; font-size: 10px; }
+.sitebar .langs summary:hover, .sitebar .langs[open] summary { color: var(--ink); }
+.sitebar .langs > div { position: absolute; top: calc(100% + 6px); right: 0; z-index: 70; min-width: 160px; display: flex; flex-direction: column; padding: 6px;
+  background: rgba(8, 13, 24, 0.96); border: 1px solid var(--line-2); border-radius: 12px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45); }
+.sitebar .langs a { padding: 8px 10px; border-radius: 8px; color: var(--ink-2); font-size: 13px; font-weight: 600; }
+.sitebar .langs a b { display: inline-block; width: 28px; font-size: 11px; letter-spacing: 0.06em; }
+.sitebar .langs a:hover { color: var(--ink); background: rgba(148, 180, 255, 0.10); }
+.sitebar .langs a[aria-current] { color: var(--ink); background: rgba(127, 212, 255, 0.14); }
 @media (max-width: 1180px) {
   .sitebar { flex-wrap: wrap; row-gap: 6px; }
   .sitebar .nav { order: 3; width: 100%; margin: 0 -6px; }
@@ -36,7 +44,7 @@
   .sitebar .brand small { display: none; }
   .sitebar .brand b { letter-spacing: 0.1em; }
   .sitebar .modes a { padding: 5px 9px; font-size: 12px; }
-  .sitebar .langs a { padding: 4px 8px; }
+  .sitebar .langs summary { padding: 5px 9px; }
 }
 
 /* A run's name under the pointer on the weather map (a click opens the run's page) */

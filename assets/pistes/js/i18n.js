@@ -1,21 +1,18 @@
 // Language and number formatting. Strings live next to the code as L('fr', 'en', ...args): French and English inline,
 // other languages looked up by the French string in dictionaries registered with addDict (gettext style), falling back
 // to English. Placeholders {0}, {1}… are filled from args, so every source string is a constant (and a lookup key).
-export const LANGS = ['fr', 'en'];
-const LOCALE = { fr: 'fr-FR', en: 'en-GB', de: 'de-CH', it: 'it-IT', nl: 'nl-NL' };
-const DICT = {};
-export const addDict = (l, d) => Object.assign(DICT[l] ??= {}, d);
 import { PAGE_LANG, goLang } from '../../js/site.js';
+import { LANGS, LOCALE, Lin, Pin, loadDict } from '../../i18n/index.js';
+export { LANGS };
 let lang = PAGE_LANG || (() => { try { return localStorage.getItem('alps-snow.lang') || 'fr'; } catch { return 'fr'; } })();
 if (!LANGS.includes(lang)) lang = 'fr';
+await loadDict(lang);
+export const P = o => Pin(lang, o); // a { fr, en } config text (area.js)
 export const locale = () => LOCALE[lang];
 export const getLang = () => lang;
 // Returns false when the page is being replaced by the same page in language l (its own URL)
 export const setLang = l => { try { localStorage.setItem('alps-snow.lang', l); } catch { /* private mode */ } if (l !== lang && goLang(l)) return false; lang = l; document.documentElement.lang = l; return true; };
-export const L = (fr, en, ...args) => {
-  const s = lang === 'fr' ? fr : lang === 'en' ? en : DICT[lang]?.[fr] ?? en;
-  return args.length ? s.replace(/\{(\d+)\}/g, (_, i) => args[i]) : s;
-};
+export const L = (fr, en, ...args) => Lin(lang, fr, en, ...args);
 
 const nf = {};
 export const fmt = (v, d = 0) => {

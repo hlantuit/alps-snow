@@ -6,8 +6,9 @@
 const HOUR = 3600e3, DAY = 24 * HOUR;
 import { SITE } from './config.js';
 import { Lin, LOCALE } from './i18n.js';
+import { Pin } from '../i18n/index.js';
 const BASE = SITE.base.z, TOP = SITE.top.z;
-const AT = { fr: SITE.at.fr, en: SITE.at.en };
+const AT = l => Pin(l, SITE.at); // 'au Corbier' / 'at Le Corbier'
 const zTxt = (z, lang) => `${new Intl.NumberFormat(LOCALE[lang]).format(z)} m`;
 
 // Offset of Paris local time from UTC at a given instant (ms)
@@ -83,30 +84,23 @@ export function buildDigest({ now, cons, days, freshAt, interp, ens, pack, obsHs
 }
 
 // ---------- plain-language bulletin (no AI) ----------
-const LEX = {
-  fr: {
-    today: "aujourd'hui", tomorrow: 'demain', and: 'et', to: 'à',
-    sky: c => (c === null ? '' : c < 30 ? 'sous le soleil' : c < 65 ? 'avec des éclaircies' : 'sous un ciel gris'),
-  },
-  en: {
-    today: 'today', tomorrow: 'tomorrow', and: 'and', to: 'to',
-    sky: c => (c === null ? '' : c < 30 ? 'with sunshine' : c < 65 ? 'with sunny spells' : 'under grey skies'),
-  },
-};
+// Every sentence is one L-string; its arguments are numbers or fragments already in the target language, so other
+// languages only need the dictionary (assets/i18n/<lang>.json).
 const round5 = v => (v < 10 ? Math.round(v) : Math.round(v / 5) * 5);
 const num = (v, lang) => new Intl.NumberFormat(LOCALE[lang]).format(v).replace('-', '−');
+const sky = (c, l) => (c === null ? '' : c < 30 ? Lin(l, 'sous le soleil', 'with sunshine') : c < 65 ? Lin(l, 'avec des éclaircies', 'with sunny spells') : Lin(l, 'sous un ciel gris', 'under grey skies'));
 
 export function writeBulletin(g, lang = 'fr') {
-  const T = LEX[lang] ?? LEX.en;
+  const l = lang, at = AT(l);
   const D = g.days; if (!D.length) return '';
-  const name = day => day.d === 0 ? T.today : day.d === 1 ? T.tomorrow
-    : new Intl.DateTimeFormat(LOCALE[lang], { weekday: 'long', ...(day.d >= 7 ? { day: 'numeric' } : {}), timeZone: 'UTC' }).format(new Date(day.date + 'T12:00:00Z'));
+  const name = day => day.d === 0 ? Lin(l, "aujourd'hui", 'today') : day.d === 1 ? Lin(l, 'demain', 'tomorrow')
+    : new Intl.DateTimeFormat(LOCALE[l], { weekday: 'long', ...(day.d >= 7 ? { day: 'numeric' } : {}), timeZone: 'UTC' }).format(new Date(day.date + 'T12:00:00Z'));
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   const list = ds => {
     if (ds.length === 1) return name(ds[0]);
     const consecutive = ds.every((x, i) => !i || x.d === ds[i - 1].d + 1);
-    if (consecutive && ds.length > 2) return Lin(lang, 'de {0} à {1}', 'from {0} to {1}', name(ds[0]), name(ds[ds.length - 1]));
-    return ds.slice(0, -1).map(name).join(', ') + ` ${T.and} ` + name(ds[ds.length - 1]);
+    if (consecutive && ds.length > 2) return Lin(l, 'de {0} à {1}', 'from {0} to {1}', name(ds[0]), name(ds[ds.length - 1]));
+    return Lin(l, '{0} et {1}', '{0} and {1}', ds.slice(0, -1).map(name).join(', '), name(ds[ds.length - 1]));
   };
   const out = [];
   // 1. next 48 hours
@@ -114,42 +108,49 @@ export function writeBulletin(g, lang = 'fr') {
   const snowy = near.filter(x => x.fresh_cm.top >= 2);
   if (!snowy.length) {
     const ref = near[near.length - 1];
-    const sky = T.sky(ref.cloud_pct_daytime);
-    out.push(Lin(lang, '{0}, temps sec {1}, de {2} à {3} °C {4}.', '{5}: dry {1}, {2} to {3} °C {4}.', cap(near.length > 1 ? `${T.today} et ${T.tomorrow}` : T.today), sky, num(ref.t_min, lang), num(ref.t_max, lang), AT[lang], cap(near.length > 1 ? `${T.today} and ${T.tomorrow}` : T.today)));
+    const when = near.length > 1 ? Lin(l, "aujourd'hui et demain", 'today and tomorrow') : Lin(l, "aujourd'hui", 'today');
+    out.push(Lin(l, '{0}, temps sec {1}, de {2} à {3} °C {4}.', '{0}: dry {1}, {2} to {3} °C {4}.', cap(when), sky(ref.cloud_pct_daytime, l), num(ref.t_min, l), num(ref.t_max, l), at));
   } else {
     const b = snowy.reduce((a, x) => a + x.fresh_cm.base, 0), t = snowy.reduce((a, x) => a + x.fresh_cm.top, 0);
     const lines = snowy.map(x => x.snowline_m).filter(v => v !== null); const line = lines.length ? Math.round(lines.reduce((a, v) => a + v, 0) / lines.length / 100) * 100 : null;
     const rain = snowy.reduce((a, x) => a + x.rain_mm_base, 0);
-    if (b >= 1) out.push(Lin(lang, 'Neige attendue {0} : ≈ {1} cm {2} et {3} cm en haut des pistes{4}.', 'Snow {0}: about {1} cm {2} and {3} cm at the top of the slopes{5}.', list(snowy), round5(b), AT[lang], round5(t), line ? `, limite pluie-neige vers ${num(line, lang)} m` : '', line ? `, rain–snow line near ${num(line, lang)} m` : ''));
-    else out.push(Lin(lang, 'Neige en altitude {0} (≈ {1} cm à {2}), mais {3}{4}.', 'Snow up high {0} (about {1} cm at {2}), but {5}{6}.', list(snowy), round5(t), zTxt(TOP, lang), rain >= 1 ? `pluie ${AT[lang]} (${Math.round(rain)} mm)` : `presque rien ${AT[lang]}`, line ? ` : limite vers ${num(line, lang)} m` : '', rain >= 1 ? `rain ${AT[lang]} (${Math.round(rain)} mm)` : `very little ${AT[lang]}`, line ? `: snow line near ${num(line, lang)} m` : ''));
+    if (b >= 1) out.push(Lin(l, 'Neige attendue {0} : ≈ {1} cm {2} et {3} cm en haut des pistes{4}.', 'Snow {0}: about {1} cm {2} and {3} cm at the top of the slopes{4}.', list(snowy), round5(b), at, round5(t),
+      line ? Lin(l, ', limite pluie-neige vers {0} m', ', rain–snow line near {0} m', num(line, l)) : ''));
+    else out.push(Lin(l, 'Neige en altitude {0} (≈ {1} cm à {2}), mais {3}{4}.', 'Snow up high {0} (about {1} cm at {2}), but {3}{4}.', list(snowy), round5(t), zTxt(TOP, l),
+      rain >= 1 ? Lin(l, 'pluie {0} ({1} mm)', 'rain {0} ({1} mm)', at, Math.round(rain)) : Lin(l, 'presque rien {0}', 'very little {0}', at),
+      line ? Lin(l, ' : limite vers {0} m', ': snow line near {0} m', num(line, l)) : ''));
   }
   // 2. days 3 to 7
   const mid = D.filter(x => x.d >= 2 && x.d <= 6);
   if (mid.length) {
     const sn = mid.filter(x => x.fresh_cm.top >= 3);
     const tNear = near.reduce((a, x) => a + x.t_max, 0) / near.length, tMid = mid.reduce((a, x) => a + x.t_max, 0) / mid.length;
-    const trend = tMid - tNear > 2.5 ? (Lin(lang, 'en se radoucissant', 'turning milder')) : tNear - tMid > 2.5 ? (Lin(lang, 'en se refroidissant', 'turning colder')) : '';
-    if (!sn.length) out.push(Lin(lang, "Rien de notable ensuite jusqu'à {0}{1}.", 'Nothing significant after that until {0}{1}.', name(mid[mid.length - 1]), trend ? `, ${trend}` : ''));
+    const trend = tMid - tNear > 2.5 ? Lin(l, ', en se radoucissant', ', turning milder') : tNear - tMid > 2.5 ? Lin(l, ', en se refroidissant', ', turning colder') : '';
+    if (!sn.length) out.push(Lin(l, "Rien de notable ensuite jusqu'à {0}{1}.", 'Nothing significant after that until {0}{1}.', name(mid[mid.length - 1]), trend));
     else {
       const t = sn.reduce((a, x) => a + x.fresh_cm.top, 0), b = sn.reduce((a, x) => a + x.fresh_cm.base, 0);
-      out.push(Lin(lang, '{0} {1} : ≈ {2} cm en haut{3}{4}.', '{5} {1}: about {2} cm up top{6}{4}.', near.some(x => x.fresh_cm.top >= 2) ? 'Nouvelles chutes' : 'Retour de la neige', list(sn), round5(t), b >= 1 ? `, ${round5(b)} cm au village` : ', peu au village', trend ? `, ${trend}` : '', near.some(x => x.fresh_cm.top >= 2) ? 'More snow' : 'Snow returns', b >= 1 ? `, ${round5(b)} cm in the village` : ', little in the village'));
+      out.push(Lin(l, '{0} {1} : ≈ {2} cm en haut{3}{4}.', '{0} {1}: about {2} cm up top{3}{4}.',
+        near.some(x => x.fresh_cm.top >= 2) ? Lin(l, 'Nouvelles chutes', 'More snow') : Lin(l, 'Retour de la neige', 'Snow returns'), list(sn), round5(t),
+        b >= 1 ? Lin(l, ', {0} cm au village', ', {0} cm in the village', round5(b)) : Lin(l, ', peu au village', ', little in the village'), trend));
     }
   }
   // 3. snow on the ground
   if (g.snow_on_ground_cm) {
     const s = g.snow_on_ground_cm.now;
-    out.push(Lin(lang, 'Au sol : ≈ {0} cm au village, {1} cm en haut des pistes.', 'On the ground: about {0} cm in the village, {1} cm at the top.', round5(s.base), round5(s.top)));
-  } else if (g.measured_snow_depth) out.push(Lin(lang, 'Au sol : {0} cm mesurés à {1}.', 'On the ground: {0} cm measured at {1}.', g.measured_snow_depth.cm, g.measured_snow_depth.station));
+    out.push(Lin(l, 'Au sol : ≈ {0} cm au village, {1} cm en haut des pistes.', 'On the ground: about {0} cm in the village, {1} cm at the top.', round5(s.base), round5(s.top)));
+  } else if (g.measured_snow_depth) out.push(Lin(l, 'Au sol : {0} cm mesurés à {1}.', 'On the ground: {0} cm measured at {1}.', g.measured_snow_depth.cm, g.measured_snow_depth.station));
   // 4. 14-day trend (always)
   const e = g.ensemble_totals_base_cm;
   if (e && e.d14) {
     const q = e.d14; const spread = (q.p90 - q.p10) / (q.p50 + 5);
-    const conf = spread > 3 ? (Lin(lang, 'signal très incertain', 'a very uncertain signal')) : spread > 1.5 ? (Lin(lang, 'signal incertain', 'an uncertain signal')) : (Lin(lang, 'signal assez net', 'a fairly clear signal'));
+    const conf = spread > 3 ? Lin(l, 'signal très incertain', 'a very uncertain signal') : spread > 1.5 ? Lin(l, 'signal incertain', 'an uncertain signal') : Lin(l, 'signal assez net', 'a fairly clear signal');
     const late = D.find(x => x.d >= 7 && x.ensemble_base_cm && x.ensemble_base_cm.chance_1cm_pct >= 50 && x.ensemble_base_cm.p50 >= 2);
-    out.push(Lin(lang, 'Tendance à 14 jours : {0} ({1} à {2} cm selon les 51 scénarios), {3} % de chances de dépasser 30 cm{4} — {5}.', '14-day trend: {6} ({1} to {2} cm across the 51 scenarios), {3} % chance of more than 30 cm{7} — {5}.', q.p50 < 1 ? `pas de neige notable en médiane ${AT[lang]}` : `≈ ${round5(q.p50)} cm de neige fraîche ${AT[lang]} en médiane`, q.p10, q.p90, e.chance_30cm_in_14d_pct, late ? ` ; neige probable vers ${name(late)}` : '', conf, q.p50 < 1 ? `no significant snow ${AT[lang]} in the median` : `about ${round5(q.p50)} cm of fresh snow ${AT[lang]} in the median`, late ? `; snow likely around ${name(late)}` : ''));
+    out.push(Lin(l, 'Tendance à 14 jours : {0} ({1} à {2} cm selon les 51 scénarios), {3} % de chances de dépasser 30 cm{4} — {5}.', '14-day trend: {0} ({1} to {2} cm across the 51 scenarios), {3} % chance of more than 30 cm{4} — {5}.',
+      q.p50 < 1 ? Lin(l, 'pas de neige notable en médiane {0}', 'no significant snow {0} in the median', at) : Lin(l, '≈ {0} cm de neige fraîche {1} en médiane', 'about {0} cm of fresh snow {1} in the median', round5(q.p50), at),
+      q.p10, q.p90, e.chance_30cm_in_14d_pct, late ? Lin(l, ' ; neige probable vers {0}', '; snow likely around {0}', name(late)) : '', conf));
   } else {
     const far = D.filter(x => x.d >= 7); const t = far.reduce((a, x) => a + x.fresh_cm.base, 0);
-    if (far.length) out.push(Lin(lang, 'Tendance à 14 jours (modèles déterministes, peu fiables à cette échéance) : ≈ {0} cm {1} entre {2} et {3}.', '14-day trend (deterministic models, low skill at this range): about {0} cm {1} between {2} and {3}.', round5(t), AT[lang], name(far[0]), name(far[far.length - 1])));
+    if (far.length) out.push(Lin(l, 'Tendance à 14 jours (modèles déterministes, peu fiables à cette échéance) : ≈ {0} cm {1} entre {2} et {3}.', '14-day trend (deterministic models, low skill at this range): about {0} cm {1} between {2} and {3}.', round5(t), at, name(far[0]), name(far[far.length - 1])));
   }
   return out.join(' ');
 }

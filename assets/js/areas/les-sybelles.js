@@ -4,7 +4,8 @@
 // Ported from corbier-meteo (7 Dec 2026), where the villages were ?site=corbier / toussuire / saint-sorlin / saint-jean.
 export const DOMAIN = { id: 'les-sybelles', name: 'Les Sybelles', region: { fr: 'Les Sybelles, Savoie', en: 'Les Sybelles, Savoie' },
   at: { fr: 'aux Sybelles', en: 'at Les Sybelles' }, of: { fr: 'des Sybelles', en: 'of Les Sybelles' }, mapLabel: 'Relief des Sybelles',
-  credits: 'Webcams <a href="https://www.skaping.com/le-corbier/live" target="_blank" rel="noopener">Skaping</a> · bulletin de la station <a href="https://www.le-corbier.com/ouverture-enneigement-pistes/" target="_blank" rel="noopener">le-corbier.com</a>' };
+  credits: { fr: 'Webcams <a href="https://www.skaping.com/le-corbier/live" target="_blank" rel="noopener">Skaping</a> · bulletin de la station <a href="https://www.le-corbier.com/ouverture-enneigement-pistes/" target="_blank" rel="noopener">le-corbier.com</a>',
+    en: 'Webcams <a href="https://www.skaping.com/le-corbier/live" target="_blank" rel="noopener">Skaping</a> · resort report <a href="https://www.le-corbier.com/ouverture-enneigement-pistes/" target="_blank" rel="noopener">le-corbier.com</a>' } };
 
 // Météo-France avalanche bulletin (BERA): Les Sybelles are in massif Maurienne. The danger level is relayed by the
 // le-corbier.com snow report (data/resort.json).

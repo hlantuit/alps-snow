@@ -1,12 +1,12 @@
 // Router and pages. Each run has its own page /<area>/pistes/<id>/ (RUN, from <html data-run>); the other views are hash
 // routes of /<area>/pistes/: #/ (map), #/classements, #/itineraires, #/stations, #/comparer, #/trouver, #/methode
-import { L, getLang, setLang, fmt, m, len, deg, pct, degPct, dur, monthName, doyDate, colourName, colourPlural, aspectName, liftType, COLOURS } from './i18n.js';
+import { L, P, getLang, setLang, fmt, m, len, deg, pct, degPct, dur, monthName, doyDate, colourName, colourPlural, aspectName, liftType, COLOURS } from './i18n.js';
 import { D, init, load, runName, resortName, liftName, liftLabel, sunWord, winterSun, summary, slopeFeel, similar, runUrl } from './data.js';
 import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
 import { RUN, pageUrl } from '../../js/site.js';
 import { A, RES } from './area.js';
-const T = o => o[getLang()] || o.fr; // a { fr, en } text of the domain (area.js)
+const T = o => P(o); // a { fr, en } text of the domain (area.js)
 const TITLE = document.title; // the page's own title (written by scripts/build-pages.mjs for search engines)
 
 const $ = (s, r = document) => r.querySelector(s); const $$ = (s, r = document) => [...r.querySelectorAll(s)];

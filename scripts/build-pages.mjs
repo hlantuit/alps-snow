@@ -14,7 +14,8 @@
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 
 export const BASE = 'https://hlantuit.github.io/alps-snow/';
-const LANGS = ['fr', 'en']; // DE / IT / NL join here once translated (phase 4)
+import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin, Pin, loadDict } from '../assets/i18n/index.js';
+for (const l of LANGS) await loadDict(l);
 // Version stamp for cache busting: a hash of the code and templates (line endings and path separators normalised, so a
 // Windows checkout and the Actions runner agree), so pages only change when code or data change
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
@@ -22,11 +23,16 @@ const V = (() => { const h = crypto.createHash('sha1'); for (const f of ['assets
 const today = new Date().toISOString().slice(0, 10);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const readJson = p => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
-const fmtN = (v, lang, d = 0) => new Intl.NumberFormat(lang === 'fr' ? 'fr-FR' : 'en-GB', { maximumFractionDigits: d, minimumFractionDigits: d }).format(v).replace(/ /g, ' ');
+const fmtN = (v, lang, d = 0) => new Intl.NumberFormat(LOCALE[lang], { maximumFractionDigits: d, minimumFractionDigits: d }).format(v).replace(/ /g, ' ');
 const pagePath = (area, mode, lang, run = null) => `${lang === 'fr' ? '' : lang + '/'}${area}/${mode === 'pistes' ? 'pistes/' : ''}${run ? encodeURIComponent(run) + '/' : ''}`;
-const ASPECT = { fr: { N: 'nord', NE: 'nord-est', E: 'est', SE: 'sud-est', S: 'sud', SW: 'sud-ouest', W: 'ouest', NW: 'nord-ouest' }, en: { N: 'north', NE: 'north-east', E: 'east', SE: 'south-east', S: 'south', SW: 'south-west', W: 'west', NW: 'north-west' } };
+// ', facing north' etc. as whole phrases (word order and case differ by language)
+const FACING = (a, l) => ({ N: Lin(l, ', orientée nord', ', facing north'), NE: Lin(l, ', orientée nord-est', ', facing north-east'), E: Lin(l, ', orientée est', ', facing east'),
+  SE: Lin(l, ', orientée sud-est', ', facing south-east'), S: Lin(l, ', orientée sud', ', facing south'), SW: Lin(l, ', orientée sud-ouest', ', facing south-west'),
+  W: Lin(l, ', orientée ouest', ', facing west'), NW: Lin(l, ', orientée nord-ouest', ', facing north-west') })[a] || '';
 const T = { meteo: fs.readFileSync('templates/meteo.html', 'utf8'), pistes: fs.readFileSync('templates/pistes.html', 'utf8') };
-const COLOUR = { fr: { green: 'verte', blue: 'bleue', red: 'rouge', black: 'noire', off: 'itinéraire' }, en: { green: 'green', blue: 'blue', red: 'red', black: 'black', off: 'route' } };
+const COLOUR = (c, l) => ({ green: Lin(l, 'verte', 'green'), blue: Lin(l, 'bleue', 'blue'), red: Lin(l, 'rouge', 'red'), black: Lin(l, 'noire', 'black'), off: Lin(l, 'itinéraire', 'route') })[c] || c;
+// 'piste verte' / 'green run' as one phrase
+const RUN_KIND = (c, l) => ({ green: Lin(l, 'piste verte', 'green run'), blue: Lin(l, 'piste bleue', 'blue run'), red: Lin(l, 'piste rouge', 'red run'), black: Lin(l, 'piste noire', 'black run'), off: Lin(l, 'itinéraire', 'route') })[c] || c;
 const pages = [];
 
 async function areaInfo(area) {
@@ -37,54 +43,54 @@ async function areaInfo(area) {
 const { ALL_DOMAINS } = await import('../assets/js/config.js');
 
 function text(area, S, mode, lang, run = null, sector = '') {
-  const fr = lang === 'fr'; const region = S.region[lang] || S.region.fr;
+  const l = lang; const region = Pin(l, S.region); const dof = S.D.of.fr, dn = S.D.name;
   if (run) {
-    const col = COLOUR[lang][run.colour] || run.colour; const n = v => fmtN(v, lang); const asp = ASPECT[lang][run.aspect8] || '';
+    const kind = RUN_KIND(run.colour, l), col = COLOUR(run.colour, l); const n = v => fmtN(v, l);
     return {
-      title: fr ? `${run.name} — piste ${col} ${S.D.of.fr} : ${n(run.len)} m, ${n(run.drop)} m de dénivelé` : `${run.name} — ${col} run at ${S.D.name}: ${n(run.len)} m long, ${n(run.drop)} m drop`,
-      desc: fr ? `La piste ${run.name} (${col}, ${sector}) ${S.D.at.fr} : ${n(run.len)} m de long, ${n(run.drop)} m de dénivelé de ${n(run.zmax)} à ${n(run.zmin)} m, passage le plus raide ${fmtN(run.slope.s100, lang)}° sur 100 m${asp ? `, orientée ${asp}` : ''}. Mesurée sur le relief LiDAR de l’IGN.`
-        : `The ${run.name} run (${col}, ${sector}) at ${S.D.name}: ${n(run.len)} m long, ${n(run.drop)} m drop from ${n(run.zmax)} to ${n(run.zmin)} m, steepest 100 m at ${fmtN(run.slope.s100, lang)}°${asp ? `, facing ${asp}` : ''}. Measured on the IGN LiDAR terrain.`,
-      h1: fr ? `${run.name}, piste ${col} ${S.D.of.fr}` : `${run.name}, ${col} run at ${S.D.name}`,
+      title: Lin(l, '{0} — {1} {2} : {3} m, {4} m de dénivelé', '{0} — {1} at {5}: {3} m long, {4} m drop', run.name, kind, dof, n(run.len), n(run.drop), dn),
+      desc: Lin(l, 'La piste {0} ({1}, {2}) {3} : {4} m de long, {5} m de dénivelé de {6} à {7} m, passage le plus raide {8}° sur 100 m{9}. Mesurée sur le relief LiDAR de l’IGN.',
+        'The {0} run ({1}, {2}) at {10}: {4} m long, {5} m drop from {6} to {7} m, steepest 100 m at {8}°{9}. Measured on the IGN LiDAR terrain.',
+        run.name, col, sector, S.D.at.fr, n(run.len), n(run.drop), n(run.zmax), n(run.zmin), fmtN(run.slope.s100, l), FACING(run.aspect8, l), dn),
+      h1: Lin(l, '{0}, {1} {2}', '{0}, {1} at {3}', run.name, kind, dof, dn),
     };
   }
   if (mode === 'meteo') return {
-    title: fr ? `${S.name} — neige et météo : prévisions vérifiées, hauteur de neige, webcams` : `${S.name} snow and weather: verified forecasts, snow depth, webcams`,
-    desc: fr ? `Prévisions neige et météo pour ${S.name} (${region}) : dix modèles corrigés et vérifiés sur place, neige fraîche par altitude, limite pluie-neige, hauteur de neige, risque d’avalanche, webcams et archives depuis 1950.`
-      : `Snow and weather forecast for ${S.name} (${region}): ten models bias-corrected and verified on site, fresh snow by elevation, rain–snow line, snow depth, avalanche danger, webcams and records since 1950.`,
-    h1: fr ? `${S.name} : neige et météo` : `${S.name}: snow and weather`,
+    title: Lin(l, '{0} — neige et météo : prévisions vérifiées, hauteur de neige, webcams', '{0} snow and weather: verified forecasts, snow depth, webcams', S.name),
+    desc: Lin(l, 'Prévisions neige et météo pour {0} ({1}) : dix modèles corrigés et vérifiés sur place, neige fraîche par altitude, limite pluie-neige, hauteur de neige, risque d’avalanche, webcams et archives depuis 1950.',
+      'Snow and weather forecast for {0} ({1}): ten models bias-corrected and verified on site, fresh snow by elevation, rain–snow line, snow depth, avalanche danger, webcams and records since 1950.', S.name, region),
+    h1: Lin(l, '{0} : neige et météo', '{0}: snow and weather', S.name),
   };
   return {
-    title: fr ? `Pistes ${S.D.of.fr} en chiffres : longueur, pente, dénivelé, soleil` : `${S.D.name} ski runs in numbers: length, slope, drop, sun`,
-    desc: fr ? `Chaque piste ${S.D.of.fr} mesurée sur le relief LiDAR de l’IGN : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.`
-      : `Every ski run of ${S.D.name} measured on the IGN LiDAR terrain: length, drop, steepest pitch, sunshine, snow, rankings and routes.`,
-    h1: fr ? `Les pistes ${S.D.of.fr} en chiffres` : `${S.D.name} ski runs in numbers`,
+    title: Lin(l, 'Pistes {0} en chiffres : longueur, pente, dénivelé, soleil', '{1} ski runs in numbers: length, slope, drop, sun', dof, dn),
+    desc: Lin(l, 'Chaque piste {0} mesurée sur le relief LiDAR de l’IGN : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.',
+      'Every ski run of {1} measured on the IGN LiDAR terrain: length, drop, steepest pitch, sunshine, snow, rankings and routes.', dof, dn),
+    h1: Lin(l, 'Les pistes {0} en chiffres', '{1} ski runs in numbers', dof, dn),
   };
 }
 
 function prerender(area, S, mode, lang, tx, run = null) {
-  const fr = lang === 'fr'; const out = [`<h1>${esc(tx.h1)}</h1>`, `<p>${esc(tx.desc)}</p>`];
+  const l = lang; const out = [`<h1>${esc(tx.h1)}</h1>`, `<p>${esc(tx.desc)}</p>`];
   const dom = S.domain;
-  if (run) out.push(`<p><a href="../">${fr ? `Toutes les pistes ${esc(S.D.of.fr)}` : `All runs of ${esc(S.D.name)}`}</a></p>`);
+  if (run) out.push(`<p><a href="../">${esc(Lin(l, 'Toutes les pistes {0}', 'All runs of {1}', S.D.of.fr, S.D.name))}</a></p>`);
   else if (mode === 'meteo') {
     const b = readJson(`${dom}/data/${S.dataDir || ''}bulletin.json`);
-    if (b && b[lang]) out.push(`<p>${esc(b[lang])}</p>`);
+    if (b && b[lang]) out.push(`<p>${esc(b[lang])}</p>`); // DE / IT / NL: the browser writes the bulletin
     const r = readJson(`${dom}/data/resort.json`);
     if (r && r.stations?.length && (S.feedRuns || dom === S.id)) {
-      out.push(`<h2>${fr ? 'Hauteur de neige' : 'Snow depth'}${r.updated ? ` (${esc(r.updated.slice(0, 10))})` : ''}</h2><ul>`
-        + r.stations.map(s => `<li>${esc(s.name)} (${fmtN(s.z, lang)} m)${fr ? ' : ' : ': '}${s.total} cm${typeof s.lastSnowfall === "number" ? (fr ? `, dernière chute ${s.lastSnowfall} cm` : `, last snowfall ${s.lastSnowfall} cm`) : ''}</li>`).join('') + '</ul>');
+      out.push(`<h2>${esc(Lin(l, 'Hauteur de neige', 'Snow depth'))}${r.updated ? ` (${esc(r.updated.slice(0, 10))})` : ''}</h2><ul>`
+        + r.stations.map(s => `<li>${esc(Lin(l, '{0} ({1} m) : {2} cm', '{0} ({1} m): {2} cm', s.name, fmtN(s.z, l), s.total))}${typeof s.lastSnowfall === "number" ? esc(Lin(l, ', dernière chute {0} cm', ', last snowfall {0} cm', s.lastSnowfall)) : ''}</li>`).join('') + '</ul>');
       const lvl = r.stations.find(s => s.avalancheLevel)?.avalancheLevel;
-      if (lvl && S.avaMassif) out.push(`<p>${fr ? `Risque d’avalanche : ${lvl}/5 (${esc(S.ava.fr)}).` : `Avalanche danger: ${lvl}/5 (${esc(S.ava.en)}).`}</p>`);
+      if (lvl && S.avaMassif) out.push(`<p>${esc(Lin(l, 'Risque d’avalanche : {0}/5 ({1}).', 'Avalanche danger: {0}/5 ({1}).', lvl, Pin(l, S.ava)))}</p>`);
     }
   } else {
     const j = readJson(`${dom}/pistes/data/runs.json`);
     if (j) {
       const runs = j.runs.filter(x => !x.liaison); const km = runs.reduce((t, x) => t + x.len, 0) / 1000;
-      out.push(`<p>${fr ? `${runs.length} pistes, ${fmtN(km, lang, 1)} km, de ${fmtN(Math.min(...runs.map(x => x.zmin)), lang)} à ${fmtN(Math.max(...runs.map(x => x.zmax)), lang)} m.`
-        : `${runs.length} runs, ${fmtN(km, lang, 1)} km, from ${fmtN(Math.min(...runs.map(x => x.zmin)), lang)} to ${fmtN(Math.max(...runs.map(x => x.zmax)), lang)} m.`}</p>`);
+      out.push(`<p>${esc(Lin(l, '{0} pistes, {1} km, de {2} à {3} m.', '{0} runs, {1} km, from {2} to {3} m.', runs.length, fmtN(km, l, 1), fmtN(Math.min(...runs.map(x => x.zmin)), l), fmtN(Math.max(...runs.map(x => x.zmax)), l)))}</p>`);
       for (const s of j.resorts) {
         const rs = runs.filter(x => x.resort === s.id).sort((a, b) => b.len - a.len);
         if (!rs.length) continue;
-        out.push(`<h2>${esc(s.name)}</h2><ul>` + rs.map(x => `<li>${x.name ? `<a href="${encodeURIComponent(x.id)}/">${esc(x.name)}</a>` : esc(x.name)} — ${COLOUR[lang][x.colour] || x.colour}, ${fmtN(x.len, lang)} m, ${fmtN(x.drop, lang)} m ${fr ? 'de dénivelé' : 'drop'}</li>`).join('') + '</ul>');
+        out.push(`<h2>${esc(s.name)}</h2><ul>` + rs.map(x => `<li>${x.name ? `<a href="${encodeURIComponent(x.id)}/">${esc(x.name)}</a>` : esc(x.name)} — ${esc(Lin(l, '{0}, {1} m, {2} m de dénivelé', '{0}, {1} m, {2} m drop', COLOUR(x.colour, l), fmtN(x.len, l), fmtN(x.drop, l)))}</li>`).join('') + '</ul>');
       }
     }
   }
@@ -101,7 +107,7 @@ function head(area, S, mode, lang, tx, run = null) {
   return [
     `  <link rel="canonical" href="${url}">`, alt, `  <link rel="alternate" hreflang="x-default" href="${BASE}${pagePath(area, mode, 'fr', run)}">`,
     `  <meta property="og:type" content="website">`, `  <meta property="og:title" content="${esc(tx.title)}">`, `  <meta property="og:description" content="${esc(tx.desc)}">`,
-    `  <meta property="og:url" content="${url}">`, `  <meta property="og:locale" content="${lang === 'fr' ? 'fr_FR' : 'en_GB'}">`,
+    `  <meta property="og:url" content="${url}">`, `  <meta property="og:locale" content="${OG_LOCALE[lang]}">`,
     `  <script type="application/ld+json">${JSON.stringify(ld)}</script>`,
   ].join('\n');
 }
@@ -110,28 +116,28 @@ function head(area, S, mode, lang, tx, run = null) {
 // (weather) or the domain (runs). On runs pages the Weather links lead to the first village; site.js swaps in the
 // village last visited (data-weather).
 function header(area, S, mode, lang, run, R) {
-  const fr = lang === 'fr'; const here = l => R + pagePath(area, mode, l, run);
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const here = l => R + pagePath(area, mode, l, run);
   const dom = ALL_DOMAINS.find(d => d.id === S.domain); const many = dom.villages.length > 1;
   const weather = `${R}${pagePath(mode === 'meteo' ? area : dom.villages[0].id, 'meteo', lang)}`; const wAttr = mode === 'pistes' ? ' data-weather' : '';
   const sections = mode === 'meteo'
-    ? [['now', 'Maintenant', 'Now'], ['h48', '48 h', '48 h'], ['d15', '15 jours', '15 days'], ['models', 'Modèles', 'Models'], ['season', 'Saison', 'Season'], ['cams', 'Webcams', 'Webcams'], ['archive', 'Archives', 'Archive']]
-      .map(([id, f, e]) => `<a href="#${id}">${fr ? f : e}</a>`).join('')
+    ? [['now', L('Maintenant', 'Now')], ['h48', '48 h'], ['d15', L('15 jours', '15 days')], ['models', L('Modèles', 'Models')], ['season', L('Saison', 'Season')], ['cams', 'Webcams'], ['archive', L('Archives', 'Archive')]]
+      .map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join('')
     : ''; // the runs app writes its own sections
-  const name = mode === 'meteo' ? S.name : S.D.name; const sub = mode === 'meteo' && many ? S.D.name : (S.region[lang] || S.region.fr);
+  const name = mode === 'meteo' ? S.name : S.D.name; const sub = mode === 'meteo' && many ? S.D.name : Pin(lang, S.region);
   // the domain's villages (Les Sybelles): a small menu of plain links, so search engines follow them too
   const villages = many ? `
-    <details class="villages"><summary aria-label="${fr ? 'Villages' : 'Villages'}">${fr ? 'Villages' : 'Villages'}</summary><div>${dom.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}"${mode === 'meteo' && v.id === area ? ' aria-current="page"' : ''}>${esc(v.name)}</a>`).join('')}</div></details>` : '';
+    <details class="villages"><summary aria-label="${esc(L('Villages', 'Villages'))}">${esc(L('Villages', 'Villages'))}</summary><div>${dom.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}"${mode === 'meteo' && v.id === area ? ' aria-current="page"' : ''}>${esc(v.name)}</a>`).join('')}</div></details>` : '';
   return `  <header class="sitebar">
     <a class="brand" id="brand" href="${weather}"${wAttr} aria-label="${esc(name)}">
       <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg>
       <span><b id="brand-name">${esc(name)}</b><small>${esc(sub)}</small></span>
     </a>${villages}
-    <nav class="modes" aria-label="${fr ? 'Rubriques' : 'Sections'}">
-      <a href="${weather}"${wAttr}${mode === 'meteo' ? ' aria-current="page"' : ''}>${fr ? 'Neige &amp; météo' : 'Snow &amp; weather'}</a>
-      <a href="${R}${pagePath(S.domain, 'pistes', lang)}"${mode === 'pistes' ? ' aria-current="page"' : ''}>${fr ? 'Pistes' : 'Runs'}</a>
+    <nav class="modes" aria-label="${esc(L('Rubriques', 'Sections'))}">
+      <a href="${weather}"${wAttr}${mode === 'meteo' ? ' aria-current="page"' : ''}>${esc(L('Neige & météo', 'Snow & weather'))}</a>
+      <a href="${R}${pagePath(S.domain, 'pistes', lang)}"${mode === 'pistes' ? ' aria-current="page"' : ''}>${esc(L('Pistes', 'Runs'))}</a>
     </nav>
-    <nav class="nav" id="nav" aria-label="${fr ? 'Dans cette page' : 'On this page'}">${sections}</nav>
-    <div class="langs" role="group" aria-label="Langue / Language">${LANGS.map(l => `<a href="${here(l)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()}</a>`).join('')}</div>
+    <nav class="nav" id="nav" aria-label="${esc(L('Dans cette page', 'On this page'))}">${sections}</nav>
+    <details class="langs"><summary aria-label="Langue / Language: ${LANG_NAME[lang]}">${lang.toUpperCase()}</summary><div>${LANGS.map(l => `<a href="${here(l)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}><b>${l.toUpperCase()}</b> ${LANG_NAME[l]}</a>`).join('')}</div></details>
   </header>`;
 }
 
@@ -143,7 +149,10 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
     PRE: prerender(area, S, mode, lang, tx, run), HEADER: header(area, S, mode, lang, run?.id, R),
     RUNATTR: run ? ` data-run="${esc(run.id)}"` : '',
     DOMATTR: ((d) => ` data-domain="${d.id}" data-village="${d.villages[0].id}" data-villages="${d.villages.map(v => v.id).join(' ')}"`)(ALL_DOMAINS.find(d => d.id === S.domain)),
-    APPNAME: esc(S.app || S.name), TOPLABEL: esc(`${S.top.name} ${fmtN(S.top.z, lang)} m`), BASEZ: `${fmtN(S.base.z, lang)} m`, SITENAME: esc(S.name), MAPLABEL: esc(S.D.mapLabel || ''), CREDITS: S.D.credits || '',
+    APPNAME: esc(S.app || S.name), TOPLABEL: esc(`${S.top.name} ${fmtN(S.top.z, lang)} m`), BASEZ: `${fmtN(S.base.z, lang)} m`, SITENAME: esc(S.name), MAPLABEL: esc(S.D.mapLabel || ''), CREDITS: Pin(lang, S.D.credits) || '',
+    MAPATTRIB: Lin(lang, 'Relief, bâtiments, remontées © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>',
+      'Terrain, buildings, lifts © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>'),
+    SRCCLIMATE: esc(Lin(lang, 'Météo-France, données climatologiques', 'Météo-France, climate records')), SRCRUNS: esc(Lin(lang, 'pistes', 'runs')),
   })[k] ?? `{{${k}}}`);
   if (/\{\{\w+\}\}/.test(html)) throw new Error(`unfilled placeholder in ${p}: ${html.match(/\{\{\w+\}\}/)[0]}`);
   fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), html);
@@ -169,17 +178,18 @@ for (const dom of ALL_DOMAINS) {
 
 // Landing pages: the site's (/, /en/: every domain and village) and a multi-village domain's (/les-sybelles/)
 function landing(lang, dom = null) {
-  const fr = lang === 'fr'; const p = `${lang === 'fr' ? '' : lang + '/'}${dom ? dom.id + '/' : ''}`; const R = '../'.repeat(p.split('/').filter(Boolean).length);
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = `${lang === 'fr' ? '' : lang + '/'}${dom ? dom.id + '/' : ''}`; const R = '../'.repeat(p.split('/').filter(Boolean).length);
   const block = d => {
-    const runs = `<a href="${R}${pagePath(d.id, 'pistes', lang)}">${fr ? `les pistes ${d.of.fr} en chiffres` : `${d.name} ski runs in numbers`}</a>`;
-    if (d.villages.length === 1) return `<li><b>${esc(d.name)}</b> (${esc(d.region[lang] || d.region.fr)}) — <a href="${R}${pagePath(d.villages[0].id, 'meteo', lang)}">${fr ? 'neige et météo' : 'snow and weather'}</a> · ${runs}</li>`;
-    return `<li><b>${esc(d.name)}</b> (${esc(d.region[lang] || d.region.fr)}) — ${fr ? 'neige et météo' : 'snow and weather'} : ${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a>`).join(', ')} · ${runs}</li>`;
+    const runs = `<a href="${R}${pagePath(d.id, 'pistes', lang)}">${esc(L('les pistes {0} en chiffres', '{1} ski runs in numbers', d.of.fr, d.name))}</a>`;
+    if (d.villages.length === 1) return `<li><b>${esc(d.name)}</b> (${esc(Pin(lang, d.region))}) — <a href="${R}${pagePath(d.villages[0].id, 'meteo', lang)}">${esc(L('neige et météo', 'snow and weather'))}</a> · ${runs}</li>`;
+    return `<li><b>${esc(d.name)}</b> (${esc(Pin(lang, d.region))}) — ${esc(L('neige et météo :', 'snow and weather:'))} ${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a>`).join(', ')} · ${runs}</li>`;
   };
-  const title = dom ? (fr ? `${dom.name} — neige, météo et pistes de ${dom.villages.map(v => v.name).join(', ')}` : `${dom.name} — snow, weather and ski runs of ${dom.villages.map(v => v.name).join(', ')}`)
-    : (fr ? 'Alps Snow — neige, météo et pistes des stations des Alpes' : 'Alps Snow — snow, weather and ski runs of Alpine resorts');
-  const desc = dom ? (fr ? `Prévisions neige et météo vérifiées sur place pour chaque village ${dom.of.fr}, et les statistiques de chacune de leurs pistes, à partir de données ouvertes.` : `Snow and weather forecasts verified on site for each village of ${dom.name}, and statistics for every one of their ski runs, from open data.`)
-    : (fr ? 'Prévisions neige et météo vérifiées sur place et statistiques de chaque piste, station par station, à partir de données ouvertes.' : 'Snow and weather forecasts verified on site and statistics for every ski run, resort by resort, from open data.');
-  const items = dom ? [...dom.villages.map(v => `<li><a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a> — ${fr ? 'neige et météo' : 'snow and weather'}</li>`), `<li><a href="${R}${pagePath(dom.id, 'pistes', lang)}">${fr ? `Les pistes ${dom.of.fr} en chiffres` : `${dom.name} ski runs in numbers`}</a></li>`]
+  const vn = dom ? dom.villages.map(v => v.name).join(', ') : '';
+  const title = dom ? L('{0} — neige, météo et pistes de {1}', '{0} — snow, weather and ski runs of {1}', dom.name, vn)
+    : L('Alps Snow — neige, météo et pistes des stations des Alpes', 'Alps Snow — snow, weather and ski runs of Alpine resorts');
+  const desc = dom ? L('Prévisions neige et météo vérifiées sur place pour chaque village {0}, et les statistiques de chacune de leurs pistes, à partir de données ouvertes.', 'Snow and weather forecasts verified on site for each village of {1}, and statistics for every one of their ski runs, from open data.', dom.of.fr, dom.name)
+    : L('Prévisions neige et météo vérifiées sur place et statistiques de chaque piste, station par station, à partir de données ouvertes.', 'Snow and weather forecasts verified on site and statistics for every ski run, resort by resort, from open data.');
+  const items = dom ? [...dom.villages.map(v => `<li><a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a> — ${esc(L('neige et météo', 'snow and weather'))}</li>`), `<li><a href="${R}${pagePath(dom.id, 'pistes', lang)}">${esc(L('Les pistes {0} en chiffres', '{1} ski runs in numbers', dom.of.fr, dom.name))}</a></li>`]
     : ALL_DOMAINS.map(block);
   const alt = l => `${BASE}${l === 'fr' ? '' : l + '/'}${dom ? dom.id + '/' : ''}`;
   const html = `<!DOCTYPE html>
@@ -194,10 +204,11 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${alt(l)}">`).jo
   <link rel="alternate" hreflang="x-default" href="${alt('fr')}">
   <meta name="theme-color" content="#05080f">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
-  <style>body{margin:0;background:#05080f;color:#eaf1fb;font:16px/1.6 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:48px 20px}a{color:#7fd4ff}h1{font-size:28px;margin:0 0 8px}p{color:#b9c6d8}li{margin:8px 0}.lang a{margin-right:10px}</style>
+${!dom && lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=localStorage.getItem('alps-snow.lang'),n=(navigator.languages||[navigator.language||''])[0].slice(0,2).toLowerCase(),l=L.indexOf(s)>=0?s:L.indexOf(n)>=0?n:'fr';if(l!=='fr')location.replace(l+'/');}catch(e){}})();</script>
+` : ''}  <style>body{margin:0;background:#05080f;color:#eaf1fb;font:16px/1.6 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:48px 20px}a{color:#7fd4ff}h1{font-size:28px;margin:0 0 8px}p{color:#b9c6d8}li{margin:8px 0}.lang a{margin-right:10px}</style>
 </head>
 <body><main>
-  <p class="lang">${LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}${dom ? dom.id + '/' : ''}" hreflang="${l}">${l.toUpperCase()}</a>`).join('')}${dom ? ` · <a href="${R}${lang === 'fr' ? '' : lang + '/'}">Alps Snow</a>` : ''}</p>
+  <p class="lang">${LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}${dom ? dom.id + '/' : ''}" hreflang="${l}" title="${LANG_NAME[l]}" onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('')}${dom ? ` · <a href="${R}${lang === 'fr' ? '' : lang + '/'}">Alps Snow</a>` : ''}</p>
   <h1>${esc(dom ? dom.name : 'Alps Snow')}</h1>
   <p>${esc(desc)}</p>
   <ul>${items.join('')}</ul>

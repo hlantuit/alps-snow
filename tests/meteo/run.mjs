@@ -32,8 +32,8 @@ await page.route('**/*', async route => {
   if (url.includes('www.skaping.com/')) return route.fulfill({ status: 200, contentType: 'text/html', body: '<body style="margin:0;background:#123"><p style="color:#fff">skaping live fixture</p></body>' });
   misses.add(url.slice(0, 120)); return route.fulfill({ status: 404, body: '' });
 });
-// pages are built by scripts/build-pages.mjs: /<area>/ (FR), /en/<area>/ (EN)
-await page.goto(`http://localhost:8765/${process.env.LANG_EN ? 'en/' : ''}${process.env.AREA || 'la-clusaz'}/` + (process.env.HASH || ''), { waitUntil: 'load' });
+// pages are built by scripts/build-pages.mjs: /<area>/ (FR), /<lang>/<area>/ (env PAGE_LANG=en|de|it|nl, or LANG_EN=1)
+await page.goto(`http://localhost:8765/${(l => (l && l !== 'fr' ? l + '/' : ''))(process.env.PAGE_LANG || (process.env.LANG_EN ? 'en' : ''))}${process.env.AREA || 'la-clusaz'}/` + (process.env.HASH || ''), { waitUntil: 'load' });
 await page.waitForTimeout(+(process.env.WAIT || 9000));
 if (process.env.MODE3D) { await page.click('#btn-3d'); await page.waitForTimeout(6000); }
 if (process.env.SNOWLINE) { await page.click('input[value="line"]'); await page.waitForTimeout(2500); }

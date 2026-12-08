@@ -15,7 +15,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 
 - Free and open data only; no keys in the page. Secrets: `ECMWF_DATASTORE_KEY` (C3S seasonal), `AI_API_KEY` —
   never print them, never suggest rotating keys.
-- Dark alpine look. French by default; every user-facing string in FR + EN (DE / IT / NL dictionaries later).
+- Dark alpine look. French by default; five languages: FR + EN inline in the code, DE (Swiss Standard German, ss not ß),
+  IT, NL in `assets/i18n/<lang>.json`, keyed by the French text. Place, station and model names are not translated.
 
 ## Layout
 
@@ -61,5 +62,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
    `NODE_PATH=$(npm root -g) node tests/pistes/run.mjs . <out>`; env `AREA=<village>` (weather) or `AREA=<domain>` (runs). "ERRORS:" may only show 404s of baked files not yet
    produced (bulletin.json, seasonal-c3s.json); "MISSES:" empty.
 5. Commit, `git pull --rebase && git push`, check the live pages for console errors.
-6. Text: `L('fr', 'en', ...args)` with constant strings and `{0}` placeholders; `node scripts/i18n-catalogue.mjs`.
+6. Text: `L('fr', 'en', ...args)` with constant strings and `{0}` placeholders (config texts: `{ fr, en }` objects). A translation
+   takes the English string's placeholders, so French-only fragments ("des Sybelles") go in their own argument. After
+   adding or changing a string, add it to de / it / nl.json and run `node scripts/i18n-catalogue.mjs --check` (must pass:
+   every string, same placeholders and HTML tags as English). Without an entry a page shows the English text.
+   The AI bulletin is written in FR / EN only; DE / IT / NL pages phrase the rule-based bulletin in the browser.
 7. Long jobs (`s2_snow_archive.py`, `calibrate-snowpack.mjs`): run detached (PowerShell `Start-Process`), logs in `.work/`.

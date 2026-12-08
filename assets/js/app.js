@@ -28,10 +28,9 @@ function initLang() {
 }
 
 // ---------- weather code text ----------
-const WMO = {
-  fr: { 0: 'Ciel clair', 1: 'Plutôt dégagé', 2: 'Partiellement nuageux', 3: 'Couvert', 45: 'Brouillard', 48: 'Brouillard givrant', 51: 'Bruine faible', 53: 'Bruine', 55: 'Bruine forte', 56: 'Bruine verglaçante', 57: 'Bruine verglaçante', 61: 'Pluie faible', 63: 'Pluie', 65: 'Forte pluie', 66: 'Pluie verglaçante', 67: 'Pluie verglaçante', 71: 'Neige faible', 73: 'Neige', 75: 'Forte neige', 77: 'Grains de neige', 80: 'Averses', 81: 'Averses', 82: 'Fortes averses', 85: 'Averses de neige', 86: 'Fortes averses de neige', 95: 'Orage', 96: 'Orage et grêle', 99: 'Orage et grêle' },
-  en: { 0: 'Clear sky', 1: 'Mostly clear', 2: 'Partly cloudy', 3: 'Overcast', 45: 'Fog', 48: 'Rime fog', 51: 'Light drizzle', 53: 'Drizzle', 55: 'Heavy drizzle', 56: 'Freezing drizzle', 57: 'Freezing drizzle', 61: 'Light rain', 63: 'Rain', 65: 'Heavy rain', 66: 'Freezing rain', 67: 'Freezing rain', 71: 'Light snow', 73: 'Snow', 75: 'Heavy snow', 77: 'Snow grains', 80: 'Showers', 81: 'Showers', 82: 'Heavy showers', 85: 'Snow showers', 86: 'Heavy snow showers', 95: 'Thunderstorm', 96: 'Thunderstorm with hail', 99: 'Thunderstorm with hail' },
-};
+// weather code -> text, through L() so every language finds it in its dictionary
+const WMO = { 0: () => L('Ciel clair', 'Clear sky'), 1: () => L('Plutôt dégagé', 'Mostly clear'), 2: () => L('Partiellement nuageux', 'Partly cloudy'), 3: () => L('Couvert', 'Overcast'), 45: () => L('Brouillard', 'Fog'), 48: () => L('Brouillard givrant', 'Rime fog'), 51: () => L('Bruine faible', 'Light drizzle'), 53: () => L('Bruine', 'Drizzle'), 55: () => L('Bruine forte', 'Heavy drizzle'), 56: () => L('Bruine verglaçante', 'Freezing drizzle'), 57: () => L('Bruine verglaçante', 'Freezing drizzle'), 61: () => L('Pluie faible', 'Light rain'), 63: () => L('Pluie', 'Rain'), 65: () => L('Forte pluie', 'Heavy rain'), 66: () => L('Pluie verglaçante', 'Freezing rain'), 67: () => L('Pluie verglaçante', 'Freezing rain'), 71: () => L('Neige faible', 'Light snow'), 73: () => L('Neige', 'Snow'), 75: () => L('Forte neige', 'Heavy snow'), 77: () => L('Grains de neige', 'Snow grains'), 80: () => L('Averses', 'Showers'), 81: () => L('Averses', 'Showers'), 82: () => L('Fortes averses', 'Heavy showers'), 85: () => L('Averses de neige', 'Snow showers'), 86: () => L('Fortes averses de neige', 'Heavy snow showers'), 95: () => L('Orage', 'Thunderstorm'), 96: () => L('Orage et grêle', 'Thunderstorm with hail'), 99: () => L('Orage et grêle', 'Thunderstorm with hail') };
+const wmoText = code => (WMO[code] ? WMO[code]() : '');
 const dirName = d => { const i = Math.round(((d % 360) + 360) % 360 / 45) % 8; return L('N NE E SE S SO O NO', 'N NE E SE S SW W NW').split(' ')[i]; };
 const ago = ms => { const h = Math.round((Date.now() - ms) / HOUR); return L('il y a {0} h', '{0} h ago', h); };
 const dayTime = ms => new Intl.DateTimeFormat(locale(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ms));
@@ -145,7 +144,7 @@ function renderNow() {
   const pick = ['meteofrance_arome_france_hd', 'meteoswiss_icon_seamless', 'icon_d2'].map(id => S.fc.series[id]).find(s => s && s.weather_code && s.weather_code[i] !== null);
   const code = pick ? pick.weather_code[i] : null;
   $('now-temp').innerHTML = `${fmt(d.t, 0)}<sup>°C</sup>`;
-  $('now-cond').textContent = code !== null ? (P(WMO)[code] || '') : '';
+  $('now-cond').textContent = code !== null ? wmoText(code) : '';
   $('now-where').textContent = `${SITE.base.name}, ${zm(BZ)} · ${L('prévision corrigée', 'bias-corrected forecast')}`;
   $('now-summit-label').textContent = `${SITE.top.name} ${zm(TZ)}`;
   // Snow on the ground: Le Corbier's own observation when there is a recent one (ski season),
@@ -167,7 +166,7 @@ function renderNow() {
     : `${L('neige', 'snow')} 48 h : ${f48} cm`;
   const lastTC = S.obsC ? [...S.obsC].reverse().find(o => o.t !== null && o.t !== undefined) : null;
   const lastTJ = S.obs ? [...S.obs].reverse().find(o => o.t !== null && o.t !== undefined) : null;
-  const lastT = recent(lastTC) && (!lastTJ || lastTC.time >= lastTJ.time - 6 * HOUR) ? { ...lastTC, where: SITE.nivo.at[(L('fr', 'en'))] } : (lastTJ ? { ...lastTJ, where: SITE.auto.at[(L('fr', 'en'))] } : null);
+  const lastT = recent(lastTC) && (!lastTJ || lastTC.time >= lastTJ.time - 6 * HOUR) ? { ...lastTC, where: P(SITE.nivo.at) } : (lastTJ ? { ...lastTJ, where: P(SITE.auto.at) } : null);
   $('now-foot').textContent = lastT ? `${t('now.observed')} : ${fmt(lastT.t, 1)} °C ${lastT.where} (${ago(lastT.time)}). ${L('Modèles : ', 'Models: ')}${Object.keys(S.fc.series).length}.` : '';
   const ev = nextSnowEvent(); const box = $('next-snow');
   box.hidden = false;
@@ -179,14 +178,14 @@ function renderNow() {
 
 // Resort report (baked hourly from the resort's Lumiplan bulletin): avalanche danger and open runs
 const AVA_URL = SITE.ava.url;
-const RISK_NAME = { fr: ['', 'faible', 'limité', 'marqué', 'fort', 'très fort'], en: ['', 'low', 'moderate', 'considerable', 'high', 'very high'] };
+const RISK_NAME = lvl => [() => '', () => L('faible', 'low'), () => L('limité', 'moderate'), () => L('marqué', 'considerable'), () => L('fort', 'high'), () => L('très fort', 'very high')][lvl]?.() ?? ''; // European avalanche danger scale
 function renderResort() {
   const R = S.resort, box = $('resort'); if (!box) return;
   if (!SITE.avaMassif || !R || !R.stations || !R.stations.length || Date.now() - Date.parse(R.fetched) > 2 * 24 * HOUR) { box.hidden = true; return; }
   const st = R.stations; const lvl = st.map(s => s.avalancheLevel).find(v => v);
   $('ava').className = 'ava' + (lvl ? ` l${lvl}` : ''); $('ava-n').textContent = lvl || '–';
   $('resort-t1').textContent = lvl
-    ? (L('Risque d’avalanche {0}/5 · {1}', 'Avalanche danger {0}/5 · {1}', lvl, P(RISK_NAME)[lvl]))
+    ? (L('Risque d’avalanche {0}/5 · {1}', 'Avalanche danger {0}/5 · {1}', lvl, RISK_NAME(lvl)))
     : (L('Bulletin de la station', 'Resort report'));
   // The resort's snow depths are not shown: they carry no measurement time and no documented site (Lumiplan feed),
   // so they would contradict the dated Météo-France measurement above. Only the danger level and open runs are kept.
@@ -649,7 +648,7 @@ function syncMap() {
   ctl.innerHTML = `<div class="days" role="group" aria-label="${L('Jours', 'Days')}">${S.days.map((w, i) => {
     const v = vals[i]; const tr = w.d >= TREND_FROM;
     const k = wx[i];
-    return `<button type="button" class="day${tr ? ' trend' : ''}${w.d === TREND_FROM ? ' first-trend' : ''}" data-d="${w.d}" data-trend="${L('tendance', 'trend')}" aria-pressed="${w.d === S.day}" title="${dayName(w, true)}${k ? ` · ${P(WX_NAME)[k]}` : ''}">
+    return `<button type="button" class="day${tr ? ' trend' : ''}${w.d === TREND_FROM ? ' first-trend' : ''}" data-d="${w.d}" data-trend="${L('tendance', 'trend')}" aria-pressed="${w.d === S.day}" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}">
       <span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${WX_ICON[k]}</svg>` : '<span class="wx"></span>'}
       <span class="bar"><i style="--h:${Math.min(100, (v.hi / scale) * 100).toFixed(0)}%"></i></span>
       <span class="hi${v.hi < 0.5 ? ' zero' : ''}">${cm0(v.hi)}</span><span class="lo">${cm0(v.lo)}</span></button>`;
@@ -686,10 +685,7 @@ function dayWeather(w) {
   const c = day.reduce((a, x) => a + 100 * (1 - (1 - x.cloudLow / 100) * (1 - x.cloudMid / 100) * (1 - x.cloudHigh / 100)), 0) / day.length;
   return c < 30 ? 'sun' : c < 70 ? 'part' : 'cloud';
 }
-const WX_NAME = {
-  fr: { sun: 'ensoleillé', part: 'éclaircies', cloud: 'nuageux', snow: 'neige', rain: 'pluie', mixed: 'pluie et neige' },
-  en: { sun: 'sunny', part: 'sunny spells', cloud: 'cloudy', snow: 'snow', rain: 'rain', mixed: 'rain and snow' },
-};
+const WX_NAME = k => ({ sun: () => L('ensoleillé', 'sunny'), part: () => L('éclaircies', 'sunny spells'), cloud: () => L('nuageux', 'cloudy'), snow: () => L('neige', 'snow'), rain: () => L('pluie', 'rain'), mixed: () => L('pluie et neige', 'rain and snow') })[k]?.() ?? '';
 const CLOUD = 'M4.6 11.2h7.1a2.6 2.6 0 0 0 .2-5.2 3.6 3.6 0 0 0-6.9-.6A2.9 2.9 0 0 0 4.6 11.2z';
 const CLOUD_HI = 'M4.6 9.4h7.1a2.4 2.4 0 0 0 .2-4.8 3.4 3.4 0 0 0-6.5-.6A2.7 2.7 0 0 0 4.6 9.4z';
 const WX_ICON = {

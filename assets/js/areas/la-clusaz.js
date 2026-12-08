@@ -2,7 +2,8 @@
 // The data of a domain live in <domain>/data/ (weather) and <domain>/pistes/data/ (runs).
 export const DOMAIN = { id: 'la-clusaz', name: 'La Clusaz', region: { fr: 'Aravis, Haute-Savoie', en: 'Aravis, Haute-Savoie' },
   at: { fr: 'à La Clusaz', en: 'at La Clusaz' }, of: { fr: 'de La Clusaz', en: 'of La Clusaz' }, mapLabel: 'Relief des Aravis',
-  credits: 'Webcams <a href="https://www.laclusaz.com/webcams/" target="_blank" rel="noopener">La Clusaz</a> (Trinum / Webcam-hd) · bulletin de la station <a href="https://www.laclusaz.com/" target="_blank" rel="noopener">Lumiplan</a>' };
+  credits: { fr: 'Webcams <a href="https://www.laclusaz.com/webcams/" target="_blank" rel="noopener">La Clusaz</a> (Trinum / Webcam-hd) · bulletin de la station <a href="https://www.laclusaz.com/" target="_blank" rel="noopener">Lumiplan</a>',
+    en: 'Webcams <a href="https://www.laclusaz.com/webcams/" target="_blank" rel="noopener">La Clusaz</a> (Trinum / Webcam-hd) · resort report <a href="https://www.laclusaz.com/" target="_blank" rel="noopener">Lumiplan</a>' } };
 
 export const RESORTS = {
   'la-clusaz': {

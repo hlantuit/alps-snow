@@ -73,20 +73,15 @@ const STR = {
 // args. Other languages are looked up by the French text in dictionaries registered with addDict (gettext style),
 // falling back to English. Lin(lang, …) is the same with an explicit language (bulletin.js also runs in Node).
 // P(obj) picks obj[lang] from a {fr, en, …} config object, falling back to English.
-export const LANGS = ['fr', 'en'];
-export const LOCALE = { fr: 'fr-FR', en: 'en-GB', de: 'de-CH', it: 'it-IT', nl: 'nl-NL' };
-const DICT = {};
-export const addDict = (l, d) => Object.assign(DICT[l] ??= {}, d);
-export const Lin = (l, fr, en, ...args) => {
-  const s = l === 'fr' ? fr : l === 'en' ? en : DICT[l]?.[fr] ?? en;
-  return args.length ? s.replace(/\{(\d+)\}/g, (_, i) => args[i]) : s;
-};
+import { LANGS, LOCALE, Lin, Pin, Tin, loadDict } from '../i18n/index.js';
+export { LANGS, LOCALE, Lin, loadDict };
 
 let lang = 'fr';
 if (LANGS.includes(PAGE_LANG)) lang = PAGE_LANG; // the page's own language (one URL per language)
 else try { const saved = localStorage.getItem('alps-snow.lang'); if (LANGS.includes(saved)) lang = saved; } catch (e) { /* private mode or Node */ }
 export const L = (fr, en, ...args) => Lin(lang, fr, en, ...args);
-export const P = o => (o == null ? o : o[lang] ?? o.en);
+await loadDict(lang);
+export const P = o => Pin(lang, o);
 
 export function getLang() { return lang; }
 export function setLang(l) {
@@ -102,7 +97,7 @@ const fill = s => s.replace(/\{(site|at|base|top|topName|region|nivoAt|nivoOf|ni
   site: SITE.name, at: P(SITE.at), base: zm(SITE.base.z), top: zm(SITE.top.z), topName: SITE.top.name, region: P(SITE.region),
   nivoAt: P(SITE.nivo.at), nivoOf: SITE.nivo.of.fr, nivoZ: zm(SITE.nivo.elev), auto: SITE.auto.name, autoOf: SITE.auto.of.fr, autoZ: zm(SITE.auto.elev), autoKm: SITE.auto.km,
 })[k]);
-export function t(key) { return fill(STR[lang]?.[key] || STR.en[key] || STR.fr[key] || key); }
+export function t(key) { return fill(STR[lang]?.[key] || (STR.fr[key] && Tin(lang, STR.fr[key])) || STR.en[key] || STR.fr[key] || key); }
 export function applyStatic(root = document) {
   root.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
 }

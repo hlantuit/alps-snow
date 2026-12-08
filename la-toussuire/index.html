@@ -8,6 +8,9 @@
   <link rel="canonical" href="https://hlantuit.github.io/alps-snow/la-toussuire/">
   <link rel="alternate" hreflang="fr" href="https://hlantuit.github.io/alps-snow/la-toussuire/">
   <link rel="alternate" hreflang="en" href="https://hlantuit.github.io/alps-snow/en/la-toussuire/">
+  <link rel="alternate" hreflang="de" href="https://hlantuit.github.io/alps-snow/de/la-toussuire/">
+  <link rel="alternate" hreflang="it" href="https://hlantuit.github.io/alps-snow/it/la-toussuire/">
+  <link rel="alternate" hreflang="nl" href="https://hlantuit.github.io/alps-snow/nl/la-toussuire/">
   <link rel="alternate" hreflang="x-default" href="https://hlantuit.github.io/alps-snow/la-toussuire/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="La Toussuire — neige et météo : prévisions vérifiées, hauteur de neige, webcams">
@@ -25,9 +28,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Toussuire Météo">
   <link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../vendor/maplibre-gl.css?v=afea5fc8c8">
-  <link rel="stylesheet" href="../assets/css/app.css?v=afea5fc8c8">
-  <link rel="stylesheet" href="../assets/css/site.css?v=afea5fc8c8">
+  <link rel="stylesheet" href="../vendor/maplibre-gl.css?v=de7e62347a">
+  <link rel="stylesheet" href="../assets/css/app.css?v=de7e62347a">
+  <link rel="stylesheet" href="../assets/css/site.css?v=de7e62347a">
 </head>
 <body>
   <header class="sitebar">
@@ -41,7 +44,7 @@
       <a href="../les-sybelles/pistes/">Pistes</a>
     </nav>
     <nav class="nav" id="nav" aria-label="Dans cette page"><a href="#now">Maintenant</a><a href="#h48">48 h</a><a href="#d15">15 jours</a><a href="#models">Modèles</a><a href="#season">Saison</a><a href="#cams">Webcams</a><a href="#archive">Archives</a></nav>
-    <div class="langs" role="group" aria-label="Langue / Language"><a href="../la-toussuire/" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">FR</a><a href="../en/la-toussuire/" hreflang="en" lang="en" data-lang="en">EN</a></div>
+    <details class="langs"><summary aria-label="Langue / Language: Français">FR</summary><div><a href="../la-toussuire/" hreflang="fr" lang="fr" data-lang="fr" aria-current="true"><b>FR</b> Français</a><a href="../en/la-toussuire/" hreflang="en" lang="en" data-lang="en"><b>EN</b> English</a><a href="../de/la-toussuire/" hreflang="de" lang="de" data-lang="de"><b>DE</b> Deutsch</a><a href="../it/la-toussuire/" hreflang="it" lang="it" data-lang="it"><b>IT</b> Italiano</a><a href="../nl/la-toussuire/" hreflang="nl" lang="nl" data-lang="nl"><b>NL</b> Nederlands</a></div></details>
   </header>
 
   <section id="prerender" class="wrap">
@@ -259,27 +262,28 @@
 
   <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
 
-  <script src="../vendor/d3.min.js?v=afea5fc8c8"></script>
-  <script src="../vendor/maplibre-gl.js?v=afea5fc8c8"></script>
+  <script src="../vendor/d3.min.js?v=de7e62347a"></script>
+  <script src="../vendor/maplibre-gl.js?v=de7e62347a"></script>
   <!-- Version stamp: bumped with every code change so browsers fetch all modules afresh (no stale mix of old and new code) -->
   <script type="importmap">
 {
     "imports": {
-      "../assets/js/app.js": "../assets/js/app.js?v=afea5fc8c8",
-      "../assets/js/bulletin.js": "../assets/js/bulletin.js?v=afea5fc8c8",
-      "../assets/js/charts.js": "../assets/js/charts.js?v=afea5fc8c8",
-      "../assets/js/config.js": "../assets/js/config.js?v=afea5fc8c8",
-      "../assets/js/data.js": "../assets/js/data.js?v=afea5fc8c8",
-      "../assets/js/i18n.js": "../assets/js/i18n.js?v=afea5fc8c8",
-      "../assets/js/map.js": "../assets/js/map.js?v=afea5fc8c8",
-      "../assets/js/snowpack.js": "../assets/js/snowpack.js?v=afea5fc8c8",
-      "../assets/js/basemap.js": "../assets/js/basemap.js?v=afea5fc8c8",
-      "../assets/js/areas/la-clusaz.js": "../assets/js/areas/la-clusaz.js?v=afea5fc8c8",
-      "../assets/js/areas/les-sybelles.js": "../assets/js/areas/les-sybelles.js?v=afea5fc8c8",
-      "../assets/js/site.js": "../assets/js/site.js?v=afea5fc8c8"
+      "../assets/js/app.js": "../assets/js/app.js?v=de7e62347a",
+      "../assets/js/bulletin.js": "../assets/js/bulletin.js?v=de7e62347a",
+      "../assets/js/charts.js": "../assets/js/charts.js?v=de7e62347a",
+      "../assets/js/config.js": "../assets/js/config.js?v=de7e62347a",
+      "../assets/js/data.js": "../assets/js/data.js?v=de7e62347a",
+      "../assets/js/i18n.js": "../assets/js/i18n.js?v=de7e62347a",
+      "../assets/i18n/index.js": "../assets/i18n/index.js?v=de7e62347a",
+      "../assets/js/map.js": "../assets/js/map.js?v=de7e62347a",
+      "../assets/js/snowpack.js": "../assets/js/snowpack.js?v=de7e62347a",
+      "../assets/js/basemap.js": "../assets/js/basemap.js?v=de7e62347a",
+      "../assets/js/areas/la-clusaz.js": "../assets/js/areas/la-clusaz.js?v=de7e62347a",
+      "../assets/js/areas/les-sybelles.js": "../assets/js/areas/les-sybelles.js?v=de7e62347a",
+      "../assets/js/site.js": "../assets/js/site.js?v=de7e62347a"
     }
   }
   </script>
-  <script type="module" src="../assets/js/app.js?v=afea5fc8c8"></script>
+  <script type="module" src="../assets/js/app.js?v=de7e62347a"></script>
 </body>
 </html>

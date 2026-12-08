@@ -35,7 +35,7 @@ if (!live) await page.route('**/*', async route => {
 const run = JSON.parse(fs.readFileSync(path.join(dataDir, 'runs.json'))).runs.filter(r => !r.liaison).sort((a, b) => b.len - a.len)[0];
 // a run has its own page (/<area>/pistes/<id>/); 'run-old' checks that old links #/piste/<id> forward to it
 const pages = [['home', ''], ['run', encodeURIComponent(run.id) + '/'], ['run-old', '#/piste/' + run.id], ['rankings', '#/classements'], ['rankings-sun', '#/classements?t=sunny&c=blue'], ['routes', '#/itineraires'], ['resorts', '#/stations?r=balme'], ['compare', '#/comparer'], ['finder', '#/trouver'], ['method', '#/methode']];
-for (const lang of ['fr', 'en']) {
+for (const lang of (process.env.LANGS || 'fr,en').split(',')) { // env LANGS=fr,en,de,it,nl
   for (const [name, hash] of pages) {
     await page.goto(base(lang) + hash, { waitUntil: 'load' });
     await page.waitForTimeout(+(process.env.WAIT || (name === 'home' || name === 'routes' || name.startsWith('run') ? 5000 : 1500)));
@@ -50,7 +50,7 @@ await page.goto(base() + encodeURIComponent(run.id) + '/', { waitUntil: 'load' }
 await page.click('#nav a[data-k="classements"]'); await page.waitForTimeout(2500);
 console.log('NAV from run ->', page.url().replace(/^https?:\/\/[^/]+/, ''), '|', await page.$eval('h1', e => e.textContent).catch(() => '(no h1)'));
 await page.goto(base() + encodeURIComponent(run.id) + '/', { waitUntil: 'load' }); await page.waitForTimeout(1500);
-await page.click('.langs a[data-lang="en"]'); await page.waitForTimeout(3000);
+await page.click('.langs summary'); await page.click('.langs a[data-lang="en"]'); await page.waitForTimeout(3000);
 console.log('LANG from run ->', page.url().replace(/^https?:\/\/[^/]+/, ''), '|', await page.$eval('h1', e => e.textContent).catch(() => '(no h1)'));
 await page.goto(base(), { waitUntil: 'load' }); await page.waitForTimeout(4000);
 await page.click('.maplibregl-ctrl-geolocate').catch(e => errors.push('[locate] no button: ' + e.message)); await page.waitForTimeout(2500);
