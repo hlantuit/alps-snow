@@ -28,14 +28,15 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Menuires Météo">
   <link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=478230cc87">
-  <link rel="stylesheet" href="../../assets/css/app.css?v=478230cc87">
-  <link rel="stylesheet" href="../../assets/css/site.css?v=478230cc87">
+  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=935f37ed65">
+  <link rel="stylesheet" href="../../assets/css/app.css?v=935f37ed65">
+  <link rel="stylesheet" href="../../assets/css/site.css?v=935f37ed65">
 </head>
 <body>
   <header class="sitebar">
+    <a class="home" href="../../en/" aria-label="Alps Snow: all resorts" title="All resorts">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg></a>
     <a class="brand" id="brand" href="../../en/les-menuires/" aria-label="Les Menuires">
-      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg>
       <span><b id="brand-name">Les Menuires</b><small>Les 3 Vallées</small></span>
     </a>
     <details class="villages"><summary aria-label="Resorts">Resorts</summary><div><a class="all" href="../../en/">All resorts (map)</a><a href="../../en/la-clusaz/">La Clusaz</a><span class="dom">Les Sybelles</span><a href="../../en/le-corbier/" class="in">Le Corbier</a><a href="../../en/la-toussuire/" class="in">La Toussuire</a><a href="../../en/saint-sorlin-d-arves/" class="in">Saint-Sorlin-d'Arves</a><a href="../../en/saint-jean-d-arves/" class="in">Saint-Jean-d'Arves</a><span class="dom">Les 3 Vallées</span><a href="../../en/courchevel/" class="in">Courchevel</a><a href="../../en/meribel/" class="in">Méribel</a><a href="../../en/les-menuires/" aria-current="page" class="in">Les Menuires</a><a href="../../en/val-thorens/" class="in">Val Thorens</a><span class="dom">Les Portes du Soleil</span><a href="../../en/avoriaz/" class="in">Avoriaz</a><a href="../../en/morzine/" class="in">Morzine</a><a href="../../en/les-gets/" class="in">Les Gets</a><a href="../../en/chatel/" class="in">Châtel</a><span class="dom">Le Grand Massif</span><a href="../../en/flaine/" class="in">Flaine</a><a href="../../en/les-carroz/" class="in">Les Carroz</a><a href="../../en/samoens/" class="in">Samoëns</a><a href="../../en/morillon/" class="in">Morillon</a><span class="dom">Évasion Mont-Blanc</span><a href="../../en/megeve/" class="in">Megève</a><a href="../../en/saint-gervais/" class="in">Saint-Gervais</a><a href="../../en/combloux/" class="in">Combloux</a><span class="dom">Vallée de Chamonix</span><a href="../../en/chamonix/" class="in">Chamonix</a><a href="../../en/argentiere/" class="in">Argentière</a><a href="../../en/les-houches/" class="in">Les Houches</a><span class="dom">Paradiski</span><a href="../../en/la-plagne/" class="in">La Plagne</a><a href="../../en/les-arcs/" class="in">Les Arcs</a><span class="dom">Tignes – Val d'Isère</span><a href="../../en/tignes/" class="in">Tignes</a><a href="../../en/val-d-isere/" class="in">Val d'Isère</a><a href="../../en/la-rosiere/">La Rosière</a><span class="dom">Espace Diamant</span><a href="../../en/les-saisies/" class="in">Les Saisies</a><a href="../../en/crest-voland/" class="in">Crest-Voland</a><a href="../../en/notre-dame-de-bellecombe/" class="in">Notre-Dame-de-Bellecombe</a><span class="dom">Le Grand Domaine</span><a href="../../en/valmorel/" class="in">Valmorel</a><a href="../../en/saint-francois-longchamp/" class="in">Saint-François-Longchamp</a><a href="../../en/val-cenis/">Val Cenis</a><span class="dom">Galibier-Thabor</span><a href="../../en/valloire/" class="in">Valloire</a><a href="../../en/valmeinier/" class="in">Valmeinier</a><span class="dom">Alpe d'Huez Grand Domaine</span><a href="../../en/alpe-d-huez/" class="in">L'Alpe d'Huez</a><a href="../../en/vaujany/" class="in">Vaujany</a><a href="../../en/oz-en-oisans/" class="in">Oz-en-Oisans</a><a href="../../en/les-2-alpes/">Les 2 Alpes</a><span class="dom">Serre Chevalier</span><a href="../../en/briancon/" class="in">Briançon</a><a href="../../en/chantemerle/" class="in">Chantemerle</a><a href="../../en/villeneuve-la-salle/" class="in">Villeneuve</a><a href="../../en/le-monetier-les-bains/" class="in">Le Monêtier-les-Bains</a><a href="../../en/montgenevre/">Montgenèvre</a><span class="dom">La Forêt Blanche</span><a href="../../en/vars/" class="in">Vars</a><a href="../../en/risoul/" class="in">Risoul</a><a href="../../en/isola-2000/">Isola 2000</a><a href="../../en/auron/">Auron</a></div></details>
@@ -264,27 +265,27 @@
 
   <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
 
-  <script src="../../vendor/d3.min.js?v=478230cc87"></script>
-  <script src="../../vendor/maplibre-gl.js?v=478230cc87"></script>
+  <script src="../../vendor/d3.min.js?v=935f37ed65"></script>
+  <script src="../../vendor/maplibre-gl.js?v=935f37ed65"></script>
   <!-- Version stamp: bumped with every code change so browsers fetch all modules afresh (no stale mix of old and new code) -->
   <script type="importmap">
 {
     "imports": {
-      "../../assets/js/app.js": "../../assets/js/app.js?v=478230cc87",
-      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=478230cc87",
-      "../../assets/js/charts.js": "../../assets/js/charts.js?v=478230cc87",
-      "../../assets/js/config.js": "../../assets/js/config.js?v=478230cc87",
-      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=478230cc87",
-      "../../assets/js/data.js": "../../assets/js/data.js?v=478230cc87",
-      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=478230cc87",
-      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=478230cc87",
-      "../../assets/js/map.js": "../../assets/js/map.js?v=478230cc87",
-      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=478230cc87",
-      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=478230cc87",
-      "../../assets/js/site.js": "../../assets/js/site.js?v=478230cc87"
+      "../../assets/js/app.js": "../../assets/js/app.js?v=935f37ed65",
+      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=935f37ed65",
+      "../../assets/js/charts.js": "../../assets/js/charts.js?v=935f37ed65",
+      "../../assets/js/config.js": "../../assets/js/config.js?v=935f37ed65",
+      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=935f37ed65",
+      "../../assets/js/data.js": "../../assets/js/data.js?v=935f37ed65",
+      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=935f37ed65",
+      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=935f37ed65",
+      "../../assets/js/map.js": "../../assets/js/map.js?v=935f37ed65",
+      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=935f37ed65",
+      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=935f37ed65",
+      "../../assets/js/site.js": "../../assets/js/site.js?v=935f37ed65"
     }
   }
   </script>
-  <script type="module" src="../../assets/js/app.js?v=478230cc87"></script>
+  <script type="module" src="../../assets/js/app.js?v=935f37ed65"></script>
 </body>
 </html>

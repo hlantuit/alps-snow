@@ -1,0 +1,97 @@
+# Plan: Switzerland, Austria, Italy, Germany (9 Dec 2026)
+
+Owner's decisions (9 Dec 2026): each country gets its own open data layer (local stations, avalanche bulletin,
+national relief) before its resorts go online. Order: Switzerland (top 20), Austria (top 20), Italy (top 20),
+Germany (top 5). France: 20 more areas by size now; the rest of the skipass list later.
+
+## France-only dependencies (audit, 9 Dec 2026)
+
+| Kind | Where | How bound |
+|---|---|---|
+| Météo-France hourly obs (data.gouv tabular) | area `MF`; config.js:42,95; data.js:296-331 (fetchObs, fetchSnowObs); common.mjs:35-54 (fetchStationHourly) → update-climate, update-verification | hard-coded columns NUM_POSTE, T, RR1, NEIGETOT, HNEIGEF… |
+| Météo-France daily QUOT (calibration) | calibrate-snowpack.mjs:23-40,181 | département from station id |
+| Avalanche level | copied from the Lumiplan report (resort-lumiplan.mjs:47, resort-le-corbier.mjs); app.js:180-196, build-pages.mjs:83, templates/meteo.html:57; check-areas:57 (`avaMassif`) | texts name BERA / Météo-France |
+| IGN relief in the browser | basemap.js:7-152 (WMS float32 TIFF, dedupe/blur, `igndem://`), LiDAR shade WMTS; map.js:16 reuses getDem | hard-coded |
+| IGN BD TOPO lifts and buildings | update-vectors.mjs:13-27 → data/lifts.geojson, buildings.geojson (basemap.js:193,202) | hard-coded; pistes part already OSM |
+| IGN LiDAR / RGE ALTI in the runs pipeline | pistes/lib/geo.mjs:57-112; build.mjs:108-109,500 | hard-coded layer names |
+| Runs conventions | pistes/config.mjs:21 COLOUR (green = French), :13-18 FAMOUS; build.mjs:10,326 local frame and sun at 6.25 E 45.24 N; build.mjs:252 difficulty calibrated on Sybelles; meltout.mjs:13-38 tile 31TGL, UTM 31 | hard-coded |
+| Lumiplan | report.source, runs.OFFICIAL (per area, degrades when absent); texts in pistes/js/app.js:30,192,429, `credits`, `runsApp.lead` | texts unconditional |
+| Page texts / SEO | build-pages.mjs:51,65 ("LiDAR de l'IGN"), :105 addressCountry 'FR', :160-162 attribution; meteo.html:224-225; app.js:193-665 and i18n.js "Météo-France" strings | hard-coded |
+| Generic already | S2 snow cover, seasonal C3S, AI bulletin prompt, Open-Meteo models, Europe/Paris time zone (same offsets in CH/AT/IT/DE) | — |
+
+## Abstraction
+
+- `DOMAIN.country` ('FR' default, 'CH', 'AT', 'IT', 'DE').
+- Providers chosen per station / area, defaulting by country:
+  - **obs**: station `src` ('mf', 'slf', 'meteoswiss', 'geosphere', 'tirol', 'dwd', 'bz', Italian regions). Node contract
+    `hourly(id, since) → {hourKey: [T, RR1, HS, HN]}`, `daily06(ids, winters)`; browser `{time,t,rr,hs,hn,ff,fxi,dd}`.
+    Sources without CORS are baked hourly into `data/obs.json`.
+  - **avalanche**: `scripts/update-avalanche.mjs` → `data/avalanche.json` `{level, levelHigh, bound, validFrom, source, url}`;
+    village `ava: { region, fr, en, url }` (EAWS micro-region). SLF (CH), EUREGIO avalanche.report (Tirol, South Tyrol,
+    Trentino), other Länder, AINEVA (IT), LWD Bayern (DE). France keeps the Lumiplan relay as fallback.
+  - **relief (browser)**: `getDem(z,x,y)` backends `ign` (now) and `terrarium` (Mapterhorn); shade layer per country
+    (swisstopo relief shading, basemap.at, …) or none.
+  - **relief (runs pipeline)**: DEM layer objects in geo.mjs: IGN_LIDAR, IGN_RGEALTI, SWISSALTI3D (STAC COGs, LV95),
+    MAPTERHORN (z16-17 terrarium, WebP decode in Node).
+  - **vectors**: BD TOPO in France; OSM aerialway / building elsewhere (first step: basemap reads the runs pipeline's
+    OSM lifts.geojson).
+  - **runs conventions**: COLOUR per country (no green in CH/AT/DE), sun and local frame at the bbox centre, meltout
+    UTM zone from the point.
+  - **texts and credits**: from the active providers (`credit: {fr, en}`), source names as `{n}` placeholders.
+
+## Steps (one commit each, France unchanged)
+
+1. `country` default 'FR'; JSON-LD addressCountry.
+2. Generic bugs: sun and local frame at the bbox centre; meltout UTM zone and tile from the point.
+3. Obs provider layer with `mf` only (browser and Node); render tests.
+4. `daily06` for MF out of calibrate-snowpack.
+5. DEM layer objects in geo.mjs; DEM backends in basemap.js (`ign` default).
+6. `terrarium` backend; configurable shade layer.
+7. Provider-driven texts and credits; i18n.
+8. `avalanche.json` with a French provider; app reads it with fallback.
+9. OSM vectors outside France.
+10. COLOUR per country; Lumiplan texts only with OFFICIAL.
+11. Switzerland providers; first Swiss area; then the Swiss top 20.
+12. Austria, Germany, Italy.
+13. Baked obs step in the workflow; CLAUDE.md "Adding a ski area".
+
+## Risks
+
+CORS and terms (bake when needed; Actions time: the update loop already runs 21+ domains, split it); few foreign
+manual HN sites (IMIS: HS only); calibration needs several winters of daily HS; Mapterhorn resolution varies by region
+(slope statistics not comparable across countries); swissALTI3D LV95 reprojection; difficulty calibration and colour
+norms are French; EAWS region ids change between seasons; border domains (French side only today); DE/IT texts.
+
+## Switzerland: sources checked 8 Dec 2026 (no key anywhere)
+
+- **MeteoSwiss SwissMetNet** (CC BY, "Source: MeteoSwiss", CORS *): stations
+  `https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ogd-smn_meta_stations.csv` (; separated, latin-1); data
+  `https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/{abbr}/ogd-smn_{ABBR}_{t|h|d}_{now|recent|historical_YYYY-YYYY}.csv`.
+  10-min `tre200s0` T, `htoauts0` HS (~75 stations), `rre150z0` RR, `fu3010z0/z1` wind/gust, `dkl010z0` dir; hourly
+  `tre200h0`, `htoauths`, `rre150h0`. No HN. Mountain stations: GOR, ATT, CMA, COV, TIT, EGH, WFJ, MVE, DIA, GUE, ARO, VAB.
+- **MeteoSwiss manual (ogd-nime)**, daily 06 UTC: `hns000d0` HN, `hto000d0` HS (SAF, LEH, LEN, GSG, GWA, MUE, FLI, SED, PON, FIT…);
+  may lag a few days.
+- **SLF IMIS** (CC BY 4.0, credit "WSL Institute for Snow and Avalanche Research SLF" linked to slf.ch): API
+  `https://measurement-api.slf.ch/public/api/imis/stations`, `/imis/station/{code}/measurements?period_in_days=1|3|7`
+  (30 min HS, TA, wind), `/imis/daily-snow?period_in_days=7` (HS, modelled HN_1D); **no CORS: bake in Actions**. History
+  `https://measurement-data.slf.ch/imis/data/by_station/{CODE}.csv` (ZER2 since 1998). Near resorts: ZER2, ATT2, CMA2,
+  DAV2/3, BEV2, SAA4/5, OTT2, ROT3, FIR2, GOS3, TIT2, ILI2, EGH2.
+- **Avalanche (SLF, CC BY 4.0, CORS *)**: `https://aws.slf.ch/api/bulletin/caaml/{de|fr|it|en}/json` (CAAML, one
+  bulletin per region set, `dangerRatings[].mainValue`, valid 16 UTC→16 UTC); regions
+  `https://aws.slf.ch/api/warningregion/warnregionDefinition/current/geojson`; resort → region
+  `https://aws.slf.ch/api/warningregion/sector/findByLocWGS84?lat=..&lon=..&date=YYYY-MM-DD` (date required).
+- **Relief**: swisstopo hillshade WMTS (CORS *, z ≤ 18)
+  `https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.swissalti3d-reliefschattierung/default/current/3857/{z}/{x}/{y}.png`;
+  Mapterhorn terrarium to z17 over Zermatt; swissALTI3D 0.5 / 2 m COGs (STAC `ch.swisstopo.swissalti3d`, LV95) for Actions.
+- **Lifts**: swissTLM3D aerialways and BAV cableways via api3 identify (GeoJSON, CORS *); OpenSkiMap
+  (`https://tiles.openskimap.org/geojson/{ski_areas,lifts,runs}.geojson`, ODbL, daily, CORS *) — also a way around
+  Overpass (overpass-api.de reported this IP banned on 8 Dec 2026 after the runs downloads); Geofabrik PBF in Actions.
+- **Resort reports**: no open feed. MySwitzerland snow report is HTML (terms unclear); infosnow.ch (APG|SGA) is
+  commercial. → Swiss pages: no resort report box unless a resort publishes one openly.
+- **Webcams**: Roundshot `https://{resort}.roundshot.com/{cam}/structure.json` (CORS *, time-stamped images; some
+  dead since 2014: check dates). No published terms: thumbnail + link to the resort's viewer.
+- **Top 20 by OpenSkiMap mapped km** (cross-border include the foreign side): Portes du Soleil (CH side), Zermatt,
+  4 Vallées, Silvretta Arena Samnaun, Arosa Lenzerheide, Laax, Obersaxen, Aletsch Arena, Grindelwald–Wengen,
+  Adelboden–Lenk, Champéry (PdS), Davos Parsenn, Crans-Montana, Grimentz–Zinal, St. Moritz Corviglia, Villars–Gryon–
+  Les Diablerets, Flumserberg, Gstaad, St-Luc–Chandolin, Meiringen–Hasliberg; then Saas-Fee, Andermatt–Sedrun,
+  Engelberg, Corvatsch.

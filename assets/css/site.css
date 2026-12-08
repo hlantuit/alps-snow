@@ -10,7 +10,9 @@
 .sitebar a { text-decoration: none; }
 .sitebar a:focus-visible { outline: 2px solid var(--glacier); outline-offset: 2px; }
 .sitebar .brand { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--ink); }
-.sitebar .brand svg { width: 32px; height: 32px; flex: none; }
+.sitebar .home { display: flex; flex: none; margin-right: -2px; border-radius: 10px; transition: transform 0.15s; }
+.sitebar .home:hover { transform: scale(1.06); }
+.sitebar .home svg { width: 32px; height: 32px; }
 .sitebar .brand b { display: block; font-weight: 800; letter-spacing: 0.18em; font-size: 13px; text-transform: uppercase; line-height: 1.25; }
 .sitebar .brand small { display: block; margin: 0; text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 11px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sitebar .modes { display: flex; padding: 3px; border: 1px solid var(--line-2); border-radius: 999px; flex: none; }
@@ -40,7 +42,7 @@
 }
 @media (max-width: 560px) {
   .sitebar { gap: 8px; padding-left: 12px; padding-right: 12px; }
-  .sitebar .brand svg { display: none; }
+  .sitebar .home svg { width: 26px; height: 26px; }
   .sitebar .brand small { display: none; }
   .sitebar .brand b { letter-spacing: 0.1em; }
   .sitebar .modes a { padding: 5px 9px; font-size: 12px; }

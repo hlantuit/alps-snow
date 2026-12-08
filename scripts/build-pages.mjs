@@ -134,9 +134,11 @@ function header(area, S, mode, lang, run, R) {
       ? ALL_DOMAINS.map(d => (d.villages.length > 1 ? `<span class="dom">${esc(d.name)}</span>` : '') + d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}"${v.id === area ? cur : ''}${d.villages.length > 1 ? ' class="in"' : ''}>${esc(v.name)}</a>`).join('')).join('')
       : ALL_DOMAINS.map(d => `<a href="${R}${pagePath(d.id, 'pistes', lang)}"${d.id === S.domain ? cur : ''}>${esc(d.name)}</a>`).join(''))
     + '</div></details>';
+  // the logo leads to the home page (map of every resort); the resort's name next to it to its weather page
   return `  <header class="sitebar">
+    <a class="home" href="${R}${lang === 'fr' ? '' : lang + '/'}" aria-label="${esc(L('Alps Snow : toutes les stations', 'Alps Snow: all resorts'))}" title="${esc(L('Toutes les stations', 'All resorts'))}">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg></a>
     <a class="brand" id="brand" href="${weather}"${wAttr} aria-label="${esc(name)}">
-      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg>
       <span><b id="brand-name">${esc(name)}</b><small>${esc(sub)}</small></span>
     </a>${villages}
     <nav class="modes" aria-label="${esc(L('Rubriques', 'Sections'))}">

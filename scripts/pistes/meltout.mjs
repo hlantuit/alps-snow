@@ -10,14 +10,16 @@ import { hav } from './lib/geo.mjs';
 import { MELT_POINT } from './config.mjs';
 
 const YEARS = (process.env.YEARS || '2019,2020,2021,2022,2023,2024,2025,2026').split(',').map(Number);
-const TILE = '31TGL';
+// UTM zone of the melt point (31: western French Alps; 32: most of CH / IT / AT; 33: eastern AT); TILE: its MGRS
+// tile in that zone, picked below (the most frequent among a spring's scenes)
+const ZONE = Math.floor((MELT_POINT[0] + 180) / 6) + 1, EPSG = 32600 + ZONE; let TILE = null;
 const geo = JSON.parse(fs.readFileSync('data/pistes.geojson'));
 const cacheF = 'cache/meltout-scenes.json'; const cache = fs.existsSync(cacheF) ? JSON.parse(fs.readFileSync(cacheF)) : {};
 
-// lon/lat -> UTM zone 31N (EPSG:32631)
-function utm31(lon, lat) {
+// lon/lat -> UTM zone ZONE north (EPSG 326xx)
+function utm(lon, lat) {
   const a = 6378137, f = 1 / 298.257223563, k0 = 0.9996, e2 = f * (2 - f), ep2 = e2 / (1 - e2);
-  const phi = lat * Math.PI / 180, lam = (lon - 3) * Math.PI / 180;
+  const phi = lat * Math.PI / 180, lam = (lon - (ZONE * 6 - 183)) * Math.PI / 180;
   const N = a / Math.sqrt(1 - e2 * Math.sin(phi) ** 2), T = Math.tan(phi) ** 2, C = ep2 * Math.cos(phi) ** 2, A = Math.cos(phi) * lam;
   const M = a * ((1 - e2 / 4 - 3 * e2 ** 2 / 64 - 5 * e2 ** 3 / 256) * phi - (3 * e2 / 8 + 3 * e2 ** 2 / 32 + 45 * e2 ** 3 / 1024) * Math.sin(2 * phi) + (15 * e2 ** 2 / 256 + 45 * e2 ** 3 / 1024) * Math.sin(4 * phi) - (35 * e2 ** 3 / 3072) * Math.sin(6 * phi));
   const x = k0 * N * (A + (1 - T + C) * A ** 3 / 6 + (5 - 18 * T + T * T + 72 * C - 58 * ep2) * A ** 5 / 120) + 500000;
@@ -28,16 +30,20 @@ function utm31(lon, lat) {
 const pts = {}; let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
 for (const f of geo.features) {
   if (f.properties.l) continue; const arr = [];
-  for (const line of f.geometry.coordinates) for (let i = 1; i < line.length; i++) { const L = hav(line[i - 1], line[i]); const n = Math.max(1, Math.round(L / 20)); for (let k = 0; k < n; k++) { const t = k / n; arr.push(utm31(line[i - 1][0] + (line[i][0] - line[i - 1][0]) * t, line[i - 1][1] + (line[i][1] - line[i - 1][1]) * t)); } }
+  for (const line of f.geometry.coordinates) for (let i = 1; i < line.length; i++) { const L = hav(line[i - 1], line[i]); const n = Math.max(1, Math.round(L / 20)); for (let k = 0; k < n; k++) { const t = k / n; arr.push(utm(line[i - 1][0] + (line[i][0] - line[i - 1][0]) * t, line[i - 1][1] + (line[i][1] - line[i - 1][1]) * t)); } }
   arr.forEach(([x, y]) => { minX = Math.min(minX, x); maxX = Math.max(maxX, x); minY = Math.min(minY, y); maxY = Math.max(maxY, y); });
   pts[f.properties.id] = arr;
 }
 console.log('runs', Object.keys(pts).length, 'window', Math.round((maxX - minX) / 1000), '×', Math.round((maxY - minY) / 1000), 'km');
 
 async function search(y) {
-  const body = { collections: ['sentinel-2-l2a'], intersects: { type: 'Point', coordinates: MELT_POINT }, datetime: `${y}-03-10T00:00:00Z/${y}-07-20T00:00:00Z`, limit: 200, query: { 'eo:cloud_cover': { lt: 80 }, 'grid:code': { eq: 'MGRS-' + TILE } } };
+  const body = { collections: ['sentinel-2-l2a'], intersects: { type: 'Point', coordinates: MELT_POINT }, datetime: `${y}-03-10T00:00:00Z/${y}-07-20T00:00:00Z`, limit: 200, query: { 'eo:cloud_cover': { lt: 80 }, ...(TILE ? { 'grid:code': { eq: 'MGRS-' + TILE } } : {}) } };
   const r = await fetch('https://earth-search.aws.element84.com/v1/search', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
-  const j = await r.json(); return (j.features || []).filter(f => f.assets?.scl?.href).map(f => ({ id: f.id, date: f.properties.datetime.slice(0, 10), href: f.assets.scl.href }));
+  const j = await r.json(); return (j.features || []).filter(f => f.assets?.scl?.href && (f.properties['proj:epsg'] ?? EPSG) === EPSG).map(f => ({ id: f.id, tile: (f.properties['grid:code'] || '').replace('MGRS-', ''), date: f.properties.datetime.slice(0, 10), href: f.assets.scl.href }));
+}
+{ // the melt point's tile in its zone: the most frequent over last spring (one tile = one pixel grid for every year)
+  const n = {}; for (const sc of await search(YEARS.at(-1) - 1)) n[sc.tile] = (n[sc.tile] || 0) + 1;
+  TILE = Object.entries(n).sort((a, b) => b[1] - a[1])[0]?.[0] || null; console.log('tile', TILE, 'zone', ZONE);
 }
 async function readScene(s) {
   const tif = await fromUrl(s.href); const img = await tif.getImage();

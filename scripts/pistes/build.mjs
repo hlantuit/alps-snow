@@ -7,7 +7,9 @@ import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI 
 const t0 = Date.now(); const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0)} s]`, ...a);
 const osm = JSON.parse(fs.readFileSync('cache/osm.json'));
 const famousOsm = fs.existsSync('cache/famous-osm.json') ? JSON.parse(fs.readFileSync('cache/famous-osm.json')) : { elements: [] };
-const LF = localFrame(6.25, 45.24);
+// local frame and sun position at the centre of the area's box (any Alpine country)
+const C0 = [(BBOX.w + BBOX.e) / 2, (BBOX.s + BBOX.n) / 2];
+const LF = localFrame(C0[0], C0[1]);
 const r1 = x => Math.round(x * 10) / 10, r0 = Math.round, r5 = x => Math.round(x * 1e5) / 1e5;
 
 // ---------- 1. select elements ----------
@@ -323,7 +325,7 @@ function horizon(lon, lat) {
 }
 const MONTHS = [{ m: 12, y: 2025, tz: 1 }, { m: 1, y: 2026, tz: 1 }, { m: 2, y: 2026, tz: 1 }, { m: 3, y: 2026, tz: 1 }, { m: 4, y: 2026, tz: 2 }];
 const HOURS = [8, 9, 10, 11, 12, 13, 14, 15, 16, 17]; // local clock hours (each covers h:00–h:59)
-const SUN = MONTHS.map(({ m, y, tz }) => HOURS.map(h => [0, 15, 30, 45].map(mm => sunPos(new Date(Date.UTC(y, m - 1, 15, h - tz, mm + 7)), 6.25, 45.24))));
+const SUN = MONTHS.map(({ m, y, tz }) => HOURS.map(h => [0, 15, 30, 45].map(mm => sunPos(new Date(Date.UTC(y, m - 1, 15, h - tz, mm + 7)), C0[0], C0[1]))));
 const FLAT = MONTHS.map((_, mi) => SUN[mi].flat().reduce((t, p) => t + Math.max(0, Math.sin(p.el * D2R)), 0));
 function sunOf(P, T, every = 5) {
   const grid = MONTHS.map(() => HOURS.map(() => 0)); const ratio = MONTHS.map(() => 0); let cnt = 0;
