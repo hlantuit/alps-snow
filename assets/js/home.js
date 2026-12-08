@@ -18,16 +18,27 @@ const map = new maplibregl.Map({
     sources: {
       relief: { type: 'image', url: DATA.relief, coordinates: [[nw[0], nw[1]], [se[0], nw[1]], [se[0], se[1]], [nw[0], se[1]]] },
       geo: { type: 'geojson', data: geo },
+      // live relief, sharper at every zoom: Mapterhorn terrain tiles (open data: Copernicus GLO-30, swissALTI3D, IGN
+      // RGE ALTI and others; Terrarium-encoded, CORS open), coloured and shaded in the browser like the image above
+      dem: { type: 'raster-dem', tiles: ['https://tiles.mapterhorn.com/{z}/{x}/{y}.webp'], encoding: 'terrarium', tileSize: 512, maxzoom: 13,
+        attribution: '<a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">© Mapterhorn</a>' },
     },
     layers: [
       { id: 'bg', type: 'background', paint: { 'background-color': '#05080f' } },
+      // the pre-rendered image: instant first paint while the tiles load
       { id: 'relief', type: 'raster', source: 'relief', paint: { 'raster-fade-duration': 0 } },
+      // same colours as scripts/make-alps-relief.py: blue-black lowlands, slate mid-mountains, pale ice above ~2,600 m
+      { id: 'colour', type: 'color-relief', source: 'dem', paint: { 'color-relief-color': ['interpolate', ['linear'], ['elevation'],
+        0, '#05080f', 1, '#111827', 600, '#1c273e', 1500, '#344566', 2100, '#5a7096', 2600, '#93a9c8', 3000, '#c3d3e8', 4000, '#eef4fc'] } },
+      { id: 'shade', type: 'hillshade', source: 'dem', paint: { 'hillshade-method': 'combined', 'hillshade-illumination-direction': 315,
+        'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 5, 0.75, 10, 0.55, 13, 0.4],
+        'hillshade-shadow-color': 'rgba(3,6,14,0.7)', 'hillshade-highlight-color': 'rgba(240,247,255,0.5)', 'hillshade-accent-color': 'rgba(3,6,14,0.25)' } },
       { id: 'lakes', type: 'fill', source: 'geo', filter: ['==', ['get', 'k'], 'lake'], paint: { 'fill-color': '#0b1a33', 'fill-outline-color': 'rgba(127,212,255,0.35)' } },
       { id: 'borders', type: 'line', source: 'geo', filter: ['==', ['get', 'k'], 'border'], paint: { 'line-color': 'rgba(210,225,250,0.38)', 'line-width': 1, 'line-dasharray': [3, 2] } },
     ],
   },
   bounds: ALPS, fitBoundsOptions: { padding: 10 },
-  maxBounds: [[nw[0], se[1]], [se[0], nw[1]]], minZoom: 4.5, maxZoom: 10,
+  maxBounds: [[nw[0], se[1]], [se[0], nw[1]]], minZoom: 4.5, maxZoom: 14,
   dragRotate: false, pitchWithRotate: false, touchPitch: false, cooperativeGestures: matchMedia('(pointer: coarse)').matches,
   attributionControl: { compact: true, customAttribution: DATA.attrib },
 });
