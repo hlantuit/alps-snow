@@ -46,6 +46,32 @@ const mf = {
     }
     return rows;
   },
+  // daily snow depth at 06 UTC (NEIGETOT06) from the daily climatological files per département (data.gouv.fr
+  // "Données climatologiques de base - quotidiennes", open licence), since `sinceDay` ('YYYYMMDD'); scripts only
+  daily06Source: 'Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr',
+  async daily06(ids, sinceDay, log = () => {}) {
+    const QUOT = 'https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/QUOT/';
+    const want = new Set(ids.map(String)); const rows = [];
+    const files = [...new Set([...want].map(id => id.slice(0, 2)))].flatMap(d => [`Q_${d}_previous-1950-2024_autres-parametres.csv.gz`, `Q_${d}_latest-2025-2026_autres-parametres.csv.gz`]);
+    for (const f of files) {
+      const r = await fetch(QUOT + f); if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`);
+      const text = await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).text();
+      const lines = text.split('\n'); const head = lines[0].split(';');
+      const c = n => head.indexOf(n); const iP = c('NUM_POSTE'), iD = c('AAAAMMJJ'), iH = c('NEIGETOT06'), iQ = c('QNEIGETOT06');
+      if (iP < 0 || iD < 0 || iH < 0) throw new Error(`${f}: unexpected columns`);
+      let n = 0;
+      for (let i = 1; i < lines.length; i++) {
+        const v = lines[i].split(';'); if (!want.has(v[iP])) continue;
+        const d = v[iD]; if (!d || d < sinceDay) continue;
+        const hs = v[iH] === undefined || v[iH].trim() === '' ? null : +v[iH].replace(',', '.');
+        if (hs === null || !Number.isFinite(hs) || hs < 0 || hs > 600) continue;
+        if (iQ >= 0 && v[iQ] && v[iQ].trim() === '0') continue; // quality code 0 = rejected
+        rows.push({ station: v[iP], time: Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8), 6), hs }); n++;
+      }
+      log(f, n, 'rows');
+    }
+    return rows;
+  },
 };
 
 export const PROVIDERS = { mf };

@@ -29,7 +29,9 @@ const stations = [];
 for (let i = 0; i < lines.length - 1; i++) {
   const z = lines[i + 1].match(POINT); if (!z) continue;
   let end = i + 2; while (end < lines.length && end < i + 24 && !POINT.test(lines[end + 1] || '') && !/^Prévisions/.test(lines[end])) end++;
-  const seg = lines.slice(i + 2, end + 1); const stop = seg.findIndex(x => /^(Prévisions|Bulletin)/.test(x)); if (stop >= 0) seg.length = stop;
+  // the segment ends before the next point's name (the line just above its "- z m"): an empty point must not take
+  // that name as its snow quality (Praz de Lys: "Centre station")
+  const seg = lines.slice(i + 2, POINT.test(lines[end + 1] || '') ? end : end + 1); const stop = seg.findIndex(x => /^(Prévisions|Bulletin)/.test(x)); if (stop >= 0) seg.length = stop;
   const cms = seg.map((x, k) => CM.test(x) ? k : -1).filter(k => k >= 0);
   const d = seg.findIndex(x => DATE.test(x));
   let total = null, fresh = null, tk = -1;

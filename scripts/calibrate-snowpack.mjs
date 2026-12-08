@@ -13,15 +13,13 @@
 // Output: data/snowcal.json. If the calibrated constants do not beat the defaults out of sample, the defaults are
 //   written with that verdict (never an empty or silently stale file).
 import fs from 'node:fs';
-import zlib from 'node:zlib';
 import * as D from '../assets/js/data.js';
 import * as SP from '../assets/js/snowpack.js';
 import { SITE } from '../assets/js/config.js';
+import * as OBS from '../assets/js/obs.js';
 
 const log = (...a) => console.log('[snowcal]', ...a);
 const HOUR = 3600e3, DAY = 24 * HOUR;
-const QUOT = 'https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/QUOT/';
-const FILES = [...new Set(SITE.snowStations.map(s => s.id.slice(0, 2)))].flatMap(d => [`Q_${d}_previous-1950-2024_autres-parametres.csv.gz`, `Q_${d}_latest-2025-2026_autres-parametres.csv.gz`]); // Haute-Savoie + Savoie (La Giettaz, Les Saisies)
 const FIRST_WINTER = 2022;
 const FLAT = !!process.env.FLAT; // FLAT=1: treat every station as flat ground (for comparison) // forcing (ICON + Météo-France analyses) starts in autumn 2022
 
@@ -29,28 +27,17 @@ const FLAT = !!process.env.FLAT; // FLAT=1: treat every station as flat ground (
 const STATIONS = SITE.snowStations.map(s => ({ ...s, km: Math.hypot((s.lat - SITE.lat) * 111.2, (s.lon - SITE.lon) * 78.5) }));
 STATIONS.forEach(s => { s.wd = Math.exp(-s.km / 12); });
 
-// ---------- observations ----------
+// ---------- observations: daily 06 UTC snow depth through each station's provider (assets/js/obs.js) ----------
 async function loadObs() {
-  const ids = new Set(STATIONS.map(s => s.id)); const rows = [];
-  for (const f of FILES) {
-    const r = await fetch(QUOT + f); if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`);
-    const text = zlib.gunzipSync(Buffer.from(await r.arrayBuffer())).toString('utf8');
-    const lines = text.split('\n'); const head = lines[0].split(';');
-    const c = n => head.indexOf(n); const iP = c('NUM_POSTE'), iD = c('AAAAMMJJ'), iH = c('NEIGETOT06'), iQ = c('QNEIGETOT06');
-    if (iP < 0 || iD < 0 || iH < 0) throw new Error(`${f}: unexpected columns`);
-    let n = 0;
-    for (let i = 1; i < lines.length; i++) {
-      const v = lines[i].split(';'); if (!ids.has(v[iP])) continue;
-      const d = v[iD]; if (!d || d < `${FIRST_WINTER}1001`) continue;
-      const hs = v[iH] === undefined || v[iH].trim() === '' ? null : +v[iH].replace(',', '.');
-      if (hs === null || !Number.isFinite(hs) || hs < 0 || hs > 600) continue;
-      if (iQ >= 0 && v[iQ] && v[iQ].trim() === '0') continue; // quality code 0 = rejected
-      rows.push({ station: v[iP], time: Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8), 6), hs }); n++;
-    }
-    log(f, n, 'rows');
-  }
-  return rows;
+  const bySrc = {};
+  for (const st of STATIONS) (bySrc[OBS.srcOf(st)] ??= []).push(String(st.id));
+  const parts = await Promise.all(Object.entries(bySrc).map(([src, ids]) => {
+    const p = OBS.PROVIDERS[src]; if (!p?.daily06) throw new Error(`no daily snow depths from '${src}'`);
+    return p.daily06(ids, `${FIRST_WINTER}1001`, log);
+  }));
+  return parts.flat();
 }
+const OBS_SOURCE = [...new Set(STATIONS.map(st => OBS.PROVIDERS[OBS.srcOf(st)]?.daily06Source).filter(Boolean))].join('; ');
 
 // ---------- forcing, one hourly series per winter (1 Oct → 15 Jun, or now) ----------
 async function loadWinters(obs) {
@@ -178,7 +165,7 @@ const out = {
   defaults,
   stationSlopes: !FLAT,
   forcing: `Open-Meteo historical forecasts at ${SITE.name} ${SITE.elev} m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)`,
-  observations: 'Météo-France daily snow depth at 06 UTC (NEIGETOT06), Savoie daily climatological files, data.gouv.fr',
+  observations: OBS_SOURCE,
   stations: STATIONS.map(s => ({ id: s.id, name: s.name, z: s.elev, slope: s.slope || 0, aspect: s.aspect ?? null, km: +s.km.toFixed(1), weight: +s.wd.toFixed(2) })),
   winters: winters.map(W => ({ winter: W.label, observations: W.nObs, stations: W.groups.length })),
   skill: { rmseCm: verdict, heldOut: lowo, note: 'RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; "live" refits k and dT to the winter itself' },
