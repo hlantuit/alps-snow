@@ -3,7 +3,47 @@
 export const DOMAIN = { id: 'la-clusaz', name: 'La Clusaz', region: { fr: 'Aravis, Haute-Savoie', en: 'Aravis, Haute-Savoie' },
   at: { fr: 'à La Clusaz', en: 'at La Clusaz' }, of: { fr: 'de La Clusaz', en: 'of La Clusaz' }, mapLabel: 'Relief des Aravis',
   credits: { fr: 'Webcams <a href="https://www.laclusaz.com/webcams/" target="_blank" rel="noopener">La Clusaz</a> (Trinum / Webcam-hd) · bulletin de la station <a href="https://www.laclusaz.com/" target="_blank" rel="noopener">Lumiplan</a>',
-    en: 'Webcams <a href="https://www.laclusaz.com/webcams/" target="_blank" rel="noopener">La Clusaz</a> (Trinum / Webcam-hd) · resort report <a href="https://www.laclusaz.com/" target="_blank" rel="noopener">Lumiplan</a>' } };
+    en: 'Webcams <a href="https://www.laclusaz.com/webcams/" target="_blank" rel="noopener">La Clusaz</a> (Trinum / Webcam-hd) · resort report <a href="https://www.laclusaz.com/" target="_blank" rel="noopener">Lumiplan</a>' },
+  // ---- the box of the domain (lon/lat): map, IGN vectors, OpenStreetMap runs, Sentinel-2 snow ----
+  bbox: { s: 45.84, w: 6.35, n: 45.99, e: 6.54 },
+  snowAoi: [6.330, 45.820, 6.560, 45.990], // W, S, E, N of the Sentinel-2 snow cover (default: bbox)
+  // resort snow report (data/resort.json): scripts/resort-<source>.mjs
+  report: { source: 'lumiplan', station: 'la-clusaz' },
+  // ---- runs pipeline (scripts/pistes/) ----
+  runs: {
+    // The box also catches Le Grand-Bornand (north) and the Portes du Mont-Blanc / Évasion Mont-Blanc lifts (east):
+    // those are removed by KEEP and by their OSM ski-area outlines.
+    KEEP: { n: 45.935, e: 6.515 }, // midpoint must be south of n and west of e (any of s/n/w/e may be set)
+    OTHER_AREAS: /grand.bornand|portes du mont.blanc|evasion|glières/i,
+    EXCLUDE_NAMES: /^$/,
+    // Sectors ("resorts" in the code): a run belongs to the sector whose reference point is nearest to the run's
+    // bottom half. `village` = the bottom station used for "top to village" routes.
+    RESORTS: [
+      { id: 'beauregard', name: 'Beauregard', ref: [6.406, 45.893], village: [6.4222, 45.9032] },
+      { id: 'aiguille', name: "Crêt du Loup – L'Aiguille", ref: [6.447, 45.892], village: [6.4329, 45.9050] },
+      { id: 'balme', name: 'Balme', ref: [6.484, 45.899], village: [6.4672, 45.9100] },
+      { id: 'etale', name: "L'Étale", ref: [6.434, 45.877], village: [6.4340, 45.8860] },
+      { id: 'croix-fry', name: 'Manigod – Croix-Fry', ref: [6.406, 45.876], village: [6.4072, 45.8798] },
+      { id: 'merdassier', name: 'Manigod – Merdassier', ref: [6.418, 45.861], village: [6.4153, 45.8590] },
+    ],
+    // official run list: the Lumiplan interactive map embedded on laclusaz.com
+    OFFICIAL: { map: 'La-Clusaz-Manigod', min: 40, source: 'https://www.laclusaz.com/ski/plan-des-pistes (Lumiplan)' },
+    MELT_POINT: [6.44, 45.89], // a point inside the Sentinel-2 tile over the ski area
+  },
+  // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
+  runsApp: {
+    unit: 'sector', center: [6.435, 45.89], zoom: 12.4,
+    official: { url: 'https://www.laclusaz.com/ski/plan-des-pistes', host: 'laclusaz.com', of: { fr: 'de La Clusaz', en: 'La Clusaz' } },
+    short: { aiguille: "L'Aiguille", 'croix-fry': 'Croix-Fry', merdassier: 'Merdassier' },
+    kicker: { fr: 'La Clusaz en chiffres', en: 'La Clusaz in numbers' },
+    lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de La Clusaz et de Manigod, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
+      en: 'Length, drop, slope, sun, snow: every run of La Clusaz and Manigod, computed from the IGN LiDAR terrain and the OpenStreetMap map. Tap a run on the map to open its card.' },
+    unitsNote: { fr: 'La Clusaz et Manigod', en: 'La Clusaz and Manigod' },
+    weather: { fr: 'Neige & météo à La Clusaz', en: 'Snow & weather at La Clusaz' },
+    // the steepness score was calibrated on Les Sybelles and applied here unchanged
+    calib: { fr: 'calée sur Les Sybelles (même méthode)', en: 'calibrated on Les Sybelles (same method)' },
+  },
+};
 
 export const RESORTS = {
   'la-clusaz': {

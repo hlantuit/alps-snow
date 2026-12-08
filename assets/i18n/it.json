@@ -766,5 +766,17 @@
  "Voir le tableau": "Mostra tabella",
  "Voir le graphique": "Mostra grafico",
  "Sources": "Fonti",
- "Méthodes": "Metodi"
+ "Méthodes": "Metodi",
+ "Toutes les stations (carte)": "Tutte le stazioni (mappa)",
+ "Neige : {0} cm en haut, {1} cm en bas ({2})": "Neve: {0} cm in alto, {1} cm in basso ({2})",
+ "{0} pistes · {1} km · {2}–{3} m": "{0} piste · {1} km · {2}–{3} m",
+ "Neige et météo": "Neve e meteo",
+ "Neige et météo :": "Neve e meteo:",
+ "Les pistes en chiffres": "Le piste in cifre",
+ "Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières et lacs : Natural Earth": "Rilievo: AWS Terrain Tiles (SRTM, EU-DEM…) · confini e laghi: Natural Earth",
+ "Choisir une station…": "Scegli una stazione…",
+ "Carte des stations": "Mappa delle stazioni",
+ "Neige, météo et pistes des Alpes": "Neve, meteo e piste delle Alpi",
+ "Touchez un point pour ouvrir la station.": "Tocca un punto per aprire la stazione.",
+ "Les stations": "Le stazioni"
 }

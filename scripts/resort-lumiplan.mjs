@@ -1,12 +1,13 @@
-// Resort snow report of La Clusaz: the Lumiplan bulletin the resort publishes (server-rendered HTML, no robots.txt on
+// Resort snow report from the Lumiplan bulletin a resort publishes (DOMAIN.report.station in its area file; La Clusaz) (server-rendered HTML, no robots.txt on
 // bulletinv3.lumiplan.pro; laclusaz.com's own widgets are built from the same feed). Per measuring point (Col Balme
 // 2,500 m, Bergerie 1,800 m, La Clusaz 1,040 m): snow depth, snow quality, last snowfall and its date, and the
 // avalanche danger level (European scale, copied from Météo-France's BERA, massif Aravis).
 // Written to data/resort.json; on any parsing doubt the old file is kept.
 // Open runs are not parsed yet: the run list is empty until the resort opens (12 Dec 2026), so its layout is unknown.
 import fs from 'node:fs';
+import { DOMAIN_INFO } from '../assets/js/config.js';
 
-const URL = 'https://bulletinv3.lumiplan.pro/bulletin.php?station=la-clusaz&lang=fr&isSoir=false';
+const URL = `https://bulletinv3.lumiplan.pro/bulletin.php?station=${encodeURIComponent(DOMAIN_INFO.report.station)}&lang=fr&isSoir=false`;
 const log = (...a) => console.log('[resort]', ...a);
 
 const r = await fetch(URL, { headers: { 'User-Agent': 'alps-snow (personal snow dashboard)' } });

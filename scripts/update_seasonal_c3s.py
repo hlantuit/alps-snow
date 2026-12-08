@@ -14,7 +14,10 @@ if not KEY:
 import cdsapi
 import xarray as xr
 
-LAT, LON = {'la-clusaz': (45.9045, 6.4236), 'les-sybelles': (45.2406, 6.2688)}[os.path.basename(os.getcwd())]
+import json, subprocess
+# the domain's settings (assets/js/areas/<domain>.js), for the folder this runs from (<domain>/)
+AREA = json.loads(subprocess.check_output(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'area-info.mjs')], text=True))
+LAT, LON = AREA['lat'], AREA['lon']
 AREA = [46.5, 5.5, 44.5, 7.5]  # N, W, S, E
 ROOT = os.getcwd()  # the area folder (e.g. la-clusaz/), which holds data/
 # (label, originating_centre, candidate system numbers newest first)

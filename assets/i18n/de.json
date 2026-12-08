@@ -766,5 +766,17 @@
  "Voir le tableau": "Tabelle zeigen",
  "Voir le graphique": "Grafik zeigen",
  "Sources": "Quellen",
- "Méthodes": "Methoden"
+ "Méthodes": "Methoden",
+ "Toutes les stations (carte)": "Alle Skigebiete (Karte)",
+ "Neige : {0} cm en haut, {1} cm en bas ({2})": "Schnee: {0} cm oben, {1} cm unten ({2})",
+ "{0} pistes · {1} km · {2}–{3} m": "{0} Pisten · {1} km · {2}–{3} m",
+ "Neige et météo": "Schnee und Wetter",
+ "Neige et météo :": "Schnee und Wetter:",
+ "Les pistes en chiffres": "Die Pisten in Zahlen",
+ "Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières et lacs : Natural Earth": "Relief: AWS Terrain Tiles (SRTM, EU-DEM…) · Grenzen und Seen: Natural Earth",
+ "Choisir une station…": "Skigebiet wählen…",
+ "Carte des stations": "Karte der Skigebiete",
+ "Neige, météo et pistes des Alpes": "Schnee, Wetter und Pisten der Alpen",
+ "Touchez un point pour ouvrir la station.": "Tippen Sie auf einen Punkt, um das Skigebiet zu öffnen.",
+ "Les stations": "Die Skigebiete"
 }

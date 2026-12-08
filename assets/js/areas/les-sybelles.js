@@ -5,7 +5,47 @@
 export const DOMAIN = { id: 'les-sybelles', name: 'Les Sybelles', region: { fr: 'Les Sybelles, Savoie', en: 'Les Sybelles, Savoie' },
   at: { fr: 'aux Sybelles', en: 'at Les Sybelles' }, of: { fr: 'des Sybelles', en: 'of Les Sybelles' }, mapLabel: 'Relief des Sybelles',
   credits: { fr: 'Webcams <a href="https://www.skaping.com/le-corbier/live" target="_blank" rel="noopener">Skaping</a> · bulletin de la station <a href="https://www.le-corbier.com/ouverture-enneigement-pistes/" target="_blank" rel="noopener">le-corbier.com</a>',
-    en: 'Webcams <a href="https://www.skaping.com/le-corbier/live" target="_blank" rel="noopener">Skaping</a> · resort report <a href="https://www.le-corbier.com/ouverture-enneigement-pistes/" target="_blank" rel="noopener">le-corbier.com</a>' } };
+    en: 'Webcams <a href="https://www.skaping.com/le-corbier/live" target="_blank" rel="noopener">Skaping</a> · resort report <a href="https://www.le-corbier.com/ouverture-enneigement-pistes/" target="_blank" rel="noopener">le-corbier.com</a>' },
+  // ---- the box of the domain (lon/lat): map, IGN vectors, OpenStreetMap runs, Sentinel-2 snow ----
+  bbox: { s: 45.15, w: 6.12, n: 45.33, e: 6.36 },
+  snowAoi: [6.130, 45.150, 6.360, 45.320], // W, S, E, N of the Sentinel-2 snow cover (default: bbox)
+  // resort snow report (data/resort.json): scripts/resort-<source>.mjs (le-corbier.com's own page)
+  report: { source: 'le-corbier' },
+  // ---- runs pipeline (scripts/pistes/) ----
+  runs: {
+    // The box also catches parts of Alpe d'Huez (south-west) and Albiez-Montrond (east): those are removed by their
+    // OSM ski-area outlines (landuse=winter_sports) and by KEEP below.
+    KEEP: { s: 45.17, e: 6.33 }, // midpoint must be north of s and west of e
+    OTHER_AREAS: /alpe d.huez|albiez/i,
+    // Left out on purpose: the Col du Glandon runs, which nobody uses (owner's knowledge of the area).
+    EXCLUDE_NAMES: /col du glandon/i,
+    // Resorts: a run belongs to the resort whose reference point is nearest to the run's bottom half.
+    // `village` = the front de neige used for "top to village" routes.
+    RESORTS: [
+      { id: 'corbier', name: 'Le Corbier', ref: [6.268, 45.239], village: [6.2685, 45.2397] },
+      { id: 'toussuire', name: 'La Toussuire', ref: [6.258, 45.255], village: [6.2585, 45.2555] },
+      { id: 'bottieres', name: 'Les Bottières', ref: [6.296, 45.266], village: [6.2965, 45.2655] },
+      { id: 'saint-jean', name: "Saint-Jean-d'Arves", ref: [6.268, 45.213], village: [6.2675, 45.2135] },
+      { id: 'saint-sorlin', name: "Saint-Sorlin-d'Arves", ref: [6.229, 45.219], village: [6.2290, 45.2195] },
+      { id: 'saint-colomban', name: 'Saint-Colomban-des-Villards', ref: [6.232, 45.293], village: [6.2320, 45.2935] },
+    ],
+    // official run list: the Lumiplan interactive map embedded on sybelles.ski
+    OFFICIAL: { map: 'les-sybelles', min: 80, source: 'https://www.sybelles.ski/skier-aux-sybelles/plan-des-pistes/ (Lumiplan)' },
+    MELT_POINT: [6.25, 45.24],
+  },
+  // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
+  runsApp: {
+    unit: 'resort', center: [6.262, 45.245], zoom: 12.2,
+    official: { url: 'https://www.sybelles.ski/skier-aux-sybelles/plan-des-pistes/', host: 'sybelles.ski', of: { fr: 'des Sybelles', en: 'Sybelles' } },
+    short: { corbier: 'Le Corbier', toussuire: 'La Toussuire', bottieres: 'Les Bottières', 'saint-jean': "St-Jean-d'Arves", 'saint-sorlin': "St-Sorlin-d'Arves", 'saint-colomban': 'St-Colomban' },
+    kicker: { fr: 'Les Sybelles en chiffres', en: 'Les Sybelles in numbers' },
+    lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste des six stations, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
+      en: 'Length, drop, slope, sun, snow: every run of the six resorts, computed from the IGN LiDAR terrain and the OpenStreetMap map. Tap a run on the map to open its card.' },
+    unitsNote: { fr: 'reliées skis aux pieds', en: 'linked on skis' },
+    weather: { fr: 'Neige & météo aux Sybelles', en: 'Snow & weather at Les Sybelles' },
+    calib: { fr: 'calée sur le domaine', en: 'calibrated on the area' },
+  },
+};
 
 // Météo-France avalanche bulletin (BERA): Les Sybelles are in massif Maurienne. The danger level is relayed by the
 // le-corbier.com snow report (data/resort.json).

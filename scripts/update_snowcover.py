@@ -14,12 +14,10 @@ from rasterio.transform import from_bounds
 from rasterio.windows import from_bounds as window_from_bounds
 from PIL import Image
 
-# W, S, E, N (lon/lat) of each domain; the domain is the folder the script runs from (<domain>/)
-AOIS = {
-    'la-clusaz': (6.330, 45.820, 6.560, 45.990),  # La Clusaz, Le Grand-Bornand, Manigod and the Aravis ridge
-    'les-sybelles': (6.130, 45.150, 6.360, 45.320),  # all of Les Sybelles, Les Perrons to Saint-Colomban
-}
-AOI = AOIS[os.path.basename(os.getcwd())]
+import json, subprocess
+# the domain's settings (assets/js/areas/<domain>.js), for the folder this runs from (<domain>/)
+AREA = json.loads(subprocess.check_output(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'area-info.mjs')], text=True))
+AOI = tuple(AREA['snowAoi'])  # W, S, E, N (lon/lat)
 RES = 20.0  # metres in EPSG:3857 (about 14 m on the ground here)
 ROOT = os.getcwd()  # the area folder (e.g. la-clusaz/), which holds data/
 OUT = os.path.join(ROOT, 'data', 'snow')

@@ -124,9 +124,16 @@ function header(area, S, mode, lang, run, R) {
       .map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join('')
     : ''; // the runs app writes its own sections
   const name = mode === 'meteo' ? S.name : S.D.name; const sub = mode === 'meteo' && many ? S.D.name : Pin(lang, S.region);
-  // the domain's villages (Les Sybelles): a small menu of plain links, so search engines follow them too
-  const villages = many ? `
-    <details class="villages"><summary aria-label="${esc(L('Villages', 'Villages'))}">${esc(L('Villages', 'Villages'))}</summary><div>${dom.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}"${mode === 'meteo' && v.id === area ? ' aria-current="page"' : ''}>${esc(v.name)}</a>`).join('')}</div></details>` : '';
+  // every resort, grouped by domain (weather pages: the villages; runs pages: each domain's runs), and the map of the
+  // Alps: a small menu of plain links, so search engines follow them too
+  const cur = ' aria-current="page"';
+  const villages = `
+    <details class="villages"><summary aria-label="${esc(L('Stations', 'Resorts'))}">${esc(L('Stations', 'Resorts'))}</summary><div>`
+    + `<a class="all" href="${R}${lang === 'fr' ? '' : lang + '/'}">${esc(L('Toutes les stations (carte)', 'All resorts (map)'))}</a>`
+    + (mode === 'meteo'
+      ? ALL_DOMAINS.map(d => (d.villages.length > 1 ? `<span class="dom">${esc(d.name)}</span>` : '') + d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}"${v.id === area ? cur : ''}${d.villages.length > 1 ? ' class="in"' : ''}>${esc(v.name)}</a>`).join('')).join('')
+      : ALL_DOMAINS.map(d => `<a href="${R}${pagePath(d.id, 'pistes', lang)}"${d.id === S.domain ? cur : ''}>${esc(d.name)}</a>`).join(''))
+    + '</div></details>';
   return `  <header class="sitebar">
     <a class="brand" id="brand" href="${weather}"${wAttr} aria-label="${esc(name)}">
       <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg>
@@ -219,7 +226,79 @@ ${!dom && lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANG
   fs.writeFileSync(path.join(p || '.', 'index.html'), html);
   pages.push({ p, lang, landing: dom ? dom.id + '/' : '' });
 }
-for (const lang of LANGS) landing(lang);
+for (const lang of LANGS) home(lang);
+
+// The site's home page (/, /en/, …): the Alps with a dot per ski area (assets/js/home.js), a menu of every resort, and
+// the same list as plain links for search engines and no-JS readers. Figures are baked from each domain's data.
+function areaFacts(d, lang) {
+  const n = (v, k = 0) => fmtN(v, lang, k);
+  const j = readJson(`${d.id}/pistes/data/runs.json`); const runs = (j?.runs || []).filter(x => !x.liaison);
+  const km = runs.reduce((t, x) => t + x.len, 0) / 1000;
+  const zmin = Math.min(...d.villages.map(v => v.base)), zmax = Math.max(...d.villages.map(v => v.top));
+  const r = readJson(`${d.id}/data/resort.json`); const st = (r?.stations || []).filter(x => typeof x.total === 'number').sort((a, b) => b.z - a.z);
+  const when = r?.updated || r?.fetched;
+  const snow = st.length ? Lin(lang, 'Neige : {0} cm en haut, {1} cm en bas ({2})', 'Snow: {0} cm at the top, {1} cm at the bottom ({2})', st[0].total, st[st.length - 1].total,
+    when ? new Intl.DateTimeFormat(LOCALE[lang], { day: 'numeric', month: 'short' }).format(new Date(when)) : '') : '';
+  return { km, runs: runs.length, line: runs.length ? Lin(lang, '{0} pistes · {1} km · {2}–{3} m', '{0} runs · {1} km · {2}–{3} m', runs.length, n(km), n(zmin), n(zmax)) : `${n(zmin)}–${n(zmax)} m`, snow };
+}
+function home(lang) {
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = lang === 'fr' ? '' : lang + '/'; const R = lang === 'fr' ? '' : '../';
+  const title = L('Alps Snow — neige, météo et pistes des stations des Alpes', 'Alps Snow — snow, weather and ski runs of Alpine resorts');
+  const desc = L('Prévisions neige et météo vérifiées sur place et statistiques de chaque piste, station par station, à partir de données ouvertes.', 'Snow and weather forecasts verified on site and statistics for every ski run, resort by resort, from open data.');
+  const areas = ALL_DOMAINS.map(d => {
+    const f = areaFacts(d, lang); const runsUrl = `${R}${pagePath(d.id, 'pistes', lang)}`;
+    const vill = d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a>`).join('');
+    const card = `<div class="card"><b>${esc(d.name)}</b><small>${esc(Pin(lang, d.region))}</small><p>${esc(f.line)}</p>${f.snow ? `<p class="snow">${esc(f.snow)}</p>` : ''}`
+      + `<div class="k">${esc(L('Neige et météo', 'Snow and weather'))}</div><div class="v">${vill}</div><a class="runs" href="${runsUrl}">${esc(L('Les pistes en chiffres', 'The runs in numbers'))} →</a></div>`;
+    const lat = d.villages.reduce((t, v) => t + v.lat, 0) / d.villages.length, lon = d.villages.reduce((t, v) => t + v.lon, 0) / d.villages.length;
+    return { d, f, runsUrl, card, lat, lon };
+  });
+  const options = areas.map(({ d, runsUrl }) => `<optgroup label="${esc(d.name)}">${d.villages.map(v => `<option value="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)} — ${esc(L('neige et météo', 'snow and weather'))}</option>`).join('')}<option value="${runsUrl}">${esc(d.name)} — ${esc(L('pistes', 'runs'))}</option></optgroup>`).join('');
+  const data = { relief: `${R}assets/img/alps-relief.jpg?v=${V}`, geo: `${R}assets/data/alps-geo.json?v=${V}`,
+    attrib: L('Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières et lacs : Natural Earth', 'Terrain: AWS Terrain Tiles (SRTM, EU-DEM…) · borders and lakes: Natural Earth'),
+    areas: areas.map(({ d, f, card, lat, lon }) => ({ id: d.id, name: d.name, lat, lon, km: f.km, card })) };
+  const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
+  const list = areas.map(({ d, f, runsUrl }) => `<li><b>${esc(d.name)}</b> <small>${esc(Pin(lang, d.region))} · ${esc(f.line)}</small><br>${esc(L('Neige et météo :', 'Snow and weather:'))} ${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a>`).join(', ')} · <a href="${runsUrl}">${esc(L('Les pistes en chiffres', 'The runs in numbers'))}</a></li>`).join('');
+  const html = `<!DOCTYPE html>
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(desc)}">
+  <link rel="canonical" href="${BASE}${p}">
+${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === 'fr' ? '' : l + '/'}">`).join('\n')}
+  <link rel="alternate" hreflang="x-default" href="${BASE}">
+  <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">
+  <meta name="theme-color" content="#05080f">
+  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="${R}manifest.webmanifest">
+${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=localStorage.getItem('alps-snow.lang'),n=(navigator.languages||[navigator.language||''])[0].slice(0,2).toLowerCase(),l=L.indexOf(s)>=0?s:L.indexOf(n)>=0?n:'fr';if(l!=='fr')location.replace(l+'/');}catch(e){}})();</script>\n` : ''}  <link rel="stylesheet" href="${R}vendor/maplibre-gl.css?v=${V}">
+  <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="${R}${p}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Alps Snow</b></a>
+    <label class="pick"><span class="sr">${esc(L('Choisir une station…', 'Choose a resort…'))}</span><select id="pick" onchange="if(this.value)location.href=this.value"><option value="">${esc(L('Choisir une station…', 'Choose a resort…'))}</option>${options}</select></label>
+    <nav class="langs" aria-label="Langue / Language">${langs}</nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
+      <div class="intro"><h1>${esc(L('Neige, météo et pistes des Alpes', 'Snow, weather and ski runs of the Alps'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
+    </section>
+    <section class="list"><h2>${esc(L('Les stations', 'The resorts'))}</h2><ul>${list}</ul></section>
+  </main>
+  <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
+  <script src="${R}vendor/maplibre-gl.js?v=${V}"></script>
+  <script type="module" src="${R}assets/js/home.js?v=${V}"></script>
+</body>
+</html>
+`;
+  if (p) fs.mkdirSync(p, { recursive: true });
+  fs.writeFileSync(path.join(p || '.', 'index.html'), html);
+  pages.push({ p, lang, landing: '' });
+}
 
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

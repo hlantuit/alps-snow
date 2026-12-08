@@ -62,6 +62,10 @@
 .sitebar .villages a { padding: 8px 10px; border-radius: 8px; color: var(--ink-2); font-size: 13px; font-weight: 600; }
 .sitebar .villages a:hover { color: var(--ink); background: rgba(148, 180, 255, 0.10); }
 .sitebar .villages a[aria-current] { color: var(--ink); background: rgba(127, 212, 255, 0.14); }
+.sitebar .villages > div { max-height: min(70vh, 560px); overflow-y: auto; }
+.sitebar .villages a.all { color: var(--accent); border-bottom: 1px solid var(--line-2); border-radius: 8px 8px 0 0; margin-bottom: 4px; }
+.sitebar .villages .dom { padding: 8px 10px 2px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3, #7f8da3); }
+.sitebar .villages a.in { padding-left: 18px; }
 @media (max-width: 560px) { .sitebar .villages summary { padding: 5px 9px; } }
 @media (max-width: 560px) {
   /* phones: the villages menu shrinks to its arrow, so brand, menu, tabs and languages fit on one row */

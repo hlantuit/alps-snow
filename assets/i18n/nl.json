@@ -766,5 +766,17 @@
  "Voir le tableau": "Toon tabel",
  "Voir le graphique": "Toon grafiek",
  "Sources": "Bronnen",
- "Méthodes": "Methoden"
+ "Méthodes": "Methoden",
+ "Toutes les stations (carte)": "Alle skigebieden (kaart)",
+ "Neige : {0} cm en haut, {1} cm en bas ({2})": "Sneeuw: {0} cm boven, {1} cm beneden ({2})",
+ "{0} pistes · {1} km · {2}–{3} m": "{0} pistes · {1} km · {2}–{3} m",
+ "Neige et météo": "Sneeuw en weer",
+ "Neige et météo :": "Sneeuw en weer:",
+ "Les pistes en chiffres": "De pistes in cijfers",
+ "Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières et lacs : Natural Earth": "Reliëf: AWS Terrain Tiles (SRTM, EU-DEM…) · grenzen en meren: Natural Earth",
+ "Choisir une station…": "Kies een skigebied…",
+ "Carte des stations": "Kaart van de skigebieden",
+ "Neige, météo et pistes des Alpes": "Sneeuw, weer en pistes van de Alpen",
+ "Touchez un point pour ouvrir la station.": "Tik op een punt om het skigebied te openen.",
+ "Les stations": "De skigebieden"
 }

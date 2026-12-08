@@ -22,10 +22,20 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 
 - **Domains and villages.** A domain is a ski area whose folder holds the data; each village has a weather page.
   La Clusaz: domain and only village `la-clusaz`. Les Sybelles: domain `les-sybelles`, villages `le-corbier`,
-  `la-toussuire`, `saint-sorlin-d-arves`, `saint-jean-d-arves`. Config: `assets/js/areas/<domain>.js` (villages,
-  stations, map labels, Météo-France files, webcams); runs app texts and map view: `assets/pistes/js/area.js`; runs
-  pipeline settings: `scripts/pistes/config.mjs` (AREAS); scrapers of the resort report: `scripts/resort-<domain>.mjs`.
-  A new domain needs all four, plus its box in `update-vectors.mjs` and the two Python scripts.
+  `la-toussuire`, `saint-sorlin-d-arves`, `saint-jean-d-arves`. **Everything about a domain is in one file,**
+  `assets/js/areas/<domain>.js` (villages, stations, map labels, Météo-France files, webcams, `bbox`, `snowAoi`,
+  `report {source, station}`, runs pipeline settings `runs`, runs app texts and view `runsApp`); the list of domains is
+  `assets/js/areas/index.js` (`AREA_IDS`). Scripts read it through `config.js` (`DOMAIN_INFO`); Python scripts through
+  `node scripts/area-info.mjs`. The resort report is scraped by `scripts/resort-<report.source>.mjs` (`lumiplan`,
+  `le-corbier`).
+- **Adding a ski area:** write `assets/js/areas/<id>.js` (copy an existing one), add the id to `areas/index.js`,
+  `mkdir <id>/data <id>/pistes/data`, run `node scripts/check-areas.mjs` (must show 0 errors), add the area's
+  texts to de / it / nl.json, build. The first Actions runs fill its data (slow: S2 archive, runs pipeline). It then
+  appears on the home map, in the header menu "Stations" and in the sitemap by itself.
+- **Home page** (`/`, `/en/`, …): `home()` in build-pages + `assets/js/home.js` / `home.css`: a static relief image of
+  the Alps (`assets/img/alps-relief.jpg`, rendered once by `scripts/make-alps-relief.py` from AWS Terrain Tiles, which
+  have no CORS) with Natural Earth borders and lakes (`assets/data/alps-geo.json`), a dot per domain opening a card,
+  a resort drop-down and the same list as plain links.
 - `templates/meteo.html`, `templates/pistes.html` → `scripts/build-pages.mjs` writes one static page per
   village / domain × mode × language: `/<village>/` (weather, FR), `/<domain>/pistes/` (runs, FR),
   `/<domain>/pistes/<run-id>/` (one page per named run, `<html data-run>`; old `#/piste/<id>` links forward there),

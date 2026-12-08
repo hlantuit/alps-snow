@@ -29,8 +29,7 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: |
-            la-clusaz/pistes/cache
-            les-sybelles/pistes/cache
+            */pistes/cache
           key: pistes-cache-${{ github.run_id }}
           restore-keys: pistes-cache-
       - run: npm install --no-audit --no-fund

@@ -3,10 +3,11 @@
 // (Météo-France data files of its département) and its webcams. The page's <html data-area> picks the village; Node
 // scripts use env SITE_ID, else the domain folder they run from (<domain>/ or <domain>/pistes/).
 import { AREA, DOMAIN as PAGE_DOMAIN } from './site.js';
-import * as CLUSAZ from './areas/la-clusaz.js';
-import * as SYBELLES from './areas/les-sybelles.js';
+import { AREA_IDS } from './areas/index.js';
 
-const DOMAINS = [CLUSAZ, SYBELLES];
+// every area file, loaded with this module's version stamp (?v=…) so browsers never mix old and new
+const V = (() => { try { return new URL(import.meta.url).search.match(/[?&](v=[^&]*)/)?.[0].slice(1) ?? ''; } catch { return ''; } })();
+const DOMAINS = await Promise.all(AREA_IDS.map(id => import(`./areas/${id}.js${V ? '?' + V : ''}`)));
 const domainOfResort = id => DOMAINS.find(d => d.RESORTS[id]);
 const pick = () => {
   let id = null;
@@ -16,7 +17,7 @@ const pick = () => {
   // no village given: the domain of the page, else the folder a Node script runs from
   let dom = typeof document !== 'undefined' ? PAGE_DOMAIN : null;
   try { if (!dom && typeof process !== 'undefined') dom = process.env.DOMAIN || process.cwd().split(/[\\/]/).filter(Boolean).find(p => DOMAINS.some(d => d.DOMAIN.id === p)); } catch (e) { /* no process */ }
-  const D = DOMAINS.find(d => d.DOMAIN.id === dom) || CLUSAZ;
+  const D = DOMAINS.find(d => d.DOMAIN.id === dom) || DOMAINS[0];
   return [D, Object.keys(D.RESORTS)[0]];
 };
 const [D, ID] = pick();
@@ -26,7 +27,7 @@ const km = (a, b) => Math.hypot((a.lat - b.lat) * 111.2, (a.lon - b.lon) * 111.2
 export const DOMAIN_INFO = D.DOMAIN;
 // the villages of this domain (the workflows loop over them for the per-village files)
 export const SITE_IDS = Object.keys(D.RESORTS);
-export const ALL_DOMAINS = DOMAINS.map(d => ({ ...d.DOMAIN, villages: Object.values(d.RESORTS).map(r => ({ id: r.id, name: r.name, short: r.short || r.name })) }));
+export const ALL_DOMAINS = DOMAINS.map(d => ({ ...d.DOMAIN, villages: Object.values(d.RESORTS).map(r => ({ id: r.id, name: r.name, short: r.short || r.name, lat: r.lat, lon: r.lon, base: r.base.z, top: r.top.z })) }));
 export const SITE = {
   ...D.COMMON,
   ...R,
