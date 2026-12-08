@@ -33,3 +33,5 @@
 @media (max-width: 640px) { .passes h1 { font-size: 22px; } .rank th, .rank td { padding: 8px; } }
 .find { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 8px; }
 .find li { padding: 10px 14px; border-left: 3px solid var(--accent); background: rgba(13, 21, 36, 0.6); border-radius: 0 10px 10px 0; color: var(--ink-2); font-size: 15px; }
+.scatter .ref { fill: none; stroke: rgba(234, 241, 251, 0.35); stroke-width: 1.2; stroke-dasharray: 5 5; }
+.scatter .ref-l { fill: var(--ink-2); font-style: italic; }

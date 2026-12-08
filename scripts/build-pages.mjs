@@ -364,14 +364,19 @@ function passes(lang) {
   const svg = `<svg class="scatter" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Prix du forfait selon les km de pistes', 'Pass price against km of runs'))}">
 ${yt.map(v => `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" class="g"/><text x="${m.l - 8}" y="${Y(v) + 4}" class="t" text-anchor="end">${v} €</text>`).join('')}
 ${xt.map(v => `<line y1="${m.t}" y2="${H - m.b}" x1="${X(v)}" x2="${X(v)}" class="g"/><text x="${X(v)}" y="${H - m.b + 18}" class="t" text-anchor="middle">${n(v)}</text>`).join('')}
+${(() => { // 1 €/km reference: price = km, a curve on the log-km axis; above it a km of run costs more than 1 €
+    const a = Math.max(kmMin, pMin), b = Math.min(kmMax, pMax); if (b <= a) return '';
+    const pts = Array.from({ length: 41 }, (_, i) => a * (b / a) ** (i / 40)).map(v => `${X(v).toFixed(1)},${Y(v).toFixed(1)}`);
+    return `<path d="M${pts.join('L')}" class="ref"/><text x="${(X(b) + 6).toFixed(1)}" y="${(Y(b) + 4).toFixed(1)}" class="t ref-l">1 €/km</text>`;
+  })()}
 <text x="${(m.l + W - m.r) / 2}" y="${H - 6}" class="a" text-anchor="middle">${esc(L('km de pistes (échelle log)', 'km of runs (log scale)'))}</text>
-${rows.map(x => `<a href="${runsUrl(x)}"><circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}"><title>${esc(`${x.d.name} — ${n(x.price, x.price % 1 ? 2 : 0)} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${lab.has(x.id) ? `<text x="${(X(x.km) + lab.get(x.id) * 9).toFixed(1)}" y="${(Y(x.price) + 4).toFixed(1)}" class="l"${lab.get(x.id) < 0 ? ' text-anchor="end"' : ''}>${esc(x.d.name)}</text>` : ''}</a>`).join('\n')}
+${rows.map(x => `<a href="${runsUrl(x)}"><circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}"><title>${esc(`${x.d.name} — ${n(Math.round(x.price))} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${lab.has(x.id) ? `<text x="${(X(x.km) + lab.get(x.id) * 9).toFixed(1)}" y="${(Y(x.price) + 4).toFixed(1)}" class="l"${lab.get(x.id) < 0 ? ' text-anchor="end"' : ''}>${esc(x.d.name)}</text>` : ''}</a>`).join('\n')}
 </svg>`;
   const td = (v, s) => `<td class="n" data-v="${v ?? ''}">${s}</td>`;
   const table = `<table class="rank"><thead><tr><th class="n" data-k="0" data-num>#</th><th data-k="1">${esc(L('Domaine', 'Ski area'))}</th><th class="n" data-k="2" data-num>${esc(L('Forfait 1 jour', '1-day pass'))}</th><th class="n" data-k="3" data-num>${esc(L('km de pistes', 'km of runs'))}</th><th class="n" data-k="4" data-num aria-sort="ascending">€/km</th><th class="n" data-k="5" data-num>${esc(L('Dénivelé', 'Vertical'))}</th><th class="n" data-k="6" data-num>${esc(L('€ / 100 m', '€ / 100 m'))}</th></tr></thead><tbody>
-${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc(x.d.name)}"><a href="${runsUrl(x)}">${esc(x.d.name)}</a><small>${esc(x.pass)} · ${esc(COVER(x))}${notes(x).map(t => ` · ${esc(t)}`).join('')} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a> ${esc(x.season)}, ${esc(L('vu le {0}', 'checked {0}', dfmt(x.checked)))}</small></td>${td(x.price, `${n(x.price, x.price % 1 ? 2 : 0)} €`)}${td(x.km.toFixed(1), n(x.km))}${td(x.perKm.toFixed(3), n(x.perKm, 2))}${td(x.vert, `${n(x.vert)} m`)}${td(x.per100.toFixed(3), n(x.per100, 2))}</tr>`).join('\n')}
+${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc(x.d.name)}"><a href="${runsUrl(x)}">${esc(x.d.name)}</a><small>${esc(x.pass)} · ${esc(COVER(x))}${notes(x).map(t => ` · ${esc(t)}`).join('')} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a> ${esc(x.season)}, ${esc(L('vu le {0}', 'checked {0}', dfmt(x.checked)))}</small></td>${td(x.price, `${n(Math.round(x.price))} €`)}${td(x.km.toFixed(1), n(x.km))}${td(x.perKm.toFixed(3), n(x.perKm, 2))}${td(x.vert, `${n(x.vert)} m`)}${td(x.per100.toFixed(3), n(x.per100, 2))}</tr>`).join('\n')}
 </tbody></table>`;
-  const miss = missing.length ? `<h2>${esc(L('Sans comparaison', 'Not compared'))}</h2><ul class="miss">${missing.map(x => `<li><a href="${runsUrl(x)}">${esc(x.d.name)}</a> — ${esc([...(x.price != null ? [`${n(x.price, x.price % 1 ? 2 : 0)} € (${x.pass})`] : []), ...notes(x)].join(' · ') || NOTE.noprice)}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a>` : ''}</li>`).join('')}</ul>` : '';
+  const miss = missing.length ? `<h2>${esc(L('Sans comparaison', 'Not compared'))}</h2><ul class="miss">${missing.map(x => `<li><a href="${runsUrl(x)}">${esc(x.d.name)}</a> — ${esc([...(x.price != null ? [`${n(Math.round(x.price))} € (${x.pass})`] : []), ...notes(x)].join(' · ') || NOTE.noprice)}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a>` : ''}</li>`).join('')}</ul>` : '';
   // headline findings, computed so they follow the data: best and worst €/km, the price of size (least-squares fit of
   // price on log2 km, passes matching the measured area only) and the areas furthest below / above that line
   const fit = rows.filter(x => x.covers !== 'wider'); let find = '';
@@ -380,12 +385,12 @@ ${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc
     const b = fit.reduce((a, x, i) => a + (xs[i] - mx) * (x.price - my), 0) / xs.reduce((a, v) => a + (v - mx) ** 2, 0), a0 = my - b * mx;
     const res = fit.map((x, i) => ({ x, r: x.price - (a0 + b * xs[i]) })).sort((p, q) => p.r - q.r);
     const lo = res[0], hi = res[res.length - 1]; const best = rows[0], worst = rows[rows.length - 1];
-    const e = v => `${n(v, v % 1 ? 2 : 0)} €`;
+    const e = v => `${n(Math.round(v))} €`; // prices to the nearest euro
     find = `<ul class="find">
 <li>${esc(L('Le moins cher au kilomètre : {0}, {1} pour {2} km de pistes, soit {3} €/km.', 'Cheapest per kilometre: {0}, {1} for {2} km of runs, i.e. {3} €/km.', best.d.name, e(best.price), n(best.km), n(best.perKm, 2)))}</li>
 <li>${esc(L('Le plus cher au kilomètre : {0}, {1} pour {2} km, soit {3} €/km.', 'Most expensive per kilometre: {0}, {1} for {2} km, i.e. {3} €/km.', worst.d.name, e(worst.price), n(worst.km), n(worst.perKm, 2)))}</li>
 <li>${esc(L('Le prix de la taille : chaque fois que le domaine double, le forfait coûte en moyenne {0} € de plus. Les grands domaines sont donc bien moins chers au kilomètre.', 'The price of size: each time the area doubles, the pass costs on average {0} € more. Large areas are therefore much cheaper per kilometre.', n(b, 1)))}</li>
-<li>${esc(L('Par rapport à sa taille, {0} est le moins cher ({1} sous la tendance) et {2} le plus cher ({3} au-dessus).', 'For its size, {0} is the cheapest ({1} below the trend) and {2} the most expensive ({3} above).', lo.x.d.name, e(Math.round(-lo.r * 10) / 10), hi.x.d.name, e(Math.round(hi.r * 10) / 10)))}</li>
+<li>${esc(L('Par rapport à sa taille, {0} est le moins cher ({1} sous la tendance) et {2} le plus cher ({3} au-dessus).', 'For its size, {0} is the cheapest ({1} below the trend) and {2} the most expensive ({3} above).', lo.x.d.name, e(-lo.r), hi.x.d.name, e(hi.r)))}</li>
 </ul>`;
   }
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}forfaits/" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
@@ -415,9 +420,9 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
     <h1>${esc(title)}</h1>
     <p class="lede">${esc(desc)}</p>
     ${find}
-    <figure>${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))}</figcaption></figure>
+    <figure>${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}</figcaption></figure>
     <h2>${esc(L('Classement', 'Ranking'))}</h2>
-    <p class="hint">${esc(L('Cliquez sur un en-tête pour trier.', 'Click a heading to sort.'))}</p>
+    <p class="hint">${esc(L('Prix arrondis à l’euro près.', 'Prices rounded to the nearest euro.'))} ${esc(L('Cliquez sur un en-tête pour trier.', 'Click a heading to sort.'))}</p>
     <div class="wrap">${table}</div>
     ${miss}
     <h2>${esc(L('Méthode', 'Method'))}</h2>
