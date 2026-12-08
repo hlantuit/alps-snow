@@ -766,8 +766,8 @@ async function main() {
   S.cal = cal; if (cal && cal.used && cal.params) SP.setParams(cal.params); renderMethods();
   S.verif = verif; S.climate = climate; S.calib = D.makeCalibration(verif);
   renderArchive();
-  const obsP = D.fetchObs(SITE.auto.id, 168).then(o => { S.obs = o; if (S.fc) { renderNow(); render48(); } if (S.ensStats) render15(); }).catch(e => console.warn('obs', e));
-  D.fetchObs(SITE.nivo.id, 8).then(o => { S.obsC = o; if (S.fc) renderNow(); }).catch(e => console.warn('obs nivo', e));
+  const obsP = D.fetchObs(SITE.auto, 168).then(o => { S.obs = o; if (S.fc) { renderNow(); render48(); } if (S.ensStats) render15(); }).catch(e => console.warn('obs', e));
+  D.fetchObs(SITE.nivo, 8).then(o => { S.obsC = o; if (S.fc) renderNow(); }).catch(e => console.warn('obs nivo', e));
   // history for the snowpack model, fetched in parallel with the forecast
   const start = SP.seasonStart(S.now);
   const histP = D.fetchHistory(start, S.now), snowP = D.fetchSnowObs(start, S.now);
@@ -803,7 +803,7 @@ async function refresh() {
   try {
     const now = Date.now(); const start = SP.seasonStart(now);
     const histP = D.fetchHistory(start, now), snowP = D.fetchSnowObs(start, now);
-    const [fc, obs, obsC, ai] = await Promise.all([D.fetchModels(), D.fetchObs(SITE.auto.id, 168).catch(() => S.obs), D.fetchObs(SITE.nivo.id, 8).catch(() => S.obsC), D.fetchBaked('bulletin.json')]);
+    const [fc, obs, obsC, ai] = await Promise.all([D.fetchModels(), D.fetchObs(SITE.auto, 168).catch(() => S.obs), D.fetchObs(SITE.nivo, 8).catch(() => S.obsC), D.fetchBaked('bulletin.json')]);
     S.now = now; S.obs = obs; S.obsC = obsC; if (ai) S.ai = ai;
     D.fetchBaked('resort.json').then(r => { if (r) { S.resort = r; renderResort(); } });
     S.fc = D.applyCalibration(fc, S.calib, S.now);

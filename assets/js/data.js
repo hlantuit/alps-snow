@@ -1,5 +1,6 @@
 // Data access and processing. All network calls go to free, open, CORS-enabled services.
-import { SITE, MODELS, API, MF_RESOURCES, LAPSE } from './config.js';
+import { SITE, MODELS, API, LAPSE } from './config.js';
+import * as OBS from './obs.js';
 import { dataUrl } from './site.js';
 
 const HOUR = 3600e3;
@@ -293,42 +294,24 @@ export async function fetchSeasonal() {
   return getJSON(url);
 }
 
-// ---------- Observations (Météo-France, via data.gouv.fr tabular API) ----------
+// ---------- Observations (providers in obs.js: Météo-France, …; a station is { id, src } or a bare MF id) ----------
 
-export async function fetchObs(stationId, hours = 96) {
-  const u = new URL(`${API.tabular}/${MF_RESOURCES.latest}/data/`);
-  u.searchParams.set('NUM_POSTE__exact', stationId);
-  u.searchParams.set('AAAAMMJJHH__sort', 'desc');
-  u.searchParams.set('page_size', String(Math.min(200, hours)));
-  const j = await getJSON(u.toString());
-  return (j.data || []).map(r => ({ ...r, k: String(r.AAAAMMJJHH) })).map(r => ({
-    time: Date.UTC(+r.k.slice(0, 4), +r.k.slice(4, 6) - 1, +r.k.slice(6, 8), +r.k.slice(8, 10)),
-    t: r.T, rr: r.RR1, hs: r.NEIGETOT, hn: r.HNEIGEF, ff: r.FF !== null && r.FF !== undefined ? r.FF * 3.6 : null, fxi: r.FXI !== null && r.FXI !== undefined ? r.FXI * 3.6 : null, dd: r.DD,
-  })).reverse();
+export async function fetchObs(station, hours = 96) {
+  return OBS.provider(station).recent(getJSON, OBS.idOf(station), hours);
 }
 
-// Snow depth measured every morning (06 UTC) at the stations around Le Corbier since `start`:
-// daily for the last two weeks, every other day before (at most 95 days back)
+// Snow depth measured every morning (06 UTC) at the snow stations around the resort since `start`:
+// daily for the last two weeks, every other day before (at most 95 days back); each source queried once
 export async function fetchSnowObs(start, now = Date.now()) {
   const days = [];
   for (let t = Math.max(start, now - 95 * 24 * HOUR); t <= now; t += 24 * HOUR) {
     const age = Math.round((now - t) / (24 * HOUR));
     if (age <= 14 || age % 2 === 0) days.push(new Date(t).toISOString().slice(0, 10).replace(/-/g, '') + '06');
   }
-  const page = n => {
-    const u = new URL(`${API.tabular}/${MF_RESOURCES.latest}/data/`);
-    u.searchParams.set('NUM_POSTE__in', SITE.snowStations.map(s => s.id).join(','));
-    u.searchParams.set('AAAAMMJJHH__in', days.join(','));
-    u.searchParams.set('page_size', '200'); u.searchParams.set('page', String(n));
-    return getJSON(u.toString());
-  };
-  const first = await page(1);
-  const pages = Math.min(5, Math.ceil(((first.meta && first.meta.total) || 0) / 200));
-  const rest = await Promise.all([...Array(Math.max(0, pages - 1))].map((_, i) => page(i + 2).catch(() => ({ data: [] }))));
-  return [first, ...rest].flatMap(j => j.data || []).filter(r => r.NEIGETOT !== null && r.NEIGETOT !== undefined).map(r => {
-    const k = String(r.AAAAMMJJHH);
-    return { station: String(r.NUM_POSTE), time: Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, +k.slice(6, 8), +k.slice(8, 10)), hs: r.NEIGETOT };
-  });
+  const bySrc = {};
+  for (const s of SITE.snowStations) (bySrc[OBS.srcOf(s)] ??= []).push(String(s.id));
+  const parts = await Promise.all(Object.entries(bySrc).map(([src, ids]) => OBS.PROVIDERS[src].snowDaily(getJSON, ids, days).catch(e => { console.warn('snow obs', src, e); return []; })));
+  return parts.flat();
 }
 
 // The models' own analyses since `start` (first hours of successive runs), averaged: drives the snowpack model

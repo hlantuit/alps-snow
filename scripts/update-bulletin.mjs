@@ -45,7 +45,7 @@ try {
 let pack = null, obsHs = null;
 try {
   const start = SP.seasonStart(now);
-  const [hist, rows, obs] = await Promise.all([D.fetchHistory(start, now), D.fetchSnowObs(start, now).catch(() => []), D.fetchObs(SITE.auto.id, 168).catch(() => [])]);
+  const [hist, rows, obs] = await Promise.all([D.fetchHistory(start, now), D.fetchSnowObs(start, now).catch(() => []), D.fetchObs(SITE.auto, 168).catch(() => [])]);
   pack = SP.runSnowpack({ hist, bands: cons, fcTime: fc.time, obs: SP.snowObservations(rows, obs, now), now });
   const last = [...obs].reverse().find(o => o.hs !== null && o.hs !== undefined);
   if (last) obsHs = { cm: last.hs, where: SITE.auto.name, time: last.time };

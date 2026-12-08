@@ -22,11 +22,11 @@ C.top = { elevation: SITE.top.z, pct: T.pct, current: T.current, currentWinter: 
 // Measured snow depth: Le Corbier's own observations (ski season), last four winters.
 // Until this season's first report, the current winter comes from Saint-Jean-d'Arves (automatic, 4 km away).
 const y = new Date().getUTCFullYear(); const since = `${y - 4}093023`;
-const corbier = await fetchStationHourly(SITE.nivo.id, since);
+const corbier = await fetchStationHourly(SITE.nivo, since);
 const seasons = Cc.stationSeasons(corbier, 4).map(s => ({ ...s, current: false, source: 'nivo' }));
 const curWinter = new Date().getUTCMonth() >= 7 ? y + 1 : y;
 if (!seasons.some(s => s.winter === curWinter)) {
-  const auto = await fetchStationHourly(SITE.auto.id, `${curWinter - 1}093023`);
+  const auto = await fetchStationHourly(SITE.auto, `${curWinter - 1}093023`);
   const cur = Cc.stationSeasons(auto, 1).find(s => s.winter === curWinter);
   if (cur) seasons.push({ ...cur, source: 'auto' });
 }

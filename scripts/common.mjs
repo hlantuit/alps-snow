@@ -32,23 +32,10 @@ export function writeJSON(rel, obj) {
   log('wrote', rel, (fs.statSync(p).size / 1024).toFixed(1), 'kB');
 }
 
-// Météo-France hourly observations through the data.gouv.fr tabular API
+// Hourly station observations ({ 'YYYYMMDDHH': [T, RR1, HS, HN] }): the station's provider in assets/js/obs.js
+// (station = { id, src } or a bare Météo-France id)
 export { MF_RESOURCES as MF } from '../assets/js/config.js';
-import { MF_RESOURCES as MF } from '../assets/js/config.js';
+import * as OBS from '../assets/js/obs.js';
 export async function fetchStationHourly(station, sinceKey /* 'YYYYMMDDHH' */) {
-  const rows = {};
-  for (const rid of [MF.previous, MF.latest]) {
-    const u = new URL(`https://tabular-api.data.gouv.fr/api/resources/${rid}/data/`);
-    u.searchParams.set('NUM_POSTE__exact', station);
-    u.searchParams.set('AAAAMMJJHH__greater', sinceKey);
-    u.searchParams.set('page_size', '200');
-    let next = u.toString(); let pages = 0;
-    while (next) {
-      const j = await getJSON(next);
-      for (const d of j.data || []) rows[String(d.AAAAMMJJHH)] = [d.T, d.RR1, d.NEIGETOT, d.HNEIGEF];
-      next = j.links && j.links.next ? j.links.next : null; pages++;
-    }
-    log(`station ${station} resource ${rid.slice(0, 8)}: ${pages} pages`);
-  }
-  return rows;
+  return OBS.provider(station).hourly(getJSON, OBS.idOf(station), sinceKey, log);
 }

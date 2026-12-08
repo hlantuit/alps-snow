@@ -10,12 +10,12 @@ const STATION = SITE.auto;
 const START = '2024-10-01';
 const today = new Date(); const end = new Date(today.getTime() - 864e5).toISOString().slice(0, 10);
 
-const obs = await fetchStationHourly(STATION.id, '2024093023');
+const obs = await fetchStationHourly(STATION, '2024093023');
 log('observations:', Object.keys(obs).length, 'hours');
 // Fresh snow observed each morning at Le Corbier itself (ski season only)
 let snowObs = null;
 try {
-  const corbier = await fetchStationHourly(SITE.nivo.id, '2024093023');
+  const corbier = await fetchStationHourly(SITE.nivo, '2024093023');
   snowObs = V.snowObsFromReports(corbier);
   log(SITE.nivo.name + ' snow reports:', Object.keys(snowObs).length, 'days');
   if (Object.keys(snowObs).length < 60) snowObs = null;
