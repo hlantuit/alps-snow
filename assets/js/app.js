@@ -1,5 +1,5 @@
 // Orchestration: fetch everything, compute, and render.
-import { SITE, MODELS, COLORS, CAMS, SKAPING_S3 } from './config.js';
+import { COUNTRY, SITE, MODELS, COLORS, CAMS, SKAPING_S3 } from './config.js';
 import { t, fmt, zm, getLang, setLang, applyStatic, L, P, locale } from './i18n.js';
 import * as D from './data.js';
 import * as C from './charts.js';
@@ -178,10 +178,34 @@ function renderNow() {
 }
 
 // Resort report (baked hourly from the resort's Lumiplan bulletin): avalanche danger and open runs
+// data sources named in the texts: the observation providers of the snow stations, the terrain model of the map
+const OBS_SRC = () => [...new Set(SITE.snowStations.map(s => P(D.srcName(s))))].join(', ');
+const TERRAIN = COUNTRY === 'FR' ? 'IGN' : 'Mapterhorn';
 const AVA_URL = SITE.ava.url;
 const RISK_NAME = lvl => [() => '', () => L('faible', 'low'), () => L('limité', 'moderate'), () => L('marqué', 'considerable'), () => L('fort', 'high'), () => L('très fort', 'very high')][lvl]?.() ?? ''; // European avalanche danger scale
+// Avalanche bulletin read directly from a national service's open feed (data/avalanche.json, scripts/update-avalanche.mjs)
+// when the village names its warning region (`ava.region`, outside France); Swiss sublevels shown as 2−, 2, 2+
+const AVA_FEED = {
+  slf: {
+    src: () => L('Bulletin d’avalanches SLF, {0}', 'SLF avalanche bulletin, {0}', P(SITE.ava)),
+    title: () => L('Bulletin d’avalanches de l’Institut WSL pour l’étude de la neige et des avalanches SLF, {0}, publié chaque jour à 17 h (et 8 h en hiver)', 'Avalanche bulletin of the WSL Institute for Snow and Avalanche Research SLF, {0}, issued daily at 5 pm (and 8 am in winter)', P(SITE.ava)),
+  },
+};
+function renderAvaFeed(box) {
+  const a = S.ava?.regions?.[SITE.ava.region], F = AVA_FEED[SITE.ava.provider];
+  if (!a || !F || (a.validTo && Date.parse(a.validTo) < Date.now() - 12 * HOUR)) { box.hidden = true; return; }
+  const sub = { minus: '−', plus: '+' }[a.sub] || '';
+  $('ava').className = 'ava' + ` l${a.level}`; $('ava-n').textContent = a.level + sub;
+  $('resort-t1').textContent = a.levelHigh && a.levelHigh !== a.level
+    ? L('Risque d’avalanche {0}/5 · {1} au-dessus de {2}', 'Avalanche danger {0}/5 · {1} above {2}', a.levelHigh, RISK_NAME(a.levelHigh), zm(a.bound))
+    : L('Risque d’avalanche {0}/5 · {1}', 'Avalanche danger {0}/5 · {1}', a.level + sub, RISK_NAME(a.level));
+  $('resort-t2').textContent = F.src();
+  box.href = SITE.ava.url; box.title = F.title();
+  box.hidden = false; fitHero();
+}
 function renderResort() {
   const R = S.resort, box = $('resort'); if (!box) return;
+  if (SITE.ava?.region) { renderAvaFeed(box); return; }
   if (!SITE.avaMassif || !R || !R.stations || !R.stations.length || Date.now() - Date.parse(R.fetched) > 2 * 24 * HOUR) { box.hidden = true; return; }
   const st = R.stations; const lvl = st.map(s => s.avalancheLevel).find(v => v);
   $('ava').className = 'ava' + (lvl ? ` l${lvl}` : ''); $('ava-n').textContent = lvl || '–';
@@ -526,7 +550,7 @@ function renderArchive() {
   if (c.station) {
     const st = c.station; const isC = st.id === SITE.nivo.id;
     $('arch-depth-sub').textContent = isC
-      ? (L('Relevés nivologiques Météo-France {0}, pendant la saison de ski.', 'Météo-France snow observations {0}, during the ski season.', P(SITE.nivo.at))) + (st.seasons.some(s => s.source === 'auto') ? (L(' Saison en cours : station {0} ({1}) en attendant les premiers relevés.', ' This season: {2} station ({1}) until the first observations.', P(SITE.auto.of), zm(SITE.auto.elev), SITE.auto.name)) : '')
+      ? (L('Relevés nivologiques {1} {0}, pendant la saison de ski.', '{1} snow observations {0}, during the ski season.', P(SITE.nivo.at), P(D.srcName(SITE.nivo)))) + (st.seasons.some(s => s.source === 'auto') ? (L(' Saison en cours : station {0} ({1}) en attendant les premiers relevés.', ' This season: {2} station ({1}) until the first observations.', P(SITE.auto.of), zm(SITE.auto.elev), SITE.auto.name)) : '')
       : (L('Maximum journalier de la hauteur de neige, station {0} ({1}).', 'Daily maximum snow depth, {2} station ({1}).', P(SITE.auto.of), zm(SITE.auto.elev), SITE.auto.name));
     C.legend('leg-arch-depth', c.station.seasons.slice().reverse().map((s, k) => ({ color: s.current ? COLORS.snow : ['#9887ef', '#00a888', '#e24d8b', '#d28e05'][c.station.seasons.length - 1 - k] || '#9887ef', label: s.label })));
     C.archiveDepth('chart-arch-depth', c.station.seasons);
@@ -547,15 +571,15 @@ function calText() {
   const c = S.cal; if (!c || !c.skill) return '';
   const w = c.winters.map(x => x.winter); const r = c.skill.rmseCm;
   return c.used
-    ? (L(' Chaque station est simulée sur sa propre pente, d’après le relief IGN. Les constantes du modèle (fonte, seuil pluie-neige, tassement…) ont été calées sur {0} hivers ({1} à {2}) de mesures Météo-France ; testé sur chaque hiver avec des constantes calées sur les autres, l’écart moyen passe de {3} à {4} cm.', ' Each station is simulated on its own slope, from the IGN terrain. The model constants (melt, rain–snow threshold, settling…) were calibrated on {0} winters ({1} to {2}) of Météo-France measurements; tested on each winter with constants fitted on the others, the mean error goes from {3} to {4} cm.', w.length, w[0], w[w.length - 1], fmt(r.live.default, 1), fmt(r.live.calibrated, 1)))
-    : (L(' Un calage des constantes sur {0} hivers de mesures Météo-France n’a pas fait mieux que les valeurs par défaut, qui sont conservées.', ' Calibrating the constants on {0} winters of Météo-France measurements did not beat the default values, which are kept.', w.length));
+    ? (L(' Chaque station est simulée sur sa propre pente, d’après le relief {5}. Les constantes du modèle (fonte, seuil pluie-neige, tassement…) ont été calées sur {0} hivers ({1} à {2}) de mesures {6} ; testé sur chaque hiver avec des constantes calées sur les autres, l’écart moyen passe de {3} à {4} cm.', ' Each station is simulated on its own slope, from the {5} terrain. The model constants (melt, rain–snow threshold, settling…) were calibrated on {0} winters ({1} to {2}) of {6} measurements; tested on each winter with constants fitted on the others, the mean error goes from {3} to {4} cm.', w.length, w[0], w[w.length - 1], fmt(r.live.default, 1), fmt(r.live.calibrated, 1), TERRAIN, OBS_SRC()))
+    : (L(' Un calage des constantes sur {0} hivers de mesures {1} n’a pas fait mieux que les valeurs par défaut, qui sont conservées.', ' Calibrating the constants on {0} winters of {1} measurements did not beat the default values, which are kept.', w.length, OBS_SRC()));
 }
 function renderMethods() {
   $('methods').innerHTML = [
     L('<p><b>Prévision.</b> Douze modèles (AROME HD, ICON-CH1/CH2, ICON-D2, ICON-2I, ICON-EU, ARPEGE, IFS, AIFS, UKMO, GFS…) sont lus en direct via Open-Meteo pour le front de neige {0}. Chacun est d’abord corrigé de son biais de température propre, heure par heure et échéance par échéance, puis pondéré selon son score local : 1/erreur² pour la température, ETS² pour les précipitations.</p>', '<p><b>Forecast.</b> Twelve models (AROME HD, ICON-CH1/CH2, ICON-D2, ICON-2I, ICON-EU, ARPEGE, IFS, AIFS, UKMO, GFS…) are read live through Open-Meteo for the snow front {0}. Each one first has its own temperature bias removed, hour by hour and lead time by lead time. Each is then weighted by its local score: 1/error² for temperature, ETS² for precipitation.</p>', P(SITE.of)),
     L('<p><b>Neige.</b> La part de neige dans les précipitations se déduit de la limite pluie-neige du modèle quand il la fournit, sinon de son isotherme 0 °C, sinon de la température humide. La hauteur de neige fraîche utilise une densité qui dépend de la température (Hedstrom &amp; Pomeroy, 1998). On ne suppose pas de gradient de précipitations avec l’altitude.</p>', '<p><b>Snow.</b> The snow share of precipitation comes from the model’s rain–snow line when it provides one, otherwise from its freezing level, otherwise from wet-bulb temperature. Fresh snow depth uses a temperature-dependent density (Hedstrom &amp; Pomeroy, 1998). No precipitation gradient with elevation is assumed.</p>'),
-    L('<p><b>Vérification.</b> Les prévisions passées (archives Open-Meteo, échéances J0 à J+7) sont comparées chaque semaine aux mesures Météo-France, de novembre à avril : neige fraîche relevée chaque matin {0} ({1}) pendant la saison de ski, température et précipitations horaires de la station automatique {2} ({3}, {4} km). Deux hivers seulement : les classements restent indicatifs.</p>', '<p><b>Verification.</b> Past forecasts (Open-Meteo archive, lead days 0 to 7) are compared every week with Météo-France measurements, November to April: fresh snow observed every morning {0} ({1}) during the ski season, and hourly temperature and precipitation from the automatic station at {5} ({3}, {4} km away). Only two winters so far: rankings are indicative.</p>', P(SITE.nivo.at), zm(SITE.nivo.elev), P(SITE.auto.of), zm(SITE.auto.elev), SITE.auto.km, SITE.auto.name),
-    L('<p><b>Neige au sol.</b> Un petit modèle de manteau neigeux tourne heure par heure depuis le 1<sup>er</sup> octobre, par tranches de 100 m d’altitude : chutes de neige, fonte par degrés-jours, tassement. Il est forcé par les analyses des modèles (ICON, AROME, IFS) pour le passé, puis par le consensus ci-dessus pour les 15 prochains jours. Un facteur de précipitations et un décalage de température sont ajustés pour reproduire les hauteurs de neige mesurées chaque matin par Météo-France autour {0} ({1}), puis le manteau est recalé sur les dernières mesures.{2} Chaque tranche est aussi calculée pour des pentes de 15°, 30° et 45° orientées dans les huit directions : la fonte y est modulée par l’ensoleillement théorique de la pente ce jour-là (un adret à 30° reçoit près de deux fois l’énergie d’un terrain plat en décembre, un ubac cinq fois moins). La carte attribue à chaque pixel la hauteur correspondant à son altitude, sa pente et son orientation, tirées du relief IGN. Les ombres portées par les crêtes voisines ne sont pas prises en compte ; les chiffres affichés par altitude sont ceux d’un terrain plat, comme aux stations.</p>', '<p><b>Snow on the ground.</b> A small snowpack model runs hourly from 1 October in 100 m elevation bands: snowfall, degree-day melt, settling. It is driven by the models’ analyses (ICON, AROME, IFS) for the past and by the consensus above for the next 15 days. A precipitation factor and a temperature offset are fitted to reproduce the snow depths measured every morning by Météo-France around {3} ({1}); the snowpack is then re-anchored on the latest measurements.{2} Each band is also computed for slopes of 15°, 30° and 45° facing the eight directions: melt is scaled by the slope’s clear-sky sunshine that day (a 30° south-facing slope gets almost twice the energy of flat ground in December, a north-facing one five times less). The map gives each pixel the depth for its elevation, slope and aspect, taken from the IGN terrain. Shadows cast by neighbouring ridges are not included; the figures quoted by elevation are for flat ground, like the stations.</p>', P(SITE.of), SITE.snowStations.map(x => x.name).join(', '), calText(), SITE.name),
+    L('<p><b>Vérification.</b> Les prévisions passées (archives Open-Meteo, échéances J0 à J+7) sont comparées chaque semaine aux mesures {6}, de novembre à avril : neige fraîche relevée chaque matin {0} ({1}) pendant la saison de ski, température et précipitations horaires de la station automatique {2} ({3}, {4} km). Deux hivers seulement : les classements restent indicatifs.</p>', '<p><b>Verification.</b> Past forecasts (Open-Meteo archive, lead days 0 to 7) are compared every week with {6} measurements, November to April: fresh snow observed every morning {0} ({1}) during the ski season, and hourly temperature and precipitation from the automatic station at {5} ({3}, {4} km away). Only two winters so far: rankings are indicative.</p>', P(SITE.nivo.at), zm(SITE.nivo.elev), P(SITE.auto.of), zm(SITE.auto.elev), SITE.auto.km, SITE.auto.name, OBS_SRC()),
+    L('<p><b>Neige au sol.</b> Un petit modèle de manteau neigeux tourne heure par heure depuis le 1<sup>er</sup> octobre, par tranches de 100 m d’altitude : chutes de neige, fonte par degrés-jours, tassement. Il est forcé par les analyses des modèles (ICON, AROME, IFS) pour le passé, puis par le consensus ci-dessus pour les 15 prochains jours. Un facteur de précipitations et un décalage de température sont ajustés pour reproduire les hauteurs de neige mesurées chaque matin par {4} autour {0} ({1}), puis le manteau est recalé sur les dernières mesures.{2} Chaque tranche est aussi calculée pour des pentes de 15°, 30° et 45° orientées dans les huit directions : la fonte y est modulée par l’ensoleillement théorique de la pente ce jour-là (un adret à 30° reçoit près de deux fois l’énergie d’un terrain plat en décembre, un ubac cinq fois moins). La carte attribue à chaque pixel la hauteur correspondant à son altitude, sa pente et son orientation, tirées du relief {5}. Les ombres portées par les crêtes voisines ne sont pas prises en compte ; les chiffres affichés par altitude sont ceux d’un terrain plat, comme aux stations.</p>', '<p><b>Snow on the ground.</b> A small snowpack model runs hourly from 1 October in 100 m elevation bands: snowfall, degree-day melt, settling. It is driven by the models’ analyses (ICON, AROME, IFS) for the past and by the consensus above for the next 15 days. A precipitation factor and a temperature offset are fitted to reproduce the snow depths measured every morning by {4} around {3} ({1}); the snowpack is then re-anchored on the latest measurements.{2} Each band is also computed for slopes of 15°, 30° and 45° facing the eight directions: melt is scaled by the slope’s clear-sky sunshine that day (a 30° south-facing slope gets almost twice the energy of flat ground in December, a north-facing one five times less). The map gives each pixel the depth for its elevation, slope and aspect, taken from the {5} terrain. Shadows cast by neighbouring ridges are not included; the figures quoted by elevation are for flat ground, like the stations.</p>', P(SITE.of), SITE.snowStations.map(x => x.name).join(', '), calText(), SITE.name, OBS_SRC(), TERRAIN),
     L('<p><b>Carte.</b> Le relief est le RGE ALTI de l’IGN, décodé dans le navigateur. Les couleurs de neige suivent l’altitude, à partir des mêmes calculs. Les bâtiments et remontées viennent de la BD TOPO, les pistes d’OpenStreetMap ; l’image satellite est la dernière scène Sentinel-2 assez dégagée.</p>', '<p><b>Map.</b> The terrain is IGN’s RGE ALTI, decoded in the browser. Snow colours follow elevation, from the same calculations. Buildings and lifts come from BD TOPO, pistes from OpenStreetMap; the satellite image is the latest reasonably clear Sentinel-2 scene.</p>'),
     L('<p><b>Bulletin.</b> Le texte en haut de page est généré à partir des seules prévisions de cette page ; quand un modèle de langage est configuré, il le reformule toutes les heures sans en changer les chiffres (texte de moins de trois heures, sinon la version automatique).</p>', '<p><b>Bulletin.</b> The text at the top of the page is generated from this page’s forecasts only; when a language model is configured it rephrases it every hour without changing the numbers (text less than three hours old, otherwise the automatic version).</p>'),
   ].join('\n');
@@ -664,7 +688,7 @@ function syncMap() {
   let note = '';
   if (depth && S.pack) {
     const f = S.pack.fit; const n = new Set(f.stations.map(s => s.station)).size;
-    note = (n > 1 ? L('Modèle calé sur {0} stations Météo-France', 'Model anchored on {0} Météo-France stations', n) : L('Modèle calé sur 1 station Météo-France', 'Model anchored on 1 Météo-France station'))
+    note = (n > 1 ? L('Modèle calé sur {0} stations {1}', 'Model anchored on {0} {1} stations', n, OBS_SRC()) : L('Modèle calé sur 1 station {0}', 'Model anchored on 1 {0} station', OBS_SRC()))
       + (f.rmse !== null ? L(' · écart ±{0} cm', ' · error ±{0} cm', fmt(f.rmse, 0)) : '');
   }
   leg.innerHTML = (depth ? `<div class="legend" style="margin:6px 8px 0"><span class="k"><span class="sq" style="background:${BARE_COLOR}"></span>${L('Sans neige', 'No snow')}</span><span class="k"><span class="sw" style="background:#bfefff"></span>${L('Limite de l’enneigement', 'Edge of the snow')}</span></div>` : '')
@@ -763,6 +787,7 @@ async function main() {
   renderCams(); renderMethods();
   D.fetchBaked('bulletin.json').then(b => { S.ai = b; renderBulletin(); });
   D.fetchBaked('resort.json').then(r => { S.resort = r; renderResort(); });
+  if (SITE.ava?.region) D.fetchBaked('avalanche.json').then(a => { S.ava = a; renderResort(); });
   const [verif, climate, cal] = await Promise.all([D.fetchBaked('verification.json'), D.fetchBaked('climate.json'), D.fetchBaked('snowcal.json')]);
   // snowpack constants fitted over past winters (scripts/calibrate-snowpack.mjs), used only if they beat the defaults
   S.cal = cal; if (cal && cal.used && cal.params) SP.setParams(cal.params); renderMethods();
@@ -808,6 +833,7 @@ async function refresh() {
     const [fc, obs, obsC, ai] = await Promise.all([D.fetchModels(), D.fetchObs(SITE.auto, 168).catch(() => S.obs), D.fetchObs(SITE.nivo, 8).catch(() => S.obsC), D.fetchBaked('bulletin.json')]);
     S.now = now; S.obs = obs; S.obsC = obsC; if (ai) S.ai = ai;
     D.fetchBaked('resort.json').then(r => { if (r) { S.resort = r; renderResort(); } });
+    if (SITE.ava?.region) D.fetchBaked('avalanche.json').then(a => { if (a) { S.ava = a; renderResort(); } });
     S.fc = D.applyCalibration(fc, S.calib, S.now);
     computeConsensus(); computeBands();
     const [h, s] = await Promise.allSettled([histP, snowP]);

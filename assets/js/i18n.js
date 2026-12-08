@@ -1,6 +1,7 @@
 // Strings in French (default) and English. Keys are used through t('key') and data-i18n attributes.
 // {site} {at} {base} {top} {topName} are replaced with the selected resort's values (config.js SITE).
 import { SITE } from './config.js';
+import { srcName } from './obs.js';
 import { PAGE_LANG, goLang } from './site.js';
 const STR = {
   fr: {
@@ -9,7 +10,7 @@ const STR = {
     'now.title': '{site}, maintenant',
     'now.observed': 'Observé', 'now.forecast': 'Prévu',
     'now.temp': 'Température', 'now.snowDepth': 'Neige au sol', 'now.snowline': 'Limite pluie-neige', 'now.fzl': 'Isotherme 0 °C', 'now.wind': 'Vent', 'now.next': 'Prochaine neige',
-    'now.station': 'Relevés Météo-France {nivoOf}, {nivoZ}',
+    'now.station': 'Relevés {obs} {nivoOf}, {nivoZ}',
     'now.updated': 'mesure de', 'now.none7d': 'rien de significatif sur 7 jours',
     'map.layers': 'Couches', 'map.relief': 'Relief LiDAR', 'map.snowNow': 'Neige au sol', 'map.snowFc': 'Neige fraîche prévue', 'map.snowline': 'Limite pluie-neige',
     'map.buildings': 'Bâtiments', 'map.lifts': 'Remontées', 'map.pistes': 'Pistes', 'map.3d': '3D', 'map.2d': '2D', 'map.orbit': 'Survol',
@@ -20,13 +21,13 @@ const STR = {
     'alt.title': 'Neige fraîche par altitude', 'alt.lead': 'Cumul attendu selon l’altitude, à partir de la limite pluie-neige de chaque modèle et d’une densité de neige qui dépend de la température.',
     'd15.title': 'Les 15 prochains jours', 'd15.lead': '51 scénarios ECMWF : la dispersion dit à quel point la prévision est fiable.',
     'd15.temp': 'Température à {base} — 51 membres', 'd15.daily': 'Neige fraîche par jour à {base}', 'd15.cum': 'Cumul de neige fraîche à {base}', 'd15.prob': 'Probabilités sur 7 jours',
-    'models.title': 'Quel modèle croire, et quand ?', 'models.lead': 'Chaque modèle confronté aux mesures Météo-France depuis l’hiver 2024-25, échéance par échéance : les relevés de neige fraîche {nivoOf} ({nivoZ}) pour la neige, la station automatique {autoOf} ({autoZ}, à {autoKm} km) pour la température et les précipitations, que la station {nivoOf} ne mesure pas heure par heure.',
+    'models.title': 'Quel modèle croire, et quand ?', 'models.lead': 'Chaque modèle confronté aux mesures {obsAll} depuis l’hiver 2024-25, échéance par échéance : les relevés de neige fraîche {nivoOf} ({nivoZ}) pour la neige, la station automatique {autoOf} ({autoZ}, à {autoKm} km) pour la température et les précipitations, que la station {nivoOf} ne mesure pas heure par heure.',
     'models.compare': 'Comparateur', 'models.verif': 'Score local par échéance',
     'models.var.temp': 'Température', 'models.var.precip': 'Précipitations', 'models.var.snow': 'Neige fraîche', 'models.var.snowline': 'Limite pluie-neige',
     'season.title': 'Semaines et saison', 'season.lead': 'Au-delà de 15 jours, on ne prévoit plus le temps mais des écarts à la normale.',
     'season.weekly': 'Semaines 1 à 6 — écart à la normale (ECMWF EC46)', 'season.monthly': 'Mois à venir — écart à la normale (ECMWF SEAS5)',
     'cams.title': 'Webcams', 'cams.lead': 'La dernière image de chaque caméra, mise à jour toutes les 10 minutes ; « Direct » ouvre le flux en direct (Skaping).',
-    'archive.title': 'Archives et réanalyse', 'archive.lead': 'La saison en cours replacée dans 75 hivers de réanalyse ERA5-Land et dans les mesures Météo-France.',
+    'archive.title': 'Archives et réanalyse', 'archive.lead': 'La saison en cours replacée dans 75 hivers de réanalyse ERA5-Land et dans les mesures {obsAll}.',
     'archive.cum': 'Cumul de neige depuis le 1ᵉʳ novembre à {base}', 'archive.depth': 'Hauteur de neige mesurée {nivoAt} ({nivoZ})', 'archive.stripes': 'Hivers à {base}, 1950 → aujourd’hui', 'archive.totals': 'Neige tombée par hiver (nov.–avr.)',
     'unit.cm': 'cm', 'unit.mm': 'mm', 'unit.m': 'm', 'unit.kmh': 'km/h',
     'leg.consensus': 'Consensus pondéré', 'leg.range': 'Écart entre modèles', 'leg.snow': 'Neige', 'leg.rain': 'Pluie', 'leg.mixed': 'Pluie et neige', 'leg.members': 'Membres', 'leg.median': 'Médiane', 'leg.p1090': '10 – 90 %', 'leg.p2575': '25 – 75 %',
@@ -41,7 +42,7 @@ const STR = {
     'now.title': '{site}, right now',
     'now.observed': 'Observed', 'now.forecast': 'Forecast',
     'now.temp': 'Temperature', 'now.snowDepth': 'Snow on the ground', 'now.snowline': 'Rain–snow line', 'now.fzl': 'Freezing level', 'now.wind': 'Wind', 'now.next': 'Next snowfall',
-    'now.station': 'Météo-France observations {nivoAt}, {nivoZ}',
+    'now.station': '{obs} observations {nivoAt}, {nivoZ}',
     'now.updated': 'measured', 'now.none7d': 'nothing significant within 7 days',
     'map.layers': 'Layers', 'map.relief': 'LiDAR relief', 'map.snowNow': 'Snow on the ground', 'map.snowFc': 'Forecast fresh snow', 'map.snowline': 'Rain–snow line',
     'map.buildings': 'Buildings', 'map.lifts': 'Lifts', 'map.pistes': 'Pistes', 'map.3d': '3D', 'map.2d': '2D', 'map.orbit': 'Fly around',
@@ -52,13 +53,13 @@ const STR = {
     'alt.title': 'Fresh snow by elevation', 'alt.lead': 'Expected totals by elevation, from each model’s rain–snow line and a temperature-dependent snow density.',
     'd15.title': 'The next 15 days', 'd15.lead': '51 ECMWF scenarios: the spread tells you how much to trust the forecast.',
     'd15.temp': 'Temperature at {base} — 51 members', 'd15.daily': 'Daily fresh snow at {base}', 'd15.cum': 'Accumulated fresh snow at {base}', 'd15.prob': 'Chances over 7 days',
-    'models.title': 'Which model to trust, and when?', 'models.lead': 'Every model checked against Météo-France measurements since winter 2024-25, lead time by lead time: fresh-snow observations {nivoAt} ({nivoZ}) for snow, and the automatic station at {auto} ({autoZ}, {autoKm} km away) for temperature and precipitation, which the {site} station does not measure hourly.',
+    'models.title': 'Which model to trust, and when?', 'models.lead': 'Every model checked against {obsAll} measurements since winter 2024-25, lead time by lead time: fresh-snow observations {nivoAt} ({nivoZ}) for snow, and the automatic station at {auto} ({autoZ}, {autoKm} km away) for temperature and precipitation, which the {site} station does not measure hourly.',
     'models.compare': 'Comparison', 'models.verif': 'Local score by lead time',
     'models.var.temp': 'Temperature', 'models.var.precip': 'Precipitation', 'models.var.snow': 'Fresh snow', 'models.var.snowline': 'Rain–snow line',
     'season.title': 'Weeks and season', 'season.lead': 'Beyond 15 days we no longer forecast the weather, only departures from normal.',
     'season.weekly': 'Weeks 1 to 6 — departure from normal (ECMWF EC46)', 'season.monthly': 'Coming months — departure from normal (ECMWF SEAS5)',
     'cams.title': 'Webcams', 'cams.lead': 'The latest image from each camera, refreshed every 10 minutes; “Live” opens the live stream (Skaping).',
-    'archive.title': 'Archive and reanalysis', 'archive.lead': 'This season set against 75 winters of ERA5-Land reanalysis and Météo-France measurements.',
+    'archive.title': 'Archive and reanalysis', 'archive.lead': 'This season set against 75 winters of ERA5-Land reanalysis and {obsAll} measurements.',
     'archive.cum': 'Snowfall since 1 November at {base}', 'archive.depth': 'Measured snow depth {nivoAt} ({nivoZ})', 'archive.stripes': 'Winters at {base}, 1950 → today', 'archive.totals': 'Snowfall per winter (Nov–Apr)',
     'unit.cm': 'cm', 'unit.mm': 'mm', 'unit.m': 'm', 'unit.kmh': 'km/h',
     'leg.consensus': 'Weighted consensus', 'leg.range': 'Model spread', 'leg.snow': 'Snow', 'leg.rain': 'Rain', 'leg.mixed': 'Rain and snow', 'leg.members': 'Members', 'leg.median': 'Median', 'leg.p1090': '10 – 90 %', 'leg.p2575': '25 – 75 %',
@@ -93,7 +94,8 @@ export function setLang(l) {
 }
 // Elevation as text: '1 550 m' / '1,550 m'
 export const zm = z => `${fmt(z, 0)} m`;
-const fill = s => s.replace(/\{(site|at|base|top|topName|region|nivoAt|nivoOf|nivoZ|auto|autoOf|autoZ|autoKm)\}/g, (_, k) => ({
+const fill = s => s.replace(/\{(obs|obsAll|site|at|base|top|topName|region|nivoAt|nivoOf|nivoZ|auto|autoOf|autoZ|autoKm)\}/g, (_, k) => ({
+  obs: P(srcName(SITE.nivo)), obsAll: [...new Set(SITE.snowStations.map(s => P(srcName(s))))].join(', '),
   site: SITE.name, at: P(SITE.at), base: zm(SITE.base.z), top: zm(SITE.top.z), topName: SITE.top.name, region: P(SITE.region),
   nivoAt: P(SITE.nivo.at), nivoOf: SITE.nivo.of.fr, nivoZ: zm(SITE.nivo.elev), auto: SITE.auto.name, autoOf: SITE.auto.of.fr, autoZ: zm(SITE.auto.elev), autoKm: SITE.auto.km,
 })[k]);

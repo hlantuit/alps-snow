@@ -1,0 +1,41 @@
+// Avalanche danger per warning region, from the national services' open CAAML bulletins, into data/avalanche.json:
+// { fetched, regions: { '<regionID>': { level, sub, levelHigh, bound, validFrom, validTo, provider } } }.
+// The villages name their region in `ava: { region, provider }` (assets/js/areas/*.js). France has no open CAAML
+// feed here: its pages keep the Météo-France level relayed by the resort's Lumiplan report (resort.json).
+// Providers: slf (Switzerland, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0).
+// Run from the domain folder (<domain>/), hourly in update-data.yml.
+import { getJSON, log, writeJSON } from './common.mjs';
+import { DOMAIN_INFO } from '../assets/js/config.js';
+import { AREA_IDS } from '../assets/js/areas/index.js';
+
+const LEVEL = { low: 1, moderate: 2, considerable: 3, high: 4, very_high: 5 };
+// one CAAML bulletin -> the region entries it covers
+function fromCaaml(b, provider) {
+  const r = (b.dangerRatings || []).map(d => ({ level: LEVEL[d.mainValue] || null, sub: d.customData?.CH?.subdivision || null,
+    bound: d.elevation?.lowerBound ?? d.elevation?.upperBound ?? null, above: d.elevation?.lowerBound !== undefined, period: d.validTimePeriod }))
+    .filter(d => d.level && (!d.period || d.period === 'all_day' || d.period === 'earlier'));
+  if (!r.length) return [];
+  const high = r.find(d => d.bound !== null && d.above), low = r.find(d => d.bound !== null && !d.above);
+  const level = high && low ? low.level : Math.max(...r.map(d => d.level));
+  const e = { level, sub: (r.find(d => d.level === level) || {}).sub, levelHigh: high && low ? high.level : null, bound: high && low ? +high.bound || null : null,
+    validFrom: b.validTime?.startTime || null, validTo: b.validTime?.endTime || null, provider };
+  return (b.regions || []).map(x => [x.regionID, e]);
+}
+const PROVIDERS = {
+  slf: async () => (await getJSON('https://aws.slf.ch/api/bulletin/caaml/en/json')).bulletins.flatMap(b => fromCaaml(b, 'slf')),
+};
+
+// the regions this domain's villages need
+const mod = await import(`../assets/js/areas/${DOMAIN_INFO.id}.js`);
+if (!AREA_IDS.includes(DOMAIN_INFO.id)) throw new Error(`unknown domain ${DOMAIN_INFO.id}`);
+const want = Object.values(mod.RESORTS).map(r => r.ava).filter(a => a?.region && PROVIDERS[a.provider]);
+if (!want.length) { log('no avalanche region with an open bulletin here'); process.exit(0); }
+const regions = {};
+for (const p of new Set(want.map(a => a.provider))) {
+  const all = Object.fromEntries(await PROVIDERS[p]());
+  for (const a of want.filter(a => a.provider === p)) {
+    if (all[a.region]) { regions[a.region] = all[a.region]; log(a.region, JSON.stringify(all[a.region])); } else log('::warning::', p, 'has no bulletin for', a.region);
+  }
+}
+if (!Object.keys(regions).length) { log('::warning:: no region found: data/avalanche.json kept'); process.exit(0); }
+writeJSON('data/avalanche.json', { fetched: new Date().toISOString(), regions });

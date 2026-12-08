@@ -30,6 +30,7 @@ await page.route('**/*', async route => {
   if (url.includes('skaping.s3') || url.includes('quanteec') || url.includes('trinum.com')) return route.fulfill({ status: 200, contentType: 'image/jpeg', body: fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), url.includes('quanteec') ? 'cam-live.jpg' : 'cam-pano.jpg')) });
   if (url.includes('data.geopf.fr/wmts') || url.includes('gibs.earthdata')) return route.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, body: F.transparentPng });
   if (url.includes('www.skaping.com/')) return route.fulfill({ status: 200, contentType: 'text/html', body: '<body style="margin:0;background:#123"><p style="color:#fff">skaping live fixture</p></body>' });
+  if (url.includes('gc.zgo.at') || url.includes('goatcounter.com')) return route.fulfill({ status: 200, contentType: 'text/javascript', body: '' }); // visit counter: not part of the test
   misses.add(url.slice(0, 120)); return route.fulfill({ status: 404, body: '' });
 });
 // pages are built by scripts/build-pages.mjs: /<area>/ (FR), /<lang>/<area>/ (env PAGE_LANG=en|de|it|nl, or LANG_EN=1)

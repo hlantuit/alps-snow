@@ -1,7 +1,9 @@
 // Data access and processing. All network calls go to free, open, CORS-enabled services.
 import { SITE, MODELS, API, LAPSE } from './config.js';
 import * as OBS from './obs.js';
+export const srcName = OBS.srcName;
 import { dataUrl } from './site.js';
+OBS.setBaked(`${dataUrl()}obs.json`); // stations the page cannot read live (scripts/update-obs.mjs)
 
 const HOUR = 3600e3;
 

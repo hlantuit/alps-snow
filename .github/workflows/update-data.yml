@@ -90,7 +90,13 @@ jobs:
       - name: Resort report and avalanche danger
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' bulletin ') || contains(format(' {0} ', steps.plan.outputs.what), ' resort ')
         continue-on-error: true
-        run: for d in $DOMAINS; do (cd $d && node ../scripts/update-resort.mjs) || echo "::warning::resort failed for $d"; done
+        # + avalanche bulletins from open national feeds (data/avalanche.json) and the observations of stations the
+        # page cannot read live (data/obs.json); both exit at once in domains without such sources (France)
+        run: |
+          for d in $DOMAINS; do (cd $d
+            node ../scripts/update-resort.mjs || echo "::warning::resort failed for $d"
+            node ../scripts/update-avalanche.mjs || echo "::warning::avalanche failed for $d"
+            node ../scripts/update-obs.mjs || echo "::warning::obs failed for $d"); done
 
       - name: AI-written bulletin (OpenAI-compatible API, configured by secrets; skipped when none)
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' bulletin ')

@@ -30,6 +30,7 @@ if (!live) await page.route('**/*', async route => {
   if (url.startsWith('http://localhost:8766')) return route.continue();
   if (url.includes('data.geopf.fr/wms-r')) return route.fulfill({ status: 200, contentType: 'image/geotiff', headers: { 'access-control-allow-origin': '*' }, body: F.geotiff(url) });
   if (url.includes('data.geopf.fr/wmts')) return route.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, body: F.transparentPng });
+  if (url.includes('gc.zgo.at') || url.includes('goatcounter.com')) return route.fulfill({ status: 200, contentType: 'text/javascript', body: '' }); // visit counter: not part of the test
   misses.add(url.slice(0, 120)); return route.fulfill({ status: 404, body: '' });
 });
 const run = JSON.parse(fs.readFileSync(path.join(dataDir, 'runs.json'))).runs.filter(r => !r.liaison).sort((a, b) => b.len - a.len)[0];

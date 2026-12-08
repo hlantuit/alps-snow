@@ -42,6 +42,14 @@ export const SITE = {
   map: { ...R.map, bounds: D.COMMON.bounds },
 };
 export const MF_RESOURCES = D.MF;
+// every station the domain uses (villages' and domain's stations, snow stations), once each: update-obs bakes the
+// ones whose source the browser cannot read live
+export const DOMAIN_STATIONS = (() => {
+  const all = [D.COMMON.nivo, D.COMMON.auto, ...(D.COMMON.stations || []), ...(D.COMMON.snowStations || []),
+    ...Object.values(D.RESORTS).flatMap(r => [r.nivo, r.auto, ...(r.stations || [])])].filter(Boolean);
+  const seen = new Map(); for (const s of all) { const k = `${s.src || 'mf'}:${s.id}`; if (!seen.has(k)) seen.set(k, s); }
+  return [...seen.values()];
+})();
 export const CAMS = D.cams(R.id);
 // Hourly lapse rate used to move model temperatures between elevations (K per m)
 export const LAPSE = -0.0065;
