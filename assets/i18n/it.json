@@ -1945,5 +1945,16 @@
  "Cliquez sur un en-tête pour trier.": "Clicca su un’intestazione per ordinare.",
  "Prix : forfait adulte 1 jour plein tarif, haute saison, lu sur le site de chaque station ou de son exploitant (lien « tarifs »), à la date indiquée. Les prix en ligne varient parfois selon la date et la réservation à l’avance. Taille : longueur des pistes cartographiées dans OpenStreetMap (liaisons exclues) et dénivelé entre le haut de la piste la plus haute et le bas de la plus basse, mesurés sur le relief LiDAR de l’IGN, pour les secteurs couverts par le forfait. Pour les domaines transfrontaliers seul le côté français est mesuré.": "Prezzo: skipass giornaliero adulti a tariffa piena, alta stagione, letto sul sito della stazione o del gestore degli impianti (link «tariffe»), alla data indicata. I prezzi online variano talvolta secondo la data e la prenotazione anticipata. Dimensione: lunghezza delle piste mappate in OpenStreetMap (collegamenti esclusi) e dislivello tra la cima della pista più alta e il fondo della più bassa, misurati sul rilievo LiDAR dell’IGN, per i settori coperti dallo skipass. Per i comprensori transfrontalieri si misura solo il lato francese.",
  "Ligne pointillée : 1 € par kilomètre de piste.": "Linea tratteggiata: 1 € per chilometro di pista.",
- "Prix arrondis à l’euro près.": "Prezzi arrotondati all’euro."
+ "Prix arrondis à l’euro près.": "Prezzi arrotondati all’euro.",
+ "Analyses : ce que disent les données des stations": "Analisi: cosa dicono i dati delle stazioni",
+ "Prix du forfait au-dessus ou au-dessous de la tendance selon la taille": "Prezzo dello skipass sopra o sotto la tendenza per grandezza",
+ "1 semaine": "1 settimana",
+ "2 semaines": "2 settimane",
+ "Heures pour parcourir chaque piste une fois": "Ore per percorrere ogni pista una volta",
+ "Analyses": "Analisi",
+ "Toutes les analyses": "Tutte le analisi",
+ "chiffres recalculés à chaque mise à jour des données": "cifre ricalcolate a ogni aggiornamento dei dati",
+ "Autres analyses": "Altre analisi",
+ "Analyses — ce que disent les données des stations": "Analisi — cosa dicono i dati delle stazioni",
+ "Des articles appuyés sur les données ouvertes du site : prix des forfaits, pistes, neige, climat. Les chiffres et les figures sont recalculés à chaque mise à jour.": "Articoli basati sui dati aperti del sito: prezzi degli skipass, piste, neve, clima. Cifre e grafici vengono ricalcolati a ogni aggiornamento."
 }

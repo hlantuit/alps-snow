@@ -1,0 +1,31 @@
+/* The blog /analyses/: index and articles, baked by scripts/analyses.mjs (same dark look and header as /forfaits/) */
+.post { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+.post h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+.post h2 { font-size: 21px; margin: 38px 0 10px; }
+.post h3 { font-size: 17px; margin: 26px 0 8px; }
+.post p, .post li { color: var(--ink-2); font-size: 16.5px; line-height: 1.65; }
+.post strong { color: var(--ink); }
+.post .lede { font-size: 18.5px; color: var(--ink); }
+.post .meta, .post .crumb { font-size: 13px; color: var(--ink-3); margin: 0 0 14px; }
+.post blockquote { margin: 18px 0; padding: 4px 16px; border-left: 3px solid var(--accent); background: rgba(13, 21, 36, 0.6); border-radius: 0 10px 10px 0; }
+.post figure { margin: 22px 0; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: rgba(13, 21, 36, 0.6); }
+.post figcaption { color: var(--ink-3); font-size: 13px; line-height: 1.5; margin-top: 8px; }
+.post .blog, .top .blog { font-weight: 700; color: var(--ink-2); text-decoration: none; }
+.bars { width: 100%; height: auto; display: block; font-family: var(--font); }
+.bars .g { stroke: rgba(148, 180, 255, 0.12); }
+.bars .z { stroke: rgba(148, 180, 255, 0.5); }
+.bars .w { stroke: #ffd27f; stroke-dasharray: 4 4; }
+.bars .wt { fill: #ffd27f; font-size: 12px; font-weight: 700; }
+.bars .t { fill: var(--ink-3); font-size: 12px; }
+.bars .l { fill: var(--ink); font-size: 12.5px; font-weight: 600; }
+.bars .v { fill: var(--ink-3); font-size: 11.5px; }
+.bars .lo, .bars .h { fill: var(--accent); }
+.bars .hi { fill: #ff9f7f; }
+.cards { list-style: none; padding: 0; margin: 24px 0; display: grid; gap: 14px; }
+.cards a { display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px; background: rgba(13, 21, 36, 0.6); text-decoration: none; }
+.cards a:hover { border-color: var(--accent); }
+.cards time { display: block; font-size: 12px; color: var(--ink-3); }
+.cards b { display: block; font-size: 19px; color: var(--ink); margin: 4px 0 6px; }
+.cards span { color: var(--ink-2); font-size: 15px; line-height: 1.5; }
+.posts { padding-left: 18px; }
+@media (max-width: 640px) { .post h1 { font-size: 24px; } .post p, .post li { font-size: 16px; } }

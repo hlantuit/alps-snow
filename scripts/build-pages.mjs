@@ -297,7 +297,7 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Neige, météo et pistes des Alpes', 'Snow, weather and ski runs of the Alps'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
     </section>
-    <section class="list"><h2>${esc(L('Les stations', 'The resorts'))}</h2>${fs.existsSync('assets/data/pass-prices.json') ? `<p class="vfm"><a href="${R}${p}forfaits/">${esc(L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas'))} →</a></p>` : ''}<ul>${list}</ul></section>
+    <section class="list"><h2>${esc(L('Les stations', 'The resorts'))}</h2>${fs.existsSync('assets/data/pass-prices.json') ? `<p class="vfm"><a href="${R}${p}forfaits/">${esc(L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas'))} →</a></p>` : ''}${fs.existsSync('content/analyses') ? `<p class="vfm"><a href="${R}${p}analyses/">${esc(L('Analyses : ce que disent les données des stations', 'Analyses: what the resort data say'))} →</a></p>` : ''}<ul>${list}</ul></section>
   </main>
   <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
   <script src="${R}vendor/maplibre-gl.js?v=${V}"></script>
@@ -439,6 +439,8 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
   pages.push({ p, lang, landing: 'forfaits/' });
 }
 if (fs.existsSync('assets/data/pass-prices.json')) for (const lang of LANGS) passes(lang);
+// the blog /analyses/ (scripts/analyses.mjs, posts in content/analyses/)
+await import('./analyses.mjs').then(m => m.buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, pages, pagePath }));
 
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

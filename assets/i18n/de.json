@@ -1945,5 +1945,16 @@
  "Cliquez sur un en-tête pour trier.": "Zum Sortieren auf eine Spaltenüberschrift klicken.",
  "Prix : forfait adulte 1 jour plein tarif, haute saison, lu sur le site de chaque station ou de son exploitant (lien « tarifs »), à la date indiquée. Les prix en ligne varient parfois selon la date et la réservation à l’avance. Taille : longueur des pistes cartographiées dans OpenStreetMap (liaisons exclues) et dénivelé entre le haut de la piste la plus haute et le bas de la plus basse, mesurés sur le relief LiDAR de l’IGN, pour les secteurs couverts par le forfait. Pour les domaines transfrontaliers seul le côté français est mesuré.": "Preis: Tagespass für Erwachsene zum vollen Tarif, Hochsaison, auf der eigenen Website des Skigebiets oder des Bergbahnbetreibers abgelesen (Link «Preise»), am angegebenen Datum. Online-Preise schwanken teils je nach Datum und Vorausbuchung. Grösse: Länge der in OpenStreetMap kartierten Pisten (ohne Verbindungswege) und Höhendifferenz vom Start der höchsten bis zum Ende der tiefsten Piste, gemessen auf dem LiDAR-Gelände der IGN, für die Sektoren, die der Pass abdeckt. Bei grenzüberschreitenden Gebieten wird nur die französische Seite gemessen.",
  "Ligne pointillée : 1 € par kilomètre de piste.": "Gestrichelte Linie: 1 € pro Pistenkilometer.",
- "Prix arrondis à l’euro près.": "Preise auf ganze Euro gerundet."
+ "Prix arrondis à l’euro près.": "Preise auf ganze Euro gerundet.",
+ "Analyses : ce que disent les données des stations": "Analysen: was die Daten der Skigebiete zeigen",
+ "Prix du forfait au-dessus ou au-dessous de la tendance selon la taille": "Passpreis über oder unter dem Grössentrend",
+ "1 semaine": "1 Woche",
+ "2 semaines": "2 Wochen",
+ "Heures pour parcourir chaque piste une fois": "Stunden, um jede Piste einmal zu fahren",
+ "Analyses": "Analysen",
+ "Toutes les analyses": "Alle Analysen",
+ "chiffres recalculés à chaque mise à jour des données": "Zahlen bei jeder Datenaktualisierung neu berechnet",
+ "Autres analyses": "Weitere Analysen",
+ "Analyses — ce que disent les données des stations": "Analysen — was die Daten der Skigebiete zeigen",
+ "Des articles appuyés sur les données ouvertes du site : prix des forfaits, pistes, neige, climat. Les chiffres et les figures sont recalculés à chaque mise à jour.": "Artikel auf Grundlage der offenen Daten dieser Website: Skipasspreise, Pisten, Schnee, Klima. Zahlen und Grafiken werden bei jeder Aktualisierung neu berechnet."
 }
