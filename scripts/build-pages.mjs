@@ -297,7 +297,7 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Neige, météo et pistes des Alpes', 'Snow, weather and ski runs of the Alps'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
     </section>
-    <section class="list"><h2>${esc(L('Les stations', 'The resorts'))}</h2><ul>${list}</ul></section>
+    <section class="list"><h2>${esc(L('Les stations', 'The resorts'))}</h2>${fs.existsSync('assets/data/pass-prices.json') ? `<p class="vfm"><a href="${R}${p}forfaits/">${esc(L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas'))} →</a></p>` : ''}<ul>${list}</ul></section>
   </main>
   <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
   <script src="${R}vendor/maplibre-gl.js?v=${V}"></script>
@@ -309,6 +309,131 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
   fs.writeFileSync(path.join(p || '.', 'index.html'), stats(html));
   pages.push({ p, lang, landing: '' });
 }
+
+// Value for money (/forfaits/, /en/forfaits/, …): the adult 1-day pass price of each domain (assets/data/pass-prices.json,
+// read by hand on each resort's own tariff page) against the size of what the pass covers, measured by the runs
+// pipeline: km of runs (liaisons excluded) and vertical drop (highest run top − lowest run bottom) of the sectors the
+// pass covers. A static page: the table (sorted by assets/js/passes.js) and an SVG scatter, baked here.
+function passFacts() {
+  const P = readJson('assets/data/pass-prices.json');
+  return (P?.passes || []).map(e => {
+    const d = ALL_DOMAINS.find(x => x.id === e.id); if (!d) return null;
+    const j = readJson(`${d.id}/pistes/data/runs.json`);
+    const runs = (j?.runs || []).filter(x => !x.liaison && (!e.sectors || e.sectors.includes(x.resort)));
+    const ok = runs.length && !e.noSize;
+    const km = ok ? runs.reduce((t, x) => t + x.len, 0) / 1000 : null;
+    const vert = ok ? Math.max(...runs.map(x => x.zmax)) - Math.min(...runs.map(x => x.zmin)) : null;
+    const secNames = e.sectors ? e.sectors.map(s => (j?.resorts || []).find(r => r.id === s)?.name || s) : null;
+    return { ...e, d, km, vert, secNames, perKm: e.price != null && km ? e.price / km : null, per100: e.price != null && vert ? e.price / vert * 100 : null };
+  }).filter(Boolean);
+}
+function passes(lang) {
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = `${lang === 'fr' ? '' : lang + '/'}forfaits/`; const R = '../'.repeat(p.split('/').filter(Boolean).length);
+  const n = (v, k = 0) => fmtN(v, lang, k);
+  const all = passFacts(); const rows = all.filter(x => x.perKm != null).sort((a, b) => a.perKm - b.perKm); const missing = all.filter(x => x.perKm == null);
+  const title = L('Forfaits de ski : le rapport qualité-prix des stations', 'Ski passes: value for money of the resorts');
+  const desc = L('Le prix du forfait adulte 1 jour de chaque domaine, rapporté aux kilomètres de pistes et au dénivelé mesurés : combien coûte un kilomètre de piste, station par station.',
+    'The adult 1-day pass price of each ski area against its measured km of runs and vertical drop: what one kilometre of run costs, resort by resort.');
+  const COVER = x => x.covers === 'full' ? L('tout le domaine', 'whole area') : x.covers === 'local' ? L('secteur : {0}', 'sector: {0}', (x.secNames || []).join(', ')) : L('domaine plus grand (côté français seul mesuré)', 'larger area (French side only measured)');
+  const NOTE = { dynamic: L('prix variable selon la date', 'price varies by date'), prev: L('tarifs de la saison précédente', 'last season\'s prices'),
+    online: L('prix en ligne', 'online price'), nosize: L('pistes pas encore mesurées', 'runs not measured yet'), noprice: L('pas de prix public', 'no public price') };
+  const notes = x => (x.notes || []).map(k => NOTE[k]).filter(Boolean);
+  const dfmt = s => new Intl.DateTimeFormat(LOCALE[lang], { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(s));
+  const runsUrl = x => `${R}${pagePath(x.d.id, 'pistes', lang)}`;
+  // scatter: km of runs (log scale) against price
+  const W = 760, H = 440, m = { l: 52, r: 16, t: 16, b: 44 };
+  const kmMax = Math.max(400, ...rows.map(x => x.km)), kmMin = 15;
+  const pMax = Math.ceil(Math.max(...rows.map(x => x.price), 60) / 10) * 10 + 5, pMin = Math.max(0, Math.floor(Math.min(...rows.map(x => x.price)) / 10) * 10 - 5);
+  const X = v => m.l + (Math.log(v / kmMin) / Math.log(kmMax / kmMin)) * (W - m.l - m.r), Y = v => H - m.b - (v - pMin) / (pMax - pMin) * (H - m.t - m.b);
+  const xt = [20, 30, 50, 100, 200, 300, 400].filter(v => v >= kmMin && v <= kmMax), yt = []; for (let v = Math.ceil(pMin / 10) * 10; v <= pMax; v += 10) yt.push(v);
+  // labels, placed greedily so that none covers a dot or another label (right of the dot, else left, else none): Les
+  // Sybelles first, so it is always labelled, in the same style as the others (the owner's rule for every chart and
+  // map); then the five best and five worst value, the five largest, then any other that still fits
+  const HOME = 'les-sybelles';
+  const order = [...rows.filter(x => x.id === HOME), ...rows.slice(0, 5), ...rows.slice(-5), ...[...rows].sort((a, b) => b.km - a.km).slice(0, 5), ...rows];
+  const boxes = rows.map(x => [X(x.km) - 7, Y(x.price) - 7, X(x.km) + 7, Y(x.price) + 7]); const lab = new Map();
+  const clash = b => b[0] < m.l || b[2] > W - m.r || boxes.some(o => !(b[2] < o[0] || b[0] > o[2] || b[3] < o[1] || b[1] > o[3]));
+  for (const x of order) {
+    if (lab.has(x.id)) continue;
+    const cx = X(x.km), cy = Y(x.price), w = x.d.name.length * 6.6 + 4;
+    for (const side of [1, -1]) {
+      const b = side > 0 ? [cx + 8, cy - 8, cx + 9 + w, cy + 7] : [cx - 9 - w, cy - 8, cx - 8, cy + 7];
+      if (!clash(b) || (x.id === HOME && side < 0)) { lab.set(x.id, side); boxes.push(b); break; }
+    }
+  }
+  const svg = `<svg class="scatter" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Prix du forfait selon les km de pistes', 'Pass price against km of runs'))}">
+${yt.map(v => `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" class="g"/><text x="${m.l - 8}" y="${Y(v) + 4}" class="t" text-anchor="end">${v} €</text>`).join('')}
+${xt.map(v => `<line y1="${m.t}" y2="${H - m.b}" x1="${X(v)}" x2="${X(v)}" class="g"/><text x="${X(v)}" y="${H - m.b + 18}" class="t" text-anchor="middle">${n(v)}</text>`).join('')}
+<text x="${(m.l + W - m.r) / 2}" y="${H - 6}" class="a" text-anchor="middle">${esc(L('km de pistes (échelle log)', 'km of runs (log scale)'))}</text>
+${rows.map(x => `<a href="${runsUrl(x)}"><circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}"><title>${esc(`${x.d.name} — ${n(x.price, x.price % 1 ? 2 : 0)} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${lab.has(x.id) ? `<text x="${(X(x.km) + lab.get(x.id) * 9).toFixed(1)}" y="${(Y(x.price) + 4).toFixed(1)}" class="l"${lab.get(x.id) < 0 ? ' text-anchor="end"' : ''}>${esc(x.d.name)}</text>` : ''}</a>`).join('\n')}
+</svg>`;
+  const td = (v, s) => `<td class="n" data-v="${v ?? ''}">${s}</td>`;
+  const table = `<table class="rank"><thead><tr><th class="n" data-k="0" data-num>#</th><th data-k="1">${esc(L('Domaine', 'Ski area'))}</th><th class="n" data-k="2" data-num>${esc(L('Forfait 1 jour', '1-day pass'))}</th><th class="n" data-k="3" data-num>${esc(L('km de pistes', 'km of runs'))}</th><th class="n" data-k="4" data-num aria-sort="ascending">€/km</th><th class="n" data-k="5" data-num>${esc(L('Dénivelé', 'Vertical'))}</th><th class="n" data-k="6" data-num>${esc(L('€ / 100 m', '€ / 100 m'))}</th></tr></thead><tbody>
+${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc(x.d.name)}"><a href="${runsUrl(x)}">${esc(x.d.name)}</a><small>${esc(x.pass)} · ${esc(COVER(x))}${notes(x).map(t => ` · ${esc(t)}`).join('')} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a> ${esc(x.season)}, ${esc(L('vu le {0}', 'checked {0}', dfmt(x.checked)))}</small></td>${td(x.price, `${n(x.price, x.price % 1 ? 2 : 0)} €`)}${td(x.km.toFixed(1), n(x.km))}${td(x.perKm.toFixed(3), n(x.perKm, 2))}${td(x.vert, `${n(x.vert)} m`)}${td(x.per100.toFixed(3), n(x.per100, 2))}</tr>`).join('\n')}
+</tbody></table>`;
+  const miss = missing.length ? `<h2>${esc(L('Sans comparaison', 'Not compared'))}</h2><ul class="miss">${missing.map(x => `<li><a href="${runsUrl(x)}">${esc(x.d.name)}</a> — ${esc([...(x.price != null ? [`${n(x.price, x.price % 1 ? 2 : 0)} € (${x.pass})`] : []), ...notes(x)].join(' · ') || NOTE.noprice)}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a>` : ''}</li>`).join('')}</ul>` : '';
+  // headline findings, computed so they follow the data: best and worst €/km, the price of size (least-squares fit of
+  // price on log2 km, passes matching the measured area only) and the areas furthest below / above that line
+  const fit = rows.filter(x => x.covers !== 'wider'); let find = '';
+  if (fit.length >= 5) {
+    const xs = fit.map(x => Math.log2(x.km)), mx = xs.reduce((a, b) => a + b) / xs.length, my = fit.reduce((a, x) => a + x.price, 0) / fit.length;
+    const b = fit.reduce((a, x, i) => a + (xs[i] - mx) * (x.price - my), 0) / xs.reduce((a, v) => a + (v - mx) ** 2, 0), a0 = my - b * mx;
+    const res = fit.map((x, i) => ({ x, r: x.price - (a0 + b * xs[i]) })).sort((p, q) => p.r - q.r);
+    const lo = res[0], hi = res[res.length - 1]; const best = rows[0], worst = rows[rows.length - 1];
+    const e = v => `${n(v, v % 1 ? 2 : 0)} €`;
+    find = `<ul class="find">
+<li>${esc(L('Le moins cher au kilomètre : {0}, {1} pour {2} km de pistes, soit {3} €/km.', 'Cheapest per kilometre: {0}, {1} for {2} km of runs, i.e. {3} €/km.', best.d.name, e(best.price), n(best.km), n(best.perKm, 2)))}</li>
+<li>${esc(L('Le plus cher au kilomètre : {0}, {1} pour {2} km, soit {3} €/km.', 'Most expensive per kilometre: {0}, {1} for {2} km, i.e. {3} €/km.', worst.d.name, e(worst.price), n(worst.km), n(worst.perKm, 2)))}</li>
+<li>${esc(L('Le prix de la taille : chaque fois que le domaine double, le forfait coûte en moyenne {0} € de plus. Les grands domaines sont donc bien moins chers au kilomètre.', 'The price of size: each time the area doubles, the pass costs on average {0} € more. Large areas are therefore much cheaper per kilometre.', n(b, 1)))}</li>
+<li>${esc(L('Par rapport à sa taille, {0} est le moins cher ({1} sous la tendance) et {2} le plus cher ({3} au-dessus).', 'For its size, {0} is the cheapest ({1} below the trend) and {2} the most expensive ({3} above).', lo.x.d.name, e(Math.round(-lo.r * 10) / 10), hi.x.d.name, e(Math.round(hi.r * 10) / 10)))}</li>
+</ul>`;
+  }
+  const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}forfaits/" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
+  const html = `<!DOCTYPE html>
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(desc)}">
+  <link rel="canonical" href="${BASE}${p}">
+${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === 'fr' ? '' : l + '/'}forfaits/">`).join('\n')}
+  <link rel="alternate" hreflang="x-default" href="${BASE}forfaits/">
+  <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">
+  <meta name="theme-color" content="#05080f">
+  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
+  <link rel="stylesheet" href="${R}assets/css/passes.css?v=${V}">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Alps Snow</b></a>
+    <span class="pick"></span>
+    <nav class="langs" aria-label="Langue / Language">${langs}</nav>
+  </header>
+  <main class="passes">
+    <h1>${esc(title)}</h1>
+    <p class="lede">${esc(desc)}</p>
+    ${find}
+    <figure>${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))}</figcaption></figure>
+    <h2>${esc(L('Classement', 'Ranking'))}</h2>
+    <p class="hint">${esc(L('Cliquez sur un en-tête pour trier.', 'Click a heading to sort.'))}</p>
+    <div class="wrap">${table}</div>
+    ${miss}
+    <h2>${esc(L('Méthode', 'Method'))}</h2>
+    <p>${esc(L('Prix : forfait adulte 1 jour plein tarif, haute saison, lu sur le site de chaque station ou de son exploitant (lien « tarifs »), à la date indiquée. Les prix en ligne varient parfois selon la date et la réservation à l’avance. Taille : longueur des pistes cartographiées dans OpenStreetMap (liaisons exclues) et dénivelé entre le haut de la piste la plus haute et le bas de la plus basse, mesurés sur le relief LiDAR de l’IGN, pour les secteurs couverts par le forfait. Pour les domaines transfrontaliers seul le côté français est mesuré.',
+      'Price: full-price adult 1-day pass, high season, read on each resort’s or lift operator’s own website (“prices” link) on the date shown. Online prices sometimes vary with the date and advance booking. Size: length of the runs mapped in OpenStreetMap (liaisons excluded) and vertical drop from the top of the highest run to the bottom of the lowest, measured on the IGN LiDAR terrain, for the sectors the pass covers. For cross-border areas only the French side is measured.'))}</p>
+    <p><a href="${R}${lang === 'fr' ? '' : lang + '/'}">← Alps Snow</a></p>
+  </main>
+  <script type="module" src="${R}assets/js/passes.js?v=${V}"></script>
+</body>
+</html>
+`;
+  fs.mkdirSync(p, { recursive: true });
+  fs.writeFileSync(path.join(p, 'index.html'), stats(html));
+  pages.push({ p, lang, landing: 'forfaits/' });
+}
+if (fs.existsSync('assets/data/pass-prices.json')) for (const lang of LANGS) passes(lang);
 
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

@@ -50,7 +50,7 @@ for (const [name, lon, lat] of CITIES) {
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([lon, lat]).addTo(map);
 }
 
-let open = null; const marks = [];
+let open = null; const marks = []; const HOME = 'les-sybelles';
 const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '300px', offset: 14, className: 'area-pop' });
 popup.on('close', () => { open?.classList.remove('on'); open = null; });
 for (const a of DATA.areas) {
@@ -63,20 +63,21 @@ for (const a of DATA.areas) {
     popup.setLngLat([a.lon, a.lat]).setHTML(a.card).addTo(map);
   });
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([a.lon, a.lat]).addTo(map);
-  marks.push({ el, km: a.km || 0 });
+  marks.push({ el, km: a.km || 0, home: a.id === HOME });
 }
-// labels never cover a dot or another label: the larger area places its name first, to the right of its dot, else
-// to the left; with no room the name shows on hover only (until zoomed in)
+// labels never cover a dot or another label: Les Sybelles places its name first and always keeps it (the owner's
+// rule: always visible on a map, in the same style as the others); then the larger area first, to the right of its
+// dot, else to the left; with no room the name shows on hover only (until zoomed in)
 function declutter() {
   const box = (el) => el.getBoundingClientRect();
   const hits = (r, list) => list.some(s => !(r.right + 4 < s.left || r.left - 4 > s.right || r.bottom + 2 < s.top || r.top - 2 > s.bottom));
   const taken = marks.map(m => box(m.el.querySelector('i')));
-  for (const m of [...marks].sort((a, b) => b.km - a.km)) {
+  for (const m of [...marks].sort((a, b) => b.home - a.home || b.km - a.km)) {
     const span = m.el.querySelector('span'), own = box(m.el.querySelector('i')), others = taken.filter(t => t.x !== own.x || t.y !== own.y);
     m.el.classList.remove('nolabel', 'left');
     if (!hits(box(span), others)) { taken.push(box(span)); continue; }
     m.el.classList.add('left');
-    if (!hits(box(span), others)) { taken.push(box(span)); continue; }
+    if (!hits(box(span), others) || m.home) { taken.push(box(span)); continue; }
     m.el.classList.remove('left'); m.el.classList.add('nolabel');
   }
 }

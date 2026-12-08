@@ -1,0 +1,35 @@
+/* Value for money page (/forfaits/): ranking table and price-vs-km scatter, baked by build-pages passes() */
+.passes { max-width: 980px; margin: 0 auto; padding: 32px 20px 60px; }
+.passes h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; }
+.passes h2 { font-size: 20px; margin: 34px 0 10px; }
+.passes p { color: var(--ink-2); }
+.passes .lede { font-size: 17px; max-width: 760px; }
+.passes .hint { font-size: 13px; color: var(--ink-3); margin: 0 0 8px; }
+.passes figure { margin: 24px 0 0; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: rgba(13, 21, 36, 0.6); }
+.passes figcaption { color: var(--ink-3); font-size: 13px; margin-top: 6px; }
+.scatter { width: 100%; height: auto; display: block; font-family: var(--font); }
+.scatter .g { stroke: rgba(148, 180, 255, 0.12); }
+.scatter .t { fill: var(--ink-3); font-size: 12px; }
+.scatter .a { fill: var(--ink-2); font-size: 13px; }
+.scatter .l { fill: var(--ink); font-size: 12px; font-weight: 600; paint-order: stroke; stroke: #05080f; stroke-width: 3px; }
+.scatter circle { stroke: #05080f; stroke-width: 1.5; transition: r 0.12s; }
+.scatter circle.f { fill: var(--accent); }
+.scatter circle.o { fill: #05080f; stroke: var(--accent); stroke-width: 2; }
+.scatter a:hover circle, .scatter circle.on { r: 9; fill: #fff; }
+.wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: rgba(13, 21, 36, 0.6); }
+.rank { width: 100%; border-collapse: collapse; font-size: 14px; }
+.rank th, .rank td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.rank tbody tr:last-child td { border-bottom: 0; }
+.rank th { position: sticky; top: 0; background: #0d1524; color: var(--ink-3); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; white-space: nowrap; user-select: none; }
+.rank th[aria-sort]::after { content: " ▲"; color: var(--accent); }
+.rank th[aria-sort="descending"]::after { content: " ▼"; }
+.rank .n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rank td a { font-weight: 700; }
+.rank td small { display: block; color: var(--ink-3); font-size: 12px; }
+.rank td small a { font-weight: 400; }
+.rank tbody tr:hover, .rank tr.on { background: rgba(127, 212, 255, 0.07); }
+.miss { color: var(--ink-2); font-size: 14px; }
+.list .vfm { margin: 0 0 14px; font-weight: 700; }
+@media (max-width: 640px) { .passes h1 { font-size: 22px; } .rank th, .rank td { padding: 8px; } }
+.find { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 8px; }
+.find li { padding: 10px 14px; border-left: 3px solid var(--accent); background: rgba(13, 21, 36, 0.6); border-radius: 0 10px 10px 0; color: var(--ink-2); font-size: 15px; }
