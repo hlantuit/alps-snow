@@ -25,6 +25,8 @@ const R = D.RESORTS[ID];
 const km = (a, b) => Math.hypot((a.lat - b.lat) * 111.2, (a.lon - b.lon) * 111.2 * Math.cos(a.lat * Math.PI / 180));
 
 export const DOMAIN_INFO = D.DOMAIN;
+// the area's country (data sources per country: assets/js/obs.js, basemap.js; docs/plan-countries.md)
+export const COUNTRY = D.DOMAIN.country || 'FR';
 // the villages of this domain (the workflows loop over them for the per-village files)
 export const SITE_IDS = Object.keys(D.RESORTS);
 export const ALL_DOMAINS = DOMAINS.map(d => ({ ...d.DOMAIN, villages: Object.values(d.RESORTS).map(r => ({ id: r.id, name: r.name, short: r.short || r.name, lat: r.lat, lon: r.lon, base: r.base.z, top: r.top.z, dataDir: r.dataDir || '', report: !!r.report })) }));

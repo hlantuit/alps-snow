@@ -6,6 +6,7 @@ import * as C from './charts.js';
 import { createMap, SNOW_RAMP, SNOW_CLASSES, DEPTH_RAMP, BARE_COLOR } from './map.js';
 import * as SP from './snowpack.js';
 import * as B from './bulletin.js';
+import { HAS_SHADE } from './basemap.js';
 
 const HOUR = 3600e3;
 const $ = id => document.getElementById(id);
@@ -569,6 +570,7 @@ function initMap() {
   document.querySelectorAll('input[name="snowlayer"]').forEach(r => r.addEventListener('change', () => {
     S.snowMode = r.value; S.modeChosen = true; stopPlay(); markMode(); syncMap();
   }));
+  if (!HAS_SHADE) $('lyr-lidar').closest('.toggle').hidden = true; // no relief shading service in this country
   [['lyr-buildings', 'buildings'], ['lyr-lifts', 'lifts'], ['lyr-pistes', 'pistes'], ['lyr-lidar', 'lidar']].forEach(([id, l]) => $(id).addEventListener('change', e => { S.map && S.map.setVisible(l, e.target.checked); e.target.closest('.toggle').classList.toggle('on', e.target.checked); }));
   $('lyr-sat').addEventListener('change', e => { S.map.setSatellite(e.target.checked); e.target.closest('.toggle').classList.toggle('on', e.target.checked); });
   $('btn-3d').addEventListener('click', e => { const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', String(on)); S.map.set3D(on); if (!on) { $('btn-orbit').setAttribute('aria-pressed', 'false'); S.map.orbit(false); } });

@@ -2,10 +2,20 @@
 // lifts and buildings (IGN BD TOPO) and the runs (OpenStreetMap, from the runs data). The weather page adds its snow
 // layers below the hillshade; the runs pages add the selected run, routes and marks on top.
 import { dataUrl } from './site.js';
+import { COUNTRY } from './config.js';
 
 const maplibregl = window.maplibregl;
 const WMS = 'https://data.geopf.fr/wms-r', WMTS = 'https://data.geopf.fr/wmts';
 export const DEM_SIZE = 256;
+// elevation source: IGN RGE ALTI in France; elsewhere Mapterhorn (open terrain tiles from national models,
+// Terrarium-encoded WebP, CORS open). ?dem=terrarium / ?dem=ign overrides it (testing).
+const DEM_SRC = new URLSearchParams(location.search).get('dem') || (COUNTRY === 'FR' ? 'ign' : 'terrarium');
+// relief shading: IGN LiDAR HD (France), swisstopo swissALTI3D hillshade (Switzerland); none elsewhere
+const SHADE = {
+  FR: `${WMTS}?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/png`,
+  CH: 'https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.swissalti3d-reliefschattierung/default/current/3857/{z}/{x}/{y}.png',
+}[COUNTRY] || null;
+export const HAS_SHADE = !!SHADE;
 const EMPTY = () => ({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
 
 // ---------- IGN float32 DEM -> Terrain-RGB, on the fly ----------
@@ -83,6 +93,11 @@ const demCache = new Map();
 export function getDem(z, x, y) {
   const key = `${z}/${x}/${y}`;
   if (demCache.has(key)) { const v = demCache.get(key); demCache.delete(key); demCache.set(key, v); return v; }
+  if (DEM_SRC === 'terrarium') {
+    const p = terrarium(z, x, y); p.catch(() => demCache.delete(key)); demCache.set(key, p);
+    if (demCache.size > 150) demCache.delete(demCache.keys().next().value);
+    return p;
+  }
   const b = tileBBox3857(z, x, y);
   const url = `${WMS}?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLES=&FORMAT=image/geotiff&CRS=EPSG:3857&BBOX=${b.join(',')}&WIDTH=${DEM_SIZE}&HEIGHT=${DEM_SIZE}`;
   const p = fetch(url).then(async r => {
@@ -95,6 +110,22 @@ export function getDem(z, x, y) {
   demCache.set(key, p);
   if (demCache.size > 150) demCache.delete(demCache.keys().next().value);
   return p;
+}
+
+// Mapterhorn tile z/x/y (512 px, same extent as our 256 px tile z/x/y) -> 256 × 256 float elevations (2 × 2 mean)
+async function terrarium(z, x, y) {
+  const r = await fetch(`https://tiles.mapterhorn.com/${z}/${x}/${y}.webp`); if (!r.ok) throw new Error('DEM ' + r.status);
+  const bmp = await createImageBitmap(await r.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
+  const S = bmp.width, c = new OffscreenCanvas(S, S).getContext('2d', { willReadFrequently: true });
+  c.drawImage(bmp, 0, 0); const px = c.getImageData(0, 0, S, S).data; bmp.close?.();
+  const W = DEM_SIZE, H = DEM_SIZE, f = S / W, data = new Float32Array(W * H);
+  const h = i => px[i * 4] * 256 + px[i * 4 + 1] + px[i * 4 + 2] / 256 - 32768;
+  for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
+    let s = 0, n = 0;
+    for (let b = 0; b < f; b++) for (let a = 0; a < f; a++) { s += h((j * f + b) * S + i * f + a); n++; }
+    data[j * W + i] = s / n;
+  }
+  return { W, H, data };
 }
 
 async function demTile(params) {
@@ -134,8 +165,8 @@ export function createBaseMap(container, opts = {}) {
   addProtocol('igndem', demTile);
   // terrain tiles cover the whole pannable area, not just the data extent (else wide screens show a cut-out box)
   const tileBounds = [bounds[0] - pad[0], bounds[1] - pad[1], bounds[2] + pad[0], bounds[3] + pad[1]];
-  const lidarUrl = `${WMTS}?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/png`;
-  const lidarLayer = lidar === 'toggle'
+  const lidarLayer = !SHADE ? { id: 'lidar', type: 'background', paint: { 'background-opacity': 0 } } // placeholder: no shading service here
+    : lidar === 'toggle'
     // IGN LiDAR HD shading is served from zoom 10; limited to zoom ≥ 13 it was invisible at the opening view
     ? { id: 'lidar', type: 'raster', source: 'lidar', layout: { visibility: 'none' }, paint: { 'raster-opacity': 0.75, 'raster-brightness-max': 0.85, 'raster-contrast': 0.3 } }
     : { id: 'lidar', type: 'raster', source: 'lidar', minzoom: 13, paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 13, 0, 14.5, 0.45], 'raster-brightness-max': 0.8, 'raster-contrast': 0.25 } };
@@ -149,7 +180,7 @@ export function createBaseMap(container, opts = {}) {
       version: 8,
       sources: {
         dem: { type: 'raster-dem', tiles: ['igndem://{z}/{x}/{y}'], tileSize: DEM_SIZE, encoding: 'mapbox', minzoom: 10, maxzoom: 14, bounds: tileBounds },
-        lidar: { type: 'raster', tiles: [lidarUrl], tileSize: 256, minzoom: 10, maxzoom: 17, bounds: tileBounds },
+        ...(SHADE ? { lidar: { type: 'raster', tiles: [SHADE], tileSize: 256, minzoom: 10, maxzoom: 17, bounds: tileBounds } } : {}),
         buildings: EMPTY(), lifts: EMPTY(), pistes: EMPTY(),
         ...sources,
       },
