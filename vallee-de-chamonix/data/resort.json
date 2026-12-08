@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-08T14:13:41.498Z",
- "updated": "2026-12-08T15:13",
+ "fetched": "2026-12-08T15:16:52.100Z",
+ "updated": "2026-12-08T16:16",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -19,7 +19,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 100,
    "lastSnowfallDate": "20/11/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   },
   {
    "name": "Montenvers",
@@ -28,7 +28,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 30,
    "lastSnowfallDate": "21/11/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 1
   },
   {
    "name": "Brévent",
@@ -37,7 +37,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 2,
    "lastSnowfallDate": "25/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 1
   },
   {
    "name": "Flégère",
@@ -55,7 +55,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 1,
    "lastSnowfallDate": "25/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 1
   },
   {
    "name": "Les Houches",
@@ -64,7 +64,7 @@
    "quality": null,
    "lastSnowfall": 20,
    "lastSnowfallDate": "20/11/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 1
   },
   {
    "name": "Grands Montets",
@@ -73,7 +73,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 7,
    "lastSnowfallDate": "27/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 1
   }
  ],
  "pistes": {}
