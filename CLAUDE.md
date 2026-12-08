@@ -31,7 +31,14 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 - **Domains (21, 8 Dec 2026):** La Clusaz, Les Sybelles, Les 3 Vallées, then the 20 largest French areas: Portes du
   Soleil, Grand Massif, Évasion Mont-Blanc, Vallée de Chamonix, Paradiski, Espace Killy, La Rosière, Espace Diamant,
   Grand Domaine, Val Cenis, Galibier-Thabor, Grand Domaine Alpe d'Huez, Les 2 Alpes, Serre Chevalier, Montgenèvre,
-  La Forêt Blanche, Isola 2000, Auron. Cross-border domains are kept to the French side.
+  La Forêt Blanche, Isola 2000, Auron. Cross-border domains are kept to the French side. **41 since 8 Dec 2026 evening:**
+  the next 20 French areas by size (Le Grand-Bornand … Valberg, see `areas/index.js`; several have no Lumiplan
+  bulletin or `OFFICIAL: null`). Lifts / runs come from Overpass, which is often overloaded: check each area's run
+  count after a pipeline run (Les Contamines first got 2 runs because its OTHER_AREAS matched an OSM outline covering it).
+- **Country layer** (`docs/plan-countries.md`, steps 1–6 done): `DOMAIN.country` (default 'FR'), observation
+  providers per station `src` in `assets/js/obs.js`, DEM IGN in France / Mapterhorn terrarium elsewhere (`?dem=`
+  overrides), relief shading per country. Next: Swiss providers, then the Swiss top 20, Austria, Italy, Germany.
+- Visit counts: GoatCounter (`alps-snow.goatcounter.com`), tag added to every page by `stats()` in build-pages.
 - **Per-village report and stations:** a village may have its own `report` (one Lumiplan bulletin per resort, e.g.
   3 Vallées), `nivo`, `auto`, `stations`; `scripts/update-resort.mjs` then writes `data/<dataDir>resort.json` per
   village (env `SITE_ID`, `RESORT_OUT`; `LUMIPLAN_STATION` overrides the station for a test). The Lumiplan parser drops
