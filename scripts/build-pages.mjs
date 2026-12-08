@@ -150,6 +150,9 @@ function header(area, S, mode, lang, run, R) {
   </header>`;
 }
 
+// visit counts: GoatCounter (no cookies, no personal data; public counter, no key) on every generated page
+const stats = html => html.replace('</head>', '  <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</head>');
+
 function writePage(area, S, mode, lang, run = null, sector = '') {
   const p = pagePath(area, mode, lang, run?.id); const R = '../'.repeat(p.split('/').filter(Boolean).length);
   const tx = text(area, S, mode, lang, run, sector);
@@ -164,7 +167,7 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
     SRCCLIMATE: esc(Lin(lang, 'Météo-France, données climatologiques', 'Météo-France, climate records')), SRCRUNS: esc(Lin(lang, 'pistes', 'runs')),
   })[k] ?? `{{${k}}}`);
   if (/\{\{\w+\}\}/.test(html)) throw new Error(`unfilled placeholder in ${p}: ${html.match(/\{\{\w+\}\}/)[0]}`);
-  fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), html);
+  fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), stats(html));
   pages.push({ p, area, mode, lang, run: run?.id });
 }
 
@@ -225,7 +228,7 @@ ${!dom && lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANG
 </html>
 `;
   if (p) fs.mkdirSync(p, { recursive: true });
-  fs.writeFileSync(path.join(p || '.', 'index.html'), html);
+  fs.writeFileSync(path.join(p || '.', 'index.html'), stats(html));
   pages.push({ p, lang, landing: dom ? dom.id + '/' : '' });
 }
 for (const lang of LANGS) home(lang);
@@ -303,7 +306,7 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
 </html>
 `;
   if (p) fs.mkdirSync(p, { recursive: true });
-  fs.writeFileSync(path.join(p || '.', 'index.html'), html);
+  fs.writeFileSync(path.join(p || '.', 'index.html'), stats(html));
   pages.push({ p, lang, landing: '' });
 }
 
