@@ -5,7 +5,8 @@ Snow, weather and ski-run statistics for Alpine resorts, from free and open data
 - Site: https://hlantuit.github.io/alps-snow/ · Repo: https://github.com/hlantuit/alps-snow (`main`, Pages from root)
 - Local: `C:\Users\hlantuit\Desktop\Projects\alps-snow`
 - Merges clusaz-meteo and clusaz-pistes (7 Dec 2026), then corbier-meteo and sybelles-pistes (8 Dec 2026). Their old CLAUDE.md files are in
-  `docs/CLAUDE-clusaz-*.md` and still describe the methods, data sources and stations. Plan of the next phases:
+  `docs/CLAUDE-clusaz-*.md` and still describe the methods, data sources and stations. The four old sites only redirect here
+  (`.work/p5_redirect.py` wrote their index.html / 404.html); their bots are off. Plan of the next phases:
   `docs/plan-merge-and-languages.md` (2b shared header/map, 3 Le Corbier & Sybelles, 4 DE/IT/NL, 5 old sites redirect).
 
 The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep messages short, ask before big redesigns.

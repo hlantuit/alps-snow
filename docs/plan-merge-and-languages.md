@@ -76,7 +76,7 @@ Hash routes (`#/pistes`) are invisible to search engines, so pages get real path
 | 2 | New repo; weather site as base; runs pages ported as `#/pistes` views; one header, nav and map; data folders; both workflows | 2 | new site for La Clusaz |
 | 3 | Le Corbier / Sybelles as the second area, which tests the multi-area design (done 8 Dec 2026: domain `les-sybelles`, four village weather pages) | 1 | second area |
 | 4 | DE, IT and NL translations, de-CH / it-IT / nl-NL formats, glossary | 1 | five languages |
-| 5 | Old sites redirect; CLAUDE.md for the new repo; live checks | 0.5 | old URLs forward |
+| 5 | Old sites redirect; CLAUDE.md for the new repo; live checks (done 8 Dec 2026: index.html + 404.html redirect, keeping ?site=, language and #hash; their workflows removed) | 0.5 | old URLs forward |
 
 Five to six sessions in all. Phases 1 and 4 can run in parallel with phase 2.
 
