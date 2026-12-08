@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import { fromUrl } from 'geotiff';
 import { hav } from './lib/geo.mjs';
+import { MELT_POINT } from './config.mjs';
 
 const YEARS = (process.env.YEARS || '2019,2020,2021,2022,2023,2024,2025,2026').split(',').map(Number);
 const TILE = '31TGL';
@@ -34,7 +35,7 @@ for (const f of geo.features) {
 console.log('runs', Object.keys(pts).length, 'window', Math.round((maxX - minX) / 1000), '×', Math.round((maxY - minY) / 1000), 'km');
 
 async function search(y) {
-  const body = { collections: ['sentinel-2-l2a'], intersects: { type: 'Point', coordinates: [6.44, 45.89] }, datetime: `${y}-03-10T00:00:00Z/${y}-07-20T00:00:00Z`, limit: 200, query: { 'eo:cloud_cover': { lt: 80 }, 'grid:code': { eq: 'MGRS-' + TILE } } };
+  const body = { collections: ['sentinel-2-l2a'], intersects: { type: 'Point', coordinates: MELT_POINT }, datetime: `${y}-03-10T00:00:00Z/${y}-07-20T00:00:00Z`, limit: 200, query: { 'eo:cloud_cover': { lt: 80 }, 'grid:code': { eq: 'MGRS-' + TILE } } };
   const r = await fetch('https://earth-search.aws.element84.com/v1/search', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
   const j = await r.json(); return (j.features || []).filter(f => f.assets?.scl?.href).map(f => ({ id: f.id, date: f.properties.datetime.slice(0, 10), href: f.assets.scl.href }));
 }

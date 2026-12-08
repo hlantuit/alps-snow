@@ -1,0 +1,569 @@
+{
+ "generated": "2026-12-06T02:15:23.830Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.05,
+  "dT": -0.188,
+  "grad": 0,
+  "ddfW": 0.25,
+  "ddfS": 5.125,
+  "twMid": -0.219,
+  "tauCold": 187.5,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Le Corbier 1,550 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), Savoie daily climatological files, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73318400",
+   "name": "Le Corbier",
+   "z": 1585,
+   "slope": 10,
+   "aspect": 75,
+   "km": 0.3,
+   "weight": 0.97
+  },
+  {
+   "id": "73242003",
+   "name": "Saint-Jean-d'Arves",
+   "z": 1573,
+   "slope": 21,
+   "aspect": 222,
+   "km": 3.8,
+   "weight": 0.73
+  },
+  {
+   "id": "73280001",
+   "name": "Saint-Sorlin-d'Arves",
+   "z": 1694,
+   "slope": 19,
+   "aspect": 130,
+   "km": 4.5,
+   "weight": 0.69
+  },
+  {
+   "id": "73280402",
+   "name": "Saint-Sorlin 2 090 m",
+   "z": 2090,
+   "slope": 10,
+   "aspect": 110,
+   "km": 5.8,
+   "weight": 0.62
+  },
+  {
+   "id": "73013002",
+   "name": "Albiez-Montrond",
+   "z": 1633,
+   "slope": 5,
+   "aspect": 82,
+   "km": 6.3,
+   "weight": 0.59
+  },
+  {
+   "id": "73307400",
+   "name": "Valmeinier",
+   "z": 1788,
+   "slope": 17,
+   "aspect": 220,
+   "km": 19.1,
+   "weight": 0.2
+  },
+  {
+   "id": "73257005",
+   "name": "Val Thorens",
+   "z": 2277,
+   "slope": 7,
+   "aspect": 342,
+   "km": 25.2,
+   "weight": 0.12
+  },
+  {
+   "id": "73257001",
+   "name": "Saint-Martin-de-Belleville",
+   "z": 1443,
+   "slope": 17,
+   "aspect": 225,
+   "km": 23.7,
+   "weight": 0.14
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1027,
+   "stations": 7
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1625,
+   "stations": 8
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1614,
+   "stations": 8
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1577,
+   "stations": 8
+  },
+  {
+   "winter": "2026-27",
+   "observations": 318,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 21.8,
+    "calibrated": 16.5
+   },
+   "live": {
+    "default": 12,
+    "calibrated": 11.7
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1027,
+    "free": {
+     "default": 21.4,
+     "calibrated": 12.5
+    },
+    "live": {
+     "default": 10.4,
+     "calibrated": 8.8
+    },
+    "params": {
+     "k": 1.137,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.125,
+     "twMid": -0.625,
+     "tauCold": 187.5,
+     "rhoCold": 400
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1625,
+    "free": {
+     "default": 19,
+     "calibrated": 21.3
+    },
+    "live": {
+     "default": 11.8,
+     "calibrated": 11.7
+    },
+    "params": {
+     "k": 1.137,
+     "dT": 0,
+     "grad": 0.138,
+     "ddfW": 0.188,
+     "ddfS": 6,
+     "twMid": -0.094,
+     "tauCold": 127.5,
+     "rhoCold": 372.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1614,
+    "free": {
+     "default": 16.7,
+     "calibrated": 13.1
+    },
+    "live": {
+     "default": 11.3,
+     "calibrated": 11.7
+    },
+    "params": {
+     "k": 1.025,
+     "dT": -0.125,
+     "grad": 0,
+     "ddfW": 0.125,
+     "ddfS": 5.125,
+     "twMid": -0.094,
+     "tauCold": 198.75,
+     "rhoCold": 340
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1577,
+    "free": {
+     "default": 30.1,
+     "calibrated": 17.8
+    },
+    "live": {
+     "default": 14.6,
+     "calibrated": 14.1
+    },
+    "params": {
+     "k": 0.95,
+     "dT": -0.25,
+     "grad": 0,
+     "ddfW": 0.188,
+     "ddfS": 4.875,
+     "twMid": -0.188,
+     "tauCold": 176.25,
+     "rhoCold": 332.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 318,
+    "free": {
+     "default": 4.1,
+     "calibrated": 4.3
+    },
+    "live": {
+     "default": 4,
+     "calibrated": 3.9
+    },
+    "params": {
+     "k": 1.075,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.25,
+     "ddfS": 5,
+     "twMid": -0.062,
+     "tauCold": 198.75,
+     "rhoCold": 360
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73318400",
+     "name": "Le Corbier",
+     "z": 1585,
+     "n": 106,
+     "rmse": 14.9,
+     "bias": -11.6
+    },
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 218,
+     "rmse": 5.9,
+     "bias": -1.1
+    },
+    {
+     "id": "73280001",
+     "name": "Saint-Sorlin-d'Arves",
+     "z": 1694,
+     "n": 218,
+     "rmse": 7,
+     "bias": -2.5
+    },
+    {
+     "id": "73280402",
+     "name": "Saint-Sorlin 2 090 m",
+     "z": 2090,
+     "n": 122,
+     "rmse": 18.9,
+     "bias": -15.4
+    },
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 14,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "73307400",
+     "name": "Valmeinier",
+     "z": 1788,
+     "n": 131,
+     "rmse": 9,
+     "bias": 1.1
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 218,
+     "rmse": 6.6,
+     "bias": -3.3
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73318400",
+     "name": "Le Corbier",
+     "z": 1585,
+     "n": 106,
+     "rmse": 7.9,
+     "bias": -3.1
+    },
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 258,
+     "rmse": 5.9,
+     "bias": 2.6
+    },
+    {
+     "id": "73280001",
+     "name": "Saint-Sorlin-d'Arves",
+     "z": 1694,
+     "n": 258,
+     "rmse": 5,
+     "bias": 0.8
+    },
+    {
+     "id": "73280402",
+     "name": "Saint-Sorlin 2 090 m",
+     "z": 2090,
+     "n": 115,
+     "rmse": 37.4,
+     "bias": 33.8
+    },
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 258,
+     "rmse": 5.1,
+     "bias": -2.3
+    },
+    {
+     "id": "73307400",
+     "name": "Valmeinier",
+     "z": 1788,
+     "n": 114,
+     "rmse": 12.9,
+     "bias": 8.3
+    },
+    {
+     "id": "73257005",
+     "name": "Val Thorens",
+     "z": 2277,
+     "n": 258,
+     "rmse": 21.6,
+     "bias": -0.1
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 258,
+     "rmse": 4,
+     "bias": -1.2
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73318400",
+     "name": "Le Corbier",
+     "z": 1585,
+     "n": 98,
+     "rmse": 8,
+     "bias": -4.1
+    },
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 256,
+     "rmse": 15.1,
+     "bias": 8.3
+    },
+    {
+     "id": "73280001",
+     "name": "Saint-Sorlin-d'Arves",
+     "z": 1694,
+     "n": 257,
+     "rmse": 11.3,
+     "bias": 5
+    },
+    {
+     "id": "73280402",
+     "name": "Saint-Sorlin 2 090 m",
+     "z": 2090,
+     "n": 116,
+     "rmse": 12.6,
+     "bias": 1.6
+    },
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 257,
+     "rmse": 5.4,
+     "bias": 0.9
+    },
+    {
+     "id": "73307400",
+     "name": "Valmeinier",
+     "z": 1788,
+     "n": 116,
+     "rmse": 22.8,
+     "bias": 14.7
+    },
+    {
+     "id": "73257005",
+     "name": "Val Thorens",
+     "z": 2277,
+     "n": 257,
+     "rmse": 26.8,
+     "bias": -20.6
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 257,
+     "rmse": 4,
+     "bias": 1.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73318400",
+     "name": "Le Corbier",
+     "z": 1585,
+     "n": 91,
+     "rmse": 14.2,
+     "bias": -8.8
+    },
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 257,
+     "rmse": 12.7,
+     "bias": 6.6
+    },
+    {
+     "id": "73280001",
+     "name": "Saint-Sorlin-d'Arves",
+     "z": 1694,
+     "n": 257,
+     "rmse": 11.8,
+     "bias": -5.4
+    },
+    {
+     "id": "73280402",
+     "name": "Saint-Sorlin 2 090 m",
+     "z": 2090,
+     "n": 106,
+     "rmse": 25.7,
+     "bias": -20.2
+    },
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 254,
+     "rmse": 6.4,
+     "bias": 0.3
+    },
+    {
+     "id": "73307400",
+     "name": "Valmeinier",
+     "z": 1788,
+     "n": 102,
+     "rmse": 17.7,
+     "bias": 10.1
+    },
+    {
+     "id": "73257005",
+     "name": "Val Thorens",
+     "z": 2277,
+     "n": 257,
+     "rmse": 17.9,
+     "bias": -1.8
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 253,
+     "rmse": 7.9,
+     "bias": 1.9
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 64,
+     "rmse": 2.9,
+     "bias": 0.4
+    },
+    {
+     "id": "73280001",
+     "name": "Saint-Sorlin-d'Arves",
+     "z": 1694,
+     "n": 64,
+     "rmse": 4.3,
+     "bias": -1.6
+    },
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 63,
+     "rmse": 2.9,
+     "bias": 0.9
+    },
+    {
+     "id": "73257005",
+     "name": "Val Thorens",
+     "z": 2277,
+     "n": 63,
+     "rmse": 11.2,
+     "bias": 4.1
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 64,
+     "rmse": 2,
+     "bias": -0.6
+    }
+   ]
+  }
+ ]
+}

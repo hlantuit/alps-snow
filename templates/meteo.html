@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{LANG}}" data-area="{{AREA}}" data-mode="meteo">
+<html lang="{{LANG}}" data-area="{{AREA}}" data-mode="meteo"{{DOMATTR}}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -14,7 +14,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Clusaz Météo">
+  <meta name="apple-mobile-web-app-title" content="{{APPNAME}}">
   <link rel="preload" href="{{R}}assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{R}}vendor/maplibre-gl.css?v={{V}}">
   <link rel="stylesheet" href="{{R}}assets/css/app.css?v={{V}}">
@@ -35,20 +35,20 @@
 
   <!-- ======================= HERO: map + now ======================= -->
   <section id="now" class="hero" aria-label="Carte">
-    <div id="map" role="img" aria-label="Relief des Aravis"></div>
+    <div id="map" role="img" aria-label="{{MAPLABEL}}"></div>
     <div class="map-loading" id="map-loading" data-i18n="map.loading">Chargement du relief IGN…</div>
 
     <div class="now-card glass" id="now-card">
-      <div class="eyebrow"><span class="live-dot"></span><span data-i18n="now.title">La Clusaz, maintenant</span></div>
+      <div class="eyebrow"><span class="live-dot"></span><span data-i18n="now.title">{{SITENAME}}, maintenant</span></div>
       <div class="now-main">
         <div class="hero-figure num" id="now-temp">–<sup>°C</sup></div>
-        <div class="now-cond"><strong id="now-cond">…</strong><span id="now-where">1 100 m</span></div>
+        <div class="now-cond"><strong id="now-cond">…</strong><span id="now-where">{{BASEZ}}</span></div>
       </div>
       <div class="now-grid">
         <div class="stat"><div class="label" data-i18n="now.snowDepth">Neige au sol</div><div class="value num" id="now-hs">–</div><div class="hint" id="now-hs-hint"></div></div>
         <div class="stat"><div class="label" data-i18n="now.snowline">Limite pluie-neige</div><div class="value num" id="now-line">–</div><div class="hint" id="now-line-hint"></div></div>
         <div class="stat"><div class="label" data-i18n="now.wind">Vent</div><div class="value num" id="now-wind">–</div><div class="hint" id="now-wind-hint"></div></div>
-        <div class="stat"><div class="label" id="now-summit-label">Col de Balme 2 480 m</div><div class="value num" id="now-summit">–</div><div class="hint" id="now-summit-hint"></div></div>
+        <div class="stat"><div class="label" id="now-summit-label">{{TOPLABEL}}</div><div class="value num" id="now-summit">–</div><div class="hint" id="now-summit-hint"></div></div>
       </div>
       <div class="next-snow" id="next-snow" hidden>
         <div class="flake" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#dff3ff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></div>
@@ -226,7 +226,7 @@
           <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> — pistes (ODbL)</li>
           <li><a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a> L2A via Earth Search (AWS)</li>
           <li>ECMWF ERA5-Land, SEAS5, EC46 · <a href="https://cds.climate.copernicus.eu/" target="_blank" rel="noopener">Copernicus C3S</a></li>
-          <li>Webcams <a href="https://www.laclusaz.com/webcams/" target="_blank" rel="noopener">La Clusaz</a> (Trinum / Webcam-hd) · bulletin de la station <a href="https://www.laclusaz.com/" target="_blank" rel="noopener">Lumiplan</a></li>
+          <li>{{CREDITS}}</li>
         </ul>
         <p style="margin-top:14px" id="build-info"></p>
       </div>
@@ -250,6 +250,8 @@
       "{{R}}assets/js/map.js": "{{R}}assets/js/map.js?v={{V}}",
       "{{R}}assets/js/snowpack.js": "{{R}}assets/js/snowpack.js?v={{V}}",
       "{{R}}assets/js/basemap.js": "{{R}}assets/js/basemap.js?v={{V}}",
+      "{{R}}assets/js/areas/la-clusaz.js": "{{R}}assets/js/areas/la-clusaz.js?v={{V}}",
+      "{{R}}assets/js/areas/les-sybelles.js": "{{R}}assets/js/areas/les-sybelles.js?v={{V}}",
       "{{R}}assets/js/site.js": "{{R}}assets/js/site.js?v={{V}}"
     }
   }

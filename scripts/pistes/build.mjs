@@ -34,7 +34,7 @@ for (const e of osm.elements) {
 function parseDur(s) { if (!s) return null; const m = String(s).match(/^(\d+)(?::(\d+))?$/); if (!m) return null; return m[2] ? +m[1] * 60 + +m[2] : +m[1] * 60; }
 log('pistes', ways.length, 'areas', areas.length, 'lifts', lifts.length);
 
-// ---------- 1b. the official run list (laclusaz.com / Lumiplan) is the reference ----------
+// ---------- 1b. the official run list (the resort's Lumiplan map) is the reference ----------
 // OSM ways that match an official run (GPS line, or name when the official run has no line) take its name and colour;
 // named OSM ways that match nothing are left out (not on the official map); official runs that OSM lacks are added from
 // their official GPS line, or listed as "on the official map but not drawn" when they have none.

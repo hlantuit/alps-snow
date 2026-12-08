@@ -18,11 +18,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
-    # The scripts read and write data/ and cache/ relative to the working directory: the area's runs folder
-    defaults:
-      run:
-        working-directory: la-clusaz/pistes
+    timeout-minutes: 180
+    # The scripts read and write data/ and cache/ relative to the working directory: each domain's runs folder
+    # (<domain>/pistes/) in turn; one domain's failure does not stop the others.
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,25 +28,28 @@ jobs:
           node-version: 22
       - uses: actions/cache@v4
         with:
-          path: la-clusaz/pistes/cache
-          key: pistes-cache-la-clusaz-${{ github.run_id }}
-          restore-keys: pistes-cache-la-clusaz-
+          path: |
+            la-clusaz/pistes/cache
+            les-sybelles/pistes/cache
+          key: pistes-cache-${{ github.run_id }}
+          restore-keys: pistes-cache-
       - run: npm install --no-audit --no-fund
-        working-directory: .
-      - run: node ../../scripts/pistes/fetch-official.mjs
-      - run: node ../../scripts/pistes/fetch-osm.mjs
-      - if: ${{ inputs.meltout }}
-        run: node ../../scripts/pistes/meltout.mjs
-      - run: if [ -f cache/skip ]; then echo 'no fresh OSM data, build skipped'; else node ../../scripts/pistes/build.mjs; fi
+      - name: Runs data, domain by domain
+        env:
+          MELTOUT: ${{ inputs.meltout }}
+        run: |
+          for d in $(node -e "import('./assets/js/config.js').then(m => console.log(m.ALL_DOMAINS.map(d => d.id).join(' ')))"); do
+            echo "::group::$d"
+            (cd $d/pistes && mkdir -p cache data               && node ../../scripts/pistes/fetch-official.mjs               && node ../../scripts/pistes/fetch-osm.mjs               && { [ "$MELTOUT" != "true" ] || node ../../scripts/pistes/meltout.mjs; }               && if [ -f cache/skip ]; then echo 'no fresh OSM data, build skipped'; else node ../../scripts/pistes/build.mjs; fi)               || echo "::warning::runs update failed for $d"
+            echo "::endgroup::"
+          done
       - name: Rebuild the static pages
-        working-directory: .
         run: node scripts/build-pages.mjs
       - name: Commit
-        working-directory: .
         run: |
           git config user.name 'alps-snow bot'
           git config user.email 'actions@users.noreply.github.com'
-          git add la-clusaz en index.html sitemap.xml
+          git add -A
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
           git commit -m "Runs data: monthly refresh $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

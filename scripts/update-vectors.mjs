@@ -3,7 +3,11 @@ import { getJSON, log, writeJSON, sleep } from './common.mjs';
 
 // La Clusaz (Beauregard, L'Aiguille, Balme, L'Étale, Manigod) and Le Grand-Bornand
 //
-const BBOX = { s: 45.840, w: 6.350, n: 45.990, e: 6.540 }; // La Clusaz, Le Grand-Bornand, Manigod and the Aravis ridge
+import { DOMAIN_INFO } from '../assets/js/config.js';
+const BBOX = {
+  'la-clusaz': { s: 45.840, w: 6.350, n: 45.990, e: 6.540 }, // La Clusaz, Le Grand-Bornand, Manigod and the Aravis ridge
+  'les-sybelles': { s: 45.150, w: 6.120, n: 45.320, e: 6.360 }, // all of Les Sybelles, Les Perrons to Saint-Colomban
+}[DOMAIN_INFO.id];
 const round = c => (Array.isArray(c[0]) ? c.map(round) : [+c[0].toFixed(5), +c[1].toFixed(5)]);
 
 async function wfsAll(type, props) {

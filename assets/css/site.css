@@ -42,3 +42,27 @@
 /* A run's name under the pointer on the weather map (a click opens the run's page) */
 .maplibregl-popup.run-tip .maplibregl-popup-content { background: rgba(8, 13, 24, 0.92); color: var(--ink); border: 1px solid var(--line-2); border-radius: 8px; padding: 5px 9px; font: 600 12px var(--font); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4); }
 .maplibregl-popup.run-tip .maplibregl-popup-tip { display: none; }
+
+/* The domain's villages (Les Sybelles): a small menu next to the brand, plain links */
+.sitebar .villages { position: relative; flex: none; }
+.sitebar .villages summary { list-style: none; cursor: pointer; padding: 6px 12px; border: 1px solid var(--line-2); border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
+.sitebar .villages summary::-webkit-details-marker { display: none; }
+.sitebar .villages summary::after { content: ' ▾'; font-size: 10px; }
+.sitebar .villages summary:hover, .sitebar .villages[open] summary { color: var(--ink); }
+.sitebar .villages > div { position: absolute; top: calc(100% + 6px); left: 0; z-index: 70; min-width: 200px; display: flex; flex-direction: column; padding: 6px;
+  background: rgba(8, 13, 24, 0.96); border: 1px solid var(--line-2); border-radius: 12px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45); }
+.sitebar .villages a { padding: 8px 10px; border-radius: 8px; color: var(--ink-2); font-size: 13px; font-weight: 600; }
+.sitebar .villages a:hover { color: var(--ink); background: rgba(148, 180, 255, 0.10); }
+.sitebar .villages a[aria-current] { color: var(--ink); background: rgba(127, 212, 255, 0.14); }
+@media (max-width: 560px) { .sitebar .villages summary { padding: 5px 9px; } }
+@media (max-width: 560px) {
+  /* phones: the villages menu shrinks to its arrow, so brand, menu, tabs and languages fit on one row */
+  .sitebar .villages summary { font-size: 0; padding: 6px 9px; }
+  .sitebar .villages summary::after { font-size: 12px; content: '▾'; }
+  .sitebar .villages > div { left: auto; right: auto; }
+}
+@media (max-width: 560px) {
+  /* phones: row 1 = name, villages, Weather / Runs; row 2 = the sections (scrolling sideways) and the languages */
+  .sitebar .nav { order: 3; width: auto; flex: 1 1 calc(100% - 96px); margin: 0 0 0 -6px; } /* too wide for row 1: wraps, with the languages beside it */
+  .sitebar .langs { order: 4; margin-left: 0; }
+}

@@ -2,13 +2,14 @@
 // route and marks, and "locate me".
 import { L, getLang, locale } from './i18n.js';
 import { createBaseMap, PISTE_COLOUR } from '../../js/basemap.js';
+import { A } from './area.js';
 
 export { PISTE_COLOUR };
 const maplibregl = window.maplibregl;
-export const BOUNDS = [6.35, 45.84, 6.54, 45.99];
+export const BOUNDS = A.bounds;
 const EMPTY = () => ({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
 
-export function createMap(container, { mini = false, center = [6.435, 45.89], zoom = 12.4, onReady, onClick } = {}) {
+export function createMap(container, { mini = false, center = A.center, zoom = A.zoom, onReady, onClick } = {}) {
   const api = createBaseMap(container, {
     mini, center, zoom, bounds: BOUNDS, pad: [0.12, 0.08], maxPitch: 75, lidar: 'auto',
     gestures: getLang() === 'en' ? {} : { 'CooperativeGesturesHandler.WindowsHelpText': L('Ctrl + molette pour zoomer', 'Use Ctrl + scroll to zoom the map'), 'CooperativeGesturesHandler.MacHelpText': L('⌘ + molette pour zoomer', 'Use ⌘ + scroll to zoom the map'), 'CooperativeGesturesHandler.MobileHelpText': L('Deux doigts pour déplacer la carte', 'Use two fingers to move the map') },

@@ -1,5 +1,5 @@
 // Downloads runs (piste:type=downhill), lifts (aerialway) and ski-area outlines from OpenStreetMap via Overpass
-// for La Clusaz, plus a few famous French runs used for comparison. Writes cache/osm.json and cache/famous-osm.json.
+// for the domain, plus a few famous French runs used for comparison. Writes cache/osm.json and cache/famous-osm.json.
 // Public Overpass servers are often overloaded (502/504, especially from GitHub's runners): every server is tried in
 // several rounds with pauses; if everything fails, the previous extract in cache/ is kept (the famous runs are optional).
 // Usage: node scripts/fetch-osm.mjs

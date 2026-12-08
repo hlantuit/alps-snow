@@ -26,11 +26,10 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
-    # The scripts read and write data/ relative to the working directory: the area's folder (one area for now).
-    defaults:
-      run:
-        working-directory: la-clusaz
+    timeout-minutes: 100
+    # The scripts read and write data/ relative to the working directory: each step runs them in every domain's folder
+    # in turn (la-clusaz/, les-sybelles/; the list comes from assets/js/config.js), so one domain's failure does not
+    # stop the others.
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -45,37 +44,39 @@ jobs:
         run: |
           W="${{ github.event.inputs.what }}"
           echo "what=${W:-bulletin}" >> "$GITHUB_OUTPUT"
+          echo "DOMAINS=$(node -e "import('./assets/js/config.js').then(m => console.log(m.ALL_DOMAINS.map(d => d.id).join(' ')))")" >> "$GITHUB_ENV"
           echo "Running: $W"
 
       - name: Archive and snow depth (each resort at its own base elevation)
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' climate ')
         continue-on-error: true
         run: |
-          for s in $(node -e "import('../assets/js/config.js').then(m => console.log(m.SITE_IDS.join(' ')))"); do
-            SITE_ID=$s node ../scripts/update-climate.mjs || echo "::warning::climate failed for $s"
-          done
+          for d in $DOMAINS; do (cd $d
+            for s in $(node -e "import('../assets/js/config.js').then(m => console.log(m.SITE_IDS.join(' ')))"); do
+              SITE_ID=$s node ../scripts/update-climate.mjs || echo "::warning::climate failed for $s"
+            done); done
 
       - name: Model verification (about 6 minutes)
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' verification ')
         continue-on-error: true
-        run: node ../scripts/update-verification.mjs
+        run: for d in $DOMAINS; do (cd $d && node ../scripts/update-verification.mjs) || echo "::warning::verification failed for $d"; done
 
       - name: Snowpack calibration over past winters (about 2 minutes)
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' snowcal ')
         continue-on-error: true
-        run: node ../scripts/calibrate-snowpack.mjs
+        run: for d in $DOMAINS; do (cd $d && node ../scripts/calibrate-snowpack.mjs) || echo "::warning::snowcal failed for $d"; done
 
       - name: Buildings, lifts, pistes
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' vectors ')
         continue-on-error: true
-        run: node ../scripts/update-vectors.mjs
+        run: for d in $DOMAINS; do (cd $d && node ../scripts/update-vectors.mjs) || echo "::warning::vectors failed for $d"; done
 
       - name: Sentinel-2 snow map
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' snow ')
         continue-on-error: true
         run: |
           pip install --quiet rasterio numpy pillow requests
-          python ../scripts/update_snowcover.py
+          for d in $DOMAINS; do (cd $d && python ../scripts/update_snowcover.py) || echo "::warning::snow failed for $d"; done
 
       - name: C3S multi-system seasonal forecast
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' seasonal ')
@@ -84,12 +85,12 @@ jobs:
           ECMWF_DATASTORE_KEY: ${{ secrets.ECMWF_DATASTORE_KEY }}
         run: |
           pip install --quiet "cdsapi>=0.7.4" xarray netCDF4
-          python ../scripts/update_seasonal_c3s.py
+          for d in $DOMAINS; do (cd $d && python ../scripts/update_seasonal_c3s.py) || echo "::warning::seasonal failed for $d"; done
 
       - name: Resort report and avalanche danger
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' bulletin ') || contains(format(' {0} ', steps.plan.outputs.what), ' resort ')
         continue-on-error: true
-        run: node ../scripts/update-resort.mjs
+        run: for d in $DOMAINS; do (cd $d && node ../scripts/update-resort.mjs) || echo "::warning::resort failed for $d"; done
 
       - name: AI-written bulletin (OpenAI-compatible API, configured by secrets; skipped when none)
         if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' bulletin ')
@@ -100,20 +101,19 @@ jobs:
           AI_MODEL: ${{ vars.AI_MODEL }}
           AI_PROVIDER: ${{ vars.AI_PROVIDER }}
         run: |
-          for s in $(node -e "import('../assets/js/config.js').then(m => console.log(m.SITE_IDS.join(' ')))"); do
-            SITE_ID=$s node ../scripts/update-bulletin.mjs || echo "::warning::bulletin failed for $s"
-          done
+          for d in $DOMAINS; do (cd $d
+            for s in $(node -e "import('../assets/js/config.js').then(m => console.log(m.SITE_IDS.join(' ')))"); do
+              SITE_ID=$s node ../scripts/update-bulletin.mjs || echo "::warning::bulletin failed for $s"
+            done); done
 
       - name: Rebuild the static pages (pre-rendered summaries, sitemap)
-        working-directory: .
         run: node scripts/build-pages.mjs
 
       - name: Commit
-        working-directory: .
         run: |
           git config user.name "alps-snow bot"
           git config user.email "actions@users.noreply.github.com"
-          git add la-clusaz en index.html sitemap.xml
+          git add -A
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Update data (${{ steps.plan.outputs.what }})"
           # if another commit touched the same data file meanwhile, this run's fresher file wins

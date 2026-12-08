@@ -4,7 +4,7 @@ Snow, weather and ski-run statistics for Alpine resorts, from free and open data
 
 - Site: https://hlantuit.github.io/alps-snow/ · Repo: https://github.com/hlantuit/alps-snow (`main`, Pages from root)
 - Local: `C:\Users\hlantuit\Desktop\Projects\alps-snow`
-- Merges clusaz-meteo (weather) and clusaz-pistes (runs), 7 Dec 2026. Their old CLAUDE.md files are in
+- Merges clusaz-meteo and clusaz-pistes (7 Dec 2026), then corbier-meteo and sybelles-pistes (8 Dec 2026). Their old CLAUDE.md files are in
   `docs/CLAUDE-clusaz-*.md` and still describe the methods, data sources and stations. Plan of the next phases:
   `docs/plan-merge-and-languages.md` (2b shared header/map, 3 Le Corbier & Sybelles, 4 DE/IT/NL, 5 old sites redirect).
 
@@ -18,10 +18,17 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 
 ## Layout
 
+- **Domains and villages.** A domain is a ski area whose folder holds the data; each village has a weather page.
+  La Clusaz: domain and only village `la-clusaz`. Les Sybelles: domain `les-sybelles`, villages `le-corbier`,
+  `la-toussuire`, `saint-sorlin-d-arves`, `saint-jean-d-arves`. Config: `assets/js/areas/<domain>.js` (villages,
+  stations, map labels, Météo-France files, webcams); runs app texts and map view: `assets/pistes/js/area.js`; runs
+  pipeline settings: `scripts/pistes/config.mjs` (AREAS); scrapers of the resort report: `scripts/resort-<domain>.mjs`.
+  A new domain needs all four, plus its box in `update-vectors.mjs` and the two Python scripts.
 - `templates/meteo.html`, `templates/pistes.html` → `scripts/build-pages.mjs` writes one static page per
-  area × mode × language: `/<area>/` (weather, FR), `/<area>/pistes/` (runs, FR), `/<area>/pistes/<run-id>/` (one page
-  per named run, `<html data-run>`; old `#/piste/<id>` links forward there), `/en/<area>/…`, plus the landing
-  pages, `sitemap.xml`, `robots.txt`, `manifest.webmanifest`. Each page has its own title, description, canonical,
+  village / domain × mode × language: `/<village>/` (weather, FR), `/<domain>/pistes/` (runs, FR),
+  `/<domain>/pistes/<run-id>/` (one page per named run, `<html data-run>`; old `#/piste/<id>` links forward there),
+  `/<domain>/` (villages of a multi-village domain), `/en/…`, plus the landing pages, `sitemap.xml`, `robots.txt`,
+  `manifest.webmanifest`. `<html data-area data-domain data-village data-villages>` tell `site.js` where it is. Each page has its own title, description, canonical,
   hreflang (incl. x-default), Open Graph, JSON-LD and a pre-rendered summary (removed by the app on start) for
   search engines. **Never edit the generated `index.html` files: edit the templates and rerun the build.**
 - One header for every page (`header()` in build-pages, styles in `assets/css/site.css`): area, Weather / Runs tabs,
@@ -34,10 +41,13 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 - `assets/js/` weather app; `assets/pistes/` runs app; `assets/js/site.js` reads area / mode / language from
   `<html lang data-area data-mode>` and gives the data folder (`dataUrl()`). Switching language follows the
   hreflang link (one URL per language).
-- Data: `<area>/data/` (weather, written by `scripts/*`), `<area>/pistes/data/` (runs, `scripts/pistes/*`;
-  `<area>/pistes/cache/` is gitignored, cached in Actions). Scripts read and write relative to the working
-  directory: run weather scripts from `<area>/`, runs scripts from `<area>/pistes/`.
-- Workflows: `heartbeat.yml` (hourly) → `update-data.yml`; `update-pistes.yml` monthly. Both rebuild the pages.
+- Data: `<domain>/data/` (weather, written by `scripts/*`; per-village `climate.json` / `bulletin.json` in
+  `data/<dataDir>`), `<domain>/pistes/data/` (runs, `scripts/pistes/*`; `<domain>/pistes/cache/` is gitignored, cached
+  in Actions). Scripts read and write relative to the working directory and take the domain from it: run weather
+  scripts from `<domain>/` (env `SITE_ID=<village>` for per-village ones), runs scripts from `<domain>/pistes/`.
+  `scripts/lib/` is CommonJS (its own package.json): the root package.json is `"type": "module"`.
+- Workflows: `heartbeat.yml` (hourly) → `update-data.yml`; `update-pistes.yml` monthly. Each loops over the domains
+  (list from `ALL_DOMAINS` in config.js) in one job, then rebuilds the pages.
 
 ## Working rules
 
@@ -47,7 +57,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 3. `node --check` the changed JS.
 4. Render tests (offline fixtures for the forecasts in the weather test):
    `cd tests/meteo && NODE_PATH=$(npm root -g) node run.mjs ../.. <out>` (env `LANG_EN=1`, `TEXT=1`) and
-   `NODE_PATH=$(npm root -g) node tests/pistes/run.mjs . <out>`. "ERRORS:" may only show 404s of baked files not yet
+   `NODE_PATH=$(npm root -g) node tests/pistes/run.mjs . <out>`; env `AREA=<village>` (weather) or `AREA=<domain>` (runs). "ERRORS:" may only show 404s of baked files not yet
    produced (bulletin.json, seasonal-c3s.json); "MISSES:" empty.
 5. Commit, `git pull --rebase && git push`, check the live pages for console errors.
 6. Text: `L('fr', 'en', ...args)` with constant strings and `{0}` placeholders; `node scripts/i18n-catalogue.mjs`.

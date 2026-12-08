@@ -21,7 +21,7 @@ import { SITE } from '../assets/js/config.js';
 const log = (...a) => console.log('[snowcal]', ...a);
 const HOUR = 3600e3, DAY = 24 * HOUR;
 const QUOT = 'https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/QUOT/';
-const FILES = ['Q_74_previous-1950-2024_autres-parametres.csv.gz', 'Q_74_latest-2025-2026_autres-parametres.csv.gz', 'Q_73_previous-1950-2024_autres-parametres.csv.gz', 'Q_73_latest-2025-2026_autres-parametres.csv.gz']; // Haute-Savoie + Savoie (La Giettaz, Les Saisies)
+const FILES = [...new Set(SITE.snowStations.map(s => s.id.slice(0, 2)))].flatMap(d => [`Q_${d}_previous-1950-2024_autres-parametres.csv.gz`, `Q_${d}_latest-2025-2026_autres-parametres.csv.gz`]); // Haute-Savoie + Savoie (La Giettaz, Les Saisies)
 const FIRST_WINTER = 2022;
 const FLAT = !!process.env.FLAT; // FLAT=1: treat every station as flat ground (for comparison) // forcing (ICON + Météo-France analyses) starts in autumn 2022
 

@@ -14,7 +14,7 @@ if not KEY:
 import cdsapi
 import xarray as xr
 
-LAT, LON = 45.9045, 6.4236
+LAT, LON = {'la-clusaz': (45.9045, 6.4236), 'les-sybelles': (45.2406, 6.2688)}[os.path.basename(os.getcwd())]
 AREA = [46.5, 5.5, 44.5, 7.5]  # N, W, S, E
 ROOT = os.getcwd()  # the area folder (e.g. la-clusaz/), which holds data/
 # (label, originating_centre, candidate system numbers newest first)
