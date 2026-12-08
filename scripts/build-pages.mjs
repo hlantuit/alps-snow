@@ -429,21 +429,25 @@ function passes(lang) {
 
   function block(g) {
     const all = g.all; const rows = all.filter(x => x.perKm != null).sort((a, b) => a.perKm - b.perKm); const missing = all.filter(x => x.perKm == null);
+    // Les Sybelles on every chart (owner's rule): a region without it gets its OSM dot as a reference, labelled like the
+    // others but left out of the ranking, the findings and the counts
+    const ref = g.id !== 'fr' && !rows.some(x => x.id === HOME) ? W.rows.find(x => x.id === HOME && x.perKm != null) : null;
+    const pts = ref ? [...rows, ref] : rows;
     const COVER = x => x.covers === 'full' ? L('tout le domaine', 'whole area') : x.covers === 'local' ? (x.secNames ? L('secteur : {0}', 'sector: {0}', x.secNames.join(', ')) : L('une partie du domaine mesuré', 'part of the measured area'))
       : x.country === 'FR' ? L('domaine plus grand (côté français seul mesuré)', 'larger area (French side only measured)') : L('le forfait couvre aussi d’autres domaines', 'the pass also covers other areas');
     // scatter: km of runs (log scale) against price
     const W_ = 760, H = 460, m = { l: 52, r: 16, t: 16, b: 44 };
-    const kmMax = Math.max(400, ...rows.map(x => x.km)), kmMin = Math.min(15, ...rows.map(x => Math.floor(x.km * 0.8)));
-    const pMax = Math.ceil(Math.max(...rows.map(x => x.price), 60) / 10) * 10 + 5, pMin = Math.max(0, Math.floor(Math.min(...rows.map(x => x.price)) / 10) * 10 - 5);
+    const kmMax = Math.max(400, ...pts.map(x => x.km)), kmMin = Math.min(15, ...pts.map(x => Math.floor(x.km * 0.8)));
+    const pMax = Math.ceil(Math.max(...pts.map(x => x.price), 60) / 10) * 10 + 5, pMin = Math.max(0, Math.floor(Math.min(...pts.map(x => x.price)) / 10) * 10 - 5);
     const X = v => m.l + (Math.log(v / kmMin) / Math.log(kmMax / kmMin)) * (W_ - m.l - m.r), Y = v => H - m.b - (v - pMin) / (pMax - pMin) * (H - m.t - m.b);
     const xt = [5, 10, 20, 30, 50, 100, 200, 300, 500, 1000].filter(v => v >= kmMin && v <= kmMax), yt = []; const ys = pMax - pMin > 120 ? 20 : 10; for (let v = Math.ceil(pMin / ys) * ys; v <= pMax; v += ys) yt.push(v);
     // labels, placed greedily so that none covers a dot or another label (right of the dot, else left, else none): Les
     // Sybelles first, so it is always labelled, in the same style as the others (the owner's rule for every chart and
     // map); then the five best and five worst value, the five largest, then any other that still fits
-    const order = [...rows.filter(x => x.id === HOME), ...rows.slice(0, 5), ...rows.slice(-5), ...[...rows].sort((a, b) => b.km - a.km).slice(0, 5), ...rows];
+    const order = [...pts.filter(x => x.id === HOME), ...rows.slice(0, 5), ...rows.slice(-5), ...[...rows].sort((a, b) => b.km - a.km).slice(0, 5), ...rows];
     // country flags: once the ranking holds more than one country, a small flag at each dot's top right (owner: subtle)
-    const countries = [...new Set(rows.map(x => x.country))]; const flags = countries.length > 1;
-    const boxes = rows.flatMap(x => [[X(x.km) - 7, Y(x.price) - 7, X(x.km) + 7, Y(x.price) + 7], ...(flags ? [[X(x.km) + 4, Y(x.price) - 12, X(x.km) + 14, Y(x.price) - 5]] : [])]); const lab = new Map();
+    const countries = [...new Set(pts.map(x => x.country))]; const flags = countries.length > 1;
+    const boxes = pts.flatMap(x => [[X(x.km) - 7, Y(x.price) - 7, X(x.km) + 7, Y(x.price) + 7], ...(flags ? [[X(x.km) + 4, Y(x.price) - 12, X(x.km) + 14, Y(x.price) - 5]] : [])]); const lab = new Map();
     const clash = b => b[0] < m.l || b[2] > W_ - m.r || boxes.some(o => !(b[2] < o[0] || b[0] > o[2] || b[3] < o[1] || b[1] > o[3]));
     for (const x of order) {
       if (lab.has(x.id)) continue;
@@ -463,8 +467,8 @@ ${(() => { // 1 €/km reference: price = km, a curve on the log-km axis; above 
       return `<path d="M${pts.join('L')}" class="ref"/><text x="${(X(b) + 6).toFixed(1)}" y="${(Y(b) + 4).toFixed(1)}" class="t ref-l">1 €/km</text>`;
     })()}
 <text x="${(m.l + W_ - m.r) / 2}" y="${H - 6}" class="a" text-anchor="middle">${esc(L('km de pistes (échelle log)', 'km of runs (log scale)'))}</text>
-${rows.map(x => a0(x, `<circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}"><title>${esc(`${x.name} — ${n(Math.round(x.price))} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${flags ? flagSvg(x.country, X(x.km) + 4, Y(x.price) - 12) : ''}`)).join('\n')}
-${rows.filter(x => lab.has(x.id)).map(x => a0(x, `<text x="${(X(x.km) + lab.get(x.id) * 9).toFixed(1)}" y="${(Y(x.price) + 4).toFixed(1)}" class="l"${lab.get(x.id) < 0 ? ' text-anchor="end"' : ''}>${esc(x.name)}</text>`)).join('\n')}
+${pts.map(x => a0(x, `<circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}"><title>${esc(`${x.name} — ${n(Math.round(x.price))} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${flags ? flagSvg(x.country, X(x.km) + 4, Y(x.price) - 12) : ''}`)).join('\n')}
+${pts.filter(x => lab.has(x.id)).map(x => a0(x, `<text x="${(X(x.km) + lab.get(x.id) * 9).toFixed(1)}" y="${(Y(x.price) + 4).toFixed(1)}" class="l"${lab.get(x.id) < 0 ? ' text-anchor="end"' : ''}>${esc(x.name)}</text>`)).join('\n')}
 </svg>`;
     const flagKey = flags ? ` <span class="flagkey">${countries.map(c => `<svg viewBox="0 0 10 7" aria-hidden="true">${flagSvg(c, 0, 0)}</svg> ${c}`).join(' · ')}</span>` : '';
     const td = (v, s) => `<td class="n" data-v="${v ?? ''}">${s}</td>`;
@@ -498,7 +502,7 @@ ${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc
     const sizeNote = g.id === 'fr' ? '' : `<p class="hint">${esc(L('Taille mesurée sur OpenStreetMap pour toutes les stations, françaises comprises (voir la méthode) : les km diffèrent de la vue France.', 'Size measured on OpenStreetMap for every resort, French ones included (see the method): the km differ from the France view.'))}</p>`;
     return `<section class="reg" id="${g.id}" data-reg="${g.id}"${g.id === 'fr' ? '' : ' hidden'}>
     ${find ? `<ul class="find">${find}</ul>` : ''}
-    <figure>${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}${flagKey}</figcaption></figure>
+    <figure>${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}${ref ? ` ${esc(L('Les Sybelles (France) en repère, hors classement.', 'Les Sybelles (France) shown for reference, not ranked.'))}` : ''}${flagKey}</figcaption></figure>
     <h2>${esc(L('Classement', 'Ranking'))} · ${esc(RN[g.id])}</h2>
     <p class="hint">${esc(L('Prix arrondis à l’euro près.', 'Prices rounded to the nearest euro.'))} ${esc(L('Cliquez sur un en-tête pour trier.', 'Click a heading to sort.'))}</p>${sizeNote}
     <div class="wrap">${table}</div>
