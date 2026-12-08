@@ -4,6 +4,11 @@
 // `runs`); the domain is the folder the scripts run from (<domain>/pistes/), or env DOMAIN.
 const { DOMAIN_INFO } = await import('../../assets/js/config.js');
 if (!DOMAIN_INFO.runs) throw new Error(`no runs settings for ${DOMAIN_INFO.id}: run from <domain>/pistes/ or set DOMAIN`);
+// config.js falls back to the first domain (La Clusaz) when neither env DOMAIN nor the folder names a known domain
+// (e.g. an area not yet in areas/index.js): Sainte-Foy's first build got La Clusaz's runs that way (8 Dec 2026).
+// The runs scripts write into the folder they run from, so that folder must be the domain's.
+if (process.env.DOMAIN ? process.env.DOMAIN !== DOMAIN_INFO.id : !process.cwd().split(/[\\/]/).includes(DOMAIN_INFO.id))
+  throw new Error(`runs pipeline resolved domain ${DOMAIN_INFO.id}, but runs from ${process.cwd()} (env DOMAIN=${process.env.DOMAIN || ''}): is the area in assets/js/areas/index.js?`);
 export const BBOX = DOMAIN_INFO.bbox;
 export const { KEEP, OTHER_AREAS, EXCLUDE_NAMES, RESORTS, OFFICIAL, MELT_POINT } = DOMAIN_INFO.runs;
 // Left out on purpose everywhere: off-piste routes (OSM piste:difficulty=freeride, shown orange).

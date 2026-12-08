@@ -75,6 +75,16 @@ if (OFFICIAL) {
     if (process.env.DBG && new RegExp(process.env.DBG, 'i').test(w.name)) console.log('DBG', w.name, base(w.name), sameBase.map(o => o.name + ':' + o.b + ':' + share(o).toFixed(2) + ':' + o.pts.length), t?.name, bs.toFixed(2), O[best]?.name);
     if (!t && bs >= 0.5) t = O[best];
     if (!t && w.name) { const tok = base(w.name).split(' ').filter(x => x && !/^\d+$/.test(x)); const c = O.filter(o => o.colour === w.colour && tok.length && tok.every(x => o.b.split(' ').includes(x))); if (c.length === 1) t = c[0]; }
+    // 4. spelling variants (OSM "Grand Soliet" / official "Grand Solliet", "The Big Bosses" / "Bigbosses"): names
+    // squashed (no spaces, no leading "the", double letters single) within 0-2 edits, same colour, one candidate only
+    if (!t && w.name) {
+      const sq = s => base(s).replace(/^the\s+/, '').replace(/\s+/g, '').replace(/(.)\1+/g, '$1');
+      const ed = (a, b) => { let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const q = [i]; for (let j = 1; j <= b.length; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = q; } return p[b.length]; };
+      const ws = sq(w.name);
+      const k = ws.length < 8 ? 0 : ws.length < 12 ? 1 : 2; // allowed edits grow with the name (Chandon is not Chardons)
+      const c = O.filter(o => o.colour === w.colour && ed(ws, sq(o.name)) <= k);
+      if (c.length === 1) t = c[0];
+    }
     const len = P.length * 10;
     if (!t) { if (!w.name && len < 400) { keep.push(w); continue; } officialReport.dropped.push({ name: w.name || null, colour: w.colour, osm: w.osm, len }); continue; }
     // an OSM way without "haut"/"bas" in its name that stands for both official halves (it covers the other half's line,
