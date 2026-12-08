@@ -38,3 +38,4 @@
 .scatter .flag { opacity: 0.8; pointer-events: none; }
 .flagkey { white-space: nowrap; }
 .flagkey svg { width: 13px; height: 9px; vertical-align: -1px; opacity: 0.85; }
+.passes .reads { padding-left: 20px; line-height: 1.7; }

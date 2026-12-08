@@ -344,7 +344,19 @@ function passFacts() {
     return { ...e, d, km, vert, secNames, perKm: e.price != null && km ? e.price / km : null, per100: e.price != null && vert ? e.price / vert * 100 : null };
   }).filter(Boolean);
 }
+// Blog posts linked from /forfaits/ (title in the page language, else French).
+const PASS_POSTS = ['prix-du-kilometre', 'longueur-des-pistes'];
+function passPosts(lang) {
+  const dir = 'content/analyses'; if (!fs.existsSync(dir)) return [];
+  return PASS_POSTS.map(slug => {
+    const d = fs.readdirSync(dir).find(x => x.replace(/^\d{4}-\d{2}-\d{2}-/, '') === slug); if (!d) return null;
+    const f = [lang, 'fr'].map(l => path.join(dir, d, l + '.md')).find(x => fs.existsSync(x)); if (!f) return null;
+    const m = fs.readFileSync(f, 'utf8').match(/^title:\s*(.+)$/m);
+    return m ? { slug, title: m[1].trim() } : null;
+  }).filter(Boolean);
+}
 function passes(lang) {
+  const posts = passPosts(lang);
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = `${lang === 'fr' ? '' : lang + '/'}forfaits/`; const R = '../'.repeat(p.split('/').filter(Boolean).length);
   const n = (v, k = 0) => fmtN(v, lang, k);
   const all = passFacts(); const rows = all.filter(x => x.perKm != null).sort((a, b) => a.perKm - b.perKm); const missing = all.filter(x => x.perKm == null);
@@ -449,6 +461,8 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
     <h2>${esc(L('Méthode', 'Method'))}</h2>
     <p>${esc(L('Prix : forfait adulte 1 jour plein tarif, haute saison, lu sur le site de chaque station ou de son exploitant (lien « tarifs »), à la date indiquée. Les prix en ligne varient parfois selon la date et la réservation à l’avance. Taille : longueur des pistes cartographiées dans OpenStreetMap (chaque tronçon compté une fois le long de l’axe de la piste, liaisons comprises) et dénivelé entre le haut de la piste la plus haute et le bas de la plus basse, mesurés sur le relief LiDAR de l’IGN, pour les secteurs couverts par le forfait. Pour les domaines transfrontaliers seul le côté français est mesuré.',
       'Price: full-price adult 1-day pass, high season, read on each resort’s or lift operator’s own website (“prices” link) on the date shown. Online prices sometimes vary with the date and advance booking. Size: length of the runs mapped in OpenStreetMap (every section counted once along the centre line of the run, links included) and vertical drop from the top of the highest run to the bottom of the lowest, measured on the IGN LiDAR terrain, for the sectors the pass covers. For cross-border areas only the French side is measured.'))}</p>
+    ${posts.length ? `<h2>${esc(L('À lire aussi', 'Further reading'))}</h2>
+    <ul class="reads">${posts.map(x => `<li><a href="${R}${lang === 'fr' ? '' : lang + '/'}analyses/${x.slug}/">${esc(x.title)}</a></li>`).join('')}</ul>` : ''}
     <p><a href="${R}${lang === 'fr' ? '' : lang + '/'}">← Alps Snow</a></p>
   </main>
   <script type="module" src="${R}assets/js/passes.js?v=${V}"></script>
