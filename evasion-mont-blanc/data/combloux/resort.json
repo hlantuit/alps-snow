@@ -1,0 +1,26 @@
+{
+ "fetched": "2026-12-08T11:00:45.237Z",
+ "updated": "2026-12-08T12:00",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=portes-du-mont-blanc&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Sommet du Torraz",
+   "z": 1930,
+   "total": 110,
+   "quality": null,
+   "lastSnowfall": 20,
+   "lastSnowfallDate": "23/11/2026",
+   "avalancheLevel": 2
+  },
+  {
+   "name": "Front de neige le Plan",
+   "z": 1200,
+   "total": 5,
+   "quality": null,
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "23/11/2026",
+   "avalancheLevel": null
+  }
+ ],
+ "pistes": {}
+}

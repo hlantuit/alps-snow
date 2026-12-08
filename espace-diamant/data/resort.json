@@ -1,0 +1,26 @@
+{
+ "fetched": "2026-12-08T11:01:07.523Z",
+ "updated": "2026-12-08T12:01",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=les-saisies&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Sommet de Brichou",
+   "z": 1900,
+   "total": 70,
+   "quality": "Douce",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": 2
+  },
+  {
+   "name": "Col des Saisies",
+   "z": 1650,
+   "total": 52,
+   "quality": "Douce",
+   "lastSnowfall": 39,
+   "lastSnowfallDate": "23/11/2026",
+   "avalancheLevel": 2
+  }
+ ],
+ "pistes": {}
+}

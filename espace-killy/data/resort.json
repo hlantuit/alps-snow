@@ -1,0 +1,26 @@
+{
+ "fetched": "2026-12-08T11:01:01.751Z",
+ "updated": "2026-12-08T12:01",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=tignes&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Grande Motte",
+   "z": 3032,
+   "total": 170,
+   "quality": "Dure",
+   "lastSnowfall": 4,
+   "lastSnowfallDate": "26/11/2026",
+   "avalancheLevel": 1
+  },
+  {
+   "name": "Tignes Lac",
+   "z": 2100,
+   "total": 74,
+   "quality": "Dure",
+   "lastSnowfall": 2,
+   "lastSnowfallDate": "26/11/2026",
+   "avalancheLevel": 1
+  }
+ ],
+ "pistes": {}
+}

@@ -6,6 +6,8 @@
 import fs from 'node:fs';
 
 import { OFFICIAL } from './config.mjs';
+// no Lumiplan map for this area (OFFICIAL: null): OpenStreetMap alone
+if (!OFFICIAL) { console.log('official: no official run list for this area'); process.exit(0); }
 const MAP = OFFICIAL.map;
 const API = 'https://public.lumiplay.link/interactive-map/v1/map';
 const OUT = 'data/sources/official.json';

@@ -28,6 +28,16 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   `assets/js/areas/index.js` (`AREA_IDS`). Scripts read it through `config.js` (`DOMAIN_INFO`); Python scripts through
   `node scripts/area-info.mjs`. The resort report is scraped by `scripts/resort-<report.source>.mjs` (`lumiplan`,
   `le-corbier`).
+- **Domains (21, 8 Dec 2026):** La Clusaz, Les Sybelles, Les 3 Vallées, then the 20 largest French areas: Portes du
+  Soleil, Grand Massif, Évasion Mont-Blanc, Vallée de Chamonix, Paradiski, Espace Killy, La Rosière, Espace Diamant,
+  Grand Domaine, Val Cenis, Galibier-Thabor, Grand Domaine Alpe d'Huez, Les 2 Alpes, Serre Chevalier, Montgenèvre,
+  La Forêt Blanche, Isola 2000, Auron. Cross-border domains are kept to the French side.
+- **Per-village report and stations:** a village may have its own `report` (one Lumiplan bulletin per resort, e.g.
+  3 Vallées), `nivo`, `auto`, `stations`; `scripts/update-resort.mjs` then writes `data/<dataDir>resort.json` per
+  village (env `SITE_ID`, `RESORT_OUT`; `LUMIPLAN_STATION` overrides the station for a test). The Lumiplan parser drops
+  points whose last snowfall is over 150 days old (last season's bulletin left online) and empty placeholder points;
+  with nothing left it keeps the old file. `runs.OFFICIAL: null` = no Lumiplan interactive map: OpenStreetMap alone.
+  `AREAS=id1,id2 node scripts/check-areas.mjs` checks only those areas.
 - **Adding a ski area:** write `assets/js/areas/<id>.js` (copy an existing one), add the id to `areas/index.js`,
   `mkdir <id>/data <id>/pistes/data`, run `node scripts/check-areas.mjs` (must show 0 errors), add the area's
   texts to de / it / nl.json, build. The first Actions runs fill its data (slow: S2 archive, runs pipeline). It then

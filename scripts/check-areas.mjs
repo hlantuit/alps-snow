@@ -29,7 +29,8 @@ for (const id of AREA_IDS) {
     if (!R.KEEP || typeof R.KEEP !== 'object') E('runs.KEEP missing ({} keeps the whole box)');
     if (!Array.isArray(R.RESORTS) || !R.RESORTS.length) E('runs.RESORTS (sectors) missing');
     else for (const s of R.RESORTS) { if (!s.id || !s.name || !Array.isArray(s.ref) || !Array.isArray(s.village)) E(`runs.RESORTS entry ${s.id || '?'}: id, name, ref [lon, lat], village [lon, lat]`); else if (b && !inBox(b, ...s.ref)) E(`runs.RESORTS ${s.id}: ref outside the box`); }
-    if (!R.OFFICIAL || !R.OFFICIAL.map || !num(R.OFFICIAL.min) || !R.OFFICIAL.source) E('runs.OFFICIAL { map (Lumiplan map id), min, source } missing');
+    if (R.OFFICIAL === null) W('runs.OFFICIAL is null: no official run list, OpenStreetMap alone');
+    else if (!R.OFFICIAL || !R.OFFICIAL.map || !num(R.OFFICIAL.min) || !R.OFFICIAL.source) E('runs.OFFICIAL { map (Lumiplan map id), min, source } (or null) missing');
     if (!Array.isArray(R.MELT_POINT) || (b && !inBox(b, ...R.MELT_POINT))) E('runs.MELT_POINT [lon, lat] missing or outside the box');
   }
   const P = D.runsApp;

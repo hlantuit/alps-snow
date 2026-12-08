@@ -1,0 +1,26 @@
+{
+ "fetched": "2026-12-08T11:01:09.247Z",
+ "updated": "2026-12-08T11:59",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=crest-voland&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Crest-Voland Village",
+   "z": 1230,
+   "total": 85,
+   "quality": "Fraîche",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": 3
+  },
+  {
+   "name": "Sommet mont Lachat",
+   "z": 1650,
+   "total": 125,
+   "quality": "Fraîche",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": 3
+  }
+ ],
+ "pistes": {}
+}
