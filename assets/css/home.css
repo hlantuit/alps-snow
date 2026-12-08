@@ -26,7 +26,7 @@ a:hover { text-decoration: underline; }
 .intro .hint { color: var(--accent); margin: 0; font-size: 13px; font-weight: 600; }
 
 .city { color: rgba(220, 230, 245, 0.55); font: 500 11px var(--font); letter-spacing: 0.04em; pointer-events: none; text-shadow: 0 1px 3px #000; white-space: nowrap; }
-.area { --r: 14px; position: relative; display: flex; align-items: center; gap: 7px; padding: 0; border: 0; background: none; cursor: pointer; font: 700 12px var(--font); color: var(--ink); }
+.area { --r: 14px; display: flex; /* no position here: MapLibre's .maplibregl-marker must stay absolute, or the dots stack in flow and drift south */ align-items: center; gap: 7px; padding: 0; border: 0; background: none; cursor: pointer; font: 700 12px var(--font); color: var(--ink); }
 /* flat marker: white dot, thin dark ring; the name in a small dark label */
 .area i { width: var(--r); height: var(--r); border-radius: 50%; background: #fff; border: 2px solid #0b1220; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); transition: transform 0.15s, background 0.15s; }
 .area span { position: absolute; left: calc(var(--r) + 6px); top: 50%; transform: translateY(-50%); white-space: nowrap; padding: 2px 8px; border-radius: 6px;
