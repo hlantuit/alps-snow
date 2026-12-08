@@ -39,3 +39,13 @@
 .flagkey { white-space: nowrap; }
 .flagkey svg { width: 13px; height: 9px; vertical-align: -1px; opacity: 0.85; }
 .passes .reads { padding-left: 20px; line-height: 1.7; }
+.regs { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; }
+.regs a { padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); font-size: 14px; font-weight: 600; text-decoration: none; background: rgba(13, 21, 36, 0.6); }
+.regs a small { color: var(--ink-3); font-weight: 400; margin-left: 2px; }
+.regs a:hover { border-color: var(--accent); color: var(--ink); }
+.regs a[aria-current] { background: var(--accent); border-color: var(--accent); color: #05080f; }
+.regs a[aria-current] small { color: #05080f; }
+.passes h3 { font-size: 16px; margin: 24px 0 8px; }
+.rank td b { font-weight: 700; color: var(--ink); }
+.rank .fl { width: 14px; height: 10px; vertical-align: -1px; margin-right: 2px; }
+.rank td.n small { display: block; color: var(--ink-3); font-size: 11px; }

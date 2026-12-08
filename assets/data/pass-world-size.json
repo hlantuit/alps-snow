@@ -1,0 +1,2062 @@
+{
+ "about": "Written by scripts/passes-world/measure.py (method in its docstring). km = 2-D length of OSM downhill ways inside the kept landuse=winter_sports outlines; vert = 99.5th - 0.5th percentile of the Mapterhorn terrain along them.",
+ "measured": "2026-12-08",
+ "areas": {
+  "zermatt": {
+   "km": 188.0,
+   "km_raw": 202.6,
+   "km_named": 180.2,
+   "vert": 2217,
+   "vert_max": 2322,
+   "top": 3836,
+   "ways": 374,
+   "outlines": [
+    "Zermatt - Breuil-Cervinia [w540681046] 202.6 km"
+   ],
+   "other_outlines": [
+    "Monterosa Ski [w45409596] 10.0 km"
+   ]
+  },
+  "verbier-4-vallees": {
+   "km": 145.9,
+   "km_raw": 162.6,
+   "km_named": 115.3,
+   "vert": 1653,
+   "vert_max": 1946,
+   "top": 3101,
+   "ways": 426,
+   "outlines": [
+    "4 Vallées – Verbier/La Tzoumaz/Nendaz/Veysonnaz/Thyon [w660203241] 162.6 km"
+   ],
+   "other_outlines": [
+    "Ovronnaz [w1226016225] 16.5 km",
+    "Nax [w1226016609] 19.3 km",
+    "Vichères-Bavon [w1226395364] 11.0 km",
+    "Evolène [w1226461740] 30.2 km",
+    "Champex-Lac [w1449656646] 3.6 km",
+    "Arolla [r19357160] 19.8 km"
+   ]
+  },
+  "st-moritz": {
+   "km": 112.3,
+   "km_raw": 122.4,
+   "km_named": 108.3,
+   "vert": 1460,
+   "vert_max": 1574,
+   "top": 3208,
+   "ways": 231,
+   "outlines": [
+    "Corviglia [w642474968] 64.9 km",
+    "Corvatsch-Furtschellas [w642477210] 39.2 km",
+    "Diavolezza-Lagalb [w642477771] 18.3 km"
+   ],
+   "other_outlines": [
+    "Aela (Maloja) [w1227288848] 3.1 km"
+   ]
+  },
+  "davos-klosters": {
+   "km": 135.3,
+   "km_raw": 146.2,
+   "km_named": 105.3,
+   "vert": 1541,
+   "vert_max": 1676,
+   "top": 2741,
+   "ways": 266,
+   "outlines": [
+    "Madrisa [w601298991] 24.6 km",
+    "Parsenn [w601299396] 67.2 km",
+    "Jakobshorn [w601299778] 27.6 km",
+    "Skilift Selfranga [w601300766] 2.7 km",
+    "Rinerhorn [w601300983] 24.2 km"
+   ],
+   "other_outlines": [
+    "Arosa Lenzerheide [w601135365] 22.6 km",
+    "Schatzalp/Strela (Davos Klosters) [w601300156] 9.5 km",
+    "Bündalift – Davos [w601300464] 1.3 km",
+    "Hochwang – Goldgruben [w1226538939] 5.3 km",
+    "Fideriser Heuberge [w1226670623] 9.0 km",
+    "Pany [w1227309907] 5.3 km"
+   ]
+  },
+  "laax": {
+   "km": 102.8,
+   "km_raw": 107.1,
+   "km_named": 102.2,
+   "vert": 1798,
+   "vert_max": 1924,
+   "top": 2887,
+   "ways": 121,
+   "outlines": [
+    "Laax-Flims-Falera [w599441663] 107.1 km"
+   ],
+   "other_outlines": [
+    "Elm [w1225837839] 25.8 km",
+    "Obersaxen-Mundaun [w1226241296] 11.2 km",
+    "Brigels Waltensburg Andiast [w1226398682] 2.8 km",
+    "Tenna [w1227309769] 1.4 km"
+   ]
+  },
+  "saas-fee": {
+   "km": 49.7,
+   "km_raw": 54.5,
+   "km_named": 46.5,
+   "vert": 1844,
+   "vert_max": 1875,
+   "top": 3530,
+   "ways": 117,
+   "outlines": [
+    "Saas Fee [w45408941] 48.0 km",
+    "Saas-Almagell [w1225710170] 6.5 km"
+   ],
+   "other_outlines": [
+    "Saas-Grund [w1225712315] 16.4 km"
+   ]
+  },
+  "arosa-lenzerheide": {
+   "km": 138.9,
+   "km_raw": 151.4,
+   "km_named": 126.6,
+   "vert": 1523,
+   "vert_max": 1618,
+   "top": 2776,
+   "ways": 359,
+   "outlines": [
+    "Arosa Lenzerheide [w601135365] 151.4 km"
+   ],
+   "other_outlines": [
+    "Tschiertschen [w601132890] 20.3 km",
+    "Chur - Brambrüesch [w1227119054] 9.9 km",
+    "Obermutten [w1227309101] 1.2 km"
+   ]
+  },
+  "andermatt-sedrun": {
+   "km": 81.8,
+   "km_raw": 91.5,
+   "km_named": 80.9,
+   "vert": 1680,
+   "vert_max": 1740,
+   "top": 2919,
+   "ways": 244,
+   "outlines": [
+    "Skiarena Andermatt-Sedrun [w601136048] 43.8 km",
+    "Gemsstock–Andermatt [w601136179] 17.4 km",
+    "Bergbahnen Disentis [w1210030245] 30.2 km"
+   ],
+   "other_outlines": [
+    "Airolo - Pesciüm [w1226242826] 5.2 km",
+    "Campo Blenio - Ghirone [w1227174173] 1.9 km",
+    "Valtgeva (Druni KidsArena) [w1577481733] 2.2 km"
+   ]
+  },
+  "crans-montana": {
+   "km": 57.4,
+   "km_raw": 62.2,
+   "km_named": 49.3,
+   "vert": 1357,
+   "vert_max": 1373,
+   "top": 2865,
+   "ways": 121,
+   "outlines": [
+    "Crans-Montana [w599002420] 62.2 km"
+   ],
+   "other_outlines": [
+    "Anzère [w1027139922] 32.6 km"
+   ]
+  },
+  "jungfrau": {
+   "km": 159.5,
+   "km_raw": 173.8,
+   "km_named": 124.5,
+   "vert": 1703,
+   "vert_max": 2143,
+   "top": 2647,
+   "ways": 276,
+   "outlines": [
+    "First – Grindelwald [w599436179] 38.9 km",
+    "Mürren/Schilthorn [w599438589] 41.5 km",
+    "Grindelwald - Wengen [w1227173315] 93.5 km"
+   ],
+   "other_outlines": []
+  },
+  "engelberg": {
+   "km": 40.1,
+   "km_raw": 44.3,
+   "km_named": 29.8,
+   "vert": 2014,
+   "vert_max": 2047,
+   "top": 3039,
+   "ways": 103,
+   "outlines": [
+    "Engelberg-Titlis [w1362257705] 40.4 km",
+    "Engelberg-Brunni [w1449874365] 3.9 km"
+   ],
+   "other_outlines": [
+    "Bannalp [w1227287225] 1.6 km"
+   ]
+  },
+  "ski-arlberg": {
+   "km": 244.2,
+   "km_raw": 274.7,
+   "km_named": 240.9,
+   "vert": 1272,
+   "vert_max": 1383,
+   "top": 2572,
+   "ways": 535,
+   "outlines": [
+    "Ski Arlberg [w539407909] 274.7 km"
+   ],
+   "other_outlines": [
+    "Kappl [w539400827] 2.1 km",
+    "Sonnenkopf [w539409756] 28.2 km",
+    "Silvretta Montafon [w539421257] 26.5 km",
+    "Kristberg-Silbertal [w543868327] 4.0 km",
+    "Gföllberglift [r10356622] 2.2 km"
+   ]
+  },
+  "ischgl": {
+   "km": 137.9,
+   "km_raw": 152.7,
+   "km_named": 125.1,
+   "vert": 1484,
+   "vert_max": 1518,
+   "top": 2849,
+   "ways": 298,
+   "outlines": [
+    "Ischgl-Samnaun [w539395530] 152.7 km"
+   ],
+   "other_outlines": [
+    "Galtür [w539402381] 3.1 km"
+   ]
+  },
+  "soelden": {
+   "km": 95.9,
+   "km_raw": 107.0,
+   "km_named": 89.4,
+   "vert": 1881,
+   "vert_max": 1964,
+   "top": 3238,
+   "ways": 187,
+   "outlines": [
+    "Sölden [w438793320] 107.0 km"
+   ],
+   "other_outlines": [
+    "Vent [w507947712] 9.6 km",
+    "Obergurgl-Hochgurgl [w508236935] 65.6 km",
+    "Stubaier Gletscher [w539209006] 3.5 km",
+    "Rifflsee [w539224644] 16.3 km",
+    "Pitztaler Gletscher [w588956722] 29.1 km",
+    "Stubai [r7768194] 3.5 km"
+   ]
+  },
+  "kitzbuehel": {
+   "km": 183.9,
+   "km_raw": 200.0,
+   "km_named": 181.7,
+   "vert": 1188,
+   "vert_max": 1230,
+   "top": 1966,
+   "ways": 273,
+   "outlines": [
+    "KitzSki [r10938000] 200.0 km"
+   ],
+   "other_outlines": [
+    "Skicircus Saalbach-Hinterglemm Leogang Fieberbrunn [w342018770] 4.8 km",
+    "SkiWelt Wilder Kaiser Brixental [w385725042] 153.3 km",
+    "St. Johann in Tirol [w539015308] 31.0 km",
+    "(no name) [r20957831] 4.2 km"
+   ]
+  },
+  "skiwelt": {
+   "km": 194.0,
+   "km_raw": 212.7,
+   "km_named": 177.0,
+   "vert": 1140,
+   "vert_max": 1256,
+   "top": 1818,
+   "ways": 431,
+   "outlines": [
+    "SkiWelt Wilder Kaiser Brixental [w385725042] 212.7 km"
+   ],
+   "other_outlines": [
+    "Niederau (Wildschönau) [w642536248] 18.7 km",
+    "Ski Juwel Alpbachtal Wildschönau [w1359269338] 8.8 km",
+    "Tirolina - Bergbahn Hinterthiersee [w1577431529] 1.6 km",
+    "KitzSki [r10938000] 25.5 km"
+   ]
+  },
+  "saalbach": {
+   "km": 187.9,
+   "km_raw": 203.8,
+   "km_named": 129.8,
+   "vert": 1184,
+   "vert_max": 1306,
+   "top": 2003,
+   "ways": 467,
+   "outlines": [
+    "Skicircus Saalbach-Hinterglemm Leogang Fieberbrunn [w342018770] 203.8 km"
+   ],
+   "other_outlines": [
+    "Schmittenhöhe Zell am See [w319914086] 54.6 km",
+    "St. Johann in Tirol [w539015308] 11.4 km",
+    "Buchensteinwand (Pillersee) [w665205657] 12.3 km",
+    "Piesendorf - Nagelköpfl [w1577019244] 1.7 km",
+    "KitzSki [r10938000] 13.1 km"
+   ]
+  },
+  "mayrhofen": {
+   "km": 95.1,
+   "km_raw": 106.4,
+   "km_named": 83.9,
+   "vert": 1791,
+   "vert_max": 1853,
+   "top": 2462,
+   "ways": 276,
+   "outlines": [
+    "Mayrhofen Hippach [w539196496] 106.4 km"
+   ],
+   "other_outlines": [
+    "Zillertal Arena [w539189765] 36.3 km",
+    "Gerlosstein / Hainzenberg [w641650599] 7.8 km",
+    "Hochfügen - Zillertal [w1468673583] 44.1 km"
+   ]
+  },
+  "obergurgl": {
+   "km": 55.2,
+   "km_raw": 61.7,
+   "km_named": 20.4,
+   "vert": 1166,
+   "vert_max": 1240,
+   "top": 2996,
+   "ways": 119,
+   "outlines": [
+    "Obergurgl-Hochgurgl [w508236935] 61.7 km"
+   ],
+   "other_outlines": []
+  },
+  "schladming": {
+   "km": 108.6,
+   "km_raw": 119.7,
+   "km_named": 89.9,
+   "vert": 1194,
+   "vert_max": 1280,
+   "top": 1944,
+   "ways": 259,
+   "outlines": [
+    "Hauser Kaibling [w341898611] 24.4 km",
+    "Planai & Hochwurzen [w341898615] 58.0 km",
+    "Reiteralm [w341898617] 22.9 km",
+    "Ramsau am Dachstein [w660162742] 14.5 km"
+   ],
+   "other_outlines": [
+    "Fageralm [w341896331] 13.8 km",
+    "Filzmoos-Neuberg [w341899252] 3.5 km",
+    "Schladming Dachstein [r8896546] 133.5 km",
+    "Ski amadé [r8896547] 137.0 km",
+    "4-Berge-Skischaukel Schladming [r22274035] 105.3 km"
+   ]
+  },
+  "serfaus": {
+   "km": 130.7,
+   "km_raw": 143.9,
+   "km_named": 127.0,
+   "vert": 1474,
+   "vert_max": 1596,
+   "top": 2744,
+   "ways": 291,
+   "outlines": [
+    "Serfaus-Fiss-Ladis [w1227177985] 143.9 km"
+   ],
+   "other_outlines": [
+    "Fendels [w539387873] 8.0 km",
+    "See [w1227177131] 21.9 km"
+   ]
+  },
+  "hintertux": {
+   "km": 49.1,
+   "km_raw": 54.0,
+   "km_named": 46.9,
+   "vert": 1738,
+   "vert_max": 1759,
+   "top": 3234,
+   "ways": 105,
+   "outlines": [
+    "Hintertuxer Gletscher [w539199305] 54.0 km"
+   ],
+   "other_outlines": []
+  },
+  "garmisch": {
+   "km": 32.3,
+   "km_raw": 35.9,
+   "km_named": 30.4,
+   "vert": 1300,
+   "vert_max": 1321,
+   "top": 2041,
+   "ways": 86,
+   "outlines": [
+    "Skigebiet Garmisch-Classic [w538954797] 35.9 km"
+   ],
+   "other_outlines": [
+    "Gletscher-Skigebiet Zugspitze [w538959833] 13.9 km"
+   ]
+  },
+  "zugspitze": {
+   "km": 14.8,
+   "km_raw": 15.7,
+   "km_named": 14.4,
+   "vert": 1631,
+   "vert_max": 1636,
+   "top": 2627,
+   "ways": 23,
+   "outlines": [
+    "Gletscher-Skigebiet Zugspitze [w538959833] 15.7 km"
+   ],
+   "other_outlines": [
+    "Ehrwald Wettersteinbahnen [w660590648] 11.9 km",
+    "Ehrwalder Almbahn [w1359029199] 17.6 km"
+   ]
+  },
+  "oberstdorf": {
+   "km": 90.7,
+   "km_raw": 101.5,
+   "km_named": 75.5,
+   "vert": 1227,
+   "vert_max": 1322,
+   "top": 2073,
+   "ways": 216,
+   "outlines": [
+    "Kleinwalsertal-Oberstdorf [r7772597] 101.5 km"
+   ],
+   "other_outlines": [
+    "Fellhorn/Kanzelwand [w476546899] 31.4 km",
+    "Ski Arlberg [w539407909] 15.1 km",
+    "Nebelhorn [w539437472] 11.0 km",
+    "Söllereck [w539440316] 11.8 km",
+    "Heuberg Arena/Walmendingerhorn [w539442491] 24.5 km",
+    "Wildentallift [w543864982] 1.9 km",
+    "Ifen [w543864985] 20.9 km",
+    "Balderschwang – Hochschelpen/​Riedberger Horn [w660211219] 26.5 km",
+    "Hörnerbahn Bolsterlang [w1481209581] 12.9 km",
+    "Skigebiet Riedbergerhorn [w1577454742] 3.5 km",
+    "Stinesser Lifte [w1578702622] 1.0 km",
+    "Gföllberglift [r10356622] 2.2 km",
+    "Jöchelspitze [r10356631] 5.1 km",
+    "Skigebiet Grasgehren [r21953107] 9.4 km"
+   ]
+  },
+  "feldberg": {
+   "km": 19.4,
+   "km_raw": 22.3,
+   "km_named": 17.2,
+   "vert": 513,
+   "vert_max": 518,
+   "top": 1446,
+   "ways": 64,
+   "outlines": [
+    "Skigebiet Feldberg [w1210934063] 22.3 km"
+   ],
+   "other_outlines": [
+    "Skigebiet Hofeck [w1452902418] 3.8 km",
+    "Skiarena Spießhorn Menzenschwand [w1578217354] 7.2 km",
+    "Skizentrum Windeck in Hinterzarten [w1578217973] 4.6 km",
+    "Skigebiet Todtnauberg [r21992421] 6.7 km"
+   ]
+  },
+  "steinplatte": {
+   "km": 30.9,
+   "km_raw": 34.1,
+   "km_named": 5.2,
+   "vert": 775,
+   "vert_max": 786,
+   "top": 1848,
+   "ways": 74,
+   "outlines": [
+    "Skigebiet Steinplatte Winklmoosalm [w342015824] 34.1 km"
+   ],
+   "other_outlines": [
+    "Heutal [w659177633] 8.0 km",
+    "Hausberglift - Waidring [w664675357] 1.2 km",
+    "Almenwelt Lofer [w1368064632] 7.6 km"
+   ]
+  },
+  "val-gardena": {
+   "km": 146.4,
+   "km_raw": 159.0,
+   "km_named": 138.3,
+   "vert": 1199,
+   "vert_max": 1286,
+   "top": 2454,
+   "ways": 269,
+   "outlines": [
+    "Seiser Alm - Mont de Sëuc - Alpe di Siusi [w540659516] 59.5 km",
+    "Val Gardena [r10732928] 99.4 km"
+   ],
+   "other_outlines": [
+    "Val di Fassa [r6989110] 32.8 km",
+    "Arabba [r10732925] 9.9 km",
+    "Alta Badia [r12342024] 13.7 km",
+    "Dolomiti Superski [r13798382] 210.9 km",
+    "Belvedere - Col Rodella - Passo Pordoi [r13830109] 32.8 km"
+   ]
+  },
+  "alta-badia": {
+   "km": 97.6,
+   "km_raw": 105.4,
+   "km_named": 93.2,
+   "vert": 1027,
+   "vert_max": 1186,
+   "top": 2380,
+   "ways": 200,
+   "outlines": [
+    "Alta Badia [r12342024] 105.4 km"
+   ],
+   "other_outlines": [
+    "Cortina d'Ampezzo [r6990942] 6.9 km",
+    "Arabba [r10732925] 19.8 km",
+    "Val Gardena [r10732928] 7.3 km",
+    "Lagazuoi - 5 Torri [r13798380] 6.9 km",
+    "Dolomiti Superski [r13798382] 140.4 km"
+   ]
+  },
+  "cortina": {
+   "km": 88.7,
+   "km_raw": 95.3,
+   "km_named": 85.6,
+   "vert": 1582,
+   "vert_max": 1696,
+   "top": 2679,
+   "ways": 143,
+   "outlines": [
+    "Cortina d'Ampezzo [r6990942] 95.3 km"
+   ],
+   "other_outlines": [
+    "Cristallo - Faloria [w475486812] 22.2 km",
+    "Cortina Tofane [w475486813] 38.2 km",
+    "San Vito di Cadore [w601129022] 9.0 km",
+    "Misurina [w909293318] 3.1 km",
+    "Lagazuoi - 5 Torri [r13798380] 22.8 km",
+    "Dolomiti Superski [r13798382] 95.3 km"
+   ]
+  },
+  "livigno": {
+   "km": 73.2,
+   "km_raw": 80.9,
+   "km_named": 67.4,
+   "vert": 965,
+   "vert_max": 982,
+   "top": 2779,
+   "ways": 171,
+   "outlines": [
+    "Livigno [w540676705] 80.9 km"
+   ],
+   "other_outlines": []
+  },
+  "via-lattea": {
+   "km": 185.4,
+   "km_raw": 208.0,
+   "km_named": 144.4,
+   "vert": 1201,
+   "vert_max": 1402,
+   "top": 2673,
+   "ways": 467,
+   "outlines": [
+    "Sauze D'Oulx [w45438173] 64.8 km",
+    "Sestriere [w45438174] 56.8 km",
+    "Sansicario [w45438175] 35.8 km",
+    "Claviere [w49393402] 39.4 km",
+    "Pragelato [w645407475] 11.2 km"
+   ],
+   "other_outlines": [
+    "Bardonecchia [w45094811] 34.5 km",
+    "Bardonecchia - Jafferau [w45094892] 21.3 km",
+    "Montgenèvre [w45438172] 64.3 km",
+    "Serre Chevalier [w599436073] 12.6 km",
+    "Prali [w601115044] 11.5 km",
+    "Chiomonte Frais [w601115058] 8.5 km",
+    "Abriès [w601126293] 25.6 km",
+    "Valfréjus [w601127473] 2.9 km",
+    "Arvieux [w601133334] 8.9 km",
+    "Espace Haute Maurienne Vanoise [r17261990] 2.9 km"
+   ]
+  },
+  "campiglio": {
+   "km": 98.4,
+   "km_raw": 107.0,
+   "km_named": 95.3,
+   "vert": 1436,
+   "vert_max": 1662,
+   "top": 2489,
+   "ways": 201,
+   "outlines": [
+    "Campiglio Dolomiti di Brenta [w540714397] 52.6 km",
+    "Folgarida-Marilleva [w540714398] 34.8 km",
+    "Pinzolo [w540714830] 19.6 km"
+   ],
+   "other_outlines": []
+  },
+  "courmayeur": {
+   "km": 37.2,
+   "km_raw": 42.6,
+   "km_named": 34.6,
+   "vert": 1485,
+   "vert_max": 1550,
+   "top": 2705,
+   "ways": 102,
+   "outlines": [
+    "Courmayeur [w447819146] 42.6 km"
+   ],
+   "other_outlines": []
+  },
+  "bormio": {
+   "km": 23.4,
+   "km_raw": 25.9,
+   "km_named": 21.6,
+   "vert": 1762,
+   "vert_max": 1805,
+   "top": 3004,
+   "ways": 90,
+   "outlines": [
+    "Bormio Ski [w621268191] 25.9 km"
+   ],
+   "other_outlines": [
+    "Cima Piazzi – San Colombano [w540675138] 21.8 km"
+   ]
+  },
+  "kronplatz": {
+   "km": 73.9,
+   "km_raw": 82.3,
+   "km_named": 71.4,
+   "vert": 1316,
+   "vert_max": 1330,
+   "top": 2272,
+   "ways": 151,
+   "outlines": [
+    "Kronplatz - Plan de Corones [w474258174] 82.3 km"
+   ],
+   "other_outlines": [
+    "Dolomiti Superski [r13798382] 82.3 km"
+   ]
+  },
+  "monterosa": {
+   "km": 63.2,
+   "km_raw": 67.5,
+   "km_named": 61.3,
+   "vert": 1714,
+   "vert_max": 1830,
+   "top": 2974,
+   "ways": 103,
+   "outlines": [
+    "Monterosa Ski [w45409596] 67.5 km"
+   ],
+   "other_outlines": [
+    "Antagnod [w45409595] 11.3 km",
+    "Zermatt - Breuil-Cervinia [w540681046] 53.5 km",
+    "Brusson [w542222459] 9.6 km",
+    "Gressoney-Saint-Jean [w542222461] 7.6 km",
+    "Colle di Joux [w601115159] 3.9 km"
+   ]
+  },
+  "grandvalira": {
+   "km": 141.4,
+   "km_raw": 156.6,
+   "km_named": 135.4,
+   "vert": 860,
+   "vert_max": 944,
+   "top": 2555,
+   "ways": 251,
+   "outlines": [
+    "Grandvalira [w1575511238] 156.6 km"
+   ],
+   "other_outlines": [
+    "Ax 3 Domaines [w860985207] 32.5 km",
+    "Ordino-Arcalís [w987242424] 24.8 km",
+    "Pal-Arinsal [w987243867] 7.6 km",
+    "Porte Puymorens [w1254211862] 23.5 km"
+   ]
+  },
+  "pal-arinsal": {
+   "km": 33.3,
+   "km_raw": 37.3,
+   "km_named": 31.1,
+   "vert": 904,
+   "vert_max": 939,
+   "top": 2483,
+   "ways": 65,
+   "outlines": [
+    "Pal-Arinsal [w987243867] 37.3 km"
+   ],
+   "other_outlines": []
+  },
+  "baqueira": {
+   "km": 132.9,
+   "km_raw": 144.5,
+   "km_named": 130.9,
+   "vert": 940,
+   "vert_max": 1094,
+   "top": 2512,
+   "ways": 172,
+   "outlines": [
+    "Baqueira/Beret [w1578231369] 144.5 km"
+   ],
+   "other_outlines": []
+  },
+  "sierra-nevada": {
+   "km": 93.5,
+   "km_raw": 103.9,
+   "km_named": 92.9,
+   "vert": 1134,
+   "vert_max": 1162,
+   "top": 3290,
+   "ways": 162,
+   "outlines": [
+    "Estación de Esquí y Montaña de Sierra Nevada [w654498540] 103.9 km"
+   ],
+   "other_outlines": []
+  },
+  "vail": {
+   "km": 191.1,
+   "km_raw": 212.1,
+   "km_named": 188.8,
+   "vert": 994,
+   "vert_max": 1068,
+   "top": 3495,
+   "ways": 348,
+   "outlines": [
+    "Vail [w531009607] 212.1 km"
+   ],
+   "other_outlines": []
+  },
+  "breckenridge": {
+   "km": 116.7,
+   "km_raw": 130.4,
+   "km_named": 116.3,
+   "vert": 867,
+   "vert_max": 992,
+   "top": 3802,
+   "ways": 206,
+   "outlines": [
+    "Breckenridge [w531005985] 130.4 km"
+   ],
+   "other_outlines": [
+    "Copper Mountain [w531005986] 25.0 km"
+   ]
+  },
+  "park-city": {
+   "km": 228.6,
+   "km_raw": 260.5,
+   "km_named": 222.4,
+   "vert": 885,
+   "vert_max": 946,
+   "top": 2999,
+   "ways": 481,
+   "outlines": [
+    "Park City Mountain Resort [w918681867] 260.5 km"
+   ],
+   "other_outlines": [
+    "Solitude Mountain Resort [w682230006] 48.3 km",
+    "Brighton Resort [w682230007] 44.6 km",
+    "Deer Valley Resort [w682241434] 187.8 km",
+    "Alta Ski Area [w1023308077] 42.8 km",
+    "Utah Olympic Park [w1266097009] 8.7 km"
+   ]
+  },
+  "aspen-snowmass": {
+   "km": 264.9,
+   "km_raw": 304.0,
+   "km_named": 263.5,
+   "vert": 1295,
+   "vert_max": 1414,
+   "top": 3748,
+   "ways": 472,
+   "outlines": [
+    "Aspen Mountain [w530531925] 63.2 km",
+    "Aspen Highlands [w530531926] 61.2 km",
+    "Buttermilk [w530538581] 38.9 km",
+    "Aspen Snowmass [w1144096092] 140.8 km"
+   ],
+   "other_outlines": []
+  },
+  "jackson-hole": {
+   "km": 71.8,
+   "km_raw": 80.1,
+   "km_named": 67.8,
+   "vert": 1201,
+   "vert_max": 1248,
+   "top": 3138,
+   "ways": 166,
+   "outlines": [
+    "Jackson Hole Mountain Resort [w1074335726] 80.1 km"
+   ],
+   "other_outlines": []
+  },
+  "big-sky": {
+   "km": 200.2,
+   "km_raw": 233.5,
+   "km_named": 182.1,
+   "vert": 1128,
+   "vert_max": 1324,
+   "top": 3241,
+   "ways": 488,
+   "outlines": [
+    "Big Sky Resort [w1254863688] 233.5 km"
+   ],
+   "other_outlines": [
+    "Yellowstone Club [w1461424414] 105.8 km"
+   ]
+  },
+  "alta": {
+   "km": 55.2,
+   "km_raw": 64.0,
+   "km_named": 50.8,
+   "vert": 611,
+   "vert_max": 746,
+   "top": 3214,
+   "ways": 122,
+   "outlines": [
+    "Alta Ski Area [w1023308077] 64.0 km"
+   ],
+   "other_outlines": [
+    "Solitude Mountain Resort [w682230006] 17.1 km",
+    "Brighton Resort [w682230007] 8.8 km",
+    "Snowbird [w1023308078] 78.5 km"
+   ]
+  },
+  "snowbird": {
+   "km": 79.2,
+   "km_raw": 94.3,
+   "km_named": 77.5,
+   "vert": 952,
+   "vert_max": 984,
+   "top": 3334,
+   "ways": 212,
+   "outlines": [
+    "Snowbird [w1023308078] 94.3 km"
+   ],
+   "other_outlines": [
+    "Alta Ski Area [w1023308077] 41.8 km"
+   ]
+  },
+  "palisades-tahoe": {
+   "km": 106.5,
+   "km_raw": 123.0,
+   "km_named": 104.0,
+   "vert": 744,
+   "vert_max": 808,
+   "top": 2646,
+   "ways": 303,
+   "outlines": [
+    "Palisades Tahoe Alpine Meadows [r6704136] 48.1 km",
+    "Palisades Tahoe Olympic Valley [r13336421] 74.9 km"
+   ],
+   "other_outlines": []
+  },
+  "mammoth": {
+   "km": 92.2,
+   "km_raw": 101.3,
+   "km_named": 87.9,
+   "vert": 859,
+   "vert_max": 902,
+   "top": 3329,
+   "ways": 198,
+   "outlines": [
+    "Mammoth Mountain [w682231907] 101.3 km"
+   ],
+   "other_outlines": []
+  },
+  "telluride": {
+   "km": 101.6,
+   "km_raw": 115.4,
+   "km_named": 99.9,
+   "vert": 1209,
+   "vert_max": 1374,
+   "top": 3881,
+   "ways": 194,
+   "outlines": [
+    "Telluride Ski Area [w528965906] 115.4 km"
+   ],
+   "other_outlines": []
+  },
+  "steamboat": {
+   "km": 106.9,
+   "km_raw": 118.7,
+   "km_named": 106.2,
+   "vert": 1083,
+   "vert_max": 1112,
+   "top": 3206,
+   "ways": 194,
+   "outlines": [
+    "Steamboat Ski Resort [w530998526] 118.7 km"
+   ],
+   "other_outlines": [
+    "Howelson Hill Ski Area [w530989200] 7.1 km"
+   ]
+  },
+  "sun-valley": {
+   "km": 84.8,
+   "km_raw": 99.3,
+   "km_named": 74.3,
+   "vert": 977,
+   "vert_max": 1025,
+   "top": 2770,
+   "ways": 187,
+   "outlines": [
+    "Sun Valley - Dollar Mountain [w1244098768] 12.4 km",
+    "Sun Valley - Bald Mountain [w1244099443] 86.9 km"
+   ],
+   "other_outlines": []
+  },
+  "deer-valley": {
+   "km": 163.3,
+   "km_raw": 187.8,
+   "km_named": 160.4,
+   "vert": 870,
+   "vert_max": 948,
+   "top": 2846,
+   "ways": 371,
+   "outlines": [
+    "Deer Valley Resort [w682241434] 187.8 km"
+   ],
+   "other_outlines": [
+    "Park City Mountain Resort [w918681867] 146.3 km"
+   ]
+  },
+  "killington": {
+   "km": 96.8,
+   "km_raw": 110.1,
+   "km_named": 95.7,
+   "vert": 842,
+   "vert_max": 906,
+   "top": 1232,
+   "ways": 198,
+   "outlines": [
+    "Killington Resort [w1228774360] 110.1 km"
+   ],
+   "other_outlines": [
+    "Pico Mountain Resort [w1094586461] 34.1 km"
+   ]
+  },
+  "whistler": {
+   "km": 253.1,
+   "km_raw": 314.5,
+   "km_named": 250.3,
+   "vert": 1545,
+   "vert_max": 1702,
+   "top": 2236,
+   "ways": 669,
+   "outlines": [
+    "Whistler Blackcomb [w474288286] 314.5 km"
+   ],
+   "other_outlines": []
+  },
+  "sunshine": {
+   "km": 70.4,
+   "km_raw": 82.2,
+   "km_named": 69.9,
+   "vert": 983,
+   "vert_max": 1032,
+   "top": 2660,
+   "ways": 169,
+   "outlines": [
+    "Banff Sunshine Village [w739168515] 82.2 km"
+   ],
+   "other_outlines": []
+  },
+  "lake-louise": {
+   "km": 89.5,
+   "km_raw": 100.4,
+   "km_named": 88.7,
+   "vert": 983,
+   "vert_max": 998,
+   "top": 2638,
+   "ways": 171,
+   "outlines": [
+    "Lake Louise Ski Area [w1388611703] 100.4 km"
+   ],
+   "other_outlines": []
+  },
+  "revelstoke": {
+   "km": 75.9,
+   "km_raw": 84.3,
+   "km_named": 74.2,
+   "vert": 1672,
+   "vert_max": 1806,
+   "top": 2228,
+   "ways": 88,
+   "outlines": [
+    "Revelstoke Mountain Resort [w475720359] 84.3 km"
+   ],
+   "other_outlines": []
+  },
+  "big-white": {
+   "km": 87.7,
+   "km_raw": 97.8,
+   "km_named": 87.1,
+   "vert": 732,
+   "vert_max": 762,
+   "top": 2259,
+   "ways": 128,
+   "outlines": [
+    "Big White Ski Resort [w476836855] 97.8 km"
+   ],
+   "other_outlines": []
+  },
+  "kicking-horse": {
+   "km": 42.2,
+   "km_raw": 48.3,
+   "km_named": 38.3,
+   "vert": 1155,
+   "vert_max": 1165,
+   "top": 2418,
+   "ways": 76,
+   "outlines": [
+    "Kicking Horse Resort [w476843455] 48.3 km"
+   ],
+   "other_outlines": []
+  },
+  "niseko": {
+   "km": 54.0,
+   "km_raw": 64.6,
+   "km_named": 46.2,
+   "vert": 887,
+   "vert_max": 928,
+   "top": 1172,
+   "ways": 178,
+   "outlines": [
+    "ニセコユナイテッド [r14756845] 64.6 km"
+   ],
+   "other_outlines": [
+    "ニセコモイワスキー場 [r8385446] 6.3 km"
+   ]
+  },
+  "happo-one": {
+   "km": 29.0,
+   "km_raw": 32.0,
+   "km_named": 24.4,
+   "vert": 1036,
+   "vert_max": 1078,
+   "top": 1798,
+   "ways": 47,
+   "outlines": [
+    "白馬八方尾根 [w771668333] 32.0 km"
+   ],
+   "other_outlines": [
+    "白馬五竜 [w771665618] 8.7 km",
+    "白馬47 [w771665619] 11.9 km",
+    "白馬白馬岩岳 [w773558921] 20.5 km"
+   ]
+  },
+  "rusutsu": {
+   "km": 34.3,
+   "km_raw": 36.6,
+   "km_named": 34.3,
+   "vert": 555,
+   "vert_max": 564,
+   "top": 987,
+   "ways": 37,
+   "outlines": [
+    "ルスツリゾートスキー場 [w1081650975] 36.6 km"
+   ],
+   "other_outlines": []
+  },
+  "nozawa": {
+   "km": 36.0,
+   "km_raw": 38.8,
+   "km_named": 31.0,
+   "vert": 1037,
+   "vert_max": 1080,
+   "top": 1608,
+   "ways": 60,
+   "outlines": [
+    "野沢温泉スキー場 [w938550591] 38.8 km"
+   ],
+   "other_outlines": []
+  },
+  "shiga-kogen": {
+   "km": 82.5,
+   "km_raw": 93.5,
+   "km_named": 66.0,
+   "vert": 941,
+   "vert_max": 973,
+   "top": 2296,
+   "ways": 204,
+   "outlines": [
+    "奥志賀高原スキー場 [w937384804] 10.7 km",
+    "志賀高原 焼額山スキー場 [w937384805] 19.0 km",
+    "志賀高原 一の瀬山の神スキー場 [w937384806] 2.2 km",
+    "志賀高原 一の瀬ダイヤモンドスキー場 [w937384807] 2.3 km",
+    "志賀高原 一の瀬ファミリースキー場 [w937384808] 6.4 km",
+    "志賀高原 タンネの森 オコジョスキー場 [w937384809] 3.0 km",
+    "志賀高原 高天ヶ原マンモススキー場 [w937384810] 3.3 km",
+    "志賀高原 西館山スキー場 [w937384811] 5.4 km",
+    "志賀高原 サンバレースキー場 [w937398568] 2.0 km",
+    "志賀高原 丸池スキー場 [w937398570] 2.5 km",
+    "志賀高原 蓮池スキー場 [w937398571] 1.4 km",
+    "志賀高原 ジャイアントスキー場 [w937398573] 2.4 km",
+    "志賀高原 発哺ブナ平スキー場 [w937398574] 1.6 km",
+    "志賀高原 東館山スキー場 [w937398575] 5.5 km",
+    "志賀高原 寺小屋スキー場 [w937398576] 4.2 km",
+    "志賀高原 熊の湯スキー場 [w937404334] 6.6 km",
+    "志賀高原 横手山スキー場 [w937404335] 13.2 km",
+    "志賀高原 渋峠スキー場 [w937404336] 1.8 km"
+   ],
+   "other_outlines": [
+    "北志賀小丸山スキー場 [w954647481] 2.8 km",
+    "竜王スキーパーク [w954656377] 13.8 km",
+    "よませ温泉スキー場 [w954663673] 6.9 km",
+    "X-JAM高井富士 [w954664891] 7.6 km",
+    "スノーリゾート ロマンスの神様 [w955246841] 4.7 km",
+    "牧の入高原スノーパーク [w955280979] 3.1 km",
+    "万座温泉スキー場 [w1158882270] 8.4 km",
+    "草津温泉スキー場 [w1202443039] 4.5 km",
+    "ヤマボクワイルドスノーパーク [w1202443815] 10.7 km"
+   ]
+  },
+  "furano": {
+   "km": 24.8,
+   "km_raw": 30.3,
+   "km_named": 22.6,
+   "vert": 812,
+   "vert_max": 828,
+   "top": 1055,
+   "ways": 64,
+   "outlines": [
+    "富良野スキー場 [w598421263] 30.3 km"
+   ],
+   "other_outlines": []
+  },
+  "myoko-akakura": {
+   "km": 12.3,
+   "km_raw": 13.8,
+   "km_named": 7.8,
+   "vert": 450,
+   "vert_max": 466,
+   "top": 1147,
+   "ways": 29,
+   "outlines": [
+    "赤倉温泉スキー場 [w937100227] 13.8 km"
+   ],
+   "other_outlines": [
+    "妙高杉ノ原スキー場 [w937086872] 15.0 km",
+    "池の平温泉アルペンブリックスキー場 [w937086873] 13.0 km",
+    "赤倉観光リゾートスキー場 [w937100226] 11.3 km",
+    "関温泉スキー場 [w937100228] 3.6 km",
+    "休暇村妙高 ルンルンスキー場 [w937100229] 2.6 km"
+   ]
+  },
+  "portillo": {
+   "km": 13.8,
+   "km_raw": 15.2,
+   "km_named": 4.5,
+   "vert": 749,
+   "vert_max": 764,
+   "top": 3329,
+   "ways": 34,
+   "outlines": [
+    "Portillo [w934285904] 15.2 km"
+   ],
+   "other_outlines": []
+  },
+  "la-parva": {
+   "km": 0.0,
+   "km_raw": 0.0,
+   "km_named": 0.0,
+   "vert": null,
+   "vert_max": null,
+   "top": null,
+   "ways": 0,
+   "outlines": [],
+   "other_outlines": []
+  },
+  "el-colorado": {
+   "km": 0.0,
+   "km_raw": 0.0,
+   "km_named": 0.0,
+   "vert": null,
+   "vert_max": null,
+   "top": null,
+   "ways": 0,
+   "outlines": [],
+   "other_outlines": []
+  },
+  "nevados-chillan": {
+   "km": 0.0,
+   "km_raw": 0.0,
+   "km_named": 0.0,
+   "vert": null,
+   "vert_max": null,
+   "top": null,
+   "ways": 0,
+   "outlines": [],
+   "other_outlines": []
+  },
+  "las-lenas": {
+   "km": 27.9,
+   "km_raw": 29.6,
+   "km_named": 26.0,
+   "vert": 1193,
+   "vert_max": 1202,
+   "top": 3412,
+   "ways": 38,
+   "outlines": [
+    "Las Leñas [w934103782] 29.6 km"
+   ],
+   "other_outlines": []
+  },
+  "remarkables": {
+   "km": 18.8,
+   "km_raw": 21.6,
+   "km_named": 18.6,
+   "vert": 491,
+   "vert_max": 536,
+   "top": 1984,
+   "ways": 39,
+   "outlines": [
+    "The Remarkables Ski Area [w482928468] 21.6 km"
+   ],
+   "other_outlines": []
+  },
+  "cardrona": {
+   "km": 31.3,
+   "km_raw": 36.5,
+   "km_named": 30.7,
+   "vert": 587,
+   "vert_max": 642,
+   "top": 1869,
+   "ways": 68,
+   "outlines": [
+    "Cardrona Alpine Resort [w482928467] 36.5 km"
+   ],
+   "other_outlines": []
+  },
+  "mt-hutt": {
+   "km": 17.6,
+   "km_raw": 20.5,
+   "km_named": 17.3,
+   "vert": 646,
+   "vert_max": 648,
+   "top": 2064,
+   "ways": 47,
+   "outlines": [
+    "Mount Hutt Ski Area [w627625381] 20.5 km"
+   ],
+   "other_outlines": []
+  },
+  "treble-cone": {
+   "km": 27.1,
+   "km_raw": 31.7,
+   "km_named": 26.8,
+   "vert": 695,
+   "vert_max": 705,
+   "top": 1954,
+   "ways": 76,
+   "outlines": [
+    "Treble Cone Ski Area [r19839568] 31.7 km"
+   ],
+   "other_outlines": []
+  },
+  "are": {
+   "km": 96.9,
+   "km_raw": 109.9,
+   "km_named": 76.3,
+   "vert": 992,
+   "vert_max": 1022,
+   "top": 1400,
+   "ways": 263,
+   "outlines": [
+    "Åre [r17228758] 109.9 km"
+   ],
+   "other_outlines": [
+    "Huså [w1443058617] 5.4 km",
+    "Edsåsdalen [w1443058618] 9.6 km"
+   ]
+  },
+  "salen": {
+   "km": 86.3,
+   "km_raw": 98.6,
+   "km_named": 85.0,
+   "vert": 289,
+   "vert_max": 319,
+   "top": 862,
+   "ways": 178,
+   "outlines": [
+    "Sälen [r16923474] 98.6 km"
+   ],
+   "other_outlines": [
+    "Stöten i Sälen [w1243554890] 1.6 km",
+    "Kläppen [w1486141433] 24.9 km",
+    "Högfjället [r17961541] 10.5 km",
+    "Lindvallen [r17961542] 36.8 km",
+    "Hundfjället [r17961543] 27.4 km",
+    "Tandådalen [r17961544] 23.8 km"
+   ]
+  },
+  "vemdalen": {
+   "km": 43.4,
+   "km_raw": 48.0,
+   "km_named": 40.1,
+   "vert": 459,
+   "vert_max": 468,
+   "top": 944,
+   "ways": 95,
+   "outlines": [
+    "Björnrike [w1021886211] 23.2 km",
+    "Vemdalsskalet [w1021886212] 24.8 km"
+   ],
+   "other_outlines": [
+    "Klövsjö / Storhogna [w1021886213] 14.0 km",
+    "(no name) [w1486149326] 2.4 km"
+   ]
+  },
+  "hemsedal": {
+   "km": 40.4,
+   "km_raw": 44.8,
+   "km_named": 37.7,
+   "vert": 754,
+   "vert_max": 824,
+   "top": 1381,
+   "ways": 91,
+   "outlines": [
+    "Hemsedal skisenter [r2150871] 44.8 km"
+   ],
+   "other_outlines": []
+  },
+  "trysil": {
+   "km": 82.3,
+   "km_raw": 92.9,
+   "km_named": 77.2,
+   "vert": 674,
+   "vert_max": 696,
+   "top": 1089,
+   "ways": 181,
+   "outlines": [
+    "Trysil [w1210019615] 92.9 km"
+   ],
+   "other_outlines": []
+  },
+  "levi": {
+   "km": 40.5,
+   "km_raw": 48.6,
+   "km_named": 6.9,
+   "vert": 329,
+   "vert_max": 334,
+   "top": 526,
+   "ways": 158,
+   "outlines": [
+    "Levin hiihtokeskus [w1107815765] 48.6 km"
+   ],
+   "other_outlines": []
+  },
+  "ruka": {
+   "km": 19.5,
+   "km_raw": 24.0,
+   "km_named": 18.4,
+   "vert": 200,
+   "vert_max": 208,
+   "top": 490,
+   "ways": 104,
+   "outlines": [
+    "Rukatunturi [w1236288758] 24.0 km"
+   ],
+   "other_outlines": []
+  }
+ },
+ "fr": {
+  "la-clusaz": {
+   "km": 87.9,
+   "km_raw": 95.8,
+   "km_named": 82.4,
+   "vert": 1322,
+   "vert_max": 1446,
+   "top": 2366,
+   "ways": 153,
+   "outlines": [
+    "La Clusaz [w599427053] 95.8 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 75.2,
+   "lidar_vert": 1449
+  },
+  "les-sybelles": {
+   "km": 125.4,
+   "km_raw": 137.3,
+   "km_named": 121.0,
+   "vert": 1261,
+   "vert_max": 1313,
+   "top": 2561,
+   "ways": 223,
+   "outlines": [
+    "Les Sybelles [w601290756] 137.3 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 131.5,
+   "lidar_vert": 1507
+  },
+  "les-3-vallees": {
+   "km": 476.2,
+   "km_raw": 526.9,
+   "km_named": 439.3,
+   "vert": 1801,
+   "vert_max": 2086,
+   "top": 3073,
+   "ways": 1118,
+   "outlines": [
+    "Les 3 Vallées [w45117869] 522.3 km",
+    "La Norma [w601128684] 4.6 km",
+    "Val Thorens [w1422277144] 136.1 km",
+    "Espace Haute Maurienne Vanoise [r17261990] 4.6 km"
+   ],
+   "other_outlines": [
+    "La Plagne [w589003346] 7.9 km",
+    "Paradiski [w1227560922] 7.9 km"
+   ],
+   "lidar_km": 386.9,
+   "lidar_vert": 2110
+  },
+  "portes-du-soleil": {
+   "km": 340.8,
+   "km_raw": 380.3,
+   "km_named": 280.4,
+   "vert": 1185,
+   "vert_max": 1330,
+   "top": 2198,
+   "ways": 915,
+   "outlines": [
+    "Les Gets-Morzine [w1422098961] 98.9 km",
+    "Les Portes du Soleil [r19457834] 380.3 km",
+    "Avoriaz [r20949263] 84.3 km",
+    "Espace Liberté [r20949265] 83.9 km"
+   ],
+   "other_outlines": [
+    "La Chapelle d'Abondance [w599366280] 14.7 km",
+    "Roc d'Enfer [w601130338] 13.0 km",
+    "L’Essert – Abondance [w601130399] 7.9 km",
+    "Champéry – Les Crosets – Champoussin – Morgins [r20949264] 92.3 km"
+   ],
+   "lidar_km": 209.1,
+   "lidar_vert": 1263
+  },
+  "grand-massif": {
+   "km": 157.8,
+   "km_raw": 172.2,
+   "km_named": 151.5,
+   "vert": 1740,
+   "vert_max": 1808,
+   "top": 2473,
+   "ways": 353,
+   "outlines": [
+    "Villages [r13766275] 105.9 km",
+    "Flaine [r13766276] 66.3 km",
+    "Le Grand Massif [r13766277] 172.2 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 157.7,
+   "lidar_vert": 1806
+  },
+  "evasion-mont-blanc": {
+   "km": 219.8,
+   "km_raw": 245.7,
+   "km_named": 196.9,
+   "vert": 1333,
+   "vert_max": 1626,
+   "top": 2352,
+   "ways": 436,
+   "outlines": [
+    "Cordon [w599425975] 9.7 km",
+    "Les Portes du Mont-Blanc [w599426194] 78.3 km",
+    "Megève/Saint-Gervais [w599426637] 145.0 km",
+    "Evasion Mont Blanc [r17261841] 236.1 km"
+   ],
+   "other_outlines": [
+    "Les Houches (Chamonix) [w447819151] 10.9 km",
+    "Les Contamines [w599425823] 12.7 km",
+    "Espace Diamant (Les Saisies) [w599426852] 46.7 km"
+   ],
+   "lidar_km": 165.6,
+   "lidar_vert": 1342
+  },
+  "vallee-de-chamonix": {
+   "km": 160.1,
+   "km_raw": 178.1,
+   "km_named": 157.1,
+   "vert": 2063,
+   "vert_max": 2456,
+   "top": 2857,
+   "ways": 307,
+   "outlines": [
+    "Passy - Plaine Joux [w294930896] 8.9 km",
+    "La Poya (Chamonix) [w294934330] 1.8 km",
+    "Les Houches (Chamonix) [w447819151] 33.9 km",
+    "Brévent/Flégère (Chamonix) [w642247840] 36.6 km",
+    "Balme - Vallorcine [w642249053] 26.7 km",
+    "Les Grands Montets [w642251577] 23.7 km",
+    "Les Planards (Chamonix) [w642256846] 1.9 km",
+    "Vormaine [w642270217] 2.5 km",
+    "Villages [r13766275] 21.0 km",
+    "Flaine [r13766276] 21.2 km",
+    "Le Grand Massif [r13766277] 42.2 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 174.1,
+   "lidar_vert": 2456
+  },
+  "le-grand-bornand": {
+   "km": 51.8,
+   "km_raw": 59.5,
+   "km_named": 49.6,
+   "vert": 1032,
+   "vert_max": 1100,
+   "top": 2028,
+   "ways": 117,
+   "outlines": [
+    "Le Grand Bornand [w601132346] 59.5 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 49.6,
+   "lidar_vert": 1098
+  },
+  "les-contamines": {
+   "km": 71.1,
+   "km_raw": 77.5,
+   "km_named": 66.1,
+   "vert": 1256,
+   "vert_max": 1286,
+   "top": 2434,
+   "ways": 114,
+   "outlines": [
+    "Les Contamines [w599425823] 61.4 km",
+    "Evasion Mont Blanc [r17261841] 77.5 km"
+   ],
+   "other_outlines": [
+    "Megève/Saint-Gervais [w599426637] 16.1 km"
+   ],
+   "lidar_km": 61.3,
+   "lidar_vert": 1286
+  },
+  "praz-de-lys-sommand": {
+   "km": 37.7,
+   "km_raw": 42.0,
+   "km_named": 34.7,
+   "vert": 684,
+   "vert_max": 714,
+   "top": 1960,
+   "ways": 74,
+   "outlines": [
+    "Praz de Lys Sommand [w601130394] 42.0 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 38.0,
+   "lidar_vert": 714
+  },
+  "paradiski": {
+   "km": 352.7,
+   "km_raw": 397.0,
+   "km_named": 327.6,
+   "vert": 1747,
+   "vert_max": 2012,
+   "top": 2974,
+   "ways": 1095,
+   "outlines": [
+    "La Plagne [w589003346] 198.8 km",
+    "Les Arcs / Peisey-Vallandry [w589005175] 198.2 km",
+    "Paradiski [w1227560922] 397.0 km"
+   ],
+   "other_outlines": [
+    "Tignes - Val d'Isère [w45421423] 27.1 km",
+    "La Rosière [w542214330] 2.7 km"
+   ],
+   "lidar_km": 257.0,
+   "lidar_vert": 1988
+  },
+  "espace-killy": {
+   "km": 190.6,
+   "km_raw": 207.1,
+   "km_named": 181.3,
+   "vert": 1762,
+   "vert_max": 1896,
+   "top": 3346,
+   "ways": 397,
+   "outlines": [
+    "Tignes - Val d'Isère [w45421423] 207.1 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 155.4,
+   "lidar_vert": 1624
+  },
+  "la-rosiere": {
+   "km": 51.0,
+   "km_raw": 56.1,
+   "km_named": 47.8,
+   "vert": 1531,
+   "vert_max": 1612,
+   "top": 2734,
+   "ways": 116,
+   "outlines": [
+    "La Rosière [w542214330] 56.1 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 54.7,
+   "lidar_vert": 1911
+  },
+  "sainte-foy-tarentaise": {
+   "km": 23.7,
+   "km_raw": 25.4,
+   "km_named": 23.5,
+   "vert": 1100,
+   "vert_max": 1110,
+   "top": 2616,
+   "ways": 48,
+   "outlines": [
+    "Sainte-Foy Tarentaise [w601128808] 25.4 km"
+   ],
+   "other_outlines": [
+    "Les Arcs / Peisey-Vallandry [w589005175] 3.1 km",
+    "Paradiski [w1227560922] 3.1 km"
+   ],
+   "lidar_km": 22.8,
+   "lidar_vert": 1114
+  },
+  "espace-diamant": {
+   "km": 164.9,
+   "km_raw": 183.5,
+   "km_named": 148.5,
+   "vert": 1015,
+   "vert_max": 1042,
+   "top": 2034,
+   "ways": 342,
+   "outlines": [
+    "Espace Diamant (Les Saisies) [w599426852] 183.5 km"
+   ],
+   "other_outlines": [
+    "Les Contamines [w599425823] 1.6 km",
+    "Megève/Saint-Gervais [w599426637] 42.8 km",
+    "Evasion Mont Blanc [r17261841] 44.3 km"
+   ],
+   "lidar_km": 137.8,
+   "lidar_vert": 1132
+  },
+  "areches-beaufort": {
+   "km": 32.5,
+   "km_raw": 35.8,
+   "km_named": 32.1,
+   "vert": 1241,
+   "vert_max": 1296,
+   "top": 2316,
+   "ways": 64,
+   "outlines": [
+    "Arêches Beaufort [w51071766] 35.8 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 36.4,
+   "lidar_vert": 1301
+  },
+  "grand-domaine": {
+   "km": 112.0,
+   "km_raw": 123.3,
+   "km_named": 104.1,
+   "vert": 1142,
+   "vert_max": 1300,
+   "top": 2398,
+   "ways": 266,
+   "outlines": [
+    "Le Grand Domaine [w601131988] 123.3 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 91.0,
+   "lidar_vert": 1300
+  },
+  "val-cenis": {
+   "km": 79.0,
+   "km_raw": 87.7,
+   "km_named": 72.6,
+   "vert": 1398,
+   "vert_max": 1432,
+   "top": 2708,
+   "ways": 185,
+   "outlines": [
+    "Val Cenis [w332881926] 87.7 km",
+    "Espace Haute Maurienne Vanoise [r17261990] 87.7 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 79.9,
+   "lidar_vert": 1430
+  },
+  "galibier-thabor": {
+   "km": 117.9,
+   "km_raw": 131.4,
+   "km_named": 116.5,
+   "vert": 1235,
+   "vert_max": 1334,
+   "top": 2660,
+   "ways": 264,
+   "outlines": [
+    "Valloire - Galibier Thabor [w601130263] 131.4 km"
+   ],
+   "other_outlines": [
+    "Les Karellis [w601126774] 4.7 km"
+   ],
+   "lidar_km": 120.1,
+   "lidar_vert": 1334
+  },
+  "valfrejus": {
+   "km": 36.7,
+   "km_raw": 39.9,
+   "km_named": 36.5,
+   "vert": 1151,
+   "vert_max": 1175,
+   "top": 2721,
+   "ways": 92,
+   "outlines": [
+    "Valfréjus [w601127473] 35.6 km",
+    "Espace Haute Maurienne Vanoise [r17261990] 39.9 km"
+   ],
+   "other_outlines": [
+    "La Norma [w601128684] 4.3 km"
+   ],
+   "lidar_km": 33.4,
+   "lidar_vert": 1176
+  },
+  "la-norma": {
+   "km": 27.5,
+   "km_raw": 30.4,
+   "km_named": 26.7,
+   "vert": 1360,
+   "vert_max": 1372,
+   "top": 2718,
+   "ways": 62,
+   "outlines": [
+    "La Norma [w601128684] 30.4 km",
+    "Espace Haute Maurienne Vanoise [r17261990] 30.4 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 28.3,
+   "lidar_vert": 1372
+  },
+  "aussois": {
+   "km": 25.6,
+   "km_raw": 28.9,
+   "km_named": 25.1,
+   "vert": 1150,
+   "vert_max": 1162,
+   "top": 2683,
+   "ways": 86,
+   "outlines": [
+    "Aussois [w45524871] 28.9 km",
+    "Espace Haute Maurienne Vanoise [r17261990] 28.9 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 19.9,
+   "lidar_vert": 1162
+  },
+  "les-karellis": {
+   "km": 41.4,
+   "km_raw": 44.4,
+   "km_named": 36.4,
+   "vert": 883,
+   "vert_max": 939,
+   "top": 2481,
+   "ways": 76,
+   "outlines": [
+    "Les Karellis [w601126774] 44.4 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 38.0,
+   "lidar_vert": 888
+  },
+  "grand-domaine-alpe-d-huez": {
+   "km": 151.0,
+   "km_raw": 168.5,
+   "km_named": 145.3,
+   "vert": 1926,
+   "vert_max": 2192,
+   "top": 3226,
+   "ways": 396,
+   "outlines": [
+    "Alpe d'Huez Grand Domaine [w45438982] 168.5 km"
+   ],
+   "other_outlines": [
+    "Les Deux Alpes [w45146739] 1.3 km"
+   ],
+   "lidar_km": 125.1,
+   "lidar_vert": 2190
+  },
+  "les-2-alpes": {
+   "km": 97.2,
+   "km_raw": 110.3,
+   "km_named": 85.3,
+   "vert": 2094,
+   "vert_max": 2209,
+   "top": 3462,
+   "ways": 386,
+   "outlines": [
+    "Les Deux Alpes [w45146739] 110.3 km"
+   ],
+   "other_outlines": [
+    "La Grave [w45146740] 2.7 km"
+   ],
+   "lidar_km": 85.1,
+   "lidar_vert": 2194
+  },
+  "les-7-laux": {
+   "km": 56.8,
+   "km_raw": 62.5,
+   "km_named": 54.0,
+   "vert": 1017,
+   "vert_max": 1044,
+   "top": 2350,
+   "ways": 122,
+   "outlines": [
+    "Les 7 Laux [w294826110] 62.5 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 28.4,
+   "lidar_vert": 1042
+  },
+  "chamrousse": {
+   "km": 40.5,
+   "km_raw": 46.8,
+   "km_named": 36.6,
+   "vert": 780,
+   "vert_max": 836,
+   "top": 2248,
+   "ways": 136,
+   "outlines": [
+    "Domaine Skiable Chamrousse [w1254312210] 46.8 km",
+    "Chamrousse [r8763133] 46.8 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 43.0,
+   "lidar_vert": 837
+  },
+  "villard-de-lans-correncon": {
+   "km": 52.9,
+   "km_raw": 59.0,
+   "km_named": 52.4,
+   "vert": 917,
+   "vert_max": 952,
+   "top": 2035,
+   "ways": 176,
+   "outlines": [
+    "Villard de Lans - Corrençon [w1137880487] 59.0 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 56.7,
+   "lidar_vert": 1059
+  },
+  "autrans-meaudre": {
+   "km": 22.2,
+   "km_raw": 24.6,
+   "km_named": 18.1,
+   "vert": 602,
+   "vert_max": 607,
+   "top": 1609,
+   "ways": 51,
+   "outlines": [
+    "Autrans - Grand domaine la Sure [w331209851] 12.3 km",
+    "Méaudre [w999478349] 9.7 km",
+    "Les Coulmes [w1254287014] 2.5 km",
+    "Domaine Autrans - Méaudre [r17273806] 22.1 km"
+   ],
+   "other_outlines": [
+    "Montagnes de Lans [w331655170] 17.8 km"
+   ],
+   "lidar_km": 18.8,
+   "lidar_vert": 603
+  },
+  "serre-chevalier": {
+   "km": 136.6,
+   "km_raw": 151.3,
+   "km_named": 131.1,
+   "vert": 1352,
+   "vert_max": 1548,
+   "top": 2644,
+   "ways": 299,
+   "outlines": [
+    "Serre Chevalier [w599436073] 151.3 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 136.0,
+   "lidar_vert": 1543
+  },
+  "montgenevre": {
+   "km": 57.6,
+   "km_raw": 64.3,
+   "km_named": 49.7,
+   "vert": 798,
+   "vert_max": 823,
+   "top": 2571,
+   "ways": 129,
+   "outlines": [
+    "Montgenèvre [w45438172] 64.3 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 50.8,
+   "lidar_vert": 823
+  },
+  "puy-saint-vincent": {
+   "km": 34.3,
+   "km_raw": 39.3,
+   "km_named": 29.1,
+   "vert": 1253,
+   "vert_max": 1258,
+   "top": 2664,
+   "ways": 92,
+   "outlines": [
+    "Puy-Saint-Vincent [w599030875] 39.3 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 27.6,
+   "lidar_vert": 1519
+  },
+  "la-foret-blanche": {
+   "km": 118.2,
+   "km_raw": 128.6,
+   "km_named": 110.9,
+   "vert": 1025,
+   "vert_max": 1088,
+   "top": 2714,
+   "ways": 210,
+   "outlines": [
+    "Vars/Risoul [w296979402] 128.6 km",
+    "Vars [w1137551497] 71.3 km",
+    "Risoul [w1137551498] 58.2 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 97.0,
+   "lidar_vert": 1045
+  },
+  "les-orres": {
+   "km": 44.3,
+   "km_raw": 47.9,
+   "km_named": 43.8,
+   "vert": 1128,
+   "vert_max": 1148,
+   "top": 2682,
+   "ways": 73,
+   "outlines": [
+    "Les Orres [w296909728] 47.9 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 48.4,
+   "lidar_vert": 1149
+  },
+  "orcieres-merlette": {
+   "km": 45.7,
+   "km_raw": 49.5,
+   "km_named": 43.3,
+   "vert": 875,
+   "vert_max": 899,
+   "top": 2720,
+   "ways": 105,
+   "outlines": [
+    "Orcières Merlette [w1137686002] 49.5 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 45.7,
+   "lidar_vert": 900
+  },
+  "superdevoluy": {
+   "km": 60.8,
+   "km_raw": 68.0,
+   "km_named": 58.6,
+   "vert": 1031,
+   "vert_max": 1040,
+   "top": 2490,
+   "ways": 101,
+   "outlines": [
+    "Dévoluy [w601136336] 68.0 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 57.6,
+   "lidar_vert": 990
+  },
+  "espace-lumiere": {
+   "km": 103.4,
+   "km_raw": 118.5,
+   "km_named": 98.9,
+   "vert": 942,
+   "vert_max": 974,
+   "top": 2573,
+   "ways": 277,
+   "outlines": [
+    "Domaine Skiable Espace Lumière [w660208989] 118.5 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 83.2,
+   "lidar_vert": 946
+  },
+  "le-sauze": {
+   "km": 37.0,
+   "km_raw": 41.5,
+   "km_named": 35.0,
+   "vert": 1012,
+   "vert_max": 1014,
+   "top": 2388,
+   "ways": 105,
+   "outlines": [
+    "Le Sauze [w1577984674] 41.5 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 31.5,
+   "lidar_vert": 1015
+  },
+  "isola-2000": {
+   "km": 47.4,
+   "km_raw": 51.5,
+   "km_named": 46.7,
+   "vert": 726,
+   "vert_max": 774,
+   "top": 2554,
+   "ways": 62,
+   "outlines": [
+    "Isola 2000 [w23079840] 51.5 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 47.1,
+   "lidar_vert": 774
+  },
+  "auron": {
+   "km": 53.9,
+   "km_raw": 58.2,
+   "km_named": 53.8,
+   "vert": 815,
+   "vert_max": 848,
+   "top": 2428,
+   "ways": 68,
+   "outlines": [
+    "Auron [w1137390776] 58.2 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 56.1,
+   "lidar_vert": 848
+  },
+  "valberg": {
+   "km": 44.8,
+   "km_raw": 49.3,
+   "km_named": 44.8,
+   "vert": 590,
+   "vert_max": 610,
+   "top": 2008,
+   "ways": 87,
+   "outlines": [
+    "Domaine skiable Valberg [w368787406] 49.3 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 44.9,
+   "lidar_vert": 610
+  },
+  "zermatt": {
+   "km": 119.4,
+   "km_raw": 127.3,
+   "km_named": 115.1,
+   "vert": 2184,
+   "vert_max": 2252,
+   "top": 3809,
+   "ways": 229,
+   "outlines": [
+    "Zermatt - Breuil-Cervinia [w540681046] 127.3 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 98.0,
+   "lidar_vert": 2191
+  }
+ }
+}

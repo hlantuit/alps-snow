@@ -38,6 +38,13 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 - **Country layer** (`docs/plan-countries.md`, steps 1–6 done): `DOMAIN.country` (default 'FR'), observation
   providers per station `src` in `assets/js/obs.js`, DEM IGN in France / Mapterhorn terrarium elsewhere (`?dem=`
   overrides), relief shading per country. Next: Swiss providers, then the Swiss top 20, Austria, Italy, Germany.
+- **/forfaits/ world comparison** (pass analysis only, no portal pages): region buttons (France = LiDAR sizes; Alps,
+  rest of Europe, North America, Japan, southern hemisphere, World = one OSM method for all, French domains included).
+  Prices: `assets/data/pass-prices-world.json` (local currency, resort's own site only, `basis` window / list /
+  online-max / same-day / undiscounted / range-max, ECB rates in `fx`, ARS/CLP via BCRA). Size:
+  `python scripts/passes-world/measure.py world|fr` → `assets/data/pass-world-size.json` (outlines per resort in
+  `scripts/passes-world/resorts.json`: `outline` / `drop` regexes; caches in `.work/world-osm`, `.work/world-dem`).
+  After the runs pipeline changes, rerun `measure.py fr` (cached) so the OSM-vs-LiDAR check on the page stays current.
 - Visit counts: GoatCounter (`alps-snow.goatcounter.com`), tag added to every page by `stats()` in build-pages.
 - **Per-village report and stations:** a village may have its own `report` (one Lumiplan bulletin per resort, e.g.
   3 Vallées), `nivo`, `auto`, `stations`; `scripts/update-resort.mjs` then writes `data/<dataDir>resort.json` per

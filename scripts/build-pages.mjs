@@ -319,13 +319,59 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
 // read by hand on each resort's own tariff page) against the size of what the pass covers, measured by the runs
 // pipeline: km of pistes (every piece once, links included) and vertical drop (highest run top − lowest run bottom) of the sectors the
 // pass covers. A static page: the table (sorted by assets/js/passes.js) and an SVG scatter, baked here.
-// A 10 × 7 flag at (x, y), for the value-for-money scatter (Alpine countries; any other: a grey box)
+// The world (same page, region filter): assets/data/pass-prices-world.json holds the passes of the other countries
+// (local price, converted to EUR with the ECB reference rate of fx.date; ARS / CLP, not in the ECB list, through the
+// BCRA rates of fx.altDate), assets/data/pass-world-size.json their size measured from OpenStreetMap + Mapterhorn by
+// scripts/passes-world/measure.py, and the French domains measured the same way ('fr' block, with the LiDAR values
+// for the comparison). The France view keeps the LiDAR sizes; every other view uses the OSM method for all.
+const PASS_REGIONS = [
+  { id: 'fr', c: ['FR'] }, { id: 'alpes', c: ['FR', 'CH', 'AT', 'IT', 'DE'] }, { id: 'europe', c: ['AD', 'ES', 'SE', 'NO', 'FI'] },
+  { id: 'amerique', c: ['US', 'CA'] }, { id: 'japon', c: ['JP'] }, { id: 'sud', c: ['CL', 'AR', 'AU', 'NZ'] }, { id: 'monde', c: null }];
+function passWorld() {
+  const W = readJson('assets/data/pass-prices-world.json'), S = readJson('assets/data/pass-world-size.json');
+  if (!W || !S) return null;
+  const fx = W.fx; const eur = (cur, v) => cur === 'EUR' ? v : v / fx.rates[cur];
+  const wIds = new Set(W.passes.map(e => e.id));
+  // a portal domain with its own price wins over the world entry of the same id; an unpriced one gives way to it
+  const dom = passFacts().filter(x => x.price != null || !wIds.has(x.id)); const has = new Set(dom.map(x => x.id));
+  // the portal's domains (France, then Zermatt …) with their OSM size; the France view keeps the LiDAR one
+  const doms = dom.map(x => {
+    const s = S.fr?.[x.id]; const km = x.sectors ? null : s?.km || null, vert = x.sectors ? null : s?.vert_max || null;
+    return { ...x, name: x.d.name, country: x.d.country || 'FR', local: null, km, vert, kmLidar: x.km, perKm: x.price != null && km ? x.price / km : null, per100: x.price != null && vert ? x.price / vert * 100 : null, method: 'osm' };
+  });
+  // the other resorts (a resort that has become a portal domain with its own price is taken from the domains)
+  const world = W.passes.filter(e => !has.has(e.id)).map(e => {
+    const s = S.areas?.[e.id]; const price = e.amount != null && (e.currency === 'EUR' || fx.rates[e.currency]) ? eur(e.currency, e.amount) : null;
+    const km = s?.km || null, vert = s?.vert_max || null; const d = ALL_DOMAINS.find(x => x.id === e.id);
+    return { ...e, d, noOutline: !!s && !s.km, price, local: e.currency === 'EUR' ? null : { cur: e.currency, v: e.amount }, km, vert, perKm: price != null && km ? price / km : null, per100: price != null && vert ? price / vert * 100 : null, method: 'osm' };
+  });
+  // validation: OSM method / runs pipeline (LiDAR) over the domains measured both ways, both computed now
+  const both = doms.filter(x => x.km && x.kmLidar);
+  const med = a => { const s = [...a].sort((p, q) => p - q); return s.length ? (s[(s.length - 1) >> 1] + s[s.length >> 1]) / 2 : null; };
+  const lid = Object.fromEntries(dom.map(x => [x.id, x]));
+  const rv = doms.filter(x => x.vert && lid[x.id].vert).map(x => x.vert / lid[x.id].vert);
+  const rk = both.map(x => x.km / x.kmLidar);
+  const val = { n: both.length, km: med(rk), vert: med(rv), kmLo: Math.min(...rk), kmHi: Math.max(...rk) };
+  return { rows: [...doms, ...world], fx, val, measured: S.measured };
+}
+// A 10 × 7 flag at (x, y), for the value-for-money scatter (any country without a drawing: a grey box)
 function flagSvg(c, x, y) {
   const v = (a, b, d) => `<rect width="3.34" height="7" fill="${a}"/><rect x="3.33" width="3.34" height="7" fill="${b}"/><rect x="6.66" width="3.34" height="7" fill="${d}"/>`;
   const h = (a, b, d) => `<rect width="10" height="2.34" fill="${a}"/><rect y="2.33" width="10" height="2.34" fill="${b}"/><rect y="4.66" width="10" height="2.34" fill="${d}"/>`;
+  const nordic = (bg, cr, inner) => `<rect width="10" height="7" fill="${bg}"/><rect x="2.6" width="1.8" height="7" fill="${cr}"/><rect y="2.6" width="10" height="1.8" fill="${cr}"/>${inner ? `<rect x="3.05" width="0.9" height="7" fill="${inner}"/><rect y="3.05" width="10" height="0.9" fill="${inner}"/>` : ''}`;
+  const star = (cx, cy, r, fill) => { const p = Array.from({ length: 10 }, (_, i) => { const a = Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * 0.42 : r; return `${(cx + q * Math.cos(a)).toFixed(2)},${(cy - q * Math.sin(a)).toFixed(2)}`; }); return `<polygon points="${p.join(' ')}" fill="${fill}"/>`; };
   const F = { FR: v('#0055a4', '#fff', '#ef4135'), IT: v('#009246', '#fff', '#ce2b37'), DE: h('#000', '#dd0000', '#ffce00'), AT: h('#c8102e', '#fff', '#c8102e'),
     SI: h('#fff', '#0000ff', '#ff0000'), LI: '<rect width="10" height="3.5" fill="#002b7f"/><rect y="3.5" width="10" height="3.5" fill="#ce1126"/>',
-    CH: '<rect x="1.5" width="7" height="7" fill="#da291c"/><rect x="4.4" y="1.4" width="1.2" height="4.2" fill="#fff"/><rect x="2.9" y="2.9" width="4.2" height="1.2" fill="#fff"/>' };
+    CH: '<rect x="1.5" width="7" height="7" fill="#da291c"/><rect x="4.4" y="1.4" width="1.2" height="4.2" fill="#fff"/><rect x="2.9" y="2.9" width="4.2" height="1.2" fill="#fff"/>',
+    AD: v('#10069f', '#fedd00', '#d50032'), ES: '<rect width="10" height="7" fill="#aa151b"/><rect y="1.75" width="10" height="3.5" fill="#f1bf00"/>',
+    SE: nordic('#006aa7', '#fecc00'), NO: nordic('#ba0c2f', '#fff', '#00205b'), FI: nordic('#fff', '#002f6c'),
+    US: `${Array.from({ length: 13 }, (_, i) => `<rect y="${(i * 7 / 13).toFixed(2)}" width="10" height="0.56" fill="${i % 2 ? '#fff' : '#b22234'}"/>`).join('')}<rect width="4.4" height="3.77" fill="#3c3b6e"/>`,
+    CA: '<rect width="10" height="7" fill="#fff"/><rect width="2.5" height="7" fill="#d80621"/><rect x="7.5" width="2.5" height="7" fill="#d80621"/>' + star(5, 3.6, 1.9, '#d80621'),
+    JP: '<rect width="10" height="7" fill="#fff"/><circle cx="5" cy="3.5" r="2.1" fill="#bc002d"/>',
+    CL: '<rect width="10" height="7" fill="#d52b1e"/><rect width="10" height="3.5" fill="#fff"/><rect width="3.5" height="3.5" fill="#0039a6"/>' + star(1.75, 1.75, 1.1, '#fff'),
+    AR: h('#74acdf', '#fff', '#74acdf') + '<circle cx="5" cy="3.5" r="0.8" fill="#f6b40e"/>',
+    AU: '<rect width="10" height="7" fill="#012169"/><rect width="5" height="3.5" fill="#012169"/><path d="M0 0L5 3.5M5 0L0 3.5" stroke="#fff" stroke-width="0.7"/><path d="M2.5 0V3.5M0 1.75H5" stroke="#fff" stroke-width="1"/><path d="M2.5 0V3.5M0 1.75H5" stroke="#c8102e" stroke-width="0.5"/>' + star(2.5, 5.3, 0.9, '#fff') + star(7.6, 2, 0.55, '#fff') + star(7.6, 5.6, 0.55, '#fff') + star(8.8, 3.5, 0.5, '#fff'),
+    NZ: '<rect width="10" height="7" fill="#012169"/><path d="M0 0L5 3.5M5 0L0 3.5" stroke="#fff" stroke-width="0.7"/><path d="M2.5 0V3.5M0 1.75H5" stroke="#fff" stroke-width="1"/><path d="M2.5 0V3.5M0 1.75H5" stroke="#c8102e" stroke-width="0.5"/>' + star(7.5, 1.6, 0.6, '#c8102e') + star(6.6, 3.4, 0.6, '#c8102e') + star(8.5, 3.2, 0.5, '#c8102e') + star(7.5, 5.6, 0.7, '#c8102e') };
   return `<g class="flag" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><title>${c}</title>${F[c] || '<rect width="10" height="7" fill="#7f8da3"/>'}<rect width="10" height="7" fill="none" stroke="#05080f" stroke-width="0.8"/></g>`;
 }
 function passFacts() {
@@ -359,73 +405,115 @@ function passes(lang) {
   const posts = passPosts(lang);
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = `${lang === 'fr' ? '' : lang + '/'}forfaits/`; const R = '../'.repeat(p.split('/').filter(Boolean).length);
   const n = (v, k = 0) => fmtN(v, lang, k);
-  const all = passFacts(); const rows = all.filter(x => x.perKm != null).sort((a, b) => a.perKm - b.perKm); const missing = all.filter(x => x.perKm == null);
   const title = L('Forfaits de ski : le rapport qualité-prix des stations', 'Ski passes: value for money of the resorts');
   const desc = L('Le prix du forfait adulte 1 jour de chaque domaine, rapporté aux kilomètres de pistes et au dénivelé mesurés : combien coûte un kilomètre de piste, station par station.',
     'The adult 1-day pass price of each ski area against its measured km of runs and vertical drop: what one kilometre of run costs, resort by resort.');
-  const COVER = x => x.covers === 'full' ? L('tout le domaine', 'whole area') : x.covers === 'local' ? L('secteur : {0}', 'sector: {0}', (x.secNames || []).join(', ')) : L('domaine plus grand (côté français seul mesuré)', 'larger area (French side only measured)');
   const NOTE = { dynamic: L('prix variable selon la date', 'price varies by date'), prev: L('tarifs de la saison précédente', 'last season\'s prices'),
     online: L('prix en ligne', 'online price'), nosize: L('pistes pas encore mesurées', 'runs not measured yet'), noprice: L('pas de prix public', 'no public price') };
-  const notes = x => (x.notes || []).map(k => NOTE[k]).filter(Boolean);
   const dfmt = s => new Intl.DateTimeFormat(LOCALE[lang], { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(s));
-  const runsUrl = x => `${R}${pagePath(x.d.id, 'pistes', lang)}`;
-  // scatter: km of runs (log scale) against price
-  const W = 760, H = 440, m = { l: 52, r: 16, t: 16, b: 44 };
-  const kmMax = Math.max(400, ...rows.map(x => x.km)), kmMin = 15;
-  const pMax = Math.ceil(Math.max(...rows.map(x => x.price), 60) / 10) * 10 + 5, pMin = Math.max(0, Math.floor(Math.min(...rows.map(x => x.price)) / 10) * 10 - 5);
-  const X = v => m.l + (Math.log(v / kmMin) / Math.log(kmMax / kmMin)) * (W - m.l - m.r), Y = v => H - m.b - (v - pMin) / (pMax - pMin) * (H - m.t - m.b);
-  const xt = [20, 30, 50, 100, 200, 300, 400].filter(v => v >= kmMin && v <= kmMax), yt = []; for (let v = Math.ceil(pMin / 10) * 10; v <= pMax; v += 10) yt.push(v);
-  // labels, placed greedily so that none covers a dot or another label (right of the dot, else left, else none): Les
-  // Sybelles first, so it is always labelled, in the same style as the others (the owner's rule for every chart and
-  // map); then the five best and five worst value, the five largest, then any other that still fits
+  // how the price was read (world passes): the rule is the ticket-office / list price, else the highest price the resort's
+  // own shop shows for a peak day
+  const BASIS = x => ({ window: L('prix guichet', 'ticket-office price'), list: L('grille tarifaire', 'price list'),
+    'online-max': L('prix en ligne le plus élevé d’un jour de pointe ({0})', 'highest online price on a peak day ({0})', x.on ? dfmt(x.on) : ''),
+    'same-day': L('prix du jour même, jour de pointe ({0})', 'same-day price on a peak day ({0})', x.on ? dfmt(x.on) : ''),
+    undiscounted: L('plein tarif avant remise en ligne, jour de pointe ({0})', 'full price before the online discount, peak day ({0})', x.on ? dfmt(x.on) : ''),
+    'range-max': L('haut de la fourchette publiée', 'top of the published range') })[x.basis];
+  const notes = x => [...(x.basis ? [BASIS(x)] : []), ...(x.notes || []).map(k => NOTE[k]), ...(x.dynamic && !(x.notes || []).includes('dynamic') ? [NOTE.dynamic] : [])].filter(Boolean);
+  const runsUrl = x => x.d ? `${R}${pagePath(x.d.id, 'pistes', lang)}` : null;
+  const W = passWorld();
+  const RN = { fr: L('France', 'France'), alpes: L('Alpes', 'Alps'), europe: L('Reste de l’Europe', 'Rest of Europe'), amerique: L('Amérique du Nord', 'North America'),
+    japon: L('Japon', 'Japan'), sud: L('Hémisphère sud', 'Southern hemisphere'), monde: L('Monde', 'World') };
+  const frRows = passFacts().filter(x => (x.d.country || 'FR') === 'FR').map(x => ({ ...x, name: x.d.name, country: 'FR', method: 'lidar' }));
+  const regions = PASS_REGIONS.filter(g => g.id === 'fr' || W).map(g => ({ ...g, all: g.id === 'fr' ? frRows : W.rows.filter(x => !g.c || g.c.includes(x.country)) })).filter(g => g.all.some(x => x.perKm != null));
   const HOME = 'les-sybelles';
-  const order = [...rows.filter(x => x.id === HOME), ...rows.slice(0, 5), ...rows.slice(-5), ...[...rows].sort((a, b) => b.km - a.km).slice(0, 5), ...rows];
-  // country flags: once the ranking holds more than one country, a small flag at each dot's top right (owner: subtle)
-  const cc = x => x.d.country || 'FR'; const countries = [...new Set(rows.map(cc))]; const flags = countries.length > 1;
-  const boxes = rows.flatMap(x => [[X(x.km) - 7, Y(x.price) - 7, X(x.km) + 7, Y(x.price) + 7], ...(flags ? [[X(x.km) + 4, Y(x.price) - 12, X(x.km) + 14, Y(x.price) - 5]] : [])]); const lab = new Map();
-  const clash = b => b[0] < m.l || b[2] > W - m.r || boxes.some(o => !(b[2] < o[0] || b[0] > o[2] || b[3] < o[1] || b[1] > o[3]));
-  for (const x of order) {
-    if (lab.has(x.id)) continue;
-    const cx = X(x.km), cy = Y(x.price), w = x.d.name.length * 6.6 + 4;
-    for (const side of [1, -1]) {
-      const b = side > 0 ? [cx + 8, cy - 8, cx + 9 + w, cy + 7] : [cx - 9 - w, cy - 8, cx - 8, cy + 7];
-      if (!clash(b) || (x.id === HOME && side < 0)) { lab.set(x.id, side); boxes.push(b); break; }
+
+  function block(g) {
+    const all = g.all; const rows = all.filter(x => x.perKm != null).sort((a, b) => a.perKm - b.perKm); const missing = all.filter(x => x.perKm == null);
+    const COVER = x => x.covers === 'full' ? L('tout le domaine', 'whole area') : x.covers === 'local' ? (x.secNames ? L('secteur : {0}', 'sector: {0}', x.secNames.join(', ')) : L('une partie du domaine mesuré', 'part of the measured area'))
+      : x.country === 'FR' ? L('domaine plus grand (côté français seul mesuré)', 'larger area (French side only measured)') : L('le forfait couvre aussi d’autres domaines', 'the pass also covers other areas');
+    // scatter: km of runs (log scale) against price
+    const W_ = 760, H = 460, m = { l: 52, r: 16, t: 16, b: 44 };
+    const kmMax = Math.max(400, ...rows.map(x => x.km)), kmMin = Math.min(15, ...rows.map(x => Math.floor(x.km * 0.8)));
+    const pMax = Math.ceil(Math.max(...rows.map(x => x.price), 60) / 10) * 10 + 5, pMin = Math.max(0, Math.floor(Math.min(...rows.map(x => x.price)) / 10) * 10 - 5);
+    const X = v => m.l + (Math.log(v / kmMin) / Math.log(kmMax / kmMin)) * (W_ - m.l - m.r), Y = v => H - m.b - (v - pMin) / (pMax - pMin) * (H - m.t - m.b);
+    const xt = [5, 10, 20, 30, 50, 100, 200, 300, 500, 1000].filter(v => v >= kmMin && v <= kmMax), yt = []; const ys = pMax - pMin > 120 ? 20 : 10; for (let v = Math.ceil(pMin / ys) * ys; v <= pMax; v += ys) yt.push(v);
+    // labels, placed greedily so that none covers a dot or another label (right of the dot, else left, else none): Les
+    // Sybelles first, so it is always labelled, in the same style as the others (the owner's rule for every chart and
+    // map); then the five best and five worst value, the five largest, then any other that still fits
+    const order = [...rows.filter(x => x.id === HOME), ...rows.slice(0, 5), ...rows.slice(-5), ...[...rows].sort((a, b) => b.km - a.km).slice(0, 5), ...rows];
+    // country flags: once the ranking holds more than one country, a small flag at each dot's top right (owner: subtle)
+    const countries = [...new Set(rows.map(x => x.country))]; const flags = countries.length > 1;
+    const boxes = rows.flatMap(x => [[X(x.km) - 7, Y(x.price) - 7, X(x.km) + 7, Y(x.price) + 7], ...(flags ? [[X(x.km) + 4, Y(x.price) - 12, X(x.km) + 14, Y(x.price) - 5]] : [])]); const lab = new Map();
+    const clash = b => b[0] < m.l || b[2] > W_ - m.r || boxes.some(o => !(b[2] < o[0] || b[0] > o[2] || b[3] < o[1] || b[1] > o[3]));
+    for (const x of order) {
+      if (lab.has(x.id)) continue;
+      const cx = X(x.km), cy = Y(x.price), w = x.name.length * 6.6 + 4;
+      for (const side of [1, -1]) {
+        const b = side > 0 ? [cx + 8, cy - 8, cx + 9 + w, cy + 7] : [cx - 9 - w, cy - 8, cx - 8, cy + 7];
+        if (!clash(b) || (x.id === HOME && side < 0)) { lab.set(x.id, side); boxes.push(b); break; }
+      }
     }
-  }
-  const svg = `<svg class="scatter" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Prix du forfait selon les km de pistes', 'Pass price against km of runs'))}">
-${yt.map(v => `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" class="g"/><text x="${m.l - 8}" y="${Y(v) + 4}" class="t" text-anchor="end">${v} €</text>`).join('')}
+    const a0 = (x, inner) => runsUrl(x) ? `<a href="${runsUrl(x)}">${inner}</a>` : `<g>${inner}</g>`;
+    const svg = `<svg class="scatter" viewBox="0 0 ${W_} ${H}" role="img" aria-label="${esc(L('Prix du forfait selon les km de pistes', 'Pass price against km of runs'))} (${esc(RN[g.id])})">
+${yt.map(v => `<line x1="${m.l}" x2="${W_ - m.r}" y1="${Y(v)}" y2="${Y(v)}" class="g"/><text x="${m.l - 8}" y="${Y(v) + 4}" class="t" text-anchor="end">${v} €</text>`).join('')}
 ${xt.map(v => `<line y1="${m.t}" y2="${H - m.b}" x1="${X(v)}" x2="${X(v)}" class="g"/><text x="${X(v)}" y="${H - m.b + 18}" class="t" text-anchor="middle">${n(v)}</text>`).join('')}
 ${(() => { // 1 €/km reference: price = km, a curve on the log-km axis; above it a km of run costs more than 1 €
-    const a = Math.max(kmMin, pMin), b = Math.min(kmMax, pMax); if (b <= a) return '';
-    const pts = Array.from({ length: 41 }, (_, i) => a * (b / a) ** (i / 40)).map(v => `${X(v).toFixed(1)},${Y(v).toFixed(1)}`);
-    return `<path d="M${pts.join('L')}" class="ref"/><text x="${(X(b) + 6).toFixed(1)}" y="${(Y(b) + 4).toFixed(1)}" class="t ref-l">1 €/km</text>`;
-  })()}
-<text x="${(m.l + W - m.r) / 2}" y="${H - 6}" class="a" text-anchor="middle">${esc(L('km de pistes (échelle log)', 'km of runs (log scale)'))}</text>
-${rows.map(x => `<a href="${runsUrl(x)}"><circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}"><title>${esc(`${x.d.name} — ${n(Math.round(x.price))} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${flags ? flagSvg(cc(x), X(x.km) + 4, Y(x.price) - 12) : ''}</a>`).join('\n')}
-${rows.filter(x => lab.has(x.id)).map(x => `<a href="${runsUrl(x)}"><text x="${(X(x.km) + lab.get(x.id) * 9).toFixed(1)}" y="${(Y(x.price) + 4).toFixed(1)}" class="l"${lab.get(x.id) < 0 ? ' text-anchor="end"' : ''}>${esc(x.d.name)}</text></a>`).join('\n')}
+      const a = Math.max(kmMin, pMin), b = Math.min(kmMax, pMax); if (b <= a) return '';
+      const pts = Array.from({ length: 41 }, (_, i) => a * (b / a) ** (i / 40)).map(v => `${X(v).toFixed(1)},${Y(v).toFixed(1)}`);
+      return `<path d="M${pts.join('L')}" class="ref"/><text x="${(X(b) + 6).toFixed(1)}" y="${(Y(b) + 4).toFixed(1)}" class="t ref-l">1 €/km</text>`;
+    })()}
+<text x="${(m.l + W_ - m.r) / 2}" y="${H - 6}" class="a" text-anchor="middle">${esc(L('km de pistes (échelle log)', 'km of runs (log scale)'))}</text>
+${rows.map(x => a0(x, `<circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}"><title>${esc(`${x.name} — ${n(Math.round(x.price))} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${flags ? flagSvg(x.country, X(x.km) + 4, Y(x.price) - 12) : ''}`)).join('\n')}
+${rows.filter(x => lab.has(x.id)).map(x => a0(x, `<text x="${(X(x.km) + lab.get(x.id) * 9).toFixed(1)}" y="${(Y(x.price) + 4).toFixed(1)}" class="l"${lab.get(x.id) < 0 ? ' text-anchor="end"' : ''}>${esc(x.name)}</text>`)).join('\n')}
 </svg>`;
-  const flagKey = flags ? ` <span class="flagkey">${countries.map(c => `<svg viewBox="0 0 10 7" aria-hidden="true">${flagSvg(c, 0, 0)}</svg> ${c}`).join(' · ')}</span>` : '';
-  const td = (v, s) => `<td class="n" data-v="${v ?? ''}">${s}</td>`;
-  const table = `<table class="rank"><thead><tr><th class="n" data-k="0" data-num>#</th><th data-k="1">${esc(L('Domaine', 'Ski area'))}</th><th class="n" data-k="2" data-num>${esc(L('Forfait 1 jour', '1-day pass'))}</th><th class="n" data-k="3" data-num>${esc(L('km de pistes', 'km of runs'))}</th><th class="n" data-k="4" data-num aria-sort="ascending">€/km</th><th class="n" data-k="5" data-num>${esc(L('Dénivelé', 'Vertical'))}</th><th class="n" data-k="6" data-num>${esc(L('€ / 100 m', '€ / 100 m'))}</th></tr></thead><tbody>
-${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc(x.d.name)}"><a href="${runsUrl(x)}">${esc(x.d.name)}</a><small>${esc(x.pass)} · ${esc(COVER(x))}${notes(x).map(t => ` · ${esc(t)}`).join('')} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a> ${esc(x.season)}, ${esc(L('vu le {0}', 'checked {0}', dfmt(x.checked)))}</small></td>${td(x.price, `${n(Math.round(x.price))} €`)}${td(x.km.toFixed(1), n(x.km))}${td(x.perKm.toFixed(3), n(x.perKm, 2))}${td(x.vert, `${n(x.vert)} m`)}${td(x.per100.toFixed(3), n(x.per100, 2))}</tr>`).join('\n')}
+    const flagKey = flags ? ` <span class="flagkey">${countries.map(c => `<svg viewBox="0 0 10 7" aria-hidden="true">${flagSvg(c, 0, 0)}</svg> ${c}`).join(' · ')}</span>` : '';
+    const td = (v, s) => `<td class="n" data-v="${v ?? ''}">${s}</td>`;
+    const nameCell = x => `${flags ? `<svg class="fl" viewBox="0 0 10 7" aria-label="${x.country}">${flagSvg(x.country, 0, 0)}</svg> ` : ''}${runsUrl(x) ? `<a href="${runsUrl(x)}">${esc(x.name)}</a>` : `<b>${esc(x.name)}</b>`}`;
+    const priceCell = x => `${n(Math.round(x.price))} €${x.local ? `<small>${n(x.local.v, x.local.v % 1 ? 2 : 0)} ${esc(x.local.cur)}</small>` : ''}`;
+    const table = `<table class="rank"><thead><tr><th class="n" data-k="0" data-num>#</th><th data-k="1">${esc(L('Domaine', 'Ski area'))}</th><th class="n" data-k="2" data-num>${esc(L('Forfait 1 jour', '1-day pass'))}</th><th class="n" data-k="3" data-num>${esc(L('km de pistes', 'km of runs'))}</th><th class="n" data-k="4" data-num aria-sort="ascending">€/km</th><th class="n" data-k="5" data-num>${esc(L('Dénivelé', 'Vertical'))}</th><th class="n" data-k="6" data-num>${esc(L('€ / 100 m', '€ / 100 m'))}</th></tr></thead><tbody>
+${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc(x.name)}">${nameCell(x)}<small>${esc(x.pass)} · ${esc(COVER(x))}${notes(x).map(t => ` · ${esc(t)}`).join('')} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a> ${esc(x.season)}, ${esc(L('vu le {0}', 'checked {0}', dfmt(x.checked)))}</small></td>${td(x.price, priceCell(x))}${td(x.km.toFixed(1), n(x.km))}${td(x.perKm.toFixed(3), n(x.perKm, 2))}${td(x.vert, `${n(x.vert)} m`)}${td(x.per100.toFixed(3), n(x.per100, 2))}</tr>`).join('\n')}
 </tbody></table>`;
-  const miss = missing.length ? `<h2>${esc(L('Sans comparaison', 'Not compared'))}</h2><ul class="miss">${missing.map(x => `<li><a href="${runsUrl(x)}">${esc(x.d.name)}</a> — ${esc([...(x.price != null ? [`${n(Math.round(x.price))} € (${x.pass})`] : []), ...notes(x)].join(' · ') || NOTE.noprice)}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a>` : ''}</li>`).join('')}</ul>` : '';
-  // headline findings, computed so they follow the data: best and worst €/km, the price of size (least-squares fit of
-  // price on log2 km, passes matching the measured area only) and the areas furthest below / above that line
-  const fit = rows.filter(x => x.covers !== 'wider'); let find = '';
-  if (fit.length >= 5) {
-    const xs = fit.map(x => Math.log2(x.km)), mx = xs.reduce((a, b) => a + b) / xs.length, my = fit.reduce((a, x) => a + x.price, 0) / fit.length;
-    const b = fit.reduce((a, x, i) => a + (xs[i] - mx) * (x.price - my), 0) / xs.reduce((a, v) => a + (v - mx) ** 2, 0), a0 = my - b * mx;
-    const res = fit.map((x, i) => ({ x, r: x.price - (a0 + b * xs[i]) })).sort((p, q) => p.r - q.r);
-    const lo = res[0], hi = res[res.length - 1]; const best = rows[0], worst = rows[rows.length - 1];
+    const miss = missing.length ? `<h3>${esc(L('Sans comparaison', 'Not compared'))}</h3><ul class="miss">${missing.map(x => `<li>${runsUrl(x) ? `<a href="${runsUrl(x)}">${esc(x.name)}</a>` : esc(x.name)} — ${esc([...(x.price != null ? [`${n(Math.round(x.price))} € (${x.pass})`] : []), ...(x.price != null && !x.km ? [x.sectors ? L('le forfait ne couvre qu’un secteur', 'the pass covers one sector only') : x.noOutline ? L('pas de contour de domaine skiable dans OpenStreetMap', 'no ski-area outline in OpenStreetMap') : NOTE.nosize] : []), ...notes(x)].join(' · ') || NOTE.noprice)}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L('tarifs', 'prices'))}</a>` : ''}</li>`).join('')}</ul>` : '';
+    // headline findings, computed so they follow the data: best and worst €/km, the price of size (least-squares fit of
+    // price on log2 km, passes matching the measured area only) and the areas furthest below / above that line
     const e = v => `${n(Math.round(v))} €`; // prices to the nearest euro
-    find = `<ul class="find">
-<li>${esc(L('Le moins cher au kilomètre : {0}, {1} pour {2} km de pistes, soit {3} €/km.', 'Cheapest per kilometre: {0}, {1} for {2} km of runs, i.e. {3} €/km.', best.d.name, e(best.price), n(best.km), n(best.perKm, 2)))}</li>
-<li>${esc(L('Le plus cher au kilomètre : {0}, {1} pour {2} km, soit {3} €/km.', 'Most expensive per kilometre: {0}, {1} for {2} km, i.e. {3} €/km.', worst.d.name, e(worst.price), n(worst.km), n(worst.perKm, 2)))}</li>
+    const best = rows[0], worst = rows[rows.length - 1]; let find = '';
+    if (rows.length >= 2) find += `<li>${esc(L('Le moins cher au kilomètre : {0}, {1} pour {2} km de pistes, soit {3} €/km.', 'Cheapest per kilometre: {0}, {1} for {2} km of runs, i.e. {3} €/km.', best.name, e(best.price), n(best.km), n(best.perKm, 2)))}</li>
+<li>${esc(L('Le plus cher au kilomètre : {0}, {1} pour {2} km, soit {3} €/km.', 'Most expensive per kilometre: {0}, {1} for {2} km, i.e. {3} €/km.', worst.name, e(worst.price), n(worst.km), n(worst.perKm, 2)))}</li>`;
+    const fit = rows.filter(x => x.covers !== 'wider');
+    if (fit.length >= 5) {
+      const xs = fit.map(x => Math.log2(x.km)), mx = xs.reduce((a, b) => a + b) / xs.length, my = fit.reduce((a, x) => a + x.price, 0) / fit.length;
+      const b = fit.reduce((a, x, i) => a + (xs[i] - mx) * (x.price - my), 0) / xs.reduce((a, v) => a + (v - mx) ** 2, 0), a0_ = my - b * mx;
+      const res = fit.map((x, i) => ({ x, r: x.price - (a0_ + b * xs[i]) })).sort((p, q) => p.r - q.r);
+      const lo = res[0], hi = res[res.length - 1];
+      find += `
 <li>${esc(L('Le prix de la taille : chaque fois que le domaine double, le forfait coûte en moyenne {0} € de plus. Les grands domaines sont donc bien moins chers au kilomètre.', 'The price of size: each time the area doubles, the pass costs on average {0} € more. Large areas are therefore much cheaper per kilometre.', n(b, 1)))}</li>
-<li>${esc(L('Par rapport à sa taille, {0} est le moins cher ({1} sous la tendance) et {2} le plus cher ({3} au-dessus).', 'For its size, {0} is the cheapest ({1} below the trend) and {2} the most expensive ({3} above).', lo.x.d.name, e(-lo.r), hi.x.d.name, e(hi.r)))}</li>
-</ul>`;
+<li>${esc(L('Par rapport à sa taille, {0} est le moins cher ({1} sous la tendance) et {2} le plus cher ({3} au-dessus).', 'For its size, {0} is the cheapest ({1} below the trend) and {2} the most expensive ({3} above).', lo.x.name, e(-lo.r), hi.x.name, e(hi.r)))}</li>`;
+    }
+    if (g.c?.length !== 1 && countries.length > 1) { // median price per country, two countries at least two passes each
+      const by = countries.map(c => { const v = rows.filter(x => x.country === c).map(x => x.price).sort((p, q) => p - q); return { c, n: v.length, med: (v[(v.length - 1) >> 1] + v[v.length >> 1]) / 2 }; }).filter(x => x.n >= 2).sort((p, q) => p.med - q.med);
+      if (by.length >= 2) find += `
+<li>${esc(L('Prix médian du forfait par pays : {0}.', 'Median pass price by country: {0}.', by.map(x => `${x.c} ${e(x.med)}`).join(', ')))}</li>`;
+    }
+    const sizeNote = g.id === 'fr' ? '' : `<p class="hint">${esc(L('Taille mesurée sur OpenStreetMap pour toutes les stations, françaises comprises (voir la méthode) : les km diffèrent de la vue France.', 'Size measured on OpenStreetMap for every resort, French ones included (see the method): the km differ from the France view.'))}</p>`;
+    return `<section class="reg" id="${g.id}" data-reg="${g.id}"${g.id === 'fr' ? '' : ' hidden'}>
+    ${find ? `<ul class="find">${find}</ul>` : ''}
+    <figure>${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}${flagKey}</figcaption></figure>
+    <h2>${esc(L('Classement', 'Ranking'))} · ${esc(RN[g.id])}</h2>
+    <p class="hint">${esc(L('Prix arrondis à l’euro près.', 'Prices rounded to the nearest euro.'))} ${esc(L('Cliquez sur un en-tête pour trier.', 'Click a heading to sort.'))}</p>${sizeNote}
+    <div class="wrap">${table}</div>
+    ${miss}
+  </section>`;
   }
+  const chips = regions.length > 1 ? `<nav class="regs" aria-label="${esc(L('Région', 'Region'))}">${regions.map(g => `<a href="#${g.id}" data-reg="${g.id}"${g.id === 'fr' ? ' aria-current="true"' : ''}>${esc(RN[g.id])} <small>${g.all.filter(x => x.perKm != null).length}</small></a>`).join('')}</nav>` : '';
+  const fxNames = W ? Object.keys(W.fx.rates).filter(c => W.rows.some(x => x.local?.cur === c)) : [];
+  const method = `<p>${esc(L('Prix : forfait adulte 1 jour plein tarif, haute saison, lu sur le site de chaque station ou de son exploitant (lien « tarifs »), à la date indiquée. Les prix en ligne varient parfois selon la date et la réservation à l’avance. Taille : longueur des pistes cartographiées dans OpenStreetMap (chaque tronçon compté une fois le long de l’axe de la piste, liaisons comprises) et dénivelé entre le haut de la piste la plus haute et le bas de la plus basse, mesurés sur le relief LiDAR de l’IGN, pour les secteurs couverts par le forfait. Pour les domaines transfrontaliers seul le côté français est mesuré.',
+      'Price: full-price adult 1-day pass, high season, read on each resort’s or lift operator’s own website (“prices” link) on the date shown. Online prices sometimes vary with the date and advance booking. Size: length of the runs mapped in OpenStreetMap (every section counted once along the centre line of the run, links included) and vertical drop from the top of the highest run to the bottom of the lowest, measured on the IGN LiDAR terrain, for the sectors the pass covers. For cross-border areas only the French side is measured.'))}</p>
+${W ? `    <p>${esc(L('Hors de la vue France, une seule méthode pour toutes les stations, françaises comprises (pas de chaîne LiDAR ailleurs) : les pistes de descente d’OpenStreetMap (piste:type=downhill) situées dans les contours de domaine skiable (landuse=winter_sports) de la station, sans les zones de piste, le hors-piste (freeride) ni les liaisons nommées comme telles ; longueur en plan, comptée une seule fois là où plusieurs tracés se superposent (à 20 m près) ; dénivelé entre le point le plus haut et le plus bas de ces pistes sur le relief Mapterhorn (Copernicus GLO-30 et LiDAR nationaux ouverts). Mesuré le {0}.',
+      'Outside the France view, one method for every resort, French ones included (there is no LiDAR pipeline elsewhere): OpenStreetMap downhill runs (piste:type=downhill) inside the resort’s ski-area outlines (landuse=winter_sports), without piste areas, freeride runs or ways named as connections; plan length, counted once where several ways overlap (within 20 m); vertical drop between the highest and lowest point of those runs on the Mapterhorn terrain (Copernicus GLO-30 and open national LiDAR). Measured on {0}.', W.measured ? dfmt(W.measured) : '?'))}</p>
+    <p>${esc(L('Vérification sur les {0} domaines du site mesurés des deux façons : la méthode OpenStreetMap donne en médiane {1} fois les km de la chaîne LiDAR (de {2} à {3} selon le domaine) et {4} fois le dénivelé. Les tailles de la vue Monde sont donc comparables à celles de la vue France, à cet écart près.',
+      'Check on the {0} areas of this site measured both ways: the OpenStreetMap method gives a median {1} times the km of the LiDAR pipeline ({2} to {3} depending on the area) and {4} times the vertical drop. Sizes in the World view are therefore comparable with those of the France view, within that spread.', W.val.n, n(W.val.km, 2), n(W.val.kmLo, 2), n(W.val.kmHi, 2), n(W.val.vert, 2)))}</p>
+    <p>${esc(L('Prix étrangers convertis en euros au taux de référence de la BCE du {0} ({1}).', 'Foreign prices converted to euros at the ECB reference rate of {0} ({1}).', dfmt(W.fx.date), fxNames.filter(c => !W.fx.alt?.[c]).map(c => `1 € = ${n(W.fx.rates[c], W.fx.rates[c] >= 100 ? 2 : 4)} ${c}`).join(', ')))}${fxNames.some(c => W.fx.alt?.[c]) ? ` ${esc(L('Peso argentin et chilien, absents de la liste de la BCE : taux de la Banque centrale d’Argentine (BCRA) du {0} ({1}).', 'Argentine and Chilean pesos, not in the ECB list: Central Bank of Argentina (BCRA) rates of {0} ({1}).', dfmt(W.fx.altDate), fxNames.filter(c => W.fx.alt?.[c]).map(c => `1 € = ${n(W.fx.rates[c], 2)} ${c}`).join(', ')))}` : ''} ${esc(L('Règle des prix variables (Amérique du Nord surtout) : le prix guichet s’il est publié, sinon le prix le plus élevé que la boutique de la station affiche pour un jour de pointe (prix du jour même ou plein tarif barré quand elle les montre), date indiquée ; jamais un site revendeur.', 'Rule for variable prices (North America above all): the ticket-office price if published, otherwise the highest price the resort’s own shop shows for a peak day (the same-day or struck-through full price where it shows one), date given; never a reseller.'))}</p>` : ''}`;
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}forfaits/" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
   const html = `<!DOCTYPE html>
 <html lang="${lang}">
@@ -451,16 +539,11 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
   </header>
   <main class="passes">
     <h1>${esc(title)}</h1>
-    <p class="lede">${esc(desc)}</p>
-    ${find}
-    <figure>${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}${flagKey}</figcaption></figure>
-    <h2>${esc(L('Classement', 'Ranking'))}</h2>
-    <p class="hint">${esc(L('Prix arrondis à l’euro près.', 'Prices rounded to the nearest euro.'))} ${esc(L('Cliquez sur un en-tête pour trier.', 'Click a heading to sort.'))}</p>
-    <div class="wrap">${table}</div>
-    ${miss}
+    <p class="lede">${esc(desc)}${chips ? ` ${esc(L('La France d’abord ; les boutons montrent les grandes stations des Alpes et du monde.', 'France first; the buttons show the major resorts of the Alps and the world.'))}` : ''}</p>
+    ${chips}
+    ${regions.map(block).join('\n    ')}
     <h2>${esc(L('Méthode', 'Method'))}</h2>
-    <p>${esc(L('Prix : forfait adulte 1 jour plein tarif, haute saison, lu sur le site de chaque station ou de son exploitant (lien « tarifs »), à la date indiquée. Les prix en ligne varient parfois selon la date et la réservation à l’avance. Taille : longueur des pistes cartographiées dans OpenStreetMap (chaque tronçon compté une fois le long de l’axe de la piste, liaisons comprises) et dénivelé entre le haut de la piste la plus haute et le bas de la plus basse, mesurés sur le relief LiDAR de l’IGN, pour les secteurs couverts par le forfait. Pour les domaines transfrontaliers seul le côté français est mesuré.',
-      'Price: full-price adult 1-day pass, high season, read on each resort’s or lift operator’s own website (“prices” link) on the date shown. Online prices sometimes vary with the date and advance booking. Size: length of the runs mapped in OpenStreetMap (every section counted once along the centre line of the run, links included) and vertical drop from the top of the highest run to the bottom of the lowest, measured on the IGN LiDAR terrain, for the sectors the pass covers. For cross-border areas only the French side is measured.'))}</p>
+    ${method}
     ${posts.length ? `<h2>${esc(L('À lire aussi', 'Further reading'))}</h2>
     <ul class="reads">${posts.map(x => `<li><a href="${R}${lang === 'fr' ? '' : lang + '/'}analyses/${x.slug}/">${esc(x.title)}</a></li>`).join('')}</ul>` : ''}
     <p><a href="${R}${lang === 'fr' ? '' : lang + '/'}">← Alps Snow</a></p>
