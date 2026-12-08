@@ -1,0 +1,18 @@
+{
+  "about": "Piste lengths published by others, quoted with their source for the post /analyses/longueur-des-pistes/ (scripts/analyses.mjs). advertised: the ski area's own total, read on its official website. schrahe: Christoph Schrahe's (Montenius Consult) independent measurement as reported in the press; his full list (2013-2019) is not republished here. A domain without an advertised figure on its official site has none.",
+  "rule": { "factor": 1.3, "text": "Domaines Skiables de France recommendation: length measured along the middle of the piste, increased by 30 % for the skiers' trajectories", "url": "https://www.laclusaz.com/en/ski/trail-map/", "checked": "2026-12-08" },
+  "schrahe": { "url": "https://www.pistelength.com/the-100-biggest-ski-resorts.html", "method": "https://www.pistelength.com/method.html" },
+  "areas": [
+    { "id": "les-3-vallees",
+      "advertised": { "km": 600, "url": "https://www.les3vallees.com/en/", "checked": "2026-12-08" },
+      "schrahe": [ { "year": 2016, "km": 542, "url": "https://www.thelocal.fr/20160209/are-french-ski-resorts-lying-about-their-size" },
+                   { "year": 2019, "km": 543, "url": "https://inthesnow.com/list-of-worlds-biggest-ski-areas-uses-new-measuring-formula-but-3-valleys-still-the-biggest" } ] },
+    { "id": "paradiski",
+      "advertised": { "km": 425, "url": "https://www.paradiski.com/en/", "checked": "2026-12-08" },
+      "schrahe": [ { "year": 2016, "km": 402, "url": "https://www.thelocal.fr/20160209/are-french-ski-resorts-lying-about-their-size" },
+                   { "year": 2019, "km": 402, "url": "https://inthesnow.com/list-of-worlds-biggest-ski-areas-uses-new-measuring-formula-but-3-valleys-still-the-biggest" } ] },
+    { "id": "la-clusaz",
+      "advertised": { "km": 125, "url": "https://www.laclusaz.com/en/ski/trail-map/", "checked": "2026-12-08", "note": "centre line + 30 %" } },
+    { "id": "les-sybelles" }
+  ]
+}

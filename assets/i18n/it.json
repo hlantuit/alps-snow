@@ -1985,5 +1985,13 @@
  "Chaque piste {0} mesurée sur le relief swissALTI3D de swisstopo : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.": "Ogni pista di {1} misurata sul rilievo swissALTI3D di swisstopo: lunghezza, dislivello, tratto più ripido, soleggiamento, neve, classifiche e itinerari.",
  "Relief © <a href=\"https://mapterhorn.com/attribution\" target=\"_blank\" rel=\"noopener\">Mapterhorn</a>, ombrage © <a href=\"https://www.swisstopo.admin.ch/\" target=\"_blank\" rel=\"noopener\">swisstopo</a> · remontées, bâtiments, pistes © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">OpenStreetMap</a> · image <a href=\"https://dataspace.copernicus.eu/\" target=\"_blank\" rel=\"noopener\">Copernicus Sentinel-2</a>": "Rilievo © <a href=\"https://mapterhorn.com/attribution\" target=\"_blank\" rel=\"noopener\">Mapterhorn</a>, ombreggiatura © <a href=\"https://www.swisstopo.admin.ch/\" target=\"_blank\" rel=\"noopener\">swisstopo</a> · impianti, edifici, piste © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">OpenStreetMap</a> · immagine <a href=\"https://dataspace.copernicus.eu/\" target=\"_blank\" rel=\"noopener\">Copernicus Sentinel-2</a>",
  "stations IMIS, bulletin d’avalanches": "stazioni IMIS, bollettino valanghe",
- "ombrage": "ombreggiatura"
+ "ombrage": "ombreggiatura",
+ "Notre mesure (axe des pistes)": "La nostra misura (asse delle piste)",
+ "Notre mesure + 30 %": "La nostra misura + 30 %",
+ "Christoph Schrahe ({0})": "Christoph Schrahe ({0})",
+ "Annoncé par la station": "Annunciato dalla stazione",
+ "Kilomètres de pistes : annoncés, mesurés par Christoph Schrahe et par nous": "Chilometri di piste: annunciati, misurati da Christoph Schrahe e da noi",
+ "Kilomètres de pistes et de liaisons par domaine": "Chilometri di piste e collegamenti per comprensorio",
+ "Pistes nommées": "Piste con nome",
+ "Liaisons et pistes hors plan officiel": "Collegamenti e piste fuori dalla mappa ufficiale"
 }

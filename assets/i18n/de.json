@@ -1985,5 +1985,13 @@
  "Chaque piste {0} mesurée sur le relief swissALTI3D de swisstopo : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.": "Jede Piste von {1}, gemessen auf dem Geländemodell swissALTI3D von swisstopo: Länge, Höhendifferenz, steilste Stelle, Sonne, Schnee, Ranglisten und Routen.",
  "Relief © <a href=\"https://mapterhorn.com/attribution\" target=\"_blank\" rel=\"noopener\">Mapterhorn</a>, ombrage © <a href=\"https://www.swisstopo.admin.ch/\" target=\"_blank\" rel=\"noopener\">swisstopo</a> · remontées, bâtiments, pistes © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">OpenStreetMap</a> · image <a href=\"https://dataspace.copernicus.eu/\" target=\"_blank\" rel=\"noopener\">Copernicus Sentinel-2</a>": "Relief © <a href=\"https://mapterhorn.com/attribution\" target=\"_blank\" rel=\"noopener\">Mapterhorn</a>, Schattierung © <a href=\"https://www.swisstopo.admin.ch/\" target=\"_blank\" rel=\"noopener\">swisstopo</a> · Bahnen, Gebäude, Pisten © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">OpenStreetMap</a> · Bild <a href=\"https://dataspace.copernicus.eu/\" target=\"_blank\" rel=\"noopener\">Copernicus Sentinel-2</a>",
  "stations IMIS, bulletin d’avalanches": "IMIS-Stationen, Lawinenbulletin",
- "ombrage": "Schattierung"
+ "ombrage": "Schattierung",
+ "Notre mesure (axe des pistes)": "Unsere Messung (Pistenmitte)",
+ "Notre mesure + 30 %": "Unsere Messung + 30 %",
+ "Christoph Schrahe ({0})": "Christoph Schrahe ({0})",
+ "Annoncé par la station": "Angabe des Skigebiets",
+ "Kilomètres de pistes : annoncés, mesurés par Christoph Schrahe et par nous": "Pistenkilometer: angegeben, gemessen von Christoph Schrahe und von uns",
+ "Kilomètres de pistes et de liaisons par domaine": "Kilometer Pisten und Verbindungen pro Skigebiet",
+ "Pistes nommées": "Benannte Pisten",
+ "Liaisons et pistes hors plan officiel": "Verbindungen und Pisten ausserhalb des offiziellen Plans"
 }

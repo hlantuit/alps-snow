@@ -29,3 +29,8 @@
 .cards span { color: var(--ink-2); font-size: 15px; line-height: 1.5; }
 .posts { padding-left: 18px; }
 @media (max-width: 640px) { .post h1 { font-size: 24px; } .post p, .post li { font-size: 16px; } }
+.bars .k-ours { fill: var(--accent); }
+.bars .k-x13 { fill: rgba(127, 212, 255, 0.45); }
+.bars .k-sch { fill: #ffd27f; }
+.bars .k-adv { fill: #ff9f7f; }
+.bars .k-link { fill: rgba(127, 212, 255, 0.4); }

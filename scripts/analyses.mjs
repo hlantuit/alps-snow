@@ -1,6 +1,6 @@
 // The blog (/analyses/, /en/analyses/, …): articles written in Markdown, one folder per post with one file per language,
 //   content/analyses/<yyyy-mm-dd>-<slug>/<lang>.md
-// each starting with a header block (title:, description:, optional date:) between --- lines. The slug is shared by
+// each starting with a header block (title:, description:, optional date: and time:) between --- lines. The slug is shared by
 // the five languages, so /analyses/<slug>/ and /<lang>/analyses/<slug>/ are the same post. Built into static pages by
 // build-pages (buildAnalyses): an index per language (newest first) and one page per post and language.
 // Markdown kept small on purpose: ## / ### headings, paragraphs, "- " lists, "> " quotes, **bold**, *italic*,
@@ -33,6 +33,15 @@ function rideAll(x, readJson) {
   return { hours: s / 3600, runs: runs.length, easyKm: km.green + km.blue, hardShare: tot ? (km.red + km.black) / tot * 100 : null };
 }
 
+// The piste network of a domain from runs.json: named runs (every piece once) and links (unnamed links plus the OSM
+// pistes the official map does not list), in km
+function network(id, readJson) {
+  const j = readJson(`${id}/pistes/data/runs.json`); if (!j) return null;
+  const sum = a => a.reduce((t, x) => t + (x.lenAll ?? x.len), 0) / 1000;
+  const named = sum(j.runs.filter(r => !r.liaison)), links = sum(j.runs.filter(r => r.liaison)) + (j.offMap || []).reduce((t, x) => t + x.len, 0) / 1000;
+  return { named, links, net: named + links };
+}
+
 // Least-squares fit of the pass price on log2(km of runs), passes that cover exactly the measured area only: the
 // slope is the price of one doubling in size; the residual is each area's price above (+) or below (−) the trend
 function sizeFit(rows) {
@@ -54,17 +63,27 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
       if (!meta.title || !meta.description) throw new Error(`${f}: title and description are required`);
       langs[l] = { ...meta, body: src.slice(m[0].length) };
     }
-    return { dir, slug: dir.slice(11), date: langs.fr?.date || dir.slice(0, 10), langs };
-  });
+    return { dir, slug: dir.slice(11), date: langs.fr?.date || dir.slice(0, 10), time: langs.fr?.time || '', langs };
+  }).sort((p, q) => (q.date + q.time).localeCompare(p.date + p.time)); // newest first; time: (hh:mm) orders posts of one day
 
   // the data every post may quote
   const all = passFacts(); const rows = all.filter(x => x.perKm != null).sort((a, b) => a.perKm - b.perKm);
   const fit = sizeFit(rows); const ride = new Map(rows.map(x => [x.id, rideAll(x, readJson)]));
+  const AUD = readJson('assets/data/piste-audits.json'); const F13 = AUD?.rule?.factor ?? 1.3;
+  const audits = (AUD?.areas || []).map(a => ({ ...a, net: network(a.id, readJson), d: rows.find(r => r.id === a.id)?.d || { name: a.id }, sch: a.schrahe?.at(-1) || null })).filter(a => a.net);
+  const nets = rows.map(x => ({ x, n: network(x.id, readJson) })).filter(o => o.n);
   const byId = id => { const x = rows.find(r => r.id === id); if (!x) throw new Error(`analyses: no compared area ${id}`); return x; };
 
   const values = (lang, key) => {
     const n = (v, k = 0) => fmtN(v, lang, k); const e = v => `${n(v, 0)} €`;
     const [k, id] = key.split(':');
+    if (id && ['adv', 'schrahe', 'schrahe-year', 'net', 'named', 'links', 'x13', 'adv-ratio', 'sch-share', 'links-share', 'gap13'].includes(k)) {
+      const a = audits.find(o => o.id === id); const nt = a?.net || network(id, readJson); if (!nt) throw new Error(`analyses: no network ${id}`);
+      const v = { adv: a?.advertised && n(a.advertised.km), schrahe: a?.sch && n(a.sch.km), 'schrahe-year': a?.sch && String(a.sch.year), net: n(nt.net), named: n(nt.named), links: n(nt.links),
+        x13: n(nt.net * F13), 'adv-ratio': a?.advertised && n(a.advertised.km / nt.net, 2), 'sch-share': a?.sch && n(nt.net / a.sch.km * 100), 'links-share': n(nt.links / nt.net * 100),
+        gap13: a?.advertised && n(Math.abs(a.advertised.km - nt.net * F13) / a.advertised.km * 100) }[k];
+      if (v == null) throw new Error(`analyses: no value ${key}`); return v;
+    }
     if (id) {
       const x = byId(id), h = ride.get(id);
       const f = { name: x.d.name, km: n(x.km), price: e(x.price), perkm: n(x.perKm, 2), vert: n(x.vert), runs: n(h.runs), hours: n(h.hours), weeks: n(h.hours / WEEK_H, 1),
@@ -75,6 +94,8 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
     const g = { areas: n(rows.length), best: rows[0].d.name, 'best-perkm': n(rows[0].perKm, 2), worst: rows.at(-1).d.name, 'worst-perkm': n(rows.at(-1).perKm, 2),
       slope: n(fit.b), under: lo.x.d.name, 'under-eur': e(-lo.r), over: hi.x.d.name, 'over-eur': e(hi.r), 'week-h': n(WEEK_H),
       within5: n(fit.res.filter(o => Math.abs(o.r) <= 5).length), fitted: n(fit.res.length), 'over-week': n([...ride.values()].filter(h => h && h.hours > WEEK_H).length), 'queue-min': n(QUEUE_S / 60) }[k];
+    if (g == null && k === 'net-median') { const v = nets.map(o => o.n.links / o.n.net).sort((p, q) => p - q); return n(v[Math.floor(v.length / 2)] * 100); }
+    if (g == null && k === 'nets') return n(nets.length);
     if (g == null) throw new Error(`analyses: no value ${key}`); return g;
   };
 
@@ -104,6 +125,34 @@ ${r.map((o, i) => { const y = top + i * row;
         return `<text x="${lw - 8}" y="${y + 13}" class="l" text-anchor="end">${esc(o.x.d.name)}</text><rect x="${lw}" y="${y + 3}" width="${(X(o.h.hours) - lw).toFixed(1)}" height="${row - 6}" rx="3" class="h"><title>${esc(`${o.x.d.name}: ${fmtN(o.h.runs, lang)} ${L('pistes', 'runs')} · ${fmtN(o.x.km, lang)} km`)}</title></rect><text x="${(X(o.h.hours) + 5).toFixed(1)}" y="${y + 13}" class="v">${fmtN(o.h.hours, lang)} h</text>`; }).join('\n')}
 </svg>`;
     },
+  };
+
+  // advertised km, Schrahe's measurement and ours (and ours with the +30 % rule), per area of piste-audits.json
+  FIGS['km-claims'] = lang => {
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const W = 760, lw = 150, rw = 60, bh = 11, gap = 3, top = 48;
+    const S = [['ours', L('Notre mesure (axe des pistes)', 'Our measurement (centre line)'), a => a.net.net], ['x13', L('Notre mesure + 30 %', 'Our measurement + 30 %'), a => a.net.net * F13],
+      ['sch', L('Christoph Schrahe ({0})', 'Christoph Schrahe ({0})', String(audits.find(a => a.sch)?.sch.year ?? '')), a => a.sch?.km], ['adv', L('Annoncé par la station', 'Advertised by the resort'), a => a.advertised?.km]];
+    const blk = S.length * (bh + gap) + 14, H = top + audits.length * blk + 26;
+    const max = Math.ceil(Math.max(...audits.flatMap(a => S.map(s => s[2](a) || 0))) / 100) * 100, X = v => lw + v / max * (W - lw - rw);
+    const ticks = []; for (let v = 0; v <= max; v += 100) ticks.push(v);
+    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Kilomètres de pistes : annoncés, mesurés par Christoph Schrahe et par nous', 'Kilometres of runs: advertised, measured by Christoph Schrahe and by us'))}">
+${S.map((s, i) => `<rect x="${lw + (i % 2) * 290}" y="${4 + Math.floor(i / 2) * 17}" width="10" height="10" rx="2" class="k-${s[0]}"/><text x="${lw + (i % 2) * 290 + 14}" y="${13 + Math.floor(i / 2) * 17}" class="t">${esc(s[1])}</text>`).join('')}
+${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} km</text>`).join('')}
+${audits.map((a, i) => { const y0 = top + i * blk; return `<text x="${lw - 8}" y="${y0 + 2 * (bh + gap)}" class="l" text-anchor="end">${esc(a.d.name)}</text>` + S.map((s, k) => { const v = s[2](a); const y = y0 + k * (bh + gap);
+      return v ? `<rect x="${lw}" y="${y}" width="${(X(v) - lw).toFixed(1)}" height="${bh}" rx="2" class="k-${s[0]}"/><text x="${(X(v) + 5).toFixed(1)}" y="${y + 10}" class="v">${fmtN(v, lang)}</text>` : `<text x="${lw + 4}" y="${y + 10}" class="v">—</text>`; }).join(''); }).join('\n')}
+</svg>`;
+  };
+  // every compared area: named runs and links, stacked
+  FIGS['km-network'] = lang => {
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = [...nets].sort((p, q) => q.n.net - p.n.net);
+    const W = 760, lw = 190, rw = 50, row = 19, top = 26, H = top + r.length * row + 30;
+    const max = Math.ceil(Math.max(...r.map(o => o.n.net)) / 50) * 50, X = v => lw + v / max * (W - lw - rw);
+    const ticks = []; for (let v = 0; v <= max; v += 50) ticks.push(v);
+    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Kilomètres de pistes et de liaisons par domaine', 'Kilometres of runs and links per ski area'))}">
+<rect x="${lw}" y="6" width="10" height="10" rx="2" class="k-ours"/><text x="${lw + 14}" y="15" class="t">${esc(L('Pistes nommées', 'Named runs'))}</text><rect x="${lw + 150}" y="6" width="10" height="10" rx="2" class="k-link"/><text x="${lw + 164}" y="15" class="t">${esc(L('Liaisons et pistes hors plan officiel', 'Links and pistes off the official map'))}</text>
+${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)}</text>`).join('')}
+${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y + 13}" class="l" text-anchor="end">${esc(o.x.d.name)}</text><rect x="${lw}" y="${y + 3}" width="${(X(o.n.named) - lw).toFixed(1)}" height="${row - 6}" rx="2" class="k-ours"/><rect x="${X(o.n.named).toFixed(1)}" y="${y + 3}" width="${(X(o.n.net) - X(o.n.named)).toFixed(1)}" height="${row - 6}" rx="2" class="k-link"/><text x="${(X(o.n.net) + 5).toFixed(1)}" y="${y + 13}" class="v">${fmtN(o.n.net, lang)}</text>`; }).join('\n')}
+</svg>`;
   };
 
   const md = (src, lang, R) => {
