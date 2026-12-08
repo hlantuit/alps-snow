@@ -248,7 +248,9 @@ function home(lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = lang === 'fr' ? '' : lang + '/'; const R = lang === 'fr' ? '' : '../';
   const title = L('Alps Snow — neige, météo et pistes des stations des Alpes', 'Alps Snow — snow, weather and ski runs of Alpine resorts');
   const desc = L('Prévisions neige et météo vérifiées sur place et statistiques de chaque piste, station par station, à partir de données ouvertes.', 'Snow and weather forecasts verified on site and statistics for every ski run, resort by resort, from open data.');
-  const areas = ALL_DOMAINS.map(d => {
+  // Les Sybelles heads the home list and the drop-down (the owner's choice); the others in AREA_IDS order
+  const FIRST = 'les-sybelles';
+  const areas = [...ALL_DOMAINS].sort((a, b) => (b.id === FIRST) - (a.id === FIRST)).map(d => {
     const f = areaFacts(d, lang); const runsUrl = `${R}${pagePath(d.id, 'pistes', lang)}`;
     const vill = d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a>`).join('');
     const card = `<div class="card"><b>${esc(d.name)}</b><small>${esc(Pin(lang, d.region))}</small><p>${esc(f.line)}</p>${f.snow ? `<p class="snow">${esc(f.snow)}</p>` : ''}`
