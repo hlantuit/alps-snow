@@ -81,6 +81,12 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   a resort search box (type-to-filter over villages / areas / regions, `search` in the home data; Les Sybelles first
   when empty) and the same list as plain links. Cards: "Snow and weather" and "Runs" headings, pill buttons with a
   snowflake / slope icon. The runs map shows the area's `places` labels like the weather map.
+  **Snow on the ground layer** (9 Dec 2026): `update-bulletin.mjs` writes each village's flat-ground depth per 100 m
+  band (`data/<dataDir>snowprofile.json`, hourly); `scripts/make-snow-map.py` (update-data bulletin step, once a day
+  from 06:00 Paris, `--force` to redo) takes the median profile, spreads each village's departure from it with a 30 km
+  Gaussian, applies it on the zoom-8 terrarium grid of the relief image and writes `snowmap/snow-map.png` (palette,
+  classes 1/10/30/60/100/150/250 cm, blank > 65 km from a village) + `snow-map.json`. home.js shows it under the lakes
+  with a legend top left (checkbox, method note); hidden when older than 4 days.
 - `templates/meteo.html`, `templates/pistes.html` → `scripts/build-pages.mjs` writes one static page per
   village / domain × mode × language: `/<village>/` (weather, FR), `/<domain>/pistes/` (runs, FR),
   `/<domain>/pistes/<run-id>/` (one page per named run, `<html data-run>`; old `#/piste/<id>` links forward there),

@@ -51,6 +51,9 @@ try {
   const old = fs.existsSync(hp) ? JSON.parse(fs.readFileSync(hp, 'utf8')) : null;
   if (!hist.baked && hist.t.length && (!old || now - Date.parse(old.fetched) > 20 * HOUR)) { fs.mkdirSync(`data/${SITE.dataDir}`, { recursive: true }); fs.writeFileSync(hp, JSON.stringify(D.packHistory(hist))); log('history baked:', hist.t.length, 'hours'); }
   pack = SP.runSnowpack({ hist, bands: cons, fcTime: fc.time, obs: SP.snowObservations(rows, obs, now), now });
+  // flat-ground snow depth per 100 m band now, for the daily Alps snow map of the home page (scripts/make-snow-map.py)
+  fs.mkdirSync(`data/${SITE.dataDir}`, { recursive: true });
+  fs.writeFileSync(`data/${SITE.dataDir}snowprofile.json`, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length }));
   const last = [...obs].reverse().find(o => o.hs !== null && o.hs !== undefined);
   if (last) obsHs = { cm: last.hs, where: SITE.auto.name, time: last.time };
 } catch (e) { log('snowpack failed', e.message); }

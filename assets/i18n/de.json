@@ -3034,5 +3034,7 @@
  "Le radar neige de la semaine et nos analyses en vidéo : Instagram": "Das wöchentliche Schneeradar und unsere Analysen als Videos: Instagram",
  "Chercher une station": "Skigebiet suchen",
  "Chercher une station, un village…": "Skigebiet oder Ort suchen…",
- "Aucune station trouvée": "Kein Skigebiet gefunden"
+ "Aucune station trouvée": "Kein Skigebiet gefunden",
+ "Comment est faite cette carte ?": "Wie entsteht diese Karte?",
+ "Chaque village du site fait tourner un modèle de manteau neigeux (chutes, fonte, tassement), recalé sur les hauteurs de neige mesurées par les stations voisines. Les profils par altitude de {0} villages sont interpolés entre eux, altitude par altitude, sur un relief de 430 m. Terrain plat et dégagé : ni vent, ni avalanches, ni orientation, ni glaciers. Zones blanches : trop loin d’un village.": "Jedes Dorf der Website rechnet ein Schneedeckenmodell (Schneefall, Schmelze, Setzung), angepasst an die Schneehöhen der Messstationen in der Nähe. Die Höhenprofile von {0} Dörfern werden dazwischen interpoliert, Höhenstufe für Höhenstufe, auf einem 430-m-Geländemodell. Flaches, offenes Gelände: kein Windtransport, keine Lawinen, keine Exposition, keine Gletscher. Leere Flächen: zu weit von einem Dorf entfernt."
 }

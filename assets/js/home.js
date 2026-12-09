@@ -107,6 +107,39 @@ class Toggle3D {
 }
 map.addControl(new Toggle3D(), 'bottom-right');
 
+// snow on the ground today, made once a day by scripts/make-snow-map.py from every village's snowpack model
+// (snowmap/snow-map.png on the grid of the relief image); shown under the lakes and borders, with its legend top left
+class SnowLegend {
+  constructor(m) { this.m = m; }
+  onAdd() {
+    const c = this.el = document.createElement('div'); c.className = 'maplibregl-ctrl snow-legend'; c.hidden = true;
+    return c;
+  }
+  show(s) {
+    const esc = t => String(t).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+    const day = new Intl.DateTimeFormat(document.documentElement.lang || 'fr', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Europe/Paris' }).format(new Date(s.date + 'T12:00:00Z'));
+    const sw = s.classes.map(k => `<span><i style="background:${esc(k.color)}"></i>${k.cm}</span>`).join('');
+    this.el.innerHTML = `<label><input type="checkbox" checked> <b>${esc(DATA.snow.title)}</b> · ${esc(day)}</label>`
+      + `<div class="ramp">${sw}<em>cm</em></div>`
+      + `<details><summary>${esc(DATA.snow.how)}</summary><p>${esc(DATA.snow.note.replace('{0}', s.villages))}</p></details>`;
+    this.el.querySelector('input').addEventListener('change', e => this.m.setLayoutProperty('snow', 'visibility', e.target.checked ? 'visible' : 'none'));
+    this.el.hidden = false;
+  }
+  onRemove() {}
+}
+const legend = new SnowLegend(map); map.addControl(legend, 'top-left');
+map.on('load', async () => {
+  try {
+    const r = await fetch(DATA.snow.json, { cache: 'no-cache' }); if (!r.ok) return;
+    const s = await r.json();
+    if (Date.now() - Date.parse(s.date + 'T12:00:00Z') > 4 * 86400e3) return; // stale: show nothing rather than an old map
+    const [a, b] = s.corners;
+    map.addSource('snow', { type: 'image', url: `${DATA.snow.png}?d=${encodeURIComponent(s.generated)}`, coordinates: [[a[0], a[1]], [b[0], a[1]], [b[0], b[1]], [a[0], b[1]]] });
+    map.addLayer({ id: 'snow', type: 'raster', source: 'snow', paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.72, 10, 0.5, 12, 0.3], 'raster-fade-duration': 0, 'raster-resampling': 'nearest' } }, 'lakes');
+    legend.show(s);
+  } catch (e) { console.warn('snow map:', e.message); }
+});
+
 for (const [name, lon, lat] of CITIES) {
   const el = document.createElement('div'); el.className = 'city'; el.textContent = name;
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([lon, lat]).addTo(map);
