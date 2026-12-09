@@ -1,6 +1,6 @@
 // Weekly "Snow radar" post (Instagram, account Pistemeter): fresh snow forecast for the next 7 days in every ski area of the
 // site, at the top and at the bottom of the area. Writes social/snow-radar.jpg (cover, 1080 × 1920), social/snow-radar.json
-// (caption FR + EN, numbers) and social/snow-radar.mp4 (a 10 s vertical reel, the chart building up). Posted by scripts/social/post-instagram.mjs from .github/workflows/social.yml.
+// (caption EN then FR, numbers) and social/snow-radar.mp4 (a 10 s vertical reel, the chart building up). Posted by scripts/social/post-instagram.mjs from .github/workflows/social.yml.
 //
 // Forecast: Open-Meteo (best-match models), hourly temperature and precipitation, one request for all points; each point gets
 // the area's height (top: highest village's top lift, base: lowest village's bottom) so Open-Meteo downscales the temperature.
@@ -75,8 +75,8 @@ const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Z
 const top5 = rows.slice(0, 5);
 const caption = (() => {
   const en = dry
-    ? [`❄️ Snow radar · ${span('en')}`, `A dry week across the Alps: at most ${cm(max)} at the top of ${rows[0].name}. Good week for groomers and sunshine.`]
-    : [`❄️ Snow radar · ${span('en')}`, `Up to ${cm(max)} of fresh snow forecast at the top of ${rows[0].name} (${n0(rows[0].top.z, 'en')} m), most of it on ${fmtD(rows[0].bestDay, 'en', { weekday: 'long' })}.`,
+    ? [`☀️ A dry week in the Alps: where to ski anyway?`, '', `❄️ Snow radar · ${span('en')}`, `A dry week across the Alps: at most ${cm(max)} at the top of ${rows[0].name}. Good week for groomers and sunshine.`]
+    : [`${cm(max)} of fresh snow coming to ${rows[0].name} ❄️ Where are you skiing this week?`, '', `❄️ Snow radar · ${span('en')}`, `Up to ${cm(max)} of fresh snow forecast at the top of ${rows[0].name} (${n0(rows[0].top.z, 'en')} m), most of it on ${fmtD(rows[0].bestDay, 'en', { weekday: 'long' })}.`,
        '', ...top5.map((r, i) => `${i + 1}. ${r.name}: ${cm(r.topCm)} top · ${cm(r.baseCm)} base`),
        ...(home && home.rank > 5 ? [`… ${home.name}: ${cm(home.topCm)} top · ${cm(home.baseCm)} base`] : []),
        '', `Heaviest day across the Alps: ${fmtD(peakDay, 'en', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
@@ -86,8 +86,8 @@ const caption = (() => {
        '', ...top5.map((r, i) => `${i + 1}. ${r.name} : ${cm(r.topCm)} en haut · ${cm(r.baseCm)} en bas`),
        ...(home && home.rank > 5 ? [`… ${home.name} : ${cm(home.topCm)} en haut · ${cm(home.baseCm)} en bas`] : []),
        '', `Plus grosse journée sur les Alpes : ${fmtD(peakDay, 'fr', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
-  const foot = ['', 'Prévision Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), neige calculée au sommet et au bas de chaque domaine. Forecast for every resort, every day: link in bio.',
-    '', ['#ski', '#skiing', '#snow', '#neige', '#powder', '#alps', '#alpes', '#snowforecast', ...top5.slice(0, 3).map(r => tag(r.name)), tag('Les Sybelles')].filter((x, i, a) => a.indexOf(x) === i).join(' ')];
+  const foot = ['', 'Forecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day, in 5 languages: link in bio.',
+    '', ['#ski', '#skiing', '#snow', '#powder', '#alps', '#snowforecast', '#neige', '#alpes', '#schnee', '#skifahren', '#sciare', ...top5.slice(0, 3).map(r => tag(r.name)), tag('Les Sybelles')].filter((x, i, a) => a.indexOf(x) === i).join(' ')];
   return [...en, '', '—', '', ...fr, ...foot].join('\n');
 })();
 
@@ -127,21 +127,21 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 ${[0, 1, 2, 3].map(i => `<path d="M${300 - i * 90},${780} C${300 - i * 90},${420 - i * 70} ${1080 + i * 90},${420 - i * 70} ${1080 + i * 90},${780}" fill="none" stroke="#8fb6ff" stroke-opacity="${0.09 - i * 0.018}" stroke-width="2.5"/>`).join('')}
 <g class="an" data-s="0" data-dy="24">
   <text x="${x0}" y="290" class="k">PISTEMETER</text>
-  <text x="${x0}" y="390" class="t">Radar neige</text>
+  <text x="${x0}" y="390" class="t">Snow radar</text>
 </g>
 <g class="an" data-s="0.35" data-dy="16">
-  <text x="${x0}" y="445" class="s">Snow radar · ${esc(span('fr'))} · ${DAYS} jours / days</text>
-  <g transform="translate(${x0} 482)"><rect width="34" height="18" rx="4" fill="url(#bar)"/><text x="46" y="16" class="lg">sommet / top</text>
-  <rect x="250" width="34" height="18" rx="4" fill="#3e8bff"/><text x="296" y="16" class="lg">bas / base</text></g>
+  <text x="${x0}" y="445" class="s">Radar neige · ${esc(span('en'))} · ${DAYS} days / jours</text>
+  <g transform="translate(${x0} 482)"><rect width="34" height="18" rx="4" fill="url(#bar)"/><text x="46" y="16" class="lg">top / sommet</text>
+  <rect x="250" width="34" height="18" rx="4" fill="#3e8bff"/><text x="296" y="16" class="lg">base / bas</text></g>
 </g>
 <text x="${x0}" y="700" class="big an" data-s="0.8" data-dy="0"><tspan id="num" data-v="${dry ? -1 : Math.round(max)}">${dry ? '☀' : '0'}</tspan><tspan class="bu">${dry ? '' : ' cm'}</tspan></text>
 <g class="an" data-s="1.7" data-dy="14">
   <text x="${x0}" y="765" class="bl">${esc(rows[0].name)}</text>
-  <text x="${x0}" y="808" class="s">${dry ? 'semaine sèche · dry week' : `${n0(rows[0].top.z, 'fr')} m · ${esc(fmtD(rows[0].bestDay, 'fr', { weekday: 'long' }))}`}</text>
+  <text x="${x0}" y="808" class="s">${dry ? 'dry week · semaine sèche' : `${n0(rows[0].top.z, 'en')} m · ${esc(fmtD(rows[0].bestDay, 'en', { weekday: 'long' }))}`}</text>
 </g>
 ${bars}
 <g class="an" data-s="${T0 + STEP * k + 1.2}" data-dy="10">
-  <text x="${x0}" y="1585" class="f">Prévision Open-Meteo · hlantuit.github.io/alps-snow</text>
+  <text x="${x0}" y="1585" class="f">Forecast Open-Meteo · hlantuit.github.io/alps-snow</text>
 </g>
 </svg>`;
 // one frame: every element eases in from its start time (data-s); the headline and the bar values count up
