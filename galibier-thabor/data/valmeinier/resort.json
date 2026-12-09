@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-09T14:29:54.450Z",
- "updated": "2026-12-09T15:29",
+ "fetched": "2026-12-09T15:59:23.363Z",
+ "updated": "2026-12-09T16:59",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valmeinier&lang=fr&isSoir=false",
  "stations": [
   {
@@ -19,7 +19,7 @@
    "quality": null,
    "lastSnowfall": null,
    "lastSnowfallDate": null,
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}
