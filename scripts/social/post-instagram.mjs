@@ -1,17 +1,18 @@
-// Posts social/snow-radar.jpg with its caption to Instagram (account Pistemeter) through the Instagram API with Instagram Login.
-// Env: IG_TOKEN (long-lived Instagram user token, repo secret), IMAGE_URL (public URL of the JPEG, set by the workflow to the
-// raw.githubusercontent.com address of the commit that holds it). Without IG_TOKEN it only prints what it would post.
+// Posts social/snow-radar.mp4 as a Reel (shared to the feed, cover social/snow-radar.jpg) with its caption to Instagram (account
+// Pistemeter) through the Instagram API with Instagram Login. Env: IG_TOKEN (long-lived Instagram user token, repo secret),
+// VIDEO_URL and COVER_URL (public URLs, set by the workflow to the raw.githubusercontent.com addresses of the commit that holds
+// them). Without IG_TOKEN it only prints what it would post.
 // The token is never printed. After posting, the token is refreshed (keeps it valid 60 more days); if Instagram ever returns a
 // different token string, the run summary says to paste the new one into the secret.
 import fs from 'node:fs';
 
 const API = 'https://graph.instagram.com/v22.0';
 const j = JSON.parse(fs.readFileSync('social/snow-radar.json', 'utf8'));
-const token = process.env.IG_TOKEN, image = process.env.IMAGE_URL, summary = process.env.GITHUB_STEP_SUMMARY;
+const token = process.env.IG_TOKEN, video = process.env.VIDEO_URL, cover = process.env.COVER_URL, summary = process.env.GITHUB_STEP_SUMMARY;
 const note = s => { console.log(s); if (summary) fs.appendFileSync(summary, s + '\n'); };
 
 if (!token) { note('IG_TOKEN not set: dry run, nothing posted.'); note('```\n' + j.caption + '\n```'); process.exit(0); }
-if (!image) throw new Error('IMAGE_URL missing');
+if (!video) throw new Error('VIDEO_URL missing');
 if (j.posted && j.posted.days?.[0] === j.days[0]) { note(`Already posted for ${j.days[0]} (${j.posted.id}): skipped.`); process.exit(0); }
 
 const call = async (method, url, params) => {
@@ -24,12 +25,13 @@ const call = async (method, url, params) => {
 
 const me = await call('GET', `${API}/me`, { fields: 'user_id,username' });
 note(`Posting as @${me.username}`);
-const c = await call('POST', `${API}/${me.user_id}/media`, { image_url: image, caption: j.caption });
-for (let i = 0; i < 20; i++) { // the container is ready once Instagram has fetched the image
+const c = await call('POST', `${API}/${me.user_id}/media`, { media_type: 'REELS', video_url: video, ...(cover ? { cover_url: cover } : {}), share_to_feed: 'true', caption: j.caption });
+for (let i = 0; i < 60; i++) { // the container is ready once Instagram has fetched and processed the video (up to a few minutes)
   const s = await call('GET', `${API}/${c.id}`, { fields: 'status_code' });
   if (s.status_code === 'FINISHED') break;
   if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error(`media container ${s.status_code}`);
-  await new Promise(r => setTimeout(r, 6000));
+  if (i === 59) throw new Error('media container still not ready after 10 minutes');
+  await new Promise(r => setTimeout(r, 10000));
 }
 const p = await call('POST', `${API}/${me.user_id}/media_publish`, { creation_id: c.id });
 note(`Posted: media ${p.id}`);

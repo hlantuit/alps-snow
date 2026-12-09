@@ -1,13 +1,13 @@
 // Weekly "Snow radar" post (Instagram, account Pistemeter): fresh snow forecast for the next 7 days in every ski area of the
-// site, at the top and at the bottom of the area. Writes social/snow-radar.jpg (1080 × 1350) and social/snow-radar.json
-// (caption FR + EN, numbers). Posted by scripts/social/post-instagram.mjs from .github/workflows/social.yml.
+// site, at the top and at the bottom of the area. Writes social/snow-radar.jpg (cover, 1080 × 1920), social/snow-radar.json
+// (caption FR + EN, numbers) and social/snow-radar.mp4 (a 10 s vertical reel, the chart building up). Posted by scripts/social/post-instagram.mjs from .github/workflows/social.yml.
 //
 // Forecast: Open-Meteo (best-match models), hourly temperature and precipitation, one request for all points; each point gets
 // the area's height (top: highest village's top lift, base: lowest village's bottom) so Open-Meteo downscales the temperature.
 // Snow: precipitation × snow fraction (1 at ≤ 0 °C, 0 at ≥ 2 °C, linear between), 1 mm of water = 1 cm of new snow.
 // Les Sybelles is always on the chart, in the same style as the others.
-// Usage: node scripts/social/snow-radar.mjs [--fixture file.json]   (env PLAYWRIGHT_DIR: where the playwright package is)
-import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
+// Usage: node scripts/social/snow-radar.mjs [--fixture file.json]   (env PLAYWRIGHT_DIR: where the playwright package is; FFMPEG: ffmpeg binary)
+import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
 import { ALL_DOMAINS } from '../../assets/js/config.js';
 
 const HOME = 'les-sybelles', TOPN = 10, DAYS = 7, TZ = 'Europe/Zurich';
@@ -91,65 +91,94 @@ const caption = (() => {
   return [...en, '', '—', '', ...fr, ...foot].join('\n');
 })();
 
-// ── image (SVG rendered by Chromium) ──
-const W = 1080, H = 1350, esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+// ── reel: vertical video 1080 × 1920, 10 s at 30 fps, drawn frame by frame in Chromium and encoded by ffmpeg ──
+// Instagram covers the top ~220 px, the bottom ~380 px and a column on the right with its buttons: the chart stays clear of them.
+// Output: social/snow-radar.mp4 (H.264 + silent AAC track) and social/snow-radar.jpg (last frame, the cover).
+const W = 1080, H = 1920, FPS = 30, DUR = 10, esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const font = ['manrope-latin-wght-normal', 'manrope-latin-ext-wght-normal'].map(f => `@font-face{font-family:M;font-weight:200 800;src:url(data:font/woff2;base64,${fs.readFileSync(`assets/fonts/${f}.woff2`).toString('base64')}) format('woff2')}`).join('');
 const list = [...shown, ...(extra ? [null, extra] : [])];
-const x0 = 80, lw = 350, bx = x0 + lw, bw = W - bx - 150, rowH = 56, y0 = 465;
+const x0 = 80, lw = 340, bx = x0 + lw, bw = 380, rowH = 58, y0 = 850;
 const sc = v => Math.max(0, v) / Math.max(max, 10) * bw;
+let k = 0; const T0 = 2.2, STEP = 0.18;
 const bars = list.map((r, i) => {
   const y = y0 + i * rowH;
-  if (!r) return `<line x1="${x0}" x2="${W - 80}" y1="${y + rowH / 2 - 6}" y2="${y + rowH / 2 - 6}" stroke="#2a3a5c" stroke-width="2" stroke-dasharray="4 8"/>`;
-  const nm = r.name, fit = nm.length > 19 ? ` textLength="${lw - 64}" lengthAdjust="spacingAndGlyphs"` : ''; // long names squeezed into the label column
-  return `<g transform="translate(0 ${y})">
+  if (!r) return `<line x1="${x0}" x2="${bx + bw + 120}" y1="${y + rowH / 2 - 6}" y2="${y + rowH / 2 - 6}" stroke="#2a3a5c" stroke-width="2" stroke-dasharray="4 8" class="an" data-s="${T0 + STEP * k + 0.3}"/>`;
+  const s = T0 + STEP * k++ + (r === extra ? 0.6 : 0);
+  const fit = r.name.length > 19 ? ` textLength="${lw - 64}" lengthAdjust="spacingAndGlyphs"` : '';
+  return `<g transform="translate(0 ${y})" class="row" data-s="${s}" data-t="${Math.max(sc(r.topCm), 3).toFixed(1)}" data-b="${Math.max(sc(r.baseCm), r.baseCm >= 0.5 ? 3 : 0).toFixed(1)}" data-v="${Math.round(r.topCm)}">
   <text x="${x0}" y="30" class="rk">${r.rank}</text>
-  <text x="${x0 + 44}" y="30" class="nm"${fit}>${esc(nm)}</text>
-  <rect x="${bx}" y="8" width="${Math.max(sc(r.topCm), 3).toFixed(1)}" height="30" rx="6" fill="url(#bar)"/>
-  <rect x="${bx}" y="8" width="${Math.max(sc(r.baseCm), r.baseCm >= 0.5 ? 3 : 0).toFixed(1)}" height="30" rx="6" fill="#3e8bff"/>
-  <text x="${(bx + Math.max(sc(r.topCm), 3) + 14).toFixed(1)}" y="32" class="v">${Math.round(r.topCm)}<tspan class="u"> cm</tspan></text>
+  <text x="${x0 + 44}" y="30" class="nm"${fit}>${esc(r.name)}</text>
+  <rect x="${bx}" y="8" width="0" height="30" rx="6" fill="url(#bar)" class="bt"/>
+  <rect x="${bx}" y="8" width="0" height="30" rx="6" fill="#3e8bff" class="bb"/>
+  <text x="${bx + 14}" y="32" class="v"><tspan class="vn">0</tspan><tspan class="u"> cm</tspan></text>
 </g>`;
 }).join('\n');
-const headNum = dry ? '☀' : Math.round(max);
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs>
   <style>${font} text{font-family:M,system-ui,sans-serif;fill:#eaf4ff}
-  .k{font-size:26px;font-weight:700;letter-spacing:.28em;fill:#8fb6ff}.t{font-size:78px;font-weight:800}.s{font-size:30px;font-weight:500;fill:#a9bddb}
-  .big{font-size:150px;font-weight:800;fill:#f4fbff}.bu{font-size:56px;font-weight:700;fill:#bfe6ff}.bl{font-size:32px;font-weight:600;fill:#dbe9ff}
+  .k{font-size:28px;font-weight:700;letter-spacing:.28em;fill:#8fb6ff}.t{font-size:96px;font-weight:800}.s{font-size:32px;font-weight:500;fill:#a9bddb}
+  .big{font-size:200px;font-weight:800;fill:#f4fbff}.bu{font-size:70px;font-weight:700;fill:#bfe6ff}.bl{font-size:40px;font-weight:700;fill:#dbe9ff}
   .rk{font-size:24px;font-weight:600;fill:#6f86ad}.nm{font-size:27px;font-weight:600}.v{font-size:30px;font-weight:800}.u{font-size:22px;font-weight:600;fill:#a9bddb}
-  .lg{font-size:23px;font-weight:500;fill:#a9bddb}.f{font-size:22px;font-weight:500;fill:#7f8ba3}</style>
-  <radialGradient id="sky" cx="30%" cy="10%" r="95%"><stop offset="0" stop-color="#17305a"/><stop offset=".55" stop-color="#0a1426"/><stop offset="1" stop-color="#05080f"/></radialGradient>
+  .lg{font-size:24px;font-weight:500;fill:#a9bddb}.f{font-size:24px;font-weight:500;fill:#7f8ba3}</style>
+  <radialGradient id="sky" cx="30%" cy="12%" r="100%"><stop offset="0" stop-color="#17305a"/><stop offset=".55" stop-color="#0a1426"/><stop offset="1" stop-color="#05080f"/></radialGradient>
   <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset="1" stop-color="#f4fbff"/></linearGradient>
 </defs>
 <rect width="${W}" height="${H}" fill="url(#sky)"/>
-${[0, 1, 2, 3].map(i => `<path d="M${560 - 260 - i * 90},${420} C${560 - 260 - i * 90},${150 - i * 60} ${560 + 520 + i * 90},${150 - i * 60} ${560 + 520 + i * 90},${420}" fill="none" stroke="#8fb6ff" stroke-opacity="${0.09 - i * 0.018}" stroke-width="2.5"/>`).join('')}
-<text x="${x0}" y="100" class="k">PISTEMETER</text>
-<text x="${x0}" y="190" class="t">Radar neige</text>
-<text x="${x0}" y="240" class="s">Snow radar · ${esc(span('fr'))} · ${DAYS} jours / days</text>
-<text x="${x0}" y="392" class="big">${headNum}<tspan class="bu">${dry ? '' : ' cm'}</tspan></text>
-<text x="${dry ? x0 + 130 : x0 + (String(headNum).length * 88 + 140)}" y="350" class="bl">${esc(rows[0].name)}</text>
-<text x="${dry ? x0 + 130 : x0 + (String(headNum).length * 88 + 140)}" y="392" class="s">${dry ? 'semaine sèche · dry week' : `${n0(rows[0].top.z, 'fr')} m · ${esc(fmtD(rows[0].bestDay, 'fr', { weekday: 'long' }))}`}</text>
-${bars}
-<g transform="translate(${x0} ${H - 128})">
-  <rect width="34" height="18" rx="4" fill="url(#bar)"/><text x="46" y="16" class="lg">sommet / top</text>
-  <rect x="250" width="34" height="18" rx="4" fill="#3e8bff"/><text x="296" y="16" class="lg">bas / base</text>
+${[0, 1, 2, 3].map(i => `<path d="M${300 - i * 90},${780} C${300 - i * 90},${420 - i * 70} ${1080 + i * 90},${420 - i * 70} ${1080 + i * 90},${780}" fill="none" stroke="#8fb6ff" stroke-opacity="${0.09 - i * 0.018}" stroke-width="2.5"/>`).join('')}
+<g class="an" data-s="0" data-dy="24">
+  <text x="${x0}" y="290" class="k">PISTEMETER</text>
+  <text x="${x0}" y="390" class="t">Radar neige</text>
 </g>
-<text x="${x0}" y="${H - 68}" class="f">Prévision / forecast Open-Meteo · neige fraîche cumulée / fresh snow total</text>
-<text x="${x0}" y="${H - 38}" class="f">hlantuit.github.io/alps-snow</text>
+<g class="an" data-s="0.35" data-dy="16">
+  <text x="${x0}" y="445" class="s">Snow radar · ${esc(span('fr'))} · ${DAYS} jours / days</text>
+  <g transform="translate(${x0} 482)"><rect width="34" height="18" rx="4" fill="url(#bar)"/><text x="46" y="16" class="lg">sommet / top</text>
+  <rect x="250" width="34" height="18" rx="4" fill="#3e8bff"/><text x="296" y="16" class="lg">bas / base</text></g>
+</g>
+<text x="${x0}" y="700" class="big an" data-s="0.8" data-dy="0"><tspan id="num" data-v="${dry ? -1 : Math.round(max)}">${dry ? '☀' : '0'}</tspan><tspan class="bu">${dry ? '' : ' cm'}</tspan></text>
+<g class="an" data-s="1.7" data-dy="14">
+  <text x="${x0}" y="765" class="bl">${esc(rows[0].name)}</text>
+  <text x="${x0}" y="808" class="s">${dry ? 'semaine sèche · dry week' : `${n0(rows[0].top.z, 'fr')} m · ${esc(fmtD(rows[0].bestDay, 'fr', { weekday: 'long' }))}`}</text>
+</g>
+${bars}
+<g class="an" data-s="${T0 + STEP * k + 1.2}" data-dy="10">
+  <text x="${x0}" y="1585" class="f">Prévision Open-Meteo · hlantuit.github.io/alps-snow</text>
+</g>
 </svg>`;
+// one frame: every element eases in from its start time (data-s); the headline and the bar values count up
+const script = `
+const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
+window.render = t => {
+  document.querySelectorAll('.an').forEach(e => { const p = ease((t - +e.dataset.s) / 0.6), dy = +(e.dataset.dy || 0);
+    e.style.opacity = p; e.setAttribute('transform', 'translate(0 ' + ((1 - p) * dy).toFixed(1) + ')'); });
+  const n = document.getElementById('num'), v = +n.dataset.v; if (v >= 0) n.textContent = Math.round(v * ease((t - 0.8) / 1.5));
+  document.querySelectorAll('.row').forEach(g => { const p = ease((t - +g.dataset.s) / 0.9);
+    g.style.opacity = Math.min(1, Math.max(0, (t - +g.dataset.s) / 0.25));
+    const wt = +g.dataset.t * p; g.querySelector('.bt').setAttribute('width', wt.toFixed(1)); g.querySelector('.bb').setAttribute('width', (+g.dataset.b * p).toFixed(1));
+    const tx = g.querySelector('.v'); tx.setAttribute('x', (${bx} + wt + 14).toFixed(1)); g.querySelector('.vn').textContent = Math.round(+g.dataset.v * p); });
+};`;
 
 fs.mkdirSync(OUT, { recursive: true });
-fs.writeFileSync(path.join(OUT, 'snow-radar.svg'), svg);
 const req = createRequire(path.resolve(process.env.PLAYWRIGHT_DIR || '.', 'x.js'));
 const { chromium } = req('playwright');
+const frames = fs.mkdtempSync(path.join(os.tmpdir(), 'radar-'));
 const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: W, height: H } });
-await pg.setContent(`<html><body style="margin:0;background:#05080f">${svg}</body></html>`); await pg.evaluate(() => document.fonts.ready);
-await pg.screenshot({ path: path.join(OUT, 'snow-radar.jpg'), type: 'jpeg', quality: 90, clip: { x: 0, y: 0, width: W, height: H } });
+await pg.setContent(`<html><body style="margin:0;background:#05080f">${svg}<script>${script}</script></body></html>`); await pg.evaluate(() => document.fonts.ready);
+const N = FPS * DUR;
+for (let f = 0; f < N; f++) {
+  await pg.evaluate(t => window.render(t), f / FPS);
+  await pg.screenshot({ path: path.join(frames, `f${String(f).padStart(4, '0')}.jpg`), type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: W, height: H } });
+}
 await b.close();
-fs.unlinkSync(path.join(OUT, 'snow-radar.svg'));
+fs.copyFileSync(path.join(frames, `f${String(N - 1).padStart(4, '0')}.jpg`), path.join(OUT, 'snow-radar.jpg'));
+const ff = spawnSync(process.env.FFMPEG || 'ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(frames, 'f%04d.jpg'),
+  '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-vf', 'scale=in_range=full:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-profile:v', 'high', '-crf', '20',
+  '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', path.join(OUT, 'snow-radar.mp4')], { stdio: 'inherit' });
+fs.rmSync(frames, { recursive: true, force: true });
+if (ff.status !== 0) throw new Error('ffmpeg failed');
 const prev = fs.existsSync(path.join(OUT, 'snow-radar.json')) ? JSON.parse(fs.readFileSync(path.join(OUT, 'snow-radar.json'), 'utf8')) : {};
 fs.writeFileSync(path.join(OUT, 'snow-radar.json'), JSON.stringify({
   generated: new Date().toISOString(), days, peakDay, dry, posted: prev.posted || null,
   rows: rows.map(r => ({ id: r.id, name: r.name, rank: r.rank, top: Math.round(r.topCm), base: Math.round(r.baseCm), zTop: r.top.z, zBase: r.base.z, bestDay: r.bestDay })),
   caption,
 }, null, 1));
-console.log(`snow radar ${days[0]}…${days.at(-1)}: max ${Math.round(max)} cm (${rows[0].name}), ${home ? `${home.name} #${home.rank} ${Math.round(home.topCm)} cm` : 'no home'}`);
+console.log(`snow radar ${days[0]}…${days.at(-1)}: max ${Math.round(max)} cm (${rows[0].name}), ${home ? `${home.name} #${home.rank} ${Math.round(home.topCm)} cm` : 'no home'}; reel ${N} frames`);

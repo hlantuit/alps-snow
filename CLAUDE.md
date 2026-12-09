@@ -89,7 +89,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   `scripts/lib/` is CommonJS (its own package.json): the root package.json is `"type": "module"`.
 - Workflows: `heartbeat.yml` (hourly) → `update-data.yml`; `update-pistes.yml` monthly. Each loops over the domains
   (list from `ALL_DOMAINS` in config.js) in one job, then rebuilds the pages. `social.yml` (Thu 16:30 UTC): weekly
-  "Snow radar" image + FR/EN caption (`scripts/social/snow-radar.mjs` → `social/`), posted to Instagram @pistemeter by
+  "Snow radar" reel (10 s, 1080×1920 MP4, Chromium frames + ffmpeg) + FR/EN caption (`scripts/social/snow-radar.mjs` → `social/`), posted as a Reel to Instagram @pistemeter by
   `scripts/social/post-instagram.mjs` with the repo secret `IG_TOKEN` (owner pastes it; never print it). Les Sybelles always on it.
 
 ## Working rules
