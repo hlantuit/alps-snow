@@ -13,6 +13,8 @@
                    { "year": 2019, "km": 402, "url": "https://inthesnow.com/list-of-worlds-biggest-ski-areas-uses-new-measuring-formula-but-3-valleys-still-the-biggest" } ] },
     { "id": "la-clusaz",
       "advertised": { "km": 125, "url": "https://www.laclusaz.com/en/ski/trail-map/", "checked": "2026-12-08", "note": "centre line + 30 %" } },
-    { "id": "les-sybelles" }
+    { "id": "les-sybelles",
+      "advertised": { "km": 310, "year": 2008, "url": "https://web.archive.org/web/20080509133931/http://www.sybelles.com/", "checked": "2026-12-09", "note": "former official site sybelles.com (Internet Archive, 9 May 2008); today's sybelles.ski shows no total" },
+      "schrahe": [ { "year": 2015, "km": 146, "url": "https://www.telegraph.co.uk/travel/ski/news/Revealed-the-ski-resorts-that-exaggerate-piste-lengths/" } ] }
   ]
 }

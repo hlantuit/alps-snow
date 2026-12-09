@@ -18,14 +18,14 @@ Van 2013 tot 2019 publiceerde de Duitse consultant Christoph Schrahe (Montenius 
 
 Onze lengtes komen van de pistes die in OpenStreetMap zijn getekend, horizontaal gemeten langs hun middellijn, elk stuk één keer geteld, verbindingen inbegrepen. **Deze vergelijking liet ons een fout vinden**: tot 8 december 2026 telden we voor elke piste alleen de langste afdaling (zonder varianten) en lieten we OpenStreetMap-pistes weg die op de officiële kaart van het gebied ontbreken (verbindingen, paadjes, parken). Les 3 Vallées kwam zo uit op 384 km. Dat is gecorrigeerd, en de [prijs per kilometer]({{root}}forfaits/) is opnieuw berekend.
 
-{{fig:km-claims | Kilometers piste volgens het skigebied (zijn officiële website), volgens Christoph Schrahe (laatst gepubliceerde cijfer) en volgens ons, zonder en met de +30 %-regel. Les Sybelles vermeldt geen totaal op zijn officiële website.}}
+{{fig:km-claims | Kilometers piste volgens het skigebied (zijn officiële website), volgens Christoph Schrahe (laatst gepubliceerde cijfer) en volgens ons, zonder en met de +30 %-regel. Voor Les Sybelles: totaal van de vroegere officiële website (2008) en de in 2015 gepubliceerde meting van Christoph Schrahe.}}
 
 - **{{n:name:les-3-vallees}}** adverteert met {{n:adv:les-3-vallees}} km. Christoph Schrahe mat er {{n:schrahe:les-3-vallees}} in {{n:schrahe-year:les-3-vallees}}, wij meten er {{n:net:les-3-vallees}} ({{n:sch-share:les-3-vallees}} % van zijn meting). Met de +30 %-regel worden onze {{n:net:les-3-vallees}} km {{n:x13:les-3-vallees}} km, op {{n:gap13:les-3-vallees}} % van het geadverteerde cijfer.
 - **{{n:name:paradiski}}** adverteert met {{n:adv:paradiski}} km; Christoph Schrahe {{n:schrahe:paradiski}}, wij {{n:net:paradiski}} ({{n:sch-share:paradiski}} % van zijn meting). Met +30 % zou het {{n:x13:paradiski}} km worden: Paradiski geeft minder op dan de regel zou toestaan.
 - **{{n:name:la-clusaz}}** adverteert met {{n:adv:la-clusaz}} km en vermeldt de +30 %-regel. Wij meten {{n:net:la-clusaz}} km middellijn, dus {{n:x13:la-clusaz}} km met de regel: op {{n:gap13:la-clusaz}} % na hetzelfde cijfer.
-- **{{n:name:les-sybelles}}** vermeldt geen totaal op zijn officiële website. Wij meten {{n:net:les-sybelles}} km middellijn, dus {{n:x13:les-sybelles}} km met de regel.
+- **{{n:name:les-sybelles}}** adverteerde {{n:adv:les-sybelles}} km op zijn vroegere officiële website (2008); de huidige site vermeldt geen totaal meer. Christoph Schrahe mat {{n:schrahe:les-sybelles}} km in {{n:schrahe-year:les-sybelles}} ([The Telegraph](https://www.telegraph.co.uk/travel/ski/news/Revealed-the-ski-resorts-that-exaggerate-piste-lengths/)), wij meten {{n:net:les-sybelles}} ({{n:sch-share:les-sybelles}} % van zijn meting). Zelfs met de +30 %-regel is dat maar {{n:x13:les-sybelles}} km, {{n:gap13:les-sybelles}} % onder het geadverteerde cijfer.
 
-Waarom zitten we nog iets onder Christoph Schrahe? OpenStreetMap is niet volledig; we laten offpisteroutes weg; we meten horizontaal (de lengte langs de helling is zo’n 3 % groter); en zijn cijfers dateren van 2019.
+Waarom zitten we in Les 3 Vallées en Paradiski nog iets onder Christoph Schrahe? OpenStreetMap is niet volledig; we laten offpisteroutes weg; we meten horizontaal (de lengte langs de helling is zo’n 3 % groter); en zijn cijfers dateren van 2015 (Les Sybelles) of 2019.
 
 ## Verbindingen tellen mee
 
@@ -44,3 +44,5 @@ Over de {{n:nets}} gebieden is het mediane aandeel verbindingen {{n:net-median}}
 ## Bronnen
 
 Geadverteerde cijfers: officiële websites van [Les 3 Vallées](https://www.les3vallees.com/en/), [Paradiski](https://www.paradiski.com/en/) en [La Clusaz](https://www.laclusaz.com/en/ski/trail-map/), geraadpleegd op 8 december 2026. Metingen van Christoph Schrahe: [The Local, 2016](https://www.thelocal.fr/20160209/are-french-ski-resorts-lying-about-their-size) en [InTheSnow, 2019](https://inthesnow.com/list-of-worlds-biggest-ski-areas-uses-new-measuring-formula-but-3-valleys-still-the-biggest). Onze metingen: OpenStreetMap en LiDAR-terrein van het IGN, bij elke data-update opnieuw berekend.
+
+Les Sybelles: [vroegere officiële website sybelles.com, 2008](https://web.archive.org/web/20080509133931/http://www.sybelles.com/) (Internet Archive); meting van Christoph Schrahe: [The Telegraph, 9 september 2015](https://www.telegraph.co.uk/travel/ski/news/Revealed-the-ski-resorts-that-exaggerate-piste-lengths/).

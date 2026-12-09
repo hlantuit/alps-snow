@@ -131,7 +131,7 @@ ${r.map((o, i) => { const y = top + i * row;
   FIGS['km-claims'] = lang => {
     const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const W = 760, lw = 150, rw = 60, bh = 11, gap = 3, top = 48;
     const S = [['ours', L('Notre mesure (axe des pistes)', 'Our measurement (centre line)'), a => a.net.net], ['x13', L('Notre mesure + 30 %', 'Our measurement + 30 %'), a => a.net.net * F13],
-      ['sch', L('Christoph Schrahe ({0})', 'Christoph Schrahe ({0})', String(audits.find(a => a.sch)?.sch.year ?? '')), a => a.sch?.km], ['adv', L('Annoncé par la station', 'Advertised by the resort'), a => a.advertised?.km]];
+      ['sch', L('Christoph Schrahe (dernier chiffre publié)', 'Christoph Schrahe (latest published figure)'), a => a.sch?.km, a => a.sch?.year], ['adv', L('Annoncé par la station', 'Advertised by the resort'), a => a.advertised?.km, a => a.advertised?.year]];
     const blk = S.length * (bh + gap) + 14, H = top + audits.length * blk + 26;
     const max = Math.ceil(Math.max(...audits.flatMap(a => S.map(s => s[2](a) || 0))) / 100) * 100, X = v => lw + v / max * (W - lw - rw);
     const ticks = []; for (let v = 0; v <= max; v += 100) ticks.push(v);
@@ -139,7 +139,7 @@ ${r.map((o, i) => { const y = top + i * row;
 ${S.map((s, i) => `<rect x="${lw + (i % 2) * 290}" y="${4 + Math.floor(i / 2) * 17}" width="10" height="10" rx="2" class="k-${s[0]}"/><text x="${lw + (i % 2) * 290 + 14}" y="${13 + Math.floor(i / 2) * 17}" class="t">${esc(s[1])}</text>`).join('')}
 ${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} km</text>`).join('')}
 ${audits.map((a, i) => { const y0 = top + i * blk; return `<text x="${lw - 8}" y="${y0 + 2 * (bh + gap)}" class="l" text-anchor="end">${esc(a.d.name)}</text>` + S.map((s, k) => { const v = s[2](a); const y = y0 + k * (bh + gap);
-      return v ? `<rect x="${lw}" y="${y}" width="${(X(v) - lw).toFixed(1)}" height="${bh}" rx="2" class="k-${s[0]}"/><text x="${(X(v) + 5).toFixed(1)}" y="${y + 10}" class="v">${fmtN(v, lang)}</text>` : `<text x="${lw + 4}" y="${y + 10}" class="v">—</text>`; }).join(''); }).join('\n')}
+      return v ? `<rect x="${lw}" y="${y}" width="${(X(v) - lw).toFixed(1)}" height="${bh}" rx="2" class="k-${s[0]}"/><text x="${(X(v) + 5).toFixed(1)}" y="${y + 10}" class="v">${fmtN(v, lang)}${s[3]?.(a) ? ` (${s[3](a)})` : ''}</text>` : `<text x="${lw + 4}" y="${y + 10}" class="v">—</text>`; }).join(''); }).join('\n')}
 </svg>`;
   };
   // every compared area: named runs and links, stacked
