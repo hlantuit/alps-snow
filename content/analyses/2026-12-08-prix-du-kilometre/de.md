@@ -26,8 +26,6 @@ Der Preis pro Kilometer ist ein guter Massstab, um Skigebiete zu vergleichen, do
 - **den Komfort**: schnelle Bahnen oder alte Schlepplifte, Wartezeiten zu Spitzenzeiten;
 - **das Dorf**: Ski-in/Ski-out, Preise für Unterkunft und Essen, Stimmung.
 
-Und der Tagespass ist nur einer von vielen Tarifen: Wochenpässe, Online-Preise und Vorsaisonangebote verändern das Bild.
-
 ## Kann man all diese Kilometer überhaupt fahren?
 
 Ein grosses Gebiet lohnt sich nur, wenn man seine Grösse auch nutzt. Mit den Daten dieser Website haben wir geschätzt, wie lange ein **schneller Skifahrer** braucht, um jede Piste einmal zu fahren: jede Piste ohne Halt, dazu die schnellste Bahn, die zu ihr führt, dazu {{n:queue-min}} Minuten Warten und Einsteigen pro Fahrt. Die Wege von einem Sektor oder Tal ins andere sind nicht gezählt: Das ist ein Minimum.
@@ -37,6 +35,14 @@ Ein grosses Gebiet lohnt sich nur, wenn man seine Grösse auch nutzt. Mit den Da
 In **{{n:name:les-3-vallees}}** mit {{n:runs:les-3-vallees}} Pisten und {{n:km:les-3-vallees}} km braucht man rund **{{n:hours:les-3-vallees}} Stunden**, also {{n:weeks:les-3-vallees}} Skiwochen, ohne die Übergänge zwischen den Tälern. Und {{n:hard:les-3-vallees}} % dieser Kilometer sind rote oder schwarze Pisten: Nur ein guter Skifahrer kann das ganze Gebiet in einer Woche nutzen, und selbst er schafft es nicht wirklich. Einem Anfänger oder durchschnittlichen Skifahrer bleiben «nur» {{n:easykm:les-3-vallees}} km grüne und blaue Pisten.
 
 Am anderen Ende lässt sich ein mittelgrosses Gebiet wie **{{n:name:les-sybelles}}** ({{n:km:les-sybelles}} km) in etwa {{n:hours:les-sybelles}} Stunden abfahren: ungefähr eine Woche. Insgesamt brauchen {{n:over-week}} Gebiete mehr als eine Woche, um sie ganz zu fahren.
+
+## Zwei Grenzen dieser Zahlen
+
+**Nur die grossen Gebiete.** Diese {{n:areas}} Gebiete sind die grössten Frankreichs, von mehreren hundert französischen Skiorten; das kleinste, {{n:min-name}}, hat {{n:min-km}} km. Kleine Dorfskigebiete, oft viel günstiger und manchmal von der Gemeinde betrieben, fehlen. Der Preis-Grösse-Trend gilt daher nur für mittlere und grosse Gebiete; über ein Gebiet mit 10 km sagt er nichts.
+
+**Frankreich reicht weiter hinunter auf der Grössenskala.** Auf der Seite [Skipässe]({{root}}forfaits/) zählt Frankreich {{n:fr-n}} Gebiete, gegenüber {{n:ch-n}} in der Schweiz und {{n:at-n}} in Österreich, vor allem die grossen, bekannten Skiorte. Das mittlere französische Gebiet (Median) hat {{n:fr-median}} km, das schweizerische {{n:ch-median}} km, das österreichische {{n:at-median}} km. Ein Durchschnitt «Frankreich» enthält also viel mehr kleine Gebiete als ein Durchschnitt «Schweiz» oder «Österreich», was jeden Vergleich von Länderdurchschnitten verzerrt. Vergleichen Sie Gebiete ähnlicher Grösse, nicht Landesdurchschnitte.
+
+**Ein Tagespass, keine Woche.** Alle Preise gelten für den Tagespass für Erwachsene. Ein 6-Tage-Pass kostet nicht das Sechsfache, und der Rabatt ist von Ort zu Ort sehr verschieden; dazu kommen Online-Preise, Vor- und Nachsaisonangebote, Familien- und Saisonpässe. Für eine Skiwoche kann die Rangliste daher anders aussehen. Die Preise der 6-Tage-Pässe haben wir noch nicht erhoben.
 
 ## Kurz gesagt
 

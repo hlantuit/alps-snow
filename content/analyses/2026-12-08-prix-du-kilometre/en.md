@@ -26,8 +26,6 @@ The price per kilometre is a good way to compare ski areas, but a day on the slo
 - **comfort**: fast lifts or old drag lifts, queues at peak times;
 - **the village**: ski-in ski-out, prices of lodging and meals, atmosphere.
 
-And the 1-day pass is only one price among many: week passes, online prices and early-season deals change the picture.
-
 ## Can you actually ski all those kilometres?
 
 A large area is only a good deal if you make use of its size. Using the site’s data, we estimated how long a **fast skier** needs to ride every run once: each run skied without stopping, plus the quickest lift that leads to it, plus {{n:queue-min}} minutes of queueing and boarding per ride. Moving from one sector or valley to another is not counted: this is a minimum.
@@ -37,6 +35,14 @@ A large area is only a good deal if you make use of its size. Using the site’s
 In **{{n:name:les-3-vallees}}**, with {{n:runs:les-3-vallees}} runs and {{n:km:les-3-vallees}} km, it takes about **{{n:hours:les-3-vallees}} hours**, i.e. {{n:weeks:les-3-vallees}} weeks of skiing, before counting the crossings between valleys. And {{n:hard:les-3-vallees}} % of those kilometres are red or black runs: only a good skier can make use of the whole area in a week, and even they can’t really. A beginner or intermediate skier has “only” {{n:easykm:les-3-vallees}} km of green and blue runs.
 
 At the other end, a mid-size area such as **{{n:name:les-sybelles}}** ({{n:km:les-sybelles}} km) can be covered in about {{n:hours:les-sybelles}} hours: roughly one week. In all, {{n:over-week}} areas take more than a week to ski in full.
+
+## Two limits of these figures
+
+**Only the large areas.** These {{n:areas}} areas are the largest in France, out of several hundred French resorts; the smallest, {{n:min-name}}, has {{n:min-km}} km. Small village resorts, often much cheaper and sometimes run by the municipality, are not included. The price–size trend therefore only holds for mid-size and large areas; it says nothing about a 10 km resort.
+
+**France goes further down the size ladder.** On the [Ski passes]({{root}}forfaits/) page, France has {{n:fr-n}} areas, against {{n:ch-n}} in Switzerland and {{n:at-n}} in Austria, mostly the large, well-known resorts. The median French area has {{n:fr-median}} km, the Swiss one {{n:ch-median}} km, the Austrian one {{n:at-median}} km. A “France” average thus mixes in many more small areas than a “Switzerland” or “Austria” average, which skews any comparison of averages between countries. Compare areas of similar size, not national averages.
+
+**A 1-day pass, not a week.** All prices are for the adult 1-day pass. A 6-day pass does not cost six times that, and the discount varies a lot from one resort to the next; on top come online prices, early- and late-season deals, family passes and season passes. For a week of skiing, the ranking may therefore differ. We have not yet collected 6-day pass prices.
 
 ## In short
 

@@ -26,8 +26,6 @@ Le prix du kilomètre est un bon indicateur pour comparer des domaines, mais une
 - **le confort** : remontées rapides ou vieux téléskis, attente aux heures de pointe ;
 - **le village** : ski aux pieds, prix des logements et des repas, ambiance.
 
-Et le forfait 1 jour n’est qu’un tarif parmi d’autres : forfaits semaine, prix en ligne, réductions de début de saison changent la donne.
-
 ## Peut-on vraiment skier tous ces kilomètres ?
 
 Un grand domaine n’est une bonne affaire que si l’on profite de sa taille. Nous avons estimé, avec les données du site, le temps qu’il faut à un **skieur rapide** pour descendre chaque piste une seule fois : le temps de descente de chaque piste sans arrêt, plus la remontée la plus rapide qui y mène, plus {{n:queue-min}} minutes d’attente et d’embarquement par montée. Les trajets d’un secteur ou d’une vallée à l’autre ne sont pas comptés : c’est un minimum.
@@ -37,6 +35,14 @@ Un grand domaine n’est une bonne affaire que si l’on profite de sa taille. N
 Dans le domaine **{{n:name:les-3-vallees}}**, avec {{n:runs:les-3-vallees}} pistes et {{n:km:les-3-vallees}} km, il faut environ **{{n:hours:les-3-vallees}} heures**, soit {{n:weeks:les-3-vallees}} semaines de ski, sans compter les traversées entre les vallées. Et {{n:hard:les-3-vallees}} % de ces kilomètres sont des pistes rouges ou noires : seul un bon skieur peut profiter de tout le domaine en une semaine, et il ne le peut pas vraiment non plus. Un skieur débutant ou moyen dispose « seulement » de {{n:easykm:les-3-vallees}} km de vertes et de bleues.
 
 À l’autre bout, un domaine de taille moyenne comme **{{n:name:les-sybelles}}** ({{n:km:les-sybelles}} km) se parcourt en environ {{n:hours:les-sybelles}} heures : à peu près une semaine. Au total, {{n:over-week}} domaines demandent plus d’une semaine pour être skiés entièrement.
+
+## Deux limites de ces chiffres
+
+**Seulement les grands domaines.** Ces {{n:areas}} domaines sont les plus grands de France, sur plusieurs centaines de stations françaises ; le plus petit, {{n:min-name}}, fait {{n:min-km}} km. Les petites stations de village, souvent bien moins chères et parfois gérées par la commune, n’y sont pas. La tendance prix–taille ne vaut donc que pour les domaines moyens et grands ; elle ne dit rien d’une station de 10 km.
+
+**La France descend plus bas dans l’échelle des tailles.** Sur la page [Forfaits]({{root}}forfaits/), la France compte {{n:fr-n}} domaines, contre {{n:ch-n}} en Suisse et {{n:at-n}} en Autriche, surtout les grandes stations connues. Le domaine français médian fait {{n:fr-median}} km, le suisse {{n:ch-median}} km, l’autrichien {{n:at-median}} km. Une moyenne « France » mélange donc bien plus de petits domaines qu’une moyenne « Suisse » ou « Autriche », ce qui fausse toute comparaison de moyennes entre pays. Comparez des domaines de taille semblable, pas des moyennes nationales.
+
+**Un forfait d’un jour, pas d’une semaine.** Tous les prix sont ceux du forfait adulte 1 jour. Un forfait 6 jours ne coûte pas six fois ce prix, et la remise varie beaucoup d’une station à l’autre ; s’y ajoutent les prix en ligne, les réductions de début ou de fin de saison, les forfaits famille et les forfaits saison. Pour une semaine de ski, le classement peut donc être différent. Nous n’avons pas encore relevé les forfaits 6 jours.
 
 ## En résumé
 

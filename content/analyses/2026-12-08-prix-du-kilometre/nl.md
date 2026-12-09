@@ -26,8 +26,6 @@ De prijs per kilometer is een goede maatstaf om skigebieden te vergelijken, maar
 - **het comfort**: snelle liften of oude sleepliften, wachtrijen op drukke momenten;
 - **het dorp**: ski-in ski-out, prijzen van verblijf en maaltijden, sfeer.
 
-En de dagpas is maar één tarief van vele: weekpassen, onlineprijzen en voorseizoensaanbiedingen veranderen het beeld.
-
 ## Kun je al die kilometers echt skiën?
 
 Een groot gebied is alleen een goede koop als je de grootte ook benut. Met de gegevens van de site hebben we geschat hoe lang een **snelle skiër** nodig heeft om elke piste één keer te skiën: elke piste zonder te stoppen, plus de snelste lift die erheen leidt, plus {{n:queue-min}} minuten wachten en instappen per rit. Verplaatsingen van de ene sector of vallei naar de andere tellen niet mee: dit is een minimum.
@@ -37,6 +35,14 @@ Een groot gebied is alleen een goede koop als je de grootte ook benut. Met de ge
 In **{{n:name:les-3-vallees}}**, met {{n:runs:les-3-vallees}} pistes en {{n:km:les-3-vallees}} km, kost dat ongeveer **{{n:hours:les-3-vallees}} uur**, oftewel {{n:weeks:les-3-vallees}} skiweken, zonder de oversteken tussen de valleien. En {{n:hard:les-3-vallees}} % van die kilometers zijn rode of zwarte pistes: alleen een goede skiër kan het hele gebied in een week benutten, en zelfs die lukt het niet echt. Een beginnende of gemiddelde skiër heeft “maar” {{n:easykm:les-3-vallees}} km groene en blauwe pistes.
 
 Aan de andere kant is een middelgroot gebied als **{{n:name:les-sybelles}}** ({{n:km:les-sybelles}} km) in ongeveer {{n:hours:les-sybelles}} uur te doen: zo’n week. In totaal hebben {{n:over-week}} gebieden meer dan een week nodig om helemaal geskied te worden.
+
+## Twee grenzen van deze cijfers
+
+**Alleen de grote gebieden.** Deze {{n:areas}} gebieden zijn de grootste van Frankrijk, van de honderden Franse skioorden; het kleinste, {{n:min-name}}, heeft {{n:min-km}} km. Kleine dorpsskigebieden, vaak veel goedkoper en soms door de gemeente uitgebaat, zitten er niet bij. De prijs-groottetrend geldt dus alleen voor middelgrote en grote gebieden; over een skioord van 10 km zegt hij niets.
+
+**Frankrijk gaat verder omlaag op de groottelader.** Op de pagina [Skipassen]({{root}}forfaits/) telt Frankrijk {{n:fr-n}} gebieden, tegen {{n:ch-n}} in Zwitserland en {{n:at-n}} in Oostenrijk, vooral de grote, bekende skioorden. Het mediane Franse gebied heeft {{n:fr-median}} km, het Zwitserse {{n:ch-median}} km, het Oostenrijkse {{n:at-median}} km. Een gemiddelde ‘Frankrijk’ bevat dus veel meer kleine gebieden dan een gemiddelde ‘Zwitserland’ of ‘Oostenrijk’, wat elke vergelijking van landgemiddelden scheeftrekt. Vergelijk gebieden van vergelijkbare grootte, geen landgemiddelden.
+
+**Een dagpas, geen week.** Alle prijzen gelden voor de dagpas voor volwassenen. Een 6-dagenpas kost geen zes keer zoveel, en de korting verschilt sterk per skioord; daarbij komen onlineprijzen, aanbiedingen in voor- en naseizoen, gezins- en seizoenspassen. Voor een skiweek kan de rangschikking dus anders uitvallen. De prijzen van 6-dagenpassen hebben we nog niet verzameld.
 
 ## Kort samengevat
 

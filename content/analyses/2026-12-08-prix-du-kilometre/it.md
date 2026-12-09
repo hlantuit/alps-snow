@@ -26,8 +26,6 @@ Il prezzo al chilometro è un buon modo per confrontare i comprensori, ma una gi
 - **il comfort**: impianti veloci o vecchi skilift, code nelle ore di punta;
 - **il paese**: sci ai piedi, prezzi di alloggi e pasti, atmosfera.
 
-E lo skipass giornaliero è solo una tariffa tra tante: skipass settimanali, prezzi online e offerte di inizio stagione cambiano il quadro.
-
 ## Si possono davvero sciare tutti quei chilometri?
 
 Un grande comprensorio è un buon affare solo se si sfrutta la sua grandezza. Con i dati del sito abbiamo stimato quanto tempo serve a uno **sciatore veloce** per percorrere ogni pista una volta: ogni pista sciata senza fermarsi, più l’impianto più rapido che vi conduce, più {{n:queue-min}} minuti di coda e imbarco per risalita. Gli spostamenti da un settore o da una valle all’altra non sono contati: è un minimo.
@@ -37,6 +35,14 @@ Un grande comprensorio è un buon affare solo se si sfrutta la sua grandezza. Co
 Nel comprensorio **{{n:name:les-3-vallees}}**, con {{n:runs:les-3-vallees}} piste e {{n:km:les-3-vallees}} km, servono circa **{{n:hours:les-3-vallees}} ore**, cioè {{n:weeks:les-3-vallees}} settimane di sci, senza contare i passaggi tra le valli. E il {{n:hard:les-3-vallees}} % di quei chilometri sono piste rosse o nere: solo un buon sciatore può sfruttare tutto il comprensorio in una settimana, e nemmeno lui ci riesce davvero. Uno sciatore principiante o medio ha «solo» {{n:easykm:les-3-vallees}} km di piste verdi e blu.
 
 All’altro estremo, un comprensorio di media grandezza come **{{n:name:les-sybelles}}** ({{n:km:les-sybelles}} km) si percorre in circa {{n:hours:les-sybelles}} ore: più o meno una settimana. In tutto, {{n:over-week}} comprensori richiedono più di una settimana per essere sciati interamente.
+
+## Due limiti di questi numeri
+
+**Solo i grandi comprensori.** Questi {{n:areas}} comprensori sono i più grandi della Francia, su diverse centinaia di stazioni francesi; il più piccolo, {{n:min-name}}, ha {{n:min-km}} km. Le piccole stazioni di paese, spesso molto più economiche e a volte gestite dal comune, non ci sono. La tendenza prezzo–grandezza vale quindi solo per i comprensori medi e grandi; non dice nulla di una stazione di 10 km.
+
+**La Francia scende più in basso nella scala delle grandezze.** Nella pagina [Skipass]({{root}}forfaits/) la Francia conta {{n:fr-n}} comprensori, contro {{n:ch-n}} in Svizzera e {{n:at-n}} in Austria, soprattutto le grandi stazioni conosciute. Il comprensorio francese mediano ha {{n:fr-median}} km, quello svizzero {{n:ch-median}} km, quello austriaco {{n:at-median}} km. Una media «Francia» contiene quindi molti più piccoli comprensori di una media «Svizzera» o «Austria», il che falsa ogni confronto tra medie nazionali. Confrontate comprensori di grandezza simile, non medie nazionali.
+
+**Uno skipass di un giorno, non di una settimana.** Tutti i prezzi sono quelli dello skipass giornaliero adulti. Uno skipass di 6 giorni non costa sei volte tanto, e lo sconto varia molto da una stazione all’altra; a questo si aggiungono prezzi online, offerte di inizio e fine stagione, skipass famiglia e stagionali. Per una settimana di sci la classifica può quindi essere diversa. Non abbiamo ancora raccolto i prezzi degli skipass di 6 giorni.
 
 ## In breve
 

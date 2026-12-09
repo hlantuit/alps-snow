@@ -72,6 +72,13 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const AUD = readJson('assets/data/piste-audits.json'); const F13 = AUD?.rule?.factor ?? 1.3;
   const audits = (AUD?.areas || []).map(a => ({ ...a, net: network(a.id, readJson), d: rows.find(r => r.id === a.id)?.d || { name: a.id }, sch: a.schrahe?.at(-1) || null })).filter(a => a.net);
   const nets = rows.map(x => ({ x, n: network(x.id, readJson) })).filter(o => o.n);
+  // the world comparison on /forfaits/ (one OSM method): how many areas per country and how big, to show that France
+  // goes much further down the size ladder than its neighbours (41 French areas vs the ~10 largest of each other country)
+  const WS = readJson('assets/data/pass-world-size.json'), WP = readJson('assets/data/pass-prices-world.json');
+  const kms = c => (c === 'FR' ? Object.values(WS?.fr || {}) : (WP?.passes || []).filter(r => r.country === c).map(r => WS?.areas?.[r.id])).map(o => o?.km).filter(v => v != null).sort((p, q) => p - q);
+  const med = a => a.length ? a[a.length >> 1] : null;
+  const world = { 'fr-n': kms('FR').length, 'fr-median': med(kms('FR')), 'ch-n': kms('CH').length, 'ch-median': med(kms('CH')), 'at-n': kms('AT').length, 'at-median': med(kms('AT')),
+    'min-km': Math.min(...rows.map(x => x.km)), 'min-name': rows.reduce((m, x) => x.km < m.km ? x : m).d.name };
   const byId = id => { const x = rows.find(r => r.id === id); if (!x) throw new Error(`analyses: no compared area ${id}`); return x; };
 
   const values = (lang, key) => {
@@ -96,6 +103,7 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
       within5: n(fit.res.filter(o => Math.abs(o.r) <= 5).length), fitted: n(fit.res.length), 'over-week': n([...ride.values()].filter(h => h && h.hours > WEEK_H).length), 'queue-min': n(QUEUE_S / 60) }[k];
     if (g == null && k === 'net-median') { const v = nets.map(o => o.n.links / o.n.net).sort((p, q) => p - q); return n(v[Math.floor(v.length / 2)] * 100); }
     if (g == null && k === 'nets') return n(nets.length);
+    if (g == null && k in world) { const w = world[k]; if (w == null || w === '' || Number.isNaN(w)) throw new Error(`analyses: no value ${key}`); return typeof w === 'number' ? n(w) : w; }
     if (g == null) throw new Error(`analyses: no value ${key}`); return g;
   };
 
