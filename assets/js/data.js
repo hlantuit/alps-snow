@@ -318,7 +318,28 @@ export async function fetchSnowObs(start, now = Date.now()) {
 
 // The models' own analyses since `start` (first hours of successive runs), averaged: drives the snowpack model
 const HIST_MODELS = ['icon_seamless', 'meteofrance_seamless', 'ecmwf_ifs025'];
+// Live first; when Open-Meteo refuses (daily quota per IP, outage) the copy baked by update-bulletin.mjs
+// (data/<village>/history.json, refreshed about once a day) keeps the snowpack model running. It ends a few hours
+// before now: the model then goes on from the first forecast hour after it.
 export async function fetchHistory(start, now = Date.now()) {
+  try { return await fetchHistoryLive(start, now); }
+  catch (e) {
+    const b = await fetchBaked('history.json');
+    if (!b?.t?.length) throw e;
+    console.warn('history: live request failed (' + e.message + '), using the copy baked at', b.fetched);
+    return unpackHistory(b, start, now);
+  }
+}
+const round = (k) => v => (v === null || v === undefined ? null : Math.round(v * k) / k);
+export const packHistory = h => ({ fetched: new Date().toISOString(), t0: h.time[0], step: HOUR, z0: h.z0,
+  t: h.t.map(round(10)), rh: h.rh.map(round(1)), p: h.p.map(round(100)) });
+export function unpackHistory(b, start, now = Date.now()) {
+  const time = b.t.map((_, i) => b.t0 + i * b.step);
+  const i0 = Math.max(0, time.findIndex(t => t >= start)), i1 = time.findIndex(t => t > now), end = i1 < 0 ? time.length : i1;
+  const cut = a => a.slice(i0, end);
+  return { time: cut(time), t: cut(b.t), rh: cut(b.rh), p: cut(b.p), z0: b.z0, baked: b.fetched };
+}
+async function fetchHistoryLive(start, now) {
   const url = `${API.historical}?` + qs({
     latitude: SITE.lat, longitude: SITE.lon, elevation: SITE.elev,
     start_date: new Date(start).toISOString().slice(0, 10), end_date: new Date(now).toISOString().slice(0, 10),
@@ -337,7 +358,7 @@ export async function fetchHistory(start, now = Date.now()) {
 // ---------- Baked files (written by the GitHub Action) ----------
 
 // Files that differ between resorts live in data/<resort>/ (SITE.dataDir); the others are shared by Les Sybelles
-const PER_SITE = new Set(['climate.json', 'bulletin.json']);
+const PER_SITE = new Set(['climate.json', 'bulletin.json', 'history.json']);
 export async function fetchBaked(name) {
   const path = PER_SITE.has(name) || (name === 'resort.json' && SITE.report) ? `${SITE.dataDir}${name}` : name;
   try { const r = await fetch(`${dataUrl()}${path}`, { cache: 'no-cache' }); if (!r.ok) return null; return await r.json(); } catch (e) { return null; }

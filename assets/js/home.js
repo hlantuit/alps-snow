@@ -1,4 +1,4 @@
-// Home page: the Alps (a relief image rendered once by scripts/make-alps-relief.py, with Natural Earth borders and
+// Home page: the Alps (a relief image rendered once by scripts/make-alps-relief.py, with Natural Earth borders and OSM
 // lakes) and a dot per ski area, sized by the length of its runs. A dot opens the area's card (baked by
 // build-pages.mjs, in the page's language): its villages' weather pages and its runs.
 /* global maplibregl */

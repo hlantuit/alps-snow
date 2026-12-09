@@ -758,7 +758,6 @@
  "Neige et météo": "Neve e meteo",
  "Neige et météo :": "Neve e meteo:",
  "Les pistes en chiffres": "Le piste in cifre",
- "Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières et lacs : Natural Earth": "Rilievo: AWS Terrain Tiles (SRTM, EU-DEM…) · confini e laghi: Natural Earth",
  "Choisir une station…": "Scegli una stazione…",
  "Carte des stations": "Mappa delle stazioni",
  "Neige, météo et pistes des Alpes": "Neve, meteo e piste delle Alpi",
@@ -2677,5 +2676,7 @@
  "St. Anton – St. Christoph – Stuben, Lech – Zürs et Warth – Schröcken": "St. Anton – St. Christoph – Stuben, Lech – Zürs e Warth – Schröcken",
  "Flachau, Wagrain et St. Johann – Alpendorf": "Flachau, Wagrain e St. Johann – Alpendorf",
  "Relief en 3D : incliner et tourner la carte": "Rilievo in 3D: inclinare e ruotare la mappa",
- "Revenir à la carte à plat": "Torna alla mappa piatta"
+ "Revenir à la carte à plat": "Torna alla mappa piatta",
+ "Indisponible pour le moment : l’historique de la saison n’a pas pu être chargé. Réessayez plus tard.": "Al momento non disponibile: non è stato possibile caricare lo storico della stagione. Riprova più tardi.",
+ "Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières : Natural Earth · lacs © OpenStreetMap": "Rilievo: AWS Terrain Tiles (SRTM, EU-DEM…) · confini: Natural Earth · laghi © OpenStreetMap"
 }

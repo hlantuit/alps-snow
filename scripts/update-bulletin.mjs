@@ -46,6 +46,10 @@ let pack = null, obsHs = null;
 try {
   const start = SP.seasonStart(now);
   const [hist, rows, obs] = await Promise.all([D.fetchHistory(start, now), D.fetchSnowObs(start, now).catch(() => []), D.fetchObs(SITE.auto, 168).catch(() => [])]);
+  // copy of the season history for the page, used when its own Open-Meteo request is refused (daily quota): once a day
+  const hp = `data/${SITE.dataDir}history.json`;
+  const old = fs.existsSync(hp) ? JSON.parse(fs.readFileSync(hp, 'utf8')) : null;
+  if (!hist.baked && hist.t.length && (!old || now - Date.parse(old.fetched) > 20 * HOUR)) { fs.mkdirSync(`data/${SITE.dataDir}`, { recursive: true }); fs.writeFileSync(hp, JSON.stringify(D.packHistory(hist))); log('history baked:', hist.t.length, 'hours'); }
   pack = SP.runSnowpack({ hist, bands: cons, fcTime: fc.time, obs: SP.snowObservations(rows, obs, now), now });
   const last = [...obs].reverse().find(o => o.hs !== null && o.hs !== undefined);
   if (last) obsHs = { cm: last.hs, where: SITE.auto.name, time: last.time };

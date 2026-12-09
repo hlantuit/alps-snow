@@ -28,7 +28,8 @@ const PROVIDERS = {
   // take the newest file already in force
   async eaws(regions) {
     const out = [];
-    for (const prefix of new Set(regions.map(r => r.split('-').slice(0, 2).join('-')))) {
+    // file per region prefix: AT-07, IT-23 …; South Tyrol and Trentino have three parts (IT-32-BZ, IT-32-TN)
+    for (const prefix of new Set(regions.map(r => (r.match(/^IT-32-(BZ|TN)/) || [r.split('-').slice(0, 2).join('-')])[0]))) {
       for (const dd of [1, 0, -1]) {
         const day = new Date(Date.now() + dd * 864e5).toISOString().slice(0, 10);
         const j = await getJSON(`https://static.avalanche.report/eaws_bulletins/${day}/${day}-${prefix}.json`, { tries: 1 }).catch(() => null);

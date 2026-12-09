@@ -610,6 +610,10 @@ function initMap() {
 }
 function markMode() {
   document.querySelectorAll('input[name="snowlayer"]').forEach(x => { x.checked = x.value === S.snowMode; x.closest('.toggle').classList.toggle('on', x.checked); });
+  // snow on the ground needs the season history: say so instead of silently falling back to fresh snow
+  const d = document.querySelector('input[name="snowlayer"][value="depth"]'); if (!d) return;
+  const na = S.packTried && !S.pack; d.disabled = na; d.closest('.toggle').classList.toggle('na', na);
+  d.closest('.toggle').title = na ? L('Indisponible pour le moment : l’historique de la saison n’a pas pu être chargé. Réessayez plus tard.', 'Unavailable for now: the season history could not be loaded. Try again later.') : '';
 }
 function initSatToggle() {
   const s2 = S.map && S.map.s2; $('lyr-sat-row').hidden = !s2; if (!s2) return;
@@ -810,7 +814,7 @@ async function main() {
     Promise.allSettled([histP, snowP, obsP]).then(([h, s]) => {
       if (h.status === 'fulfilled') runPack(h.value, s.status === 'fulfilled' ? s.value : []);
       else console.warn('history', h.reason);
-      S.packTried = true; syncMap(); renderNow(); renderBulletin();
+      S.packTried = true; markMode(); syncMap(); renderNow(); renderBulletin();
     });
     syncMap();
   } catch (e) {
@@ -843,7 +847,7 @@ async function refresh() {
     computeConsensus(); computeBands();
     const [h, s] = await Promise.allSettled([histP, snowP]);
     if (h.status === 'fulfilled') runPack(h.value, s.status === 'fulfilled' ? s.value : []);
-    S.ens = null;
+    markMode(); S.ens = null;
     renderAll(); render15();
   } catch (e) { console.warn('refresh', e); S.now = Date.now() - REFRESH + 5 * 60e3; } // retry in 5 minutes
   finally { refreshing = false; }

@@ -19,7 +19,7 @@ await page.route('**/*', async route => {
   const url = route.request().url();
   const json = o => route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(o) });
   if (url.startsWith('http://localhost:8765')) return route.continue();
-  if (url.includes('historical-forecast-api.open-meteo.com')) return json(F.historical(url, now));
+  if (url.includes('historical-forecast-api.open-meteo.com')) return process.env.HIST_FAIL ? route.fulfill({ status: 429, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ error: true, reason: 'Daily API request limit exceeded. Please try again tomorrow.' }) }) : json(F.historical(url, now)); // HIST_FAIL=1: Open-Meteo quota refusal
   if (url.includes('api.open-meteo.com/v1/forecast')) return json(F.forecast(url, now));
   if (url.includes('ensemble-api.open-meteo.com')) return json(F.ensemble(url, now));
   if (url.includes('seasonal-api.open-meteo.com')) return json(F.seasonal(url, now));

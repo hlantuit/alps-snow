@@ -132,6 +132,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .toggle input:checked::after { transform: translateX(14px); background: var(--snow); }
 .toggle input:focus-visible { outline: 2px solid var(--glacier); outline-offset: 2px; }
 .toggle.on { color: var(--ink); }
+.toggle.na { opacity: .5; cursor: not-allowed; } .toggle.na input { cursor: not-allowed; }
 .swatch-ramp { height: 6px; border-radius: 999px; margin: 6px 8px 2px; }
 .snow-classes { display: flex; align-items: flex-end; gap: 2px; margin: 6px 8px 2px; color: var(--ink-3); font-size: 10px; font-variant-numeric: tabular-nums; }
 .snow-classes span { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; white-space: nowrap; }

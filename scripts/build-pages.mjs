@@ -276,7 +276,7 @@ function home(lang) {
   });
   const options = areas.map(({ d, runsUrl }) => `<optgroup label="${esc(d.name)}">${d.villages.map(v => `<option value="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)} — ${esc(L('neige et météo', 'snow and weather'))}</option>`).join('')}<option value="${runsUrl}">${esc(d.name)} — ${esc(L('pistes', 'runs'))}</option></optgroup>`).join('');
   const data = { relief: `${R}assets/img/alps-relief.jpg?v=${V}`, geo: `${R}assets/data/alps-geo.json?v=${V}`,
-    attrib: L('Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières et lacs : Natural Earth', 'Terrain: AWS Terrain Tiles (SRTM, EU-DEM…) · borders and lakes: Natural Earth'),
+    attrib: L('Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières : Natural Earth · lacs © OpenStreetMap', 'Terrain: AWS Terrain Tiles (SRTM, EU-DEM…) · borders: Natural Earth · lakes © OpenStreetMap'),
     t3d: L('Relief en 3D : incliner et tourner la carte', '3D terrain: tilt and turn the map'), t2d: L('Revenir à la carte à plat', 'Back to the flat map'),
     areas: areas.map(({ d, f, card, lat, lon }) => ({ id: d.id, name: d.name, lat, lon, km: f.km, card })) };
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
