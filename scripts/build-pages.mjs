@@ -302,7 +302,8 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Neige, météo et pistes des Alpes', 'Snow, weather and ski runs of the Alps'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
     </section>
-    <section class="list"><h2>${esc(L('Les stations', 'The resorts'))}</h2>${fs.existsSync('assets/data/pass-prices.json') ? `<p class="vfm"><a href="${R}${p}forfaits/">${esc(L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas'))} →</a></p>` : ''}${fs.existsSync('content/analyses') ? `<p class="vfm"><a href="${R}${p}analyses/">${esc(L('Analyses : ce que disent les données des stations', 'Analyses: what the resort data say'))} →</a></p>` : ''}<ul>${list}</ul></section>
+    <section class="list reads"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2><ul>${fs.existsSync('assets/data/pass-prices.json') ? `<li><a href="${R}${p}forfaits/">${esc(L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas'))} →</a></li>` : ''}${fs.existsSync('content/analyses') ? `<li><a href="${R}${p}analyses/">${esc(L('Analyses : ce que disent les données des stations', 'Analyses: what the resort data say'))} →</a></li>` : ''}</ul></section>
+    <section class="list"><h2>${esc(L('Les stations', 'The resorts'))}</h2><ul>${list}</ul></section>
   </main>
   <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
   <script src="${R}vendor/maplibre-gl.js?v=${V}"></script>

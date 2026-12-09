@@ -29,7 +29,6 @@
 .rank td small a { font-weight: 400; }
 .rank tbody tr:hover, .rank tr.on { background: rgba(127, 212, 255, 0.07); }
 .miss { color: var(--ink-2); font-size: 14px; }
-.list .vfm { margin: 0 0 14px; font-weight: 700; }
 @media (max-width: 640px) { .passes h1 { font-size: 22px; } .rank th, .rank td { padding: 8px; } }
 .find { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 8px; }
 .find li { padding: 10px 14px; border-left: 3px solid var(--accent); background: rgba(13, 21, 36, 0.6); border-radius: 0 10px 10px 0; color: var(--ink-2); font-size: 15px; }
