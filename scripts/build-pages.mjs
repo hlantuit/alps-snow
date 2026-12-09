@@ -464,12 +464,68 @@ ${xt.map(v => `<line y1="${m.t}" y2="${H - m.b}" x1="${X(v)}" x2="${X(v)}" class
 ${(() => { // 1 €/km reference: price = km, a curve on the log-km axis; above it a km of run costs more than 1 €
       const a = Math.max(kmMin, pMin), b = Math.min(kmMax, pMax); if (b <= a) return '';
       const pts = Array.from({ length: 41 }, (_, i) => a * (b / a) ** (i / 40)).map(v => `${X(v).toFixed(1)},${Y(v).toFixed(1)}`);
-      return `<path d="M${pts.join('L')}" class="ref"/><text x="${(X(b) + 6).toFixed(1)}" y="${(Y(b) + 4).toFixed(1)}" class="t ref-l">1 €/km</text>`;
+      return `<path d="M${pts.join('L')}" class="ref"/><text ${X(b) + 52 > W_ - m.r ? `x="${X(b).toFixed(1)}" y="${(Y(b) - 8).toFixed(1)}" text-anchor="end"` : `x="${(X(b) + 6).toFixed(1)}" y="${(Y(b) + 4).toFixed(1)}"`} class="t ref-l">1 €/km</text>`;
     })()}
 <text x="${(m.l + W_ - m.r) / 2}" y="${H - 6}" class="a" text-anchor="middle">${esc(L('km de pistes (échelle log)', 'km of runs (log scale)'))}</text>
 ${pts.map(x => a0(x, `<circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}"><title>${esc(`${x.name} — ${n(Math.round(x.price))} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${flags ? flagSvg(x.country, X(x.km) + 4, Y(x.price) - 12) : ''}`)).join('\n')}
 ${pts.filter(x => lab.has(x.id)).map(x => a0(x, `<text x="${(X(x.km) + lab.get(x.id) * 9).toFixed(1)}" y="${(Y(x.price) + 4).toFixed(1)}" class="l"${lab.get(x.id) < 0 ? ' text-anchor="end"' : ''}>${esc(x.name)}</text>`)).join('\n')}
 </svg>`;
+    // World view: the same chart with one dot per country (owner, 9 Dec 2026): median price against median km of the
+    // priced and measured passes, dot area by the number of passes, interquartile whiskers on both axes; Les Sybelles
+    // stays as a plain reference dot, labelled like the others
+    let byCountry = '';
+    if (g.id === 'monde' && countries.length > 1) {
+      const q = (v, p) => { const s = [...v].sort((a, b) => a - b), i = (s.length - 1) * p, lo = Math.floor(i); return s[lo] + (s[Math.ceil(i)] - s[lo]) * (i - lo); };
+      const C = countries.map(c => {
+        const r = rows.filter(x => x.country === c), P = r.map(x => x.price), K = r.map(x => x.km);
+        return { c, n: r.length, p: q(P, 0.5), p1: q(P, 0.25), p3: q(P, 0.75), k: q(K, 0.5), k1: q(K, 0.25), k3: q(K, 0.75), pk: q(r.map(x => x.perKm), 0.5) };
+      }).sort((a, b) => a.pk - b.pk);
+      const syb = rows.find(x => x.id === HOME);
+      const kA = Math.min(...C.map(x => x.k1), syb ? syb.km : Infinity) * 0.8, kB = Math.max(...C.map(x => x.k3), syb ? syb.km : 0) * 1.15;
+      const pA = Math.floor(Math.min(...C.map(x => x.p1), syb ? syb.price : Infinity) / 10) * 10 - 5, pB = Math.ceil(Math.max(...C.map(x => x.p3), syb ? syb.price : 0) / 10) * 10 + 5;
+      const XC = v => m.l + (Math.log(v / kA) / Math.log(kB / kA)) * (W_ - m.l - m.r), YC = v => H - m.b - (v - pA) / (pB - pA) * (H - m.t - m.b);
+      const rad = k => 4 + 2.2 * Math.sqrt(k);
+      const xtc = [5, 10, 20, 30, 50, 100, 150, 200, 300, 500, 1000].filter(v => v >= kA && v <= kB), ytc = [], ysc = pB - pA > 120 ? 20 : 10;
+      for (let v = Math.ceil(pA / ysc) * ysc; v <= pB; v += ysc) ytc.push(v);
+      const tip = x => `${x.c} — n = ${x.n} · ${n(Math.round(x.p))} € · ${n(Math.round(x.k))} km · ${n(x.pk, 2)} €/km`;
+      // labels (flag, code, n): right of the dot, else left, above or below, whichever covers no dot or label (else the
+      // one covering fewest); Les Sybelles placed first
+      const pts2 = [...(syb ? [{ id: HOME, X: XC(syb.km), Y: YC(syb.price), r: 5, t: syb.name, w: syb.name.length * 6.6 + 4, fl: 0 }] : []),
+        ...C.map(x => ({ id: x.c, X: XC(x.k), Y: YC(x.p), r: rad(x.n), t: `${x.c} · ${x.n}`, w: (x.c.length + 3 + String(x.n).length) * 6.6 + 13, fl: 13 }))];
+      const bx = pts2.map(o => [o.X - o.r, o.Y - o.r, o.X + o.r, o.Y + o.r]), at = new Map();
+      const hits = b => (b[0] < m.l || b[2] > W_ - m.r || b[1] < m.t || b[3] > H - m.b ? 10 : 0) + bx.filter(z => !(b[2] < z[0] || b[0] > z[2] || b[3] < z[1] || b[1] > z[3])).length;
+      for (const o of pts2) {
+        const cand = [[o.X + o.r + 3, o.Y], [o.X - o.r - 3 - o.w, o.Y], [o.X - o.w / 2, o.Y - o.r - 10], [o.X - o.w / 2, o.Y + o.r + 10]]
+          .map(([x0, yc]) => ({ x0, yc, b: [x0, yc - 8, x0 + o.w, yc + 7] })).map(c => ({ ...c, h: hits(c.b) }));
+        const own = bx[pts2.indexOf(o)]; const best = cand.map(c => ({ ...c, h: c.h - (!(c.b[2] < own[0] || c.b[0] > own[2] || c.b[3] < own[1] || c.b[1] > own[3]) ? 1 : 0) }))
+          .reduce((p, c) => c.h < p.h ? c : p);
+        at.set(o.id, best); bx.push(best.b);
+      }
+      const lbl = o => { const { x0, yc } = at.get(o.id);
+        return `${o.fl ? flagSvg(o.id, x0, yc - 4) : ''}<text x="${(x0 + o.fl).toFixed(1)}" y="${(yc + 4).toFixed(1)}" class="l">${esc(o.t)}</text>`; };
+      const svg2 = `<svg class="scatter" viewBox="0 0 ${W_} ${H}" role="img" aria-label="${esc(L('Prix médian du forfait selon les km de pistes médians, par pays', 'Median pass price against median km of runs, by country'))}">
+${ytc.map(v => `<line x1="${m.l}" x2="${W_ - m.r}" y1="${YC(v)}" y2="${YC(v)}" class="g"/><text x="${m.l - 8}" y="${YC(v) + 4}" class="t" text-anchor="end">${v} €</text>`).join('')}
+${xtc.map(v => `<line y1="${m.t}" y2="${H - m.b}" x1="${XC(v)}" x2="${XC(v)}" class="g"/><text x="${XC(v)}" y="${H - m.b + 18}" class="t" text-anchor="middle">${n(v)}</text>`).join('')}
+${(() => {
+        const a = Math.max(kA, pA), b = Math.min(kB, pB); if (b <= a) return '';
+        const pp = Array.from({ length: 41 }, (_, i) => a * (b / a) ** (i / 40)).map(v => `${XC(v).toFixed(1)},${YC(v).toFixed(1)}`);
+        return `<path d="M${pp.join('L')}" class="ref"/><text ${XC(b) + 52 > W_ - m.r ? `x="${XC(b).toFixed(1)}" y="${(YC(b) - 8).toFixed(1)}" text-anchor="end"` : `x="${(XC(b) + 6).toFixed(1)}" y="${(YC(b) + 4).toFixed(1)}"`} class="t ref-l">1 €/km</text>`;
+      })()}
+<text x="${(m.l + W_ - m.r) / 2}" y="${H - 6}" class="a" text-anchor="middle">${esc(L('km de pistes, médiane du pays (échelle log)', 'km of runs, country median (log scale)'))}</text>
+${C.filter(x => x.n > 1).map(x => `<path d="M${XC(x.k1).toFixed(1)},${YC(x.p).toFixed(1)}H${XC(x.k3).toFixed(1)}M${XC(x.k).toFixed(1)},${YC(x.p1).toFixed(1)}V${YC(x.p3).toFixed(1)}" class="wh"/>`).join('')}
+${C.map(x => `<circle cx="${XC(x.k).toFixed(1)}" cy="${YC(x.p).toFixed(1)}" r="${rad(x.n).toFixed(1)}" class="f cty"><title>${esc(tip(x))}</title></circle>`).join('\n')}
+${syb ? a0(syb, `<circle cx="${XC(syb.km).toFixed(1)}" cy="${YC(syb.price).toFixed(1)}" r="5" class="o"><title>${esc(`${syb.name} — ${n(Math.round(syb.price))} € · ${n(syb.km)} km · ${n(syb.perKm, 2)} €/km`)}</title></circle>`) : ''}
+${pts2.map(lbl).join('\n')}
+</svg>`;
+      const qr = (a, b) => `<small>${n(Math.round(a))}–${n(Math.round(b))}</small>`;
+      const tbl = `<table class="rank cty"><thead><tr><th>${esc(L('Pays', 'Country'))}</th><th class="n">n</th><th class="n">${esc(L('Forfait 1 jour, médiane', '1-day pass, median'))}</th><th class="n">${esc(L('km de pistes, médiane', 'km of runs, median'))}</th><th class="n">${esc(L('€/km, médiane', '€/km, median'))}</th></tr></thead><tbody>
+${C.map(x => `<tr><td><svg class="fl" viewBox="0 0 10 7" aria-hidden="true">${flagSvg(x.c, 0, 0)}</svg> ${x.c}</td><td class="n">${x.n}</td><td class="n">${n(Math.round(x.p))} €${x.n > 1 ? qr(x.p1, x.p3) : ''}</td><td class="n">${n(Math.round(x.k))}${x.n > 1 ? qr(x.k1, x.k3) : ''}</td><td class="n">${n(x.pk, 2)}</td></tr>`).join('\n')}
+</tbody></table>`;
+      byCountry = `<h2>${esc(L('Par pays', 'By country'))}</h2>
+    <figure>${svg2}<figcaption>${esc(L('Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté. Les Sybelles en repère.', 'One dot per country: median 1-day pass price against median km of runs of the {0} passes ranked below; dot size follows their number (n), the whiskers run from the first to the third quartile. The {1} passes without a price or a measured size are left out. Les Sybelles shown for reference.', rows.length, all.length - rows.length))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}</figcaption></figure>
+    <p class="hint">${esc(L('Médianes par pays, arrondies à l’euro ; en petit, du premier au troisième quartile. Un pays à un ou deux forfaits n’est qu’un exemple, pas une moyenne nationale.', 'Medians by country, rounded to the euro; in small type, first to third quartile. A country with one or two passes is an example, not a national average.'))}</p>
+    <div class="wrap">${tbl}</div>`;
+    }
     const flagKey = flags ? ` <span class="flagkey">${countries.map(c => `<svg viewBox="0 0 10 7" aria-hidden="true">${flagSvg(c, 0, 0)}</svg> ${c}`).join(' · ')}</span>` : '';
     const td = (v, s) => `<td class="n" data-v="${v ?? ''}">${s}</td>`;
     const nameCell = x => `${flags ? `<svg class="fl" viewBox="0 0 10 7" aria-label="${x.country}">${flagSvg(x.country, 0, 0)}</svg> ` : ''}${runsUrl(x) ? `<a href="${runsUrl(x)}">${esc(x.name)}</a>` : `<b>${esc(x.name)}</b>`}`;
@@ -503,6 +559,7 @@ ${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc
     return `<section class="reg" id="${g.id}" data-reg="${g.id}"${g.id === 'fr' ? '' : ' hidden'}>
     ${find ? `<ul class="find">${find}</ul>` : ''}
     <figure>${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}${ref ? ` ${esc(L('Les Sybelles (France) en repère, hors classement.', 'Les Sybelles (France) shown for reference, not ranked.'))}` : ''}${flagKey}</figcaption></figure>
+    ${byCountry}
     <h2>${esc(L('Classement', 'Ranking'))} · ${esc(RN[g.id])}</h2>
     <p class="hint">${esc(L('Prix arrondis à l’euro près.', 'Prices rounded to the nearest euro.'))} ${esc(L('Cliquez sur un en-tête pour trier.', 'Click a heading to sort.'))}</p>${sizeNote}
     <div class="wrap">${table}</div>

@@ -13,7 +13,7 @@ addEventListener('hashchange', () => show(location.hash.slice(1)));
 if (location.hash) show(location.hash.slice(1));
 
 for (const sec of secs.length ? secs : [document]) {
-  const table = sec.querySelector('.rank'); if (!table) continue;
+  const table = sec.querySelector('.rank:not(.cty)'); if (!table) continue;
   const body = table.tBodies[0];
   for (const th of table.tHead.rows[0].cells) {
     th.tabIndex = 0;

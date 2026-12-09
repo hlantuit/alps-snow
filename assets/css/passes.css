@@ -49,3 +49,6 @@
 .rank td b { font-weight: 700; color: var(--ink); }
 .rank .fl { width: 14px; height: 10px; vertical-align: -1px; margin-right: 2px; }
 .rank td.n small { display: block; color: var(--ink-3); font-size: 11px; }
+/* by-country chart (World view): interquartile whiskers, translucent country dots */
+.scatter .wh { fill: none; stroke: rgba(234, 241, 251, 0.45); stroke-width: 1.2; }
+.scatter circle.cty { fill-opacity: 0.7; }
