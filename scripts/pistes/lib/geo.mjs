@@ -150,6 +150,74 @@ async function saltiGrid(bbox, size, cacheFile, log) {
   return { W: size, H: size, data };
 }
 
+// ---------- BEV ALS DTM (Austria, Bundesamt für Eich- und Vermessungswesen, CC BY 4.0): 1 m terrain model from airborne
+// laser scanning, one cloud-optimised GeoTIFF per 50 km tile in ETRS89-LAEA (EPSG:3035), read by HTTP range: a grid
+// reads only the window it needs from each tile it touches. Outside Austria the tiles are nodata (-9999) or absent.
+export const BEVALS = 'bev-als';
+const BEV = 'https://data.bev.gv.at/download/ALS/DTM/20250915/';
+// WGS84 (GRS80) -> ETRS89-LAEA (EPSG:3035), Snyder's ellipsoidal formulas (mm-level)
+export function to3035(lon, lat) {
+  const a = 6378137, e2 = 0.00669438002290, e = Math.sqrt(e2);
+  const q = p => { const s = Math.sin(p); return (1 - e2) * (s / (1 - e2 * s * s) - Math.log((1 - e * s) / (1 + e * s)) / (2 * e)); };
+  const lat0 = 52 * D2R, lon0 = 10 * D2R, qp = q(Math.PI / 2), q0 = q(lat0), q1 = q(lat * D2R);
+  const b0 = Math.asin(q0 / qp), b = Math.asin(q1 / qp), Rq = a * Math.sqrt(qp / 2);
+  const m0 = Math.cos(lat0) / Math.sqrt(1 - e2 * Math.sin(lat0) ** 2), Dd = a * m0 / (Rq * Math.cos(b0));
+  const dl = lon * D2R - lon0, B = Rq * Math.sqrt(2 / (1 + Math.sin(b0) * Math.sin(b) + Math.cos(b0) * Math.cos(b) * Math.cos(dl)));
+  return [4321000 + B * Dd * Math.cos(b) * Math.sin(dl), 3210000 + (B / Dd) * (Math.cos(b0) * Math.sin(b) - Math.sin(b0) * Math.cos(b) * Math.cos(dl))];
+}
+const bevImgs = new Map();
+function bevImage(E0, N0) { // the tile's first image (full resolution), or null where BEV has no tile
+  const k = `${N0}E${E0}`;
+  if (!bevImgs.has(k)) bevImgs.set(k, (async () => {
+    const { fromUrl } = await import('geotiff');
+    for (let t = 0; t < 4; t++) {
+      try {
+        const head = await fetch(`${BEV}ALS_DTM_CRS3035RES50000mN${N0}E${E0}.tif`, { method: 'HEAD' });
+        if (head.status === 404) return null;
+        const img = await (await fromUrl(`${BEV}ALS_DTM_CRS3035RES50000mN${N0}E${E0}.tif`, { allowFullFile: false })).getImage();
+        const [x0, , x1, y1] = img.getBoundingBox();
+        return { img, x0, y1, res: (x1 - x0) / img.getWidth(), W: img.getWidth(), H: img.getHeight() };
+      } catch (e) { console.log('  BEV retry', k, e.message); await sleep(2000 * (t + 1)); }
+    }
+    throw new Error('BEV tile failed ' + k);
+  })());
+  return bevImgs.get(k);
+}
+async function bevGrid(bbox, size, cacheFile) {
+  if (fs.existsSync(cacheFile)) return { W: size, H: size, data: new Float32Array(new Uint8Array(fs.readFileSync(cacheFile)).buffer) };
+  const res = (bbox[2] - bbox[0]) / size; const n = size * size;
+  const E = new Float64Array(n), N = new Float64Array(n);
+  for (let j = 0; j < size; j++) for (let i = 0; i < size; i++) {
+    const [lon, lat] = fromMerc(bbox[0] + (i + 0.5) * res, bbox[3] - (j + 0.5) * res); const [e, nn] = to3035(lon, lat);
+    E[j * size + i] = e; N[j * size + i] = nn;
+  }
+  const data = new Float32Array(n).fill(NaN);
+  // group the pixels by 50 km tile, read each tile's window once (2 px margin), sample bilinear
+  const groups = new Map();
+  for (let q = 0; q < n; q++) { const k = `${Math.floor(N[q] / 50000) * 50000}_${Math.floor(E[q] / 50000) * 50000}`; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(q); }
+  for (const [k, qs] of groups) {
+    const [N0, E0] = k.split('_').map(Number); const t = await bevImage(E0, N0); if (!t) continue;
+    let ex0 = Infinity, ex1 = -Infinity, ny0 = Infinity, ny1 = -Infinity;
+    for (const q of qs) { ex0 = Math.min(ex0, E[q]); ex1 = Math.max(ex1, E[q]); ny0 = Math.min(ny0, N[q]); ny1 = Math.max(ny1, N[q]); }
+    const c0 = Math.max(0, Math.floor((ex0 - t.x0) / t.res) - 2), c1 = Math.min(t.W, Math.ceil((ex1 - t.x0) / t.res) + 3);
+    const r0 = Math.max(0, Math.floor((t.y1 - ny1) / t.res) - 2), r1 = Math.min(t.H, Math.ceil((t.y1 - ny0) / t.res) + 3);
+    let win = null;
+    for (let a = 0; a < 4 && !win; a++) { try { [win] = await t.img.readRasters({ window: [c0, r0, c1, r1] }); } catch (e) { console.log('  BEV window retry', k, e.message); await sleep(2000 * (a + 1)); } }
+    if (!win) throw new Error('BEV window failed ' + k);
+    const W = c1 - c0, H = r1 - r0;
+    for (const q of qs) {
+      const px = (E[q] - t.x0) / t.res - 0.5 - c0, py = (t.y1 - N[q]) / t.res - 0.5 - r0;
+      const x0 = Math.max(0, Math.min(W - 2, Math.floor(px))), y0 = Math.max(0, Math.min(H - 2, Math.floor(py)));
+      const fx = Math.max(0, Math.min(1, px - x0)), fy = Math.max(0, Math.min(1, py - y0));
+      const a = win[y0 * W + x0], b = win[y0 * W + x0 + 1], c = win[(y0 + 1) * W + x0], d = win[(y0 + 1) * W + x0 + 1];
+      if ([a, b, c, d].some(v => !(v > -100 && v < 6000))) continue; // nodata at the edge of the survey
+      data[q] = (a * (1 - fx) + b * fx) * (1 - fy) + (c * (1 - fx) + d * fx) * fy;
+    }
+  }
+  fs.mkdirSync(path.dirname(cacheFile), { recursive: true }); fs.writeFileSync(cacheFile, Buffer.from(data.buffer));
+  return { W: size, H: size, data };
+}
+
 // ---------- Terrain Tiles on AWS (Tilezen/Mapzen, open data, Terrarium-encoded PNG, 256 px, global; ~10-30 m in the Alps):
 // for the coarse horizon DEM outside France. Minimal PNG decoder (8-bit RGB/RGBA, non-interlaced) on node:zlib.
 export const TERRARIUM = 'terrarium';
@@ -237,6 +305,7 @@ export function tiledDem({ res, size = 1000, cacheDir, layers = [RGEALTI] }) {
         for (const layer of layers) {
           const tag = layer === RGEALTI ? '' : 'lidar_';
           const u = await (layer === SWISSALTI3D ? saltiGrid(bbox, size, path.join(cacheDir, 'swissalti3d', `grid_${res}_${kk}.f32`), log)
+            : layer === BEVALS ? bevGrid(bbox, size, path.join(cacheDir, 'bev', `grid_${res}_${kk}.f32`))
             : layer === TERRARIUM ? terrGrid(bbox, size, path.join(cacheDir, 'terrarium', `grid_${res}_${kk}.f32`))
             : fetchTiff(bbox, size, size, path.join(cacheDir, `${tag}${res}_${kk}.tif`), layer)).catch(e => { log('  ' + e.message); return null; });
           if (!u) continue;

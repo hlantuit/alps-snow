@@ -76,3 +76,5 @@ a:hover { text-decoration: underline; }
   .intro h1 { font-size: 18px; }
   .intro p:not(.hint) { display: none; }
 }
+.btn-3d { font: 700 12px var(--font) !important; color: var(--ink) !important; letter-spacing: 0.04em; }
+.btn-3d[aria-pressed="true"] { background: var(--accent) !important; color: #071020 !important; }

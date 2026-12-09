@@ -31,7 +31,7 @@ if (!live) await page.route('**/*', async route => {
   if (url.startsWith('http://localhost:8766')) return route.continue();
   if (url.includes('data.geopf.fr/wms-r')) return route.fulfill({ status: 200, contentType: 'image/geotiff', headers: { 'access-control-allow-origin': '*' }, body: F.geotiff(url) });
   if (url.includes('tiles.mapterhorn.com')) return route.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, body: terrariumPng });
-  if (url.includes('data.geopf.fr/wmts') || url.includes('wmts.geo.admin.ch')) return route.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, body: F.transparentPng });
+  if (url.includes('data.geopf.fr/wmts') || url.includes('wmts.geo.admin.ch') || url.includes('maps.wien.gv.at')) return route.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, body: F.transparentPng });
   if (url.includes('gc.zgo.at') || url.includes('goatcounter.com')) return route.fulfill({ status: 200, contentType: 'text/javascript', body: '' }); // visit counter: not part of the test
   misses.add(url.slice(0, 120)); return route.fulfill({ status: 404, body: '' });
 });

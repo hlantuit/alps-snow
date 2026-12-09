@@ -200,7 +200,56 @@ const slf = {
   },
 };
 
-export const PROVIDERS = { mf, meteoswiss, slf };
+// GeoSphere Austria (national weather service, open data CC BY 4.0, CORS open, 5 requests/s and 240/hour per client):
+// hourly climate series "klima-v2-1h" (tl air temperature, rr precipitation, sh snow depth, ff/ffx wind and gust in
+// m/s, dd direction), from the 1950s to about an hour ago. Times mark the END of the hour (checked against the 10-min
+// TAWES sums), like the Météo-France keys. Ids are the klima-v2 station ids (not the TAWES ids). No new-snow series.
+const GS = 'https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1h';
+const gsIso = t => new Date(t).toISOString().slice(0, 16);
+async function gsText(url) {
+  for (let i = 0; i < 4; i++) {
+    const r = await fetch(url);
+    if (r.status === 429) { await new Promise(res => setTimeout(res, 15000 * (i + 1))); continue; } // per-hour quota
+    if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
+    return r.text();
+  }
+  throw new Error(`${url}: rate limited`);
+}
+async function gsRows(id, sinceMs, untilMs = Date.now() + HOUR, params = 'tl,rr,sh,ff,ffx,dd') {
+  const txt = await gsText(`${GS}?parameters=${params}&station_ids=${id}&start=${gsIso(sinceMs)}&end=${gsIso(untilMs)}&output_format=csv`);
+  const rows = table(txt, ',').map(r => ({ time: Date.parse(r.time.replace('+00:00', 'Z')), t: num(r.tl), rr: num(r.rr), hs: depth(r.sh), hn: null,
+    ff: ms(num(r.ff)), fxi: ms(num(r.ffx)), dd: num(r.dd) })).filter(r => Number.isFinite(r.time));
+  // the series ends with empty hours not yet delivered: drop them
+  while (rows.length && [rows.at(-1).t, rows.at(-1).rr, rows.at(-1).hs, rows.at(-1).ff].every(v => v === null)) rows.pop();
+  return rows;
+}
+const geosphere = {
+  credit: { fr: 'GeoSphere Austria', en: 'GeoSphere Austria' },
+  recent: async (get, id, hours) => gsRows(id, Date.now() - hours * HOUR),
+  async snowDaily(get, ids, keys) {
+    if (!keys.length) return [];
+    const times = keys.map(utcKey); const want = new Set(times);
+    const lo = Math.min(...times) - HOUR, hi = Math.max(...times) + HOUR; const out = [];
+    for (const id of ids) {
+      const rows = await gsRows(id, lo, hi, 'sh').catch(() => []);
+      for (const r of rows) if (want.has(r.time) && r.hs !== null) out.push({ station: String(id), time: r.time, hs: r.hs });
+    }
+    return out;
+  },
+  async hourly(get, id, sinceKey, log = () => {}) {
+    const rows = await gsRows(id, utcKey(sinceKey)); log(`station ${id} (GeoSphere Austria): ${rows.length} hours`);
+    return toKeyed(rows, sinceKey);
+  },
+  daily06Source: 'GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0',
+  async daily06(ids, sinceDay, log = () => {}) {
+    const since = Date.UTC(+sinceDay.slice(0, 4), +sinceDay.slice(4, 6) - 1, +sinceDay.slice(6, 8));
+    const out = [];
+    for (const id of ids) { const d = daily06Of(await gsRows(id, since, Date.now() + HOUR, 'sh')); log(`${id} (GeoSphere)`, d.length, 'rows'); out.push(...d.map(r => ({ station: String(id), time: r.time, hs: r.hs }))); }
+    return out;
+  },
+};
+
+export const PROVIDERS = { mf, meteoswiss, slf, geosphere };
 export const srcOf = st => (st && typeof st === 'object' && st.src) || 'mf';
 export const idOf = st => (st && typeof st === 'object' ? st.id : st);
 export function provider(st) {

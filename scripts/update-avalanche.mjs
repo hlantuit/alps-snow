@@ -2,7 +2,8 @@
 // { fetched, regions: { '<regionID>': { level, sub, levelHigh, bound, validFrom, validTo, provider } } }.
 // The villages name their region in `ava: { region, provider }` (assets/js/areas/*.js). France has no open CAAML
 // feed here: its pages keep the Météo-France level relayed by the resort's Lumiplan report (resort.json).
-// Providers: slf (Switzerland, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0).
+// Providers: slf (Switzerland, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0); eaws (the EAWS members'
+// CAAMLv6 bulletins mirrored by avalanche.report, one file per region prefix and day, e.g. AT-07 = Tirol, CC BY 4.0).
 // Run from the domain folder (<domain>/), hourly in update-data.yml.
 import { getJSON, log, writeJSON } from './common.mjs';
 import { DOMAIN_INFO } from '../assets/js/config.js';
@@ -23,6 +24,20 @@ function fromCaaml(b, provider) {
 }
 const PROVIDERS = {
   slf: async () => (await getJSON('https://aws.slf.ch/api/bulletin/caaml/en/json')).bulletins.flatMap(b => fromCaaml(b, 'slf')),
+  // a day's file is valid from 16 UTC the day before to 16 UTC that day; the next day's appears around 16 UTC:
+  // take the newest file already in force
+  async eaws(regions) {
+    const out = [];
+    for (const prefix of new Set(regions.map(r => r.split('-').slice(0, 2).join('-')))) {
+      for (const dd of [1, 0, -1]) {
+        const day = new Date(Date.now() + dd * 864e5).toISOString().slice(0, 10);
+        const j = await getJSON(`https://static.avalanche.report/eaws_bulletins/${day}/${day}-${prefix}.json`, { tries: 1 }).catch(() => null);
+        const bs = (j?.bulletins || []).filter(b => !b.validTime?.startTime || Date.parse(b.validTime.startTime) <= Date.now());
+        if (bs.length) { out.push(...bs.flatMap(b => fromCaaml(b, 'eaws'))); log(prefix, 'bulletin of', day); break; }
+      }
+    }
+    return out;
+  },
 };
 
 // the regions this domain's villages need
@@ -32,7 +47,7 @@ const want = Object.values(mod.RESORTS).map(r => r.ava).filter(a => a?.region &&
 if (!want.length) { log('no avalanche region with an open bulletin here'); process.exit(0); }
 const regions = {};
 for (const p of new Set(want.map(a => a.provider))) {
-  const all = Object.fromEntries(await PROVIDERS[p]());
+  const all = Object.fromEntries(await PROVIDERS[p](want.filter(a => a.provider === p).map(a => a.region)));
   for (const a of want.filter(a => a.provider === p)) {
     if (all[a.region]) { regions[a.region] = all[a.region]; log(a.region, JSON.stringify(all[a.region])); } else log('::warning::', p, 'has no bulletin for', a.region);
   }

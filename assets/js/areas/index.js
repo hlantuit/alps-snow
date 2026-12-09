@@ -13,4 +13,7 @@ export const AREA_IDS = ['la-clusaz', 'les-sybelles', 'les-3-vallees',
   'serre-chevalier', 'montgenevre', 'puy-saint-vincent', 'la-foret-blanche', 'les-orres', 'orcieres-merlette', 'superdevoluy',
   'espace-lumiere', 'le-sauze', 'isola-2000', 'auron', 'valberg',
   // Switzerland (docs/plan-countries.md)
-  'zermatt', '4-vallees', 'davos-klosters', 'arosa-lenzerheide', 'flims-laax', 'st-moritz', 'jungfrau', 'adelboden-lenk', 'crans-montana', 'saas-fee', 'aletsch-arena', 'engelberg-titlis', 'andermatt-sedrun', 'villars-diablerets', 'grimentz-zinal', 'obersaxen', 'gstaad', 'flumserberg', 'savognin', 'meiringen-hasliberg', 'scuol'];
+  'zermatt', '4-vallees', 'davos-klosters', 'arosa-lenzerheide', 'flims-laax', 'st-moritz', 'jungfrau', 'adelboden-lenk', 'crans-montana', 'saas-fee', 'aletsch-arena', 'engelberg-titlis', 'andermatt-sedrun', 'villars-diablerets', 'grimentz-zinal', 'obersaxen', 'gstaad', 'flumserberg', 'savognin', 'meiringen-hasliberg', 'scuol',
+  // Austria (docs/plan-countries.md)
+  'ski-arlberg', 'saalbach', 'skiwelt', 'kitzski', 'serfaus-fiss-ladis', 'ischgl', 'schladming', 'zillertal-arena', 'mayrhofen', 'soelden',
+  'silvretta-montafon', 'damuels-mellau', 'obertauern', 'snow-space-salzburg', 'hochkoenig', 'hochzillertal', 'nassfeld', 'gastein', 'bad-kleinkirchheim', 'ski-juwel'];

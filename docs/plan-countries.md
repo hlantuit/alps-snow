@@ -95,3 +95,27 @@ norms are French; EAWS region ids change between seasons; border domains (French
   Adelboden–Lenk, Champéry (PdS), Davos Parsenn, Crans-Montana, Grimentz–Zinal, St. Moritz Corviglia, Villars–Gryon–
   Les Diablerets, Flumserberg, Gstaad, St-Luc–Chandolin, Meiringen–Hasliberg; then Saas-Fee, Andermatt–Sedrun,
   Engelberg, Corvatsch.
+
+## Austria: sources checked 9 Dec 2026 (no key anywhere)
+
+- **GeoSphere Austria** (CC BY 4.0, CORS *, 5 req/s and 240 req/h): station metadata
+  `https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1h/metadata`; data
+  `…/v1/station/historical/klima-v2-1h?parameters=tl,rr,sh,ff,ffx,dd&station_ids=ID&start=…&end=…&output_format=csv`
+  (time = end of the hour, ~1 h lag; `sh` snow depth cm on ~100 stations; `klima-v2-1d` adds manual `sh_manu`,
+  `shneu_manu`). Use klima-v2 ids (the TAWES ids are refused). Provider `geosphere` in `assets/js/obs.js`. Choose
+  stations by recent data, not by metadata: many mountain stations have T but no snow depth.
+- **Avalanche (EAWS, via avalanche.report, CORS *)**: CAAMLv6
+  `https://static.avalanche.report/eaws_bulletins/{YYYY-MM-DD}/{YYYY-MM-DD}-AT-0x.json` (AT-02 Kärnten, 05 Salzburg,
+  06 Steiermark, 07 Tirol, 08 Vorarlberg; a day's file is valid 16 UTC the day before → 16 UTC). Micro-regions
+  `https://regions.avalanches.org/micro-regions/AT-07_micro-regions.geojson.json`, names
+  `https://regions.avalanches.org/micro-regions_names/de.json`. Provider `eaws` in `scripts/update-avalanche.mjs`.
+- **Terrain**: BEV ALS DTM 1 m (CC BY 4.0), EPSG:3035 COGs in 50 km tiles
+  `https://data.bev.gv.at/download/ALS/DTM/20250915/ALS_DTM_CRS3035RES50000mN{N}E{E}.tif`, read by HTTP range
+  windows (`BEVALS` in `scripts/pistes/lib/geo.mjs`); swissALTI3D / Terrain Tiles fill the Swiss and Italian sides.
+- **Relief shading**: basemap.at `https://maps.wien.gv.at/basemap/bmapgelaende/grau/google3857/{z}/{y}/{x}.jpeg`
+  (CC BY 4.0, CORS *, z ≤ 17).
+- **Resort reports**: no open feed; no Lumiplan maps → OpenStreetMap alone (`OFFICIAL: null`).
+- **Top 20 by OpenSkiMap mapped km** (lift-linked, umbrella passes excluded): Ski Arlberg, Saalbach, SkiWelt,
+  KitzSki, Serfaus-Fiss-Ladis, Ischgl–Samnaun, Schladming 4-Berge, Zillertal Arena, Mayrhofen, Sölden, Silvretta
+  Montafon, Damüls-Mellau, Obertauern, Snow Space Salzburg, Hochkönig, Hochzillertal, Nassfeld, Ski Gastein, Bad
+  Kleinkirchheim, Ski Juwel. Kleinwalsertal–Oberstdorf goes with Germany. Areas made by `.work/at/austria20.mjs`.

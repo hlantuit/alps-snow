@@ -42,7 +42,13 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   CH runs: `EXCLUDE_NAMES: /(?!)/` (unnamed OSM ways kept, shown as links), neighbour resorts cut with `OTHER_AREAS`,
   `runs.SECTOR_OF` (run name → sector id) overrides the nearest-sector rule. OSM km is 1.15–2.6× below official
   (St. Moritz, 4 Vallées, Crans-Montana sparsest). overpass-api.de bans this PC's IP: use maps.mail.ru / kumi.
-  Open-Meteo archive rate-limits after ~10 climate bakes in a row. Next: Austria, Italy, Germany.
+  Open-Meteo archive rate-limits after ~10 climate bakes in a row.
+  **Austria done (9 Dec 2026): the top 20 (82 domains)**: GeoSphere Austria klima-v2 stations (`src: 'geosphere'`, live,
+  CORS), EAWS bulletins via avalanche.report (`provider: 'eaws'`, micro-region ids AT-07-xx), BEV ALS DTM 1 m
+  (`BEVALS` in geo.mjs, HTTP range windows), basemap.at shading. Areas made by `.work/at/austria20.mjs`; OSM km
+  0.96–1.63× below official. Check OTHER_AREAS against the OSM outline names in each box: an umbrella outline
+  ("Schladming Dachstein", "Hochfügen - Zillertal") cut the whole area once. Next: Italy, Germany.
+- **Home map**: 3D toggle (button by the zoom control) sets Mapterhorn terrain (own `dem3d` source), tilt and rotation.
 - **/forfaits/ world comparison** (pass analysis only, no portal pages): region buttons (France = LiDAR sizes; Alps,
   rest of Europe, North America, Japan, southern hemisphere, World = one OSM method for all, French domains included).
   Prices: `assets/data/pass-prices-world.json` (local currency, resort's own site only, `basis` window / list /

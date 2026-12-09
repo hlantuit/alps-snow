@@ -10,10 +10,12 @@ export const DEM_SIZE = 256;
 // elevation source: IGN RGE ALTI in France; elsewhere Mapterhorn (open terrain tiles from national models,
 // Terrarium-encoded WebP, CORS open). ?dem=terrarium / ?dem=ign overrides it (testing).
 const DEM_SRC = new URLSearchParams(location.search).get('dem') || (COUNTRY === 'FR' ? 'ign' : 'terrarium');
-// relief shading: IGN LiDAR HD (France), swisstopo swissALTI3D hillshade (Switzerland); none elsewhere
+// relief shading: IGN LiDAR HD (France), swisstopo swissALTI3D hillshade (Switzerland), basemap.at (Austria); none elsewhere
 const SHADE = {
   FR: `${WMTS}?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/png`,
   CH: 'https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.swissalti3d-reliefschattierung/default/current/3857/{z}/{x}/{y}.png',
+  // basemap.at terrain hillshade (Austrian Länder and partners, CC BY 4.0), grey JPEG, z ≤ 17
+  AT: 'https://maps.wien.gv.at/basemap/bmapgelaende/grau/google3857/{z}/{y}/{x}.jpeg',
 }[COUNTRY] || null;
 export const HAS_SHADE = !!SHADE;
 const EMPTY = () => ({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });

@@ -50,8 +50,9 @@ are kept, with their official names and colours.
 |---|---|
 | France (41) | Les 3 Vallées, Paradiski, Espace Killy, Portes du Soleil, Grand Massif, Évasion Mont-Blanc, Vallée de Chamonix, Les Sybelles, La Clusaz, Alpe d'Huez, Les 2 Alpes, Serre Chevalier, … down to Valberg |
 | Switzerland (21) | Zermatt, 4 Vallées (Verbier), Davos Klosters, Arosa Lenzerheide, Flims Laax Falera, St. Moritz, Jungfrau, Adelboden-Lenk, Crans-Montana, Saas-Fee, … Scuol |
+| Austria (20) | Ski Arlberg, Saalbach, SkiWelt, KitzSki, Serfaus-Fiss-Ladis, Ischgl, Schladming, Zillertal Arena, Mayrhofen, Sölden, … Ski Juwel |
 
-Austria, Italy and Germany are next. The full list is in [`assets/js/areas/index.js`](assets/js/areas/index.js).
+Italy and Germany are next. The full list is in [`assets/js/areas/index.js`](assets/js/areas/index.js).
 
 ## Data sources
 
@@ -62,10 +63,11 @@ Everything is open data or a free public service; no key is used in the page.
 | Forecasts, ensembles, archive | [Open-Meteo](https://open-meteo.com/) (ECMWF, Météo-France, MeteoSwiss, DWD and other models), CC BY 4.0 |
 | Stations (France) | Météo-France open data ([meteo.data.gouv.fr](https://meteo.data.gouv.fr/)), Licence Ouverte |
 | Stations (Switzerland) | MeteoSwiss ([opendata.swiss](https://opendata.swiss/)) and SLF IMIS snow stations |
-| Avalanche bulletins | Météo-France BRA, [SLF](https://www.slf.ch/) |
+| Stations (Austria) | [GeoSphere Austria](https://data.hub.geosphere.at/), CC BY 4.0 |
+| Avalanche bulletins | Météo-France BRA, [SLF](https://www.slf.ch/), the Austrian services via [EAWS / avalanche.report](https://avalanche.report/) |
 | Seasonal outlook | Copernicus Climate Change Service (C3S) |
 | Snow cover | Copernicus Sentinel-2 |
-| Terrain | [IGN](https://geoservices.ign.fr/) LiDAR HD and RGE ALTI, [swisstopo](https://www.swisstopo.admin.ch/) swissALTI3D, [Mapterhorn](https://mapterhorn.com/) |
+| Terrain | [IGN](https://geoservices.ign.fr/) LiDAR HD and RGE ALTI, [swisstopo](https://www.swisstopo.admin.ch/) swissALTI3D, [BEV](https://www.bev.gv.at/) ALS DTM and [basemap.at](https://basemap.at/) shading, [Mapterhorn](https://mapterhorn.com/) |
 | Runs, lifts, buildings | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL |
 | Resort snow reports, official run lists | the resorts' public Lumiplan bulletins and maps |
 | Ski-pass prices | each resort's own website |

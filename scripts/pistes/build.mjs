@@ -2,7 +2,7 @@
 // cache/dem). Writes data/*.json. Usage: node scripts/fetch-osm.mjs && node scripts/build.mjs
 import fs from 'node:fs';
 import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF } from './config.mjs';
-import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM } from './lib/geo.mjs';
+import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS } from './lib/geo.mjs';
 
 const t0 = Date.now(); const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0)} s]`, ...a);
 const osm = JSON.parse(fs.readFileSync('cache/osm.json'));
@@ -118,8 +118,9 @@ if (OFFICIAL) {
 
 // ---------- 2. DEM ----------
 // fine DEM: IGN LiDAR HD then RGE ALTI (France); swissALTI3D 2 m (Switzerland), IGN still filling the famous French
-// runs. Horizon DEM: IGN RGE ALTI in France, AWS Terrain Tiles elsewhere (2 m tiles over 30 km would be gigabytes).
-const FINE = { CH: [SWISSALTI3D, LIDAR, RGEALTI] }[COUNTRY] || [LIDAR, RGEALTI];
+// runs; Austria: BEV ALS DTM 1 m, swissALTI3D for the Swiss side of border areas (Samnaun), IGN for the famous French
+// runs, Terrain Tiles for anything left (Italian side of Nassfeld). Horizon DEM: IGN RGE ALTI in France, AWS Terrain Tiles elsewhere (2 m tiles over 30 km would be gigabytes).
+const FINE = { CH: [SWISSALTI3D, LIDAR, RGEALTI], AT: [BEVALS, SWISSALTI3D, LIDAR, RGEALTI, TERRARIUM] }[COUNTRY] || [LIDAR, RGEALTI];
 const dem = tiledDem({ res: DEM_RES, size: 1000, cacheDir: 'cache/dem', layers: FINE });
 const coarse = tiledDem({ res: COARSE_RES, size: 1000, cacheDir: 'cache/dem', layers: COUNTRY === 'FR' ? [RGEALTI] : [TERRARIUM] });
 const famousWays = famousOsm.elements.filter(e => e.type === 'way' && e.geometry && e.tags.area !== 'yes' && e.nodes[0] !== e.nodes.at(-1)).map(e => ({ osm: e.id, name: e.tags.name, d: e.tags['piste:difficulty'] || '', coords: coordsOf(e), nodes: e.nodes }));
@@ -519,7 +520,7 @@ const quality = {
   official: OFFICIAL ? { fetched: OFFICIAL.fetched, source: OFFICIAL.source, ...officialReport } : null,
   liftsUnlinked: lifts.filter(l => !walk.some(w => w.a === l.nt) || !walk.some(w => w.b === l.nb)).map(l => ({ id: l.id, name: l.name, bottom: !walk.some(w => w.b === l.nb), top: !walk.some(w => w.a === l.nt) })),
 };
-const meta = { built: new Date().toISOString(), osm: osm.osm3s?.timestamp_osm_base, dem: COUNTRY === 'CH' ? 'swisstopo swissALTI3D 2 m, sampled ≈ 1.8 m; horizon: Terrain Tiles on AWS' : 'IGN LiDAR HD MNT (RGE ALTI where missing), Géoplateforme WMS-R, sampled ≈ 1.8 m', colourRange: COLOUR_RANGE, months: MONTHS.map(m => m.m), hours: HOURS };
+const meta = { built: new Date().toISOString(), osm: osm.osm3s?.timestamp_osm_base, dem: COUNTRY === 'CH' ? 'swisstopo swissALTI3D 2 m, sampled ≈ 1.8 m; horizon: Terrain Tiles on AWS' : COUNTRY === 'AT' ? 'BEV ALS DTM 1 m (CC BY 4.0), sampled ≈ 1.8 m; horizon: Terrain Tiles on AWS' : 'IGN LiDAR HD MNT (RGE ALTI where missing), Géoplateforme WMS-R, sampled ≈ 1.8 m', colourRange: COLOUR_RANGE, months: MONTHS.map(m => m.m), hours: HOURS };
 const melt = fs.existsSync('data/meltout.json') ? JSON.parse(fs.readFileSync('data/meltout.json')) : null;
 runs.forEach(r => { if (melt?.runs?.[r.id]) r.melt = melt.runs[r.id]; delete r.segs; delete r.path; });
 writeJSON('data/runs.json', { meta, resorts, runs, offMap, lifts: lifts.map(l => ({ id: l.id, name: l.name, type: l.type, len: r0(l.len), zb: r0(l.zb), zt: r0(l.zt), time: r0(l.time), dur: l.dur, cap: l.cap, seats: l.seats, bubble: l.bubble, heated: l.heated, resort: liftRes(l).id, bottom: l.bottom, top: l.top, osm: l.osm })) });

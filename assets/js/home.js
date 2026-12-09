@@ -38,12 +38,34 @@ const map = new maplibregl.Map({
     ],
   },
   bounds: ALPS, fitBoundsOptions: { padding: 10 },
-  maxBounds: [[nw[0], se[1]], [se[0], nw[1]]], minZoom: 4.5, maxZoom: 14,
+  maxBounds: [[nw[0], se[1]], [se[0], nw[1]]], minZoom: 4.5, maxZoom: 14, maxPitch: 75,
   dragRotate: false, pitchWithRotate: false, touchPitch: false, cooperativeGestures: matchMedia('(pointer: coarse)').matches,
   attributionControl: { compact: true, customAttribution: DATA.attrib },
 });
 map.touchZoomRotate.disableRotation();
 map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
+
+// 3D: the same Mapterhorn tiles as terrain (own source: MapLibre advises not to share one raster-dem source between
+// hillshade and terrain); tilt and rotation only while it is on, back to the flat north-up map when off
+class Toggle3D {
+  onAdd(m) {
+    const c = document.createElement('div'); c.className = 'maplibregl-ctrl maplibregl-ctrl-group';
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'btn-3d'; b.textContent = '3D';
+    b.title = DATA.t3d; b.setAttribute('aria-label', DATA.t3d); b.setAttribute('aria-pressed', 'false');
+    b.addEventListener('click', () => {
+      const on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '2D' : '3D';
+      b.title = on ? DATA.t2d : DATA.t3d; b.setAttribute('aria-label', b.title);
+      if (!m.getSource('dem3d')) m.addSource('dem3d', { type: 'raster-dem', tiles: ['https://tiles.mapterhorn.com/{z}/{x}/{y}.webp'], encoding: 'terrarium', tileSize: 512, maxzoom: 13 });
+      for (const h of [m.dragRotate, m.touchPitch]) h[on ? 'enable' : 'disable']();
+      if (on) { m.touchZoomRotate.enableRotation(); m.setTerrain({ source: 'dem3d', exaggeration: 1.6 }); m.easeTo({ pitch: 60, bearing: -12, zoom: Math.max(m.getZoom(), 6.2), duration: 1600 }); }
+      else { m.touchZoomRotate.disableRotation(); m.setTerrain(null); m.easeTo({ pitch: 0, bearing: 0, duration: 900 }); }
+    });
+    c.appendChild(b); return c;
+  }
+  onRemove() {}
+}
+map.addControl(new Toggle3D(), 'bottom-right');
 
 for (const [name, lon, lat] of CITIES) {
   const el = document.createElement('div'); el.className = 'city'; el.textContent = name;
