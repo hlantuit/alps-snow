@@ -72,7 +72,7 @@ function home() {
     <div class="head"><h1>${L('Toutes les pistes, mesurées une à une', 'Every run, measured one by one')}</h1></div>
     <p class="lead">${esc(T(A.lead))}</p>
     <div class="board" style="margin-top:18px">
-      <div><span>${L('Pistes du plan officiel', 'Runs on the official map')}</span><b>${fmt(named.length)}</b><em>${L('noms et couleurs officiels', 'official names and colours')}</em></div>
+      <div><span>${OFFICIAL_LIST ? L('Pistes du plan officiel', 'Runs on the official map') : L('Pistes nommées', 'Named runs')}</span><b>${fmt(named.length)}</b><em>${OFFICIAL_LIST ? L('noms et couleurs officiels', 'official names and colours') : L('noms et couleurs OpenStreetMap', 'OpenStreetMap names and colours')}</em></div>
       <div><span>${L('Longueur totale', 'Total length')}</span><b>${fmt(km / 1000)}<small>km</small></b><em>${L('mesurée sur les tracés', 'measured along the lines')}</em></div>
       <div><span>${L('Point le plus haut', 'Highest point')}</span><b>${fmt(top)}<small>m</small></b><em>${L('départ de piste', 'top of a run')}</em></div>
       <div><span>${L('Point le plus bas', 'Lowest point')}</span><b>${fmt(bottom)}<small>m</small></b><em>${L('arrivée de piste', 'bottom of a run')}</em></div>
@@ -89,7 +89,7 @@ function home() {
     </div>
   </section>
   <section class="wrap section">
-    <div class="head"><div><div class="kicker">${RES ? L('Six stations', 'Six resorts') : L('Six secteurs', 'Six sectors')}</div><h2>${RES ? L('Un domaine, six villages', 'One ski area, six villages') : L('Un domaine, six secteurs', 'One ski area, six sectors')}</h2></div><a class="btn" href="#/stations">${RES ? L('Détail par station', 'Resort details') : L('Détail par secteur', 'Sector details')} →</a></div>
+    <div class="head"><div><div class="kicker">${D.resorts.length < 2 ? (RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')) : RES ? L('{0} stations', '{0} resorts', D.resorts.length) : L('{0} secteurs', '{0} sectors', D.resorts.length)}</div><h2>${D.resorts.length < 2 ? (RES ? L('Un domaine, un village', 'One ski area, one village') : L('Un domaine, un secteur', 'One ski area, one sector')) : RES ? L('Un domaine, {0} villages', 'One ski area, {0} villages', D.resorts.length) : L('Un domaine, {0} secteurs', 'One ski area, {0} sectors', D.resorts.length)}</h2></div><a class="btn" href="#/stations">${RES ? L('Détail par station', 'Resort details') : L('Détail par secteur', 'Sector details')} →</a></div>
     <div class="grid g3">${D.resorts.map(r => `<a class="card" href="#/stations?r=${r.id}" style="color:inherit;text-decoration:none"><h3>${esc(r.name)}</h3><div class="muted num" style="font-size:13px">${fmt(r.runs)} ${L('pistes', 'runs')} · ${fmt(r.km, 1)} km · ${fmt(r.bottom)}–${fmt(r.top)} m</div><div style="margin-top:10px" data-bar="${r.id}"></div></a>`).join('')}</div>
   </section>`;
   D.resorts.forEach(r => C.colourBar($(`[data-bar="${r.id}"]`), r.byColour, r.km));
