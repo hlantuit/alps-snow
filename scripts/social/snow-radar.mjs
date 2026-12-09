@@ -1,0 +1,155 @@
+// Weekly "Snow radar" post (Instagram, account Pistemeter): fresh snow forecast for the next 7 days in every ski area of the
+// site, at the top and at the bottom of the area. Writes social/snow-radar.jpg (1080 × 1350) and social/snow-radar.json
+// (caption FR + EN, numbers). Posted by scripts/social/post-instagram.mjs from .github/workflows/social.yml.
+//
+// Forecast: Open-Meteo (best-match models), hourly temperature and precipitation, one request for all points; each point gets
+// the area's height (top: highest village's top lift, base: lowest village's bottom) so Open-Meteo downscales the temperature.
+// Snow: precipitation × snow fraction (1 at ≤ 0 °C, 0 at ≥ 2 °C, linear between), 1 mm of water = 1 cm of new snow.
+// Les Sybelles is always on the chart, in the same style as the others.
+// Usage: node scripts/social/snow-radar.mjs [--fixture file.json]   (env PLAYWRIGHT_DIR: where the playwright package is)
+import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
+import { ALL_DOMAINS } from '../../assets/js/config.js';
+
+const HOME = 'les-sybelles', TOPN = 10, DAYS = 7, TZ = 'Europe/Zurich';
+const OUT = 'social';
+const fixture = process.argv.includes('--fixture') ? process.argv[process.argv.indexOf('--fixture') + 1] : null;
+
+// points: top and base of every domain
+const doms = ALL_DOMAINS.map(d => {
+  const vs = d.villages.filter(v => v.lat != null && v.top != null);
+  const top = vs.reduce((a, v) => (v.top > a.top ? v : a), vs[0]), base = vs.reduce((a, v) => (v.base < a.base ? v : a), vs[0]);
+  return { id: d.id, name: d.name, country: d.country || 'FR', top: { lat: top.lat, lon: top.lon, z: top.top }, base: { lat: base.lat, lon: base.lon, z: base.base } };
+});
+const pts = doms.flatMap(d => [d.top, d.base]);
+
+async function fetchForecast() {
+  if (fixture) return JSON.parse(fs.readFileSync(fixture, 'utf8'));
+  const q = new URLSearchParams({
+    latitude: pts.map(p => p.lat).join(','), longitude: pts.map(p => p.lon).join(','), elevation: pts.map(p => p.z).join(','),
+    hourly: 'temperature_2m,precipitation', forecast_days: String(DAYS + 2), timezone: TZ,
+  });
+  for (let i = 0; i < 3; i++) {
+    const r = await fetch(`https://api.open-meteo.com/v1/forecast?${q}`);
+    if (r.ok) return r.json();
+    console.error(`Open-Meteo ${r.status}, retry`); await new Promise(s => setTimeout(s, 20000));
+  }
+  throw new Error('Open-Meteo forecast unavailable');
+}
+
+const raw = await fetchForecast(); const arr = Array.isArray(raw) ? raw : [raw];
+if (arr.length !== pts.length) throw new Error(`expected ${pts.length} locations, got ${arr.length}`);
+if (process.env.SAVE_FIXTURE) fs.writeFileSync(process.env.SAVE_FIXTURE, JSON.stringify(arr));
+
+// window: the next 7 full days, from tomorrow 00:00 local time
+const times = arr[0].hourly.time; const day0 = times[0].slice(0, 10);
+const days = [...new Set(times.map(t => t.slice(0, 10)))].filter(d => d > day0).slice(0, DAYS);
+if (days.length < DAYS) throw new Error(`forecast covers only ${days.length} days`);
+const frac = t => t <= 0 ? 1 : t >= 2 ? 0 : 1 - t / 2;
+const snowOf = o => { // cm per day for the window
+  const per = Object.fromEntries(days.map(d => [d, 0]));
+  o.hourly.time.forEach((t, i) => { const d = t.slice(0, 10); if (d in per) { const p = o.hourly.precipitation[i], T = o.hourly.temperature_2m[i]; if (p != null && T != null) per[d] += p * frac(T); } });
+  return days.map(d => per[d]);
+};
+const rows = doms.map((d, k) => {
+  const top = snowOf(arr[2 * k]), base = snowOf(arr[2 * k + 1]);
+  const sum = a => a.reduce((s, x) => s + x, 0);
+  const best = top.indexOf(Math.max(...top));
+  return { ...d, topCm: sum(top), baseCm: sum(base), bestDay: days[best], bestCm: top[best] };
+}).sort((a, b) => b.topCm - a.topCm);
+rows.forEach((r, i) => { r.rank = i + 1; });
+
+// the whole Alps: the day with the most snow summed over all areas
+const allDays = days.map((d, j) => rows.reduce((s, r, k) => s + snowOf(arr[2 * doms.findIndex(x => x.id === r.id)])[j], 0));
+const peakDay = days[allDays.indexOf(Math.max(...allDays))];
+
+const shown = rows.slice(0, TOPN); const home = rows.find(r => r.id === HOME);
+const extra = home && home.rank > TOPN ? home : null;
+const max = rows[0].topCm, dry = max < 5;
+
+// ── texts ──
+const fmtD = (d, lang, o) => new Intl.DateTimeFormat(lang === 'fr' ? 'fr-FR' : 'en-GB', { timeZone: 'UTC', ...o }).format(new Date(d + 'T12:00:00Z'));
+const span = lang => `${fmtD(days[0], lang, { day: 'numeric', month: 'short' })} – ${fmtD(days.at(-1), lang, { day: 'numeric', month: 'short' })}`;
+const cm = x => `${Math.round(x)} cm`;
+const n0 = (x, lang) => Math.round(x).toLocaleString(lang === 'fr' ? 'fr-FR' : 'en-GB');
+const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
+const top5 = rows.slice(0, 5);
+const caption = (() => {
+  const en = dry
+    ? [`❄️ Snow radar · ${span('en')}`, `A dry week across the Alps: at most ${cm(max)} at the top of ${rows[0].name}. Good week for groomers and sunshine.`]
+    : [`❄️ Snow radar · ${span('en')}`, `Up to ${cm(max)} of fresh snow forecast at the top of ${rows[0].name} (${n0(rows[0].top.z, 'en')} m), most of it on ${fmtD(rows[0].bestDay, 'en', { weekday: 'long' })}.`,
+       '', ...top5.map((r, i) => `${i + 1}. ${r.name}: ${cm(r.topCm)} top · ${cm(r.baseCm)} base`),
+       ...(home && home.rank > 5 ? [`… ${home.name}: ${cm(home.topCm)} top · ${cm(home.baseCm)} base`] : []),
+       '', `Heaviest day across the Alps: ${fmtD(peakDay, 'en', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
+  const fr = dry
+    ? [`❄️ Radar neige · ${span('fr')}`, `Semaine sèche sur les Alpes : au plus ${cm(max)} au sommet de ${rows[0].name}. Bonne semaine pour les pistes damées et le soleil.`]
+    : [`❄️ Radar neige · ${span('fr')}`, `Jusqu’à ${cm(max)} de neige fraîche prévus au sommet de ${rows[0].name} (${n0(rows[0].top.z, 'fr')} m), surtout ${fmtD(rows[0].bestDay, 'fr', { weekday: 'long' })}.`,
+       '', ...top5.map((r, i) => `${i + 1}. ${r.name} : ${cm(r.topCm)} en haut · ${cm(r.baseCm)} en bas`),
+       ...(home && home.rank > 5 ? [`… ${home.name} : ${cm(home.topCm)} en haut · ${cm(home.baseCm)} en bas`] : []),
+       '', `Plus grosse journée sur les Alpes : ${fmtD(peakDay, 'fr', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
+  const foot = ['', 'Prévision Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), neige calculée au sommet et au bas de chaque domaine. Forecast for every resort, every day: link in bio.',
+    '', ['#ski', '#skiing', '#snow', '#neige', '#powder', '#alps', '#alpes', '#snowforecast', ...top5.slice(0, 3).map(r => tag(r.name)), tag('Les Sybelles')].filter((x, i, a) => a.indexOf(x) === i).join(' ')];
+  return [...en, '', '—', '', ...fr, ...foot].join('\n');
+})();
+
+// ── image (SVG rendered by Chromium) ──
+const W = 1080, H = 1350, esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const font = ['manrope-latin-wght-normal', 'manrope-latin-ext-wght-normal'].map(f => `@font-face{font-family:M;font-weight:200 800;src:url(data:font/woff2;base64,${fs.readFileSync(`assets/fonts/${f}.woff2`).toString('base64')}) format('woff2')}`).join('');
+const list = [...shown, ...(extra ? [null, extra] : [])];
+const x0 = 80, lw = 350, bx = x0 + lw, bw = W - bx - 150, rowH = 56, y0 = 465;
+const sc = v => Math.max(0, v) / Math.max(max, 10) * bw;
+const bars = list.map((r, i) => {
+  const y = y0 + i * rowH;
+  if (!r) return `<line x1="${x0}" x2="${W - 80}" y1="${y + rowH / 2 - 6}" y2="${y + rowH / 2 - 6}" stroke="#2a3a5c" stroke-width="2" stroke-dasharray="4 8"/>`;
+  const nm = r.name, fit = nm.length > 19 ? ` textLength="${lw - 64}" lengthAdjust="spacingAndGlyphs"` : ''; // long names squeezed into the label column
+  return `<g transform="translate(0 ${y})">
+  <text x="${x0}" y="30" class="rk">${r.rank}</text>
+  <text x="${x0 + 44}" y="30" class="nm"${fit}>${esc(nm)}</text>
+  <rect x="${bx}" y="8" width="${Math.max(sc(r.topCm), 3).toFixed(1)}" height="30" rx="6" fill="url(#bar)"/>
+  <rect x="${bx}" y="8" width="${Math.max(sc(r.baseCm), r.baseCm >= 0.5 ? 3 : 0).toFixed(1)}" height="30" rx="6" fill="#3e8bff"/>
+  <text x="${(bx + Math.max(sc(r.topCm), 3) + 14).toFixed(1)}" y="32" class="v">${Math.round(r.topCm)}<tspan class="u"> cm</tspan></text>
+</g>`;
+}).join('\n');
+const headNum = dry ? '☀' : Math.round(max);
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+<defs>
+  <style>${font} text{font-family:M,system-ui,sans-serif;fill:#eaf4ff}
+  .k{font-size:26px;font-weight:700;letter-spacing:.28em;fill:#8fb6ff}.t{font-size:78px;font-weight:800}.s{font-size:30px;font-weight:500;fill:#a9bddb}
+  .big{font-size:150px;font-weight:800;fill:#f4fbff}.bu{font-size:56px;font-weight:700;fill:#bfe6ff}.bl{font-size:32px;font-weight:600;fill:#dbe9ff}
+  .rk{font-size:24px;font-weight:600;fill:#6f86ad}.nm{font-size:27px;font-weight:600}.v{font-size:30px;font-weight:800}.u{font-size:22px;font-weight:600;fill:#a9bddb}
+  .lg{font-size:23px;font-weight:500;fill:#a9bddb}.f{font-size:22px;font-weight:500;fill:#7f8ba3}</style>
+  <radialGradient id="sky" cx="30%" cy="10%" r="95%"><stop offset="0" stop-color="#17305a"/><stop offset=".55" stop-color="#0a1426"/><stop offset="1" stop-color="#05080f"/></radialGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset="1" stop-color="#f4fbff"/></linearGradient>
+</defs>
+<rect width="${W}" height="${H}" fill="url(#sky)"/>
+${[0, 1, 2, 3].map(i => `<path d="M${560 - 260 - i * 90},${420} C${560 - 260 - i * 90},${150 - i * 60} ${560 + 520 + i * 90},${150 - i * 60} ${560 + 520 + i * 90},${420}" fill="none" stroke="#8fb6ff" stroke-opacity="${0.09 - i * 0.018}" stroke-width="2.5"/>`).join('')}
+<text x="${x0}" y="100" class="k">PISTEMETER</text>
+<text x="${x0}" y="190" class="t">Radar neige</text>
+<text x="${x0}" y="240" class="s">Snow radar · ${esc(span('fr'))} · ${DAYS} jours / days</text>
+<text x="${x0}" y="392" class="big">${headNum}<tspan class="bu">${dry ? '' : ' cm'}</tspan></text>
+<text x="${dry ? x0 + 130 : x0 + (String(headNum).length * 88 + 140)}" y="350" class="bl">${esc(rows[0].name)}</text>
+<text x="${dry ? x0 + 130 : x0 + (String(headNum).length * 88 + 140)}" y="392" class="s">${dry ? 'semaine sèche · dry week' : `${n0(rows[0].top.z, 'fr')} m · ${esc(fmtD(rows[0].bestDay, 'fr', { weekday: 'long' }))}`}</text>
+${bars}
+<g transform="translate(${x0} ${H - 128})">
+  <rect width="34" height="18" rx="4" fill="url(#bar)"/><text x="46" y="16" class="lg">sommet / top</text>
+  <rect x="250" width="34" height="18" rx="4" fill="#3e8bff"/><text x="296" y="16" class="lg">bas / base</text>
+</g>
+<text x="${x0}" y="${H - 68}" class="f">Prévision / forecast Open-Meteo · neige fraîche cumulée / fresh snow total</text>
+<text x="${x0}" y="${H - 38}" class="f">hlantuit.github.io/alps-snow</text>
+</svg>`;
+
+fs.mkdirSync(OUT, { recursive: true });
+fs.writeFileSync(path.join(OUT, 'snow-radar.svg'), svg);
+const req = createRequire(path.resolve(process.env.PLAYWRIGHT_DIR || '.', 'x.js'));
+const { chromium } = req('playwright');
+const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: W, height: H } });
+await pg.setContent(`<html><body style="margin:0;background:#05080f">${svg}</body></html>`); await pg.evaluate(() => document.fonts.ready);
+await pg.screenshot({ path: path.join(OUT, 'snow-radar.jpg'), type: 'jpeg', quality: 90, clip: { x: 0, y: 0, width: W, height: H } });
+await b.close();
+fs.unlinkSync(path.join(OUT, 'snow-radar.svg'));
+const prev = fs.existsSync(path.join(OUT, 'snow-radar.json')) ? JSON.parse(fs.readFileSync(path.join(OUT, 'snow-radar.json'), 'utf8')) : {};
+fs.writeFileSync(path.join(OUT, 'snow-radar.json'), JSON.stringify({
+  generated: new Date().toISOString(), days, peakDay, dry, posted: prev.posted || null,
+  rows: rows.map(r => ({ id: r.id, name: r.name, rank: r.rank, top: Math.round(r.topCm), base: Math.round(r.baseCm), zTop: r.top.z, zBase: r.base.z, bestDay: r.bestDay })),
+  caption,
+}, null, 1));
+console.log(`snow radar ${days[0]}…${days.at(-1)}: max ${Math.round(max)} cm (${rows[0].name}), ${home ? `${home.name} #${home.rank} ${Math.round(home.topCm)} cm` : 'no home'}`);

@@ -1,0 +1,61 @@
+name: Weekly snow radar (Instagram)
+
+# Every Thursday at 16:30 UTC (weekend planning): forecast fresh snow for the next 7 days in every ski area of the site,
+# rendered as one image (social/snow-radar.jpg) with a FR + EN caption, committed, then posted to Instagram (Pistemeter).
+# Posting needs the repo secret IG_TOKEN (long-lived Instagram user token); without it the run only makes the image.
+# By hand: Actions → Weekly snow radar → Run workflow (post = false makes the image only).
+on:
+  schedule:
+    - cron: '30 16 * * 4'
+  workflow_dispatch:
+    inputs:
+      post:
+        description: 'Post to Instagram (false = make the image only)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Playwright (Chromium renders the image)
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1 >/dev/null
+          npx --prefix /tmp/pw playwright install --with-deps chromium
+      - name: Make the image and caption
+        env:
+          PLAYWRIGHT_DIR: /tmp/pw/node_modules
+        run: node scripts/social/snow-radar.mjs
+      - name: Commit the image
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add social/snow-radar.jpg social/snow-radar.json
+          git commit -m "Snow radar $(date -u +%F)" || true
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Post to Instagram
+        if: github.event_name == 'schedule' || inputs.post
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IMAGE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ steps.commit.outputs.sha }}/social/snow-radar.jpg
+        run: node scripts/social/post-instagram.mjs
+      - name: Record the post
+        if: github.event_name == 'schedule' || inputs.post
+        run: |
+          git add social/snow-radar.json
+          git commit -m "Snow radar posted $(date -u +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
