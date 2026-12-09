@@ -78,7 +78,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 - **Home page** (`/`, `/en/`, …): `home()` in build-pages + `assets/js/home.js` / `home.css`: a static relief image of
   the Alps (`assets/img/alps-relief.jpg`, rendered once by `scripts/make-alps-relief.py` from AWS Terrain Tiles, which
   have no CORS) with Natural Earth borders and lakes (`assets/data/alps-geo.json`), a dot per domain opening a card,
-  a resort drop-down and the same list as plain links.
+  a resort search box (type-to-filter over villages / areas / regions, `search` in the home data; Les Sybelles first
+  when empty) and the same list as plain links. Cards: "Snow and weather" and "Runs" headings, pill buttons with a
+  snowflake / slope icon. The runs map shows the area's `places` labels like the weather map.
 - `templates/meteo.html`, `templates/pistes.html` → `scripts/build-pages.mjs` writes one static page per
   village / domain × mode × language: `/<village>/` (weather, FR), `/<domain>/pistes/` (runs, FR),
   `/<domain>/pistes/<run-id>/` (one page per named run, `<html data-run>`; old `#/piste/<id>` links forward there),

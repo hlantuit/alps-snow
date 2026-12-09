@@ -3,6 +3,7 @@
 import { L, getLang, locale } from './i18n.js';
 import { createBaseMap, PISTE_COLOUR } from '../../js/basemap.js';
 import { A, COUNTRY } from './area.js';
+import { SITE } from '../../js/config.js';
 
 export { PISTE_COLOUR };
 const maplibregl = window.maplibregl;
@@ -24,6 +25,14 @@ export function createMap(container, { mini = false, center = A.center, zoom = A
   const map = api.map;
   map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: COUNTRY === 'FR' ? '© IGN · © OpenStreetMap' : COUNTRY === 'AT' ? '© basemap.at · © Mapterhorn · © OpenStreetMap' : COUNTRY === 'IT' ? '© Mapterhorn · © OpenStreetMap' : '© swisstopo · © Mapterhorn · © OpenStreetMap' }), 'bottom-right');
   locate(map, api, container, onClick);
+  // place names (villages, summits, lift tops), as on the weather map; not on mini maps
+  if (!mini) for (const p of SITE.places || []) {
+    const el = document.createElement('div'); el.className = `map-label ${p.kind}`;
+    const n = document.createElement('div'); n.className = 'n'; n.textContent = p.name;
+    const z = document.createElement('div'); z.className = 'z'; z.textContent = `${Math.round(p.z).toLocaleString(locale())} m`;
+    el.append(n, z);
+    new maplibregl.Marker({ element: el, anchor: p.kind === 'peak' ? 'bottom' : 'center' }).setLngLat([p.lon, p.lat]).addTo(map);
+  }
   api.loaded.then(() => { if (onReady) onReady(api); });
   api.route = (feats, marks = []) => { map.getSource('route').setData({ type: 'FeatureCollection', features: feats }); map.getSource('marks').setData({ type: 'FeatureCollection', features: marks }); };
   api.marks = marks => map.getSource('marks').setData({ type: 'FeatureCollection', features: marks });

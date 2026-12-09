@@ -272,17 +272,24 @@ function home(lang) {
   const FIRST = 'les-sybelles';
   const areas = [...ALL_DOMAINS].sort((a, b) => (b.id === FIRST) - (a.id === FIRST)).map(d => {
     const f = areaFacts(d, lang); const runsUrl = `${R}${pagePath(d.id, 'pistes', lang)}`;
-    const vill = d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a>`).join('');
+    // card: two parallel sections, each a heading and pill buttons; a small icon says weather (snowflake) or runs (slope)
+    const ICON_W = '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v13M2.4 4.75l11.2 6.5M2.4 11.25l11.2-6.5M6.2 2.6 8 4.2l1.8-1.6M6.2 13.4 8 11.8l1.8 1.6"/></svg>';
+    const ICON_R = '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 13.5 6 6l2.5 3.5L11 4.5l3.5 9z"/><path d="M5 13.5c1.5-2 3.5-2.5 6-3"/></svg>';
+    const vill = d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${ICON_W}${esc(v.name)}</a>`).join('');
     const card = `<div class="card"><b>${esc(d.name)}</b><small>${esc(Pin(lang, d.region))}</small><p>${esc(f.line)}</p>${f.snow ? `<p class="snow">${esc(f.snow)}</p>` : ''}`
-      + `<div class="k">${esc(L('Neige et météo', 'Snow and weather'))}</div><div class="v">${vill}</div><a class="runs" href="${runsUrl}">${esc(L('Les pistes en chiffres', 'The runs in numbers'))} →</a></div>`;
+      + `<div class="k">${esc(L('Neige et météo', 'Snow and weather'))}</div><div class="v">${vill}</div>`
+      + `<div class="k">${esc(L('Pistes', 'Runs'))}</div><div class="v"><a class="runs" href="${runsUrl}">${ICON_R}${esc(L('Les pistes en chiffres', 'The runs in numbers'))}</a></div></div>`;
     const lat = d.villages.reduce((t, v) => t + v.lat, 0) / d.villages.length, lon = d.villages.reduce((t, v) => t + v.lon, 0) / d.villages.length;
     return { d, f, runsUrl, card, lat, lon };
   });
-  const options = areas.map(({ d, runsUrl }) => `<optgroup label="${esc(d.name)}">${d.villages.map(v => `<option value="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)} — ${esc(L('neige et météo', 'snow and weather'))}</option>`).join('')}<option value="${runsUrl}">${esc(d.name)} — ${esc(L('pistes', 'runs'))}</option></optgroup>`).join('');
+  // resort search (home.js): one entry per village weather page and per domain runs page; Les Sybelles first
+  const search = areas.flatMap(({ d, runsUrl }) => [...d.villages.map(v => ({ n: v.name, d: d.name, r: Pin(lang, d.region), u: `${R}${pagePath(v.id, 'meteo', lang)}`, k: 'w' })),
+    { n: d.name, d: d.name, r: Pin(lang, d.region), u: runsUrl, k: 'r' }]);
   const data = { relief: `${R}assets/img/alps-relief.jpg?v=${V}`, geo: `${R}assets/data/alps-geo.json?v=${V}`,
     attrib: L('Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières : Natural Earth · lacs © OpenStreetMap', 'Terrain: AWS Terrain Tiles (SRTM, EU-DEM…) · borders: Natural Earth · lakes © OpenStreetMap'),
     t3d: L('Relief en 3D : incliner et tourner la carte', '3D terrain: tilt and turn the map'), t2d: L('Revenir à la carte à plat', 'Back to the flat map'),
-    areas: areas.map(({ d, f, card, lat, lon }) => ({ id: d.id, name: d.name, lat, lon, km: f.km, card })) };
+    areas: areas.map(({ d, f, card, lat, lon }) => ({ id: d.id, name: d.name, lat, lon, km: f.km, card })), search,
+    tw: L('neige et météo', 'snow and weather'), tr: L('pistes', 'runs'), none: L('Aucune station trouvée', 'No resort found') };
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
   const list = areas.map(({ d, f, runsUrl }) => `<li><b>${esc(d.name)}</b> <small>${esc(Pin(lang, d.region))} · ${esc(f.line)}</small><br>${esc(L('Neige et météo :', 'Snow and weather:'))} ${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a>`).join(', ')} · <a href="${runsUrl}">${esc(L('Les pistes en chiffres', 'The runs in numbers'))}</a></li>`).join('');
   const html = `<!DOCTYPE html>
@@ -305,7 +312,7 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
 <body>
   <header class="top">
     <a class="brand" href="${R}${p}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Alps Snow</b></a>
-    <label class="pick"><span class="sr">${esc(L('Choisir une station…', 'Choose a resort…'))}</span><select id="pick" onchange="if(this.value)location.href=this.value"><option value="">${esc(L('Choisir une station…', 'Choose a resort…'))}</option>${options}</select></label>
+    <div class="pick" role="search"><label class="sr" for="pick">${esc(L('Chercher une station', 'Search a resort'))}</label><input id="pick" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="pick-list" aria-autocomplete="list" placeholder="${esc(L('Chercher une station, un village…', 'Search a resort, a village…'))}"><ul id="pick-list" role="listbox" hidden></ul></div>
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>
   <main>

@@ -3,6 +3,46 @@
 // build-pages.mjs, in the page's language): its villages' weather pages and its runs.
 /* global maplibregl */
 const DATA = JSON.parse(document.getElementById('home-data').textContent);
+// resort search: type part of a village, ski area or region name (accents and case ignored); arrows + Enter or click
+// open the page. Empty field: the whole list, Les Sybelles first (the owner's rule).
+{
+  const ICON = { w: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v13M2.4 4.75l11.2 6.5M2.4 11.25l11.2-6.5M6.2 2.6 8 4.2l1.8-1.6M6.2 13.4 8 11.8l1.8 1.6"/></svg>',
+    r: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 13.5 6 6l2.5 3.5L11 4.5l3.5 9z"/><path d="M5 13.5c1.5-2 3.5-2.5 6-3"/></svg>' };
+  const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’'`-]/g, ' ');
+  const escH = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const hl = (s, q) => { if (!q) return escH(s); const i = fold(s).indexOf(q); return i < 0 ? escH(s) : escH(s.slice(0, i)) + '<mark>' + escH(s.slice(i, i + q.length)) + '</mark>' + escH(s.slice(i + q.length)); };
+  const items = DATA.search.map((e, i) => ({ ...e, i, f: fold(`${e.n} ${e.d} ${e.r}`), fn: fold(e.n) }));
+  const input = document.getElementById('pick'), list = document.getElementById('pick-list');
+  let shown = [], sel = -1;
+  const render = () => {
+    const q = fold(input.value.trim());
+    // name starts with the query first, then name contains it, then area / region contains it; else list order
+    shown = !q ? items : items.filter(e => e.f.includes(q)).map(e => [e.fn.startsWith(q) ? 0 : e.fn.split(' ').some(w => w.startsWith(q)) ? 1 : e.fn.includes(q) ? 2 : 3, e])
+      .sort((a, b) => a[0] - b[0] || a[1].i - b[1].i).map(x => x[1]);
+    sel = q && shown.length ? 0 : -1;
+    list.innerHTML = shown.length ? shown.map((e, k) => `<li role="option" id="pk${k}" class="${e.k}" aria-selected="${k === sel}" data-k="${k}">${ICON[e.k]}<span><b>${hl(e.n, q)}</b><small>${escH(e.k === 'w' ? `${e.d} · ${DATA.tw}` : `${DATA.tr} · ${e.r}`)}</small></span></li>`).join('')
+      : `<li class="none">${escH(DATA.none)}</li>`;
+    list.hidden = false; input.setAttribute('aria-expanded', 'true'); mark();
+  };
+  const mark = () => {
+    list.querySelectorAll('li[role=option]').forEach(li => li.setAttribute('aria-selected', String(+li.dataset.k === sel)));
+    if (sel >= 0) { input.setAttribute('aria-activedescendant', `pk${sel}`); document.getElementById(`pk${sel}`)?.scrollIntoView({ block: 'nearest' }); } else input.removeAttribute('aria-activedescendant');
+  };
+  const close = () => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); };
+  const go = k => { const e = shown[k]; if (e) location.href = e.u; };
+  input.addEventListener('input', render);
+  input.addEventListener('focus', render);
+  input.addEventListener('keydown', ev => {
+    if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+      ev.preventDefault(); if (list.hidden) render();
+      if (shown.length) { sel = ev.key === 'ArrowDown' ? Math.min(shown.length - 1, sel + 1) : Math.max(0, sel - 1); mark(); }
+    } else if (ev.key === 'Enter') { ev.preventDefault(); go(sel >= 0 ? sel : 0); } else if (ev.key === 'Escape') { close(); input.blur(); }
+  });
+  list.addEventListener('mousedown', ev => { const li = ev.target.closest('li[role=option]'); if (li) { ev.preventDefault(); go(+li.dataset.k); } });
+  list.addEventListener('mousemove', ev => { const li = ev.target.closest('li[role=option]'); if (li && +li.dataset.k !== sel) { sel = +li.dataset.k; list.querySelectorAll('li[role=option]').forEach(x => x.setAttribute('aria-selected', String(x === li))); } });
+  input.addEventListener('blur', () => setTimeout(close, 120));
+}
+
 const geo = await (await fetch(DATA.geo)).json();
 const [nw, se] = geo.corners;
 const ALPS = [[4.9, 43.6], [15.6, 48.2]]; // opening view: the whole arc

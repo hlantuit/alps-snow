@@ -248,3 +248,10 @@ footer a { color: var(--ink-2); }
 @media (max-width: 860px) { .g21, .g12 { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) { .chips .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); } .chips button { padding: 6px 8px; } }
 a > .dot { margin-right: 6px; } .results .who a > .dot, table.data a > .dot, .suggest a > .dot { margin-right: 0; }
+
+/* place names on the runs map (same look as the weather map, assets/css/app.css) */
+.map-label { font-family: var(--font); pointer-events: none; text-align: center; color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .9), 0 0 12px rgba(0, 0, 0, .6); white-space: nowrap; }
+.map-label .n { font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+.map-label .z { font-size: 11px; color: #cfe3ff; font-weight: 600; }
+.map-label.peak .n::before { content: '▲ '; font-size: 9px; color: #cfe3ff; }
+.map-label.village .n { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
