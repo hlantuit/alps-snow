@@ -51,6 +51,8 @@ are kept, with their official names and colours.
 | France (41) | Les 3 Vallées, Paradiski, Espace Killy, Portes du Soleil, Grand Massif, Évasion Mont-Blanc, Vallée de Chamonix, Les Sybelles, La Clusaz, Alpe d'Huez, Les 2 Alpes, Serre Chevalier, … down to Valberg |
 | Switzerland (21) | Zermatt, 4 Vallées (Verbier), Davos Klosters, Arosa Lenzerheide, Flims Laax Falera, St. Moritz, Jungfrau, Adelboden-Lenk, Crans-Montana, Saas-Fee, … Scuol |
 | Austria (20) | Ski Arlberg, Saalbach, SkiWelt, KitzSki, Serfaus-Fiss-Ladis, Ischgl, Schladming, Zillertal Arena, Mayrhofen, Sölden, … Ski Juwel |
+| Italy (20) | Via Lattea, Breuil-Cervinia, Alta Badia, Val Gardena, Cortina, Kronplatz, 3 Zinnen, Livigno, La Thuile, Val di Fassa, … Latemar |
+| Liechtenstein (1) | Malbun |
 
 Italy and Germany are next. The full list is in [`assets/js/areas/index.js`](assets/js/areas/index.js).
 
@@ -64,10 +66,11 @@ Everything is open data or a free public service; no key is used in the page.
 | Stations (France) | Météo-France open data ([meteo.data.gouv.fr](https://meteo.data.gouv.fr/)), Licence Ouverte |
 | Stations (Switzerland) | MeteoSwiss ([opendata.swiss](https://opendata.swiss/)) and SLF IMIS snow stations |
 | Stations (Austria) | [GeoSphere Austria](https://data.hub.geosphere.at/), CC BY 4.0 |
-| Avalanche bulletins | Météo-France BRA, [SLF](https://www.slf.ch/), the Austrian services via [EAWS / avalanche.report](https://avalanche.report/) |
+| Stations (Italy) | [Province of Bolzano](https://meteo.provincia.bz.it/) (CC0), [Meteotrentino](https://www.meteotrentino.it/), [ARPAV](https://www.arpa.veneto.it/), [Arpa Piemonte](https://www.arpa.piemonte.it/) (CC BY 4.0), [ARPA Lombardia](https://www.dati.lombardia.it/) (CC0); Aosta Valley: nearby Swiss stations |
+| Avalanche bulletins | Météo-France BRA, [SLF](https://www.slf.ch/), the Austrian and Italian services via [EAWS / avalanche.report](https://avalanche.report/) |
 | Seasonal outlook | Copernicus Climate Change Service (C3S) |
 | Snow cover | Copernicus Sentinel-2 |
-| Terrain | [IGN](https://geoservices.ign.fr/) LiDAR HD and RGE ALTI, [swisstopo](https://www.swisstopo.admin.ch/) swissALTI3D, [BEV](https://www.bev.gv.at/) ALS DTM and [basemap.at](https://basemap.at/) shading, [Mapterhorn](https://mapterhorn.com/) |
+| Terrain | [IGN](https://geoservices.ign.fr/) LiDAR HD and RGE ALTI, [swisstopo](https://www.swisstopo.admin.ch/) swissALTI3D, [BEV](https://www.bev.gv.at/) ALS DTM and [basemap.at](https://basemap.at/) shading, [Province of Bolzano](https://geoservices.buergernetz.bz.it/) DTM 2.5 m, [INGV TINITALY](https://tinitaly.pi.ingv.it/) 10 m, [Mapterhorn](https://mapterhorn.com/) |
 | Runs, lifts, buildings | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL |
 | Resort snow reports, official run lists | the resorts' public Lumiplan bulletins and maps |
 | Ski-pass prices | each resort's own website |

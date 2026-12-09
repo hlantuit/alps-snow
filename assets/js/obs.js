@@ -249,7 +249,136 @@ const geosphere = {
   },
 };
 
-export const PROVIDERS = { mf, meteoswiss, slf, geosphere };
+// ---------- Italy: one regional service per province / region, each with its own format ----------
+// Local wall-clock time in Italy -> UTC ms (Europe/Rome, CET/CEST)
+const romeFmt = typeof Intl !== 'undefined' ? new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Rome', hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }) : null;
+function romeToUtc(s) { // 'YYYY-MM-DDTHH:MM[:SS]'
+  const [y, mo, d, h, mi] = [s.slice(0, 4), s.slice(5, 7), s.slice(8, 10), s.slice(11, 13), s.slice(14, 16)].map(Number);
+  const naive = Date.UTC(y, mo - 1, d, h, mi);
+  for (const off of [1, 2]) {
+    const t = naive - off * HOUR; const p = Object.fromEntries(romeFmt.formatToParts(new Date(t)).map(x => [x.type, x.value]));
+    if (+p.hour % 24 === h && +p.minute === mi && +p.day === d) return t;
+  }
+  return naive - HOUR;
+}
+const romeKey = t => { const p = Object.fromEntries(romeFmt.formatToParts(new Date(t)).map(x => [x.type, x.value])); return `${p.year}${p.month}${p.day}${String(+p.hour % 24).padStart(2, '0')}${p.minute}`; };
+// sub-hourly records { time, t, rr, hs, ff, fxi, dd } -> hourly records ending on the hour: precipitation summed over
+// the hour, the other values the last record of the hour, gust = highest gust (or wind) of the hour
+function toHourly(recs, now = Date.now()) {
+  const by = new Map();
+  for (const r of [...recs].sort((a, b) => a.time - b.time)) {
+    if (!Number.isFinite(r.time)) continue;
+    const end = Math.ceil(r.time / HOUR) * HOUR; const h = by.get(end) || { time: end, t: null, rr: null, hs: null, hn: null, ff: null, fxi: null, dd: null };
+    if (r.rr !== null && r.rr !== undefined) h.rr = Math.round(((h.rr || 0) + r.rr) * 10) / 10;
+    for (const k of ['t', 'hs', 'ff', 'dd']) if (r[k] !== null && r[k] !== undefined) h[k] = r[k];
+    const g = r.fxi ?? r.ff; if (g !== null && g !== undefined) h.fxi = Math.max(h.fxi ?? 0, g);
+    by.set(end, h);
+  }
+  return [...by.values()].filter(h => h.time <= now);
+}
+// baked providers keep a week of hourly rows across bakes (their sources serve one to three days)
+const keepWeek = (rows, prev) => {
+  const m = new Map((prev?.hourly || []).map(r => [r.time, r])); for (const r of rows) m.set(r.time, r);
+  return [...m.values()].filter(r => r.time > Date.now() - 8 * 24 * HOUR).sort((a, b) => a.time - b.time);
+};
+const bakedProvider = (src, credit, rows, note) => ({
+  credit, note,
+  recent: async (get, id, hours) => (await bakedRows(get, src, id, 'hourly')).filter(r => r.time > Date.now() - hours * HOUR),
+  snowDaily: (get, ids, keys) => bakedSnow(get, src, ids, keys),
+  async hourly(get, id, sinceKey, log = () => {}) { const r = await rows(id); log(`station ${id} (${credit.en}): ${r.length} hours`); return toKeyed(r, sinceKey); },
+  daily06Source: `${credit.en} snow depth at 06 UTC (only the days the service still serves; the bakes keep 100 days)`,
+  async daily06(ids, sinceDay, log = () => {}) { const out = []; for (const id of ids) { const d = daily06Of(await rows(id).catch(() => [])); log(`${id} (${credit.en})`, d.length, 'rows'); out.push(...d.map(r => ({ station: String(id), time: r.time, hs: r.hs }))); } return out; },
+  async bake(id, prev) { const r = await rows(id); if (!r.length) throw new Error('no data'); const hourly = keepWeek(r, prev); return { hourly, daily06: daily06Of(hourly) }; },
+});
+
+// South Tyrol: Provincia autonoma di Bolzano – Alto Adige, weather service (open data CC0, CORS open). 5 or 10-min
+// series per sensor since years, times local with a CET / CEST label: LT air temperature, N precipitation (5 min),
+// HS snow depth, WG wind and WG.BOE gust (m/s), WR direction. Read live by the page.
+const BZ = 'https://geoservices.buergernetz.bz.it/services/meteo/v1/';
+const BZ_SENSORS = { LT: 't', N: 'rr', HS: 'hs', WG: 'ff', 'WG.BOE': 'fxi', WR: 'dd' };
+const bzTime = s => Date.parse(s.slice(0, 19) + (s.endsWith('CEST') ? '+02:00' : '+01:00'));
+async function bzRows(get, id, sinceMs, untilMs = Date.now(), only = null) {
+  const out = [];
+  // the service answers a few weeks per request quickly: long periods go in 30-day pieces
+  for (let a = sinceMs; a < untilMs; a += 30 * 24 * HOUR) {
+    const b = Math.min(untilMs, a + 30 * 24 * HOUR);
+    const parts = await Promise.all(Object.entries(BZ_SENSORS).filter(([s]) => !only || only.includes(s)).map(([s, k]) =>
+      get(`${BZ}timeseries?station_code=${id}&sensor_code=${encodeURIComponent(s)}&date_from=${romeKey(a)}&date_to=${romeKey(b)}`).then(j => (Array.isArray(j) ? j : []).map(r => ({ time: bzTime(r.DATE), [k]: k === 'ff' || k === 'fxi' ? ms(num(r.VALUE)) : k === 'hs' ? depth(r.VALUE) : num(r.VALUE) }))).catch(() => [])));
+    out.push(...parts.flat());
+  }
+  return toHourly(out);
+}
+const jsonGet = async url => { const r = await fetch(url); if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`); return r.json(); };
+const bz = {
+  credit: { fr: 'Province de Bolzano', en: 'Province of Bolzano' },
+  recent: (get, id, hours) => bzRows(jsonGet, id, Date.now() - hours * HOUR),
+  async snowDaily(get, ids, keys) {
+    if (!keys.length) return [];
+    const times = keys.map(utcKey); const want = new Set(times); const out = [];
+    for (const id of ids) for (const r of await bzRows(jsonGet, id, Math.min(...times) - HOUR, Math.max(...times) + HOUR, ['HS']).catch(() => [])) if (want.has(r.time) && r.hs !== null) out.push({ station: String(id), time: r.time, hs: r.hs });
+    return out;
+  },
+  async hourly(get, id, sinceKey, log = () => {}) { const r = await bzRows(jsonGet, id, utcKey(sinceKey)); log(`station ${id} (Bolzano): ${r.length} hours`); return toKeyed(r, sinceKey); },
+  daily06Source: 'Province of Bolzano weather service, snow depth at 06 UTC (HS), CC0',
+  async daily06(ids, sinceDay, log = () => {}) {
+    const since = Date.UTC(+sinceDay.slice(0, 4), +sinceDay.slice(4, 6) - 1, +sinceDay.slice(6, 8)); const out = [];
+    for (const id of ids) { const d = daily06Of(await bzRows(jsonGet, id, since, Date.now(), ['HS'])); log(`${id} (Bolzano)`, d.length, 'rows'); out.push(...d.map(r => ({ station: String(id), time: r.time, hs: r.hs }))); }
+    return out;
+  },
+};
+
+// Trentino: Meteotrentino (open data CC BY 4.0), XML of the last ~36 h at 15 min: temperature, precipitation, snow
+// depth, wind where measured. Times carry their offset (+01). Baked (one request per station per hour).
+const TN_KEY = { air_temperature: 't', precipitation: 'rr', snow_depth: 'hs', wind_speed: 'ff', wind_gust: 'fxi', wind_direction: 'dd' };
+async function tnRows(id) {
+  const x = await text(`https://dati.meteotrentino.it/service.asmx/getLastDataOfMeteoStation?codice=${encodeURIComponent(id)}`);
+  const recs = [];
+  for (const m of x.matchAll(/<(\w+) UM="([^"]*)">\s*<date>([^<]+)<\/date>\s*<value>([^<]*)<\/value>/g)) {
+    const k = TN_KEY[m[1]]; if (!k) continue;
+    const t = Date.parse(m[3].replace(/([+-]\d\d)$/, '$1:00')); let v = k === 'hs' ? depth(m[4]) : num(m[4]);
+    if ((k === 'ff' || k === 'fxi') && v !== null && /m\/s/.test(m[2])) v = ms(v);
+    recs.push({ time: t, [k]: v });
+  }
+  return toHourly(recs);
+}
+const tn = bakedProvider('tn', { fr: 'Meteotrentino', en: 'Meteotrentino' }, tnRows);
+
+// Veneto: ARPAV (open data CC BY 4.0): the last ~2.5 days of a station, every sensor (TARIA2M, PREC 5 min, NIVOM snow
+// depth 30 min, VVENTO5M m/s, DVENTO5M), local times without offset. Baked.
+const AV_KEY = { TARIA2M: 't', PREC: 'rr', NIVOM: 'hs', VVENTO5M: 'ff', DVENTO5M: 'dd' };
+async function avRows(id) {
+  const j = JSON.parse(await text(`https://api.arpa.veneto.it/REST/v1/meteo_meteogrammi_tabella?codseqst=${encodeURIComponent(id)}`));
+  return toHourly((j.data || []).filter(r => AV_KEY[r.tipo]).map(r => { const k = AV_KEY[r.tipo]; return { time: romeToUtc(r.dataora), [k]: k === 'ff' ? ms(num(r.valore)) : k === 'hs' ? depth(r.valore) : num(r.valore) }; }));
+}
+const arpav = bakedProvider('arpav', { fr: 'ARPAV', en: 'ARPAV' }, avRows);
+
+// Piemonte: Arpa Piemonte "API realtime" (open data CC BY 4.0; no CORS): hourly rows of the last ~3.5 days, ISO
+// times with offset, wind in km/h, snow_height in cm. Baked.
+async function apRows(id) {
+  const rows = [];
+  for (let p = 1; p <= 5; p++) {
+    const j = JSON.parse(await text(`https://utility.arpa.piemonte.it/api_realtime/data_pie?station_code=${encodeURIComponent(id)}&page_size=100&page=${p}`));
+    for (const r of j.data || []) rows.push({ time: Date.parse(r.date), t: num(r.air_temperature), rr: num(r.cum_rain_1h), hs: depth(r.snow_height), hn: null, ff: num(r.wind), fxi: num(r.gust_of_wind), dd: num(r.wind_direction) });
+    if (p >= (j.total_pages || 1)) break;
+  }
+  return rows.filter(r => Number.isFinite(r.time)).sort((a, b) => a.time - b.time);
+}
+const arpap = bakedProvider('arpap', { fr: 'Arpa Piemonte', en: 'Arpa Piemonte' }, apRows);
+
+// Lombardia: ARPA Lombardia sensors on dati.lombardia.it (Socrata, CC0): one sensor per quantity, so a station id is
+// 'T/P/HS[/wind]' sensor ids ('' where missing); 10-min values of the current month, solar time (UTC+1 all year),
+// loaded in batches (often 6-12 h behind). Baked.
+async function alRows(id) {
+  const [st, sp, sh, sw] = String(id).split('/'); const keyOf = { [st]: 't', [sp]: 'rr', [sh]: 'hs', [sw]: 'ff' };
+  const ids = [st, sp, sh, sw].filter(Boolean);
+  const since = new Date(Date.now() + HOUR - 4 * 24 * HOUR).toISOString().slice(0, 19);
+  const u = `https://www.dati.lombardia.it/resource/647i-nhxk.json?$where=${encodeURIComponent(`idsensore in(${ids.map(x => `'${x}'`).join(',')}) AND data > '${since}'`)}&$limit=20000`;
+  const j = JSON.parse(await text(u));
+  return toHourly(j.filter(r => r.stato !== 'NA' && keyOf[r.idsensore] && +r.valore > -999).map(r => { const k = keyOf[r.idsensore]; return { time: Date.parse(r.data.slice(0, 19) + '+01:00'), [k]: k === 'ff' ? ms(num(r.valore)) : k === 'hs' ? depth(r.valore) : num(r.valore) }; }));
+}
+const arpal = bakedProvider('arpal', { fr: 'ARPA Lombardia', en: 'ARPA Lombardia' }, alRows);
+
+export const PROVIDERS = { mf, meteoswiss, slf, geosphere, bz, tn, arpav, arpap, arpal };
 export const srcOf = st => (st && typeof st === 'object' && st.src) || 'mf';
 export const idOf = st => (st && typeof st === 'object' ? st.id : st);
 export function provider(st) {

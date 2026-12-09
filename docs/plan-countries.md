@@ -119,3 +119,19 @@ norms are French; EAWS region ids change between seasons; border domains (French
   KitzSki, Serfaus-Fiss-Ladis, Ischgl–Samnaun, Schladming 4-Berge, Zillertal Arena, Mayrhofen, Sölden, Silvretta
   Montafon, Damüls-Mellau, Obertauern, Snow Space Salzburg, Hochkönig, Hochzillertal, Nassfeld, Ski Gastein, Bad
   Kleinkirchheim, Ski Juwel. Kleinwalsertal–Oberstdorf goes with Germany. Areas made by `.work/at/austria20.mjs`.
+
+## Italy and Liechtenstein: sources checked 9 Dec 2026 (no key anywhere)
+
+- Stations (`assets/js/obs.js`): `bz` Province of Bolzano weather service (CC0, CORS, years of 5/10-min series per sensor,
+  read live; times labelled CET / CEST); `tn` Meteotrentino (CC BY 4.0, last ~36 h XML), `arpav` ARPAV (CC BY 4.0, last
+  ~2.5 days, local times without offset; undocumented endpoint), `arpap` Arpa Piemonte API realtime (CC BY 4.0, no CORS,
+  ~4 h behind), `arpal` ARPA Lombardia sensors on dati.lombardia.it (CC0, station id = 'T/P/HS/wind' sensor ids, often
+  6-12 h behind): baked hourly by update-obs.mjs (a week kept across bakes). Aosta Valley: no open feed (CSRF-protected
+  dataview, PDFs without licence): its areas use nearby Swiss stations (SLF / MeteoSwiss). Liechtenstein: SLF IMIS
+  Malbun stations (MLB1, MLB2).
+- Avalanches: EAWS files on avalanche.report for IT-21, IT-23, IT-25, IT-34 (AINEVA) and IT-32-BZ / IT-32-TN (file
+  prefix has three parts); Liechtenstein = SLF sector CH-3311.
+- Terrain for the runs (`geo.mjs`): South Tyrol DTM 2.5 m WCS (`BZDTM`, CC0), INGV TINITALY 10 m WCS (`TINITALY`,
+  CC BY 4.0) elsewhere. Trentino LiDAR downloads were broken, Veneto has no raw-height service, Aosta 2 m is one 2.6 GB zip
+  (Deflate64). Piemonte (5 m WCS) and Lombardia (5 m ImageServer) could replace TINITALY later. No national hillshade.
+- Areas made by `.work/it/italy20.mjs` (station catalogue `.work/it/catalogue.mjs`).

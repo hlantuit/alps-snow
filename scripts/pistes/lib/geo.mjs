@@ -218,6 +218,58 @@ async function bevGrid(bbox, size, cacheFile) {
   return { W: size, H: size, data };
 }
 
+// ---------- Italy: terrain models served by WCS in UTM zone 32N (GeoTIFF windows), resampled bilinear onto the tile.
+// South Tyrol: Provincia di Bolzano DTM 2.5 m (laser, CC0, EPSG:25832); all of Italy: INGV TINITALY 10 m (CC BY 4.0,
+// EPSG:32632; ETRS89 and WGS84 differ by < 1 m here).
+export const BZDTM = 'bz-dtm', TINITALY = 'tinitaly';
+const ITWCS = {
+  [BZDTM]: { res: 2.5, url: (e0, n0, e1, n1) => `https://geoservices9.civis.bz.it/geoserver/ows?service=WCS&version=2.0.1&request=GetCoverage&coverageId=p_bz-Elevation__DigitalTerrainModel-2.5m&subset=E(${e0},${e1})&subset=N(${n0},${n1})&format=image/tiff` },
+  [TINITALY]: { res: 10, url: (e0, n0, e1, n1) => `https://tinitaly.pi.ingv.it/TINItaly_1_1/wms?service=WCS&version=2.0.1&request=GetCoverage&coverageId=TINItaly_1_1__tinitaly_dem&subset=E(${e0},${e1})&subset=N(${n0},${n1})&format=image/tiff` },
+};
+// WGS84 -> UTM 32N (Krüger series, mm-level)
+export function toUTM32(lon, lat) {
+  const a = 6378137, f = 1 / 298.257223563, n = f / (2 - f), k0 = 0.9996, A = a / (1 + n) * (1 + n * n / 4 + n ** 4 / 64);
+  const al = [n / 2 - 2 * n * n / 3 + 5 * n ** 3 / 16, 13 * n * n / 48 - 3 * n ** 3 / 5, 61 * n ** 3 / 240];
+  const p = lat * D2R, l = (lon - 9) * D2R, e = 2 * Math.sqrt(n) / (1 + n);
+  const t = Math.sinh(Math.atanh(Math.sin(p)) - e * Math.atanh(e * Math.sin(p)));
+  const xi = Math.atan2(t, Math.cos(l)), eta = Math.atanh(Math.sin(l) / Math.sqrt(1 + t * t));
+  let E = eta, N = xi; al.forEach((c, j) => { const k = 2 * (j + 1); E += c * Math.cos(k * xi) * Math.sinh(k * eta); N += c * Math.sin(k * xi) * Math.cosh(k * eta); });
+  return [500000 + k0 * A * E, k0 * A * N];
+}
+async function itGrid(layer, bbox, size, cacheFile) {
+  if (fs.existsSync(cacheFile)) return { W: size, H: size, data: new Float32Array(new Uint8Array(fs.readFileSync(cacheFile)).buffer) };
+  const L = ITWCS[layer], res = (bbox[2] - bbox[0]) / size, n = size * size;
+  const E = new Float64Array(n), N = new Float64Array(n); let e0 = Infinity, e1 = -Infinity, n0 = Infinity, n1 = -Infinity;
+  for (let j = 0; j < size; j++) for (let i = 0; i < size; i++) {
+    const [lon, lat] = fromMerc(bbox[0] + (i + 0.5) * res, bbox[3] - (j + 0.5) * res); const [e, nn] = toUTM32(lon, lat);
+    const q = j * size + i; E[q] = e; N[q] = nn; e0 = Math.min(e0, e); e1 = Math.max(e1, e); n0 = Math.min(n0, nn); n1 = Math.max(n1, nn);
+  }
+  // window on the source grid, 3 pixels of margin, snapped to its pixel edges
+  const s = L.res, E0 = Math.floor(e0 / s - 3) * s, E1 = Math.ceil(e1 / s + 3) * s, N0 = Math.floor(n0 / s - 3) * s, N1 = Math.ceil(n1 / s + 3) * s;
+  let buf = null;
+  for (let a = 0; a < 4 && !buf; a++) {
+    try { const r = await fetch(L.url(E0, N0, E1, N1), { signal: AbortSignal.timeout(120000) }); const b = Buffer.from(await r.arrayBuffer());
+      if (!r.ok || !/tiff/.test(r.headers.get('content-type') || '')) { if (/outside|extent|empty/i.test(b.toString('utf8', 0, 2000))) return null; throw new Error(`${layer} HTTP ${r.status}`); } buf = b; }
+    catch (e) { console.log('  ' + layer + ' retry', e.message); await sleep(3000 * (a + 1)); }
+  }
+  if (!buf) throw new Error(layer + ' failed');
+  const { fromArrayBuffer } = await import('geotiff');
+  const img = await (await fromArrayBuffer(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength))).getImage();
+  const [x0, , x1, y1] = img.getBoundingBox(); const W = img.getWidth(), H = img.getHeight(), rs = (x1 - x0) / W;
+  const [win] = await img.readRasters();
+  const data = new Float32Array(n).fill(NaN);
+  for (let q = 0; q < n; q++) {
+    const px = (E[q] - x0) / rs - 0.5, py = (y1 - N[q]) / rs - 0.5;
+    const X = Math.max(0, Math.min(W - 2, Math.floor(px))), Y = Math.max(0, Math.min(H - 2, Math.floor(py)));
+    const fx = Math.max(0, Math.min(1, px - X)), fy = Math.max(0, Math.min(1, py - Y));
+    const a = win[Y * W + X], b = win[Y * W + X + 1], c = win[(Y + 1) * W + X], d = win[(Y + 1) * W + X + 1];
+    if ([a, b, c, d].some(v => !(v > -100 && v < 6000))) continue; // outside the survey
+    data[q] = (a * (1 - fx) + b * fx) * (1 - fy) + (c * (1 - fx) + d * fx) * fy;
+  }
+  fs.mkdirSync(path.dirname(cacheFile), { recursive: true }); fs.writeFileSync(cacheFile, Buffer.from(data.buffer));
+  return { W: size, H: size, data };
+}
+
 // ---------- Terrain Tiles on AWS (Tilezen/Mapzen, open data, Terrarium-encoded PNG, 256 px, global; ~10-30 m in the Alps):
 // for the coarse horizon DEM outside France. Minimal PNG decoder (8-bit RGB/RGBA, non-interlaced) on node:zlib.
 export const TERRARIUM = 'terrarium';
@@ -306,6 +358,7 @@ export function tiledDem({ res, size = 1000, cacheDir, layers = [RGEALTI] }) {
           const tag = layer === RGEALTI ? '' : 'lidar_';
           const u = await (layer === SWISSALTI3D ? saltiGrid(bbox, size, path.join(cacheDir, 'swissalti3d', `grid_${res}_${kk}.f32`), log)
             : layer === BEVALS ? bevGrid(bbox, size, path.join(cacheDir, 'bev', `grid_${res}_${kk}.f32`))
+            : ITWCS[layer] ? itGrid(layer, bbox, size, path.join(cacheDir, layer, `grid_${res}_${kk}.f32`))
             : layer === TERRARIUM ? terrGrid(bbox, size, path.join(cacheDir, 'terrarium', `grid_${res}_${kk}.f32`))
             : fetchTiff(bbox, size, size, path.join(cacheDir, `${tag}${res}_${kk}.tif`), layer)).catch(e => { log('  ' + e.message); return null; });
           if (!u) continue;

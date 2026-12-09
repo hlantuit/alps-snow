@@ -47,7 +47,11 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   CORS), EAWS bulletins via avalanche.report (`provider: 'eaws'`, micro-region ids AT-07-xx), BEV ALS DTM 1 m
   (`BEVALS` in geo.mjs, HTTP range windows), basemap.at shading. Areas made by `.work/at/austria20.mjs`; OSM km
   0.96–1.63× below official. Check OTHER_AREAS against the OSM outline names in each box: an umbrella outline
-  ("Schladming Dachstein", "Hochfügen - Zillertal") cut the whole area once. Next: Italy, Germany.
+  ("Schladming Dachstein", "Hochfügen - Zillertal") cut the whole area once.
+  **Italy (20) + Liechtenstein (Malbun) done (9 Dec 2026, 103 domains)**: regional station providers bz / tn / arpav /
+  arpap / arpal in obs.js (bz live, the others baked), EAWS IT micro-regions, runs on South Tyrol DTM 2.5 m or TINITALY
+  10 m (WCS), Aosta Valley areas on nearby Swiss stations; Malbun = country 'LI' on the Swiss providers. Areas made by
+  `.work/it/italy20.mjs`; details in docs/plan-countries.md. Next: Germany.
 - **Home map**: 3D toggle (button by the zoom control) sets Mapterhorn terrain (own `dem3d` source), tilt and rotation.
   Lakes: OSM outlines via Nominatim (`scripts/make-alps-lakes.mjs`, 59 lakes, replaces the Natural Earth ones).
 - **Snow on the ground needs the season history** (Open-Meteo historical-forecast, quota per IP): `update-bulletin.mjs`
