@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-09T06:54:03.695Z",
- "updated": "2026-12-09T07:53",
+ "fetched": "2026-12-09T07:37:22.322Z",
+ "updated": "2026-12-09T08:37",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=tignes&lang=fr&isSoir=false",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "quality": "Dure",
    "lastSnowfall": 4,
    "lastSnowfallDate": "26/11/2026",
-   "avalancheLevel": 1
+   "avalancheLevel": 2
   },
   {
    "name": "Tignes Lac",
@@ -19,7 +19,7 @@
    "quality": "Dure",
    "lastSnowfall": 2,
    "lastSnowfallDate": "26/11/2026",
-   "avalancheLevel": 1
+   "avalancheLevel": 2
   }
  ],
  "pistes": {}

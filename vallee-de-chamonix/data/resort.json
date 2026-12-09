@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-09T06:53:59.848Z",
- "updated": "2026-12-09T07:53",
+ "fetched": "2026-12-09T07:37:19.545Z",
+ "updated": "2026-12-09T08:37",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -73,7 +73,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 7,
    "lastSnowfallDate": "27/11/2026",
-   "avalancheLevel": 1
+   "avalancheLevel": 2
   }
  ],
  "pistes": {}
