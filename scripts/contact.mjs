@@ -4,7 +4,8 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { LANGS, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 
-export const CONTACT = { name: 'Hugues Lantuit', user: 'pistemeter', domain: 'gmail.com', address: null };
+export const CONTACT = { name: 'Hugues Lantuit', user: 'pistemeter', domain: 'gmail.com', address: null, instagram: 'pistemeter' };
+const IG = `https://www.instagram.com/${CONTACT.instagram}/`;
 
 export function buildContact({ esc, V, BASE, pages, stats }) {
   const pre = l => l === 'fr' ? '' : l + '/';
@@ -32,6 +33,7 @@ export function buildContact({ esc, V, BASE, pages, stats }) {
     <p>${esc(L('Responsable du contenu (§ 18 al. 2 MStV) : {0}', 'Responsible for the content (§ 18 (2) MStV): {0}', CONTACT.name))}${CONTACT.address ? `<br>${esc(CONTACT.address)}` : ''}</p>
     <h2>${esc(L('Contact', 'Contact'))}</h2>
     <p>${esc(L('Une erreur, une station à ajouter, une idée ? Écrivez à :', 'An error, a resort to add, an idea? Write to:'))} ${mail}</p>
+    <p>${esc(L('Le radar neige de la semaine et nos analyses en vidéo : Instagram', 'The weekly snow radar and our analyses as videos: Instagram'))} <a href="${IG}" target="_blank" rel="noopener me">@${CONTACT.instagram}</a></p>
     <h2>${esc(L('Données personnelles', 'Personal data'))}</h2>
     <p>${esc(L('Le site est hébergé par GitHub Pages (GitHub Inc.), qui enregistre l’adresse IP des visiteurs pour la sécurité de son service. Les visites sont comptées par GoatCounter, sans cookie et sans données personnelles : seuls des totaux par page sont conservés.', 'The site is hosted on GitHub Pages (GitHub Inc.), which logs visitors’ IP addresses to keep its service secure. Visits are counted by GoatCounter, without cookies and without personal data: only totals per page are kept.'))}</p>
     <p>${esc(L('Cartes, relief et météo sont chargés directement par votre navigateur depuis les services cités plus bas, qui voient donc votre adresse IP. Le site n’utilise pas de cookie ; votre choix de langue et vos réglages restent dans votre navigateur (stockage local).', 'Maps, terrain and weather are loaded by your browser directly from the services listed below, which therefore see your IP address. The site uses no cookies; your language choice and settings stay in your browser (local storage).'))}</p>
@@ -81,6 +83,6 @@ export function footLine(html, BASE) {
   if (!lang || !can || !can.startsWith(BASE) || !LANGS.includes(lang)) return html;
   const R = '../'.repeat(can.slice(BASE.length).split('/').filter(Boolean).length);
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
-  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Alps Snow · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a></p>\n`;
+  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Alps Snow · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a> · <a href="${IG}" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @${CONTACT.instagram}</a></p>\n`;
   const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + line + html.slice(i);
 }
