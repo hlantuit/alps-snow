@@ -37,7 +37,12 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   count after a pipeline run (Les Contamines first got 2 runs because its OTHER_AREAS matched an OSM outline covering it).
 - **Country layer** (`docs/plan-countries.md`, steps 1–6 done): `DOMAIN.country` (default 'FR'), observation
   providers per station `src` in `assets/js/obs.js`, DEM IGN in France / Mapterhorn terrarium elsewhere (`?dem=`
-  overrides), relief shading per country. Next: Swiss providers, then the Swiss top 20, Austria, Italy, Germany.
+  overrides), relief shading per country. **Switzerland done (9 Dec 2026): Zermatt + the Swiss top 20 (62 domains)**:
+  MeteoSwiss SMN + SLF IMIS stations, SLF avalanche sector, swissALTI3D. Areas made by `.work/ch/swiss20.mjs`.
+  CH runs: `EXCLUDE_NAMES: /(?!)/` (unnamed OSM ways kept, shown as links), neighbour resorts cut with `OTHER_AREAS`,
+  `runs.SECTOR_OF` (run name → sector id) overrides the nearest-sector rule. OSM km is 1.15–2.6× below official
+  (St. Moritz, 4 Vallées, Crans-Montana sparsest). overpass-api.de bans this PC's IP: use maps.mail.ru / kumi.
+  Open-Meteo archive rate-limits after ~10 climate bakes in a row. Next: Austria, Italy, Germany.
 - **/forfaits/ world comparison** (pass analysis only, no portal pages): region buttons (France = LiDAR sizes; Alps,
   rest of Europe, North America, Japan, southern hemisphere, World = one OSM method for all, French domains included).
   Prices: `assets/data/pass-prices-world.json` (local currency, resort's own site only, `basis` window / list /
