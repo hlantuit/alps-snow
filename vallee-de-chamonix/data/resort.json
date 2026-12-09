@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-09T04:21:21.583Z",
- "updated": "2026-12-09T05:20",
+ "fetched": "2026-12-09T06:53:59.848Z",
+ "updated": "2026-12-09T07:53",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -46,7 +46,7 @@
    "quality": "Douce",
    "lastSnowfall": 1,
    "lastSnowfallDate": "30/11/2026",
-   "avalancheLevel": 1
+   "avalancheLevel": 2
   },
   {
    "name": "Balme Tour-Vallorcine",
