@@ -1,0 +1,86 @@
+// Contact and legal notice (/contact/, /en/contact/, …): who runs the site, how to reach them, privacy, data credits.
+// One page per language; the footer line written into every page by stats() in build-pages links here.
+// CONTACT.address: a postal (c/o) address for the § 18 MStV notice; null until the owner has one.
+import fs from 'node:fs'; import path from 'node:path';
+import { LANGS, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
+
+export const CONTACT = { name: 'Hugues Lantuit', user: 'pistemeter', domain: 'gmail.com', address: null };
+
+export function buildContact({ esc, V, BASE, pages, stats }) {
+  const pre = l => l === 'fr' ? '' : l + '/';
+  for (const lang of LANGS) {
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
+    const p = `${pre(lang)}contact/`, R = '../'.repeat(p.split('/').filter(Boolean).length);
+    const title = L('Contact et mentions légales', 'Contact and legal notice');
+    const desc = L('Qui fait Alps Snow, comment nous écrire, données personnelles et sources des données.', 'Who makes Alps Snow, how to write to us, personal data and data sources.');
+    // the address is put together in the browser, so simple scrapers reading the HTML do not find it
+    const mail = `<a class="mail" data-u="${CONTACT.user}" data-d="${CONTACT.domain}" href="#">${CONTACT.user} [at] ${CONTACT.domain}</a>`;
+    const src = [
+      ['https://www.openstreetmap.org/copyright', L('© contributeurs OpenStreetMap', '© OpenStreetMap contributors'), L('pistes, remontées, bâtiments (ODbL)', 'runs, lifts, buildings (ODbL)')],
+      ['https://geoservices.ign.fr/', 'IGN', L('relief LiDAR HD et RGE ALTI, fonds de carte (Licence ouverte Etalab)', 'LiDAR HD and RGE ALTI terrain, base maps (Etalab Open Licence)')],
+      ['https://www.swisstopo.admin.ch/', 'swisstopo', L('relief swissALTI3D (données ouvertes)', 'swissALTI3D terrain (open data)')],
+      ['https://mapterhorn.com/', 'Mapterhorn', L('relief hors de France et de Suisse', 'terrain outside France and Switzerland')],
+      ['https://open-meteo.com/', 'Open-Meteo', L('prévisions et archives météo (CC BY 4.0)', 'weather forecasts and archives (CC BY 4.0)')],
+      ['https://meteo.data.gouv.fr/', 'Météo-France', L('observations et bulletins (Licence ouverte Etalab)', 'observations and bulletins (Etalab Open Licence)')],
+      ['https://opendata.swiss/', L('MétéoSuisse, SLF', 'MeteoSwiss, SLF'), L('stations et bulletin d’avalanches (données ouvertes)', 'stations and avalanche bulletin (open data)')],
+      ['https://dataspace.copernicus.eu/', 'Copernicus', L('neige Sentinel-2, ERA5-Land, prévisions saisonnières C3S', 'Sentinel-2 snow, ERA5-Land, C3S seasonal forecasts')],
+      ['https://www.naturalearthdata.com/', 'Natural Earth', L('frontières et lacs (domaine public)', 'borders and lakes (public domain)')],
+    ].map(([u, n, t]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(n)}</a> — ${esc(t)}</li>`).join('');
+    const body = `    <h1>${esc(title)}</h1>
+    <h2>${esc(L('Qui fait ce site', 'Who makes this site'))}</h2>
+    <p>${esc(L('Alps Snow est un projet personnel et non commercial de {0}. Il n’est lié à aucune station, à aucun exploitant de remontées mécaniques ni à aucun employeur, et ne contient pas de publicité.', 'Alps Snow is a personal, non-commercial project by {0}. It is not linked to any resort, lift operator or employer, and carries no advertising.', CONTACT.name))}</p>
+    <p>${esc(L('Responsable du contenu (§ 18 al. 2 MStV) : {0}', 'Responsible for the content (§ 18 (2) MStV): {0}', CONTACT.name))}${CONTACT.address ? `<br>${esc(CONTACT.address)}` : ''}</p>
+    <h2>${esc(L('Contact', 'Contact'))}</h2>
+    <p>${esc(L('Une erreur, une station à ajouter, une idée ? Écrivez à :', 'An error, a resort to add, an idea? Write to:'))} ${mail}</p>
+    <h2>${esc(L('Données personnelles', 'Personal data'))}</h2>
+    <p>${esc(L('Le site est hébergé par GitHub Pages (GitHub Inc.), qui enregistre l’adresse IP des visiteurs pour la sécurité de son service. Les visites sont comptées par GoatCounter, sans cookie et sans données personnelles : seuls des totaux par page sont conservés.', 'The site is hosted on GitHub Pages (GitHub Inc.), which logs visitors’ IP addresses to keep its service secure. Visits are counted by GoatCounter, without cookies and without personal data: only totals per page are kept.'))}</p>
+    <p>${esc(L('Cartes, relief et météo sont chargés directement par votre navigateur depuis les services cités plus bas, qui voient donc votre adresse IP. Le site n’utilise pas de cookie ; votre choix de langue et vos réglages restent dans votre navigateur (stockage local).', 'Maps, terrain and weather are loaded by your browser directly from the services listed below, which therefore see your IP address. The site uses no cookies; your language choice and settings stay in your browser (local storage).'))}</p>
+    <h2>${esc(L('Sources des données', 'Data sources'))}</h2>
+    <ul class="reads">${src}</ul>
+    <p>${esc(L('Les prix des forfaits sont relevés sur le site de chaque station ; les autres chiffres sont calculés à partir de ces données. Ils sont donnés sans garantie et ne remplacent ni le plan officiel des pistes, ni le balisage, ni le bulletin d’avalanches.', 'Pass prices are read on each resort’s own website; the other figures are computed from these data. They come without warranty and replace neither the official piste map, nor the markers on the slopes, nor the avalanche bulletin.'))}</p>
+    <h2>${esc(L('Liens externes', 'External links'))}</h2>
+    <p>${esc(L('Les sites liés sont sous la responsabilité de leurs auteurs.', 'Linked sites are the responsibility of their authors.'))}</p>`;
+    const langs = LANGS.map(l => `<a href="${R}${pre(l)}contact/" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
+    const html = `<!DOCTYPE html>
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)} — Alps Snow</title>
+  <meta name="description" content="${esc(desc)}">
+  <link rel="canonical" href="${BASE}${p}">
+${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}contact/">`).join('\n')}
+  <link rel="alternate" hreflang="x-default" href="${BASE}contact/">
+  <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Alps Snow">
+  <meta name="theme-color" content="#05080f">
+  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
+  <link rel="stylesheet" href="${R}assets/css/analyses.css?v=${V}">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Alps Snow</b></a>
+    <span class="pick"></span>
+    <nav class="langs" aria-label="Langue / Language">${langs}</nav>
+  </header>
+  <main class="post">
+${body}
+  </main>
+  <script>document.querySelectorAll('a.mail').forEach(a => { const m = a.dataset.u + '@' + a.dataset.d; a.href = 'mailto:' + m; a.textContent = m; });</script>
+</body>
+</html>
+`;
+    fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), stats(html));
+    pages.push({ p, lang, landing: 'contact/' });
+  }
+}
+
+// The one-line footer of every page: written by stats() from the page's <html lang> and canonical URL.
+export function footLine(html, BASE) {
+  const lang = html.match(/<html lang="([a-z]{2})"/)?.[1], can = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+  if (!lang || !can || !can.startsWith(BASE) || !LANGS.includes(lang)) return html;
+  const R = '../'.repeat(can.slice(BASE.length).split('/').filter(Boolean).length);
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
+  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Alps Snow · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a></p>\n`;
+  const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + line + html.slice(i);
+}

@@ -151,7 +151,9 @@ function header(area, S, mode, lang, run, R) {
 }
 
 // visit counts: GoatCounter (no cookies, no personal data; public counter, no key) on every generated page
-const stats = html => html.replace('</head>', '  <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</head>');
+const { footLine, buildContact } = await import('./contact.mjs');
+// every page: GoatCounter tag + the one-line footer (personal project · contact and legal notice, scripts/contact.mjs)
+const stats = html => footLine(html.replace('</head>', '  <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</head>'), BASE);
 
 function writePage(area, S, mode, lang, run = null, sector = '') {
   const p = pagePath(area, mode, lang, run?.id); const R = '../'.repeat(p.split('/').filter(Boolean).length);
@@ -621,6 +623,8 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
 if (fs.existsSync('assets/data/pass-prices.json')) for (const lang of LANGS) passes(lang);
 // the blog /analyses/ (scripts/analyses.mjs, posts in content/analyses/)
 await import('./analyses.mjs').then(m => m.buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, pages, pagePath }));
+// contact and legal notice /contact/ (scripts/contact.mjs)
+buildContact({ esc, V, BASE, pages, stats });
 
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
