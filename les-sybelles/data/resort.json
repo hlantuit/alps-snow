@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09T08:13:27.912Z",
+ "fetched": "2026-12-09T09:13:27.699Z",
  "source": "https://www.le-corbier.com/en/slope-snow-information/",
  "stations": [
   {
@@ -9,7 +9,7 @@
    "lastSnowfall": "2026-11-24T15:05:00.000Z",
    "quality": "FRESH",
    "fresh": 0,
-   "total": 30,
+   "total": 50,
    "avalanche": "MODERATE",
    "avalancheLevel": 2
   },

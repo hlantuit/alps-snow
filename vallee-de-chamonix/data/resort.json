@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-09T08:13:51.041Z",
- "updated": "2026-12-09T09:13",
+ "fetched": "2026-12-09T09:13:43.920Z",
+ "updated": "2026-12-09T10:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -9,7 +9,7 @@
    "total": null,
    "quality": null,
    "lastSnowfall": 3,
-   "lastSnowfallDate": "24/11/2026",
+   "lastSnowfallDate": "30/11/2026",
    "avalancheLevel": null
   },
   {
@@ -18,7 +18,7 @@
    "total": 300,
    "quality": "Fraîche",
    "lastSnowfall": 100,
-   "lastSnowfallDate": "20/11/2026",
+   "lastSnowfallDate": "30/11/2026",
    "avalancheLevel": 2
   },
   {
@@ -27,7 +27,7 @@
    "total": 80,
    "quality": "Fraîche",
    "lastSnowfall": 30,
-   "lastSnowfallDate": "21/11/2026",
+   "lastSnowfallDate": "30/11/2026",
    "avalancheLevel": 1
   },
   {
@@ -36,7 +36,7 @@
    "total": 180,
    "quality": "Fraîche",
    "lastSnowfall": 2,
-   "lastSnowfallDate": "25/11/2026",
+   "lastSnowfallDate": "30/11/2026",
    "avalancheLevel": 1
   },
   {
@@ -54,16 +54,16 @@
    "total": 125,
    "quality": "Fraîche",
    "lastSnowfall": 1,
-   "lastSnowfallDate": "25/11/2026",
+   "lastSnowfallDate": "30/11/2026",
    "avalancheLevel": 1
   },
   {
    "name": "Les Houches",
    "z": 1900,
    "total": 20,
-   "quality": null,
+   "quality": "Fraîche",
    "lastSnowfall": 20,
-   "lastSnowfallDate": "20/11/2026",
+   "lastSnowfallDate": "30/11/2026",
    "avalancheLevel": 1
   },
   {
@@ -72,7 +72,7 @@
    "total": 250,
    "quality": "Fraîche",
    "lastSnowfall": 7,
-   "lastSnowfallDate": "27/11/2026",
+   "lastSnowfallDate": "30/11/2026",
    "avalancheLevel": 2
   }
  ],
