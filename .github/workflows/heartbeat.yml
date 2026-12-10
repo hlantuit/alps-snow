@@ -34,10 +34,8 @@ jobs:
         run: |
           H=$((10#$(date -u +%H))); D=$((10#$(date -u +%d))); DOW=$(date -u +%w)
           W="bulletin"
-          case $H in 5|17) W="$W climate" ;; esac
           case $H in 11|15) W="$W snow" ;; esac
-          [ $H -eq 3 ] && { [ "$DOW" = 1 ] || [ "$DOW" = 4 ]; } && W="$W verification"
-          [ $H -eq 2 ] && [ "$DOW" = 0 ] && W="$W snowcal"
+          # climate, verification and snowcal: backfill.yml, a few domains every hour
           [ $H -eq 4 ] && [ $D -eq 2 ] && W="$W vectors"
           [ $H -eq 6 ] && [ $D -eq 14 ] && W="$W seasonal"
           echo "Update data: $W"
@@ -46,6 +44,10 @@ jobs:
       - name: Start "Snow map" (does nothing unless today's map is due)
         continue-on-error: true
         run: gh workflow run snow-map.yml --ref main
+
+      - name: Start "Backfill" (the slow per-domain files, a few domains at a time)
+        continue-on-error: true
+        run: gh workflow run backfill.yml --ref main
 
       - name: Wait for the next hh:13 UTC
         run: |

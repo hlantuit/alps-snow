@@ -80,3 +80,26 @@
   .sitebar .nav { order: 3; width: auto; flex: 1 1 calc(100% - 96px); margin: 0 0 0 -6px; } /* too wide for row 1: wraps, with the languages beside it */
   .sitebar .langs { order: 4; margin-left: 0; }
 }
+/* Alps Snow name next to the logo (leads to the home page), the site's own pages (passes, analyses), and the search
+   box + groups of the resorts menu (filtered by site.js) */
+.sitebar .home { align-items: center; gap: 8px; }
+.sitebar .home:hover { transform: none; }
+.sitebar .home:hover svg { transform: scale(1.06); }
+.sitebar .home svg { transition: transform 0.15s; }
+.sitebar .home-t { font-weight: 800; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent, #7fd4ff); white-space: nowrap;
+  padding-right: 12px; border-right: 1px solid var(--line-2); line-height: 30px; }
+.sitebar .home:hover .home-t { color: var(--ink); }
+.sitebar .site { display: flex; gap: 2px; flex: none; }
+.sitebar .site a { padding: 6px 10px; border-radius: 999px; color: var(--ink-2); font-size: 13px; font-weight: 600; white-space: nowrap; }
+.sitebar .site a:hover { color: var(--ink); background: rgba(148, 180, 255, 0.10); }
+.sitebar .villages > div { min-width: 240px; }
+.sitebar .villages .vq { position: sticky; top: -6px; z-index: 1; margin: -6px -6px 4px; padding: 10px 12px; width: calc(100% + 12px); box-sizing: border-box;
+  font: inherit; font-size: 13px; color: var(--ink); background: rgba(8, 13, 24, 0.98); border: 0; border-bottom: 1px solid var(--line-2); border-radius: 12px 12px 0 0; outline: none; }
+.sitebar .villages .vq::placeholder { color: var(--ink-3, #7f8da3); }
+.sitebar .villages .grp { display: flex; flex-direction: column; }
+.sitebar .villages .none { margin: 6px 10px; font-size: 12px; color: var(--ink-3, #7f8da3); }
+.sitebar .villages .none + .dom, .sitebar .villages .grp + .dom { margin-top: 6px; border-top: 1px solid var(--line-2); }
+@media (max-width: 1180px) { .sitebar .site { margin-left: auto; } .sitebar .site + .langs { margin-left: 0; } }
+@media (max-width: 900px) { .sitebar .home-t { display: none; } }
+@media (max-width: 700px) { .sitebar .site { display: none; } }
+.sitebar .villages [hidden] { display: none; }

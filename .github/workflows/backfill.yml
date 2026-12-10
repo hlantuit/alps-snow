@@ -1,0 +1,75 @@
+name: Backfill
+
+# The slow per-domain files, a few domains per run, oldest (or missing) first: climate.json (season archive and
+# 1991-2020 percentiles, per village), verification.json (models against the measurements), snowcal.json (snowpack
+# calibration). Each loops over a whole winter archive; for 130 domains in one run they took hours, hit the Open-Meteo
+# archive rate limit and were dropped by the next hourly run (10 Dec 2026). Started every hour by heartbeat.yml;
+# scripts/backfill-pick.mjs chooses the domains and records the attempt in backfill-state.json, so a domain whose
+# script fails waits its turn. With 4 + 2 + 1 per hour, each domain is redone about every 1.5 / 3 / 5 days.
+on:
+  workflow_dispatch:
+    inputs:
+      climate:
+        description: 'Domains for climate.json per run'
+        default: '4'
+      verification:
+        description: 'Domains for verification.json per run'
+        default: '2'
+      snowcal:
+        description: 'Domains for snowcal.json per run'
+        default: '1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backfill
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Pick the domains
+        run: |
+          echo "C=$(node scripts/backfill-pick.mjs climate ${{ inputs.climate || 4 }})" >> "$GITHUB_ENV"
+          echo "V=$(node scripts/backfill-pick.mjs verification ${{ inputs.verification || 2 }})" >> "$GITHUB_ENV"
+          echo "S=$(node scripts/backfill-pick.mjs snowcal ${{ inputs.snowcal || 1 }})" >> "$GITHUB_ENV"
+      - name: Climate (archive and percentiles, each village at its own base elevation)
+        continue-on-error: true
+        run: |
+          echo "climate: $C"
+          for d in $C; do (cd $d
+            for s in $(node -e "import('../assets/js/config.js').then(m => console.log(m.SITE_IDS.join(' ')))"); do
+              SITE_ID=$s node ../scripts/update-climate.mjs || echo "::warning::climate failed for $s"
+            done); done
+          node scripts/backfill-pick.mjs --mark climate $C
+      - name: Model verification
+        continue-on-error: true
+        run: |
+          echo "verification: $V"
+          for d in $V; do (cd $d && node ../scripts/update-verification.mjs) || echo "::warning::verification failed for $d"; done
+          node scripts/backfill-pick.mjs --mark verification $V
+      - name: Snowpack calibration
+        continue-on-error: true
+        run: |
+          echo "snowcal: $S"
+          for d in $S; do (cd $d && node ../scripts/calibrate-snowpack.mjs) || echo "::warning::snowcal failed for $d"; done
+          node scripts/backfill-pick.mjs --mark snowcal $S
+      - name: Commit
+        run: |
+          git config user.name "alps-snow bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -- backfill-state.json $C $V $S
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Backfill: climate $C; verification $V; snowcal $S"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20))
+          done
+          exit 1

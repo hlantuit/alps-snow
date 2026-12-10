@@ -128,17 +128,24 @@ function header(area, S, mode, lang, run, R) {
   // every resort, grouped by domain (weather pages: the villages; runs pages: each domain's runs), and the map of the
   // Alps: a small menu of plain links, so search engines follow them too
   const cur = ' aria-current="page"';
+  // same order as the home page (Les Sybelles first, then AREA_IDS); a search box on top, filtered by site.js (each
+  // domain's links in a .grp, so the domain heading hides with them); the pass and analyses pages at the bottom
+  const LANG_R = `${R}${lang === 'fr' ? '' : lang + '/'}`;
+  const ordered = [...ALL_DOMAINS].sort((a, b) => (b.id === 'les-sybelles') - (a.id === 'les-sybelles'));
   const villages = `
     <details class="villages"><summary aria-label="${esc(L('Stations', 'Resorts'))}">${esc(L('Stations', 'Resorts'))}</summary><div>`
-    + `<a class="all" href="${R}${lang === 'fr' ? '' : lang + '/'}">${esc(L('Toutes les stations (carte)', 'All resorts (map)'))}</a>`
+    + `<input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="${esc(L('Chercher une station…', 'Search a resort…'))}" aria-label="${esc(L('Chercher une station', 'Search a resort'))}">`
+    + `<a class="all" href="${LANG_R}">${esc(L('Toutes les stations (carte)', 'All resorts (map)'))}</a>`
     + (mode === 'meteo'
-      ? ALL_DOMAINS.map(d => (d.villages.length > 1 ? `<span class="dom">${esc(d.name)}</span>` : '') + d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}"${v.id === area ? cur : ''}${d.villages.length > 1 ? ' class="in"' : ''}>${esc(v.name)}</a>`).join('')).join('')
-      : ALL_DOMAINS.map(d => `<a href="${R}${pagePath(d.id, 'pistes', lang)}"${d.id === S.domain ? cur : ''}>${esc(d.name)}</a>`).join(''))
+      ? ordered.map(d => `<div class="grp">${d.villages.length > 1 ? `<span class="dom">${esc(d.name)}</span>` : ''}${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}"${v.id === area ? cur : ''}${d.villages.length > 1 ? ' class="in"' : ''}>${esc(v.name)}</a>`).join('')}</div>`).join('')
+      : ordered.map(d => `<a href="${R}${pagePath(d.id, 'pistes', lang)}"${d.id === S.domain ? cur : ''}>${esc(d.name)}</a>`).join(''))
+    + `<p class="none" hidden>${esc(L('Aucune station trouvée', 'No resort found'))}</p>`
+    + `<span class="dom">Alps Snow</span><a class="own" href="${LANG_R}forfaits/">${esc(L('Forfaits : le prix du kilomètre', 'Ski passes: the price per kilometre'))}</a><a class="own" href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a>`
     + '</div></details>';
   // the logo leads to the home page (map of every resort); the resort's name next to it to its weather page
   return `  <header class="sitebar">
     <a class="home" href="${R}${lang === 'fr' ? '' : lang + '/'}" aria-label="${esc(L('Alps Snow : toutes les stations', 'Alps Snow: all resorts'))}" title="${esc(L('Toutes les stations', 'All resorts'))}">
-      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg></a>
+      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg><span class="home-t">Alps Snow</span></a>
     <a class="brand" id="brand" href="${weather}"${wAttr} aria-label="${esc(name)}">
       <span><b id="brand-name">${esc(name)}</b><small>${esc(sub)}</small></span>
     </a>${villages}
@@ -147,6 +154,7 @@ function header(area, S, mode, lang, run, R) {
       <a href="${R}${pagePath(S.domain, 'pistes', lang)}"${mode === 'pistes' ? ' aria-current="page"' : ''}>${esc(L('Pistes', 'Runs'))}</a>
     </nav>
     <nav class="nav" id="nav" aria-label="${esc(L('Dans cette page', 'On this page'))}">${sections}</nav>
+    <nav class="site" aria-label="Alps Snow"><a href="${LANG_R}forfaits/">${esc(L('Forfaits', 'Ski passes'))}</a><a href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a></nav>
     <details class="langs"><summary aria-label="Langue / Language: ${LANG_NAME[lang]}">${lang.toUpperCase()}</summary><div>${LANGS.map(l => `<a href="${here(l)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}><b>${l.toUpperCase()}</b> ${LANG_NAME[l]}</a>`).join('')}</div></details>
   </header>`;
 }

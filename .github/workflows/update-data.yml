@@ -4,9 +4,8 @@ name: Update data
 # stays open). This workflow refreshes what is baked into data/ (AI bulletin, archive, satellite image,
 # verification, map vectors, multi-system seasonal forecast) and commits it; GitHub Pages then
 # republishes the site. Runs are free for a public repository.
-# Started only by heartbeat.yml (hourly, with the tasks due that hour: hourly bulletin + resort; 05 & 17 UTC
-# archive; 11 & 15 UTC Sentinel-2; Mon/Thu 03 UTC verification; Sun 02 UTC snowpack calibration; 2nd of the
-# month vectors; 14th seasonal) or by hand. Its former cron lines fired at the same minute as the heartbeat and
+# Started only by heartbeat.yml (hourly, with the tasks due that hour: hourly bulletin + resort; 11 & 15 UTC
+# Sentinel-2; 2nd of the month vectors; 14th seasonal; climate / verification / snowcal moved to backfill.yml) or by hand. Its former cron lines fired at the same minute as the heartbeat and
 # the second run's commit then collided with the first one's (failed run of 29 Nov 2026, 19:13 UTC).
 on:
   workflow_dispatch:
@@ -24,12 +23,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Four parts in parallel, each with every fourth domain (130 domains in one job took over an hour: the next hour's
+  # run then replaced the queued one, 10 Dec 2026). Each part commits only its own domain folders; the "pages" job
+  # then rebuilds the pages once from the result. The heavy yearly-archive tasks (climate, verification, snowcal) are
+  # baked a few domains at a time by backfill.yml; they stay here for runs by hand.
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 175  # 130 areas: resort ≈ 40 min + bulletin ≈ 60 min + pages; was 100 (cancelled runs, 10 Dec 2026)
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
     # The scripts read and write data/ relative to the working directory: each step runs them in every domain's folder
-    # in turn (la-clusaz/, les-sybelles/; the list comes from assets/js/config.js), so one domain's failure does not
-    # stop the others.
+    # of this part in turn (the list comes from assets/js/config.js), so one domain's failure does not stop the others.
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -44,7 +50,7 @@ jobs:
         run: |
           W="${{ github.event.inputs.what }}"
           echo "what=${W:-bulletin}" >> "$GITHUB_OUTPUT"
-          echo "DOMAINS=$(node -e "import('./assets/js/config.js').then(m => console.log(m.ALL_DOMAINS.map(d => d.id).join(' ')))")" >> "$GITHUB_ENV"
+          echo "DOMAINS=$(node -e "import('./assets/js/config.js').then(m => console.log(m.ALL_DOMAINS.map(d => d.id).filter((_, i) => i % 4 === ${{ matrix.part }}).join(' ')))")" >> "$GITHUB_ENV"
           echo "Running: $W"
 
       - name: Archive and snow depth (each resort at its own base elevation)
@@ -112,20 +118,44 @@ jobs:
               SITE_ID=$s node ../scripts/update-bulletin.mjs || echo "::warning::bulletin failed for $s"
             done); done
 
+      - name: Commit this part's domains
+        run: |
+          git config user.name "alps-snow bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -- $DOMAINS
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update data (${{ steps.plan.outputs.what }}, part ${{ matrix.part }})"
+          # the parts touch different folders; if another commit touched the same data file meanwhile, this run's
+          # fresher file wins (in a rebase, "theirs" is the commit being replayed); retry if the pushes race
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20))
+          done
+          exit 1
+
+  pages:
+    needs: update
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main  # the parts' commits, not the commit the run started from
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Rebuild the static pages (pre-rendered summaries, sitemap)
         run: node scripts/build-pages.mjs
-
       - name: Commit
         run: |
           git config user.name "alps-snow bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Update data (${{ steps.plan.outputs.what }})"
-          # if another commit touched the same data file meanwhile, this run's fresher file wins
-          # (in a rebase, "theirs" is the commit being replayed); retry once if the push races
-          for i in 1 2 3; do
+          git commit -m "Update pages"
+          for i in 1 2 3 4 5; do
             git pull --rebase -X theirs && git push && exit 0
-            git rebase --abort 2>/dev/null; sleep 10
+            git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20))
           done
           exit 1

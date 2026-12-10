@@ -31,6 +31,29 @@ if (H && MODE === 'pistes' && VILLAGE !== (H.dataset.village || AREA)) document.
 });
 // Each language has its own URL (for search engines); switching language follows the page's hreflang link.
 // The header's language links (one URL per language): remember the choice and keep the view (#hash)
+// resorts menu in the header: a search box filters the links (accents and case ignored; a domain's villages also match
+// on the domain's name), focused when the menu opens; Enter opens the first match
+if (H) document.addEventListener('DOMContentLoaded', () => {
+  const menu = document.querySelector('.sitebar details.villages'), q = menu?.querySelector('.vq'); if (!q) return;
+  const fold = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const box = q.parentNode, none = box.querySelector('.none');
+  const filter = () => {
+    const v = fold(q.value.trim()); let n = 0;
+    for (const el of box.querySelectorAll(':scope > .grp, :scope > a:not(.all)')) {
+      if (el.matches('.grp')) {
+        const dom = fold(el.querySelector('.dom')?.textContent || ''); let any = false;
+        for (const a of el.querySelectorAll('a')) { const ok = !v || dom.includes(v) || fold(a.textContent).includes(v); a.hidden = !ok; any ||= ok; if (ok) n++; }
+        el.hidden = !any;
+      } else if (!el.classList.contains('own')) { // runs pages: one link per domain
+        const ok = !v || fold(el.textContent).includes(v); el.hidden = !ok; if (ok) n++;
+      }
+    }
+    none.hidden = n > 0;
+  };
+  q.addEventListener('input', filter);
+  q.addEventListener('keydown', e => { if (e.key === 'Enter') { const a = box.querySelector('.grp:not([hidden]) a:not([hidden]), :scope > a:not(.all):not([hidden])'); if (a) location.href = a.href; } });
+  menu.addEventListener('toggle', () => { if (menu.open && matchMedia('(pointer: fine)').matches) q.focus(); });
+});
 if (H) document.addEventListener('click', e => {
   const a = e.target.closest && e.target.closest('a[data-lang]'); if (!a) return;
   try { localStorage.setItem('alps-snow.lang', a.dataset.lang); } catch { /* private mode */ }
