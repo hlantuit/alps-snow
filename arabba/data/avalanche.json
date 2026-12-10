@@ -1,1 +1,1 @@
-{"fetched":"2026-12-10T12:19:13.502Z","regions":{"IT-34-BL-01":{"level":1,"sub":null,"levelHigh":null,"bound":null,"validFrom":"2026-12-08T23:00:00+00:00","validTo":"2026-12-09T23:00:00+00:00","provider":"eaws"}}}
+{"fetched":"2026-12-10T13:19:28.429Z","regions":{"IT-34-BL-01":{"level":1,"sub":null,"levelHigh":2,"bound":2300,"validFrom":"2026-12-09T23:00:00+00:00","validTo":"2026-12-10T23:00:00+00:00","provider":"eaws"}}}
