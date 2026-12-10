@@ -26,7 +26,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 175  # 130 areas: resort ≈ 40 min + bulletin ≈ 60 min + pages; was 100 (cancelled runs, 10 Dec 2026)
     # The scripts read and write data/ relative to the working directory: each step runs them in every domain's folder
     # in turn (la-clusaz/, les-sybelles/; the list comes from assets/js/config.js), so one domain's failure does not
     # stop the others.

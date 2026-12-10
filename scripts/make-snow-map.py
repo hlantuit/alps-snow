@@ -115,6 +115,24 @@ im = Image.fromarray(img, 'P'); im.putpalette(pal + [0] * (768 - len(pal)))
 os.makedirs(a.out, exist_ok=True)
 im.save(f'{a.out}/snow-map.png', optimize=True, transparency=0)
 nw = lonlat(x0, y0); se = lonlat(x1 + 1, y1 + 1)
+# no data: mountain cells (a quarter of the ground above 1000 m) where the map fades out (coverage under one half),
+# on the coarse grid (≈ 3.4 km), merged into one rectangle per run along each row; home.js hatches them so that a
+# blank mountain range reads "no village near enough", not "no snow"
+nodata = []
+cmid = (cover[:-1, :-1] + cover[1:, :-1] + cover[:-1, 1:] + cover[1:, 1:]) / 4    # cell (i, j) spans nodes i..i+1, j..j+1
+for i in range(cmid.shape[0]):
+    blk = dem[i * STEP:(i + 1) * STEP]
+    if not blk.size: break
+    run = None
+    for j in range(cmid.shape[1] + 1):
+        on = False
+        if j < cmid.shape[1] and cmid[i, j] < 0.5:
+            b2 = blk[:, j * STEP:(j + 1) * STEP]
+            on = b2.size > 0 and (b2 > 1000).mean() >= 0.25
+        if on and run is None: run = j
+        if not on and run is not None:
+            w_, n_ = lonlat(x0 + run * STEP / 256, y0 + i * STEP / 256); e_, s_ = lonlat(x0 + min(j * STEP, Wpx) / 256, y0 + min((i + 1) * STEP, Hpx) / 256)
+            nodata.append([round(w_, 4), round(s_, 4), round(e_, 4), round(n_, 4)]); run = None
 area = lambda th: float(((depth >= th) & show).sum() * pxkm ** 2)
 meta = {
     'generated': now.strftime('%Y-%m-%dT%H:%MZ'), 'date': today, 'villages': len(profs),
@@ -123,6 +141,7 @@ meta = {
     'classes': [{'cm': c[0], 'color': c[1]} for c in CLASSES],
     'median': {'z0': z0, 'dz': dz, 'cm': [round(v, 1) for v in H]},
     'km2': {'1': round(area(1)), '30': round(area(30)), '100': round(area(100))},
+    'nodata': nodata,
 }
 json.dump(meta, open(OUTJ, 'w', encoding='utf-8'), separators=(',', ':'))
 print('snow map:', len(profs), 'villages,', Wpx, 'x', Hpx, 'px,', os.path.getsize(f'{a.out}/snow-map.png') // 1024, 'KB; area >1 cm', meta['km2']['1'], 'km2')

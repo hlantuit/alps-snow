@@ -108,7 +108,16 @@ class Toggle3D {
 map.addControl(new Toggle3D(), 'bottom-right');
 
 // snow on the ground today, made once a day by scripts/make-snow-map.py from every village's snowpack model
-// (snowmap/snow-map.png on the grid of the relief image); shown under the lakes and borders, with its legend top left
+// (snowmap/snow-map.png, zoom-9 terrain grid); shown under the lakes and borders, with its legend top left. Mountains
+// too far from any village for the map (snow-map.json nodata: rectangles of the ≈ 3.4 km grid) are hatched, so a blank
+// range reads "no data", not "no snow"
+const HATCH = 'hatch-nodata';
+function hatchImage() { // diagonal lines, 2× pixels, seamless when tiled
+  const n = 24, c = document.createElement('canvas'); c.width = c.height = n; const g = c.getContext('2d');
+  g.strokeStyle = 'rgba(185, 198, 216, 0.8)'; g.lineWidth = 2.6;
+  for (const o of [-n, 0, n]) { g.beginPath(); g.moveTo(o, n); g.lineTo(o + n, 0); g.stroke(); }
+  return g.getImageData(0, 0, n, n);
+}
 class SnowLegend {
   constructor(m) { this.m = m; }
   onAdd() {
@@ -121,8 +130,9 @@ class SnowLegend {
     const sw = s.classes.map(k => `<span><i style="background:${esc(k.color)}"></i>${k.cm}</span>`).join('');
     this.el.innerHTML = `<label><input type="checkbox" checked> <b>${esc(DATA.snow.title)}</b> · ${esc(day)}</label>`
       + `<div class="ramp">${sw}<em>cm</em></div>`
+      + (s.nodata?.length ? `<div class="nod"><i></i>${esc(DATA.snow.nodata)}</div>` : '')
       + `<details><summary>${esc(DATA.snow.how)}</summary><p>${esc(DATA.snow.note.replace('{0}', s.villages))}</p></details>`;
-    this.el.querySelector('input').addEventListener('change', e => this.m.setLayoutProperty('snow', 'visibility', e.target.checked ? 'visible' : 'none'));
+    this.el.querySelector('input').addEventListener('change', e => { for (const id of ['snow', 'snow-nodata']) if (this.m.getLayer(id)) this.m.setLayoutProperty(id, 'visibility', e.target.checked ? 'visible' : 'none'); });
     this.el.hidden = false;
   }
   onRemove() {}
@@ -136,6 +146,11 @@ map.on('load', async () => {
     const [a, b] = s.corners;
     map.addSource('snow', { type: 'image', url: `${DATA.snow.png}?d=${encodeURIComponent(s.generated)}`, coordinates: [[a[0], a[1]], [b[0], a[1]], [b[0], b[1]], [a[0], b[1]]] });
     map.addLayer({ id: 'snow', type: 'raster', source: 'snow', paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.62, 10, 0.42, 12, 0.25], 'raster-fade-duration': 0, 'raster-resampling': 'linear' } }, 'lakes');
+    if (s.nodata?.length) {
+      map.addSource('snow-nodata', { type: 'geojson', data: { type: 'FeatureCollection', features: s.nodata.map(([w, so, e, n]) => ({ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [[[w, so], [e, so], [e, n], [w, n], [w, so]]] } })) } });
+      if (!map.hasImage(HATCH)) map.addImage(HATCH, hatchImage(), { pixelRatio: 2 });
+      map.addLayer({ id: 'snow-nodata', type: 'fill', source: 'snow-nodata', paint: { 'fill-pattern': HATCH, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.8, 10, 0.5], 'fill-antialias': false } }, 'lakes');
+    }
     legend.show(s);
   } catch (e) { console.warn('snow map:', e.message); }
 });
