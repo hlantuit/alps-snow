@@ -3398,5 +3398,19 @@
  "Pas de données : aucun village assez proche": "Geen gegevens: geen dorp dichtbij genoeg",
  "Chercher une station…": "Zoek een skigebied…",
  "Forfaits : le prix du kilomètre": "Skipassen: de prijs per kilometer",
- "Forfaits": "Skipassen"
+ "Forfaits": "Skipassen",
+ "Facile (< {0}°)": "Makkelijk (< {0}°)",
+ "Moyen ({0}–{1}°)": "Gemiddeld ({0}–{1}°)",
+ "Difficile ({0}–{1}°)": "Moeilijk ({0}–{1}°)",
+ "Très difficile (≥ {0}°)": "Zeer moeilijk (≥ {0}°)",
+ "Part des pistes de chaque domaine selon leur pente mesurée": "Aandeel van de pistes van elk gebied naar gemeten steilheit",
+ "Pente médiane des pistes de chaque couleur, par pays": "Mediane steilheit van de pistes van elke kleur, per land",
+ "Suisse": "Zwitserland",
+ "Autriche": "Oostenrijk",
+ "Italie": "Italië",
+ "Vertes": "Groene",
+ "Bleues": "Blauwe",
+ "Rouges": "Rode",
+ "Noires": "Zwarte",
+ "Photo :": "Foto:"
 }

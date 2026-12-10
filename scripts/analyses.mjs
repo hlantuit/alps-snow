@@ -9,9 +9,12 @@
 //   {{n:<key>}}                  a number or name, e.g. {{n:slope}}, {{n:hours:les-3-vallees}} (see values())
 //   {{fig:<name> | caption}}     alone on its line: a figure computed from the data (see FIGS), with its caption
 // An unknown key stops the build: a missing number must never print as a blank or a zero.
+// photo.json next to the texts (optional): the post's photo, free of rights (CC0 / public domain), shown under the title,
+// on the index card and as og:image: { file (served path), w, h, author, license, source (page of the file), site, alt: {lang} }.
 import fs from 'node:fs'; import path from 'node:path';
 import { zoomButton } from './chart-zoom.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
+import { ALL_DOMAINS } from '../assets/js/config.js';
 
 const SRC = 'content/analyses';
 const WEEK_H = 36; // a ski week: 6 days of 6 hours on the slopes
@@ -43,6 +46,35 @@ function network(id, readJson) {
   return { named, links, net: named + links };
 }
 
+// How hard each ski area is, from the measured slope of its runs, not from the colours of the piste map. Each run's
+// steepness is 0.65 × its steepest 100 m + 0.35 × the 90th percentile of its slope (the blend behind the runs pages'
+// difficulty index, runs.json score), in degrees; the classes follow that index's typical green / blue / red / black runs
+// (calibrated on Les Sybelles): easy < 14°, intermediate 14–20°, difficult 20–26°, very difficult ≥ 26°. Every piece of the
+// network counts with its length (links and catwalks too: they are part of what a skier must ride).
+export const DIFF_LIMITS = [14, 20, 26];
+const steep = r => 0.65 * r.slope.s100 + 0.35 * r.slope.p90;
+const diffClass = x => x < DIFF_LIMITS[0] ? 0 : x < DIFF_LIMITS[1] ? 1 : x < DIFF_LIMITS[2] ? 2 : 3;
+const wMedian = a => { if (!a?.length) return null; const b = a.slice().sort((p, q) => p[0] - q[0]); const T = b.reduce((t, x) => t + x[1], 0); let c = 0; for (const [v, w] of b) { c += w; if (c >= T / 2) return v; } return b.at(-1)[0]; };
+function difficulty(readJson) {
+  const areas = [], byCol = {};
+  for (const d of ALL_DOMAINS) {
+    const j = readJson(`${d.id}/pistes/data/runs.json`); if (!j?.runs?.length) continue;
+    const km = [0, 0, 0, 0], cc = d.country || 'FR', own = {}; let tot = 0;
+    for (const r of j.runs) {
+      if (!r.slope) continue; const L = (r.lenAll ?? r.len) / 1000, x = steep(r);
+      km[diffClass(x)] += L; tot += L;
+      if (!r.liaison && ['green', 'blue', 'red', 'black'].includes(r.colour)) { ((byCol[cc] ||= {})[r.colour] ||= []).push([x, L]); (own[r.colour] ||= []).push([x, L]); }
+    }
+    if (tot < 5) continue;
+    const sh = km.map(v => v / tot * 100);
+    areas.push({ id: d.id, name: d.name, cc, km: tot, sh, hard: sh[2] + sh[3], col: Object.fromEntries(Object.entries(own).map(([k, a]) => [k, wMedian(a)])) });
+  }
+  areas.sort((a, b) => b.hard - a.hard); areas.forEach((a, i) => { a.rank = i + 1; });
+  const cols = Object.fromEntries(Object.entries(byCol).map(([cc, o]) => [cc, Object.fromEntries(Object.entries(o).map(([k, a]) => [k, { deg: wMedian(a), km: a.reduce((t, x) => t + x[1], 0) }]))]));
+  const T = areas.reduce((t, a) => t + a.km, 0), all = [0, 1, 2, 3].map(k => areas.reduce((t, a) => t + a.sh[k] * a.km / 100, 0) / T * 100);
+  return { areas, cols, all };
+}
+
 // Least-squares fit of the pass price on log2(km of runs), passes that cover exactly the measured area only: the
 // slope is the price of one doubling in size; the residual is each area's price above (+) or below (−) the trend
 function sizeFit(rows) {
@@ -64,7 +96,9 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
       if (!meta.title || !meta.description) throw new Error(`${f}: title and description are required`);
       langs[l] = { ...meta, body: src.slice(m[0].length) };
     }
-    return { dir, slug: dir.slice(11), date: langs.fr?.date || dir.slice(0, 10), time: langs.fr?.time || '', langs };
+    const pf = path.join(SRC, dir, 'photo.json'), photo = fs.existsSync(pf) ? JSON.parse(fs.readFileSync(pf, 'utf8')) : null;
+    if (photo && (!fs.existsSync(photo.file) || !photo.author || !photo.license || !photo.source || !photo.alt?.fr)) throw new Error(`${pf}: file, author, license, source and alt.fr are required`);
+    return { dir, slug: dir.slice(11), date: langs.fr?.date || dir.slice(0, 10), time: langs.fr?.time || '', langs, photo };
   }).sort((p, q) => (q.date + q.time).localeCompare(p.date + p.time)); // newest first; time: (hh:mm) orders posts of one day
 
   // the data every post may quote
@@ -73,6 +107,7 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const AUD = readJson('assets/data/piste-audits.json'); const F13 = AUD?.rule?.factor ?? 1.3;
   const audits = (AUD?.areas || []).map(a => ({ ...a, net: network(a.id, readJson), d: rows.find(r => r.id === a.id)?.d || { name: a.id }, sch: a.schrahe?.at(-1) || null })).filter(a => a.net);
   const nets = rows.map(x => ({ x, n: network(x.id, readJson) })).filter(o => o.n);
+  const DF = difficulty(readJson);
   // the world comparison on /forfaits/ (one OSM method): the size of each country sample (how many areas, median km),
   // to warn that averages should not be compared across countries
   const WS = readJson('assets/data/pass-world-size.json'), WP = readJson('assets/data/pass-prices-world.json');
@@ -85,6 +120,18 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const values = (lang, key) => {
     const n = (v, k = 0) => fmtN(v, lang, k); const e = v => `${n(v, 0)} €`;
     const [k, id] = key.split(':');
+    if (k.startsWith('d-')) { // the difficulty post: d-<what>[:<area id> or :<country>-<colour>]
+      const pc = v => `${n(v)} %`, deg = v => `${n(v, 1)}°`;
+      if (id && k === 'd-col') { const [cc, col] = id.split('-'); const v = DF.cols[cc]?.[col]?.deg; if (v == null) throw new Error(`analyses: no value ${key}`); return deg(v); }
+      if (id) { const a = DF.areas.find(o => o.id === id); if (!a) throw new Error(`analyses: no difficulty for ${id}`);
+        const v = { 'd-name': a.name, 'd-hard': a.hard, 'd-easy': a.sh[0], 'd-easymid': a.sh[0] + a.sh[1], 'd-vhard': a.sh[3], 'd-rank': a.rank, 'd-km': a.km, 'd-blue': a.col.blue, 'd-red': a.col.red }[k];
+        if (v == null) throw new Error(`analyses: no value ${key}`); return typeof v === 'string' ? v : ['d-rank', 'd-km'].includes(k) ? n(v) : ['d-blue', 'd-red'].includes(k) ? deg(v) : pc(v); }
+      const A = DF.areas, v = { 'd-n': n(A.length), 'd-hardest': A[0].name, 'd-hardest-pct': pc(A[0].hard), 'd-second': A[1].name, 'd-second-pct': pc(A[1].hard),
+        'd-easiest': A.at(-1).name, 'd-easiest-pct': pc(A.at(-1).hard), 'd-all-easy': pc(DF.all[0]), 'd-all-mid': pc(DF.all[1]), 'd-all-hard': pc(DF.all[2] + DF.all[3]), 'd-all-vhard': pc(DF.all[3]),
+        'd-lim0': `${n(DIFF_LIMITS[0])}°`, 'd-lim1': `${n(DIFF_LIMITS[1])}°`, 'd-lim2': `${n(DIFF_LIMITS[2])}°`,
+        'd-over50': n(A.filter(a => a.hard >= 50).length), 'd-under30': n(A.filter(a => a.hard < 30).length) }[k];
+      if (v == null) throw new Error(`analyses: no value ${key}`); return v;
+    }
     if (id && ['adv', 'schrahe', 'schrahe-year', 'net', 'named', 'links', 'x13', 'adv-ratio', 'sch-share', 'links-share', 'gap13'].includes(k)) {
       const a = audits.find(o => o.id === id); const nt = a?.net || network(id, readJson); if (!nt) throw new Error(`analyses: no network ${id}`);
       const v = { adv: a?.advertised && n(a.advertised.km), schrahe: a?.sch && n(a.sch.km), 'schrahe-year': a?.sch && String(a.sch.year), net: n(nt.net), named: n(nt.named), links: n(nt.links),
@@ -164,6 +211,39 @@ ${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y 
 </svg>`;
   };
 
+  // every area of the site: share of its network in each measured class, hardest first (country after the name)
+  FIGS['difficulty'] = lang => {
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = DF.areas, W = 760, lw = 250, rw = 44, row = 15, top = 52, H = top + r.length * row + 30;
+    const X = v => lw + v / 100 * (W - lw - rw), lim = DIFF_LIMITS.map(v => fmtN(v, lang));
+    const K = [L('Facile (< {0}°)', 'Easy (< {0}°)', lim[0]), L('Moyen ({0}–{1}°)', 'Intermediate ({0}–{1}°)', lim[0], lim[1]), L('Difficile ({0}–{1}°)', 'Difficult ({0}–{1}°)', lim[1], lim[2]), L('Très difficile (≥ {0}°)', 'Very difficult (≥ {0}°)', lim[2])];
+    const cut = s => s.length > 34 ? s.slice(0, 33).trimEnd() + '…' : s;
+    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Part des pistes de chaque domaine selon leur pente mesurée', 'Share of each ski area’s runs by measured steepness'))}">
+${[3, 2, 1, 0].map((k, i) => `<rect x="${lw + (i % 2) * 210}" y="${6 + Math.floor(i / 2) * 18}" width="10" height="10" rx="2" class="d${k}"/><text x="${lw + (i % 2) * 210 + 14}" y="${15 + Math.floor(i / 2) * 18}" class="t">${esc(K[k])}</text>`).join('')}
+${[0, 25, 50, 75, 100].map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top - 4}" y2="${H - 26}" class="${v === 50 ? 'z' : 'g'}"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} %</text>`).join('')}
+${r.map((a, i) => { const y = top + i * row; let x = lw;
+      return `<text x="${lw - 8}" y="${y + 11}" class="l s" text-anchor="end">${esc(cut(a.name))} <tspan class="cc">${a.cc}</tspan><title>${esc(a.name)}</title></text>` +
+        [3, 2, 1, 0].map(k => { const w = a.sh[k] / 100 * (W - lw - rw); const out = `<rect x="${x.toFixed(1)}" y="${y + 2}" width="${Math.max(0, w).toFixed(1)}" height="${row - 4}" class="d${k}"><title>${esc(`${a.name}: ${K[k]} ${fmtN(a.sh[k], lang)} %`)}</title></rect>`; x += w; return out; }).join('') +
+        `<text x="${(W - rw + 5).toFixed(1)}" y="${y + 11}" class="v">${fmtN(a.hard, lang)} %</text>`; }).join('\n')}
+</svg>`;
+  };
+  // the same colour is not the same slope everywhere: median steepness of the green / blue / red / black runs per country
+  FIGS['colour-steepness'] = lang => {
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const CN = { FR: L('France', 'France'), CH: L('Suisse', 'Switzerland'), AT: L('Autriche', 'Austria'), IT: L('Italie', 'Italy') };
+    const COL = [['green', L('Vertes', 'Green runs')], ['blue', L('Bleues', 'Blue runs')], ['red', L('Rouges', 'Red runs')], ['black', L('Noires', 'Black runs')]];
+    const syb = DF.areas.find(a => a.id === 'les-sybelles');
+    const groups = COL.map(([c, t]) => ({ c, t, bars: [...Object.keys(CN).filter(cc => DF.cols[cc]?.[c]).map(cc => [CN[cc], DF.cols[cc][c].deg]), ...(syb?.col[c] != null ? [['Les Sybelles', syb.col[c]]] : [])] }));
+    const W = 760, lw = 190, rw = 50, row = 17, gh = 26, top = 8; let H = top + groups.reduce((t, g) => t + gh + g.bars.length * row, 0) + 30;
+    const max = 35, X = v => lw + v / max * (W - lw - rw); let y = top, out = '';
+    for (const g of groups) {
+      out += `<text x="${lw - 8}" y="${y + 17}" class="l" text-anchor="end">${esc(g.t)}</text>`; y += gh;
+      for (const [name, v] of g.bars) { out += `<text x="${lw - 8}" y="${y + 12}" class="t" text-anchor="end">${esc(name)}</text><rect x="${lw}" y="${y + 2}" width="${(X(v) - lw).toFixed(1)}" height="${row - 5}" rx="2" class="c-${g.c}"/><text x="${(X(v) + 5).toFixed(1)}" y="${y + 12}" class="v">${fmtN(v, lang, 1)}°</text>`; y += row; }
+    }
+    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Pente médiane des pistes de chaque couleur, par pays', 'Median steepness of the runs of each colour, by country'))}">
+${[0, 5, 10, 15, 20, 25, 30, 35].map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)}°</text>`).join('')}
+${out}
+</svg>`;
+  };
+
   const md = (src, lang, R) => {
     const sub = k => k === 'root' ? R + (lang === 'fr' ? '' : lang + '/') : k.startsWith('n:') ? esc(values(lang, k.slice(2))) : (() => { throw new Error(`analyses: unknown {{${k}}}`); })();
     const inline = s => esc(s).replace(/\{\{([^}|]+)\}\}/g, (_, k) => sub(k.trim()))
@@ -183,7 +263,7 @@ ${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y 
     }).join('\n');
   };
 
-  const page = (lang, p, rel, { title, desc, body, type, ld }) => {
+  const page = (lang, p, rel, { title, desc, body, type, ld, image }) => {
     const R = '../'.repeat(p.split('/').filter(Boolean).length); const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
     const langs = LANGS.filter(l => rel(l)).map(l => `<a href="${R}${rel(l)}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
     const html = `<!DOCTYPE html>
@@ -196,7 +276,7 @@ ${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y 
   <link rel="canonical" href="${BASE}${p}">
 ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${rel(l)}">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}${rel('fr') || p}">
-  <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Alps Snow">
+  <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Alps Snow">${image ? `\n  <meta property="og:image" content="${BASE}${image}"><meta name="twitter:card" content="summary_large_image">` : ''}
   <meta name="theme-color" content="#05080f">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
@@ -233,11 +313,11 @@ ${body}
     <h1>${esc(t.title)}</h1>
     <p class="meta"><time datetime="${x.date}">${esc(dfmt(x.date, lang))}</time> · ${esc(L('chiffres recalculés à chaque mise à jour des données', 'figures recomputed with every data update'))}</p>
     <p class="lede">${esc(t.description)}</p>
-${md(t.body, lang, R)}
+${x.photo ? `    <figure class="hero"><img src="${R}${x.photo.file}?v=${V}" width="${x.photo.w}" height="${x.photo.h}" alt="${esc(x.photo.alt[lang] || x.photo.alt.fr)}"><figcaption>${esc(L('Photo :', 'Photo:'))} <a href="${esc(x.photo.source)}" target="_blank" rel="noopener">${esc(x.photo.author)}</a>, ${esc(x.photo.license)}, ${esc(x.photo.site)}</figcaption></figure>\n` : ''}${md(t.body, lang, R)}
     </article>
 ${others.length ? `    <h2>${esc(L('Autres analyses', 'More analyses'))}</h2><ul class="posts">${others.map(o => `<li><a href="${R}${pre(lang)}analyses/${o.slug}/">${esc(o.langs[lang].title)}</a></li>`).join('')}</ul>` : ''}`;
-      page(lang, p, l => x.langs[l] ? `${pre(l)}analyses/${x.slug}/` : null, { title: `${t.title} — Alps Snow`, desc: t.description, body, type: 'article',
-        ld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: t.title, description: t.description, datePublished: x.date, dateModified: new Date().toISOString().slice(0, 10), inLanguage: lang, url: `${BASE}${p}`, publisher: { '@type': 'Organization', name: 'Alps Snow', url: BASE }, mainEntityOfPage: `${BASE}${p}` } });
+      page(lang, p, l => x.langs[l] ? `${pre(l)}analyses/${x.slug}/` : null, { title: `${t.title} — Alps Snow`, desc: t.description, body, type: 'article', image: x.photo?.file,
+        ld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: t.title, description: t.description, datePublished: x.date, dateModified: new Date().toISOString().slice(0, 10), inLanguage: lang, url: `${BASE}${p}`, publisher: { '@type': 'Organization', name: 'Alps Snow', url: BASE }, mainEntityOfPage: `${BASE}${p}`, ...(x.photo ? { image: `${BASE}${x.photo.file}` } : {}) } });
       pages.push({ p, lang, landing: `analyses/${x.slug}/` });
     }
     // the index
@@ -246,7 +326,7 @@ ${others.length ? `    <h2>${esc(L('Autres analyses', 'More analyses'))}</h2><ul
     const desc = L('Des articles appuyés sur les données ouvertes du site : prix des forfaits, pistes, neige, climat. Les chiffres et les figures sont recalculés à chaque mise à jour.', 'Articles built on the site\'s open data: pass prices, runs, snow, climate. Figures and numbers are recomputed with every update.');
     const body = `    <h1>${esc(L('Analyses', 'Analyses'))}</h1>
     <p class="lede">${esc(desc)}</p>
-    <ul class="cards">${mine.map(x => `<li><a href="${R}${pre(lang)}analyses/${x.slug}/"><time datetime="${x.date}">${esc(dfmt(x.date, lang))}</time><b>${esc(x.langs[lang].title)}</b><span>${esc(x.langs[lang].description)}</span></a></li>`).join('')}</ul>
+    <ul class="cards">${mine.map(x => `<li><a href="${R}${pre(lang)}analyses/${x.slug}/">${x.photo ? `<img class="thumb" src="${R}${x.photo.file}?v=${V}" width="${x.photo.w}" height="${x.photo.h}" alt="" loading="lazy">` : ''}<time datetime="${x.date}">${esc(dfmt(x.date, lang))}</time><b>${esc(x.langs[lang].title)}</b><span>${esc(x.langs[lang].description)}</span></a></li>`).join('')}</ul>
     <p><a href="${R}${pre(lang)}">← Alps Snow</a></p>`;
     page(lang, p, l => `${pre(l)}analyses/`, { title, desc, body, type: 'website',
       ld: { '@context': 'https://schema.org', '@type': 'Blog', name: title, description: desc, inLanguage: lang, url: `${BASE}${p}`, blogPost: mine.map(x => ({ '@type': 'BlogPosting', headline: x.langs[lang].title, datePublished: x.date, url: `${BASE}${pre(lang)}analyses/${x.slug}/` })) } });

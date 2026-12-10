@@ -3398,5 +3398,19 @@
  "Pas de données : aucun village assez proche": "Nessun dato: nessun villaggio abbastanza vicino",
  "Chercher une station…": "Cerca una stazione…",
  "Forfaits : le prix du kilomètre": "Skipass: il prezzo al chilometro",
- "Forfaits": "Skipass"
+ "Forfaits": "Skipass",
+ "Facile (< {0}°)": "Facile (< {0}°)",
+ "Moyen ({0}–{1}°)": "Media ({0}–{1}°)",
+ "Difficile ({0}–{1}°)": "Difficile ({0}–{1}°)",
+ "Très difficile (≥ {0}°)": "Molto difficile (≥ {0}°)",
+ "Part des pistes de chaque domaine selon leur pente mesurée": "Quota delle piste di ogni comprensorio secondo la pendenza misurata",
+ "Pente médiane des pistes de chaque couleur, par pays": "Pendenza mediana delle piste di ogni colore, per paese",
+ "Suisse": "Svizzera",
+ "Autriche": "Austria",
+ "Italie": "Italia",
+ "Vertes": "Verdi",
+ "Bleues": "Blu",
+ "Rouges": "Rosse",
+ "Noires": "Nere",
+ "Photo :": "Foto:"
 }
