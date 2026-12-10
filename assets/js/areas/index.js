@@ -21,4 +21,5 @@ export const AREA_IDS = ['la-clusaz', 'les-sybelles', 'les-3-vallees',
   'wildkogel', 'obergurgl', 'schmitten', 'hochoetz-kuehtai', 'katschberg', 'grossarl-dorfgastein', 'kals-matrei', 'hintertux', 'nauders', 'stubai', 'brandnertal', 'kaprun', 'kreischberg', 'gerlitzen', 'dachstein-west', 'axamer-lizum', 'zauchensee',
   // Italy and Liechtenstein (docs/plan-countries.md)
   'via-lattea', 'cervinia', 'alta-badia', 'val-gardena', 'cortina', 'kronplatz', 'tre-cime', 'livigno', 'la-thuile', 'val-di-fassa',
-  'monterosa', 'campiglio', 'tonale', 'pila', 'civetta', 'san-pellegrino', 'klausberg', 'arabba', 'courmayeur', 'latemar', 'malbun'];
+  'monterosa', 'campiglio', 'tonale', 'pila', 'civetta', 'san-pellegrino', 'klausberg', 'arabba', 'courmayeur', 'latemar', 'malbun',
+  'folgaria', 'san-martino', 'riserva-bianca', 'mondole', 'aprica'];

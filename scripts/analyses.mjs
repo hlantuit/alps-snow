@@ -10,6 +10,7 @@
 //   {{fig:<name> | caption}}     alone on its line: a figure computed from the data (see FIGS), with its caption
 // An unknown key stops the build: a missing number must never print as a blank or a zero.
 import fs from 'node:fs'; import path from 'node:path';
+import { zoomButton } from './chart-zoom.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 
 const SRC = 'content/analyses';
@@ -172,7 +173,7 @@ ${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y 
       b = b.trim(); let m;
       if ((m = b.match(/^\{\{fig:([\w-]+)\s*(?:\|\s*([\s\S]+))?\}\}$/))) {
         if (!FIGS[m[1]]) throw new Error(`analyses: unknown figure ${m[1]}`);
-        return `<figure>${FIGS[m[1]](lang)}${m[2] ? `<figcaption>${inline(m[2].replace(/\s+/g, ' '))}</figcaption>` : ''}</figure>`;
+        return `<figure>${zoomButton((fr, en, ...a) => Lin(lang, fr, en, ...a), esc)}${FIGS[m[1]](lang)}${m[2] ? `<figcaption>${inline(m[2].replace(/\s+/g, ' '))}</figcaption>` : ''}</figure>`;
       }
       if ((m = b.match(/^(#{2,3}) (.+)$/))) return `<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`;
       const lines = b.split('\n');
@@ -200,6 +201,7 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/analyses.css?v=${V}">
+  <link rel="stylesheet" href="${R}assets/css/chartzoom.css?v=${V}">
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
 <body>
@@ -211,6 +213,7 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
   <main class="post">
 ${body}
   </main>
+  <script type="module" src="${R}assets/js/chartzoom.js?v=${V}"></script>
 </body>
 </html>
 `;

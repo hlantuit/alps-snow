@@ -6,7 +6,7 @@
 #   1. the common curve H(z) is the median of all village profiles, band by band;
 #   2. each village's departure from it, R_v(z) = profile_v(z) - H(z), is spread across the map with a Gaussian
 #      weight (30 km scale) that shrinks to 0 away from the villages;
-#   3. depth = H(z) + R(x, z) on a terrain grid (AWS Terrain Tiles, zoom 8, ≈ 430 m: the grid of the home relief image),
+#   3. depth = H(z) + R(x, z) on a terrain grid (AWS Terrain Tiles, zoom 9, ≈ 215 m: twice as fine as the home relief image),
 #      so the snow line follows the valleys. Cells more than ~60 km from any village are left blank.
 # Not modelled: wind drift, avalanches, slope and aspect (the profiles are for flat open ground), glaciers.
 # Usage (repo root): python scripts/make-snow-map.py [--profiles GLOB] [--force]
@@ -22,7 +22,7 @@ ap.add_argument('--force', action='store_true')
 ap.add_argument('--out', default='snowmap')
 a = ap.parse_args()
 
-Z = 8
+Z = 9  # 8 = the relief image's grid (≈ 430 m); 9 costs 4× the pixels, about 1 min
 W, S, E, N = 4.9, 43.45, 16.6, 48.35  # same box as scripts/make-alps-relief.py
 CACHE = '.work/terrarium'; os.makedirs(CACHE, exist_ok=True)
 OUTJ = f'{a.out}/snow-map.json'
@@ -49,7 +49,7 @@ P = np.array([p['cm'][:nb] for p in profs], dtype=np.float64)          # village
 H = np.median(P, axis=0)
 R = P - H
 
-# 2. terrain grid (Web Mercator pixels of zoom 8 tiles, as the relief image)
+# 2. terrain grid (Web Mercator pixels of zoom Z tiles)
 def tile_xy(lon, lat):
     n = 2 ** Z; x = (lon + 180) / 360 * n
     y = (1 - math.log(math.tan(math.radians(lat)) + 1 / math.cos(math.radians(lat))) / math.pi) / 2 * n
@@ -74,8 +74,8 @@ vx = np.array([(tile_xy(p['lon'], p['lat'])[0] - x0) * 256 for p in profs])
 vy = np.array([(tile_xy(p['lon'], p['lat'])[1] - y0) * 256 for p in profs])
 pxkm = 40075.0167 / (256 * 2 ** Z) * math.cos(math.radians((S + N) / 2))
 
-# residual fields on a coarse grid (every 8 px ≈ 3.4 km), bilinear to full resolution
-STEP, L, W0, FAR0, FAR1 = 8, 30.0, 0.05, 40.0, 65.0
+# residual fields on a coarse grid (≈ 3.4 km whatever Z), bilinear to full resolution
+STEP, L, W0, FAR0, FAR1 = 8 * 2 ** (Z - 8), 30.0, 0.05, 40.0, 65.0
 cy = np.arange(0, Hpx + STEP, STEP, dtype=np.float64); cx = np.arange(0, Wpx + STEP, STEP, dtype=np.float64)
 gy, gx = np.meshgrid(cy, cx, indexing='ij')
 d = np.hypot(gx[..., None] - vx, gy[..., None] - vy) * pxkm          # coarse cells × villages, km

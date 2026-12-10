@@ -135,7 +135,7 @@ map.on('load', async () => {
     if (Date.now() - Date.parse(s.date + 'T12:00:00Z') > 4 * 86400e3) return; // stale: show nothing rather than an old map
     const [a, b] = s.corners;
     map.addSource('snow', { type: 'image', url: `${DATA.snow.png}?d=${encodeURIComponent(s.generated)}`, coordinates: [[a[0], a[1]], [b[0], a[1]], [b[0], b[1]], [a[0], b[1]]] });
-    map.addLayer({ id: 'snow', type: 'raster', source: 'snow', paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.72, 10, 0.5, 12, 0.3], 'raster-fade-duration': 0, 'raster-resampling': 'nearest' } }, 'lakes');
+    map.addLayer({ id: 'snow', type: 'raster', source: 'snow', paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.62, 10, 0.42, 12, 0.25], 'raster-fade-duration': 0, 'raster-resampling': 'linear' } }, 'lakes');
     legend.show(s);
   } catch (e) { console.warn('snow map:', e.message); }
 });

@@ -55,8 +55,13 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   **Next 22 (10 Dec 2026, 125 domains)**: the largest Alpine areas not yet covered, 17 Austrian + 5 Swiss
   (`.work/at/austria-more.mjs`, `.work/ch/swiss-more.mjs`). The Swiss generator writes `EXCLUDE_NAMES: /^$/` and
   `OTHER_AREAS: /^$/`: set `/(?!)/` (keep unnamed runs) and the neighbours by hand. Neighbour regexes must not match the
-  area's own OSM outline ("reschen" cut "Nauders am Reschenpass" to 0 runs). 5 Italian ones (Folgaria, San Martino,
-  Riserva Bianca, Mondolè, Aprica: `.work/it/italy-more.mjs`) wait for INGV TINITALY, down on 10 Dec. Then Germany.
+  area's own OSM outline ("reschen" cut "Nauders am Reschenpass" to 0 runs). Then 5 Italian ones (Folgaria, San Martino,
+  Riserva Bianca, Mondolè, Aprica: `.work/it/italy-more.mjs`; 130 domains). INGV TINITALY can be down for hours: the
+  generator then crawls on retries. Next: Germany (with Kleinwalsertal–Oberstdorf, Garmisch-Classic, Steinplatte).
+- **Chart zoom** (/forfaits/, /analyses/): each figure has an enlarge button (`scripts/chart-zoom.mjs`, baked);
+  `assets/js/chartzoom.js` opens it full screen (wheel / pinch / double tap zoom, drag pan, Esc / back closes). Scatters
+  baked with `data-zoom="scatter"` (dots carry km, price, name) are redrawn at each zoom with fixed-size dots and more
+  labels; other charts are magnified as they are.
 - **Home map**: 3D toggle (button by the zoom control) sets Mapterhorn terrain (own `dem3d` source), tilt and rotation.
   Lakes: OSM outlines via Nominatim (`scripts/make-alps-lakes.mjs`, 59 lakes, replaces the Natural Earth ones).
 - **Snow on the ground needs the season history** (Open-Meteo historical-forecast, quota per IP): `update-bulletin.mjs`
@@ -89,7 +94,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   **Snow on the ground layer** (9 Dec 2026): `update-bulletin.mjs` writes each village's flat-ground depth per 100 m
   band (`data/<dataDir>snowprofile.json`, hourly); `scripts/make-snow-map.py` (update-data bulletin step, once a day
   from 06:00 Paris, `--force` to redo) takes the median profile, spreads each village's departure from it with a 30 km
-  Gaussian, applies it on the zoom-8 terrarium grid of the relief image and writes `snowmap/snow-map.png` (palette,
+  Gaussian, applies it on the zoom-9 terrarium grid (≈ 215 m, twice the relief image) and writes `snowmap/snow-map.png` (palette,
   classes 1/10/30/60/100/150/250 cm, blank > 65 km from a village) + `snow-map.json`. home.js shows it under the lakes
   with a legend top left (checkbox, method note); hidden when older than 4 days.
 - `templates/meteo.html`, `templates/pistes.html` → `scripts/build-pages.mjs` writes one static page per

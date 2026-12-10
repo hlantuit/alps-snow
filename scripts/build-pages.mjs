@@ -11,6 +11,7 @@
 // sections, the domain's other villages, language links).
 // Run from the repo root after any change to templates/ or assets/, and by the data workflows after new data.
 // Usage: node scripts/build-pages.mjs
+import { zoomButton } from './chart-zoom.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 
 export const BASE = 'https://hlantuit.github.io/alps-snow/';
@@ -480,7 +481,7 @@ function passes(lang) {
       }
     }
     const a0 = (x, inner) => runsUrl(x) ? `<a href="${runsUrl(x)}">${inner}</a>` : `<g>${inner}</g>`;
-    const svg = `<svg class="scatter" viewBox="0 0 ${W_} ${H}" role="img" aria-label="${esc(L('Prix du forfait selon les km de pistes', 'Pass price against km of runs'))} (${esc(RN[g.id])})">
+    const svg = `<svg class="scatter" viewBox="0 0 ${W_} ${H}" data-zoom="scatter" data-ax="${kmMin},${kmMax},${pMin},${pMax}" data-home="${HOME}" role="img" aria-label="${esc(L('Prix du forfait selon les km de pistes', 'Pass price against km of runs'))} (${esc(RN[g.id])})">
 ${yt.map(v => `<line x1="${m.l}" x2="${W_ - m.r}" y1="${Y(v)}" y2="${Y(v)}" class="g"/><text x="${m.l - 8}" y="${Y(v) + 4}" class="t" text-anchor="end">${v} €</text>`).join('')}
 ${xt.map(v => `<line y1="${m.t}" y2="${H - m.b}" x1="${X(v)}" x2="${X(v)}" class="g"/><text x="${X(v)}" y="${H - m.b + 18}" class="t" text-anchor="middle">${n(v)}</text>`).join('')}
 ${(() => { // 1 €/km reference: price = km, a curve on the log-km axis; above it a km of run costs more than 1 €
@@ -489,7 +490,7 @@ ${(() => { // 1 €/km reference: price = km, a curve on the log-km axis; above 
       return `<path d="M${pts.join('L')}" class="ref"/><text ${X(b) + 52 > W_ - m.r ? `x="${X(b).toFixed(1)}" y="${(Y(b) - 8).toFixed(1)}" text-anchor="end"` : `x="${(X(b) + 6).toFixed(1)}" y="${(Y(b) + 4).toFixed(1)}"`} class="t ref-l">1 €/km</text>`;
     })()}
 <text x="${(m.l + W_ - m.r) / 2}" y="${H - 6}" class="a" text-anchor="middle">${esc(L('km de pistes (échelle log)', 'km of runs (log scale)'))}</text>
-${pts.map(x => a0(x, `<circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}"><title>${esc(`${x.name} — ${n(Math.round(x.price))} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${flags ? flagSvg(x.country, X(x.km) + 4, Y(x.price) - 12) : ''}`)).join('\n')}
+${pts.map(x => a0(x, `<circle cx="${X(x.km).toFixed(1)}" cy="${Y(x.price).toFixed(1)}" r="6" class="${x.covers === 'full' ? 'f' : 'o'}" data-id="${x.id}" data-km="${x.km}" data-p="${x.price}" data-n="${esc(x.name)}"${lab.has(x.id) ? ' data-lab' : ''}><title>${esc(`${x.name} — ${n(Math.round(x.price))} € · ${n(x.km)} km · ${n(x.perKm, 2)} €/km`)}</title></circle>${flags ? flagSvg(x.country, X(x.km) + 4, Y(x.price) - 12) : ''}`)).join('\n')}
 ${pts.filter(x => lab.has(x.id)).map(x => a0(x, `<text x="${(X(x.km) + lab.get(x.id) * 9).toFixed(1)}" y="${(Y(x.price) + 4).toFixed(1)}" class="l"${lab.get(x.id) < 0 ? ' text-anchor="end"' : ''}>${esc(x.name)}</text>`)).join('\n')}
 </svg>`;
     // World view: the same chart with one dot per country (owner, 9 Dec 2026): median price against median km of the
@@ -544,7 +545,7 @@ ${pts2.map(lbl).join('\n')}
 ${C.map(x => `<tr><td><svg class="fl" viewBox="0 0 10 7" aria-hidden="true">${flagSvg(x.c, 0, 0)}</svg> ${x.c}</td><td class="n">${x.n}</td><td class="n">${n(Math.round(x.p))} €${x.n > 1 ? qr(x.p1, x.p3) : ''}</td><td class="n">${n(Math.round(x.k))}${x.n > 1 ? qr(x.k1, x.k3) : ''}</td><td class="n">${n(x.pk, 2)}</td></tr>`).join('\n')}
 </tbody></table>`;
       byCountry = `<h2>${esc(L('Par pays', 'By country'))}</h2>
-    <figure>${svg2}<figcaption>${esc(L('Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté. Les Sybelles en repère.', 'One dot per country: median 1-day pass price against median km of runs of the {0} passes ranked below; dot size follows their number (n), the whiskers run from the first to the third quartile. The {1} passes without a price or a measured size are left out. Les Sybelles shown for reference.', rows.length, all.length - rows.length))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}</figcaption></figure>
+    <figure>${zoomButton(L, esc)}${svg2}<figcaption>${esc(L('Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté. Les Sybelles en repère.', 'One dot per country: median 1-day pass price against median km of runs of the {0} passes ranked below; dot size follows their number (n), the whiskers run from the first to the third quartile. The {1} passes without a price or a measured size are left out. Les Sybelles shown for reference.', rows.length, all.length - rows.length))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}</figcaption></figure>
     <p class="hint">${esc(L('Médianes par pays, arrondies à l’euro ; en petit, du premier au troisième quartile. Un pays à un ou deux forfaits n’est qu’un exemple, pas une moyenne nationale.', 'Medians by country, rounded to the euro; in small type, first to third quartile. A country with one or two passes is an example, not a national average.'))}</p>
     <div class="wrap">${tbl}</div>`;
     }
@@ -580,7 +581,7 @@ ${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc
     const sizeNote = g.id === 'fr' ? '' : `<p class="hint">${esc(L('Taille mesurée sur OpenStreetMap pour toutes les stations, françaises comprises (voir la méthode) : les km diffèrent de la vue France.', 'Size measured on OpenStreetMap for every resort, French ones included (see the method): the km differ from the France view.'))}</p>`;
     return `<section class="reg" id="${g.id}" data-reg="${g.id}"${g.id === 'fr' ? '' : ' hidden'}>
     ${find ? `<ul class="find">${find}</ul>` : ''}
-    <figure>${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}${ref ? ` ${esc(L('Les Sybelles (France) en repère, hors classement.', 'Les Sybelles (France) shown for reference, not ranked.'))}` : ''}${flagKey}</figcaption></figure>
+    <figure>${zoomButton(L, esc)}${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}${ref ? ` ${esc(L('Les Sybelles (France) en repère, hors classement.', 'Les Sybelles (France) shown for reference, not ranked.'))}` : ''}${flagKey}</figcaption></figure>
     ${byCountry}
     <h2>${esc(L('Classement', 'Ranking'))} · ${esc(RN[g.id])}</h2>
     <p class="hint">${esc(L('Prix arrondis à l’euro près.', 'Prices rounded to the nearest euro.'))} ${esc(L('Cliquez sur un en-tête pour trier.', 'Click a heading to sort.'))}</p>${sizeNote}
@@ -613,6 +614,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/passes.css?v=${V}">
+  <link rel="stylesheet" href="${R}assets/css/chartzoom.css?v=${V}">
 </head>
 <body>
   <header class="top">
@@ -632,6 +634,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
     <p><a href="${R}${lang === 'fr' ? '' : lang + '/'}">← Alps Snow</a></p>
   </main>
   <script type="module" src="${R}assets/js/passes.js?v=${V}"></script>
+  <script type="module" src="${R}assets/js/chartzoom.js?v=${V}"></script>
 </body>
 </html>
 `;
