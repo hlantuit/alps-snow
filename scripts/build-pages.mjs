@@ -127,18 +127,15 @@ function header(area, S, mode, lang, run, R) {
   const name = mode === 'meteo' ? S.name : S.D.name; const sub = mode === 'meteo' && many ? S.D.name : Pin(lang, S.region);
   // every resort, grouped by domain (weather pages: the villages; runs pages: each domain's runs), and the map of the
   // Alps: a small menu of plain links, so search engines follow them too
-  const cur = ' aria-current="page"';
-  // same order as the home page (Les Sybelles first, then AREA_IDS); a search box on top, filtered by site.js (each
-  // domain's links in a .grp, so the domain heading hides with them); the pass and analyses pages at the bottom
+  // the list itself (130 domains) is not in the page: menuList() bakes it once per language and mode into
+  // menu/<lang>-<mode>.html, which site.js loads when the menu first opens (in every one of the ~47 000 pages it
+  // made the site 1.16 GB, over the 1 GB GitHub Pages limit: deploys timed out, 10 Dec 2026). A search box on top,
+  // the pass and analyses pages at the bottom
   const LANG_R = `${R}${lang === 'fr' ? '' : lang + '/'}`;
-  const ordered = [...ALL_DOMAINS].sort((a, b) => (b.id === 'les-sybelles') - (a.id === 'les-sybelles'));
   const villages = `
-    <details class="villages"><summary aria-label="${esc(L('Stations', 'Resorts'))}">${esc(L('Stations', 'Resorts'))}</summary><div>`
+    <details class="villages" data-menu="${R}menu/${lang}-${mode === 'pistes' ? 'pistes' : 'meteo'}.html?v=${V}"><summary aria-label="${esc(L('Stations', 'Resorts'))}">${esc(L('Stations', 'Resorts'))}</summary><div>`
     + `<input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="${esc(L('Chercher une station…', 'Search a resort…'))}" aria-label="${esc(L('Chercher une station', 'Search a resort'))}">`
     + `<a class="all" href="${LANG_R}">${esc(L('Toutes les stations (carte)', 'All resorts (map)'))}</a>`
-    + (mode === 'meteo'
-      ? ordered.map(d => `<div class="grp">${d.villages.length > 1 ? `<span class="dom">${esc(d.name)}</span>` : ''}${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}"${v.id === area ? cur : ''}${d.villages.length > 1 ? ' class="in"' : ''}>${esc(v.name)}</a>`).join('')}</div>`).join('')
-      : ordered.map(d => `<a href="${R}${pagePath(d.id, 'pistes', lang)}"${d.id === S.domain ? cur : ''}>${esc(d.name)}</a>`).join(''))
     + `<p class="none" hidden>${esc(L('Aucune station trouvée', 'No resort found'))}</p>`
     + `<span class="dom">Alps Snow</span><a class="own" href="${LANG_R}forfaits/">${esc(L('Forfaits : le prix du kilomètre', 'Ski passes: the price per kilometre'))}</a><a class="own" href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a>`
     + '</div></details>';
@@ -656,6 +653,17 @@ await import('./analyses.mjs').then(m => m.buildAnalyses({ passFacts, readJson, 
 // contact and legal notice /contact/ (scripts/contact.mjs)
 buildContact({ esc, V, BASE, pages, stats });
 
+// the resorts menu of the page header (see header()): same order as the home page (Les Sybelles first, then
+// AREA_IDS), each domain's villages in a .grp so its heading hides with them when site.js filters; hrefs relative to
+// the site root (site.js prefixes the page's root)
+{
+  const ordered = [...ALL_DOMAINS].sort((a, b) => (b.id === 'les-sybelles') - (a.id === 'les-sybelles'));
+  fs.mkdirSync('menu', { recursive: true });
+  for (const lang of LANGS) {
+    fs.writeFileSync(`menu/${lang}-meteo.html`, ordered.map(d => `<div class="grp">${d.villages.length > 1 ? `<span class="dom">${esc(d.name)}</span>` : ''}${d.villages.map(v => `<a href="${pagePath(v.id, 'meteo', lang)}"${d.villages.length > 1 ? ' class="in"' : ''}>${esc(v.name)}</a>`).join('')}</div>`).join('\n'));
+    fs.writeFileSync(`menu/${lang}-pistes.html`, ordered.map(d => `<a href="${pagePath(d.id, 'pistes', lang)}">${esc(d.name)}</a>`).join('\n'));
+  }
+}
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${pages.map(x => `  <url><loc>${BASE}${x.p}</loc><lastmod>${today}</lastmod>${LANGS.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${x.area ? pagePath(x.area, x.mode, l, x.run) : `${l === 'fr' ? '' : l + '/'}${x.landing}`}"/>`).join('')}</url>`).join('\n')}

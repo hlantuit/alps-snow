@@ -52,7 +52,20 @@ if (H) document.addEventListener('DOMContentLoaded', () => {
   };
   q.addEventListener('input', filter);
   q.addEventListener('keydown', e => { if (e.key === 'Enter') { const a = box.querySelector('.grp:not([hidden]) a:not([hidden]), :scope > a:not(.all):not([hidden])'); if (a) location.href = a.href; } });
-  menu.addEventListener('toggle', () => { if (menu.open && matchMedia('(pointer: fine)').matches) q.focus(); });
+  // the list is loaded on first opening (menu/<lang>-<mode>.html, hrefs relative to the site root); the current
+  // page's entry is marked and scrolled into view
+  let loaded = null;
+  const load = () => loaded ||= fetch(menu.dataset.menu).then(r => r.ok ? r.text() : Promise.reject(new Error(r.status))).then(html => {
+    none.insertAdjacentHTML('beforebegin', html);
+    const here = location.pathname, runs = MODE === 'pistes';
+    for (const a of box.querySelectorAll('.grp a, :scope > a:not(.all):not(.own)')) {
+      a.href = ROOT + a.getAttribute('href');
+      const p = new URL(a.href).pathname;
+      if (p === here || (runs && here.startsWith(p))) { a.setAttribute('aria-current', 'page'); requestAnimationFrame(() => { box.scrollTop = a.offsetTop - box.clientHeight / 2; }); }
+    }
+    if (q.value) filter();
+  }).catch(e => { loaded = null; console.warn('resorts menu:', e.message); });
+  menu.addEventListener('toggle', () => { if (!menu.open) return; load(); if (matchMedia('(pointer: fine)').matches) q.focus(); });
 });
 if (H) document.addEventListener('click', e => {
   const a = e.target.closest && e.target.closest('a[data-lang]'); if (!a) return;
