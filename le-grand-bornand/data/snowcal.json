@@ -1,0 +1,536 @@
+{
+ "generated": "2026-12-10T21:34:16.903Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Le Grand-Bornand 1270 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "74136403",
+   "name": "Le Grand-Bornand",
+   "z": 1447,
+   "slope": 9,
+   "aspect": 2,
+   "km": 1.7,
+   "weight": 0.87
+  },
+  {
+   "id": "74136005",
+   "name": "Le Grand-Bornand (auto)",
+   "z": 1430,
+   "slope": 11,
+   "aspect": 350,
+   "km": 1.2,
+   "weight": 0.91
+  },
+  {
+   "id": "74136003",
+   "name": "Grand-Bornand 1 300 m",
+   "z": 1300,
+   "slope": 12,
+   "aspect": 127,
+   "km": 1,
+   "weight": 0.92
+  },
+  {
+   "id": "74080404",
+   "name": "La Clusaz",
+   "z": 1965,
+   "slope": 31,
+   "aspect": 304,
+   "km": 8.3,
+   "weight": 0.5
+  },
+  {
+   "id": "74045001",
+   "name": "Le Bouchet",
+   "z": 925,
+   "slope": 13,
+   "aspect": 165,
+   "km": 20.5,
+   "weight": 0.18
+  },
+  {
+   "id": "74014004",
+   "name": "Flaine (auto)",
+   "z": 1611,
+   "slope": 9,
+   "aspect": 292,
+   "km": 19.2,
+   "weight": 0.2
+  },
+  {
+   "id": "73132003",
+   "name": "Col des Saisies",
+   "z": 1614,
+   "slope": 4,
+   "aspect": 141,
+   "km": 25,
+   "weight": 0.12
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1153,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1414,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1468,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1490,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 337,
+   "stations": 6
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 25.4,
+    "calibrated": 28.7
+   },
+   "live": {
+    "default": 14.2,
+    "calibrated": 14.5
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1153,
+    "free": {
+     "default": 14.8,
+     "calibrated": 10.4
+    },
+    "live": {
+     "default": 10.4,
+     "calibrated": 9.2
+    },
+    "params": {
+     "k": 0.863,
+     "dT": -0.313,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 7.25,
+     "twMid": 0.281,
+     "tauCold": 195,
+     "rhoCold": 317.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1414,
+    "free": {
+     "default": 30.6,
+     "calibrated": 41
+    },
+    "live": {
+     "default": 10.1,
+     "calibrated": 8.9
+    },
+    "params": {
+     "k": 1.188,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.563,
+     "ddfS": 7.375,
+     "twMid": 0.438,
+     "tauCold": 108.75,
+     "rhoCold": 425
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1468,
+    "free": {
+     "default": 15.1,
+     "calibrated": 13.3
+    },
+    "live": {
+     "default": 12.4,
+     "calibrated": 13.3
+    },
+    "params": {
+     "k": 0.825,
+     "dT": -0.875,
+     "grad": 0,
+     "ddfW": 0.163,
+     "ddfS": 7.625,
+     "twMid": -0.344,
+     "tauCold": 172.5,
+     "rhoCold": 292.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1490,
+    "free": {
+     "default": 35.3,
+     "calibrated": 37
+    },
+    "live": {
+     "default": 21.3,
+     "calibrated": 22.6
+    },
+    "params": {
+     "k": 0.738,
+     "dT": -0.625,
+     "grad": 0,
+     "ddfW": 0.688,
+     "ddfS": 6.75,
+     "twMid": 0.563,
+     "tauCold": 187.5,
+     "rhoCold": 305
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 337,
+    "free": {
+     "default": 5.1,
+     "calibrated": 5.9
+    },
+    "live": {
+     "default": 4.2,
+     "calibrated": 4.5
+    },
+    "params": {
+     "k": 0.875,
+     "dT": -0.313,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 7,
+     "twMid": 0.125,
+     "tauCold": 183.75,
+     "rhoCold": 327.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "74136403",
+     "name": "Le Grand-Bornand",
+     "z": 1447,
+     "n": 77,
+     "rmse": 21.4,
+     "bias": -17.5
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 218,
+     "rmse": 13.8,
+     "bias": -9.5
+    },
+    {
+     "id": "74136003",
+     "name": "Grand-Bornand 1 300 m",
+     "z": 1300,
+     "n": 204,
+     "rmse": 6.3,
+     "bias": -2.9
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 218,
+     "rmse": 2.1,
+     "bias": -0.6
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 218,
+     "rmse": 8.5,
+     "bias": 2.9
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 218,
+     "rmse": 24.9,
+     "bias": -18.3
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "74136403",
+     "name": "Le Grand-Bornand",
+     "z": 1447,
+     "n": 66,
+     "rmse": 21.3,
+     "bias": -19.2
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 258,
+     "rmse": 23.6,
+     "bias": -15.3
+    },
+    {
+     "id": "74136003",
+     "name": "Grand-Bornand 1 300 m",
+     "z": 1300,
+     "n": 258,
+     "rmse": 11.1,
+     "bias": -5.9
+    },
+    {
+     "id": "74080404",
+     "name": "La Clusaz",
+     "z": 1965,
+     "n": 58,
+     "rmse": 69.1,
+     "bias": 67.4
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 258,
+     "rmse": 2.7,
+     "bias": -0.6
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 258,
+     "rmse": 18,
+     "bias": 12.9
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 258,
+     "rmse": 9.1,
+     "bias": -1
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "74136403",
+     "name": "Le Grand-Bornand",
+     "z": 1447,
+     "n": 52,
+     "rmse": 16.3,
+     "bias": -12.8
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 257,
+     "rmse": 16.8,
+     "bias": -11
+    },
+    {
+     "id": "74136003",
+     "name": "Grand-Bornand 1 300 m",
+     "z": 1300,
+     "n": 257,
+     "rmse": 10.5,
+     "bias": -5.8
+    },
+    {
+     "id": "74080404",
+     "name": "La Clusaz",
+     "z": 1965,
+     "n": 132,
+     "rmse": 16.6,
+     "bias": 4
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 257,
+     "rmse": 2.9,
+     "bias": -0.8
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 257,
+     "rmse": 22.5,
+     "bias": 13.9
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 256,
+     "rmse": 8.6,
+     "bias": 0.5
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "74136403",
+     "name": "Le Grand-Bornand",
+     "z": 1447,
+     "n": 112,
+     "rmse": 31.6,
+     "bias": -21
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 254,
+     "rmse": 45.2,
+     "bias": -33.3
+    },
+    {
+     "id": "74136003",
+     "name": "Grand-Bornand 1 300 m",
+     "z": 1300,
+     "n": 257,
+     "rmse": 29.1,
+     "bias": -19
+    },
+    {
+     "id": "74080404",
+     "name": "La Clusaz",
+     "z": 1965,
+     "n": 104,
+     "rmse": 43.5,
+     "bias": -34.1
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 256,
+     "rmse": 6.8,
+     "bias": -2.6
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 253,
+     "rmse": 11.5,
+     "bias": -5.4
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 254,
+     "rmse": 32.5,
+     "bias": -22.2
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "74136403",
+     "name": "Le Grand-Bornand",
+     "z": 1447,
+     "n": 31,
+     "rmse": 0.6,
+     "bias": 0.2
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 69,
+     "rmse": 7.4,
+     "bias": -3.3
+    },
+    {
+     "id": "74136003",
+     "name": "Grand-Bornand 1 300 m",
+     "z": 1300,
+     "n": 31,
+     "rmse": 4.4,
+     "bias": -2.5
+    },
+    {
+     "id": "74045001",
+     "name": "Le Bouchet",
+     "z": 925,
+     "n": 69,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 69,
+     "rmse": 7.3,
+     "bias": 3.3
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 68,
+     "rmse": 7,
+     "bias": -3.1
+    }
+   ]
+  }
+ ]
+}
