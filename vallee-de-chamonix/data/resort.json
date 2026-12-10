@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-10T03:11:12.191Z",
- "updated": "2026-12-10T04:10",
+ "fetched": "2026-12-10T11:35:00.915Z",
+ "updated": "2026-12-10T12:34",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -8,8 +8,8 @@
    "z": 1035,
    "total": null,
    "quality": null,
-   "lastSnowfall": 3,
-   "lastSnowfallDate": "30/11/2026",
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "10/12/2026",
    "avalancheLevel": null
   },
   {
@@ -17,63 +17,63 @@
    "z": 3842,
    "total": 300,
    "quality": "Fraîche",
-   "lastSnowfall": 100,
-   "lastSnowfallDate": "30/11/2026",
-   "avalancheLevel": 2
+   "lastSnowfall": 30,
+   "lastSnowfallDate": "10/12/2026",
+   "avalancheLevel": 3
   },
   {
    "name": "Montenvers",
    "z": 1913,
    "total": 80,
    "quality": "Fraîche",
-   "lastSnowfall": 30,
-   "lastSnowfallDate": "30/11/2026",
-   "avalancheLevel": 1
+   "lastSnowfall": 10,
+   "lastSnowfallDate": "10/12/2026",
+   "avalancheLevel": 3
   },
   {
    "name": "Brévent",
    "z": 2525,
    "total": 180,
    "quality": "Fraîche",
-   "lastSnowfall": 2,
-   "lastSnowfallDate": "30/11/2026",
-   "avalancheLevel": 1
+   "lastSnowfall": 15,
+   "lastSnowfallDate": "10/12/2026",
+   "avalancheLevel": null
   },
   {
    "name": "Flégère",
    "z": 2385,
    "total": 160,
-   "quality": "Douce",
-   "lastSnowfall": 1,
-   "lastSnowfallDate": "30/11/2026",
-   "avalancheLevel": 2
+   "quality": "Fraîche",
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "10/12/2026",
+   "avalancheLevel": 3
   },
   {
    "name": "Balme Tour-Vallorcine",
    "z": 2270,
    "total": 125,
    "quality": "Fraîche",
-   "lastSnowfall": 1,
-   "lastSnowfallDate": "30/11/2026",
-   "avalancheLevel": 1
+   "lastSnowfall": 15,
+   "lastSnowfallDate": "10/12/2026",
+   "avalancheLevel": null
   },
   {
    "name": "Les Houches",
    "z": 1900,
    "total": 20,
    "quality": "Fraîche",
-   "lastSnowfall": 20,
-   "lastSnowfallDate": "30/11/2026",
-   "avalancheLevel": 1
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "10/12/2026",
+   "avalancheLevel": null
   },
   {
    "name": "Grands Montets",
    "z": 2765,
    "total": 250,
    "quality": "Fraîche",
-   "lastSnowfall": 7,
-   "lastSnowfallDate": "30/11/2026",
-   "avalancheLevel": 2
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "10/12/2026",
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}

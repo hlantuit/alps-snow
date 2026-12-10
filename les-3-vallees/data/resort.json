@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-10T03:11:03.691Z",
- "updated": "2026-12-10T04:10",
+ "fetched": "2026-12-10T11:34:45.887Z",
+ "updated": "2026-12-10T12:34",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=courchevel&lang=fr&isSoir=false",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "quality": null,
    "lastSnowfall": 6,
    "lastSnowfallDate": "30/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   },
   {
    "name": "SAULIRE",
@@ -19,7 +19,7 @@
    "quality": null,
    "lastSnowfall": 10,
    "lastSnowfallDate": "26/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}
