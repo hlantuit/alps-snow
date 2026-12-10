@@ -1,0 +1,602 @@
+{
+ "generated": "2026-12-10T16:17:53.634Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.163,
+  "dT": -0.063,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5.625,
+  "twMid": -0.219,
+  "tauCold": 138.75,
+  "rhoCold": 447.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Courchevel 1750 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73227400",
+   "name": "Courchevel",
+   "z": 1780,
+   "slope": 14,
+   "aspect": 354,
+   "km": 0.2,
+   "weight": 0.98
+  },
+  {
+   "id": "73015400",
+   "name": "Méribel-Mottaret",
+   "z": 1700,
+   "slope": 16,
+   "aspect": 251,
+   "km": 6.2,
+   "weight": 0.6
+  },
+  {
+   "id": "73257400",
+   "name": "Les Menuires",
+   "z": 1800,
+   "slope": 9,
+   "aspect": 277,
+   "km": 12.5,
+   "weight": 0.35
+  },
+  {
+   "id": "73257405",
+   "name": "Val Thorens",
+   "z": 2283,
+   "slope": 10,
+   "aspect": 304,
+   "km": 14,
+   "weight": 0.31
+  },
+  {
+   "id": "73257005",
+   "name": "Val Thorens (auto)",
+   "z": 2277,
+   "slope": 7,
+   "aspect": 342,
+   "km": 14.1,
+   "weight": 0.31
+  },
+  {
+   "id": "73257001",
+   "name": "Saint-Martin-de-Belleville",
+   "z": 1443,
+   "slope": 17,
+   "aspect": 225,
+   "km": 10.9,
+   "weight": 0.4
+  },
+  {
+   "id": "73194401",
+   "name": "Orelle",
+   "z": 2356,
+   "slope": 5,
+   "aspect": 160,
+   "km": 19.2,
+   "weight": 0.2
+  },
+  {
+   "id": "73150004",
+   "name": "La Plagne (auto)",
+   "z": 2120,
+   "slope": 11,
+   "aspect": 353,
+   "km": 10,
+   "weight": 0.43
+  },
+  {
+   "id": "73150400",
+   "name": "La Plagne",
+   "z": 1980,
+   "slope": 9,
+   "aspect": 77,
+   "km": 10.8,
+   "weight": 0.41
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1030,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1480,
+   "stations": 8
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1569,
+   "stations": 9
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1597,
+   "stations": 9
+  },
+  {
+   "winter": "2026-27",
+   "observations": 270,
+   "stations": 7
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 35.5,
+    "calibrated": 34.6
+   },
+   "live": {
+    "default": 23.9,
+    "calibrated": 22.7
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1030,
+    "free": {
+     "default": 33.3,
+     "calibrated": 24.9
+    },
+    "live": {
+     "default": 22.3,
+     "calibrated": 22.1
+    },
+    "params": {
+     "k": 1.2,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.875,
+     "twMid": -0.406,
+     "tauCold": 138.75,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1480,
+    "free": {
+     "default": 34.8,
+     "calibrated": 49.7
+    },
+    "live": {
+     "default": 26.8,
+     "calibrated": 25.1
+    },
+    "params": {
+     "k": 1.3,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.25,
+     "twMid": 0.031,
+     "tauCold": 60,
+     "rhoCold": 397.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1569,
+    "free": {
+     "default": 30.3,
+     "calibrated": 24.5
+    },
+    "live": {
+     "default": 21,
+     "calibrated": 21.2
+    },
+    "params": {
+     "k": 1.087,
+     "dT": -0.313,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.5,
+     "twMid": -0.375,
+     "tauCold": 157.5,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1597,
+    "free": {
+     "default": 43.9,
+     "calibrated": 34.3
+    },
+    "live": {
+     "default": 26.5,
+     "calibrated": 23.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.125,
+     "twMid": 0.188,
+     "tauCold": 112.5,
+     "rhoCold": 400
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 270,
+    "free": {
+     "default": 8.9,
+     "calibrated": 9.4
+    },
+    "live": {
+     "default": 8.4,
+     "calibrated": 9.1
+    },
+    "params": {
+     "k": 1.163,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": -0.156,
+     "tauCold": 153.75,
+     "rhoCold": 450
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73227400",
+     "name": "Courchevel",
+     "z": 1780,
+     "n": 159,
+     "rmse": 26.1,
+     "bias": -23.3
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 141,
+     "rmse": 21.3,
+     "bias": -18.6
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 147,
+     "rmse": 36.9,
+     "bias": 31.6
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 218,
+     "rmse": 4.8,
+     "bias": -1.3
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 148,
+     "rmse": 25.2,
+     "bias": 19.3
+    },
+    {
+     "id": "73150400",
+     "name": "La Plagne",
+     "z": 1980,
+     "n": 217,
+     "rmse": 13.4,
+     "bias": -7.3
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73227400",
+     "name": "Courchevel",
+     "z": 1780,
+     "n": 155,
+     "rmse": 13.6,
+     "bias": -7.9
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 141,
+     "rmse": 9.6,
+     "bias": -3.1
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 128,
+     "rmse": 72.4,
+     "bias": 68.9
+    },
+    {
+     "id": "73257005",
+     "name": "Val Thorens (auto)",
+     "z": 2277,
+     "n": 258,
+     "rmse": 47.2,
+     "bias": 41.4
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 258,
+     "rmse": 6.8,
+     "bias": 3.7
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 118,
+     "rmse": 74.7,
+     "bias": 73.7
+    },
+    {
+     "id": "73150004",
+     "name": "La Plagne (auto)",
+     "z": 2120,
+     "n": 258,
+     "rmse": 41,
+     "bias": 33.9
+    },
+    {
+     "id": "73150400",
+     "name": "La Plagne",
+     "z": 1980,
+     "n": 164,
+     "rmse": 19,
+     "bias": 15.5
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73227400",
+     "name": "Courchevel",
+     "z": 1780,
+     "n": 146,
+     "rmse": 21.9,
+     "bias": -19.7
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 140,
+     "rmse": 13.4,
+     "bias": -10.3
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 125,
+     "rmse": 43.2,
+     "bias": 38.5
+    },
+    {
+     "id": "73257405",
+     "name": "Val Thorens",
+     "z": 2283,
+     "n": 105,
+     "rmse": 39.6,
+     "bias": -37.8
+    },
+    {
+     "id": "73257005",
+     "name": "Val Thorens (auto)",
+     "z": 2277,
+     "n": 257,
+     "rmse": 21.3,
+     "bias": -16.9
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 257,
+     "rmse": 10.8,
+     "bias": 6.2
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 130,
+     "rmse": 12.8,
+     "bias": -0.3
+    },
+    {
+     "id": "73150004",
+     "name": "La Plagne (auto)",
+     "z": 2120,
+     "n": 257,
+     "rmse": 12,
+     "bias": 3.4
+    },
+    {
+     "id": "73150400",
+     "name": "La Plagne",
+     "z": 1980,
+     "n": 152,
+     "rmse": 15.1,
+     "bias": -7.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73227400",
+     "name": "Courchevel",
+     "z": 1780,
+     "n": 134,
+     "rmse": 39.8,
+     "bias": -37
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 149,
+     "rmse": 18.7,
+     "bias": -15.6
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 115,
+     "rmse": 20.6,
+     "bias": 15.3
+    },
+    {
+     "id": "73257405",
+     "name": "Val Thorens",
+     "z": 2283,
+     "n": 150,
+     "rmse": 38.1,
+     "bias": -29.1
+    },
+    {
+     "id": "73257005",
+     "name": "Val Thorens (auto)",
+     "z": 2277,
+     "n": 257,
+     "rmse": 16.2,
+     "bias": -0.2
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 253,
+     "rmse": 8.3,
+     "bias": 2.9
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 143,
+     "rmse": 10.4,
+     "bias": 0.6
+    },
+    {
+     "id": "73150004",
+     "name": "La Plagne (auto)",
+     "z": 2120,
+     "n": 257,
+     "rmse": 17.5,
+     "bias": -2.2
+    },
+    {
+     "id": "73150400",
+     "name": "La Plagne",
+     "z": 1980,
+     "n": 139,
+     "rmse": 39.1,
+     "bias": -37.3
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73227400",
+     "name": "Courchevel",
+     "z": 1780,
+     "n": 16,
+     "rmse": 6.5,
+     "bias": -4
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 18,
+     "rmse": 4,
+     "bias": -1.9
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 14,
+     "rmse": 13.2,
+     "bias": 10.6
+    },
+    {
+     "id": "73257405",
+     "name": "Val Thorens",
+     "z": 2283,
+     "n": 16,
+     "rmse": 15.2,
+     "bias": 9.9
+    },
+    {
+     "id": "73257005",
+     "name": "Val Thorens (auto)",
+     "z": 2277,
+     "n": 68,
+     "rmse": 9.8,
+     "bias": 4.2
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 69,
+     "rmse": 2.7,
+     "bias": -0.9
+    },
+    {
+     "id": "73150004",
+     "name": "La Plagne (auto)",
+     "z": 2120,
+     "n": 69,
+     "rmse": 13,
+     "bias": -5.3
+    }
+   ]
+  }
+ ]
+}
