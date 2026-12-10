@@ -1,0 +1,618 @@
+{
+ "generated": "2026-12-10T20:37:45.545Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Chamonix 1058 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "74056417",
+   "name": "La Flégère",
+   "z": 1850,
+   "slope": 8,
+   "aspect": 42,
+   "km": 4.9,
+   "weight": 0.66
+  },
+  {
+   "id": "74056416",
+   "name": "Lognan",
+   "z": 1970,
+   "slope": 11,
+   "aspect": 265,
+   "km": 8,
+   "weight": 0.51
+  },
+  {
+   "id": "74056418",
+   "name": "Le Tour Balme",
+   "z": 2196,
+   "slope": 11,
+   "aspect": 291,
+   "km": 13.8,
+   "weight": 0.32
+  },
+  {
+   "id": "74056400",
+   "name": "Chamonix-Obs",
+   "z": 1043,
+   "slope": 7,
+   "aspect": 108,
+   "km": 0.3,
+   "weight": 0.98
+  },
+  {
+   "id": "74056001",
+   "name": "Chamonix",
+   "z": 1042,
+   "slope": 1,
+   "aspect": 185,
+   "km": 1.3,
+   "weight": 0.9
+  },
+  {
+   "id": "74056005",
+   "name": "Le Tour",
+   "z": 1500,
+   "slope": 8,
+   "aspect": 260,
+   "km": 11.2,
+   "weight": 0.39
+  },
+  {
+   "id": "74290003",
+   "name": "Vallorcine",
+   "z": 1326,
+   "slope": 4,
+   "aspect": 20,
+   "km": 11.8,
+   "weight": 0.37
+  },
+  {
+   "id": "74056405",
+   "name": "Aiguilles Rouges",
+   "z": 2365,
+   "slope": 19,
+   "aspect": 126,
+   "km": 7.6,
+   "weight": 0.53
+  },
+  {
+   "id": "74056421",
+   "name": "Couvercle",
+   "z": 2758,
+   "slope": 22,
+   "aspect": 223,
+   "km": 7.5,
+   "weight": 0.54
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1219,
+   "stations": 7
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1854,
+   "stations": 9
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1875,
+   "stations": 9
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1914,
+   "stations": 9
+  },
+  {
+   "winter": "2026-27",
+   "observations": 416,
+   "stations": 7
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 33.5,
+    "calibrated": 41.2
+   },
+   "live": {
+    "default": 24.4,
+    "calibrated": 24.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1219,
+    "free": {
+     "default": 15,
+     "calibrated": 12.6
+    },
+    "live": {
+     "default": 12,
+     "calibrated": 12
+    },
+    "params": {
+     "k": 0.975,
+     "dT": -0.063,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.125,
+     "twMid": -0.156,
+     "tauCold": 157.5,
+     "rhoCold": 395
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1854,
+    "free": {
+     "default": 38.4,
+     "calibrated": 63.8
+    },
+    "live": {
+     "default": 30.9,
+     "calibrated": 32
+    },
+    "params": {
+     "k": 1.125,
+     "dT": -0.063,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6,
+     "twMid": 1.469,
+     "tauCold": 116.25,
+     "rhoCold": 405
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1875,
+    "free": {
+     "default": 24.7,
+     "calibrated": 24
+    },
+    "live": {
+     "default": 20.1,
+     "calibrated": 21
+    },
+    "params": {
+     "k": 0.9,
+     "dT": -0.5,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3.875,
+     "twMid": -0.375,
+     "tauCold": 180,
+     "rhoCold": 387.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1914,
+    "free": {
+     "default": 43.8,
+     "calibrated": 40.6
+    },
+    "live": {
+     "default": 27.5,
+     "calibrated": 25.9
+    },
+    "params": {
+     "k": 0.925,
+     "dT": -0.313,
+     "grad": 0.013,
+     "ddfW": 0.625,
+     "ddfS": 5.5,
+     "twMid": 0.156,
+     "tauCold": 127.5,
+     "rhoCold": 387.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 416,
+    "free": {
+     "default": 29.5,
+     "calibrated": 30.9
+    },
+    "live": {
+     "default": 21.4,
+     "calibrated": 22.3
+    },
+    "params": {
+     "k": 0.988,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.375,
+     "twMid": -0.063,
+     "tauCold": 135,
+     "rhoCold": 397.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "74056417",
+     "name": "La Flégère",
+     "z": 1850,
+     "n": 130,
+     "rmse": 19.8,
+     "bias": -16.6
+    },
+    {
+     "id": "74056416",
+     "name": "Lognan",
+     "z": 1970,
+     "n": 158,
+     "rmse": 13.5,
+     "bias": -3.4
+    },
+    {
+     "id": "74056418",
+     "name": "Le Tour Balme",
+     "z": 2196,
+     "n": 98,
+     "rmse": 26.7,
+     "bias": 21.1
+    },
+    {
+     "id": "74056400",
+     "name": "Chamonix-Obs",
+     "z": 1043,
+     "n": 179,
+     "rmse": 6.6,
+     "bias": -3.1
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 218,
+     "rmse": 6.9,
+     "bias": -3.7
+    },
+    {
+     "id": "74056005",
+     "name": "Le Tour",
+     "z": 1500,
+     "n": 218,
+     "rmse": 19.5,
+     "bias": -14.1
+    },
+    {
+     "id": "74290003",
+     "name": "Vallorcine",
+     "z": 1326,
+     "n": 218,
+     "rmse": 17.2,
+     "bias": -11
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "74056417",
+     "name": "La Flégère",
+     "z": 1850,
+     "n": 134,
+     "rmse": 15,
+     "bias": 9.1
+    },
+    {
+     "id": "74056416",
+     "name": "Lognan",
+     "z": 1970,
+     "n": 159,
+     "rmse": 94.6,
+     "bias": 90.5
+    },
+    {
+     "id": "74056418",
+     "name": "Le Tour Balme",
+     "z": 2196,
+     "n": 73,
+     "rmse": 48.1,
+     "bias": 43
+    },
+    {
+     "id": "74056400",
+     "name": "Chamonix-Obs",
+     "z": 1043,
+     "n": 199,
+     "rmse": 8.4,
+     "bias": -4
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 258,
+     "rmse": 9.3,
+     "bias": -4.9
+    },
+    {
+     "id": "74056005",
+     "name": "Le Tour",
+     "z": 1500,
+     "n": 257,
+     "rmse": 10.5,
+     "bias": -4.2
+    },
+    {
+     "id": "74290003",
+     "name": "Vallorcine",
+     "z": 1326,
+     "n": 258,
+     "rmse": 7.1,
+     "bias": -1.4
+    },
+    {
+     "id": "74056405",
+     "name": "Aiguilles Rouges",
+     "z": 2365,
+     "n": 258,
+     "rmse": 51.3,
+     "bias": 30.4
+    },
+    {
+     "id": "74056421",
+     "name": "Couvercle",
+     "z": 2758,
+     "n": 258,
+     "rmse": 33.2,
+     "bias": 18.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "74056417",
+     "name": "La Flégère",
+     "z": 1850,
+     "n": 138,
+     "rmse": 33,
+     "bias": -30.8
+    },
+    {
+     "id": "74056416",
+     "name": "Lognan",
+     "z": 1970,
+     "n": 166,
+     "rmse": 36.3,
+     "bias": -33.1
+    },
+    {
+     "id": "74056418",
+     "name": "Le Tour Balme",
+     "z": 2196,
+     "n": 93,
+     "rmse": 30.2,
+     "bias": -28.6
+    },
+    {
+     "id": "74056400",
+     "name": "Chamonix-Obs",
+     "z": 1043,
+     "n": 194,
+     "rmse": 5.5,
+     "bias": -1.3
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 257,
+     "rmse": 12.9,
+     "bias": -6.9
+    },
+    {
+     "id": "74056005",
+     "name": "Le Tour",
+     "z": 1500,
+     "n": 256,
+     "rmse": 19.3,
+     "bias": -11.6
+    },
+    {
+     "id": "74290003",
+     "name": "Vallorcine",
+     "z": 1326,
+     "n": 257,
+     "rmse": 24.2,
+     "bias": -14.7
+    },
+    {
+     "id": "74056405",
+     "name": "Aiguilles Rouges",
+     "z": 2365,
+     "n": 257,
+     "rmse": 28.9,
+     "bias": 22.5
+    },
+    {
+     "id": "74056421",
+     "name": "Couvercle",
+     "z": 2758,
+     "n": 257,
+     "rmse": 30.3,
+     "bias": -14.6
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "74056417",
+     "name": "La Flégère",
+     "z": 1850,
+     "n": 140,
+     "rmse": 69.1,
+     "bias": -65
+    },
+    {
+     "id": "74056416",
+     "name": "Lognan",
+     "z": 1970,
+     "n": 159,
+     "rmse": 59,
+     "bias": -52.7
+    },
+    {
+     "id": "74056418",
+     "name": "Le Tour Balme",
+     "z": 2196,
+     "n": 109,
+     "rmse": 40.2,
+     "bias": -26.2
+    },
+    {
+     "id": "74056400",
+     "name": "Chamonix-Obs",
+     "z": 1043,
+     "n": 228,
+     "rmse": 11.4,
+     "bias": -5.4
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 257,
+     "rmse": 12.8,
+     "bias": -6.8
+    },
+    {
+     "id": "74056005",
+     "name": "Le Tour",
+     "z": 1500,
+     "n": 257,
+     "rmse": 47.2,
+     "bias": -32.3
+    },
+    {
+     "id": "74290003",
+     "name": "Vallorcine",
+     "z": 1326,
+     "n": 257,
+     "rmse": 52.9,
+     "bias": -34.8
+    },
+    {
+     "id": "74056405",
+     "name": "Aiguilles Rouges",
+     "z": 2365,
+     "n": 256,
+     "rmse": 56,
+     "bias": -6.6
+    },
+    {
+     "id": "74056421",
+     "name": "Couvercle",
+     "z": 2758,
+     "n": 251,
+     "rmse": 35.2,
+     "bias": -7.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "74056417",
+     "name": "La Flégère",
+     "z": 1850,
+     "n": 11,
+     "rmse": 62.8,
+     "bias": -61.7
+    },
+    {
+     "id": "74056400",
+     "name": "Chamonix-Obs",
+     "z": 1043,
+     "n": 61,
+     "rmse": 0.9,
+     "bias": -0.2
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 69,
+     "rmse": 0.9,
+     "bias": -0.2
+    },
+    {
+     "id": "74056005",
+     "name": "Le Tour",
+     "z": 1500,
+     "n": 69,
+     "rmse": 20.1,
+     "bias": -10.1
+    },
+    {
+     "id": "74290003",
+     "name": "Vallorcine",
+     "z": 1326,
+     "n": 69,
+     "rmse": 14.9,
+     "bias": -7.7
+    },
+    {
+     "id": "74056405",
+     "name": "Aiguilles Rouges",
+     "z": 2365,
+     "n": 69,
+     "rmse": 37.5,
+     "bias": 26
+    },
+    {
+     "id": "74056421",
+     "name": "Couvercle",
+     "z": 2758,
+     "n": 68,
+     "rmse": 18.8,
+     "bias": -1
+    }
+   ]
+  }
+ ]
+}
