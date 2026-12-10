@@ -1,0 +1,58 @@
+name: Snow map
+
+# The home page's "snow on the ground" map (scripts/make-snow-map.py), on its own so that the long hourly
+# "Update data" run (over an hour with 130 areas) cannot hold it back. Started every hour by heartbeat.yml; the
+# script does nothing before 06:00 Paris or once today's map exists, so only the first beat after 06:00 makes it
+# (from the villages' snowprofile.json files committed by Update data, fresh ones only). Only snowmap/ is committed:
+# home.js loads the image at run time, no page rebuild is needed. By hand: Actions → Snow map → Run workflow
+# (force = redo today's map).
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Redo today''s map even if it exists (true / false)'
+        default: 'false'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snow-map
+  cancel-in-progress: false
+
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Due today?
+        id: due
+        run: |
+          # cheap check without Python packages: the map's date against today's in Paris, and the 06:00 start
+          TODAY=$(TZ=Europe/Paris date +%F); H=$((10#$(TZ=Europe/Paris date +%H)))
+          OLD=$(grep -o '"date":"[0-9-]*"' snowmap/snow-map.json 2>/dev/null | cut -d'"' -f4)
+          if [ "${{ inputs.force }}" = "true" ] || { [ "$OLD" != "$TODAY" ] && [ $H -ge 6 ]; }; then echo "run=1" >> $GITHUB_OUTPUT; else echo "Not due (map of $OLD, $H h Paris)"; fi
+      - uses: actions/setup-python@v5
+        if: steps.due.outputs.run == '1'
+        with:
+          python-version: '3.12'
+      - name: Make the map
+        if: steps.due.outputs.run == '1'
+        run: |
+          pip install --quiet numpy pillow requests
+          python scripts/make-snow-map.py ${{ inputs.force == 'true' && '--force' || '' }}
+      - name: Commit
+        if: steps.due.outputs.run == '1'
+        run: |
+          git config user.name "alps-snow bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add snowmap/
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Snow map $(TZ=Europe/Paris date +%F)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep 15
+          done
+          exit 1

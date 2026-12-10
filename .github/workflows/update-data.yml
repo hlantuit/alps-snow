@@ -112,13 +112,6 @@ jobs:
               SITE_ID=$s node ../scripts/update-bulletin.mjs || echo "::warning::bulletin failed for $s"
             done); done
 
-      - name: Snow map of the Alps for the home page (once a day, from 06:00 Paris; from the villages' snow profiles)
-        if: contains(format(' {0} ', steps.plan.outputs.what), ' all ') || contains(format(' {0} ', steps.plan.outputs.what), ' bulletin ')
-        continue-on-error: true
-        run: |
-          pip install --quiet numpy pillow requests
-          python scripts/make-snow-map.py
-
       - name: Rebuild the static pages (pre-rendered summaries, sitemap)
         run: node scripts/build-pages.mjs
 

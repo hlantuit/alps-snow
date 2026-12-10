@@ -43,6 +43,10 @@ jobs:
           echo "Update data: $W"
           gh workflow run update-data.yml --ref main -f what="$W"
 
+      - name: Start "Snow map" (does nothing unless today's map is due)
+        continue-on-error: true
+        run: gh workflow run snow-map.yml --ref main
+
       - name: Wait for the next hh:13 UTC
         run: |
           NOW=$(date +%s); S=$(( (13*60 - NOW % 3600 + 7200) % 3600 ))

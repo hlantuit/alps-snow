@@ -92,7 +92,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   when empty) and the same list as plain links. Cards: "Snow and weather" and "Runs" headings, pill buttons with a
   snowflake / slope icon. The runs map shows the area's `places` labels like the weather map.
   **Snow on the ground layer** (9 Dec 2026): `update-bulletin.mjs` writes each village's flat-ground depth per 100 m
-  band (`data/<dataDir>snowprofile.json`, hourly); `scripts/make-snow-map.py` (update-data bulletin step, once a day
+  band (`data/<dataDir>snowprofile.json`, hourly); `scripts/make-snow-map.py` (own workflow `snow-map.yml`, started by every heartbeat, makes the map once a day
   from 06:00 Paris, `--force` to redo) takes the median profile, spreads each village's departure from it with a 30 km
   Gaussian, applies it on the zoom-9 terrarium grid (≈ 215 m, twice the relief image) and writes `snowmap/snow-map.png` (palette,
   classes 1/10/30/60/100/150/250 cm, blank > 65 km from a village) + `snow-map.json`. home.js shows it under the lakes
@@ -119,7 +119,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   in Actions). Scripts read and write relative to the working directory and take the domain from it: run weather
   scripts from `<domain>/` (env `SITE_ID=<village>` for per-village ones), runs scripts from `<domain>/pistes/`.
   `scripts/lib/` is CommonJS (its own package.json): the root package.json is `"type": "module"`.
-- Workflows: `heartbeat.yml` (hourly) → `update-data.yml`; `update-pistes.yml` monthly. Each loops over the domains
+- Workflows: `heartbeat.yml` (hourly) → `update-data.yml` + `snow-map.yml`; `update-pistes.yml` monthly. Each loops over the domains
   (list from `ALL_DOMAINS` in config.js) in one job, then rebuilds the pages. `social.yml` (Thu 16:30 UTC): weekly
   "Snow radar" reel (10 s, 1080×1920 MP4, Chromium frames + ffmpeg) + FR/EN caption (`scripts/social/snow-radar.mjs` → `social/`), posted as a Reel to Instagram @pistemeter by
   `scripts/social/post-instagram.mjs` with the repo secret `IG_TOKEN` (owner pastes it; never print it). Les Sybelles always on it.
