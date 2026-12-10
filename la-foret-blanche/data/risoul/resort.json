@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-10T03:12:11.236Z",
- "updated": "2026-12-10T04:12",
+ "fetched": "2026-12-10T11:35:34.490Z",
+ "updated": "2026-12-10T12:34",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=risoul&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "Station",
    "z": 1850,
    "total": 30,
-   "quality": "Fraîche",
+   "quality": "Neige damée",
    "lastSnowfall": 30,
    "lastSnowfallDate": "25/11/2026",
    "avalancheLevel": 3
@@ -16,7 +16,7 @@
    "name": "Altitude",
    "z": 2570,
    "total": 45,
-   "quality": "Fraîche",
+   "quality": "Neige damée",
    "lastSnowfall": 40,
    "lastSnowfallDate": "25/11/2026",
    "avalancheLevel": 3
