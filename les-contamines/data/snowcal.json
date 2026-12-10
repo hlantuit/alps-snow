@@ -1,0 +1,528 @@
+{
+ "generated": "2026-12-10T22:30:58.368Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Les Contamines-Montjoie 1165 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "74085406",
+   "name": "Les Contamines-Montjoie",
+   "z": 1780,
+   "slope": 5,
+   "aspect": 46,
+   "km": 2.9,
+   "weight": 0.79
+  },
+  {
+   "id": "74085001",
+   "name": "Les Contamines (village)",
+   "z": 1180,
+   "slope": 8,
+   "aspect": 264,
+   "km": 1.3,
+   "weight": 0.9
+  },
+  {
+   "id": "74173402",
+   "name": "Megève",
+   "z": 1080,
+   "slope": 4,
+   "aspect": 139,
+   "km": 10.4,
+   "weight": 0.42
+  },
+  {
+   "id": "73132003",
+   "name": "Col des Saisies",
+   "z": 1614,
+   "slope": 4,
+   "aspect": 141,
+   "km": 16.1,
+   "weight": 0.26
+  },
+  {
+   "id": "73132400",
+   "name": "Les Saisies",
+   "z": 1636,
+   "slope": 2,
+   "aspect": 244,
+   "km": 16.4,
+   "weight": 0.25
+  },
+  {
+   "id": "74056001",
+   "name": "Chamonix",
+   "z": 1042,
+   "slope": 1,
+   "aspect": 185,
+   "km": 17.8,
+   "weight": 0.23
+  },
+  {
+   "id": "73093001",
+   "name": "Grande Parei (Nivose)",
+   "z": 2260,
+   "slope": 12,
+   "aspect": 139,
+   "km": 22.6,
+   "weight": 0.15
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1114,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1535,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1487,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1410,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 298,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 26.6,
+    "calibrated": 28.5
+   },
+   "live": {
+    "default": 13.2,
+    "calibrated": 13.5
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1114,
+    "free": {
+     "default": 23.5,
+     "calibrated": 12.9
+    },
+    "live": {
+     "default": 10,
+     "calibrated": 9.6
+    },
+    "params": {
+     "k": 1.375,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.5,
+     "twMid": -0.75,
+     "tauCold": 187.5,
+     "rhoCold": 412.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1535,
+    "free": {
+     "default": 16.3,
+     "calibrated": 40.4
+    },
+    "live": {
+     "default": 12.7,
+     "calibrated": 12.6
+    },
+    "params": {
+     "k": 1.25,
+     "dT": -0.75,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": -0.75,
+     "tauCold": 153.75,
+     "rhoCold": 360
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1487,
+    "free": {
+     "default": 18.2,
+     "calibrated": 15.2
+    },
+    "live": {
+     "default": 10.3,
+     "calibrated": 12.4
+    },
+    "params": {
+     "k": 1.2,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3.75,
+     "twMid": -0.625,
+     "tauCold": 183.75,
+     "rhoCold": 340
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1410,
+    "free": {
+     "default": 43.1,
+     "calibrated": 34.6
+    },
+    "live": {
+     "default": 18.7,
+     "calibrated": 18.5
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.625,
+     "twMid": -0.031,
+     "tauCold": 168.75,
+     "rhoCold": 332.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 298,
+    "free": {
+     "default": 5.3,
+     "calibrated": 7.6
+    },
+    "live": {
+     "default": 5.1,
+     "calibrated": 5.4
+    },
+    "params": {
+     "k": 1.2,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.5,
+     "twMid": -0.438,
+     "tauCold": 206.25,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 123,
+     "rmse": 29.1,
+     "bias": -25.1
+    },
+    {
+     "id": "74085001",
+     "name": "Les Contamines (village)",
+     "z": 1180,
+     "n": 218,
+     "rmse": 5,
+     "bias": -2.4
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 218,
+     "rmse": 12.9,
+     "bias": -6.8
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 218,
+     "rmse": 36.9,
+     "bias": -28.4
+    },
+    {
+     "id": "73132400",
+     "name": "Les Saisies",
+     "z": 1636,
+     "n": 119,
+     "rmse": 42.1,
+     "bias": -38.7
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 218,
+     "rmse": 6.8,
+     "bias": -3.9
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 126,
+     "rmse": 22.9,
+     "bias": 21.2
+    },
+    {
+     "id": "74085001",
+     "name": "Les Contamines (village)",
+     "z": 1180,
+     "n": 258,
+     "rmse": 2.8,
+     "bias": -0.3
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 258,
+     "rmse": 8.8,
+     "bias": -3.3
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 258,
+     "rmse": 23.6,
+     "bias": -15.2
+    },
+    {
+     "id": "73132400",
+     "name": "Les Saisies",
+     "z": 1636,
+     "n": 119,
+     "rmse": 21.1,
+     "bias": -17.3
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 258,
+     "rmse": 9.3,
+     "bias": -4.7
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 258,
+     "rmse": 20.8,
+     "bias": 3.2
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 119,
+     "rmse": 21.2,
+     "bias": -19.2
+    },
+    {
+     "id": "74085001",
+     "name": "Les Contamines (village)",
+     "z": 1180,
+     "n": 257,
+     "rmse": 3.4,
+     "bias": -1.3
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 257,
+     "rmse": 16.9,
+     "bias": -8.4
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 256,
+     "rmse": 24,
+     "bias": -16.2
+    },
+    {
+     "id": "73132400",
+     "name": "Les Saisies",
+     "z": 1636,
+     "n": 84,
+     "rmse": 28.6,
+     "bias": -27.8
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 257,
+     "rmse": 12.9,
+     "bias": -6.9
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 257,
+     "rmse": 27.3,
+     "bias": -19.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 128,
+     "rmse": 61,
+     "bias": -53.8
+    },
+    {
+     "id": "74085001",
+     "name": "Les Contamines (village)",
+     "z": 1180,
+     "n": 155,
+     "rmse": 5.5,
+     "bias": -2
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 257,
+     "rmse": 32.1,
+     "bias": -19.8
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 254,
+     "rmse": 50.7,
+     "bias": -35.6
+    },
+    {
+     "id": "73132400",
+     "name": "Les Saisies",
+     "z": 1636,
+     "n": 102,
+     "rmse": 62.6,
+     "bias": -56.9
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 257,
+     "rmse": 12.9,
+     "bias": -6.7
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 257,
+     "rmse": 55.5,
+     "bias": -44.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "74085001",
+     "name": "Les Contamines (village)",
+     "z": 1180,
+     "n": 31,
+     "rmse": 0.4,
+     "bias": 0.1
+    },
+    {
+     "id": "74173402",
+     "name": "Megève",
+     "z": 1080,
+     "n": 61,
+     "rmse": 0.7,
+     "bias": -0.1
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 68,
+     "rmse": 12.2,
+     "bias": -5.9
+    },
+    {
+     "id": "74056001",
+     "name": "Chamonix",
+     "z": 1042,
+     "n": 69,
+     "rmse": 0.9,
+     "bias": -0.2
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 69,
+     "rmse": 10.2,
+     "bias": 1.4
+    }
+   ]
+  }
+ ]
+}
