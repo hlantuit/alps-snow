@@ -364,8 +364,9 @@ function passWorld() {
   const dom = passFacts().filter(x => x.price != null || !wIds.has(x.id)); const has = new Set(dom.map(x => x.id));
   // the portal's domains (France, then Zermatt …) with their OSM size; the France view keeps the LiDAR one
   const doms = dom.map(x => {
-    const s = S.fr?.[x.id]; const km = x.sectors ? null : s?.km || null, vert = x.sectors ? null : s?.vert_max || null;
-    return { ...x, name: x.d.name, country: x.d.country || 'FR', local: null, km, vert, kmLidar: x.km, perKm: x.price != null && km ? x.price / km : null, per100: x.price != null && vert ? x.price / vert * 100 : null, method: 'osm' };
+    const ss = [x.id, ...(x.also || [])].map(id => S.fr?.[id]), s = ss.every(Boolean) ? ss[0] : null;
+    const km = x.sectors || !s ? null : ss.reduce((t, s) => t + s.km, 0) || null, vert = x.sectors || !s ? null : Math.max(...ss.map(s => s.vert_max || 0)) || null;
+    return { ...x, name: x.dname, country: x.d.country || 'FR', local: null, km, vert, kmLidar: x.km, perKm: x.price != null && km ? x.price / km : null, per100: x.price != null && vert ? x.price / vert * 100 : null, method: 'osm' };
   });
   // the other resorts (a resort that has become a portal domain with its own price is taken from the domains)
   const world = W.passes.filter(e => !has.has(e.id)).map(e => {
@@ -406,16 +407,18 @@ function passFacts() {
   const P = readJson('assets/data/pass-prices.json');
   return (P?.passes || []).map(e => {
     const d = ALL_DOMAINS.find(x => x.id === e.id); if (!d) return null;
-    const j = readJson(`${d.id}/pistes/data/runs.json`);
+    // also: other portal domains the same pass covers, not linked by lifts (La Norma – Valfréjus, one pass and a bus):
+    // their runs are added to this entry's, and they get no entry of their own
+    const js = [d.id, ...(e.also || [])].map(id => readJson(`${id}/pistes/data/runs.json`)), j = js[0];
     const inSec = x => !e.sectors || e.sectors.includes(x.resort);
-    const all = (j?.runs || []).filter(inSec), runs = all.filter(x => !x.liaison);
-    const ok = runs.length && !e.noSize;
+    const all = js.flatMap(j => (j?.runs || []).filter(inSec)), runs = all.filter(x => !x.liaison);
+    const ok = runs.length && !e.noSize && js.every(j => j?.runs?.length);
     // the whole piste network once (named runs with their side branches, links, OSM pistes off the official map), as
     // independent audits measure it; lenAll / offMap come from the runs pipeline (len alone in older runs.json)
-    const km = ok ? (all.reduce((t, x) => t + (x.lenAll ?? x.len), 0) + (j.offMap || []).filter(inSec).reduce((t, x) => t + x.len, 0)) / 1000 : null;
+    const km = ok ? (all.reduce((t, x) => t + (x.lenAll ?? x.len), 0) + js.flatMap(j => j.offMap || []).filter(inSec).reduce((t, x) => t + x.len, 0)) / 1000 : null;
     const vert = ok ? Math.max(...runs.map(x => x.zmax)) - Math.min(...runs.map(x => x.zmin)) : null;
     const secNames = e.sectors ? e.sectors.map(s => (j?.resorts || []).find(r => r.id === s)?.name || s) : null;
-    return { ...e, d, km, vert, secNames, perKm: e.price != null && km ? e.price / km : null, per100: e.price != null && vert ? e.price / vert * 100 : null };
+    return { ...e, d, dname: e.name || d.name, km, vert, secNames, perKm: e.price != null && km ? e.price / km : null, per100: e.price != null && vert ? e.price / vert * 100 : null };
   }).filter(Boolean);
 }
 // Blog posts linked from /forfaits/ (title in the page language, else French).
@@ -451,7 +454,7 @@ function passes(lang) {
   const W = passWorld();
   const RN = { fr: L('France', 'France'), alpes: L('Alpes', 'Alps'), europe: L('Reste de l’Europe', 'Rest of Europe'), amerique: L('Amérique du Nord', 'North America'),
     japon: L('Japon', 'Japan'), sud: L('Hémisphère sud', 'Southern hemisphere'), monde: L('Monde', 'World') };
-  const frRows = passFacts().filter(x => (x.d.country || 'FR') === 'FR').map(x => ({ ...x, name: x.d.name, country: 'FR', method: 'lidar' }));
+  const frRows = passFacts().filter(x => (x.d.country || 'FR') === 'FR').map(x => ({ ...x, name: x.dname, country: 'FR', method: 'lidar' }));
   const regions = PASS_REGIONS.filter(g => g.id === 'fr' || W).map(g => ({ ...g, all: g.id === 'fr' ? frRows : W.rows.filter(x => !g.c || g.c.includes(x.country)) })).filter(g => g.all.some(x => x.perKm != null));
   const HOME = 'les-sybelles';
 

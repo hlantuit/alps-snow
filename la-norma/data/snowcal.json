@@ -1,0 +1,463 @@
+{
+ "generated": "2026-12-10T14:36:55.982Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.65,
+  "dT": 0.938,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 4.5,
+  "twMid": -0.281,
+  "tauCold": 116.25,
+  "rhoCold": 395
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at La Norma 1360 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73322001",
+   "name": "La Norma",
+   "z": 1985,
+   "slope": 25,
+   "aspect": 315,
+   "km": 1.2,
+   "weight": 0.9
+  },
+  {
+   "id": "73157400",
+   "name": "Val Fréjus",
+   "z": 2208,
+   "slope": 7,
+   "aspect": 252,
+   "km": 5.6,
+   "weight": 0.63
+  },
+  {
+   "id": "73194401",
+   "name": "Orelle",
+   "z": 2356,
+   "slope": 5,
+   "aspect": 160,
+   "km": 11.2,
+   "weight": 0.39
+  },
+  {
+   "id": "73144404",
+   "name": "Val Cenis (La Berche)",
+   "z": 2101,
+   "slope": 18,
+   "aspect": 327,
+   "km": 19.5,
+   "weight": 0.2
+  },
+  {
+   "id": "73306401",
+   "name": "Les Rochilles (nivose)",
+   "z": 2444,
+   "slope": 10,
+   "aspect": 350,
+   "km": 22,
+   "weight": 0.16
+  },
+  {
+   "id": "73306403",
+   "name": "Valloire",
+   "z": 2295,
+   "slope": 17,
+   "aspect": 339,
+   "km": 18.9,
+   "weight": 0.21
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 725,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 923,
+   "stations": 6
+  },
+  {
+   "winter": "2024-25",
+   "observations": 938,
+   "stations": 6
+  },
+  {
+   "winter": "2025-26",
+   "observations": 953,
+   "stations": 6
+  },
+  {
+   "winter": "2026-27",
+   "observations": 138,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 43.5,
+    "calibrated": 34.8
+   },
+   "live": {
+    "default": 20.4,
+    "calibrated": 20.2
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 725,
+    "free": {
+     "default": 38.4,
+     "calibrated": 21
+    },
+    "live": {
+     "default": 17.1,
+     "calibrated": 17
+    },
+    "params": {
+     "k": 1.675,
+     "dT": 0.938,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.375,
+     "twMid": -0.594,
+     "tauCold": 116.25,
+     "rhoCold": 405
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 923,
+    "free": {
+     "default": 39,
+     "calibrated": 55.6
+    },
+    "live": {
+     "default": 25.8,
+     "calibrated": 26.1
+    },
+    "params": {
+     "k": 1.262,
+     "dT": -0.563,
+     "grad": 0.35,
+     "ddfW": 0.1,
+     "ddfS": 8,
+     "twMid": 1.406,
+     "tauCold": 24,
+     "rhoCold": 360
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 938,
+    "free": {
+     "default": 34,
+     "calibrated": 16.8
+    },
+    "live": {
+     "default": 16.4,
+     "calibrated": 15.4
+    },
+    "params": {
+     "k": 1.725,
+     "dT": 0.938,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.25,
+     "twMid": -0.594,
+     "tauCold": 127.5,
+     "rhoCold": 405
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 953,
+    "free": {
+     "default": 59.6,
+     "calibrated": 32.5
+    },
+    "live": {
+     "default": 21.7,
+     "calibrated": 21.2
+    },
+    "params": {
+     "k": 1.4,
+     "dT": 0.813,
+     "grad": 0.163,
+     "ddfW": 0.1,
+     "ddfS": 4.75,
+     "twMid": -0.25,
+     "tauCold": 65.25,
+     "rhoCold": 390
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 138,
+    "free": {
+     "default": 7.2,
+     "calibrated": 10.4
+    },
+    "live": {
+     "default": 6.8,
+     "calibrated": 7.5
+    },
+    "params": {
+     "k": 1.587,
+     "dT": 1,
+     "grad": 0.05,
+     "ddfW": 0.1,
+     "ddfS": 4.25,
+     "twMid": -0.219,
+     "tauCold": 138.75,
+     "rhoCold": 400
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 218,
+     "rmse": 12.7,
+     "bias": -5.3
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 119,
+     "rmse": 25.1,
+     "bias": -22.1
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 148,
+     "rmse": 18.3,
+     "bias": -14.7
+    },
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 122,
+     "rmse": 30.3,
+     "bias": -28.6
+    },
+    {
+     "id": "73306403",
+     "name": "Valloire",
+     "z": 2295,
+     "n": 118,
+     "rmse": 13,
+     "bias": 7
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 258,
+     "rmse": 20.2,
+     "bias": 15.3
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 92,
+     "rmse": 19.3,
+     "bias": 7.9
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 118,
+     "rmse": 21.6,
+     "bias": 17
+    },
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 96,
+     "rmse": 30,
+     "bias": -12.1
+    },
+    {
+     "id": "73306401",
+     "name": "Les Rochilles (nivose)",
+     "z": 2444,
+     "n": 252,
+     "rmse": 41.6,
+     "bias": 32
+    },
+    {
+     "id": "73306403",
+     "name": "Valloire",
+     "z": 2295,
+     "n": 107,
+     "rmse": 32.9,
+     "bias": 30.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 257,
+     "rmse": 9.8,
+     "bias": 4
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 85,
+     "rmse": 11.9,
+     "bias": -2.5
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 130,
+     "rmse": 12.4,
+     "bias": -2.8
+    },
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 97,
+     "rmse": 10.1,
+     "bias": -4.7
+    },
+    {
+     "id": "73306401",
+     "name": "Les Rochilles (nivose)",
+     "z": 2444,
+     "n": 257,
+     "rmse": 44.5,
+     "bias": 36.7
+    },
+    {
+     "id": "73306403",
+     "name": "Valloire",
+     "z": 2295,
+     "n": 112,
+     "rmse": 11.3,
+     "bias": 6.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 256,
+     "rmse": 10.2,
+     "bias": -5.1
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 97,
+     "rmse": 45.1,
+     "bias": -42.9
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 143,
+     "rmse": 20.8,
+     "bias": -18.5
+    },
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 95,
+     "rmse": 33.7,
+     "bias": -32.4
+    },
+    {
+     "id": "73306401",
+     "name": "Les Rochilles (nivose)",
+     "z": 2444,
+     "n": 257,
+     "rmse": 24.9,
+     "bias": 18.9
+    },
+    {
+     "id": "73306403",
+     "name": "Valloire",
+     "z": 2295,
+     "n": 105,
+     "rmse": 13.1,
+     "bias": -0.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 69,
+     "rmse": 4.8,
+     "bias": -1.8
+    },
+    {
+     "id": "73306401",
+     "name": "Les Rochilles (nivose)",
+     "z": 2444,
+     "n": 69,
+     "rmse": 22.6,
+     "bias": 12.6
+    }
+   ]
+  }
+ ]
+}

@@ -74,6 +74,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   `python scripts/passes-world/measure.py world|fr` → `assets/data/pass-world-size.json` (outlines per resort in
   `scripts/passes-world/resorts.json`: `outline` / `drop` regexes; caches in `.work/world-osm`, `.work/world-dem`).
   After the runs pipeline changes, rerun `measure.py fr` (cached) so the OSM-vs-LiDAR check on the page stays current.
+  A pass covering two portal domains not linked by lifts: `also` + `name` on one entry (La Norma – Valfréjus, one pass
+  and a bus, 10 Dec 2026); their km are added up and the other domain has no entry.
 - Visit counts: GoatCounter (`alps-snow.goatcounter.com`), tag added to every page by `stats()` in build-pages.
 - **Per-village report and stations:** a village may have its own `report` (one Lumiplan bulletin per resort, e.g.
   3 Vallées), `nivo`, `auto`, `stations`; `scripts/update-resort.mjs` then writes `data/<dataDir>resort.json` per

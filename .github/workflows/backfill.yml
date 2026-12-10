@@ -5,13 +5,14 @@ name: Backfill
 # calibration). Each loops over a whole winter archive; for 130 domains in one run they took hours, hit the Open-Meteo
 # archive rate limit and were dropped by the next hourly run (10 Dec 2026). Started every hour by heartbeat.yml;
 # scripts/backfill-pick.mjs chooses the domains and records the attempt in backfill-state.json, so a domain whose
-# script fails waits its turn. With 4 + 2 + 1 per hour, each domain is redone about every 1.5 / 3 / 5 days.
+# script fails waits its turn. With 2 + 2 + 1 per hour, each domain is redone about every 3 / 3 / 5 days. Each step commits
+# what it baked at once (a first version committed only at the end and was cut at its time limit three runs in a row).
 on:
   workflow_dispatch:
     inputs:
       climate:
         description: 'Domains for climate.json per run'
-        default: '4'
+        default: '2'
       verification:
         description: 'Domains for verification.json per run'
         default: '2'
@@ -29,7 +30,7 @@ concurrency:
 jobs:
   backfill:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 110  # climate of a many-village domain takes ~15 min; each step commits, so a cut run keeps what it did
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -37,7 +38,17 @@ jobs:
           node-version: '22'
       - name: Pick the domains
         run: |
-          echo "C=$(node scripts/backfill-pick.mjs climate ${{ inputs.climate || 4 }})" >> "$GITHUB_ENV"
+          git config user.name "alps-snow bot"
+          git config user.email "actions@users.noreply.github.com"
+          cat > /tmp/commit.sh <<'SH'
+          # commit.sh <message> <paths...>: commit and push what changed, rebasing on the bots' commits
+          m=$1; shift; git add -- backfill-state.json "$@"
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -q -m "$m"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase -X theirs && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20)); done
+          exit 1
+          SH
+          echo "C=$(node scripts/backfill-pick.mjs climate ${{ inputs.climate || 2 }})" >> "$GITHUB_ENV"
           echo "V=$(node scripts/backfill-pick.mjs verification ${{ inputs.verification || 2 }})" >> "$GITHUB_ENV"
           echo "S=$(node scripts/backfill-pick.mjs snowcal ${{ inputs.snowcal || 1 }})" >> "$GITHUB_ENV"
       - name: Climate (archive and percentiles, each village at its own base elevation)
@@ -49,27 +60,18 @@ jobs:
               SITE_ID=$s node ../scripts/update-climate.mjs || echo "::warning::climate failed for $s"
             done); done
           node scripts/backfill-pick.mjs --mark climate $C
+          bash /tmp/commit.sh "Backfill: climate $C" $C
       - name: Model verification
         continue-on-error: true
         run: |
           echo "verification: $V"
           for d in $V; do (cd $d && node ../scripts/update-verification.mjs) || echo "::warning::verification failed for $d"; done
           node scripts/backfill-pick.mjs --mark verification $V
+          bash /tmp/commit.sh "Backfill: verification $V" $V
       - name: Snowpack calibration
         continue-on-error: true
         run: |
           echo "snowcal: $S"
           for d in $S; do (cd $d && node ../scripts/calibrate-snowpack.mjs) || echo "::warning::snowcal failed for $d"; done
           node scripts/backfill-pick.mjs --mark snowcal $S
-      - name: Commit
-        run: |
-          git config user.name "alps-snow bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add -- backfill-state.json $C $V $S
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Backfill: climate $C; verification $V; snowcal $S"
-          for i in 1 2 3 4 5 6; do
-            git pull --rebase -X theirs && git push && exit 0
-            git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20))
-          done
-          exit 1
+          bash /tmp/commit.sh "Backfill: snowcal $S" $S
