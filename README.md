@@ -49,8 +49,8 @@ are kept, with their official names and colours.
 | Country | Ski areas |
 |---|---|
 | France (41) | Les 3 Vallées, Paradiski, Espace Killy, Portes du Soleil, Grand Massif, Évasion Mont-Blanc, Vallée de Chamonix, Les Sybelles, La Clusaz, Alpe d'Huez, Les 2 Alpes, Serre Chevalier, … down to Valberg |
-| Switzerland (21) | Zermatt, 4 Vallées (Verbier), Davos Klosters, Arosa Lenzerheide, Flims Laax Falera, St. Moritz, Jungfrau, Adelboden-Lenk, Crans-Montana, Saas-Fee, … Scuol |
-| Austria (20) | Ski Arlberg, Saalbach, SkiWelt, KitzSki, Serfaus-Fiss-Ladis, Ischgl, Schladming, Zillertal Arena, Mayrhofen, Sölden, … Ski Juwel |
+| Switzerland (26) | Zermatt, 4 Vallées (Verbier), Davos Klosters, Arosa Lenzerheide, Flims Laax Falera, St. Moritz, Jungfrau, Adelboden-Lenk, Crans-Montana, Saas-Fee, … Scuol, then Toggenburg, Saint-Luc – Chandolin, Pizol, Sörenberg, Unterbäch – Eischoll |
+| Austria (37) | Ski Arlberg, Saalbach, SkiWelt, KitzSki, Serfaus-Fiss-Ladis, Ischgl, Schladming, Zillertal Arena, Mayrhofen, Sölden, … Ski Juwel, then Wildkogel, Obergurgl-Hochgurgl, Schmittenhöhe, Hochoetz – Kühtai, Katschberg, … Zauchensee |
 | Italy (20) | Via Lattea, Breuil-Cervinia, Alta Badia, Val Gardena, Cortina, Kronplatz, 3 Zinnen, Livigno, La Thuile, Val di Fassa, … Latemar |
 | Liechtenstein (1) | Malbun |
 

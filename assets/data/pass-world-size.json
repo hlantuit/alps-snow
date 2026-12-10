@@ -1,6 +1,6 @@
 {
  "about": "Written by scripts/passes-world/measure.py (method in its docstring). km = 2-D length of OSM downhill ways inside the kept landuse=winter_sports outlines; vert = 99.5th - 0.5th percentile of the Mapterhorn terrain along them.",
- "measured": "2026-12-08",
+ "measured": "2026-12-10",
  "areas": {
   "zermatt": {
    "km": 188.0,
@@ -1355,6 +1355,369 @@
    "ways": 104,
    "outlines": [
     "Rukatunturi [w1236288758] 24.0 km"
+   ],
+   "other_outlines": []
+  },
+  "wildkogel": {
+   "km": 51.6,
+   "km_raw": 58.6,
+   "km_named": 44.8,
+   "vert": 1286,
+   "vert_max": 1311,
+   "top": 2124,
+   "ways": 161,
+   "outlines": [
+    "Wildkogel [w539187917] 58.6 km"
+   ],
+   "other_outlines": [
+    "KitzSki [r10938000] 23.9 km"
+   ]
+  },
+  "schmitten": {
+   "km": 48.8,
+   "km_raw": 54.6,
+   "km_named": 37.1,
+   "vert": 1196,
+   "vert_max": 1205,
+   "top": 1962,
+   "ways": 117,
+   "outlines": [
+    "Schmittenhöhe Zell am See [w319914086] 54.6 km"
+   ],
+   "other_outlines": [
+    "Skicircus Saalbach-Hinterglemm Leogang Fieberbrunn [w342018770] 2.2 km"
+   ]
+  },
+  "hochoetz-kuehtai": {
+   "km": 20.8,
+   "km_raw": 24.3,
+   "km_named": 13.9,
+   "vert": 802,
+   "vert_max": 860,
+   "top": 2259,
+   "ways": 71,
+   "outlines": [
+    "Hochoetz [w539220542] 24.3 km"
+   ],
+   "other_outlines": [
+    "Kühtai [w539220541] 33.5 km",
+    "Hochoetz-Kühtai [r7718003] 57.9 km"
+   ]
+  },
+  "katschberg": {
+   "km": 47.0,
+   "km_raw": 51.6,
+   "km_named": 45.1,
+   "vert": 1146,
+   "vert_max": 1157,
+   "top": 2208,
+   "ways": 82,
+   "outlines": [
+    "Katschberg-Aineck [w29188395] 51.6 km"
+   ],
+   "other_outlines": []
+  },
+  "grossarl-dorfgastein": {
+   "km": 46.4,
+   "km_raw": 51.7,
+   "km_named": 44.7,
+   "vert": 1141,
+   "vert_max": 1176,
+   "top": 2010,
+   "ways": 120,
+   "outlines": [
+    "Großarltal-Dorfgastein [w341992395] 51.7 km"
+   ],
+   "other_outlines": [
+    "Ski amadé [r8896547] 51.7 km"
+   ]
+  },
+  "kals-matrei": {
+   "km": 41.0,
+   "km_raw": 45.6,
+   "km_named": 4.2,
+   "vert": 1446,
+   "vert_max": 1494,
+   "top": 2418,
+   "ways": 127,
+   "outlines": [
+    "Kals-Matrei [w342013032] 45.6 km"
+   ],
+   "other_outlines": []
+  },
+  "nauders": {
+   "km": 36.4,
+   "km_raw": 42.4,
+   "km_named": 36.0,
+   "vert": 1300,
+   "vert_max": 1326,
+   "top": 2711,
+   "ways": 80,
+   "outlines": [
+    "Nauders am Reschenpass [r7720541] 42.4 km"
+   ],
+   "other_outlines": [
+    "Schöneben - Belpiano [w653944640] 3.8 km"
+   ]
+  },
+  "stubai": {
+   "km": 47.9,
+   "km_raw": 52.1,
+   "km_named": 46.4,
+   "vert": 1459,
+   "vert_max": 1510,
+   "top": 3200,
+   "ways": 108,
+   "outlines": [
+    "Stubaier Gletscher [w539209006] 52.1 km"
+   ],
+   "other_outlines": [
+    "Stubai [r7768194] 52.1 km"
+   ]
+  },
+  "brandnertal": {
+   "km": 41.8,
+   "km_raw": 47.1,
+   "km_named": 15.1,
+   "vert": 1037,
+   "vert_max": 1082,
+   "top": 1953,
+   "ways": 84,
+   "outlines": [
+    "Brandnertal – Brand/​Bürserberg [w1226671475] 47.1 km"
+   ],
+   "other_outlines": []
+  },
+  "kaprun": {
+   "km": 34.9,
+   "km_raw": 39.9,
+   "km_named": 18.9,
+   "vert": 2169,
+   "vert_max": 2256,
+   "top": 2961,
+   "ways": 85,
+   "outlines": [
+    "Maiskogel [w342022110] 12.1 km",
+    "Kitzsteinhorn [w1266571967] 27.8 km"
+   ],
+   "other_outlines": []
+  },
+  "kreischberg": {
+   "km": 34.5,
+   "km_raw": 38.9,
+   "km_named": 3.3,
+   "vert": 1247,
+   "vert_max": 1254,
+   "top": 2116,
+   "ways": 66,
+   "outlines": [
+    "Kreischberg [w340487306] 38.9 km"
+   ],
+   "other_outlines": []
+  },
+  "gerlitzen": {
+   "km": 29.0,
+   "km_raw": 33.0,
+   "km_named": 26.9,
+   "vert": 906,
+   "vert_max": 906,
+   "top": 1908,
+   "ways": 87,
+   "outlines": [
+    "Gerlitzen Alpe [w340484713] 33.0 km"
+   ],
+   "other_outlines": []
+  },
+  "dachstein-west": {
+   "km": 35.7,
+   "km_raw": 39.3,
+   "km_named": 35.0,
+   "vert": 854,
+   "vert_max": 872,
+   "top": 1603,
+   "ways": 94,
+   "outlines": [
+    "Skiregion Dachstein West [w81685627] 39.3 km"
+   ],
+   "other_outlines": []
+  },
+  "axamer-lizum": {
+   "km": 17.5,
+   "km_raw": 18.9,
+   "km_named": 17.2,
+   "vert": 776,
+   "vert_max": 782,
+   "top": 2333,
+   "ways": 32,
+   "outlines": [
+    "Axamer Lizum [w539205242] 18.9 km"
+   ],
+   "other_outlines": [
+    "Muttereralm - Mutters/Götzens [w539205777] 10.3 km"
+   ]
+  },
+  "zauchensee": {
+   "km": 50.3,
+   "km_raw": 56.2,
+   "km_named": 46.3,
+   "vert": 1071,
+   "vert_max": 1101,
+   "top": 2098,
+   "ways": 105,
+   "outlines": [
+    "Shuttleberg Flachauwinkl-Kleinarl [w341994406] 19.1 km",
+    "Zauchensee-Flachauwinkl [w461926159] 37.1 km"
+   ],
+   "other_outlines": [
+    "Flachau [w341994404] 18.8 km",
+    "Ski amadé [r8896547] 75.0 km",
+    "Snow Space Salzburg [r15072985] 18.8 km"
+   ]
+  },
+  "toggenburg": {
+   "km": 30.8,
+   "km_raw": 33.2,
+   "km_named": 28.7,
+   "vert": 1356,
+   "vert_max": 1368,
+   "top": 2247,
+   "ways": 47,
+   "outlines": [
+    "Chäserrugg-Alt St. Johann [w601297222] 33.2 km"
+   ],
+   "other_outlines": [
+    "Wildhaus [w1449877151] 20.4 km"
+   ]
+  },
+  "saint-luc-chandolin": {
+   "km": 49.2,
+   "km_raw": 52.9,
+   "km_named": 47.5,
+   "vert": 1157,
+   "vert_max": 1294,
+   "top": 2879,
+   "ways": 100,
+   "outlines": [
+    "Saint Luc - Chandolin [w601131935] 52.9 km"
+   ],
+   "other_outlines": []
+  },
+  "pizol": {
+   "km": 29.1,
+   "km_raw": 32.6,
+   "km_named": 28.0,
+   "vert": 1675,
+   "vert_max": 1713,
+   "top": 2222,
+   "ways": 88,
+   "outlines": [
+    "Pizol Bad Ragaz [w1226534484] 32.6 km"
+   ],
+   "other_outlines": [
+    "Skilift Tristeli St. Margrethenberg [w1446967281] 2.4 km"
+   ]
+  },
+  "soerenberg": {
+   "km": 39.9,
+   "km_raw": 42.6,
+   "km_named": 20.2,
+   "vert": 1107,
+   "vert_max": 1141,
+   "top": 2233,
+   "ways": 72,
+   "outlines": [
+    "Sörenberg [w601129767] 42.6 km"
+   ],
+   "other_outlines": []
+  },
+  "unterbaech-eischoll": {
+   "km": 30.5,
+   "km_raw": 33.3,
+   "km_named": 26.5,
+   "vert": 1188,
+   "vert_max": 1199,
+   "top": 2423,
+   "ways": 79,
+   "outlines": [
+    "Eischoll [w665127056] 10.7 km",
+    "Unterbäch – Brandalp [w665127741] 22.7 km"
+   ],
+   "other_outlines": [
+    "Moosalpregion [w665127845] 17.3 km"
+   ]
+  },
+  "folgaria": {
+   "km": 34.9,
+   "km_raw": 37.6,
+   "km_named": 29.4,
+   "vert": 591,
+   "vert_max": 631,
+   "top": 1809,
+   "ways": 67,
+   "outlines": [
+    "Folgaria [w336229660] 37.6 km"
+   ],
+   "other_outlines": [
+    "Ski Center Lavarone [w540707095] 3.6 km"
+   ]
+  },
+  "san-martino": {
+   "km": 38.6,
+   "km_raw": 41.4,
+   "km_named": 35.7,
+   "vert": 935,
+   "vert_max": 946,
+   "top": 2344,
+   "ways": 62,
+   "outlines": [
+    "San Martino di Castrozza - Passo Rolle [r7752047] 41.4 km"
+   ],
+   "other_outlines": [
+    "Passo Rolle [w542230189] 11.1 km",
+    "San Martino di Castrozza [w542230191] 30.3 km",
+    "Dolomiti Superski [r13798382] 41.4 km"
+   ]
+  },
+  "riserva-bianca": {
+   "km": 38.6,
+   "km_raw": 42.5,
+   "km_named": 33.5,
+   "vert": 969,
+   "vert_max": 992,
+   "top": 2038,
+   "ways": 62,
+   "outlines": [
+    "Riserva Bianca – Limone Piemonte [w599438862] 42.5 km"
+   ],
+   "other_outlines": []
+  },
+  "mondole": {
+   "km": 65.3,
+   "km_raw": 72.9,
+   "km_named": 44.4,
+   "vert": 1142,
+   "vert_max": 1206,
+   "top": 2078,
+   "ways": 122,
+   "outlines": [
+    "Prato Nevoso [w45147728] 17.2 km",
+    "Artesina [w45147731] 39.2 km",
+    "Frabosa Ski [w585749835] 16.5 km"
+   ],
+   "other_outlines": [
+    "Lurisia – Monte Pigna [w601114935] 21.1 km"
+   ]
+  },
+  "aprica": {
+   "km": 26.8,
+   "km_raw": 29.2,
+   "km_named": 25.5,
+   "vert": 1087,
+   "vert_max": 1102,
+   "top": 2250,
+   "ways": 74,
+   "outlines": [
+    "Aprica [w540663720] 29.2 km"
    ],
    "other_outlines": []
   }

@@ -51,7 +51,12 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   **Italy (20) + Liechtenstein (Malbun) done (9 Dec 2026, 103 domains)**: regional station providers bz / tn / arpav /
   arpap / arpal in obs.js (bz live, the others baked), EAWS IT micro-regions, runs on South Tyrol DTM 2.5 m or TINITALY
   10 m (WCS), Aosta Valley areas on nearby Swiss stations; Malbun = country 'LI' on the Swiss providers. Areas made by
-  `.work/it/italy20.mjs`; details in docs/plan-countries.md. Next: Germany.
+  `.work/it/italy20.mjs`; details in docs/plan-countries.md.
+  **Next 22 (10 Dec 2026, 125 domains)**: the largest Alpine areas not yet covered, 17 Austrian + 5 Swiss
+  (`.work/at/austria-more.mjs`, `.work/ch/swiss-more.mjs`). The Swiss generator writes `EXCLUDE_NAMES: /^$/` and
+  `OTHER_AREAS: /^$/`: set `/(?!)/` (keep unnamed runs) and the neighbours by hand. Neighbour regexes must not match the
+  area's own OSM outline ("reschen" cut "Nauders am Reschenpass" to 0 runs). 5 Italian ones (Folgaria, San Martino,
+  Riserva Bianca, Mondolè, Aprica: `.work/it/italy-more.mjs`) wait for INGV TINITALY, down on 10 Dec. Then Germany.
 - **Home map**: 3D toggle (button by the zoom control) sets Mapterhorn terrain (own `dem3d` source), tilt and rotation.
   Lakes: OSM outlines via Nominatim (`scripts/make-alps-lakes.mjs`, 59 lakes, replaces the Natural Earth ones).
 - **Snow on the ground needs the season history** (Open-Meteo historical-forecast, quota per IP): `update-bulletin.mjs`

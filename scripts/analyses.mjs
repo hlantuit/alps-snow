@@ -72,8 +72,8 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const AUD = readJson('assets/data/piste-audits.json'); const F13 = AUD?.rule?.factor ?? 1.3;
   const audits = (AUD?.areas || []).map(a => ({ ...a, net: network(a.id, readJson), d: rows.find(r => r.id === a.id)?.d || { name: a.id }, sch: a.schrahe?.at(-1) || null })).filter(a => a.net);
   const nets = rows.map(x => ({ x, n: network(x.id, readJson) })).filter(o => o.n);
-  // the world comparison on /forfaits/ (one OSM method): how many areas per country and how big, to show that France
-  // goes much further down the size ladder than its neighbours (41 French areas vs the ~10 largest of each other country)
+  // the world comparison on /forfaits/ (one OSM method): the size of each country sample (how many areas, median km),
+  // to warn that averages should not be compared across countries
   const WS = readJson('assets/data/pass-world-size.json'), WP = readJson('assets/data/pass-prices-world.json');
   const kms = c => (c === 'FR' ? Object.values(WS?.fr || {}) : (WP?.passes || []).filter(r => r.country === c).map(r => WS?.areas?.[r.id])).map(o => o?.km).filter(v => v != null).sort((p, q) => p - q);
   const med = a => a.length ? a[a.length >> 1] : null;
