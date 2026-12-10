@@ -1,0 +1,512 @@
+{
+ "generated": "2026-12-10T17:37:16.752Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.525,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 0.188,
+  "ddfS": 6.75,
+  "twMid": -0.531,
+  "tauCold": 86.25,
+  "rhoCold": 432.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Avoriaz 1820 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "74191406",
+   "name": "Avoriaz",
+   "z": 1768,
+   "slope": 18,
+   "aspect": 32,
+   "km": 0.9,
+   "weight": 0.93
+  },
+  {
+   "id": "74134400",
+   "name": "Les Gets",
+   "z": 1530,
+   "slope": 10,
+   "aspect": 122,
+   "km": 9.5,
+   "weight": 0.45
+  },
+  {
+   "id": "74063405",
+   "name": "Châtel",
+   "z": 1700,
+   "slope": 17,
+   "aspect": 227,
+   "km": 4.1,
+   "weight": 0.71
+  },
+  {
+   "id": "74191003",
+   "name": "Le Pléney (auto)",
+   "z": 1515,
+   "slope": 14,
+   "aspect": 62,
+   "km": 6.9,
+   "weight": 0.56
+  },
+  {
+   "id": "74033400",
+   "name": "Bernex",
+   "z": 1535,
+   "slope": 8,
+   "aspect": 211,
+   "km": 17.3,
+   "weight": 0.24
+  },
+  {
+   "id": "74252001",
+   "name": "Saint-Sigismond",
+   "z": 1020,
+   "slope": 15,
+   "aspect": 199,
+   "km": 18.1,
+   "weight": 0.22
+  },
+  {
+   "id": "74286400",
+   "name": "Vacheresse",
+   "z": 790,
+   "slope": 8,
+   "aspect": 71,
+   "km": 15.8,
+   "weight": 0.27
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1056,
+   "stations": 7
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1196,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1175,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1234,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 130,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 38,
+    "calibrated": 21.2
+   },
+   "live": {
+    "default": 18.7,
+    "calibrated": 17.9
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1056,
+    "free": {
+     "default": 21.7,
+     "calibrated": 16
+    },
+    "live": {
+     "default": 15.6,
+     "calibrated": 13.7
+    },
+    "params": {
+     "k": 1.5,
+     "dT": 0,
+     "grad": 0.087,
+     "ddfW": 0.163,
+     "ddfS": 6.875,
+     "twMid": -0.469,
+     "tauCold": 93.75,
+     "rhoCold": 442.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1196,
+    "free": {
+     "default": 30.2,
+     "calibrated": 18.5
+    },
+    "live": {
+     "default": 14.2,
+     "calibrated": 15.7
+    },
+    "params": {
+     "k": 1.6,
+     "dT": 0.063,
+     "grad": 0,
+     "ddfW": 0.5,
+     "ddfS": 7,
+     "twMid": -0.281,
+     "tauCold": 60,
+     "rhoCold": 437.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1175,
+    "free": {
+     "default": 36.8,
+     "calibrated": 21.2
+    },
+    "live": {
+     "default": 20.4,
+     "calibrated": 20.9
+    },
+    "params": {
+     "k": 1.6,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 7.125,
+     "twMid": -0.688,
+     "tauCold": 82.5,
+     "rhoCold": 442.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1234,
+    "free": {
+     "default": 55,
+     "calibrated": 27.6
+    },
+    "live": {
+     "default": 23.7,
+     "calibrated": 20.7
+    },
+    "params": {
+     "k": 1.25,
+     "dT": 0,
+     "grad": 0.113,
+     "ddfW": 0.1,
+     "ddfS": 6.25,
+     "twMid": -0.25,
+     "tauCold": 75,
+     "rhoCold": 395
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 130,
+    "free": {
+     "default": 0,
+     "calibrated": 0
+    },
+    "live": {
+     "default": 0,
+     "calibrated": 0
+    },
+    "params": {
+     "k": 1.538,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.188,
+     "ddfS": 6.875,
+     "twMid": -0.531,
+     "tauCold": 82.5,
+     "rhoCold": 435
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "74191406",
+     "name": "Avoriaz",
+     "z": 1768,
+     "n": 134,
+     "rmse": 21.4,
+     "bias": 12.9
+    },
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 59,
+     "rmse": 8.4,
+     "bias": -4.8
+    },
+    {
+     "id": "74063405",
+     "name": "Châtel",
+     "z": 1700,
+     "n": 138,
+     "rmse": 13.8,
+     "bias": 2.1
+    },
+    {
+     "id": "74191003",
+     "name": "Le Pléney (auto)",
+     "z": 1515,
+     "n": 218,
+     "rmse": 10.6,
+     "bias": -1.2
+    },
+    {
+     "id": "74033400",
+     "name": "Bernex",
+     "z": 1535,
+     "n": 72,
+     "rmse": 20.1,
+     "bias": -13.2
+    },
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 218,
+     "rmse": 3.7,
+     "bias": -0.8
+    },
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 217,
+     "rmse": 9.8,
+     "bias": -4.5
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "74191406",
+     "name": "Avoriaz",
+     "z": 1768,
+     "n": 126,
+     "rmse": 20.1,
+     "bias": 16.2
+    },
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 85,
+     "rmse": 8.3,
+     "bias": -5.8
+    },
+    {
+     "id": "74063405",
+     "name": "Châtel",
+     "z": 1700,
+     "n": 129,
+     "rmse": 13.6,
+     "bias": -9.7
+    },
+    {
+     "id": "74191003",
+     "name": "Le Pléney (auto)",
+     "z": 1515,
+     "n": 258,
+     "rmse": 12.1,
+     "bias": 5.5
+    },
+    {
+     "id": "74033400",
+     "name": "Bernex",
+     "z": 1535,
+     "n": 82,
+     "rmse": 9.9,
+     "bias": -2
+    },
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 258,
+     "rmse": 4.1,
+     "bias": -1.1
+    },
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 258,
+     "rmse": 3.1,
+     "bias": -0.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "74191406",
+     "name": "Avoriaz",
+     "z": 1768,
+     "n": 112,
+     "rmse": 32.4,
+     "bias": -7.7
+    },
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 95,
+     "rmse": 11,
+     "bias": 9.2
+    },
+    {
+     "id": "74063405",
+     "name": "Châtel",
+     "z": 1700,
+     "n": 129,
+     "rmse": 15.5,
+     "bias": -13.6
+    },
+    {
+     "id": "74191003",
+     "name": "Le Pléney (auto)",
+     "z": 1515,
+     "n": 257,
+     "rmse": 17.2,
+     "bias": 10.5
+    },
+    {
+     "id": "74033400",
+     "name": "Bernex",
+     "z": 1535,
+     "n": 71,
+     "rmse": 15.4,
+     "bias": 12
+    },
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 257,
+     "rmse": 2.6,
+     "bias": 0.3
+    },
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 254,
+     "rmse": 2.3,
+     "bias": -0.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "74191406",
+     "name": "Avoriaz",
+     "z": 1768,
+     "n": 122,
+     "rmse": 32.1,
+     "bias": -24.4
+    },
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 99,
+     "rmse": 31.8,
+     "bias": -22.4
+    },
+    {
+     "id": "74063405",
+     "name": "Châtel",
+     "z": 1700,
+     "n": 145,
+     "rmse": 17.6,
+     "bias": -3.4
+    },
+    {
+     "id": "74191003",
+     "name": "Le Pléney (auto)",
+     "z": 1515,
+     "n": 251,
+     "rmse": 8.9,
+     "bias": -1
+    },
+    {
+     "id": "74033400",
+     "name": "Bernex",
+     "z": 1535,
+     "n": 105,
+     "rmse": 13.4,
+     "bias": -0.6
+    },
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 257,
+     "rmse": 3.8,
+     "bias": 0.6
+    },
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 255,
+     "rmse": 5,
+     "bias": -1.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 61,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 69,
+     "rmse": 0,
+     "bias": 0
+    }
+   ]
+  }
+ ]
+}
