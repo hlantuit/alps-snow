@@ -6,11 +6,15 @@
 // different token string, the run summary says to paste the new one into the secret.
 import fs from 'node:fs';
 
-const API = 'https://graph.instagram.com/v22.0';
+// Two kinds of token work: an Instagram user token (IGAA…, Instagram API with Instagram login, 60 days, refreshed below) or a
+// Meta system-user token (EAA…, Instagram API with Unified login, never expires) that acts on the Instagram account by id.
+const IG_ID = process.env.IG_USER_ID || '17841417105756087'; // @pistemeter's Instagram account id (public, not a secret)
 const j = JSON.parse(fs.readFileSync('social/snow-radar.json', 'utf8'));
 const token = process.env.IG_TOKEN, video = process.env.VIDEO_URL, cover = process.env.COVER_URL, summary = process.env.GITHUB_STEP_SUMMARY;
 const note = s => { console.log(s); if (summary) fs.appendFileSync(summary, s + '\n'); };
 
+const FB = token && !token.startsWith('IG'); // a Facebook-style token
+const API = FB ? 'https://graph.facebook.com/v22.0' : 'https://graph.instagram.com/v22.0';
 if (!token) { note('IG_TOKEN not set: dry run, nothing posted.'); note('```\n' + j.caption + '\n```'); process.exit(0); }
 if (!video) throw new Error('VIDEO_URL missing');
 if (j.posted && j.posted.days?.[0] === j.days[0]) { note(`Already posted for ${j.days[0]} (${j.posted.id}): skipped.`); process.exit(0); }
@@ -23,7 +27,7 @@ const call = async (method, url, params) => {
   return t;
 };
 
-const me = await call('GET', `${API}/me`, { fields: 'user_id,username' });
+const me = FB ? { user_id: IG_ID, ...(await call('GET', `${API}/${IG_ID}`, { fields: 'username' })) } : await call('GET', `${API}/me`, { fields: 'user_id,username' });
 // only ever the project's own account: a token made while signed in to a personal account must not post anything
 const ACCOUNT = 'pistemeter';
 if (me.username !== ACCOUNT) { note(`IG_TOKEN belongs to @${me.username}, not @${ACCOUNT}: nothing posted. Make a new token for @${ACCOUNT} and paste it into the secret.`); process.exit(1); }
@@ -41,7 +45,7 @@ note(`Posted: media ${p.id}`);
 j.posted = { id: p.id, at: new Date().toISOString(), days: j.days };
 fs.writeFileSync('social/snow-radar.json', JSON.stringify(j, null, 1));
 
-try {
+if (!FB) try { // system-user tokens never expire; Instagram user tokens are refreshed for 60 more days
   const r = await fetch(`https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${encodeURIComponent(token)}`).then(r => r.json());
   if (r.access_token) note(`Token refreshed, valid ${Math.round(r.expires_in / 86400)} more days.${r.access_token !== token ? ' Instagram returned a NEW token: paste it into the IG_TOKEN secret (Settings → Secrets → Actions) before the old one expires.' : ''}`);
   else note(`Token refresh failed: ${r.error?.message || 'no token returned'} (the post itself went out).`);

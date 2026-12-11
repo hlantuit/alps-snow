@@ -3,7 +3,8 @@ name: Weekly snow radar (Instagram)
 # Every Thursday at 16:30 UTC (weekend planning): forecast fresh snow for the next 7 days in every ski area of the site,
 # rendered as a 10 s vertical reel (social/snow-radar.mp4, cover snow-radar.jpg) with a FR + EN caption, committed, then
 # posted to Instagram (Pistemeter) as a Reel.
-# Posting needs the repo secret IG_TOKEN (long-lived Instagram user token); without it the run only makes the reel.
+# Posting needs the repo secret IG_TOKEN (Meta system-user token from the app's Unified login, or an Instagram user token);
+# without it the run only makes the reel. It posts only as @pistemeter.
 # By hand: Actions → Weekly snow radar → Run workflow (post = false makes the reel only).
 on:
   schedule:
