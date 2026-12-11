@@ -1,0 +1,504 @@
+{
+ "generated": "2026-12-11T04:41:50.944Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at La Rosière 1830 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73176400",
+   "name": "La Rosière",
+   "z": 1867,
+   "slope": 11,
+   "aspect": 223,
+   "km": 0.3,
+   "weight": 0.97
+  },
+  {
+   "id": "73054001",
+   "name": "Bourg-Saint-Maurice",
+   "z": 865,
+   "slope": 5,
+   "aspect": 103,
+   "km": 6.9,
+   "weight": 0.56
+  },
+  {
+   "id": "73054401",
+   "name": "Les Arcs",
+   "z": 2040,
+   "slope": 15,
+   "aspect": 284,
+   "km": 6.2,
+   "weight": 0.6
+  },
+  {
+   "id": "73093001",
+   "name": "Grande Parei (Nivose)",
+   "z": 2260,
+   "slope": 12,
+   "aspect": 139,
+   "km": 15.9,
+   "weight": 0.27
+  },
+  {
+   "id": "73296406",
+   "name": "Le Chevril (Nivose)",
+   "z": 2559,
+   "slope": 12,
+   "aspect": 187,
+   "km": 16.4,
+   "weight": 0.25
+  },
+  {
+   "id": "73296005",
+   "name": "Tignes (auto)",
+   "z": 2084,
+   "slope": 1,
+   "aspect": 270,
+   "km": 18.4,
+   "weight": 0.22
+  },
+  {
+   "id": "73071403",
+   "name": "Bellecôte (Nivose)",
+   "z": 2992,
+   "slope": 11,
+   "aspect": 229,
+   "km": 16.5,
+   "weight": 0.25
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 379,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1610,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1608,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1612,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 360,
+   "stations": 6
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 31.6,
+    "calibrated": 39.1
+   },
+   "live": {
+    "default": 25.1,
+    "calibrated": 25.3
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 379,
+    "free": {
+     "default": 14.3,
+     "calibrated": 12
+    },
+    "live": {
+     "default": 11.1,
+     "calibrated": 8.9
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": -0.031,
+     "tauCold": 127.5,
+     "rhoCold": 422.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1610,
+    "free": {
+     "default": 35.5,
+     "calibrated": 60.3
+    },
+    "live": {
+     "default": 26.3,
+     "calibrated": 31.5
+    },
+    "params": {
+     "k": 1.025,
+     "dT": -0.563,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 7.875,
+     "twMid": 1.531,
+     "tauCold": 67.5,
+     "rhoCold": 390
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1608,
+    "free": {
+     "default": 25.3,
+     "calibrated": 24.1
+    },
+    "live": {
+     "default": 19.1,
+     "calibrated": 17.8
+    },
+    "params": {
+     "k": 0.988,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": -0.063,
+     "tauCold": 153.75,
+     "rhoCold": 447.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1612,
+    "free": {
+     "default": 37.8,
+     "calibrated": 30.5
+    },
+    "live": {
+     "default": 32.1,
+     "calibrated": 28.8
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": -0.094,
+     "tauCold": 116.25,
+     "rhoCold": 422.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 360,
+    "free": {
+     "default": 18.1,
+     "calibrated": 21.6
+    },
+    "live": {
+     "default": 16.7,
+     "calibrated": 16.9
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": -0.094,
+     "tauCold": 112.5,
+     "rhoCold": 420
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 218,
+     "rmse": 1.2,
+     "bias": -0.1
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 161,
+     "rmse": 19.9,
+     "bias": -12
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 170,
+     "rmse": 25.4,
+     "bias": 1.6
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 258,
+     "rmse": 2.7,
+     "bias": -0.4
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 150,
+     "rmse": 38.1,
+     "bias": 34.1
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 258,
+     "rmse": 20.5,
+     "bias": 1.7
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 258,
+     "rmse": 77.2,
+     "bias": 69
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 258,
+     "rmse": 52,
+     "bias": 44.8
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 258,
+     "rmse": 30.3,
+     "bias": 16.5
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 180,
+     "rmse": 38.3,
+     "bias": -28.5
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 257,
+     "rmse": 2.6,
+     "bias": -0.5
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 143,
+     "rmse": 22,
+     "bias": -18.2
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 257,
+     "rmse": 19.6,
+     "bias": -13
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 257,
+     "rmse": 17.7,
+     "bias": 12.3
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 257,
+     "rmse": 11.8,
+     "bias": 5.2
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 257,
+     "rmse": 16.2,
+     "bias": -0.7
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 175,
+     "rmse": 45.5,
+     "bias": -37
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 257,
+     "rmse": 3.6,
+     "bias": -0.4
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 152,
+     "rmse": 33.2,
+     "bias": -26.1
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 257,
+     "rmse": 35.9,
+     "bias": -28.8
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 257,
+     "rmse": 68.3,
+     "bias": 59.6
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 257,
+     "rmse": 24.4,
+     "bias": 14.9
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 257,
+     "rmse": 22.4,
+     "bias": 8.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 15,
+     "rmse": 23.8,
+     "bias": -16.1
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 69,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 69,
+     "rmse": 11.6,
+     "bias": -4.4
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 69,
+     "rmse": 26,
+     "bias": 17
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 69,
+     "rmse": 7.7,
+     "bias": -1.1
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 69,
+     "rmse": 14.9,
+     "bias": -6
+    }
+   ]
+  }
+ ]
+}
