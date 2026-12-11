@@ -205,6 +205,7 @@ export function createBaseMap(container, opts = {}) {
       sources: {
         dem: { type: 'raster-dem', tiles: ['igndem://{z}/{x}/{y}'], tileSize: DEM_SIZE, encoding: 'mapbox', minzoom: 10, maxzoom: 14, bounds: tileBounds },
         ...(SHADE ? { lidar: { type: 'raster', tiles: [SHADE], tileSize: 256, minzoom: 10, maxzoom: 17, bounds: tileBounds } } : {}),
+        forest: { type: 'vector', url: 'https://tiles.openfreemap.org/planet' },
         buildings: EMPTY(), lifts: EMPTY(), 'lift-ends': EMPTY(), pistes: EMPTY(),
         ...sources,
       },
@@ -216,6 +217,10 @@ export function createBaseMap(container, opts = {}) {
           'hillshade-method': 'igor', 'hillshade-exaggeration': 0.75, 'hillshade-illumination-direction': 315, 'hillshade-illumination-anchor': 'map',
           'hillshade-shadow-color': 'rgba(2,5,12,0.85)', 'hillshade-highlight-color': 'rgba(220,235,255,0.42)', 'hillshade-accent-color': 'rgba(0,0,0,0.25)' } },
         lidarLayer,
+        // Forests (OSM landuse=forest / natural=wood via OpenFreeMap vector tiles, no key): a faint green cast and a
+        // hairline at the forest edge, so runs through the trees read without competing with them
+        { id: 'forest', type: 'fill', source: 'forest', 'source-layer': 'landcover', filter: ['==', ['get', 'class'], 'wood'], paint: { 'fill-color': '#52705f', 'fill-opacity': 0.08 } },
+        { id: 'forest-edge', type: 'line', source: 'forest', 'source-layer': 'landcover', filter: ['==', ['get', 'class'], 'wood'], minzoom: 12, paint: { 'line-color': '#52705f', 'line-opacity': 0.3, 'line-width': 0.7 } },
         // Black runs get a light casing to stay visible on the dark map; the halo marks the hovered or selected run
         { id: 'pistes-casing', type: 'line', source: 'pistes', filter: ['==', ['get', 'c'], 'black'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: {
           'line-color': 'rgba(235,242,255,.75)', 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2, 14, 4, 17, 7],
@@ -304,7 +309,7 @@ export function createBaseMap(container, opts = {}) {
   // dim every run that does not pass the filter
   api.filter = keep => { if (api.pistes) api.pistes.features.forEach((f, i) => map.setFeatureState({ source: 'pistes', id: i }, { dim: !keep(f.properties) })); };
   api.setVisible = (layer, on) => {
-    const ids = { buildings: ['buildings'], lifts: ['lifts', 'lifts-drag', 'lifts-marks', 'lifts-ends', 'lifts-hit'], pistes: ['pistes', 'pistes-casing', 'pistes-halo', 'pistes-hit'], lidar: ['lidar'] }[layer] || [layer];
+    const ids = { buildings: ['buildings'], lifts: ['lifts', 'lifts-drag', 'lifts-marks', 'lifts-ends', 'lifts-hit'], pistes: ['pistes', 'pistes-casing', 'pistes-halo', 'pistes-hit'], lidar: ['lidar'], forest: ['forest', 'forest-edge'] }[layer] || [layer];
     ids.forEach(id => map.getLayer(id) && map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'));
     if (layer === 'buildings' && on && api.loadBuildings) api.loadBuildings();
   };
