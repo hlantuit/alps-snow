@@ -1,0 +1,602 @@
+{
+ "generated": "2026-12-11T14:36:56.175Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 0.963,
+  "dT": -2.125,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5.75,
+  "twMid": -0.25,
+  "tauCold": 116.25,
+  "rhoCold": 450
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Les 2 Alpes 1660 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "38253400",
+   "name": "Les 2 Alpes (La Toura)",
+   "z": 2550,
+   "slope": 10,
+   "aspect": 33,
+   "km": 3.8,
+   "weight": 0.73
+  },
+  {
+   "id": "38375009",
+   "name": "Saint-Christophe-en-Oisans",
+   "z": 1564,
+   "slope": 10,
+   "aspect": 238,
+   "km": 8.6,
+   "weight": 0.49
+  },
+  {
+   "id": "38375402",
+   "name": "Les Écrins (nivose)",
+   "z": 2970,
+   "slope": 5,
+   "aspect": 180,
+   "km": 19,
+   "weight": 0.2
+  },
+  {
+   "id": "05063402",
+   "name": "La Meije (nivose)",
+   "z": 3093,
+   "slope": 20,
+   "aspect": 6,
+   "km": 10.9,
+   "weight": 0.4
+  },
+  {
+   "id": "05181002",
+   "name": "Villar-d'Arène",
+   "z": 1665,
+   "slope": 2,
+   "aspect": 348,
+   "km": 18.6,
+   "weight": 0.21
+  },
+  {
+   "id": "38191400",
+   "name": "L'Alpe d'Huez",
+   "z": 1860,
+   "slope": 7,
+   "aspect": 238,
+   "km": 10.6,
+   "weight": 0.41
+  },
+  {
+   "id": "38191002",
+   "name": "L'Alpe d'Huez (altiport)",
+   "z": 1860,
+   "slope": 3,
+   "aspect": 230,
+   "km": 9.3,
+   "weight": 0.46
+  },
+  {
+   "id": "38191408",
+   "name": "L'Alpe d'Huez 2 350 m",
+   "z": 2340,
+   "slope": 10,
+   "aspect": 260,
+   "km": 10.8,
+   "weight": 0.41
+  },
+  {
+   "id": "38020400",
+   "name": "Auris-en-Oisans",
+   "z": 1600,
+   "slope": 11,
+   "aspect": 174,
+   "km": 6.6,
+   "weight": 0.58
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1036,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1715,
+   "stations": 9
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1786,
+   "stations": 9
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1821,
+   "stations": 9
+  },
+  {
+   "winter": "2026-27",
+   "observations": 362,
+   "stations": 6
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 54.1,
+    "calibrated": 42.2
+   },
+   "live": {
+    "default": 39.9,
+    "calibrated": 37.4
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1036,
+    "free": {
+     "default": 43.3,
+     "calibrated": 34.8
+    },
+    "live": {
+     "default": 17.2,
+     "calibrated": 15
+    },
+    "params": {
+     "k": 0.887,
+     "dT": -2,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.875,
+     "twMid": 0.438,
+     "tauCold": 129,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1715,
+    "free": {
+     "default": 64.6,
+     "calibrated": 53.9
+    },
+    "live": {
+     "default": 49.8,
+     "calibrated": 47.4
+    },
+    "params": {
+     "k": 1.087,
+     "dT": -1.938,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.5,
+     "twMid": -0.531,
+     "tauCold": 99,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1786,
+    "free": {
+     "default": 44.9,
+     "calibrated": 34
+    },
+    "live": {
+     "default": 33.5,
+     "calibrated": 33.2
+    },
+    "params": {
+     "k": 0.963,
+     "dT": -1.25,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.25,
+     "twMid": 0.719,
+     "tauCold": 106.5,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1821,
+    "free": {
+     "default": 61.2,
+     "calibrated": 43.9
+    },
+    "live": {
+     "default": 46.7,
+     "calibrated": 42
+    },
+    "params": {
+     "k": 0.975,
+     "dT": -1.125,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.75,
+     "twMid": 0.844,
+     "tauCold": 110.25,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 362,
+    "free": {
+     "default": 20.9,
+     "calibrated": 20
+    },
+    "live": {
+     "default": 20.5,
+     "calibrated": 19.9
+    },
+    "params": {
+     "k": 0.95,
+     "dT": -2.125,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": -0.219,
+     "tauCold": 125.25,
+     "rhoCold": 450
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "38253400",
+     "name": "Les 2 Alpes (La Toura)",
+     "z": 2550,
+     "n": 133,
+     "rmse": 59.2,
+     "bias": -51.9
+    },
+    {
+     "id": "38375009",
+     "name": "Saint-Christophe-en-Oisans",
+     "z": 1564,
+     "n": 218,
+     "rmse": 9.7,
+     "bias": 5.9
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 216,
+     "rmse": 10.1,
+     "bias": -5
+    },
+    {
+     "id": "38191400",
+     "name": "L'Alpe d'Huez",
+     "z": 1860,
+     "n": 137,
+     "rmse": 19.4,
+     "bias": -16.8
+    },
+    {
+     "id": "38191002",
+     "name": "L'Alpe d'Huez (altiport)",
+     "z": 1860,
+     "n": 218,
+     "rmse": 12.5,
+     "bias": 5.6
+    },
+    {
+     "id": "38020400",
+     "name": "Auris-en-Oisans",
+     "z": 1600,
+     "n": 114,
+     "rmse": 12.7,
+     "bias": -9.4
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "38253400",
+     "name": "Les 2 Alpes (La Toura)",
+     "z": 2550,
+     "n": 147,
+     "rmse": 18,
+     "bias": -3.2
+    },
+    {
+     "id": "38375009",
+     "name": "Saint-Christophe-en-Oisans",
+     "z": 1564,
+     "n": 257,
+     "rmse": 14.3,
+     "bias": 8.7
+    },
+    {
+     "id": "38375402",
+     "name": "Les Écrins (nivose)",
+     "z": 2970,
+     "n": 258,
+     "rmse": 112.8,
+     "bias": -96.3
+    },
+    {
+     "id": "05063402",
+     "name": "La Meije (nivose)",
+     "z": 3093,
+     "n": 232,
+     "rmse": 121.5,
+     "bias": 112.5
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 246,
+     "rmse": 14,
+     "bias": -6.8
+    },
+    {
+     "id": "38191400",
+     "name": "L'Alpe d'Huez",
+     "z": 1860,
+     "n": 140,
+     "rmse": 10.5,
+     "bias": -5.8
+    },
+    {
+     "id": "38191002",
+     "name": "L'Alpe d'Huez (altiport)",
+     "z": 1860,
+     "n": 258,
+     "rmse": 25,
+     "bias": 19.5
+    },
+    {
+     "id": "38191408",
+     "name": "L'Alpe d'Huez 2 350 m",
+     "z": 2340,
+     "n": 59,
+     "rmse": 18.2,
+     "bias": 12.6
+    },
+    {
+     "id": "38020400",
+     "name": "Auris-en-Oisans",
+     "z": 1600,
+     "n": 118,
+     "rmse": 18.6,
+     "bias": -8.9
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "38253400",
+     "name": "Les 2 Alpes (La Toura)",
+     "z": 2550,
+     "n": 144,
+     "rmse": 35.9,
+     "bias": -33.2
+    },
+    {
+     "id": "38375009",
+     "name": "Saint-Christophe-en-Oisans",
+     "z": 1564,
+     "n": 257,
+     "rmse": 21.5,
+     "bias": 12.9
+    },
+    {
+     "id": "38375402",
+     "name": "Les Écrins (nivose)",
+     "z": 2970,
+     "n": 257,
+     "rmse": 46.9,
+     "bias": -35.1
+    },
+    {
+     "id": "05063402",
+     "name": "La Meije (nivose)",
+     "z": 3093,
+     "n": 257,
+     "rmse": 68.1,
+     "bias": 59.8
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 226,
+     "rmse": 8.2,
+     "bias": 2.7
+    },
+    {
+     "id": "38191400",
+     "name": "L'Alpe d'Huez",
+     "z": 1860,
+     "n": 142,
+     "rmse": 35.2,
+     "bias": -31.1
+    },
+    {
+     "id": "38191002",
+     "name": "L'Alpe d'Huez (altiport)",
+     "z": 1860,
+     "n": 257,
+     "rmse": 12.9,
+     "bias": 6.4
+    },
+    {
+     "id": "38191408",
+     "name": "L'Alpe d'Huez 2 350 m",
+     "z": 2340,
+     "n": 123,
+     "rmse": 23.3,
+     "bias": -19.1
+    },
+    {
+     "id": "38020400",
+     "name": "Auris-en-Oisans",
+     "z": 1600,
+     "n": 123,
+     "rmse": 15,
+     "bias": 5.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "38253400",
+     "name": "Les 2 Alpes (La Toura)",
+     "z": 2550,
+     "n": 154,
+     "rmse": 32,
+     "bias": 24.9
+    },
+    {
+     "id": "38375009",
+     "name": "Saint-Christophe-en-Oisans",
+     "z": 1564,
+     "n": 257,
+     "rmse": 19.6,
+     "bias": 11.7
+    },
+    {
+     "id": "38375402",
+     "name": "Les Écrins (nivose)",
+     "z": 2970,
+     "n": 257,
+     "rmse": 78.4,
+     "bias": -62.9
+    },
+    {
+     "id": "05063402",
+     "name": "La Meije (nivose)",
+     "z": 3093,
+     "n": 256,
+     "rmse": 68.1,
+     "bias": 62.1
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 244,
+     "rmse": 11.4,
+     "bias": -5.6
+    },
+    {
+     "id": "38191400",
+     "name": "L'Alpe d'Huez",
+     "z": 1860,
+     "n": 142,
+     "rmse": 70.8,
+     "bias": -64
+    },
+    {
+     "id": "38191002",
+     "name": "L'Alpe d'Huez (altiport)",
+     "z": 1860,
+     "n": 256,
+     "rmse": 29.6,
+     "bias": -19.6
+    },
+    {
+     "id": "38191408",
+     "name": "L'Alpe d'Huez 2 350 m",
+     "z": 2340,
+     "n": 128,
+     "rmse": 15.1,
+     "bias": -3.2
+    },
+    {
+     "id": "38020400",
+     "name": "Auris-en-Oisans",
+     "z": 1600,
+     "n": 127,
+     "rmse": 33.8,
+     "bias": -25.7
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "38253400",
+     "name": "Les 2 Alpes (La Toura)",
+     "z": 2550,
+     "n": 13,
+     "rmse": 5.6,
+     "bias": 3.5
+    },
+    {
+     "id": "38375009",
+     "name": "Saint-Christophe-en-Oisans",
+     "z": 1564,
+     "n": 70,
+     "rmse": 5,
+     "bias": 1.5
+    },
+    {
+     "id": "38375402",
+     "name": "Les Écrins (nivose)",
+     "z": 2970,
+     "n": 70,
+     "rmse": 59,
+     "bias": -34.8
+    },
+    {
+     "id": "05063402",
+     "name": "La Meije (nivose)",
+     "z": 3093,
+     "n": 70,
+     "rmse": 22.9,
+     "bias": 11.9
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 69,
+     "rmse": 5.4,
+     "bias": 2.4
+    },
+    {
+     "id": "38191002",
+     "name": "L'Alpe d'Huez (altiport)",
+     "z": 1860,
+     "n": 70,
+     "rmse": 7.7,
+     "bias": -1.6
+    }
+   ]
+  }
+ ]
+}
