@@ -1,0 +1,545 @@
+{
+ "generated": "2026-12-11T02:18:34.739Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.288,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5.875,
+  "twMid": -0.281,
+  "tauCold": 135,
+  "rhoCold": 410
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at La Plagne 1970 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73150400",
+   "name": "La Plagne",
+   "z": 1980,
+   "slope": 9,
+   "aspect": 77,
+   "km": 0.2,
+   "weight": 0.99
+  },
+  {
+   "id": "73150004",
+   "name": "La Plagne (auto)",
+   "z": 2120,
+   "slope": 11,
+   "aspect": 353,
+   "km": 0.8,
+   "weight": 0.93
+  },
+  {
+   "id": "73054401",
+   "name": "Les Arcs",
+   "z": 2040,
+   "slope": 15,
+   "aspect": 284,
+   "km": 13.8,
+   "weight": 0.32
+  },
+  {
+   "id": "73054001",
+   "name": "Bourg-Saint-Maurice",
+   "z": 865,
+   "slope": 5,
+   "aspect": 103,
+   "km": 13.5,
+   "weight": 0.32
+  },
+  {
+   "id": "73071403",
+   "name": "Bellecôte (Nivose)",
+   "z": 2992,
+   "slope": 11,
+   "aspect": 229,
+   "km": 7.7,
+   "weight": 0.53
+  },
+  {
+   "id": "73093001",
+   "name": "Grande Parei (Nivose)",
+   "z": 2260,
+   "slope": 12,
+   "aspect": 139,
+   "km": 12.1,
+   "weight": 0.36
+  },
+  {
+   "id": "73176400",
+   "name": "La Rosière",
+   "z": 1867,
+   "slope": 11,
+   "aspect": 223,
+   "km": 19.1,
+   "weight": 0.2
+  },
+  {
+   "id": "73296005",
+   "name": "Tignes (auto)",
+   "z": 2084,
+   "slope": 1,
+   "aspect": 270,
+   "km": 18.6,
+   "weight": 0.21
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 596,
+   "stations": 3
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1774,
+   "stations": 8
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1760,
+   "stations": 8
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1751,
+   "stations": 8
+  },
+  {
+   "winter": "2026-27",
+   "observations": 360,
+   "stations": 6
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 40.6,
+    "calibrated": 35.4
+   },
+   "live": {
+    "default": 24.5,
+    "calibrated": 23.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 596,
+    "free": {
+     "default": 31.2,
+     "calibrated": 13.2
+    },
+    "live": {
+     "default": 11.9,
+     "calibrated": 10.2
+    },
+    "params": {
+     "k": 1.3,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.875,
+     "twMid": -0.375,
+     "tauCold": 138.75,
+     "rhoCold": 415
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1774,
+    "free": {
+     "default": 33.8,
+     "calibrated": 53.3
+    },
+    "live": {
+     "default": 29.5,
+     "calibrated": 27.9
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.625,
+     "grad": 0.063,
+     "ddfW": 0.1,
+     "ddfS": 7.625,
+     "twMid": 0.344,
+     "tauCold": 105,
+     "rhoCold": 365
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1760,
+    "free": {
+     "default": 36.8,
+     "calibrated": 20.8
+    },
+    "live": {
+     "default": 19.3,
+     "calibrated": 20.1
+    },
+    "params": {
+     "k": 1.262,
+     "dT": 0.063,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.5,
+     "twMid": -0.188,
+     "tauCold": 161.25,
+     "rhoCold": 420
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1751,
+    "free": {
+     "default": 54.1,
+     "calibrated": 32.3
+    },
+    "live": {
+     "default": 28.4,
+     "calibrated": 26.8
+    },
+    "params": {
+     "k": 1.2,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.5,
+     "twMid": -0.125,
+     "tauCold": 127.5,
+     "rhoCold": 397.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 360,
+    "free": {
+     "default": 20.8,
+     "calibrated": 17
+    },
+    "live": {
+     "default": 10.2,
+     "calibrated": 11.8
+    },
+    "params": {
+     "k": 1.3,
+     "dT": 0.125,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": -0.156,
+     "tauCold": 120,
+     "rhoCold": 415
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73150400",
+     "name": "La Plagne",
+     "z": 1980,
+     "n": 217,
+     "rmse": 12.9,
+     "bias": -8.6
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 161,
+     "rmse": 17.2,
+     "bias": -12.9
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 218,
+     "rmse": 1.6,
+     "bias": -0.2
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73150400",
+     "name": "La Plagne",
+     "z": 1980,
+     "n": 164,
+     "rmse": 10.8,
+     "bias": -2
+    },
+    {
+     "id": "73150004",
+     "name": "La Plagne (auto)",
+     "z": 2120,
+     "n": 258,
+     "rmse": 44.5,
+     "bias": 36.8
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 150,
+     "rmse": 12.1,
+     "bias": 1.3
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 258,
+     "rmse": 2.8,
+     "bias": -0.5
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 258,
+     "rmse": 36.1,
+     "bias": 26.8
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 258,
+     "rmse": 22,
+     "bias": -10.9
+    },
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 170,
+     "rmse": 39.9,
+     "bias": -28.8
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 258,
+     "rmse": 26.6,
+     "bias": 22.2
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73150400",
+     "name": "La Plagne",
+     "z": 1980,
+     "n": 152,
+     "rmse": 11.2,
+     "bias": -1.8
+    },
+    {
+     "id": "73150004",
+     "name": "La Plagne (auto)",
+     "z": 2120,
+     "n": 257,
+     "rmse": 18.9,
+     "bias": 13
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 143,
+     "rmse": 26.6,
+     "bias": -25.3
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 257,
+     "rmse": 2.4,
+     "bias": -0.1
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 257,
+     "rmse": 19.2,
+     "bias": -4.6
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 257,
+     "rmse": 25.6,
+     "bias": -18.5
+    },
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 180,
+     "rmse": 45.4,
+     "bias": -36.9
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 257,
+     "rmse": 10.8,
+     "bias": 1.7
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73150400",
+     "name": "La Plagne",
+     "z": 1980,
+     "n": 139,
+     "rmse": 27.9,
+     "bias": -25.4
+    },
+    {
+     "id": "73150004",
+     "name": "La Plagne (auto)",
+     "z": 2120,
+     "n": 257,
+     "rmse": 21.6,
+     "bias": 8.9
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 152,
+     "rmse": 37.4,
+     "bias": -34
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 257,
+     "rmse": 3.9,
+     "bias": -0.7
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 257,
+     "rmse": 27.2,
+     "bias": -18.2
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 257,
+     "rmse": 43.4,
+     "bias": -36.7
+    },
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 175,
+     "rmse": 51.7,
+     "bias": -42.4
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 257,
+     "rmse": 18.7,
+     "bias": 9.3
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73150004",
+     "name": "La Plagne (auto)",
+     "z": 2120,
+     "n": 69,
+     "rmse": 9.2,
+     "bias": -3.5
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 69,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 69,
+     "rmse": 18.5,
+     "bias": -10.1
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 69,
+     "rmse": 16.4,
+     "bias": -8.5
+    },
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 15,
+     "rmse": 38.5,
+     "bias": -30.8
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 69,
+     "rmse": 9.6,
+     "bias": -3.9
+    }
+   ]
+  }
+ ]
+}
