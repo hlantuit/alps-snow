@@ -9,22 +9,16 @@ export const NOT_A_RUN = /tunnel|br[üu]cke|bridge|stillgelegt|closed|projekt|pr
 const LIFT_OK = new Set(['chair_lift', 'gondola', 'cable_car', 'mixed_lift', 'drag_lift', 't-bar', 'j-bar', 'platter']);
 const COLOURS = ['green', 'blue', 'red', 'black'];
 
-// runs a domain's box holds that belong to another area (the Chamonix box reaches Flaine, Sixt and Plaine-Joux, west of
-// the Arve and north of Les Houches): [lon max, lat min] of the run's whole geometry
 // colours the official piste map gives where OSM's differs (OSM 'intermediate' reads red in France):
 // Cascades, Flaine–Sixt, is blue (grand-massif.com)
 const COLOUR = { 'grand-massif:Cascades': 'blue' };
-const FOREIGN = { 'vallee-de-chamonix': (x1, y0) => x1 < 6.80 && y0 > 45.93 };
 
 export function records(readJson) {
   const seen = new Set(), seenLift = new Set(), runs = [], lifts = [], areas = [];
   for (const d of ALL_DOMAINS) {
     const j = readJson(`${d.id}/pistes/data/runs.json`); if (!j?.runs?.length) continue;
     const cc = d.country || 'FR', A = { id: d.id, name: d.name, cc };
-    let foreign = new Set();
-    if (FOREIGN[d.id]) { const g = readJson(`${d.id}/pistes/data/pistes.geojson`);
-      for (const f of g.features) { const c = f.geometry.coordinates.flat(1); if (FOREIGN[d.id](Math.max(...c.map(p => p[0])), Math.min(...c.map(p => p[1])))) foreign.add(f.properties.id); } }
-    const own = j.runs.filter(r => { if (foreign.has(r.id)) return false; const k = r.osm || []; const dup = k.length && k.some(o => seen.has(o)); k.forEach(o => seen.add(o)); return !dup; });
+    const own = j.runs.filter(r => { const k = r.osm || []; const dup = k.length && k.some(o => seen.has(o)); k.forEach(o => seen.add(o)); return !dup; });
     for (const r of own) if (r.name && !r.liaison && !NOT_A_RUN.test(r.name) && r.slope) runs.push({ ...r, colour: COLOUR[`${d.id}:${r.name}`] || r.colour, area: d.name, aid: d.id, cc });
     for (const l of j.lifts || []) {
       if (!LIFT_OK.has(l.type) || NOT_A_RUN.test(l.name || '') || seenLift.has(l.osm) || l.zt == null || l.zb == null) continue;

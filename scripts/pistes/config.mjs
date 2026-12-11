@@ -11,6 +11,7 @@ if (process.env.DOMAIN ? process.env.DOMAIN !== DOMAIN_INFO.id : !process.cwd().
   throw new Error(`runs pipeline resolved domain ${DOMAIN_INFO.id}, but runs from ${process.cwd()} (env DOMAIN=${process.env.DOMAIN || ''}): is the area in assets/js/areas/index.js?`);
 export const BBOX = DOMAIN_INFO.bbox;
 export const { KEEP, OTHER_AREAS, EXCLUDE_NAMES, RESORTS, OFFICIAL, MELT_POINT } = DOMAIN_INFO.runs;
+export const DROP = DOMAIN_INFO.runs.DROP || []; // boxes {s, w, n, e}: ways lying wholly in one are left out (neighbour without OSM outline)
 export const SECTOR_OF = DOMAIN_INFO.runs.SECTOR_OF || {}; // run name -> sector id, where the nearest reference point is wrong
 // Left out on purpose everywhere: off-piste routes (OSM piste:difficulty=freeride, shown orange).
 export const EXCLUDE_DIFFICULTY = new Set(['freeride', 'extreme']);

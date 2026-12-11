@@ -24,8 +24,13 @@ export const DOMAIN = { id: 'vallee-de-chamonix', name: 'Vallée de Chamonix', r
   runs: {
     // The box also catches the north edge of Saint-Gervais (Évasion Mont-Blanc, Chattrix lift, south-west corner):
     // removed by its OSM ski-area outline.
+    // The west half of the box (north of Les Houches) also catches Plaine-Joux (Passy) and the Grand Massif (Flaine,
+    // Samoëns, Sixt): their OSM outlines are cut by name; DROP removes the Sixt ways no outline covers (Planay,
+    // Nant Sec). Rule (11 Dec 2026): nothing of the valley lies wholly west of 6.80 E and north of 45.93 N; Les Houches
+    // (south of 45.93 N) and Brévent (east of 6.82 E) are outside that corner.
     KEEP: {},
-    OTHER_AREAS: /saint.gervais|evasion|meg[eè]ve|contamines|trient|vall[eé]e du trient/i,
+    OTHER_AREAS: /saint.gervais|evasion|meg[eè]ve|contamines|trient|vall[eé]e du trient|plaine.joux|flaine|grand massif|^villages$/i,
+    DROP: [{ w: 6.5, s: 45.93, e: 6.80, n: 46.2 }],
     EXCLUDE_NAMES: /^$/,
     // Sectors: a run belongs to the sector whose reference point is nearest to the run's bottom half.
     // `village` = the bottom of the sector's main lift (IGN BD TOPO), used for "top to village" routes.

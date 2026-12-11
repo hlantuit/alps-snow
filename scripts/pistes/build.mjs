@@ -1,7 +1,7 @@
 // Builds every statistic of the site from cache/osm.json (OpenStreetMap) and the IGN RGE ALTI (fetched and cached in
 // cache/dem). Writes data/*.json. Usage: node scripts/fetch-osm.mjs && node scripts/build.mjs
 import fs from 'node:fs';
-import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF } from './config.mjs';
+import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF } from './config.mjs';
 import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS, BZDTM, TINITALY } from './lib/geo.mjs';
 
 const t0 = Date.now(); const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0)} s]`, ...a);
@@ -18,7 +18,10 @@ const ringsOf = e => (e.type === 'way' ? [e.geometry] : (e.members || []).filter
 const others = osm.elements.filter(e => e.tags?.landuse === 'winter_sports' && OTHER_AREAS.test(e.tags.name || '')).flatMap(ringsOf);
 const coordsOf = e => e.geometry.map(p => [r5(p.lon), r5(p.lat)]);
 const mid = c => c[Math.floor(c.length / 2)];
-const inside = c => { const m = mid(c); return !(KEEP.s && m[1] < KEEP.s) && !(KEEP.n && m[1] > KEEP.n) && !(KEEP.w && m[0] < KEEP.w) && !(KEEP.e && m[0] > KEEP.e) && !others.some(r => inRing(m, r)); };
+// DROP: boxes {s, w, n, e} of a neighbouring area that no OSM outline covers; a way lying wholly in one is left out
+const inBox = (p, b) => !(b.s != null && p[1] < b.s) && !(b.n != null && p[1] > b.n) && !(b.w != null && p[0] < b.w) && !(b.e != null && p[0] > b.e);
+const dropped = c => DROP.some(b => c.every(p => inBox(p, b)));
+const inside = c => { const m = mid(c); return !(KEEP.s && m[1] < KEEP.s) && !(KEEP.n && m[1] > KEEP.n) && !(KEEP.w && m[0] < KEEP.w) && !(KEEP.e && m[0] > KEEP.e) && !others.some(r => inRing(m, r)) && !dropped(c); };
 const ways = [], areas = [], lifts = [];
 for (const e of osm.elements) {
   if (e.type !== 'way' || !e.geometry || !e.tags) continue;
