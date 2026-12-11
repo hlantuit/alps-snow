@@ -350,7 +350,32 @@ async function avRows(id) {
   const j = JSON.parse(await text(`https://api.arpa.veneto.it/REST/v1/meteo_meteogrammi_tabella?codseqst=${encodeURIComponent(id)}`));
   return toHourly((j.data || []).filter(r => AV_KEY[r.tipo]).map(r => { const k = AV_KEY[r.tipo]; return { time: romeToUtc(r.dataora), [k]: k === 'ff' ? ms(num(r.valore)) : k === 'hs' ? depth(r.valore) : num(r.valore) }; }));
 }
-const arpav = bakedProvider('arpav', { fr: 'ARPAV', en: 'ARPAV' }, avRows);
+// Scripts: ARPAV's hourly tables since 2010 (ambienteveneto.it "datiorari", HTML, one request per calendar year, ~8
+// days behind): hourly mean air temperature and rain total, solar time (UTC+1), the hour labelled by its end
+// ('02/01/2025 00' = midnight closing 1 Jan). No snow depth. Keyed by the station's temperature sensor id (from
+// datiorari/getXmlStazioniOrari.php?anno=2026&sensore=TEMPMIN), not by codseqst: add a station here to verify it.
+const AV_HOURLY = { 300000258: 2340, 300000164: 1737, 300000254: 2312, 300000158: 1701 };
+async function avArchiveRows(id, sinceMs) {
+  const cd = AV_HOURLY[id]; if (!cd) return avRows(id);
+  const dmy = t => { const d = new Date(t + HOUR); return `${String(d.getUTCDate()).padStart(2, '0')}/${String(d.getUTCMonth() + 1).padStart(2, '0')}/${d.getUTCFullYear()}`; };
+  const rows = [];
+  for (let y = new Date(sinceMs).getUTCFullYear(); y <= new Date().getUTCFullYear(); y++) {
+    const a = Math.max(sinceMs, Date.UTC(y, 0, 1)), b = Math.min(Date.now(), Date.UTC(y, 11, 31));
+    const r = await fetch(`https://www.ambienteveneto.it/datiorari/datiSensOrari.php?cd=${cd}&an=${y}`, { method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: `dinizio=${encodeURIComponent(dmy(a))}&dfine=${encodeURIComponent(dmy(b))}` });
+    if (!r.ok) throw new Error(`ARPAV datiorari ${cd} ${y}: HTTP ${r.status}`);
+    const html = await r.text();
+    if (!/Temp\. aria[\s\S]*?Pioggia/.test(html)) throw new Error(`ARPAV datiorari ${cd} ${y}: columns not temperature, rain`);
+    for (const m of html.matchAll(/<tr[^>]*>\s*<t[hd][^>]*>\s*(\d\d)\/(\d\d)\/(\d{4}) (\d\d)\s*<\/t[hd]>\s*<td[^>]*>([^<]*)<\/td>\s*<td[^>]*>([^<]*)<\/td>/g)) {
+      const time = Date.UTC(+m[3], +m[2] - 1, +m[1], +m[4]) - HOUR;
+      if (time > sinceMs) rows.push({ time, t: num(m[5].trim()), rr: num(m[6].trim()), hs: null, hn: null });
+    }
+  }
+  rows.sort((p, q) => p.time - q.time); const last = rows.length ? rows[rows.length - 1].time : sinceMs;
+  return [...rows, ...(await avRows(id)).filter(r => r.time > last)];
+}
+const arpav = { ...bakedProvider('arpav', { fr: 'ARPAV', en: 'ARPAV' }, avRows),
+  async hourly(get, id, sinceKey, log = () => {}) { const r = await avArchiveRows(id, utcKey(sinceKey)); log(`station ${id} (ARPAV, hourly tables + realtime): ${r.length} hours`); return toKeyed(r, sinceKey); } };
 
 // Piemonte: Arpa Piemonte "API realtime" (open data CC BY 4.0; no CORS): hourly rows of the last ~3.5 days, ISO
 // times with offset, wind in km/h, snow_height in cm. Baked.
@@ -367,16 +392,39 @@ const arpap = bakedProvider('arpap', { fr: 'Arpa Piemonte', en: 'Arpa Piemonte' 
 
 // Lombardia: ARPA Lombardia sensors on dati.lombardia.it (Socrata, CC0): one sensor per quantity, so a station id is
 // 'T/P/HS[/wind]' sensor ids ('' where missing); 10-min values of the current month, solar time (UTC+1 all year),
-// loaded in batches (often 6-12 h behind). Baked.
-async function alRows(id) {
+// loaded in batches (often 6-12 h behind). Baked. Scripts also read the archive tables "dal 2021" (10 min, same
+// sensors and times, half-yearly updates: 1 Jan 2021 to 1 Mar 2026 on 11 Dec 2026; the realtime table starts 12 May
+// 2026, so mid-March to mid-May 2026 is missing) for the verification and climate series.
+const AL = 'https://www.dati.lombardia.it/resource/';
+const AL_ARCHIVE = { t: 'w9wd-u6jh', rr: 'pstb-pga6', hs: 'uqbu-tt6m' };
+const alRec = keyOf => r => { const k = keyOf[r.idsensore]; return { time: Date.parse(r.data.slice(0, 19) + '+01:00'), [k]: k === 'ff' ? ms(num(r.valore)) : k === 'hs' ? depth(r.valore) : num(r.valore) }; };
+async function alQuery(table, ids, since, okRow) { // Socrata pages of 50,000 rows
+  const out = [];
+  for (let off = 0; ; off += 50000) {
+    const w = `idsensore in(${ids.map(x => `'${x}'`).join(',')}) AND data > '${since}'`;
+    const j = JSON.parse(await text(`${AL}${table}.json?$where=${encodeURIComponent(w)}&$order=data,idsensore&$limit=50000&$offset=${off}`));
+    out.push(...j.filter(okRow)); if (j.length < 50000) return out;
+  }
+}
+async function alRows(id, sinceMs = Date.now() + HOUR - 4 * 24 * HOUR) {
   const [st, sp, sh, sw] = String(id).split('/'); const keyOf = { [st]: 't', [sp]: 'rr', [sh]: 'hs', [sw]: 'ff' };
   const ids = [st, sp, sh, sw].filter(Boolean);
-  const since = new Date(Date.now() + HOUR - 4 * 24 * HOUR).toISOString().slice(0, 19);
-  const u = `https://www.dati.lombardia.it/resource/647i-nhxk.json?$where=${encodeURIComponent(`idsensore in(${ids.map(x => `'${x}'`).join(',')}) AND data > '${since}'`)}&$limit=20000`;
-  const j = JSON.parse(await text(u));
-  return toHourly(j.filter(r => r.stato !== 'NA' && keyOf[r.idsensore] && +r.valore > -999).map(r => { const k = keyOf[r.idsensore]; return { time: Date.parse(r.data.slice(0, 19) + '+01:00'), [k]: k === 'ff' ? ms(num(r.valore)) : k === 'hs' ? depth(r.valore) : num(r.valore) }; }));
+  const since = new Date(sinceMs).toISOString().slice(0, 19);
+  const j = await alQuery('647i-nhxk', ids, since, r => r.stato !== 'NA' && keyOf[r.idsensore] && +r.valore > -999);
+  return toHourly(j.map(alRec(keyOf)));
 }
-const arpal = bakedProvider('arpal', { fr: 'ARPA Lombardia', en: 'ARPA Lombardia' }, alRows);
+async function alArchiveRows(id, sinceMs) {
+  const [st, sp, sh] = String(id).split('/'); const keyOf = { [st]: 't', [sp]: 'rr', [sh]: 'hs' };
+  const since = new Date(sinceMs + HOUR).toISOString().slice(0, 19); const recs = [];
+  for (const [k, tbl] of Object.entries(AL_ARCHIVE)) {
+    const sid = { t: st, rr: sp, hs: sh }[k]; if (!sid) continue;
+    recs.push(...(await alQuery(tbl, [sid], since, r => +r.valore > -999 && (!r.stato || /^V/.test(r.stato)))).map(alRec(keyOf)));
+  }
+  const arch = toHourly(recs); const last = arch.length ? arch[arch.length - 1].time : sinceMs;
+  return [...arch, ...(await alRows(id, Math.max(sinceMs, last))).filter(r => r.time > last)];
+}
+const arpal = { ...bakedProvider('arpal', { fr: 'ARPA Lombardia', en: 'ARPA Lombardia' }, alRows),
+  async hourly(get, id, sinceKey, log = () => {}) { const r = await alArchiveRows(id, utcKey(sinceKey)); log(`station ${id} (ARPA Lombardia, archive + realtime): ${r.length} hours`); return toKeyed(r, sinceKey); } };
 
 export const PROVIDERS = { mf, meteoswiss, slf, geosphere, bz, tn, arpav, arpap, arpal };
 export const srcOf = st => (st && typeof st === 'object' && st.src) || 'mf';

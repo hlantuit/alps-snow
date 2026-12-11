@@ -15,7 +15,7 @@ on:
         default: '2'
       verification:
         description: 'Domains for verification.json per run'
-        default: '2'
+        default: '3'
       snowcal:
         description: 'Domains for snowcal.json per run'
         default: '1'
@@ -49,7 +49,7 @@ jobs:
           exit 1
           SH
           echo "C=$(node scripts/backfill-pick.mjs climate ${{ inputs.climate || 2 }})" >> "$GITHUB_ENV"
-          echo "V=$(node scripts/backfill-pick.mjs verification ${{ inputs.verification || 2 }})" >> "$GITHUB_ENV"
+          echo "V=$(node scripts/backfill-pick.mjs verification ${{ inputs.verification || 3 }})" >> "$GITHUB_ENV"
           echo "S=$(node scripts/backfill-pick.mjs snowcal ${{ inputs.snowcal || 1 }})" >> "$GITHUB_ENV"
       - name: Climate (archive and percentiles, each village at its own base elevation)
         continue-on-error: true
