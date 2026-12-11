@@ -1,0 +1,561 @@
+{
+ "generated": "2026-12-11T03:17:07.334Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Tignes 2090 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73296400",
+   "name": "Tignes",
+   "z": 2080,
+   "slope": 4,
+   "aspect": 215,
+   "km": 0.2,
+   "weight": 0.99
+  },
+  {
+   "id": "73296005",
+   "name": "Tignes (auto)",
+   "z": 2084,
+   "slope": 1,
+   "aspect": 270,
+   "km": 0.2,
+   "weight": 0.99
+  },
+  {
+   "id": "73304404",
+   "name": "Val d'Isère",
+   "z": 1854,
+   "slope": 10,
+   "aspect": 324,
+   "km": 6.2,
+   "weight": 0.6
+  },
+  {
+   "id": "73304005",
+   "name": "Val d'Isère (auto)",
+   "z": 1850,
+   "slope": 10,
+   "aspect": 322,
+   "km": 6.2,
+   "weight": 0.6
+  },
+  {
+   "id": "73296406",
+   "name": "Le Chevril (Nivose)",
+   "z": 2559,
+   "slope": 12,
+   "aspect": 187,
+   "km": 5.2,
+   "weight": 0.65
+  },
+  {
+   "id": "73047401",
+   "name": "Bonneval-sur-Arc",
+   "z": 1830,
+   "slope": 13,
+   "aspect": 345,
+   "km": 15.8,
+   "weight": 0.27
+  },
+  {
+   "id": "73071403",
+   "name": "Bellecôte (Nivose)",
+   "z": 2992,
+   "slope": 11,
+   "aspect": 229,
+   "km": 10.9,
+   "weight": 0.4
+  },
+  {
+   "id": "73054401",
+   "name": "Les Arcs",
+   "z": 2040,
+   "slope": 15,
+   "aspect": 284,
+   "km": 13.2,
+   "weight": 0.33
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 839,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1628,
+   "stations": 8
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1610,
+   "stations": 8
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1630,
+   "stations": 8
+  },
+  {
+   "winter": "2026-27",
+   "observations": 304,
+   "stations": 6
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 28.7,
+    "calibrated": 34.3
+   },
+   "live": {
+    "default": 22.5,
+    "calibrated": 21.7
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 839,
+    "free": {
+     "default": 25.5,
+     "calibrated": 20.2
+    },
+    "live": {
+     "default": 20.7,
+     "calibrated": 19.5
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.125,
+     "twMid": 0.469,
+     "tauCold": 198.75,
+     "rhoCold": 395
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1628,
+    "free": {
+     "default": 32,
+     "calibrated": 51.9
+    },
+    "live": {
+     "default": 26,
+     "calibrated": 25.4
+    },
+    "params": {
+     "k": 1.2,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.875,
+     "ddfS": 7.875,
+     "twMid": 0.719,
+     "tauCold": 86.25,
+     "rhoCold": 365
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1610,
+    "free": {
+     "default": 24.9,
+     "calibrated": 24.8
+    },
+    "live": {
+     "default": 15.8,
+     "calibrated": 16.1
+    },
+    "params": {
+     "k": 0.988,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.25,
+     "twMid": 0.563,
+     "tauCold": 232.5,
+     "rhoCold": 432.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1630,
+    "free": {
+     "default": 31.5,
+     "calibrated": 27.3
+    },
+    "live": {
+     "default": 26.3,
+     "calibrated": 24.6
+    },
+    "params": {
+     "k": 0.988,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.5,
+     "twMid": 0.563,
+     "tauCold": 202.5,
+     "rhoCold": 405
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 304,
+    "free": {
+     "default": 19.8,
+     "calibrated": 21.2
+    },
+    "live": {
+     "default": 13.7,
+     "calibrated": 14.4
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.125,
+     "twMid": 0.469,
+     "tauCold": 127.5,
+     "rhoCold": 382.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73296400",
+     "name": "Tignes",
+     "z": 2080,
+     "n": 172,
+     "rmse": 17.9,
+     "bias": 1.4
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 159,
+     "rmse": 33.4,
+     "bias": -31.9
+    },
+    {
+     "id": "73304005",
+     "name": "Val d'Isère (auto)",
+     "z": 1850,
+     "n": 218,
+     "rmse": 28.3,
+     "bias": -23.3
+    },
+    {
+     "id": "73047401",
+     "name": "Bonneval-sur-Arc",
+     "z": 1830,
+     "n": 129,
+     "rmse": 29.4,
+     "bias": -15.9
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 161,
+     "rmse": 18.6,
+     "bias": -13.6
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73296400",
+     "name": "Tignes",
+     "z": 2080,
+     "n": 170,
+     "rmse": 21.7,
+     "bias": 16.9
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 258,
+     "rmse": 22.3,
+     "bias": 16.9
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 161,
+     "rmse": 28.5,
+     "bias": -23.7
+    },
+    {
+     "id": "73304005",
+     "name": "Val d'Isère (auto)",
+     "z": 1850,
+     "n": 258,
+     "rmse": 24.1,
+     "bias": -15.6
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 258,
+     "rmse": 61.9,
+     "bias": 55.4
+    },
+    {
+     "id": "73047401",
+     "name": "Bonneval-sur-Arc",
+     "z": 1830,
+     "n": 115,
+     "rmse": 28.4,
+     "bias": -16.8
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 258,
+     "rmse": 29.2,
+     "bias": 8.9
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 150,
+     "rmse": 18.5,
+     "bias": -6.1
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73296400",
+     "name": "Tignes",
+     "z": 2080,
+     "n": 166,
+     "rmse": 20.9,
+     "bias": -17.1
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 257,
+     "rmse": 16.7,
+     "bias": -9.9
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 152,
+     "rmse": 27.6,
+     "bias": -25.9
+    },
+    {
+     "id": "73304005",
+     "name": "Val d'Isère (auto)",
+     "z": 1850,
+     "n": 257,
+     "rmse": 22.1,
+     "bias": -16.2
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 257,
+     "rmse": 16.1,
+     "bias": -8.4
+    },
+    {
+     "id": "73047401",
+     "name": "Bonneval-sur-Arc",
+     "z": 1830,
+     "n": 121,
+     "rmse": 20.1,
+     "bias": -14
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 257,
+     "rmse": 37.8,
+     "bias": -29.4
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 143,
+     "rmse": 45.3,
+     "bias": -43.8
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73296400",
+     "name": "Tignes",
+     "z": 2080,
+     "n": 172,
+     "rmse": 23.4,
+     "bias": -19.9
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 257,
+     "rmse": 18.3,
+     "bias": -12.6
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 146,
+     "rmse": 31.9,
+     "bias": -29.4
+    },
+    {
+     "id": "73304005",
+     "name": "Val d'Isère (auto)",
+     "z": 1850,
+     "n": 257,
+     "rmse": 25.8,
+     "bias": -20
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 257,
+     "rmse": 21.6,
+     "bias": 14.5
+    },
+    {
+     "id": "73047401",
+     "name": "Bonneval-sur-Arc",
+     "z": 1830,
+     "n": 132,
+     "rmse": 25.5,
+     "bias": -18.8
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 257,
+     "rmse": 46.5,
+     "bias": -41.6
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 152,
+     "rmse": 68.4,
+     "bias": -64.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73296400",
+     "name": "Tignes",
+     "z": 2080,
+     "n": 13,
+     "rmse": 29.5,
+     "bias": -29.5
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 69,
+     "rmse": 14.5,
+     "bias": -7.7
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 17,
+     "rmse": 19.2,
+     "bias": -17.4
+    },
+    {
+     "id": "73304005",
+     "name": "Val d'Isère (auto)",
+     "z": 1850,
+     "n": 67,
+     "rmse": 10.6,
+     "bias": -5.8
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 69,
+     "rmse": 11.5,
+     "bias": 4.3
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 69,
+     "rmse": 23.4,
+     "bias": -16
+    }
+   ]
+  }
+ ]
+}
