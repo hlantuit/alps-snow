@@ -1,24 +1,24 @@
 {
- "fetched": "2026-12-11T15:16:28.390Z",
- "updated": "2026-12-11T16:16",
+ "fetched": "2026-12-11T16:13:51.110Z",
+ "updated": "2026-12-11T17:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=val-thorens&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "Station",
    "z": 2300,
-   "total": 65,
-   "quality": "Dure",
-   "lastSnowfall": 3,
-   "lastSnowfallDate": "10/12/2026",
+   "total": 75,
+   "quality": "Douce",
+   "lastSnowfall": 22,
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": 3
   },
   {
    "name": "Altitude",
    "z": 3200,
-   "total": 135,
+   "total": 145,
    "quality": "Douce",
-   "lastSnowfall": 5,
-   "lastSnowfallDate": "10/12/2026",
+   "lastSnowfall": 22,
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": 3
   }
  ],
