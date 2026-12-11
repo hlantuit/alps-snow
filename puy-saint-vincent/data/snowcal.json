@@ -1,0 +1,512 @@
+{
+ "generated": "2026-12-11T21:33:57.578Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.65,
+  "dT": -0.75,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5.25,
+  "twMid": 0.375,
+  "tauCold": 24,
+  "rhoCold": 340
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Puy-Saint-Vincent 1600 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "05110400",
+   "name": "Puy-Saint-Vincent",
+   "z": 1680,
+   "slope": 14,
+   "aspect": 8,
+   "km": 0.4,
+   "weight": 0.96
+  },
+  {
+   "id": "05101001",
+   "name": "Pelvoux",
+   "z": 1270,
+   "slope": 2,
+   "aspect": 66,
+   "km": 5.2,
+   "weight": 0.65
+  },
+  {
+   "id": "05079400",
+   "name": "Le Monêtier-les-Bains",
+   "z": 2185,
+   "slope": 10,
+   "aspect": 36,
+   "km": 14.5,
+   "weight": 0.3
+  },
+  {
+   "id": "05133400",
+   "name": "Chantemerle",
+   "z": 1905,
+   "slope": 6,
+   "aspect": 32,
+   "km": 13.2,
+   "weight": 0.33
+  },
+  {
+   "id": "05183001",
+   "name": "Villar-Saint-Pancrace",
+   "z": 1310,
+   "slope": 6,
+   "aspect": 262,
+   "km": 13.5,
+   "weight": 0.32
+  },
+  {
+   "id": "05096404",
+   "name": "Orcières (Nivose)",
+   "z": 2280,
+   "slope": 3,
+   "aspect": 216,
+   "km": 16.7,
+   "weight": 0.25
+  },
+  {
+   "id": "38375402",
+   "name": "Les Écrins (nivose)",
+   "z": 2970,
+   "slope": 5,
+   "aspect": 180,
+   "km": 17.2,
+   "weight": 0.24
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 692,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1347,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1347,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1335,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 271,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 58.7,
+    "calibrated": 23.5
+   },
+   "live": {
+    "default": 22.4,
+    "calibrated": 20.7
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 692,
+    "free": {
+     "default": 48.2,
+     "calibrated": 23.3
+    },
+    "live": {
+     "default": 11.5,
+     "calibrated": 12.3
+    },
+    "params": {
+     "k": 1.575,
+     "dT": -0.5,
+     "grad": 0.05,
+     "ddfW": 0.1,
+     "ddfS": 5.375,
+     "twMid": 0.813,
+     "tauCold": 24,
+     "rhoCold": 345
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1347,
+    "free": {
+     "default": 70.7,
+     "calibrated": 26
+    },
+    "live": {
+     "default": 29,
+     "calibrated": 23.5
+    },
+    "params": {
+     "k": 1.663,
+     "dT": -0.875,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.25,
+     "twMid": 0.438,
+     "tauCold": 24,
+     "rhoCold": 335
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1347,
+    "free": {
+     "default": 55.5,
+     "calibrated": 23.6
+    },
+    "live": {
+     "default": 21.1,
+     "calibrated": 22.2
+    },
+    "params": {
+     "k": 1.488,
+     "dT": -0.75,
+     "grad": 0.1,
+     "ddfW": 0.1,
+     "ddfS": 5,
+     "twMid": 0.594,
+     "tauCold": 24,
+     "rhoCold": 332.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1335,
+    "free": {
+     "default": 57.9,
+     "calibrated": 21.3
+    },
+    "live": {
+     "default": 21.7,
+     "calibrated": 20.6
+    },
+    "params": {
+     "k": 1.563,
+     "dT": -1.063,
+     "grad": 0.013,
+     "ddfW": 0.1,
+     "ddfS": 5.125,
+     "twMid": 0.25,
+     "tauCold": 24,
+     "rhoCold": 337.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 271,
+    "free": {
+     "default": 27.6,
+     "calibrated": 19.7
+    },
+    "live": {
+     "default": 13.5,
+     "calibrated": 14.7
+    },
+    "params": {
+     "k": 1.538,
+     "dT": -1.25,
+     "grad": 0.025,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": 0.031,
+     "tauCold": 24,
+     "rhoCold": 332.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 102,
+     "rmse": 24.2,
+     "bias": -22.4
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 138,
+     "rmse": 21.3,
+     "bias": -13.1
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 119,
+     "rmse": 30.1,
+     "bias": -26.2
+    },
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 115,
+     "rmse": 10.4,
+     "bias": -5.8
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 218,
+     "rmse": 6.3,
+     "bias": -3.1
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 107,
+     "rmse": 13.4,
+     "bias": -8.2
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 225,
+     "rmse": 7.4,
+     "bias": -3.4
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 116,
+     "rmse": 17.5,
+     "bias": 9
+    },
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 125,
+     "rmse": 52.2,
+     "bias": 46.9
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 258,
+     "rmse": 4.5,
+     "bias": 1.9
+    },
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 258,
+     "rmse": 34.5,
+     "bias": 25.6
+    },
+    {
+     "id": "38375402",
+     "name": "Les Écrins (nivose)",
+     "z": 2970,
+     "n": 258,
+     "rmse": 33.7,
+     "bias": -13.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 119,
+     "rmse": 18,
+     "bias": -16.1
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 212,
+     "rmse": 8.9,
+     "bias": -4.2
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 130,
+     "rmse": 35.4,
+     "bias": -32.7
+    },
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 116,
+     "rmse": 27.8,
+     "bias": 20.5
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 256,
+     "rmse": 3.4,
+     "bias": 1
+    },
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 257,
+     "rmse": 13.5,
+     "bias": -2.8
+    },
+    {
+     "id": "38375402",
+     "name": "Les Écrins (nivose)",
+     "z": 2970,
+     "n": 257,
+     "rmse": 39.3,
+     "bias": 33.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 107,
+     "rmse": 11.4,
+     "bias": -6.1
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 212,
+     "rmse": 14.3,
+     "bias": -7.3
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 121,
+     "rmse": 19.6,
+     "bias": 13.2
+    },
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 127,
+     "rmse": 23.8,
+     "bias": 15.3
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 254,
+     "rmse": 12.7,
+     "bias": 7.7
+    },
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 257,
+     "rmse": 32,
+     "bias": 26.1
+    },
+    {
+     "id": "38375402",
+     "name": "Les Écrins (nivose)",
+     "z": 2970,
+     "n": 257,
+     "rmse": 44,
+     "bias": -29.4
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 61,
+     "rmse": 5.1,
+     "bias": -1.7
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 70,
+     "rmse": 2.4,
+     "bias": 0.2
+    },
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 70,
+     "rmse": 18.6,
+     "bias": 12
+    },
+    {
+     "id": "38375402",
+     "name": "Les Écrins (nivose)",
+     "z": 2970,
+     "n": 70,
+     "rmse": 43.5,
+     "bias": -23.9
+    }
+   ]
+  }
+ ]
+}
