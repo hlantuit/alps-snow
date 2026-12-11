@@ -14,6 +14,8 @@ const TITLE = document.title; // the page's own title (written by scripts/build-
 const $ = (s, r = document) => r.querySelector(s); const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const app = $('#app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// legend keys drawn like the map's lifts (basemap.js): cable + pylon ticks, cable + cabin, dashed cable; stations at the ends
+const liftKey = c => `<svg class="lift" viewBox="0 0 22 10" aria-hidden="true"><line x1="3" y1="5" x2="19" y2="5" stroke="#e9f1fb" stroke-width="${c === 'gondola' ? 1.8 : 1.3}"${c === 'drag' ? ' stroke-dasharray="3 2"' : ''}/>${c === 'chair' ? '<line x1="9" y1="2.5" x2="9" y2="7.5" stroke="#e9f1fb"/><line x1="13" y1="2.5" x2="13" y2="7.5" stroke="#e9f1fb"/>' : c === 'gondola' ? '<rect x="8.5" y="2.5" width="5" height="5" rx="1" fill="#0b121c" stroke="#e9f1fb"/>' : ''}<circle cx="2.5" cy="5" r="1.8" fill="#0b121c" stroke="#e9f1fb"/><circle cx="19.5" cy="5" r="1.8" fill="#0b121c" stroke="#e9f1fb"/></svg>`;
 const dot = c => `<i class="dot ${c}"></i>`;
 const runA = r => `<a href="${runUrl(r.id)}">${dot(r.colour)}${esc(runName(r))}</a>`;
 const bib = (n, cls = '') => `<span class="bib ${n <= 3 ? 'p' + n : ''} ${cls}">${n}</span>`;
@@ -64,7 +66,7 @@ function home() {
       <select id="resort" aria-label="${RES ? L('Station', 'Resort') : L('Secteur', 'Sector')}"><option value="">${RES ? L('Toutes les stations', 'All resorts') : L('Tous les secteurs', 'All sectors')}</option>${D.resorts.map(r => `<option value="${r.id}" ${filt.resort === r.id ? 'selected' : ''}>${esc(r.name)}</option>`).join('')}</select>
       <button class="btn" id="b3d" aria-pressed="false">3D</button>
     </div>
-    <div class="legend"><span>${dot('green')}${L('verte', 'green')}</span><span>${dot('blue')}${L('bleue', 'blue')}</span><span>${dot('red')}${L('rouge', 'red')}</span><span>${dot('black')}${L('noire', 'black')}</span><span><i class="lift"></i>${L('remontée', 'lift')}</span></div>
+    <div class="legend"><span>${dot('green')}${L('verte', 'green')}</span><span>${dot('blue')}${L('bleue', 'blue')}</span><span>${dot('red')}${L('rouge', 'red')}</span><span>${dot('black')}${L('noire', 'black')}</span><span>${liftKey('chair')}${L('télésiège', 'chairlift')}</span><span>${liftKey('gondola')}${L('télécabine', 'gondola')}</span><span>${liftKey('drag')}${L('téléski', 'drag lift')}</span></div>
     <div class="mapcard" id="mapcard" hidden></div>
   </div></section>
   <section class="wrap section">

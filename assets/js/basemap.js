@@ -3,6 +3,7 @@
 // layers below the hillshade; the runs pages add the selected run, routes and marks on top.
 import { dataUrl } from './site.js';
 import { COUNTRY } from './config.js';
+import { L } from './i18n.js';
 
 const maplibregl = window.maplibregl;
 const WMS = 'https://data.geopf.fr/wms-r', WMTS = 'https://data.geopf.fr/wmts';
@@ -20,6 +21,26 @@ const SHADE = {
 }[COUNTRY] || null;
 export const HAS_SHADE = !!SHADE;
 const EMPTY = () => ({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+
+// ---------- lifts ----------
+// lifts.geojson gives each lift's kind `k` in IGN BD TOPO words (OSM aerialway values are mapped to the same words by
+// update-vectors.mjs; anything else is the raw OSM value). They fall into four drawn classes; zip lines, avalanche
+// cables, goods lifts, stations and planned or abandoned lifts are not drawn.
+const LIFT_INK = '#e9f1fb';
+const LIFT_CLASS = { 'Télésiège': 'chair', 'Télémix': 'gondola', 'Télécabine': 'gondola', 'Téléphérique': 'gondola', 'Télécabine, téléphérique': 'gondola',
+  'Funiculaire': 'gondola', 'Téléski': 'drag', 'Tapis': 'carpet', 'Tapis roulant de stations de montagne': 'carpet', 'Autre remontée mécanique': 'other', yes: 'other' };
+export const liftClass = k => LIFT_CLASS[k] || null;
+const liftKind = c => ({ chair: L('Télésiège', 'Chairlift'), gondola: L('Télécabine ou téléphérique', 'Gondola or cable car'), drag: L('Téléski', 'Drag lift'),
+  carpet: L('Tapis roulant', 'Magic carpet') }[c] || L('Remontée mécanique', 'Lift'));
+function liftData(fc) {
+  return { type: 'FeatureCollection', features: fc.features.filter(f => f.geometry?.type === 'LineString' && liftClass(f.properties.k))
+    .map(f => ({ ...f, properties: { n: f.properties.n || null, c: f.properties.k === 'Télémix' ? 'gondola' : liftClass(f.properties.k) } })) };
+}
+// a station at each end of the chairlifts, gondolas and drag lifts
+function liftEnds(fc) {
+  return { type: 'FeatureCollection', features: fc.features.filter(f => f.properties.c !== 'carpet' && f.properties.c !== 'other')
+    .flatMap(f => [f.geometry.coordinates[0], f.geometry.coordinates.at(-1)].map(c => ({ type: 'Feature', geometry: { type: 'Point', coordinates: c }, properties: {} }))) };
+}
 
 // ---------- IGN float32 DEM -> Terrain-RGB, on the fly ----------
 // IGN's WMS-R serves the RGE ALTI as float32 GeoTIFF. We decode it in the browser and
@@ -184,7 +205,7 @@ export function createBaseMap(container, opts = {}) {
       sources: {
         dem: { type: 'raster-dem', tiles: ['igndem://{z}/{x}/{y}'], tileSize: DEM_SIZE, encoding: 'mapbox', minzoom: 10, maxzoom: 14, bounds: tileBounds },
         ...(SHADE ? { lidar: { type: 'raster', tiles: [SHADE], tileSize: 256, minzoom: 10, maxzoom: 17, bounds: tileBounds } } : {}),
-        buildings: EMPTY(), lifts: EMPTY(), pistes: EMPTY(),
+        buildings: EMPTY(), lifts: EMPTY(), 'lift-ends': EMPTY(), pistes: EMPTY(),
         ...sources,
       },
       layers: [
@@ -206,8 +227,21 @@ export function createBaseMap(container, opts = {}) {
           'line-width': ['interpolate', ['linear'], ['zoom'], 11, ['case', ['==', ['get', 'l'], 1], 0.6, 1.3], 14, ['case', ['==', ['get', 'l'], 1], 1.4, 2.6], 17, 4.5],
           'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.12, 0.92] } },
         { id: 'pistes-hit', type: 'line', source: 'pistes', paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': 16 } },
-        { id: 'lifts-casing', type: 'line', source: 'lifts', paint: { 'line-color': 'rgba(3,6,12,.85)', 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2.2, 16, 5] } },
-        { id: 'lifts', type: 'line', source: 'lifts', paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 0.9, 16, 2] } },
+        // lifts as on a piste map: a pale cable with a tick per pylon and a block at each station. The type shows in the
+        // pattern: chairlift = cable + pylon ticks; gondola / cable car = thicker cable + cabins; drag lift = dashed
+        // cable; carpet = short dots. Hover (or tap) gives the name and type. Classes are set on load (liftClass).
+        { id: 'lifts-hit', type: 'line', source: 'lifts', paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': 14 } },
+        { id: 'lifts', type: 'line', source: 'lifts', filter: ['!=', ['get', 'c'], 'drag'], layout: { 'line-cap': 'round' }, paint: { 'line-color': LIFT_INK,
+          'line-opacity': ['match', ['get', 'c'], 'carpet', 0.8, 0.92],
+          'line-width': ['interpolate', ['linear'], ['zoom'], 11, ['match', ['get', 'c'], 'gondola', 1.4, 'carpet', 0.8, 1], 16, ['match', ['get', 'c'], 'gondola', 2.8, 'carpet', 1.6, 1.8]],
+          'line-dasharray': ['match', ['get', 'c'], 'carpet', ['literal', [0.5, 1.6]], ['literal', [1, 0]]] } },
+        { id: 'lifts-drag', type: 'line', source: 'lifts', filter: ['==', ['get', 'c'], 'drag'], paint: { 'line-color': LIFT_INK, 'line-opacity': 0.9,
+          'line-width': ['interpolate', ['linear'], ['zoom'], 11, 0.9, 16, 1.7], 'line-dasharray': [3, 2] } },
+        { id: 'lifts-marks', type: 'symbol', source: 'lifts', minzoom: 12.5, filter: ['match', ['get', 'c'], ['chair', 'gondola'], true, false], layout: {
+          'symbol-placement': 'line', 'symbol-spacing': ['interpolate', ['linear'], ['zoom'], 12.5, 22, 16, 46], 'icon-image': ['match', ['get', 'c'], 'gondola', 'lift-cabin', 'lift-pylon'],
+          'icon-size': ['interpolate', ['linear'], ['zoom'], 12.5, 0.6, 16, 1], 'icon-rotation-alignment': 'map', 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
+        { id: 'lifts-ends', type: 'circle', source: 'lift-ends', minzoom: 12, paint: { 'circle-color': '#0b121c', 'circle-stroke-color': LIFT_INK, 'circle-stroke-width': 1.3,
+          'circle-radius': ['interpolate', ['linear'], ['zoom'], 12, 2, 16, 3.6], 'circle-pitch-alignment': 'map' } },
         { id: 'buildings', type: 'fill-extrusion', source: 'buildings', minzoom: 12.5, paint: {
           'fill-extrusion-color': ['interpolate', ['linear'], ['get', 'h'], 3, '#6b6359', 20, '#82786b', 45, '#978c7e'],
           'fill-extrusion-height': ['coalesce', ['get', 'h'], 6], 'fill-extrusion-base': 0, 'fill-extrusion-opacity': 0.92, 'fill-extrusion-vertical-gradient': true } },
@@ -226,7 +260,7 @@ export function createBaseMap(container, opts = {}) {
   api.loaded = new Promise(resolve => map.on('load', async () => {
     const [p, l] = await Promise.all([get(`${dataUrl('pistes')}pistes.geojson`), get(`${dataUrl()}lifts.geojson`)]);
     if (p) { api.pistes = p; map.getSource('pistes').setData(p); }
-    if (l) map.getSource('lifts').setData(l);
+    if (l) { const fc = liftData(l); map.getSource('lifts').setData(fc); map.getSource('lift-ends').setData(liftEnds(fc)); }
     api.ready = true; resolve(api);
   }));
   if (!mini) {
@@ -238,6 +272,22 @@ export function createBaseMap(container, opts = {}) {
     };
     map.on('zoomend', maybeBuildings); map.on('load', maybeBuildings); api.loadBuildings = () => { maybeBuildings(); };
   } // mini maps never load buildings
+
+  // lift icons (pylon tick across the cable, cabin on it), drawn once; the line placement turns them with the cable
+  const icon = (name, w, h, draw) => { if (map.hasImage(name)) return; const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d')); map.addImage(name, c.getContext('2d').getImageData(0, 0, w, h), { pixelRatio: 2 }); };
+  map.on('load', () => {
+    icon('lift-pylon', 6, 22, g => { g.fillStyle = LIFT_INK; g.fillRect(1.5, 1, 3, 20); });
+    icon('lift-cabin', 14, 14, g => { g.fillStyle = '#0b121c'; g.strokeStyle = LIFT_INK; g.lineWidth = 2; g.beginPath(); g.roundRect(2, 2, 10, 10, 2.5); g.fill(); g.stroke(); });
+  });
+  // a lift's name and type under the pointer (tap on touch screens)
+  if (!mini) {
+    const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: true, className: 'run-tip', offset: 10 });
+    const show = e => { const p = e.features[0].properties; const el = document.createElement('span'); const b = document.createElement('b'); b.textContent = p.n || liftKind(p.c); el.append(b);
+      if (p.n) el.append(` · ${liftKind(p.c)}`); tip.setLngLat(e.lngLat).setDOMContent(el).addTo(map); };
+    map.on('mousemove', 'lifts-hit', e => { if (!map.queryRenderedFeatures(e.point, { layers: ['pistes-hit'] }).length) show(e); });
+    map.on('mouseleave', 'lifts-hit', () => tip.remove());
+    map.on('click', 'lifts-hit', e => { if (!map.queryRenderedFeatures(e.point, { layers: ['pistes-hit'] }).length) show(e); });
+  }
 
   // hover halo and click on a run
   let hoverId = null, selId = null;
@@ -254,7 +304,7 @@ export function createBaseMap(container, opts = {}) {
   // dim every run that does not pass the filter
   api.filter = keep => { if (api.pistes) api.pistes.features.forEach((f, i) => map.setFeatureState({ source: 'pistes', id: i }, { dim: !keep(f.properties) })); };
   api.setVisible = (layer, on) => {
-    const ids = { buildings: ['buildings'], lifts: ['lifts', 'lifts-casing'], pistes: ['pistes', 'pistes-casing', 'pistes-halo', 'pistes-hit'], lidar: ['lidar'] }[layer] || [layer];
+    const ids = { buildings: ['buildings'], lifts: ['lifts', 'lifts-drag', 'lifts-marks', 'lifts-ends', 'lifts-hit'], pistes: ['pistes', 'pistes-casing', 'pistes-halo', 'pistes-hit'], lidar: ['lidar'] }[layer] || [layer];
     ids.forEach(id => map.getLayer(id) && map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'));
     if (layer === 'buildings' && on && api.loadBuildings) api.loadBuildings();
   };
