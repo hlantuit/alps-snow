@@ -31,7 +31,7 @@ I comprensori più ricchi rispetto alle loro osservazioni sono **{{n:w-rich1}}**
 
 Abbiamo seguito venti specie simbolo. Alcune sono ovunque: il gracchio alpino, l’uccello nero che viene a beccare sulle terrazze, è osservato in {{n:w-n-pyrrhocorax-graculus}} comprensori su {{n:w-areas}}, la marmotta in {{n:w-n-marmota-marmota}}, l’aquila reale in {{n:w-n-aquila-chrysaetos}} e la stella alpina in {{n:w-n-leontopodium-nivale}}.
 
-{{fig:wildlife-species | Numero di comprensori (su 130) dove ogni specie è stata osservata dal 2000, e numero totale di osservazioni. In azzurro chiaro, le specie senza osservazioni a Les Sybelles.}}
+{{fig:wildlife-species | Numero di comprensori (su 130) dove ogni specie è stata osservata dal 2000, e numero totale di osservazioni. In blu più scuro, le specie senza osservazioni a Les Sybelles.}}
 
 - Il **gipeto**, il grande avvoltoio reintrodotto sulle Alpi dagli anni Ottanta, è stato visto attorno a {{n:w-n-gypaetus-barbatus}} comprensori; più spesso a **{{n:w-top-gypaetus-barbatus}}**.
 - Lo **stambecco** attorno a {{n:w-n-capra-ibex}} comprensori, più spesso a **{{n:w-top-capra-ibex}}**, accanto al parco della Vanoise.
@@ -42,7 +42,7 @@ Uno zero non vuol dire che la specie sia assente: forse nessuno l’ha segnalata
 
 ## Les Sybelles
 
-- **{{n:w-syb-species}}** specie su {{n:w-syb-records}} osservazioni ({{n:w-syb-rank}}° su {{n:w-areas}}), cioè {{n:w-syb-x}} volte le specie attese per quel numero di osservazioni: nella media.
+- **{{n:w-syb-species}}** specie su {{n:w-syb-records}} osservazioni (posto {{n:w-syb-rank}} su {{n:w-areas}}), cioè {{n:w-syb-x}} volte le specie attese per quel numero di osservazioni: nella media.
 - {{n:w-syb-pyrrhocorax-graculus}} osservazioni di gracchi alpini, {{n:w-syb-gentiana-acaulis}} di genziane di Koch, {{n:w-syb-parnassius-apollo}} di farfalle apollo, {{n:w-syb-aquila-chrysaetos}} di aquile reali, {{n:w-syb-marmota-marmota}} di marmotte, {{n:w-syb-gypaetus-barbatus}} di gipeti e {{n:w-syb-capra-ibex}} di stambecchi.
 - Il {{n:w-syb-winter}} delle osservazioni è fatto da dicembre a marzo.
 

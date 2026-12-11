@@ -31,7 +31,7 @@ The richest areas for their number of records are **{{n:w-rich1}}** ({{n:w-rich1
 
 We followed twenty signature species. Some are everywhere: the Alpine chough, the black bird that comes to peck on the terraces, is recorded at {{n:w-n-pyrrhocorax-graculus}} areas out of {{n:w-areas}}, the marmot at {{n:w-n-marmota-marmota}}, the golden eagle at {{n:w-n-aquila-chrysaetos}} and edelweiss at {{n:w-n-leontopodium-nivale}}.
 
-{{fig:wildlife-species | Number of ski areas (out of 130) where each species has been recorded since 2000, and total number of records. In light blue, the species with no record in Les Sybelles.}}
+{{fig:wildlife-species | Number of ski areas (out of 130) where each species has been recorded since 2000, and total number of records. In darker blue, the species with no record in Les Sybelles.}}
 
 - The **bearded vulture**, the large vulture reintroduced to the Alps since the 1980s, has been seen around {{n:w-n-gypaetus-barbatus}} areas; most often at **{{n:w-top-gypaetus-barbatus}}**.
 - The **ibex** around {{n:w-n-capra-ibex}} areas, most often at **{{n:w-top-capra-ibex}}**, next to the Vanoise national park.
@@ -42,7 +42,7 @@ A zero does not mean the species is absent: maybe no one reported it, and the po
 
 ## Les Sybelles
 
-- **{{n:w-syb-species}}** species from {{n:w-syb-records}} records ({{n:w-syb-rank}}th of {{n:w-areas}}), or {{n:w-syb-x}} times the species expected for that number of records: average.
+- **{{n:w-syb-species}}** species from {{n:w-syb-records}} records (rank {{n:w-syb-rank}} of {{n:w-areas}}), or {{n:w-syb-x}} times the species expected for that number of records: average.
 - {{n:w-syb-pyrrhocorax-graculus}} records of choughs, {{n:w-syb-gentiana-acaulis}} of trumpet gentians, {{n:w-syb-parnassius-apollo}} of Apollo butterflies, {{n:w-syb-aquila-chrysaetos}} of golden eagles, {{n:w-syb-marmota-marmota}} of marmots, {{n:w-syb-gypaetus-barbatus}} of bearded vultures and {{n:w-syb-capra-ibex}} of ibex.
 - {{n:w-syb-winter}} of the records are made from December to March.
 

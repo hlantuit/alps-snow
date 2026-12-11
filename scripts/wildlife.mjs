@@ -92,7 +92,7 @@ ${rows.map((o, i) => { const y = top + i * row;
     // species against records, log-log, with the trend: labels for the richest, the poorest and Les Sybelles
     'wildlife-effort': lang => {
       const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
-      const W = 760, H = 460, l = 64, r = 20, t = 14, b = 48;
+      const W = 760, H = 460, l = 64, r = 44, t = 14, b = 48;
       const lx = D.areas.map(a => Math.log10(a.records)), ly = D.areas.map(a => Math.log10(a.species));
       const x0 = Math.floor(Math.min(...lx) * 2) / 2, x1 = Math.ceil(Math.max(...lx) * 2) / 2, y0 = Math.floor(Math.min(...ly) * 4) / 4, y1 = Math.ceil(Math.max(...ly) * 4) / 4;
       const X = v => l + (Math.log10(v) - x0) / (x1 - x0) * (W - l - r), Y = v => H - b - (Math.log10(v) - y0) / (y1 - y0) * (H - t - b);
@@ -103,10 +103,10 @@ ${rows.map((o, i) => { const y = top + i * row;
         grid.push(`<line x1="${l}" x2="${W - r}" y1="${Y(v)}" y2="${Y(v)}" class="g"/>`); ax.push(`<text x="${l - 6}" y="${Y(v) + 4}" class="t" text-anchor="end">${fmtN(v, lang)}</text>`); }
       const lo = D.areas.reduce((m, a) => a.records < m.records ? a : m), hi = D.areas.reduce((m, a) => a.records > m.records ? a : m);
       const trend = `<line x1="${X(lo.records)}" y1="${Y(lo.expected)}" x2="${X(hi.records)}" y2="${Y(hi.expected)}" class="w"/>`;
-      const named = new Set([...D.byRatio.slice(0, 4), ...D.byRatio.slice(-3), ...D.bySpecies.slice(0, 2), D.syb].filter(Boolean).map(a => a.id));
+      const named = new Set([...D.byRatio.slice(0, 3), ...D.byRatio.slice(-2), D.bySpecies[0], D.syb].filter(Boolean).map(a => a.id));
       const dots = D.areas.map(a => `<circle cx="${X(a.records).toFixed(1)}" cy="${Y(a.species).toFixed(1)}" r="${named.has(a.id) ? 4 : 3}" class="h" opacity="${named.has(a.id) ? 1 : 0.55}"><title>${esc(a.name)}: ${fmtN(a.species, lang)} / ${fmtN(a.records, lang)}</title></circle>`).join('');
       const labels = D.areas.filter(a => named.has(a.id)).map(a => { const x = X(a.records), right = x < W - 170;
-        return `<text x="${(x + (right ? 7 : -7)).toFixed(1)}" y="${(Y(a.species) + 4).toFixed(1)}" class="l s" text-anchor="${right ? 'start' : 'end'}">${esc(a.name)}</text>`; }).join('');
+        return `<text x="${(x + (right ? 7 : -7)).toFixed(1)}" y="${(Y(a.species) + 4).toFixed(1)}" class="l s" text-anchor="${right ? 'start' : 'end'}">${esc(a.name.split(' – ')[0])}</text>`; }).join('');
       return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Espèces observées selon le nombre d’observations, par domaine', 'Species recorded against the number of records, per ski area'))}">
 ${grid.join('')}${ax.join('')}${trend}${dots}${labels}
 <text x="${(l + W - r) / 2}" y="${H - 8}" class="t" text-anchor="middle">${esc(L('Observations GBIF depuis 2000 (échelle log)', 'GBIF records since 2000 (log scale)'))}</text>

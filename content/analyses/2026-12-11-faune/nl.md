@@ -31,7 +31,7 @@ De rijkste gebieden voor hun aantal waarnemingen zijn **{{n:w-rich1}}** ({{n:w-r
 
 We volgden twintig kenmerkende soorten. Sommige zijn overal: de alpenkauw, de zwarte vogel die op de terrassen komt pikken, is waargenomen in {{n:w-n-pyrrhocorax-graculus}} van de {{n:w-areas}} gebieden, de marmot in {{n:w-n-marmota-marmota}}, de steenarend in {{n:w-n-aquila-chrysaetos}} en de edelweiss in {{n:w-n-leontopodium-nivale}}.
 
-{{fig:wildlife-species | Aantal skigebieden (van de 130) waar elke soort sinds 2000 is waargenomen, en totaal aantal waarnemingen. Lichtblauw: soorten zonder waarneming in Les Sybelles.}}
+{{fig:wildlife-species | Aantal skigebieden (van de 130) waar elke soort sinds 2000 is waargenomen, en totaal aantal waarnemingen. Donkerder blauw: soorten zonder waarneming in Les Sybelles.}}
 
 - De **lammergier**, de grote gier die sinds de jaren 1980 in de Alpen wordt uitgezet, is rond {{n:w-n-gypaetus-barbatus}} gebieden gezien; het vaakst in **{{n:w-top-gypaetus-barbatus}}**.
 - De **steenbok** rond {{n:w-n-capra-ibex}} gebieden, het vaakst in **{{n:w-top-capra-ibex}}**, naast het nationaal park Vanoise.
@@ -42,7 +42,7 @@ Een nul betekent niet dat de soort er niet is: misschien heeft niemand haar geme
 
 ## Les Sybelles
 
-- **{{n:w-syb-species}}** soorten uit {{n:w-syb-records}} waarnemingen ({{n:w-syb-rank}}e van {{n:w-areas}}), of {{n:w-syb-x}} keer de soorten die je voor dat aantal waarnemingen verwacht: gemiddeld.
+- **{{n:w-syb-species}}** soorten uit {{n:w-syb-records}} waarnemingen (plaats {{n:w-syb-rank}} van {{n:w-areas}}), of {{n:w-syb-x}} keer de soorten die je voor dat aantal waarnemingen verwacht: gemiddeld.
 - {{n:w-syb-pyrrhocorax-graculus}} waarnemingen van alpenkauwen, {{n:w-syb-gentiana-acaulis}} van stengelloze gentianen, {{n:w-syb-parnassius-apollo}} van apollovlinders, {{n:w-syb-aquila-chrysaetos}} van steenarenden, {{n:w-syb-marmota-marmota}} van marmotten, {{n:w-syb-gypaetus-barbatus}} van lammergieren en {{n:w-syb-capra-ibex}} van steenbokken.
 - {{n:w-syb-winter}} van de waarnemingen is gedaan van december tot maart.
 

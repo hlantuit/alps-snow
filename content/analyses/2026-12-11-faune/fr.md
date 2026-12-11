@@ -31,7 +31,7 @@ Les domaines les plus riches par rapport à leurs observations sont **{{n:w-rich
 
 Nous avons suivi vingt espèces emblématiques. Certaines sont partout : le chocard à bec jaune, l’oiseau noir qui vient picorer sur les terrasses, est observé dans {{n:w-n-pyrrhocorax-graculus}} domaines sur {{n:w-areas}}, la marmotte dans {{n:w-n-marmota-marmota}}, l’aigle royal dans {{n:w-n-aquila-chrysaetos}} et l’edelweiss dans {{n:w-n-leontopodium-nivale}}.
 
-{{fig:wildlife-species | Nombre de domaines (sur 130) où chaque espèce a été observée depuis 2000, et nombre total d’observations. En bleu clair, les espèces sans observation dans le domaine des Sybelles.}}
+{{fig:wildlife-species | Nombre de domaines (sur 130) où chaque espèce a été observée depuis 2000, et nombre total d’observations. En bleu plus sombre, les espèces sans observation dans le domaine des Sybelles.}}
 
 - Le **gypaète barbu**, le grand vautour réintroduit dans les Alpes depuis les années 1980, a été vu autour de {{n:w-n-gypaetus-barbatus}} domaines ; le plus souvent à **{{n:w-top-gypaetus-barbatus}}**.
 - Le **bouquetin** autour de {{n:w-n-capra-ibex}} domaines, le plus souvent à **{{n:w-top-capra-ibex}}**, à côté du parc de la Vanoise.
@@ -42,7 +42,7 @@ Un zéro ne veut pas dire que l’espèce est absente : personne ne l’a peut-�
 
 ## Les Sybelles
 
-- **{{n:w-syb-species}}** espèces sur {{n:w-syb-records}} observations ({{n:w-syb-rank}}<sup>e</sup> sur {{n:w-areas}}), soit {{n:w-syb-x}} fois les espèces attendues pour ce nombre d’observations : dans la moyenne.
+- **{{n:w-syb-species}}** espèces sur {{n:w-syb-records}} observations (rang {{n:w-syb-rank}} sur {{n:w-areas}}), soit {{n:w-syb-x}} fois les espèces attendues pour ce nombre d’observations : dans la moyenne.
 - {{n:w-syb-pyrrhocorax-graculus}} observations de chocards, {{n:w-syb-gentiana-acaulis}} de gentianes de Koch, {{n:w-syb-parnassius-apollo}} d’apollons, {{n:w-syb-aquila-chrysaetos}} d’aigles royaux, {{n:w-syb-marmota-marmota}} de marmottes, {{n:w-syb-gypaetus-barbatus}} de gypaètes et {{n:w-syb-capra-ibex}} de bouquetins.
 - {{n:w-syb-winter}} des observations sont faites de décembre à mars.
 
