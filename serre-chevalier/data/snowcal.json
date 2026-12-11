@@ -1,0 +1,610 @@
+{
+ "generated": "2026-12-11T19:34:32.999Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Briançon 1207 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "05133400",
+   "name": "Chantemerle",
+   "z": 1905,
+   "slope": 6,
+   "aspect": 32,
+   "km": 5.5,
+   "weight": 0.63
+  },
+  {
+   "id": "05079400",
+   "name": "Le Monêtier-les-Bains",
+   "z": 2185,
+   "slope": 10,
+   "aspect": 36,
+   "km": 11.7,
+   "weight": 0.38
+  },
+  {
+   "id": "05183001",
+   "name": "Villar-Saint-Pancrace",
+   "z": 1310,
+   "slope": 6,
+   "aspect": 262,
+   "km": 2,
+   "weight": 0.85
+  },
+  {
+   "id": "05181002",
+   "name": "Villar-d'Arène",
+   "z": 1665,
+   "slope": 2,
+   "aspect": 348,
+   "km": 25.8,
+   "weight": 0.12
+  },
+  {
+   "id": "05079402",
+   "name": "Galibier (Nivose)",
+   "z": 2559,
+   "slope": 12,
+   "aspect": 154,
+   "km": 26.6,
+   "weight": 0.11
+  },
+  {
+   "id": "05101001",
+   "name": "Pelvoux",
+   "z": 1270,
+   "slope": 2,
+   "aspect": 66,
+   "km": 11.7,
+   "weight": 0.38
+  },
+  {
+   "id": "05110400",
+   "name": "Puy-Saint-Vincent",
+   "z": 1680,
+   "slope": 14,
+   "aspect": 8,
+   "km": 14.3,
+   "weight": 0.3
+  },
+  {
+   "id": "05027001",
+   "name": "Cervières",
+   "z": 1614,
+   "slope": 9,
+   "aspect": 292,
+   "km": 8,
+   "weight": 0.51
+  },
+  {
+   "id": "05085403",
+   "name": "Montgenèvre",
+   "z": 2134,
+   "slope": 21,
+   "aspect": 149,
+   "km": 8.4,
+   "weight": 0.5
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1189,
+   "stations": 8
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1640,
+   "stations": 9
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1628,
+   "stations": 9
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1684,
+   "stations": 9
+  },
+  {
+   "winter": "2026-27",
+   "observations": 339,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 47.7,
+    "calibrated": 24.1
+   },
+   "live": {
+    "default": 19.1,
+    "calibrated": 20
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1189,
+    "free": {
+     "default": 44.9,
+     "calibrated": 29.1
+    },
+    "live": {
+     "default": 14.7,
+     "calibrated": 17.3
+    },
+    "params": {
+     "k": 1.925,
+     "dT": -1,
+     "grad": 0,
+     "ddfW": 2.5,
+     "ddfS": 5.5,
+     "twMid": 1.5,
+     "tauCold": 86.25,
+     "rhoCold": 387.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1640,
+    "free": {
+     "default": 54.9,
+     "calibrated": 29.1
+    },
+    "live": {
+     "default": 23.7,
+     "calibrated": 23.9
+    },
+    "params": {
+     "k": 2,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.25,
+     "twMid": 0.125,
+     "tauCold": 48.75,
+     "rhoCold": 312.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1628,
+    "free": {
+     "default": 44.3,
+     "calibrated": 20.9
+    },
+    "live": {
+     "default": 20.1,
+     "calibrated": 20.9
+    },
+    "params": {
+     "k": 1.9,
+     "dT": -0.75,
+     "grad": 0,
+     "ddfW": 0.375,
+     "ddfS": 4.75,
+     "twMid": -0.688,
+     "tauCold": 142.5,
+     "rhoCold": 385
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1684,
+    "free": {
+     "default": 50,
+     "calibrated": 19.1
+    },
+    "live": {
+     "default": 17.4,
+     "calibrated": 18.6
+    },
+    "params": {
+     "k": 1.95,
+     "dT": -1,
+     "grad": 0,
+     "ddfW": 0.938,
+     "ddfS": 4.875,
+     "twMid": -0.469,
+     "tauCold": 24,
+     "rhoCold": 357.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 339,
+    "free": {
+     "default": 6.1,
+     "calibrated": 9.7
+    },
+    "live": {
+     "default": 4.2,
+     "calibrated": 4.9
+    },
+    "params": {
+     "k": 1.9,
+     "dT": -0.75,
+     "grad": 0,
+     "ddfW": 0.188,
+     "ddfS": 5.25,
+     "twMid": -0.75,
+     "tauCold": 138.75,
+     "rhoCold": 375
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 115,
+     "rmse": 47.9,
+     "bias": -46.3
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 119,
+     "rmse": 78.8,
+     "bias": -74.5
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 218,
+     "rmse": 11.3,
+     "bias": -6.4
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 216,
+     "rmse": 28.7,
+     "bias": -20.5
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 138,
+     "rmse": 25.9,
+     "bias": -16.4
+    },
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 102,
+     "rmse": 56.4,
+     "bias": -55.1
+    },
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 177,
+     "rmse": 27,
+     "bias": -18.5
+    },
+    {
+     "id": "05085403",
+     "name": "Montgenèvre",
+     "z": 2134,
+     "n": 104,
+     "rmse": 60.2,
+     "bias": -58.3
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 125,
+     "rmse": 49.4,
+     "bias": -45
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 116,
+     "rmse": 113.5,
+     "bias": -109.2
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 258,
+     "rmse": 3.2,
+     "bias": -1.1
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 246,
+     "rmse": 42.8,
+     "bias": -28.8
+    },
+    {
+     "id": "05079402",
+     "name": "Galibier (Nivose)",
+     "z": 2559,
+     "n": 258,
+     "rmse": 86.2,
+     "bias": -45.7
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 225,
+     "rmse": 10.8,
+     "bias": -6
+    },
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 107,
+     "rmse": 76.2,
+     "bias": -70.1
+    },
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 206,
+     "rmse": 12,
+     "bias": -7.1
+    },
+    {
+     "id": "05085403",
+     "name": "Montgenèvre",
+     "z": 2134,
+     "n": 99,
+     "rmse": 64.1,
+     "bias": -61.9
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 116,
+     "rmse": 36.1,
+     "bias": -33.8
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 130,
+     "rmse": 94.3,
+     "bias": -89.7
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 256,
+     "rmse": 4.7,
+     "bias": -2.1
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 226,
+     "rmse": 30.1,
+     "bias": -20.2
+    },
+    {
+     "id": "05079402",
+     "name": "Galibier (Nivose)",
+     "z": 2559,
+     "n": 257,
+     "rmse": 22.4,
+     "bias": -1.8
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 212,
+     "rmse": 12.8,
+     "bias": -7.1
+    },
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 119,
+     "rmse": 67.8,
+     "bias": -63.2
+    },
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 211,
+     "rmse": 28.1,
+     "bias": -20
+    },
+    {
+     "id": "05085403",
+     "name": "Montgenèvre",
+     "z": 2134,
+     "n": 101,
+     "rmse": 48.6,
+     "bias": -48.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 127,
+     "rmse": 58.6,
+     "bias": -52.3
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 121,
+     "rmse": 78.8,
+     "bias": -72.9
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 254,
+     "rmse": 9,
+     "bias": -3.8
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 244,
+     "rmse": 51.7,
+     "bias": -35.2
+    },
+    {
+     "id": "05079402",
+     "name": "Galibier (Nivose)",
+     "z": 2559,
+     "n": 257,
+     "rmse": 19.3,
+     "bias": -13.6
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 212,
+     "rmse": 29.7,
+     "bias": -17
+    },
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 107,
+     "rmse": 83,
+     "bias": -76.3
+    },
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 257,
+     "rmse": 32,
+     "bias": -20.9
+    },
+    {
+     "id": "05085403",
+     "name": "Montgenèvre",
+     "z": 2134,
+     "n": 105,
+     "rmse": 56,
+     "bias": -53.2
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 70,
+     "rmse": 2.2,
+     "bias": -0.8
+    },
+    {
+     "id": "05181002",
+     "name": "Villar-d'Arène",
+     "z": 1665,
+     "n": 69,
+     "rmse": 6.4,
+     "bias": -3.1
+    },
+    {
+     "id": "05079402",
+     "name": "Galibier (Nivose)",
+     "z": 2559,
+     "n": 69,
+     "rmse": 10.1,
+     "bias": 0.8
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 61,
+     "rmse": 6,
+     "bias": -1.9
+    },
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 70,
+     "rmse": 8.8,
+     "bias": -4.9
+    }
+   ]
+  }
+ ]
+}
