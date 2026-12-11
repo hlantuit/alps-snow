@@ -24,7 +24,7 @@ import io, json, math, os, re, subprocess, sys, time, urllib.parse, urllib.reque
 import numpy as np
 from PIL import Image
 
-EP = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter',
+EP = ['https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter',
       'https://overpass.kumi.systems/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']
 UA = {'user-agent': 'alps-snow (open data pipeline)'}
 os.makedirs('.work/world-osm', exist_ok=True); os.makedirs('.work/world-dem', exist_ok=True)
@@ -157,8 +157,8 @@ def dedup(kept, named, step=10, tol=20):
     return tot
 
 
-def measure(a, j, keep=None):
-    """a: {id, outline?, drop?}; keep: optional (s, n, w, e) box for the run midpoint (French KEEP)."""
+def select(a, j, keep=None):
+    """The area's runs: (kept runs [{name, c, m, len, tags}], kept outlines, all outlines). Same arguments as measure()."""
     outl, runs = [], []
     for e in j['elements']:
         t = e.get('tags', {})
@@ -174,7 +174,7 @@ def measure(a, j, keep=None):
             if CONN.search(name) or t.get('piste:type:connection'): continue
             m = midpoint(c)
             if keep and ((keep.get('s') and m[1] < keep['s']) or (keep.get('n') and m[1] > keep['n']) or (keep.get('w') and m[0] < keep['w']) or (keep.get('e') and m[0] > keep['e'])): continue
-            runs.append({'name': name, 'c': c, 'm': m, 'len': sum(hav(c[i], c[i + 1]) for i in range(len(c) - 1))})
+            runs.append({'name': name, 'c': c, 'm': m, 'len': sum(hav(c[i], c[i + 1]) for i in range(len(c) - 1)), 'osm': e['id'], 'difficulty': t.get('piste:difficulty')})
     for o in outl:
         o['runs'] = [i for i, r in enumerate(runs) if any(in_ring(r['m'], g) for g in o['rings'])]
         o['km'] = sum(runs[i]['len'] for i in o['runs']) / 1000
@@ -191,7 +191,12 @@ def measure(a, j, keep=None):
         if not want and sel:
             sel = [max(sel, key=lambda o: o['km'])]
     idx = sorted({i for o in sel for i in o['runs']})
-    kept = [runs[i] for i in idx]
+    return [runs[i] for i in idx], sel, outl
+
+
+def measure(a, j, keep=None):
+    """a: {id, outline?, drop?}; keep: optional (s, n, w, e) box for the run midpoint (French KEEP)."""
+    kept, sel, outl = select(a, j, keep)
     km_raw = sum(r['len'] for r in kept) / 1000
     km, km_named = dedup(kept, None) / 1000, dedup(kept, True) / 1000
     zs = []
