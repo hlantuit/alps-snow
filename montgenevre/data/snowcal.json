@@ -1,0 +1,479 @@
+{
+ "generated": "2026-12-11T20:33:21.471Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.5,
+  "dT": -0.938,
+  "grad": 0.375,
+  "ddfW": 0.1,
+  "ddfS": 6.5,
+  "twMid": 0.25,
+  "tauCold": 24,
+  "rhoCold": 332.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Montgenèvre 1860 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "05085403",
+   "name": "Montgenèvre",
+   "z": 2134,
+   "slope": 21,
+   "aspect": 149,
+   "km": 0.7,
+   "weight": 0.94
+  },
+  {
+   "id": "05027001",
+   "name": "Cervières",
+   "z": 1614,
+   "slope": 9,
+   "aspect": 292,
+   "km": 6.9,
+   "weight": 0.56
+  },
+  {
+   "id": "05183001",
+   "name": "Villar-Saint-Pancrace",
+   "z": 1310,
+   "slope": 6,
+   "aspect": 262,
+   "km": 8.6,
+   "weight": 0.49
+  },
+  {
+   "id": "05133400",
+   "name": "Chantemerle",
+   "z": 1905,
+   "slope": 6,
+   "aspect": 32,
+   "km": 11.8,
+   "weight": 0.37
+  },
+  {
+   "id": "05079400",
+   "name": "Le Monêtier-les-Bains",
+   "z": 2185,
+   "slope": 10,
+   "aspect": 36,
+   "km": 17.4,
+   "weight": 0.23
+  },
+  {
+   "id": "05007003",
+   "name": "Arvieux",
+   "z": 1825,
+   "slope": 7,
+   "aspect": 156,
+   "km": 15.1,
+   "weight": 0.28
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 951,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1060,
+   "stations": 6
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1071,
+   "stations": 6
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1121,
+   "stations": 6
+  },
+  {
+   "winter": "2026-27",
+   "observations": 210,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 50.4,
+    "calibrated": 23.4
+   },
+   "live": {
+    "default": 16.5,
+    "calibrated": 16.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 951,
+    "free": {
+     "default": 51.5,
+     "calibrated": 34.1
+    },
+    "live": {
+     "default": 15,
+     "calibrated": 12
+    },
+    "params": {
+     "k": 1.663,
+     "dT": -0.5,
+     "grad": 0.237,
+     "ddfW": 1.063,
+     "ddfS": 7.125,
+     "twMid": 1.656,
+     "tauCold": 56.25,
+     "rhoCold": 347.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1060,
+    "free": {
+     "default": 62,
+     "calibrated": 24.3
+    },
+    "live": {
+     "default": 20.1,
+     "calibrated": 20.8
+    },
+    "params": {
+     "k": 1.4,
+     "dT": -1,
+     "grad": 0.412,
+     "ddfW": 0.1,
+     "ddfS": 4.875,
+     "twMid": 0.25,
+     "tauCold": 67.5,
+     "rhoCold": 310
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1071,
+    "free": {
+     "default": 45.4,
+     "calibrated": 17.8
+    },
+    "live": {
+     "default": 17.6,
+     "calibrated": 17.2
+    },
+    "params": {
+     "k": 1.637,
+     "dT": -0.75,
+     "grad": 0.3,
+     "ddfW": 0.1,
+     "ddfS": 6.375,
+     "twMid": 0.219,
+     "tauCold": 24,
+     "rhoCold": 340
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1121,
+    "free": {
+     "default": 46.1,
+     "calibrated": 17.2
+    },
+    "live": {
+     "default": 14,
+     "calibrated": 16.4
+    },
+    "params": {
+     "k": 1.5,
+     "dT": -1,
+     "grad": 0.475,
+     "ddfW": 0.1,
+     "ddfS": 6.25,
+     "twMid": 0.156,
+     "tauCold": 24,
+     "rhoCold": 362.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 210,
+    "free": {
+     "default": 7.3,
+     "calibrated": 4.6
+    },
+    "live": {
+     "default": 4.4,
+     "calibrated": 4.6
+    },
+    "params": {
+     "k": 1.5,
+     "dT": -1,
+     "grad": 0.375,
+     "ddfW": 0.1,
+     "ddfS": 6.625,
+     "twMid": 0.188,
+     "tauCold": 24,
+     "rhoCold": 332.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "05085403",
+     "name": "Montgenèvre",
+     "z": 2134,
+     "n": 104,
+     "rmse": 28.5,
+     "bias": -27.6
+    },
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 177,
+     "rmse": 16.8,
+     "bias": -11.8
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 218,
+     "rmse": 7.6,
+     "bias": -4.3
+    },
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 115,
+     "rmse": 28.2,
+     "bias": -26.8
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 119,
+     "rmse": 45.5,
+     "bias": -42.8
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 218,
+     "rmse": 14,
+     "bias": -8.8
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "05085403",
+     "name": "Montgenèvre",
+     "z": 2134,
+     "n": 99,
+     "rmse": 26.1,
+     "bias": 16.2
+    },
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 206,
+     "rmse": 6.4,
+     "bias": -2.4
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 258,
+     "rmse": 5,
+     "bias": -0.4
+    },
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 125,
+     "rmse": 15.4,
+     "bias": -4.6
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 116,
+     "rmse": 42.8,
+     "bias": -40.4
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 256,
+     "rmse": 10.6,
+     "bias": 3.9
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "05085403",
+     "name": "Montgenèvre",
+     "z": 2134,
+     "n": 101,
+     "rmse": 17.6,
+     "bias": 5.7
+    },
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 211,
+     "rmse": 9.2,
+     "bias": -4.7
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 256,
+     "rmse": 2.9,
+     "bias": -0.7
+    },
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 116,
+     "rmse": 14.5,
+     "bias": 9.5
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 130,
+     "rmse": 41.6,
+     "bias": -37.9
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 257,
+     "rmse": 12.6,
+     "bias": 8
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "05085403",
+     "name": "Montgenèvre",
+     "z": 2134,
+     "n": 105,
+     "rmse": 19.7,
+     "bias": 6.7
+    },
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 257,
+     "rmse": 7,
+     "bias": -3.6
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 254,
+     "rmse": 5.2,
+     "bias": 2.6
+    },
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 127,
+     "rmse": 18.5,
+     "bias": -12.1
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 121,
+     "rmse": 18.2,
+     "bias": -10
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 257,
+     "rmse": 18.4,
+     "bias": 11.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "05027001",
+     "name": "Cervières",
+     "z": 1614,
+     "n": 70,
+     "rmse": 5,
+     "bias": -2.8
+    },
+    {
+     "id": "05183001",
+     "name": "Villar-Saint-Pancrace",
+     "z": 1310,
+     "n": 70,
+     "rmse": 2.4,
+     "bias": 0.3
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 70,
+     "rmse": 6.3,
+     "bias": 3.8
+    }
+   ]
+  }
+ ]
+}
