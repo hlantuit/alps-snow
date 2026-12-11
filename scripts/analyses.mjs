@@ -16,6 +16,7 @@ import { zoomButton } from './chart-zoom.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 import { ALL_DOMAINS } from '../assets/js/config.js';
 import { records, recordFacts, recordFigs } from './records.mjs';
+import { wildlife, wildlifeFacts, wildlifeFigs } from './wildlife.mjs';
 
 const SRC = 'content/analyses';
 const WEEK_H = 36; // a ski week: 6 days of 6 hours on the slopes
@@ -113,6 +114,7 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const nets = rows.map(x => ({ x, n: network(x.id, readJson) })).filter(o => o.n);
   const DF = difficulty(readJson);
   const RC = records(readJson), RF = new Map();
+  const WL = wildlife(readJson), WF = new Map();
   // the world comparison on /forfaits/ (one OSM method): the size of each country sample (how many areas, median km),
   // to warn that averages should not be compared across countries
   const WS = readJson('assets/data/pass-world-size.json'), WP = readJson('assets/data/pass-prices-world.json');
@@ -125,6 +127,10 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const values = (lang, key) => {
     const n = (v, k = 0) => fmtN(v, lang, k); const e = v => `${n(v, 0)} €`;
     const [k, id] = key.split(':');
+    if (k.startsWith('w-')) { // the wildlife post
+      if (!WF.has(lang)) WF.set(lang, wildlifeFacts(WL, n)); const v = WF.get(lang)[k];
+      if (v == null || /NaN|undefined/.test(v)) throw new Error(`analyses: no value ${key}`); return v;
+    }
     if (k.startsWith('r-')) { // the records post
       if (!RF.has(lang)) RF.set(lang, recordFacts(RC, n)); const v = RF.get(lang)[k];
       if (v == null || /NaN|undefined/.test(v)) throw new Error(`analyses: no value ${key}`); return v;
@@ -225,6 +231,7 @@ ${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y 
 
   // every area of the site: share of its network in each measured class, hardest first (country after the name)
   Object.assign(FIGS, recordFigs(RC, { esc, fmtN, Lin }));
+  Object.assign(FIGS, wildlifeFigs(WL, { esc, fmtN, Lin }));
   FIGS['difficulty'] = lang => {
     const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = DF.areas, W = 760, lw = 250, rw = 44, row = 15, top = 52, H = top + r.length * row + 30;
     const X = v => lw + v / 100 * (W - lw - rw), lim = DIFF_LIMITS.map(v => fmtN(v, lang));

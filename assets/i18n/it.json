@@ -3423,5 +3423,10 @@
  "Hors des Alpes (OpenStreetMap, même méthode pour tous)": "Fuori dalle Alpi (OpenStreetMap, un unico metodo per tutti)",
  "Les plus longues pistes mesurées": "Le piste più lunghe, misurate",
  "Les 100 mètres les plus raides des pistes des Alpes": "I 100 metri più ripidi delle piste delle Alpi",
- "La plus longue descente de chaque domaine, pistes enchaînées": "La discesa più lunga di ogni comprensorio, piste concatenate"
+ "La plus longue descente de chaque domaine, pistes enchaînées": "La discesa più lunga di ogni comprensorio, piste concatenate",
+ "Espèces observées selon le nombre d’observations, par domaine": "Specie osservate secondo il numero di osservazioni, per comprensorio",
+ "Observations GBIF depuis 2000 (échelle log)": "Osservazioni GBIF dal 2000 (scala log)",
+ "Espèces (échelle log)": "Specie (scala log)",
+ "Part des observations de chaque mois": "Quota delle osservazioni di ogni mese",
+ "Nombre de domaines où chaque espèce a été observée": "Numero di comprensori dove ogni specie è stata osservata"
 }

@@ -3423,5 +3423,10 @@
  "Hors des Alpes (OpenStreetMap, même méthode pour tous)": "Buiten de Alpen (OpenStreetMap, één methode voor allemaal)",
  "Les plus longues pistes mesurées": "De langste pistes, gemeten",
  "Les 100 mètres les plus raides des pistes des Alpes": "De steilste 100 meter van de Alpenpistes",
- "La plus longue descente de chaque domaine, pistes enchaînées": "De langste afdaling van elk skigebied, pistes aan elkaar geregen"
+ "La plus longue descente de chaque domaine, pistes enchaînées": "De langste afdaling van elk skigebied, pistes aan elkaar geregen",
+ "Espèces observées selon le nombre d’observations, par domaine": "Waargenomen soorten tegen het aantal waarnemingen, per skigebied",
+ "Observations GBIF depuis 2000 (échelle log)": "GBIF-waarnemingen sinds 2000 (log-schaal)",
+ "Espèces (échelle log)": "Soorten (log-schaal)",
+ "Part des observations de chaque mois": "Aandeel van de waarnemingen in elke maand",
+ "Nombre de domaines où chaque espèce a été observée": "Aantal skigebieden waar elke soort is waargenomen"
 }
