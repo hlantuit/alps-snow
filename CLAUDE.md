@@ -83,6 +83,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   points whose last snowfall is over 150 days old (last season's bulletin left online) and empty placeholder points;
   with nothing left it keeps the old file. `runs.OFFICIAL: null` = no Lumiplan interactive map: OpenStreetMap alone.
   `AREAS=id1,id2 node scripts/check-areas.mjs` checks only those areas.
+  Optional `verify` station: scored by `update-verification.mjs` instead of `auto` (Axamer Lizum: Innsbruck Flughafen, as
+  Hungerburg's archive starts 1 Dec 2026). The script needs ≥ 2000 cold-season hours (exit 2, no archive) and every model
+  answering (exit 3, Open-Meteo quota); Meteotrentino and Arpa Piemonte stations have no open archive.
 - **Adding a ski area:** write `assets/js/areas/<id>.js` (copy an existing one), add the id to `areas/index.js`,
   `mkdir <id>/data <id>/pistes/data`, run `node scripts/check-areas.mjs` (must show 0 errors), add the area's
   texts to de / it / nl.json, build. The first Actions runs fill its data (slow: S2 archive, runs pipeline). It then

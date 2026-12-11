@@ -1,4 +1,4 @@
-// Score every forecast model against the domain's automatic station (SITE.auto) and write data/verification.json
+// Score every forecast model against the domain's automatic station (SITE.verify, else SITE.auto) and write data/verification.json
 // (temperature bias by lead/hour, scores, consensus weights). Any observation provider of assets/js/obs.js with an
 // hourly archive works: Météo-France, MeteoSwiss, SLF IMIS (no precipitation), GeoSphere Austria, Bolzano, ARPA
 // Lombardia (archive tables, mid-March to mid-May 2026 missing), ARPAV (hourly tables of the stations listed in
@@ -11,7 +11,10 @@ const require = createRequire(import.meta.url);
 const V = require('./lib/verify-core.js');
 
 import { SITE } from '../assets/js/config.js';
-const STATION = SITE.auto;
+// an area may name its own verification station (`verify`, e.g. when the auto station has no archive yet)
+const STATION = SITE.verify
+  ? { ...SITE.verify, km: Math.max(1, Math.round(Math.hypot((SITE.lat - SITE.verify.lat) * 111.2, (SITE.lon - SITE.verify.lon) * 111.2 * Math.cos(SITE.lat * Math.PI / 180)))) }
+  : SITE.auto;
 const START = '2024-10-01';
 const today = new Date(); const end = new Date(today.getTime() - 864e5).toISOString().slice(0, 10);
 
