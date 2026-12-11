@@ -1,0 +1,504 @@
+{
+ "generated": "2026-12-11T23:51:28.609Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.275,
+  "dT": -0.813,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5.75,
+  "twMid": -0.094,
+  "tauCold": 24,
+  "rhoCold": 422.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Les Orres 1666 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "05098402",
+   "name": "Les Orres",
+   "z": 1895,
+   "slope": 12,
+   "aspect": 295,
+   "km": 1.3,
+   "weight": 0.9
+  },
+  {
+   "id": "05044400",
+   "name": "Parpaillon (Nivose)",
+   "z": 2545,
+   "slope": 8,
+   "aspect": 26,
+   "km": 6.1,
+   "weight": 0.6
+  },
+  {
+   "id": "05119402",
+   "name": "Risoul",
+   "z": 2050,
+   "slope": 19,
+   "aspect": 49,
+   "km": 15.3,
+   "weight": 0.28
+  },
+  {
+   "id": "05114402",
+   "name": "Réallon",
+   "z": 1716,
+   "slope": 12,
+   "aspect": 48,
+   "km": 18.8,
+   "weight": 0.21
+  },
+  {
+   "id": "04019404",
+   "name": "Pra Loup",
+   "z": 2100,
+   "slope": 20,
+   "aspect": 291,
+   "km": 14.9,
+   "weight": 0.29
+  },
+  {
+   "id": "05026400",
+   "name": "Ceillac",
+   "z": 1665,
+   "slope": 13,
+   "aspect": 200,
+   "km": 26.2,
+   "weight": 0.11
+  },
+  {
+   "id": "05046001",
+   "name": "Embrun",
+   "z": 873,
+   "slope": 11,
+   "aspect": 98,
+   "km": 9.5,
+   "weight": 0.45
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 555,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1118,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1117,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1134,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 204,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 40.3,
+    "calibrated": 27.2
+   },
+   "live": {
+    "default": 21.9,
+    "calibrated": 20.3
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 555,
+    "free": {
+     "default": 34.9,
+     "calibrated": 16.3
+    },
+    "live": {
+     "default": 12.3,
+     "calibrated": 11.8
+    },
+    "params": {
+     "k": 1.238,
+     "dT": -0.813,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.25,
+     "twMid": -0.156,
+     "tauCold": 24,
+     "rhoCold": 417.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1118,
+    "free": {
+     "default": 46.9,
+     "calibrated": 36.3
+    },
+    "live": {
+     "default": 26.2,
+     "calibrated": 23.8
+    },
+    "params": {
+     "k": 1.337,
+     "dT": -1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 7.25,
+     "twMid": 0.938,
+     "tauCold": 24,
+     "rhoCold": 435
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1117,
+    "free": {
+     "default": 34.2,
+     "calibrated": 16.3
+    },
+    "live": {
+     "default": 18.2,
+     "calibrated": 16
+    },
+    "params": {
+     "k": 1.275,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.25,
+     "twMid": -0.156,
+     "tauCold": 24,
+     "rhoCold": 417.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1134,
+    "free": {
+     "default": 44,
+     "calibrated": 30.1
+    },
+    "live": {
+     "default": 25.7,
+     "calibrated": 24.7
+    },
+    "params": {
+     "k": 1.188,
+     "dT": -1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.375,
+     "twMid": -0.063,
+     "tauCold": 24,
+     "rhoCold": 432.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 204,
+    "free": {
+     "default": 18.9,
+     "calibrated": 23.9
+    },
+    "live": {
+     "default": 5.4,
+     "calibrated": 5.2
+    },
+    "params": {
+     "k": 1.288,
+     "dT": -0.75,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": -0.219,
+     "tauCold": 56.25,
+     "rhoCold": 425
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "05098402",
+     "name": "Les Orres",
+     "z": 1895,
+     "n": 95,
+     "rmse": 17,
+     "bias": -15.4
+    },
+    {
+     "id": "05119402",
+     "name": "Risoul",
+     "z": 2050,
+     "n": 73,
+     "rmse": 16.8,
+     "bias": -13.3
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 80,
+     "rmse": 10.2,
+     "bias": 6
+    },
+    {
+     "id": "04019404",
+     "name": "Pra Loup",
+     "z": 2100,
+     "n": 98,
+     "rmse": 23.1,
+     "bias": -14
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 209,
+     "rmse": 1.2,
+     "bias": -0.2
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "05098402",
+     "name": "Les Orres",
+     "z": 1895,
+     "n": 101,
+     "rmse": 15.5,
+     "bias": -0.7
+    },
+    {
+     "id": "05044400",
+     "name": "Parpaillon (Nivose)",
+     "z": 2545,
+     "n": 258,
+     "rmse": 37.9,
+     "bias": 32.3
+    },
+    {
+     "id": "05119402",
+     "name": "Risoul",
+     "z": 2050,
+     "n": 95,
+     "rmse": 21.3,
+     "bias": -0.5
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 85,
+     "rmse": 8.4,
+     "bias": -5.9
+    },
+    {
+     "id": "04019404",
+     "name": "Pra Loup",
+     "z": 2100,
+     "n": 85,
+     "rmse": 30.5,
+     "bias": -1.5
+    },
+    {
+     "id": "05026400",
+     "name": "Ceillac",
+     "z": 1665,
+     "n": 247,
+     "rmse": 7.2,
+     "bias": -2.2
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 247,
+     "rmse": 1.8,
+     "bias": -0.3
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "05098402",
+     "name": "Les Orres",
+     "z": 1895,
+     "n": 103,
+     "rmse": 14,
+     "bias": -7
+    },
+    {
+     "id": "05044400",
+     "name": "Parpaillon (Nivose)",
+     "z": 2545,
+     "n": 257,
+     "rmse": 21.9,
+     "bias": 18.3
+    },
+    {
+     "id": "05119402",
+     "name": "Risoul",
+     "z": 2050,
+     "n": 79,
+     "rmse": 16.1,
+     "bias": -14.1
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 92,
+     "rmse": 16.1,
+     "bias": -13.5
+    },
+    {
+     "id": "04019404",
+     "name": "Pra Loup",
+     "z": 2100,
+     "n": 107,
+     "rmse": 19.9,
+     "bias": -17.3
+    },
+    {
+     "id": "05026400",
+     "name": "Ceillac",
+     "z": 1665,
+     "n": 234,
+     "rmse": 13.7,
+     "bias": 8.8
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 245,
+     "rmse": 0.7,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "05098402",
+     "name": "Les Orres",
+     "z": 1895,
+     "n": 98,
+     "rmse": 27.3,
+     "bias": -22.2
+    },
+    {
+     "id": "05044400",
+     "name": "Parpaillon (Nivose)",
+     "z": 2545,
+     "n": 257,
+     "rmse": 24.8,
+     "bias": 21.3
+    },
+    {
+     "id": "05119402",
+     "name": "Risoul",
+     "z": 2050,
+     "n": 101,
+     "rmse": 35.9,
+     "bias": -31.5
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 92,
+     "rmse": 42.1,
+     "bias": -36.9
+    },
+    {
+     "id": "04019404",
+     "name": "Pra Loup",
+     "z": 2100,
+     "n": 101,
+     "rmse": 41.2,
+     "bias": -36.3
+    },
+    {
+     "id": "05026400",
+     "name": "Ceillac",
+     "z": 1665,
+     "n": 242,
+     "rmse": 11.9,
+     "bias": 5.3
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 243,
+     "rmse": 0.6,
+     "bias": -0.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "05044400",
+     "name": "Parpaillon (Nivose)",
+     "z": 2545,
+     "n": 70,
+     "rmse": 28.6,
+     "bias": 20.9
+    },
+    {
+     "id": "05026400",
+     "name": "Ceillac",
+     "z": 1665,
+     "n": 64,
+     "rmse": 5.9,
+     "bias": -2.6
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 70,
+     "rmse": 0,
+     "bias": 0
+    }
+   ]
+  }
+ ]
+}
