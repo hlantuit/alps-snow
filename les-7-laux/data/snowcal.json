@@ -1,0 +1,545 @@
+{
+ "generated": "2026-12-11T15:34:37.630Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.225,
+  "dT": -0.813,
+  "grad": 0.475,
+  "ddfW": 3.125,
+  "ddfS": 6,
+  "twMid": -0.156,
+  "tauCold": 57.75,
+  "rhoCold": 370
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Prapoutel 1335 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "38002408",
+   "name": "Prapoutel",
+   "z": 1595,
+   "slope": 13,
+   "aspect": 289,
+   "km": 1.7,
+   "weight": 0.87
+  },
+  {
+   "id": "38005402",
+   "name": "Aigleton (nivose)",
+   "z": 2240,
+   "slope": 20,
+   "aspect": 89,
+   "km": 4.4,
+   "weight": 0.69
+  },
+  {
+   "id": "38527400",
+   "name": "Vaujany",
+   "z": 1720,
+   "slope": 10,
+   "aspect": 309,
+   "km": 13.5,
+   "weight": 0.33
+  },
+  {
+   "id": "38289401",
+   "name": "Olmet",
+   "z": 1350,
+   "slope": 12,
+   "aspect": 279,
+   "km": 15.4,
+   "weight": 0.28
+  },
+  {
+   "id": "38567002",
+   "name": "Chamrousse",
+   "z": 1730,
+   "slope": 11,
+   "aspect": 187,
+   "km": 17,
+   "weight": 0.24
+  },
+  {
+   "id": "38567407",
+   "name": "Chamrousse (Niverolles)",
+   "z": 2022,
+   "slope": 17,
+   "aspect": 281,
+   "km": 17,
+   "weight": 0.24
+  },
+  {
+   "id": "38472403",
+   "name": "Col de Porte (nivose)",
+   "z": 1325,
+   "slope": 7,
+   "aspect": 352,
+   "km": 18.6,
+   "weight": 0.21
+  },
+  {
+   "id": "38395403",
+   "name": "Saint-Hilaire (nivose)",
+   "z": 1756,
+   "slope": 34,
+   "aspect": 138,
+   "km": 12.2,
+   "weight": 0.36
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1004,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1396,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1420,
+   "stations": 8
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1472,
+   "stations": 8
+  },
+  {
+   "winter": "2026-27",
+   "observations": 279,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 49.6,
+    "calibrated": 31.4
+   },
+   "live": {
+    "default": 26.9,
+    "calibrated": 24.9
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1004,
+    "free": {
+     "default": 20.5,
+     "calibrated": 14.1
+    },
+    "live": {
+     "default": 14.1,
+     "calibrated": 13.9
+    },
+    "params": {
+     "k": 1.238,
+     "dT": -0.75,
+     "grad": 0.475,
+     "ddfW": 2.813,
+     "ddfS": 6.125,
+     "twMid": -0.219,
+     "tauCold": 57.75,
+     "rhoCold": 375
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1396,
+    "free": {
+     "default": 56.3,
+     "calibrated": 32.9
+    },
+    "live": {
+     "default": 25.9,
+     "calibrated": 23.7
+    },
+    "params": {
+     "k": 1.238,
+     "dT": -0.375,
+     "grad": 0.613,
+     "ddfW": 2.813,
+     "ddfS": 6.625,
+     "twMid": 0.813,
+     "tauCold": 45,
+     "rhoCold": 362.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1420,
+    "free": {
+     "default": 35.4,
+     "calibrated": 25.5
+    },
+    "live": {
+     "default": 19.8,
+     "calibrated": 21.8
+    },
+    "params": {
+     "k": 1.225,
+     "dT": -0.875,
+     "grad": 0.475,
+     "ddfW": 3.25,
+     "ddfS": 5.5,
+     "twMid": -0.031,
+     "tauCold": 56.25,
+     "rhoCold": 375
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1472,
+    "free": {
+     "default": 69,
+     "calibrated": 43.8
+    },
+    "live": {
+     "default": 39.6,
+     "calibrated": 34.8
+    },
+    "params": {
+     "k": 1.212,
+     "dT": 0.125,
+     "grad": 0.55,
+     "ddfW": 1.438,
+     "ddfS": 5.375,
+     "twMid": -0.094,
+     "tauCold": 31.5,
+     "rhoCold": 372.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 279,
+    "free": {
+     "default": 15.2,
+     "calibrated": 12
+    },
+    "live": {
+     "default": 9.1,
+     "calibrated": 8.4
+    },
+    "params": {
+     "k": 1.238,
+     "dT": -0.75,
+     "grad": 0.475,
+     "ddfW": 3.125,
+     "ddfS": 6.125,
+     "twMid": 0,
+     "tauCold": 72.75,
+     "rhoCold": 385
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "38527400",
+     "name": "Vaujany",
+     "z": 1720,
+     "n": 118,
+     "rmse": 13.4,
+     "bias": -8.9
+    },
+    {
+     "id": "38289401",
+     "name": "Olmet",
+     "z": 1350,
+     "n": 123,
+     "rmse": 13.1,
+     "bias": -9.6
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 218,
+     "rmse": 10,
+     "bias": 5.9
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 109,
+     "rmse": 15.6,
+     "bias": -2.5
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 218,
+     "rmse": 10.3,
+     "bias": -6.5
+    },
+    {
+     "id": "38395403",
+     "name": "Saint-Hilaire (nivose)",
+     "z": 1756,
+     "n": 218,
+     "rmse": 17.2,
+     "bias": 12
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "38005402",
+     "name": "Aigleton (nivose)",
+     "z": 2240,
+     "n": 258,
+     "rmse": 25.9,
+     "bias": 13.2
+    },
+    {
+     "id": "38527400",
+     "name": "Vaujany",
+     "z": 1720,
+     "n": 125,
+     "rmse": 15.6,
+     "bias": -8.4
+    },
+    {
+     "id": "38289401",
+     "name": "Olmet",
+     "z": 1350,
+     "n": 128,
+     "rmse": 20.6,
+     "bias": -17.5
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 258,
+     "rmse": 12.3,
+     "bias": 6.6
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 115,
+     "rmse": 37.5,
+     "bias": 32.1
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 254,
+     "rmse": 11,
+     "bias": -4.9
+    },
+    {
+     "id": "38395403",
+     "name": "Saint-Hilaire (nivose)",
+     "z": 1756,
+     "n": 258,
+     "rmse": 27,
+     "bias": 18
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "38002408",
+     "name": "Prapoutel",
+     "z": 1595,
+     "n": 69,
+     "rmse": 8.3,
+     "bias": -3
+    },
+    {
+     "id": "38005402",
+     "name": "Aigleton (nivose)",
+     "z": 2240,
+     "n": 257,
+     "rmse": 27.3,
+     "bias": 5
+    },
+    {
+     "id": "38527400",
+     "name": "Vaujany",
+     "z": 1720,
+     "n": 111,
+     "rmse": 8.9,
+     "bias": 3.8
+    },
+    {
+     "id": "38289401",
+     "name": "Olmet",
+     "z": 1350,
+     "n": 110,
+     "rmse": 23.2,
+     "bias": -20
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 257,
+     "rmse": 25.9,
+     "bias": 12.7
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 103,
+     "rmse": 24.1,
+     "bias": 15.8
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 256,
+     "rmse": 26.2,
+     "bias": -15.6
+    },
+    {
+     "id": "38395403",
+     "name": "Saint-Hilaire (nivose)",
+     "z": 1756,
+     "n": 257,
+     "rmse": 40.2,
+     "bias": 24.3
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "38002408",
+     "name": "Prapoutel",
+     "z": 1595,
+     "n": 92,
+     "rmse": 18.3,
+     "bias": -14.3
+    },
+    {
+     "id": "38005402",
+     "name": "Aigleton (nivose)",
+     "z": 2240,
+     "n": 257,
+     "rmse": 40.8,
+     "bias": -32.8
+    },
+    {
+     "id": "38527400",
+     "name": "Vaujany",
+     "z": 1720,
+     "n": 119,
+     "rmse": 34.3,
+     "bias": -31.4
+    },
+    {
+     "id": "38289401",
+     "name": "Olmet",
+     "z": 1350,
+     "n": 130,
+     "rmse": 53.6,
+     "bias": -46
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 257,
+     "rmse": 16.5,
+     "bias": 6.2
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 103,
+     "rmse": 62.5,
+     "bias": -57.4
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 257,
+     "rmse": 40.3,
+     "bias": -25.9
+    },
+    {
+     "id": "38395403",
+     "name": "Saint-Hilaire (nivose)",
+     "z": 1756,
+     "n": 257,
+     "rmse": 50,
+     "bias": 31.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "38005402",
+     "name": "Aigleton (nivose)",
+     "z": 2240,
+     "n": 69,
+     "rmse": 11.6,
+     "bias": 0.7
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 70,
+     "rmse": 8.6,
+     "bias": 3.8
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 70,
+     "rmse": 0.9,
+     "bias": 0.1
+    },
+    {
+     "id": "38395403",
+     "name": "Saint-Hilaire (nivose)",
+     "z": 1756,
+     "n": 70,
+     "rmse": 15.4,
+     "bias": 8
+    }
+   ]
+  }
+ ]
+}
