@@ -270,6 +270,17 @@ function areaFacts(d, lang) {
     when ? new Intl.DateTimeFormat(LOCALE[lang], { day: 'numeric', month: 'short' }).format(new Date(when)) : '') : '';
   return { km, runs: runs.length, line: runs.length ? Lin(lang, '{0} pistes · {1} km · {2}–{3} m', '{0} runs · {1} km · {2}–{3} m', runs.length, n(km), n(zmin), n(zmax)) : `${n(zmin)}–${n(zmax)} m`, snow };
 }
+// every analysis for the home page list: the posts of content/analyses (newest first, title in the page's language,
+// French if missing) and the /forfaits/ ranking, which is one of them
+function analysisLinks(lang) {
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), out = [], dir = 'content/analyses';
+  if (fs.existsSync(dir)) for (const d of fs.readdirSync(dir).filter(x => /^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/.test(x)).sort().reverse()) {
+    const f = [lang, 'fr'].map(l => path.join(dir, d, `${l}.md`)).find(x => fs.existsSync(x)); if (!f) continue;
+    const t = fs.readFileSync(f, 'utf8').match(/^---\r?\n[\s\S]*?^title:\s*(.+?)\s*$/m)?.[1]; if (t) out.push([`analyses/${d.slice(11)}/`, t]);
+  }
+  if (fs.existsSync('assets/data/pass-prices.json')) out.push(['forfaits/', L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas')]);
+  return out;
+}
 function home(lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = lang === 'fr' ? '' : lang + '/'; const R = lang === 'fr' ? '' : '../';
   const title = L('Alps Snow — neige, météo et pistes des stations des Alpes', 'Alps Snow — snow, weather and ski runs of Alpine resorts');
@@ -329,7 +340,7 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Neige, météo et pistes des Alpes', 'Snow, weather and ski runs of the Alps'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
     </section>
-    <section class="list reads"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2><ul>${fs.existsSync('assets/data/pass-prices.json') ? `<li><a href="${R}${p}forfaits/">${esc(L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas'))} →</a></li>` : ''}${fs.existsSync('content/analyses') ? `<li><a href="${R}${p}analyses/">${esc(L('Analyses : ce que disent les données des stations', 'Analyses: what the resort data say'))} →</a></li>` : ''}</ul></section>
+    <section class="list reads"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2><ul>${analysisLinks(lang).map(([u, t]) => `<li><a href="${R}${p}${u}">${esc(t)} →</a></li>`).join('')}${fs.existsSync('content/analyses') ? `<li class="all"><a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a></li>` : ''}</ul></section>
     <section class="list"><h2>${esc(L('Les stations', 'The resorts'))}</h2><ul>${list}</ul></section>
   </main>
   <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>

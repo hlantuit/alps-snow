@@ -80,6 +80,7 @@ a:hover { text-decoration: underline; }
 .list li small { color: var(--ink-3); }
 .list.reads { padding-bottom: 0; }
 .list.reads a { font-weight: 700; }
+.list.reads li.all a { font-weight: 500; color: var(--muted, #9fb3c8); }
 
 @media (max-width: 640px) {
   .top { flex-wrap: wrap; gap: 8px 10px; padding: 8px 12px; }
