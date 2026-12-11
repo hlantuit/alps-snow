@@ -1,0 +1,520 @@
+{
+ "generated": "2026-12-11T12:33:35.360Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.163,
+  "dT": -0.313,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5.125,
+  "twMid": -0.375,
+  "tauCold": 206.25,
+  "rhoCold": 392.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Les Karellis 1600 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73173400",
+   "name": "Les Karellis",
+   "z": 1603,
+   "slope": 7,
+   "aspect": 69,
+   "km": 0.1,
+   "weight": 0.99
+  },
+  {
+   "id": "73013002",
+   "name": "Albiez-Montrond",
+   "z": 1633,
+   "slope": 5,
+   "aspect": 82,
+   "km": 5.7,
+   "weight": 0.62
+  },
+  {
+   "id": "73242003",
+   "name": "Saint-Jean-d'Arves",
+   "z": 1573,
+   "slope": 21,
+   "aspect": 222,
+   "km": 10.1,
+   "weight": 0.43
+  },
+  {
+   "id": "73194401",
+   "name": "Orelle",
+   "z": 2356,
+   "slope": 5,
+   "aspect": 160,
+   "km": 13.3,
+   "weight": 0.33
+  },
+  {
+   "id": "73306403",
+   "name": "Valloire",
+   "z": 2295,
+   "slope": 17,
+   "aspect": 339,
+   "km": 8.7,
+   "weight": 0.48
+  },
+  {
+   "id": "73307400",
+   "name": "Valmeinier",
+   "z": 1788,
+   "slope": 17,
+   "aspect": 220,
+   "km": 9,
+   "weight": 0.47
+  },
+  {
+   "id": "73257400",
+   "name": "Les Menuires",
+   "z": 1800,
+   "slope": 9,
+   "aspect": 277,
+   "km": 15.2,
+   "weight": 0.28
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 884,
+   "stations": 7
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1079,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1101,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1075,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 154,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 29.3,
+    "calibrated": 18.3
+   },
+   "live": {
+    "default": 14.5,
+    "calibrated": 13.2
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 884,
+    "free": {
+     "default": 22.5,
+     "calibrated": 14.4
+    },
+    "live": {
+     "default": 17.7,
+     "calibrated": 13.8
+    },
+    "params": {
+     "k": 1.175,
+     "dT": -0.5,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.375,
+     "twMid": -0.688,
+     "tauCold": 217.5,
+     "rhoCold": 405
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1079,
+    "free": {
+     "default": 24,
+     "calibrated": 18.7
+    },
+    "live": {
+     "default": 13.4,
+     "calibrated": 13
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.5,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": -0.531,
+     "tauCold": 176.25,
+     "rhoCold": 365
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1101,
+    "free": {
+     "default": 22.6,
+     "calibrated": 16.9
+    },
+    "live": {
+     "default": 12.2,
+     "calibrated": 11.3
+    },
+    "params": {
+     "k": 1.175,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.5,
+     "twMid": -0.594,
+     "tauCold": 195,
+     "rhoCold": 432.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1075,
+    "free": {
+     "default": 43.7,
+     "calibrated": 22.7
+    },
+    "live": {
+     "default": 15.9,
+     "calibrated": 15.4
+    },
+    "params": {
+     "k": 1.087,
+     "dT": -0.063,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.375,
+     "twMid": 0.031,
+     "tauCold": 195,
+     "rhoCold": 360
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 154,
+    "free": {
+     "default": 4.5,
+     "calibrated": 3.8
+    },
+    "live": {
+     "default": 3.8,
+     "calibrated": 3.7
+    },
+    "params": {
+     "k": 1.15,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": -0.75,
+     "tauCold": 210,
+     "rhoCold": 395
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73173400",
+     "name": "Les Karellis",
+     "z": 1603,
+     "n": 108,
+     "rmse": 20.4,
+     "bias": -16.7
+    },
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 14,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 218,
+     "rmse": 6.2,
+     "bias": -0.1
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 148,
+     "rmse": 12.4,
+     "bias": -9.2
+    },
+    {
+     "id": "73306403",
+     "name": "Valloire",
+     "z": 2295,
+     "n": 118,
+     "rmse": 15.9,
+     "bias": 12.4
+    },
+    {
+     "id": "73307400",
+     "name": "Valmeinier",
+     "z": 1788,
+     "n": 131,
+     "rmse": 10.6,
+     "bias": -0.2
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 147,
+     "rmse": 16.7,
+     "bias": 13.3
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73173400",
+     "name": "Les Karellis",
+     "z": 1603,
+     "n": 96,
+     "rmse": 9.7,
+     "bias": -6.8
+    },
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 258,
+     "rmse": 4.8,
+     "bias": -1.4
+    },
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 258,
+     "rmse": 6.8,
+     "bias": 3.2
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 118,
+     "rmse": 19.5,
+     "bias": 10.3
+    },
+    {
+     "id": "73306403",
+     "name": "Valloire",
+     "z": 2295,
+     "n": 107,
+     "rmse": 25,
+     "bias": 23.1
+    },
+    {
+     "id": "73307400",
+     "name": "Valmeinier",
+     "z": 1788,
+     "n": 114,
+     "rmse": 10.6,
+     "bias": 5.5
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 128,
+     "rmse": 32.6,
+     "bias": 29
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73173400",
+     "name": "Les Karellis",
+     "z": 1603,
+     "n": 105,
+     "rmse": 11.3,
+     "bias": 1.6
+    },
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 257,
+     "rmse": 5.3,
+     "bias": 0.9
+    },
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 256,
+     "rmse": 17.2,
+     "bias": 9.7
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 130,
+     "rmse": 18,
+     "bias": -16.5
+    },
+    {
+     "id": "73306403",
+     "name": "Valloire",
+     "z": 2295,
+     "n": 112,
+     "rmse": 9.5,
+     "bias": -6.9
+    },
+    {
+     "id": "73307400",
+     "name": "Valmeinier",
+     "z": 1788,
+     "n": 116,
+     "rmse": 18.7,
+     "bias": 9.3
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 125,
+     "rmse": 25.3,
+     "bias": 19.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73173400",
+     "name": "Les Karellis",
+     "z": 1603,
+     "n": 99,
+     "rmse": 27.8,
+     "bias": -22.9
+    },
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 254,
+     "rmse": 11.1,
+     "bias": -6.1
+    },
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 257,
+     "rmse": 7.9,
+     "bias": 1.8
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 143,
+     "rmse": 23.3,
+     "bias": -20.5
+    },
+    {
+     "id": "73306403",
+     "name": "Valloire",
+     "z": 2295,
+     "n": 105,
+     "rmse": 16.5,
+     "bias": -1.1
+    },
+    {
+     "id": "73307400",
+     "name": "Valmeinier",
+     "z": 1788,
+     "n": 102,
+     "rmse": 13.7,
+     "bias": -4.4
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 115,
+     "rmse": 10.2,
+     "bias": 1.2
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73013002",
+     "name": "Albiez-Montrond",
+     "z": 1633,
+     "n": 69,
+     "rmse": 3.3,
+     "bias": -1.3
+    },
+    {
+     "id": "73242003",
+     "name": "Saint-Jean-d'Arves",
+     "z": 1573,
+     "n": 70,
+     "rmse": 4.6,
+     "bias": -1.5
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 15,
+     "rmse": 4.3,
+     "bias": 0.5
+    }
+   ]
+  }
+ ]
+}
