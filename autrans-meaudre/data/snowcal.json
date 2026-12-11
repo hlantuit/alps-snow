@@ -1,0 +1,487 @@
+{
+ "generated": "2026-12-11T18:32:46.281Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Autrans 1260 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "38548400",
+   "name": "Villard (Côte 2000)",
+   "z": 1710,
+   "slope": 26,
+   "aspect": 282,
+   "km": 22.6,
+   "weight": 0.15
+  },
+  {
+   "id": "38548001",
+   "name": "Villard-de-Lans",
+   "z": 1027,
+   "slope": 8,
+   "aspect": 220,
+   "km": 16.6,
+   "weight": 0.25
+  },
+  {
+   "id": "38187400",
+   "name": "Le Gua (nivose)",
+   "z": 1646,
+   "slope": 41,
+   "aspect": 93,
+   "km": 23.6,
+   "weight": 0.14
+  },
+  {
+   "id": "38472403",
+   "name": "Col de Porte (nivose)",
+   "z": 1325,
+   "slope": 7,
+   "aspect": 352,
+   "km": 16.3,
+   "weight": 0.26
+  },
+  {
+   "id": "38186400",
+   "name": "Gresse-en-Vercors",
+   "z": 1254,
+   "slope": 7,
+   "aspect": 116,
+   "km": 37.2,
+   "weight": 0.04
+  },
+  {
+   "id": "38567002",
+   "name": "Chamrousse",
+   "z": 1730,
+   "slope": 11,
+   "aspect": 187,
+   "km": 25.8,
+   "weight": 0.12
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 956,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1159,
+   "stations": 6
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1198,
+   "stations": 6
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1200,
+   "stations": 6
+  },
+  {
+   "winter": "2026-27",
+   "observations": 280,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 21.9,
+    "calibrated": 27.6
+   },
+   "live": {
+    "default": 16,
+    "calibrated": 16.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 956,
+    "free": {
+     "default": 11.2,
+     "calibrated": 12.4
+    },
+    "live": {
+     "default": 7.9,
+     "calibrated": 7.9
+    },
+    "params": {
+     "k": 0.912,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.75,
+     "ddfS": 2.875,
+     "twMid": -0.281,
+     "tauCold": 131.25,
+     "rhoCold": 322.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1159,
+    "free": {
+     "default": 17.8,
+     "calibrated": 26.4
+    },
+    "live": {
+     "default": 8.6,
+     "calibrated": 9.2
+    },
+    "params": {
+     "k": 1.1,
+     "dT": 0.438,
+     "grad": 0,
+     "ddfW": 0.625,
+     "ddfS": 2.625,
+     "twMid": -0.219,
+     "tauCold": 146.25,
+     "rhoCold": 362.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1198,
+    "free": {
+     "default": 18.5,
+     "calibrated": 19.6
+    },
+    "live": {
+     "default": 18.1,
+     "calibrated": 19.1
+    },
+    "params": {
+     "k": 1.05,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 2,
+     "twMid": 0.063,
+     "tauCold": 56.25,
+     "rhoCold": 322.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1200,
+    "free": {
+     "default": 34.2,
+     "calibrated": 43.2
+    },
+    "live": {
+     "default": 23.9,
+     "calibrated": 24.6
+    },
+    "params": {
+     "k": 0.75,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.813,
+     "ddfS": 5.375,
+     "twMid": 0.906,
+     "tauCold": 172.5,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 280,
+    "free": {
+     "default": 3.5,
+     "calibrated": 4.2
+    },
+    "live": {
+     "default": 2,
+     "calibrated": 1.9
+    },
+    "params": {
+     "k": 1.012,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.688,
+     "ddfS": 2,
+     "twMid": -0.25,
+     "tauCold": 116.25,
+     "rhoCold": 337.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "38548400",
+     "name": "Villard (Côte 2000)",
+     "z": 1710,
+     "n": 66,
+     "rmse": 21,
+     "bias": 20.5
+    },
+    {
+     "id": "38548001",
+     "name": "Villard-de-Lans",
+     "z": 1027,
+     "n": 218,
+     "rmse": 1.7,
+     "bias": 0.2
+    },
+    {
+     "id": "38187400",
+     "name": "Le Gua (nivose)",
+     "z": 1646,
+     "n": 192,
+     "rmse": 5.8,
+     "bias": 2.6
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 218,
+     "rmse": 10.1,
+     "bias": -6.3
+    },
+    {
+     "id": "38186400",
+     "name": "Gresse-en-Vercors",
+     "z": 1254,
+     "n": 44,
+     "rmse": 11.5,
+     "bias": -8.9
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 218,
+     "rmse": 11.5,
+     "bias": 7.4
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "38548400",
+     "name": "Villard (Côte 2000)",
+     "z": 1710,
+     "n": 104,
+     "rmse": 33.2,
+     "bias": 31.6
+    },
+    {
+     "id": "38548001",
+     "name": "Villard-de-Lans",
+     "z": 1027,
+     "n": 258,
+     "rmse": 5.5,
+     "bias": 1.3
+    },
+    {
+     "id": "38187400",
+     "name": "Le Gua (nivose)",
+     "z": 1646,
+     "n": 231,
+     "rmse": 14.7,
+     "bias": 8.8
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 254,
+     "rmse": 8.5,
+     "bias": -2.8
+    },
+    {
+     "id": "38186400",
+     "name": "Gresse-en-Vercors",
+     "z": 1254,
+     "n": 54,
+     "rmse": 10.1,
+     "bias": 5
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 258,
+     "rmse": 25.6,
+     "bias": 16.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "38548400",
+     "name": "Villard (Côte 2000)",
+     "z": 1710,
+     "n": 99,
+     "rmse": 28.2,
+     "bias": 17.9
+    },
+    {
+     "id": "38548001",
+     "name": "Villard-de-Lans",
+     "z": 1027,
+     "n": 257,
+     "rmse": 6.4,
+     "bias": -1.8
+    },
+    {
+     "id": "38187400",
+     "name": "Le Gua (nivose)",
+     "z": 1646,
+     "n": 257,
+     "rmse": 18.8,
+     "bias": -10.2
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 256,
+     "rmse": 19.3,
+     "bias": -11.4
+    },
+    {
+     "id": "38186400",
+     "name": "Gresse-en-Vercors",
+     "z": 1254,
+     "n": 72,
+     "rmse": 15.3,
+     "bias": -11.9
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 257,
+     "rmse": 18.8,
+     "bias": 10.3
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "38548400",
+     "name": "Villard (Côte 2000)",
+     "z": 1710,
+     "n": 99,
+     "rmse": 30.3,
+     "bias": -16.4
+    },
+    {
+     "id": "38548001",
+     "name": "Villard-de-Lans",
+     "z": 1027,
+     "n": 257,
+     "rmse": 4,
+     "bias": 1.3
+    },
+    {
+     "id": "38187400",
+     "name": "Le Gua (nivose)",
+     "z": 1646,
+     "n": 257,
+     "rmse": 65.7,
+     "bias": -37.3
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 257,
+     "rmse": 35.9,
+     "bias": -20
+    },
+    {
+     "id": "38186400",
+     "name": "Gresse-en-Vercors",
+     "z": 1254,
+     "n": 73,
+     "rmse": 28,
+     "bias": -22
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 257,
+     "rmse": 9.8,
+     "bias": 2.9
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "38548001",
+     "name": "Villard-de-Lans",
+     "z": 1027,
+     "n": 70,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "38187400",
+     "name": "Le Gua (nivose)",
+     "z": 1646,
+     "n": 70,
+     "rmse": 4.5,
+     "bias": -2
+    },
+    {
+     "id": "38472403",
+     "name": "Col de Porte (nivose)",
+     "z": 1325,
+     "n": 70,
+     "rmse": 0.6,
+     "bias": -0.2
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 70,
+     "rmse": 7.4,
+     "bias": -3.2
+    }
+   ]
+  }
+ ]
+}
