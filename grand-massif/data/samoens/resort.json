@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-11T08:13:41.509Z",
- "updated": "2026-12-11T09:13",
+ "fetched": "2026-12-11T11:17:08.470Z",
+ "updated": "2026-12-11T12:15",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=samoens&lang=fr&isSoir=false",
  "stations": [
   {
@@ -8,18 +8,18 @@
    "z": 2120,
    "total": 50,
    "quality": null,
-   "lastSnowfall": null,
-   "lastSnowfallDate": null,
-   "avalancheLevel": 1
+   "lastSnowfall": 25,
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
   },
   {
    "name": "PLATEAU DES SAIX",
    "z": 1600,
    "total": 20,
    "quality": null,
-   "lastSnowfall": null,
-   "lastSnowfallDate": null,
-   "avalancheLevel": 1
+   "lastSnowfall": 10,
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 2
   }
  ],
  "pistes": {}

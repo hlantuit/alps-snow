@@ -1,25 +1,25 @@
 {
- "fetched": "2026-12-11T08:13:37.440Z",
- "updated": "2026-12-11T09:13",
+ "fetched": "2026-12-11T11:17:07.009Z",
+ "updated": "2026-12-11T12:16",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=flaine&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "FORUM",
    "z": 1600,
-   "total": 33,
-   "quality": "Douce",
-   "lastSnowfall": null,
-   "lastSnowfallDate": null,
-   "avalancheLevel": 2
+   "total": 45,
+   "quality": "Fraîche",
+   "lastSnowfall": 15,
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
   },
   {
    "name": "GRANDES PLATIERES",
    "z": 2500,
    "total": 180,
    "quality": "Fraîche",
-   "lastSnowfall": null,
-   "lastSnowfallDate": null,
-   "avalancheLevel": 2
+   "lastSnowfall": 30,
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}
