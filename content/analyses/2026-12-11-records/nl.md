@@ -1,6 +1,6 @@
 ---
 title: Records van de Alpen, gemeten: de langste, de steilste, de hoogste
-description: De langste piste, de langste afdaling zonder lift, de steilste 100 meter, de steilste groene, de zachtste zwarte, het langste vlakke stuk… We hebben {{n:r-runs}} Alpenpistes gemeten en vergeleken met de rest van de wereld.
+description: De langste piste, de langste afdaling zonder lift, de steilste 100 meter, de steilste groene, de zachtste zwarte, het langste vlakke stuk… We hebben de Alpenpistes één voor één gemeten en vergeleken met de rest van de wereld.
 ---
 ## Gemeten records, geen aangekondigde
 

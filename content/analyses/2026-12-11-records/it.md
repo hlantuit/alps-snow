@@ -1,6 +1,6 @@
 ---
 title: Record delle Alpi, misurati: la più lunga, la più ripida, la più alta
-description: La pista più lunga, la discesa più lunga senza impianti, i 100 metri più ripidi, la verde più ripida, la nera più dolce, il falsopiano più lungo… Abbiamo misurato {{n:r-runs}} piste delle Alpi e le abbiamo confrontate con il resto del mondo.
+description: La pista più lunga, la discesa più lunga senza impianti, i 100 metri più ripidi, la verde più ripida, la nera più dolce, il falsopiano più lungo… Abbiamo misurato le piste delle Alpi una per una e le abbiamo confrontate con il resto del mondo.
 ---
 ## Record misurati, non annunciati
 

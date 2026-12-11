@@ -1,6 +1,6 @@
 ---
 title: Alpine records, measured: the longest, the steepest, the highest
-description: The longest run, the longest descent without a lift, the steepest 100 metres, the steepest green, the gentlest black, the longest flat… We measured {{n:r-runs}} Alpine runs and compared them with the rest of the world.
+description: The longest run, the longest descent without a lift, the steepest 100 metres, the steepest green, the gentlest black, the longest flat… We measured the Alpine runs one by one and compared them with the rest of the world.
 ---
 ## Records measured, not advertised
 

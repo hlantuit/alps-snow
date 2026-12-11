@@ -1,6 +1,6 @@
 ---
 title: Records des Alpes : la plus longue, la plus raide, la plus haute, mesurées
-description: La plus longue piste, la plus longue descente sans remonter, les 100 mètres les plus raides, la verte la plus pentue, la noire la plus douce, le plus long faux plat… Nous avons mesuré {{n:r-runs}} pistes des Alpes, et comparé avec le reste du monde.
+description: La plus longue piste, la plus longue descente sans remonter, les 100 mètres les plus raides, la verte la plus pentue, la noire la plus douce, le plus long faux plat… Nous avons mesuré les pistes des Alpes une à une, et comparé avec le reste du monde.
 ---
 ## Des records mesurés, pas annoncés
 

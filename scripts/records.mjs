@@ -154,7 +154,7 @@ ${rows.map((o, i) => { const y = top + i * row;
       rows = add(rows, { ...rl(R.syb.longest), v: R.syb.longest.len / 1000 });
       rows = [...rows, ...R.world.runs.slice(0, 5).map(r => ({ id: 'w' + r.osm[0], label: `${r.name} — ${r.area}`, cc: r.cc, cls: 'k-sch', v: r.len / 1000 }))].sort((a, b) => b.v - a.v);
       const legend = `<rect x="300" y="6" width="10" height="10" rx="2" class="k-sch"/><text x="314" y="15" class="t">${esc(L('Hors des Alpes (OpenStreetMap, même méthode pour tous)', 'Outside the Alps (OpenStreetMap, one method for all)'))}</text>`;
-      return bars(lang, rows, { aria: L('Les plus longues pistes mesurées', 'The longest runs, measured'), unit: ' km', max: Math.ceil(rows[0].v / 2) * 2, step: 2, legend, value: o => `${fmtN(o.v, lang, 1)} km` });
+      return bars(lang, rows, { aria: L('Les plus longues pistes mesurées', 'The longest runs, measured'), unit: ' km', max: Math.ceil(rows[0].v * 1.2 / 2) * 2, step: 2, legend, value: o => `${fmtN(o.v, lang, 1)} km` });
     },
     'records-steepest': lang => {
       const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
@@ -166,7 +166,7 @@ ${rows.map((o, i) => { const y = top + i * row;
       const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
       let rows = R.descents.slice(0, 14).map(a => ({ id: a.id, label: a.name, cc: a.cc, cls: 'h', v: a.descent.km, a }));
       rows = add(rows, (a => ({ id: a.id, label: a.name, cc: a.cc, cls: 'h', v: a.descent.km, a }))(R.syb.area));
-      return bars(lang, rows, { aria: L('La plus longue descente de chaque domaine, pistes enchaînées', 'The longest descent of each ski area, runs chained'), unit: ' km', max: Math.ceil(rows[0].v / 5) * 5, step: 5,
+      return bars(lang, rows, { aria: L('La plus longue descente de chaque domaine, pistes enchaînées', 'The longest descent of each ski area, runs chained'), unit: ' km', max: Math.ceil(rows[0].v * 1.3 / 5) * 5, step: 5,
         value: o => `${fmtN(o.v, lang, 1)} km · ${fmtN(o.a.descent.drop, lang)} m` });
     },
   };

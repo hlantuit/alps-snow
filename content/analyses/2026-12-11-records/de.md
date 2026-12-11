@@ -1,6 +1,6 @@
 ---
 title: Rekorde der Alpen, gemessen: die längste, die steilste, die höchste
-description: Die längste Piste, die längste Abfahrt ohne Lift, die steilsten 100 Meter, die steilste grüne, die sanfteste schwarze, das längste Flachstück… Wir haben {{n:r-runs}} Alpenpisten gemessen und mit dem Rest der Welt verglichen.
+description: Die längste Piste, die längste Abfahrt ohne Lift, die steilsten 100 Meter, die steilste grüne, die sanfteste schwarze, das längste Flachstück… Wir haben die Alpenpisten einzeln gemessen und mit dem Rest der Welt verglichen.
 ---
 ## Gemessene Rekorde, nicht beworbene
 
