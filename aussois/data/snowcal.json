@@ -1,0 +1,479 @@
+{
+ "generated": "2026-12-11T11:27:42.031Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.313,
+  "dT": 0.125,
+  "grad": 0.4,
+  "ddfW": 0.1,
+  "ddfS": 5.375,
+  "twMid": -0.031,
+  "tauCold": 86.25,
+  "rhoCold": 375
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Aussois 1530 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73322001",
+   "name": "La Norma",
+   "z": 1985,
+   "slope": 25,
+   "aspect": 315,
+   "km": 5.5,
+   "weight": 0.63
+  },
+  {
+   "id": "73157400",
+   "name": "Val Fréjus",
+   "z": 2208,
+   "slope": 7,
+   "aspect": 252,
+   "km": 10.4,
+   "weight": 0.42
+  },
+  {
+   "id": "73144404",
+   "name": "Val Cenis (La Berche)",
+   "z": 2101,
+   "slope": 18,
+   "aspect": 327,
+   "km": 15,
+   "weight": 0.29
+  },
+  {
+   "id": "73194401",
+   "name": "Orelle",
+   "z": 2356,
+   "slope": 5,
+   "aspect": 160,
+   "km": 13.4,
+   "weight": 0.33
+  },
+  {
+   "id": "73040005",
+   "name": "Bessans",
+   "z": 1731,
+   "slope": 0,
+   "aspect": 253,
+   "km": 22.9,
+   "weight": 0.15
+  },
+  {
+   "id": "73040400",
+   "name": "Bessans (nivo)",
+   "z": 1713,
+   "slope": 8,
+   "aspect": 358,
+   "km": 22.3,
+   "weight": 0.16
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1043,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1079,
+   "stations": 6
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1080,
+   "stations": 6
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1105,
+   "stations": 6
+  },
+  {
+   "winter": "2026-27",
+   "observations": 203,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 47.8,
+    "calibrated": 29.1
+   },
+   "live": {
+    "default": 19.5,
+    "calibrated": 17.3
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1043,
+    "free": {
+     "default": 42.8,
+     "calibrated": 18.8
+    },
+    "live": {
+     "default": 19.4,
+     "calibrated": 16.4
+    },
+    "params": {
+     "k": 1.438,
+     "dT": 0.188,
+     "grad": 0.275,
+     "ddfW": 0.1,
+     "ddfS": 5.125,
+     "twMid": -0.406,
+     "tauCold": 90,
+     "rhoCold": 385
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1079,
+    "free": {
+     "default": 48.1,
+     "calibrated": 47.2
+    },
+    "live": {
+     "default": 26.7,
+     "calibrated": 23.9
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.438,
+     "grad": 0.625,
+     "ddfW": 0.1,
+     "ddfS": 7.75,
+     "twMid": 1.688,
+     "tauCold": 24,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1080,
+    "free": {
+     "default": 38.9,
+     "calibrated": 14.5
+    },
+    "live": {
+     "default": 14.3,
+     "calibrated": 12.4
+    },
+    "params": {
+     "k": 1.512,
+     "dT": 0.438,
+     "grad": 0.263,
+     "ddfW": 0.1,
+     "ddfS": 4.75,
+     "twMid": -0.281,
+     "tauCold": 108.75,
+     "rhoCold": 387.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1105,
+    "free": {
+     "default": 61.9,
+     "calibrated": 26.9
+    },
+    "live": {
+     "default": 17,
+     "calibrated": 15.7
+    },
+    "params": {
+     "k": 1.325,
+     "dT": -0.375,
+     "grad": 0.3,
+     "ddfW": 0.1,
+     "ddfS": 6.5,
+     "twMid": -0.625,
+     "tauCold": 30,
+     "rhoCold": 360
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 203,
+    "free": {
+     "default": 7.3,
+     "calibrated": 6
+    },
+    "live": {
+     "default": 6,
+     "calibrated": 5.9
+    },
+    "params": {
+     "k": 1.288,
+     "dT": -0.125,
+     "grad": 0.412,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": -0.25,
+     "tauCold": 86.25,
+     "rhoCold": 375
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 218,
+     "rmse": 14.3,
+     "bias": 1.1
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 119,
+     "rmse": 20.2,
+     "bias": -15.6
+    },
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 122,
+     "rmse": 23.4,
+     "bias": -20.6
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 148,
+     "rmse": 13.8,
+     "bias": -9
+    },
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 218,
+     "rmse": 18.6,
+     "bias": -13.5
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 218,
+     "rmse": 24.6,
+     "bias": -18.7
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 258,
+     "rmse": 26.4,
+     "bias": 20.8
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 92,
+     "rmse": 20.6,
+     "bias": 11.1
+    },
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 96,
+     "rmse": 29.7,
+     "bias": -11.3
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 118,
+     "rmse": 36.2,
+     "bias": 32.4
+    },
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 258,
+     "rmse": 25.9,
+     "bias": -13.5
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 257,
+     "rmse": 28.1,
+     "bias": -17.9
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 257,
+     "rmse": 14.2,
+     "bias": 8.5
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 85,
+     "rmse": 11.2,
+     "bias": -1.2
+    },
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 97,
+     "rmse": 8.8,
+     "bias": -2.5
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 130,
+     "rmse": 16.3,
+     "bias": 2.9
+    },
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 254,
+     "rmse": 7.5,
+     "bias": -2.8
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 257,
+     "rmse": 11.6,
+     "bias": -8.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 256,
+     "rmse": 9.7,
+     "bias": -4.6
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 97,
+     "rmse": 37.2,
+     "bias": -34.4
+    },
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 95,
+     "rmse": 28.1,
+     "bias": -26.4
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 143,
+     "rmse": 12.8,
+     "bias": -6.6
+    },
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 257,
+     "rmse": 8.7,
+     "bias": -4.2
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 257,
+     "rmse": 13,
+     "bias": -8.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 70,
+     "rmse": 4.9,
+     "bias": 0.6
+    },
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 70,
+     "rmse": 4.7,
+     "bias": -2.3
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 63,
+     "rmse": 9.5,
+     "bias": -5.3
+    }
+   ]
+  }
+ ]
+}
