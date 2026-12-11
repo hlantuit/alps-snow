@@ -24,6 +24,9 @@ const call = async (method, url, params) => {
 };
 
 const me = await call('GET', `${API}/me`, { fields: 'user_id,username' });
+// only ever the project's own account: a token made while signed in to a personal account must not post anything
+const ACCOUNT = 'pistemeter';
+if (me.username !== ACCOUNT) { note(`IG_TOKEN belongs to @${me.username}, not @${ACCOUNT}: nothing posted. Make a new token for @${ACCOUNT} and paste it into the secret.`); process.exit(1); }
 note(`Posting as @${me.username}`);
 const c = await call('POST', `${API}/${me.user_id}/media`, { media_type: 'REELS', video_url: video, ...(cover ? { cover_url: cover } : {}), share_to_feed: 'true', caption: j.caption });
 for (let i = 0; i < 60; i++) { // the container is ready once Instagram has fetched and processed the video (up to a few minutes)
