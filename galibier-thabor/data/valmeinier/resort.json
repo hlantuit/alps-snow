@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-11T07:13:56.337Z",
- "updated": "2026-12-11T08:13",
+ "fetched": "2026-12-11T08:13:53.823Z",
+ "updated": "2026-12-11T09:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valmeinier&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "VALMEINIER",
    "z": 1800,
-   "total": 34,
-   "quality": null,
+   "total": 50,
+   "quality": "Fraîche",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
    "avalancheLevel": null
@@ -15,8 +15,8 @@
   {
    "name": "SANDONIERE",
    "z": 2750,
-   "total": 90,
-   "quality": null,
+   "total": 110,
+   "quality": "Fraîche",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
    "avalancheLevel": 3

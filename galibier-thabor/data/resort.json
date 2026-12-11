@@ -1,25 +1,25 @@
 {
- "fetched": "2026-12-11T07:13:52.618Z",
- "updated": "2026-12-11T08:13",
+ "fetched": "2026-12-11T08:13:53.120Z",
+ "updated": "2026-12-11T09:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valloire&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "Valloire Village (météo)",
    "z": 1400,
    "total": 15,
-   "quality": "Douce",
+   "quality": "Fraîche",
    "lastSnowfall": 5,
-   "lastSnowfallDate": "27/11/2026",
-   "avalancheLevel": 2
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
   },
   {
    "name": "Crey du Quart (météo)",
    "z": 2534,
-   "total": 40,
-   "quality": "Douce",
+   "total": 45,
+   "quality": "Fraîche",
    "lastSnowfall": 5,
-   "lastSnowfallDate": "27/11/2026",
-   "avalancheLevel": 2
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}

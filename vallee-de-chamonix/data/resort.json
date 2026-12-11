@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-11T07:13:32.625Z",
- "updated": "2026-12-11T08:13",
+ "fetched": "2026-12-11T08:13:47.017Z",
+ "updated": "2026-12-11T09:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -17,7 +17,7 @@
    "z": 3842,
    "total": 300,
    "quality": "Fraîche",
-   "lastSnowfall": 20,
+   "lastSnowfall": 70,
    "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": 3
   },
@@ -35,7 +35,7 @@
    "z": 2525,
    "total": 180,
    "quality": "Fraîche",
-   "lastSnowfall": 10,
+   "lastSnowfall": 30,
    "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": null
   },
@@ -53,7 +53,7 @@
    "z": 2270,
    "total": 125,
    "quality": "Fraîche",
-   "lastSnowfall": 10,
+   "lastSnowfall": 30,
    "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": null
   },
@@ -62,7 +62,7 @@
    "z": 1900,
    "total": 20,
    "quality": "Fraîche",
-   "lastSnowfall": 5,
+   "lastSnowfall": 10,
    "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": null
   },
