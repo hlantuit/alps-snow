@@ -1,0 +1,496 @@
+{
+ "generated": "2026-12-11T22:54:16.380Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.337,
+  "dT": -0.563,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5.5,
+  "twMid": 0.5,
+  "tauCold": 24,
+  "rhoCold": 417.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Vars 1860 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "05119402",
+   "name": "Risoul",
+   "z": 2050,
+   "slope": 19,
+   "aspect": 49,
+   "km": 5.6,
+   "weight": 0.63
+  },
+  {
+   "id": "05044400",
+   "name": "Parpaillon (Nivose)",
+   "z": 2545,
+   "slope": 8,
+   "aspect": 26,
+   "km": 9.2,
+   "weight": 0.46
+  },
+  {
+   "id": "05026400",
+   "name": "Ceillac",
+   "z": 1665,
+   "slope": 13,
+   "aspect": 200,
+   "km": 13.4,
+   "weight": 0.33
+  },
+  {
+   "id": "05098402",
+   "name": "Les Orres",
+   "z": 1895,
+   "slope": 12,
+   "aspect": 295,
+   "km": 13.6,
+   "weight": 0.32
+  },
+  {
+   "id": "05007003",
+   "name": "Arvieux",
+   "z": 1825,
+   "slope": 7,
+   "aspect": 156,
+   "km": 25.2,
+   "weight": 0.12
+  },
+  {
+   "id": "05157004",
+   "name": "Saint-Véran",
+   "z": 1964,
+   "slope": 12,
+   "aspect": 240,
+   "km": 20.4,
+   "weight": 0.18
+  },
+  {
+   "id": "05046001",
+   "name": "Embrun",
+   "z": 873,
+   "slope": 11,
+   "aspect": 98,
+   "km": 13.4,
+   "weight": 0.33
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 595,
+   "stations": 4
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1204,
+   "stations": 6
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1175,
+   "stations": 6
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1455,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 344,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 38.7,
+    "calibrated": 23.5
+   },
+   "live": {
+    "default": 20,
+    "calibrated": 16.8
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 595,
+    "free": {
+     "default": 37.5,
+     "calibrated": 18.7
+    },
+    "live": {
+     "default": 9.2,
+     "calibrated": 9.6
+    },
+    "params": {
+     "k": 1.275,
+     "dT": -0.875,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.5,
+     "twMid": 0.188,
+     "tauCold": 24,
+     "rhoCold": 412.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1204,
+    "free": {
+     "default": 47.8,
+     "calibrated": 30.3
+    },
+    "live": {
+     "default": 24.1,
+     "calibrated": 21.2
+    },
+    "params": {
+     "k": 1.6,
+     "dT": 0.25,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.875,
+     "twMid": 1.438,
+     "tauCold": 24,
+     "rhoCold": 440
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1175,
+    "free": {
+     "default": 36.1,
+     "calibrated": 17.2
+    },
+    "live": {
+     "default": 17,
+     "calibrated": 14.9
+    },
+    "params": {
+     "k": 1.288,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.5,
+     "twMid": 0.406,
+     "tauCold": 24,
+     "rhoCold": 415
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1455,
+    "free": {
+     "default": 36.9,
+     "calibrated": 24.4
+    },
+    "live": {
+     "default": 23.6,
+     "calibrated": 18
+    },
+    "params": {
+     "k": 1.238,
+     "dT": -1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.125,
+     "twMid": 0.063,
+     "tauCold": 24,
+     "rhoCold": 407.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 344,
+    "free": {
+     "default": 13.3,
+     "calibrated": 17.3
+    },
+    "live": {
+     "default": 7.3,
+     "calibrated": 7
+    },
+    "params": {
+     "k": 1.35,
+     "dT": -0.938,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.125,
+     "twMid": -0.031,
+     "tauCold": 50.25,
+     "rhoCold": 422.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "05119402",
+     "name": "Risoul",
+     "z": 2050,
+     "n": 73,
+     "rmse": 21.4,
+     "bias": -19
+    },
+    {
+     "id": "05098402",
+     "name": "Les Orres",
+     "z": 1895,
+     "n": 95,
+     "rmse": 19.9,
+     "bias": -18.7
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 218,
+     "rmse": 14.7,
+     "bias": -8.2
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 209,
+     "rmse": 1.4,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "05119402",
+     "name": "Risoul",
+     "z": 2050,
+     "n": 95,
+     "rmse": 20.6,
+     "bias": -2.3
+    },
+    {
+     "id": "05044400",
+     "name": "Parpaillon (Nivose)",
+     "z": 2545,
+     "n": 258,
+     "rmse": 39.7,
+     "bias": 34
+    },
+    {
+     "id": "05026400",
+     "name": "Ceillac",
+     "z": 1665,
+     "n": 247,
+     "rmse": 8.5,
+     "bias": -3.6
+    },
+    {
+     "id": "05098402",
+     "name": "Les Orres",
+     "z": 1895,
+     "n": 101,
+     "rmse": 15.4,
+     "bias": -3.8
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 256,
+     "rmse": 8.2,
+     "bias": 3
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 247,
+     "rmse": 1.8,
+     "bias": -0.3
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "05119402",
+     "name": "Risoul",
+     "z": 2050,
+     "n": 79,
+     "rmse": 23,
+     "bias": -21
+    },
+    {
+     "id": "05044400",
+     "name": "Parpaillon (Nivose)",
+     "z": 2545,
+     "n": 257,
+     "rmse": 14.7,
+     "bias": 9.9
+    },
+    {
+     "id": "05026400",
+     "name": "Ceillac",
+     "z": 1665,
+     "n": 234,
+     "rmse": 8.5,
+     "bias": 5.4
+    },
+    {
+     "id": "05098402",
+     "name": "Les Orres",
+     "z": 1895,
+     "n": 103,
+     "rmse": 20.8,
+     "bias": -13.7
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 257,
+     "rmse": 5.9,
+     "bias": -1.6
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 245,
+     "rmse": 0.7,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "05119402",
+     "name": "Risoul",
+     "z": 2050,
+     "n": 101,
+     "rmse": 34.5,
+     "bias": -29.8
+    },
+    {
+     "id": "05044400",
+     "name": "Parpaillon (Nivose)",
+     "z": 2545,
+     "n": 257,
+     "rmse": 20.9,
+     "bias": 17
+    },
+    {
+     "id": "05026400",
+     "name": "Ceillac",
+     "z": 1665,
+     "n": 242,
+     "rmse": 10.8,
+     "bias": 5.1
+    },
+    {
+     "id": "05098402",
+     "name": "Les Orres",
+     "z": 1895,
+     "n": 98,
+     "rmse": 27.1,
+     "bias": -21.7
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 257,
+     "rmse": 11.9,
+     "bias": 5.2
+    },
+    {
+     "id": "05157004",
+     "name": "Saint-Véran",
+     "z": 1964,
+     "n": 257,
+     "rmse": 15,
+     "bias": 9.4
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 243,
+     "rmse": 0.6,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "05044400",
+     "name": "Parpaillon (Nivose)",
+     "z": 2545,
+     "n": 70,
+     "rmse": 25.5,
+     "bias": 18.3
+    },
+    {
+     "id": "05026400",
+     "name": "Ceillac",
+     "z": 1665,
+     "n": 64,
+     "rmse": 6.5,
+     "bias": -3.2
+    },
+    {
+     "id": "05007003",
+     "name": "Arvieux",
+     "z": 1825,
+     "n": 70,
+     "rmse": 3.8,
+     "bias": 0.6
+    },
+    {
+     "id": "05157004",
+     "name": "Saint-Véran",
+     "z": 1964,
+     "n": 70,
+     "rmse": 6.4,
+     "bias": 3.6
+    },
+    {
+     "id": "05046001",
+     "name": "Embrun",
+     "z": 873,
+     "n": 70,
+     "rmse": 0,
+     "bias": 0
+    }
+   ]
+  }
+ ]
+}
