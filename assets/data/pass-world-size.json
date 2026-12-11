@@ -1837,29 +1837,30 @@
    "lidar_vert": 1342
   },
   "vallee-de-chamonix": {
-   "km": 160.1,
-   "km_raw": 178.1,
-   "km_named": 157.1,
-   "vert": 2063,
-   "vert_max": 2456,
-   "top": 2857,
-   "ways": 307,
+   "km": 112.7,
+   "km_raw": 127.0,
+   "km_named": 110.3,
+   "vert": 1943,
+   "vert_max": 2248,
+   "top": 2998,
+   "ways": 230,
    "outlines": [
-    "Passy - Plaine Joux [w294930896] 8.9 km",
     "La Poya (Chamonix) [w294934330] 1.8 km",
     "Les Houches (Chamonix) [w447819151] 33.9 km",
     "Brévent/Flégère (Chamonix) [w642247840] 36.6 km",
     "Balme - Vallorcine [w642249053] 26.7 km",
     "Les Grands Montets [w642251577] 23.7 km",
     "Les Planards (Chamonix) [w642256846] 1.9 km",
-    "Vormaine [w642270217] 2.5 km",
+    "Vormaine [w642270217] 2.5 km"
+   ],
+   "other_outlines": [
+    "Passy - Plaine Joux [w294930896] 8.9 km",
     "Villages [r13766275] 21.0 km",
     "Flaine [r13766276] 21.2 km",
     "Le Grand Massif [r13766277] 42.2 km"
    ],
-   "other_outlines": [],
-   "lidar_km": 174.1,
-   "lidar_vert": 2456
+   "lidar_km": 122.9,
+   "lidar_vert": 2248
   },
   "le-grand-bornand": {
    "km": 51.8,
