@@ -273,7 +273,10 @@ ${out}
   };
 
   const md = (src, lang, R) => {
-    const sub = k => k === 'root' ? R + (lang === 'fr' ? '' : lang + '/') : k.startsWith('n:') ? esc(values(lang, k.slice(2))) : (() => { throw new Error(`analyses: unknown {{${k}}}`); })();
+    const root = R + (lang === 'fr' ? '' : lang + '/');
+    // a name with a page (records post: run page or the area's runs map) becomes a link
+    const href = k => k.startsWith('r-') ? (RF.has(lang) || values(lang, k), RF.get(lang)[`${k}@href`]) : null;
+    const sub = k => k === 'root' ? root : k.startsWith('n:') ? (v => (h => h ? `<a href="${root}${h}">${v}</a>` : v)(href(k.slice(2))))(esc(values(lang, k.slice(2)))) : (() => { throw new Error(`analyses: unknown {{${k}}}`); })();
     const inline = s => esc(s).replace(/\{\{([^}|]+)\}\}/g, (_, k) => sub(k.trim()))
       .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>')
       .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => `<a href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`);

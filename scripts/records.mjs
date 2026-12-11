@@ -68,6 +68,7 @@ export function records(readJson) {
     slow: by(runs, r => r.time?.relax || 0),
     sunny: by(runs.filter(r => r.sun?.hours && r.len >= 500), r => r.sun.hours[0]),
     dark: runs.filter(r => r.sun?.hours && r.len >= 500 && r.sun.hours[0] === 0),
+    runsOf: id => runs.filter(r => r.aid === id),
     descents: by(areas, a => a.descent.km), verts: by(areas, a => a.vert), areas,
     lifts: by(lifts, l => l.len3), rise: by(lifts, l => l.rise), liftTop: by(lifts, l => l.zt),
     world: { runs: by(wRuns, r => r.len), drop: by(wRuns, r => r.drop), high: by(wRuns, r => r.top), lifts: by(wLifts, l => l.len), rise: by(wLifts, l => l.rise),
@@ -83,7 +84,10 @@ export function records(readJson) {
 // the numbers the post quotes, formatted: key -> string (n = fmtN bound to the language)
 export function recordFacts(R, n) {
   const km = m => `${n(m / 1000, 1)} km`, m = v => `${n(v)} m`, deg = v => `${n(v, 1)}°`, min = s => `${n(s / 60)} min`, h = v => `${n(v, 1)} h`;
-  const run = (p, r) => ({ [`${p}-name`]: r.name, [`${p}-area`]: r.area });
+  // '<key>@href': the page a name links to, relative to the language root (run page, or the area's runs map)
+  const area = a => `${a}/pistes/`, run = (p, r) => ({ [`${p}-name`]: r.name, [`${p}-area`]: r.area,
+    ...(r.aid ? { [`${p}-name@href`]: `${area(r.aid)}${r.id}/`, [`${p}-area@href`]: area(r.aid) } : {}) });
+  const byName = (a, name) => { const r = R.runsOf(a.id).find(x => x.name === name); return r ? `${area(a.id)}${r.id}/` : area(a.id); };
   const [d1, d2, d3] = R.descents, S = R.syb, W = R.world, f = {
     'r-areas': n(R.nAreas), 'r-runs': n(R.nRuns), 'r-lifts': n(R.nLifts), 'r-world-n': n(R.nWorld),
     ...run('r-long', R.longest[0]), 'r-long-km': km(R.longest[0].len), 'r-long-drop': m(R.longest[0].drop), 'r-long-min': min(R.longest[0].time.relax),
@@ -122,6 +126,13 @@ export function recordFacts(R, n) {
     'r-syb-green-name': S.greenSteep.name, 'r-syb-green-deg': deg(S.greenSteep.slope.s100), 'r-syb-green-rank': n(S.greenRank),
     'r-syb-dark': S.dark.map(r => r.name).join(', '), 'r-syb-lift-name': S.lift.name, 'r-syb-lift-km': km(S.lift.len3),
   };
+  const H = { 'r-desc1-area': area(d1.id), 'r-desc2-area': area(d2.id), 'r-desc3-area': area(d3.id), 'r-vert1-area': area(R.verts[0].id), 'r-vert2-area': area(R.verts[1].id),
+    'r-desc1-first': byName(d1, d1.descent.names[0]), 'r-desc1-last': byName(d1, d1.descent.names.at(-1)),
+    'r-long-chain-first': (a => byName(a, a.descent.names[0]))(R.areas.find(a => a.id === R.longest[0].aid)),
+    'r-lifttop-area': area(R.liftTop[0].aid), 'r-lift1-area': area(R.lifts[0].aid), 'r-rise1-area': area(R.rise[0].aid),
+    'r-syb-long-name': `${area('les-sybelles')}${S.longest.id}/`, 'r-syb-steep-name': `${area('les-sybelles')}${S.steepest.id}/`, 'r-syb-drop-name': `${area('les-sybelles')}${S.drop.id}/`,
+    'r-syb-green-name': `${area('les-sybelles')}${S.greenSteep.id}/`, 'r-syb-desc-first': byName(S.area, S.area.descent.names[0]), 'r-syb-desc-last': byName(S.area, S.area.descent.names.at(-1)) };
+  for (const [k, v] of Object.entries(H)) f[`${k}@href`] = v;
   if (W.runs.length) Object.assign(f, {
     ...run('r-w-long', W.runs[0]), 'r-w-long-km': km(W.runs[0].len), 'r-w-long-cc': W.runs[0].cc, 'r-w-long-drop': m(W.runs[0].drop), 'r-w-long2-cc': W.runs[1].cc, ...run('r-w-long2', W.runs[1]), 'r-w-long2-km': km(W.runs[1].len),
     ...run('r-w-drop', W.drop[0]), 'r-w-drop-m': m(W.drop[0].drop), ...run('r-w-high', W.high[0]), 'r-w-high-m': m(W.high[0].top),
