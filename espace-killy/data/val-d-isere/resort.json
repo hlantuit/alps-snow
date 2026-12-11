@@ -1,25 +1,25 @@
 {
- "fetched": "2026-12-11T07:13:37.217Z",
- "updated": "2026-12-11T08:12",
+ "fetched": "2026-12-11T08:13:34.295Z",
+ "updated": "2026-12-11T09:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=val-d-isere&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "Altitude",
    "z": 3000,
-   "total": 99,
+   "total": 115,
    "quality": "Neige damée",
-   "lastSnowfall": null,
-   "lastSnowfallDate": null,
-   "avalancheLevel": 2
+   "lastSnowfall": 25,
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
   },
   {
    "name": "Station",
    "z": 1800,
-   "total": 45,
+   "total": 63,
    "quality": "Neige damée",
-   "lastSnowfall": null,
-   "lastSnowfallDate": null,
-   "avalancheLevel": 2
+   "lastSnowfall": 20,
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}
