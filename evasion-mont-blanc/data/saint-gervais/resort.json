@@ -1,0 +1,26 @@
+{
+ "fetched": "2026-12-11T11:16:19.728Z",
+ "updated": "2026-12-11T12:16",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=saint-gervais&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Le Bettex",
+   "z": 1400,
+   "total": 8,
+   "quality": "Neige damée",
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
+  },
+  {
+   "name": "Mont Arbois",
+   "z": 1840,
+   "total": 75,
+   "quality": "Neige damée",
+   "lastSnowfall": 30,
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
+  }
+ ],
+ "pistes": {}
+}
