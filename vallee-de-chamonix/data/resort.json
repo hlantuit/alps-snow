@@ -1,15 +1,15 @@
 {
- "fetched": "2026-12-11T06:13:44.672Z",
- "updated": "2026-12-11T07:13",
+ "fetched": "2026-12-11T07:13:32.625Z",
+ "updated": "2026-12-11T08:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "Chamonix",
    "z": 1035,
-   "total": null,
-   "quality": null,
-   "lastSnowfall": 5,
-   "lastSnowfallDate": "10/12/2026",
+   "total": 5,
+   "quality": "Fraîche",
+   "lastSnowfall": 3,
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": null
   },
   {
@@ -17,8 +17,8 @@
    "z": 3842,
    "total": 300,
    "quality": "Fraîche",
-   "lastSnowfall": 30,
-   "lastSnowfallDate": "10/12/2026",
+   "lastSnowfall": 20,
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": 3
   },
   {
@@ -27,7 +27,7 @@
    "total": 80,
    "quality": "Fraîche",
    "lastSnowfall": 10,
-   "lastSnowfallDate": "10/12/2026",
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": 3
   },
   {
@@ -35,8 +35,8 @@
    "z": 2525,
    "total": 180,
    "quality": "Fraîche",
-   "lastSnowfall": 15,
-   "lastSnowfallDate": "10/12/2026",
+   "lastSnowfall": 10,
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": null
   },
   {
@@ -44,8 +44,8 @@
    "z": 2385,
    "total": 160,
    "quality": "Fraîche",
-   "lastSnowfall": 5,
-   "lastSnowfallDate": "10/12/2026",
+   "lastSnowfall": 35,
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": 3
   },
   {
@@ -53,8 +53,8 @@
    "z": 2270,
    "total": 125,
    "quality": "Fraîche",
-   "lastSnowfall": 15,
-   "lastSnowfallDate": "10/12/2026",
+   "lastSnowfall": 10,
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": null
   },
   {
@@ -63,16 +63,16 @@
    "total": 20,
    "quality": "Fraîche",
    "lastSnowfall": 5,
-   "lastSnowfallDate": "10/12/2026",
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": null
   },
   {
    "name": "Grands Montets",
    "z": 2765,
-   "total": 250,
+   "total": 280,
    "quality": "Fraîche",
-   "lastSnowfall": 5,
-   "lastSnowfallDate": "10/12/2026",
+   "lastSnowfall": 50,
+   "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": 3
   }
  ],
