@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-11T08:13:52.330Z",
- "updated": "2026-12-11T09:13",
+ "fetched": "2026-12-11T11:15:30.329Z",
+ "updated": "2026-12-11T12:15",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=espace-diamant&lang=fr&isSoir=false",
  "stations": [
   {
@@ -25,19 +25,19 @@
    "name": "Sommet de Brichou",
    "z": 1900,
    "total": 70,
-   "quality": "Douce",
-   "lastSnowfall": 70,
-   "lastSnowfallDate": "05/12/2026",
-   "avalancheLevel": 2
+   "quality": "Fraîche",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": 3
   },
   {
    "name": "Col des Saisies",
    "z": 1650,
-   "total": 52,
-   "quality": "Douce",
-   "lastSnowfall": 39,
-   "lastSnowfallDate": "23/11/2026",
-   "avalancheLevel": 2
+   "total": 65,
+   "quality": "Fraîche",
+   "lastSnowfall": 25,
+   "lastSnowfallDate": "11/12/2026",
+   "avalancheLevel": 3
   },
   {
    "name": "ND de Bellecombe",
