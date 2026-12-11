@@ -1,11 +1,13 @@
 name: Weekly snow radar (Instagram)
 
-# Every Thursday at 16:30 UTC (weekend planning): forecast fresh snow for the next 7 days in every ski area of the site,
-# rendered as a 10 s vertical reel (social/snow-radar.mp4, cover snow-radar.jpg) with a FR + EN caption, committed, then
-# posted to Instagram (Pistemeter) as a Reel.
+# Every Thursday at 16:30 UTC (weekend planning), posted to Instagram (Pistemeter) as a Reel:
+# - ski season (15 November – 30 April): the "Snow radar", fresh snow forecast for the next 7 days in every ski area of the
+#   site, 10 s vertical reel (social/snow-radar.mp4, cover .jpg, FR + EN caption in .json; scripts/social/snow-radar.mjs);
+# - off season: every second Thursday (even ISO weeks) a reel made from the next blog post not yet posted, oldest first
+#   (social/blog-reel.*, scripts/social/blog-reel.mjs); nothing once every post has gone out.
 # Posting needs the repo secret IG_TOKEN (Meta system-user token from the app's Unified login, or an Instagram user token);
 # without it the run only makes the reel. It posts only as @pistemeter.
-# By hand: Actions → Weekly snow radar → Run workflow (post = false makes the reel only).
+# By hand: Actions → Weekly snow radar → Run workflow (what: auto / radar / blog; post = false makes the reel only).
 on:
   schedule:
     - cron: '30 16 * * 4'
@@ -15,6 +17,11 @@ on:
         description: 'Post to Instagram (false = make the reel only)'
         type: boolean
         default: false
+      what:
+        description: 'auto = by the calendar; radar = snow radar; blog = next blog post'
+        type: choice
+        options: [auto, radar, blog]
+        default: auto
 
 permissions:
   contents: write
@@ -28,50 +35,77 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: What to post this week
+        id: plan
+        run: |
+          what='${{ inputs.what }}'; [ -z "$what" ] && what=auto
+          if [ "$what" = auto ]; then
+            md=$(TZ=Europe/Paris date +%m%d); week=$(TZ=Europe/Paris date +%V)
+            if [ "$md" -ge 1115 ] || [ "$md" -le 0430 ]; then what=radar
+            elif [ $((10#$week % 2)) -eq 0 ]; then what=blog
+            else what=none; fi
+          fi
+          echo "what=$what" >> "$GITHUB_OUTPUT"
+          case $what in
+            radar) echo "name=snow-radar" >> "$GITHUB_OUTPUT"; echo "This week: snow radar" >> "$GITHUB_STEP_SUMMARY" ;;
+            blog) echo "name=blog-reel" >> "$GITHUB_OUTPUT"; echo "This week: a blog post reel" >> "$GITHUB_STEP_SUMMARY" ;;
+            *) echo "Off season, odd week: nothing to post." >> "$GITHUB_STEP_SUMMARY" ;;
+          esac
       - uses: actions/checkout@v4
+        if: steps.plan.outputs.what != 'none'
       - uses: actions/setup-node@v4
+        if: steps.plan.outputs.what != 'none'
         with:
           node-version: '22'
       - name: Playwright (Chromium renders the image)
+        if: steps.plan.outputs.what != 'none'
         run: |
           mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1 >/dev/null
           npx --prefix /tmp/pw playwright install --with-deps chromium
       - name: ffmpeg (encodes the reel)
+        if: steps.plan.outputs.what != 'none'
         run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - name: Make the reel and caption
+        id: make
+        if: steps.plan.outputs.what != 'none'
         env:
           PLAYWRIGHT_DIR: /tmp/pw/node_modules
-        run: node scripts/social/snow-radar.mjs
+        run: |
+          if [ '${{ steps.plan.outputs.what }}' = radar ]; then node scripts/social/snow-radar.mjs; else node scripts/social/blog-reel.mjs; fi
       - name: Commit the reel
         id: commit
+        if: steps.plan.outputs.what != 'none' && steps.make.outputs.none != '1'
         run: |
+          n=${{ steps.plan.outputs.name }}
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add social/snow-radar.mp4 social/snow-radar.jpg social/snow-radar.json
-          git commit -m "Snow radar $(date -u +%F)" || true
+          git add social/$n.mp4 social/$n.jpg social/$n.json
+          git commit -m "Reel $n $(date -u +%F)" || true
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       # Instagram fetches the files itself: GitHub Pages serves them as video/mp4 and image/jpeg (raw.githubusercontent.com does
       # not), so wait until Pages has published this commit's caption file, at most 15 minutes.
       - name: Wait for GitHub Pages
-        if: github.event_name == 'schedule' || inputs.post
+        if: steps.commit.outcome == 'success' && (github.event_name == 'schedule' || inputs.post)
         run: |
-          want=$(node -p "require('./social/snow-radar.json').generated")
+          n=${{ steps.plan.outputs.name }}
+          want=$(node -p "require('./social/$n.json').generated")
           for i in $(seq 1 90); do
-            got=$(curl -s "https://hlantuit.github.io/alps-snow/social/snow-radar.json?t=$(date +%s)" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).generated)}catch(e){console.log('')}})")
+            got=$(curl -s "https://hlantuit.github.io/alps-snow/social/$n.json?t=$(date +%s)" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).generated)}catch(e){console.log('')}})")
             [ "$got" = "$want" ] && echo "Pages is up to date" && exit 0; sleep 10
           done
           echo 'Pages did not publish the reel in 15 minutes'; exit 1
       - name: Post to Instagram
-        if: github.event_name == 'schedule' || inputs.post
+        if: steps.commit.outcome == 'success' && (github.event_name == 'schedule' || inputs.post)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          VIDEO_URL: https://hlantuit.github.io/alps-snow/social/snow-radar.mp4?v=${{ steps.commit.outputs.sha }}
-          COVER_URL: https://hlantuit.github.io/alps-snow/social/snow-radar.jpg?v=${{ steps.commit.outputs.sha }}
+          SOCIAL_JSON: social/${{ steps.plan.outputs.name }}.json
+          VIDEO_URL: https://hlantuit.github.io/alps-snow/social/${{ steps.plan.outputs.name }}.mp4?v=${{ steps.commit.outputs.sha }}
+          COVER_URL: https://hlantuit.github.io/alps-snow/social/${{ steps.plan.outputs.name }}.jpg?v=${{ steps.commit.outputs.sha }}
         run: node scripts/social/post-instagram.mjs
       - name: Record the post
-        if: github.event_name == 'schedule' || inputs.post
+        if: steps.commit.outcome == 'success' && (github.event_name == 'schedule' || inputs.post)
         run: |
-          git add social/snow-radar.json
-          git commit -m "Snow radar posted $(date -u +%F)" || exit 0
+          git add social/${{ steps.plan.outputs.name }}.json
+          git commit -m "Reel posted ${{ steps.plan.outputs.name }} $(date -u +%F)" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
