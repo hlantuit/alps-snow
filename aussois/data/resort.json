@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-11T07:13:40.631Z",
- "updated": "2026-12-11T08:13",
+ "fetched": "2026-12-11T08:13:52.155Z",
+ "updated": "2026-12-11T09:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=aussois&lang=fr&isSoir=false",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 50,
    "lastSnowfallDate": "26/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   },
   {
    "name": "Aussois",
@@ -19,7 +19,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 5,
    "lastSnowfallDate": "26/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   },
   {
    "name": "Sommet Grand Jeu",
@@ -28,7 +28,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 50,
    "lastSnowfallDate": "26/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11T07:13:31.706Z",
+ "fetched": "2026-12-11T08:13:39.030Z",
  "source": "https://www.le-corbier.com/en/slope-snow-information/",
  "stations": [
   {
@@ -10,8 +10,8 @@
    "quality": "FRESH",
    "fresh": 0,
    "total": 50,
-   "avalanche": "MODERATE",
-   "avalancheLevel": 2
+   "avalanche": "CONSIDERABLE",
+   "avalancheLevel": 3
   },
   {
    "name": "Le Corbier",
@@ -21,39 +21,39 @@
    "quality": "FRESH",
    "fresh": 0,
    "total": 20,
-   "avalanche": "MODERATE",
-   "avalancheLevel": 2
+   "avalanche": "CONSIDERABLE",
+   "avalancheLevel": 3
   }
  ],
  "pistes": {
   "green": {
-   "open": 0,
+   "open": 4,
    "total": 12
   },
   "blue": {
-   "open": 0,
+   "open": 7,
    "total": 16
   },
   "red": {
-   "open": 0,
+   "open": 4,
    "total": 14
   },
   "black": {
-   "open": 0,
+   "open": 3,
    "total": 4
   }
  },
  "lifts": {
   "chairlift": {
-   "open": 0,
+   "open": 5,
    "total": 7
   },
   "draglift": {
-   "open": 0,
+   "open": 1,
    "total": 10
   },
   "carpet": {
-   "open": 0,
+   "open": 1,
    "total": 10
   }
  },
