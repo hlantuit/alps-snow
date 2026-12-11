@@ -1,0 +1,479 @@
+{
+ "generated": "2026-12-11T08:32:52.106Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Valmorel 1380 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73024400",
+   "name": "Valmorel",
+   "z": 1333,
+   "slope": 9,
+   "aspect": 70,
+   "km": 0.3,
+   "weight": 0.97
+  },
+  {
+   "id": "73235400",
+   "name": "Saint-François-Longchamp",
+   "z": 1595,
+   "slope": 7,
+   "aspect": 221,
+   "km": 7.8,
+   "weight": 0.52
+  },
+  {
+   "id": "73257001",
+   "name": "Saint-Martin-de-Belleville",
+   "z": 1443,
+   "slope": 17,
+   "aspect": 225,
+   "km": 11.4,
+   "weight": 0.39
+  },
+  {
+   "id": "73257400",
+   "name": "Les Menuires",
+   "z": 1800,
+   "slope": 9,
+   "aspect": 277,
+   "km": 16.9,
+   "weight": 0.24
+  },
+  {
+   "id": "73015400",
+   "name": "Méribel-Mottaret",
+   "z": 1700,
+   "slope": 16,
+   "aspect": 251,
+   "km": 14.7,
+   "weight": 0.29
+  },
+  {
+   "id": "73318400",
+   "name": "Le Corbier",
+   "z": 1585,
+   "slope": 10,
+   "aspect": 75,
+   "km": 27.7,
+   "weight": 0.1
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 858,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 842,
+   "stations": 6
+  },
+  {
+   "winter": "2024-25",
+   "observations": 851,
+   "stations": 6
+  },
+  {
+   "winter": "2025-26",
+   "observations": 848,
+   "stations": 6
+  },
+  {
+   "winter": "2026-27",
+   "observations": 104,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 26.7,
+    "calibrated": 27.9
+   },
+   "live": {
+    "default": 16.6,
+    "calibrated": 16.1
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 858,
+    "free": {
+     "default": 18.1,
+     "calibrated": 15.4
+    },
+    "live": {
+     "default": 16.4,
+     "calibrated": 14.6
+    },
+    "params": {
+     "k": 0.8,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4,
+     "twMid": -0.75,
+     "tauCold": 191.25,
+     "rhoCold": 345
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 842,
+    "free": {
+     "default": 37,
+     "calibrated": 32.5
+    },
+    "live": {
+     "default": 18.3,
+     "calibrated": 16.9
+    },
+    "params": {
+     "k": 0.713,
+     "dT": -0.813,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": -0.531,
+     "tauCold": 157.5,
+     "rhoCold": 370
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 851,
+    "free": {
+     "default": 19.4,
+     "calibrated": 15.9
+    },
+    "live": {
+     "default": 14,
+     "calibrated": 15.8
+    },
+    "params": {
+     "k": 0.775,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3.625,
+     "twMid": -0.75,
+     "tauCold": 198.75,
+     "rhoCold": 345
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 848,
+    "free": {
+     "default": 29,
+     "calibrated": 40.8
+    },
+    "live": {
+     "default": 18.2,
+     "calibrated": 17.7
+    },
+    "params": {
+     "k": 0.5,
+     "dT": -1.063,
+     "grad": 0,
+     "ddfW": 1.125,
+     "ddfS": 7.375,
+     "twMid": 0.344,
+     "tauCold": 202.5,
+     "rhoCold": 345
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 104,
+    "free": {
+     "default": 18.2,
+     "calibrated": 7.4
+    },
+    "live": {
+     "default": 4.5,
+     "calibrated": 4.8
+    },
+    "params": {
+     "k": 0.787,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4,
+     "twMid": -0.719,
+     "tauCold": 206.25,
+     "rhoCold": 347.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73024400",
+     "name": "Valmorel",
+     "z": 1333,
+     "n": 136,
+     "rmse": 7.7,
+     "bias": -5.7
+    },
+    {
+     "id": "73235400",
+     "name": "Saint-François-Longchamp",
+     "z": 1595,
+     "n": 110,
+     "rmse": 12.3,
+     "bias": -4.5
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 218,
+     "rmse": 4.8,
+     "bias": 0.4
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 147,
+     "rmse": 46.9,
+     "bias": 42.1
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 141,
+     "rmse": 21.3,
+     "bias": -16
+    },
+    {
+     "id": "73318400",
+     "name": "Le Corbier",
+     "z": 1585,
+     "n": 106,
+     "rmse": 10.6,
+     "bias": -4
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73024400",
+     "name": "Valmorel",
+     "z": 1333,
+     "n": 110,
+     "rmse": 11.1,
+     "bias": -6.7
+    },
+    {
+     "id": "73235400",
+     "name": "Saint-François-Longchamp",
+     "z": 1595,
+     "n": 99,
+     "rmse": 26.5,
+     "bias": 23.3
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 258,
+     "rmse": 6.4,
+     "bias": 1.5
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 128,
+     "rmse": 104.6,
+     "bias": 101.6
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 141,
+     "rmse": 24.7,
+     "bias": 19.8
+    },
+    {
+     "id": "73318400",
+     "name": "Le Corbier",
+     "z": 1585,
+     "n": 106,
+     "rmse": 31.7,
+     "bias": 28.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73024400",
+     "name": "Valmorel",
+     "z": 1333,
+     "n": 128,
+     "rmse": 6.7,
+     "bias": -3.3
+    },
+    {
+     "id": "73235400",
+     "name": "Saint-François-Longchamp",
+     "z": 1595,
+     "n": 103,
+     "rmse": 13.4,
+     "bias": 5.2
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 257,
+     "rmse": 6.8,
+     "bias": 3.1
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 125,
+     "rmse": 54.8,
+     "bias": 49.9
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 140,
+     "rmse": 9.2,
+     "bias": -1.1
+    },
+    {
+     "id": "73318400",
+     "name": "Le Corbier",
+     "z": 1585,
+     "n": 98,
+     "rmse": 20,
+     "bias": 17
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73024400",
+     "name": "Valmorel",
+     "z": 1333,
+     "n": 136,
+     "rmse": 39,
+     "bias": -31.5
+    },
+    {
+     "id": "73235400",
+     "name": "Saint-François-Longchamp",
+     "z": 1595,
+     "n": 104,
+     "rmse": 22.5,
+     "bias": -17.9
+    },
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 253,
+     "rmse": 7,
+     "bias": -1.7
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 115,
+     "rmse": 13.8,
+     "bias": 9.6
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 149,
+     "rmse": 29.2,
+     "bias": -23.7
+    },
+    {
+     "id": "73318400",
+     "name": "Le Corbier",
+     "z": 1585,
+     "n": 91,
+     "rmse": 23.3,
+     "bias": -17.4
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73257001",
+     "name": "Saint-Martin-de-Belleville",
+     "z": 1443,
+     "n": 70,
+     "rmse": 8,
+     "bias": 4.1
+    },
+    {
+     "id": "73257400",
+     "name": "Les Menuires",
+     "z": 1800,
+     "n": 15,
+     "rmse": 27.1,
+     "bias": 23.5
+    },
+    {
+     "id": "73015400",
+     "name": "Méribel-Mottaret",
+     "z": 1700,
+     "n": 19,
+     "rmse": 18.8,
+     "bias": 13.5
+    }
+   ]
+  }
+ ]
+}
