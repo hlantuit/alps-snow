@@ -1,0 +1,512 @@
+{
+ "generated": "2026-12-11T07:35:49.804Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Arêches-Beaufort 1030 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73034400",
+   "name": "Arêches",
+   "z": 1209,
+   "slope": 9,
+   "aspect": 45,
+   "km": 2.5,
+   "weight": 0.81
+  },
+  {
+   "id": "73034002",
+   "name": "Beaufort-sur-Doron",
+   "z": 1036,
+   "slope": 10,
+   "aspect": 304,
+   "km": 0.7,
+   "weight": 0.94
+  },
+  {
+   "id": "73093001",
+   "name": "Grande Parei (Nivose)",
+   "z": 2260,
+   "slope": 12,
+   "aspect": 139,
+   "km": 10.1,
+   "weight": 0.43
+  },
+  {
+   "id": "73132003",
+   "name": "Col des Saisies",
+   "z": 1614,
+   "slope": 4,
+   "aspect": 141,
+   "km": 8.1,
+   "weight": 0.51
+  },
+  {
+   "id": "73132400",
+   "name": "Les Saisies",
+   "z": 1636,
+   "slope": 2,
+   "aspect": 244,
+   "km": 8.6,
+   "weight": 0.49
+  },
+  {
+   "id": "73054001",
+   "name": "Bourg-Saint-Maurice",
+   "z": 865,
+   "slope": 5,
+   "aspect": 103,
+   "km": 17.5,
+   "weight": 0.23
+  },
+  {
+   "id": "74085406",
+   "name": "Les Contamines-Montjoie",
+   "z": 1780,
+   "slope": 5,
+   "aspect": 46,
+   "km": 15.8,
+   "weight": 0.27
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1005,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1383,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1279,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1275,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 209,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 34.6,
+    "calibrated": 43.2
+   },
+   "live": {
+    "default": 17.5,
+    "calibrated": 15.5
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1005,
+    "free": {
+     "default": 13.3,
+     "calibrated": 10.6
+    },
+    "live": {
+     "default": 13,
+     "calibrated": 10.6
+    },
+    "params": {
+     "k": 0.988,
+     "dT": 0.063,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3.75,
+     "twMid": -0.75,
+     "tauCold": 217.5,
+     "rhoCold": 390
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1383,
+    "free": {
+     "default": 38.7,
+     "calibrated": 63.8
+    },
+    "live": {
+     "default": 19,
+     "calibrated": 14.6
+    },
+    "params": {
+     "k": 1.113,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.25,
+     "twMid": 0.25,
+     "tauCold": 135,
+     "rhoCold": 360
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1279,
+    "free": {
+     "default": 20.3,
+     "calibrated": 22.1
+    },
+    "live": {
+     "default": 14.3,
+     "calibrated": 15.4
+    },
+    "params": {
+     "k": 0.963,
+     "dT": 0.25,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3.125,
+     "twMid": -0.75,
+     "tauCold": 225,
+     "rhoCold": 387.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1275,
+    "free": {
+     "default": 51.4,
+     "calibrated": 50.3
+    },
+    "live": {
+     "default": 22.3,
+     "calibrated": 20
+    },
+    "params": {
+     "k": 0.813,
+     "dT": 0.063,
+     "grad": 0.05,
+     "ddfW": 0.1,
+     "ddfS": 3.875,
+     "twMid": -0.438,
+     "tauCold": 195,
+     "rhoCold": 365
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 209,
+    "free": {
+     "default": 9.1,
+     "calibrated": 11.5
+    },
+    "live": {
+     "default": 8.2,
+     "calibrated": 9.3
+    },
+    "params": {
+     "k": 0.975,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3.75,
+     "twMid": -0.75,
+     "tauCold": 202.5,
+     "rhoCold": 387.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73034400",
+     "name": "Arêches",
+     "z": 1209,
+     "n": 109,
+     "rmse": 16.4,
+     "bias": -13.2
+    },
+    {
+     "id": "73034002",
+     "name": "Beaufort-sur-Doron",
+     "z": 1036,
+     "n": 218,
+     "rmse": 5.1,
+     "bias": -2.1
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 218,
+     "rmse": 13.2,
+     "bias": -5.4
+    },
+    {
+     "id": "73132400",
+     "name": "Les Saisies",
+     "z": 1636,
+     "n": 119,
+     "rmse": 11.4,
+     "bias": 0.9
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 218,
+     "rmse": 3.2,
+     "bias": 0.9
+    },
+    {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 123,
+     "rmse": 25.7,
+     "bias": 21.3
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73034400",
+     "name": "Arêches",
+     "z": 1209,
+     "n": 137,
+     "rmse": 9.5,
+     "bias": -5.7
+    },
+    {
+     "id": "73034002",
+     "name": "Beaufort-sur-Doron",
+     "z": 1036,
+     "n": 227,
+     "rmse": 3.2,
+     "bias": -0.8
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 258,
+     "rmse": 58.9,
+     "bias": 47.1
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 258,
+     "rmse": 35.1,
+     "bias": 25.3
+    },
+    {
+     "id": "73132400",
+     "name": "Les Saisies",
+     "z": 1636,
+     "n": 119,
+     "rmse": 55.4,
+     "bias": 52.8
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 258,
+     "rmse": 2.1,
+     "bias": -0.3
+    },
+    {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 126,
+     "rmse": 82.5,
+     "bias": 81.2
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73034400",
+     "name": "Arêches",
+     "z": 1209,
+     "n": 112,
+     "rmse": 32.9,
+     "bias": -28.4
+    },
+    {
+     "id": "73034002",
+     "name": "Beaufort-sur-Doron",
+     "z": 1036,
+     "n": 194,
+     "rmse": 4.5,
+     "bias": -1.6
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 257,
+     "rmse": 31,
+     "bias": -23.8
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 256,
+     "rmse": 10.7,
+     "bias": -4.6
+    },
+    {
+     "id": "73132400",
+     "name": "Les Saisies",
+     "z": 1636,
+     "n": 84,
+     "rmse": 11.4,
+     "bias": -6.6
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 257,
+     "rmse": 2.4,
+     "bias": -0.5
+    },
+    {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 119,
+     "rmse": 17.8,
+     "bias": -14.8
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73034400",
+     "name": "Arêches",
+     "z": 1209,
+     "n": 126,
+     "rmse": 70.4,
+     "bias": -61.4
+    },
+    {
+     "id": "73034002",
+     "name": "Beaufort-sur-Doron",
+     "z": 1036,
+     "n": 151,
+     "rmse": 16.8,
+     "bias": -10.7
+    },
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 257,
+     "rmse": 59,
+     "bias": -48.3
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 254,
+     "rmse": 49.2,
+     "bias": -34
+    },
+    {
+     "id": "73132400",
+     "name": "Les Saisies",
+     "z": 1636,
+     "n": 102,
+     "rmse": 59.6,
+     "bias": -54.3
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 257,
+     "rmse": 3.8,
+     "bias": -0.6
+    },
+    {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 128,
+     "rmse": 61,
+     "bias": -54.3
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73093001",
+     "name": "Grande Parei (Nivose)",
+     "z": 2260,
+     "n": 70,
+     "rmse": 10.7,
+     "bias": 0.2
+    },
+    {
+     "id": "73132003",
+     "name": "Col des Saisies",
+     "z": 1614,
+     "n": 69,
+     "rmse": 9.7,
+     "bias": -4.4
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 70,
+     "rmse": 0,
+     "bias": 0
+    }
+   ]
+  }
+ ]
+}
