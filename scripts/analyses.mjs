@@ -55,7 +55,7 @@ export const DIFF_LIMITS = [14, 20, 26];
 const steep = r => 0.65 * r.slope.s100 + 0.35 * r.slope.p90;
 const diffClass = x => x < DIFF_LIMITS[0] ? 0 : x < DIFF_LIMITS[1] ? 1 : x < DIFF_LIMITS[2] ? 2 : 3;
 const wMedian = a => { if (!a?.length) return null; const b = a.slice().sort((p, q) => p[0] - q[0]); const T = b.reduce((t, x) => t + x[1], 0); let c = 0; for (const [v, w] of b) { c += w; if (c >= T / 2) return v; } return b.at(-1)[0]; };
-function difficulty(readJson) {
+export function difficulty(readJson) {
   const areas = [], byCol = {};
   for (const d of ALL_DOMAINS) {
     const j = readJson(`${d.id}/pistes/data/runs.json`); if (!j?.runs?.length) continue;
@@ -69,6 +69,9 @@ function difficulty(readJson) {
     const sh = km.map(v => v / tot * 100);
     areas.push({ id: d.id, name: d.name, cc, km: tot, sh, hard: sh[2] + sh[3], col: Object.fromEntries(Object.entries(own).map(([k, a]) => [k, wMedian(a)])) });
   }
+  areas.forEach(a => { a.hkm = a.km * a.hard / 100; a.ekm = a.km * (a.sh[0] + a.sh[1]) / 100; });
+  [...areas].sort((a, b) => b.hkm - a.hkm).forEach((a, i) => { a.rankKm = i + 1; });
+  [...areas].sort((a, b) => b.ekm - a.ekm).forEach((a, i) => { a.rankEkm = i + 1; });
   areas.sort((a, b) => b.hard - a.hard); areas.forEach((a, i) => { a.rank = i + 1; });
   const cols = Object.fromEntries(Object.entries(byCol).map(([cc, o]) => [cc, Object.fromEntries(Object.entries(o).map(([k, a]) => [k, { deg: wMedian(a), km: a.reduce((t, x) => t + x[1], 0) }]))]));
   const T = areas.reduce((t, a) => t + a.km, 0), all = [0, 1, 2, 3].map(k => areas.reduce((t, a) => t + a.sh[k] * a.km / 100, 0) / T * 100);
@@ -124,11 +127,14 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
       const pc = v => `${n(v)} %`, deg = v => `${n(v, 1)}°`;
       if (id && k === 'd-col') { const [cc, col] = id.split('-'); const v = DF.cols[cc]?.[col]?.deg; if (v == null) throw new Error(`analyses: no value ${key}`); return deg(v); }
       if (id) { const a = DF.areas.find(o => o.id === id); if (!a) throw new Error(`analyses: no difficulty for ${id}`);
-        const v = { 'd-name': a.name, 'd-hard': a.hard, 'd-easy': a.sh[0], 'd-easymid': a.sh[0] + a.sh[1], 'd-vhard': a.sh[3], 'd-rank': a.rank, 'd-km': a.km, 'd-blue': a.col.blue, 'd-red': a.col.red }[k];
-        if (v == null) throw new Error(`analyses: no value ${key}`); return typeof v === 'string' ? v : ['d-rank', 'd-km'].includes(k) ? n(v) : ['d-blue', 'd-red'].includes(k) ? deg(v) : pc(v); }
+        const v = { 'd-name': a.name, 'd-hard': a.hard, 'd-easy': a.sh[0], 'd-easymid': a.sh[0] + a.sh[1], 'd-vhard': a.sh[3], 'd-rank': a.rank, 'd-km': a.km, 'd-hkm': a.hkm, 'd-ekm': a.ekm, 'd-rank-km': a.rankKm, 'd-rank-ekm': a.rankEkm, 'd-blue': a.col.blue, 'd-red': a.col.red }[k];
+        if (v == null) throw new Error(`analyses: no value ${key}`); return typeof v === 'string' ? v : ['d-rank', 'd-km', 'd-hkm', 'd-ekm', 'd-rank-km', 'd-rank-ekm'].includes(k) ? n(v) : ['d-blue', 'd-red'].includes(k) ? deg(v) : pc(v); }
       const A = DF.areas, v = { 'd-n': n(A.length), 'd-hardest': A[0].name, 'd-hardest-pct': pc(A[0].hard), 'd-second': A[1].name, 'd-second-pct': pc(A[1].hard),
         'd-easiest': A.at(-1).name, 'd-easiest-pct': pc(A.at(-1).hard), 'd-all-easy': pc(DF.all[0]), 'd-all-mid': pc(DF.all[1]), 'd-all-hard': pc(DF.all[2] + DF.all[3]), 'd-all-vhard': pc(DF.all[3]),
         'd-lim0': `${n(DIFF_LIMITS[0])}°`, 'd-lim1': `${n(DIFF_LIMITS[1])}°`, 'd-lim2': `${n(DIFF_LIMITS[2])}°`,
+        ...(K => ({ 'd-km1': K[0].name, 'd-km1-km': n(K[0].hkm), 'd-km1-pct': pc(K[0].hard), 'd-km2': K[1].name, 'd-km2-km': n(K[1].hkm), 'd-km3': K[2].name, 'd-km3-km': n(K[2].hkm) }))([...A].sort((p, q) => q.hkm - p.hkm)),
+        ...(K => ({ 'd-ekm1': K[0].name, 'd-ekm1-km': n(K[0].ekm), 'd-ekm1-pct': pc(100 - K[0].hard) }))([...A].sort((p, q) => q.ekm - p.ekm)),
+        'd-hardest-km': n(A[0].hkm), 'd-hardest-tot': n(A[0].km),
         'd-over50': n(A.filter(a => a.hard >= 50).length), 'd-under30': n(A.filter(a => a.hard < 30).length) }[k];
       if (v == null) throw new Error(`analyses: no value ${key}`); return v;
     }
@@ -224,6 +230,21 @@ ${r.map((a, i) => { const y = top + i * row; let x = lw;
       return `<text x="${lw - 8}" y="${y + 11}" class="l s" text-anchor="end">${esc(cut(a.name))} <tspan class="cc">${a.cc}</tspan><title>${esc(a.name)}</title></text>` +
         [3, 2, 1, 0].map(k => { const w = a.sh[k] / 100 * (W - lw - rw); const out = `<rect x="${x.toFixed(1)}" y="${y + 2}" width="${Math.max(0, w).toFixed(1)}" height="${row - 4}" class="d${k}"><title>${esc(`${a.name}: ${K[k]} ${fmtN(a.sh[k], lang)} %`)}</title></rect>`; x += w; return out; }).join('') +
         `<text x="${(W - rw + 5).toFixed(1)}" y="${y + 11}" class="v">${fmtN(a.hard, lang)} %</text>`; }).join('\n')}
+</svg>`;
+  };
+  // the same classes in kilometres: what a skier actually has to ride, largest network of difficult runs first
+  FIGS['difficulty-km'] = lang => {
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = [...DF.areas].sort((p, q) => q.hkm - p.hkm), W = 760, lw = 250, rw = 50, row = 15, top = 52, H = top + r.length * row + 30;
+    const max = Math.ceil(Math.max(...r.map(a => a.km)) / 100) * 100, X = v => lw + v / max * (W - lw - rw), lim = DIFF_LIMITS.map(v => fmtN(v, lang));
+    const K = [L('Facile (< {0}°)', 'Easy (< {0}°)', lim[0]), L('Moyen ({0}–{1}°)', 'Intermediate ({0}–{1}°)', lim[0], lim[1]), L('Difficile ({0}–{1}°)', 'Difficult ({0}–{1}°)', lim[1], lim[2]), L('Très difficile (≥ {0}°)', 'Very difficult (≥ {0}°)', lim[2])];
+    const cut = s => s.length > 34 ? s.slice(0, 33).trimEnd() + '…' : s, ticks = []; for (let v = 0; v <= max; v += max > 400 ? 100 : 50) ticks.push(v);
+    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Kilomètres de pistes de chaque domaine selon leur pente mesurée', 'Kilometres of each ski area’s runs by measured steepness'))}">
+${[3, 2, 1, 0].map((k, i) => `<rect x="${lw + (i % 2) * 210}" y="${6 + Math.floor(i / 2) * 18}" width="10" height="10" rx="2" class="d${k}"/><text x="${lw + (i % 2) * 210 + 14}" y="${15 + Math.floor(i / 2) * 18}" class="t">${esc(K[k])}</text>`).join('')}
+${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top - 4}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} km</text>`).join('')}
+${r.map((a, i) => { const y = top + i * row; let x = lw;
+      return `<text x="${lw - 8}" y="${y + 11}" class="l s" text-anchor="end">${esc(cut(a.name))} <tspan class="cc">${a.cc}</tspan><title>${esc(a.name)}</title></text>` +
+        [3, 2, 1, 0].map(k => { const w = a.sh[k] / 100 * a.km / max * (W - lw - rw); const out = `<rect x="${x.toFixed(1)}" y="${y + 2}" width="${Math.max(0, w).toFixed(1)}" height="${row - 4}" class="d${k}"><title>${esc(`${a.name}: ${K[k]} ${fmtN(a.sh[k] * a.km / 100, lang)} km`)}</title></rect>`; x += w; return out; }).join('') +
+        `<text x="${(x + 5).toFixed(1)}" y="${y + 11}" class="v">${fmtN(a.hkm, lang)}</text>`; }).join('\n')}
 </svg>`;
   };
   // the same colour is not the same slope everywhere: median steepness of the green / blue / red / black runs per country
@@ -326,7 +347,7 @@ ${others.length ? `    <h2>${esc(L('Autres analyses', 'More analyses'))}</h2><ul
     const desc = L('Des articles appuyés sur les données ouvertes du site : prix des forfaits, pistes, neige, climat. Les chiffres et les figures sont recalculés à chaque mise à jour.', 'Articles built on the site\'s open data: pass prices, runs, snow, climate. Figures and numbers are recomputed with every update.');
     const body = `    <h1>${esc(L('Analyses', 'Analyses'))}</h1>
     <p class="lede">${esc(desc)}</p>
-    <ul class="cards">${mine.map(x => `<li><a href="${R}${pre(lang)}analyses/${x.slug}/">${x.photo ? `<img class="thumb" src="${R}${x.photo.file}?v=${V}" width="${x.photo.w}" height="${x.photo.h}" alt="" loading="lazy">` : ''}<time datetime="${x.date}">${esc(dfmt(x.date, lang))}</time><b>${esc(x.langs[lang].title)}</b><span>${esc(x.langs[lang].description)}</span></a></li>`).join('')}</ul>
+    <ul class="cards">${fs.existsSync('assets/data/pass-prices.json') ? `<li><a href="${R}${pre(lang)}forfaits/"><b>${esc(L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas'))}</b></a></li>` : ''}${mine.map(x => `<li><a href="${R}${pre(lang)}analyses/${x.slug}/">${x.photo ? `<img class="thumb" src="${R}${x.photo.file}?v=${V}" width="${x.photo.w}" height="${x.photo.h}" alt="" loading="lazy">` : ''}<time datetime="${x.date}">${esc(dfmt(x.date, lang))}</time><b>${esc(x.langs[lang].title)}</b><span>${esc(x.langs[lang].description)}</span></a></li>`).join('')}</ul>
     <p><a href="${R}${pre(lang)}">← Alps Snow</a></p>`;
     page(lang, p, l => `${pre(l)}analyses/`, { title, desc, body, type: 'website',
       ld: { '@context': 'https://schema.org', '@type': 'Blog', name: title, description: desc, inLanguage: lang, url: `${BASE}${p}`, blogPost: mine.map(x => ({ '@type': 'BlogPosting', headline: x.langs[lang].title, datePublished: x.date, url: `${BASE}${pre(lang)}analyses/${x.slug}/` })) } });

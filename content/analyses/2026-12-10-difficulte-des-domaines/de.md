@@ -25,6 +25,16 @@ Die sanftesten Gebiete liegen vor allem in den Dolomiten und im übrigen Italien
 
 **{{n:d-name:les-sybelles}}** liegt in der Mitte der Rangliste (Platz {{n:d-rank:les-sybelles}} von {{n:d-n}}): {{n:d-hard:les-sybelles}} schwere Pisten und {{n:d-easymid:les-sybelles}} leichte oder mittlere. Zum Vergleich: **{{n:d-name:les-3-vallees}}** hat {{n:d-hard:les-3-vallees}} schwere Pisten, **{{n:d-name:ski-arlberg}}** {{n:d-hard:ski-arlberg}}, **{{n:d-name:zermatt}}** {{n:d-hard:zermatt}}.
 
+## In Kilometern ändert sich die Rangliste
+
+Ein Prozentsatz sagt nicht, wie viele Pisten es gibt. In **{{n:d-hardest}}** sind {{n:d-hardest-pct}} der Pisten schwer, aber von insgesamt {{n:d-hardest-tot}} km: {{n:d-hardest-km}} km schwere Neigung. Nach Kilometern schwerer Pisten geordnet, rücken die grossen Gebiete nach vorn.
+
+{{fig:difficulty-km | Kilometer Pisten jedes Gebiets in jeder gemessenen Neigungsklasse. Die Länge des Balkens ist die Gesamtlänge der Pisten. Geordnet nach Kilometern schwerer und sehr schwerer Pisten, rechts angegeben.}}
+
+An der Spitze hat **{{n:d-km1}}** {{n:d-km1-km}} km schwere Pisten, {{n:d-km1-pct}} seiner Pisten; es folgen **{{n:d-km2}}** ({{n:d-km2-km}} km) und **{{n:d-km3}}** ({{n:d-km3-km}} km). Die meisten leichten oder mittleren Pisten: **{{n:d-ekm1}}**, mit {{n:d-ekm1-km}} km. Ein grosses, in Prozent «eher leichtes» Gebiet bietet also oft mehr Steilheit als ein kleines «schweres».
+
+**{{n:d-name:les-sybelles}}** rückt von Platz {{n:d-rank:les-sybelles}} in Prozent auf Platz {{n:d-rank-km:les-sybelles}} in Kilometern: {{n:d-hkm:les-sybelles}} km schwere Pisten und {{n:d-ekm:les-sybelles}} km leichte oder mittlere Pisten (Platz {{n:d-rank-ekm:les-sybelles}}).
+
 ## Eine rote Piste ist nicht überall gleich steil
 
 Pisten derselben Farbe sind nicht in jedem Land gleich steil.
@@ -45,8 +55,8 @@ Die Steilheit macht eine Piste zuerst schwer, aber nicht allein. Sie sagt nichts
 
 ## Kurz gesagt
 
-- Für **Anfänger**: Schauen Sie auf den grünen Anteil in der Grafik, nicht auf die Gesamtkilometer. Ein grosses Gebiet kann wenige leichte Pisten haben, manchmal weit auseinander.
-- Für **gute Skifahrer** bieten die Gebiete oben in der Rangliste am meisten Steilheit.
+- Für **Anfänger**: Schauen Sie auf den grünen Anteil, aber auch auf die leichten Kilometer. Ein grosses Gebiet mit kleinem Anteil leichter Pisten kann in Kilometern mehr davon haben als ein kleines Gebiet mit sanften Hängen.
+- Für **gute Skifahrer** zeigt die Spitze der ersten Rangliste die steilsten Gebiete, die Spitze der zweiten jene mit den meisten Kilometern Steilheit.
 - **Dieselbe Farbe ist nicht dieselbe Neigung** von Land zu Land: In Frankreich sind rote und schwarze Pisten steiler als in Italien.
 
 ## Methode

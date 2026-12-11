@@ -137,7 +137,7 @@ function header(area, S, mode, lang, run, R) {
     + `<input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="${esc(L('Chercher une station…', 'Search a resort…'))}" aria-label="${esc(L('Chercher une station', 'Search a resort'))}">`
     + `<a class="all" href="${LANG_R}">${esc(L('Toutes les stations (carte)', 'All resorts (map)'))}</a>`
     + `<p class="none" hidden>${esc(L('Aucune station trouvée', 'No resort found'))}</p>`
-    + `<span class="dom">Alps Snow</span><a class="own" href="${LANG_R}forfaits/">${esc(L('Forfaits : le prix du kilomètre', 'Ski passes: the price per kilometre'))}</a><a class="own" href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a>`
+    + `<span class="dom">Alps Snow</span><a class="own" href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a>`
     + '</div></details>';
   // the logo leads to the home page (map of every resort); the resort's name next to it to its weather page
   return `  <header class="sitebar">
@@ -151,7 +151,7 @@ function header(area, S, mode, lang, run, R) {
       <a href="${R}${pagePath(S.domain, 'pistes', lang)}"${mode === 'pistes' ? ' aria-current="page"' : ''}>${esc(L('Pistes', 'Runs'))}</a>
     </nav>
     <nav class="nav" id="nav" aria-label="${esc(L('Dans cette page', 'On this page'))}">${sections}</nav>
-    <nav class="site" aria-label="Alps Snow"><a href="${LANG_R}forfaits/">${esc(L('Forfaits', 'Ski passes'))}</a><a href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a></nav>
+    <nav class="site" aria-label="Alps Snow"><a href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a></nav>
     <details class="langs"><summary aria-label="Langue / Language: ${LANG_NAME[lang]}">${lang.toUpperCase()}</summary><div>${LANGS.map(l => `<a href="${here(l)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}><b>${l.toUpperCase()}</b> ${LANG_NAME[l]}</a>`).join('')}</div></details>
   </header>`;
 }

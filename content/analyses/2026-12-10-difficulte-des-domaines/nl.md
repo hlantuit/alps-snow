@@ -25,6 +25,16 @@ De zachtste gebieden liggen vooral in de Dolomieten en elders in Italië: de bre
 
 **{{n:d-name:les-sybelles}}** staat in het midden van de ranglijst ({{n:d-rank:les-sybelles}}e van {{n:d-n}}): {{n:d-hard:les-sybelles}} moeilijke pistes en {{n:d-easymid:les-sybelles}} makkelijke of gemiddelde. Ter vergelijking: **{{n:d-name:les-3-vallees}}** heeft {{n:d-hard:les-3-vallees}} moeilijke pistes, **{{n:d-name:ski-arlberg}}** {{n:d-hard:ski-arlberg}}, **{{n:d-name:zermatt}}** {{n:d-hard:zermatt}}.
 
+## In kilometers verandert de ranglijst
+
+Een percentage zegt niet hoeveel pistes er zijn. In **{{n:d-hardest}}** is {{n:d-hardest-pct}} van de pistes moeilijk, maar op {{n:d-hardest-tot}} km in totaal: {{n:d-hardest-km}} km moeilijke helling. Gerangschikt naar kilometers moeilijke pistes schuiven de grote gebieden naar voren.
+
+{{fig:difficulty-km | Kilometers piste van elk gebied in elke gemeten hellingsklasse. De lengte van de balk is de totale lengte van de pistes. Gerangschikt naar kilometers moeilijke en zeer moeilijke pistes, rechts aangegeven.}}
+
+Bovenaan heeft **{{n:d-km1}}** {{n:d-km1-km}} km moeilijke pistes, {{n:d-km1-pct}} van zijn pistes; dan volgen **{{n:d-km2}}** ({{n:d-km2-km}} km) en **{{n:d-km3}}** ({{n:d-km3-km}} km). De meeste makkelijke of gemiddelde pistes: **{{n:d-ekm1}}**, met {{n:d-ekm1-km}} km. Een groot gebied dat in procenten “eerder makkelijk” is, biedt dus vaak meer steile hellingen dan een klein “moeilijk” gebied.
+
+**{{n:d-name:les-sybelles}}** gaat van de {{n:d-rank:les-sybelles}}e plaats in procenten naar de {{n:d-rank-km:les-sybelles}}e in kilometers: {{n:d-hkm:les-sybelles}} km moeilijke pistes en {{n:d-ekm:les-sybelles}} km makkelijke of gemiddelde pistes ({{n:d-rank-ekm:les-sybelles}}e).
+
 ## Een rode is niet overal even steil
 
 Pistes van dezelfde kleur zijn niet in elk land even steil.
@@ -45,8 +55,8 @@ Steilheid maakt een piste in de eerste plaats moeilijk, maar niet alleen. Ze zeg
 
 ## Kort samengevat
 
-- Voor **beginners**: kijk naar het groene aandeel in de grafiek, niet naar het totaal aantal kilometers. Een groot gebied kan weinig makkelijke pistes hebben, soms ver uit elkaar.
-- Voor **goede skiërs** bieden de gebieden bovenaan de ranglijst de meeste steilheit.
+- Voor **beginners**: kijk naar het groene aandeel, maar ook naar de makkelijke kilometers. Een groot gebied met een klein aandeel makkelijke pistes kan er in kilometers meer hebben dan een klein gebied met zachte hellingen.
+- Voor **goede skiërs** geeft de top van de eerste ranglijst de steilste gebieden, de top van de tweede die met de meeste kilometers steile helling.
 - **Dezelfde kleur is niet dezelfde helling** van land tot land: in Frankrijk zijn rode en zwarte pistes steiler dan in Italië.
 
 ## Methode

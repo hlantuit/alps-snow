@@ -25,6 +25,16 @@ I comprensori più dolci sono soprattutto nelle Dolomiti e nel resto d’Italia:
 
 **{{n:d-name:les-sybelles}}** è a metà classifica ({{n:d-rank:les-sybelles}}° su {{n:d-n}}): {{n:d-hard:les-sybelles}} di piste difficili e {{n:d-easymid:les-sybelles}} di piste facili o medie. Per confronto: **{{n:d-name:les-3-vallees}}** ha {{n:d-hard:les-3-vallees}} di piste difficili, **{{n:d-name:ski-arlberg}}** {{n:d-hard:ski-arlberg}}, **{{n:d-name:zermatt}}** {{n:d-hard:zermatt}}.
 
+## In chilometri la classifica cambia
+
+Una percentuale non dice quante piste ci sono. A **{{n:d-hardest}}** {{n:d-hardest-pct}} delle piste sono difficili, ma su {{n:d-hardest-tot}} km in tutto: {{n:d-hardest-km}} km di pendenza difficile. Ordinati per chilometri di piste difficili, i grandi comprensori passano davanti.
+
+{{fig:difficulty-km | Chilometri di piste di ogni comprensorio in ogni classe di pendenza misurata. La lunghezza della barra è la lunghezza totale delle piste. Ordinati per chilometri di piste difficili e molto difficili, indicati a destra.}}
+
+In testa, **{{n:d-km1}}** ha {{n:d-km1-km}} km di piste difficili, il {{n:d-km1-pct}} delle sue piste; seguono **{{n:d-km2}}** ({{n:d-km2-km}} km) e **{{n:d-km3}}** ({{n:d-km3-km}} km). Il maggior numero di piste facili o medie: **{{n:d-ekm1}}**, con {{n:d-ekm1-km}} km. Un grande comprensorio «piuttosto facile» in percentuale offre quindi spesso più pendenza di un piccolo comprensorio «difficile».
+
+**{{n:d-name:les-sybelles}}** passa dal {{n:d-rank:les-sybelles}}° posto in percentuale al {{n:d-rank-km:les-sybelles}}° in chilometri: {{n:d-hkm:les-sybelles}} km di piste difficili e {{n:d-ekm:les-sybelles}} km di piste facili o medie ({{n:d-rank-ekm:les-sybelles}}°).
+
 ## Una rossa non è ugualmente ripida ovunque
 
 Le piste dello stesso colore non hanno la stessa pendenza da un paese all’altro.
@@ -45,8 +55,8 @@ La pendenza è la prima cosa che rende difficile una pista, ma non l’unica. No
 
 ## In breve
 
-- Per i **principianti**, guardate la quota di verde nel grafico, non i chilometri totali: un grande comprensorio può avere poche piste facili, a volte lontane tra loro.
-- Per i **buoni sciatori**, i comprensori in cima alla classifica offrono più pendenza.
+- Per i **principianti**, guardate la quota di verde, ma anche i chilometri facili: un grande comprensorio con una piccola quota di piste facili può averne di più, in chilometri, di un piccolo comprensorio tutto in pendii dolci.
+- Per i **buoni sciatori**, la cima della prima classifica indica i comprensori più ripidi, la cima della seconda quelli con più chilometri di pendenza.
 - **Lo stesso colore non è la stessa pendenza** da un paese all’altro: in Francia rosse e nere sono più ripide che in Italia.
 
 ## Metodo

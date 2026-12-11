@@ -25,6 +25,16 @@ The gentlest areas are mostly in the Dolomites and elsewhere in Italy: the wide 
 
 **{{n:d-name:les-sybelles}}** sits in the middle of the ranking ({{n:d-rank:les-sybelles}} of {{n:d-n}}): {{n:d-hard:les-sybelles}} difficult runs and {{n:d-easymid:les-sybelles}} easy or intermediate ones. For comparison: **{{n:d-name:les-3-vallees}}** has {{n:d-hard:les-3-vallees}} difficult runs, **{{n:d-name:ski-arlberg}}** {{n:d-hard:ski-arlberg}}, **{{n:d-name:zermatt}}** {{n:d-hard:zermatt}}.
 
+## In kilometres, the ranking changes
+
+A percentage does not say how many runs there are. At **{{n:d-hardest}}**, {{n:d-hardest-pct}} of the runs are difficult, but out of {{n:d-hardest-tot}} km in all: {{n:d-hardest-km}} km of difficult slope. Ranked by kilometres of difficult runs, the large areas move ahead.
+
+{{fig:difficulty-km | Kilometres of each ski area’s runs in each measured steepness class. The bar length is the total length of runs. Ranked by kilometres of difficult and very difficult runs, shown on the right.}}
+
+At the top, **{{n:d-km1}}** has {{n:d-km1-km}} km of difficult runs, {{n:d-km1-pct}} of its runs; then come **{{n:d-km2}}** ({{n:d-km2-km}} km) and **{{n:d-km3}}** ({{n:d-km3-km}} km). The most easy or intermediate runs: **{{n:d-ekm1}}**, with {{n:d-ekm1-km}} km. A large area that is “rather easy” in percent therefore often offers more steep terrain than a small “difficult” one.
+
+**{{n:d-name:les-sybelles}}** goes from no. {{n:d-rank:les-sybelles}} in percent to no. {{n:d-rank-km:les-sybelles}} in kilometres: {{n:d-hkm:les-sybelles}} km of difficult runs, and {{n:d-ekm:les-sybelles}} km of easy or intermediate runs (no. {{n:d-rank-ekm:les-sybelles}}).
+
 ## A red is not equally steep everywhere
 
 Runs of the same colour do not have the same slope from one country to the next.
@@ -45,8 +55,8 @@ Steepness is the first thing that makes a run hard, but not the only one. It say
 
 ## In short
 
-- For **beginners**, look at the share of green in the chart, not the total kilometres: a large area can have few easy runs, sometimes far apart.
-- For **good skiers**, the areas at the top of the ranking offer the most steep terrain.
+- For **beginners**, look at the share of green, but also at the easy kilometres: a large area with a small share of easy runs can have more of them, in kilometres, than a small area of gentle slopes.
+- For **good skiers**, the top of the first ranking gives the steepest areas, the top of the second those with the most kilometres of steep terrain.
 - **The same colour is not the same slope** from one country to another: in France, reds and blacks are steeper than in Italy.
 
 ## Method

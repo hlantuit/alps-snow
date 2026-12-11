@@ -25,6 +25,16 @@ Les domaines les plus doux sont surtout dans les Dolomites et en Italie : les gr
 
 **{{n:d-name:les-sybelles}}** est au milieu du classement ({{n:d-rank:les-sybelles}}ᵉ sur {{n:d-n}}) : {{n:d-hard:les-sybelles}} de pistes difficiles, et {{n:d-easymid:les-sybelles}} de pistes faciles ou moyennes. À comparer : **{{n:d-name:les-3-vallees}}** a {{n:d-hard:les-3-vallees}} de pistes difficiles, **{{n:d-name:ski-arlberg}}** {{n:d-hard:ski-arlberg}}, **{{n:d-name:zermatt}}** {{n:d-hard:zermatt}}.
 
+## En kilomètres, le classement change
+
+Un pourcentage ne dit pas combien de pistes il y a. À **{{n:d-hardest}}**, {{n:d-hardest-pct}} des pistes sont difficiles, mais sur {{n:d-hardest-tot}} km au total : {{n:d-hardest-km}} km de pente difficile. Classés selon leurs kilomètres de pistes difficiles, les grands domaines passent devant.
+
+{{fig:difficulty-km | Kilomètres de pistes de chaque domaine dans chaque classe de pente mesurée. La longueur de la barre est la longueur totale des pistes. Classés selon les kilomètres de pistes difficiles et très difficiles, indiqués à droite.}}
+
+En tête, **{{n:d-km1}}** a {{n:d-km1-km}} km de pistes difficiles, soit {{n:d-km1-pct}} de ses pistes ; suivent **{{n:d-km2}}** ({{n:d-km2-km}} km) et **{{n:d-km3}}** ({{n:d-km3-km}} km). Le plus de pistes faciles ou moyennes : **{{n:d-ekm1}}**, avec {{n:d-ekm1-km}} km. Un grand domaine « plutôt facile » en pourcentage offre donc souvent plus de pente qu’un petit domaine « difficile ».
+
+**{{n:d-name:les-sybelles}}** passe de la {{n:d-rank:les-sybelles}}ᵉ place en pourcentage à la {{n:d-rank-km:les-sybelles}}ᵉ en kilomètres : {{n:d-hkm:les-sybelles}} km de pistes difficiles, et {{n:d-ekm:les-sybelles}} km de pistes faciles ou moyennes ({{n:d-rank-ekm:les-sybelles}}ᵉ).
+
 ## Une rouge n’a pas la même pente partout
 
 Les pistes d’une même couleur n’ont pas la même pente d’un pays à l’autre.
@@ -45,8 +55,8 @@ La pente est la première chose qui rend une piste difficile, mais pas la seule.
 
 ## En résumé
 
-- Pour des **débutants**, regardez la part de vert dans le graphique, et pas le nombre total de kilomètres : un grand domaine peut n’avoir que peu de pistes faciles, parfois loin les unes des autres.
-- Pour de **bons skieurs**, les domaines en haut du classement offrent le plus de pente.
+- Pour des **débutants**, regardez la part de vert, mais aussi les kilomètres faciles : un grand domaine avec une faible part de pistes faciles peut en avoir plus, en kilomètres, qu’un petit domaine tout en pentes douces.
+- Pour de **bons skieurs**, le haut du premier classement donne les domaines les plus raides, le haut du second ceux qui offrent le plus de kilomètres de pente.
 - Une **même couleur n’a pas la même pente** d’un pays à l’autre : en France, les rouges et les noires sont plus raides qu’en Italie.
 
 ## Méthode
