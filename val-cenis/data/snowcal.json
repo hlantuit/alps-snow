@@ -1,0 +1,520 @@
+{
+ "generated": "2026-12-11T09:36:24.313Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.837,
+  "dT": 0.563,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 6.125,
+  "twMid": 1.688,
+  "tauCold": 41.25,
+  "rhoCold": 397.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Val Cenis 1400 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73144404",
+   "name": "Val Cenis (La Berche)",
+   "z": 2101,
+   "slope": 18,
+   "aspect": 327,
+   "km": 3.3,
+   "weight": 0.76
+  },
+  {
+   "id": "73040005",
+   "name": "Bessans",
+   "z": 1731,
+   "slope": 0,
+   "aspect": 253,
+   "km": 10.3,
+   "weight": 0.43
+  },
+  {
+   "id": "73040400",
+   "name": "Bessans (nivo)",
+   "z": 1713,
+   "slope": 8,
+   "aspect": 358,
+   "km": 9.7,
+   "weight": 0.45
+  },
+  {
+   "id": "73047401",
+   "name": "Bonneval-sur-Arc",
+   "z": 1830,
+   "slope": 13,
+   "aspect": 345,
+   "km": 16.8,
+   "weight": 0.25
+  },
+  {
+   "id": "73040402",
+   "name": "Bonneval (Nivose)",
+   "z": 2741,
+   "slope": 9,
+   "aspect": 303,
+   "km": 15.1,
+   "weight": 0.28
+  },
+  {
+   "id": "73322001",
+   "name": "La Norma",
+   "z": 1985,
+   "slope": 25,
+   "aspect": 315,
+   "km": 17.6,
+   "weight": 0.23
+  },
+  {
+   "id": "73157400",
+   "name": "Val Fréjus",
+   "z": 2208,
+   "slope": 7,
+   "aspect": 252,
+   "km": 22.4,
+   "weight": 0.15
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1024,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1334,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1327,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1351,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 273,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 52.8,
+    "calibrated": 23.4
+   },
+   "live": {
+    "default": 19.3,
+    "calibrated": 17.7
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1024,
+    "free": {
+     "default": 44.5,
+     "calibrated": 14
+    },
+    "live": {
+     "default": 15,
+     "calibrated": 13
+    },
+    "params": {
+     "k": 1.837,
+     "dT": 0.813,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": 1.906,
+     "tauCold": 33.75,
+     "rhoCold": 392.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1334,
+    "free": {
+     "default": 64.5,
+     "calibrated": 30.5
+    },
+    "live": {
+     "default": 24.2,
+     "calibrated": 22.2
+    },
+    "params": {
+     "k": 2,
+     "dT": 1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.125,
+     "twMid": 0.625,
+     "tauCold": 31.5,
+     "rhoCold": 362.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1327,
+    "free": {
+     "default": 42.2,
+     "calibrated": 23.2
+    },
+    "live": {
+     "default": 20.8,
+     "calibrated": 16.8
+    },
+    "params": {
+     "k": 1.663,
+     "dT": 0.188,
+     "grad": 0.063,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": 1.719,
+     "tauCold": 33.75,
+     "rhoCold": 362.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1351,
+    "free": {
+     "default": 59.7,
+     "calibrated": 23.2
+    },
+    "live": {
+     "default": 16.6,
+     "calibrated": 17.9
+    },
+    "params": {
+     "k": 1.75,
+     "dT": 0.25,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 7,
+     "twMid": 1.906,
+     "tauCold": 27.75,
+     "rhoCold": 397.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 273,
+    "free": {
+     "default": 13,
+     "calibrated": 8.8
+    },
+    "live": {
+     "default": 8.9,
+     "calibrated": 8.2
+    },
+    "params": {
+     "k": 1.887,
+     "dT": 1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": 2,
+     "tauCold": 52.5,
+     "rhoCold": 410
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 122,
+     "rmse": 12.1,
+     "bias": -9.4
+    },
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 218,
+     "rmse": 5.9,
+     "bias": -2.4
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 218,
+     "rmse": 10.1,
+     "bias": -6.9
+    },
+    {
+     "id": "73047401",
+     "name": "Bonneval-sur-Arc",
+     "z": 1830,
+     "n": 129,
+     "rmse": 20.8,
+     "bias": -15.7
+    },
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 218,
+     "rmse": 22.7,
+     "bias": 12.8
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 119,
+     "rmse": 13.3,
+     "bias": -10
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 96,
+     "rmse": 15,
+     "bias": -7.8
+    },
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 258,
+     "rmse": 11,
+     "bias": -3.3
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 257,
+     "rmse": 11.5,
+     "bias": -6.7
+    },
+    {
+     "id": "73047401",
+     "name": "Bonneval-sur-Arc",
+     "z": 1830,
+     "n": 115,
+     "rmse": 23.1,
+     "bias": -15.3
+    },
+    {
+     "id": "73040402",
+     "name": "Bonneval (Nivose)",
+     "z": 2741,
+     "n": 258,
+     "rmse": 39.9,
+     "bias": 28.9
+    },
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 258,
+     "rmse": 38.3,
+     "bias": 29.9
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 92,
+     "rmse": 15.5,
+     "bias": 11.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 97,
+     "rmse": 7.9,
+     "bias": -6.8
+    },
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 254,
+     "rmse": 11,
+     "bias": 7.1
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 257,
+     "rmse": 7,
+     "bias": 2.3
+    },
+    {
+     "id": "73047401",
+     "name": "Bonneval-sur-Arc",
+     "z": 1830,
+     "n": 121,
+     "rmse": 12.6,
+     "bias": 1
+    },
+    {
+     "id": "73040402",
+     "name": "Bonneval (Nivose)",
+     "z": 2741,
+     "n": 256,
+     "rmse": 48.7,
+     "bias": 46.2
+    },
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 257,
+     "rmse": 19.5,
+     "bias": 11
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 85,
+     "rmse": 16.2,
+     "bias": -13.9
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 95,
+     "rmse": 13.3,
+     "bias": -10.9
+    },
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 257,
+     "rmse": 11.6,
+     "bias": 5
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 257,
+     "rmse": 6.9,
+     "bias": 0.9
+    },
+    {
+     "id": "73047401",
+     "name": "Bonneval-sur-Arc",
+     "z": 1830,
+     "n": 132,
+     "rmse": 19.1,
+     "bias": -11
+    },
+    {
+     "id": "73040402",
+     "name": "Bonneval (Nivose)",
+     "z": 2741,
+     "n": 257,
+     "rmse": 44.1,
+     "bias": -31.3
+    },
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 256,
+     "rmse": 11.9,
+     "bias": 7.6
+    },
+    {
+     "id": "73157400",
+     "name": "Val Fréjus",
+     "z": 2208,
+     "n": 97,
+     "rmse": 28.9,
+     "bias": -26
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73040005",
+     "name": "Bessans",
+     "z": 1731,
+     "n": 70,
+     "rmse": 1.9,
+     "bias": -0.1
+    },
+    {
+     "id": "73040400",
+     "name": "Bessans (nivo)",
+     "z": 1713,
+     "n": 63,
+     "rmse": 6.3,
+     "bias": -3.3
+    },
+    {
+     "id": "73040402",
+     "name": "Bonneval (Nivose)",
+     "z": 2741,
+     "n": 70,
+     "rmse": 14.5,
+     "bias": 3.9
+    },
+    {
+     "id": "73322001",
+     "name": "La Norma",
+     "z": 1985,
+     "n": 70,
+     "rmse": 9.1,
+     "bias": 5
+    }
+   ]
+  }
+ ]
+}
