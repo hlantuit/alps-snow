@@ -1,0 +1,553 @@
+{
+ "generated": "2026-12-11T05:34:21.325Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.137,
+  "dT": -0.938,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5.375,
+  "twMid": -0.719,
+  "tauCold": 93.75,
+  "rhoCold": 395
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Sainte-Foy Tarentaise 1520 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "73232400",
+   "name": "Sainte-Foy Station",
+   "z": 1524,
+   "slope": 20,
+   "aspect": 276,
+   "km": 0.1,
+   "weight": 0.99
+  },
+  {
+   "id": "73054001",
+   "name": "Bourg-Saint-Maurice",
+   "z": 865,
+   "slope": 5,
+   "aspect": 103,
+   "km": 11,
+   "weight": 0.4
+  },
+  {
+   "id": "73054401",
+   "name": "Les Arcs",
+   "z": 2040,
+   "slope": 15,
+   "aspect": 284,
+   "km": 5.3,
+   "weight": 0.64
+  },
+  {
+   "id": "73176400",
+   "name": "La Rosière",
+   "z": 1867,
+   "slope": 11,
+   "aspect": 223,
+   "km": 6.9,
+   "weight": 0.56
+  },
+  {
+   "id": "73296005",
+   "name": "Tignes (auto)",
+   "z": 2084,
+   "slope": 1,
+   "aspect": 270,
+   "km": 12.3,
+   "weight": 0.36
+  },
+  {
+   "id": "73296406",
+   "name": "Le Chevril (Nivose)",
+   "z": 2559,
+   "slope": 12,
+   "aspect": 187,
+   "km": 9.9,
+   "weight": 0.44
+  },
+  {
+   "id": "73304404",
+   "name": "Val d'Isère",
+   "z": 1854,
+   "slope": 10,
+   "aspect": 324,
+   "km": 16.1,
+   "weight": 0.26
+  },
+  {
+   "id": "73071403",
+   "name": "Bellecôte (Nivose)",
+   "z": 2992,
+   "slope": 11,
+   "aspect": 229,
+   "km": 13.7,
+   "weight": 0.32
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 665,
+   "stations": 4
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1635,
+   "stations": 8
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1620,
+   "stations": 8
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1620,
+   "stations": 8
+  },
+  {
+   "winter": "2026-27",
+   "observations": 308,
+   "stations": 6
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 45.2,
+    "calibrated": 40.6
+   },
+   "live": {
+    "default": 25.2,
+    "calibrated": 22.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 665,
+    "free": {
+     "default": 35.6,
+     "calibrated": 20.2
+    },
+    "live": {
+     "default": 12.4,
+     "calibrated": 10.4
+    },
+    "params": {
+     "k": 1.163,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.5,
+     "twMid": 0.156,
+     "tauCold": 93.75,
+     "rhoCold": 392.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1635,
+    "free": {
+     "default": 33.6,
+     "calibrated": 60.9
+    },
+    "live": {
+     "default": 28.9,
+     "calibrated": 24.4
+    },
+    "params": {
+     "k": 1.3,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6,
+     "twMid": 0.188,
+     "tauCold": 45,
+     "rhoCold": 370
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1620,
+    "free": {
+     "default": 43.4,
+     "calibrated": 23.6
+    },
+    "live": {
+     "default": 20.2,
+     "calibrated": 17.7
+    },
+    "params": {
+     "k": 1.075,
+     "dT": -0.313,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.125,
+     "twMid": 0.031,
+     "tauCold": 105,
+     "rhoCold": 380
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1620,
+    "free": {
+     "default": 61.2,
+     "calibrated": 37.5
+    },
+    "live": {
+     "default": 30.3,
+     "calibrated": 28.6
+    },
+    "params": {
+     "k": 1.063,
+     "dT": -0.563,
+     "grad": 0.025,
+     "ddfW": 0.1,
+     "ddfS": 5,
+     "twMid": -0.25,
+     "tauCold": 69,
+     "rhoCold": 380
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 308,
+    "free": {
+     "default": 20.4,
+     "calibrated": 19.2
+    },
+    "live": {
+     "default": 18.1,
+     "calibrated": 18.2
+    },
+    "params": {
+     "k": 1.137,
+     "dT": -0.938,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.375,
+     "twMid": -0.719,
+     "tauCold": 93.75,
+     "rhoCold": 400
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73232400",
+     "name": "Sainte-Foy Station",
+     "z": 1524,
+     "n": 127,
+     "rmse": 23.6,
+     "bias": -18.8
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 218,
+     "rmse": 1.7,
+     "bias": 0
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 161,
+     "rmse": 15.3,
+     "bias": -7.3
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 159,
+     "rmse": 13.9,
+     "bias": -11.5
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73232400",
+     "name": "Sainte-Foy Station",
+     "z": 1524,
+     "n": 122,
+     "rmse": 6.4,
+     "bias": 2.2
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 258,
+     "rmse": 2.8,
+     "bias": -0.5
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 150,
+     "rmse": 36.1,
+     "bias": 33.1
+    },
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 170,
+     "rmse": 35,
+     "bias": 30.8
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 258,
+     "rmse": 50.9,
+     "bias": 44.6
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 258,
+     "rmse": 56.7,
+     "bias": 52.1
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 161,
+     "rmse": 43.5,
+     "bias": 41.6
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 258,
+     "rmse": 28.4,
+     "bias": -15.4
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73232400",
+     "name": "Sainte-Foy Station",
+     "z": 1524,
+     "n": 117,
+     "rmse": 13.8,
+     "bias": -8.6
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 257,
+     "rmse": 2.4,
+     "bias": 0.1
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 143,
+     "rmse": 29.2,
+     "bias": -27.8
+    },
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 180,
+     "rmse": 33.5,
+     "bias": -23.2
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 257,
+     "rmse": 14.4,
+     "bias": -0.3
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 257,
+     "rmse": 16.3,
+     "bias": -7.7
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 152,
+     "rmse": 12.4,
+     "bias": 7.8
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 257,
+     "rmse": 22,
+     "bias": -5
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73232400",
+     "name": "Sainte-Foy Station",
+     "z": 1524,
+     "n": 119,
+     "rmse": 21.3,
+     "bias": -16.8
+    },
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 257,
+     "rmse": 3.9,
+     "bias": -0.5
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 152,
+     "rmse": 46.1,
+     "bias": -40.8
+    },
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 175,
+     "rmse": 51.6,
+     "bias": -39.5
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 257,
+     "rmse": 12.6,
+     "bias": 5.6
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 257,
+     "rmse": 29.8,
+     "bias": 24.4
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 146,
+     "rmse": 12.9,
+     "bias": -6.7
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 257,
+     "rmse": 46.7,
+     "bias": -39.9
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73054001",
+     "name": "Bourg-Saint-Maurice",
+     "z": 865,
+     "n": 69,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "73176400",
+     "name": "La Rosière",
+     "z": 1867,
+     "n": 15,
+     "rmse": 27.5,
+     "bias": -18.6
+    },
+    {
+     "id": "73296005",
+     "name": "Tignes (auto)",
+     "z": 2084,
+     "n": 69,
+     "rmse": 11.7,
+     "bias": -2.8
+    },
+    {
+     "id": "73296406",
+     "name": "Le Chevril (Nivose)",
+     "z": 2559,
+     "n": 69,
+     "rmse": 19.6,
+     "bias": 11.3
+    },
+    {
+     "id": "73304404",
+     "name": "Val d'Isère",
+     "z": 1854,
+     "n": 17,
+     "rmse": 8.7,
+     "bias": 3.7
+    },
+    {
+     "id": "73071403",
+     "name": "Bellecôte (Nivose)",
+     "z": 2992,
+     "n": 69,
+     "rmse": 24,
+     "bias": -15.5
+    }
+   ]
+  }
+ ]
+}
