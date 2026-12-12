@@ -1,0 +1,405 @@
+{
+ "generated": "2026-12-12T13:31:21.443Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Jungfrau Ski Region 1034 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "INT",
+   "name": "Interlaken",
+   "z": 578,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.9,
+   "weight": 0.31
+  },
+  {
+   "id": "MAE2",
+   "name": "Itramen",
+   "z": 2162,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.1,
+   "weight": 0.55
+  },
+  {
+   "id": "LHO2",
+   "name": "Russisprung",
+   "z": 2150,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.4,
+   "weight": 0.49
+  },
+  {
+   "id": "FIR2",
+   "name": "Schmidigen-Bidmeren",
+   "z": 2111,
+   "slope": 0,
+   "aspect": null,
+   "km": 5.5,
+   "weight": 0.63
+  },
+  {
+   "id": "SCH2",
+   "name": "Türliboden",
+   "z": 2332,
+   "slope": 0,
+   "aspect": null,
+   "km": 16.5,
+   "weight": 0.25
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1031,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1099,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1283,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 314,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.025,
+     "dT": 3,
+     "grad": 0.8,
+     "ddfW": 1.35,
+     "ddfS": 2.125,
+     "twMid": -0.75,
+     "tauCold": 105,
+     "rhoCold": 392.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1031,
+    "free": {
+     "default": 65.4,
+     "calibrated": 65.4
+    },
+    "live": {
+     "default": 57.6,
+     "calibrated": 57.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1099,
+    "free": {
+     "default": 31.9,
+     "calibrated": 31.9
+    },
+    "live": {
+     "default": 28.2,
+     "calibrated": 28.2
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1283,
+    "free": {
+     "default": 44.8,
+     "calibrated": 44.8
+    },
+    "live": {
+     "default": 39.4,
+     "calibrated": 39.4
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 314,
+    "free": {
+     "default": 7,
+     "calibrated": 7
+    },
+    "live": {
+     "default": 5.9,
+     "calibrated": 5.9
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "MAE2",
+     "name": "Itramen",
+     "z": 2162,
+     "n": 258,
+     "rmse": 68.8,
+     "bias": 55.6
+    },
+    {
+     "id": "LHO2",
+     "name": "Russisprung",
+     "z": 2150,
+     "n": 258,
+     "rmse": 78.9,
+     "bias": 69.2
+    },
+    {
+     "id": "FIR2",
+     "name": "Schmidigen-Bidmeren",
+     "z": 2111,
+     "n": 257,
+     "rmse": 23.6,
+     "bias": 2.5
+    },
+    {
+     "id": "SCH2",
+     "name": "Türliboden",
+     "z": 2332,
+     "n": 258,
+     "rmse": 93.6,
+     "bias": -58.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "INT",
+     "name": "Interlaken",
+     "z": 578,
+     "n": 74,
+     "rmse": 0.5,
+     "bias": -0.1
+    },
+    {
+     "id": "MAE2",
+     "name": "Itramen",
+     "z": 2162,
+     "n": 257,
+     "rmse": 7.7,
+     "bias": -2.9
+    },
+    {
+     "id": "LHO2",
+     "name": "Russisprung",
+     "z": 2150,
+     "n": 257,
+     "rmse": 16.1,
+     "bias": 11.5
+    },
+    {
+     "id": "FIR2",
+     "name": "Schmidigen-Bidmeren",
+     "z": 2111,
+     "n": 255,
+     "rmse": 21.6,
+     "bias": -16.4
+    },
+    {
+     "id": "SCH2",
+     "name": "Türliboden",
+     "z": 2332,
+     "n": 256,
+     "rmse": 85.1,
+     "bias": -70.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "INT",
+     "name": "Interlaken",
+     "z": 578,
+     "n": 255,
+     "rmse": 1.4,
+     "bias": -0.2
+    },
+    {
+     "id": "MAE2",
+     "name": "Itramen",
+     "z": 2162,
+     "n": 257,
+     "rmse": 11.7,
+     "bias": -5.9
+    },
+    {
+     "id": "LHO2",
+     "name": "Russisprung",
+     "z": 2150,
+     "n": 257,
+     "rmse": 30.5,
+     "bias": 20.6
+    },
+    {
+     "id": "FIR2",
+     "name": "Schmidigen-Bidmeren",
+     "z": 2111,
+     "n": 257,
+     "rmse": 50.1,
+     "bias": -37.5
+    },
+    {
+     "id": "SCH2",
+     "name": "Türliboden",
+     "z": 2332,
+     "n": 257,
+     "rmse": 97,
+     "bias": -77
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "INT",
+     "name": "Interlaken",
+     "z": 578,
+     "n": 71,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "MAE2",
+     "name": "Itramen",
+     "z": 2162,
+     "n": 70,
+     "rmse": 6.1,
+     "bias": 3.9
+    },
+    {
+     "id": "LHO2",
+     "name": "Russisprung",
+     "z": 2150,
+     "n": 70,
+     "rmse": 10.1,
+     "bias": 5.9
+    },
+    {
+     "id": "FIR2",
+     "name": "Schmidigen-Bidmeren",
+     "z": 2111,
+     "n": 70,
+     "rmse": 3.8,
+     "bias": 0
+    },
+    {
+     "id": "SCH2",
+     "name": "Türliboden",
+     "z": 2332,
+     "n": 33,
+     "rmse": 11.2,
+     "bias": 2.2
+    }
+   ]
+  }
+ ]
+}
