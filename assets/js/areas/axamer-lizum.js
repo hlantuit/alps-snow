@@ -40,9 +40,9 @@ const st = (src, id, name, elev, lat, lon, kind, at, of, short) => ({ src, id, n
 // nivo: GeoSphere Neustift/Milders (1007 m, 11 km from the box centre); auto: GeoSphere Innsbruck / Hungerburg (920 m, 10.9 km from the village)
 const NIVO = st('geosphere', '14701', 'Neustift/Milders', 1007, 47.1028, 11.2919, 'nivo', { fr: 'à Neustift/Milders', en: 'at Neustift/Milders' }, { fr: 'de Neustift/Milders', en: 'of Neustift/Milders' });
 // verify: the station the forecast models are scored against (scripts/update-verification.mjs). Hungerburg's klima-v2
-// series starts on 1 Dec 2026; the nearest station with a full hourly archive is Innsbruck Flughafen (578 m, 7.5 km from
-// the runs' centroid, 4.3 km from the nearest run; no snow depth). Owner's choice, 11 Dec 2026: the closest.
-const VERIFY = st('geosphere', '175', 'Innsbruck Flughafen', 578, 47.26, 11.3567, 'auto', { fr: 'à Innsbruck Flughafen', en: 'at Innsbruck Airport' }, { fr: 'd’Innsbruck Flughafen', en: 'of Innsbruck Airport' });
+// series starts on 1 Dec 2026. Owner's choice, 12 Dec 2026: Patscherkofel (2251 m, mountain top across the Inn valley,
+// 11.7 km from the runs' centroid, 7.1 km from the nearest run; full hourly archive, no snow depth). Before: Innsbruck Flughafen.
+const VERIFY = st('geosphere', '196', 'Patscherkofel', 2251, 47.20889, 11.46222, 'auto', { fr: 'au Patscherkofel', en: 'at Patscherkofel' }, { fr: 'du Patscherkofel', en: 'of Patscherkofel' });
 const AUTO = st('geosphere', '11806', 'Innsbruck / Hungerburg', 920, 47.2878, 11.3975, 'auto', { fr: 'à Innsbruck / Hungerburg', en: 'at Innsbruck / Hungerburg' }, { fr: 'd’Innsbruck / Hungerburg', en: 'of Innsbruck / Hungerburg' });
 
 export const RESORTS = {
