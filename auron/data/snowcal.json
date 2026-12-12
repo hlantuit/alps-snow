@@ -1,0 +1,512 @@
+{
+ "generated": "2026-12-12T06:05:11.100Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.462,
+  "dT": -0.563,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 6.375,
+  "twMid": 0.781,
+  "tauCold": 56.25,
+  "rhoCold": 430
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Auron 1610 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "06120400",
+   "name": "Auron",
+   "z": 1910,
+   "slope": 9,
+   "aspect": 18,
+   "km": 1.4,
+   "weight": 0.89
+  },
+  {
+   "id": "06094002",
+   "name": "Péone",
+   "z": 1784,
+   "slope": 7,
+   "aspect": 180,
+   "km": 13.4,
+   "weight": 0.33
+  },
+  {
+   "id": "06094400",
+   "name": "Valberg",
+   "z": 1630,
+   "slope": 17,
+   "aspect": 26,
+   "km": 14.8,
+   "weight": 0.29
+  },
+  {
+   "id": "06073005",
+   "name": "Isola 2000 (auto)",
+   "z": 1912,
+   "slope": 9,
+   "aspect": 344,
+   "km": 17.5,
+   "weight": 0.23
+  },
+  {
+   "id": "06073405",
+   "name": "Isola 2000",
+   "z": 1912,
+   "slope": 9,
+   "aspect": 344,
+   "km": 17.5,
+   "weight": 0.23
+  },
+  {
+   "id": "06153400",
+   "name": "Millefonts",
+   "z": 2430,
+   "slope": 7,
+   "aspect": 249,
+   "km": 23.5,
+   "weight": 0.14
+  },
+  {
+   "id": "04096401",
+   "name": "Restefond",
+   "z": 2550,
+   "slope": 16,
+   "aspect": 278,
+   "km": 16.8,
+   "weight": 0.25
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 977,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1253,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1247,
+   "stations": 6
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1263,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 276,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 45.6,
+    "calibrated": 23
+   },
+   "live": {
+    "default": 25,
+    "calibrated": 21.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 977,
+    "free": {
+     "default": 41,
+     "calibrated": 17.8
+    },
+    "live": {
+     "default": 15.6,
+     "calibrated": 13.6
+    },
+    "params": {
+     "k": 1.25,
+     "dT": -1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.25,
+     "twMid": 1.281,
+     "tauCold": 37.5,
+     "rhoCold": 367.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1253,
+    "free": {
+     "default": 58.2,
+     "calibrated": 28.5
+    },
+    "live": {
+     "default": 36.6,
+     "calibrated": 27.8
+    },
+    "params": {
+     "k": 1.475,
+     "dT": -0.5,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 8,
+     "twMid": 2.125,
+     "tauCold": 24,
+     "rhoCold": 410
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1247,
+    "free": {
+     "default": 39.8,
+     "calibrated": 16.7
+    },
+    "live": {
+     "default": 18.9,
+     "calibrated": 16.7
+    },
+    "params": {
+     "k": 1.35,
+     "dT": -1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.875,
+     "twMid": 0.375,
+     "tauCold": 67.5,
+     "rhoCold": 410
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1263,
+    "free": {
+     "default": 44.6,
+     "calibrated": 25.8
+    },
+    "live": {
+     "default": 24.4,
+     "calibrated": 25.5
+    },
+    "params": {
+     "k": 1.438,
+     "dT": -0.375,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.125,
+     "twMid": 0.594,
+     "tauCold": 33.75,
+     "rhoCold": 385
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 276,
+    "free": {
+     "default": 11.2,
+     "calibrated": 22.1
+    },
+    "live": {
+     "default": 7.5,
+     "calibrated": 7.4
+    },
+    "params": {
+     "k": 1.45,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.625,
+     "twMid": 0.656,
+     "tauCold": 86.25,
+     "rhoCold": 435
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "06120400",
+     "name": "Auron",
+     "z": 1910,
+     "n": 84,
+     "rmse": 15,
+     "bias": -12.9
+    },
+    {
+     "id": "06094002",
+     "name": "Péone",
+     "z": 1784,
+     "n": 218,
+     "rmse": 20.4,
+     "bias": 13.2
+    },
+    {
+     "id": "06094400",
+     "name": "Valberg",
+     "z": 1630,
+     "n": 79,
+     "rmse": 6.7,
+     "bias": 4.9
+    },
+    {
+     "id": "06073005",
+     "name": "Isola 2000 (auto)",
+     "z": 1912,
+     "n": 218,
+     "rmse": 18.7,
+     "bias": -12.2
+    },
+    {
+     "id": "06073405",
+     "name": "Isola 2000",
+     "z": 1912,
+     "n": 160,
+     "rmse": 18.7,
+     "bias": -14.8
+    },
+    {
+     "id": "06153400",
+     "name": "Millefonts",
+     "z": 2430,
+     "n": 218,
+     "rmse": 8.1,
+     "bias": -1.9
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "06120400",
+     "name": "Auron",
+     "z": 1910,
+     "n": 93,
+     "rmse": 17.7,
+     "bias": -11.1
+    },
+    {
+     "id": "06094002",
+     "name": "Péone",
+     "z": 1784,
+     "n": 258,
+     "rmse": 17.9,
+     "bias": 10.8
+    },
+    {
+     "id": "06094400",
+     "name": "Valberg",
+     "z": 1630,
+     "n": 11,
+     "rmse": 13.7,
+     "bias": 2
+    },
+    {
+     "id": "06073005",
+     "name": "Isola 2000 (auto)",
+     "z": 1912,
+     "n": 258,
+     "rmse": 24.2,
+     "bias": -13.7
+    },
+    {
+     "id": "06073405",
+     "name": "Isola 2000",
+     "z": 1912,
+     "n": 117,
+     "rmse": 35.6,
+     "bias": -23.8
+    },
+    {
+     "id": "06153400",
+     "name": "Millefonts",
+     "z": 2430,
+     "n": 258,
+     "rmse": 36.3,
+     "bias": 26.1
+    },
+    {
+     "id": "04096401",
+     "name": "Restefond",
+     "z": 2550,
+     "n": 258,
+     "rmse": 40,
+     "bias": 24.5
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "06120400",
+     "name": "Auron",
+     "z": 1910,
+     "n": 101,
+     "rmse": 15.8,
+     "bias": -12.5
+    },
+    {
+     "id": "06094002",
+     "name": "Péone",
+     "z": 1784,
+     "n": 243,
+     "rmse": 15.9,
+     "bias": 10.4
+    },
+    {
+     "id": "06073005",
+     "name": "Isola 2000 (auto)",
+     "z": 1912,
+     "n": 257,
+     "rmse": 7.8,
+     "bias": -4.2
+    },
+    {
+     "id": "06073405",
+     "name": "Isola 2000",
+     "z": 1912,
+     "n": 132,
+     "rmse": 8.7,
+     "bias": 0.9
+    },
+    {
+     "id": "06153400",
+     "name": "Millefonts",
+     "z": 2430,
+     "n": 257,
+     "rmse": 13.8,
+     "bias": 6.1
+    },
+    {
+     "id": "04096401",
+     "name": "Restefond",
+     "z": 2550,
+     "n": 257,
+     "rmse": 26.5,
+     "bias": 16.7
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "06120400",
+     "name": "Auron",
+     "z": 1910,
+     "n": 76,
+     "rmse": 17.9,
+     "bias": -14.5
+    },
+    {
+     "id": "06094002",
+     "name": "Péone",
+     "z": 1784,
+     "n": 257,
+     "rmse": 13.7,
+     "bias": 7.3
+    },
+    {
+     "id": "06094400",
+     "name": "Valberg",
+     "z": 1630,
+     "n": 33,
+     "rmse": 13.7,
+     "bias": -9.5
+    },
+    {
+     "id": "06073005",
+     "name": "Isola 2000 (auto)",
+     "z": 1912,
+     "n": 256,
+     "rmse": 16.9,
+     "bias": -11.7
+    },
+    {
+     "id": "06073405",
+     "name": "Isola 2000",
+     "z": 1912,
+     "n": 128,
+     "rmse": 27.1,
+     "bias": -22.5
+    },
+    {
+     "id": "06153400",
+     "name": "Millefonts",
+     "z": 2430,
+     "n": 256,
+     "rmse": 13.9,
+     "bias": -0.5
+    },
+    {
+     "id": "04096401",
+     "name": "Restefond",
+     "z": 2550,
+     "n": 257,
+     "rmse": 55.6,
+     "bias": 45.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "06094002",
+     "name": "Péone",
+     "z": 1784,
+     "n": 70,
+     "rmse": 6.8,
+     "bias": 4.2
+    },
+    {
+     "id": "06073005",
+     "name": "Isola 2000 (auto)",
+     "z": 1912,
+     "n": 69,
+     "rmse": 8.5,
+     "bias": 4.1
+    },
+    {
+     "id": "06153400",
+     "name": "Millefonts",
+     "z": 2430,
+     "n": 67,
+     "rmse": 35.5,
+     "bias": 24.4
+    },
+    {
+     "id": "04096401",
+     "name": "Restefond",
+     "z": 2550,
+     "n": 70,
+     "rmse": 27.5,
+     "bias": 20.5
+    }
+   ]
+  }
+ ]
+}
