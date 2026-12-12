@@ -1,0 +1,430 @@
+{
+ "generated": "2026-12-12T12:31:02.376Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.225,
+  "dT": -0.125,
+  "grad": 0.275,
+  "ddfW": 0.1,
+  "ddfS": 4.125,
+  "twMid": -0.75,
+  "tauCold": 26.25,
+  "rhoCold": 312.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at St. Moritz – Corviglia & Corvatsch 1832 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "SAM",
+   "name": "Samedan",
+   "z": 1709,
+   "slope": 0,
+   "aspect": null,
+   "km": 4.5,
+   "weight": 0.69
+  },
+  {
+   "id": "LAG2",
+   "name": "Tscheppa",
+   "z": 2730,
+   "slope": 0,
+   "aspect": null,
+   "km": 9,
+   "weight": 0.47
+  },
+  {
+   "id": "JUL2",
+   "name": "Vairana",
+   "z": 2426,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.6,
+   "weight": 0.38
+  },
+  {
+   "id": "LAG3",
+   "name": "Materdell",
+   "z": 2300,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.7,
+   "weight": 0.32
+  },
+  {
+   "id": "BEV2",
+   "name": "Valetta",
+   "z": 2512,
+   "slope": 0,
+   "aspect": null,
+   "km": 4.6,
+   "weight": 0.68
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 430,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1290,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1285,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1281,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 352,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 35.1,
+    "calibrated": 29.1
+   },
+   "live": {
+    "default": 12.3,
+    "calibrated": 11.3
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 430,
+    "free": {
+     "default": 26.8,
+     "calibrated": 14.6
+    },
+    "live": {
+     "default": 7.9,
+     "calibrated": 7.7
+    },
+    "params": {
+     "k": 1.375,
+     "dT": -0.125,
+     "grad": 0.15,
+     "ddfW": 0.1,
+     "ddfS": 4.5,
+     "twMid": -0.75,
+     "tauCold": 24,
+     "rhoCold": 317.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1290,
+    "free": {
+     "default": 40.8,
+     "calibrated": 48.8
+    },
+    "live": {
+     "default": 16.2,
+     "calibrated": 15.4
+    },
+    "params": {
+     "k": 1.587,
+     "dT": -0.063,
+     "grad": 0.3,
+     "ddfW": 1.625,
+     "ddfS": 5.25,
+     "twMid": 0,
+     "tauCold": 24,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1285,
+    "free": {
+     "default": 35.9,
+     "calibrated": 17.4
+    },
+    "live": {
+     "default": 11.5,
+     "calibrated": 9.3
+    },
+    "params": {
+     "k": 1.325,
+     "dT": 0.25,
+     "grad": 0.188,
+     "ddfW": 0.1,
+     "ddfS": 3.75,
+     "twMid": -0.75,
+     "tauCold": 52.5,
+     "rhoCold": 325
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1281,
+    "free": {
+     "default": 35.2,
+     "calibrated": 16.7
+    },
+    "live": {
+     "default": 11.2,
+     "calibrated": 10.4
+    },
+    "params": {
+     "k": 1.375,
+     "dT": -0.125,
+     "grad": 0.125,
+     "ddfW": 0.1,
+     "ddfS": 4.5,
+     "twMid": -0.75,
+     "tauCold": 24,
+     "rhoCold": 317.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 352,
+    "free": {
+     "default": 6.5,
+     "calibrated": 5.9
+    },
+    "live": {
+     "default": 5.4,
+     "calibrated": 5.3
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.313,
+     "grad": 0.287,
+     "ddfW": 0.1,
+     "ddfS": 4.5,
+     "twMid": -0.75,
+     "tauCold": 31.5,
+     "rhoCold": 315
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "SAM",
+     "name": "Samedan",
+     "z": 1709,
+     "n": 218,
+     "rmse": 5.7,
+     "bias": -2
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 212,
+     "rmse": 23.3,
+     "bias": -20.7
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "SAM",
+     "name": "Samedan",
+     "z": 1709,
+     "n": 258,
+     "rmse": 4.7,
+     "bias": 0.5
+    },
+    {
+     "id": "LAG2",
+     "name": "Tscheppa",
+     "z": 2730,
+     "n": 258,
+     "rmse": 24.4,
+     "bias": 15.6
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 258,
+     "rmse": 12.6,
+     "bias": 4.8
+    },
+    {
+     "id": "LAG3",
+     "name": "Materdell",
+     "z": 2300,
+     "n": 258,
+     "rmse": 18.7,
+     "bias": 1
+    },
+    {
+     "id": "BEV2",
+     "name": "Valetta",
+     "z": 2512,
+     "n": 258,
+     "rmse": 19.5,
+     "bias": 14.1
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "SAM",
+     "name": "Samedan",
+     "z": 1709,
+     "n": 257,
+     "rmse": 6.3,
+     "bias": -0.6
+    },
+    {
+     "id": "LAG2",
+     "name": "Tscheppa",
+     "z": 2730,
+     "n": 257,
+     "rmse": 22.5,
+     "bias": -11.6
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 257,
+     "rmse": 14.5,
+     "bias": -10.3
+    },
+    {
+     "id": "LAG3",
+     "name": "Materdell",
+     "z": 2300,
+     "n": 257,
+     "rmse": 22.2,
+     "bias": -13.6
+    },
+    {
+     "id": "BEV2",
+     "name": "Valetta",
+     "z": 2512,
+     "n": 257,
+     "rmse": 11.8,
+     "bias": -7.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "SAM",
+     "name": "Samedan",
+     "z": 1709,
+     "n": 257,
+     "rmse": 8.3,
+     "bias": -3.1
+    },
+    {
+     "id": "LAG2",
+     "name": "Tscheppa",
+     "z": 2730,
+     "n": 257,
+     "rmse": 19.8,
+     "bias": -4.1
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 253,
+     "rmse": 19.2,
+     "bias": -13.4
+    },
+    {
+     "id": "LAG3",
+     "name": "Materdell",
+     "z": 2300,
+     "n": 257,
+     "rmse": 12,
+     "bias": -5.4
+    },
+    {
+     "id": "BEV2",
+     "name": "Valetta",
+     "z": 2512,
+     "n": 257,
+     "rmse": 17,
+     "bias": -12.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "SAM",
+     "name": "Samedan",
+     "z": 1709,
+     "n": 72,
+     "rmse": 3.3,
+     "bias": -1.6
+    },
+    {
+     "id": "LAG2",
+     "name": "Tscheppa",
+     "z": 2730,
+     "n": 70,
+     "rmse": 8.2,
+     "bias": 1.2
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 70,
+     "rmse": 7.7,
+     "bias": 5.9
+    },
+    {
+     "id": "LAG3",
+     "name": "Materdell",
+     "z": 2300,
+     "n": 70,
+     "rmse": 6.1,
+     "bias": 4.6
+    },
+    {
+     "id": "BEV2",
+     "name": "Valetta",
+     "z": 2512,
+     "n": 70,
+     "rmse": 4.3,
+     "bias": 2.9
+    }
+   ]
+  }
+ ]
+}
