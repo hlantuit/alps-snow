@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-12T07:13:29.690Z",
- "updated": "2026-12-12T08:13",
+ "fetched": "2026-12-12T12:13:33.842Z",
+ "updated": "2026-12-12T13:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=courchevel&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "COURCHEVEL CROISETTE",
    "z": 1850,
-   "total": 59,
+   "total": 54,
    "quality": null,
    "lastSnowfall": 19,
    "lastSnowfallDate": "11/12/2026",
@@ -15,7 +15,7 @@
   {
    "name": "SAULIRE",
    "z": 2700,
-   "total": 116,
+   "total": 121,
    "quality": null,
    "lastSnowfall": 25,
    "lastSnowfallDate": "11/12/2026",

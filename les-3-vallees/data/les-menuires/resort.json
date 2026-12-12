@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-12T07:13:31.159Z",
- "updated": "2026-12-12T08:13",
+ "fetched": "2026-12-12T12:13:36.146Z",
+ "updated": "2026-12-12T13:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=les-menuires&lang=fr&isSoir=false",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "quality": "Neige damée",
    "lastSnowfall": 7,
    "lastSnowfallDate": "11/12/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   },
   {
    "name": "LES MENUIRES",
@@ -19,7 +19,7 @@
    "quality": "Neige damée",
    "lastSnowfall": 15,
    "lastSnowfallDate": "11/12/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   },
   {
    "name": "ALTITUDE",
@@ -28,7 +28,7 @@
    "quality": "Neige damée",
    "lastSnowfall": 25,
    "lastSnowfallDate": "11/12/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}
