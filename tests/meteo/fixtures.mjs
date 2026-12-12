@@ -5,6 +5,18 @@ const HOUR = 3600e3;
 let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 const gauss = () => { let u = 0, v = 0; while (!u) u = rnd(); while (!v) v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
 
+// Pressure-level clouds (7 days): a sea of clouds up to ~1,300 m on day 1 and 2, the summits in the cloud on day 4
+export function cloudLayers(url, now) {
+  const u = new URL(url); const vars = u.searchParams.get('hourly').split(',');
+  const start = Math.floor(now / 864e5) * 864e5; const n = 7 * 24, Z = { 1000: 120, 975: 330, 950: 550, 925: 770, 900: 1000, 850: 1480, 800: 1950, 750: 2470, 700: 3010, 650: 3580, 600: 4200 };
+  const time = Array.from({ length: n }, (_, i) => (start + i * HOUR) / 1000); const hourly = { time };
+  for (const v of vars) { const p = +v.match(/(\d+)hPa/)[1];
+    hourly[v] = time.map(ts => { const d = Math.floor((ts * 1000 - start) / 864e5);
+      if (v.startsWith('geopotential')) return Z[p];
+      return (d === 1 || d === 2) ? (Z[p] < 1300 ? 95 : 0) : d === 4 ? (Z[p] > 1500 && Z[p] < 3200 ? 100 : 10) : 0; }); }
+  return { hourly };
+}
+
 export function forecast(url, now) {
   const u = new URL(url); const models = u.searchParams.get('models').split(','); const vars = u.searchParams.get('hourly').split(',');
   const start = Math.floor(now / 864e5) * 864e5 - 2 * 864e5; const n = 18 * 24;

@@ -96,6 +96,38 @@ export async function fetchModels() {
   return { time, series, gridElevation: j.elevation };
 }
 
+// ---------- Cloud layers: above or below the clouds ----------
+// Cloud cover and height of the pressure levels from 1000 to 600 hPa (Open-Meteo best match at the village, 7 days),
+// to tell a sea of clouds under the top station (sun up there) from summits in the cloud (flat light).
+const CL_LEVELS = [1000, 975, 950, 925, 900, 850, 800, 750, 700, 650, 600];
+export async function fetchCloudLayers() {
+  const v = CL_LEVELS.flatMap(p => [`cloud_cover_${p}hPa`, `geopotential_height_${p}hPa`]);
+  const j = await getJSON(`${API.forecast}?` + qs({ latitude: SITE.lat, longitude: SITE.lon, hourly: v.join(','), forecast_days: 7, timeformat: 'unixtime', timezone: 'GMT' }));
+  return { time: j.hourly.time.map(t => t * 1000), levels: CL_LEVELS.map(p => ({ c: j.hourly[`cloud_cover_${p}hPa`], z: j.hourly[`geopotential_height_${p}hPa`] })) };
+}
+// Daytime (9–16 h, Paris time) state of a day between from and to, seen from the top station at tz:
+// 'sea' = a cloud layer (≥ 60 %) below the top and clear air (< 25 %) at the top and above (≤ 600 hPa): top = cloud top;
+// 'flat' = cloud (≥ 70 %) at the top. Needs 5 of the 8 hours to agree, else null.
+export function cloudState(cl, from, to, tz) {
+  if (!cl) return null;
+  const hr = t => +new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Paris' }).format(new Date(t));
+  const sea = [], flat = []; let n = 0;
+  cl.time.forEach((t, i) => {
+    if (t <= from || t > to || hr(t) < 9 || hr(t) > 16) return;
+    const p = cl.levels.map(l => ({ z: l.z?.[i], c: l.c?.[i] })).filter(x => x.z != null && x.c != null).sort((a, b) => a.z - b.z);
+    if (p.length < 5 || p.at(-1).z < tz) return; n++;
+    const k = p.findIndex(x => x.z >= tz), lo = p[k - 1], hi = p[k];
+    const cTop = lo ? lo.c + (hi.c - lo.c) * (tz - lo.z) / (hi.z - lo.z) : hi.c;
+    const above = p.filter(x => x.z > tz).every(x => x.c < 25);
+    const below = p.filter(x => x.z < tz - 100 && x.c >= 60);
+    if (cTop >= 70) flat.push(1);
+    else if (cTop < 25 && above && below.length) { const b = below.at(-1), nx = p[p.indexOf(b) + 1]; sea.push(nx ? (b.z + Math.min(nx.z, tz)) / 2 : b.z); }
+  });
+  if (n >= 6 && sea.length >= 5) { const v = sea.sort((a, b) => a - b); return { kind: 'sea', top: v[v.length >> 1] }; }
+  if (n >= 6 && flat.length >= 5) return { kind: 'flat' };
+  return null;
+}
+
 // ---------- Local calibration from data/verification.json ----------
 // Each model gets a temperature correction by lead day and UTC hour, and a weight by lead day.
 export function makeCalibration(verif) {
