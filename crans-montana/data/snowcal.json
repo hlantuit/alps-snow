@@ -1,0 +1,430 @@
+{
+ "generated": "2026-12-12T18:02:23.639Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.475,
+  "dT": 0.5,
+  "grad": 0.7,
+  "ddfW": 2.625,
+  "ddfS": 3.375,
+  "twMid": 0.156,
+  "tauCold": 52.5,
+  "rhoCold": 397.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Crans-Montana 1497 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "ABO",
+   "name": "Adelboden",
+   "z": 1321,
+   "slope": 0,
+   "aspect": null,
+   "km": 21.1,
+   "weight": 0.17
+  },
+  {
+   "id": "VDS2",
+   "name": "Donin du Jour",
+   "z": 2385,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.8,
+   "weight": 0.48
+  },
+  {
+   "id": "TRU2",
+   "name": "Trubelboden",
+   "z": 2459,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.7,
+   "weight": 0.41
+  },
+  {
+   "id": "LAU2",
+   "name": "Trüttlisbergpass",
+   "z": 1970,
+   "slope": 0,
+   "aspect": null,
+   "km": 15,
+   "weight": 0.29
+  },
+  {
+   "id": "ADE2",
+   "name": "Engstligenalp",
+   "z": 2304,
+   "slope": 0,
+   "aspect": null,
+   "km": 16,
+   "weight": 0.26
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 395,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1283,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1284,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1282,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 350,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 97.6,
+    "calibrated": 41.6
+   },
+   "live": {
+    "default": 38.9,
+    "calibrated": 29.1
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 395,
+    "free": {
+     "default": 90.2,
+     "calibrated": 33.4
+    },
+    "live": {
+     "default": 14.9,
+     "calibrated": 10.8
+    },
+    "params": {
+     "k": 1.387,
+     "dT": 0.063,
+     "grad": 0.775,
+     "ddfW": 3.063,
+     "ddfS": 3.75,
+     "twMid": -0.25,
+     "tauCold": 46.5,
+     "rhoCold": 390
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1283,
+    "free": {
+     "default": 123,
+     "calibrated": 53.7
+    },
+    "live": {
+     "default": 52.8,
+     "calibrated": 40.6
+    },
+    "params": {
+     "k": 1.35,
+     "dT": 0.313,
+     "grad": 0.8,
+     "ddfW": 0.875,
+     "ddfS": 3.75,
+     "twMid": 0.344,
+     "tauCold": 24,
+     "rhoCold": 355
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1284,
+    "free": {
+     "default": 74.1,
+     "calibrated": 26.6
+    },
+    "live": {
+     "default": 32.9,
+     "calibrated": 22.4
+    },
+    "params": {
+     "k": 1.4,
+     "dT": 0.125,
+     "grad": 0.8,
+     "ddfW": 2.25,
+     "ddfS": 3.5,
+     "twMid": -0.75,
+     "tauCold": 60,
+     "rhoCold": 390
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1282,
+    "free": {
+     "default": 104,
+     "calibrated": 46.9
+    },
+    "live": {
+     "default": 37.7,
+     "calibrated": 28.1
+    },
+    "params": {
+     "k": 1.275,
+     "dT": -0.5,
+     "grad": 0.8,
+     "ddfW": 5.625,
+     "ddfS": 3.25,
+     "twMid": -0.5,
+     "tauCold": 31.5,
+     "rhoCold": 372.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 350,
+    "free": {
+     "default": 27,
+     "calibrated": 16.6
+    },
+    "live": {
+     "default": 16,
+     "calibrated": 15.1
+    },
+    "params": {
+     "k": 1.4,
+     "dT": 0,
+     "grad": 0.762,
+     "ddfW": 3.125,
+     "ddfS": 3.625,
+     "twMid": -0.344,
+     "tauCold": 67.5,
+     "rhoCold": 397.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 218,
+     "rmse": 5.1,
+     "bias": -2.3
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 177,
+     "rmse": 41,
+     "bias": -32.5
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 256,
+     "rmse": 6.7,
+     "bias": -2.2
+    },
+    {
+     "id": "VDS2",
+     "name": "Donin du Jour",
+     "z": 2385,
+     "n": 257,
+     "rmse": 30.2,
+     "bias": -24.7
+    },
+    {
+     "id": "TRU2",
+     "name": "Trubelboden",
+     "z": 2459,
+     "n": 258,
+     "rmse": 34.6,
+     "bias": 24.8
+    },
+    {
+     "id": "LAU2",
+     "name": "Trüttlisbergpass",
+     "z": 1970,
+     "n": 255,
+     "rmse": 51.3,
+     "bias": 43.3
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 257,
+     "rmse": 57.6,
+     "bias": 49.3
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 256,
+     "rmse": 6.4,
+     "bias": -2.1
+    },
+    {
+     "id": "VDS2",
+     "name": "Donin du Jour",
+     "z": 2385,
+     "n": 257,
+     "rmse": 21.3,
+     "bias": -13.5
+    },
+    {
+     "id": "TRU2",
+     "name": "Trubelboden",
+     "z": 2459,
+     "n": 257,
+     "rmse": 13.6,
+     "bias": 0
+    },
+    {
+     "id": "LAU2",
+     "name": "Trüttlisbergpass",
+     "z": 1970,
+     "n": 257,
+     "rmse": 27.4,
+     "bias": 19
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 257,
+     "rmse": 43.2,
+     "bias": 32.7
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 257,
+     "rmse": 6.4,
+     "bias": -3.1
+    },
+    {
+     "id": "VDS2",
+     "name": "Donin du Jour",
+     "z": 2385,
+     "n": 257,
+     "rmse": 53,
+     "bias": -47.7
+    },
+    {
+     "id": "TRU2",
+     "name": "Trubelboden",
+     "z": 2459,
+     "n": 257,
+     "rmse": 35.4,
+     "bias": -28.9
+    },
+    {
+     "id": "LAU2",
+     "name": "Trüttlisbergpass",
+     "z": 1970,
+     "n": 257,
+     "rmse": 23.6,
+     "bias": -18.2
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 254,
+     "rmse": 25.7,
+     "bias": 15.9
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 72,
+     "rmse": 1.1,
+     "bias": -0.3
+    },
+    {
+     "id": "VDS2",
+     "name": "Donin du Jour",
+     "z": 2385,
+     "n": 70,
+     "rmse": 15.3,
+     "bias": -7.4
+    },
+    {
+     "id": "TRU2",
+     "name": "Trubelboden",
+     "z": 2459,
+     "n": 70,
+     "rmse": 12.9,
+     "bias": 7
+    },
+    {
+     "id": "LAU2",
+     "name": "Trüttlisbergpass",
+     "z": 1970,
+     "n": 70,
+     "rmse": 7,
+     "bias": 1
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 68,
+     "rmse": 27.1,
+     "bias": 17.6
+    }
+   ]
+  }
+ ]
+}
