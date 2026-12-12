@@ -1,6 +1,6 @@
 ---
 title: Fauna e flora dei comprensori sciistici, da 6 milioni di osservazioni
-description: Stambecchi, gipeti, marmotte, stelle alpine, lupi: cosa hanno osservato i naturalisti attorno a 130 comprensori delle Alpi dal 2000, e perché ne conosciamo soprattutto l’estate.
+description: Stambecchi, gipeti, marmotte, stelle alpine, lupi: cosa hanno osservato i naturalisti attorno a 143 comprensori delle Alpi dal 2000, e perché ne conosciamo soprattutto l’estate.
 time: 18:00
 ---
 ## Cosa hanno visto i naturalisti attorno alle piste
@@ -31,7 +31,7 @@ I comprensori più ricchi rispetto alle loro osservazioni sono **{{n:w-rich1}}**
 
 Abbiamo seguito venti specie simbolo. Alcune sono ovunque: il gracchio alpino, l’uccello nero che viene a beccare sulle terrazze, è osservato in {{n:w-n-pyrrhocorax-graculus}} comprensori su {{n:w-areas}}, la marmotta in {{n:w-n-marmota-marmota}}, l’aquila reale in {{n:w-n-aquila-chrysaetos}} e la stella alpina in {{n:w-n-leontopodium-nivale}}.
 
-{{fig:wildlife-species | Numero di comprensori (su 130) dove ogni specie è stata osservata dal 2000, e numero totale di osservazioni. In blu più scuro, le specie senza osservazioni a Les Sybelles.}}
+{{fig:wildlife-species | Numero di comprensori (su 143) dove ogni specie è stata osservata dal 2000, e numero totale di osservazioni. In blu più scuro, le specie senza osservazioni a Les Sybelles.}}
 
 - Il **gipeto**, il grande avvoltoio reintrodotto sulle Alpi dagli anni Ottanta, è stato visto attorno a {{n:w-n-gypaetus-barbatus}} comprensori; più spesso a **{{n:w-top-gypaetus-barbatus}}**.
 - Lo **stambecco** attorno a {{n:w-n-capra-ibex}} comprensori, più spesso a **{{n:w-top-capra-ibex}}**, accanto al parco della Vanoise.

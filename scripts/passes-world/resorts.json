@@ -123,6 +123,18 @@
     { "id": "san-martino", "name": "San Martino di Castrozza – Passo Rolle", "country": "IT", "c": [46.27, 11.79], "r": 5 },
     { "id": "riserva-bianca", "name": "Riserva Bianca – Limone Piemonte", "country": "IT", "c": [44.17, 7.58], "r": 6 },
     { "id": "mondole", "name": "Mondolè Ski – Artesina, Prato Nevoso, Frabosa", "country": "IT", "c": [44.24, 7.75], "r": 7, "outline": "artesina|prato nevoso|frabosa" },
-    { "id": "aprica", "name": "Aprica", "country": "IT", "c": [46.14, 10.16], "r": 5 }
+    { "id": "aprica", "name": "Aprica", "country": "IT", "c": [46.14, 10.16], "r": 5 },
+    { "id": "oberstdorf-kleinwalsertal", "name": "Oberstdorf – Kleinwalsertal", "country": "AT", "c": [47.37, 10.22], "r": 9, "outline": "^Kleinwalsertal-Oberstdorf$" },
+    { "id": "hochzeiger", "name": "Hochzeiger", "country": "AT", "c": [47.16, 10.77], "r": 5 },
+    { "id": "steinplatte", "name": "Steinplatte Winklmoosalm", "country": "AT", "c": [47.63, 12.57], "r": 5 },
+    { "id": "hinterstoder", "name": "Hinterstoder", "country": "AT", "c": [47.68, 14.17], "r": 5 },
+    { "id": "lienz", "name": "Lienz – Zettersfeld & Hochstein", "country": "AT", "c": [46.84, 12.76], "r": 6, "outline": "^Lienzer Bergbahnen$" },
+    { "id": "st-johann-in-tirol", "name": "St. Johann in Tirol – Oberndorf", "country": "AT", "c": [47.505, 12.43], "r": 5, "outline": "^St\\. Johann in Tirol$" },
+    { "id": "see-paznaun", "name": "See im Paznaun", "country": "AT", "c": [47.07, 10.49], "r": 4, "outline": "^See$" },
+    { "id": "tauplitz", "name": "Tauplitz – Bad Mitterndorf", "country": "AT", "c": [47.58, 13.98], "r": 5 },
+    { "id": "belalp", "name": "Belalp", "country": "CH", "c": [46.385, 7.976], "r": 5 },
+    { "id": "bardonecchia", "name": "Bardonecchia", "country": "IT", "c": [45.06, 6.7], "r": 5, "outline": "^Bardonecchia$" },
+    { "id": "paganella", "name": "Paganella", "country": "IT", "c": [46.156, 11.03], "r": 5 },
+    { "id": "garmisch-classic", "name": "Garmisch-Classic", "country": "DE", "c": [47.455, 11.07], "r": 5, "outline": "Garmisch-Classic" }
   ]
 }

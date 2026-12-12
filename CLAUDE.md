@@ -57,7 +57,14 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   `OTHER_AREAS: /^$/`: set `/(?!)/` (keep unnamed runs) and the neighbours by hand. Neighbour regexes must not match the
   area's own OSM outline ("reschen" cut "Nauders am Reschenpass" to 0 runs). Then 5 Italian ones (Folgaria, San Martino,
   Riserva Bianca, Mondolè, Aprica: `.work/it/italy-more.mjs`; 130 domains). INGV TINITALY can be down for hours: the
-  generator then crawls on retries. Next: Germany (with Kleinwalsertal–Oberstdorf, Garmisch-Classic, Steinplatte).
+  generator then crawls on retries.
+  **Top 13 ≥ 30 km (12 Dec 2026, 143 domains)**: every uncovered Alpine area with ≥ 30 km of OSM runs (Alps-wide sweep
+  `.work/alps-next/sweep.py`): Oberstdorf–Kleinwalsertal (country AT, stations Mittelberg / Warth), Hochzeiger,
+  Steinplatte, Hinterstoder (Upper Austria, AT-04), Lienz, St. Johann in Tirol, See, Tauplitz, Belalp, Bardonecchia,
+  Paganella, L'Alpe du Grand Serre (FR) and **Germany's first area, Garmisch-Classic** (country 'DE'): DWD open data
+  (`src: 'dwd'` in obs.js: POI CSV for the last 25 h, CDC recent zips for the archive and daily snow depth, no CORS so
+  baked), EAWS DE-BY micro-regions (Lawinenwarndienst Bayern), Mapterhorn terrain. Steinplatte and Tauplitz have most
+  runs unnamed in OSM (links); Hochzeiger / See / Belalp stations are 10–20 km away.
 - **Chart zoom** (/forfaits/, /analyses/): each figure has an enlarge button (`scripts/chart-zoom.mjs`, baked);
   `assets/js/chartzoom.js` opens it full screen (wheel / pinch / double tap zoom, drag pan, Esc / back closes). Scatters
   baked with `data-zoom="scatter"` (dots carry km, price, name) are redrawn at each zoom with fixed-size dots and more

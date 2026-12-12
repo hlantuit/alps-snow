@@ -1,6 +1,6 @@
 ---
 title: La faune et la flore des domaines skiables, d’après 6 millions d’observations
-description: Bouquetins, gypaètes, marmottes, edelweiss, loups : ce que les naturalistes ont observé autour de 130 domaines des Alpes depuis 2000, et pourquoi on connaît surtout leur été.
+description: Bouquetins, gypaètes, marmottes, edelweiss, loups : ce que les naturalistes ont observé autour de 143 domaines des Alpes depuis 2000, et pourquoi on connaît surtout leur été.
 time: 18:00
 ---
 ## Ce que les naturalistes ont vu autour des pistes
@@ -31,7 +31,7 @@ Les domaines les plus riches par rapport à leurs observations sont **{{n:w-rich
 
 Nous avons suivi vingt espèces emblématiques. Certaines sont partout : le chocard à bec jaune, l’oiseau noir qui vient picorer sur les terrasses, est observé dans {{n:w-n-pyrrhocorax-graculus}} domaines sur {{n:w-areas}}, la marmotte dans {{n:w-n-marmota-marmota}}, l’aigle royal dans {{n:w-n-aquila-chrysaetos}} et l’edelweiss dans {{n:w-n-leontopodium-nivale}}.
 
-{{fig:wildlife-species | Nombre de domaines (sur 130) où chaque espèce a été observée depuis 2000, et nombre total d’observations. En bleu plus sombre, les espèces sans observation dans le domaine des Sybelles.}}
+{{fig:wildlife-species | Nombre de domaines (sur 143) où chaque espèce a été observée depuis 2000, et nombre total d’observations. En bleu plus sombre, les espèces sans observation dans le domaine des Sybelles.}}
 
 - Le **gypaète barbu**, le grand vautour réintroduit dans les Alpes depuis les années 1980, a été vu autour de {{n:w-n-gypaetus-barbatus}} domaines ; le plus souvent à **{{n:w-top-gypaetus-barbatus}}**.
 - Le **bouquetin** autour de {{n:w-n-capra-ibex}} domaines, le plus souvent à **{{n:w-top-capra-ibex}}**, à côté du parc de la Vanoise.

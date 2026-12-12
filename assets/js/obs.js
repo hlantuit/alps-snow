@@ -291,6 +291,68 @@ const bakedProvider = (src, credit, rows, note) => ({
   async bake(id, prev) { const r = await rows(id); if (!r.length) throw new Error('no data'); const hourly = keepWeek(r, prev); return { hourly, daily06: daily06Of(hourly) }; },
 });
 
+// ---------- Germany: Deutscher Wetterdienst open data (opendata.dwd.de, CC BY 4.0, "Quelle: Deutscher Wetterdienst";
+// no CORS: baked). Station ids are the DWD climate ids ('01550'). Recent hours: the POI observation files (one CSV per
+// station, WMO-like POI id, last ~25 hours, UTC, decimal comma, '---' = missing): temperature, precipitation of the
+// last hour, snow depth (cm, morning reading), new snow, wind and gust (km/h). Scripts: the CDC "recent" hourly zips
+// (last ~500 days: TU temperature, RR precipitation; MESS_DATUM = UTC, precipitation summed over the hour ending there)
+// and the daily KL zip for the snow depth (SHK_TAG, morning reading, taken as 06 UTC).
+const DWD_POI = { '01550': '10963', '05792': '10961' }; // Garmisch-Partenkirchen, Zugspitze
+const DWD_CDC = 'https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/';
+const dwdNum = v => (v === undefined || v === '---' || v === '' ? null : num(v.replace(',', '.')));
+async function dwdPoiRows(id) {
+  const poi = DWD_POI[id]; if (!poi) throw new Error(`no DWD POI id for station ${id}`);
+  const lines = (await text(`https://opendata.dwd.de/weather/weather_reports/poi/${poi}-BEOB.csv`)).trim().split(/\r?\n/);
+  const head = lines[0].split(';'); const c = n => head.indexOf(n);
+  const iT = c('dry_bulb_temperature_at_2_meter_above_ground'), iR = c('precipitation_amount_last_hour'), iH = c('total_snow_depth'), iN = c('depth_of_new_snow'),
+    iF = c('mean_wind_speed_during last_10_min_at_10_meters_above_ground'), iG = c('maximum_wind_speed_last_hour'), iD = c('mean_wind_direction_during_last_10 min_at_10_meters_above_ground');
+  if (iT < 0 || iH < 0) throw new Error(`DWD POI ${poi}: unexpected columns`);
+  return lines.slice(3).map(l => {
+    const v = l.split(';'); const [d, mo, y] = v[0].split('.').map(Number); const [h, mi] = v[1].split(':').map(Number);
+    return { time: Date.UTC(2000 + y, mo - 1, d, h, mi), t: dwdNum(v[iT]), rr: dwdNum(v[iR]), hs: depth(dwdNum(v[iH])), hn: dwdNum(v[iN]), ff: dwdNum(v[iF]), fxi: dwdNum(v[iG]), dd: dwdNum(v[iD]) };
+  }).filter(r => Number.isFinite(r.time) && r.time % HOUR === 0).sort((a, b) => a.time - b.time);
+}
+// the 'produkt_*' file of a CDC zip (scripts only: Node's zlib)
+async function dwdZip(url) {
+  const r = await fetch(url); if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
+  const b = new Uint8Array(await r.arrayBuffer()); const dv = new DataView(b.buffer);
+  let e = b.length - 22; while (e > 0 && dv.getUint32(e, true) !== 0x06054b50) e--;
+  let p = dv.getUint32(e + 16, true); const n = dv.getUint16(e + 10, true);
+  const { inflateRawSync } = await import('node:zlib');
+  for (let i = 0; i < n; i++) {
+    const method = dv.getUint16(p + 10, true), size = dv.getUint32(p + 20, true), nl = dv.getUint16(p + 28, true), xl = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true), off = dv.getUint32(p + 42, true);
+    const name = new TextDecoder().decode(b.subarray(p + 46, p + 46 + nl));
+    if (name.startsWith('produkt_')) {
+      const start = off + 30 + dv.getUint16(off + 26, true) + dv.getUint16(off + 28, true); const data = b.subarray(start, start + size);
+      return new TextDecoder('latin1').decode(method === 8 ? inflateRawSync(data) : data);
+    }
+    p += 46 + nl + xl + cl;
+  }
+  throw new Error(`${url}: no produkt file`);
+}
+const dwdTable = txt => table(txt.replace(/ +/g, ''), ';').map(o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v === '-999' ? null : v])));
+const dwdKeyTime = k => Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, +k.slice(6, 8), +(k.slice(8, 10) || 0));
+async function dwdArchiveRows(id, sinceMs) {
+  const [tu, rr] = await Promise.all([dwdZip(`${DWD_CDC}hourly/air_temperature/recent/stundenwerte_TU_${id}_akt.zip`), dwdZip(`${DWD_CDC}hourly/precipitation/recent/stundenwerte_RR_${id}_akt.zip`).catch(() => '')]);
+  const by = new Map();
+  for (const o of dwdTable(tu)) { const t = dwdKeyTime(o.MESS_DATUM); if (t > sinceMs) by.set(t, { time: t, t: num(o.TT_TU), rr: null, hs: null, hn: null }); }
+  if (rr) for (const o of dwdTable(rr)) { const t = dwdKeyTime(o.MESS_DATUM); const h = by.get(t); if (h) h.rr = num(o.R1); }
+  return [...by.values()].sort((a, b) => a.time - b.time);
+}
+const dwd = { ...bakedProvider('dwd', { fr: 'Deutscher Wetterdienst', en: 'Deutscher Wetterdienst' }, dwdPoiRows),
+  async hourly(get, id, sinceKey, log = () => {}) { const r = await dwdArchiveRows(id, utcKey(sinceKey)); log(`station ${id} (DWD, CDC recent hourly): ${r.length} hours`); return toKeyed(r, sinceKey); },
+  daily06Source: 'Deutscher Wetterdienst daily snow depth (SHK_TAG, morning reading), CDC daily KL recent, CC BY 4.0',
+  async daily06(ids, sinceDay, log = () => {}) {
+    const since = dwdKeyTime(sinceDay); const out = [];
+    for (const id of ids) {
+      const rows = dwdTable(await dwdZip(`${DWD_CDC}daily/kl/recent/tageswerte_KL_${id}_akt.zip`)).filter(o => o.SHK_TAG !== null && o.SHK_TAG !== undefined)
+        .map(o => ({ station: String(id), time: dwdKeyTime(o.MESS_DATUM) + 6 * HOUR, hs: depth(o.SHK_TAG) })).filter(r => r.time >= since && r.hs !== null);
+      log(`${id} (DWD KL)`, rows.length, 'rows'); out.push(...rows);
+    }
+    return out;
+  },
+};
+
 // South Tyrol: Provincia autonoma di Bolzano – Alto Adige, weather service (open data CC0, CORS open). 5 or 10-min
 // series per sensor since years, times local with a CET / CEST label: LT air temperature, N precipitation (5 min),
 // HS snow depth, WG wind and WG.BOE gust (m/s), WR direction. Read live by the page.
@@ -426,7 +488,7 @@ async function alArchiveRows(id, sinceMs) {
 const arpal = { ...bakedProvider('arpal', { fr: 'ARPA Lombardia', en: 'ARPA Lombardia' }, alRows),
   async hourly(get, id, sinceKey, log = () => {}) { const r = await alArchiveRows(id, utcKey(sinceKey)); log(`station ${id} (ARPA Lombardia, archive + realtime): ${r.length} hours`); return toKeyed(r, sinceKey); } };
 
-export const PROVIDERS = { mf, meteoswiss, slf, geosphere, bz, tn, arpav, arpap, arpal };
+export const PROVIDERS = { mf, meteoswiss, slf, geosphere, bz, tn, arpav, arpap, arpal, dwd };
 export const srcOf = st => (st && typeof st === 'object' && st.src) || 'mf';
 export const idOf = st => (st && typeof st === 'object' ? st.id : st);
 export function provider(st) {

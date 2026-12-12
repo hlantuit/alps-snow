@@ -1,6 +1,6 @@
 {
  "about": "Written by scripts/passes-world/measure.py (method in its docstring). km = 2-D length of OSM downhill ways inside the kept landuse=winter_sports outlines; vert = 99.5th - 0.5th percentile of the Mapterhorn terrain along them.",
- "measured": "2026-12-10",
+ "measured": "2026-12-12",
  "areas": {
   "zermatt": {
    "km": 188.0,
@@ -1720,6 +1720,171 @@
     "Aprica [w540663720] 29.2 km"
    ],
    "other_outlines": []
+  },
+  "oberstdorf-kleinwalsertal": {
+   "km": 86.3,
+   "km_raw": 96.5,
+   "km_named": 71.4,
+   "vert": 1160,
+   "vert_max": 1198,
+   "top": 1998,
+   "ways": 205,
+   "outlines": [
+    "Kleinwalsertal-Oberstdorf [r7772597] 96.5 km"
+   ],
+   "other_outlines": [
+    "Fellhorn/Kanzelwand [w476546899] 31.4 km",
+    "Nebelhorn [w539437472] 6.0 km",
+    "Söllereck [w539440316] 11.8 km",
+    "Heuberg Arena/Walmendingerhorn [w539442491] 24.5 km",
+    "Wildentallift [w543864982] 1.9 km",
+    "Ifen [w543864985] 20.9 km",
+    "Balderschwang – Hochschelpen/​Riedberger Horn [w660211219] 11.6 km",
+    "Skigebiet Grasgehren [r21953107] 9.4 km"
+   ]
+  },
+  "hochzeiger": {
+   "km": 32.4,
+   "km_raw": 36.7,
+   "km_named": 30.1,
+   "vert": 1005,
+   "vert_max": 1020,
+   "top": 2475,
+   "ways": 65,
+   "outlines": [
+    "Hochzeiger [w539400408] 36.7 km"
+   ],
+   "other_outlines": []
+  },
+  "hinterstoder": {
+   "km": 30.8,
+   "km_raw": 35.1,
+   "km_named": 26.8,
+   "vert": 1367,
+   "vert_max": 1399,
+   "top": 1960,
+   "ways": 83,
+   "outlines": [
+    "Skigebiet Hinterstoder [w1156442220] 35.1 km"
+   ],
+   "other_outlines": []
+  },
+  "lienz": {
+   "km": 30.3,
+   "km_raw": 33.0,
+   "km_named": 19.2,
+   "vert": 1566,
+   "vert_max": 1591,
+   "top": 2267,
+   "ways": 63,
+   "outlines": [
+    "Lienzer Bergbahnen [r10938166] 33.0 km"
+   ],
+   "other_outlines": [
+    "Lienz - Zettersfeld [w341907484] 21.9 km",
+    "Hochstein [w786107152] 11.0 km"
+   ]
+  },
+  "st-johann-in-tirol": {
+   "km": 30.1,
+   "km_raw": 32.3,
+   "km_named": 29.2,
+   "vert": 933,
+   "vert_max": 936,
+   "top": 1600,
+   "ways": 60,
+   "outlines": [
+    "St. Johann in Tirol [w539015308] 32.3 km"
+   ],
+   "other_outlines": [
+    "KitzSki [r10938000] 23.7 km"
+   ]
+  },
+  "see-paznaun": {
+   "km": 29.6,
+   "km_raw": 33.6,
+   "km_named": 26.2,
+   "vert": 1472,
+   "vert_max": 1533,
+   "top": 2511,
+   "ways": 85,
+   "outlines": [
+    "See [w1227177131] 33.6 km"
+   ],
+   "other_outlines": [
+    "Serfaus-Fiss-Ladis [w1227177985] 13.1 km"
+   ]
+  },
+  "tauplitz": {
+   "km": 29.6,
+   "km_raw": 33.6,
+   "km_named": 19.3,
+   "vert": 1097,
+   "vert_max": 1130,
+   "top": 1935,
+   "ways": 115,
+   "outlines": [
+    "Tauplitz / Bad Mitterndorf [w321520268] 33.6 km"
+   ],
+   "other_outlines": []
+  },
+  "belalp": {
+   "km": 34.8,
+   "km_raw": 38.4,
+   "km_named": 33.0,
+   "vert": 1735,
+   "vert_max": 1808,
+   "top": 3087,
+   "ways": 110,
+   "outlines": [
+    "Blatten Belalp [w1226020028] 38.4 km"
+   ],
+   "other_outlines": [
+    "Aletsch Arena [w1226018440] 17.8 km"
+   ]
+  },
+  "bardonecchia": {
+   "km": 32.6,
+   "km_raw": 34.5,
+   "km_named": 28.1,
+   "vert": 1077,
+   "vert_max": 1112,
+   "top": 2353,
+   "ways": 53,
+   "outlines": [
+    "Bardonecchia [w45094811] 34.5 km"
+   ],
+   "other_outlines": [
+    "Bardonecchia - Jafferau [w45094892] 20.7 km"
+   ]
+  },
+  "paganella": {
+   "km": 30.3,
+   "km_raw": 32.7,
+   "km_named": 28.3,
+   "vert": 1089,
+   "vert_max": 1098,
+   "top": 2117,
+   "ways": 62,
+   "outlines": [
+    "Paganella [w336236243] 32.7 km"
+   ],
+   "other_outlines": []
+  },
+  "garmisch-classic": {
+   "km": 32.3,
+   "km_raw": 35.9,
+   "km_named": 30.4,
+   "vert": 1300,
+   "vert_max": 1321,
+   "top": 2041,
+   "ways": 86,
+   "outlines": [
+    "Skigebiet Garmisch-Classic [w538954797] 35.9 km"
+   ],
+   "other_outlines": [
+    "Eckbauer [w777486417] 1.1 km"
+   ]
   }
  },
  "fr": {
@@ -2421,6 +2586,21 @@
    "other_outlines": [],
    "lidar_km": 98.0,
    "lidar_vert": 2191
+  },
+  "alpe-du-grand-serre": {
+   "km": 33.3,
+   "km_raw": 37.0,
+   "km_named": 31.0,
+   "vert": 772,
+   "vert_max": 804,
+   "top": 2142,
+   "ways": 60,
+   "outlines": [
+    "L'Alpe du Grand Serre [w549108702] 37.0 km"
+   ],
+   "other_outlines": [],
+   "lidar_km": 33.4,
+   "lidar_vert": 805
   }
  }
 }

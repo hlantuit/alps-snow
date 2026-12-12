@@ -1,6 +1,6 @@
 ---
 title: The wildlife and plants of the ski areas, from 6 million records
-description: Ibex, bearded vultures, marmots, edelweiss, wolves: what naturalists have recorded around 130 Alpine ski areas since 2000, and why we mostly know their summer.
+description: Ibex, bearded vultures, marmots, edelweiss, wolves: what naturalists have recorded around 143 Alpine ski areas since 2000, and why we mostly know their summer.
 time: 18:00
 ---
 ## What naturalists saw around the runs
@@ -31,7 +31,7 @@ The richest areas for their number of records are **{{n:w-rich1}}** ({{n:w-rich1
 
 We followed twenty signature species. Some are everywhere: the Alpine chough, the black bird that comes to peck on the terraces, is recorded at {{n:w-n-pyrrhocorax-graculus}} areas out of {{n:w-areas}}, the marmot at {{n:w-n-marmota-marmota}}, the golden eagle at {{n:w-n-aquila-chrysaetos}} and edelweiss at {{n:w-n-leontopodium-nivale}}.
 
-{{fig:wildlife-species | Number of ski areas (out of 130) where each species has been recorded since 2000, and total number of records. In darker blue, the species with no record in Les Sybelles.}}
+{{fig:wildlife-species | Number of ski areas (out of 143) where each species has been recorded since 2000, and total number of records. In darker blue, the species with no record in Les Sybelles.}}
 
 - The **bearded vulture**, the large vulture reintroduced to the Alps since the 1980s, has been seen around {{n:w-n-gypaetus-barbatus}} areas; most often at **{{n:w-top-gypaetus-barbatus}}**.
 - The **ibex** around {{n:w-n-capra-ibex}} areas, most often at **{{n:w-top-capra-ibex}}**, next to the Vanoise national park.

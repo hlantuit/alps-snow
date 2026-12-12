@@ -1,6 +1,6 @@
 ---
 title: Tiere und Pflanzen der Skigebiete, aus 6 Millionen Beobachtungen
-description: Steinböcke, Bartgeier, Murmeltiere, Edelweiss, Wölfe: was Naturbeobachter seit 2000 rund um 130 Skigebiete der Alpen gemeldet haben, und warum wir vor allem ihren Sommer kennen.
+description: Steinböcke, Bartgeier, Murmeltiere, Edelweiss, Wölfe: was Naturbeobachter seit 2000 rund um 143 Skigebiete der Alpen gemeldet haben, und warum wir vor allem ihren Sommer kennen.
 time: 18:00
 ---
 ## Was Naturbeobachter rund um die Pisten gesehen haben
@@ -31,7 +31,7 @@ Am reichsten im Verhältnis zu ihren Beobachtungen sind **{{n:w-rich1}}** ({{n:w
 
 Wir haben zwanzig typische Arten verfolgt. Manche sind überall: Die Alpendohle, der schwarze Vogel, der auf den Terrassen pickt, ist in {{n:w-n-pyrrhocorax-graculus}} von {{n:w-areas}} Gebieten beobachtet, das Murmeltier in {{n:w-n-marmota-marmota}}, der Steinadler in {{n:w-n-aquila-chrysaetos}} und das Edelweiss in {{n:w-n-leontopodium-nivale}}.
 
-{{fig:wildlife-species | Zahl der Skigebiete (von 130), in denen jede Art seit 2000 beobachtet wurde, und Gesamtzahl der Beobachtungen. Dunkleres Blau: Arten ohne Beobachtung in Les Sybelles.}}
+{{fig:wildlife-species | Zahl der Skigebiete (von 143), in denen jede Art seit 2000 beobachtet wurde, und Gesamtzahl der Beobachtungen. Dunkleres Blau: Arten ohne Beobachtung in Les Sybelles.}}
 
 - Der **Bartgeier**, der grosse Geier, der seit den 1980er-Jahren in den Alpen wieder angesiedelt wird, wurde rund um {{n:w-n-gypaetus-barbatus}} Gebiete gesehen; am häufigsten in **{{n:w-top-gypaetus-barbatus}}**.
 - Der **Steinbock** rund um {{n:w-n-capra-ibex}} Gebiete, am häufigsten in **{{n:w-top-capra-ibex}}**, neben dem Nationalpark Vanoise.

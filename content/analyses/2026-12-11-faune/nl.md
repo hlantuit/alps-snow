@@ -1,6 +1,6 @@
 ---
 title: Dieren en planten van de skigebieden, uit 6 miljoen waarnemingen
-description: Steenbokken, lammergieren, marmotten, edelweiss, wolven: wat natuurliefhebbers sinds 2000 rond 130 skigebieden in de Alpen hebben waargenomen, en waarom we vooral hun zomer kennen.
+description: Steenbokken, lammergieren, marmotten, edelweiss, wolven: wat natuurliefhebbers sinds 2000 rond 143 skigebieden in de Alpen hebben waargenomen, en waarom we vooral hun zomer kennen.
 time: 18:00
 ---
 ## Wat natuurliefhebbers rond de pistes zagen
@@ -31,7 +31,7 @@ De rijkste gebieden voor hun aantal waarnemingen zijn **{{n:w-rich1}}** ({{n:w-r
 
 We volgden twintig kenmerkende soorten. Sommige zijn overal: de alpenkauw, de zwarte vogel die op de terrassen komt pikken, is waargenomen in {{n:w-n-pyrrhocorax-graculus}} van de {{n:w-areas}} gebieden, de marmot in {{n:w-n-marmota-marmota}}, de steenarend in {{n:w-n-aquila-chrysaetos}} en de edelweiss in {{n:w-n-leontopodium-nivale}}.
 
-{{fig:wildlife-species | Aantal skigebieden (van de 130) waar elke soort sinds 2000 is waargenomen, en totaal aantal waarnemingen. Donkerder blauw: soorten zonder waarneming in Les Sybelles.}}
+{{fig:wildlife-species | Aantal skigebieden (van de 143) waar elke soort sinds 2000 is waargenomen, en totaal aantal waarnemingen. Donkerder blauw: soorten zonder waarneming in Les Sybelles.}}
 
 - De **lammergier**, de grote gier die sinds de jaren 1980 in de Alpen wordt uitgezet, is rond {{n:w-n-gypaetus-barbatus}} gebieden gezien; het vaakst in **{{n:w-top-gypaetus-barbatus}}**.
 - De **steenbok** rond {{n:w-n-capra-ibex}} gebieden, het vaakst in **{{n:w-top-capra-ibex}}**, naast het nationaal park Vanoise.

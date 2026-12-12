@@ -41,6 +41,7 @@
     { "id": "le-sauze", "pass": "Le Sauze – Super Sauze journée", "price": 39, "season": "2026-27", "covers": "full", "url": "https://www.ubaye.com/en/ski/sauze/sauze-tickets-and-passes/", "checked": "2026-12-08" },
     { "id": "isola-2000", "pass": "Isola 2000 journée", "price": 44, "season": "2026-27", "covers": "full", "url": "https://isola2000.com/ski-pass/", "checked": "2026-12-08" },
     { "id": "auron", "pass": "Auron journée", "price": 44, "season": "2026-27", "covers": "full", "url": "https://hiver.auron.com/forfaits/tarifs-journee-1-2-journee/", "checked": "2026-12-08" },
-    { "id": "valberg", "pass": "Valberg ski alpin 1 jour", "price": 39, "season": "2026-27", "covers": "full", "url": "https://www.valberg.com/app/uploads/2024/03/valberg-tarifs-forfaits-hiver26-27-2.pdf", "checked": "2026-12-08" }
+    { "id": "valberg", "pass": "Valberg ski alpin 1 jour", "price": 39, "season": "2026-27", "covers": "full", "url": "https://www.valberg.com/app/uploads/2024/03/valberg-tarifs-forfaits-hiver26-27-2.pdf", "checked": "2026-12-08" },
+    { "id": "alpe-du-grand-serre", "pass": "Alpe du Grand Serre 1 jour", "price": 36, "season": "2026-27", "covers": "full", "url": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/forfaits/forfait-journee/", "checked": "2026-12-12" }
   ]
 }
