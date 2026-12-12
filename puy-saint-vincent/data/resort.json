@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-12T07:13:50.146Z",
- "updated": "2026-12-12T08:13",
+ "fetched": "2026-12-12T12:13:52.159Z",
+ "updated": "2026-12-12T13:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=puy-saint-vincent&lang=fr&isSoir=false",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 20,
    "lastSnowfallDate": "25/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   },
   {
    "name": "Sommet",
@@ -19,7 +19,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 60,
    "lastSnowfallDate": "23/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   },
   {
    "name": "Station 1600",
@@ -28,7 +28,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 40,
    "lastSnowfallDate": "25/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}

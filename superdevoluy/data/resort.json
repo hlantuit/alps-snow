@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-12T07:13:51.082Z",
- "updated": "2026-12-12T08:12",
+ "fetched": "2026-12-12T12:13:52.927Z",
+ "updated": "2026-12-12T13:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=super-devoluy&lang=fr&isSoir=false",
  "stations": [
   {
@@ -28,7 +28,7 @@
    "quality": "Conditions variables",
    "lastSnowfall": 5,
    "lastSnowfallDate": "11/12/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   }
  ],
  "pistes": {}
