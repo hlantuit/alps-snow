@@ -1,0 +1,381 @@
+{
+ "generated": "2026-12-12T07:54:18.485Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.825,
+  "dT": 1.75,
+  "grad": 0.175,
+  "ddfW": 0.1,
+  "ddfS": 4.125,
+  "twMid": -0.125,
+  "tauCold": 24,
+  "rhoCold": 380
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Zermatt 1617 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "ZER",
+   "name": "Zermatt",
+   "z": 1638,
+   "slope": 0,
+   "aspect": null,
+   "km": 1.4,
+   "weight": 0.89
+  },
+  {
+   "id": "GOR2",
+   "name": "Gornergratsee",
+   "z": 2953,
+   "slope": 0,
+   "aspect": null,
+   "km": 4.4,
+   "weight": 0.69
+  },
+  {
+   "id": "ZER4",
+   "name": "Stafelalp",
+   "z": 2408,
+   "slope": 0,
+   "aspect": null,
+   "km": 4.1,
+   "weight": 0.71
+  },
+  {
+   "id": "ZER2",
+   "name": "Triftchumme",
+   "z": 2752,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.1,
+   "weight": 0.77
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 203,
+   "stations": 1
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1032,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1026,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1028,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 282,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 52.8,
+    "calibrated": 24.5
+   },
+   "live": {
+    "default": 22,
+    "calibrated": 19.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 203,
+    "free": {
+     "default": 12.3,
+     "calibrated": 11
+    },
+    "live": {
+     "default": 5.5,
+     "calibrated": 4.2
+    },
+    "params": {
+     "k": 1.738,
+     "dT": 1.25,
+     "grad": 0.188,
+     "ddfW": 0.1,
+     "ddfS": 4.375,
+     "twMid": -0.594,
+     "tauCold": 24,
+     "rhoCold": 370
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1032,
+    "free": {
+     "default": 68.7,
+     "calibrated": 22.2
+    },
+    "live": {
+     "default": 27.7,
+     "calibrated": 22.1
+    },
+    "params": {
+     "k": 2,
+     "dT": 1.875,
+     "grad": 0.037,
+     "ddfW": 0.1,
+     "ddfS": 3.75,
+     "twMid": 0.094,
+     "tauCold": 24,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1026,
+    "free": {
+     "default": 39.1,
+     "calibrated": 21.6
+    },
+    "live": {
+     "default": 16.5,
+     "calibrated": 16.9
+    },
+    "params": {
+     "k": 1.65,
+     "dT": 1.063,
+     "grad": 0.275,
+     "ddfW": 0.1,
+     "ddfS": 4.625,
+     "twMid": -0.563,
+     "tauCold": 39,
+     "rhoCold": 390
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1028,
+    "free": {
+     "default": 58.1,
+     "calibrated": 33.1
+    },
+    "live": {
+     "default": 25,
+     "calibrated": 23.5
+    },
+    "params": {
+     "k": 1.488,
+     "dT": 0.438,
+     "grad": 0.2,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": 1.156,
+     "tauCold": 24,
+     "rhoCold": 380
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 282,
+    "free": {
+     "default": 10.5,
+     "calibrated": 4.8
+    },
+    "live": {
+     "default": 4.9,
+     "calibrated": 4.8
+    },
+    "params": {
+     "k": 1.725,
+     "dT": 1.563,
+     "grad": 0.225,
+     "ddfW": 0.1,
+     "ddfS": 4.25,
+     "twMid": -0.313,
+     "tauCold": 24,
+     "rhoCold": 380
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 203,
+     "rmse": 11,
+     "bias": -7
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 258,
+     "rmse": 21.1,
+     "bias": -13.4
+    },
+    {
+     "id": "GOR2",
+     "name": "Gornergratsee",
+     "z": 2953,
+     "n": 258,
+     "rmse": 25.2,
+     "bias": -6.9
+    },
+    {
+     "id": "ZER4",
+     "name": "Stafelalp",
+     "z": 2408,
+     "n": 258,
+     "rmse": 17.7,
+     "bias": 12.1
+    },
+    {
+     "id": "ZER2",
+     "name": "Triftchumme",
+     "z": 2752,
+     "n": 258,
+     "rmse": 12.4,
+     "bias": 6.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 257,
+     "rmse": 12.9,
+     "bias": -7.9
+    },
+    {
+     "id": "GOR2",
+     "name": "Gornergratsee",
+     "z": 2953,
+     "n": 257,
+     "rmse": 27.5,
+     "bias": 22.8
+    },
+    {
+     "id": "ZER4",
+     "name": "Stafelalp",
+     "z": 2408,
+     "n": 257,
+     "rmse": 8.6,
+     "bias": -5.4
+    },
+    {
+     "id": "ZER2",
+     "name": "Triftchumme",
+     "z": 2752,
+     "n": 255,
+     "rmse": 17.2,
+     "bias": 2.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 257,
+     "rmse": 13.2,
+     "bias": -8
+    },
+    {
+     "id": "GOR2",
+     "name": "Gornergratsee",
+     "z": 2953,
+     "n": 257,
+     "rmse": 13.2,
+     "bias": 7.8
+    },
+    {
+     "id": "ZER4",
+     "name": "Stafelalp",
+     "z": 2408,
+     "n": 257,
+     "rmse": 11,
+     "bias": -7.5
+    },
+    {
+     "id": "ZER2",
+     "name": "Triftchumme",
+     "z": 2752,
+     "n": 257,
+     "rmse": 50.9,
+     "bias": -36.6
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 72,
+     "rmse": 3.4,
+     "bias": -1.8
+    },
+    {
+     "id": "GOR2",
+     "name": "Gornergratsee",
+     "z": 2953,
+     "n": 70,
+     "rmse": 5,
+     "bias": 2
+    },
+    {
+     "id": "ZER4",
+     "name": "Stafelalp",
+     "z": 2408,
+     "n": 70,
+     "rmse": 5,
+     "bias": -3.4
+    },
+    {
+     "id": "ZER2",
+     "name": "Triftchumme",
+     "z": 2752,
+     "n": 70,
+     "rmse": 5.5,
+     "bias": 1.4
+    }
+   ]
+  }
+ ]
+}
