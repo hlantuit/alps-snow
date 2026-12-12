@@ -1,0 +1,438 @@
+{
+ "generated": "2026-12-12T17:00:34.375Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1,
+  "dT": -0.063,
+  "grad": 0.188,
+  "ddfW": 0.25,
+  "ddfS": 4.25,
+  "twMid": -0.281,
+  "tauCold": 135,
+  "rhoCold": 382.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Adelboden-Lenk 1331 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "ABO",
+   "name": "Adelboden",
+   "z": 1321,
+   "slope": 0,
+   "aspect": null,
+   "km": 0.1,
+   "weight": 0.99
+  },
+  {
+   "id": "FAE2",
+   "name": "Färmel",
+   "z": 1971,
+   "slope": 0,
+   "aspect": null,
+   "km": 6,
+   "weight": 0.61
+  },
+  {
+   "id": "ADE2",
+   "name": "Engstligenalp",
+   "z": 2304,
+   "slope": 0,
+   "aspect": null,
+   "km": 6.6,
+   "weight": 0.57
+  },
+  {
+   "id": "OTT2",
+   "name": "Ottere",
+   "z": 2017,
+   "slope": 0,
+   "aspect": null,
+   "km": 5.3,
+   "weight": 0.64
+  },
+  {
+   "id": "ELS2",
+   "name": "Elsige",
+   "z": 2143,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.6,
+   "weight": 0.53
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 613,
+   "stations": 3
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1285,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1284,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1282,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 317,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 32.7,
+    "calibrated": 32.5
+   },
+   "live": {
+    "default": 22.4,
+    "calibrated": 21.7
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 613,
+    "free": {
+     "default": 48,
+     "calibrated": 36.1
+    },
+    "live": {
+     "default": 11.9,
+     "calibrated": 11
+    },
+    "params": {
+     "k": 1.05,
+     "dT": -0.063,
+     "grad": 0.05,
+     "ddfW": 0.25,
+     "ddfS": 4.5,
+     "twMid": -0.375,
+     "tauCold": 157.5,
+     "rhoCold": 400
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1285,
+    "free": {
+     "default": 35.1,
+     "calibrated": 46.8
+    },
+    "live": {
+     "default": 32.3,
+     "calibrated": 30.3
+    },
+    "params": {
+     "k": 1.087,
+     "dT": 0.063,
+     "grad": 0.388,
+     "ddfW": 0.438,
+     "ddfS": 4.875,
+     "twMid": 0.344,
+     "tauCold": 86.25,
+     "rhoCold": 415
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1284,
+    "free": {
+     "default": 19.2,
+     "calibrated": 19.1
+    },
+    "live": {
+     "default": 15.9,
+     "calibrated": 17.1
+    },
+    "params": {
+     "k": 1.137,
+     "dT": 0.188,
+     "grad": 0.1,
+     "ddfW": 0.1,
+     "ddfS": 4,
+     "twMid": -0.75,
+     "tauCold": 127.5,
+     "rhoCold": 385
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1282,
+    "free": {
+     "default": 35.4,
+     "calibrated": 26.9
+    },
+    "live": {
+     "default": 21.9,
+     "calibrated": 21.6
+    },
+    "params": {
+     "k": 1.012,
+     "dT": -0.313,
+     "grad": 0.125,
+     "ddfW": 0.938,
+     "ddfS": 4.25,
+     "twMid": -0.125,
+     "tauCold": 90,
+     "rhoCold": 372.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 317,
+    "free": {
+     "default": 9.8,
+     "calibrated": 10.7
+    },
+    "live": {
+     "default": 9.4,
+     "calibrated": 9.8
+    },
+    "params": {
+     "k": 1.012,
+     "dT": -0.188,
+     "grad": 0.163,
+     "ddfW": 0.313,
+     "ddfS": 4.375,
+     "twMid": -0.344,
+     "tauCold": 172.5,
+     "rhoCold": 397.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 218,
+     "rmse": 2.8,
+     "bias": 0.2
+    },
+    {
+     "id": "FAE2",
+     "name": "Färmel",
+     "z": 1971,
+     "n": 218,
+     "rmse": 17.9,
+     "bias": -14.4
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 177,
+     "rmse": 58.4,
+     "bias": -53.4
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 256,
+     "rmse": 8.4,
+     "bias": 3.8
+    },
+    {
+     "id": "FAE2",
+     "name": "Färmel",
+     "z": 1971,
+     "n": 257,
+     "rmse": 10.7,
+     "bias": -5.8
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 257,
+     "rmse": 17.9,
+     "bias": -4.1
+    },
+    {
+     "id": "OTT2",
+     "name": "Ottere",
+     "z": 2017,
+     "n": 257,
+     "rmse": 8.9,
+     "bias": 3.6
+    },
+    {
+     "id": "ELS2",
+     "name": "Elsige",
+     "z": 2143,
+     "n": 258,
+     "rmse": 81.2,
+     "bias": 70.9
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 256,
+     "rmse": 8.2,
+     "bias": 3.3
+    },
+    {
+     "id": "FAE2",
+     "name": "Färmel",
+     "z": 1971,
+     "n": 257,
+     "rmse": 12,
+     "bias": -4.4
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 257,
+     "rmse": 12.2,
+     "bias": -0.2
+    },
+    {
+     "id": "OTT2",
+     "name": "Ottere",
+     "z": 2017,
+     "n": 257,
+     "rmse": 11.3,
+     "bias": -4.5
+    },
+    {
+     "id": "ELS2",
+     "name": "Elsige",
+     "z": 2143,
+     "n": 257,
+     "rmse": 35.2,
+     "bias": 28.8
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 257,
+     "rmse": 4.7,
+     "bias": 2.3
+    },
+    {
+     "id": "FAE2",
+     "name": "Färmel",
+     "z": 1971,
+     "n": 257,
+     "rmse": 20.8,
+     "bias": -14.8
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 254,
+     "rmse": 27.4,
+     "bias": -9.9
+    },
+    {
+     "id": "OTT2",
+     "name": "Ottere",
+     "z": 2017,
+     "n": 257,
+     "rmse": 37.4,
+     "bias": -29.2
+    },
+    {
+     "id": "ELS2",
+     "name": "Elsige",
+     "z": 2143,
+     "n": 257,
+     "rmse": 22.7,
+     "bias": 17.2
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "ABO",
+     "name": "Adelboden",
+     "z": 1321,
+     "n": 72,
+     "rmse": 0.9,
+     "bias": -0.3
+    },
+    {
+     "id": "FAE2",
+     "name": "Färmel",
+     "z": 1971,
+     "n": 70,
+     "rmse": 7.8,
+     "bias": -4
+    },
+    {
+     "id": "ADE2",
+     "name": "Engstligenalp",
+     "z": 2304,
+     "n": 68,
+     "rmse": 10.9,
+     "bias": 7.6
+    },
+    {
+     "id": "OTT2",
+     "name": "Ottere",
+     "z": 2017,
+     "n": 37,
+     "rmse": 13.9,
+     "bias": -7.1
+    },
+    {
+     "id": "ELS2",
+     "name": "Elsige",
+     "z": 2143,
+     "n": 70,
+     "rmse": 15.4,
+     "bias": 8.6
+    }
+   ]
+  }
+ ]
+}
