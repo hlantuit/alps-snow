@@ -1,15 +1,15 @@
 {
- "fetched": "2026-12-12T07:13:34.603Z",
- "updated": "2026-12-12T08:11",
+ "fetched": "2026-12-12T10:14:36.135Z",
+ "updated": "2026-12-12T11:14",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=la-plagne&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "Station",
    "z": 2000,
-   "total": 81,
+   "total": 80,
    "quality": "Fraîche",
-   "lastSnowfall": 20,
-   "lastSnowfallDate": "11/12/2026",
+   "lastSnowfall": 1,
+   "lastSnowfallDate": "12/12/2026",
    "avalancheLevel": 3
   },
   {
@@ -17,8 +17,8 @@
    "z": 1250,
    "total": 25,
    "quality": "Humide",
-   "lastSnowfall": 10,
-   "lastSnowfallDate": "11/12/2026",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
    "avalancheLevel": 3
   },
   {
@@ -26,8 +26,8 @@
    "z": 3000,
    "total": 140,
    "quality": "Soufflée",
-   "lastSnowfall": 20,
-   "lastSnowfallDate": "11/12/2026",
+   "lastSnowfall": 1,
+   "lastSnowfallDate": "12/12/2026",
    "avalancheLevel": 3
   }
  ],
