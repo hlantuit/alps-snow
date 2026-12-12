@@ -1,0 +1,488 @@
+{
+ "generated": "2026-12-12T01:42:42.800Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.925,
+  "dT": 1,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 6.75,
+  "twMid": -0.063,
+  "tauCold": 24,
+  "rhoCold": 450
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at SuperDévoluy 1490 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "05139405",
+   "name": "SuperDévoluy",
+   "z": 1915,
+   "slope": 6,
+   "aspect": 26,
+   "km": 2,
+   "weight": 0.85
+  },
+  {
+   "id": "05139006",
+   "name": "Agnières-en-Dévoluy",
+   "z": 1244,
+   "slope": 6,
+   "aspect": 99,
+   "km": 4.5,
+   "weight": 0.69
+  },
+  {
+   "id": "38264400",
+   "name": "L’Alpe du Grand Serre",
+   "z": 1382,
+   "slope": 13,
+   "aspect": 45,
+   "km": 38.9,
+   "weight": 0.04
+  },
+  {
+   "id": "05064403",
+   "name": "Les Portes-en-Valgaudemar",
+   "z": 1270,
+   "slope": 18,
+   "aspect": 93,
+   "km": 25.8,
+   "weight": 0.12
+  },
+  {
+   "id": "05145002",
+   "name": "Saint-Jean-Saint-Nicolas",
+   "z": 1210,
+   "slope": 9,
+   "aspect": 186,
+   "km": 22.1,
+   "weight": 0.16
+  },
+  {
+   "id": "05096404",
+   "name": "Orcières (Nivose)",
+   "z": 2280,
+   "slope": 3,
+   "aspect": 216,
+   "km": 32.2,
+   "weight": 0.07
+  },
+  {
+   "id": "05114402",
+   "name": "Réallon",
+   "z": 1716,
+   "slope": 12,
+   "aspect": 48,
+   "km": 34.9,
+   "weight": 0.05
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 591,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 932,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1140,
+   "stations": 6
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1183,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 268,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 27.4,
+    "calibrated": 21.6
+   },
+   "live": {
+    "default": 18.2,
+    "calibrated": 15.9
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 591,
+    "free": {
+     "default": 18.5,
+     "calibrated": 15.1
+    },
+    "live": {
+     "default": 14.9,
+     "calibrated": 13.3
+    },
+    "params": {
+     "k": 1.962,
+     "dT": 1.688,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.5,
+     "twMid": 0.844,
+     "tauCold": 24,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 932,
+    "free": {
+     "default": 18,
+     "calibrated": 14.2
+    },
+    "live": {
+     "default": 10.3,
+     "calibrated": 10.3
+    },
+    "params": {
+     "k": 1.95,
+     "dT": 1.125,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.625,
+     "twMid": 0.062,
+     "tauCold": 24,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1140,
+    "free": {
+     "default": 10.9,
+     "calibrated": 9.2
+    },
+    "live": {
+     "default": 6.8,
+     "calibrated": 6.7
+    },
+    "params": {
+     "k": 1.988,
+     "dT": 1.5,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.25,
+     "twMid": 0.281,
+     "tauCold": 24,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1183,
+    "free": {
+     "default": 45.4,
+     "calibrated": 35.6
+    },
+    "live": {
+     "default": 30.1,
+     "calibrated": 25.8
+    },
+    "params": {
+     "k": 1.2,
+     "dT": 0,
+     "grad": 0.063,
+     "ddfW": 0.438,
+     "ddfS": 5.625,
+     "twMid": 0.531,
+     "tauCold": 24,
+     "rhoCold": 377.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 268,
+    "free": {
+     "default": 2.6,
+     "calibrated": 2.8
+    },
+    "live": {
+     "default": 2.2,
+     "calibrated": 2.4
+    },
+    "params": {
+     "k": 1.925,
+     "dT": 1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 6.875,
+     "twMid": -0.063,
+     "tauCold": 24,
+     "rhoCold": 450
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "05139405",
+     "name": "SuperDévoluy",
+     "z": 1915,
+     "n": 14,
+     "rmse": 15,
+     "bias": 4.5
+    },
+    {
+     "id": "38264400",
+     "name": "L’Alpe du Grand Serre",
+     "z": 1382,
+     "n": 73,
+     "rmse": 23.7,
+     "bias": -21.8
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 211,
+     "rmse": 5.9,
+     "bias": -1.4
+    },
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 213,
+     "rmse": 2.8,
+     "bias": 0.5
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 80,
+     "rmse": 18.2,
+     "bias": 16.2
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "38264400",
+     "name": "L’Alpe du Grand Serre",
+     "z": 1382,
+     "n": 86,
+     "rmse": 17.1,
+     "bias": -14
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 256,
+     "rmse": 7.1,
+     "bias": -2.8
+    },
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 247,
+     "rmse": 2.3,
+     "bias": -0.6
+    },
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 258,
+     "rmse": 29.6,
+     "bias": 11.5
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 85,
+     "rmse": 9.8,
+     "bias": -2
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "05139006",
+     "name": "Agnières-en-Dévoluy",
+     "z": 1244,
+     "n": 212,
+     "rmse": 3.4,
+     "bias": -0.2
+    },
+    {
+     "id": "38264400",
+     "name": "L’Alpe du Grand Serre",
+     "z": 1382,
+     "n": 79,
+     "rmse": 24.1,
+     "bias": -23
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 255,
+     "rmse": 3.6,
+     "bias": -1.2
+    },
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 245,
+     "rmse": 4.9,
+     "bias": 1.7
+    },
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 257,
+     "rmse": 23.7,
+     "bias": 14.9
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 92,
+     "rmse": 15.2,
+     "bias": -5.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "05139405",
+     "name": "SuperDévoluy",
+     "z": 1915,
+     "n": 59,
+     "rmse": 28.8,
+     "bias": -0.8
+    },
+    {
+     "id": "05139006",
+     "name": "Agnières-en-Dévoluy",
+     "z": 1244,
+     "n": 212,
+     "rmse": 16.1,
+     "bias": -8.3
+    },
+    {
+     "id": "38264400",
+     "name": "L’Alpe du Grand Serre",
+     "z": 1382,
+     "n": 71,
+     "rmse": 42.5,
+     "bias": -36.9
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 253,
+     "rmse": 23.2,
+     "bias": -12.4
+    },
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 239,
+     "rmse": 3,
+     "bias": -0.9
+    },
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 257,
+     "rmse": 34.6,
+     "bias": 20.2
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 92,
+     "rmse": 12,
+     "bias": 1.4
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "05139006",
+     "name": "Agnières-en-Dévoluy",
+     "z": 1244,
+     "n": 61,
+     "rmse": 2.7,
+     "bias": -0.7
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 67,
+     "rmse": 2,
+     "bias": -0.7
+    },
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 70,
+     "rmse": 0.1,
+     "bias": 0
+    },
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 70,
+     "rmse": 6.1,
+     "bias": 2.7
+    }
+   ]
+  }
+ ]
+}
