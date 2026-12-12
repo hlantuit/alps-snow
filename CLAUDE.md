@@ -65,6 +65,12 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   (`src: 'dwd'` in obs.js: POI CSV for the last 25 h, CDC recent zips for the archive and daily snow depth, no CORS so
   baked), EAWS DE-BY micro-regions (Lawinenwarndienst Bayern), Mapterhorn terrain. Steinplatte and Tauplitz have most
   runs unnamed in OSM (links); Hochzeiger / See / Belalp stations are 10–20 km away.
+- **School holidays post** (/analyses/vacances-scolaires/, 12 Dec 2026): `python -P scripts/holidays/build.py <cache>` →
+  `assets/data/holidays.json` (OpenHolidays + `scripts/holidays/manual.json` official dates for CH/IT/NL/GB/DK/PL; OpenHolidays
+  had NL zuid and FR zone C/Occitanie wrong), crowd index from `scripts/holidays/origins.json` (winter nights by origin per
+  tourism region) and `area-region.json` (every domain must have a region). Update both for 2027-28.
+- **Cloud note** (weather pages): `fetchCloudLayers` / `cloudState` in data.js (pressure-level clouds, 7 days) append
+  "sun at the top, sea of clouds" / "summits in the cloud" to the day read-out under the map, only when 5 of 8 daytime hours agree.
 - **Chart zoom** (/forfaits/, /analyses/): each figure has an enlarge button (`scripts/chart-zoom.mjs`, baked);
   `assets/js/chartzoom.js` opens it full screen (wheel / pinch / double tap zoom, drag pan, Esc / back closes). Scatters
   baked with `data-zoom="scatter"` (dots carry km, price, name) are redrawn at each zoom with fixed-size dots and more
