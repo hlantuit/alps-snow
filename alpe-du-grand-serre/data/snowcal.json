@@ -1,0 +1,389 @@
+{
+ "generated": "2026-12-12T15:17:48.687Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.45,
+  "dT": -0.063,
+  "grad": 0.275,
+  "ddfW": 2.063,
+  "ddfS": 5.875,
+  "twMid": 0.156,
+  "tauCold": 75,
+  "rhoCold": 377.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at L’Alpe du Grand Serre 1376 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "38264400",
+   "name": "L’Alpe du Grand Serre",
+   "z": 1382,
+   "slope": 0,
+   "aspect": null,
+   "km": 0.1,
+   "weight": 0.99
+  },
+  {
+   "id": "38567002",
+   "name": "Chamrousse",
+   "z": 1730,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.9,
+   "weight": 0.37
+  },
+  {
+   "id": "38567407",
+   "name": "Chamrousse (Niverolles)",
+   "z": 2022,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.4,
+   "weight": 0.39
+  },
+  {
+   "id": "38269004",
+   "name": "La Mure (Radôme)",
+   "z": 885,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.3,
+   "weight": 0.39
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 618,
+   "stations": 4
+  },
+  {
+   "winter": "2023-24",
+   "observations": 717,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 696,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 688,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 142,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 35.4,
+    "calibrated": 28.8
+   },
+   "live": {
+    "default": 21.6,
+    "calibrated": 21.1
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 618,
+    "free": {
+     "default": 27.5,
+     "calibrated": 18.4
+    },
+    "live": {
+     "default": 16.5,
+     "calibrated": 17.2
+    },
+    "params": {
+     "k": 1.475,
+     "dT": 0.188,
+     "grad": 0.275,
+     "ddfW": 2.063,
+     "ddfS": 6,
+     "twMid": 0.594,
+     "tauCold": 75,
+     "rhoCold": 392.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 717,
+    "free": {
+     "default": 27.9,
+     "calibrated": 30.4
+    },
+    "live": {
+     "default": 17,
+     "calibrated": 15.4
+    },
+    "params": {
+     "k": 1.7,
+     "dT": 0.188,
+     "grad": 0.188,
+     "ddfW": 3.938,
+     "ddfS": 5.625,
+     "twMid": 2.094,
+     "tauCold": 24,
+     "rhoCold": 367.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 696,
+    "free": {
+     "default": 26.4,
+     "calibrated": 27.2
+    },
+    "live": {
+     "default": 19.9,
+     "calibrated": 20.1
+    },
+    "params": {
+     "k": 1.95,
+     "dT": -0.375,
+     "grad": 0.013,
+     "ddfW": 5.375,
+     "ddfS": 5.5,
+     "twMid": 0.031,
+     "tauCold": 24,
+     "rhoCold": 370
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 688,
+    "free": {
+     "default": 55,
+     "calibrated": 37.7
+    },
+    "live": {
+     "default": 31.5,
+     "calibrated": 30.6
+    },
+    "params": {
+     "k": 1.337,
+     "dT": 0.313,
+     "grad": 0.3,
+     "ddfW": 0.813,
+     "ddfS": 4.875,
+     "twMid": -0.281,
+     "tauCold": 41.25,
+     "rhoCold": 365
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 142,
+    "free": {
+     "default": 3.1,
+     "calibrated": 1.9
+    },
+    "live": {
+     "default": 1.9,
+     "calibrated": 1.9
+    },
+    "params": {
+     "k": 1.475,
+     "dT": 0.188,
+     "grad": 0.287,
+     "ddfW": 1.875,
+     "ddfS": 5.75,
+     "twMid": 0.344,
+     "tauCold": 71.25,
+     "rhoCold": 380
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "38264400",
+     "name": "L’Alpe du Grand Serre",
+     "z": 1382,
+     "n": 73,
+     "rmse": 23.4,
+     "bias": -21.1
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 218,
+     "rmse": 12.1,
+     "bias": 7.8
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 109,
+     "rmse": 16.2,
+     "bias": -8.1
+    },
+    {
+     "id": "38269004",
+     "name": "La Mure (Radôme)",
+     "z": 885,
+     "n": 218,
+     "rmse": 1,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "38264400",
+     "name": "L’Alpe du Grand Serre",
+     "z": 1382,
+     "n": 86,
+     "rmse": 11.5,
+     "bias": -9.6
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 258,
+     "rmse": 27.7,
+     "bias": 17.6
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 115,
+     "rmse": 22.7,
+     "bias": 10.3
+    },
+    {
+     "id": "38269004",
+     "name": "La Mure (Radôme)",
+     "z": 885,
+     "n": 258,
+     "rmse": 1.5,
+     "bias": -0.1
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "38264400",
+     "name": "L’Alpe du Grand Serre",
+     "z": 1382,
+     "n": 79,
+     "rmse": 15.1,
+     "bias": -8.2
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 257,
+     "rmse": 38.3,
+     "bias": 23.6
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 103,
+     "rmse": 22.8,
+     "bias": 14.5
+    },
+    {
+     "id": "38269004",
+     "name": "La Mure (Radôme)",
+     "z": 885,
+     "n": 257,
+     "rmse": 5.3,
+     "bias": -1.5
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "38264400",
+     "name": "L’Alpe du Grand Serre",
+     "z": 1382,
+     "n": 71,
+     "rmse": 25.7,
+     "bias": -22.3
+    },
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 257,
+     "rmse": 35.3,
+     "bias": 21.2
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 103,
+     "rmse": 57.2,
+     "bias": -52.1
+    },
+    {
+     "id": "38269004",
+     "name": "La Mure (Radôme)",
+     "z": 885,
+     "n": 257,
+     "rmse": 3.2,
+     "bias": -0.7
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "38567002",
+     "name": "Chamrousse",
+     "z": 1730,
+     "n": 71,
+     "rmse": 2.6,
+     "bias": -0.4
+    },
+    {
+     "id": "38269004",
+     "name": "La Mure (Radôme)",
+     "z": 885,
+     "n": 71,
+     "rmse": 0,
+     "bias": 0
+    }
+   ]
+  }
+ ]
+}
