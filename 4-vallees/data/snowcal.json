@@ -1,0 +1,405 @@
+{
+ "generated": "2026-12-12T09:06:07.118Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at 4 Vallées 1491 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "MOB",
+   "name": "Montagnier, Bagnes",
+   "z": 839,
+   "slope": 0,
+   "aspect": null,
+   "km": 2.8,
+   "weight": 0.79
+  },
+  {
+   "id": "ATT2",
+   "name": "Lac des Vaux",
+   "z": 2550,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.4,
+   "weight": 0.75
+  },
+  {
+   "id": "NEN3",
+   "name": "Combatzeline",
+   "z": 2203,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.9,
+   "weight": 0.44
+  },
+  {
+   "id": "BOV2",
+   "name": "Pointe de Toules",
+   "z": 2687,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.4,
+   "weight": 0.36
+  },
+  {
+   "id": "FUL2",
+   "name": "Grand Cor",
+   "z": 2602,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.4,
+   "weight": 0.28
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1032,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1107,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1284,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 344,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.2,
+     "dT": 0.188,
+     "grad": 0.388,
+     "ddfW": 2.125,
+     "ddfS": 3.625,
+     "twMid": -0.313,
+     "tauCold": 48.75,
+     "rhoCold": 382.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1032,
+    "free": {
+     "default": 93,
+     "calibrated": 93
+    },
+    "live": {
+     "default": 74.8,
+     "calibrated": 74.8
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1107,
+    "free": {
+     "default": 52.3,
+     "calibrated": 52.3
+    },
+    "live": {
+     "default": 29.3,
+     "calibrated": 29.3
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1284,
+    "free": {
+     "default": 62.5,
+     "calibrated": 62.5
+    },
+    "live": {
+     "default": 39.5,
+     "calibrated": 39.5
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 344,
+    "free": {
+     "default": 14,
+     "calibrated": 14
+    },
+    "live": {
+     "default": 12.7,
+     "calibrated": 12.7
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "ATT2",
+     "name": "Lac des Vaux",
+     "z": 2550,
+     "n": 258,
+     "rmse": 64.4,
+     "bias": -55.7
+    },
+    {
+     "id": "NEN3",
+     "name": "Combatzeline",
+     "z": 2203,
+     "n": 258,
+     "rmse": 25.3,
+     "bias": -16.2
+    },
+    {
+     "id": "BOV2",
+     "name": "Pointe de Toules",
+     "z": 2687,
+     "n": 258,
+     "rmse": 43.6,
+     "bias": 39
+    },
+    {
+     "id": "FUL2",
+     "name": "Grand Cor",
+     "z": 2602,
+     "n": 258,
+     "rmse": 205.8,
+     "bias": -173.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "MOB",
+     "name": "Montagnier, Bagnes",
+     "z": 839,
+     "n": 80,
+     "rmse": 4.1,
+     "bias": -1.2
+    },
+    {
+     "id": "ATT2",
+     "name": "Lac des Vaux",
+     "z": 2550,
+     "n": 257,
+     "rmse": 54.7,
+     "bias": -46.8
+    },
+    {
+     "id": "NEN3",
+     "name": "Combatzeline",
+     "z": 2203,
+     "n": 257,
+     "rmse": 19.4,
+     "bias": -14.4
+    },
+    {
+     "id": "BOV2",
+     "name": "Pointe de Toules",
+     "z": 2687,
+     "n": 257,
+     "rmse": 41.4,
+     "bias": -34.5
+    },
+    {
+     "id": "FUL2",
+     "name": "Grand Cor",
+     "z": 2602,
+     "n": 256,
+     "rmse": 122.1,
+     "bias": -102.6
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "MOB",
+     "name": "Montagnier, Bagnes",
+     "z": 839,
+     "n": 256,
+     "rmse": 7.6,
+     "bias": -1.8
+    },
+    {
+     "id": "ATT2",
+     "name": "Lac des Vaux",
+     "z": 2550,
+     "n": 257,
+     "rmse": 63.4,
+     "bias": -53.9
+    },
+    {
+     "id": "NEN3",
+     "name": "Combatzeline",
+     "z": 2203,
+     "n": 257,
+     "rmse": 26.2,
+     "bias": -20.2
+    },
+    {
+     "id": "BOV2",
+     "name": "Pointe de Toules",
+     "z": 2687,
+     "n": 257,
+     "rmse": 28.9,
+     "bias": -7.6
+    },
+    {
+     "id": "FUL2",
+     "name": "Grand Cor",
+     "z": 2602,
+     "n": 257,
+     "rmse": 153.9,
+     "bias": -128.7
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "MOB",
+     "name": "Montagnier, Bagnes",
+     "z": 839,
+     "n": 72,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "ATT2",
+     "name": "Lac des Vaux",
+     "z": 2550,
+     "n": 70,
+     "rmse": 17.2,
+     "bias": -10.3
+    },
+    {
+     "id": "NEN3",
+     "name": "Combatzeline",
+     "z": 2203,
+     "n": 70,
+     "rmse": 8.8,
+     "bias": 4.8
+    },
+    {
+     "id": "BOV2",
+     "name": "Pointe de Toules",
+     "z": 2687,
+     "n": 63,
+     "rmse": 16.7,
+     "bias": 13.2
+    },
+    {
+     "id": "FUL2",
+     "name": "Grand Cor",
+     "z": 2602,
+     "n": 69,
+     "rmse": 23.9,
+     "bias": -12.9
+    }
+   ]
+  }
+ ]
+}
