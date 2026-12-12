@@ -1,0 +1,504 @@
+{
+ "generated": "2026-12-12T00:49:33.448Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.05,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5,
+  "twMid": 1.063,
+  "tauCold": 46.5,
+  "rhoCold": 405
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Orcières Merlette 1850 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "05096404",
+   "name": "Orcières (Nivose)",
+   "z": 2280,
+   "slope": 3,
+   "aspect": 216,
+   "km": 2.5,
+   "weight": 0.81
+  },
+  {
+   "id": "05145002",
+   "name": "Saint-Jean-Saint-Nicolas",
+   "z": 1210,
+   "slope": 9,
+   "aspect": 186,
+   "km": 9.5,
+   "weight": 0.45
+  },
+  {
+   "id": "05064403",
+   "name": "Les Portes-en-Valgaudemar",
+   "z": 1270,
+   "slope": 18,
+   "aspect": 93,
+   "km": 16.1,
+   "weight": 0.26
+  },
+  {
+   "id": "05114402",
+   "name": "Réallon",
+   "z": 1716,
+   "slope": 12,
+   "aspect": 48,
+   "km": 13.3,
+   "weight": 0.33
+  },
+  {
+   "id": "05110400",
+   "name": "Puy-Saint-Vincent",
+   "z": 1680,
+   "slope": 14,
+   "aspect": 8,
+   "km": 18.4,
+   "weight": 0.22
+  },
+  {
+   "id": "05101001",
+   "name": "Pelvoux",
+   "z": 1270,
+   "slope": 2,
+   "aspect": 66,
+   "km": 22.7,
+   "weight": 0.15
+  },
+  {
+   "id": "05139405",
+   "name": "SuperDévoluy",
+   "z": 1915,
+   "slope": 6,
+   "aspect": 26,
+   "km": 33,
+   "weight": 0.06
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 758,
+   "stations": 6
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1178,
+   "stations": 6
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1180,
+   "stations": 6
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1219,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 268,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 30.1,
+    "calibrated": 21.4
+   },
+   "live": {
+    "default": 19,
+    "calibrated": 17.4
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 758,
+    "free": {
+     "default": 24.8,
+     "calibrated": 19.1
+    },
+    "live": {
+     "default": 18.3,
+     "calibrated": 17.8
+    },
+    "params": {
+     "k": 1.05,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5,
+     "twMid": 1.063,
+     "tauCold": 42.75,
+     "rhoCold": 402.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1178,
+    "free": {
+     "default": 31,
+     "calibrated": 27.4
+    },
+    "live": {
+     "default": 19.2,
+     "calibrated": 19.2
+    },
+    "params": {
+     "k": 1.15,
+     "dT": -0.75,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 7.25,
+     "twMid": 0.344,
+     "tauCold": 27.75,
+     "rhoCold": 382.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1180,
+    "free": {
+     "default": 30.9,
+     "calibrated": 16.7
+    },
+    "live": {
+     "default": 14.9,
+     "calibrated": 14
+    },
+    "params": {
+     "k": 1.012,
+     "dT": -0.063,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.625,
+     "twMid": 0.938,
+     "tauCold": 65.25,
+     "rhoCold": 417.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1219,
+    "free": {
+     "default": 34.3,
+     "calibrated": 22.5
+    },
+    "live": {
+     "default": 24,
+     "calibrated": 20
+    },
+    "params": {
+     "k": 0.963,
+     "dT": -0.063,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.375,
+     "twMid": 1.094,
+     "tauCold": 39,
+     "rhoCold": 382.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 268,
+    "free": {
+     "default": 5.8,
+     "calibrated": 5.6
+    },
+    "live": {
+     "default": 5.3,
+     "calibrated": 4.3
+    },
+    "params": {
+     "k": 1.05,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5,
+     "twMid": 1.063,
+     "tauCold": 57.75,
+     "rhoCold": 415
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 213,
+     "rmse": 1.7,
+     "bias": -0.1
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 211,
+     "rmse": 5.1,
+     "bias": -2
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 80,
+     "rmse": 22.1,
+     "bias": 19.8
+    },
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 102,
+     "rmse": 34.8,
+     "bias": -33.5
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 138,
+     "rmse": 25.3,
+     "bias": -15.8
+    },
+    {
+     "id": "05139405",
+     "name": "SuperDévoluy",
+     "z": 1915,
+     "n": 14,
+     "rmse": 14.5,
+     "bias": 1.6
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 258,
+     "rmse": 20.5,
+     "bias": 14.3
+    },
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 247,
+     "rmse": 1.9,
+     "bias": -0.4
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 256,
+     "rmse": 6.2,
+     "bias": -2.3
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 85,
+     "rmse": 27.2,
+     "bias": 26.6
+    },
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 107,
+     "rmse": 32.1,
+     "bias": -25.2
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 225,
+     "rmse": 10.4,
+     "bias": -5.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 257,
+     "rmse": 15.1,
+     "bias": -7
+    },
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 245,
+     "rmse": 1.2,
+     "bias": 0.2
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 255,
+     "rmse": 5.9,
+     "bias": -2.9
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 92,
+     "rmse": 9.3,
+     "bias": -5.4
+    },
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 119,
+     "rmse": 36.2,
+     "bias": -33.2
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 212,
+     "rmse": 11.8,
+     "bias": -6.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 257,
+     "rmse": 13.1,
+     "bias": 4.5
+    },
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 239,
+     "rmse": 3.7,
+     "bias": -1.4
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 253,
+     "rmse": 22.9,
+     "bias": -12.8
+    },
+    {
+     "id": "05114402",
+     "name": "Réallon",
+     "z": 1716,
+     "n": 92,
+     "rmse": 20,
+     "bias": -17.3
+    },
+    {
+     "id": "05110400",
+     "name": "Puy-Saint-Vincent",
+     "z": 1680,
+     "n": 107,
+     "rmse": 31.1,
+     "bias": -28.1
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 212,
+     "rmse": 30.4,
+     "bias": -17.4
+    },
+    {
+     "id": "05139405",
+     "name": "SuperDévoluy",
+     "z": 1915,
+     "n": 59,
+     "rmse": 61.2,
+     "bias": -35.3
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "05096404",
+     "name": "Orcières (Nivose)",
+     "z": 2280,
+     "n": 70,
+     "rmse": 7.3,
+     "bias": -0.2
+    },
+    {
+     "id": "05145002",
+     "name": "Saint-Jean-Saint-Nicolas",
+     "z": 1210,
+     "n": 70,
+     "rmse": 0.1,
+     "bias": 0
+    },
+    {
+     "id": "05064403",
+     "name": "Les Portes-en-Valgaudemar",
+     "z": 1270,
+     "n": 67,
+     "rmse": 2,
+     "bias": -0.6
+    },
+    {
+     "id": "05101001",
+     "name": "Pelvoux",
+     "z": 1270,
+     "n": 61,
+     "rmse": 6.5,
+     "bias": -2.1
+    }
+   ]
+  }
+ ]
+}
