@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-12T07:13:34.831Z",
- "updated": "2026-12-12T08:12",
+ "fetched": "2026-12-12T12:13:34.785Z",
+ "updated": "2026-12-12T13:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=la-clusaz&lang=fr&isSoir=false",
  "stations": [
   {
@@ -17,8 +17,8 @@
    "z": 1800,
    "total": 100,
    "quality": "Fraîche",
-   "lastSnowfall": 30,
-   "lastSnowfallDate": "11/12/2026",
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "12/12/2026",
    "avalancheLevel": 3
   },
   {

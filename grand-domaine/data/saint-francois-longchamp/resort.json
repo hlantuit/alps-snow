@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-12T07:13:41.453Z",
- "updated": "2026-12-12T08:13",
+ "fetched": "2026-12-12T12:13:41.432Z",
+ "updated": "2026-12-12T13:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=saint-francois-longchamp&lang=fr&isSoir=false",
  "stations": [
   {
@@ -9,17 +9,17 @@
    "total": 30,
    "quality": "Fraîche",
    "lastSnowfall": 10,
-   "lastSnowfallDate": "25/11/2026",
-   "avalancheLevel": null
+   "lastSnowfallDate": "12/12/2026",
+   "avalancheLevel": 3
   },
   {
    "name": "Altitude",
    "z": 2550,
-   "total": 70,
+   "total": 60,
    "quality": "Fraîche",
-   "lastSnowfall": 30,
-   "lastSnowfallDate": "25/11/2026",
-   "avalancheLevel": null
+   "lastSnowfall": 15,
+   "lastSnowfallDate": "12/12/2026",
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}
