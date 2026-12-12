@@ -3619,5 +3619,13 @@
  "La piste {0} ({1}, {2}) {3} : {4} m de long, {5} m de dénivelé de {6} à {7} m, passage le plus raide {8}° sur 100 m{9}. Mesurée sur le relief Mapterhorn (modèles de terrain nationaux ouverts).": "Die Piste {0} ({1}, {2}) in {10}: {4} m lang, {5} m Höhendifferenz von {6} bis {7} m, steilste 100 m mit {8}°{9}. Gemessen auf dem Mapterhorn-Gelände (offene nationale Geländemodelle).",
  "Chaque piste {0} mesurée sur le relief Mapterhorn (modèles de terrain nationaux ouverts) : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.": "Jede Piste von {1}, gemessen auf dem Mapterhorn-Gelände (offene nationale Geländemodelle): Länge, Höhendifferenz, steilste Stelle, Sonne, Schnee, Ranglisten und Routen.",
  "bulletin d’avalanches du Lawinenwarndienst Bayern": "Lawinenbulletin des Lawinenwarndienstes Bayern",
- "relief": "Gelände"
+ "relief": "Gelände",
+ "Millions de personnes en vacances scolaires chaque semaine, par pays": "Millionen Einwohner in Schulferien pro Woche, nach Land",
+ "Semaines de vacances scolaires par région": "Schulferienwochen nach Region",
+ "{0} jours d’école sur 5 en vacances": "{0} von 5 Schultagen frei",
+ "Part des clients en vacances scolaires chaque semaine, par région touristique": "Anteil der Gäste in Schulferien pro Woche, nach Tourismusregion",
+ "soleil au sommet, mer de nuages jusqu’à ≈ {0} m (village dedans)": "Sonne oben, Nebelmeer bis ≈ {0} m (Dorf im Nebel)",
+ "soleil au sommet, mer de nuages jusqu’à ≈ {0} m": "Sonne oben, Nebelmeer bis ≈ {0} m",
+ "sommets dans les nuages : lumière plate": "Gipfel in den Wolken: diffuses Licht",
+ "<p><b>Nuages.</b> Pour les sept prochains jours, la couverture nuageuse des niveaux de pression de 1000 à 600 hPa (Open-Meteo) dit si le sommet du domaine est au soleil au-dessus d’une mer de nuages (couche nuageuse sous le sommet, ciel clair au sommet et au-dessus) ou dans les nuages (lumière plate), entre 9 h et 16 h ; la mention n’apparaît sous la carte que si au moins cinq heures sur huit sont d’accord.</p>": "<p><b>Wolken.</b> Für die nächsten sieben Tage zeigt die Bewölkung der Druckflächen von 1000 bis 600 hPa (Open-Meteo), ob der höchste Punkt des Skigebiets über einem Nebelmeer in der Sonne liegt (Wolkenschicht unter dem Gipfel, klarer Himmel am Gipfel und darüber) oder in den Wolken (diffuses Licht), zwischen 9 und 16 Uhr; der Hinweis erscheint unter der Karte nur, wenn mindestens fünf von acht Stunden übereinstimmen.</p>"
 }

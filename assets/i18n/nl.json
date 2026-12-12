@@ -3619,5 +3619,13 @@
  "La piste {0} ({1}, {2}) {3} : {4} m de long, {5} m de dénivelé de {6} à {7} m, passage le plus raide {8}° sur 100 m{9}. Mesurée sur le relief Mapterhorn (modèles de terrain nationaux ouverts).": "De piste {0} ({1}, {2}) in {10}: {4} m lang, {5} m hoogteverschil van {6} tot {7} m, steilste 100 m met {8}°{9}. Gemeten op het Mapterhorn-reliëf (open nationale terreinmodellen).",
  "Chaque piste {0} mesurée sur le relief Mapterhorn (modèles de terrain nationaux ouverts) : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.": "Elke piste van {1} gemeten op het Mapterhorn-reliëf (open nationale terreinmodellen): lengte, hoogteverschil, steilste stuk, zon, sneeuw, ranglijsten en routes.",
  "bulletin d’avalanches du Lawinenwarndienst Bayern": "lawinebulletin van de Lawinenwarndienst Bayern",
- "relief": "reliëf"
+ "relief": "reliëf",
+ "Millions de personnes en vacances scolaires chaque semaine, par pays": "Miljoen mensen met schoolvakantie per week, per land",
+ "Semaines de vacances scolaires par région": "Schoolvakantieweken per regio",
+ "{0} jours d’école sur 5 en vacances": "{0} van de 5 schooldagen vrij",
+ "Part des clients en vacances scolaires chaque semaine, par région touristique": "Aandeel van de gasten met schoolvakantie per week, per toerismeregio",
+ "soleil au sommet, mer de nuages jusqu’à ≈ {0} m (village dedans)": "zon boven, wolkenzee tot ≈ {0} m (dorp erin)",
+ "soleil au sommet, mer de nuages jusqu’à ≈ {0} m": "zon boven, wolkenzee tot ≈ {0} m",
+ "sommets dans les nuages : lumière plate": "toppen in de wolken: vlak licht",
+ "<p><b>Nuages.</b> Pour les sept prochains jours, la couverture nuageuse des niveaux de pression de 1000 à 600 hPa (Open-Meteo) dit si le sommet du domaine est au soleil au-dessus d’une mer de nuages (couche nuageuse sous le sommet, ciel clair au sommet et au-dessus) ou dans les nuages (lumière plate), entre 9 h et 16 h ; la mention n’apparaît sous la carte que si au moins cinq heures sur huit sont d’accord.</p>": "<p><b>Wolken.</b> Voor de komende zeven dagen bepaalt de bewolking op de drukniveaus van 1000 tot 600 hPa (Open-Meteo) of de top van het skigebied in de zon boven een wolkenzee ligt (wolkenlaag onder de top, heldere lucht op de top en erboven) of in de wolken (vlak licht), tussen 9 en 16 uur; de vermelding staat alleen onder de kaart als minstens vijf van de acht uren het eens zijn.</p>"
 }

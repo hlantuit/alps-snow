@@ -3619,5 +3619,13 @@
  "La piste {0} ({1}, {2}) {3} : {4} m de long, {5} m de dénivelé de {6} à {7} m, passage le plus raide {8}° sur 100 m{9}. Mesurée sur le relief Mapterhorn (modèles de terrain nationaux ouverts).": "La pista {0} ({1}, {2}) a {10}: {4} m di lunghezza, {5} m di dislivello da {6} a {7} m, tratto più ripido {8}° su 100 m{9}. Misurata sul rilievo Mapterhorn (modelli del terreno nazionali aperti).",
  "Chaque piste {0} mesurée sur le relief Mapterhorn (modèles de terrain nationaux ouverts) : longueur, dénivelé, pente la plus raide, ensoleillement, neige, classements et itinéraires.": "Ogni pista di {1} misurata sul rilievo Mapterhorn (modelli del terreno nazionali aperti): lunghezza, dislivello, tratto più ripido, soleggiamento, neve, classifiche e itinerari.",
  "bulletin d’avalanches du Lawinenwarndienst Bayern": "bollettino valanghe del Lawinenwarndienst Bayern",
- "relief": "rilievo"
+ "relief": "rilievo",
+ "Millions de personnes en vacances scolaires chaque semaine, par pays": "Milioni di persone in vacanza da scuola ogni settimana, per paese",
+ "Semaines de vacances scolaires par région": "Settimane di vacanze scolastiche per regione",
+ "{0} jours d’école sur 5 en vacances": "{0} giorni di scuola su 5 di vacanza",
+ "Part des clients en vacances scolaires chaque semaine, par région touristique": "Quota degli ospiti in vacanza da scuola ogni settimana, per regione turistica",
+ "soleil au sommet, mer de nuages jusqu’à ≈ {0} m (village dedans)": "sole in cima, mare di nuvole fino a ≈ {0} m (paese dentro)",
+ "soleil au sommet, mer de nuages jusqu’à ≈ {0} m": "sole in cima, mare di nuvole fino a ≈ {0} m",
+ "sommets dans les nuages : lumière plate": "cime nelle nuvole: luce piatta",
+ "<p><b>Nuages.</b> Pour les sept prochains jours, la couverture nuageuse des niveaux de pression de 1000 à 600 hPa (Open-Meteo) dit si le sommet du domaine est au soleil au-dessus d’une mer de nuages (couche nuageuse sous le sommet, ciel clair au sommet et au-dessus) ou dans les nuages (lumière plate), entre 9 h et 16 h ; la mention n’apparaît sous la carte que si au moins cinq heures sur huit sont d’accord.</p>": "<p><b>Nuvole.</b> Per i prossimi sette giorni, la nuvolosità dei livelli di pressione da 1000 a 600 hPa (Open-Meteo) dice se la cima del comprensorio è al sole sopra un mare di nuvole (strato nuvoloso sotto la cima, cielo sereno in cima e sopra) o nelle nuvole (luce piatta), tra le 9 e le 16; la nota compare sotto la mappa solo se almeno cinque ore su otto concordano.</p>"
 }

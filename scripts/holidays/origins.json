@@ -1,0 +1,888 @@
+{
+ "AT-7": {
+  "name": "Tirol",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "all accommodation (Statistik Austria Beherbergungsstatistik)",
+  "source": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_touextsai_Tour_HKL_1",
+  "total_nights": 26869809,
+  "shares": {
+   "AT": 6.7,
+   "DE": 50.4,
+   "NL": 14.4,
+   "BE": 3.6,
+   "GB": 3.9,
+   "CH": 3.6,
+   "IT": 1.0,
+   "FR": 1.0,
+   "PL": 2.6,
+   "CZ": 2.3,
+   "SK": 0.4,
+   "DK": 1.5,
+   "LU": 0.6,
+   "other": 8.1
+  },
+  "sub_shares": {
+   "DE_by_region": {
+    "DE-BY": 11.8,
+    "DE-BW": 6.8,
+    "DE-NW": 9.4,
+    "DE-mitte": 8.3,
+    "DE-nord": 5.5,
+    "DE-ost": 6.3,
+    "DE-BE": 2.2
+   },
+   "AT_by_land": {
+    "AT-9": 1.5,
+    "AT-1": 0.4,
+    "AT-2": 0.4,
+    "AT-3": 1.0,
+    "AT-4": 0.9,
+    "AT-5": 0.3,
+    "AT-6": 0.5,
+    "AT-7": 1.2,
+    "AT-8": 0.5
+   }
+  }
+ },
+ "AT-5": {
+  "name": "Salzburg",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "all accommodation (Statistik Austria Beherbergungsstatistik)",
+  "source": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_touextsai_Tour_HKL_1",
+  "total_nights": 16069847,
+  "shares": {
+   "AT": 21.4,
+   "DE": 36.3,
+   "NL": 13.1,
+   "BE": 2.4,
+   "GB": 3.7,
+   "CH": 0.6,
+   "IT": 0.5,
+   "FR": 0.3,
+   "PL": 2.4,
+   "CZ": 4.1,
+   "SK": 0.9,
+   "DK": 3.0,
+   "LU": 0.2,
+   "other": 11.1
+  },
+  "sub_shares": {
+   "DE_by_region": {
+    "DE-BY": 10.0,
+    "DE-BW": 2.7,
+    "DE-NW": 6.5,
+    "DE-mitte": 5.7,
+    "DE-nord": 4.5,
+    "DE-ost": 4.7,
+    "DE-BE": 2.3
+   },
+   "AT_by_land": {
+    "AT-9": 5.1,
+    "AT-1": 1.6,
+    "AT-2": 0.9,
+    "AT-3": 4.9,
+    "AT-4": 3.5,
+    "AT-5": 1.9,
+    "AT-6": 2.0,
+    "AT-7": 0.9,
+    "AT-8": 0.6
+   }
+  }
+ },
+ "AT-8": {
+  "name": "Vorarlberg",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "all accommodation (Statistik Austria Beherbergungsstatistik)",
+  "source": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_touextsai_Tour_HKL_1",
+  "total_nights": 4967939,
+  "shares": {
+   "AT": 9.2,
+   "DE": 56.3,
+   "NL": 10.5,
+   "BE": 2.1,
+   "GB": 2.2,
+   "CH": 10.1,
+   "IT": 0.4,
+   "FR": 1.6,
+   "PL": 0.4,
+   "CZ": 0.3,
+   "SK": 0.1,
+   "DK": 0.3,
+   "LU": 0.6,
+   "other": 5.8
+  },
+  "sub_shares": {
+   "DE_by_region": {
+    "DE-BY": 8.0,
+    "DE-BW": 18.2,
+    "DE-NW": 9.7,
+    "DE-mitte": 11.0,
+    "DE-nord": 4.6,
+    "DE-ost": 2.7,
+    "DE-BE": 2.2
+   },
+   "AT_by_land": {
+    "AT-9": 2.5,
+    "AT-1": 0.4,
+    "AT-2": 0.3,
+    "AT-3": 1.0,
+    "AT-4": 0.8,
+    "AT-5": 0.4,
+    "AT-6": 0.6,
+    "AT-7": 0.8,
+    "AT-8": 2.6
+   }
+  }
+ },
+ "AT-2": {
+  "name": "Kärnten",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "all accommodation (Statistik Austria Beherbergungsstatistik)",
+  "source": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_touextsai_Tour_HKL_1",
+  "total_nights": 3701920,
+  "shares": {
+   "AT": 38.2,
+   "DE": 21.2,
+   "NL": 3.9,
+   "BE": 0.9,
+   "GB": 0.9,
+   "CH": 0.6,
+   "IT": 2.6,
+   "FR": 0.2,
+   "PL": 4.4,
+   "CZ": 8.1,
+   "SK": 2.2,
+   "DK": 0.4,
+   "LU": 0.1,
+   "other": 16.3
+  },
+  "sub_shares": {
+   "DE_by_region": {
+    "DE-BY": 6.4,
+    "DE-BW": 2.0,
+    "DE-NW": 3.4,
+    "DE-mitte": 2.5,
+    "DE-nord": 2.5,
+    "DE-ost": 2.9,
+    "DE-BE": 1.5
+   },
+   "AT_by_land": {
+    "AT-9": 10.2,
+    "AT-1": 1.8,
+    "AT-2": 7.5,
+    "AT-3": 5.9,
+    "AT-4": 3.1,
+    "AT-5": 1.4,
+    "AT-6": 6.4,
+    "AT-7": 1.2,
+    "AT-8": 0.7
+   }
+  }
+ },
+ "AT-6": {
+  "name": "Steiermark",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "all accommodation (Statistik Austria Beherbergungsstatistik)",
+  "source": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_touextsai_Tour_HKL_1",
+  "total_nights": 6069038,
+  "shares": {
+   "AT": 53.4,
+   "DE": 18.1,
+   "NL": 2.1,
+   "BE": 0.7,
+   "GB": 0.8,
+   "CH": 0.5,
+   "IT": 0.8,
+   "FR": 0.2,
+   "PL": 2.1,
+   "CZ": 5.6,
+   "SK": 2.1,
+   "DK": 0.8,
+   "LU": 0.1,
+   "other": 12.8
+  },
+  "sub_shares": {
+   "DE_by_region": {
+    "DE-BY": 5.5,
+    "DE-BW": 1.7,
+    "DE-NW": 2.8,
+    "DE-mitte": 2.4,
+    "DE-nord": 1.9,
+    "DE-ost": 2.7,
+    "DE-BE": 1.0
+   },
+   "AT_by_land": {
+    "AT-9": 11.2,
+    "AT-1": 3.1,
+    "AT-2": 3.5,
+    "AT-3": 11.6,
+    "AT-4": 6.0,
+    "AT-5": 1.9,
+    "AT-6": 14.0,
+    "AT-7": 1.4,
+    "AT-8": 0.7
+   }
+  }
+ },
+ "AT-4": {
+  "name": "Oberösterreich",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "all accommodation (Statistik Austria Beherbergungsstatistik)",
+  "source": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_touextsai_Tour_HKL_1",
+  "total_nights": 3286893,
+  "shares": {
+   "AT": 60.0,
+   "DE": 17.2,
+   "NL": 1.2,
+   "BE": 0.3,
+   "GB": 0.8,
+   "CH": 0.9,
+   "IT": 0.8,
+   "FR": 0.4,
+   "PL": 2.6,
+   "CZ": 4.5,
+   "SK": 1.0,
+   "DK": 0.1,
+   "LU": 0.1,
+   "other": 10.1
+  },
+  "sub_shares": {
+   "DE_by_region": {
+    "DE-BY": 7.6,
+    "DE-BW": 1.9,
+    "DE-NW": 1.8,
+    "DE-mitte": 2.1,
+    "DE-nord": 1.2,
+    "DE-ost": 1.8,
+    "DE-BE": 0.9
+   },
+   "AT_by_land": {
+    "AT-9": 10.6,
+    "AT-1": 2.3,
+    "AT-2": 1.9,
+    "AT-3": 11.1,
+    "AT-4": 22.6,
+    "AT-5": 3.5,
+    "AT-6": 4.4,
+    "AT-7": 2.6,
+    "AT-8": 1.1
+   }
+  }
+ },
+ "CH-VS": {
+  "name": "Valais / Wallis",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_102/px-x-1003020000_102.px/",
+  "total_nights": 2306193,
+  "shares": {
+   "CH": 54.5,
+   "DE": 6.2,
+   "NL": 2.2,
+   "BE": 2.9,
+   "GB": 6.0,
+   "AT": 0.3,
+   "IT": 1.2,
+   "FR": 3.8,
+   "PL": 0.4,
+   "CZ": 0.2,
+   "SK": 0.1,
+   "DK": 0.3,
+   "LU": 0.4,
+   "other": 21.8
+  }
+ },
+ "CH-GR": {
+  "name": "Graubünden",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_102/px-x-1003020000_102.px/",
+  "total_nights": 3033521,
+  "shares": {
+   "CH": 60.4,
+   "DE": 14.1,
+   "NL": 1.8,
+   "BE": 1.1,
+   "GB": 3.6,
+   "AT": 0.7,
+   "IT": 2.2,
+   "FR": 1.1,
+   "PL": 1.2,
+   "CZ": 0.5,
+   "SK": 0.1,
+   "DK": 0.2,
+   "LU": 0.4,
+   "other": 12.6
+  }
+ },
+ "CH-BE": {
+  "name": "Bern (whole canton)",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_102/px-x-1003020000_102.px/",
+  "total_nights": 2320639,
+  "shares": {
+   "CH": 51.6,
+   "DE": 8.2,
+   "NL": 2.1,
+   "BE": 0.9,
+   "GB": 4.5,
+   "AT": 0.5,
+   "IT": 1.5,
+   "FR": 2.7,
+   "PL": 0.4,
+   "CZ": 0.2,
+   "SK": 0.1,
+   "DK": 0.2,
+   "LU": 0.5,
+   "other": 26.7
+  }
+ },
+ "CH-VD": {
+  "name": "Vaud (whole canton)",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_102/px-x-1003020000_102.px/",
+  "total_nights": 1261178,
+  "shares": {
+   "CH": 53.3,
+   "DE": 3.3,
+   "NL": 0.9,
+   "BE": 2.6,
+   "GB": 3.8,
+   "AT": 0.4,
+   "IT": 2.8,
+   "FR": 11.7,
+   "PL": 0.4,
+   "CZ": 0.2,
+   "SK": 0.1,
+   "DK": 0.3,
+   "LU": 0.3,
+   "other": 19.9
+  }
+ },
+ "CH-OW": {
+  "name": "Obwalden",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_102/px-x-1003020000_102.px/",
+  "total_nights": 243780,
+  "shares": {
+   "CH": 59.0,
+   "DE": 10.2,
+   "NL": 1.7,
+   "BE": 1.3,
+   "GB": 3.3,
+   "AT": 0.4,
+   "IT": 0.7,
+   "FR": 2.0,
+   "PL": 0.4,
+   "CZ": 0.3,
+   "SK": 0.1,
+   "DK": 0.4,
+   "LU": 0.8,
+   "other": 19.4
+  }
+ },
+ "CH-NW": {
+  "name": "Nidwalden",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_102/px-x-1003020000_102.px/",
+  "total_nights": 123418,
+  "shares": {
+   "CH": 52.6,
+   "DE": 14.0,
+   "NL": 2.3,
+   "BE": 1.3,
+   "GB": 4.6,
+   "AT": 0.7,
+   "IT": 1.6,
+   "FR": 2.5,
+   "PL": 0.4,
+   "CZ": 0.2,
+   "SK": 0.1,
+   "DK": 0.3,
+   "LU": 0.7,
+   "other": 18.7
+  }
+ },
+ "CH-SG": {
+  "name": "St. Gallen",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_102/px-x-1003020000_102.px/",
+  "total_nights": 468014,
+  "shares": {
+   "CH": 63.5,
+   "DE": 14.9,
+   "NL": 1.0,
+   "BE": 0.4,
+   "GB": 1.4,
+   "AT": 1.9,
+   "IT": 2.0,
+   "FR": 1.3,
+   "PL": 0.6,
+   "CZ": 0.4,
+   "SK": 0.2,
+   "DK": 0.2,
+   "LU": 0.2,
+   "other": 12.0
+  }
+ },
+ "CH-UR": {
+  "name": "Uri",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_102/px-x-1003020000_102.px/",
+  "total_nights": 105440,
+  "shares": {
+   "CH": 53.9,
+   "DE": 7.9,
+   "NL": 3.0,
+   "BE": 1.4,
+   "GB": 7.0,
+   "AT": 0.8,
+   "IT": 1.7,
+   "FR": 1.4,
+   "PL": 0.8,
+   "CZ": 0.2,
+   "SK": 0.2,
+   "DK": 0.5,
+   "LU": 0.5,
+   "other": 20.7
+  }
+ },
+ "CH-BE-OB": {
+  "name": "Berner Oberland ski communes (custom: Adelboden, Kandersteg, Grindelwald, Lauterbrunnen, Lenk, Saanen/Gstaad, Hasliberg, Meiringen, Diemtigen)",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA, commune table)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_101/px-x-1003020000_101.px/",
+  "total_nights": 927982,
+  "shares": {
+   "CH": 53.4,
+   "DE": 7.1,
+   "NL": 3.1,
+   "BE": 1.4,
+   "GB": 7.3,
+   "AT": 0.3,
+   "IT": 0.8,
+   "FR": 2.9,
+   "PL": 0.4,
+   "CZ": 0.1,
+   "SK": 0.0,
+   "DK": 0.3,
+   "LU": 0.9,
+   "other": 22.0
+  }
+ },
+ "CH-VD-ALPES": {
+  "name": "Alpes vaudoises (custom: Leysin, Ollon/Villars, Ormont-Dessus/Les Diablerets, Château-d'Oex)",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "hotels and spa establishments only (BFS HESTA, commune table)",
+  "source": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-1003020000_101/px-x-1003020000_101.px/",
+  "total_nights": 191965,
+  "shares": {
+   "CH": 68.5,
+   "DE": 1.9,
+   "NL": 0.6,
+   "BE": 9.2,
+   "GB": 3.9,
+   "AT": 0.2,
+   "IT": 1.0,
+   "FR": 6.1,
+   "PL": 0.2,
+   "CZ": 0.1,
+   "SK": 0.0,
+   "DK": 0.1,
+   "LU": 0.5,
+   "other": 7.7
+  }
+ },
+ "IT-BZ": {
+  "name": "Provincia autonoma di Bolzano / Südtirol",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026, ASTAT \"Winterhalbjahr\")",
+  "scope": "all accommodation (hotels + non-hotel incl. private rentals)",
+  "source": "https://astatsdmxservices.prov.bz.it/dsm/NSI_WS/rest/data/ITH1,DF_TOUR_ACCOMODATION_4,1.0/all/ALL/ (ASTAT astatdata, dataset DF_TOUR_ACCOMODATION_4 \"Arrivals and overnight stays by country and period\"; browser: https://statastat.prov.bz.it/databrowser/)",
+  "total_nights": 14791588,
+  "shares": {
+   "IT": 27.7,
+   "DE": 40.1,
+   "NL": 3.0,
+   "BE": 1.4,
+   "GB": 1.8,
+   "CH": 3.8,
+   "AT": 3.0,
+   "FR": 0.7,
+   "PL": 3.7,
+   "CZ": 3.0,
+   "SK": 0.7,
+   "DK": 0.3,
+   "LU": 0.3,
+   "other": 10.6
+  },
+  "sub_shares": {
+   "IT_by_region": {
+    "IT-25": 5.3,
+    "IT-34": 4.3,
+    "IT-62": 3.4,
+    "IT-45": 3.2,
+    "IT-52": 2.2,
+    "IT-BZ": 1.5,
+    "IT-36": 1.0,
+    "IT-72": 1.0,
+    "IT-75": 0.8,
+    "IT-57": 0.8,
+    "IT-21": 0.8,
+    "IT-82": 0.7,
+    "IT-42": 0.6,
+    "IT-TN": 0.5,
+    "IT-55": 0.5,
+    "IT-65": 0.4,
+    "IT-88": 0.3,
+    "IT-78": 0.3,
+    "IT-77": 0.1,
+    "IT-67": 0.1,
+    "IT-23": 0.0
+   }
+  }
+ },
+ "IT-23": {
+  "name": "Valle d'Aosta",
+  "period": "winter 2025/26 (Dec 2025–Apr 2026; November not included in the regional season tables)",
+  "scope": "all accommodation incl. \"alloggio ad uso turistico\" (short-term rentals)",
+  "source": "https://www.regione.vda.it/allegato.aspx?pk=126892 (countries); https://www.regione.vda.it/allegato.aspx?pk=126889 (ITA/STRA totals); https://www.regione.vda.it/allegato.aspx?pk=126891 (Italian regions)",
+  "total_nights": 2153771,
+  "shares": {
+   "IT": 45.6,
+   "DE": 1.6,
+   "NL": 1.8,
+   "BE": 3.5,
+   "GB": 14.1,
+   "CH": 2.8,
+   "FR": 3.6,
+   "PL": 2.9,
+   "DK": 1.6,
+   "other": 22.7
+  },
+  "not_broken_out": [
+   "AT",
+   "CZ",
+   "SK",
+   "LU"
+  ],
+  "sub_shares": {
+   "IT_by_region_selected": {
+    "IT-25": 15.5,
+    "IT-21": 7.3,
+    "IT-42": 4.5,
+    "IT-62": 4.3,
+    "IT-52": 2.6,
+    "IT-45": 2.3,
+    "IT-34": 0.9
+   }
+  }
+ },
+ "IT-TN": {
+  "name": "Provincia autonoma di Trento",
+  "period": "winter 2024/25 (Nov 2024–Apr 2025)",
+  "scope": "collective accommodation (hotels + other collective establishments, ISTAT); domestic vs foreign only",
+  "source": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_9,1.0/M.ITD20.NI.N.ALL.551_553..ALL.ALL.ALL.TOT/ALL/?startPeriod=2024-11&endPeriod=2025-04",
+  "total_nights": 8777746,
+  "shares": {
+   "IT": 53.2,
+   "other": 46.8
+  },
+  "foreign_total": 46.8,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "FR",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "IT-SO": {
+  "name": "Sondrio (Valtellina, Livigno, Bormio)",
+  "period": "winter 2024/25 (Nov 2024–Apr 2025)",
+  "scope": "collective accommodation (hotels + other collective establishments, ISTAT); domestic vs foreign only",
+  "source": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_9,1.0/M.ITC44.NI.N.ALL.551_553..ALL.ALL.ALL.TOT/ALL/?startPeriod=2024-11&endPeriod=2025-04",
+  "total_nights": 2548270,
+  "shares": {
+   "IT": 34.3,
+   "other": 65.7
+  },
+  "foreign_total": 65.7,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "FR",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "IT-BL": {
+  "name": "Belluno (Cortina, Dolomiti bellunesi)",
+  "period": "winter 2024/25 (Nov 2024–Apr 2025)",
+  "scope": "collective accommodation (hotels + other collective establishments, ISTAT); domestic vs foreign only",
+  "source": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_9,1.0/M.ITD33.NI.N.ALL.551_553..ALL.ALL.ALL.TOT/ALL/?startPeriod=2024-11&endPeriod=2025-04",
+  "total_nights": 1620601,
+  "shares": {
+   "IT": 51.7,
+   "other": 48.3
+  },
+  "foreign_total": 48.3,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "FR",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "IT-TO": {
+  "name": "Città metropolitana di Torino (incl. Turin city)",
+  "period": "winter 2024/25 (Nov 2024–Apr 2025)",
+  "scope": "collective accommodation (hotels + other collective establishments, ISTAT); domestic vs foreign only",
+  "source": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_9,1.0/M.ITC11.NI.N.ALL.551_553..ALL.ALL.ALL.TOT/ALL/?startPeriod=2024-11&endPeriod=2025-04",
+  "total_nights": 3844476,
+  "shares": {
+   "IT": 58.8,
+   "other": 41.2
+  },
+  "foreign_total": 41.2,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "FR",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "IT-CN": {
+  "name": "Cuneo",
+  "period": "winter 2024/25 (Nov 2024–Apr 2025)",
+  "scope": "collective accommodation (hotels + other collective establishments, ISTAT); domestic vs foreign only",
+  "source": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_9,1.0/M.ITC16.NI.N.ALL.551_553..ALL.ALL.ALL.TOT/ALL/?startPeriod=2024-11&endPeriod=2025-04",
+  "total_nights": 675385,
+  "shares": {
+   "IT": 65.6,
+   "other": 34.4
+  },
+  "foreign_total": 34.4,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "FR",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "FR-73": {
+  "name": "Savoie",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026; Jan–Apr 2026 provisional)",
+  "scope": "hotels only (INSEE enquête de fréquentation hôtelière); French vs foreign residents only",
+  "source": "https://api.insee.fr/melodi/data/DS_TOUR_FREQ?GEO=DEP-73&FREQ=M&TOUR_MEASURE=NIGHT_SPENT (INSEE Melodi DS_TOUR_FREQ, ACTIVITY=I551)",
+  "total_nights": 2803460,
+  "shares": {
+   "FR": 47.3,
+   "other": 52.7
+  },
+  "foreign_total": 52.7,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "IT",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "FR-74": {
+  "name": "Haute-Savoie",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026; Jan–Apr 2026 provisional)",
+  "scope": "hotels only (INSEE enquête de fréquentation hôtelière); French vs foreign residents only",
+  "source": "https://api.insee.fr/melodi/data/DS_TOUR_FREQ?GEO=DEP-74&FREQ=M&TOUR_MEASURE=NIGHT_SPENT (INSEE Melodi DS_TOUR_FREQ, ACTIVITY=I551)",
+  "total_nights": 2516900,
+  "shares": {
+   "FR": 58.2,
+   "other": 41.8
+  },
+  "foreign_total": 41.8,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "IT",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "FR-38": {
+  "name": "Isère",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026; Jan–Apr 2026 provisional)",
+  "scope": "hotels only (INSEE enquête de fréquentation hôtelière); French vs foreign residents only",
+  "source": "https://api.insee.fr/melodi/data/DS_TOUR_FREQ?GEO=DEP-38&FREQ=M&TOUR_MEASURE=NIGHT_SPENT (INSEE Melodi DS_TOUR_FREQ, ACTIVITY=I551)",
+  "total_nights": 1213720,
+  "shares": {
+   "FR": 74.5,
+   "other": 25.5
+  },
+  "foreign_total": 25.5,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "IT",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "FR-05": {
+  "name": "Hautes-Alpes",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026; Jan–Apr 2026 provisional)",
+  "scope": "hotels only (INSEE enquête de fréquentation hôtelière); French vs foreign residents only",
+  "source": "https://api.insee.fr/melodi/data/DS_TOUR_FREQ?GEO=DEP-05&FREQ=M&TOUR_MEASURE=NIGHT_SPENT (INSEE Melodi DS_TOUR_FREQ, ACTIVITY=I551)",
+  "total_nights": 456200,
+  "shares": {
+   "FR": 84.3,
+   "other": 15.8
+  },
+  "foreign_total": 15.8,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "IT",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "FR-06": {
+  "name": "Alpes-Maritimes",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026; Jan–Apr 2026 provisional)",
+  "scope": "hotels only (INSEE enquête de fréquentation hôtelière); French vs foreign residents only",
+  "source": "https://api.insee.fr/melodi/data/DS_TOUR_FREQ?GEO=DEP-06&FREQ=M&TOUR_MEASURE=NIGHT_SPENT (INSEE Melodi DS_TOUR_FREQ, ACTIVITY=I551)",
+  "total_nights": 3451220,
+  "shares": {
+   "FR": 53.9,
+   "other": 46.1
+  },
+  "foreign_total": 46.1,
+  "not_broken_out": [
+   "DE",
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "IT",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "DE-BY-GAP": {
+  "name": "Landkreis Garmisch-Partenkirchen (custom key; Kreis 09180)",
+  "period": "winter 2025/26 (Nov 2025–Apr 2026)",
+  "scope": "establishments with ≥10 beds incl. camping (Monatserhebung im Tourismus); German vs foreign residents only",
+  "source": "https://www.statistik.bayern.de/mam/produkte/veroffentlichungen/statistische_berichte/g4100c_202511.pdf (and g4100c_202512, _202601, _202602, _202603, _202604.pdf; table 6)",
+  "total_nights": 1243942,
+  "shares": {
+   "DE": 85.3,
+   "other": 14.7
+  },
+  "foreign_total": 14.7,
+  "not_broken_out": [
+   "NL",
+   "BE",
+   "GB",
+   "CH",
+   "AT",
+   "IT",
+   "FR",
+   "PL",
+   "CZ",
+   "SK",
+   "DK",
+   "LU"
+  ]
+ },
+ "notes": [
+  "General: shares are % of overnight stays (nights) in the stated period. 'other' = total minus every country listed in that region's shares, so it also contains countries listed under 'not_broken_out'. The domestic market is keyed by its ISO code (AT, CH, IT, FR, DE). Periods differ between sources (2025/26 where a complete season is published, otherwise 2024/25); origin mixes move by about 1 percentage point a year (AT, CH, BZ checked on 2023/24 to 2025/26).",
+  "Comparability: scopes differ. AT, BZ, VdA = all accommodation; CH = hotels only; FR = hotels only; ISTAT provinces = collective accommodation (hotels + other collective, not private rentals); DE-BY-GAP = establishments with >=10 beds incl. camping. Hotel-only shares usually overweight foreign and city guests compared with all accommodation.",
+  "AUSTRIA (Statistik Austria OGD_touextsai_Tour_HKL_1, CC BY 4.0): DE = sum of the six German PLZ regions plus Berlin (codes 80-85, 53); AT = sum of the nine Bundesländer of residence. 'CH' = Switzerland and Liechtenstein (Austrian code 32). sub_shares.DE_by_region uses Statistik Austria's postcode regions: DE-BY = Bavaria PLZ 80-87,89-97; DE-BW = PLZ 70-79,88; DE-NW = NRW; DE-mitte = PLZ 34-36,54-56,60,61,63-69 (mostly Hessen, Rheinland-Pfalz, Saarland, northern Baden/Franconia edges); DE-nord = PLZ 20-31,37,38,49; DE-ost = PLZ 01-09,14-19,39,98,99; DE-BE = Berlin. These are postcode regions, not exact Länder, so map them to school-holiday calendars with care. sub_shares.AT_by_land = domestic guests by Bundesland of residence (keys ISO 3166-2:AT).",
+  "SWITZERLAND (BFS HESTA): hotels and spa establishments only; the supplementary accommodation (PASTA: holiday flats, groups, camping) is not included. Monthly table px-x-1003020000_102 summed Nov 2025-Apr 2026; 'other' is computed as total minus the listed countries, because the table also has overlapping aggregates (Baltic states, Gulf states, Oceania). CH-BE and CH-VD are whole cantons and include the cities of Bern, Lausanne, Montreux and Interlaken (BE 'other' 27 % is mostly Asian and US city or Jungfrau tourism), so for the ski resorts use the custom keys CH-BE-OB and CH-VD-ALPES.",
+  "CH-BE-OB and CH-VD-ALPES (custom keys): sums of the BFS commune table px-x-1003020000_101 over the listed communes. Interlaken is excluded on purpose (city and transit tourism). BFS suppresses small cells for confidentiality ('...'): mostly SK, CZ, DK, PL, LU, AT, a few NL, BE, GB, IT, FR cells. Those nights are inside the total but not in the country, so they land in 'other' and the small countries are slightly underestimated.",
+  "No canton shares for Obwalden+Nidwalden combined or Zentralschweiz are given; CH-OW and CH-NW are separate. Engelberg (OW) dominates OW.",
+  "SOUTH TYROL (ASTAT astatdata DF_TOUR_ACCOMODATION_4, 'Winterhalbjahr' = Nov-Apr): ASTAT flags the last 12 months as provisional, so winter 2025/26 is partly provisional. Cross-check: ISTAT collective-accommodation winter 2024/25 for ITD10 = 14.30 M nights, IT 28.8 %, identical to ASTAT's 2024/25 (14.31 M, IT 28.8 %). 'CH' = Switzerland and Liechtenstein. The domestic share IT includes South Tyroleans themselves (IT-BZ in sub_shares, 1.5 %). sub_shares.IT_by_region = Italian guests by region of residence, as % of all nights.",
+  "TRENTINO (IT-TN): no official winter table by country was reachable. ISPAT's site (statistica.provincia.tn.it) did not resolve from here and its winter report is not on dati.trentino.it. Only domestic vs foreign is given, from ISTAT collective accommodation for winter 2024/25. Province press release for winter 2024/25 (Dec-Apr, hotels + extra-hotel, https://www.ufficiostampa.provincia.tn.it/Comunicati/Record-di-presenze-turistiche-in-Trentino-nella-stagione-invernale-2024-2025): 7,753,642 nights, Italians 52.7 %, Poland 'over 1 million' nights, Czech Republic 'over 500,000'. Those give lower bounds only (PL > 12.9 %, CZ > 6.4 % of nights), so they are not entered as shares. The ISTAT ITD20 figure (8.78 M, IT 53.2 %) includes November and differs in scope.",
+  "ISTAT provinces (IT-TN, IT-SO, IT-BL, IT-TO, IT-CN): dataflow 122_54_DF_DCSC_TUR_9 has monthly provincial data only as Italy / abroad / world. Its country breakdown is annual (calendar year) only, so no winter country shares are possible. Monthly data end in Dec 2025, so the latest complete winter is 2024/25. IT-TO includes the city of Turin (urban and business tourism), and the Via Lattea resorts are a small part of it. IT-CN is mostly not ski tourism. IT-SO is the most foreign-dominated (65.7 % foreign: Livigno, Bormio). No Lombardia, Veneto or Piemonte mountain-area figure was built.",
+  "VALLE D'AOSTA (Regione autonoma VdA, Assessorato al Turismo, season tables printed 08/06/2026): the region's season tables cover Dec-Apr, not Nov-Apr. The country table lists only selected origins (BE, DK, FR, DE, JP, NO, NL, PL, GB, RU, ES, US, SE, CH+LI); AT, CZ, SK and LU are not published and fall in 'other'. 'Other' (22.7 %) includes the published Sweden 5.6 %, US 2.0 %, Spain 0.8 %, Norway 0.6 %, Russia 0.5 %, Japan 0.1 %; the remaining ~13 % are origins the region does not publish (AT, CZ, SK, LU and all others). Total = Totale Regione ITA + STRA from the comprensorio table (pk=126889). The same office revised 2024/25 figures between the June 2025 and June 2026 prints (e.g. France 76,623 -> 75,868), so the latest season may still be revised. sub_shares lists only the seven Italian regions the source publishes (Lombardia alone is 15.5 % of all nights).",
+  "FRANCE: no official open source gives winter nights by country of residence per department. INSEE Melodi DS_TOUR_FREQ has monthly department hotel nights split only into France / abroad. Country detail (Belgium, Germany, Italy, the Americas) is annual and covers only some departments, so it is not used. Jan-Apr 2026 INSEE values are provisional. Hotels are a minority of ski-resort beds (residences and private flats dominate), so these hotel shares describe hotels only. FR-74 includes Annecy and the Geneva area; FR-38 includes Grenoble; FR-06 is dominated by the Côte d'Azur (Nice, Cannes), so its 46 % foreign share says nothing about Isola 2000 or Auron. Hautes-Alpes hotels are 84 % French.",
+  "FRANCE, rejected sources: (1) the Haute-Savoie Mont Blanc winter 2024/25 report (Orange Flux Vision, https://hautesavoiemontblanc-tourisme.com/app/uploads/hautesavoiemontblanc/2025/09/BILAN-SAISON-HIVER-24-25_HSMB.pdf) gives 26.2 M nights, of which 11.8 M French. It explicitly says not to publish the foreign count, because it includes seasonal and posted workers, and it has no country split. (2) Savoie Mont Blanc Tourisme 'Zoom saison hiver' with clientele by country exists only for 2022/23 (pro.savoie-mont-blanc.com did not resolve from here). A 2023/24 press release quotes 33 % foreign clients, of whom 34 % British, 8 % Belgian and 4 % Dutch, from the 2022/23 observatory, for all of Savoie + Haute-Savoie. That is a share of clients, not of nights, and is too old, so it is not entered. No Hautes-Alpes or Alpes-Maritimes massif-level country source was found. Domaines Skiables de France / Atout France foreign shares are national (skier-days), not regional.",
+  "GERMANY (DE-BY-GAP, custom key): Bayerisches Landesamt für Statistik, monthly Statistische Berichte G4100C, table 6, Landkreis Garmisch-Partenkirchen 'Insgesamt' row. Values are as first published each month (provisional). Only German vs foreign residents is published at Kreis level; the Herkunftsland tables are for Bavaria by Gemeindegruppen, and the GENESIS 45511 API needs a registered account. Winter 2024/25 for comparison: 86.3 % German.",
+  "Not covered: Oberbayern as a whole (not computed; GAP is the ski-relevant Kreis), Lombardia, Veneto and Piemonte mountain sub-areas with countries, Zentralschweiz aggregate. Every number comes from the URL in its region's 'source' field; no value was estimated or interpolated."
+ ]
+}

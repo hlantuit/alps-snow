@@ -1,0 +1,1119 @@
+{
+ "CH": {
+  "ZH": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien (Stadt Zürich)",
+    "source": "https://www.stadt-zuerich.ch/content/dam/web/de/bildung/volksschule/schulferien/schulferien-2026-2027-volksschule-stadt-zuerich.ics"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-28",
+    "name": "Sportferien (Stadt Zürich)",
+    "source": "https://www.stadt-zuerich.ch/content/dam/web/de/bildung/volksschule/schulferien/schulferien-2026-2027-volksschule-stadt-zuerich.ics"
+   },
+   {
+    "start": "2027-04-24",
+    "end": "2027-05-09",
+    "name": "Frühlingsferien (Stadt Zürich)",
+    "source": "https://www.stadt-zuerich.ch/content/dam/web/de/bildung/volksschule/schulferien/schulferien-2026-2027-volksschule-stadt-zuerich.ics"
+   }
+  ],
+  "BE": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-10",
+    "name": "Weihnachtsferien (Stadt Bern)",
+    "source": "https://www.bern.ch/themen/bildung/schule/schulferien"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-14",
+    "name": "Sportferien (Stadt Bern)",
+    "source": "https://www.bern.ch/themen/bildung/schule/schulferien"
+   },
+   {
+    "start": "2027-04-10",
+    "end": "2027-04-25",
+    "name": "Frühlingsferien (Stadt Bern)",
+    "source": "https://www.bern.ch/themen/bildung/schule/schulferien"
+   }
+  ],
+  "LU": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien (Stadt Luzern)",
+    "source": "https://www.stadtluzern.ch/aktuelles/ferienplan"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-02-14",
+    "name": "Fasnachts-/Sportferien (Stadt Luzern)",
+    "source": "https://www.stadtluzern.ch/aktuelles/ferienplan"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Oster-/Frühlingsferien (Stadt Luzern)",
+    "source": "https://www.stadtluzern.ch/aktuelles/ferienplan"
+   }
+  ],
+  "UR": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-10",
+    "name": "Weihnachtsferien (Altdorf)",
+    "source": "https://schule-altdorf.ch/informationen/ferienplan/"
+   },
+   {
+    "start": "2027-02-27",
+    "end": "2027-03-07",
+    "name": "Sportferien (Altdorf)",
+    "source": "https://schule-altdorf.ch/informationen/ferienplan/"
+   }
+  ],
+  "SZ": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-06",
+    "name": "Weihnachtsferien (Gemeinde Schwyz)",
+    "source": "https://www.sz.ch/public/upload/assets/85734/Kanton_Schwyz_Ferienplan.pdf?fp=16"
+   },
+   {
+    "start": "2027-02-27",
+    "end": "2027-03-07",
+    "name": "Sportferien (Gemeinde Schwyz)",
+    "source": "https://www.sz.ch/public/upload/assets/85734/Kanton_Schwyz_Ferienplan.pdf?fp=16"
+   }
+  ],
+  "OW": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-06",
+    "name": "Weihnachtsferien (Sarnen)",
+    "source": "https://www.schule-sarnen.ch/app/download/19934806225/Schulinformationsbrosch%C3%BCre+2026_2027.pdf"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-02-14",
+    "name": "Fasnachts-/Sportferien (Sarnen)",
+    "source": "https://www.schule-sarnen.ch/app/download/19934806225/Schulinformationsbrosch%C3%BCre+2026_2027.pdf"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Oster-/Frühlingsferien (Sarnen)",
+    "source": "https://www.schule-sarnen.ch/app/download/19934806225/Schulinformationsbrosch%C3%BCre+2026_2027.pdf"
+   }
+  ],
+  "NW": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien",
+    "source": "https://www.nw.ch/_doc/456520"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-02-14",
+    "name": "Sportferien",
+    "source": "https://www.nw.ch/_doc/456520"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Osterferien",
+    "source": "https://www.nw.ch/_doc/456520"
+   }
+  ],
+  "GL": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-10",
+    "name": "Weihnachtsferien",
+    "source": "https://www.gl.ch/public/upload/assets/59471/Ferienpl%C3%A4ne_2025-2028.pdf"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-02-07",
+    "name": "Winterferien",
+    "source": "https://www.gl.ch/public/upload/assets/59471/Ferienpl%C3%A4ne_2025-2028.pdf"
+   },
+   {
+    "start": "2027-04-01",
+    "end": "2027-04-18",
+    "name": "Frühlingsferien",
+    "source": "https://www.gl.ch/public/upload/assets/59471/Ferienpl%C3%A4ne_2025-2028.pdf"
+   }
+  ],
+  "ZG": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien",
+    "source": "https://zg.ch/dam/jcr:f4773ecc-3b24-4ed1-86aa-a1a5e891811a/Schulferien%20202627-203031.pdf"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-21",
+    "name": "Sportferien",
+    "source": "https://zg.ch/dam/jcr:f4773ecc-3b24-4ed1-86aa-a1a5e891811a/Schulferien%20202627-203031.pdf"
+   },
+   {
+    "start": "2027-04-17",
+    "end": "2027-05-02",
+    "name": "Frühlingsferien",
+    "source": "https://zg.ch/dam/jcr:f4773ecc-3b24-4ed1-86aa-a1a5e891811a/Schulferien%20202627-203031.pdf"
+   }
+  ],
+  "SO": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien (Stadt Solothurn)",
+    "source": "https://so.ch/fileadmin/internet/dbk/dbk-vsa/Schulsystem/Ferienplan/Schulferienplan_2026_2027.pdf"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-21",
+    "name": "Sportferien (Stadt Solothurn)",
+    "source": "https://so.ch/fileadmin/internet/dbk/dbk-vsa/Schulsystem/Ferienplan/Schulferienplan_2026_2027.pdf"
+   },
+   {
+    "start": "2027-04-10",
+    "end": "2027-04-25",
+    "name": "Frühlingsferien (Stadt Solothurn)",
+    "source": "https://so.ch/fileadmin/internet/dbk/dbk-vsa/Schulsystem/Ferienplan/Schulferienplan_2026_2027.pdf"
+   }
+  ],
+  "BS": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien",
+    "source": "https://data-bs.ch/stata/ed/schulferien/SchulferienBS.ics"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-21",
+    "name": "Fasnachts-/Sportferien",
+    "source": "https://data-bs.ch/stata/ed/schulferien/SchulferienBS.ics"
+   },
+   {
+    "start": "2027-03-20",
+    "end": "2027-04-04",
+    "name": "Frühlingsferien",
+    "source": "https://data-bs.ch/stata/ed/schulferien/SchulferienBS.ics"
+   }
+  ],
+  "BL": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien",
+    "source": "https://data.bl.ch/explore/dataset/13350/"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-21",
+    "name": "Fasnachts-/Sportferien",
+    "source": "https://data.bl.ch/explore/dataset/13350/"
+   },
+   {
+    "start": "2027-03-20",
+    "end": "2027-04-04",
+    "name": "Frühlingsferien",
+    "source": "https://data.bl.ch/explore/dataset/13350/"
+   }
+  ],
+  "SH": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien (Stadt Schaffhausen)",
+    "source": "https://www.stadt-schaffhausen.ch/ferienplan"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-02-14",
+    "name": "Sportferien (Stadt Schaffhausen)",
+    "source": "https://www.stadt-schaffhausen.ch/ferienplan"
+   },
+   {
+    "start": "2027-04-17",
+    "end": "2027-05-02",
+    "name": "Frühlingsferien (Stadt Schaffhausen)",
+    "source": "https://www.stadt-schaffhausen.ch/ferienplan"
+   }
+  ],
+  "AR": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien (Herisau)",
+    "source": "https://www.schuleherisau.ch/ferienplan"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-02-07",
+    "name": "Sportferien (Herisau)",
+    "source": "https://www.schuleherisau.ch/ferienplan"
+   },
+   {
+    "start": "2027-04-10",
+    "end": "2027-04-25",
+    "name": "Frühlingsferien (Herisau)",
+    "source": "https://www.schuleherisau.ch/ferienplan"
+   }
+  ],
+  "AI": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien",
+    "source": "https://ai.ch/themen/bildung/eltern-und-schule/ferienplan"
+   },
+   {
+    "start": "2027-02-05",
+    "end": "2027-02-14",
+    "name": "Sportferien (Innerer Landesteil)",
+    "source": "https://ai.ch/themen/bildung/eltern-und-schule/ferienplan"
+   },
+   {
+    "start": "2027-04-10",
+    "end": "2027-04-25",
+    "name": "Frühlingsferien",
+    "source": "https://ai.ch/themen/bildung/eltern-und-schule/ferienplan"
+   }
+  ],
+  "SG": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien (Stadt St. Gallen)",
+    "source": "https://www.stadt.sg.ch/home/schule-bildung/Schulferien/_jcr_content/TeaserPar1/stsg_teaser_download/DownloadListPar/stsg_download.ocFile/SUM%20Ferienplan%202025_2029.pdf"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-02-07",
+    "name": "Sportferien (Stadt St. Gallen)",
+    "source": "https://www.stadt.sg.ch/home/schule-bildung/Schulferien/_jcr_content/TeaserPar1/stsg_teaser_download/DownloadListPar/stsg_download.ocFile/SUM%20Ferienplan%202025_2029.pdf"
+   },
+   {
+    "start": "2027-04-10",
+    "end": "2027-04-25",
+    "name": "Frühlingsferien (Stadt St. Gallen)",
+    "source": "https://www.stadt.sg.ch/home/schule-bildung/Schulferien/_jcr_content/TeaserPar1/stsg_teaser_download/DownloadListPar/stsg_download.ocFile/SUM%20Ferienplan%202025_2029.pdf"
+   }
+  ],
+  "GR": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-05",
+    "name": "Weihnachtsferien (Chur)",
+    "source": "https://stadtschule.chur.ch/_doc/22493"
+   },
+   {
+    "start": "2027-02-27",
+    "end": "2027-03-07",
+    "name": "Sportferien (Chur)",
+    "source": "https://stadtschule.chur.ch/_doc/22493"
+   },
+   {
+    "start": "2027-04-17",
+    "end": "2027-05-02",
+    "name": "Frühlingsferien (Chur)",
+    "source": "https://stadtschule.chur.ch/_doc/22493"
+   }
+  ],
+  "AG": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien (Aarau)",
+    "source": "https://www.schule-aarau.ch/organisation/wie-wo-was/ferienplan"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-02-14",
+    "name": "Sportferien (Aarau)",
+    "source": "https://www.schule-aarau.ch/organisation/wie-wo-was/ferienplan"
+   },
+   {
+    "start": "2027-04-10",
+    "end": "2027-04-25",
+    "name": "Frühlingsferien (Aarau)",
+    "source": "https://www.schule-aarau.ch/organisation/wie-wo-was/ferienplan"
+   }
+  ],
+  "TG": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien",
+    "source": "https://av.tg.ch/public/upload/assets/179040/Ferienplan_SJ_2026_2027.pdf?fp=1"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-02-07",
+    "name": "Sportferien",
+    "source": "https://av.tg.ch/public/upload/assets/179040/Ferienplan_SJ_2026_2027.pdf?fp=1"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Frühlingsferien",
+    "source": "https://av.tg.ch/public/upload/assets/179040/Ferienplan_SJ_2026_2027.pdf?fp=1"
+   }
+  ],
+  "TI": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-06",
+    "name": "Vacanze di Natale",
+    "source": "https://www4.ti.ch/decs/cosa-facciamo/calendario-scolastico/2026-2027"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-14",
+    "name": "Vacanze di Carnevale",
+    "source": "https://www4.ti.ch/decs/cosa-facciamo/calendario-scolastico/2026-2027"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-04",
+    "name": "Vacanze di Pasqua",
+    "source": "https://www4.ti.ch/decs/cosa-facciamo/calendario-scolastico/2026-2027"
+   }
+  ],
+  "VD": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-10",
+    "name": "Vacances d'hiver",
+    "source": "https://www.vd.ch/fileadmin/user_upload/themes/formation/Vacances_scolaires/def_calendrier_vacances_scolaires_2023_2031.pdf"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-14",
+    "name": "Relâches",
+    "source": "https://www.vd.ch/fileadmin/user_upload/themes/formation/Vacances_scolaires/def_calendrier_vacances_scolaires_2023_2031.pdf"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Vacances de Pâques",
+    "source": "https://www.vd.ch/fileadmin/user_upload/themes/formation/Vacances_scolaires/def_calendrier_vacances_scolaires_2023_2031.pdf"
+   }
+  ],
+  "VS@romand": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-10",
+    "name": "Vacances de Noël (Valais romand, Sion)",
+    "source": "https://www.vs.ch/documents/33324396/33330774/Plan+de+scolarite+valais+romand+2026-2027.pdf/7db0f178-fedf-b5b9-64e3-14a66129c6f3?v=1.0"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-14",
+    "name": "Vacances de Carnaval (Valais romand, Sion)",
+    "source": "https://www.vs.ch/documents/33324396/33330774/Plan+de+scolarite+valais+romand+2026-2027.pdf/7db0f178-fedf-b5b9-64e3-14a66129c6f3?v=1.0"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-04",
+    "name": "Vacances de Pâques (Valais romand, Sion)",
+    "source": "https://www.vs.ch/documents/33324396/33330774/Plan+de+scolarite+valais+romand+2026-2027.pdf/7db0f178-fedf-b5b9-64e3-14a66129c6f3?v=1.0"
+   }
+  ],
+  "VS@oberwallis": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Weihnachtsferien (Oberwallis, Brig/Visp)",
+    "source": "https://www.vs.ch/documents/33324396/40944602/%C3%9Cbersicht+Schul-+und+Ferienplan+2026-2027.pdf/026d752f-f309-4ca6-0716-9e29f9d4907b?t=1784552322623&v=1.0"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-03-07",
+    "name": "Fasnachts-/Sportferien (Oberwallis, Brig/Visp)",
+    "source": "https://www.vs.ch/documents/33324396/40944602/%C3%9Cbersicht+Schul-+und+Ferienplan+2026-2027.pdf/026d752f-f309-4ca6-0716-9e29f9d4907b?t=1784552322623&v=1.0"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-03-29",
+    "name": "Osterferien (Oberwallis, Brig/Visp)",
+    "source": "https://www.vs.ch/documents/33324396/40944602/%C3%9Cbersicht+Schul-+und+Ferienplan+2026-2027.pdf/026d752f-f309-4ca6-0716-9e29f9d4907b?t=1784552322623&v=1.0"
+   }
+  ],
+  "NE": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Vacances d'hiver",
+    "source": "https://www.lexfind.ch/tolv/235026/fr"
+   },
+   {
+    "start": "2027-02-27",
+    "end": "2027-03-07",
+    "name": "Vacances du 1er mars",
+    "source": "https://www.lexfind.ch/tolv/235026/fr"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Vacances de printemps",
+    "source": "https://www.lexfind.ch/tolv/235026/fr"
+   }
+  ],
+  "GE": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-10",
+    "name": "Vacances de Noël et Nouvel An",
+    "source": "https://www.ge.ch/vacances-scolaires-jours-feries/vacances-scolaires-2026-2027"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-21",
+    "name": "Vacances de février",
+    "source": "https://www.ge.ch/vacances-scolaires-jours-feries/vacances-scolaires-2026-2027"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Vacances de Pâques",
+    "source": "https://www.ge.ch/vacances-scolaires-jours-feries/vacances-scolaires-2026-2027"
+   }
+  ],
+  "JU": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-10",
+    "name": "Vacances de Noël",
+    "source": "https://www.jura.ch/fr/Autorites/Administration/DFNS/Formation-postobligatoire-SFP/CEJEF/Vacances-scolaires/Vacances-scolaires.html"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-21",
+    "name": "Semaine de relâche",
+    "source": "https://www.jura.ch/fr/Autorites/Administration/DFNS/Formation-postobligatoire-SFP/CEJEF/Vacances-scolaires/Vacances-scolaires.html"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Vacances de Pâques",
+    "source": "https://www.jura.ch/fr/Autorites/Administration/DFNS/Formation-postobligatoire-SFP/CEJEF/Vacances-scolaires/Vacances-scolaires.html"
+   }
+  ],
+  "FR": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Vacances de Noël (calendrier majoritaire)",
+    "source": "https://www.fr.ch/dfac/vacances-scolaires"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-14",
+    "name": "Vacances de carnaval (calendrier majoritaire)",
+    "source": "https://www.fr.ch/dfac/vacances-scolaires"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Vacances de Pâques (calendrier majoritaire)",
+    "source": "https://www.fr.ch/dfac/vacances-scolaires"
+   }
+  ]
+ },
+ "IT": {
+  "65": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-05",
+    "name": "Vacanze natalizie",
+    "source": "https://bura.regione.abruzzo.it/sites/bura.regione.abruzzo.it/files/bollettini/2026-06-15/dgr-pubblica-304-2026.pdf"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://bura.regione.abruzzo.it/sites/bura.regione.abruzzo.it/files/bollettini/2026-06-15/dgr-pubblica-304-2026.pdf"
+   }
+  ],
+  "77": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.regione.basilicata.it/wp-content/uploads/2026/08/Calendario-scolastico-2026-2027-bis.pdf"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-09",
+    "name": "Carnevale",
+    "source": "https://www.regione.basilicata.it/wp-content/uploads/2026/08/Calendario-scolastico-2026-2027-bis.pdf"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.regione.basilicata.it/wp-content/uploads/2026/08/Calendario-scolastico-2026-2027-bis.pdf"
+   }
+  ],
+  "78": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "72": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-05",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-09",
+    "name": "Carnevale",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "45": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "36": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-05",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-10",
+    "name": "Carnevale",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "62": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "42": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-09",
+    "name": "Carnevale",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "25": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-05",
+    "name": "Vacanze natalizie",
+    "source": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/calendario-scolastico-2026-2027"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-09",
+    "name": "Carnevale (rito romano)",
+    "source": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/calendario-scolastico-2026-2027"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/calendario-scolastico-2026-2027"
+   }
+  ],
+  "57": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "67": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-10",
+    "name": "Carnevale",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "21": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-05",
+    "name": "Vacanze natalizie",
+    "source": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/19/attach/dgr_02541_1050_11052026.pdf"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-10",
+    "name": "Carnevale",
+    "source": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/19/attach/dgr_02541_1050_11052026.pdf"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/19/attach/dgr_02541_1050_11052026.pdf"
+   }
+  ],
+  "75": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "88": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-05",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-02-09",
+    "end": "2027-02-09",
+    "name": "Carnevale",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "82": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-07",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "52": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "55": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "23": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-10",
+    "name": "Carnevale",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "34": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-05",
+    "name": "Vacanze natalizie",
+    "source": "https://www.regione.veneto.it/web/formazione-e-istruzione/calendario_scolastico"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-10",
+    "name": "Carnevale",
+    "source": "https://www.regione.veneto.it/web/formazione-e-istruzione/calendario_scolastico"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.regione.veneto.it/web/formazione-e-istruzione/calendario_scolastico"
+   }
+  ],
+  "BZ": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-12",
+    "name": "Carnevale / Faschingsferien",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Vacanze pasquali",
+    "source": "https://www.mim.gov.it/documents/20182/10323380/Riepilogo+Calendari+scolastici+regionali+a.s.+2026_2027_.pdf/5aff7d2d-7e89-036b-6e18-fc8810a477b0?t=1782486086393"
+   }
+  ],
+  "TN": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-06",
+    "name": "Vacanze natalizie",
+    "source": "https://www.ufficiostampa.provincia.tn.it/content/view/full/299184"
+   },
+   {
+    "start": "2027-02-08",
+    "end": "2027-02-09",
+    "name": "Carnevale",
+    "source": "https://www.ufficiostampa.provincia.tn.it/content/view/full/299184"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-31",
+    "name": "Vacanze pasquali",
+    "source": "https://www.ufficiostampa.provincia.tn.it/content/view/full/299184"
+   }
+  ]
+ },
+ "GB": {
+  "ENG": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Christmas (dominant: term ends Fri 18 Dec, back Mon 4 Jan)",
+    "source": "https://www.towerhamlets.gov.uk/lgnl/education_and_learning/schools/term_and_holiday_dates.aspx"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-21",
+    "name": "February half-term (dominant, 19/20 sampled councils)",
+    "source": "https://www.leeds.gov.uk/schools-and-education/school-holidays-and-term-dates"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-04-11",
+    "name": "Easter (dominant, 17/20: last day Thu 25 Mar, back Mon 12 Apr)",
+    "source": "https://www.kirklees.gov.uk/beta/schools/school-term-dates.aspx"
+   }
+  ],
+  "SCT": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-04",
+    "name": "Christmas (most common: back Tue 5 Jan)",
+    "source": "https://northlanarkshire.gov.uk/schools-and-learning/school-holidays-and-term-dates"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-17",
+    "name": "February mid-term (most common: Mon 15 + Tue 16 + in-service Wed 17)",
+    "source": "https://www.west-dunbarton.gov.uk/schools-and-learning/schools/term-dates/term-date-202627"
+   },
+   {
+    "start": "2027-03-26",
+    "end": "2027-03-29",
+    "name": "Good Friday + Easter Monday (west/central councils)",
+    "source": "https://northlanarkshire.gov.uk/schools-and-learning/school-holidays-and-term-dates"
+   },
+   {
+    "start": "2027-04-03",
+    "end": "2027-04-18",
+    "name": "Spring/Easter break (most common: back Mon 19 Apr)",
+    "source": "https://www.west-dunbarton.gov.uk/schools-and-learning/schools/term-dates/term-date-202627"
+   }
+  ],
+  "WLS": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Christmas (21 of 22 LAs; Powys from 2026-12-23)",
+    "source": "https://www.gov.wales/approved-school-term-dates-2026-2027-html"
+   },
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-14",
+    "name": "February half-term (all 22 LAs)",
+    "source": "https://www.gov.wales/approved-school-term-dates-2026-2027-html"
+   },
+   {
+    "start": "2027-03-20",
+    "end": "2027-04-04",
+    "name": "Easter (all 22 LAs: term ends Fri 19 Mar, back Mon 5 Apr)",
+    "source": "https://www.gov.wales/approved-school-term-dates-2026-2027-html"
+   }
+  ]
+ },
+ "DK": {
+  "DK": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Juleferie (Kbh, Aarhus, Vejle, Roskilde)",
+    "source": "https://aarhus.dk/borger/pasning-skole-og-uddannelse/skole-sfo-og-klub/naar-dit-barn-gaar-i-skole/ferier-og-fridage"
+   },
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-04",
+    "name": "Juleferie (Odense, Kolding: to Mon 4 Jan)",
+    "source": "https://www.odense.dk/borger/familie-boern-og-unge/skole-og-sfo/0-9-klasse/praktiske-oplysninger/feriekalender"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-21",
+    "name": "Vinterferie uge 7",
+    "source": "https://www.kk.dk/borger/pasning-og-skole/skole-og-fritid/vejledende-ferieplan-for-skoleaaret-i-koebenhavns-kommune"
+   },
+   {
+    "start": "2027-03-20",
+    "end": "2027-03-29",
+    "name": "Påskeferie",
+    "source": "https://www.kolding.dk/borger/skole-og-uddannelse/ferier-lukning-og-behovsaabent"
+   }
+  ]
+ },
+ "NL": {
+  "noord": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Kerstvakantie",
+    "source": "https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays/schoolyear/2026-2027?output=json"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-28",
+    "name": "Voorjaarsvakantie",
+    "source": "https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays/schoolyear/2026-2027?output=json"
+   },
+   {
+    "start": "2027-04-24",
+    "end": "2027-05-02",
+    "name": "Meivakantie",
+    "source": "https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays/schoolyear/2026-2027?output=json"
+   }
+  ],
+  "midden": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Kerstvakantie",
+    "source": "https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays/schoolyear/2026-2027?output=json"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-28",
+    "name": "Voorjaarsvakantie",
+    "source": "https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays/schoolyear/2026-2027?output=json"
+   },
+   {
+    "start": "2027-04-24",
+    "end": "2027-05-02",
+    "name": "Meivakantie",
+    "source": "https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays/schoolyear/2026-2027?output=json"
+   }
+  ],
+  "zuid": [
+   {
+    "start": "2026-12-19",
+    "end": "2027-01-03",
+    "name": "Kerstvakantie",
+    "source": "https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays/schoolyear/2026-2027?output=json"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-21",
+    "name": "Voorjaarsvakantie",
+    "source": "https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays/schoolyear/2026-2027?output=json"
+   },
+   {
+    "start": "2027-04-24",
+    "end": "2027-05-02",
+    "name": "Meivakantie",
+    "source": "https://opendata.rijksoverheid.nl/v1/infotypes/schoolholidays/schoolyear/2026-2027?output=json"
+   }
+  ]
+ },
+ "SHARES": {
+  "CH-VS@romand": 0.68,
+  "CH-VS@oberwallis": 0.32
+ },
+ "NL_POINTS": {
+  "noord": [
+   5.6,
+   52.7
+  ],
+  "midden": [
+   5.0,
+   52.0
+  ],
+  "zuid": [
+   5.4,
+   51.5
+  ]
+ },
+ "PL": {
+  "all": [
+   {
+    "start": "2026-12-23",
+    "end": "2026-12-31",
+    "name": "Zimowa przerwa świąteczna",
+    "source": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170001603"
+   },
+   {
+    "start": "2027-03-25",
+    "end": "2027-03-30",
+    "name": "Wiosenna przerwa świąteczna (Thursday before Easter to Tuesday after)",
+    "source": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170001603"
+   }
+  ]
+ },
+ "DK_POP": 5960000,
+ "notes": [
+  "GENERAL: dates are the inclusive first and last day off school. Where an official source listed only Mon-Fri (or 'last school day / first school day'), the range was extended to the enclosing Saturday/Sunday (CH, GB, DK). Italian dates are exactly as published (weekends only where the official text includes them). Collected 2026-12-12. Only holidays starting 2026-12-01..2027-04-30 are listed; a break that starts by 30 Apr but ends in May is kept whole (ZH, ZG, GR, SH, NL Meivakantie).",
+  "CH SOURCES: the EDK 'Schulferien 2027' overview could not be fetched from edk.ch (HTTP 403 to automated clients). A copy of it hosted by TCS (https://www.tcs.ch/mam/Corporate-Communication/PDF/Info-Sheet/schulferien-2027.pdf, 'EDK/CDIP-IDES, Stand 13.05.2026') was used ONLY as a CROSS-CHECK (commercial host); it agrees with the canton/city sources once its Mon-Fri listings are accounted for, except SZ Christmas (TCS shows the common communal start 24/25 Dec; Gemeinde Schwyz starts 21 Dec).",
+  "CH MUNICIPAL VARIATION - dates are for the capital / largest city where the canton does not set one plan: ZH = Stadt Zürich (canton fixes only school start + Christmas); BE = Stadt Bern (German-language calendar; other communes choose their February week); LU = Stadt Luzern (no cantonal lu.ch plan found); UR = Altdorf (local school boards set dates; Altdorf also has separate Fasnachtstage Thu 4 - Wed 10 Feb 2027, not listed); SZ = Gemeinde Schwyz from the canton's compiled table ('ohne Gewähr'; Höfe, March, Küssnacht have 2 Sport weeks 1-12 Mar; many communes start Christmas 24 Dec); OW = Sarnen; SO = Stadt Solothurn row of the canton PDF (some communes 1 winter week 8-12 Feb, spring from 5 Apr); SH = Stadt Schaffhausen (matches cantonal framework KW5-6 Sport); AR = Herisau; SG = Stadt St. Gallen (canton fixes Christmas + spring only, Sportferien communal); GR = Chur (late Sportferien 1-5 Mar); AG = Aarau (2 Sport weeks); FR = 'calendrier majoritaire' (Fribourg city; Kerzers region differs: carnaval 22-26 Feb, Easter 26 Mar-16 Apr).",
+  "CH canton-wide plans: NW, GL, ZG, BS, BL, TG, TI, VD, NE, GE, JU, AI (AI Innerer Landesteil; Bezirk Oberegg Sportferien 30 Jan - 7 Feb 2027). TG: only VSG Neunforn differs (Sport 22 Feb - 7 Mar, no spring break).",
+  "CH AR UNCONFIRMED: schuleherisau.ch refused direct connections; Herisau dates come from a search-engine summary of the official page, corroborated by the identical Grub AR commune plan (grub.ch). Treat AR as lower confidence.",
+  "CH VS: two entries under VS. Valais romand (Sion) from the cantonal 'Plan de scolarité' (read from a colour-coded calendar grid; plans are 'indicatifs', communes may adjust; last class Wed 23 Dec midday). Oberwallis (Brig and Visp identical) from the cantonal 'Übersicht Schul- und Ferienplan 2026/2027' (2-week Fasnacht/Sport 20 Feb - 7 Mar); the ski communes Zermatt, Saas, Grächen, Leukerbad, Mörel/Bettmeralp instead have Sport 27 Feb - 7 Mar (1 week) and Maiferien from 24 Apr. PDF text extraction was misaligned and columns were matched by hand; moderate confidence.",
+  "CH NE: source is the Conseil d'État arrêté RSN 410.562 served via lexfind.ch (ne.ch/rsn.ne.ch links returned 404). NE has no February week; the break is the 'vacances du 1er mars' week (1-5 Mar).",
+  "CH spring holidays omitted because they start in May: UR (Altdorf, from Sa 1 May), SZ (from Mon 3 May). VS Oberwallis Maiferien from 1 May also omitted. Karfreitag/Ostermontag single days are not listed where they are not part of a holiday block (ZH: Easter Thu 25 - Mon 29 Mar is a separate short break, not listed; AR, GR similar). ZH school ends Fri 18 Dec at noon.",
+  "CH BS: the official .ics feed uses exclusive end dates; one day was subtracted. BL: baselland.ch was behind a bot check; dates from the canton's open-data dataset 13350 (identical to BS, as bs.ch states).",
+  "IT CODES: ABR Abruzzo, BAS Basilicata, CAL Calabria, CAM Campania, EMR Emilia-Romagna, FVG Friuli-Venezia Giulia, LAZ Lazio, LIG Liguria, LOM Lombardia, MAR Marche, MOL Molise, PIE Piemonte, PUG Puglia, SAR Sardegna, SIC Sicilia, TOS Toscana, UMB Umbria, VDA Valle d'Aosta, VEN Veneto, BZ Provincia autonoma di Bolzano/Alto Adige, TN Provincia autonoma di Trento.",
+  "IT SOURCES: main source is the Ministry summary 'Riepilogo calendari scolastici regionali a.s. 2026/2027' (mim.gov.it, June 2026). Regional texts checked directly for ABR, BAS, LOM, PIE, VEN and TN; the other 15 entries (incl. BZ) rest on the Ministry table alone. The Ministry PDF contains year typos which were corrected: ABR and BAS Easter '25.03.2026' (=2027), EMR Christmas '24.12.2025-06.01.2026' (=2026/27), CAM Christmas mixed years.",
+  "IT end-date convention: several Christmas breaks officially end 5 Jan (ABR, CAM, FVG, LOM, PIE, SAR, VEN); 6 Jan (Epiphany) is a national holiday so pupils return 7 Jan in practice - add 6 Jan if you want the full time off. SIC runs to 7 Jan. CAM/LIG/PIE list Easter as working days 25-27 + 30 Mar; merged with Easter Sun/Mon into 25-30 Mar. Easter weekend days are included everywhere.",
+  "IT no carnival break in the official calendar: ABR, CAL, EMR, LAZ, MAR, PUG, SIC, TOS, UMB (schools may still use their autonomous adjustment days for carnival). Single bridge days (7 Dec etc.) are not listed.",
+  "IT LOMBARDIA / AMBROSIAN CARNIVAL: the regional calendar (DGR 3318/2012, confirmed 21/04/2026) is rite-neutral: the 2 days before the start of Lent. Roman rite -> Mon 8 - Tue 9 Feb 2027 (listed). In the Ambrosian rite (Milan diocese) Lent starts Sun 14 Feb, so the same rule would give Fri 12 (and Sat 13) Feb, but NO official regional, USR Lombardia or Comune di Milano document stating Milan's dates was found; Milan-area communal calendars differ (Cornaredo: Fri 12 Feb only; Rosate: 11-12 Feb). Milan Ambrosian dates therefore NOT included - unconfirmed.",
+  "IT BZ: provincia.bz.it was down (HTTP 504) during collection; BZ dates are from the Ministry table only (carnival Mon 8 - Fri 12 Feb 2027). A commercial site (studenti.it, CROSS-CHECK only) frames it as Sat 6 - Sun 14 Feb including both weekends. Re-check provincia.bz.it.",
+  "IT conflicts: CAM carnival Ministry 8-9 Feb vs Tecnica della Scuola (commercial) 8-10 Feb; the Campania DGR was not read. VEN/VDA: one commercial item says 16-18 Feb; official sources say 8-10 Feb (used). TN Easter runs to Wed 31 Mar (one day longer than elsewhere). VDA also closes Sat 30 Jan (Fiera di Sant'Orso), not listed.",
+  "NL: from the official rijksoverheid open-data API (schooljaar 2026-2027). OpenHolidays' zuid voorjaarsvakantie 2027-02-13..2027-03-21 is WRONG: the official end is 2027-02-21 (zuid one week earlier than noord/midden, which are 20-28 Feb). Voorjaarsvakantie dates are 'advisory' (compulsorydates=false), Kerstvakantie compulsory. Meivakantie 24 Apr - 2 May 2027 included since it starts before 30 Apr.",
+  "GB ENGLAND: dates set per local authority and apply to maintained schools only (academies may differ; INSET days extra). Sample of 20 council pages read directly (Leeds, Surrey, Tower Hamlets, Salford, Somerset, Kensington & Chelsea, Liverpool, Devon, Cornwall, Newcastle, Windsor & Maidenhead, Ealing, Luton, Barnsley, Kirklees, Calderdale, North Tyneside, Wirral, Derbyshire, York): February half-term 15-19 Feb in 19/20 (95%); only York 8-12 Feb. Greenwich, Peterborough, Lancashire also 15-19 Feb from official-page search snippets only. Kent, Hampshire, Birmingham, Norfolk, Essex, Manchester pages were blocked/unreadable - not officially confirmed. Christmas 21 Dec - 1 Jan in all sampled. Easter: 17/20 (85%) 26 Mar - 9 Apr; Leeds and Salford have only Good Friday/Easter Monday plus 5-16 Apr; York 22 Mar - 2 Apr. Manchester 5-16 Apr per commercial site only (unconfirmed).",
+  "GB SCOTLAND: no single pattern; 6 councils read directly (Edinburgh, Highland, West Dunbartonshire, North Lanarkshire, Shetland, East Lothian). Most common Feb pattern: Mon 15 - Tue 16 + in-service Wed 17 (3/6). Glasgow, Aberdeen City, Fife, Dundee, Renfrewshire NOT confirmed from official sources (pages blocked or certificate errors). Search-snippet-only (official pages, not read in full): West Lothian 5-15 Feb, Stirling 8-12 Feb, Falkirk Easter 5-16 Apr.",
+  "GB WALES: gov.wales lists approved dates for all 22 LAs; identical apart from Powys Christmas starting 23 Dec. Welsh February half-term is one week EARLIER than England (8-12 Feb) and Easter is 22 Mar - 2 Apr.",
+  "DK: kommune plans are 'vejledende'; no national dates on borger.dk/uvm.dk. Contrary to the usual west=7/east=8 rule, in 2027 week 7 (13-21 Feb incl. weekends) dominates on both sides of Storebælt: read directly for Copenhagen, Aarhus, Odense, Randers, Vejle, Kolding; Viborg, Horsens, Silkeborg, Esbjerg, Næstved, Herning week 7 from official-page search snippets. Week 8 (20-28 Feb) confirmed only for Aalborg and Roskilde. Frederiksberg not confirmed. Commercial cross-check (calendar.center) lists 25 kommuner week 7 vs Aalborg+Odense week 8, but Odense's own page says week 7. Påskeferie 20-29 Mar in every kommune checked; Copenhagen lists juleferie weekdays only (21 Dec - 1 Jan).",
+  "VS split: Valais romand 68 %, Oberwallis 32 % of the population (approximate, by language region).",
+  "GB: England and Scotland keep the dominant calendar only; DK keeps the week-7 majority (Aalborg, Roskilde week 8).",
+  "PL: Christmas and Easter breaks from the Minister of Education regulation of 11 Aug 2017 (Dz.U. 2017 poz. 1603), fixed rules."
+ ]
+}

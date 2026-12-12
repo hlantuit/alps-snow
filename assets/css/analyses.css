@@ -39,6 +39,8 @@
 .bars .d2, .bars .c-red { fill: #e5534b; }
 .bars .d3, .bars .c-black { fill: #0b0e14; stroke: rgba(230, 240, 255, 0.55); stroke-width: 0.8; }
 .bars .l.s { font-size: 11px; }
+.bars .hm { fill: #ff9f7f; }
+.bars .hv { fill: var(--ink); font-size: 9.5px; font-weight: 600; pointer-events: none; }
 .bars .cc { fill: var(--ink-3); font-weight: 500; font-size: 10px; }
 .post .hero { margin: 18px 0 26px; }
 .post .hero img { display: block; width: 100%; height: auto; max-height: 460px; object-fit: cover; border-radius: 16px; border: 1px solid var(--line); }
