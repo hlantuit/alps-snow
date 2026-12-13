@@ -2,7 +2,7 @@
 // /saint-sorlin-d-arves/, /saint-jean-d-arves/), one shared runs section (/les-sybelles/pistes/). Shared data in
 // les-sybelles/data/; per-village files (climate.json, bulletin.json) in les-sybelles/data/<dataDir>.
 // Ported from corbier-meteo (7 Dec 2026), where the villages were ?site=corbier / toussuire / saint-sorlin / saint-jean.
-export const DOMAIN = { id: 'les-sybelles', name: 'Les Sybelles', region: { fr: 'Les Sybelles, Savoie', en: 'Les Sybelles, Savoie' },
+export const DOMAIN = { id: 'les-sybelles', trees: true, name: 'Les Sybelles', region: { fr: 'Les Sybelles, Savoie', en: 'Les Sybelles, Savoie' },
   at: { fr: 'aux Sybelles', en: 'at Les Sybelles' }, of: { fr: 'des Sybelles', en: 'of Les Sybelles' }, mapLabel: 'Relief des Sybelles',
   credits: { fr: 'Webcams <a href="https://www.skaping.com/le-corbier/live" target="_blank" rel="noopener">Skaping</a> · bulletin de la station <a href="https://www.le-corbier.com/ouverture-enneigement-pistes/" target="_blank" rel="noopener">le-corbier.com</a>',
     en: 'Webcams <a href="https://www.skaping.com/le-corbier/live" target="_blank" rel="noopener">Skaping</a> · resort report <a href="https://www.le-corbier.com/ouverture-enneigement-pistes/" target="_blank" rel="noopener">le-corbier.com</a>' },

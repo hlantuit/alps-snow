@@ -3,7 +3,7 @@
 import { L, getLang, locale } from './i18n.js';
 import { createBaseMap, PISTE_COLOUR } from '../../js/basemap.js';
 import { A, COUNTRY } from './area.js';
-import { SITE } from '../../js/config.js';
+import { SITE, DOMAIN_INFO } from '../../js/config.js';
 
 export { PISTE_COLOUR };
 const maplibregl = window.maplibregl;
@@ -23,7 +23,7 @@ export function createMap(container, { mini = false, center = A.center, zoom = A
     onRunClick: onClick,
   });
   const map = api.map;
-  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: COUNTRY === 'FR' ? '© IGN · © OpenStreetMap' : COUNTRY === 'AT' ? '© basemap.at · © Mapterhorn · © OpenStreetMap' : COUNTRY === 'IT' || COUNTRY === 'DE' ? '© Mapterhorn · © OpenStreetMap' : '© swisstopo · © Mapterhorn · © OpenStreetMap' }), 'bottom-right');
+  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: (COUNTRY === 'FR' ? '© IGN · © OpenStreetMap' : COUNTRY === 'AT' ? '© basemap.at · © Mapterhorn · © OpenStreetMap' : COUNTRY === 'IT' || COUNTRY === 'DE' ? '© Mapterhorn · © OpenStreetMap' : '© swisstopo · © Mapterhorn · © OpenStreetMap') + (DOMAIN_INFO.trees ? ' · © ESA WorldCover' : '') }), 'bottom-right');
   locate(map, api, container, onClick);
   // place names (villages, summits, lift tops), as on the weather map; not on mini maps
   if (!mini) for (const p of SITE.places || []) {

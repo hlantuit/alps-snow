@@ -25,6 +25,7 @@ export function buildContact({ esc, V, BASE, pages, stats }) {
       ['https://meteo.data.gouv.fr/', 'Météo-France', L('observations et bulletins (Licence ouverte Etalab)', 'observations and bulletins (Etalab Open Licence)')],
       ['https://opendata.swiss/', L('MétéoSuisse, SLF', 'MeteoSwiss, SLF'), L('stations et bulletin d’avalanches (données ouvertes)', 'stations and avalanche bulletin (open data)')],
       ['https://dataspace.copernicus.eu/', 'Copernicus', L('neige Sentinel-2, ERA5-Land, prévisions saisonnières C3S', 'Sentinel-2 snow, ERA5-Land, C3S seasonal forecasts')],
+      ['https://esa-worldcover.org/', 'ESA WorldCover', L('couverture forestière 10 m des arbres en 3D de la carte (CC BY 4.0)', '10 m tree cover for the map’s 3D trees (CC BY 4.0)')],
       ['https://www.naturalearthdata.com/', 'Natural Earth', L('frontières et lacs (domaine public)', 'borders and lakes (public domain)')],
     ].map(([u, n, t]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(n)}</a> — ${esc(t)}</li>`).join('');
     const body = `    <h1>${esc(title)}</h1>

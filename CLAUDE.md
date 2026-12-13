@@ -71,6 +71,12 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   tourism region) and `area-region.json` (every domain must have a region). Update both for 2027-28.
 - **Cloud note** (weather pages): `fetchCloudLayers` / `cloudState` in data.js (pressure-level clouds, 7 days) append
   "sun at the top, sea of clouds" / "summits in the cloud" to the day read-out under the map, only when 5 of 8 daytime hours agree.
+- **3D conifers** (13 Dec 2026, Les Sybelles only so far): `assets/js/trees.js`, a custom WebGL layer (one 48-vertex
+  two-tier cone, instanced, ≤ 30 000 nearest the view centre, from zoom 13, night blue-green). Placed on a jittered grid
+  in the forest cells of `<domain>/data/trees.png` (ESA WorldCover 10 m → 20 m cells, 1-bit, ~40 KB; made by
+  `node scripts/make-tree-mask.mjs <domain>`), cleared along runs and lifts, standing on the decoded relief in 3D.
+  Enabled by `trees: true` in the domain's DOMAIN; credit "ESA WorldCover (CC BY 4.0)" added by `TREEATTRIB`. The old
+  flat OSM forest tint was removed (its outlines read like contour lines).
 - **Chart zoom** (/forfaits/, /analyses/): each figure has an enlarge button (`scripts/chart-zoom.mjs`, baked);
   `assets/js/chartzoom.js` opens it full screen (wheel / pinch / double tap zoom, drag pan, Esc / back closes). Scatters
   baked with `data-zoom="scatter"` (dots carry km, price, name) are redrawn at each zoom with fixed-size dots and more

@@ -3631,5 +3631,7 @@
  "Licence": "Licenza",
  "© {0}. Le code du site est sous licence PolyForm Noncommercial 1.0.0, les textes et figures des analyses sous licence CC BY-NC 4.0 : libres pour un usage personnel, de recherche, d’enseignement ou autre usage non commercial, en citant l’auteur. Tout usage commercial demande son accord écrit. Les données et les photos gardent la licence de leur source.": "© {0}. Il codice del sito è sotto licenza PolyForm Noncommercial 1.0.0, i testi e i grafici delle analisi sotto CC BY-NC 4.0: liberi per uso personale, di ricerca, didattico o comunque non commerciale, citando l’autore. Ogni uso commerciale richiede il suo consenso scritto. Dati e foto mantengono la licenza della loro fonte.",
  "Texte et figures : © {0}, sous licence": "Testo e grafici: © {0}, con licenza",
- " : réutilisation libre hors usage commercial, en citant l’auteur et Alps Snow.": ": riutilizzo libero per scopi non commerciali, citando l’autore e Alps Snow."
+ " : réutilisation libre hors usage commercial, en citant l’auteur et Alps Snow.": ": riutilizzo libero per scopi non commerciali, citando l’autore e Alps Snow.",
+ " · arbres <a href=\"https://esa-worldcover.org/\" target=\"_blank\" rel=\"noopener\">ESA WorldCover</a> (CC BY 4.0)": " · alberi <a href=\"https://esa-worldcover.org/\" target=\"_blank\" rel=\"noopener\">ESA WorldCover</a> (CC BY 4.0)",
+ "couverture forestière 10 m des arbres en 3D de la carte (CC BY 4.0)": "copertura forestale a 10 m per gli alberi 3D della mappa (CC BY 4.0)"
 }

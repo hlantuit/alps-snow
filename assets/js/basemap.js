@@ -2,7 +2,7 @@
 // lifts and buildings (IGN BD TOPO) and the runs (OpenStreetMap, from the runs data). The weather page adds its snow
 // layers below the hillshade; the runs pages add the selected run, routes and marks on top.
 import { dataUrl } from './site.js';
-import { COUNTRY } from './config.js';
+import { COUNTRY, DOMAIN_INFO } from './config.js';
 import { L } from './i18n.js';
 
 const maplibregl = window.maplibregl;
@@ -260,7 +260,7 @@ export function createBaseMap(container, opts = {}) {
   api.loaded = new Promise(resolve => map.on('load', async () => {
     const [p, l] = await Promise.all([get(`${dataUrl('pistes')}pistes.geojson`), get(`${dataUrl()}lifts.geojson`)]);
     if (p) { api.pistes = p; map.getSource('pistes').setData(p); }
-    if (l) { const fc = liftData(l); map.getSource('lifts').setData(fc); map.getSource('lift-ends').setData(liftEnds(fc)); }
+    if (l) { const fc = liftData(l); api.lifts = fc; map.getSource('lifts').setData(fc); map.getSource('lift-ends').setData(liftEnds(fc)); }
     api.ready = true; resolve(api);
   }));
   if (!mini) {
@@ -271,6 +271,14 @@ export function createBaseMap(container, opts = {}) {
       if (fc) map.getSource('buildings').setData(fc); else asked = false;
     };
     map.on('zoomend', maybeBuildings); map.on('load', maybeBuildings); api.loadBuildings = () => { maybeBuildings(); };
+    // 3D conifers (assets/js/trees.js), for domains with a tree mask (DOMAIN.trees): module and mask fetched from zoom 12.8
+    let treesAsked = false;
+    const maybeTrees = () => {
+      if (treesAsked || !DOMAIN_INFO.trees || map.getZoom() < 12.8) return;
+      treesAsked = true; import('./trees.js').then(m => { api.loaded.then(() => api.trees?.rebuild()); api.trees = m.addTrees(map, { url: dataUrl(), getDem, lines: () => [api.pistes, api.lifts], beforeIds: ['buildings', 'pistes-casing'] }); })
+        .catch(e => { console.warn('trees', e); treesAsked = false; });
+    };
+    map.on('zoomend', maybeTrees); map.on('load', maybeTrees);
   } // mini maps never load buildings
 
   // lift icons (pylon tick across the cable, cabin on it), drawn once; the line placement turns them with the cable
