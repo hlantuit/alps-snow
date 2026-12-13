@@ -1,0 +1,372 @@
+{
+ "generated": "2026-12-13T12:06:33.989Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Sörenberg 1164 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "SPF",
+   "name": "Schüpfheim",
+   "z": 744,
+   "slope": 0,
+   "aspect": null,
+   "km": 14,
+   "weight": 0.31
+  },
+  {
+   "id": "ROA2",
+   "name": "Rotschalp",
+   "z": 1875,
+   "slope": 0,
+   "aspect": null,
+   "km": 6.2,
+   "weight": 0.59
+  },
+  {
+   "id": "SCB2",
+   "name": "Schönbüel",
+   "z": 1777,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.1,
+   "weight": 0.55
+  },
+  {
+   "id": "FIR2",
+   "name": "Schmidigen-Bidmeren",
+   "z": 2111,
+   "slope": 0,
+   "aspect": null,
+   "km": 17.2,
+   "weight": 0.24
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 976,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1026,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1028,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 277,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 0.938,
+     "dT": -0.875,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.625,
+     "twMid": 0.219,
+     "tauCold": 266.25,
+     "rhoCold": 385
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 976,
+    "free": {
+     "default": 47.5,
+     "calibrated": 47.5
+    },
+    "live": {
+     "default": 37.1,
+     "calibrated": 37.1
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1026,
+    "free": {
+     "default": 31,
+     "calibrated": 31
+    },
+    "live": {
+     "default": 23.2,
+     "calibrated": 23.2
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1028,
+    "free": {
+     "default": 58.1,
+     "calibrated": 58.1
+    },
+    "live": {
+     "default": 37.3,
+     "calibrated": 37.3
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 277,
+    "free": {
+     "default": 10.4,
+     "calibrated": 10.4
+    },
+    "live": {
+     "default": 7.9,
+     "calibrated": 7.9
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "SPF",
+     "name": "Schüpfheim",
+     "z": 744,
+     "n": 203,
+     "rmse": 4.6,
+     "bias": -1.2
+    },
+    {
+     "id": "ROA2",
+     "name": "Rotschalp",
+     "z": 1875,
+     "n": 258,
+     "rmse": 24.3,
+     "bias": 11
+    },
+    {
+     "id": "SCB2",
+     "name": "Schönbüel",
+     "z": 1777,
+     "n": 258,
+     "rmse": 76.8,
+     "bias": -59.3
+    },
+    {
+     "id": "FIR2",
+     "name": "Schmidigen-Bidmeren",
+     "z": 2111,
+     "n": 257,
+     "rmse": 29.5,
+     "bias": 23.2
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "SPF",
+     "name": "Schüpfheim",
+     "z": 744,
+     "n": 257,
+     "rmse": 1.5,
+     "bias": -0.1
+    },
+    {
+     "id": "ROA2",
+     "name": "Rotschalp",
+     "z": 1875,
+     "n": 257,
+     "rmse": 11.5,
+     "bias": -4
+    },
+    {
+     "id": "SCB2",
+     "name": "Schönbüel",
+     "z": 1777,
+     "n": 257,
+     "rmse": 52.6,
+     "bias": -40.9
+    },
+    {
+     "id": "FIR2",
+     "name": "Schmidigen-Bidmeren",
+     "z": 2111,
+     "n": 255,
+     "rmse": 9.8,
+     "bias": -3.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "SPF",
+     "name": "Schüpfheim",
+     "z": 744,
+     "n": 257,
+     "rmse": 2.3,
+     "bias": 0.4
+    },
+    {
+     "id": "ROA2",
+     "name": "Rotschalp",
+     "z": 1875,
+     "n": 257,
+     "rmse": 27.3,
+     "bias": -18.6
+    },
+    {
+     "id": "SCB2",
+     "name": "Schönbüel",
+     "z": 1777,
+     "n": 257,
+     "rmse": 94,
+     "bias": -74.4
+    },
+    {
+     "id": "FIR2",
+     "name": "Schmidigen-Bidmeren",
+     "z": 2111,
+     "n": 257,
+     "rmse": 40.6,
+     "bias": -30.6
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "SPF",
+     "name": "Schüpfheim",
+     "z": 744,
+     "n": 73,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "ROA2",
+     "name": "Rotschalp",
+     "z": 1875,
+     "n": 70,
+     "rmse": 7.3,
+     "bias": -2.9
+    },
+    {
+     "id": "SCB2",
+     "name": "Schönbüel",
+     "z": 1777,
+     "n": 64,
+     "rmse": 16.4,
+     "bias": -9.2
+    },
+    {
+     "id": "FIR2",
+     "name": "Schmidigen-Bidmeren",
+     "z": 2111,
+     "n": 70,
+     "rmse": 4,
+     "bias": 1.3
+    }
+   ]
+  }
+ ]
+}
