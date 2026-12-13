@@ -1,0 +1,365 @@
+{
+ "generated": "2026-12-13T23:34:41.189Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.2,
+  "dT": -0.688,
+  "grad": 0.05,
+  "ddfW": 1.5,
+  "ddfS": 5.375,
+  "twMid": 0.625,
+  "tauCold": 123.75,
+  "rhoCold": 332.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Mayrhofen 637 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "14912",
+   "name": "Hintertux",
+   "z": 1505,
+   "slope": 0,
+   "aspect": null,
+   "km": 16.3,
+   "weight": 0.26
+  },
+  {
+   "id": "14825",
+   "name": "Schmirn",
+   "z": 1464,
+   "slope": 0,
+   "aspect": null,
+   "km": 24,
+   "weight": 0.14
+  },
+  {
+   "id": "61",
+   "name": "Mayrhofen",
+   "z": 640,
+   "slope": 0,
+   "aspect": null,
+   "km": 1.1,
+   "weight": 0.91
+  },
+  {
+   "id": "15003",
+   "name": "Mayrhofen",
+   "z": 640,
+   "slope": 0,
+   "aspect": null,
+   "km": 1.1,
+   "weight": 0.91
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 373,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 639,
+   "stations": 3
+  },
+  {
+   "winter": "2024-25",
+   "observations": 639,
+   "stations": 3
+  },
+  {
+   "winter": "2025-26",
+   "observations": 695,
+   "stations": 3
+  },
+  {
+   "winter": "2026-27",
+   "observations": 226,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 10.6,
+    "calibrated": 8.1
+   },
+   "live": {
+    "default": 5.1,
+    "calibrated": 5.4
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 373,
+    "free": {
+     "default": 4.2,
+     "calibrated": 3.6
+    },
+    "live": {
+     "default": 3.1,
+     "calibrated": 3
+    },
+    "params": {
+     "k": 1.212,
+     "dT": -0.5,
+     "grad": 0.013,
+     "ddfW": 1.313,
+     "ddfS": 5.375,
+     "twMid": 0.625,
+     "tauCold": 135,
+     "rhoCold": 327.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 639,
+    "free": {
+     "default": 12.6,
+     "calibrated": 11.5
+    },
+    "live": {
+     "default": 6.8,
+     "calibrated": 7.8
+    },
+    "params": {
+     "k": 1.35,
+     "dT": -0.063,
+     "grad": 0.063,
+     "ddfW": 0.563,
+     "ddfS": 5.125,
+     "twMid": 0.625,
+     "tauCold": 97.5,
+     "rhoCold": 345
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 639,
+    "free": {
+     "default": 12.8,
+     "calibrated": 8.9
+    },
+    "live": {
+     "default": 5.3,
+     "calibrated": 5.2
+    },
+    "params": {
+     "k": 1.175,
+     "dT": -0.75,
+     "grad": 0.05,
+     "ddfW": 1.875,
+     "ddfS": 5,
+     "twMid": 0.813,
+     "tauCold": 120,
+     "rhoCold": 337.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 695,
+    "free": {
+     "default": 10.3,
+     "calibrated": 6.4
+    },
+    "live": {
+     "default": 4.9,
+     "calibrated": 4.8
+    },
+    "params": {
+     "k": 1.212,
+     "dT": -0.438,
+     "grad": 0.025,
+     "ddfW": 1.438,
+     "ddfS": 5.5,
+     "twMid": 0.719,
+     "tauCold": 116.25,
+     "rhoCold": 332.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 226,
+    "free": {
+     "default": 1.3,
+     "calibrated": 1.7
+    },
+    "live": {
+     "default": 1.3,
+     "calibrated": 1.2
+    },
+    "params": {
+     "k": 1.212,
+     "dT": -0.688,
+     "grad": 0.063,
+     "ddfW": 1.5,
+     "ddfS": 5.5,
+     "twMid": 0.563,
+     "tauCold": 127.5,
+     "rhoCold": 327.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "14825",
+     "name": "Schmirn",
+     "z": 1464,
+     "n": 177,
+     "rmse": 8.1,
+     "bias": 4.3
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 196,
+     "rmse": 2,
+     "bias": 0.7
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "14912",
+     "name": "Hintertux",
+     "z": 1505,
+     "n": 219,
+     "rmse": 8.3,
+     "bias": 0.1
+    },
+    {
+     "id": "14825",
+     "name": "Schmirn",
+     "z": 1464,
+     "n": 202,
+     "rmse": 19.3,
+     "bias": 15
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 218,
+     "rmse": 2.5,
+     "bias": -0.1
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "14912",
+     "name": "Hintertux",
+     "z": 1505,
+     "n": 211,
+     "rmse": 17.7,
+     "bias": -13
+    },
+    {
+     "id": "14825",
+     "name": "Schmirn",
+     "z": 1464,
+     "n": 217,
+     "rmse": 5.3,
+     "bias": -0.9
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 211,
+     "rmse": 1.4,
+     "bias": 0.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "14912",
+     "name": "Hintertux",
+     "z": 1505,
+     "n": 242,
+     "rmse": 11.2,
+     "bias": -7.7
+    },
+    {
+     "id": "14825",
+     "name": "Schmirn",
+     "z": 1464,
+     "n": 226,
+     "rmse": 5.3,
+     "bias": -0.6
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 227,
+     "rmse": 3.3,
+     "bias": -0.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "14912",
+     "name": "Hintertux",
+     "z": 1505,
+     "n": 71,
+     "rmse": 3.6,
+     "bias": 0.8
+    },
+    {
+     "id": "14825",
+     "name": "Schmirn",
+     "z": 1464,
+     "n": 73,
+     "rmse": 3.4,
+     "bias": 1.8
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 71,
+     "rmse": 1.1,
+     "bias": 0.3
+    },
+    {
+     "id": "15003",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 11,
+     "rmse": 0.7,
+     "bias": 0.3
+    }
+   ]
+  }
+ ]
+}
