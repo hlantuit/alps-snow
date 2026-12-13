@@ -271,10 +271,10 @@ export function createBaseMap(container, opts = {}) {
       if (fc) map.getSource('buildings').setData(fc); else asked = false;
     };
     map.on('zoomend', maybeBuildings); map.on('load', maybeBuildings); api.loadBuildings = () => { maybeBuildings(); };
-    // 3D conifers (assets/js/trees.js), for domains with a tree mask (DOMAIN.trees): module and mask fetched from zoom 12.8
+    // 3D conifers (assets/js/trees.js), for every domain (tree mask <domain>/data/trees.png; DOMAIN.trees: false turns them off): module and mask fetched from zoom 12.8
     let treesAsked = false;
     const maybeTrees = () => {
-      if (treesAsked || !DOMAIN_INFO.trees || map.getZoom() < 12.8) return;
+      if (treesAsked || DOMAIN_INFO.trees === false || map.getZoom() < 12.8) return;
       treesAsked = true; import('./trees.js').then(m => { api.loaded.then(() => api.trees?.rebuild()); api.trees = m.addTrees(map, { url: dataUrl(), getDem, lines: () => [api.pistes, api.lifts], beforeIds: ['buildings', 'pistes-casing'] }); })
         .catch(e => { console.warn('trees', e); treesAsked = false; });
     };
