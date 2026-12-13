@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-13T06:13:34.085Z",
- "updated": "2026-12-13T07:12",
+ "fetched": "2026-12-13T07:13:41.019Z",
+ "updated": "2026-12-13T08:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -33,7 +33,7 @@
   {
    "name": "Brévent",
    "z": 2525,
-   "total": 159,
+   "total": 154,
    "quality": "Fraîche",
    "lastSnowfall": 30,
    "lastSnowfallDate": "11/12/2026",
@@ -42,7 +42,7 @@
   {
    "name": "Flégère",
    "z": 2385,
-   "total": 190,
+   "total": 185,
    "quality": "Fraîche",
    "lastSnowfall": 35,
    "lastSnowfallDate": "11/12/2026",
