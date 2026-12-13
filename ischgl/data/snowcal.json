@@ -1,0 +1,454 @@
+{
+ "generated": "2026-12-13T20:56:45.161Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.35,
+  "dT": -1.063,
+  "grad": 0.45,
+  "ddfW": 0.1,
+  "ddfS": 7.5,
+  "twMid": -0.75,
+  "tauCold": 198.75,
+  "rhoCold": 250
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Silvretta Arena Ischgl – Samnaun 1377 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "14305",
+   "name": "Galzig",
+   "z": 2079,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.9,
+   "weight": 0.31
+  },
+  {
+   "id": "121",
+   "name": "Nauders",
+   "z": 1330,
+   "slope": 0,
+   "aspect": null,
+   "km": 21,
+   "weight": 0.17
+  },
+  {
+   "id": "17102",
+   "name": "Nauders",
+   "z": 1330,
+   "slope": 0,
+   "aspect": null,
+   "km": 21,
+   "weight": 0.17
+  },
+  {
+   "id": "119",
+   "name": "St.Anton am Arlberg",
+   "z": 1304,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.4,
+   "weight": 0.33
+  },
+  {
+   "id": "14302",
+   "name": "St. Anton am Arlberg",
+   "z": 1304,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.4,
+   "weight": 0.33
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 897,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1054,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1097,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1102,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 287,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 44.5,
+    "calibrated": 37.5
+   },
+   "live": {
+    "default": 18,
+    "calibrated": 12.8
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 897,
+    "free": {
+     "default": 50,
+     "calibrated": 23.8
+    },
+    "live": {
+     "default": 15.6,
+     "calibrated": 12.9
+    },
+    "params": {
+     "k": 1.563,
+     "dT": -0.063,
+     "grad": 0.237,
+     "ddfW": 0.1,
+     "ddfS": 6.5,
+     "twMid": -0.188,
+     "tauCold": 232.5,
+     "rhoCold": 250
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1054,
+    "free": {
+     "default": 45.5,
+     "calibrated": 67
+    },
+    "live": {
+     "default": 16.6,
+     "calibrated": 14.2
+    },
+    "params": {
+     "k": 1.712,
+     "dT": -0.375,
+     "grad": 0.738,
+     "ddfW": 0.163,
+     "ddfS": 6.625,
+     "twMid": 0.125,
+     "tauCold": 161.25,
+     "rhoCold": 317.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1097,
+    "free": {
+     "default": 39.6,
+     "calibrated": 18.5
+    },
+    "live": {
+     "default": 17.4,
+     "calibrated": 9.4
+    },
+    "params": {
+     "k": 1.3,
+     "dT": -1.063,
+     "grad": 0.463,
+     "ddfW": 0.1,
+     "ddfS": 7.25,
+     "twMid": -0.719,
+     "tauCold": 202.5,
+     "rhoCold": 250
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1102,
+    "free": {
+     "default": 47.9,
+     "calibrated": 23.3
+    },
+    "live": {
+     "default": 22.6,
+     "calibrated": 15.4
+    },
+    "params": {
+     "k": 1.4,
+     "dT": -0.313,
+     "grad": 0.438,
+     "ddfW": 0.1,
+     "ddfS": 6.875,
+     "twMid": -0.094,
+     "tauCold": 206.25,
+     "rhoCold": 252.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 287,
+    "free": {
+     "default": 19.8,
+     "calibrated": 8.6
+    },
+    "live": {
+     "default": 10.5,
+     "calibrated": 5.9
+    },
+    "params": {
+     "k": 1.363,
+     "dT": -0.938,
+     "grad": 0.45,
+     "ddfW": 0.1,
+     "ddfS": 7.25,
+     "twMid": -0.75,
+     "tauCold": 176.25,
+     "rhoCold": 250
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 173,
+     "rmse": 39.7,
+     "bias": -33.9
+    },
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 188,
+     "rmse": 7.6,
+     "bias": 4.7
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 188,
+     "rmse": 7.6,
+     "bias": 4.7
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 174,
+     "rmse": 4.2,
+     "bias": 1.1
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 174,
+     "rmse": 4.2,
+     "bias": 1.1
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 214,
+     "rmse": 43.6,
+     "bias": 33.2
+    },
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 205,
+     "rmse": 12.5,
+     "bias": 8.8
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 205,
+     "rmse": 12.5,
+     "bias": 8.8
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 215,
+     "rmse": 10.2,
+     "bias": -0.2
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 215,
+     "rmse": 10.2,
+     "bias": -0.2
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 251,
+     "rmse": 34.1,
+     "bias": -25.5
+    },
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 198,
+     "rmse": 6.4,
+     "bias": 2.8
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 198,
+     "rmse": 6.4,
+     "bias": 2.8
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 225,
+     "rmse": 6.4,
+     "bias": -2.3
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 225,
+     "rmse": 6.4,
+     "bias": -2.3
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 256,
+     "rmse": 40.5,
+     "bias": -33.2
+    },
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 202,
+     "rmse": 9.6,
+     "bias": 5.2
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 202,
+     "rmse": 9.6,
+     "bias": 5.2
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 221,
+     "rmse": 10,
+     "bias": -3.6
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 221,
+     "rmse": 10,
+     "bias": -3.6
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 17,
+     "rmse": 15.8,
+     "bias": -9.3
+    },
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 67,
+     "rmse": 2.4,
+     "bias": 0.8
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 67,
+     "rmse": 2.4,
+     "bias": 0.8
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 68,
+     "rmse": 3,
+     "bias": 1.4
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 68,
+     "rmse": 3,
+     "bias": 1.4
+    }
+   ]
+  }
+ ]
+}
