@@ -1,0 +1,454 @@
+{
+ "generated": "2026-12-13T16:30:18.631Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.087,
+  "dT": -0.313,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 5.125,
+  "twMid": -0.094,
+  "tauCold": 138.75,
+  "rhoCold": 340
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Skicircus Saalbach Hinterglemm Leogang Fieberbrunn 998 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "83",
+   "name": "Saalbach",
+   "z": 975,
+   "slope": 0,
+   "aspect": null,
+   "km": 1,
+   "weight": 0.92
+  },
+  {
+   "id": "12302",
+   "name": "Saalbach",
+   "z": 975,
+   "slope": 0,
+   "aspect": null,
+   "km": 1,
+   "weight": 0.92
+  },
+  {
+   "id": "178",
+   "name": "Hochfilzen",
+   "z": 971,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.8,
+   "weight": 0.48
+  },
+  {
+   "id": "12351",
+   "name": "Hochfilzen",
+   "z": 971,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.8,
+   "weight": 0.48
+  },
+  {
+   "id": "195",
+   "name": "Mittersill",
+   "z": 783,
+   "slope": 0,
+   "aspect": null,
+   "km": 16.7,
+   "weight": 0.25
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 972,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1079,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 917,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1047,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 259,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 11.5,
+    "calibrated": 10.7
+   },
+   "live": {
+    "default": 5.4,
+    "calibrated": 5
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 972,
+    "free": {
+     "default": 7.8,
+     "calibrated": 5
+    },
+    "live": {
+     "default": 4.6,
+     "calibrated": 4.7
+    },
+    "params": {
+     "k": 1.163,
+     "dT": -0.375,
+     "grad": 0,
+     "ddfW": 0.25,
+     "ddfS": 4,
+     "twMid": -0.156,
+     "tauCold": 142.5,
+     "rhoCold": 337.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1079,
+    "free": {
+     "default": 9.3,
+     "calibrated": 14.5
+    },
+    "live": {
+     "default": 4.6,
+     "calibrated": 4.5
+    },
+    "params": {
+     "k": 1.087,
+     "dT": -1,
+     "grad": 0.013,
+     "ddfW": 0.75,
+     "ddfS": 5.5,
+     "twMid": 0.875,
+     "tauCold": 108.75,
+     "rhoCold": 360
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 917,
+    "free": {
+     "default": 15.7,
+     "calibrated": 10.9
+    },
+    "live": {
+     "default": 4.9,
+     "calibrated": 4.4
+    },
+    "params": {
+     "k": 1.075,
+     "dT": -0.938,
+     "grad": 0,
+     "ddfW": 1.813,
+     "ddfS": 4.25,
+     "twMid": 0.594,
+     "tauCold": 138.75,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1047,
+    "free": {
+     "default": 13.1,
+     "calibrated": 11
+    },
+    "live": {
+     "default": 7.3,
+     "calibrated": 6.4
+    },
+    "params": {
+     "k": 1.075,
+     "dT": -1,
+     "grad": 0.025,
+     "ddfW": 1.063,
+     "ddfS": 5,
+     "twMid": 0.188,
+     "tauCold": 142.5,
+     "rhoCold": 347.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 259,
+    "free": {
+     "default": 5.3,
+     "calibrated": 5
+    },
+    "live": {
+     "default": 3.9,
+     "calibrated": 3.5
+    },
+    "params": {
+     "k": 1.15,
+     "dT": -0.375,
+     "grad": 0,
+     "ddfW": 0.188,
+     "ddfS": 4.875,
+     "twMid": -0.219,
+     "tauCold": 135,
+     "rhoCold": 340
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 218,
+     "rmse": 3.3,
+     "bias": -0.3
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 218,
+     "rmse": 3.3,
+     "bias": -0.3
+    },
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 184,
+     "rmse": 6.1,
+     "bias": 2
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 184,
+     "rmse": 6.1,
+     "bias": 2
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 168,
+     "rmse": 5.1,
+     "bias": 2.5
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 211,
+     "rmse": 7.5,
+     "bias": 3.3
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 211,
+     "rmse": 7.5,
+     "bias": 3.3
+    },
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 219,
+     "rmse": 6.5,
+     "bias": 2.1
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 219,
+     "rmse": 6.5,
+     "bias": 2.1
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 219,
+     "rmse": 7.7,
+     "bias": 3.6
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 154,
+     "rmse": 5.3,
+     "bias": -3.2
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 154,
+     "rmse": 5.3,
+     "bias": -3.2
+    },
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 210,
+     "rmse": 3.9,
+     "bias": -0.7
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 210,
+     "rmse": 3.9,
+     "bias": -0.7
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 189,
+     "rmse": 3.1,
+     "bias": 1.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 209,
+     "rmse": 9.8,
+     "bias": -5
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 209,
+     "rmse": 9.8,
+     "bias": -5
+    },
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 209,
+     "rmse": 7.1,
+     "bias": 0.3
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 209,
+     "rmse": 7.1,
+     "bias": 0.3
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 211,
+     "rmse": 3.4,
+     "bias": 0.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 45,
+     "rmse": 2.9,
+     "bias": -1.5
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 45,
+     "rmse": 2.9,
+     "bias": -1.5
+    },
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 62,
+     "rmse": 7.8,
+     "bias": -2.9
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 62,
+     "rmse": 7.8,
+     "bias": -2.9
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 45,
+     "rmse": 2.4,
+     "bias": -0.7
+    }
+   ]
+  }
+ ]
+}
