@@ -7,9 +7,8 @@ const MIN_Z = 13, MAX_TREES = 30000;
 
 // colour schemes (base needle colour, darker variant, snow tint, snow amount)
 export const TREE_STYLES = {
-  natural: { a: [0.07, 0.15, 0.11], b: [0.11, 0.21, 0.15], snow: [0.82, 0.88, 0.94], snowAmt: 0.30 },
-  night:   { a: [0.05, 0.09, 0.13], b: [0.08, 0.13, 0.17], snow: [0.66, 0.75, 0.87], snowAmt: 0.22 },   // the site's look (13 Dec 2026)
-  snowy:   { a: [0.08, 0.15, 0.12], b: [0.12, 0.20, 0.16], snow: [0.90, 0.94, 0.98], snowAmt: 0.65 },
+  pale:  { a: [0.16, 0.22, 0.29], b: [0.20, 0.27, 0.34], snow: [0.70, 0.79, 0.90], snowAmt: 0.22 },   // the site's look (13 Dec 2026)
+  night: { a: [0.05, 0.09, 0.13], b: [0.08, 0.13, 0.17], snow: [0.66, 0.75, 0.87], snowAmt: 0.22 },   // darker: too strong on the snow layer
 };
 
 function cone() {
@@ -51,8 +50,8 @@ void main() {
   o = vec4(c, 1.0);
 }`;
 
-export function addTrees(map, { url, getDem, lines = () => [], beforeIds = [], style = 'night', sizeScale = 0.9 } = {}) {
-  let clear = null, mask = null, maskP = null, gl = null, prog, vao, instBuf, count = 0, origin = [0, 0], busy = 0, S = TREE_STYLES[style] || TREE_STYLES.natural;
+export function addTrees(map, { url, getDem, lines = () => [], beforeIds = [], style = 'pale', sizeScale = 0.9 } = {}) {
+  let clear = null, mask = null, maskP = null, gl = null, prog, vao, instBuf, count = 0, origin = [0, 0], busy = 0, S = TREE_STYLES[style] || TREE_STYLES.pale;
   const loadMask = () => maskP || (maskP = (async () => {
     const meta = await (await fetch(`${url}trees.json`)).json();
     const bmp = await createImageBitmap(await (await fetch(`${url}trees.png`)).blob());

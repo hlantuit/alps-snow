@@ -72,7 +72,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 - **Cloud note** (weather pages): `fetchCloudLayers` / `cloudState` in data.js (pressure-level clouds, 7 days) append
   "sun at the top, sea of clouds" / "summits in the cloud" to the day read-out under the map, only when 5 of 8 daytime hours agree.
 - **3D conifers** (13 Dec 2026, every domain): `assets/js/trees.js`, a custom WebGL layer (one 48-vertex
-  two-tier cone, instanced, ≤ 30 000 nearest the view centre, from zoom 13, night blue-green). Placed on a jittered grid
+  two-tier cone, instanced, ≤ 30 000 nearest the view centre, from zoom 13, pale slate blue-green). Placed on a jittered grid
   in the forest cells of `<domain>/data/trees.png` (ESA WorldCover 10 m → 20 m cells, 1-bit, ~40 KB; made by
   `node scripts/make-tree-mask.mjs <domain>`), cleared along runs and lifts, standing on the decoded relief in 3D.
   On for every domain (`trees: false` in DOMAIN turns them off; a new area needs its mask baked); credit "ESA WorldCover (CC BY 4.0)" added by `TREEATTRIB`. The old
