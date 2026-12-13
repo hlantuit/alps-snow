@@ -1,0 +1,422 @@
+{
+ "generated": "2026-12-13T14:03:30.005Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.137,
+  "dT": 2.375,
+  "grad": 0.8,
+  "ddfW": 0.1,
+  "ddfS": 2.75,
+  "twMid": -0.719,
+  "tauCold": 121.5,
+  "rhoCold": 410
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Belalp 1333 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "SIM",
+   "name": "Simplon-Dorf",
+   "z": 1465,
+   "slope": 0,
+   "aspect": null,
+   "km": 18.9,
+   "weight": 0.21
+  },
+  {
+   "id": "BEL2",
+   "name": "Belalp",
+   "z": 2554,
+   "slope": 0,
+   "aspect": null,
+   "km": 4,
+   "weight": 0.71
+  },
+  {
+   "id": "MUN2",
+   "name": "Chiematte",
+   "z": 2205,
+   "slope": 0,
+   "aspect": null,
+   "km": 5.4,
+   "weight": 0.64
+  },
+  {
+   "id": "EGH2",
+   "name": "Flesch",
+   "z": 2500,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.7,
+   "weight": 0.41
+  },
+  {
+   "id": "BOR2",
+   "name": "Bortelsee",
+   "z": 2517,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.5,
+   "weight": 0.35
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 215,
+   "stations": 1
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1163,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1200,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1266,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 353,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 73.3,
+    "calibrated": 59.1
+   },
+   "live": {
+    "default": 47.5,
+    "calibrated": 45.5
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 215,
+    "free": {
+     "default": 123.6,
+     "calibrated": 86.4
+    },
+    "live": {
+     "default": 28.8,
+     "calibrated": 24.7
+    },
+    "params": {
+     "k": 1.15,
+     "dT": 2.563,
+     "grad": 0.787,
+     "ddfW": 0.1,
+     "ddfS": 2.75,
+     "twMid": -0.688,
+     "tauCold": 144,
+     "rhoCold": 420
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1163,
+    "free": {
+     "default": 93.5,
+     "calibrated": 87.7
+    },
+    "live": {
+     "default": 74.1,
+     "calibrated": 71.6
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.875,
+     "grad": 0.45,
+     "ddfW": 3.813,
+     "ddfS": 6,
+     "twMid": 1,
+     "tauCold": 24,
+     "rhoCold": 325
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1200,
+    "free": {
+     "default": 50.1,
+     "calibrated": 31
+    },
+    "live": {
+     "default": 29.9,
+     "calibrated": 28.1
+    },
+    "params": {
+     "k": 1.125,
+     "dT": 2.125,
+     "grad": 0.8,
+     "ddfW": 0.1,
+     "ddfS": 2.625,
+     "twMid": -0.75,
+     "tauCold": 146.25,
+     "rhoCold": 430
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1266,
+    "free": {
+     "default": 68.9,
+     "calibrated": 47.7
+    },
+    "live": {
+     "default": 37.8,
+     "calibrated": 35.7
+    },
+    "params": {
+     "k": 1.25,
+     "dT": 0.25,
+     "grad": 0.475,
+     "ddfW": 5.938,
+     "ddfS": 4.5,
+     "twMid": -0.75,
+     "tauCold": 35.25,
+     "rhoCold": 395
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 353,
+    "free": {
+     "default": 13.8,
+     "calibrated": 12.9
+    },
+    "live": {
+     "default": 9.5,
+     "calibrated": 11.2
+    },
+    "params": {
+     "k": 1.15,
+     "dT": 2.438,
+     "grad": 0.8,
+     "ddfW": 0.1,
+     "ddfS": 2.625,
+     "twMid": -0.75,
+     "tauCold": 112.5,
+     "rhoCold": 412.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "BOR2",
+     "name": "Bortelsee",
+     "z": 2517,
+     "n": 215,
+     "rmse": 83.3,
+     "bias": -55
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "SIM",
+     "name": "Simplon-Dorf",
+     "z": 1465,
+     "n": 135,
+     "rmse": 26.8,
+     "bias": -11.8
+    },
+    {
+     "id": "BEL2",
+     "name": "Belalp",
+     "z": 2554,
+     "n": 258,
+     "rmse": 47.9,
+     "bias": 34.5
+    },
+    {
+     "id": "MUN2",
+     "name": "Chiematte",
+     "z": 2205,
+     "n": 258,
+     "rmse": 31.8,
+     "bias": 19.4
+    },
+    {
+     "id": "EGH2",
+     "name": "Flesch",
+     "z": 2500,
+     "n": 258,
+     "rmse": 47.6,
+     "bias": 39.6
+    },
+    {
+     "id": "BOR2",
+     "name": "Bortelsee",
+     "z": 2517,
+     "n": 254,
+     "rmse": 144.9,
+     "bias": -105.1
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "SIM",
+     "name": "Simplon-Dorf",
+     "z": 1465,
+     "n": 244,
+     "rmse": 8.2,
+     "bias": 0.9
+    },
+    {
+     "id": "BEL2",
+     "name": "Belalp",
+     "z": 2554,
+     "n": 257,
+     "rmse": 28.4,
+     "bias": 16.4
+    },
+    {
+     "id": "MUN2",
+     "name": "Chiematte",
+     "z": 2205,
+     "n": 257,
+     "rmse": 20.2,
+     "bias": -7.2
+    },
+    {
+     "id": "EGH2",
+     "name": "Flesch",
+     "z": 2500,
+     "n": 192,
+     "rmse": 29,
+     "bias": 20.7
+    },
+    {
+     "id": "BOR2",
+     "name": "Bortelsee",
+     "z": 2517,
+     "n": 250,
+     "rmse": 46.4,
+     "bias": -27.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "SIM",
+     "name": "Simplon-Dorf",
+     "z": 1465,
+     "n": 257,
+     "rmse": 6.8,
+     "bias": -0.9
+    },
+    {
+     "id": "BEL2",
+     "name": "Belalp",
+     "z": 2554,
+     "n": 257,
+     "rmse": 16.5,
+     "bias": -1.8
+    },
+    {
+     "id": "MUN2",
+     "name": "Chiematte",
+     "z": 2205,
+     "n": 254,
+     "rmse": 22.9,
+     "bias": -12.2
+    },
+    {
+     "id": "EGH2",
+     "name": "Flesch",
+     "z": 2500,
+     "n": 247,
+     "rmse": 23,
+     "bias": 15.9
+    },
+    {
+     "id": "BOR2",
+     "name": "Bortelsee",
+     "z": 2517,
+     "n": 251,
+     "rmse": 84.6,
+     "bias": -67.2
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "SIM",
+     "name": "Simplon-Dorf",
+     "z": 1465,
+     "n": 73,
+     "rmse": 1.7,
+     "bias": -0.5
+    },
+    {
+     "id": "BEL2",
+     "name": "Belalp",
+     "z": 2554,
+     "n": 70,
+     "rmse": 5.9,
+     "bias": -1.1
+    },
+    {
+     "id": "MUN2",
+     "name": "Chiematte",
+     "z": 2205,
+     "n": 70,
+     "rmse": 20.8,
+     "bias": -11.4
+    },
+    {
+     "id": "EGH2",
+     "name": "Flesch",
+     "z": 2500,
+     "n": 70,
+     "rmse": 6.1,
+     "bias": -1
+    },
+    {
+     "id": "BOR2",
+     "name": "Bortelsee",
+     "z": 2517,
+     "n": 70,
+     "rmse": 10.8,
+     "bias": -6.8
+    }
+   ]
+  }
+ ]
+}
