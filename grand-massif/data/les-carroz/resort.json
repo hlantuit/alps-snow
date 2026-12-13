@@ -1,34 +1,34 @@
 {
- "fetched": "2026-12-13T08:13:59.851Z",
- "updated": "2026-12-13T09:13",
+ "fetched": "2026-12-13T09:14:02.393Z",
+ "updated": "2026-12-13T10:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=les-carroz&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "VILLAGE",
    "z": 1200,
    "total": 0,
-   "quality": "Absence de neige",
+   "quality": "Douce",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
-   "avalancheLevel": 3
+   "avalancheLevel": null
   },
   {
    "name": "LA KÉDEUZE",
    "z": 1800,
-   "total": 75,
-   "quality": "Fraîche",
-   "lastSnowfall": 2,
-   "lastSnowfallDate": "12/12/2026",
-   "avalancheLevel": 3
+   "total": 70,
+   "quality": "Douce",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": 2
   },
   {
    "name": "TÊTE DES SAIX",
    "z": 2120,
-   "total": 117,
-   "quality": "Fraîche",
-   "lastSnowfall": 12,
-   "lastSnowfallDate": "12/12/2026",
-   "avalancheLevel": 3
+   "total": 110,
+   "quality": "Douce",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": 2
   }
  ],
  "pistes": {}
