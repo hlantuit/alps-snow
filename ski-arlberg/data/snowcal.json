@@ -1,0 +1,454 @@
+{
+ "generated": "2026-12-13T15:11:39.372Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.2,
+  "dT": -0.688,
+  "grad": 0.212,
+  "ddfW": 0.1,
+  "ddfS": 7.375,
+  "twMid": -0.75,
+  "tauCold": 180,
+  "rhoCold": 250
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Ski Arlberg 1291 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "14305",
+   "name": "Galzig",
+   "z": 2079,
+   "slope": 0,
+   "aspect": null,
+   "km": 2.8,
+   "weight": 0.79
+  },
+  {
+   "id": "11305",
+   "name": "Warth",
+   "z": 1478,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.5,
+   "weight": 0.28
+  },
+  {
+   "id": "119",
+   "name": "St.Anton am Arlberg",
+   "z": 1304,
+   "slope": 0,
+   "aspect": null,
+   "km": 0.3,
+   "weight": 0.98
+  },
+  {
+   "id": "14302",
+   "name": "St. Anton am Arlberg",
+   "z": 1304,
+   "slope": 0,
+   "aspect": null,
+   "km": 0.3,
+   "weight": 0.98
+  },
+  {
+   "id": "14311",
+   "name": "Langen am Arlberg",
+   "z": 1221,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.2,
+   "weight": 0.39
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 871,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1073,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1145,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1162,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 289,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 34.8,
+    "calibrated": 30.7
+   },
+   "live": {
+    "default": 13.5,
+    "calibrated": 12.1
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 871,
+    "free": {
+     "default": 35.4,
+     "calibrated": 17
+    },
+    "live": {
+     "default": 10.5,
+     "calibrated": 11.9
+    },
+    "params": {
+     "k": 1.175,
+     "dT": -0.688,
+     "grad": 0.175,
+     "ddfW": 0.1,
+     "ddfS": 7.25,
+     "twMid": -0.75,
+     "tauCold": 206.25,
+     "rhoCold": 250
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1073,
+    "free": {
+     "default": 29.9,
+     "calibrated": 53.9
+    },
+    "live": {
+     "default": 17.9,
+     "calibrated": 16.1
+    },
+    "params": {
+     "k": 1.525,
+     "dT": 0.188,
+     "grad": 0.388,
+     "ddfW": 0.188,
+     "ddfS": 6.25,
+     "twMid": 0,
+     "tauCold": 172.5,
+     "rhoCold": 320
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1145,
+    "free": {
+     "default": 32.9,
+     "calibrated": 16.7
+    },
+    "live": {
+     "default": 9.4,
+     "calibrated": 7.4
+    },
+    "params": {
+     "k": 1.175,
+     "dT": -0.75,
+     "grad": 0.175,
+     "ddfW": 0.1,
+     "ddfS": 7.25,
+     "twMid": -0.719,
+     "tauCold": 183.75,
+     "rhoCold": 250
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1162,
+    "free": {
+     "default": 42.9,
+     "calibrated": 22.3
+    },
+    "live": {
+     "default": 15.2,
+     "calibrated": 13
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.813,
+     "grad": 0.125,
+     "ddfW": 0.438,
+     "ddfS": 7.625,
+     "twMid": -0.625,
+     "tauCold": 150,
+     "rhoCold": 250
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 289,
+    "free": {
+     "default": 17.1,
+     "calibrated": 6.2
+    },
+    "live": {
+     "default": 8.5,
+     "calibrated": 5.2
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.688,
+     "grad": 0.212,
+     "ddfW": 0.1,
+     "ddfS": 7.5,
+     "twMid": -0.75,
+     "tauCold": 157.5,
+     "rhoCold": 250
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 173,
+     "rmse": 30.2,
+     "bias": -23.6
+    },
+    {
+     "id": "11305",
+     "name": "Warth",
+     "z": 1478,
+     "n": 175,
+     "rmse": 7.8,
+     "bias": 2.5
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 174,
+     "rmse": 5.6,
+     "bias": 3.7
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 174,
+     "rmse": 5.6,
+     "bias": 3.7
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 175,
+     "rmse": 7.4,
+     "bias": -3.1
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 214,
+     "rmse": 38.6,
+     "bias": 28.4
+    },
+    {
+     "id": "11305",
+     "name": "Warth",
+     "z": 1478,
+     "n": 215,
+     "rmse": 12.8,
+     "bias": 2.9
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 215,
+     "rmse": 10.5,
+     "bias": 1.2
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 215,
+     "rmse": 10.5,
+     "bias": 1.2
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 214,
+     "rmse": 20.9,
+     "bias": -14.3
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 251,
+     "rmse": 30.3,
+     "bias": -22.4
+    },
+    {
+     "id": "11305",
+     "name": "Warth",
+     "z": 1478,
+     "n": 221,
+     "rmse": 6.6,
+     "bias": 0.3
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 225,
+     "rmse": 6.1,
+     "bias": 1.3
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 225,
+     "rmse": 6.1,
+     "bias": 1.3
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 223,
+     "rmse": 4.4,
+     "bias": 1.6
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 256,
+     "rmse": 37.2,
+     "bias": -30.3
+    },
+    {
+     "id": "11305",
+     "name": "Warth",
+     "z": 1478,
+     "n": 233,
+     "rmse": 10.5,
+     "bias": -2.1
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 221,
+     "rmse": 9.2,
+     "bias": -1.9
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 221,
+     "rmse": 9.2,
+     "bias": -1.9
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 231,
+     "rmse": 10.2,
+     "bias": -3.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 17,
+     "rmse": 10.1,
+     "bias": -5.1
+    },
+    {
+     "id": "11305",
+     "name": "Warth",
+     "z": 1478,
+     "n": 68,
+     "rmse": 3.3,
+     "bias": 1.3
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 68,
+     "rmse": 1.7,
+     "bias": 0.6
+    },
+    {
+     "id": "14302",
+     "name": "St. Anton am Arlberg",
+     "z": 1304,
+     "n": 68,
+     "rmse": 1.7,
+     "bias": 0.6
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 68,
+     "rmse": 8.7,
+     "bias": -3.6
+    }
+   ]
+  }
+ ]
+}
