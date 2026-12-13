@@ -18,6 +18,7 @@ import { ALL_DOMAINS } from '../assets/js/config.js';
 import { records, recordFacts, recordFigs } from './records.mjs';
 import { wildlife, wildlifeFacts, wildlifeFigs } from './wildlife.mjs';
 import { holidays, holidayFacts, holidayFigs } from './holidays.mjs';
+import { CONTACT } from './contact.mjs';
 
 const SRC = 'content/analyses';
 const WEEK_H = 36; // a ski week: 6 days of 6 hours on the slopes
@@ -359,6 +360,7 @@ ${body}
     <p class="meta"><time datetime="${x.date}">${esc(dfmt(x.date, lang))}</time> · ${esc(L('chiffres recalculés à chaque mise à jour des données', 'figures recomputed with every data update'))}</p>
     <p class="lede">${esc(t.description)}</p>
 ${x.photo ? `    <figure class="hero"><img src="${R}${x.photo.file}?v=${V}" width="${x.photo.w}" height="${x.photo.h}" alt="${esc(x.photo.alt[lang] || x.photo.alt.fr)}"><figcaption>${esc(L('Photo :', 'Photo:'))} <a href="${esc(x.photo.source)}" target="_blank" rel="noopener">${esc(x.photo.author)}</a>, ${esc(x.photo.license)}, ${esc(x.photo.site)}</figcaption></figure>\n` : ''}${md(t.body, lang, R)}
+    <p class="meta">${esc(L('Texte et figures : © {0}, sous licence', 'Text and figures: © {0}, licensed under', CONTACT.name))} <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.${lang}" target="_blank" rel="license noopener">CC BY-NC 4.0</a>${esc(L(' : réutilisation libre hors usage commercial, en citant l’auteur et Alps Snow.', ': free to reuse for noncommercial purposes, crediting the author and Alps Snow.'))}</p>
     </article>
 ${others.length ? `    <h2>${esc(L('Autres analyses', 'More analyses'))}</h2><ul class="posts">${others.map(o => `<li><a href="${R}${pre(lang)}analyses/${o.slug}/">${esc(o.langs[lang].title)}</a></li>`).join('')}</ul>` : ''}`;
       page(lang, p, l => x.langs[l] ? `${pre(l)}analyses/${x.slug}/` : null, { title: `${t.title} — Alps Snow`, desc: t.description, body, type: 'article', image: x.photo?.file,
