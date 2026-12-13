@@ -1,0 +1,422 @@
+{
+ "generated": "2026-12-13T07:17:18.342Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.262,
+  "dT": 0.375,
+  "grad": 0.8,
+  "ddfW": 0.1,
+  "ddfS": 3.75,
+  "twMid": -0.688,
+  "tauCold": 54,
+  "rhoCold": 367.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Scuol – Motta Naluns 1226 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "SCU",
+   "name": "Scuol",
+   "z": 1304,
+   "slope": 0,
+   "aspect": null,
+   "km": 1.4,
+   "weight": 0.89
+  },
+  {
+   "id": "NAS2",
+   "name": "Schlivèra",
+   "z": 2350,
+   "slope": 0,
+   "aspect": null,
+   "km": 4,
+   "weight": 0.71
+  },
+  {
+   "id": "VSC2",
+   "name": "Trigl",
+   "z": 2914,
+   "slope": 0,
+   "aspect": null,
+   "km": 6.8,
+   "weight": 0.57
+  },
+  {
+   "id": "SMN2",
+   "name": "Ravaischer Salaas",
+   "z": 2512,
+   "slope": 0,
+   "aspect": null,
+   "km": 18,
+   "weight": 0.22
+  },
+  {
+   "id": "VIN2",
+   "name": "Alpetta",
+   "z": 2729,
+   "slope": 0,
+   "aspect": null,
+   "km": 18.7,
+   "weight": 0.21
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 218,
+   "stations": 1
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1284,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1283,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1285,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 353,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 59.3,
+    "calibrated": 35.3
+   },
+   "live": {
+    "default": 28.7,
+    "calibrated": 19.1
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 218,
+    "free": {
+     "default": 6.1,
+     "calibrated": 6.2
+    },
+    "live": {
+     "default": 3.2,
+     "calibrated": 2.7
+    },
+    "params": {
+     "k": 1.25,
+     "dT": 0.438,
+     "grad": 0.8,
+     "ddfW": 0.1,
+     "ddfS": 3.625,
+     "twMid": -0.625,
+     "tauCold": 54,
+     "rhoCold": 360
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1284,
+    "free": {
+     "default": 87.9,
+     "calibrated": 58.8
+    },
+    "live": {
+     "default": 46.9,
+     "calibrated": 30.8
+    },
+    "params": {
+     "k": 1.788,
+     "dT": 0.25,
+     "grad": 0.613,
+     "ddfW": 3.063,
+     "ddfS": 3.375,
+     "twMid": 0.219,
+     "tauCold": 33.75,
+     "rhoCold": 385
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1283,
+    "free": {
+     "default": 45.3,
+     "calibrated": 14.1
+    },
+    "live": {
+     "default": 14,
+     "calibrated": 12
+    },
+    "params": {
+     "k": 1.262,
+     "dT": 0.625,
+     "grad": 0.8,
+     "ddfW": 0.1,
+     "ddfS": 3.75,
+     "twMid": -0.5,
+     "tauCold": 61.5,
+     "rhoCold": 367.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1285,
+    "free": {
+     "default": 47.6,
+     "calibrated": 24.9
+    },
+    "live": {
+     "default": 20.5,
+     "calibrated": 12.4
+    },
+    "params": {
+     "k": 1.3,
+     "dT": -1.063,
+     "grad": 0.725,
+     "ddfW": 1.938,
+     "ddfS": 7.875,
+     "twMid": 0.969,
+     "tauCold": 24,
+     "rhoCold": 402.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 353,
+    "free": {
+     "default": 15.2,
+     "calibrated": 7.2
+    },
+    "live": {
+     "default": 6.6,
+     "calibrated": 7
+    },
+    "params": {
+     "k": 1.25,
+     "dT": 0.375,
+     "grad": 0.8,
+     "ddfW": 0.1,
+     "ddfS": 3.625,
+     "twMid": -0.688,
+     "tauCold": 54,
+     "rhoCold": 362.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "SCU",
+     "name": "Scuol",
+     "z": 1304,
+     "n": 218,
+     "rmse": 6.2,
+     "bias": -3.4
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "SCU",
+     "name": "Scuol",
+     "z": 1304,
+     "n": 258,
+     "rmse": 16.6,
+     "bias": -10.1
+    },
+    {
+     "id": "NAS2",
+     "name": "Schlivèra",
+     "z": 2350,
+     "n": 258,
+     "rmse": 52.9,
+     "bias": 43.8
+    },
+    {
+     "id": "VSC2",
+     "name": "Trigl",
+     "z": 2914,
+     "n": 256,
+     "rmse": 28.7,
+     "bias": -17.5
+    },
+    {
+     "id": "SMN2",
+     "name": "Ravaischer Salaas",
+     "z": 2512,
+     "n": 254,
+     "rmse": 17.1,
+     "bias": -8.2
+    },
+    {
+     "id": "VIN2",
+     "name": "Alpetta",
+     "z": 2729,
+     "n": 258,
+     "rmse": 40.4,
+     "bias": 29
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "SCU",
+     "name": "Scuol",
+     "z": 1304,
+     "n": 257,
+     "rmse": 12.7,
+     "bias": -7
+    },
+    {
+     "id": "NAS2",
+     "name": "Schlivèra",
+     "z": 2350,
+     "n": 257,
+     "rmse": 6.2,
+     "bias": 0.3
+    },
+    {
+     "id": "VSC2",
+     "name": "Trigl",
+     "z": 2914,
+     "n": 255,
+     "rmse": 18.6,
+     "bias": -7
+    },
+    {
+     "id": "SMN2",
+     "name": "Ravaischer Salaas",
+     "z": 2512,
+     "n": 257,
+     "rmse": 14.7,
+     "bias": -10.6
+    },
+    {
+     "id": "VIN2",
+     "name": "Alpetta",
+     "z": 2729,
+     "n": 257,
+     "rmse": 13.7,
+     "bias": 1.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "SCU",
+     "name": "Scuol",
+     "z": 1304,
+     "n": 257,
+     "rmse": 9.2,
+     "bias": -4.4
+    },
+    {
+     "id": "NAS2",
+     "name": "Schlivèra",
+     "z": 2350,
+     "n": 257,
+     "rmse": 8.9,
+     "bias": -1.7
+    },
+    {
+     "id": "VSC2",
+     "name": "Trigl",
+     "z": 2914,
+     "n": 257,
+     "rmse": 27.8,
+     "bias": -20.8
+    },
+    {
+     "id": "SMN2",
+     "name": "Ravaischer Salaas",
+     "z": 2512,
+     "n": 257,
+     "rmse": 25.7,
+     "bias": -13.8
+    },
+    {
+     "id": "VIN2",
+     "name": "Alpetta",
+     "z": 2729,
+     "n": 257,
+     "rmse": 27.2,
+     "bias": -21
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "SCU",
+     "name": "Scuol",
+     "z": 1304,
+     "n": 73,
+     "rmse": 6.6,
+     "bias": -3.3
+    },
+    {
+     "id": "NAS2",
+     "name": "Schlivèra",
+     "z": 2350,
+     "n": 70,
+     "rmse": 7,
+     "bias": -0.5
+    },
+    {
+     "id": "VSC2",
+     "name": "Trigl",
+     "z": 2914,
+     "n": 70,
+     "rmse": 4.5,
+     "bias": -0.2
+    },
+    {
+     "id": "SMN2",
+     "name": "Ravaischer Salaas",
+     "z": 2512,
+     "n": 70,
+     "rmse": 7.4,
+     "bias": 5.6
+    },
+    {
+     "id": "VIN2",
+     "name": "Alpetta",
+     "z": 2729,
+     "n": 70,
+     "rmse": 13.6,
+     "bias": -3.3
+    }
+   ]
+  }
+ ]
+}
