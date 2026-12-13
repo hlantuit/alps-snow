@@ -1,0 +1,397 @@
+{
+ "generated": "2026-12-13T06:57:58.179Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Meiringen-Hasliberg 1203 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "MER",
+   "name": "Meiringen",
+   "z": 589,
+   "slope": 0,
+   "aspect": null,
+   "km": 2.7,
+   "weight": 0.8
+  },
+  {
+   "id": "SCB2",
+   "name": "Schönbüel",
+   "z": 1777,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.4,
+   "weight": 0.5
+  },
+  {
+   "id": "GUT2",
+   "name": "Homad",
+   "z": 2115,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.3,
+   "weight": 0.43
+  },
+  {
+   "id": "GAD2",
+   "name": "Gschletteregg",
+   "z": 2063,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.7,
+   "weight": 0.27
+  },
+  {
+   "id": "TIT2",
+   "name": "Titlisboden",
+   "z": 2149,
+   "slope": 0,
+   "aspect": null,
+   "km": 17.2,
+   "weight": 0.24
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1032,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1028,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1285,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 342,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.275,
+     "dT": -0.625,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.25,
+     "twMid": 0,
+     "tauCold": 112.5,
+     "rhoCold": 405
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1032,
+    "free": {
+     "default": 93.1,
+     "calibrated": 93.1
+    },
+    "live": {
+     "default": 67.7,
+     "calibrated": 67.7
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1028,
+    "free": {
+     "default": 42.8,
+     "calibrated": 42.8
+    },
+    "live": {
+     "default": 30.3,
+     "calibrated": 30.3
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1285,
+    "free": {
+     "default": 65.7,
+     "calibrated": 65.7
+    },
+    "live": {
+     "default": 40.7,
+     "calibrated": 40.7
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 342,
+    "free": {
+     "default": 10,
+     "calibrated": 10
+    },
+    "live": {
+     "default": 9.7,
+     "calibrated": 9.7
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "SCB2",
+     "name": "Schönbüel",
+     "z": 1777,
+     "n": 258,
+     "rmse": 104.4,
+     "bias": -85
+    },
+    {
+     "id": "GUT2",
+     "name": "Homad",
+     "z": 2115,
+     "n": 258,
+     "rmse": 47.5,
+     "bias": 38.5
+    },
+    {
+     "id": "GAD2",
+     "name": "Gschletteregg",
+     "z": 2063,
+     "n": 258,
+     "rmse": 89.4,
+     "bias": -71.7
+    },
+    {
+     "id": "TIT2",
+     "name": "Titlisboden",
+     "z": 2149,
+     "n": 258,
+     "rmse": 127.4,
+     "bias": -101.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "SCB2",
+     "name": "Schönbüel",
+     "z": 1777,
+     "n": 257,
+     "rmse": 61.3,
+     "bias": -47.6
+    },
+    {
+     "id": "GUT2",
+     "name": "Homad",
+     "z": 2115,
+     "n": 257,
+     "rmse": 9.7,
+     "bias": 4.6
+    },
+    {
+     "id": "GAD2",
+     "name": "Gschletteregg",
+     "z": 2063,
+     "n": 257,
+     "rmse": 38.2,
+     "bias": -31
+    },
+    {
+     "id": "TIT2",
+     "name": "Titlisboden",
+     "z": 2149,
+     "n": 257,
+     "rmse": 36.4,
+     "bias": -29
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "MER",
+     "name": "Meiringen",
+     "z": 589,
+     "n": 257,
+     "rmse": 1.6,
+     "bias": 0
+    },
+    {
+     "id": "SCB2",
+     "name": "Schönbüel",
+     "z": 1777,
+     "n": 257,
+     "rmse": 105.2,
+     "bias": -83.3
+    },
+    {
+     "id": "GUT2",
+     "name": "Homad",
+     "z": 2115,
+     "n": 257,
+     "rmse": 12.3,
+     "bias": -1.5
+    },
+    {
+     "id": "GAD2",
+     "name": "Gschletteregg",
+     "z": 2063,
+     "n": 257,
+     "rmse": 81.9,
+     "bias": -64
+    },
+    {
+     "id": "TIT2",
+     "name": "Titlisboden",
+     "z": 2149,
+     "n": 257,
+     "rmse": 96.9,
+     "bias": -76
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "MER",
+     "name": "Meiringen",
+     "z": 589,
+     "n": 73,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "SCB2",
+     "name": "Schönbüel",
+     "z": 1777,
+     "n": 64,
+     "rmse": 18.4,
+     "bias": -10.4
+    },
+    {
+     "id": "GUT2",
+     "name": "Homad",
+     "z": 2115,
+     "n": 70,
+     "rmse": 8.5,
+     "bias": 4.6
+    },
+    {
+     "id": "GAD2",
+     "name": "Gschletteregg",
+     "z": 2063,
+     "n": 65,
+     "rmse": 8.1,
+     "bias": -3.8
+    },
+    {
+     "id": "TIT2",
+     "name": "Titlisboden",
+     "z": 2149,
+     "n": 70,
+     "rmse": 5.2,
+     "bias": 2.5
+    }
+   ]
+  }
+ ]
+}
