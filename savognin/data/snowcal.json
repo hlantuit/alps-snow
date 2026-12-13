@@ -1,0 +1,414 @@
+{
+ "generated": "2026-12-13T06:03:17.091Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.238,
+  "dT": -0.5,
+  "grad": 0.512,
+  "ddfW": 1.063,
+  "ddfS": 4.375,
+  "twMid": -0.688,
+  "tauCold": 24,
+  "rhoCold": 370
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Savognin 1204 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "AND",
+   "name": "Andeer",
+   "z": 987,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.2,
+   "weight": 0.33
+  },
+  {
+   "id": "PMA2",
+   "name": "Colms da Parsonz",
+   "z": 2429,
+   "slope": 0,
+   "aspect": null,
+   "km": 5.1,
+   "weight": 0.65
+  },
+  {
+   "id": "ELA2",
+   "name": "Tschitta",
+   "z": 2726,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.1,
+   "weight": 0.47
+  },
+  {
+   "id": "JUL2",
+   "name": "Vairana",
+   "z": 2426,
+   "slope": 0,
+   "aspect": null,
+   "km": 15,
+   "weight": 0.29
+  },
+  {
+   "id": "HTR3",
+   "name": "Unter Surettasee",
+   "z": 2200,
+   "slope": 0,
+   "aspect": null,
+   "km": 20.7,
+   "weight": 0.18
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 408,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1028,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1013,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1267,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 352,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 48.9,
+    "calibrated": 16.9
+   },
+   "live": {
+    "default": 17.8,
+    "calibrated": 14.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 408,
+    "free": {
+     "default": 36.7,
+     "calibrated": 12.2
+    },
+    "live": {
+     "default": 10.8,
+     "calibrated": 9.2
+    },
+    "params": {
+     "k": 1.4,
+     "dT": -0.125,
+     "grad": 0.425,
+     "ddfW": 0.938,
+     "ddfS": 4.5,
+     "twMid": -0.281,
+     "tauCold": 24,
+     "rhoCold": 400
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1028,
+    "free": {
+     "default": 73.5,
+     "calibrated": 18.9
+    },
+    "live": {
+     "default": 21,
+     "calibrated": 14.3
+    },
+    "params": {
+     "k": 1.188,
+     "dT": 0.188,
+     "grad": 0.787,
+     "ddfW": 1.25,
+     "ddfS": 4.375,
+     "twMid": 0.094,
+     "tauCold": 24,
+     "rhoCold": 392.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1013,
+    "free": {
+     "default": 36.1,
+     "calibrated": 19.6
+    },
+    "live": {
+     "default": 19.5,
+     "calibrated": 18.7
+    },
+    "params": {
+     "k": 1.413,
+     "dT": 0.25,
+     "grad": 0.388,
+     "ddfW": 1.125,
+     "ddfS": 3.625,
+     "twMid": -0.594,
+     "tauCold": 24,
+     "rhoCold": 370
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1267,
+    "free": {
+     "default": 42.2,
+     "calibrated": 15.9
+    },
+    "live": {
+     "default": 17.3,
+     "calibrated": 14.3
+    },
+    "params": {
+     "k": 1.438,
+     "dT": -0.188,
+     "grad": 0.35,
+     "ddfW": 0.163,
+     "ddfS": 5,
+     "twMid": -0.281,
+     "tauCold": 24,
+     "rhoCold": 402.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 352,
+    "free": {
+     "default": 9.2,
+     "calibrated": 7.5
+    },
+    "live": {
+     "default": 7.3,
+     "calibrated": 6.5
+    },
+    "params": {
+     "k": 1.325,
+     "dT": 0.563,
+     "grad": 0.487,
+     "ddfW": 0.287,
+     "ddfS": 3.75,
+     "twMid": 0,
+     "tauCold": 24,
+     "rhoCold": 387.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "PMA2",
+     "name": "Colms da Parsonz",
+     "z": 2429,
+     "n": 196,
+     "rmse": 9.3,
+     "bias": -1.6
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 212,
+     "rmse": 17.5,
+     "bias": -14.1
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "PMA2",
+     "name": "Colms da Parsonz",
+     "z": 2429,
+     "n": 257,
+     "rmse": 13.1,
+     "bias": 4
+    },
+    {
+     "id": "ELA2",
+     "name": "Tschitta",
+     "z": 2726,
+     "n": 258,
+     "rmse": 14.3,
+     "bias": 4.7
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 258,
+     "rmse": 11.7,
+     "bias": -1.6
+    },
+    {
+     "id": "HTR3",
+     "name": "Unter Surettasee",
+     "z": 2200,
+     "n": 255,
+     "rmse": 16.6,
+     "bias": -2.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "PMA2",
+     "name": "Colms da Parsonz",
+     "z": 2429,
+     "n": 257,
+     "rmse": 23.7,
+     "bias": 19.5
+    },
+    {
+     "id": "ELA2",
+     "name": "Tschitta",
+     "z": 2726,
+     "n": 242,
+     "rmse": 11.4,
+     "bias": -4.9
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 257,
+     "rmse": 12.7,
+     "bias": -7.4
+    },
+    {
+     "id": "HTR3",
+     "name": "Unter Surettasee",
+     "z": 2200,
+     "n": 257,
+     "rmse": 18.9,
+     "bias": -7.8
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "AND",
+     "name": "Andeer",
+     "z": 987,
+     "n": 243,
+     "rmse": 1.6,
+     "bias": -0.2
+    },
+    {
+     "id": "PMA2",
+     "name": "Colms da Parsonz",
+     "z": 2429,
+     "n": 257,
+     "rmse": 7.6,
+     "bias": 4.5
+    },
+    {
+     "id": "ELA2",
+     "name": "Tschitta",
+     "z": 2726,
+     "n": 257,
+     "rmse": 25.1,
+     "bias": -21.1
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 253,
+     "rmse": 12.6,
+     "bias": -6.4
+    },
+    {
+     "id": "HTR3",
+     "name": "Unter Surettasee",
+     "z": 2200,
+     "n": 257,
+     "rmse": 8.4,
+     "bias": 4
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "AND",
+     "name": "Andeer",
+     "z": 987,
+     "n": 73,
+     "rmse": 4.1,
+     "bias": -1.8
+    },
+    {
+     "id": "PMA2",
+     "name": "Colms da Parsonz",
+     "z": 2429,
+     "n": 70,
+     "rmse": 6.5,
+     "bias": 4.9
+    },
+    {
+     "id": "ELA2",
+     "name": "Tschitta",
+     "z": 2726,
+     "n": 70,
+     "rmse": 6.1,
+     "bias": -1.5
+    },
+    {
+     "id": "JUL2",
+     "name": "Vairana",
+     "z": 2426,
+     "n": 70,
+     "rmse": 11.8,
+     "bias": 9.4
+    },
+    {
+     "id": "HTR3",
+     "name": "Unter Surettasee",
+     "z": 2200,
+     "n": 69,
+     "rmse": 8.9,
+     "bias": 2
+    }
+   ]
+  }
+ ]
+}
