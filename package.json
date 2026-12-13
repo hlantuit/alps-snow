@@ -1,6 +1,8 @@
 {
   "name": "alps-snow",
   "private": true,
+  "author": "Hugues Lantuit",
+  "license": "SEE LICENSE IN LICENSE.md",
   "type": "module",
   "description": "Snow, weather and ski-run statistics for Alpine resorts, from free and open data",
   "scripts": {

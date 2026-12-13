@@ -106,3 +106,10 @@ Render tests (headless Chrome, offline fixtures):
 cd tests/meteo && NODE_PATH=$(npm root -g) node run.mjs ../.. /tmp/out
 NODE_PATH=$(npm root -g) node tests/pistes/run.mjs . /tmp/out
 ```
+
+## Licence
+
+© 2026 Hugues Lantuit. The code is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md):
+free for personal, research, educational and other noncommercial use, as long as the
+`Required Notice` line of [LICENSE.md](LICENSE.md) is kept. Commercial use needs written permission.
+The data keep the licences of their sources (see [Data sources](#data-sources)).

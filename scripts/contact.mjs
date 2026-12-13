@@ -40,6 +40,8 @@ export function buildContact({ esc, V, BASE, pages, stats }) {
     <h2>${esc(L('Sources des données', 'Data sources'))}</h2>
     <ul class="reads">${src}</ul>
     <p>${esc(L('Les prix des forfaits sont relevés sur le site de chaque station ; les autres chiffres sont calculés à partir de ces données. Ils sont donnés sans garantie et ne remplacent ni le plan officiel des pistes, ni le balisage, ni le bulletin d’avalanches.', 'Pass prices are read on each resort’s own website; the other figures are computed from these data. They come without warranty and replace neither the official piste map, nor the markers on the slopes, nor the avalanche bulletin.'))}</p>
+    <h2>${esc(L('Licence', 'Licence'))}</h2>
+    <p>${esc(L('© {0}. Le code du site est sous licence PolyForm Noncommercial 1.0.0 : libre pour un usage personnel, de recherche, d’enseignement ou autre usage non commercial, en citant l’auteur. Tout usage commercial demande son accord écrit. Les données gardent la licence de leur source.', '© {0}. The site’s code is under the PolyForm Noncommercial 1.0.0 licence: free for personal, research, teaching or other noncommercial use, crediting the author. Any commercial use needs his written permission. The data keep the licence of their source.', CONTACT.name))} <a href="https://github.com/hlantuit/alps-snow/blob/main/LICENSE.md" target="_blank" rel="noopener">LICENSE.md</a></p>
     <h2>${esc(L('Liens externes', 'External links'))}</h2>
     <p>${esc(L('Les sites liés sont sous la responsabilité de leurs auteurs.', 'Linked sites are the responsibility of their authors.'))}</p>`;
     const langs = LANGS.map(l => `<a href="${R}${pre(l)}contact/" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
@@ -83,6 +85,6 @@ export function footLine(html, BASE) {
   if (!lang || !can || !can.startsWith(BASE) || !LANGS.includes(lang)) return html;
   const R = '../'.repeat(can.slice(BASE.length).split('/').filter(Boolean).length);
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
-  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Alps Snow · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a> · <a href="${IG}" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @${CONTACT.instagram}</a></p>\n`;
+  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Alps Snow · © ${CONTACT.name} · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a> · <a href="${IG}" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @${CONTACT.instagram}</a></p>\n`;
   const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + line + html.slice(i);
 }
