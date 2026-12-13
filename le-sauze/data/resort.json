@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-13T07:13:49.498Z",
- "updated": "2026-12-13T08:13",
+ "fetched": "2026-12-13T11:18:16.704Z",
+ "updated": "2026-12-13T12:17",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sauze&lang=fr&isSoir=false",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "quality": null,
    "lastSnowfall": 5,
    "lastSnowfallDate": "12/12/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   },
   {
    "name": "Sauze 1700",
@@ -19,7 +19,7 @@
    "quality": null,
    "lastSnowfall": 30,
    "lastSnowfallDate": "12/12/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   },
   {
    "name": "Col de Fours",
@@ -28,7 +28,7 @@
    "quality": null,
    "lastSnowfall": 40,
    "lastSnowfallDate": "12/12/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   }
  ],
  "pistes": {}
