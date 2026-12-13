@@ -1,0 +1,405 @@
+{
+ "generated": "2026-12-13T19:57:43.627Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.1,
+  "dT": -0.688,
+  "grad": 0,
+  "ddfW": 0.563,
+  "ddfS": 5.125,
+  "twMid": 0.813,
+  "tauCold": 116.25,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Serfaus-Fiss-Ladis 1434 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "121",
+   "name": "Nauders",
+   "z": 1330,
+   "slope": 0,
+   "aspect": null,
+   "km": 18.6,
+   "weight": 0.21
+  },
+  {
+   "id": "17102",
+   "name": "Nauders",
+   "z": 1330,
+   "slope": 0,
+   "aspect": null,
+   "km": 18.6,
+   "weight": 0.21
+  },
+  {
+   "id": "50",
+   "name": "Landeck",
+   "z": 796,
+   "slope": 0,
+   "aspect": null,
+   "km": 12,
+   "weight": 0.37
+  },
+  {
+   "id": "14403",
+   "name": "Landeck",
+   "z": 796,
+   "slope": 0,
+   "aspect": null,
+   "km": 12,
+   "weight": 0.37
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 718,
+   "stations": 4
+  },
+  {
+   "winter": "2023-24",
+   "observations": 840,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 806,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 812,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 268,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 6.6,
+    "calibrated": 3.7
+   },
+   "live": {
+    "default": 2.7,
+    "calibrated": 2.5
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 718,
+    "free": {
+     "default": 2.4,
+     "calibrated": 2.6
+    },
+    "live": {
+     "default": 2.3,
+     "calibrated": 2.2
+    },
+    "params": {
+     "k": 1.125,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 0.563,
+     "ddfS": 5.25,
+     "twMid": 0.781,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 840,
+    "free": {
+     "default": 9.3,
+     "calibrated": 4.6
+    },
+    "live": {
+     "default": 3.1,
+     "calibrated": 3
+    },
+    "params": {
+     "k": 1.163,
+     "dT": -0.75,
+     "grad": 0,
+     "ddfW": 0.563,
+     "ddfS": 4.5,
+     "twMid": 0.844,
+     "tauCold": 112.5,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 806,
+    "free": {
+     "default": 7.2,
+     "calibrated": 2.8
+    },
+    "live": {
+     "default": 2.2,
+     "calibrated": 1.8
+    },
+    "params": {
+     "k": 1.113,
+     "dT": -0.75,
+     "grad": 0,
+     "ddfW": 0.688,
+     "ddfS": 5.125,
+     "twMid": 0.781,
+     "tauCold": 112.5,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 812,
+    "free": {
+     "default": 6.1,
+     "calibrated": 4.5
+    },
+    "live": {
+     "default": 3.2,
+     "calibrated": 2.9
+    },
+    "params": {
+     "k": 1.1,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 0.625,
+     "ddfS": 5.25,
+     "twMid": 0.813,
+     "tauCold": 112.5,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 268,
+    "free": {
+     "default": 3.1,
+     "calibrated": 2.2
+    },
+    "live": {
+     "default": 2.4,
+     "calibrated": 2.3
+    },
+    "params": {
+     "k": 1.087,
+     "dT": -0.75,
+     "grad": 0,
+     "ddfW": 0.563,
+     "ddfS": 5.25,
+     "twMid": 0.781,
+     "tauCold": 112.5,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 188,
+     "rmse": 3.9,
+     "bias": 1.5
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 188,
+     "rmse": 3.9,
+     "bias": 1.5
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 171,
+     "rmse": 1.1,
+     "bias": 0.2
+    },
+    {
+     "id": "14403",
+     "name": "Landeck",
+     "z": 796,
+     "n": 171,
+     "rmse": 1.1,
+     "bias": 0.2
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 205,
+     "rmse": 4.5,
+     "bias": 1.6
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 205,
+     "rmse": 4.5,
+     "bias": 1.6
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 215,
+     "rmse": 2.1,
+     "bias": -0.1
+    },
+    {
+     "id": "14403",
+     "name": "Landeck",
+     "z": 796,
+     "n": 215,
+     "rmse": 2.1,
+     "bias": -0.1
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 198,
+     "rmse": 3.9,
+     "bias": -2.2
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 198,
+     "rmse": 3.9,
+     "bias": -2.2
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 205,
+     "rmse": 0.7,
+     "bias": 0.1
+    },
+    {
+     "id": "14403",
+     "name": "Landeck",
+     "z": 796,
+     "n": 205,
+     "rmse": 0.7,
+     "bias": 0.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 202,
+     "rmse": 6,
+     "bias": -2
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 202,
+     "rmse": 6,
+     "bias": -2
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 204,
+     "rmse": 2.7,
+     "bias": -0.4
+    },
+    {
+     "id": "14403",
+     "name": "Landeck",
+     "z": 796,
+     "n": 204,
+     "rmse": 2.7,
+     "bias": -0.4
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 67,
+     "rmse": 1.2,
+     "bias": -0.1
+    },
+    {
+     "id": "17102",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 67,
+     "rmse": 1.2,
+     "bias": -0.1
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 67,
+     "rmse": 2.6,
+     "bias": -0.6
+    },
+    {
+     "id": "14403",
+     "name": "Landeck",
+     "z": 796,
+     "n": 67,
+     "rmse": 2.6,
+     "bias": -0.6
+    }
+   ]
+  }
+ ]
+}
