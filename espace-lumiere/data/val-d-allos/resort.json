@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-13T14:14:38.354Z",
- "updated": "2026-12-13T15:14",
+ "fetched": "2026-12-13T16:13:43.063Z",
+ "updated": "2026-12-13T17:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=val-d-allos&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "La Foux d'Allos",
    "z": 1800,
    "total": 23,
-   "quality": "Douce",
+   "quality": null,
    "lastSnowfall": null,
    "lastSnowfallDate": null,
    "avalancheLevel": 2
@@ -16,7 +16,7 @@
    "name": "La Foux d'Allos",
    "z": 2600,
    "total": 70,
-   "quality": "Douce",
+   "quality": null,
    "lastSnowfall": null,
    "lastSnowfallDate": null,
    "avalancheLevel": 2
