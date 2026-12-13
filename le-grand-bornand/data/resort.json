@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-13T07:13:29.797Z",
- "updated": "2026-12-13T08:12",
+ "fetched": "2026-12-13T08:13:50.492Z",
+ "updated": "2026-12-13T09:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=grandbornand&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "CHINAILLON",
    "z": 1300,
    "total": 28,
-   "quality": "Fraîche",
+   "quality": "Dure",
    "lastSnowfall": 12,
    "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": 2
