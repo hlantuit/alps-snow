@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-13T14:14:33.367Z",
- "updated": "2026-12-13T15:12",
+ "fetched": "2026-12-13T16:13:47.919Z",
+ "updated": "2026-12-13T17:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "STATION",
    "z": 2000,
-   "total": 40,
+   "total": 38,
    "quality": "Fraîche",
    "lastSnowfall": 40,
    "lastSnowfallDate": "04/12/2026",
@@ -15,7 +15,7 @@
   {
    "name": "ALTITUDE",
    "z": 2603,
-   "total": 60,
+   "total": 58,
    "quality": "Fraîche",
    "lastSnowfall": 60,
    "lastSnowfallDate": "04/12/2026",
