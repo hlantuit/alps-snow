@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-13T07:13:46.315Z",
- "updated": "2026-12-13T08:13",
+ "fetched": "2026-12-13T08:15:08.015Z",
+ "updated": "2026-12-13T09:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=espace-diamant&lang=fr&isSoir=false",
  "stations": [
   {
@@ -33,7 +33,7 @@
   {
    "name": "Col des Saisies",
    "z": 1650,
-   "total": 65,
+   "total": 62,
    "quality": "Fraîche",
    "lastSnowfall": 25,
    "lastSnowfallDate": "11/12/2026",
