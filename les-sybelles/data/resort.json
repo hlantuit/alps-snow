@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T15:17:08.366Z",
+ "fetched": "2026-12-14T17:13:27.482Z",
  "source": "https://www.le-corbier.com/en/slope-snow-information/",
  "stations": [
   {
@@ -10,8 +10,8 @@
    "quality": "SNOW_GROOMED",
    "fresh": 0,
    "total": 100,
-   "avalanche": "CONSIDERABLE",
-   "avalancheLevel": 3
+   "avalanche": "MODERATE",
+   "avalancheLevel": 2
   },
   {
    "name": "Le Corbier",
@@ -21,8 +21,8 @@
    "quality": "SNOW_GROOMED",
    "fresh": 0,
    "total": 25,
-   "avalanche": "CONSIDERABLE",
-   "avalancheLevel": 3
+   "avalanche": "MODERATE",
+   "avalancheLevel": 2
   }
  ],
  "pistes": {
