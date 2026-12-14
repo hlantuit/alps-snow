@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-14T08:14:43.356Z",
- "updated": "2026-12-14T09:14",
+ "fetched": "2026-12-14T12:14:34.850Z",
+ "updated": "2026-12-14T13:14",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=aussois&lang=fr&isSoir=false",
  "stations": [
   {
@@ -25,7 +25,7 @@
    "name": "Sommet Grand Jeu",
    "z": 2190,
    "total": 60,
-   "quality": "De printemps",
+   "quality": "Dure",
    "lastSnowfall": 60,
    "lastSnowfallDate": "12/12/2026",
    "avalancheLevel": 3
