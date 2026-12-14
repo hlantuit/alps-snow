@@ -1,0 +1,290 @@
+{
+ "generated": "2026-12-14T00:50:16.741Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Sölden 1350 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "184",
+   "name": "Pitztaler Gletscher",
+   "z": 2864,
+   "slope": 0,
+   "aspect": null,
+   "km": 11,
+   "weight": 0.4
+  },
+  {
+   "id": "17315",
+   "name": "Pitztaler Gletscher",
+   "z": 2864,
+   "slope": 0,
+   "aspect": null,
+   "km": 11,
+   "weight": 0.4
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 516,
+   "stations": 2
+  },
+  {
+   "winter": "2024-25",
+   "observations": 514,
+   "stations": 2
+  },
+  {
+   "winter": "2025-26",
+   "observations": 514,
+   "stations": 2
+  },
+  {
+   "winter": "2026-27",
+   "observations": 144,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.5,
+     "dT": -0.188,
+     "grad": 0.425,
+     "ddfW": 0.1,
+     "ddfS": 5.375,
+     "twMid": -0.719,
+     "tauCold": 45,
+     "rhoCold": 280
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 516,
+    "free": {
+     "default": 162.5,
+     "calibrated": 162.5
+    },
+    "live": {
+     "default": 46.6,
+     "calibrated": 46.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 514,
+    "free": {
+     "default": 85.6,
+     "calibrated": 85.6
+    },
+    "live": {
+     "default": 27.2,
+     "calibrated": 27.2
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 514,
+    "free": {
+     "default": 100.4,
+     "calibrated": 100.4
+    },
+    "live": {
+     "default": 34,
+     "calibrated": 34
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 144,
+    "free": {
+     "default": 18.3,
+     "calibrated": 18.3
+    },
+    "live": {
+     "default": 6.1,
+     "calibrated": 6.1
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 258,
+     "rmse": 162.5,
+     "bias": -145.7
+    },
+    {
+     "id": "17315",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 258,
+     "rmse": 162.5,
+     "bias": -145.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 85.6,
+     "bias": -78.6
+    },
+    {
+     "id": "17315",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 85.6,
+     "bias": -78.6
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 100.4,
+     "bias": -89.3
+    },
+    {
+     "id": "17315",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 100.4,
+     "bias": -89.3
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 72,
+     "rmse": 18.3,
+     "bias": -14
+    },
+    {
+     "id": "17315",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 72,
+     "rmse": 18.3,
+     "bias": -14
+    }
+   ]
+  }
+ ]
+}
