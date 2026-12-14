@@ -1,0 +1,258 @@
+{
+ "generated": "2026-12-14T09:05:21.556Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 0.925,
+  "dT": -0.813,
+  "grad": 0.037,
+  "ddfW": 0.25,
+  "ddfS": 3.5,
+  "twMid": 0.844,
+  "tauCold": 112.5,
+  "rhoCold": 355
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Nassfeld 604 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "19911",
+   "name": "Hermagor",
+   "z": 562,
+   "slope": 0,
+   "aspect": null,
+   "km": 16.8,
+   "weight": 0.25
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 206,
+   "stations": 1
+  },
+  {
+   "winter": "2023-24",
+   "observations": 209,
+   "stations": 1
+  },
+  {
+   "winter": "2024-25",
+   "observations": 229,
+   "stations": 1
+  },
+  {
+   "winter": "2025-26",
+   "observations": 207,
+   "stations": 1
+  },
+  {
+   "winter": "2026-27",
+   "observations": 45,
+   "stations": 1
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 5.6,
+    "calibrated": 4.2
+   },
+   "live": {
+    "default": 3.7,
+    "calibrated": 2.9
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 206,
+    "free": {
+     "default": 8.9,
+     "calibrated": 6
+    },
+    "live": {
+     "default": 6.3,
+     "calibrated": 4.7
+    },
+    "params": {
+     "k": 1.05,
+     "dT": -0.938,
+     "grad": 0,
+     "ddfW": 0.375,
+     "ddfS": 4.375,
+     "twMid": 0.875,
+     "tauCold": 116.25,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 209,
+    "free": {
+     "default": 2,
+     "calibrated": 2.5
+    },
+    "live": {
+     "default": 2,
+     "calibrated": 2
+    },
+    "params": {
+     "k": 0.912,
+     "dT": -0.938,
+     "grad": 0.037,
+     "ddfW": 0.313,
+     "ddfS": 3.375,
+     "twMid": 0.875,
+     "tauCold": 105,
+     "rhoCold": 357.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 229,
+    "free": {
+     "default": 2.9,
+     "calibrated": 2.2
+    },
+    "live": {
+     "default": 2.7,
+     "calibrated": 2
+    },
+    "params": {
+     "k": 0.9,
+     "dT": -0.813,
+     "grad": 0.013,
+     "ddfW": 0.25,
+     "ddfS": 3.25,
+     "twMid": 0.813,
+     "tauCold": 108.75,
+     "rhoCold": 357.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 207,
+    "free": {
+     "default": 6.6,
+     "calibrated": 5.5
+    },
+    "live": {
+     "default": 3,
+     "calibrated": 2.4
+    },
+    "params": {
+     "k": 1,
+     "dT": -0.5,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3.75,
+     "twMid": 0.563,
+     "tauCold": 116.25,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 45,
+    "free": {
+     "default": 2.2,
+     "calibrated": 0.9
+    },
+    "live": {
+     "default": 1.1,
+     "calibrated": 0.7
+    },
+    "params": {
+     "k": 0.9,
+     "dT": -0.938,
+     "grad": 0.025,
+     "ddfW": 0.313,
+     "ddfS": 3.375,
+     "twMid": 0.844,
+     "tauCold": 108.75,
+     "rhoCold": 357.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "19911",
+     "name": "Hermagor",
+     "z": 562,
+     "n": 206,
+     "rmse": 4.1,
+     "bias": 1.4
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "19911",
+     "name": "Hermagor",
+     "z": 562,
+     "n": 209,
+     "rmse": 2.4,
+     "bias": 0.6
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "19911",
+     "name": "Hermagor",
+     "z": 562,
+     "n": 229,
+     "rmse": 2.2,
+     "bias": -0.5
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "19911",
+     "name": "Hermagor",
+     "z": 562,
+     "n": 207,
+     "rmse": 4.1,
+     "bias": -1.7
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "19911",
+     "name": "Hermagor",
+     "z": 562,
+     "n": 45,
+     "rmse": 0.8,
+     "bias": 0.3
+    }
+   ]
+  }
+ ]
+}
