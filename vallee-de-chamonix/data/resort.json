@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-14T06:13:46.636Z",
- "updated": "2026-12-14T07:13",
+ "fetched": "2026-12-14T07:13:29.034Z",
+ "updated": "2026-12-14T08:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -33,19 +33,19 @@
   {
    "name": "Brévent",
    "z": 2525,
-   "total": 154,
+   "total": 161,
    "quality": "Fraîche",
-   "lastSnowfall": 30,
-   "lastSnowfallDate": "11/12/2026",
+   "lastSnowfall": 13,
+   "lastSnowfallDate": "13/12/2026",
    "avalancheLevel": 3
   },
   {
    "name": "Flégère",
    "z": 2385,
-   "total": 185,
+   "total": 182,
    "quality": "Fraîche",
-   "lastSnowfall": 35,
-   "lastSnowfallDate": "11/12/2026",
+   "lastSnowfall": 7,
+   "lastSnowfallDate": "13/12/2026",
    "avalancheLevel": 3
   },
   {
@@ -60,10 +60,10 @@
   {
    "name": "Les Houches",
    "z": 1900,
-   "total": 30,
+   "total": 32,
    "quality": "Fraîche",
-   "lastSnowfall": 15,
-   "lastSnowfallDate": "11/12/2026",
+   "lastSnowfall": 3,
+   "lastSnowfallDate": "13/12/2026",
    "avalancheLevel": 3
   },
   {
