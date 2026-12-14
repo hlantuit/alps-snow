@@ -1,0 +1,307 @@
+{
+ "generated": "2026-12-14T22:16:15.692Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.075,
+  "dT": -1,
+  "grad": 0.037,
+  "ddfW": 1.125,
+  "ddfS": 3.875,
+  "twMid": 0.031,
+  "tauCold": 165,
+  "rhoCold": 347.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Brandnertal 1036 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "14115",
+   "name": "Brand",
+   "z": 1029,
+   "slope": 0,
+   "aspect": null,
+   "km": 0.1,
+   "weight": 0.99
+  },
+  {
+   "id": "11116",
+   "name": "Laterns-Gapfohl",
+   "z": 1559,
+   "slope": 0,
+   "aspect": null,
+   "km": 19.1,
+   "weight": 0.2
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 385,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 411,
+   "stations": 2
+  },
+  {
+   "winter": "2024-25",
+   "observations": 435,
+   "stations": 2
+  },
+  {
+   "winter": "2025-26",
+   "observations": 444,
+   "stations": 2
+  },
+  {
+   "winter": "2026-27",
+   "observations": 137,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 16.4,
+    "calibrated": 9.6
+   },
+   "live": {
+    "default": 6.4,
+    "calibrated": 5.9
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 385,
+    "free": {
+     "default": 17.7,
+     "calibrated": 8.2
+    },
+    "live": {
+     "default": 7.4,
+     "calibrated": 6.7
+    },
+    "params": {
+     "k": 1.1,
+     "dT": -0.875,
+     "grad": 0.013,
+     "ddfW": 1,
+     "ddfS": 4.25,
+     "twMid": -0.063,
+     "tauCold": 176.25,
+     "rhoCold": 347.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 411,
+    "free": {
+     "default": 20.6,
+     "calibrated": 14.6
+    },
+    "live": {
+     "default": 7.9,
+     "calibrated": 6.8
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -1,
+     "grad": 0.15,
+     "ddfW": 1.5,
+     "ddfS": 3.875,
+     "twMid": 0.594,
+     "tauCold": 142.5,
+     "rhoCold": 355
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 435,
+    "free": {
+     "default": 11.2,
+     "calibrated": 5.7
+    },
+    "live": {
+     "default": 4.8,
+     "calibrated": 4.8
+    },
+    "params": {
+     "k": 1.15,
+     "dT": -1,
+     "grad": 0,
+     "ddfW": 1,
+     "ddfS": 4,
+     "twMid": -0.375,
+     "tauCold": 165,
+     "rhoCold": 357.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 444,
+    "free": {
+     "default": 17.2,
+     "calibrated": 9.2
+    },
+    "live": {
+     "default": 6.2,
+     "calibrated": 5.9
+    },
+    "params": {
+     "k": 1.038,
+     "dT": -1,
+     "grad": 0.037,
+     "ddfW": 1.125,
+     "ddfS": 3.875,
+     "twMid": 0.156,
+     "tauCold": 150,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 137,
+    "free": {
+     "default": 6.1,
+     "calibrated": 3.5
+    },
+    "live": {
+     "default": 3,
+     "calibrated": 2.6
+    },
+    "params": {
+     "k": 1.137,
+     "dT": -1,
+     "grad": 0.05,
+     "ddfW": 1,
+     "ddfS": 4,
+     "twMid": -0.375,
+     "tauCold": 157.5,
+     "rhoCold": 357.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "14115",
+     "name": "Brand",
+     "z": 1029,
+     "n": 181,
+     "rmse": 5.1,
+     "bias": -0.6
+    },
+    {
+     "id": "11116",
+     "name": "Laterns-Gapfohl",
+     "z": 1559,
+     "n": 204,
+     "rmse": 14,
+     "bias": -5.6
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "14115",
+     "name": "Brand",
+     "z": 1029,
+     "n": 202,
+     "rmse": 4.9,
+     "bias": 0.4
+    },
+    {
+     "id": "11116",
+     "name": "Laterns-Gapfohl",
+     "z": 1559,
+     "n": 209,
+     "rmse": 12.8,
+     "bias": 9.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "14115",
+     "name": "Brand",
+     "z": 1029,
+     "n": 209,
+     "rmse": 4.5,
+     "bias": 1.1
+    },
+    {
+     "id": "11116",
+     "name": "Laterns-Gapfohl",
+     "z": 1559,
+     "n": 226,
+     "rmse": 7.6,
+     "bias": -0.3
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "14115",
+     "name": "Brand",
+     "z": 1029,
+     "n": 219,
+     "rmse": 4.8,
+     "bias": -0.9
+    },
+    {
+     "id": "11116",
+     "name": "Laterns-Gapfohl",
+     "z": 1559,
+     "n": 225,
+     "rmse": 17.8,
+     "bias": -11.5
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "14115",
+     "name": "Brand",
+     "z": 1029,
+     "n": 69,
+     "rmse": 3.2,
+     "bias": -1.4
+    },
+    {
+     "id": "11116",
+     "name": "Laterns-Gapfohl",
+     "z": 1559,
+     "n": 68,
+     "rmse": 2.8,
+     "bias": -0.5
+    }
+   ]
+  }
+ ]
+}
