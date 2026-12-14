@@ -1,0 +1,340 @@
+{
+ "generated": "2026-12-14T22:01:34.574Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.225,
+  "dT": 0,
+  "grad": 0.2,
+  "ddfW": 0.1,
+  "ddfS": 5,
+  "twMid": -0.344,
+  "tauCold": 93.75,
+  "rhoCold": 282.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Stubaier Gletscher 1747 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "184",
+   "name": "Pitztaler Gletscher",
+   "z": 2864,
+   "slope": 0,
+   "aspect": null,
+   "km": 23.5,
+   "weight": 0.14
+  },
+  {
+   "id": "17315",
+   "name": "Pitztaler Gletscher",
+   "z": 2864,
+   "slope": 0,
+   "aspect": null,
+   "km": 23.5,
+   "weight": 0.14
+  },
+  {
+   "id": "14701",
+   "name": "Neustift/Milders",
+   "z": 1007,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.9,
+   "weight": 0.29
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 182,
+   "stations": 1
+  },
+  {
+   "winter": "2023-24",
+   "observations": 718,
+   "stations": 3
+  },
+  {
+   "winter": "2024-25",
+   "observations": 730,
+   "stations": 3
+  },
+  {
+   "winter": "2025-26",
+   "observations": 741,
+   "stations": 3
+  },
+  {
+   "winter": "2026-27",
+   "observations": 217,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 55.2,
+    "calibrated": 19.3
+   },
+   "live": {
+    "default": 15.3,
+    "calibrated": 13.5
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 182,
+    "free": {
+     "default": 2.6,
+     "calibrated": 2.4
+    },
+    "live": {
+     "default": 2.6,
+     "calibrated": 2.4
+    },
+    "params": {
+     "k": 1.225,
+     "dT": 0,
+     "grad": 0.2,
+     "ddfW": 0.1,
+     "ddfS": 5,
+     "twMid": -0.375,
+     "tauCold": 86.25,
+     "rhoCold": 280
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 718,
+    "free": {
+     "default": 77,
+     "calibrated": 21.8
+    },
+    "live": {
+     "default": 19,
+     "calibrated": 17
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.813,
+     "grad": 0.237,
+     "ddfW": 2.313,
+     "ddfS": 6.625,
+     "twMid": -0.625,
+     "tauCold": 71.25,
+     "rhoCold": 267.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 730,
+    "free": {
+     "default": 46.4,
+     "calibrated": 13.9
+    },
+    "live": {
+     "default": 16.4,
+     "calibrated": 12.3
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.688,
+     "grad": 0.2,
+     "ddfW": 0.1,
+     "ddfS": 5.875,
+     "twMid": -0.656,
+     "tauCold": 75,
+     "rhoCold": 280
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 741,
+    "free": {
+     "default": 52.6,
+     "calibrated": 24.6
+    },
+    "live": {
+     "default": 13.8,
+     "calibrated": 14
+    },
+    "params": {
+     "k": 1.175,
+     "dT": -0.5,
+     "grad": 0.2,
+     "ddfW": 1,
+     "ddfS": 7.25,
+     "twMid": 1.219,
+     "tauCold": 26.25,
+     "rhoCold": 280
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 217,
+    "free": {
+     "default": 7.3,
+     "calibrated": 12
+    },
+    "live": {
+     "default": 4.8,
+     "calibrated": 4.7
+    },
+    "params": {
+     "k": 1.238,
+     "dT": 0.125,
+     "grad": 0.2,
+     "ddfW": 0.1,
+     "ddfS": 4.875,
+     "twMid": -0.438,
+     "tauCold": 161.25,
+     "rhoCold": 292.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 182,
+     "rmse": 2.4,
+     "bias": -0.6
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 258,
+     "rmse": 22.5,
+     "bias": 0.9
+    },
+    {
+     "id": "17315",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 258,
+     "rmse": 22.5,
+     "bias": 0.9
+    },
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 202,
+     "rmse": 5.7,
+     "bias": -0.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 16.1,
+     "bias": 0.9
+    },
+    {
+     "id": "17315",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 16.1,
+     "bias": 0.9
+    },
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 216,
+     "rmse": 7,
+     "bias": -2.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 24.4,
+     "bias": -17
+    },
+    {
+     "id": "17315",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 24.4,
+     "bias": -17
+    },
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 227,
+     "rmse": 8.5,
+     "bias": -1.9
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 72,
+     "rmse": 13.7,
+     "bias": 10.6
+    },
+    {
+     "id": "17315",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 72,
+     "rmse": 13.7,
+     "bias": 10.6
+    },
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 73,
+     "rmse": 2.6,
+     "bias": -1
+    }
+   ]
+  }
+ ]
+}
