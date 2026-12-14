@@ -1,0 +1,454 @@
+{
+ "generated": "2026-12-14T12:48:21.022Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Wildkogel-Arena Neukirchen & Bramberg 851 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "12216",
+   "name": "Hahnenkamm-Sonnenrast",
+   "z": 1667,
+   "slope": 0,
+   "aspect": null,
+   "km": 18.7,
+   "weight": 0.21
+  },
+  {
+   "id": "47",
+   "name": "Krimml",
+   "z": 1009,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.8,
+   "weight": 0.52
+  },
+  {
+   "id": "15105",
+   "name": "Krimml",
+   "z": 1009,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.8,
+   "weight": 0.52
+  },
+  {
+   "id": "195",
+   "name": "Mittersill",
+   "z": 783,
+   "slope": 0,
+   "aspect": null,
+   "km": 17.5,
+   "weight": 0.23
+  },
+  {
+   "id": "12231",
+   "name": "Mittersill",
+   "z": 783,
+   "slope": 0,
+   "aspect": null,
+   "km": 17.5,
+   "weight": 0.23
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 882,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1069,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 975,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1082,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 250,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 10.2,
+    "calibrated": 10.2
+   },
+   "live": {
+    "default": 5.6,
+    "calibrated": 4.9
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 882,
+    "free": {
+     "default": 9.6,
+     "calibrated": 5.5
+    },
+    "live": {
+     "default": 6.2,
+     "calibrated": 5.2
+    },
+    "params": {
+     "k": 1.1,
+     "dT": 0.063,
+     "grad": 0,
+     "ddfW": 0.813,
+     "ddfS": 3.5,
+     "twMid": 0.469,
+     "tauCold": 161.25,
+     "rhoCold": 337.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1069,
+    "free": {
+     "default": 8.1,
+     "calibrated": 15.2
+    },
+    "live": {
+     "default": 5.3,
+     "calibrated": 5.6
+    },
+    "params": {
+     "k": 1.325,
+     "dT": 0.125,
+     "grad": 0.175,
+     "ddfW": 0.75,
+     "ddfS": 2.5,
+     "twMid": 0.469,
+     "tauCold": 127.5,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 975,
+    "free": {
+     "default": 11.6,
+     "calibrated": 8.7
+    },
+    "live": {
+     "default": 5,
+     "calibrated": 4
+    },
+    "params": {
+     "k": 1.063,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1,
+     "ddfS": 3,
+     "twMid": 0.594,
+     "tauCold": 150,
+     "rhoCold": 347.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1082,
+    "free": {
+     "default": 12,
+     "calibrated": 9.3
+    },
+    "live": {
+     "default": 6.5,
+     "calibrated": 5.2
+    },
+    "params": {
+     "k": 1.038,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.813,
+     "ddfS": 3.125,
+     "twMid": 0.531,
+     "tauCold": 146.25,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 250,
+    "free": {
+     "default": 3.1,
+     "calibrated": 2.6
+    },
+    "live": {
+     "default": 2.5,
+     "calibrated": 2.2
+    },
+    "params": {
+     "k": 1.1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.938,
+     "ddfS": 3,
+     "twMid": 0.531,
+     "tauCold": 150,
+     "rhoCold": 342.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "12216",
+     "name": "Hahnenkamm-Sonnenrast",
+     "z": 1667,
+     "n": 196,
+     "rmse": 26,
+     "bias": -16
+    },
+    {
+     "id": "47",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 175,
+     "rmse": 3.7,
+     "bias": -1.7
+    },
+    {
+     "id": "15105",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 175,
+     "rmse": 3.7,
+     "bias": -1.7
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 168,
+     "rmse": 1.7,
+     "bias": 0
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 168,
+     "rmse": 1.7,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "12216",
+     "name": "Hahnenkamm-Sonnenrast",
+     "z": 1667,
+     "n": 217,
+     "rmse": 11.7,
+     "bias": -4
+    },
+    {
+     "id": "47",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 207,
+     "rmse": 8.8,
+     "bias": -3.9
+    },
+    {
+     "id": "15105",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 207,
+     "rmse": 8.8,
+     "bias": -3.9
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 219,
+     "rmse": 3.4,
+     "bias": -0.6
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 219,
+     "rmse": 3.4,
+     "bias": -0.6
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "12216",
+     "name": "Hahnenkamm-Sonnenrast",
+     "z": 1667,
+     "n": 227,
+     "rmse": 28.2,
+     "bias": -20.6
+    },
+    {
+     "id": "47",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 185,
+     "rmse": 7.3,
+     "bias": -4.3
+    },
+    {
+     "id": "15105",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 185,
+     "rmse": 7.3,
+     "bias": -4.3
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 189,
+     "rmse": 4.2,
+     "bias": -2.2
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 189,
+     "rmse": 4.2,
+     "bias": -2.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "12216",
+     "name": "Hahnenkamm-Sonnenrast",
+     "z": 1667,
+     "n": 238,
+     "rmse": 32.2,
+     "bias": -20.7
+    },
+    {
+     "id": "47",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 211,
+     "rmse": 4.4,
+     "bias": -2.3
+    },
+    {
+     "id": "15105",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 211,
+     "rmse": 4.4,
+     "bias": -2.3
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 211,
+     "rmse": 5,
+     "bias": -2.4
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 211,
+     "rmse": 5,
+     "bias": -2.4
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "12216",
+     "name": "Hahnenkamm-Sonnenrast",
+     "z": 1667,
+     "n": 66,
+     "rmse": 6.8,
+     "bias": -4
+    },
+    {
+     "id": "47",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 46,
+     "rmse": 2.4,
+     "bias": 0
+    },
+    {
+     "id": "15105",
+     "name": "Krimml",
+     "z": 1009,
+     "n": 46,
+     "rmse": 2.4,
+     "bias": 0
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 46,
+     "rmse": 1.1,
+     "bias": -0.5
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 46,
+     "rmse": 1.1,
+     "bias": -0.5
+    }
+   ]
+  }
+ ]
+}
