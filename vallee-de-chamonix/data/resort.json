@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-14T07:13:29.034Z",
- "updated": "2026-12-14T08:13",
+ "fetched": "2026-12-14T08:14:17.772Z",
+ "updated": "2026-12-14T09:14",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -42,10 +42,10 @@
   {
    "name": "Flégère",
    "z": 2385,
-   "total": 182,
+   "total": 195,
    "quality": "Fraîche",
-   "lastSnowfall": 7,
-   "lastSnowfallDate": "13/12/2026",
+   "lastSnowfall": 15,
+   "lastSnowfallDate": "14/12/2026",
    "avalancheLevel": 3
   },
   {
@@ -53,8 +53,8 @@
    "z": 2270,
    "total": 125,
    "quality": "Fraîche",
-   "lastSnowfall": 30,
-   "lastSnowfallDate": "11/12/2026",
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "13/12/2026",
    "avalancheLevel": 3
   },
   {
@@ -71,8 +71,8 @@
    "z": 2765,
    "total": 280,
    "quality": "Douce",
-   "lastSnowfall": 3,
-   "lastSnowfallDate": "12/12/2026",
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "13/12/2026",
    "avalancheLevel": 3
   }
  ],
