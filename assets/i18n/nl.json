@@ -3633,5 +3633,9 @@
  "Texte et figures : © {0}, sous licence": "Tekst en grafieken: © {0}, gelicentieerd onder",
  " : réutilisation libre hors usage commercial, en citant l’auteur et Pistemeter.": ": vrij te hergebruiken voor niet-commerciële doeleinden, met vermelding van de auteur en Pistemeter.",
  " · arbres <a href=\"https://esa-worldcover.org/\" target=\"_blank\" rel=\"noopener\">ESA WorldCover</a> (CC BY 4.0)": " · bomen <a href=\"https://esa-worldcover.org/\" target=\"_blank\" rel=\"noopener\">ESA WorldCover</a> (CC BY 4.0)",
- "couverture forestière 10 m des arbres en 3D de la carte (CC BY 4.0)": "bosbedekking op 10 m voor de 3D-bomen van de kaart (CC BY 4.0)"
+ "couverture forestière 10 m des arbres en 3D de la carte (CC BY 4.0)": "bosbedekking op 10 m voor de 3D-bomen van de kaart (CC BY 4.0)",
+ "Hauteur de neige modélisée indisponible pour le moment.": "Gemodelleerde sneeuwhoogte op dit moment niet beschikbaar.",
+ "Neige au sol aujourd’hui (modèle)": "Sneeuw op de grond vandaag (model)",
+ "pas de neige": "geen sneeuw",
+ "Modèle de manteau neigeux du site, calé sur les mesures des stations, pour {0} : terrain plat à la même altitude, {1}. Sans neige de culture ni damage.": "Sneeuwdekmodel van de site, afgestemd op stationsmetingen, voor {0}: vlak terrein op dezelfde hoogte, {1}. Zonder kunstsneeuw en pistepreparatie."
 }

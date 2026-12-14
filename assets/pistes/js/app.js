@@ -4,7 +4,8 @@ import { L, P, getLang, setLang, fmt, m, len, deg, pct, degPct, dur, monthName, 
 import { D, init, load, runName, resortName, liftName, liftLabel, sunWord, winterSun, summary, slopeFeel, similar, runUrl } from './data.js';
 import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
-import { RUN, pageUrl } from '../../js/site.js';
+import { RUN, pageUrl, dataUrl } from '../../js/site.js';
+import { DOMAIN_INFO, ALL_DOMAINS } from '../../js/config.js';
 import { A, RES, COUNTRY, OFFICIAL_LIST } from './area.js';
 // the terrain source named in the footer (HTML)
 const TERRAIN_SRC = () => (COUNTRY === 'FR' ? L('<a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD et RGE ALTI (Licence ouverte)', '<a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD and RGE ALTI (Etalab Open Licence)') : COUNTRY === 'AT' ? '<a href="https://www.bev.gv.at/">BEV</a> ALS DTM (CC BY 4.0)' : COUNTRY === 'DE' ? '<a href="https://mapterhorn.com/attribution">Mapterhorn</a>' : COUNTRY === 'IT' ? L('<a href="https://geoservices.buergernetz.bz.it/">Province de Bolzano</a> DTM 2,5 m (CC0) et <a href="https://tinitaly.pi.ingv.it/">INGV TINITALY</a> 10 m (CC BY 4.0)', '<a href="https://geoservices.buergernetz.bz.it/">Province of Bolzano</a> DTM 2.5 m (CC0) and <a href="https://tinitaly.pi.ingv.it/">INGV TINITALY</a> 10 m (CC BY 4.0)') : '<a href="https://www.swisstopo.admin.ch/">swisstopo</a> swissALTI3D');
@@ -125,6 +126,32 @@ function searchBox(input, box, pick) {
 }
 
 // ---------- run page ----------
+// Today's modelled snow depth along the run: the snowpack model of the nearest village (scripts/update-bulletin.mjs
+// writes <domain>/data/<village>/snowprofile.json every hour: flat-ground depth per 100 m band), read at the run's
+// start, split points (25, 50, 75 % of the length) and finish. Loaded after the page; a missing or stale file says so.
+async function snowNow(r, prof) {
+  const box = $('#snow-now'); if (!box) return;
+  const fail = () => { box.innerHTML = `<p class="note">${L('Hauteur de neige modélisée indisponible pour le moment.', 'Modelled snow depth unavailable at the moment.')}</p>`; };
+  const at = D.resortById.get(r.resort)?.village;
+  const d2 = v => at ? ((v.lon - at[0]) * Math.cos(v.lat * Math.PI / 180)) ** 2 + (v.lat - at[1]) ** 2 : 0;
+  const v = (ALL_DOMAINS.find(d => d.id === DOMAIN_INFO.id)?.villages || []).slice().sort((a, b) => d2(a) - d2(b))[0];
+  if (!v) return fail();
+  let s;
+  try { s = await fetch(`${dataUrl('meteo')}${v.dataDir}snowprofile.json?h=${Math.floor(Date.now() / 36e5)}`).then(x => { if (!x.ok) throw new Error(x.status); return x.json(); }); } catch { return fail(); }
+  if (!Array.isArray(s.cm) || !s.cm.length || !(Date.now() - Date.parse(s.time) < 48 * 36e5)) return fail();
+  const cmAt = z => { const i = (z - s.z0) / s.dz; if (i <= 0) return s.cm[0]; if (i >= s.cm.length - 1) return s.cm.at(-1); const k = Math.floor(i); return s.cm[k] + (s.cm[k + 1] - s.cm[k]) * (i - k); };
+  const zAt = f => {
+    if (!prof?.length) return r.top + (r.bottom - r.top) * f;
+    const d = prof.at(-1)[0] * f, j = prof.findIndex(p => p[0] >= d);
+    if (j <= 0) return prof[Math.max(0, j)][1];
+    const a = prof[j - 1], b = prof[j]; return a[1] + (b[1] - a[1]) * (d - a[0]) / ((b[0] - a[0]) || 1);
+  };
+  const pts = [['START', 0], ['INT 1', 0.25], ['INT 2', 0.5], ['INT 3', 0.75], [L('ARRIVÉE', 'FINISH'), 1]].map(([k, f]) => { const z = zAt(f); return [k, z, cmAt(z)]; });
+  const when = new Intl.DateTimeFormat(getLang(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(s.time));
+  box.innerHTML = `<div class="caps" style="margin:12px 0 4px">${L('Neige au sol aujourd’hui (modèle)', 'Snow on the ground today (model)')}</div>
+      <dl class="kv">${pts.map(([k, z, c]) => `<dt>${k} <span class="faint">· ${fmt(z)} m</span></dt><dd>${c < 1 ? L('pas de neige', 'no snow') : `<b>${fmt(c)}</b> cm`}</dd>`).join('')}</dl>
+      <p class="note">${L('Modèle de manteau neigeux du site, calé sur les mesures des stations, pour {0} : terrain plat à la même altitude, {1}. Sans neige de culture ni damage.', 'The site’s snowpack model, fitted to station measurements, for {0}: flat ground at the same elevation, {1}. Snowmaking and grooming not included.', esc(v.name), when)}</p>`;
+}
 const pctRank = (r, f) => { const pool = D.named.filter(x => x.colour === r.colour && x.len >= 150); return Math.round(pool.filter(x => f(x) < f(r)).length / Math.max(1, pool.length - 1) * 100); };
 async function runPage(id) {
   const r = D.byId.get(id); if (!r) throw new Error('no run ' + id);
@@ -179,6 +206,7 @@ async function runPage(id) {
       <p style="font-size:14px">${[L('Enneigement fragile', 'Fragile snow cover'), L('Enneigement plutôt fragile', 'Rather fragile snow cover'), L('Enneigement moyen', 'Average snow cover'), L('Enneigement plutôt sûr', 'Rather reliable snow cover'), L('Enneigement très sûr', 'Very reliable snow cover')][r.snow.idx - 1]}.
       ${L('Le bas de la piste ({0} m) se comporte comme un terrain plat à <b>{1} m</b> une fois son exposition au soleil prise en compte.', 'The lower part ({0} m) behaves like flat ground at <b>{1} m</b> once its sun exposure is accounted for.', fmt(r.snow.zLow), fmt(r.snow.effZ))}</p>
       ${r.melt ? `<p style="font-size:14px">${L('Au printemps, la neige y disparaît d’habitude vers le', 'In spring the snow usually disappears around')} <b>${doyDate(r.melt.doy)}</b> <span class="muted">(${doyDate(r.melt.min)} – ${doyDate(r.melt.max)}, ${r.melt.n} ${L('printemps', 'springs')})</span>.</p>` : ''}
+      <div id="snow-now"></div>
       <p class="note">${L('Indice indicatif (altitude et soleil d’hiver) ; la neige de culture et le damage changent beaucoup la réalité. Fonte : images Sentinel-2.', 'Indicative index (elevation and winter sun); snowmaking and grooming change a lot in reality. Melt-out: Sentinel-2 images.')}</p></div>
   </section>
   <section class="grid g2 section">
@@ -195,6 +223,7 @@ async function runPage(id) {
   </section>`}
   <p class="note">${L('Source : ', 'Source: ')}${r.official === 'line' ? L('tracé du plan officiel {0} (Lumiplan), absent d’OpenStreetMap', 'line from the official {0} map (Lumiplan), missing from OpenStreetMap', T(A.official.of)) + (r.osm.length ? ' · ' : '') : ''}${r.osm.slice(0, 8).map(o => `<a href="https://www.openstreetmap.org/way/${o}">OSM ${o}</a>`).join(' · ')} — ${L('une erreur ? corrigez la carte OpenStreetMap, le site suivra.', 'a mistake? fix the OpenStreetMap map and the site will follow.')}</p>
   </div>`;
+  snowNow(r, P);
   if (P) { C.profile($('#c-prof'), P, { walls: r.walls, s100at: r.slope.s100at }); C.slopeScale($('#c-scale')); }
   const ref = r.colour in D.colourStats ? (() => { const pool = D.named.filter(x => x.colour === r.colour && x.len >= 150); return r.hist.map((_, i) => pool.reduce((t, x) => t + x.hist[i], 0) / pool.length); })() : null;
   C.slopeHist($('#c-hist'), r.hist, ref);
