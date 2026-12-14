@@ -1,0 +1,405 @@
+{
+ "generated": "2026-12-14T14:31:58.145Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.313,
+  "dT": -0.25,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 4.5,
+  "twMid": 0.094,
+  "tauCold": 146.25,
+  "rhoCold": 347.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Schmittenhöhe Zell am See 767 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "83",
+   "name": "Saalbach",
+   "z": 975,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.6,
+   "weight": 0.32
+  },
+  {
+   "id": "12302",
+   "name": "Saalbach",
+   "z": 975,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.6,
+   "weight": 0.32
+  },
+  {
+   "id": "195",
+   "name": "Mittersill",
+   "z": 783,
+   "slope": 0,
+   "aspect": null,
+   "km": 24.1,
+   "weight": 0.13
+  },
+  {
+   "id": "12231",
+   "name": "Mittersill",
+   "z": 783,
+   "slope": 0,
+   "aspect": null,
+   "km": 24.1,
+   "weight": 0.13
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 772,
+   "stations": 4
+  },
+  {
+   "winter": "2023-24",
+   "observations": 860,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 686,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 840,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 184,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 11.8,
+    "calibrated": 10.1
+   },
+   "live": {
+    "default": 4.8,
+    "calibrated": 4.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 772,
+    "free": {
+     "default": 9,
+     "calibrated": 4.1
+    },
+    "live": {
+     "default": 5.2,
+     "calibrated": 3.5
+    },
+    "params": {
+     "k": 1.325,
+     "dT": -0.438,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.5,
+     "twMid": -0.094,
+     "tauCold": 157.5,
+     "rhoCold": 345
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 860,
+    "free": {
+     "default": 8.1,
+     "calibrated": 16
+    },
+    "live": {
+     "default": 3.7,
+     "calibrated": 5.1
+    },
+    "params": {
+     "k": 1.288,
+     "dT": -0.938,
+     "grad": 0,
+     "ddfW": 0.563,
+     "ddfS": 4.875,
+     "twMid": 0.844,
+     "tauCold": 116.25,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 686,
+    "free": {
+     "default": 16.4,
+     "calibrated": 8.1
+    },
+    "live": {
+     "default": 4.8,
+     "calibrated": 4.1
+    },
+    "params": {
+     "k": 1.25,
+     "dT": -0.25,
+     "grad": 0,
+     "ddfW": 0.188,
+     "ddfS": 4,
+     "twMid": 0.062,
+     "tauCold": 153.75,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 840,
+    "free": {
+     "default": 13.9,
+     "calibrated": 8.3
+    },
+    "live": {
+     "default": 5.6,
+     "calibrated": 5.6
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.438,
+     "grad": 0,
+     "ddfW": 0.125,
+     "ddfS": 5,
+     "twMid": 0.031,
+     "tauCold": 153.75,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 184,
+    "free": {
+     "default": 4.3,
+     "calibrated": 4.2
+    },
+    "live": {
+     "default": 2.8,
+     "calibrated": 2.5
+    },
+    "params": {
+     "k": 1.462,
+     "dT": -0.188,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 4.125,
+     "twMid": -0.219,
+     "tauCold": 142.5,
+     "rhoCold": 347.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 218,
+     "rmse": 3.6,
+     "bias": 1.3
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 218,
+     "rmse": 3.6,
+     "bias": 1.3
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 168,
+     "rmse": 4.1,
+     "bias": 1.7
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 168,
+     "rmse": 4.1,
+     "bias": 1.7
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 211,
+     "rmse": 8.7,
+     "bias": 3.4
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 211,
+     "rmse": 8.7,
+     "bias": 3.4
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 219,
+     "rmse": 6.2,
+     "bias": 2.4
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 219,
+     "rmse": 6.2,
+     "bias": 2.4
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 154,
+     "rmse": 8.1,
+     "bias": -5.4
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 154,
+     "rmse": 8.1,
+     "bias": -5.4
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 189,
+     "rmse": 1.8,
+     "bias": 0
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 189,
+     "rmse": 1.8,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 209,
+     "rmse": 8.9,
+     "bias": -4.3
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 209,
+     "rmse": 8.9,
+     "bias": -4.3
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 211,
+     "rmse": 2.5,
+     "bias": 0.5
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 211,
+     "rmse": 2.5,
+     "bias": 0.5
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "83",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 46,
+     "rmse": 4.1,
+     "bias": -2
+    },
+    {
+     "id": "12302",
+     "name": "Saalbach",
+     "z": 975,
+     "n": 46,
+     "rmse": 4.1,
+     "bias": -2
+    },
+    {
+     "id": "195",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 46,
+     "rmse": 2.2,
+     "bias": -0.8
+    },
+    {
+     "id": "12231",
+     "name": "Mittersill",
+     "z": 783,
+     "n": 46,
+     "rmse": 2.2,
+     "bias": -0.8
+    }
+   ]
+  }
+ ]
+}
