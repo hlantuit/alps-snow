@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-14T07:13:37.896Z",
- "updated": "2026-12-14T08:13",
+ "fetched": "2026-12-14T09:13:58.264Z",
+ "updated": "2026-12-14T10:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=saint-gervais&lang=fr&isSoir=false",
  "stations": [
   {
@@ -15,10 +15,10 @@
   {
    "name": "Mont Arbois",
    "z": 1840,
-   "total": 70,
+   "total": 75,
    "quality": "Neige damée",
-   "lastSnowfall": 30,
-   "lastSnowfallDate": "11/12/2026",
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "14/12/2026",
    "avalancheLevel": 3
   }
  ],
