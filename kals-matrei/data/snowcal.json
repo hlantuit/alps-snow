@@ -1,0 +1,307 @@
+{
+ "generated": "2026-12-14T18:32:51.945Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.262,
+  "dT": 0.063,
+  "grad": 0,
+  "ddfW": 1.438,
+  "ddfS": 4.75,
+  "twMid": 0.313,
+  "tauCold": 120,
+  "rhoCold": 342.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Großglockner Resort Kals-Matrei 974 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "43",
+   "name": "Kals",
+   "z": 1352,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.5,
+   "weight": 0.49
+  },
+  {
+   "id": "15344",
+   "name": "Kals",
+   "z": 1352,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.5,
+   "weight": 0.49
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 412,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 470,
+   "stations": 2
+  },
+  {
+   "winter": "2024-25",
+   "observations": 438,
+   "stations": 2
+  },
+  {
+   "winter": "2025-26",
+   "observations": 428,
+   "stations": 2
+  },
+  {
+   "winter": "2026-27",
+   "observations": 148,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 5.7,
+    "calibrated": 5.3
+   },
+   "live": {
+    "default": 3.6,
+    "calibrated": 3.6
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 412,
+    "free": {
+     "default": 6.8,
+     "calibrated": 4.4
+    },
+    "live": {
+     "default": 4.2,
+     "calibrated": 4.4
+    },
+    "params": {
+     "k": 1.275,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.5,
+     "ddfS": 4.875,
+     "twMid": 0.188,
+     "tauCold": 131.25,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 470,
+    "free": {
+     "default": 5,
+     "calibrated": 7.8
+    },
+    "live": {
+     "default": 4.6,
+     "calibrated": 4.6
+    },
+    "params": {
+     "k": 1.125,
+     "dT": -0.875,
+     "grad": 0,
+     "ddfW": 1.875,
+     "ddfS": 5,
+     "twMid": 0.625,
+     "tauCold": 135,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 438,
+    "free": {
+     "default": 2.7,
+     "calibrated": 2
+    },
+    "live": {
+     "default": 1.7,
+     "calibrated": 1.7
+    },
+    "params": {
+     "k": 1.337,
+     "dT": 0.125,
+     "grad": 0,
+     "ddfW": 1.5,
+     "ddfS": 4.75,
+     "twMid": 0.219,
+     "tauCold": 116.25,
+     "rhoCold": 340
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 428,
+    "free": {
+     "default": 8,
+     "calibrated": 5.9
+    },
+    "live": {
+     "default": 3.5,
+     "calibrated": 3.4
+    },
+    "params": {
+     "k": 1.163,
+     "dT": 0.063,
+     "grad": 0,
+     "ddfW": 1.313,
+     "ddfS": 5,
+     "twMid": 0.406,
+     "tauCold": 112.5,
+     "rhoCold": 345
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 148,
+    "free": {
+     "default": 1.5,
+     "calibrated": 1.6
+    },
+    "live": {
+     "default": 1.5,
+     "calibrated": 1.5
+    },
+    "params": {
+     "k": 1.288,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.5,
+     "ddfS": 4.75,
+     "twMid": 0.188,
+     "tauCold": 116.25,
+     "rhoCold": 340
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 206,
+     "rmse": 4.4,
+     "bias": 0
+    },
+    {
+     "id": "15344",
+     "name": "Kals",
+     "z": 1352,
+     "n": 206,
+     "rmse": 4.4,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 235,
+     "rmse": 4.3,
+     "bias": 1.4
+    },
+    {
+     "id": "15344",
+     "name": "Kals",
+     "z": 1352,
+     "n": 235,
+     "rmse": 4.3,
+     "bias": 1.4
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 219,
+     "rmse": 1.9,
+     "bias": -0.2
+    },
+    {
+     "id": "15344",
+     "name": "Kals",
+     "z": 1352,
+     "n": 219,
+     "rmse": 1.9,
+     "bias": -0.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 214,
+     "rmse": 5.3,
+     "bias": -2.2
+    },
+    {
+     "id": "15344",
+     "name": "Kals",
+     "z": 1352,
+     "n": 214,
+     "rmse": 5.3,
+     "bias": -2.2
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 74,
+     "rmse": 1.6,
+     "bias": -0.2
+    },
+    {
+     "id": "15344",
+     "name": "Kals",
+     "z": 1352,
+     "n": 74,
+     "rmse": 1.6,
+     "bias": -0.2
+    }
+   ]
+  }
+ ]
+}
