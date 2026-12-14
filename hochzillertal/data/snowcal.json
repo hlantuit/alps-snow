@@ -1,0 +1,406 @@
+{
+ "generated": "2026-12-14T07:55:16.566Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Hochzillertal – Hochfügen 552 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "12015",
+   "name": "Alpbach",
+   "z": 929,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.8,
+   "weight": 0.34
+  },
+  {
+   "id": "61",
+   "name": "Mayrhofen",
+   "z": 640,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.4,
+   "weight": 0.3
+  },
+  {
+   "id": "15003",
+   "name": "Mayrhofen",
+   "z": 640,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.4,
+   "weight": 0.3
+  },
+  {
+   "id": "42",
+   "name": "Jenbach",
+   "z": 529,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.2,
+   "weight": 0.31
+  },
+  {
+   "id": "11901",
+   "name": "Jenbach",
+   "z": 529,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.2,
+   "weight": 0.31
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 374,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 486,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 766,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 854,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 290,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 3.2,
+    "calibrated": 3.2
+   },
+   "live": {
+    "default": 3.1,
+    "calibrated": 3.1
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 374,
+    "free": {
+     "default": 2.2,
+     "calibrated": 2.5
+    },
+    "live": {
+     "default": 2.2,
+     "calibrated": 2.2
+    },
+    "params": {
+     "k": 1.075,
+     "dT": -0.125,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 131.25,
+     "rhoCold": 347.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 486,
+    "free": {
+     "default": 2.9,
+     "calibrated": 2.8
+    },
+    "live": {
+     "default": 2.7,
+     "calibrated": 2.7
+    },
+    "params": {
+     "k": 1.025,
+     "dT": -0.063,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 766,
+    "free": {
+     "default": 2.2,
+     "calibrated": 2.2
+    },
+    "live": {
+     "default": 2,
+     "calibrated": 2.1
+    },
+    "params": {
+     "k": 1.038,
+     "dT": -0.063,
+     "grad": 0,
+     "ddfW": 2.063,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 127.5,
+     "rhoCold": 347.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 854,
+    "free": {
+     "default": 4.7,
+     "calibrated": 4.7
+    },
+    "live": {
+     "default": 4.5,
+     "calibrated": 4.5
+    },
+    "params": {
+     "k": 1.038,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 123.75,
+     "rhoCold": 347.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 290,
+    "free": {
+     "default": 1.2,
+     "calibrated": 1.3
+    },
+    "live": {
+     "default": 1.1,
+     "calibrated": 1.1
+    },
+    "params": {
+     "k": 1.05,
+     "dT": -0.188,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.719,
+     "tauCold": 127.5,
+     "rhoCold": 347.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "12015",
+     "name": "Alpbach",
+     "z": 929,
+     "n": 178,
+     "rmse": 2.4,
+     "bias": 0.2
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 196,
+     "rmse": 1.9,
+     "bias": 0.6
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "12015",
+     "name": "Alpbach",
+     "z": 929,
+     "n": 218,
+     "rmse": 3.5,
+     "bias": -0.5
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 218,
+     "rmse": 4.6,
+     "bias": -1.5
+    },
+    {
+     "id": "42",
+     "name": "Jenbach",
+     "z": 529,
+     "n": 25,
+     "rmse": 0.1,
+     "bias": 0
+    },
+    {
+     "id": "11901",
+     "name": "Jenbach",
+     "z": 529,
+     "n": 25,
+     "rmse": 0.1,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "12015",
+     "name": "Alpbach",
+     "z": 929,
+     "n": 209,
+     "rmse": 2.1,
+     "bias": -0.7
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 211,
+     "rmse": 1.6,
+     "bias": -0.4
+    },
+    {
+     "id": "42",
+     "name": "Jenbach",
+     "z": 529,
+     "n": 173,
+     "rmse": 2.6,
+     "bias": -0.7
+    },
+    {
+     "id": "11901",
+     "name": "Jenbach",
+     "z": 529,
+     "n": 173,
+     "rmse": 2.6,
+     "bias": -0.7
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "12015",
+     "name": "Alpbach",
+     "z": 929,
+     "n": 209,
+     "rmse": 4.9,
+     "bias": -1.9
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 227,
+     "rmse": 3.3,
+     "bias": -1.3
+    },
+    {
+     "id": "42",
+     "name": "Jenbach",
+     "z": 529,
+     "n": 209,
+     "rmse": 5.1,
+     "bias": -2
+    },
+    {
+     "id": "11901",
+     "name": "Jenbach",
+     "z": 529,
+     "n": 209,
+     "rmse": 5.1,
+     "bias": -2
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "12015",
+     "name": "Alpbach",
+     "z": 929,
+     "n": 72,
+     "rmse": 1.7,
+     "bias": 0.2
+    },
+    {
+     "id": "61",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 72,
+     "rmse": 0.7,
+     "bias": 0.1
+    },
+    {
+     "id": "15003",
+     "name": "Mayrhofen",
+     "z": 640,
+     "n": 12,
+     "rmse": 0.8,
+     "bias": -0.2
+    },
+    {
+     "id": "42",
+     "name": "Jenbach",
+     "z": 529,
+     "n": 67,
+     "rmse": 1.2,
+     "bias": -0.4
+    },
+    {
+     "id": "11901",
+     "name": "Jenbach",
+     "z": 529,
+     "n": 67,
+     "rmse": 1.2,
+     "bias": -0.4
+    }
+   ]
+  }
+ ]
+}
