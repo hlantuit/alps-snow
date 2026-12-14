@@ -80,7 +80,7 @@
   .sitebar .nav { order: 3; width: auto; flex: 1 1 calc(100% - 96px); margin: 0 0 0 -6px; } /* too wide for row 1: wraps, with the languages beside it */
   .sitebar .langs { order: 4; margin-left: 0; }
 }
-/* Alps Snow name next to the logo (leads to the home page), the site's own pages (passes, analyses), and the search
+/* Pistemeter name next to the logo (leads to the home page), the site's own pages (passes, analyses), and the search
    box + groups of the resorts menu (filtered by site.js) */
 .sitebar .home { align-items: center; gap: 8px; }
 .sitebar .home:hover { transform: none; }

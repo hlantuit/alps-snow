@@ -13,7 +13,7 @@ export function buildContact({ esc, V, BASE, pages, stats }) {
     const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
     const p = `${pre(lang)}contact/`, R = '../'.repeat(p.split('/').filter(Boolean).length);
     const title = L('Contact et mentions légales', 'Contact and legal notice');
-    const desc = L('Qui fait Alps Snow, comment nous écrire, données personnelles et sources des données.', 'Who makes Alps Snow, how to write to us, personal data and data sources.');
+    const desc = L('Qui fait Pistemeter, comment nous écrire, données personnelles et sources des données.', 'Who makes Pistemeter, how to write to us, personal data and data sources.');
     // the address is put together in the browser, so simple scrapers reading the HTML do not find it
     const mail = `<a class="mail" data-u="${CONTACT.user}" data-d="${CONTACT.domain}" href="#">${CONTACT.user} [at] ${CONTACT.domain}</a>`;
     const src = [
@@ -30,7 +30,7 @@ export function buildContact({ esc, V, BASE, pages, stats }) {
     ].map(([u, n, t]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(n)}</a> — ${esc(t)}</li>`).join('');
     const body = `    <h1>${esc(title)}</h1>
     <h2>${esc(L('Qui fait ce site', 'Who makes this site'))}</h2>
-    <p>${esc(L('Alps Snow est un projet personnel et non commercial de {0}. Il n’est lié à aucune station, à aucun exploitant de remontées mécaniques ni à aucun employeur, et ne contient pas de publicité.', 'Alps Snow is a personal, non-commercial project by {0}. It is not linked to any resort, lift operator or employer, and carries no advertising.', CONTACT.name))}</p>
+    <p>${esc(L('Pistemeter est un projet personnel et non commercial de {0}. Il n’est lié à aucune station, à aucun exploitant de remontées mécaniques ni à aucun employeur, et ne contient pas de publicité.', 'Pistemeter is a personal, non-commercial project by {0}. It is not linked to any resort, lift operator or employer, and carries no advertising.', CONTACT.name))}</p>
     <p>${esc(L('Responsable du contenu (§ 18 al. 2 MStV) : {0}', 'Responsible for the content (§ 18 (2) MStV): {0}', CONTACT.name))}${CONTACT.address ? `<br>${esc(CONTACT.address)}` : ''}</p>
     <h2>${esc(L('Contact', 'Contact'))}</h2>
     <p>${esc(L('Une erreur, une station à ajouter, une idée ? Écrivez à :', 'An error, a resort to add, an idea? Write to:'))} ${mail}</p>
@@ -51,12 +51,12 @@ export function buildContact({ esc, V, BASE, pages, stats }) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${esc(title)} — Alps Snow</title>
+  <title>${esc(title)} — Pistemeter</title>
   <meta name="description" content="${esc(desc)}">
   <link rel="canonical" href="${BASE}${p}">
 ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}contact/">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}contact/">
-  <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Alps Snow">
+  <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Pistemeter">
   <meta name="theme-color" content="#05080f">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
@@ -64,7 +64,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Alps Snow</b></a>
+    <a class="brand" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <span class="pick"></span>
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>
@@ -86,6 +86,6 @@ export function footLine(html, BASE) {
   if (!lang || !can || !can.startsWith(BASE) || !LANGS.includes(lang)) return html;
   const R = '../'.repeat(can.slice(BASE.length).split('/').filter(Boolean).length);
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
-  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Alps Snow · © ${CONTACT.name} · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a> · <a href="${IG}" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @${CONTACT.instagram}</a></p>\n`;
+  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Pistemeter · © ${CONTACT.name} · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a> · <a href="${IG}" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @${CONTACT.instagram}</a></p>\n`;
   const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + line + html.slice(i);
 }

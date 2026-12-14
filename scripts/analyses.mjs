@@ -322,7 +322,7 @@ ${out}
   <link rel="canonical" href="${BASE}${p}">
 ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${rel(l)}">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}${rel('fr') || p}">
-  <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Alps Snow">${image ? `\n  <meta property="og:image" content="${BASE}${image}"><meta name="twitter:card" content="summary_large_image">` : ''}
+  <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Pistemeter">${image ? `\n  <meta property="og:image" content="${BASE}${image}"><meta name="twitter:card" content="summary_large_image">` : ''}
   <meta name="theme-color" content="#05080f">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
@@ -332,7 +332,7 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Alps Snow</b></a>
+    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <a class="pick blog" href="${R}${lang === 'fr' ? '' : lang + '/'}analyses/">${esc(L('Analyses', 'Analyses'))}</a>
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>
@@ -360,11 +360,11 @@ ${body}
     <p class="meta"><time datetime="${x.date}">${esc(dfmt(x.date, lang))}</time> · ${esc(L('chiffres recalculés à chaque mise à jour des données', 'figures recomputed with every data update'))}</p>
     <p class="lede">${esc(t.description)}</p>
 ${x.photo ? `    <figure class="hero"><img src="${R}${x.photo.file}?v=${V}" width="${x.photo.w}" height="${x.photo.h}" alt="${esc(x.photo.alt[lang] || x.photo.alt.fr)}"><figcaption>${esc(L('Photo :', 'Photo:'))} <a href="${esc(x.photo.source)}" target="_blank" rel="noopener">${esc(x.photo.author)}</a>, ${esc(x.photo.license)}, ${esc(x.photo.site)}</figcaption></figure>\n` : ''}${md(t.body, lang, R)}
-    <p class="meta">${esc(L('Texte et figures : © {0}, sous licence', 'Text and figures: © {0}, licensed under', CONTACT.name))} <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.${lang}" target="_blank" rel="license noopener">CC BY-NC 4.0</a>${esc(L(' : réutilisation libre hors usage commercial, en citant l’auteur et Alps Snow.', ': free to reuse for noncommercial purposes, crediting the author and Alps Snow.'))}</p>
+    <p class="meta">${esc(L('Texte et figures : © {0}, sous licence', 'Text and figures: © {0}, licensed under', CONTACT.name))} <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.${lang}" target="_blank" rel="license noopener">CC BY-NC 4.0</a>${esc(L(' : réutilisation libre hors usage commercial, en citant l’auteur et Pistemeter.', ': free to reuse for noncommercial purposes, crediting the author and Pistemeter.'))}</p>
     </article>
 ${others.length ? `    <h2>${esc(L('Autres analyses', 'More analyses'))}</h2><ul class="posts">${others.map(o => `<li><a href="${R}${pre(lang)}analyses/${o.slug}/">${esc(o.langs[lang].title)}</a></li>`).join('')}</ul>` : ''}`;
-      page(lang, p, l => x.langs[l] ? `${pre(l)}analyses/${x.slug}/` : null, { title: `${t.title} — Alps Snow`, desc: t.description, body, type: 'article', image: x.photo?.file,
-        ld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: t.title, description: t.description, datePublished: x.date, dateModified: new Date().toISOString().slice(0, 10), inLanguage: lang, url: `${BASE}${p}`, publisher: { '@type': 'Organization', name: 'Alps Snow', url: BASE }, mainEntityOfPage: `${BASE}${p}`, ...(x.photo ? { image: `${BASE}${x.photo.file}` } : {}) } });
+      page(lang, p, l => x.langs[l] ? `${pre(l)}analyses/${x.slug}/` : null, { title: `${t.title} — Pistemeter`, desc: t.description, body, type: 'article', image: x.photo?.file,
+        ld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: t.title, description: t.description, datePublished: x.date, dateModified: new Date().toISOString().slice(0, 10), inLanguage: lang, url: `${BASE}${p}`, publisher: { '@type': 'Organization', name: 'Pistemeter', url: BASE }, mainEntityOfPage: `${BASE}${p}`, ...(x.photo ? { image: `${BASE}${x.photo.file}` } : {}) } });
       pages.push({ p, lang, landing: `analyses/${x.slug}/` });
     }
     // the index
@@ -374,7 +374,7 @@ ${others.length ? `    <h2>${esc(L('Autres analyses', 'More analyses'))}</h2><ul
     const body = `    <h1>${esc(L('Analyses', 'Analyses'))}</h1>
     <p class="lede">${esc(desc)}</p>
     <ul class="cards">${fs.existsSync('assets/data/pass-prices.json') ? `<li><a href="${R}${pre(lang)}forfaits/"><img class="thumb" src="${R}assets/img/analyses/forfaits.jpg?v=${V}" width="1400" height="930" alt="" loading="lazy"><b>${esc(L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas'))}</b><span>${esc(L('Le classement complet et triable : prix du forfait, kilomètres de pistes et prix au kilomètre de chaque domaine, en France et dans le monde.', 'The full, sortable ranking: pass price, kilometres of runs and price per kilometre of every ski area, in France and around the world.'))}</span></a></li>` : ''}${mine.map(x => `<li><a href="${R}${pre(lang)}analyses/${x.slug}/">${x.photo ? `<img class="thumb" src="${R}${x.photo.file}?v=${V}" width="${x.photo.w}" height="${x.photo.h}" alt="" loading="lazy">` : ''}<time datetime="${x.date}">${esc(dfmt(x.date, lang))}</time><b>${esc(x.langs[lang].title)}</b><span>${esc(x.langs[lang].description)}</span></a></li>`).join('')}</ul>
-    <p><a href="${R}${pre(lang)}">← Alps Snow</a></p>`;
+    <p><a href="${R}${pre(lang)}">← Pistemeter</a></p>`;
     page(lang, p, l => `${pre(l)}analyses/`, { title, desc, body, type: 'website',
       ld: { '@context': 'https://schema.org', '@type': 'Blog', name: title, description: desc, inLanguage: lang, url: `${BASE}${p}`, blogPost: mine.map(x => ({ '@type': 'BlogPosting', headline: x.langs[lang].title, datePublished: x.date, url: `${BASE}${pre(lang)}analyses/${x.slug}/` })) } });
     pages.push({ p, lang, landing: 'analyses/' });

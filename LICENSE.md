@@ -1,12 +1,12 @@
 Required Notice: Copyright 2026 Hugues Lantuit (https://github.com/hlantuit/alps-snow)
 
-The code of Alps Snow (scripts, templates, JavaScript, CSS and tests) is licensed under the
+The code of Pistemeter (scripts, templates, JavaScript, CSS and tests) is licensed under the
 PolyForm Noncommercial License 1.0.0 below: free for personal, research, educational and other
 noncommercial use, with this notice kept. Commercial use needs the author's written permission.
 
 The texts and figures of the analyses (content/analyses/ and the charts drawn from them) are licensed
 under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0,
-https://creativecommons.org/licenses/by-nc/4.0/): credit "Hugues Lantuit, Alps Snow" with a link to the site.
+https://creativecommons.org/licenses/by-nc/4.0/): credit "Hugues Lantuit, Pistemeter" with a link to the site.
 The photos keep their own licences (credited under each one).
 
 The data in this repository keep the licences of their sources (OpenStreetMap: ODbL; IGN, Météo-France:

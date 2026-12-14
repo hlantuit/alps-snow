@@ -137,12 +137,12 @@ function header(area, S, mode, lang, run, R) {
     + `<input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="${esc(L('Chercher une station…', 'Search a resort…'))}" aria-label="${esc(L('Chercher une station', 'Search a resort'))}">`
     + `<a class="all" href="${LANG_R}">${esc(L('Toutes les stations (carte)', 'All resorts (map)'))}</a>`
     + `<p class="none" hidden>${esc(L('Aucune station trouvée', 'No resort found'))}</p>`
-    + `<span class="dom">Alps Snow</span><a class="own" href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a>`
+    + `<span class="dom">Pistemeter</span><a class="own" href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a>`
     + '</div></details>';
   // the logo leads to the home page (map of every resort); the resort's name next to it to its weather page
   return `  <header class="sitebar">
-    <a class="home" href="${R}${lang === 'fr' ? '' : lang + '/'}" aria-label="${esc(L('Alps Snow : toutes les stations', 'Alps Snow: all resorts'))}" title="${esc(L('Toutes les stations', 'All resorts'))}">
-      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg><span class="home-t">Alps Snow</span></a>
+    <a class="home" href="${R}${lang === 'fr' ? '' : lang + '/'}" aria-label="${esc(L('Pistemeter : toutes les stations', 'Pistemeter: all resorts'))}" title="${esc(L('Toutes les stations', 'All resorts'))}">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg><span class="home-t">Pistemeter</span></a>
     <a class="brand" id="brand" href="${weather}"${wAttr} aria-label="${esc(name)}">
       <span><b id="brand-name">${esc(name)}</b><small>${esc(sub)}</small></span>
     </a>${villages}
@@ -151,7 +151,7 @@ function header(area, S, mode, lang, run, R) {
       <a href="${R}${pagePath(S.domain, 'pistes', lang)}"${mode === 'pistes' ? ' aria-current="page"' : ''}>${esc(L('Pistes', 'Runs'))}</a>
     </nav>
     <nav class="nav" id="nav" aria-label="${esc(L('Dans cette page', 'On this page'))}">${sections}</nav>
-    <nav class="site" aria-label="Alps Snow"><a href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a></nav>
+    <nav class="site" aria-label="Pistemeter"><a href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a></nav>
     <details class="langs"><summary aria-label="Langue / Language: ${LANG_NAME[lang]}">${lang.toUpperCase()}</summary><div>${LANGS.map(l => `<a href="${here(l)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}><b>${l.toUpperCase()}</b> ${LANG_NAME[l]}</a>`).join('')}</div></details>
   </header>`;
 }
@@ -224,7 +224,7 @@ function landing(lang, dom = null) {
   };
   const vn = dom ? dom.villages.map(v => v.name).join(', ') : '';
   const title = dom ? L('{0} — neige, météo et pistes de {1}', '{0} — snow, weather and ski runs of {1}', dom.name, vn)
-    : L('Alps Snow — neige, météo et pistes des stations des Alpes', 'Alps Snow — snow, weather and ski runs of Alpine resorts');
+    : L('Pistemeter — neige, météo et pistes des stations des Alpes', 'Pistemeter — snow, weather and ski runs of Alpine resorts');
   const desc = dom ? L('Prévisions neige et météo vérifiées sur place pour chaque village {0}, et les statistiques de chacune de leurs pistes, à partir de données ouvertes.', 'Snow and weather forecasts verified on site for each village of {1}, and statistics for every one of their ski runs, from open data.', dom.of.fr, dom.name)
     : L('Prévisions neige et météo vérifiées sur place et statistiques de chaque piste, station par station, à partir de données ouvertes.', 'Snow and weather forecasts verified on site and statistics for every ski run, resort by resort, from open data.');
   const items = dom ? [...dom.villages.map(v => `<li><a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a> — ${esc(L('neige et météo', 'snow and weather'))}</li>`), `<li><a href="${R}${pagePath(dom.id, 'pistes', lang)}">${esc(L('Les pistes {0} en chiffres', '{1} ski runs in numbers', dom.of.fr, dom.name))}</a></li>`]
@@ -246,8 +246,8 @@ ${!dom && lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANG
 ` : ''}  <style>body{margin:0;background:#05080f;color:#eaf1fb;font:16px/1.6 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:48px 20px}a{color:#7fd4ff}h1{font-size:28px;margin:0 0 8px}p{color:#b9c6d8}li{margin:8px 0}.lang a{margin-right:10px}</style>
 </head>
 <body><main>
-  <p class="lang">${LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}${dom ? dom.id + '/' : ''}" hreflang="${l}" title="${LANG_NAME[l]}" onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('')}${dom ? ` · <a href="${R}${lang === 'fr' ? '' : lang + '/'}">Alps Snow</a>` : ''}</p>
-  <h1>${esc(dom ? dom.name : 'Alps Snow')}</h1>
+  <p class="lang">${LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}${dom ? dom.id + '/' : ''}" hreflang="${l}" title="${LANG_NAME[l]}" onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('')}${dom ? ` · <a href="${R}${lang === 'fr' ? '' : lang + '/'}">Pistemeter</a>` : ''}</p>
+  <h1>${esc(dom ? dom.name : 'Pistemeter')}</h1>
   <p>${esc(desc)}</p>
   <ul>${items.join('')}</ul>
 </main></body>
@@ -288,7 +288,7 @@ function analysisLinks(lang) {
 }
 function home(lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = lang === 'fr' ? '' : lang + '/'; const R = lang === 'fr' ? '' : '../';
-  const title = L('Alps Snow — neige, météo et pistes des stations des Alpes', 'Alps Snow — snow, weather and ski runs of Alpine resorts');
+  const title = L('Pistemeter — neige, météo et pistes des stations des Alpes', 'Pistemeter — snow, weather and ski runs of Alpine resorts');
   const desc = L('Prévisions neige et météo vérifiées sur place et statistiques de chaque piste, station par station, à partir de données ouvertes.', 'Snow and weather forecasts verified on site and statistics for every ski run, resort by resort, from open data.');
   // Les Sybelles heads the home list and the drop-down (the owner's choice); the others in AREA_IDS order
   const FIRST = 'les-sybelles';
@@ -336,7 +336,7 @@ ${lang === 'fr' ? `  <script>(function(){try{var L=${JSON.stringify(LANGS)},s=lo
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${p}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Alps Snow</b></a>
+    <a class="brand" href="${R}${p}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <div class="pick" role="search"><label class="sr" for="pick">${esc(L('Chercher une station', 'Search a resort'))}</label><input id="pick" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="pick-list" aria-autocomplete="list" placeholder="${esc(L('Chercher une station, un village…', 'Search a resort, a village…'))}"><ul id="pick-list" role="listbox" hidden></ul></div>
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>
@@ -642,7 +642,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Alps Snow</b></a>
+    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <span class="pick"></span>
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>
@@ -655,7 +655,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
     ${method}
     ${posts.length ? `<h2>${esc(L('À lire aussi', 'Further reading'))}</h2>
     <ul class="reads">${posts.map(x => `<li><a href="${R}${lang === 'fr' ? '' : lang + '/'}analyses/${x.slug}/">${esc(x.title)}</a></li>`).join('')}</ul>` : ''}
-    <p><a href="${R}${lang === 'fr' ? '' : lang + '/'}">← Alps Snow</a></p>
+    <p><a href="${R}${lang === 'fr' ? '' : lang + '/'}">← Pistemeter</a></p>
   </main>
   <script type="module" src="${R}assets/js/passes.js?v=${V}"></script>
   <script type="module" src="${R}assets/js/chartzoom.js?v=${V}"></script>
@@ -690,6 +690,6 @@ ${pages.map(x => `  <url><loc>${BASE}${x.p}</loc><lastmod>${today}</lastmod>${LA
 `);
 fs.writeFileSync('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${BASE}sitemap.xml\n`);
 const man = JSON.parse(fs.readFileSync('templates/manifest.webmanifest', 'utf8'));
-Object.assign(man, { name: 'Alps Snow', short_name: 'Alps Snow', description: 'Neige, météo et pistes des Alpes', start_url: `./${ALL_DOMAINS[0].villages[0].id}/`, scope: './', id: './' });
+Object.assign(man, { name: 'Pistemeter', short_name: 'Pistemeter', description: 'Neige, météo et pistes des Alpes', start_url: `./${ALL_DOMAINS[0].villages[0].id}/`, scope: './', id: './' });
 fs.writeFileSync('manifest.webmanifest', JSON.stringify(man, null, 2) + '\n');
 console.log(`${pages.length} pages, version ${V}`);

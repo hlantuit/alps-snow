@@ -1,6 +1,6 @@
 {
-  "name": "Alps Snow",
-  "short_name": "Alps Snow",
+  "name": "Pistemeter",
+  "short_name": "Pistemeter",
   "description": "Neige, météo et pistes des Alpes",
   "lang": "fr",
   "start_url": "./la-clusaz/",

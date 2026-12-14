@@ -1,5 +1,8 @@
 # CLAUDE.md — alps-snow
 
+The site is called **Pistemeter** (renamed from "Alps Snow" on 14 Dec 2026; Instagram @pistemeter). The repo, the URL
+(hlantuit.github.io/alps-snow), the GoatCounter code, localStorage keys and user-agents keep "alps-snow".
+
 Snow, weather and ski-run statistics for Alpine resorts, from free and open data, on GitHub Pages.
 
 - Site: https://hlantuit.github.io/alps-snow/ · Repo: https://github.com/hlantuit/alps-snow (`main`, Pages from root)

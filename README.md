@@ -1,4 +1,4 @@
-# Alps Snow
+# Pistemeter
 
 **Snow, weather and ski-run statistics for 62 Alpine ski areas, built only from free and open data.**
 
@@ -6,7 +6,7 @@
 
 ![The home map: one dot per ski area, France and Switzerland](docs/img/home.jpg)
 
-Alps Snow is an independent site, not affiliated with any resort. It answers the questions a skier asks before a trip —
+Pistemeter is an independent site, not affiliated with any resort. It answers the questions a skier asks before a trip —
 how much snow is there, how much is coming, which runs are worth it — with numbers taken from public sources and
 computed the same way for every resort, so that resorts can be compared fairly.
 
@@ -113,4 +113,4 @@ NODE_PATH=$(npm root -g) node tests/pistes/run.mjs . /tmp/out
 free for personal, research, educational and other noncommercial use, as long as the
 `Required Notice` line of [LICENSE.md](LICENSE.md) is kept. Commercial use needs written permission.
 The texts and figures of the analyses are under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
-(credit "Hugues Lantuit, Alps Snow"). The data and photos keep the licences of their sources (see [Data sources](#data-sources)).
+(credit "Hugues Lantuit, Pistemeter"). The data and photos keep the licences of their sources (see [Data sources](#data-sources)).
