@@ -1,0 +1,389 @@
+{
+ "generated": "2026-12-14T09:59:05.155Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.025,
+  "dT": 0.875,
+  "grad": 0.6,
+  "ddfW": 3.563,
+  "ddfS": 2,
+  "twMid": -0.438,
+  "tauCold": 24,
+  "rhoCold": 450
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Ski Gastein – Schlossalm, Stubnerkogel, Graukogel 1011 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "15640",
+   "name": "Kölnbreinsperre",
+   "z": 1916,
+   "slope": 0,
+   "aspect": null,
+   "km": 16.9,
+   "weight": 0.24
+  },
+  {
+   "id": "149",
+   "name": "Mallnitz",
+   "z": 1197,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.9,
+   "weight": 0.32
+  },
+  {
+   "id": "18111",
+   "name": "Mallnitz",
+   "z": 1197,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.9,
+   "weight": 0.32
+  },
+  {
+   "id": "213",
+   "name": "Sonnblick",
+   "z": 3109,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.5,
+   "weight": 0.28
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 420,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 989,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 968,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 873,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 286,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 38.6,
+    "calibrated": 31.8
+   },
+   "live": {
+    "default": 26.8,
+    "calibrated": 18.9
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 420,
+    "free": {
+     "default": 6.9,
+     "calibrated": 8.4
+    },
+    "live": {
+     "default": 6.3,
+     "calibrated": 6.7
+    },
+    "params": {
+     "k": 0.95,
+     "dT": 0.938,
+     "grad": 0.7,
+     "ddfW": 3.313,
+     "ddfS": 2,
+     "twMid": -0.375,
+     "tauCold": 24,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 989,
+    "free": {
+     "default": 48.7,
+     "calibrated": 48.5
+    },
+    "live": {
+     "default": 39.5,
+     "calibrated": 24.2
+    },
+    "params": {
+     "k": 1.337,
+     "dT": -0.625,
+     "grad": 0.362,
+     "ddfW": 2.563,
+     "ddfS": 4.25,
+     "twMid": 0.688,
+     "tauCold": 24,
+     "rhoCold": 427.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 968,
+    "free": {
+     "default": 42.2,
+     "calibrated": 28.6
+    },
+    "live": {
+     "default": 21,
+     "calibrated": 17.7
+    },
+    "params": {
+     "k": 1.113,
+     "dT": 1.875,
+     "grad": 0.525,
+     "ddfW": 4.688,
+     "ddfS": 2,
+     "twMid": 0.219,
+     "tauCold": 24,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 873,
+    "free": {
+     "default": 36.3,
+     "calibrated": 21.8
+    },
+    "live": {
+     "default": 24.7,
+     "calibrated": 20.1
+    },
+    "params": {
+     "k": 0.938,
+     "dT": 1.188,
+     "grad": 0.725,
+     "ddfW": 3.688,
+     "ddfS": 2,
+     "twMid": -0.125,
+     "tauCold": 24,
+     "rhoCold": 450
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 286,
+    "free": {
+     "default": 7.6,
+     "calibrated": 6.6
+    },
+    "live": {
+     "default": 7.1,
+     "calibrated": 6
+    },
+    "params": {
+     "k": 0.988,
+     "dT": 0.813,
+     "grad": 0.65,
+     "ddfW": 3.625,
+     "ddfS": 2,
+     "twMid": -0.5,
+     "tauCold": 24,
+     "rhoCold": 450
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "149",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 210,
+     "rmse": 8.1,
+     "bias": -4.6
+    },
+    {
+     "id": "18111",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 210,
+     "rmse": 8.1,
+     "bias": -4.6
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "15640",
+     "name": "Kölnbreinsperre",
+     "z": 1916,
+     "n": 258,
+     "rmse": 39.7,
+     "bias": 26.6
+    },
+    {
+     "id": "149",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 245,
+     "rmse": 3.6,
+     "bias": -1.6
+    },
+    {
+     "id": "18111",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 245,
+     "rmse": 3.6,
+     "bias": -1.6
+    },
+    {
+     "id": "213",
+     "name": "Sonnblick",
+     "z": 3109,
+     "n": 241,
+     "rmse": 29.7,
+     "bias": 15.5
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "15640",
+     "name": "Kölnbreinsperre",
+     "z": 1916,
+     "n": 257,
+     "rmse": 19.5,
+     "bias": -9.5
+    },
+    {
+     "id": "149",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 232,
+     "rmse": 4.2,
+     "bias": -2.1
+    },
+    {
+     "id": "18111",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 232,
+     "rmse": 4.2,
+     "bias": -2.1
+    },
+    {
+     "id": "213",
+     "name": "Sonnblick",
+     "z": 3109,
+     "n": 247,
+     "rmse": 43.8,
+     "bias": -18.5
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "15640",
+     "name": "Kölnbreinsperre",
+     "z": 1916,
+     "n": 252,
+     "rmse": 14.1,
+     "bias": -4.6
+    },
+    {
+     "id": "149",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 185,
+     "rmse": 14.7,
+     "bias": -7.8
+    },
+    {
+     "id": "18111",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 185,
+     "rmse": 14.7,
+     "bias": -7.8
+    },
+    {
+     "id": "213",
+     "name": "Sonnblick",
+     "z": 3109,
+     "n": 251,
+     "rmse": 34.6,
+     "bias": -0.6
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "15640",
+     "name": "Kölnbreinsperre",
+     "z": 1916,
+     "n": 74,
+     "rmse": 7.5,
+     "bias": -4.5
+    },
+    {
+     "id": "149",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 69,
+     "rmse": 4.3,
+     "bias": -2.1
+    },
+    {
+     "id": "18111",
+     "name": "Mallnitz",
+     "z": 1197,
+     "n": 69,
+     "rmse": 4.3,
+     "bias": -2.1
+    },
+    {
+     "id": "213",
+     "name": "Sonnblick",
+     "z": 3109,
+     "n": 74,
+     "rmse": 9.6,
+     "bias": -3.3
+    }
+   ]
+  }
+ ]
+}
