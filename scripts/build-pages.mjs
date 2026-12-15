@@ -368,6 +368,7 @@ function home(lang) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}">
+  <meta name="google-site-verification" content="JR-B6bRf4m0-M_vEoDncvDWIu41KQIpASa3T31KAXto">
   <link rel="canonical" href="${BASE}${p}">
 ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === 'fr' ? '' : l + '/'}">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}">
