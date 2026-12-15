@@ -3660,5 +3660,6 @@
  "Enneigement, prévisions de neige à 15 jours et pistes mesurées une à une dans {0} domaines skiables des Alpes : France, Suisse, Autriche, Italie, Allemagne.": "Sneeuwberichten, 15-daagse sneeuwverwachtingen en elke piste gemeten in {0} skigebieden in de Alpen: Frankrijk, Zwitserland, Oostenrijk, Italië, Duitsland.",
  "Météo, neige et pistes des stations de ski des Alpes": "Weer, sneeuw en pistes van de skigebieden in de Alpen",
  "Prix des forfaits de ski : le comparatif des stations, au kilomètre de piste": "Skipasprijzen vergeleken: wat een kilometer piste per skigebied kost",
- "{site} : météo et neige, maintenant": "{site}: weer en sneeuw, op dit moment"
+ "{site} : météo et neige, maintenant": "{site}: weer en sneeuw, op dit moment",
+ " · météo <a href=\"https://open-meteo.com/\" target=\"_blank\" rel=\"noopener\">Open-Meteo.com</a> (CC BY 4.0)": " · weerdata <a href=\"https://open-meteo.com/\" target=\"_blank\" rel=\"noopener\">Open-Meteo.com</a> (CC BY 4.0)"
 }

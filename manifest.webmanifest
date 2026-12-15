@@ -3,7 +3,7 @@
   "short_name": "Pistemeter",
   "description": "Neige, météo et pistes des Alpes",
   "lang": "fr",
-  "start_url": "./la-clusaz/",
+  "start_url": "./",
   "scope": "./",
   "id": "./",
   "display": "standalone",

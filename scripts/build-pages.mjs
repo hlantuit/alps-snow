@@ -213,6 +213,7 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
     RUNATTR: run ? ` data-run="${esc(run.id)}"` : '',
     DOMATTR: ((d) => ` data-domain="${d.id}" data-village="${d.villages[0].id}" data-villages="${d.villages.map(v => v.id).join(' ')}"`)(ALL_DOMAINS.find(d => d.id === S.domain)),
     APPNAME: esc(S.app || S.name), TOPLABEL: esc(`${S.top.name} ${fmtN(S.top.z, lang)} m`), BASEZ: `${fmtN(S.base.z, lang)} m`, SITENAME: esc(S.name), MAPLABEL: esc(S.D.mapLabel || ''), CREDITS: Pin(lang, S.D.credits) || '',
+    WEATHERATTRIB: Lin(lang, ' · météo <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)', ' · weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)'),
     TREEATTRIB: S.D.trees !== false ? Lin(lang, ' · arbres <a href="https://esa-worldcover.org/" target="_blank" rel="noopener">ESA WorldCover</a> (CC BY 4.0)', ' · trees <a href="https://esa-worldcover.org/" target="_blank" rel="noopener">ESA WorldCover</a> (CC BY 4.0)') : '',
     MAPATTRIB: ((S.D.country || 'FR') === 'FR' ? Lin(lang, 'Relief, bâtiments, remontées © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>',
       'Terrain, buildings, lifts © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : S.D.country === 'AT' ? Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, ombrage © <a href="https://basemap.at/" target="_blank" rel="noopener">basemap.at</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, shading © <a href="https://basemap.at/" target="_blank" rel="noopener">basemap.at</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : S.D.country === 'IT' || S.D.country === 'DE' ? Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, ombrage © <a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, shading © <a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>')),
@@ -377,6 +378,9 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Pistemeter', url: `${BASE}${p}`, description: desc, inLanguage: lang })}</script>
   <link rel="manifest" href="${R}manifest.webmanifest">
+  <link rel="apple-touch-icon" href="${R}assets/img/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Pistemeter">
 ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|facebookexternalhit/i.test(navigator.userAgent))return;var L=${JSON.stringify(LANGS)},s=localStorage.getItem('alps-snow.lang'),n=(navigator.languages||[navigator.language||''])[0].slice(0,2).toLowerCase(),l=L.indexOf(s)>=0?s:L.indexOf(n)>=0?n:'fr';if(l!=='fr')location.replace(l+'/');}catch(e){}})();</script>\n` : ''}  <link rel="stylesheet" href="${R}vendor/maplibre-gl.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
 </head>
@@ -396,6 +400,7 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
   </main>
   <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
   <script src="${R}vendor/maplibre-gl.js?v=${V}"></script>
+  <script type="module" src="${R}assets/js/install.js?v=${V}"></script>
   <script type="module" src="${R}assets/js/home.js?v=${V}"></script>
 </body>
 </html>
@@ -741,6 +746,6 @@ if (!ONLY) {
 }
 fs.writeFileSync('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${BASE}sitemap.xml\n`);
 const man = JSON.parse(fs.readFileSync('templates/manifest.webmanifest', 'utf8'));
-Object.assign(man, { name: 'Pistemeter', short_name: 'Pistemeter', description: 'Neige, météo et pistes des Alpes', start_url: `./${ALL_DOMAINS[0].villages[0].id}/`, scope: './', id: './' });
+Object.assign(man, { name: 'Pistemeter', short_name: 'Pistemeter', description: 'Neige, météo et pistes des Alpes', start_url: './', scope: './', id: './' });
 fs.writeFileSync('manifest.webmanifest', JSON.stringify(man, null, 2) + '\n');
 console.log(`${pages.length} pages, version ${V}`);
