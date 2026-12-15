@@ -169,6 +169,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   (list from `ALL_DOMAINS` in config.js) in one job, then rebuilds the pages. `social.yml` (Thu 16:30 UTC): weekly
   "Snow radar" carousel (four 10 s videos 1080×1350: Alps, France, CH + DE, AT + IT; Chromium frames + ffmpeg; a 1080×1920 reel is the fallback) + FR/EN caption (`scripts/social/snow-radar.mjs` → `social/`), posted to Instagram @pistemeter by
   `scripts/social/post-instagram.mjs` with the repo secret `IG_TOKEN` (owner pastes it; never print it). Les Sybelles always on it.
+  **A new blog post posts itself to Instagram** (same workflow, on push of a new `content/analyses/*/en.md`): one reel, made by
+  `blog-reel.mjs --slug`. So push a post only once it is final, with its built pages; `[no instagram]` in the commit message skips it.
+  `"social": "<CSS selector>"` in photo.json picks what the reel shows instead of the first chart.
 
 ## Working rules
 
