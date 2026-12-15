@@ -1,7 +1,7 @@
 // Builds every statistic of the site from cache/osm.json (OpenStreetMap) and the IGN RGE ALTI (fetched and cached in
 // cache/dem). Writes data/*.json. Usage: node scripts/fetch-osm.mjs && node scripts/build.mjs
 import fs from 'node:fs';
-import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF } from './config.mjs';
+import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE } from './config.mjs';
 import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS, BZDTM, TINITALY } from './lib/geo.mjs';
 
 const t0 = Date.now(); const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0)} s]`, ...a);
@@ -32,7 +32,7 @@ for (const e of osm.elements) {
     const d = e.tags['piste:difficulty'] || '';
     const rec = { osm: e.id, name: (e.tags.name || e.tags['piste:name'] || '').trim(), d, colour: COLOUR[d] || 'unknown', coords: c, nodes: e.nodes, groomed: e.tags['piste:grooming'] || '', lit: e.tags.lit === 'yes' || e.tags['piste:lit'] === 'yes' };
     if (e.tags.area === 'yes' || (closed && e.tags.area !== 'no' && c.length > 4 && !e.tags.oneway)) areas.push(rec); else ways.push(rec);
-  } else if (e.tags.aerialway && !['station', 'zip_line', 'goods', 'pylon'].includes(e.tags.aerialway) && e.nodes.length >= 2) {
+  } else if (e.tags.aerialway && !NOT_A_LIFT.has(e.tags.aerialway) && e.nodes.length >= 2) {
     lifts.push({ osm: e.id, name: (e.tags.name || '').trim(), type: e.tags.aerialway, coords: c, nodes: e.nodes, dur: parseDur(e.tags['aerialway:duration']), cap: +e.tags['aerialway:capacity'] || null, seats: +e.tags['aerialway:occupancy'] || null, bubble: e.tags['aerialway:bubble'] === 'yes', heated: e.tags['aerialway:heating'] === 'yes' });
   }
 }
@@ -57,6 +57,7 @@ if (OFFICIAL) {
   const dense = c => { const out = [c[0]]; for (let i = 1; i < c.length; i++) { const L = hav(c[i - 1], c[i]); const n = Math.max(1, Math.round(L / 10)); for (let k = 1; k <= n; k++) out.push([c[i - 1][0] + (c[i][0] - c[i - 1][0]) * k / n, c[i - 1][1] + (c[i][1] - c[i - 1][1]) * k / n]); } return out; };
   const keep = [];
   for (const w of ways) {
+    if (ALIAS[w.name]) w.name = ALIAS[w.name]; // the official map's name for this OSM name
     const P = dense(w.coords); const cnt = new Map(); P.forEach(p => nearOfficial(p).forEach(ti => cnt.set(ti, (cnt.get(ti) || 0) + 1)));
     let best = -1, bs = 0; for (const [ti, c] of cnt) if (c / P.length > bs) { bs = c / P.length; best = ti; }
     // 1. same name, 2. GPS line, 3. official name containing every word of the OSM name (same colour).
@@ -229,16 +230,30 @@ function longestPath(segIdx) { // longest downhill path (by length) through thes
 const zOfNode = []; for (const g of gnodes.values()) zOfNode[g.id] = g.z; const gz = id => zOfNode[id];
 const llOfNode = []; for (const g of gnodes.values()) llOfNode[g.id] = g.ll;
 
+// Chain the ways of one run from the top down: the next way is the one whose top is nearest the end reached (gaps up to
+// 320 m: a road, a lift station), never more than 10 m above it. Returns the ways in order.
+function chainWays(list) {
+  const ws = list.map(w => ({ ...w, coords: w.coords.slice() }));
+  ws.forEach(w => { if (Z(...w.coords[0]) < Z(...w.coords.at(-1))) { w.coords.reverse(); w.nodes = w.nodes.slice().reverse(); } });
+  const L = w => w.coords.slice(1).reduce((t, p, k) => t + hav(w.coords[k], p), 0);
+  ws.sort((a, b) => Z(...b.coords[0]) - Z(...a.coords[0]) || L(b) - L(a)); // from one summit the longest way first, not a stub
+  const out = [ws[0]], used = new Set(out);
+  for (;;) { const end = out.at(-1).coords.at(-1); let nx = null, bd = 320; for (const w of ws) if (!used.has(w)) { const d = hav(end, w.coords[0]); if (d < bd && Z(...w.coords[0]) < Z(...end) + 10) { bd = d; nx = w; } } if (!nx) break; used.add(nx); out.push(nx); }
+  return out;
+}
+
 const slug = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const nearestResort = ll => RESORTS.reduce((b, r) => (hav(ll, r.ref) < hav(ll, b.ref) ? r : b), RESORTS[0]);
 const runs = []; const usedIds = new Set();
 for (const [r, wis] of groups) {
   const si = segsOf.get(r) || []; if (!si.length) continue;
   const w0 = ways[wis[0]]; const path = longestPath(si); if (!path.length) continue;
-  const coords = []; path.forEach(i => { const c = segs[i].coords; coords.push(...(coords.length ? c.slice(1) : c)); });
+  let coords = [], start = segs[path[0]].a, end = segs[path.at(-1)].b; path.forEach(i => { const c = segs[i].coords; coords.push(...(coords.length ? c.slice(1) : c)); });
+  // WHOLE: a run whose pieces do not all lead downhill, or do not touch (the path above stops halfway), is chained way by way
+  if (WHOLE.includes(w0.name)) { const ch = chainWays(wis.map(i => ways[i])); coords = ch.flatMap(w => w.coords); start = G(ch[0].nodes[0]).id; end = G(ch.at(-1).nodes.at(-1)).id; }
   const lower = coords.slice(Math.floor(coords.length / 2)); const resort = RESORTS.find(r => r.id === SECTOR_OF[w0.name]) || nearestResort([lower.reduce((s, p) => s + p[0], 0) / lower.length, lower.reduce((s, p) => s + p[1], 0) / lower.length]);
   let id = slug(`${w0.name || 'liaison'}-${resort.id}-${w0.colour}`); let k = 2; while (usedIds.has(id)) id = slug(`${w0.name || 'liaison'}-${resort.id}-${w0.colour}`) + '-' + k++; usedIds.add(id);
-  const run = { id, name: w0.name, liaison: !w0.name, d: w0.d, colour: w0.colour, resort: resort.id, segs: si, path, coords, start: segs[path[0]].a, end: segs[path.at(-1)].b,
+  const run = { id, name: w0.name, liaison: !w0.name, d: w0.d, colour: w0.colour, resort: resort.id, segs: si, path, coords, start, end,
     osm: [...new Set(wis.map(i => ways[i].osm).filter(Boolean))], official: wis.some(i => ways[i].source === 'lumiplan') ? 'line' : wis.some(i => ways[i].official) ? 'matched' : null, groomed: wis.some(i => ways[i].groomed && ways[i].groomed !== 'backcountry'), lit: wis.some(i => ways[i].lit), parts: wis.length };
   si.forEach(i => { segs[i].run = id; });
   runs.push(run);
@@ -377,6 +392,8 @@ for (const run of runs) {
   const zLow = quant(st.z, 0.2); const R = (sun.ratio[0] + sun.ratio[1] + sun.ratio[2]) / 3;
   const effZ = zLow - 300 * (R - 1);
   run.snow = { zLow: r0(zLow), effZ: r0(effZ), idx: Math.max(1, Math.min(5, Math.round(interp([[1350, 1], [1600, 2], [1850, 3], [2100, 4], [2350, 5]], effZ)))) };
+  // where OSM names less than half of the marked km (UNNAMED_AS_RUNS), an unnamed piece with a colour is a run, not a link
+  if (UNNAMED_AS_RUNS && !run.name && ['green', 'blue', 'red', 'black'].includes(run.colour) && run.len >= UNNAMED_MIN_M) run.liaison = false;
   delete run.coords; if (++done % 25 === 0) log('stats', done, '/', runs.length);
 }
 log('stats done');
@@ -490,18 +507,15 @@ const famous = [];
 for (const f of FAMOUS) {
   const re = new RegExp(f.match, 'i'); const ws = famousWays.filter(w => re.test(w.name || '') && w.coords.every(c => c[1] >= f.bbox[0] && c[1] <= f.bbox[2] && c[0] >= f.bbox[1] && c[0] <= f.bbox[3]));
   if (!ws.length) { log('famous: not found', f.name); continue; }
-  // chain the ways: order by elevation of their tops, link ends within 40 m
-  ws.forEach(w => { if (Z(...w.coords[0]) < Z(...w.coords.at(-1))) w.coords.reverse(); });
-  ws.sort((a, b) => Z(...b.coords[0]) - Z(...a.coords[0]));
-  const chain = [ws[0].coords.slice()]; const used = new Set([ws[0]]);
-  for (;;) { const end = chain.at(-1).at(-1); let nx = null, bd = 320; for (const w of ws) if (!used.has(w)) { const d = hav(end, w.coords[0]); if (d < bd && Z(...w.coords[0]) < Z(...end) + 10) { bd = d; nx = w; } } if (!nx) break; used.add(nx); chain.push(nx.coords); }
-  const coords = chain.flat();
-  const st = stats(coords, 'black'); famous.push({ ...f, ...st.out, profile: st.profile, parts: used.size });
+  const ch = chainWays(ws), coords = ch.flatMap(w => w.coords);
+  const st = stats(coords, 'black'); famous.push({ ...f, ...st.out, profile: st.profile, parts: ch.length });
 }
 log('famous', famous.map(f => `${f.name} ${f.len} m`).join(', '));
 
 // ---------- 11. resorts, quality, outputs ----------
-const named = runs.filter(r => !r.liaison);
+const named = runs.filter(r => !r.liaison); // counted runs: the named ones, plus the unnamed ones of UNNAMED_AS_RUNS areas
+{ const km = a => a.reduce((t, r) => t + r.len, 0), col = runs.filter(r => ['green', 'blue', 'red', 'black'].includes(r.colour)), sh = km(col.filter(r => r.name)) / km(col);
+  log(`named share of the coloured km: ${r0(sh * 100)} %`); if (sh < 0.5 && !UNNAMED_AS_RUNS) log('::warning:: OpenStreetMap names less than half of the runs here: see UNNAMED_AS_RUNS in config.mjs'); }
 const offMap = officialReport.dropped.map(x => ({ name: x.name, colour: x.colour, osm: x.osm, len: r0(x.len), resort: nearestResort(x.at).id }));
 const resorts = RESORTS.map(r => {
   const rs = named.filter(x => x.resort === r.id); const ls = lifts.filter(l => liftRes(l).id === r.id);
@@ -515,7 +529,7 @@ const resorts = RESORTS.map(r => {
     top: r0(Math.max(0, ...rs.map(x => x.zmax), ...ls.map(l => l.zt))), bottom: r0(Math.min(...rs.map(x => x.zmin))) };
 });
 const quality = {
-  osmTimestamp: osm.osm3s?.timestamp_osm_base, ways: ways.length, areas: areas.length, runs: named.length, liaisons: runs.length - named.length,
+  osmTimestamp: osm.osm3s?.timestamp_osm_base, ways: ways.length, areas: areas.length, runs: named.filter(r => r.name).length, unnamedRuns: named.filter(r => !r.name).length || undefined, liaisons: runs.length - named.length,
   unnamedWays: ways.filter(w => !w.name).length, splitRuns: named.filter(r => r.parts > 1).length,
   mixedNames: Object.entries(ways.reduce((m, w) => { if (w.name) (m[w.name] ??= new Set()).add(w.colour); return m; }, {})).filter(([, s]) => s.size > 1).map(([n, s]) => [n, [...s]]),
   loose: loose.filter(l => !l.nearLift).map(l => { const w = ways[l.wi]; const g = G(l.node); const isEnd = segs.some(s => s.b === g.id); return { at: l.at, name: w.name || null, colour: w.colour, osm: w.osm, end: isEnd }; }),

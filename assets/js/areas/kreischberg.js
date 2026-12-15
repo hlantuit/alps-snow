@@ -14,7 +14,8 @@ export const DOMAIN = { id: 'kreischberg', name: 'Kreischberg', country: 'AT', r
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /lachtal|grebenzen|frauenalpe|stolzalpe/i,
-    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs: shown as links
+    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs
+    UNNAMED_AS_RUNS: true, // OSM names less than half of the km here: the unnamed coloured ways are runs
     SECTOR_OF: {},
     RESORTS: [
       { id: 'kreischberg', name: 'Kreischberg', ref: [14.08, 47.08], village: [14.08, 47.08] },

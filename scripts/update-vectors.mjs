@@ -47,7 +47,7 @@ if (COUNTRY === 'FR') {
     writeJSON('data/lifts.geojson', { type: 'FeatureCollection', features: l.filter(f => f.geometry).map(f => ({ type: 'Feature', geometry: { type: f.geometry.type, coordinates: round(f.geometry.coordinates) }, properties: { n: f.properties.toponyme || null, k: f.properties.nature || null } })) });
   } catch (e) { log('lifts failed', e); }
 } else {
-  const j = await overpass(`[out:json][timeout:180];(way["aerialway"]["aerialway"!~"^(pylon|station|goods)$"](${B});way["building"](${B}););out tags geom;`);
+  const j = await overpass(`[out:json][timeout:180];(way["aerialway"]["aerialway"!~"^(pylon|station|goods|explosive|avalanche|service|proposed|planned|construction|abandoned|disused|demolished|dismantled|razed|removed|no)$"](${B});way["building"](${B}););out tags geom;`);
   if (!j) log('::warning:: Overpass unavailable: lifts and buildings kept');
   else {
     const ways = j.elements.filter(e => e.type === 'way' && e.geometry?.length > 1);

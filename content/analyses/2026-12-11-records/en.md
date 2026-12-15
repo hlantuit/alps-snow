@@ -8,7 +8,7 @@ Every resort has its record: the longest run, the steepest, the biggest vertical
 
 ## The longest run
 
-**{{n:r-long-name}}** ({{n:r-long-area}}) is the longest run in the Alps: **{{n:r-long-km}}** along its centre line, from {{n:r-long-top}} down to {{n:r-long-bottom}}, a drop of {{n:r-long-drop}} and about {{n:r-long-min}} at an easy pace. The Grand Massif [advertises it at 14 km](https://www.grand-massif.com/) from the Grandes Platières; the longest descent we can chain down to the bottom of this run is {{n:r-long-chain-km}}. We measure along the centre line of the run, which nearly always gives a little less than the resorts’ figures.
+**{{n:r-long-name}}** ({{n:r-long-area}}) is the longest run in the Alps among the named runs as we measured them: **{{n:r-long-km}}** along its centre line, from {{n:r-long-top}} down to {{n:r-long-bottom}}, a drop of {{n:r-long-drop}} and about {{n:r-long-min}} at an easy pace. The Grand Massif [advertises it at 14 km](https://www.grand-massif.com/) from the Grandes Platières; the longest descent we can chain down to the bottom of this run is {{n:r-long-chain-km}}. We measure along the centre line of the run, which nearly always gives a little less than the resorts’ figures.
 
 {{fig:records-longest | The longest runs: length measured along the centre line of each named run. Bar colour: the run’s colour. In yellow, the longest outside the Alps, measured on OpenStreetMap and 30 m terrain. Country code after the name.}}
 
@@ -29,7 +29,7 @@ The longest descent is not one run: you chain them. We linked every run that sta
 
 ## The biggest drop on one run
 
-The record goes to **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Next are **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} over {{n:r-drop2-km}}) and **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}).
+Among the named runs as we measured them, the record goes to **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Next are **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} over {{n:r-drop2-km}}) and **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). The Parsenn, above Davos, is longer and drops further: the resort [presents it as one 12 km run](https://www.davos.ch/en/discover/mountains/parsenn), from the Weissfluhgipfel to Küblis. OpenStreetMap maps it as several runs with different names, so we count it as a chain: 12.8 km and a drop of 2,018 m.
 
 ## The steepest 100 metres
 

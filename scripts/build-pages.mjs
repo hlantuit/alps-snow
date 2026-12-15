@@ -91,7 +91,7 @@ function prerender(area, S, mode, lang, tx, run = null) {
       for (const s of j.resorts) {
         const rs = runs.filter(x => x.resort === s.id).sort((a, b) => b.len - a.len);
         if (!rs.length) continue;
-        out.push(`<h2>${esc(s.name)}</h2><ul>` + rs.map(x => `<li>${x.name ? `<a href="${encodeURIComponent(x.id)}/">${esc(x.name)}</a>` : esc(x.name)} — ${esc(Lin(l, '{0}, {1} m, {2} m de dénivelé', '{0}, {1} m, {2} m drop', COLOUR(x.colour, l), fmtN(x.len, l), fmtN(x.drop, l)))}</li>`).join('') + '</ul>');
+        out.push(`<h2>${esc(s.name)}</h2><ul>` + rs.map(x => `<li>${x.name ? `<a href="${encodeURIComponent(x.id)}/">${esc(x.name)}</a>` : esc(Lin(l, 'Piste sans nom', 'Unnamed run'))} — ${esc(Lin(l, '{0}, {1} m, {2} m de dénivelé', '{0}, {1} m, {2} m drop', COLOUR(x.colour, l), fmtN(x.len, l), fmtN(x.drop, l)))}</li>`).join('') + '</ul>');
       }
     }
   }

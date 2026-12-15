@@ -24,6 +24,7 @@ export const DOMAIN = { id: 'grand-domaine-alpe-d-huez', name: "Alpe d'Huez Gran
     KEEP: {},
     OTHER_AREAS: /sybelles|saint.sorlin|corbier|toussuire|deux alpes|2 alpes/i,
     EXCLUDE_NAMES: /^$/,
+    WHOLE: ['Sarenne'],
     // Resorts: a run belongs to the resort whose reference point is nearest to the run's bottom half.
     // `village` = the front de neige used for "top to village" routes (bottom of the first lift, IGN BD TOPO).
     RESORTS: [

@@ -8,7 +8,7 @@ Chaque station a son record : la plus longue piste, la plus raide, le plus grand
 
 ## La plus longue piste
 
-**{{n:r-long-name}}** ({{n:r-long-area}}) est la plus longue piste des Alpes : **{{n:r-long-km}}** sur son axe, de {{n:r-long-top}} à {{n:r-long-bottom}}, soit {{n:r-long-drop}} de dénivelé et environ {{n:r-long-min}} à allure tranquille. Le Grand Massif [l’annonce à 14 km](https://www.grand-massif.com/) depuis les Grandes Platières ; la plus longue descente que nous pouvons enchaîner jusqu’au bas de cette piste fait {{n:r-long-chain-km}}. Nous mesurons le long de l’axe de la piste, ce qui donne presque toujours un peu moins que les chiffres des stations.
+**{{n:r-long-name}}** ({{n:r-long-area}}) est la plus longue piste des Alpes parmi les pistes nommées, telles que nous les avons mesurées : **{{n:r-long-km}}** sur son axe, de {{n:r-long-top}} à {{n:r-long-bottom}}, soit {{n:r-long-drop}} de dénivelé et environ {{n:r-long-min}} à allure tranquille. Le Grand Massif [l’annonce à 14 km](https://www.grand-massif.com/) depuis les Grandes Platières ; la plus longue descente que nous pouvons enchaîner jusqu’au bas de cette piste fait {{n:r-long-chain-km}}. Nous mesurons le long de l’axe de la piste, ce qui donne presque toujours un peu moins que les chiffres des stations.
 
 {{fig:records-longest | Les plus longues pistes : longueur mesurée le long de l’axe de chaque piste nommée. Couleur de la barre : couleur de la piste. En jaune, les plus longues hors des Alpes, mesurées sur OpenStreetMap et un relief à 30 m. Code du pays après le nom.}}
 
@@ -29,7 +29,7 @@ Une seule piste ne fait pas la plus longue descente : on enchaîne. Nous avons r
 
 ## Le plus grand dénivelé d’une piste
 
-Le record revient à **{{n:r-drop1-name}}** ({{n:r-drop1-area}}) : {{n:r-drop1-m}}. Viennent ensuite **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} en {{n:r-drop2-km}}) et **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}).
+Parmi les pistes nommées, telles que nous les avons mesurées, le record revient à **{{n:r-drop1-name}}** ({{n:r-drop1-area}}) : {{n:r-drop1-m}}. Viennent ensuite **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} en {{n:r-drop2-km}}) et **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). La Parsenn, au-dessus de Davos, est plus longue et descend davantage : la station [la présente comme une seule piste de 12 km](https://www.davos.ch/en/discover/mountains/parsenn), du Weissfluhgipfel à Küblis. OpenStreetMap la découpe en plusieurs pistes de noms différents ; nous la comptons donc comme un enchaînement : 12,8 km et 2 018 m de dénivelé.
 
 ## Les 100 mètres les plus raides
 

@@ -8,7 +8,7 @@ Elk skigebied heeft zijn record: de langste piste, de steilste, het grootste hoo
 
 ## De langste piste
 
-**{{n:r-long-name}}** ({{n:r-long-area}}) is de langste piste van de Alpen: **{{n:r-long-km}}** langs haar middellijn, van {{n:r-long-top}} tot {{n:r-long-bottom}}, dus {{n:r-long-drop}} hoogteverschil en ongeveer {{n:r-long-min}} in een rustig tempo. Het Grand Massif [geeft haar op als 14 km](https://www.grand-massif.com/) vanaf de Grandes Platières; de langste afdaling die we tot onderaan deze piste aan elkaar kunnen rijgen, meet {{n:r-long-chain-km}}. We meten langs de middellijn van de piste, wat bijna altijd iets minder geeft dan de cijfers van de skigebieden.
+**{{n:r-long-name}}** ({{n:r-long-area}}) is de langste piste van de Alpen onder de pistes met een naam, zoals wij ze hebben gemeten: **{{n:r-long-km}}** langs haar middellijn, van {{n:r-long-top}} tot {{n:r-long-bottom}}, dus {{n:r-long-drop}} hoogteverschil en ongeveer {{n:r-long-min}} in een rustig tempo. Het Grand Massif [geeft haar op als 14 km](https://www.grand-massif.com/) vanaf de Grandes Platières; de langste afdaling die we tot onderaan deze piste aan elkaar kunnen rijgen, meet {{n:r-long-chain-km}}. We meten langs de middellijn van de piste, wat bijna altijd iets minder geeft dan de cijfers van de skigebieden.
 
 {{fig:records-longest | De langste pistes: lengte langs de middellijn van elke piste met een naam. Kleur van de balk: kleur van de piste. In geel de langste buiten de Alpen, gemeten op OpenStreetMap en een terreinmodel van 30 m. Landcode na de naam.}}
 
@@ -29,7 +29,7 @@ De langste afdaling is niet één piste: je rijgt ze aan elkaar. We verbonden el
 
 ## Het grootste hoogteverschil van één piste
 
-Het record is voor **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Daarna komen **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} over {{n:r-drop2-km}}) en **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}).
+Onder de pistes met een naam, zoals wij ze hebben gemeten, is het record voor **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Daarna komen **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} over {{n:r-drop2-km}}) en **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). De Parsenn, boven Davos, is langer en daalt verder: het skigebied [stelt haar voor als één piste van 12 km](https://www.davos.ch/en/discover/mountains/parsenn), van de Weissfluhgipfel naar Küblis. OpenStreetMap verdeelt haar over meerdere pistes met verschillende namen; daarom tellen we haar als een keten: 12,8 km en 2.018 m hoogteverschil.
 
 ## De steilste 100 meter
 

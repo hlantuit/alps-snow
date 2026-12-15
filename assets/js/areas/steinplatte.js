@@ -14,7 +14,8 @@ export const DOMAIN = { id: 'steinplatte', name: 'Steinplatte Winklmoosalm', cou
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /heutal|unken|kammerköhr|loferer|almenwelt|sonnenlift/i,
-    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs: shown as links
+    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs
+    UNNAMED_AS_RUNS: true, // OSM names less than half of the km here: the unnamed coloured ways are runs
     SECTOR_OF: {},
     RESORTS: [
       { id: 'steinplatte', name: 'Steinplatte', ref: [12.57, 47.62], village: [12.5687, 47.5843] },

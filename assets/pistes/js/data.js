@@ -12,7 +12,9 @@ export async function init() {
   const j = await load('runs.json');
   Object.assign(D, { runs: j.runs, lifts: j.lifts, resorts: j.resorts, meta: j.meta });
   D.byId = new Map(j.runs.map(r => [r.id, r])); D.liftById = new Map(j.lifts.map(l => [l.id, l])); D.resortById = new Map(j.resorts.map(r => [r.id, r]));
-  D.named = j.runs.filter(r => !r.liaison);
+  // counted: every run; named: those with a name, the only ones ranked (in the areas where OpenStreetMap names less than
+  // half of the runs, the unnamed ones are counted too, but touching pieces of one colour are joined: not one real run)
+  D.counted = j.runs.filter(r => !r.liaison); D.named = D.counted.filter(r => r.name);
   // medians per colour, used to say "steeper than most blues"
   D.colourStats = {};
   for (const c of ['green', 'blue', 'red', 'black']) {
@@ -21,7 +23,8 @@ export async function init() {
   }
   return D;
 }
-export const runName = r => r.name || L('Liaison sans nom', 'Unnamed link');
+export const runName = r => r.name || (r.liaison ? L('Liaison sans nom', 'Unnamed link') : L('Piste sans nom', 'Unnamed run'));
+export const unnamedNote = () => L('OpenStreetMap nomme ici moins de la moitié des kilomètres de pistes. Les tronçons sans nom sont comptés comme des pistes ; ceux d’une même couleur qui se touchent n’en font qu’une. Ils n’entrent pas dans les classements.', 'OpenStreetMap names less than half of the kilometres of runs here. Unnamed stretches are counted as runs; those of one colour that touch count as one. They are left out of the rankings.');
 export const resortName = id => D.resortById.get(id)?.name || id;
 export const liftName = id => { const l = D.liftById.get(id); return l ? (l.name || liftType(l.type)) : id; };
 export const liftLabel = id => { const l = D.liftById.get(id); return l ? `${liftType(l.type)} ${l.name || ''}`.trim() : id; };

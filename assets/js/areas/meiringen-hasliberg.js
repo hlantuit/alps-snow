@@ -14,7 +14,8 @@ export const DOMAIN = { id: 'meiringen-hasliberg', name: 'Meiringen-Hasliberg', 
     // neighbouring ski areas whose OSM outline lies inside the box
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /melchsee/i,
-    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs (many Swiss runs have no name in OSM): shown as links
+    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs (many Swiss runs have no name in OSM)
+    UNNAMED_AS_RUNS: true, // OSM names less than half of the km here: the unnamed coloured ways are runs
     SECTOR_OF: {},
     RESORTS: [
       { id: 'hasliberg', name: 'Hasliberg', ref: [8.23, 46.76], village: [8.198, 46.745] },

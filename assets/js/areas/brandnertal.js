@@ -14,7 +14,8 @@ export const DOMAIN = { id: 'brandnertal', name: 'Brandnertal', country: 'AT', r
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /golm|sonnenkopf|muttersberg|sonnenberg/i,
-    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs: shown as links
+    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs
+    UNNAMED_AS_RUNS: true, // OSM names less than half of the km here: the unnamed coloured ways are runs
     SECTOR_OF: {},
     RESORTS: [
       { id: 'brand', name: 'Brand', ref: [9.74, 47.1], village: [9.7379, 47.1042] },

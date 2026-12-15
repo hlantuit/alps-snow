@@ -14,7 +14,8 @@ export const DOMAIN = { id: 'kals-matrei', name: 'Großglockner Resort Kals-Matr
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /(?!)/i,
-    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs: shown as links
+    EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs
+    UNNAMED_AS_RUNS: true, // OSM names less than half of the km here: the unnamed coloured ways are runs
     SECTOR_OF: {},
     RESORTS: [
       { id: 'matrei', name: 'Matrei', ref: [12.55, 47], village: [12.5387, 47.0011] },

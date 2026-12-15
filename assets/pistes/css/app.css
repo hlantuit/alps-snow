@@ -230,6 +230,7 @@ table.data th { text-align: right; color: var(--ink-3); font-weight: 700; font-s
 table.data td { text-align: right; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
 table.data th:first-child, table.data td:first-child { text-align: left; }
 table.data td:first-child a { color: var(--ink); font-weight: 700; display: inline-flex; gap: 8px; align-items: center; }
+.norun { display: inline-flex; gap: 8px; align-items: center; color: var(--ink-2); }
 table.data tr:hover td { background: rgba(255,255,255,.02); }
 
 /* ---------- finder ---------- */

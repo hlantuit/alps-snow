@@ -17,7 +17,7 @@ const base = (lang = 'fr') => `${live || 'http://localhost:8766/'}${lang === 'fr
 const dataDir = path.join(root, AREA, 'pistes', 'data');
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
 // fake GPS fix in the middle of the longest run, to test the "locate me" pill
-const longest = JSON.parse(fs.readFileSync(path.join(dataDir, 'runs.json'))).runs.filter(r => !r.liaison).sort((a, b) => b.len - a.len)[0];
+const longest = JSON.parse(fs.readFileSync(path.join(dataDir, 'runs.json'))).runs.filter(r => !r.liaison && r.name).sort((a, b) => b.len - a.len)[0];
 const lf = JSON.parse(fs.readFileSync(path.join(dataDir, 'pistes.geojson'))).features.find(f => f.properties.id === longest.id);
 const lline = lf.geometry.coordinates.sort((a, b) => b.length - a.length)[0]; const [glon, glat] = lline[Math.floor(lline.length / 2)];
 const ctx = await browser.newContext({ viewport: { width: +(process.env.VW || 1400), height: +(process.env.VH || 900) }, geolocation: { longitude: glon, latitude: glat, accuracy: 15 }, permissions: ['geolocation'] });
@@ -35,7 +35,7 @@ if (!live) await page.route('**/*', async route => {
   if (url.includes('gc.zgo.at') || url.includes('goatcounter.com')) return route.fulfill({ status: 200, contentType: 'text/javascript', body: '' }); // visit counter: not part of the test
   misses.add(url.slice(0, 120)); return route.fulfill({ status: 404, body: '' });
 });
-const run = JSON.parse(fs.readFileSync(path.join(dataDir, 'runs.json'))).runs.filter(r => !r.liaison).sort((a, b) => b.len - a.len)[0];
+const run = JSON.parse(fs.readFileSync(path.join(dataDir, 'runs.json'))).runs.filter(r => !r.liaison && r.name).sort((a, b) => b.len - a.len)[0];
 // a run has its own page (/<area>/pistes/<id>/); 'run-old' checks that old links #/piste/<id> forward to it
 const pages = [['home', ''], ['run', encodeURIComponent(run.id) + '/'], ['run-old', '#/piste/' + run.id], ['rankings', '#/classements'], ['rankings-sun', '#/classements?t=sunny&c=blue'], ['routes', '#/itineraires'], ['resorts', '#/stations?r=balme'], ['compare', '#/comparer'], ['finder', '#/trouver'], ['method', '#/methode']];
 for (const lang of (process.env.LANGS || 'fr,en').split(',')) { // env LANGS=fr,en,de,it,nl

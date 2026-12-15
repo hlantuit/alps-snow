@@ -21,6 +21,7 @@ export const DOMAIN = { id: 'espace-killy', name: 'Tignes – Val d\'Isère', re
     KEEP: {},
     OTHER_AREAS: /sainte.foy|bonneval|paradiski|arcs|plagne/i,
     EXCLUDE_NAMES: /^$/,
+    ALIAS: { 'Face de Bellevarde': 'Face' }, WHOLE: ['Face'],
     // Resorts: a run belongs to the resort whose reference point is nearest to the run's bottom half.
     // `village` = the front de neige used for "top to village" routes (IGN geocoder positions); `ref` = a point in
     // each sector's ski area (chosen on the map, not measured).

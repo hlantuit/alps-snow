@@ -8,7 +8,7 @@ Ogni stazione ha il suo record: la pista più lunga, la più ripida, il dislivel
 
 ## La pista più lunga
 
-**{{n:r-long-name}}** ({{n:r-long-area}}) è la pista più lunga delle Alpi: **{{n:r-long-km}}** lungo il suo asse, da {{n:r-long-top}} a {{n:r-long-bottom}}, cioè {{n:r-long-drop}} di dislivello e circa {{n:r-long-min}} a passo tranquillo. Il Grand Massif [la annuncia di 14 km](https://www.grand-massif.com/) dalle Grandes Platières; la discesa più lunga che possiamo concatenare fino in fondo a questa pista misura {{n:r-long-chain-km}}. Misuriamo lungo l’asse della pista, il che dà quasi sempre un po’ meno delle cifre delle stazioni.
+**{{n:r-long-name}}** ({{n:r-long-area}}) è la pista più lunga delle Alpi tra le piste con un nome, così come le abbiamo misurate: **{{n:r-long-km}}** lungo il suo asse, da {{n:r-long-top}} a {{n:r-long-bottom}}, cioè {{n:r-long-drop}} di dislivello e circa {{n:r-long-min}} a passo tranquillo. Il Grand Massif [la annuncia di 14 km](https://www.grand-massif.com/) dalle Grandes Platières; la discesa più lunga che possiamo concatenare fino in fondo a questa pista misura {{n:r-long-chain-km}}. Misuriamo lungo l’asse della pista, il che dà quasi sempre un po’ meno delle cifre delle stazioni.
 
 {{fig:records-longest | Le piste più lunghe: lunghezza lungo l’asse di ogni pista con un nome. Colore della barra: colore della pista. In giallo, le più lunghe fuori dalle Alpi, misurate su OpenStreetMap e un terreno a 30 m. Codice del paese dopo il nome.}}
 
@@ -29,7 +29,7 @@ Vince **{{n:r-desc1-area}}**: **{{n:r-desc1-km}}** e {{n:r-desc1-drop}} di disli
 
 ## Il dislivello più grande di una pista
 
-Il record va a **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Poi vengono **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} su {{n:r-drop2-km}}) e **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}).
+Tra le piste con un nome, così come le abbiamo misurate, il record va a **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Poi vengono **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} su {{n:r-drop2-km}}) e **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). La Parsenn, sopra Davos, è più lunga e scende di più: la stazione [la presenta come un’unica pista di 12 km](https://www.davos.ch/en/discover/mountains/parsenn), dal Weissfluhgipfel a Küblis. OpenStreetMap la divide in più piste con nomi diversi, quindi la contiamo come una catena: 12,8 km e 2018 m di dislivello.
 
 ## I 100 metri più ripidi
 

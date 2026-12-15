@@ -1,7 +1,7 @@
 // Router and pages. Each run has its own page /<area>/pistes/<id>/ (RUN, from <html data-run>); the other views are hash
 // routes of /<area>/pistes/: #/ (map), #/classements, #/itineraires, #/stations, #/comparer, #/trouver, #/methode
 import { L, P, getLang, setLang, fmt, m, len, deg, pct, degPct, dur, monthName, doyDate, colourName, colourPlural, aspectName, liftType, COLOURS } from './i18n.js';
-import { D, init, load, runName, resortName, liftName, liftLabel, sunWord, winterSun, summary, slopeFeel, similar, runUrl } from './data.js';
+import { D, init, load, runName, unnamedNote, resortName, liftName, liftLabel, sunWord, winterSun, summary, slopeFeel, similar, runUrl } from './data.js';
 import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
 import { RUN, pageUrl, dataUrl } from '../../js/site.js';
@@ -18,7 +18,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 // legend keys drawn like the map's lifts (basemap.js): cable + pylon ticks, cable + cabin, dashed cable; stations at the ends
 const liftKey = c => `<svg class="lift" viewBox="0 0 22 10" aria-hidden="true"><line x1="3" y1="5" x2="19" y2="5" stroke="#e9f1fb" stroke-width="${c === 'gondola' ? 1.8 : 1.3}"${c === 'drag' ? ' stroke-dasharray="3 2"' : ''}/>${c === 'chair' ? '<line x1="9" y1="2.5" x2="9" y2="7.5" stroke="#e9f1fb"/><line x1="13" y1="2.5" x2="13" y2="7.5" stroke="#e9f1fb"/>' : c === 'gondola' ? '<rect x="8.5" y="2.5" width="5" height="5" rx="1" fill="#0b121c" stroke="#e9f1fb"/>' : ''}<circle cx="2.5" cy="5" r="1.8" fill="#0b121c" stroke="#e9f1fb"/><circle cx="19.5" cy="5" r="1.8" fill="#0b121c" stroke="#e9f1fb"/></svg>`;
 const dot = c => `<i class="dot ${c}"></i>`;
-const runA = r => `<a href="${runUrl(r.id)}">${dot(r.colour)}${esc(runName(r))}</a>`;
+const runA = r => r.name ? `<a href="${runUrl(r.id)}">${dot(r.colour)}${esc(r.name)}</a>` : `<span class="norun">${dot(r.colour)}${esc(runName(r))}</span>`; // unnamed runs have no page
 const bib = (n, cls = '') => `<span class="bib ${n <= 3 ? 'p' + n : ''} ${cls}">${n}</span>`;
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const RESORT_SHORT = A.short;
@@ -55,8 +55,8 @@ async function route() {
 const filt = { colours: new Set(['green', 'blue', 'red', 'black']), resort: '' };
 function home() {
   if (mapApi) { mapApi.map.remove(); mapApi = null; }
-  const named = D.named; const km = named.reduce((t, r) => t + r.len, 0);
-  const top = Math.max(...named.map(r => r.zmax)); const bottom = Math.min(...named.map(r => r.zmin));
+  const named = D.named, counted = D.counted, unnamed = counted.length - named.length; const km = counted.reduce((t, r) => t + r.len, 0);
+  const top = Math.max(...counted.map(r => r.zmax)); const bottom = Math.min(...counted.map(r => r.zmin));
   const longest = [...named].sort((a, b) => b.len - a.len), steep = [...named].filter(r => r.colour !== 'off').sort((a, b) => b.slope.s100 - a.slope.s100), sunny = [...named].filter(r => r.len >= 300).sort((a, b) => winterSun(b) - winterSun(a));
   const podium = (arr, val) => `<ol class="results">${arr.slice(0, 3).map((r, i) => `<li>${bib(i + 1)}<div class="who">${runA(r)}<small>${rs(r.resort)}</small></div><div class="val">${val(r)}</div><div class="gap"></div></li>`).join('')}</ol>`;
   app.innerHTML = `
@@ -75,13 +75,14 @@ function home() {
     <div class="head"><h1>${L('Toutes les pistes, mesurées une à une', 'Every run, measured one by one')}</h1></div>
     <p class="lead">${esc(T(A.lead))}</p>
     <div class="board" style="margin-top:18px">
-      <div><span>${OFFICIAL_LIST ? L('Pistes du plan officiel', 'Runs on the official map') : L('Pistes nommées', 'Named runs')}</span><b>${fmt(named.length)}</b><em>${OFFICIAL_LIST ? L('noms et couleurs officiels', 'official names and colours') : L('noms et couleurs OpenStreetMap', 'OpenStreetMap names and colours')}</em></div>
+      <div><span>${OFFICIAL_LIST ? L('Pistes du plan officiel', 'Runs on the official map') : unnamed ? L('Pistes', 'Runs') : L('Pistes nommées', 'Named runs')}</span><b>${fmt(counted.length)}</b><em>${OFFICIAL_LIST ? L('noms et couleurs officiels', 'official names and colours') : unnamed ? L('dont {0} sans nom sur OpenStreetMap', '{0} of them unnamed in OpenStreetMap', unnamed) : L('noms et couleurs OpenStreetMap', 'OpenStreetMap names and colours')}</em></div>
       <div><span>${L('Longueur totale', 'Total length')}</span><b>${fmt(km / 1000)}<small>km</small></b><em>${L('mesurée sur les tracés', 'measured along the lines')}</em></div>
       <div><span>${L('Point le plus haut', 'Highest point')}</span><b>${fmt(top)}<small>m</small></b><em>${L('départ de piste', 'top of a run')}</em></div>
       <div><span>${L('Point le plus bas', 'Lowest point')}</span><b>${fmt(bottom)}<small>m</small></b><em>${L('arrivée de piste', 'bottom of a run')}</em></div>
       <div><span>${L('Remontées', 'Lifts')}</span><b>${fmt(D.lifts.length)}</b><em>${L('dans OSM', 'in OSM')}</em></div>
       <div><span>${RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')}</span><b>${D.resorts.length}</b><em>${esc(T(A.unitsNote))}</em></div>
-    </div>
+    </div>${unnamed ? `
+    <p class="note">${unnamedNote()}</p>` : ''}
   </section>
   <section class="wrap section">
     <div class="head"><div><div class="kicker blue">${L('Podiums', 'Podiums')}</div><h2>${L('Les records du domaine', 'Ski-area records')}</h2></div><a class="btn" href="#/classements">${L('Tous les classements', 'All rankings')} →</a></div>
@@ -361,8 +362,8 @@ function plan(src, dst, cap) {
 // ---------- resorts ----------
 function stations(q) {
   const sel = q.get('r') || D.resorts[0].id; const r = D.resortById.get(sel) || D.resorts[0];
-  const rr = D.named.filter(x => x.resort === r.id);
-  const best = (f, fmtv, filter = () => true) => { const x = rr.filter(filter).sort((a, b) => f(b) - f(a))[0]; return x ? `${runA(x)} <span class="muted num">${fmtv(x)}</span>` : '–'; };
+  const rr = D.counted.filter(x => x.resort === r.id);
+  const best = (f, fmtv, filter = () => true) => { const x = rr.filter(x => x.name && filter(x)).sort((a, b) => f(b) - f(a))[0]; return x ? `${runA(x)} <span class="muted num">${fmtv(x)}</span>` : '–'; };
   const sortK = q.get('s') || 'len';
   const cols = [['name', L('Piste', 'Run')], ['len', L('Longueur', 'Length')], ['drop', L('Dénivelé', 'Drop')], ['top', L('Départ', 'Top')], ['mean', L('Pente moy.', 'Mean slope')], ['s100', L('Max 100 m', 'Max 100 m')], ['score', L('Indice', 'Index')], ['sun', L('Soleil', 'Sun')], ['snow', L('Neige', 'Snow')]];
   const val = (x, k) => ({ name: x.name, len: x.len, drop: x.drop, top: x.top, mean: x.slope.mean, s100: x.slope.s100, score: x.score, sun: winterSun(x), snow: x.snow.idx }[k]);
@@ -380,7 +381,7 @@ function stations(q) {
     <div class="card"><div class="caps">${L('Pour débuter', 'For beginners')}</div><div style="margin-top:6px">${best(x => -x.score, x => fmt(x.score, 1) + '/10', x => ['green', 'blue'].includes(x.colour) && x.len >= 300)}</div></div>
   </div>
   <div class="card"><h3>${L('Toutes les pistes', 'All runs')}</h3><div class="tablewrap"><table class="data"><thead><tr>${cols.map(([k, t]) => `<th data-s="${k}">${t}${k === sortK ? ' ↓' : ''}</th>`).join('')}</tr></thead><tbody>
-  ${sorted.map(x => `<tr><td>${runA(x)}</td><td>${len(x.len)}</td><td>${fmt(x.drop)} m</td><td>${fmt(x.top)} m</td><td>${deg(x.slope.mean)}</td><td>${deg(x.slope.s100)}</td><td>${fmt(x.score, 1)}</td><td>${fmt(winterSun(x), 1)} h</td><td>${'●'.repeat(x.snow.idx)}<span class="faint">${'●'.repeat(5 - x.snow.idx)}</span></td></tr>`).join('')}</tbody></table></div></div>
+  ${sorted.map(x => `<tr><td>${runA(x)}</td><td>${len(x.len)}</td><td>${fmt(x.drop)} m</td><td>${fmt(x.top)} m</td><td>${deg(x.slope.mean)}</td><td>${deg(x.slope.s100)}</td><td>${fmt(x.score, 1)}</td><td>${fmt(winterSun(x), 1)} h</td><td>${'●'.repeat(x.snow.idx)}<span class="faint">${'●'.repeat(5 - x.snow.idx)}</span></td></tr>`).join('')}</tbody></table></div>${rr.some(x => !x.name) ? `<p class="note">${unnamedNote()}</p>` : ''}</div>
   <div class="card" style="margin-top:16px"><h3>${L('Remontées', 'Lifts')}</h3><div class="tablewrap"><table class="data"><thead><tr><th>${L('Nom', 'Name')}</th><th>${L('Type', 'Type')}</th><th>${L('Longueur', 'Length')}</th><th>${L('Dénivelé', 'Rise')}</th><th>${L('Haut', 'Top')}</th><th>${L('Durée', 'Ride')}</th></tr></thead><tbody>
   ${ls.sort((a, b) => b.zt - a.zt).map(l => `<tr><td>${liftIco} ${esc(l.name || '–')}</td><td>${liftType(l.type)}</td><td>${len(l.len)}</td><td>${fmt(l.zt - l.zb)} m</td><td>${fmt(l.zt)} m</td><td>${dur(l.time)}${l.dur ? '' : ' ≈'}</td></tr>`).join('')}</tbody></table></div><p class="note">${L('≈ : durée estimée (vitesse type), sinon durée indiquée sur OSM.', '≈: estimated ride time (typical speed), otherwise the OSM value.')}</p></div></div>`;
   C.colourBar($('#rbar'), r.byColour, r.km);
@@ -472,7 +473,8 @@ async function method() {
   <h3>${L('Itinéraires', 'Routes')}</h3>
   <p>${L('Le domaine est un graphe : chaque tronçon de piste va du point haut au point bas, chaque remontée du bas vers le haut. Durées : ski à allure tranquille (verte 16 km/h, bleue 22, rouge et noire 25), remontées à leur durée OSM ou à une vitesse type, plus 3 minutes d’attente. Aucune information d’ouverture ou de fermeture n’est utilisée.', 'The area is a graph: each piece of run goes from its high end to its low end, each lift from bottom to top. Times: relaxed skiing (green 16 km/h, blue 22, red and black 25), lifts at their OSM duration or a typical speed, plus a 3-minute wait. No opening or closing information is used.')}</p>
   <h3>${L('Qualité de la carte OSM', 'OSM map quality')}</h3>
-  <p>${L('Carte OSM du {0} : {1} pistes nommées, {2} liaisons sans nom, {3} pistes découpées en plusieurs tronçons. Extrémités qui ne rejoignent rien (à vérifier, ce ne sont pas forcément des culs-de-sac) :', 'OSM map of {0}: {1} named runs, {2} unnamed links, {3} runs split into several pieces. Ends that join nothing (to check, not necessarily dead ends):', q.osmTimestamp?.slice(0, 10), q.runs, q.liaisons, q.splitRuns)}</p>
+  <p>${L('Carte OSM du {0} : {1} pistes nommées, {2} liaisons sans nom, {3} pistes découpées en plusieurs tronçons. Extrémités qui ne rejoignent rien (à vérifier, ce ne sont pas forcément des culs-de-sac) :', 'OSM map of {0}: {1} named runs, {2} unnamed links, {3} runs split into several pieces. Ends that join nothing (to check, not necessarily dead ends):', q.osmTimestamp?.slice(0, 10), q.runs, q.liaisons, q.splitRuns)}</p>${q.unnamedRuns ? `
+  <p>${unnamedNote()}</p>` : ''}
   <ul>${q.loose.map(l => `<li>${dot(l.colour)} ${esc(l.name || L('sans nom', 'unnamed'))} — ${l.end ? L('fin', 'end') : L('début', 'start')} · <a href="https://www.openstreetmap.org/edit?way=${l.osm}">${L('modifier sur OSM', 'edit on OSM')}</a></li>`).join('')}</ul>
   ${q.official ? `<h3>${L('Écarts avec le plan officiel', 'Differences with the official map')}</h3>
   <p>${L('Sur le plan officiel mais sans tracé (ni OSM, ni GPS officiel) : ', 'On the official map but with no line (neither OSM nor official GPS): ')}${q.official.missing.map(x => `${dot(x.colour)} ${esc(x.name)}`).join(', ') || '–'}.</p>

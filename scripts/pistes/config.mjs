@@ -13,6 +13,18 @@ export const BBOX = DOMAIN_INFO.bbox;
 export const { KEEP, OTHER_AREAS, EXCLUDE_NAMES, RESORTS, OFFICIAL, MELT_POINT } = DOMAIN_INFO.runs;
 export const DROP = DOMAIN_INFO.runs.DROP || []; // boxes {s, w, n, e}: ways lying wholly in one are left out (neighbour without OSM outline)
 export const SECTOR_OF = DOMAIN_INFO.runs.SECTOR_OF || {}; // run name -> sector id, where the nearest reference point is wrong
+// OSM name -> the official map's name, where the two differ too much to be matched (Val d'Isère: "Face de Bellevarde" / "FACE")
+export const ALIAS = DOMAIN_INFO.runs.ALIAS || {};
+// Runs (name on the site) built way by way from the top down instead of by the downhill path: the Sarenne's path stopped
+// at a 10 m piece lying 2 m uphill (5.4 km instead of 8.0), the Face de Bellevarde's pieces do not touch
+export const WHOLE = DOMAIN_INFO.runs.WHOLE || [];
+// Areas where OpenStreetMap names less than half of the marked km: the unnamed ways that have a colour are counted as
+// runs, not as links. Ways of one colour that touch make one such "run", so their km are right but they are no single
+// run of the piste map: the rankings and records leave them out.
+export const UNNAMED_AS_RUNS = !!DOMAIN_INFO.runs.UNNAMED_AS_RUNS, UNNAMED_MIN_M = 100;
+// aerialway values that carry no skiers: structures, goods and zip lines, avalanche-blasting cables, lifts planned,
+// being built, closed or gone
+export const NOT_A_LIFT = new Set(['station', 'pylon', 'zip_line', 'goods', 'explosive', 'avalanche', 'service', 'proposed', 'planned', 'construction', 'abandoned', 'disused', 'demolished', 'dismantled', 'razed', 'removed', 'no']);
 // Left out on purpose everywhere: off-piste routes (OSM piste:difficulty=freeride, shown orange).
 export const EXCLUDE_DIFFICULTY = new Set(['freeride', 'extreme']);
 

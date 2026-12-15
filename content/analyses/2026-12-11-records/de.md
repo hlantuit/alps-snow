@@ -8,7 +8,7 @@ Jedes Skigebiet hat seinen Rekord: die längste Piste, die steilste, die grösst
 
 ## Die längste Piste
 
-**{{n:r-long-name}}** ({{n:r-long-area}}) ist die längste Piste der Alpen: **{{n:r-long-km}}** entlang ihrer Mittellinie, von {{n:r-long-top}} bis {{n:r-long-bottom}}, also {{n:r-long-drop}} Höhendifferenz und etwa {{n:r-long-min}} in gemütlichem Tempo. Das Grand Massif [gibt sie mit 14 km an](https://www.grand-massif.com/), ab den Grandes Platières; die längste Abfahrt, die wir bis zum Ende dieser Piste aneinanderreihen können, misst {{n:r-long-chain-km}}. Wir messen entlang der Mittellinie der Piste, was fast immer etwas weniger ergibt als die Zahlen der Skigebiete.
+**{{n:r-long-name}}** ({{n:r-long-area}}) ist die längste Piste der Alpen unter den benannten Pisten, so wie wir sie gemessen haben: **{{n:r-long-km}}** entlang ihrer Mittellinie, von {{n:r-long-top}} bis {{n:r-long-bottom}}, also {{n:r-long-drop}} Höhendifferenz und etwa {{n:r-long-min}} in gemütlichem Tempo. Das Grand Massif [gibt sie mit 14 km an](https://www.grand-massif.com/), ab den Grandes Platières; die längste Abfahrt, die wir bis zum Ende dieser Piste aneinanderreihen können, misst {{n:r-long-chain-km}}. Wir messen entlang der Mittellinie der Piste, was fast immer etwas weniger ergibt als die Zahlen der Skigebiete.
 
 {{fig:records-longest | Die längsten Pisten: Länge entlang der Mittellinie jeder benannten Piste. Balkenfarbe: Farbe der Piste. Gelb: die längsten ausserhalb der Alpen, gemessen auf OpenStreetMap und einem 30-m-Geländemodell. Ländercode nach dem Namen.}}
 
@@ -29,7 +29,7 @@ Die längste Abfahrt ist nicht eine Piste: Man reiht sie aneinander. Wir haben j
 
 ## Die grösste Höhendifferenz einer Piste
 
-Der Rekord geht an **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Danach kommen **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} auf {{n:r-drop2-km}}) und **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}).
+Unter den benannten Pisten, so wie wir sie gemessen haben, geht der Rekord an **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Danach kommen **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} auf {{n:r-drop2-km}}) und **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). Die Parsenn-Abfahrt oberhalb von Davos ist länger und überwindet mehr Höhe: Das Skigebiet [stellt sie als eine einzige Piste von 12 km vor](https://www.davos.ch/en/discover/mountains/parsenn), vom Weissfluhgipfel bis Küblis. In OpenStreetMap besteht sie aus mehreren Pisten mit verschiedenen Namen; wir zählen sie deshalb als Kette: 12.8 km und 2'018 m Höhendifferenz.
 
 ## Die steilsten 100 Meter
 
