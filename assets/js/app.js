@@ -7,6 +7,8 @@ import { createMap, SNOW_RAMP, SNOW_CLASSES, DEPTH_RAMP, BARE_COLOR } from './ma
 import * as SP from './snowpack.js';
 import * as B from './bulletin.js';
 import { HAS_SHADE } from './basemap.js';
+import { dayWx } from './run-weather.js';
+import { initRunsToday, renderRunsToday } from './runs-today.js';
 
 const HOUR = 3600e3;
 const $ = id => document.getElementById(id);
@@ -756,17 +758,7 @@ function syncMap() {
 // Weather of a forecast day, at the village, from the blended forecast: precipitation decides snow / rain / mixed,
 // otherwise the daytime (09–17 h) cloud cover decides sun / sun and cloud / cloud. Drawn as a small line icon.
 function dayWeather(w) {
-  const rows = (S.cons[BZ] || []).filter(x => x.n && x.time > w.from && x.time <= w.end);
-  if (!rows.length) return null;
-  const PR = rows.reduce((a, x) => a + (x.p || 0), 0), SWE = rows.reduce((a, x) => a + (x.swe || 0), 0);
-  if (PR >= 1) { const f = SWE / PR; return f >= 0.7 ? 'snow' : f <= 0.3 ? 'rain' : 'mixed'; }
-  const hr = x => +new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Paris' }).format(new Date(x.time));
-  let day = rows.filter(x => x.cloudLow !== null && hr(x) >= 9 && hr(x) <= 17);
-  if (!day.length) day = rows.filter(x => x.cloudLow !== null);
-  if (!day.length) return null;
-  // total cover from the three layers, assuming random overlap
-  const c = day.reduce((a, x) => a + 100 * (1 - (1 - x.cloudLow / 100) * (1 - x.cloudMid / 100) * (1 - x.cloudHigh / 100)), 0) / day.length;
-  return c < 30 ? 'sun' : c < 70 ? 'part' : 'cloud';
+  return dayWx((S.cons[BZ] || []).filter(x => x.n && x.time > w.from && x.time <= w.end));
 }
 const WX_NAME = k => ({ sun: () => L('ensoleillé', 'sunny'), part: () => L('éclaircies', 'sunny spells'), cloud: () => L('nuageux', 'cloudy'), snow: () => L('neige', 'snow'), rain: () => L('pluie', 'rain'), mixed: () => L('pluie et neige', 'rain and snow') })[k]?.() ?? '';
 const CLOUD = 'M4.6 11.2h7.1a2.6 2.6 0 0 0 .2-5.2 3.6 3.6 0 0 0-6.9-.6A2.9 2.9 0 0 0 4.6 11.2z';
@@ -828,6 +820,7 @@ function paintDay() {
 async function renderAll() {
   if (S.fc) { renderNow(); renderKpis48(); render48(); renderModels(); initSatToggle(); syncMap(); renderBulletin(); }
   if (S.ensStats) render15();
+  renderRunsToday();
   renderSeason(); renderCams(); renderArchive(); renderMethods(); renderResort();
 }
 
@@ -845,6 +838,7 @@ async function main() {
   initLang();
   ['chart-48', 'chart-alt', 'chart-d15-daily', 'chart-d15-temp', 'chart-d15-cum', 'chart-cmp', 'chart-weekly', 'chart-monthly', 'chart-arch-cum', 'chart-arch-depth', 'chart-arch-totals', 'chart-stripes'].forEach(id => C.observe($(id)));
   initMap();
+  initRunsToday($('runs-today'), S, WX_NAME);
   renderCams(); renderMethods();
   D.fetchBaked('bulletin.json').then(b => { S.ai = b; renderBulletin(); });
   D.fetchBaked('resort.json').then(r => { S.resort = r; renderResort(); });
@@ -864,7 +858,7 @@ async function main() {
     D.fetchCloudLayers().then(c => { S.clouds = c; if (S.mapReady && document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
     S.fc = D.applyCalibration(await D.fetchModels(), S.calib, S.now);
     computeConsensus(); computeBands();
-    renderNow(); renderKpis48(); render48(); renderModels(); renderBulletin();
+    renderNow(); renderKpis48(); render48(); renderModels(); renderBulletin(); renderRunsToday();
     Promise.allSettled([histP, snowP, obsP]).then(([h, s]) => {
       if (h.status === 'fulfilled') runPack(h.value, s.status === 'fulfilled' ? s.value : []);
       else console.warn('history', h.reason);

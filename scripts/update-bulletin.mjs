@@ -10,7 +10,8 @@ import fs from 'node:fs';
 import * as D from '../assets/js/data.js';
 import * as SP from '../assets/js/snowpack.js';
 import * as B from '../assets/js/bulletin.js';
-import { SITE } from '../assets/js/config.js'; // SITE_ID=toussuire for La Toussuire
+import { skiDays } from '../assets/js/run-weather.js';
+import { SITE, DOMAIN_INFO } from '../assets/js/config.js'; // SITE_ID=toussuire for La Toussuire
 const OUT = `data/${SITE.dataDir}bulletin.json`;
 
 const HOUR = 3600e3;
@@ -53,7 +54,7 @@ try {
   pack = SP.runSnowpack({ hist, bands: cons, fcTime: fc.time, obs: SP.snowObservations(rows, obs, now), now });
   // flat-ground snow depth per 100 m band now, for the daily Alps snow map of the home page (scripts/make-snow-map.py)
   fs.mkdirSync(`data/${SITE.dataDir}`, { recursive: true });
-  fs.writeFileSync(`data/${SITE.dataDir}snowprofile.json`, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length }));
+  fs.writeFileSync(`data/${SITE.dataDir}snowprofile.json`, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length, ...(DOMAIN_INFO.runsWeather ? { fc: skiDays(cons, days, SITE.base.z) } : {}) }));
   const last = [...obs].reverse().find(o => o.hs !== null && o.hs !== undefined);
   if (last) obsHs = { cm: last.hs, where: SITE.auto.name, time: last.time };
 } catch (e) { log('snowpack failed', e.message); }

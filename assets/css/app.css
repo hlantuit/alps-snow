@@ -279,6 +279,29 @@ h2 { font-size: clamp(30px, 4vw, 46px); line-height: 1.05; letter-spacing: -0.02
 .findings li b { color: var(--ink); }
 .findings .h { display: block; color: var(--glacier); font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 4px; }
 
+/* Runs today (assets/js/runs-today.js) */
+#runs-today { min-height: 820px; } /* room kept before the list loads, so the sections below do not jump */
+@media (max-width: 1100px) { #runs-today { min-height: 1700px; } }
+#runs-today[hidden] { display: none; }
+.rt-seg { margin-bottom: 18px; }
+.rt-seg button { display: inline-flex; align-items: center; gap: 6px; }
+.rt-dot { flex: none; width: 11px; height: 11px; border-radius: 50%; background: #2fc46b; }
+.rt-dot.blue { background: #3d8bff; } .rt-dot.red { background: #ff4b4b; } .rt-dot.black { background: #0a0a0a; box-shadow: 0 0 0 1.5px rgba(235, 242, 255, .75); }
+.rt-list { list-style: none; margin: 0; padding: 0; }
+.rt-list li + li { border-top: 1px solid var(--line); }
+.rt-list a { display: flex; align-items: center; gap: 10px; padding: 10px 6px; margin: 0 -6px; border-radius: 10px; color: var(--ink); text-decoration: none; }
+.rt-list a:hover { background: rgba(148, 180, 255, .07); }
+.rt-n { flex: 1; min-width: 0; }
+.rt-n b { display: block; font-size: 14px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rt-n small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-3); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.rt-v { flex: none; text-align: right; color: var(--ink-2); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.rt-v b { color: var(--ink); font-size: 18px; font-weight: 700; }
+.rt-sun { display: flex; gap: 2px; justify-content: flex-end; margin-bottom: 3px; }
+.rt-sun i { width: 6px; height: 12px; border-radius: 2px; background: linear-gradient(rgba(255, 200, 97, var(--p)), rgba(255, 200, 97, var(--p))), #1d2a42; }
+@media (max-width: 760px) { .rt-seg { gap: 0; } .rt-seg button { padding: 6px 8px; font-size: 12px; gap: 5px; } .rt-seg .rt-dot { width: 9px; height: 9px; } }
+.rt-none { color: var(--ink-3); font-size: 13px; padding: 14px 0; }
+.rt-all { margin: 14px 0 0; font-weight: 700; font-size: 14px; }
+
 /* Webcams */
 .cams { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .cam { position: relative; margin: 0; aspect-ratio: 16 / 10; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line-2); background: linear-gradient(160deg, #13223a, #0a1120); box-shadow: var(--shadow); }

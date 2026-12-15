@@ -256,3 +256,5 @@ a > .dot { margin-right: 6px; } .results .who a > .dot, table.data a > .dot, .su
 .map-label .z { font-size: 11px; color: #cfe3ff; font-weight: 600; }
 .map-label.peak .n::before { content: '▲ '; font-size: 9px; color: #cfe3ff; }
 .map-label.village .n { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+/* forecast on a run's page (run-fc): three days fit a phone */
+@media (max-width: 640px) { table.data.fc { font-size: 13px; } table.data.fc th, table.data.fc td { padding-left: 4px; padding-right: 4px; white-space: nowrap; } table.data.fc td:first-child { white-space: normal; } table.data.fc td:first-child .faint { display: block; } }

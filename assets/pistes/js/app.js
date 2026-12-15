@@ -4,7 +4,8 @@ import { L, P, getLang, setLang, fmt, m, len, deg, pct, degPct, dur, monthName, 
 import { D, init, load, runName, unnamedNote, resortName, liftName, liftLabel, sunWord, winterSun, summary, slopeFeel, similar, runUrl } from './data.js';
 import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
-import { RUN, pageUrl, dataUrl } from '../../js/site.js';
+import { RUN, ROOT, pageUrl, dataUrl } from '../../js/site.js';
+import { atElev, depthAt, villageFor, snowProfileOf } from '../../js/run-weather.js';
 import { DOMAIN_INFO, ALL_DOMAINS } from '../../js/config.js';
 import { A, RES, COUNTRY, OFFICIAL_LIST } from './area.js';
 // the terrain source named in the footer (HTML)
@@ -134,13 +135,10 @@ async function snowNow(r, prof) {
   const box = $('#snow-now'); if (!box) return;
   const fail = () => { box.innerHTML = `<p class="note">${L('Hauteur de neige modélisée indisponible pour le moment.', 'Modelled snow depth unavailable at the moment.')}</p>`; };
   const at = D.resortById.get(r.resort)?.village;
-  const d2 = v => at ? ((v.lon - at[0]) * Math.cos(v.lat * Math.PI / 180)) ** 2 + (v.lat - at[1]) ** 2 : 0;
-  const v = (ALL_DOMAINS.find(d => d.id === DOMAIN_INFO.id)?.villages || []).slice().sort((a, b) => d2(a) - d2(b))[0];
-  if (!v) return fail();
-  let s;
-  try { s = await fetch(`${dataUrl('meteo')}${v.dataDir}snowprofile.json?h=${Math.floor(Date.now() / 36e5)}`).then(x => { if (!x.ok) throw new Error(x.status); return x.json(); }); } catch { return fail(); }
-  if (!Array.isArray(s.cm) || !s.cm.length || !(Date.now() - Date.parse(s.time) < 48 * 36e5)) return fail();
-  const cmAt = z => { const i = (z - s.z0) / s.dz; if (i <= 0) return s.cm[0]; if (i >= s.cm.length - 1) return s.cm.at(-1); const k = Math.floor(i); return s.cm[k] + (s.cm[k + 1] - s.cm[k]) * (i - k); };
+  const v = villageFor(ALL_DOMAINS.find(d => d.id === DOMAIN_INFO.id)?.villages || [], at);
+  const s = v && await snowProfileOf(dataUrl('meteo'), v); if (!s) return fail();
+  forecastCard(r, s, v);
+  const cmAt = z => depthAt(s, z);
   const zAt = f => {
     if (!prof?.length) return r.top + (r.bottom - r.top) * f;
     const d = prof.at(-1)[0] * f, j = prof.findIndex(p => p[0] >= d);
@@ -152,6 +150,26 @@ async function snowNow(r, prof) {
   box.innerHTML = `<div class="caps" style="margin:12px 0 4px">${L('Neige au sol aujourd’hui (modèle)', 'Snow on the ground today (model)')}</div>
       <dl class="kv">${pts.map(([k, z, c]) => `<dt>${k} <span class="faint">· ${fmt(z)} m</span></dt><dd>${c < 1 ? L('pas de neige', 'no snow') : `<b>${fmt(c)}</b> cm`}</dd>`).join('')}</dl>
       <p class="note">${L('Modèle de manteau neigeux du site, calé sur les mesures des stations, pour {0} : terrain plat à la même altitude, {1}. Sans neige de culture ni damage.', 'The site’s snowpack model, fitted to station measurements, for {0}: flat ground at the same elevation, {1}. Snowmaking and grooming not included.', esc(v.name), when)}</p>`;
+}
+// Forecast at the start and finish of the run for the next ski days (pilot, DOMAIN.runsWeather): the corrected model
+// average of the village's weather page, written with the snow profile every hour (run-weather.js, skiDays)
+const WX_TEXT = k => ({ sun: () => L('ensoleillé', 'sunny'), part: () => L('éclaircies', 'sunny spells'), cloud: () => L('nuageux', 'cloudy'), snow: () => L('neige', 'snow'), rain: () => L('pluie', 'rain'), mixed: () => L('pluie et neige', 'rain and snow') }[k] || (() => '–'))();
+function forecastCard(r, s, v) {
+  const box = $('#run-fc'), f = s.fc; if (!box || !f?.days?.length) return;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()); const days = f.days.filter(d => d.date >= today); if (!days.length) return;
+  const at = (a, z) => atElev(a, f.z0, f.dz, z), rng = (d, z) => { const a = Math.round(at(d.t0, z)), b = Math.round(at(d.t1, z)); return a === b ? `${fmt(b)}°` : `${fmt(a)}° / ${fmt(b)}°`; }, cm = v => (v < 0.5 ? '–' : `${fmt(v)} cm`);
+  const name = d => new Intl.DateTimeFormat(getLang(), { weekday: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(d.date + 'T12:00Z'));
+  const row = (t, fn) => `<tr><td>${t}</td>${days.map(d => `<td class="num">${fn(d)}</td>`).join('')}</tr>`;
+  const when = new Intl.DateTimeFormat(getLang(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(s.time));
+  box.innerHTML = `<div class="card"><h3>${L('La météo sur cette piste', 'The weather on this run')}</h3><div class="tablewrap"><table class="data fc"><thead><tr><th></th>${days.map(d => `<th>${esc(name(d))}</th>`).join('')}</tr></thead><tbody>
+    ${row(L('Temps', 'Sky'), d => WX_TEXT(d.wx))}
+    ${row(`${L('Température, départ', 'Temperature, top')} <span class="faint">${fmt(r.top)} m</span>`, d => rng(d, r.top))}
+    ${row(`${L('Température, arrivée', 'Temperature, bottom')} <span class="faint">${fmt(r.bottom)} m</span>`, d => rng(d, r.bottom))}
+    ${row(L('Neige fraîche, départ', 'Fresh snow, top'), d => cm(at(d.cm, r.top)))}
+    ${row(L('Neige fraîche, arrivée', 'Fresh snow, bottom'), d => cm(at(d.cm, r.bottom)))}
+    ${row(L('Rafales', 'Gusts'), d => `${fmt(d.gust)} km/h`)}
+    </tbody></table></div><p class="note">${L('Températures la plus basse et la plus haute entre 9 h et 17 h ; neige fraîche sur la journée entière. Moyenne des modèles corrigée avec les stations, calculée {0} ; les rafales valent pour le secteur, pas pour les crêtes.', 'Lowest and highest temperature between 9:00 and 17:00; fresh snow over the whole day. Model average corrected with the stations, computed {0}; gusts are for the area, not the ridges.', when)} <a href="${ROOT}${getLang() === 'fr' ? '' : getLang() + '/'}${v.id}/">${L('Météo complète : {0}', 'Full weather: {0}', esc(v.name))} →</a></p></div>`;
+  box.hidden = false;
 }
 const pctRank = (r, f) => { const pool = D.named.filter(x => x.colour === r.colour && x.len >= 150); return Math.round(pool.filter(x => f(x) < f(r)).length / Math.max(1, pool.length - 1) * 100); };
 async function runPage(id) {
@@ -185,6 +203,7 @@ async function runPage(id) {
     <div><span>${L('Durée', 'Time')}</span><b class="t">${dur(r.time.relax)}</b><em>${L('tranquille', 'relaxed')} · ${L('sportif', 'sporty')} ${dur(r.time.sport)}</em></div>
     <div><span>${L('Indice de difficulté', 'Difficulty index')}</span><b>${fmt(r.score, 1)}<small>/10</small></b><em>${L('calculé sur la pente', 'computed from slope')}</em></div>
   </div></section>
+  <section class="section" id="run-fc" hidden></section>
   <section class="grid g21">
     <div class="card"><h3>${L('Profil de la piste', 'Run profile')}</h3><div class="chart" id="c-prof"></div><div class="scale" id="c-scale"></div>
       <p class="note">${L('Couleur = pente sur 50 m, mesurée dans le sens de la descente. INT 1–3 : points intermédiaires à 25, 50 et 75 % de la longueur ; cercle : début du passage de 100 m le plus raide.', 'Colour = slope over 50 m, measured in the direction of travel. INT 1–3: split points at 25, 50 and 75 % of the length; circle: start of the steepest 100 m.')}
