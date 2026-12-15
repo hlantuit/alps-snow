@@ -42,6 +42,9 @@
     { "id": "isola-2000", "pass": "Isola 2000 journée", "price": 44, "season": "2026-27", "covers": "full", "url": "https://isola2000.com/ski-pass/", "checked": "2026-12-08" },
     { "id": "auron", "pass": "Auron journée", "price": 44, "season": "2026-27", "covers": "full", "url": "https://hiver.auron.com/forfaits/tarifs-journee-1-2-journee/", "checked": "2026-12-08" },
     { "id": "valberg", "pass": "Valberg ski alpin 1 jour", "price": 39, "season": "2026-27", "covers": "full", "url": "https://www.valberg.com/app/uploads/2024/03/valberg-tarifs-forfaits-hiver26-27-2.pdf", "checked": "2026-12-08" },
-    { "id": "alpe-du-grand-serre", "pass": "Alpe du Grand Serre 1 jour", "price": 36, "season": "2026-27", "covers": "full", "url": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/forfaits/forfait-journee/", "checked": "2026-12-12" }
+    { "id": "alpe-du-grand-serre", "pass": "Alpe du Grand Serre 1 jour", "price": 36, "season": "2026-27", "covers": "full", "url": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/forfaits/forfait-journee/", "checked": "2026-12-12" },
+    {"id": "montclar", "pass": "Montclar 1 jour, haute saison", "price": 34.7, "season": "2026-27", "covers": "full", "url": "https://www.montclar.com/ski/je-reserve-mon-forfait/", "checked": "2026-12-15"},
+    {"id": "le-seignus", "pass": "Val d'Allos - Le Seignus 1 jour", "price": 35, "season": "2026-27", "covers": "full", "url": "https://www.valdallos.com/medias/documents/Grilles_tarifaires_des_domaines_skiables_26-27.pdf", "checked": "2026-12-15"},
+    {"id": "hirmentaz", "pass": "Hirmentaz - Les Habères 1 jour", "price": 36, "season": "2026-27", "covers": "full", "url": "https://hirmentaz-bellevaux.com/files/130/BLVX-SESAT_skitarifs%202026-2027.pdf", "checked": "2026-12-15"}
   ]
 }

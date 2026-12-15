@@ -1,6 +1,6 @@
 {
  "about": "Written by scripts/passes-world/measure.py (method in its docstring). km = 2-D length of OSM downhill ways inside the kept landuse=winter_sports outlines; vert = 99.5th - 0.5th percentile of the Mapterhorn terrain along them.",
- "measured": "2026-12-12",
+ "measured": "2026-12-15",
  "areas": {
   "zermatt": {
    "km": 188.0,
@@ -1884,6 +1884,183 @@
    ],
    "other_outlines": [
     "Eckbauer [w777486417] 1.1 km"
+   ]
+  },
+  "anzere": {
+   "km": 28.1,
+   "km_raw": 32.6,
+   "km_named": 26.1,
+   "vert": 845,
+   "vert_max": 894,
+   "top": 2392,
+   "ways": 156,
+   "outlines": [
+    "Anzère [w1027139922] 32.6 km"
+   ],
+   "other_outlines": [
+    "Crans-Montana [w599002420] 7.9 km"
+   ]
+  },
+  "hoch-ybrig": {
+   "km": 22.8,
+   "km_raw": 24.6,
+   "km_named": 21.1,
+   "vert": 785,
+   "vert_max": 792,
+   "top": 1828,
+   "ways": 46,
+   "outlines": [
+    "Hoch-Ybrig [w601136474] 24.6 km"
+   ],
+   "other_outlines": [
+    "Skilift Oberiberg [w660172768] 3.9 km",
+    "Skilifte Ibergeregg [w1456249367] 7.5 km",
+    "Ibergeregg-Handgruobi [w1456249421] 10.6 km"
+   ]
+  },
+  "mythenregion": {
+   "km": 39.0,
+   "km_raw": 41.9,
+   "km_named": 22.8,
+   "vert": 935,
+   "vert_max": 982,
+   "top": 1586,
+   "ways": 75,
+   "outlines": [
+    "Brunni-Holzegg-Rotenflue [w601236124] 14.8 km",
+    "Skilifte Ibergeregg [w1456249367] 7.5 km",
+    "Skilift Brunni [w1456249417] 1.1 km",
+    "Brunni-Haggenegg [w1456249420] 7.8 km",
+    "Ibergeregg-Handgruobi [w1456249421] 10.9 km"
+   ],
+   "other_outlines": [
+    "Hoch-Ybrig [w601136474] 9.4 km",
+    "Sattel-Hochstuckli [w1227118712] 9.7 km"
+   ]
+  },
+  "leukerbad": {
+   "km": 22.4,
+   "km_raw": 24.9,
+   "km_named": 22.0,
+   "vert": 1192,
+   "vert_max": 1208,
+   "top": 2589,
+   "ways": 45,
+   "outlines": [
+    "Leukerbad (Torrent) [w1226017306] 24.9 km"
+   ],
+   "other_outlines": []
+  },
+  "graechen": {
+   "km": 15.0,
+   "km_raw": 16.6,
+   "km_named": 0.5,
+   "vert": 1213,
+   "vert_max": 1246,
+   "top": 2853,
+   "ways": 43,
+   "outlines": [
+    "Grächen [w1226460886] 16.6 km"
+   ],
+   "other_outlines": [
+    "Moosalpregion [w665127845] 1.7 km",
+    "Staldenried - Gspon [w1227364416] 2.4 km"
+   ]
+  },
+  "kaunertal": {
+   "km": 25.9,
+   "km_raw": 32.1,
+   "km_named": 25.1,
+   "vert": 939,
+   "vert_max": 960,
+   "top": 3098,
+   "ways": 52,
+   "outlines": [
+    "Kaunertaler Gletscher [w601130440] 32.1 km"
+   ],
+   "other_outlines": []
+  },
+  "heiligenblut": {
+   "km": 23.7,
+   "km_raw": 25.4,
+   "km_named": 23.4,
+   "vert": 1653,
+   "vert_max": 1673,
+   "top": 2891,
+   "ways": 40,
+   "outlines": [
+    "Großglockner Heiligenblut [w341908909] 25.4 km"
+   ],
+   "other_outlines": []
+  },
+  "grosseck-speiereck": {
+   "km": 22.3,
+   "km_raw": 25.0,
+   "km_named": 4.5,
+   "vert": 1224,
+   "vert_max": 1257,
+   "top": 2310,
+   "ways": 69,
+   "outlines": [
+    "Großeck-Speiereck [w540209109] 25.0 km"
+   ],
+   "other_outlines": [
+    "Katschberg-Aineck [w29188395] 20.1 km",
+    "Fanningberg [w335648146] 7.6 km"
+   ]
+  },
+  "lofer": {
+   "km": 20.8,
+   "km_raw": 22.5,
+   "km_named": 20.5,
+   "vert": 1030,
+   "vert_max": 1046,
+   "top": 1666,
+   "ways": 31,
+   "outlines": [
+    "Almenwelt Lofer [w1368064632] 22.5 km"
+   ],
+   "other_outlines": []
+  },
+  "kappl": {
+   "km": 28.3,
+   "km_raw": 32.5,
+   "km_named": 2.6,
+   "vert": 1446,
+   "vert_max": 1466,
+   "top": 2638,
+   "ways": 153,
+   "outlines": [
+    "Kappl [w539400827] 32.5 km"
+   ],
+   "other_outlines": []
+  },
+  "schoeneben": {
+   "km": 24.5,
+   "km_raw": 27.6,
+   "km_named": 23.5,
+   "vert": 912,
+   "vert_max": 923,
+   "top": 2372,
+   "ways": 61,
+   "outlines": [
+    "Schöneben - Belpiano [w653944640] 27.6 km"
+   ],
+   "other_outlines": []
+  },
+  "gitschberg-jochtal": {
+   "km": 26.4,
+   "km_raw": 28.1,
+   "km_named": 25.7,
+   "vert": 1115,
+   "vert_max": 1192,
+   "top": 2439,
+   "ways": 43,
+   "outlines": [
+    "Gitschberg Jochtal [w540697973] 28.1 km"
+   ],
+   "other_outlines": [
+    "Dolomiti Superski [r13798382] 28.1 km"
    ]
   }
  },

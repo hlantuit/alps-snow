@@ -135,6 +135,18 @@
     { "id": "belalp", "name": "Belalp", "country": "CH", "c": [46.385, 7.976], "r": 5 },
     { "id": "bardonecchia", "name": "Bardonecchia", "country": "IT", "c": [45.06, 6.7], "r": 5, "outline": "^Bardonecchia$" },
     { "id": "paganella", "name": "Paganella", "country": "IT", "c": [46.156, 11.03], "r": 5 },
-    { "id": "garmisch-classic", "name": "Garmisch-Classic", "country": "DE", "c": [47.455, 11.07], "r": 5, "outline": "Garmisch-Classic" }
+    { "id": "garmisch-classic", "name": "Garmisch-Classic", "country": "DE", "c": [47.455, 11.07], "r": 5, "outline": "Garmisch-Classic" },
+    {"id": "anzere", "name": "Anzère", "country": "CH", "c": [46.314, 7.408], "r": 5},
+    {"id": "hoch-ybrig", "name": "Hoch-Ybrig", "country": "CH", "c": [47.016, 8.787], "r": 5},
+    {"id": "mythenregion", "name": "Mythenregion", "country": "CH", "c": [47.028, 8.71], "r": 5, "outline": "Brunni|Ibergeregg"},
+    {"id": "leukerbad", "name": "Leukerbad – Torrent", "country": "CH", "c": [46.377, 7.639], "r": 5},
+    {"id": "graechen", "name": "Grächen", "country": "CH", "c": [46.194, 7.854], "r": 5},
+    {"id": "kaunertal", "name": "Kaunertaler Gletscher", "country": "AT", "c": [46.868, 10.707], "r": 5},
+    {"id": "heiligenblut", "name": "Heiligenblut – Grossglockner", "country": "AT", "c": [47.058, 12.864], "r": 5},
+    {"id": "grosseck-speiereck", "name": "Grosseck-Speiereck", "country": "AT", "c": [47.116, 13.649], "r": 5},
+    {"id": "lofer", "name": "Almenwelt Lofer", "country": "AT", "c": [47.6, 12.665], "r": 5},
+    {"id": "kappl", "name": "Kappl", "country": "AT", "c": [47.074, 10.359], "r": 5},
+    {"id": "schoeneben", "name": "Schöneben – Haideralm", "country": "IT", "c": [46.797, 10.504], "r": 5},
+    {"id": "gitschberg-jochtal", "name": "Gitschberg Jochtal", "country": "IT", "c": [46.835, 11.64], "r": 5}
   ]
 }

@@ -393,7 +393,7 @@ function stations(q) {
 async function compare(q) {
   const [profiles, famous] = await Promise.all([load('profiles.json'), load('famous.json')]);
   let ids = (q.get('ids') || '').split(',').filter(i => D.byId.has(i) || famous.some(f => 'f:' + f.id === i));
-  if (!ids.length) { const l = [...D.named].sort((a, b) => b.len - a.len); ids = [l[0].id, D.named.filter(r => r.colour === 'red').sort((a, b) => b.drop - a.drop)[0].id]; }
+  if (!ids.length) { const l = [...D.named].sort((a, b) => b.len - a.len); const red = l.filter(r => r.colour === 'red').sort((a, b) => b.drop - a.drop)[0] || l[1]; ids = [l[0], red].filter(Boolean).map(r => r.id); } // areas with one named run or no red one
   const items = ids.map(i => (i.startsWith('f:') ? (() => { const f = famous.find(x => 'f:' + x.id === i); return { id: i, name: `${f.name} (${f.resort})`, colour: 'black', r: f, P: f.profile, famous: true }; })() : { id: i, name: runName(D.byId.get(i)), colour: D.byId.get(i).colour, r: D.byId.get(i), P: profiles[i] }));
   const setIds = a => { location.href = '#/comparer?ids=' + a.join(','); };
   const rows = [[L('Longueur', 'Length'), x => len(x.len)], [L('Dénivelé', 'Drop'), x => `${fmt(x.drop)} m`], [L('Départ', 'Top'), x => `${fmt(x.top)} m`], [L('Arrivée', 'Bottom'), x => `${fmt(x.bottom)} m`], [L('Pente moyenne', 'Mean slope'), x => deg(x.slope.mean)], [L('Max 100 m', 'Max 100 m'), x => deg(x.slope.s100)], [L('Max 50 m', 'Max 50 m'), x => deg(x.slope.s50)], [L('> 30°', '> 30°'), x => pct(x.share[30])], [L('Indice', 'Index'), x => `${fmt(x.score, 1)}/10`], [L('Soleil (déc.–fév.)', 'Sun (Dec–Feb)'), x => (x.sun ? `${fmt(winterSun(x), 1)} h` : '–')], [L('Orientation', 'Aspect'), x => aspectName(x.aspect8)]];

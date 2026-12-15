@@ -68,6 +68,11 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   (`src: 'dwd'` in obs.js: POI CSV for the last 25 h, CDC recent zips for the archive and daily snow depth, no CORS so
   baked), EAWS DE-BY micro-regions (Lawinenwarndienst Bayern), Mapterhorn terrain. Steinplatte and Tauplitz have most
   runs unnamed in OSM (links); Hochzeiger / See / Belalp stations are 10–20 km away.
+  **17 more (15 Dec 2026, 160 domains, 194 villages)**, from a comparison with other 160-resort lists: Leysin, Anzère,
+  Hoch-Ybrig, Mythenregion (without Sattel-Hochstuckli: not on its pass), Leukerbad, Grächen; Kaunertal (glacier only),
+  Heiligenblut, Grosseck-Speiereck, Lofer, Kappl; Schöneben, Gitschberg-Jochtal, Bormio; Montclar, Le Seignus, Hirmentaz.
+  Leysin has no pass price yet (its shop sold no high-season day on 15 Dec). A new domain also needs its region in
+  `scripts/holidays/area-region.json` **and** `areas` of `assets/data/holidays.json`, or the page build stops.
 - **School holidays post** (/analyses/vacances-scolaires/, 12 Dec 2026): `python -P scripts/holidays/build.py <cache>` →
   `assets/data/holidays.json` (OpenHolidays + `scripts/holidays/manual.json` official dates for CH/IT/NL/GB/DK/PL; OpenHolidays
   had NL zuid and FR zone C/Occitanie wrong), crowd index from `scripts/holidays/origins.json` (winter nights by origin per

@@ -1,5 +1,5 @@
 {
- "note": "ski area -> tourism-statistics region of scripts/holidays/origins.json. Substitutes: Bernese and Vaud areas use the ski communes (CH-BE-OB, CH-VD-ALPES); S\u00f6renberg (LU) uses Obwalden; Malbun (LI) St. Gallen; Tonale (BS) Trento; Alpes-de-Haute-Provence the Hautes-Alpes.",
+ "note": "ski area -> tourism-statistics region of scripts/holidays/origins.json. Substitutes: Bernese and Vaud areas use the ski communes (CH-BE-OB, CH-VD-ALPES); Sörenberg (LU) uses Obwalden; Hoch-Ybrig and Mythenregion (SZ) use Uri; Malbun (LI) St. Gallen; Tonale (BS) Trento; Alpes-de-Haute-Provence the Hautes-Alpes.",
  "areas": {
   "la-clusaz": "FR-74",
   "les-sybelles": "FR-73",
@@ -143,6 +143,23 @@
   "aprica": "IT-SO",
   "bardonecchia": "IT-TO",
   "paganella": "IT-TN",
-  "garmisch-classic": "DE-BY-GAP"
+  "garmisch-classic": "DE-BY-GAP",
+  "leysin": "CH-VD-ALPES",
+  "anzere": "CH-VS",
+  "leukerbad": "CH-VS",
+  "graechen": "CH-VS",
+  "hoch-ybrig": "CH-UR",
+  "mythenregion": "CH-UR",
+  "kaunertal": "AT-7",
+  "kappl": "AT-7",
+  "heiligenblut": "AT-2",
+  "grosseck-speiereck": "AT-5",
+  "lofer": "AT-5",
+  "schoeneben": "IT-BZ",
+  "gitschberg-jochtal": "IT-BZ",
+  "bormio": "IT-SO",
+  "montclar": "FR-05",
+  "le-seignus": "FR-05",
+  "hirmentaz": "FR-74"
  }
 }
