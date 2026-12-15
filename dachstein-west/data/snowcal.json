@@ -1,0 +1,454 @@
+{
+ "generated": "2026-12-15T04:26:00.868Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.025,
+  "dT": 0.25,
+  "grad": 0,
+  "ddfW": 0.688,
+  "ddfS": 3.5,
+  "twMid": 0.25,
+  "tauCold": 24,
+  "rhoCold": 415
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Dachstein West 796 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "165",
+   "name": "Abtenau",
+   "z": 709,
+   "slope": 0,
+   "aspect": null,
+   "km": 9,
+   "weight": 0.47
+  },
+  {
+   "id": "9501",
+   "name": "Abtenau",
+   "z": 709,
+   "slope": 0,
+   "aspect": null,
+   "km": 9,
+   "weight": 0.47
+  },
+  {
+   "id": "73",
+   "name": "Radstadt-Tandalier",
+   "z": 835,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.2,
+   "weight": 0.28
+  },
+  {
+   "id": "12616",
+   "name": "Radstadt-Tandalier",
+   "z": 835,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.2,
+   "weight": 0.28
+  },
+  {
+   "id": "12721",
+   "name": "Dachstein-Schladminger Gletscher",
+   "z": 2520,
+   "slope": 0,
+   "aspect": null,
+   "km": 16.3,
+   "weight": 0.26
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 896,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 891,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 911,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 857,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 253,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 12,
+    "calibrated": 9.1
+   },
+   "live": {
+    "default": 9.8,
+    "calibrated": 7.4
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 896,
+    "free": {
+     "default": 11.1,
+     "calibrated": 6.7
+    },
+    "live": {
+     "default": 10.2,
+     "calibrated": 6.3
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0.013,
+     "ddfW": 0.938,
+     "ddfS": 3.5,
+     "twMid": 0.344,
+     "tauCold": 24,
+     "rhoCold": 412.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 891,
+    "free": {
+     "default": 14.5,
+     "calibrated": 10.1
+    },
+    "live": {
+     "default": 12.8,
+     "calibrated": 8.9
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.75,
+     "ddfS": 3.5,
+     "twMid": 0.375,
+     "tauCold": 24,
+     "rhoCold": 397.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 911,
+    "free": {
+     "default": 10.7,
+     "calibrated": 8.9
+    },
+    "live": {
+     "default": 6.5,
+     "calibrated": 6.2
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.125,
+     "ddfS": 3.25,
+     "twMid": 0.063,
+     "tauCold": 24,
+     "rhoCold": 402.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 857,
+    "free": {
+     "default": 12.5,
+     "calibrated": 11.3
+    },
+    "live": {
+     "default": 10,
+     "calibrated": 8.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.375,
+     "ddfS": 3.75,
+     "twMid": 0.469,
+     "tauCold": 24,
+     "rhoCold": 415
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 253,
+    "free": {
+     "default": 7.2,
+     "calibrated": 4.6
+    },
+    "live": {
+     "default": 3.3,
+     "calibrated": 3.4
+    },
+    "params": {
+     "k": 1,
+     "dT": 0.25,
+     "grad": 0,
+     "ddfW": 0.625,
+     "ddfS": 3.25,
+     "twMid": 0.25,
+     "tauCold": 24,
+     "rhoCold": 407.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "165",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 177,
+     "rmse": 2,
+     "bias": 0.6
+    },
+    {
+     "id": "9501",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 177,
+     "rmse": 2,
+     "bias": 0.6
+    },
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 167,
+     "rmse": 2.5,
+     "bias": 0.5
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 167,
+     "rmse": 2.5,
+     "bias": 0.5
+    },
+    {
+     "id": "12721",
+     "name": "Dachstein-Schladminger Gletscher",
+     "z": 2520,
+     "n": 208,
+     "rmse": 15.8,
+     "bias": 5.8
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "165",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 190,
+     "rmse": 5.1,
+     "bias": -0.8
+    },
+    {
+     "id": "9501",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 190,
+     "rmse": 5.1,
+     "bias": -0.8
+    },
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 147,
+     "rmse": 6.4,
+     "bias": 3.5
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 147,
+     "rmse": 6.4,
+     "bias": 3.5
+    },
+    {
+     "id": "12721",
+     "name": "Dachstein-Schladminger Gletscher",
+     "z": 2520,
+     "n": 217,
+     "rmse": 18.7,
+     "bias": 5.1
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "165",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 181,
+     "rmse": 2.6,
+     "bias": -1
+    },
+    {
+     "id": "9501",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 181,
+     "rmse": 2.6,
+     "bias": -1
+    },
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 154,
+     "rmse": 8.2,
+     "bias": -5.6
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 154,
+     "rmse": 8.2,
+     "bias": -5.6
+    },
+    {
+     "id": "12721",
+     "name": "Dachstein-Schladminger Gletscher",
+     "z": 2520,
+     "n": 241,
+     "rmse": 17.3,
+     "bias": 10.8
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "165",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 163,
+     "rmse": 5.3,
+     "bias": -2.5
+    },
+    {
+     "id": "9501",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 163,
+     "rmse": 5.3,
+     "bias": -2.5
+    },
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 183,
+     "rmse": 2.4,
+     "bias": -0.3
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 183,
+     "rmse": 2.4,
+     "bias": -0.3
+    },
+    {
+     "id": "12721",
+     "name": "Dachstein-Schladminger Gletscher",
+     "z": 2520,
+     "n": 165,
+     "rmse": 24.1,
+     "bias": -6
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "165",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 45,
+     "rmse": 3.3,
+     "bias": -1.8
+    },
+    {
+     "id": "9501",
+     "name": "Abtenau",
+     "z": 709,
+     "n": 45,
+     "rmse": 3.3,
+     "bias": -1.8
+    },
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 45,
+     "rmse": 1,
+     "bias": -0.5
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 45,
+     "rmse": 1,
+     "bias": -0.5
+    },
+    {
+     "id": "12721",
+     "name": "Dachstein-Schladminger Gletscher",
+     "z": 2520,
+     "n": 73,
+     "rmse": 10.2,
+     "bias": 6.8
+    }
+   ]
+  }
+ ]
+}
