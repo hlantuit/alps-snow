@@ -85,7 +85,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   border-right: 2px solid var(--ink-2); border-bottom: 2px solid var(--ink-2); transform: rotate(45deg); pointer-events: none; }
 
 /* ---------- Hero map ---------- */
-.hero { position: relative; height: clamp(620px, calc(100svh - 70px - var(--bh, 0px)), 1000px); margin: 0; overflow: hidden; border-bottom: 1px solid var(--line); --tlh: 150px; }
+.hero { position: relative; height: clamp(770px, calc(100svh - 30px - var(--bh, 0px)), 1030px); margin: 0; overflow: hidden; border-bottom: 1px solid var(--line); --tlh: 150px; }
 #map { position: absolute; inset: 0 0 var(--tlh) 0; background: #0b1220; }
 .hero::after { content: ''; position: absolute; inset: auto 0 var(--tlh) 0; height: 120px; pointer-events: none; background: linear-gradient(180deg, transparent, rgba(5, 8, 15, 0.85)); }
 .glass { background: var(--glass); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); backdrop-filter: blur(16px) saturate(130%); -webkit-backdrop-filter: blur(16px) saturate(130%); }
@@ -197,7 +197,8 @@ input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius
 .map-label.peak .n::before { content: '▲ '; font-size: 9px; color: #cfe3ff; }
 .map-label.village .n { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
 .map-loading { position: absolute; z-index: 4; inset: 0; display: grid; place-items: center; color: var(--ink-2); font-size: 13px; pointer-events: none; transition: opacity .6s; }
-.map-attrib { position: absolute; z-index: 5; left: 64px; bottom: calc(var(--tlh) + 6px); font-size: 10.5px; color: var(--ink-3); }
+/* last line of the timeline strip under the map: over the map it ran into the cards and the layers list on small screens */
+.map-attrib { margin-top: 8px; font-size: 10.5px; line-height: 1.5; color: var(--ink-3); }
 .map-attrib a { color: var(--ink-2); }
 .maplibregl-ctrl-attrib, .maplibregl-ctrl-logo { display: none !important; }
 .maplibregl-ctrl-group { background: var(--glass-strong) !important; border: 1px solid var(--line-2); border-radius: 12px !important; }
