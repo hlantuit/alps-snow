@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-15T08:13:34.809Z",
- "updated": "2026-12-15T09:13",
+ "fetched": "2026-12-15T09:13:30.470Z",
+ "updated": "2026-12-15T10:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=tignes&lang=fr&isSoir=false",
  "stations": [
   {
@@ -15,7 +15,7 @@
   {
    "name": "Tignes Lac",
    "z": 2100,
-   "total": 77,
+   "total": 78,
    "quality": "Dure",
    "lastSnowfall": 16,
    "lastSnowfallDate": "11/12/2026",
