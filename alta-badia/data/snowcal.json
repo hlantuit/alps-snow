@@ -1,0 +1,317 @@
+{
+ "generated": "2026-12-15T21:06:33.980Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Alta Badia 1536 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Province of Bolzano weather service, snow depth at 06 UTC (HS), CC0; ARPAV snow depth at 06 UTC (only the days the service still serves; the bakes keep 100 days)",
+ "stations": [
+  {
+   "id": "61690SF",
+   "name": "Badia Piz La Ila / Abtei Piz La Ila",
+   "z": 2050,
+   "slope": 0,
+   "aspect": null,
+   "km": 2.9,
+   "weight": 0.79
+  },
+  {
+   "id": "300004880",
+   "name": "Monte Cherz",
+   "z": 2010,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.8,
+   "weight": 0.73
+  },
+  {
+   "id": "300001960",
+   "name": "Monti Alti di Ornella",
+   "z": 2227,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.3,
+   "weight": 0.5
+  },
+  {
+   "id": "300001802",
+   "name": "Passo Falzarego nivo (Q1988)",
+   "z": 1988,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.5,
+   "weight": 0.35
+  },
+  {
+   "id": "62270SF",
+   "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+   "z": 2297,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.9,
+   "weight": 0.4
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 495,
+   "stations": 2
+  },
+  {
+   "winter": "2024-25",
+   "observations": 505,
+   "stations": 2
+  },
+  {
+   "winter": "2025-26",
+   "observations": 514,
+   "stations": 2
+  },
+  {
+   "winter": "2026-27",
+   "observations": 150,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.25,
+     "dT": -0.625,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 7.5,
+     "twMid": 0.219,
+     "tauCold": 146.25,
+     "rhoCold": 315
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 495,
+    "free": {
+     "default": 29.3,
+     "calibrated": 29.3
+    },
+    "live": {
+     "default": 15.8,
+     "calibrated": 15.8
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 505,
+    "free": {
+     "default": 27.7,
+     "calibrated": 27.7
+    },
+    "live": {
+     "default": 9.3,
+     "calibrated": 9.3
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 514,
+    "free": {
+     "default": 23.7,
+     "calibrated": 23.7
+    },
+    "live": {
+     "default": 10.5,
+     "calibrated": 10.5
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 150,
+    "free": {
+     "default": 8.6,
+     "calibrated": 8.6
+    },
+    "live": {
+     "default": 6.4,
+     "calibrated": 6.4
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "61690SF",
+     "name": "Badia Piz La Ila / Abtei Piz La Ila",
+     "z": 2050,
+     "n": 237,
+     "rmse": 34.1,
+     "bias": -27.2
+    },
+    {
+     "id": "62270SF",
+     "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+     "z": 2297,
+     "n": 258,
+     "rmse": 16.2,
+     "bias": -12.6
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "61690SF",
+     "name": "Badia Piz La Ila / Abtei Piz La Ila",
+     "z": 2050,
+     "n": 257,
+     "rmse": 27.7,
+     "bias": -21.1
+    },
+    {
+     "id": "62270SF",
+     "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+     "z": 2297,
+     "n": 248,
+     "rmse": 27.7,
+     "bias": -22.6
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "61690SF",
+     "name": "Badia Piz La Ila / Abtei Piz La Ila",
+     "z": 2050,
+     "n": 257,
+     "rmse": 26,
+     "bias": -18.8
+    },
+    {
+     "id": "62270SF",
+     "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+     "z": 2297,
+     "n": 257,
+     "rmse": 18.3,
+     "bias": -15
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "61690SF",
+     "name": "Badia Piz La Ila / Abtei Piz La Ila",
+     "z": 2050,
+     "n": 75,
+     "rmse": 9.2,
+     "bias": -7.6
+    },
+    {
+     "id": "62270SF",
+     "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+     "z": 2297,
+     "n": 75,
+     "rmse": 7.1,
+     "bias": -4.7
+    }
+   ]
+  }
+ ]
+}
