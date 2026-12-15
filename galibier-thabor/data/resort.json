@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-15T07:13:45.726Z",
- "updated": "2026-12-15T08:13",
+ "fetched": "2026-12-15T08:13:37.901Z",
+ "updated": "2026-12-15T09:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valloire&lang=fr&isSoir=false",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "quality": "Dure",
    "lastSnowfall": 5,
    "lastSnowfallDate": "11/12/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   },
   {
    "name": "Crey du Quart (météo)",
@@ -19,7 +19,7 @@
    "quality": "Dure",
    "lastSnowfall": 5,
    "lastSnowfallDate": "11/12/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   }
  ],
  "pistes": {}

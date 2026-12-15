@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-15T07:13:31.161Z",
- "updated": "2026-12-15T08:13",
+ "fetched": "2026-12-15T08:13:29.399Z",
+ "updated": "2026-12-15T09:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=meribel&lang=fr&isSoir=false",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "quality": "Fraîche",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   },
   {
    "name": "SAULIRE",
@@ -19,7 +19,7 @@
    "quality": "Fraîche",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   }
  ],
  "pistes": {}

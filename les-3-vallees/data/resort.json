@@ -1,24 +1,24 @@
 {
- "fetched": "2026-12-15T07:13:30.361Z",
- "updated": "2026-12-15T08:13",
+ "fetched": "2026-12-15T08:13:28.585Z",
+ "updated": "2026-12-15T09:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=courchevel&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "COURCHEVEL CROISETTE",
    "z": 1850,
-   "total": 54,
+   "total": 53,
    "quality": "Fraîche",
-   "lastSnowfall": 5,
-   "lastSnowfallDate": "14/12/2026",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
    "avalancheLevel": 3
   },
   {
    "name": "SAULIRE",
    "z": 2700,
-   "total": 121,
+   "total": 120,
    "quality": "Fraîche",
-   "lastSnowfall": 285,
-   "lastSnowfallDate": "14/12/2026",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
    "avalancheLevel": 3
   }
  ],
