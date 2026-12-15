@@ -72,6 +72,10 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   `assets/data/holidays.json` (OpenHolidays + `scripts/holidays/manual.json` official dates for CH/IT/NL/GB/DK/PL; OpenHolidays
   had NL zuid and FR zone C/Occitanie wrong), crowd index from `scripts/holidays/origins.json` (winter nights by origin per
   tourism region) and `area-region.json` (every domain must have a region). Update both for 2027-28.
+- **CO2 post** (/analyses/co2-semaine-de-ski/, 15 Dec 2026): `{{app:carbon}}` calculator (`assets/js/carbon.js`), model shared with the
+  build in `assets/js/carbon-model.js`, figures and values in `scripts/carbon.mjs`. `node scripts/carbon/build.mjs` (OSRM road distances
+  from 26 cities) writes `assets/data/carbon.json`: rerun it when ski areas are added. Emission factors with their sources (lowest and
+  highest of the French, German, Austrian and British official tables) in `scripts/carbon/factors.json`.
 - **Cloud note** (weather pages): `fetchCloudLayers` / `cloudState` in data.js (pressure-level clouds, 7 days) append
   "sun at the top, sea of clouds" / "summits in the cloud" to the day read-out under the map, only when 5 of 8 daytime hours agree.
 - **3D conifers** (13 Dec 2026, every domain): `assets/js/trees.js`, a custom WebGL layer (one 48-vertex

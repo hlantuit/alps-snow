@@ -8,6 +8,7 @@
 //   {{root}}                     the language's site root (e.g. ../../en/), for links: [the ranking]({{root}}forfaits/)
 //   {{n:<key>}}                  a number or name, e.g. {{n:slope}}, {{n:hours:les-3-vallees}} (see values())
 //   {{fig:<name> | caption}}     alone on its line: a figure computed from the data (see FIGS), with its caption
+//   {{app:carbon}}               alone on its line: the CO2 calculator (carbon.mjs, assets/js/carbon.js)
 // An unknown key stops the build: a missing number must never print as a blank or a zero.
 // photo.json next to the texts (optional): the post's photo, free of rights (CC0 / public domain), shown under the title,
 // on the index card and as og:image: { file (served path), w, h, author, license, source (page of the file), site, alt: {lang} }.
@@ -18,6 +19,7 @@ import { ALL_DOMAINS } from '../assets/js/config.js';
 import { records, recordFacts, recordFigs } from './records.mjs';
 import { wildlife, wildlifeFacts, wildlifeFigs } from './wildlife.mjs';
 import { holidays, holidayFacts, holidayFigs } from './holidays.mjs';
+import { carbon, carbonFacts, carbonFigs, carbonApp } from './carbon.mjs';
 import { CONTACT } from './contact.mjs';
 
 const SRC = 'content/analyses';
@@ -118,6 +120,7 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const RC = records(readJson), RF = new Map();
   const WL = wildlife(readJson), WF = new Map();
   const HL = holidays(readJson), HF = new Map();
+  const CB = carbon(readJson), CF = new Map();
   // the world comparison on /forfaits/ (one OSM method): the size of each country sample (how many areas, median km),
   // to warn that averages should not be compared across countries
   const WS = readJson('assets/data/pass-world-size.json'), WP = readJson('assets/data/pass-prices-world.json');
@@ -136,6 +139,10 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
     }
     if (k.startsWith('h-')) { // the school holidays post
       if (!HF.has(lang)) HF.set(lang, holidayFacts(HL, n, lang)); const v = HF.get(lang)[k];
+      if (v == null || /NaN|undefined/.test(v)) throw new Error(`analyses: no value ${key}`); return v;
+    }
+    if (k.startsWith('c-')) { // the CO2 post
+      if (!CF.has(lang)) CF.set(lang, carbonFacts(CB, n)); const v = CF.get(lang)[k];
       if (v == null || /NaN|undefined/.test(v)) throw new Error(`analyses: no value ${key}`); return v;
     }
     if (k.startsWith('r-')) { // the records post
@@ -240,6 +247,7 @@ ${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y 
   Object.assign(FIGS, recordFigs(RC, { esc, fmtN, Lin }));
   Object.assign(FIGS, wildlifeFigs(WL, { esc, fmtN, Lin }));
   Object.assign(FIGS, holidayFigs(HL, { esc, fmtN, Lin }));
+  Object.assign(FIGS, carbonFigs(CB, { esc, fmtN, Lin }));
   FIGS['difficulty'] = lang => {
     const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = DF.areas, W = 760, lw = 250, rw = 44, row = 15, top = 52, H = top + r.length * row + 30;
     const X = v => lw + v / 100 * (W - lw - rw), lim = DIFF_LIMITS.map(v => fmtN(v, lang));
@@ -301,6 +309,7 @@ ${out}
         if (!FIGS[m[1]]) throw new Error(`analyses: unknown figure ${m[1]}`);
         return `<figure>${zoomButton((fr, en, ...a) => Lin(lang, fr, en, ...a), esc)}${FIGS[m[1]](lang)}${m[2] ? `<figcaption>${inline(m[2].replace(/\s+/g, ' '))}</figcaption>` : ''}</figure>`;
       }
+      if (b === '{{app:carbon}}') return carbonApp(CB, lang, { esc, fmtN, Lin });
       if ((m = b.match(/^(#{2,3}) (.+)$/))) return `<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`;
       const lines = b.split('\n');
       if (lines.every(s => /^- /.test(s))) return `<ul>${lines.map(s => `<li>${inline(s.slice(2))}</li>`).join('')}</ul>`;
@@ -339,7 +348,7 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
   <main class="post">
 ${body}
   </main>
-  <script type="module" src="${R}assets/js/chartzoom.js?v=${V}"></script>
+  <script type="module" src="${R}assets/js/chartzoom.js?v=${V}"></script>${body.includes('class="ccalc"') ? `\n  <script type="module" src="${R}assets/js/carbon.js?v=${V}"></script>` : ''}
 </body>
 </html>
 `;

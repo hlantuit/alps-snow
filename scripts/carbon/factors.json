@@ -1,0 +1,19 @@
+{
+ "factors": {
+  "car": { "lo": 177, "hi": 245, "unit": "g CO2e per car-km, fuel and its production", "src": "lo: ADEME Base Empreinte via Impact CO2, combustion car, use only (0.1769 kg/km). hi: UBA Germany TREMOD 6.71B, year 2024, diesel car 175 g/pkm x 1.4 people. Between them: UBA Austria May 2026, diesel (149.3 + 40.9) x 1.13 = 215" },
+  "ev": { "lo": 19, "hi": 98, "unit": "g CO2e per car-km, electricity only", "src": "lo: Base Empreinte, electric car on French electricity (0.0193). hi: UBA Germany 2024, 70 g/pkm x 1.4. UBA Austria: 25.4 x 1.13 = 29" },
+  "coach": { "lo": 30, "hi": 46, "unit": "g per passenger-km", "src": "lo: UBA Germany 2024 long-distance coach. hi: DESNZ 2026 coach 39.48 + 6.56. Base Empreinte 33.1, UBA Austria 43.8" },
+  "rail": { "lo": 2.3, "hi": 26, "by": { "FR": 2.3, "AT": 7.2, "GB": 12.5, "*": 26 }, "unit": "g per passenger-km", "src": "FR: Base Empreinte TGV 2.3 (use). AT: UBA Austria May 2026, 2.8 + 4.4. GB: DESNZ 2026 international rail 11.35 + 1.17. Others: UBA Germany 2024 long-distance rail 26 (national electricity mix), taken as a cautious value. Central value of a trip: mean of the home and destination countries" },
+  "fly": { "bands": [[1000, 151, 261], [4000, 151, 274], [99999, 170, 185]], "unit": "g per passenger-km incl. fuel production and non-CO2 effects", "src": "DESNZ 2026 short-haul, average passenger with RF 127.86 + 22.86 = 151, long-haul 152.82 + 32.13 = 185; UBA Austria May 2026 (factor 2 for non-CO2 effects): <= 1000 km 236 + 25.0 = 261, 1000-4000 km 248 + 26.3 = 274, > 4000 km 154 + 16.3 = 170. Base Empreinte lies between: 224 (800 km), 184 (1500 km), 178 (8000 km)" }
+ },
+ "stay": {
+  "ski": { "lo": 3.3, "hi": 11 }, "sea": { "lo": 3.5, "hi": 16 }, "maldives": { "lo": 23, "hi": 76.1 },
+  "unit": "kg per person and night", "src": "UBA Austria 2018 (Urlaubstypen im Vergleich): ski 11, Spain 14, Italy 16, Maldives 23; DESNZ 2026 hotel stay per room and night, halved for two people: Switzerland 6.6, France 6.7, Germany 13.2, Italy 14.3, Spain 7.0, Maldives 152.2"
+ },
+ "play": {
+  "ski": { "lo": 3.5, "hi": 6 }, "sea": { "lo": 1, "hi": 10 }, "maldives": { "lo": 1, "hi": 5 },
+  "unit": "kg per person and day of the week (7 days)", "src": "ski lo: La Rosiere (DAMOE, April 2024, scopes 1-3 without the skiers' travel) 4.03 per skier-day x 6 / 7; hi: UBA Austria 2018, lifts, grooming, snowmaking 6. Sea: UBA Austria 2018, 1 (summer in Austria) to 10 (Italy); Spain 7, Maldives 5"
+ },
+ "utopies": { "total": 48.9, "shares": { "transport": 52, "local": 17, "gear": 16, "food": 8, "bed": 4, "ski": 3 }, "src": "Utopies for La Clusaz, Le Grand-Bornand and Tignes, in ADEME's sector guide, February 2022, kg per day of skiing" },
+ "uba2018": [["ski-train", 3, 11, 6, 20], ["ski-car", 17, 11, 6, 33], ["summer-train", 4, 10, 1, 15], ["summer-car", 21, 10, 1, 32], ["italy-car", 16, 16, 10, 41], ["spain-plane", 138, 14, 7, 159], ["maldives-plane", 426, 23, 5, 454]]
+}
