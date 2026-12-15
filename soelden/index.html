@@ -28,9 +28,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Sölden Météo">
   <link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../vendor/maplibre-gl.css?v=e09006785d">
-  <link rel="stylesheet" href="../assets/css/app.css?v=e09006785d">
-  <link rel="stylesheet" href="../assets/css/site.css?v=e09006785d">
+  <link rel="stylesheet" href="../vendor/maplibre-gl.css?v=fafcfcc954">
+  <link rel="stylesheet" href="../assets/css/app.css?v=fafcfcc954">
+  <link rel="stylesheet" href="../assets/css/site.css?v=fafcfcc954">
   <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -40,7 +40,7 @@
     <a class="brand" id="brand" href="../soelden/" aria-label="Sölden">
       <span><b id="brand-name">Sölden</b><small>Tyrol, Autriche</small></span>
     </a>
-    <details class="villages" data-menu="../menu/fr-meteo.html?v=e09006785d"><summary aria-label="Stations">Stations</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Chercher une station…" aria-label="Chercher une station"><a class="all" href="../">Toutes les stations (carte)</a><p class="none" hidden>Aucune station trouvée</p><span class="dom">Pistemeter</span><a class="own" href="../analyses/">Analyses</a></div></details>
+    <details class="villages" data-menu="../menu/fr-meteo.html?v=fafcfcc954"><summary aria-label="Stations">Stations</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Chercher une station…" aria-label="Chercher une station"><a class="all" href="../">Toutes les stations (carte)</a><p class="none" hidden>Aucune station trouvée</p><span class="dom">Pistemeter</span><a class="own" href="../analyses/">Analyses</a></div></details>
     <nav class="modes" aria-label="Rubriques">
       <a href="../soelden/" aria-current="page">Neige &amp; météo</a>
       <a href="../soelden/pistes/">Pistes</a>
@@ -117,10 +117,10 @@
         </div>
       </div>
       <div id="tl-control"></div>
+      <div class="map-attrib">Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, ombrage © <a href="https://basemap.at/" target="_blank" rel="noopener">basemap.at</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a> · arbres <a href="https://esa-worldcover.org/" target="_blank" rel="noopener">ESA WorldCover</a> (CC BY 4.0) · météo <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)</div>
     </div>
 
 
-    <div class="map-attrib">Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, ombrage © <a href="https://basemap.at/" target="_blank" rel="noopener">basemap.at</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a> · arbres <a href="https://esa-worldcover.org/" target="_blank" rel="noopener">ESA WorldCover</a> (CC BY 4.0) · météo <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)</div>
   </section>
 
   <main>
@@ -272,30 +272,30 @@
 
   <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
 
-  <script src="../vendor/d3.min.js?v=e09006785d"></script>
-  <script src="../vendor/maplibre-gl.js?v=e09006785d"></script>
+  <script src="../vendor/d3.min.js?v=fafcfcc954"></script>
+  <script src="../vendor/maplibre-gl.js?v=fafcfcc954"></script>
   <!-- Version stamp: bumped with every code change so browsers fetch all modules afresh (no stale mix of old and new code) -->
   <script type="importmap">
 {
     "imports": {
-      "../assets/js/app.js": "../assets/js/app.js?v=e09006785d",
-      "../assets/js/bulletin.js": "../assets/js/bulletin.js?v=e09006785d",
-      "../assets/js/charts.js": "../assets/js/charts.js?v=e09006785d",
-      "../assets/js/config.js": "../assets/js/config.js?v=e09006785d",
-      "../assets/js/areas/index.js": "../assets/js/areas/index.js?v=e09006785d",
-      "../assets/js/data.js": "../assets/js/data.js?v=e09006785d",
-      "../assets/js/i18n.js": "../assets/js/i18n.js?v=e09006785d",
-      "../assets/i18n/index.js": "../assets/i18n/index.js?v=e09006785d",
-      "../assets/js/map.js": "../assets/js/map.js?v=e09006785d",
-      "../assets/js/snowpack.js": "../assets/js/snowpack.js?v=e09006785d",
-      "../assets/js/basemap.js": "../assets/js/basemap.js?v=e09006785d",
-      "../assets/js/trees.js": "../assets/js/trees.js?v=e09006785d",
-      "../assets/js/site.js": "../assets/js/site.js?v=e09006785d"
+      "../assets/js/app.js": "../assets/js/app.js?v=fafcfcc954",
+      "../assets/js/bulletin.js": "../assets/js/bulletin.js?v=fafcfcc954",
+      "../assets/js/charts.js": "../assets/js/charts.js?v=fafcfcc954",
+      "../assets/js/config.js": "../assets/js/config.js?v=fafcfcc954",
+      "../assets/js/areas/index.js": "../assets/js/areas/index.js?v=fafcfcc954",
+      "../assets/js/data.js": "../assets/js/data.js?v=fafcfcc954",
+      "../assets/js/i18n.js": "../assets/js/i18n.js?v=fafcfcc954",
+      "../assets/i18n/index.js": "../assets/i18n/index.js?v=fafcfcc954",
+      "../assets/js/map.js": "../assets/js/map.js?v=fafcfcc954",
+      "../assets/js/snowpack.js": "../assets/js/snowpack.js?v=fafcfcc954",
+      "../assets/js/basemap.js": "../assets/js/basemap.js?v=fafcfcc954",
+      "../assets/js/trees.js": "../assets/js/trees.js?v=fafcfcc954",
+      "../assets/js/site.js": "../assets/js/site.js?v=fafcfcc954"
     }
   }
   </script>
-  <script type="module" src="../assets/js/install.js?v=e09006785d"></script>
-  <script type="module" src="../assets/js/app.js?v=e09006785d"></script>
+  <script type="module" src="../assets/js/install.js?v=fafcfcc954"></script>
+  <script type="module" src="../assets/js/app.js?v=fafcfcc954"></script>
 <p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Pistemeter · © Hugues Lantuit · projet personnel · <a href="../contact/" style="color:#9fc9ff">Contact et mentions légales</a> · <a href="https://www.instagram.com/pistemeter/" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @pistemeter</a></p>
 </body>
 </html>
