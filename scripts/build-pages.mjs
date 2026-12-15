@@ -242,20 +242,29 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
   pages.push({ p, area, mode, lang, run: run?.id });
 }
 
+// The old address of a run: forwards at once to its page now (search engines read this as a move). Not in the sitemap.
+function forward(p, to, canonical, lang, name) {
+  fs.mkdirSync(p, { recursive: true });
+  fs.writeFileSync(path.join(p, 'index.html'), `<!DOCTYPE html>
+<html lang="${lang}"><head><meta charset="utf-8"><title>${esc(name)}</title><link rel="canonical" href="${canonical}"><meta http-equiv="refresh" content="0; url=${to}"></head><body><a href="${to}">${esc(name)}</a></body></html>
+`);
+}
+
 for (const dom of ALL_DOMAINS) {
   if (ONLY && !ONLY.includes(dom.id)) continue;
   for (const v of dom.villages) { const S = await areaInfo(v.id); for (const lang of LANGS) writePage(v.id, S, 'meteo', lang); }
   const S = await areaInfo(dom.villages[0].id); // the runs pages: the domain, with its first village for coordinates
   for (const lang of LANGS) writePage(dom.id, S, 'pistes', lang);
-  // one page per named run; pages of runs that no longer exist are removed
+  // one page per named run; pages of runs that no longer exist are removed, or forward to the run they were joined to
   const j = readJson(`${dom.id}/pistes/data/runs.json`);
   const runs = (j?.runs || []).filter(r => r.name);
   const sectors = Object.fromEntries((j?.resorts || []).map(s => [s.id, s.name]));
   for (const lang of LANGS) {
-    const dir = pagePath(dom.id, 'pistes', lang); const keep = new Set(runs.map(r => r.id));
+    const dir = pagePath(dom.id, 'pistes', lang); const ids = new Set(runs.map(r => r.id)), moved = Object.entries(readJson(`${dom.id}/pistes/data/moved.json`) || {}).filter(([o, n]) => !ids.has(o) && ids.has(n)); const keep = new Set([...ids, ...moved.map(m => m[0])]);
     if (fs.existsSync(dir)) for (const e of fs.readdirSync(dir, { withFileTypes: true }))
       if (e.isDirectory() && fs.existsSync(path.join(dir, e.name, 'index.html')) && !keep.has(decodeURIComponent(e.name))) fs.rmSync(path.join(dir, e.name), { recursive: true });
     for (const r of runs) writePage(dom.id, S, 'pistes', lang, r, sectors[r.resort] || '');
+    for (const [o, n] of moved) forward(path.join(dir, o), `../${encodeURIComponent(n)}/`, `${BASE}${dir.replace(/\\/g, '/').replace(/\/?$/, '/')}${encodeURIComponent(n)}/`, lang, runs.find(r => r.id === n).name);
   }
   if (dom.villages.length > 1) for (const lang of LANGS) landing(lang, dom);
 }

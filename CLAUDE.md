@@ -108,6 +108,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   hidden elsewhere and in the installed app); the manifest starts on the home page. **Open-Meteo terms** (read 15 Dec 2026): free use
   is for sites without ads or subscriptions; tip-jar donations are allowed; product promotion counts as commercial; a link to
   Open-Meteo.com must sit by the weather data (`WEATHERATTRIB` under the map). No ads, no paid app without a paid plan.
+- **Old run addresses** (15 Dec 2026): when a run is joined to another or gets a new id, `scripts/pistes/build.mjs` notes it in
+  `<domain>/pistes/data/moved.json` (`lib/moved.mjs`, matched on the OSM ways) and build-pages leaves a forwarding page there.
+  `runsApp.short` is optional (five areas have none; its absence used to empty their runs pages).
 - Visit counts: GoatCounter (`alps-snow.goatcounter.com`), tag added to every page by `stats()` in build-pages.
 - **Per-village report and stations:** a village may have its own `report` (one Lumiplan bulletin per resort, e.g.
   3 Vallées), `nivo`, `auto`, `stations`; `scripts/update-resort.mjs` then writes `data/<dataDir>resort.json` per

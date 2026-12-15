@@ -2,6 +2,7 @@
 // cache/dem). Writes data/*.json. Usage: node scripts/fetch-osm.mjs && node scripts/build.mjs
 import fs from 'node:fs';
 import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN } from './config.mjs';
+import { updateMoved } from './lib/moved.mjs';
 import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS, BZDTM, TINITALY } from './lib/geo.mjs';
 
 const t0 = Date.now(); const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0)} s]`, ...a);
@@ -575,6 +576,7 @@ const quality = {
 const meta = { built: new Date().toISOString(), osm: osm.osm3s?.timestamp_osm_base, dem: COUNTRY === 'IT' ? 'Province of Bolzano DTM 2.5 m (CC0) / INGV TINITALY 10 m (CC BY 4.0), sampled ≈ 1.8 m; horizon: Terrain Tiles on AWS' : COUNTRY === 'CH' || COUNTRY === 'LI' ? 'swisstopo swissALTI3D 2 m, sampled ≈ 1.8 m; horizon: Terrain Tiles on AWS' : COUNTRY === 'AT' ? 'BEV ALS DTM 1 m (CC BY 4.0), sampled ≈ 1.8 m; horizon: Terrain Tiles on AWS' : COUNTRY === 'DE' ? 'Mapterhorn terrain tiles (open national terrain models), sampled ≈ 1.8 m; horizon: Terrain Tiles on AWS' : 'IGN LiDAR HD MNT (RGE ALTI where missing), Géoplateforme WMS-R, sampled ≈ 1.8 m', colourRange: COLOUR_RANGE, months: MONTHS.map(m => m.m), hours: HOURS };
 const melt = fs.existsSync('data/meltout.json') ? JSON.parse(fs.readFileSync('data/meltout.json')) : null;
 runs.forEach(r => { if (melt?.runs?.[r.id]) r.melt = melt.runs[r.id]; delete r.segs; delete r.path; });
+if (fs.existsSync('data/runs.json')) { const m = updateMoved(JSON.parse(fs.readFileSync('data/runs.json')).runs, runs); if (m.gone.length) log('runs gone, no page to forward to:', m.gone.join(', ')); } // old page addresses
 writeJSON('data/runs.json', { meta, resorts, runs, offMap, lifts: lifts.map(l => ({ id: l.id, name: l.name, type: l.type, len: r0(l.len), zb: r0(l.zb), zt: r0(l.zt), time: r0(l.time), dur: l.dur, cap: l.cap, seats: l.seats, bubble: l.bubble, heated: l.heated, resort: liftRes(l).id, bottom: l.bottom, top: l.top, osm: l.osm })) });
 writeJSON('data/profiles.json', profiles);
 writeJSON('data/graph.json', { nodes: nodesOut, edges, geom: edgeGeom });

@@ -21,7 +21,7 @@ const dot = c => `<i class="dot ${c}"></i>`;
 const runA = r => r.name ? `<a href="${runUrl(r.id)}">${dot(r.colour)}${esc(r.name)}</a>` : `<span class="norun">${dot(r.colour)}${esc(runName(r))}</span>`; // unnamed runs have no page
 const bib = (n, cls = '') => `<span class="bib ${n <= 3 ? 'p' + n : ''} ${cls}">${n}</span>`;
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-const RESORT_SHORT = A.short;
+const RESORT_SHORT = A.short || {}; // optional in the area files
 const rs = id => RESORT_SHORT[id] || resortName(id);
 const liftIco = `<svg class="lift-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5l20-3"/><path d="M12 3.5V10"/><rect x="7" y="10" width="10" height="7" rx="2"/><path d="M9 17v3M15 17v3"/></svg>`;
 const flagIco = `<svg viewBox="0 0 32 32" fill="none"><path d="M9 4v25" stroke="#eaf1fb" stroke-width="2" stroke-linecap="round"/><path d="M10 5h14l-3 5 3 5H10z" fill="#eaf1fb" opacity=".92"/></svg>`;
