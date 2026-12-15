@@ -1,0 +1,356 @@
+{
+ "generated": "2026-12-15T06:08:53.593Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.288,
+  "dT": -0.75,
+  "grad": 0,
+  "ddfW": 0.75,
+  "ddfS": 5.25,
+  "twMid": 0.469,
+  "tauCold": 131.25,
+  "rhoCold": 342.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Axamer Lizum – Muttereralm 873 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "14701",
+   "name": "Neustift/Milders",
+   "z": 1007,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.3,
+   "weight": 0.3
+  },
+  {
+   "id": "87",
+   "name": "Seefeld",
+   "z": 1182,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.3,
+   "weight": 0.33
+  },
+  {
+   "id": "11706",
+   "name": "Seefeld",
+   "z": 1182,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.3,
+   "weight": 0.33
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 590,
+   "stations": 3
+  },
+  {
+   "winter": "2023-24",
+   "observations": 616,
+   "stations": 3
+  },
+  {
+   "winter": "2024-25",
+   "observations": 620,
+   "stations": 3
+  },
+  {
+   "winter": "2025-26",
+   "observations": 663,
+   "stations": 3
+  },
+  {
+   "winter": "2026-27",
+   "observations": 222,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 13,
+    "calibrated": 7
+   },
+   "live": {
+    "default": 6,
+    "calibrated": 5.9
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 590,
+    "free": {
+     "default": 6.1,
+     "calibrated": 5.3
+    },
+    "live": {
+     "default": 5.5,
+     "calibrated": 4.9
+    },
+    "params": {
+     "k": 1.325,
+     "dT": -0.75,
+     "grad": 0,
+     "ddfW": 0.75,
+     "ddfS": 5.375,
+     "twMid": 0.406,
+     "tauCold": 131.25,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 616,
+    "free": {
+     "default": 14.8,
+     "calibrated": 7.4
+    },
+    "live": {
+     "default": 6.2,
+     "calibrated": 6.3
+    },
+    "params": {
+     "k": 1.275,
+     "dT": -0.875,
+     "grad": 0,
+     "ddfW": 0.75,
+     "ddfS": 5.125,
+     "twMid": 0.594,
+     "tauCold": 112.5,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 620,
+    "free": {
+     "default": 15.5,
+     "calibrated": 6.7
+    },
+    "live": {
+     "default": 6,
+     "calibrated": 6.1
+    },
+    "params": {
+     "k": 1.25,
+     "dT": -0.875,
+     "grad": 0,
+     "ddfW": 0.875,
+     "ddfS": 4.625,
+     "twMid": 0.438,
+     "tauCold": 135,
+     "rhoCold": 347.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 663,
+    "free": {
+     "default": 15.3,
+     "calibrated": 8.7
+    },
+    "live": {
+     "default": 7.1,
+     "calibrated": 7
+    },
+    "params": {
+     "k": 1.262,
+     "dT": -0.625,
+     "grad": 0,
+     "ddfW": 0.813,
+     "ddfS": 5.125,
+     "twMid": 0.688,
+     "tauCold": 135,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 222,
+    "free": {
+     "default": 1.4,
+     "calibrated": 4
+    },
+    "live": {
+     "default": 1.3,
+     "calibrated": 1.3
+    },
+    "params": {
+     "k": 1.313,
+     "dT": -0.875,
+     "grad": 0,
+     "ddfW": 0.875,
+     "ddfS": 5.25,
+     "twMid": 0.406,
+     "tauCold": 142.5,
+     "rhoCold": 340
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 182,
+     "rmse": 2.6,
+     "bias": 1.5
+    },
+    {
+     "id": "87",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 204,
+     "rmse": 6.1,
+     "bias": 1.1
+    },
+    {
+     "id": "11706",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 204,
+     "rmse": 6.1,
+     "bias": 1.1
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 202,
+     "rmse": 7.6,
+     "bias": 4.5
+    },
+    {
+     "id": "87",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 207,
+     "rmse": 6,
+     "bias": -1.2
+    },
+    {
+     "id": "11706",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 207,
+     "rmse": 6,
+     "bias": -1.2
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 216,
+     "rmse": 4,
+     "bias": 1.1
+    },
+    {
+     "id": "87",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 202,
+     "rmse": 7.3,
+     "bias": -2
+    },
+    {
+     "id": "11706",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 202,
+     "rmse": 7.3,
+     "bias": -2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 227,
+     "rmse": 5.9,
+     "bias": 1.3
+    },
+    {
+     "id": "87",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 218,
+     "rmse": 9,
+     "bias": -2.7
+    },
+    {
+     "id": "11706",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 218,
+     "rmse": 9,
+     "bias": -2.7
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "14701",
+     "name": "Neustift/Milders",
+     "z": 1007,
+     "n": 74,
+     "rmse": 4,
+     "bias": 1.9
+    },
+    {
+     "id": "87",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 74,
+     "rmse": 3.3,
+     "bias": 1.7
+    },
+    {
+     "id": "11706",
+     "name": "Seefeld",
+     "z": 1182,
+     "n": 74,
+     "rmse": 3.3,
+     "bias": 1.7
+    }
+   ]
+  }
+ ]
+}
