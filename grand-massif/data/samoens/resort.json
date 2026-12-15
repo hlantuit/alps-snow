@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-15T13:14:07.482Z",
- "updated": "2026-12-15T14:13",
+ "fetched": "2026-12-15T14:13:39.602Z",
+ "updated": "2026-12-15T15:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=samoens&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "TETE DES SAIX",
    "z": 2120,
-   "total": 120,
-   "quality": null,
+   "total": 115,
+   "quality": "Dure",
    "lastSnowfall": 8,
    "lastSnowfallDate": "14/12/2026",
    "avalancheLevel": 2
@@ -16,7 +16,7 @@
    "name": "PLATEAU DES SAIX",
    "z": 1600,
    "total": 56,
-   "quality": null,
+   "quality": "Douce",
    "lastSnowfall": 1,
    "lastSnowfallDate": "14/12/2026",
    "avalancheLevel": 2
