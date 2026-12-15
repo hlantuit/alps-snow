@@ -18,6 +18,7 @@ export const DOMAIN = { id: 'espace-lumiere', name: 'Espace Lumière', region: {
   // no domain report: each village has its own Lumiplan bulletin (RESORTS[…].report)
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Lagopedes|red"],
     // No other ski area inside the box; the regex is a safeguard (Le Seignus south, Le Sauze east).
     KEEP: {},
     OTHER_AREAS: /seignus|sauze/i,

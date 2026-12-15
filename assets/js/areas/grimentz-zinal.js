@@ -10,6 +10,7 @@ export const DOMAIN = { id: 'grimentz-zinal', name: 'Grimentz-Zinal', country: '
   snowAoi: [7.52, 46.12, 7.633, 46.21],
   // no resort report: Switzerland has no open resort snow-report feed
   runs: {
+    CHAIN: ["Avoin|blue", "Visivi|blue", "Panorama|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     // neighbouring ski areas whose OSM outline lies inside the box

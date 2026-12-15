@@ -16,6 +16,7 @@ export const DOMAIN = { id: 'espace-killy', name: 'Tignes – Val d\'Isère', re
   // no domain report: each village has its own Lumiplan bulletin (RESORTS[…].report)
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Piste du Centre|green"],
     // No other ski area is expected inside the box; Sainte-Foy (north-west) and Bonneval-sur-Arc (south-east) are
     // just outside it and would be removed by their OSM ski-area outlines (landuse=winter_sports).
     KEEP: {},

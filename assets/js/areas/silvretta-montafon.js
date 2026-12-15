@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'silvretta-montafon', name: 'Silvretta Montafon', co
   snowAoi: [9.87, 46.968, 10.032, 47.1],
   // no resort report: Austria has no open resort snow-report feed
   runs: {
+    CHAIN: ["40|blue", "10|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /kristberg|golm|gargellen|garfrescha/i,

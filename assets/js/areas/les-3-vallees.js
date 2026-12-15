@@ -14,6 +14,7 @@ export const DOMAIN = { id: 'les-3-vallees', name: 'Les 3 Vallées', region: { f
   // no domain report: each village has its own Lumiplan bulletin (RESORTS[…].report)
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Plein Sud|blue", "Bouc Blanc|red", "Crêtes|blue", "Lanches|red", "Lapin|blue", "Forêt|green", "Ours|blue", "Bouvreuil Bleue|blue"],
     // The box touches Valmorel (west), La Plagne / Champagny (north-east) and Pralognan (east): removed by their OSM
     // ski-area outlines (landuse=winter_sports).
     KEEP: {},

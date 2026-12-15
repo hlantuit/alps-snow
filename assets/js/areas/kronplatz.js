@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'kronplatz', name: 'Kronplatz – Plan de Corones', 
   snowAoi: [11.887, 46.683, 12.016, 46.804],
   // no resort report: no open resort snow-report feed here
   runs: {
+    CHAIN: ["Ried|red"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /alta badia|gitschberg|jochtal|speikboden|klausberg|zinnen|haunold|plose/i,

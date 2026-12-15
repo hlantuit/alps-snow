@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'bad-kleinkirchheim', name: 'Bad Kleinkirchheim', co
   snowAoi: [13.722, 46.768, 13.841, 46.878],
   // no resort report: Austria has no open resort snow-report feed
   runs: {
+    CHAIN: ["Kaiserburgabfahrt|blue", "Panoramaabfahrt|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /(?!)/i,

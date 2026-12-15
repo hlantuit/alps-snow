@@ -16,6 +16,7 @@ export const DOMAIN = { id: 'paradiski', name: 'Paradiski', region: { fr: 'Taren
   // no domain report: each village has its own Lumiplan bulletin (RESORTS[…].report)
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Mont Blanc|blue", "Levasset|blue", "Trieuse|blue", "Hara-Kiri|red", "Plan|blue", "Replat|blue", "Les Murs|black", "Palsembleu|black"],
     // The box may touch Sainte-Foy-Tarentaise (east edge) and La Rosière (north-east corner): removed by their OSM
     // ski-area outlines (landuse=winter_sports).
     KEEP: {},

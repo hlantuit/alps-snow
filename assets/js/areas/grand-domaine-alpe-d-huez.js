@@ -20,6 +20,7 @@ export const DOMAIN = { id: 'grand-domaine-alpe-d-huez', name: "Alpe d'Huez Gran
   // the Vaujany and Oz pages (RESORTS[…].report)
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Le Rosai|red", "Les Bûcherons|green", "Tunnel|black", "Herpie|blue", "Grenouille|green"],
     // The box touches Les Sybelles (Saint-Sorlin-d'Arves, north-east corner): removed by its OSM ski-area outline.
     KEEP: {},
     OTHER_AREAS: /sybelles|saint.sorlin|corbier|toussuire|deux alpes|2 alpes/i,

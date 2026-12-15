@@ -18,6 +18,10 @@ export const ALIAS = DOMAIN_INFO.runs.ALIAS || {};
 // Runs (name on the site) built way by way from the top down instead of by the downhill path: the Sarenne's path stopped
 // at a 10 m piece lying 2 m uphill (5.4 km instead of 8.0), the Face de Bellevarde's pieces do not touch
 export const WHOLE = DOMAIN_INFO.runs.WHOLE || [];
+// Runs ("name|colour") measured along the longest top-down chain of their pieces, parts of the same name joined: each one
+// checked against the resort's own map, length or GPS line (15 Dec 2026). Never add a name without that check: separate
+// branches can share a name.
+export const CHAIN = DOMAIN_INFO.runs.CHAIN || [];
 // Areas where OpenStreetMap names less than half of the marked km: the unnamed ways that have a colour are counted as
 // runs, not as links. Ways of one colour that touch make one such "run", so their km are right but they are no single
 // run of the piste map: the rankings and records leave them out.

@@ -14,6 +14,7 @@ export const DOMAIN = { id: 'les-2-alpes', name: 'Les 2 Alpes', region: { fr: 'O
   report: { source: 'lumiplan', station: 'deux-alpes' },
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Gours|blue", "Demoiselles|green", "Les Whoops du Jandri|blue", "Acces Village|green", "Acces Thuit-Cretes|blue", "Muretouse|blue"],
     // The box's east edge touches La Grave – La Meije's glacier lifts (Téléski de la Girose, 3,559 m): removed by its
     // OSM ski-area outline.
     KEEP: {},

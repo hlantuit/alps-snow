@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'campiglio', name: 'Skiarea Campiglio Dolomiti di Br
   snowAoi: [10.757, 46.154, 10.91, 46.316],
   // no resort report: no open resort snow-report feed here
   runs: {
+    CHAIN: ["5 Laghi|blue", "Panoramica|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /tonale|pejo|peio|paganella|andalo/i,

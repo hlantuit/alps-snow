@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'ski-arlberg', name: 'Ski Arlberg', country: 'AT', r
   snowAoi: [10.073, 47.092, 10.3, 47.276],
   // no resort report: Austria has no open resort snow-report feed
   runs: {
+    CHAIN: ["Stallmähder-Fang|blue", "Schöniplätz|blue", "Sunnamahd|blue", "Muggengrat - Zürsersee|blue", "Hexenboden Direkte|red", "Spielboden|blue", "Seekopf Standard|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /sonnenkopf|klösterle/i,

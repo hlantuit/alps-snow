@@ -15,6 +15,7 @@ export const DOMAIN = { id: 'la-foret-blanche', name: 'La Forêt Blanche', regio
   // no domain report: each village has its own Lumiplan bulletin (RESORTS[…].report)
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Chemin des Italiens|green"],
     // No other ski area inside the box. (Vars has a run and lifts named "Crévoux": do not put Crévoux in OTHER_AREAS.)
     KEEP: {},
     OTHER_AREAS: /ceillac|les orres/i,

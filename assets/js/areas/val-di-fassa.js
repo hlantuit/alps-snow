@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'val-di-fassa', name: 'Val di Fassa', country: 'IT',
   snowAoi: [11.63, 46.411, 11.849, 46.528],
   // no resort report: no open resort snow-report feed here
   runs: {
+    CHAIN: ["Buffaure Panorama|red", "Salvan|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /arabba|marmolada|gardena|gröden|seiser|siusi|carezza|latemar|san pellegrino|lusia/i,

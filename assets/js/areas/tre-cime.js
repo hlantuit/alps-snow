@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'tre-cime', name: '3 Zinnen Dolomites', country: 'IT
   snowAoi: [12.156, 46.6, 12.48, 46.77],
   // no resort report: no open resort snow-report feed here
   runs: {
+    CHAIN: ["II - Popera|blue", "Europa Unita|black", "41b|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /kronplatz|corones|cortina|misurina|auronzo|obertilliach|hochpustertal|prags|braies/i,

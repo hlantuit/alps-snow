@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'la-clusaz', name: 'La Clusaz', region: { fr: 'Aravi
   report: { source: 'lumiplan', station: 'la-clusaz' },
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Roualle|red"],
     // The box also catches Le Grand-Bornand (north) and the Portes du Mont-Blanc / Évasion Mont-Blanc lifts (east):
     // those are removed by KEEP and by their OSM ski-area outlines.
     KEEP: { n: 45.935, e: 6.515 }, // midpoint must be south of n and west of e (any of s/n/w/e may be set)

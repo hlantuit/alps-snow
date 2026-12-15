@@ -10,6 +10,7 @@ export const DOMAIN = { id: 'arosa-lenzerheide', name: 'Arosa Lenzerheide', coun
   snowAoi: [9.493, 46.708, 9.688, 46.82],
   // no resort report: Switzerland has no open resort snow-report feed
   runs: {
+    CHAIN: ["Heimfahrtspiste Valsana|blue", "Carmenna Mitte-Briggerhang Traverse-Ried Berg|blue", "Safari|blue", "Ried Berg-Gondelbahn Kulm Tal|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     // neighbouring ski areas whose OSM outline lies inside the box

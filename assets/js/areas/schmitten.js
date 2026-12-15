@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'schmitten', name: 'Schmittenhöhe Zell am See', cou
   snowAoi: [12.706, 47.26, 12.804, 47.36],
   // no resort report: Austria has no open resort snow-report feed
   runs: {
+    CHAIN: ["Südabfahrt|red"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /kaprun|maiskogel|kitzsteinhorn|saalbach|hinterglemm|leogang/i,

@@ -10,6 +10,7 @@ export const DOMAIN = { id: 'aletsch-arena', name: 'Aletsch Arena', country: 'CH
   snowAoi: [7.97, 46.36, 8.139, 46.436],
   // no resort report: Switzerland has no open resort snow-report feed
   runs: {
+    CHAIN: ["Blausee Trail|unknown"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     // neighbouring ski areas whose OSM outline lies inside the box

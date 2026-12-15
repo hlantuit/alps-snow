@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'zillertal-arena', name: 'Zillertal Arena', country:
   snowAoi: [11.86, 47.191, 12.166, 47.306],
   // no resort report: Austria has no open resort snow-report feed
   runs: {
+    CHAIN: ["19|red"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /hochzillertal|kaltenbach|hochfügen|wildkogel|mayrhofen|gerlosstein|hainzenberg/i,

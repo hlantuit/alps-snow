@@ -13,6 +13,7 @@ export const DOMAIN = { id: 'les-sybelles', name: 'Les Sybelles', region: { fr: 
   report: { source: 'le-corbier' },
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Le Marolay|blue"],
     // The box also catches parts of Alpe d'Huez (south-west) and Albiez-Montrond (east): those are removed by their
     // OSM ski-area outlines (landuse=winter_sports) and by KEEP below.
     KEEP: { s: 45.17, e: 6.33 }, // midpoint must be north of s and west of e

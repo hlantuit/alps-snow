@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'pila', name: 'Pila', country: 'IT', region: { fr: '
   snowAoi: [7.279, 45.646, 7.334, 45.72],
   // no resort report: no open resort snow-report feed here
   runs: {
+    CHAIN: ["Grimod|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /(?!)/i,

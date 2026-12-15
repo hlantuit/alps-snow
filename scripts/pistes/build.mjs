@@ -1,7 +1,7 @@
 // Builds every statistic of the site from cache/osm.json (OpenStreetMap) and the IGN RGE ALTI (fetched and cached in
 // cache/dem). Writes data/*.json. Usage: node scripts/fetch-osm.mjs && node scripts/build.mjs
 import fs from 'node:fs';
-import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE } from './config.mjs';
+import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN } from './config.mjs';
 import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS, BZDTM, TINITALY } from './lib/geo.mjs';
 
 const t0 = Date.now(); const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0)} s]`, ...a);
@@ -242,6 +242,28 @@ function chainWays(list) {
   return out;
 }
 
+// Longest top-down chain through these segments, for the runs listed in CHAIN. Unlike longestPath it may go through a piece
+// rising up to 10 m, and over a gap of up to 320 m from a point where the run stops to the top of another of its pieces.
+function longestChain(segIdx) { // returns [{ i, rev, to }, ...], without the gaps
+  const UP = 10, GAP = 320; const adj = new Map(), ll = new Map(); const push = (m, k, v) => { if (!m.has(k)) m.set(k, []); m.get(k).push(v); };
+  for (const i of segIdx) {
+    const g = segs[i]; push(ll, g.a, g.coords[0]); push(ll, g.b, g.coords.at(-1));
+    push(adj, g.a, { to: g.b, len: g.len, i }); if (gz(g.a) - gz(g.b) <= UP) push(adj, g.b, { to: g.a, len: g.len, i, rev: true });
+  }
+  const tops = new Set(segIdx.map(i => segs[i].a)), ends = new Set(segIdx.map(i => segs[i].b));
+  for (const p of ll.keys()) if (!tops.has(p)) for (const q of ll.keys()) if (p !== q && !ends.has(q) && gz(q) < gz(p) + UP) {
+    const d = Math.min(...ll.get(p).flatMap(x => ll.get(q).map(y => hav(x, y)))); if (d <= GAP) push(adj, p, { to: q, len: d });
+  }
+  let best = { len: -1, path: [] }, steps = 0; const seen = new Set(), path = [];
+  const go = (n, len) => {
+    if (++steps > 4e5) throw new Error('CHAIN: too many branches');
+    if (len > best.len) best = { len, path: path.slice() };
+    for (const e of adj.get(n) || []) { if (seen.has(e.to)) continue; seen.add(e.to); path.push(e); go(e.to, len + e.len); path.pop(); seen.delete(e.to); }
+  };
+  for (const n of [...ll.keys()].sort((p, q) => gz(q) - gz(p))) { seen.clear(); seen.add(n); go(n, 0); }
+  return best.path.filter(e => e.i != null);
+}
+
 const slug = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const nearestResort = ll => RESORTS.reduce((b, r) => (hav(ll, r.ref) < hav(ll, b.ref) ? r : b), RESORTS[0]);
 const runs = []; const usedIds = new Set();
@@ -257,6 +279,19 @@ for (const [r, wis] of groups) {
     osm: [...new Set(wis.map(i => ways[i].osm).filter(Boolean))], official: wis.some(i => ways[i].source === 'lumiplan') ? 'line' : wis.some(i => ways[i].official) ? 'matched' : null, groomed: wis.some(i => ways[i].groomed && ways[i].groomed !== 'backcountry'), lit: wis.some(i => ways[i].lit), parts: wis.length };
   si.forEach(i => { segs[i].run = id; });
   runs.push(run);
+}
+// CHAIN: runs published too short because a piece is drawn slightly uphill or a small gap stops the path, or published in
+// several parts. The parts on the chain become one run (the longest part's, under the id without a number).
+for (const key of CHAIN) {
+  const same = runs.filter(r => r.name && `${r.name}|${r.colour}`.toLowerCase() === key.toLowerCase());
+  if (!same.length) { log('CHAIN: no such run any more:', key); continue; }
+  const ch = longestChain(same.flatMap(r => r.segs)); const on = new Set(ch.map(e => segs[e.i].run)); const L = r => r.path.reduce((t, i) => t + segs[i].len, 0);
+  const parts = same.filter(r => on.has(r.id)).sort((p, q) => L(q) - L(p)), run = parts[0]; const base = run.id.replace(/-\d+$/, '');
+  for (const o of parts.slice(1)) { run.segs = run.segs.concat(o.segs); run.osm = [...new Set([...run.osm, ...o.osm])]; run.parts += o.parts; run.groomed ||= o.groomed; run.lit ||= o.lit; runs.splice(runs.indexOf(o), 1); }
+  if (parts.some(r => r.id === base)) run.id = base;
+  run.segs.forEach(i => { segs[i].run = run.id; });
+  run.coords = []; for (const e of ch) { const c = e.rev ? segs[e.i].coords.slice().reverse() : segs[e.i].coords; const l = run.coords.at(-1); run.coords.push(...(l && l[0] === c[0][0] && l[1] === c[0][1] ? c.slice(1) : c)); }
+  run.start = ch[0].rev ? segs[ch[0].i].b : segs[ch[0].i].a; run.end = ch.at(-1).to;
 }
 // lenAll: every piece of the run counted once (side branches and variants too); len (below) is its longest descent
 runs.forEach(r => { r.lenAll = r0(r.segs.reduce((t, i) => t + segs[i].len, 0)); });

@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'san-pellegrino', name: 'San Pellegrino – Falcade 
   snowAoi: [11.656, 46.308, 11.866, 46.406],
   // no resort report: no open resort snow-report feed here
   runs: {
+    CHAIN: ["Innamorati|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /fassa|civetta|arabba|marmolada|latemar|cermis/i,

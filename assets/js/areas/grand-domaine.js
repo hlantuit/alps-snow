@@ -16,6 +16,7 @@ export const DOMAIN = { id: 'grand-domaine', name: 'Le Grand Domaine', region: {
   // snow report through Skiplan (live.skiplan.com), which has no scraper here
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Chemin des Pirates|blue", "Les Traverses|blue", "Rimollard|blue", "La Tortue|green", "Montolivet|blue"],
     // The box touches Les 3 Vallées (Saint-Martin-de-Belleville, east): removed by its OSM ski-area outline.
     KEEP: {},
     OTHER_AREAS: /3 vall|trois vall|belleville|menuires/i,

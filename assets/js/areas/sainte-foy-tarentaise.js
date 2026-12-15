@@ -18,6 +18,7 @@ export const DOMAIN = { id: 'sainte-foy-tarentaise', name: 'Sainte-Foy Tarentais
   report: { source: 'lumiplan', station: 'sainte-foy-tarentaise' },
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["Chapelle|blue", "Combes|blue"],
     KEEP: {},
     OTHER_AREAS: /arcs|paradiski|villaroger|rosi[eè]re|tignes/i,
     EXCLUDE_NAMES: /^$/,

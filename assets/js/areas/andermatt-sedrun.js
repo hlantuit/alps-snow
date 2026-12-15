@@ -10,6 +10,7 @@ export const DOMAIN = { id: 'andermatt-sedrun', name: 'Andermatt Sedrun Disentis
   snowAoi: [8.586, 46.591, 8.847, 46.729],
   // no resort report: Switzerland has no open resort snow-report feed
   runs: {
+    CHAIN: ["Passstrasse|blue"],
     KEEP: {},
     OTHER_AREAS: /(?!)/, // no neighbouring area inside the box
     EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs (many Swiss runs have no name in OSM): shown as links

@@ -10,6 +10,7 @@ export const DOMAIN = { id: 'jungfrau', name: 'Jungfrau Ski Region', country: 'C
   snowAoi: [7.833, 46.54, 8.091, 46.682],
   // no resort report: Switzerland has no open resort snow-report feed
   runs: {
+    CHAIN: ["22|blue"],
     KEEP: {},
     OTHER_AREAS: /(?!)/, // no neighbouring area inside the box
     EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs (many Swiss runs have no name in OSM): shown as links

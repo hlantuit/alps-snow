@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'tonale', name: 'Pontedilegno-Tonale', country: 'IT'
   snowAoi: [10.465, 46.203, 10.598, 46.299],
   // no resort report: no open resort snow-report feed here
   runs: {
+    CHAIN: ["Guiliana|red"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /pejo|peio|aprica|campiglio|folgarida|marilleva/i,

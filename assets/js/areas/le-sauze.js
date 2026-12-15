@@ -16,6 +16,7 @@ export const DOMAIN = { id: 'le-sauze', name: 'Le Sauze', region: { fr: 'Ubaye, 
   report: { source: 'lumiplan', station: 'sauze' },
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
+    CHAIN: ["La Rente|red"],
     // No other ski area inside the box; the regex is a safeguard (Pra Loup is west of it).
     KEEP: {},
     OTHER_AREAS: /pra[- ]?loup|allos/i,

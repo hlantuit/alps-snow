@@ -11,6 +11,7 @@ export const DOMAIN = { id: 'skiwelt', name: 'SkiWelt Wilder Kaiser – Brixenta
   snowAoi: [12.07, 47.389, 12.325, 47.532],
   // no resort report: Austria has no open resort snow-report feed
   runs: {
+    CHAIN: ["Verbindung Eiberg - Ellmau/Going|blue"],
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /kitz|juwel|wildschönau|alpbach/i,
