@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-15T07:13:38.768Z",
- "updated": "2026-12-15T08:13",
+ "fetched": "2026-12-15T08:13:43.698Z",
+ "updated": "2026-12-15T09:12",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sainte-foy-tarentaise&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "Sainte Foy Tarentaise",
    "z": 1550,
    "total": 30,
-   "quality": "Fraîche",
+   "quality": "Neige damée",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
    "avalancheLevel": 2
@@ -15,8 +15,8 @@
   {
    "name": "Arpettaz",
    "z": 2100,
-   "total": 75,
-   "quality": "Fraîche",
+   "total": 70,
+   "quality": "Neige damée",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
    "avalancheLevel": 2
@@ -24,8 +24,8 @@
   {
    "name": "Sommet Aiguille",
    "z": 2622,
-   "total": 100,
-   "quality": "Fraîche",
+   "total": 105,
+   "quality": "Neige damée",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
    "avalancheLevel": 2
