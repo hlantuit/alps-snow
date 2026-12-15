@@ -1951,7 +1951,6 @@
  "Autres analyses": "Weitere Analysen",
  "Analyses — ce que disent les données des stations": "Analysen — was die Daten der Skigebiete zeigen",
  "Des articles appuyés sur les données ouvertes du site : prix des forfaits, pistes, neige, climat. Les chiffres et les figures sont recalculés à chaque mise à jour.": "Artikel auf Grundlage der offenen Daten dieser Website: Skipasspreise, Pisten, Schnee, Klima. Zahlen und Grafiken werden bei jeder Aktualisierung neu berechnet.",
- "Chargement du relief {terrain}…": "{terrain}-Gelände wird geladen…",
  "<p><b>Carte.</b> Le relief vient des tuiles Mapterhorn (modèles de terrain nationaux ouverts, ici le swissALTI3D de swisstopo), décodées dans le navigateur. Les couleurs de neige suivent l’altitude, à partir des mêmes calculs. Les bâtiments, remontées et pistes viennent d’OpenStreetMap ; l’image satellite est la dernière scène Sentinel-2 assez dégagée.</p>": "<p><b>Karte.</b> Das Relief stammt aus Mapterhorn-Kacheln (offene nationale Geländemodelle, hier swissALTI3D von swisstopo), im Browser decodiert. Die Schneefarben folgen der Höhe, aus denselben Berechnungen. Gebäude, Bahnen und Pisten stammen aus OpenStreetMap; das Satellitenbild ist die letzte ausreichend klare Sentinel-2-Szene.</p>",
  "Valais, Suisse": "Wallis, Schweiz",
  "à Zermatt": "in Zermatt",
