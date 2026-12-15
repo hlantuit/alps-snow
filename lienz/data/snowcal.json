@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:31:26.016Z",
+ "generated": "2026-12-15T15:22:50.438Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
