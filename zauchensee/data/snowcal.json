@@ -1,0 +1,405 @@
+{
+ "generated": "2026-12-15T07:09:30.963Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 0.887,
+  "dT": -0.313,
+  "grad": 0.025,
+  "ddfW": 0.1,
+  "ddfS": 4.25,
+  "twMid": 0.813,
+  "tauCold": 112.5,
+  "rhoCold": 357.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Zauchensee – Flachauwinkl – Kleinarl 1347 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "73",
+   "name": "Radstadt-Tandalier",
+   "z": 835,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.7,
+   "weight": 0.44
+  },
+  {
+   "id": "12616",
+   "name": "Radstadt-Tandalier",
+   "z": 835,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.7,
+   "weight": 0.44
+  },
+  {
+   "id": "14",
+   "name": "Bischofshofen",
+   "z": 550,
+   "slope": 0,
+   "aspect": null,
+   "km": 22.4,
+   "weight": 0.15
+  },
+  {
+   "id": "12504",
+   "name": "Bischofshofen",
+   "z": 550,
+   "slope": 0,
+   "aspect": null,
+   "km": 22.4,
+   "weight": 0.15
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 668,
+   "stations": 4
+  },
+  {
+   "winter": "2023-24",
+   "observations": 734,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 628,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 736,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 162,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 6.5,
+    "calibrated": 5.2
+   },
+   "live": {
+    "default": 4.7,
+    "calibrated": 3
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 668,
+    "free": {
+     "default": 3.2,
+     "calibrated": 5.7
+    },
+    "live": {
+     "default": 3.2,
+     "calibrated": 2.5
+    },
+    "params": {
+     "k": 1.012,
+     "dT": -0.875,
+     "grad": 0.013,
+     "ddfW": 0.438,
+     "ddfS": 4.25,
+     "twMid": 0.875,
+     "tauCold": 91.5,
+     "rhoCold": 357.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 734,
+    "free": {
+     "default": 7.2,
+     "calibrated": 4.8
+    },
+    "live": {
+     "default": 5,
+     "calibrated": 3.5
+    },
+    "params": {
+     "k": 0.863,
+     "dT": -0.625,
+     "grad": 0.063,
+     "ddfW": 0.1,
+     "ddfS": 4.75,
+     "twMid": 0.969,
+     "tauCold": 93.75,
+     "rhoCold": 362.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 628,
+    "free": {
+     "default": 9.9,
+     "calibrated": 6.8
+    },
+    "live": {
+     "default": 6,
+     "calibrated": 2.6
+    },
+    "params": {
+     "k": 0.95,
+     "dT": 0.063,
+     "grad": 0.013,
+     "ddfW": 0.1,
+     "ddfS": 4.375,
+     "twMid": 0.625,
+     "tauCold": 112.5,
+     "rhoCold": 355
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 736,
+    "free": {
+     "default": 4.7,
+     "calibrated": 3.6
+    },
+    "live": {
+     "default": 4.7,
+     "calibrated": 3.5
+    },
+    "params": {
+     "k": 0.9,
+     "dT": -0.313,
+     "grad": 0.025,
+     "ddfW": 0.1,
+     "ddfS": 4.375,
+     "twMid": 0.813,
+     "tauCold": 120,
+     "rhoCold": 357.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 162,
+    "free": {
+     "default": 2.2,
+     "calibrated": 2.2
+    },
+    "live": {
+     "default": 2.2,
+     "calibrated": 2.1
+    },
+    "params": {
+     "k": 0.863,
+     "dT": -0.438,
+     "grad": 0.025,
+     "ddfW": 0.1,
+     "ddfS": 4.25,
+     "twMid": 0.719,
+     "tauCold": 108.75,
+     "rhoCold": 357.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 167,
+     "rmse": 3.4,
+     "bias": 1.4
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 167,
+     "rmse": 3.4,
+     "bias": 1.4
+    },
+    {
+     "id": "14",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 167,
+     "rmse": 2.4,
+     "bias": 0.9
+    },
+    {
+     "id": "12504",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 167,
+     "rmse": 2.4,
+     "bias": 0.9
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 147,
+     "rmse": 4.3,
+     "bias": 1
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 147,
+     "rmse": 4.3,
+     "bias": 1
+    },
+    {
+     "id": "14",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 220,
+     "rmse": 1.9,
+     "bias": 0.4
+    },
+    {
+     "id": "12504",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 220,
+     "rmse": 1.9,
+     "bias": 0.4
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 154,
+     "rmse": 5.6,
+     "bias": -3.6
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 154,
+     "rmse": 5.6,
+     "bias": -3.6
+    },
+    {
+     "id": "14",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 160,
+     "rmse": 2.1,
+     "bias": -0.7
+    },
+    {
+     "id": "12504",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 160,
+     "rmse": 2.1,
+     "bias": -0.7
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 183,
+     "rmse": 3.2,
+     "bias": 0.8
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 183,
+     "rmse": 3.2,
+     "bias": 0.8
+    },
+    {
+     "id": "14",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 185,
+     "rmse": 4.4,
+     "bias": -1.5
+    },
+    {
+     "id": "12504",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 185,
+     "rmse": 4.4,
+     "bias": -1.5
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "73",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 46,
+     "rmse": 1.4,
+     "bias": -0.9
+    },
+    {
+     "id": "12616",
+     "name": "Radstadt-Tandalier",
+     "z": 835,
+     "n": 46,
+     "rmse": 1.4,
+     "bias": -0.9
+    },
+    {
+     "id": "14",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 35,
+     "rmse": 3.5,
+     "bias": -2.4
+    },
+    {
+     "id": "12504",
+     "name": "Bischofshofen",
+     "z": 550,
+     "n": 35,
+     "rmse": 3.5,
+     "bias": -2.4
+    }
+   ]
+  }
+ ]
+}
