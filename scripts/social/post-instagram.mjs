@@ -2,6 +2,8 @@
 // Pistemeter) through the Instagram API with Instagram Login. Env: IG_TOKEN (long-lived Instagram user token, repo secret),
 // VIDEO_URL and COVER_URL (public URLs, set by the workflow to the raw.githubusercontent.com addresses of the commit that holds
 // them). Without IG_TOKEN it only prints what it would post.
+// When the .json lists `slides` (file names next to it) and SLIDES_URL is set (public folder URL), they go out as one carousel,
+// videos in the given order; if Instagram refuses the carousel before publishing, the single Reel is posted instead.
 // The token is never printed. After posting, the token is refreshed (keeps it valid 60 more days); if Instagram ever returns a
 // different token string, the run summary says to paste the new one into the secret.
 import fs from 'node:fs';
@@ -35,17 +37,32 @@ const me = FB ? { user_id: IG_ID, ...(await call('GET', `${API}/${IG_ID}`, { fie
 const ACCOUNT = 'pistemeter';
 if (me.username !== ACCOUNT) { note(`IG_TOKEN belongs to @${me.username}, not @${ACCOUNT}: nothing posted. Make a new token for @${ACCOUNT} and paste it into the secret.`); process.exit(1); }
 note(`Posting as @${me.username}`);
-const c = await call('POST', `${API}/${me.user_id}/media`, { media_type: 'REELS', video_url: video, ...(cover ? { cover_url: cover } : {}), share_to_feed: 'true', caption: j.caption });
-for (let i = 0; i < 60; i++) { // the container is ready once Instagram has fetched and processed the video (up to a few minutes)
-  const s = await call('GET', `${API}/${c.id}`, { fields: 'status_code' });
-  if (s.status_code === 'FINISHED') break;
-  if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error(`media container ${s.status_code}`);
-  if (i === 59) throw new Error('media container still not ready after 10 minutes');
-  await new Promise(r => setTimeout(r, 10000));
+const ready = async id => { // a container is ready once Instagram has fetched and processed the file (up to a few minutes)
+  for (let i = 0; i < 60; i++) {
+    const s = await call('GET', `${API}/${id}`, { fields: 'status_code' });
+    if (s.status_code === 'FINISHED') return;
+    if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error(`media container ${s.status_code}`);
+    await new Promise(r => setTimeout(r, 10000));
+  }
+  throw new Error('media container still not ready after 10 minutes');
+};
+const media = params => call('POST', `${API}/${me.user_id}/media`, params);
+let c = null, kind = 'reel';
+if (j.slides?.length > 1 && process.env.SLIDES_URL) try {
+  const kids = [];
+  for (const f of j.slides) kids.push((await media({ media_type: 'VIDEO', is_carousel_item: 'true', video_url: `${process.env.SLIDES_URL}/${f}?v=${process.env.SHA || ''}` })).id);
+  for (const id of kids) await ready(id);
+  const m = await media({ media_type: 'CAROUSEL', children: kids.join(','), caption: j.caption });
+  await ready(m.id); c = m; kind = `carousel of ${kids.length}`;
+} catch (e) { note(`Carousel refused (${e.message}): posting the single Reel instead.`); }
+if (!c) {
+  c = await media({ media_type: 'REELS', video_url: video, ...(cover ? { cover_url: cover } : {}), share_to_feed: 'true', caption: j.slides ? j.caption.replace(/\n\n👉[^\n]*/g, '') : j.caption });
+  await ready(c.id);
 }
+// nothing falls back after this point: a publish call that fails may still have gone out
 const p = await call('POST', `${API}/${me.user_id}/media_publish`, { creation_id: c.id });
-note(`Posted: media ${p.id}`);
-j.posted = { id: p.id, at: new Date().toISOString(), key, ...(j.days ? { days: j.days } : {}) };
+note(`Posted (${kind}): media ${p.id}`);
+j.posted = { id: p.id, at: new Date().toISOString(), kind, key, ...(j.days ? { days: j.days } : {}) };
 if (Array.isArray(j.history)) j.history.push(j.posted);
 fs.writeFileSync(FILE, JSON.stringify(j, null, 1));
 

@@ -2,6 +2,10 @@
 // site, at the top and at the bottom of the area. Writes social/snow-radar.jpg (cover, 1080 × 1920), social/snow-radar.json
 // (caption EN then FR, numbers) and social/snow-radar.mp4 (a 10 s vertical reel, the chart building up). Posted by scripts/social/post-instagram.mjs from .github/workflows/social.yml.
 //
+// Since 15 Dec 2026 the post is a carousel of four 10 s videos, 1080 × 1350 (social/snow-radar-1.mp4 … -4.mp4, listed in `slides`):
+// the whole Alps, France, Switzerland + Germany, Austria + Italy, each with the same figures. Instagram takes no Reels in a
+// carousel; the vertical reel is still made, as the fallback post-instagram.mjs uses when the carousel is refused.
+//
 // Forecast: Open-Meteo (best-match models), hourly temperature and precipitation, one request for all points; each point gets
 // the area's height (top: highest village's top lift, base: lowest village's bottom) so Open-Meteo downscales the temperature.
 // Snow: precipitation × snow fraction (1 at ≤ 0 °C, 0 at ≥ 2 °C, linear between), 1 mm of water = 1 cm of new snow.
@@ -73,6 +77,16 @@ const cm = x => `${Math.round(x)} cm`;
 const n0 = (x, lang) => Math.round(x).toLocaleString(lang === 'fr' ? 'fr-FR' : 'en-GB');
 const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
 const top5 = rows.slice(0, 5);
+// the country pages. Oberstdorf-Kleinwalsertal spans the border and counts as Germany here; Malbun (Liechtenstein) goes with Switzerland
+const land = r => r.id.startsWith('oberstdorf') ? 'DE' : r.country === 'LI' ? 'CH' : r.country;
+const of = (c, n) => rows.filter(r => land(r) === c).map((r, i) => ({ ...r, rank: i + 1 })).filter((r, i) => i < n || r.id === HOME);
+const nDE = Math.min(3, rows.filter(r => land(r) === 'DE').length);
+const PAGES = [
+  { title: 'Snow radar', fr: 'Radar neige', groups: [{ rows: [...shown, ...(extra ? [extra] : [])] }] },
+  { title: 'France', fr: 'France', groups: [{ rows: of('FR', TOPN) }] },
+  { title: 'Switzerland & Germany', fr: 'Suisse et Allemagne', groups: [{ name: 'Switzerland / Suisse', rows: of('CH', TOPN - nDE) }, { name: 'Germany / Allemagne', rows: of('DE', nDE) }] },
+  { title: 'Austria & Italy', fr: 'Autriche et Italie', groups: [{ name: 'Austria / Autriche', rows: of('AT', 5) }, { name: 'Italy / Italie', rows: of('IT', 5) }] },
+];
 const caption = (() => {
   const en = dry
     ? [`☀️ A dry week in the Alps: where to ski anyway?`, '', `❄️ Snow radar · ${span('en')}`, `A dry week across the Alps: at most ${cm(max)} at the top of ${rows[0].name}. Good week for groomers and sunshine.`]
@@ -88,6 +102,8 @@ const caption = (() => {
        '', `Plus grosse journée sur les Alpes : ${fmtD(peakDay, 'fr', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
   const foot = ['', 'Forecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day, in 5 languages: link in bio.',
     '', ['#ski', '#skiing', '#snow', '#powder', '#alps', '#snowforecast', '#neige', '#alpes', '#schnee', '#skifahren', '#sciare', ...top5.slice(0, 3).map(r => tag(r.name)), tag('Les Sybelles')].filter((x, i, a) => a.indexOf(x) === i).join(' ')];
+  en.push('', '👉 Swipe: France · Switzerland & Germany · Austria & Italy');
+  fr.push('', '👉 Balayez : France · Suisse et Allemagne · Autriche et Italie');
   return [...en, '', '—', '', ...fr, ...foot].join('\n');
 })();
 
@@ -154,30 +170,77 @@ window.render = t => {
   document.querySelectorAll('.row').forEach(g => { const p = ease((t - +g.dataset.s) / 0.9);
     g.style.opacity = Math.min(1, Math.max(0, (t - +g.dataset.s) / 0.25));
     const wt = +g.dataset.t * p; g.querySelector('.bt').setAttribute('width', wt.toFixed(1)); g.querySelector('.bb').setAttribute('width', (+g.dataset.b * p).toFixed(1));
-    const tx = g.querySelector('.v'); tx.setAttribute('x', (${bx} + wt + 14).toFixed(1)); g.querySelector('.vn').textContent = Math.round(+g.dataset.v * p); });
+    const tx = g.querySelector('.v'); tx.setAttribute('x', ((+g.dataset.x || ${bx}) + Math.max(wt, +g.dataset.b * p) + 14).toFixed(1)); g.querySelector('.vn').textContent = Math.round(+g.dataset.v * p); });
 };`;
+
+// ── carousel pages: 1080 × 1350 (4:5, the tallest format Instagram takes in a carousel), same look and figures as the reel ──
+const SH = 1350, HOLD = 1.0; // each video opens on its finished chart (its first frame is the thumbnail), then builds it up again
+const SHORT = { 'Skicircus Saalbach Hinterglemm Leogang Fieberbrunn': 'Saalbach-Hinterglemm', 'Mondolè Ski – Artesina, Prato Nevoso, Frabosa': 'Mondolè Ski' };
+const pageSvg = pg => {
+  const all = pg.groups.flatMap(g => g.rows), best = all.reduce((a, r) => (r.topCm > a.topCm ? r : a), all[0]);
+  const mx = best.topCm, isDry = mx < 5, nw = 450, px = x0 + nw, pw = 350, rh = 56;
+  const w = v => Math.max(0, v) / Math.max(mx, ...all.map(r => r.baseCm), 10) * pw;
+  let y = 578, n = 0, body = '';
+  for (const g of pg.groups) {
+    if (g.name) { body += `<text x="${x0}" y="${y + 26}" class="gh an" data-s="${(T0 + STEP * n).toFixed(2)}">${esc(g.name)}</text>`; y += 48; }
+    g.rows.forEach((r, i) => {
+      if (i && r.rank > g.rows[i - 1].rank + 1) { body += `<line x1="${x0}" x2="1000" y1="${y + 14}" y2="${y + 14}" stroke="#2a3a5c" stroke-width="2" stroke-dasharray="4 8" class="an" data-s="${(T0 + STEP * n).toFixed(2)}"/>`; y += 32; }
+      const name = SHORT[r.name] || r.name, fit = name.length > 27 ? ` textLength="${nw - 64}" lengthAdjust="spacingAndGlyphs"` : '';
+      body += `<g transform="translate(0 ${y})" class="row" data-s="${(T0 + STEP * n++).toFixed(2)}" data-t="${Math.max(w(r.topCm), 3).toFixed(1)}" data-b="${Math.max(w(r.baseCm), r.baseCm >= 0.5 ? 3 : 0).toFixed(1)}" data-v="${Math.round(r.topCm)}" data-x="${px}">
+  <text x="${x0}" y="30" class="rk">${r.rank}</text><text x="${x0 + 44}" y="30" class="nm"${fit}>${esc(name)}</text>
+  <rect x="${px}" y="8" width="0" height="30" rx="6" fill="url(#bar)" class="bt"/><rect x="${px}" y="8" width="0" height="30" rx="6" fill="#3e8bff" class="bb"/>
+  <text x="${px + 14}" y="32" class="v"><tspan class="vn">0</tspan><tspan class="u"> cm</tspan></text></g>`;
+      y += rh;
+    });
+    y += 10;
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${SH}" viewBox="0 0 ${W} ${SH}">
+${svg.match(/<defs>[\s\S]*?<\/defs>/)[0].replace('</style>', '.gh{font-size:26px;font-weight:700;fill:#8fb6ff}</style>')}
+<rect width="${W}" height="${SH}" fill="url(#sky)"/>
+<g class="an" data-s="0" data-dy="24"><text x="${x0}" y="100" class="k">PISTEMETER${pg.title === 'Snow radar' ? '' : ' · SNOW RADAR'}</text>
+  <text x="${x0}" y="190" class="t" style="font-size:80px">${esc(pg.title)}</text></g>
+<g class="an" data-s="0.35" data-dy="16"><text x="${x0}" y="242" class="s">${esc(pg.fr)} · ${esc(span('en'))} · ${DAYS} days / jours</text>
+  <g transform="translate(${x0} 272)"><rect width="34" height="18" rx="4" fill="url(#bar)"/><text x="46" y="16" class="lg">top / sommet</text>
+  <rect x="250" width="34" height="18" rx="4" fill="#3e8bff"/><text x="296" y="16" class="lg">base / bas</text></g></g>
+<text x="${x0}" y="450" class="big an" style="font-size:170px" data-s="0.8" data-dy="0"><tspan id="num" data-v="${isDry ? -1 : Math.round(mx)}">${isDry ? '☀' : '0'}</tspan><tspan class="bu">${isDry ? '' : ' cm'}</tspan></text>
+<g class="an" data-s="1.7" data-dy="14"><text x="${x0}" y="508" class="bl">${esc(SHORT[best.name] || best.name)}</text>
+  <text x="${x0}" y="550" class="s">${isDry ? 'dry week · semaine sèche' : `${n0(best.top.z, 'en')} m · ${esc(fmtD(best.bestDay, 'en', { weekday: 'long' }))}`}</text></g>
+${body}
+<g class="an" data-s="${(T0 + STEP * n + 0.6).toFixed(2)}" data-dy="10"><text x="${x0}" y="1316" class="f">Forecast Open-Meteo · hlantuit.github.io/alps-snow</text></g>
+</svg>`;
+};
 
 fs.mkdirSync(OUT, { recursive: true });
 const req = createRequire(path.resolve(process.env.PLAYWRIGHT_DIR || '.', 'x.js'));
 const { chromium } = req('playwright');
-const frames = fs.mkdtempSync(path.join(os.tmpdir(), 'radar-'));
-const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: W, height: H } });
-await pg.setContent(`<html><body style="margin:0;background:#05080f">${svg}<script>${script}</script></body></html>`); await pg.evaluate(() => document.fonts.ready);
-const N = FPS * DUR;
-for (let f = 0; f < N; f++) {
-  await pg.evaluate(t => window.render(t), f / FPS);
-  await pg.screenshot({ path: path.join(frames, `f${String(f).padStart(4, '0')}.jpg`), type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: W, height: H } });
+const b = await chromium.launch(); const N = FPS * DUR;
+// draws one video: every frame in Chromium, then ffmpeg. `poster`: also keep the last frame as a .jpg
+async function film(markup, h, name, { hold = 0, poster = false } = {}) {
+  const frames = fs.mkdtempSync(path.join(os.tmpdir(), 'radar-'));
+  const pg = await b.newPage({ viewport: { width: W, height: h } });
+  await pg.setContent(`<html><body style="margin:0;background:#05080f">${markup}<script>${script}</script></body></html>`); await pg.evaluate(() => document.fonts.ready);
+  for (let f = 0; f < N; f++) {
+    const t = f / FPS; // during the hold the finished chart shows, fading out over its last 0.3 s
+    await pg.evaluate(([t, hold]) => { window.render(t < hold ? 99 : t - hold); document.querySelector('svg').style.opacity = t < hold ? Math.min(1, (hold - t) / 0.3) : 1; }, [t, hold]);
+    await pg.screenshot({ path: path.join(frames, `f${String(f).padStart(4, '0')}.jpg`), type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: W, height: h } });
+  }
+  await pg.close();
+  if (poster) fs.copyFileSync(path.join(frames, `f${String(N - 1).padStart(4, '0')}.jpg`), path.join(OUT, `${name}.jpg`));
+  if (process.env.STILLS) { fs.mkdirSync(process.env.STILLS, { recursive: true }); for (const f of [0, 60, N - 1]) fs.copyFileSync(path.join(frames, `f${String(f).padStart(4, '0')}.jpg`), path.join(process.env.STILLS, `${name}-${f}.jpg`)); }
+  const ff = process.env.NO_VIDEO ? { status: 0 } : spawnSync(process.env.FFMPEG || 'ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(frames, 'f%04d.jpg'),
+    '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-vf', 'scale=in_range=full:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-profile:v', 'high', '-crf', '20',
+    '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', path.join(OUT, `${name}.mp4`)], { stdio: 'inherit' });
+  fs.rmSync(frames, { recursive: true, force: true });
+  if (ff.status !== 0) throw new Error(`ffmpeg failed: ${name}`);
 }
+await film(svg, H, 'snow-radar', { poster: true });
+const slides = [];
+try { for (const [i, pg] of PAGES.entries()) { const name = `snow-radar-${i + 1}`; await film(pageSvg(pg), SH, name, { hold: HOLD }); slides.push(`${name}.mp4`); }
+} catch (e) { console.error(`country pages failed (${e.message}): the single reel goes out`); slides.length = 0; }
 await b.close();
-fs.copyFileSync(path.join(frames, `f${String(N - 1).padStart(4, '0')}.jpg`), path.join(OUT, 'snow-radar.jpg'));
-const ff = spawnSync(process.env.FFMPEG || 'ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(frames, 'f%04d.jpg'),
-  '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-vf', 'scale=in_range=full:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-profile:v', 'high', '-crf', '20',
-  '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', path.join(OUT, 'snow-radar.mp4')], { stdio: 'inherit' });
-fs.rmSync(frames, { recursive: true, force: true });
-if (ff.status !== 0) throw new Error('ffmpeg failed');
 const prev = fs.existsSync(path.join(OUT, 'snow-radar.json')) ? JSON.parse(fs.readFileSync(path.join(OUT, 'snow-radar.json'), 'utf8')) : {};
 fs.writeFileSync(path.join(OUT, 'snow-radar.json'), JSON.stringify({
-  generated: new Date().toISOString(), days, peakDay, dry, posted: prev.posted || null,
+  generated: new Date().toISOString(), days, peakDay, dry, posted: prev.posted || null, slides,
   rows: rows.map(r => ({ id: r.id, name: r.name, rank: r.rank, top: Math.round(r.topCm), base: Math.round(r.baseCm), zTop: r.top.z, zBase: r.base.z, bestDay: r.bestDay })),
   caption,
 }, null, 1));

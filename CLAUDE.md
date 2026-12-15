@@ -160,7 +160,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   folders, then one `pages` job) + `snow-map.yml` + `backfill.yml` (climate / verification / snowcal for the few domains
   whose file is oldest, picked by `scripts/backfill-pick.mjs`, attempts in `backfill-state.json`); `update-pistes.yml` monthly. Each loops over the domains
   (list from `ALL_DOMAINS` in config.js) in one job, then rebuilds the pages. `social.yml` (Thu 16:30 UTC): weekly
-  "Snow radar" reel (10 s, 1080×1920 MP4, Chromium frames + ffmpeg) + FR/EN caption (`scripts/social/snow-radar.mjs` → `social/`), posted as a Reel to Instagram @pistemeter by
+  "Snow radar" carousel (four 10 s videos 1080×1350: Alps, France, CH + DE, AT + IT; Chromium frames + ffmpeg; a 1080×1920 reel is the fallback) + FR/EN caption (`scripts/social/snow-radar.mjs` → `social/`), posted to Instagram @pistemeter by
   `scripts/social/post-instagram.mjs` with the repo secret `IG_TOKEN` (owner pastes it; never print it). Les Sybelles always on it.
 
 ## Working rules

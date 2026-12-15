@@ -2,7 +2,8 @@ name: Weekly snow radar (Instagram)
 
 # Every Thursday at 16:30 UTC (weekend planning), posted to Instagram (Pistemeter) as a Reel:
 # - ski season (15 November – 30 April): the "Snow radar", fresh snow forecast for the next 7 days in every ski area of the
-#   site, 10 s vertical reel (social/snow-radar.mp4, cover .jpg, FR + EN caption in .json; scripts/social/snow-radar.mjs);
+#   site, a carousel of four 10 s videos: Alps, France, Switzerland + Germany, Austria + Italy (social/snow-radar-1..4.mp4;
+#   the single vertical reel social/snow-radar.mp4 is the fallback; FR + EN caption in .json; scripts/social/snow-radar.mjs);
 # - off season: every second Thursday (even ISO weeks) a reel made from the next blog post not yet posted, oldest first
 #   (social/blog-reel.*, scripts/social/blog-reel.mjs); nothing once every post has gone out.
 # Posting needs the repo secret IG_TOKEN (Meta system-user token from the app's Unified login, or an Instagram user token);
@@ -33,7 +34,7 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 50
     steps:
       - name: What to post this week
         id: plan
@@ -79,7 +80,7 @@ jobs:
           n=${{ steps.plan.outputs.name }}
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add social/$n.mp4 social/$n.jpg social/$n.json
+          git add social/$n*.mp4 social/$n.jpg social/$n.json
           git commit -m "Reel $n $(date -u +%F)" || true
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -101,6 +102,8 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           SOCIAL_JSON: social/${{ steps.plan.outputs.name }}.json
           VIDEO_URL: https://hlantuit.github.io/alps-snow/social/${{ steps.plan.outputs.name }}.mp4?v=${{ steps.commit.outputs.sha }}
+          SLIDES_URL: https://hlantuit.github.io/alps-snow/social
+          SHA: ${{ steps.commit.outputs.sha }}
           COVER_URL: https://hlantuit.github.io/alps-snow/social/${{ steps.plan.outputs.name }}.jpg?v=${{ steps.commit.outputs.sha }}
         run: node scripts/social/post-instagram.mjs
       - name: Record the post
