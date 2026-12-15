@@ -14,6 +14,6 @@
   "ski": { "lo": 3.5, "hi": 6 }, "sea": { "lo": 1, "hi": 10 }, "maldives": { "lo": 1, "hi": 5 },
   "unit": "kg per person and day of the week (7 days)", "src": "ski lo: La Rosiere (DAMOE, April 2024, scopes 1-3 without the skiers' travel) 4.03 per skier-day x 6 / 7; hi: UBA Austria 2018, lifts, grooming, snowmaking 6. Sea: UBA Austria 2018, 1 (summer in Austria) to 10 (Italy); Spain 7, Maldives 5"
  },
- "utopies": { "total": 48.9, "shares": { "transport": 52, "local": 17, "gear": 16, "food": 8, "bed": 4, "ski": 3 }, "src": "Utopies for La Clusaz, Le Grand-Bornand and Tignes, in ADEME's sector guide, February 2022, kg per day of skiing" },
+ "utopies": { "total": 48.9, "shares": { "transport": 52, "local": 17, "gear": 16, "food": 8, "bed": 4, "ski": 3 }, "src": "Utopies for La Clusaz, Le Grand-Bornand and Tignes, in ADEME's sector guide, February 2022, kg per day of skiing; read 15 Dec 2026 on the Utopies infographic reproduced at larosiere.ski/fr/page/empreinte-carbone (total 48.9; local 7.9, food 4.0, bed 1.7, ski 1.4, transport 25.4 kg)" },
  "uba2018": [["ski-train", 3, 11, 6, 20], ["ski-car", 17, 11, 6, 33], ["summer-train", 4, 10, 1, 15], ["summer-car", 21, 10, 1, 32], ["italy-car", 16, 16, 10, 41], ["spain-plane", 138, 14, 7, 159], ["maldives-plane", 426, 23, 5, 454]]
 }
