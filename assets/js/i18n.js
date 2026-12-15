@@ -7,7 +7,7 @@ const STR = {
   fr: {
     'brand.sub': 'Observatoire neige & météo · {region}',
     'nav.now': 'Maintenant', 'nav.48h': '48 h', 'nav.15d': '15 jours', 'nav.models': 'Modèles', 'nav.season': 'Saison', 'nav.cams': 'Webcams', 'nav.archive': 'Archives', 'nav.pistes': 'Pistes',
-    'now.title': '{site}, maintenant',
+    'now.title': '{site} : météo et neige, maintenant',
     'now.observed': 'Observé', 'now.forecast': 'Prévu',
     'now.temp': 'Température', 'now.snowDepth': 'Neige au sol', 'now.snowline': 'Limite pluie-neige', 'now.fzl': 'Isotherme 0 °C', 'now.wind': 'Vent', 'now.next': 'Prochaine neige',
     'now.station': 'Relevés {obs} {nivoOf}, {nivoZ}',
@@ -39,7 +39,7 @@ const STR = {
   en: {
     'brand.sub': 'Snow & weather observatory · {region}',
     'nav.now': 'Now', 'nav.48h': '48 h', 'nav.15d': '15 days', 'nav.models': 'Models', 'nav.season': 'Season', 'nav.cams': 'Webcams', 'nav.archive': 'Archive', 'nav.pistes': 'Runs',
-    'now.title': '{site}, right now',
+    'now.title': '{site}: weather and snow, right now',
     'now.observed': 'Observed', 'now.forecast': 'Forecast',
     'now.temp': 'Temperature', 'now.snowDepth': 'Snow on the ground', 'now.snowline': 'Rain–snow line', 'now.fzl': 'Freezing level', 'now.wind': 'Wind', 'now.next': 'Next snowfall',
     'now.station': '{obs} observations {nivoAt}, {nivoZ}',

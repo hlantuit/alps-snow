@@ -98,6 +98,12 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   After the runs pipeline changes, rerun `measure.py fr` (cached) so the OSM-vs-LiDAR check on the page stays current.
   A pass covering two portal domains not linked by lifts: `also` + `name` on one entry (La Norma – Valfréjus, one pass
   and a bus, 10 Dec 2026); their km are added up and the other domain has no entry.
+- **Search engines** (15 Dec 2026): titles use the words people search (météo / enneigement, snow report, Schneebericht, bollettino
+  neve, sneeuwhoogte; "webcams" only where the area has some). The apps replace the pre-rendered text, so `about()` in
+  build-pages adds a lasting section at the bottom of weather and runs pages (area in numbers, runs, nearby resorts); run pages
+  stay small (site ≈ 800 MB, Pages limit 1 GB). `sitemap.xml` is an index (`sitemap-pages.xml`, `sitemap-runs-<lang>.xml`;
+  50 000 addresses max per file). robots.txt in /alps-snow/ is not read by crawlers: the sitemap must be submitted in
+  Google Search Console. `ONLY=id1,id2 node scripts/build-pages.mjs` builds those areas only (tests).
 - Visit counts: GoatCounter (`alps-snow.goatcounter.com`), tag added to every page by `stats()` in build-pages.
 - **Per-village report and stations:** a village may have its own `report` (one Lumiplan bulletin per resort, e.g.
   3 Vallées), `nivo`, `auto`, `stations`; `scripts/update-resort.mjs` then writes `data/<dataDir>resort.json` per

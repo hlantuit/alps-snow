@@ -103,3 +103,14 @@
 @media (max-width: 900px) { .sitebar .home-t { display: none; } }
 @media (max-width: 700px) { .sitebar .site { display: none; } }
 .sitebar .villages [hidden] { display: none; }
+
+/* the resort in numbers, its runs and neighbours, at the bottom of the weather and runs pages (about() in build-pages) */
+.about-resort { border-top: 1px solid rgba(148, 180, 255, .14); margin-top: 48px; padding: 32px clamp(16px, 3vw, 36px) 0; color: #b9c6d8; font-size: 14px; line-height: 1.65; }
+.about-resort > div { max-width: 900px; margin: 0 auto; }
+.about-resort h2 { color: #eaf1fb; font-size: 20px; margin: 0 0 10px; max-width: none; }
+.about-resort h3 { color: #eaf1fb; font-size: 14px; margin: 16px 0 4px; }
+.about-resort p { margin: 0 0 8px; }
+.about-resort a { color: #9fc9ff; }
+.about-resort summary { cursor: pointer; color: #9fc9ff; padding: 6px 0; }
+.about-resort ul { margin: 0; padding-left: 18px; columns: 280px; column-gap: 28px; }
+.now-card h1.eyebrow { margin: 0; line-height: 1.5; }
