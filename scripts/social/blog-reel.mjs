@@ -59,7 +59,8 @@ if (!en.title || !fr.title) throw new Error('title missing on the published page
 const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
 const caption = [
   `📊 ${en.title}`, '', en.desc, '', '—', '', `📊 ${fr.title}`, '', fr.desc, '',
-  'Full analysis with every ski area, in 5 languages · Analyse complète, toutes les stations, en 5 langues: link in bio / lien en bio.',
+  '🌍 Available in EN · FR · DE · NL · IT',
+  'Full analysis with every ski area: link in bio · Analyse complète, toutes les stations : lien en bio.',
   `Photo: ${photo.author}, ${photo.license} (${photo.site}).`,
   '', ['#ski', '#skiing', '#alps', '#alpes', '#skiresort', '#data', '#dataviz', '#neige', '#montagne', tag('Les Sybelles')].join(' '),
 ].join('\n');
@@ -92,7 +93,7 @@ const html = `<html><head><style>${font}
 <div class="an" id="t"><div id="k">PISTEMETER · ANALYSE</div>${esc(en.title)}<div id="ft">${esc(fr.title)}</div></div>
 <div id="c"><img src="${chart}"></div>
 <div class="an" id="n">${esc(photo.socialNote || '')}</div>
-<div class="an" id="e">Link in bio · lien en bio<small>hlantuit.github.io/alps-snow · 5 languages</small></div>
+<div class="an" id="e">Link in bio · lien en bio<small>Available in EN · FR · DE · NL · IT</small><small>hlantuit.github.io/alps-snow</small></div>
 <div id="cr">Photo: ${esc(photo.author)}, ${esc(photo.license)}</div>
 <script>
 const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3), $ = id => document.getElementById(id);
