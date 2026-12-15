@@ -337,6 +337,9 @@ async function dwdArchiveRows(id, sinceMs) {
   const by = new Map();
   for (const o of dwdTable(tu)) { const t = dwdKeyTime(o.MESS_DATUM); if (t > sinceMs) by.set(t, { time: t, t: num(o.TT_TU), rr: null, hs: null, hn: null }); }
   if (rr) for (const o of dwdTable(rr)) { const t = dwdKeyTime(o.MESS_DATUM); const h = by.get(t); if (h) h.rr = num(o.R1); }
+  // the hourly tables have no snow depth: the daily morning reading goes on the 06 UTC hour (snow-day scores)
+  const kl = await dwdZip(`${DWD_CDC}daily/kl/recent/tageswerte_KL_${id}_akt.zip`).catch(() => '');
+  if (kl) for (const o of dwdTable(kl)) { const h = by.get(dwdKeyTime(o.MESS_DATUM) + 6 * HOUR); if (h && o.SHK_TAG !== null && o.SHK_TAG !== undefined) h.hs = depth(o.SHK_TAG); }
   return [...by.values()].sort((a, b) => a.time - b.time);
 }
 const dwd = { ...bakedProvider('dwd', { fr: 'Deutscher Wetterdienst', en: 'Deutscher Wetterdienst' }, dwdPoiRows),

@@ -299,6 +299,7 @@ async function render15() {
 let verifMetric = 'snow', cmpVar = 'snow', cmpPinned = null;
 // The stations data/verification.json was computed with (the domain's, which a village page may not show as its own)
 // and what they lack. Older files without these fields: the page's own stations, fresh-snow reports assumed.
+const hasScore = (v, k) => !!v && Object.values(v.scores).some(m => Object.values(m).some(x => x[k] && x[k][0] !== null && x[k][0] !== undefined));
 function verifStations() {
   const v = S.verif; const same = (a, b) => String(a.id) === String(b.id);
   const kmTo = s => Math.max(1, Math.round(Math.hypot((SITE.lat - s.lat) * 111.2, (SITE.lon - s.lon) * 111.2 * Math.cos(SITE.lat * Math.PI / 180))));
@@ -307,15 +308,18 @@ function verifStations() {
   const sn = v && v.snowStation;
   const nivo = v && v.snowSource && v.snowSource !== 'corbier' ? null : (sn && sn.of && sn.at && !same(sn, SITE.nivo) ? sn : SITE.nivo);
   const ch = (v && v.coldHours) || {};
-  return { auto, nivo, noP: ch.p === 0, noHS: !nivo && ch.hs === 0 };
+  // "no snow score" = no model has one: some stations measure the depth but publish no archive of it
+  return { auto, nivo, noP: ch.p === 0, noHS: !nivo && !hasScore(v, 's') };
 }
 function verifLead() {
   const { auto, nivo, noP, noHS } = verifStations();
+  const p0 = S.verif.period[0], y0 = +p0.slice(0, 4) - (+p0.slice(4, 6) <= 4 ? 1 : 0), winter = `${y0}-${String(y0 + 1).slice(2)}`; // first cold season scored
   return (nivo
     ? L('Chaque modèle confronté aux mesures {0} depuis l’hiver 2024-25, échéance par échéance : les relevés de neige fraîche {1} ({2}) pour la neige, la station automatique {3} ({4}, à {5} km) pour la température et les précipitations.', 'Every model checked against {0} measurements since winter 2024-25, lead time by lead time: fresh-snow observations {6} ({2}) for snow, and the automatic station at {7} ({4}, {5} km away) for temperature and precipitation.', OBS_SRC(), P(nivo.of), zm(nivo.elev), P(auto.of), zm(auto.elev), auto.km, P(nivo.at), auto.name)
-    : L('Chaque modèle confronté aux mesures horaires {0} de la station automatique {1} ({2}, à {3} km) depuis l’hiver 2024-25, échéance par échéance : température, précipitations, et jours de neige d’après les hausses de la hauteur de neige.', 'Every model checked against hourly {0} measurements at the automatic station {4} ({2}, {3} km away) since winter 2024-25, lead time by lead time: temperature, precipitation, and snow days from rises in snow depth.', P(D.srcName(auto)), P(auto.of), zm(auto.elev), auto.km, auto.name))
+    : noHS || noP ? L('Chaque modèle confronté aux mesures horaires {0} de la station automatique {1} ({2}, à {3} km) depuis l’hiver {5}, échéance par échéance.', 'Every model checked against hourly {0} measurements at the automatic station {4} ({2}, {3} km away) since winter {5}, lead time by lead time.', P(D.srcName(auto)), P(auto.of), zm(auto.elev), auto.km, auto.name, winter)
+    : L('Chaque modèle confronté aux mesures horaires {0} de la station automatique {1} ({2}, à {3} km) depuis l’hiver {5}, échéance par échéance : température, précipitations, et jours de neige d’après les hausses de la hauteur de neige.', 'Every model checked against hourly {0} measurements at the automatic station {4} ({2}, {3} km away) since winter {5}, lead time by lead time: temperature, precipitation, and snow days from rises in snow depth.', P(D.srcName(auto)), P(auto.of), zm(auto.elev), auto.km, auto.name, winter))
     + (noP ? L(' Cette station ne mesure pas les précipitations : pas de score de pluie ni de pondération des précipitations ici.', ' This station does not measure precipitation: no precipitation score or precipitation weighting here.') : '')
-    + (noHS ? L(' Elle ne mesure pas la hauteur de neige : pas de score de neige ici.', ' It does not measure snow depth: no snow score here.') : '');
+    + (noHS ? L(' Pas d’archive de hauteur de neige à cette station : pas de score de neige ici.', ' No archive of snow depth at this station: no snow score here.') : '');
 }
 function renderModels() {
   const v = S.verif;
@@ -326,7 +330,9 @@ function renderModels() {
   const dd = k => new Intl.DateTimeFormat(locale(), { month: 'short', year: 'numeric' }).format(new Date(Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, 15)));
   const startCold = +p0.slice(4, 6) >= 5 && +p0.slice(4, 6) <= 10 ? `${p0.slice(0, 4)}11` : p0.slice(0, 6);
   $('verif-sub').textContent = L('Saisons froides (nov.–avr.), {0} → {1}. Cadre blanc : meilleur modèle à cette échéance.', 'Cold seasons (Nov–Apr), {0} → {1}. White frame: best model at that lead time.', dd(startCold), dd(p1));
-  const metrics = [['snow', L('Jours de neige', 'Snow days')], ['precip', L('Jours de pluie/neige', 'Wet days')], ['temp', L('Température', 'Temperature')], ['tempraw', L('Temp. brute', 'Raw temp.')]];
+  const metrics = [['snow', L('Jours de neige', 'Snow days')], ['precip', L('Jours de pluie/neige', 'Wet days')], ['temp', L('Température', 'Temperature')], ['tempraw', L('Temp. brute', 'Raw temp.')]]
+    .filter(([k]) => hasScore(v, { snow: 's', precip: 'p' }[k] || 't')); // no tab for what the station does not measure
+  if (!metrics.some(([k]) => k === verifMetric)) verifMetric = metrics[0][0];
   const seg = $('verif-metric');
   seg.innerHTML = metrics.map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="${k === verifMetric}">${l}</button>`).join('');
   seg.querySelectorAll('button').forEach(b => b.onclick = () => { verifMetric = b.dataset.k; renderModels(); });
@@ -335,7 +341,7 @@ function renderModels() {
   const notes = {
     snow: (v.snowSource === 'corbier')
       ? (L('Score ETS (0 = hasard, 1 = parfait) pour les jours avec ≥ 5 cm de neige fraîche relevés {0} ({1}), saisons de ski.', 'ETS (0 = chance, 1 = perfect) for days with ≥ 5 cm of fresh snow observed {0} ({1}), ski seasons.', P(VS.nivo.at), zm(VS.nivo.elev)))
-      : (L('Score ETS (0 = hasard, 1 = parfait) pour les jours avec ≥ 5 cm de neige fraîche, d’après la hausse de la hauteur de neige {0}.', 'ETS (0 = chance, 1 = perfect) for days with ≥ 5 cm of fresh snow, from rises in snow depth {0}.', P(SITE.auto.at))),
+      : (L('Score ETS (0 = hasard, 1 = parfait) pour les jours avec ≥ 5 cm de neige fraîche, d’après la hausse de la hauteur de neige {0}.', 'ETS (0 = chance, 1 = perfect) for days with ≥ 5 cm of fresh snow, from rises in snow depth {0}.', P(VS.auto.at))),
     precip: L('Score ETS pour les jours avec ≥ 1 mm de précipitations (06–06 UTC).', 'ETS for days with ≥ 1 mm of precipitation (06–06 UTC).'),
     temp: L('Erreur absolue moyenne horaire (°C) après correction du biais propre à chaque modèle, heure par heure.', 'Mean absolute hourly error (°C) after removing each model’s own bias, hour by hour.'),
     tempraw: L('Erreur absolue moyenne horaire (°C) des sorties brutes, avant correction.', 'Mean absolute hourly error (°C) of the raw output, before correction.'),
@@ -362,17 +368,25 @@ function renderFindings() {
   const v = S.verif; const name = id => (v.models[id] || [id])[0];
   const sn = s => s.s && s.s[0], pr = s => s.p && s.p[0], te = s => s.t && s.t[0];
   const b01s = bestAt(v, [0, 1], sn, 'high'), b01t = bestAt(v, [0, 1], te, 'low'), b01p = bestAt(v, [0, 1], pr, 'high');
-  const b24s = bestAt(v, [2, 3, 4], sn, 'high'), b24t = bestAt(v, [2, 3, 4], te, 'low');
+  const b24s = bestAt(v, [2, 3, 4], sn, 'high'), b24t = bestAt(v, [2, 3, 4], te, 'low'), b24p = bestAt(v, [2, 3, 4], pr, 'high');
   const b57t = bestAt(v, [5, 6, 7], te, 'low'), b57p = bestAt(v, [5, 6, 7], pr, 'high');
-  const mh = v.scores.mean_hires; const mhs = mh ? (mh[0].s[0] + mh[1].s[0]) / 2 : null;
-  const biases = Object.entries(v.scores).filter(([id]) => !id.startsWith('mean')).map(([id, s]) => [id, s[0] && s[0].t ? s[0].t[2] : 0]).sort((a, b) => a[1] - b[1]);
-  const f2 = x => fmt(x, 2), f1 = x => fmt(x, 1);
+  const mh = v.scores.mean_hires, mhv = [0, 1].map(n => mh && mh[n] ? sn(mh[n]) : null);
+  const mhs = mhv.every(x => x !== null && x !== undefined) ? (mhv[0] + mhv[1]) / 2 : null;
+  // the two models with the largest bias, warm or cold
+  const biases = Object.entries(v.scores).filter(([id, s]) => !id.startsWith('mean') && s[0] && s[0].t && s[0].t[2] !== null).map(([id, s]) => [id, s[0].t[2]]).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
+  const f2 = x => fmt(x, 2), f1 = x => fmt(x, 1), sg = x => (x > 0 ? '+' : '') + f1(x);
+  // one sentence per score, left out when the station gives no such score (no snow depth, no precipitation)
+  const wet = b => b && L('<b>{0}</b> repère le mieux les jours de précipitations (ETS {1}).', '<b>{0}</b> best catches wet days (ETS {1}).', name(b.id), f2(b.v));
+  const tmp = b => b && L('<b>{0}</b> est le meilleur pour la température ({1} °C d’erreur).', '<b>{0}</b> is best for temperature ({1} °C error).', name(b.id), f1(b.v));
+  const snw = b => b && L('<b>{0}</b> est le plus fiable pour la neige (ETS {1}).', '<b>{0}</b> is the most reliable for snow (ETS {1}).', name(b.id), f2(b.v));
+  const snw01 = b01s && mhs !== null && mhs > b01s.v
+    ? L('Pour la neige, <b>la moyenne des modèles kilométriques</b> (ETS {0}) bat chaque modèle pris seul (meilleur : {1}, {2}).', 'For snow, <b>the average of the km-scale models</b> (ETS {0}) beats every single model (best: {1}, {2}).', f2(mhs), name(b01s.id), f2(b01s.v)) : snw(b01s);
   const items = [
-    ['0 – 48 h', L('<b>{0}</b> repère le mieux les jours de précipitations (ETS {1}) et <b>{2}</b> la température ({3} °C d’erreur). Pour la neige, <b>la moyenne des modèles kilométriques</b> (ETS {4}) bat chaque modèle pris seul (meilleur : {5}, {6}).', '<b>{0}</b> best catches wet days (ETS {1}) and <b>{2}</b> temperature ({3} °C error). For snow, <b>the average of the km-scale models</b> (ETS {4}) beats every single model (best: {5}, {6}).', name(b01p.id), f2(b01p.v), name(b01t.id), f1(b01t.v), f2(mhs), name(b01s.id), f2(b01s.v))],
-    [L('J+2 – J+4', 'D+2 – D+4'), L('<b>{0}</b> reste le plus fiable pour la neige (ETS {1}), <b>{2}</b> pour la température ({3} °C).', '<b>{0}</b> stays the most reliable for snow (ETS {1}), <b>{2}</b> for temperature ({3} °C).', name(b24s.id), f2(b24s.v), name(b24t.id), f1(b24t.v))],
-    [L('J+5 – J+7', 'D+5 – D+7'), L('La qualité chute pour tous (ETS précipitations ≈ {0} au mieux). <b>{1}</b> garde la meilleure température. Au-delà, seules les probabilités des ensembles ont un sens.', 'Skill drops for every model (precipitation ETS ≈ {0} at best). <b>{1}</b> keeps the best temperature. Beyond that, only ensemble probabilities make sense.', f2(b57p.v), name(b57t.id))],
-    [L('Biais', 'Bias'), L('Sans correction, <b>{0}</b> est {1} °C trop froid ici et <b>{2}</b> {3} °C. Le site corrige chaque modèle heure par heure.', 'Uncorrected, <b>{0}</b> is {1} °C too cold here and <b>{2}</b> {3} °C. The site corrects each model hour by hour.', name(biases[0][0]), f1(-biases[0][1]), name(biases[1][0]), f1(-biases[1][1]))],
-  ];
+    ['0 – 48 h', [wet(b01p), tmp(b01t), snw01]],
+    [L('J+2 – J+4', 'D+2 – D+4'), [snw(b24s) || wet(b24p), tmp(b24t)]],
+    [L('J+5 – J+7', 'D+5 – D+7'), [b57p && L('La qualité chute pour tous (ETS précipitations ≈ {0} au mieux).', 'Skill drops for every model (precipitation ETS ≈ {0} at best).', f2(b57p.v)), tmp(b57t), L('Au-delà, seules les probabilités des ensembles ont un sens.', 'Beyond that, only ensemble probabilities make sense.')]],
+    [L('Biais', 'Bias'), [biases.length > 1 && L('Sans correction, les plus gros écarts moyens de température ici : <b>{0}</b> {1} °C et <b>{2}</b> {3} °C (+ : trop chaud, − : trop froid). Le site corrige chaque modèle heure par heure.', 'Uncorrected, the largest mean temperature errors here: <b>{0}</b> {1} °C and <b>{2}</b> {3} °C (+ too warm, − too cold). The site corrects each model hour by hour.', name(biases[0][0]), sg(biases[0][1]), name(biases[1][0]), sg(biases[1][1]))]],
+  ].map(([h, parts]) => [h, parts.filter(Boolean).join(' ')]).filter(([, txt]) => txt);
   $('findings-title').textContent = L('Ce qu’il faut retenir', 'Key takeaways');
   $('findings-sub').textContent = L('Calculé à partir du tableau, mis à jour chaque semaine.', 'Derived from the table, refreshed weekly.');
   $('findings').innerHTML = items.map(([h, txt]) => `<li><span class="h">${h}</span>${txt}</li>`).join('');
@@ -605,7 +619,7 @@ function calText() {
 function verifMethods() {
   const { auto, nivo, noP, noHS } = verifStations();
   const gaps = (noP ? L(' Cette station ne mesure pas les précipitations : pas de score de pluie ni de pondération des précipitations ici.', ' This station does not measure precipitation: no precipitation score or precipitation weighting here.') : '')
-    + (noHS ? L(' Elle ne mesure pas la hauteur de neige : pas de score de neige ici.', ' It does not measure snow depth: no snow score here.') : '');
+    + (noHS ? L(' Pas d’archive de hauteur de neige à cette station : pas de score de neige ici.', ' No archive of snow depth at this station: no snow score here.') : '');
   if (S.verif === null && S.verifTried) return L('<p><b>Vérification.</b> Pas encore de vérification locale ici : les modèles gardent leur température brute et pèsent tous autant dans le consensus.</p>', '<p><b>Verification.</b> No local verification here yet: the models keep their raw temperature and all weigh the same in the consensus.</p>');
   return nivo
     ? L('<p><b>Vérification.</b> Les prévisions passées (archives Open-Meteo, échéances J0 à J+7) sont comparées chaque semaine aux mesures {6}, de novembre à avril : neige fraîche relevée chaque matin {0} ({1}) pendant la saison de ski, température et précipitations horaires de la station automatique {2} ({3}, {4} km). Deux hivers seulement : les classements restent indicatifs.</p>', '<p><b>Verification.</b> Past forecasts (Open-Meteo archive, lead days 0 to 7) are compared every week with {6} measurements, November to April: fresh snow observed every morning {0} ({1}) during the ski season, and hourly temperature and precipitation from the automatic station at {5} ({3}, {4} km away). Only two winters so far: rankings are indicative.</p>', P(nivo.at), zm(nivo.elev), P(auto.of), zm(auto.elev), auto.km, auto.name, OBS_SRC())
