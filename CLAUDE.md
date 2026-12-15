@@ -73,10 +73,11 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Heiligenblut, Grosseck-Speiereck, Lofer, Kappl; Schöneben, Gitschberg-Jochtal, Bormio; Montclar, Le Seignus, Hirmentaz.
   Leysin has no pass price yet (its shop sold no high-season day on 15 Dec). A new domain also needs its region in
   `scripts/holidays/area-region.json` **and** `areas` of `assets/data/holidays.json`, or the page build stops.
-- **Weather ↔ runs, step 1 (pilot, 15 Dec 2026, Les Sybelles only: `runsWeather: true` in the area file)**: "Which runs
-  today / tomorrow?" on the weather pages (`assets/js/runs-today.js`, loads runs.json when near the screen) and a 3-day
-  forecast card on run pages (`forecastCard`), from `fc` in snowprofile.json (`skiDays` in `assets/js/run-weather.js`,
-  written hourly by update-bulletin.mjs). Next if the owner likes it: all areas, then one map (Snow | Runs), then one page.
+- **Weather ↔ runs, step 1 (15 Dec 2026, every area)**: "Which runs today / tomorrow?" on the weather pages
+  (`assets/js/runs-today.js`, loads runs.json when near the screen; built only where at least `MIN_RANKED` = 12 named runs
+  of 300 m or more exist) and a 3-day forecast card on every run page (`forecastCard`), from `fc` in snowprofile.json
+  (`skiDays` in `assets/js/run-weather.js`, written hourly by update-bulletin.mjs: keep it small, 194 villages an hour).
+  Next steps, each needs the owner's go-ahead: one map (Snow | Runs), then one resort page.
 - **Rebase without `-X theirs`** when i18n files changed: it dropped 38 texts of another session (15 Dec). After a rebase
   run `i18n-catalogue.mjs --check`.
 - **School holidays post** (/analyses/vacances-scolaires/, 12 Dec 2026): `python -P scripts/holidays/build.py <cache>` →

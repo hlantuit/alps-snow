@@ -11,7 +11,6 @@ export const DOMAIN = { id: 'les-sybelles', name: 'Les Sybelles', region: { fr: 
   snowAoi: [6.130, 45.150, 6.360, 45.320], // W, S, E, N of the Sentinel-2 snow cover (default: bbox)
   // resort snow report (data/resort.json): scripts/resort-<source>.mjs (le-corbier.com's own page)
   report: { source: 'le-corbier' },
-  runsWeather: true, // pilot: "runs today" on the weather pages, forecast on the run pages (assets/js/run-weather.js)
   // ---- runs pipeline (scripts/pistes/) ----
   runs: {
     CHAIN: ["Le Marolay|blue"],

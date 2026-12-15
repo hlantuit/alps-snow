@@ -5,7 +5,7 @@ import { D, init, load, runName, unnamedNote, resortName, liftName, liftLabel, s
 import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
 import { RUN, ROOT, pageUrl, dataUrl } from '../../js/site.js';
-import { atElev, depthAt, villageFor, snowProfileOf } from '../../js/run-weather.js';
+import { fcAt, wxAt, depthAt, villageFor, snowProfileOf } from '../../js/run-weather.js';
 import { DOMAIN_INFO, ALL_DOMAINS } from '../../js/config.js';
 import { A, RES, COUNTRY, OFFICIAL_LIST } from './area.js';
 // the terrain source named in the footer (HTML)
@@ -151,18 +151,18 @@ async function snowNow(r, prof) {
       <dl class="kv">${pts.map(([k, z, c]) => `<dt>${k} <span class="faint">· ${fmt(z)} m</span></dt><dd>${c < 1 ? L('pas de neige', 'no snow') : `<b>${fmt(c)}</b> cm`}</dd>`).join('')}</dl>
       <p class="note">${L('Modèle de manteau neigeux du site, calé sur les mesures des stations, pour {0} : terrain plat à la même altitude, {1}. Sans neige de culture ni damage.', 'The site’s snowpack model, fitted to station measurements, for {0}: flat ground at the same elevation, {1}. Snowmaking and grooming not included.', esc(v.name), when)}</p>`;
 }
-// Forecast at the start and finish of the run for the next ski days (pilot, DOMAIN.runsWeather): the corrected model
+// Forecast at the start and finish of the run for the next ski days: the corrected model
 // average of the village's weather page, written with the snow profile every hour (run-weather.js, skiDays)
 const WX_TEXT = k => ({ sun: () => L('ensoleillé', 'sunny'), part: () => L('éclaircies', 'sunny spells'), cloud: () => L('nuageux', 'cloudy'), snow: () => L('neige', 'snow'), rain: () => L('pluie', 'rain'), mixed: () => L('pluie et neige', 'rain and snow') }[k] || (() => '–'))();
 function forecastCard(r, s, v) {
-  const box = $('#run-fc'), f = s.fc; if (!box || !f?.days?.length) return;
+  const box = $('#run-fc'), f = s.fc; if (!box || !f?.wz || !f.days.length) return;
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()); const days = f.days.filter(d => d.date >= today); if (!days.length) return;
-  const at = (a, z) => atElev(a, f.z0, f.dz, z), rng = (d, z) => { const a = Math.round(at(d.t0, z)), b = Math.round(at(d.t1, z)); return a === b ? `${fmt(b)}°` : `${fmt(a)}° / ${fmt(b)}°`; }, cm = v => (v < 0.5 ? '–' : `${fmt(v)} cm`);
+  const at = (a, z) => fcAt(f, a, z), mid = (r.top + r.bottom) / 2, rng = (d, z) => { const a = Math.round(at(d.t0, z)), b = Math.round(at(d.t1, z)); return a === b ? `${fmt(b)}°` : `${fmt(a)}° / ${fmt(b)}°`; }, cm = v => (v < 0.5 ? '–' : `${fmt(v)} cm`);
   const name = d => new Intl.DateTimeFormat(getLang(), { weekday: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(d.date + 'T12:00Z'));
   const row = (t, fn) => `<tr><td>${t}</td>${days.map(d => `<td class="num">${fn(d)}</td>`).join('')}</tr>`;
   const when = new Intl.DateTimeFormat(getLang(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(s.time));
   box.innerHTML = `<div class="card"><h3>${L('La météo sur cette piste', 'The weather on this run')}</h3><div class="tablewrap"><table class="data fc"><thead><tr><th></th>${days.map(d => `<th>${esc(name(d))}</th>`).join('')}</tr></thead><tbody>
-    ${row(L('Temps', 'Sky'), d => WX_TEXT(d.wx))}
+    ${row(L('Temps', 'Sky'), d => WX_TEXT(wxAt(f, d, mid)))}
     ${row(`${L('Température, départ', 'Temperature, top')} <span class="faint">${fmt(r.top)} m</span>`, d => rng(d, r.top))}
     ${row(`${L('Température, arrivée', 'Temperature, bottom')} <span class="faint">${fmt(r.bottom)} m</span>`, d => rng(d, r.bottom))}
     ${row(L('Neige fraîche, départ', 'Fresh snow, top'), d => cm(at(d.cm, r.top)))}

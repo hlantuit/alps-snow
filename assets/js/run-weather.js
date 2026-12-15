@@ -1,4 +1,4 @@
-// What ties the weather to the runs (pilot: domains with `runsWeather: true`): the forecast per elevation band of the
+// What ties the weather to the runs: the forecast per elevation band of the
 // next ski days, written into snowprofile.json by scripts/update-bulletin.mjs every hour and read by the run pages, and
 // the snow depth at a run's elevation. Pure functions, no text: used by the weather app, the runs app and Node.
 const HOUR = 3600e3;
@@ -20,28 +20,37 @@ export function dayWx(rows) {
   return c < 30 ? 'sun' : c < 70 ? 'part' : 'cloud';
 }
 
+// Runs the "runs today" block ranks; the block is built only where there are MIN_RANKED of them (build-pages.mjs):
+// where OpenStreetMap names few runs the lists would be empty or always the same
+export const COLS = ['green', 'blue', 'red', 'black'], MIN_RANKED = 12;
+export const rankable = r => !r.liaison && !!r.name && r.len >= 300 && COLS.includes(r.colour) && !/snow ?park|boarder ?cross|fun ?slope/i.test(r.name);
+
 // The next ski days: cons = { z: hourly consensus }, days = dayWindows(). Today counts until 3 ski hours are left.
-// Per elevation (from z0, every dz): t0 / t1 = lowest / highest temperature in ski hours, cm = fresh snow of the
-// calendar day (today: from now on), as in the weather page's day strip. gust (km/h) and line (m) hold for the area.
-export const FC_Z0 = 800, FC_DZ = 200, FC_N = 15;
-export function skiDays(cons, days, wxZ, n = 3) {
-  const zs = [...Array(FC_N)].map((_, i) => FC_Z0 + i * FC_DZ), r1 = v => Math.round(v * 10) / 10;
+// Kept small, as it is committed every hour for every village. t0 / t1 = lowest / highest temperature in ski hours at
+// Z0 and Z1 (linear between: one lapse rate); cm = fresh snow of the calendar day (today: from now on) every 200 m from
+// Z0 to Z1, as in the weather page's day strip, [] when none; wx = weather at the village and at the top (wz, m: rain
+// below can be snow above); gust (km/h) and line (m) hold for the area.
+const Z0 = 800, Z1 = 3600, DZ = 200;
+export function skiDays(cons, days, base, top, n = 3) {
+  const r1 = v => Math.round(v * 10) / 10, band = z => Math.max(400, Math.min(3600, Math.round(z / 100) * 100));
   const inDay = (z, w) => (cons[z] || []).filter(x => x.n && x.time > w.from && x.time <= w.end);
   const ski = rows => rows.filter(x => { const h = parisHour(x.time); return h >= SKI_FROM && h <= SKI_TO; });
   const out = [];
   for (const w of days) {
     if (out.length === n) break;
-    const ref = inDay(wxZ, w), sk = ski(ref); if (sk.length < 3) continue;
+    const ref = inDay(band(base), w), sk = ski(ref); if (sk.length < 3) continue;
     const lines = ref.filter(x => (x.p || 0) >= 0.1 && x.line !== null && x.line !== undefined).map(x => x.line);
-    const e = { d: w.d, date: w.key, wx: dayWx(ref), gust: Math.round(Math.max(...sk.map(x => x.gust || 0))), line: lines.length ? [Math.min(...lines), Math.max(...lines)].map(v => Math.round(v / 50) * 50) : null, t0: [], t1: [], cm: [] };
-    for (const z of zs) {
-      const rows = inDay(z, w), s = ski(rows).map(x => x.t);
-      e.t0.push(r1(Math.min(...s))); e.t1.push(r1(Math.max(...s))); e.cm.push(r1(rows.reduce((a, x) => a + (x.cm || 0), 0)));
-    }
-    out.push(e);
+    const ends = [Z0, Z1].map(z => ski(inDay(z, w)).map(x => x.t)), cm = [];
+    for (let z = Z0; z <= Z1; z += DZ) cm.push(r1(inDay(z, w).reduce((a, x) => a + (x.cm || 0), 0)));
+    out.push({ d: w.d, date: w.key, wx: [dayWx(ref), dayWx(inDay(band(top), w))], gust: Math.round(Math.max(...sk.map(x => x.gust || 0))),
+      line: lines.length ? [Math.min(...lines), Math.max(...lines)].map(v => Math.round(v / 50) * 50) : null,
+      t0: ends.map(v => r1(Math.min(...v))), t1: ends.map(v => r1(Math.max(...v))), cm: cm.some(v => v >= 0.5) ? cm : [] });
   }
-  return { z0: FC_Z0, dz: FC_DZ, days: out };
+  return { z: [Z0, Z1], wz: [band(base), band(top)], days: out };
 }
+// Value of t0, t1 or cm at elevation z; weather at elevation z (the nearer of village and top)
+export const fcAt = (fc, v, z) => (v.length ? atElev(v, fc.z[0], (fc.z[1] - fc.z[0]) / (v.length - 1), z) : 0);
+export const wxAt = (fc, d, z) => d.wx[Math.abs(z - fc.wz[0]) < Math.abs(z - fc.wz[1]) ? 0 : 1];
 
 // Value at elevation z of an array given every dz from z0 (clamped at the ends)
 export function atElev(v, z0, dz, z) {
