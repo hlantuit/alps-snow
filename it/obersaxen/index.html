@@ -28,9 +28,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Obersaxen Mundaun Val Lumnezia Météo">
   <link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=fafcfcc954">
-  <link rel="stylesheet" href="../../assets/css/app.css?v=fafcfcc954">
-  <link rel="stylesheet" href="../../assets/css/site.css?v=fafcfcc954">
+  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=fb884c835e">
+  <link rel="stylesheet" href="../../assets/css/app.css?v=fb884c835e">
+  <link rel="stylesheet" href="../../assets/css/site.css?v=fb884c835e">
   <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -40,7 +40,7 @@
     <a class="brand" id="brand" href="../../it/obersaxen/" aria-label="Obersaxen Mundaun Val Lumnezia">
       <span><b id="brand-name">Obersaxen Mundaun Val Lumnezia</b><small>Grigioni, Svizzera</small></span>
     </a>
-    <details class="villages" data-menu="../../menu/it-meteo.html?v=fafcfcc954"><summary aria-label="Stazioni">Stazioni</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Cerca una stazione…" aria-label="Cerca una stazione"><a class="all" href="../../it/">Tutte le stazioni (mappa)</a><p class="none" hidden>Nessuna stazione trovata</p><span class="dom">Pistemeter</span><a class="own" href="../../it/analyses/">Analisi</a></div></details>
+    <details class="villages" data-menu="../../menu/it-meteo.html?v=fb884c835e"><summary aria-label="Stazioni">Stazioni</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Cerca una stazione…" aria-label="Cerca una stazione"><a class="all" href="../../it/">Tutte le stazioni (mappa)</a><p class="none" hidden>Nessuna stazione trovata</p><span class="dom">Pistemeter</span><a class="own" href="../../it/analyses/">Analisi</a></div></details>
     <nav class="modes" aria-label="Sezioni">
       <a href="../../it/obersaxen/" aria-current="page">Neve e meteo</a>
       <a href="../../it/obersaxen/pistes/">Piste</a>
@@ -245,7 +245,7 @@
     <h2>Obersaxen Mundaun Val Lumnezia: la località e le sue piste</h2>
     <p>Obersaxen Mundaun Val Lumnezia (Grigioni, Svizzera): 88 piste da sci, 86 km misurati, tra 1099 e 2269 m di quota. Piste blu: 46 · piste rosse: 34 · piste nere: 8. <a href="../../it/obersaxen/pistes/">Mappa ed elenco delle piste di Obersaxen Mundaun Val Lumnezia</a></p>
     <p>Le piste più lunghe: <a href="../../it/obersaxen/pistes/piz-sezner-lumbrein-obersaxen-red/">Piz Sezner - Lumbrein</a> (3855 m), <a href="../../it/obersaxen/pistes/piz-sezner-vignogn-mundaun-red/">Piz Sezner - Vignogn</a> (3264 m), <a href="../../it/obersaxen/pistes/walistrasse-obersaxen-red/">Walistrasse</a> (2684 m), <a href="../../it/obersaxen/pistes/hitzeggen-triel-mundaun-red/">Hitzeggen - Triel</a> (2553 m), <a href="../../it/obersaxen/pistes/piz-sezner-vella-obersaxen-blue/">Piz Sezner - Vella</a> (2540 m), <a href="../../it/obersaxen/pistes/cuolm-sura-valata-mundaun-blue/">Cuolm Sura - Valata</a> (2507 m).</p>
-    <p>Bollettino neve e meteo delle località vicine: <a href="../../it/flims-laax/">Flims Laax Falera</a>, <a href="../../it/arosa-lenzerheide/">Arosa Lenzerheide</a>, <a href="../../it/andermatt-sedrun/">Andermatt Sedrun Disentis</a>, <a href="../../it/flumserberg/">Flumserberg</a>, <a href="../../it/pizol/">Pizol</a>, <a href="../../it/savognin/">Savognin</a>, <a href="../../it/la-toussuire/">La Toussuire</a>.</p>
+    <p>Bollettino neve e meteo delle località vicine: <a href="../../it/flims-laax/">Flims Laax Falera</a>, <a href="../../it/arosa-lenzerheide/">Arosa Lenzerheide</a>, <a href="../../it/hoch-ybrig/">Hoch-Ybrig</a>, <a href="../../it/andermatt-sedrun/">Andermatt Sedrun Disentis</a>, <a href="../../it/flumserberg/">Flumserberg</a>, <a href="../../it/pizol/">Pizol</a>, <a href="../../it/la-toussuire/">La Toussuire</a>.</p>
   </div></section>
   <footer>
     <div class="wrap">
@@ -272,30 +272,30 @@
 
   <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
 
-  <script src="../../vendor/d3.min.js?v=fafcfcc954"></script>
-  <script src="../../vendor/maplibre-gl.js?v=fafcfcc954"></script>
+  <script src="../../vendor/d3.min.js?v=fb884c835e"></script>
+  <script src="../../vendor/maplibre-gl.js?v=fb884c835e"></script>
   <!-- Version stamp: bumped with every code change so browsers fetch all modules afresh (no stale mix of old and new code) -->
   <script type="importmap">
 {
     "imports": {
-      "../../assets/js/app.js": "../../assets/js/app.js?v=fafcfcc954",
-      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=fafcfcc954",
-      "../../assets/js/charts.js": "../../assets/js/charts.js?v=fafcfcc954",
-      "../../assets/js/config.js": "../../assets/js/config.js?v=fafcfcc954",
-      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=fafcfcc954",
-      "../../assets/js/data.js": "../../assets/js/data.js?v=fafcfcc954",
-      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=fafcfcc954",
-      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=fafcfcc954",
-      "../../assets/js/map.js": "../../assets/js/map.js?v=fafcfcc954",
-      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=fafcfcc954",
-      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=fafcfcc954",
-      "../../assets/js/trees.js": "../../assets/js/trees.js?v=fafcfcc954",
-      "../../assets/js/site.js": "../../assets/js/site.js?v=fafcfcc954"
+      "../../assets/js/app.js": "../../assets/js/app.js?v=fb884c835e",
+      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=fb884c835e",
+      "../../assets/js/charts.js": "../../assets/js/charts.js?v=fb884c835e",
+      "../../assets/js/config.js": "../../assets/js/config.js?v=fb884c835e",
+      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=fb884c835e",
+      "../../assets/js/data.js": "../../assets/js/data.js?v=fb884c835e",
+      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=fb884c835e",
+      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=fb884c835e",
+      "../../assets/js/map.js": "../../assets/js/map.js?v=fb884c835e",
+      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=fb884c835e",
+      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=fb884c835e",
+      "../../assets/js/trees.js": "../../assets/js/trees.js?v=fb884c835e",
+      "../../assets/js/site.js": "../../assets/js/site.js?v=fb884c835e"
     }
   }
   </script>
-  <script type="module" src="../../assets/js/install.js?v=fafcfcc954"></script>
-  <script type="module" src="../../assets/js/app.js?v=fafcfcc954"></script>
+  <script type="module" src="../../assets/js/install.js?v=fb884c835e"></script>
+  <script type="module" src="../../assets/js/app.js?v=fb884c835e"></script>
 <p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Pistemeter · © Hugues Lantuit · progetto personale · <a href="../../it/contact/" style="color:#9fc9ff">Contatti e note legali</a> · <a href="https://www.instagram.com/pistemeter/" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @pistemeter</a></p>
 </body>
 </html>

@@ -28,9 +28,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Morillon Météo">
   <link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=fafcfcc954">
-  <link rel="stylesheet" href="../../assets/css/app.css?v=fafcfcc954">
-  <link rel="stylesheet" href="../../assets/css/site.css?v=fafcfcc954">
+  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=fb884c835e">
+  <link rel="stylesheet" href="../../assets/css/app.css?v=fb884c835e">
+  <link rel="stylesheet" href="../../assets/css/site.css?v=fb884c835e">
   <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -40,7 +40,7 @@
     <a class="brand" id="brand" href="../../it/morillon/" aria-label="Morillon">
       <span><b id="brand-name">Morillon</b><small>Le Grand Massif</small></span>
     </a>
-    <details class="villages" data-menu="../../menu/it-meteo.html?v=fafcfcc954"><summary aria-label="Stazioni">Stazioni</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Cerca una stazione…" aria-label="Cerca una stazione"><a class="all" href="../../it/">Tutte le stazioni (mappa)</a><p class="none" hidden>Nessuna stazione trovata</p><span class="dom">Pistemeter</span><a class="own" href="../../it/analyses/">Analisi</a></div></details>
+    <details class="villages" data-menu="../../menu/it-meteo.html?v=fb884c835e"><summary aria-label="Stazioni">Stazioni</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Cerca una stazione…" aria-label="Cerca una stazione"><a class="all" href="../../it/">Tutte le stazioni (mappa)</a><p class="none" hidden>Nessuna stazione trovata</p><span class="dom">Pistemeter</span><a class="own" href="../../it/analyses/">Analisi</a></div></details>
     <nav class="modes" aria-label="Sezioni">
       <a href="../../it/morillon/" aria-current="page">Neve e meteo</a>
       <a href="../../it/grand-massif/pistes/">Piste</a>
@@ -247,7 +247,7 @@
     <h2>Morillon: la località e le sue piste</h2>
     <p>Le Grand Massif (Haute-Savoie): 145 piste da sci, 158 km misurati, tra 684 e 2490 m di quota. Piste verdi: 30 · piste blu: 58 · piste rosse: 43 · piste nere: 14. <a href="../../it/grand-massif/pistes/">Mappa ed elenco delle piste di Le Grand Massif</a></p>
     <p>Le piste più lunghe: <a href="../../it/grand-massif/pistes/cascades-samoens-red/">Cascades</a> (10.538 m), <a href="../../it/grand-massif/pistes/serpentine-flaine-blue/">Serpentine</a> (4742 m), <a href="../../it/grand-massif/pistes/marvel-morillon-green/">Marvel</a> (4654 m), <a href="../../it/grand-massif/pistes/dahu-samoens-blue/">Dahu</a> (3300 m), <a href="../../it/grand-massif/pistes/combe-les-carroz-blue/">Combe</a> (3195 m), <a href="../../it/grand-massif/pistes/sairon-morillon-blue/">Sairon</a> (3185 m).</p>
-    <p>Bollettino neve e meteo delle località vicine: <a href="../../it/les-gets/">Les Gets</a>, <a href="../../it/praz-de-lys/">Praz de Lys</a>, <a href="../../it/le-grand-bornand/">Le Grand-Bornand</a>, <a href="../../it/combloux/">Combloux</a>, <a href="../../it/les-houches/">Les Houches</a>, <a href="../../it/la-clusaz/">La Clusaz</a>, <a href="../../it/la-toussuire/">La Toussuire</a>.</p>
+    <p>Bollettino neve e meteo delle località vicine: <a href="../../it/les-gets/">Les Gets</a>, <a href="../../it/praz-de-lys/">Praz de Lys</a>, <a href="../../it/le-grand-bornand/">Le Grand-Bornand</a>, <a href="../../it/combloux/">Combloux</a>, <a href="../../it/les-houches/">Les Houches</a>, <a href="../../it/hirmentaz/">Hirmentaz – Les Habères</a>, <a href="../../it/la-toussuire/">La Toussuire</a>.</p>
   </div></section>
   <footer>
     <div class="wrap">
@@ -273,30 +273,30 @@
 
   <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
 
-  <script src="../../vendor/d3.min.js?v=fafcfcc954"></script>
-  <script src="../../vendor/maplibre-gl.js?v=fafcfcc954"></script>
+  <script src="../../vendor/d3.min.js?v=fb884c835e"></script>
+  <script src="../../vendor/maplibre-gl.js?v=fb884c835e"></script>
   <!-- Version stamp: bumped with every code change so browsers fetch all modules afresh (no stale mix of old and new code) -->
   <script type="importmap">
 {
     "imports": {
-      "../../assets/js/app.js": "../../assets/js/app.js?v=fafcfcc954",
-      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=fafcfcc954",
-      "../../assets/js/charts.js": "../../assets/js/charts.js?v=fafcfcc954",
-      "../../assets/js/config.js": "../../assets/js/config.js?v=fafcfcc954",
-      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=fafcfcc954",
-      "../../assets/js/data.js": "../../assets/js/data.js?v=fafcfcc954",
-      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=fafcfcc954",
-      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=fafcfcc954",
-      "../../assets/js/map.js": "../../assets/js/map.js?v=fafcfcc954",
-      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=fafcfcc954",
-      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=fafcfcc954",
-      "../../assets/js/trees.js": "../../assets/js/trees.js?v=fafcfcc954",
-      "../../assets/js/site.js": "../../assets/js/site.js?v=fafcfcc954"
+      "../../assets/js/app.js": "../../assets/js/app.js?v=fb884c835e",
+      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=fb884c835e",
+      "../../assets/js/charts.js": "../../assets/js/charts.js?v=fb884c835e",
+      "../../assets/js/config.js": "../../assets/js/config.js?v=fb884c835e",
+      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=fb884c835e",
+      "../../assets/js/data.js": "../../assets/js/data.js?v=fb884c835e",
+      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=fb884c835e",
+      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=fb884c835e",
+      "../../assets/js/map.js": "../../assets/js/map.js?v=fb884c835e",
+      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=fb884c835e",
+      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=fb884c835e",
+      "../../assets/js/trees.js": "../../assets/js/trees.js?v=fb884c835e",
+      "../../assets/js/site.js": "../../assets/js/site.js?v=fb884c835e"
     }
   }
   </script>
-  <script type="module" src="../../assets/js/install.js?v=fafcfcc954"></script>
-  <script type="module" src="../../assets/js/app.js?v=fafcfcc954"></script>
+  <script type="module" src="../../assets/js/install.js?v=fb884c835e"></script>
+  <script type="module" src="../../assets/js/app.js?v=fb884c835e"></script>
 <p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Pistemeter · © Hugues Lantuit · progetto personale · <a href="../../it/contact/" style="color:#9fc9ff">Contatti e note legali</a> · <a href="https://www.instagram.com/pistemeter/" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @pistemeter</a></p>
 </body>
 </html>

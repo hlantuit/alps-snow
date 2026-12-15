@@ -28,9 +28,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Gerlitzen Alpe Météo">
   <link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=fafcfcc954">
-  <link rel="stylesheet" href="../../assets/css/app.css?v=fafcfcc954">
-  <link rel="stylesheet" href="../../assets/css/site.css?v=fafcfcc954">
+  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=fb884c835e">
+  <link rel="stylesheet" href="../../assets/css/app.css?v=fb884c835e">
+  <link rel="stylesheet" href="../../assets/css/site.css?v=fb884c835e">
   <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -40,7 +40,7 @@
     <a class="brand" id="brand" href="../../it/gerlitzen/" aria-label="Gerlitzen Alpe">
       <span><b id="brand-name">Gerlitzen Alpe</b><small>Carinzia, Austria</small></span>
     </a>
-    <details class="villages" data-menu="../../menu/it-meteo.html?v=fafcfcc954"><summary aria-label="Stazioni">Stazioni</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Cerca una stazione…" aria-label="Cerca una stazione"><a class="all" href="../../it/">Tutte le stazioni (mappa)</a><p class="none" hidden>Nessuna stazione trovata</p><span class="dom">Pistemeter</span><a class="own" href="../../it/analyses/">Analisi</a></div></details>
+    <details class="villages" data-menu="../../menu/it-meteo.html?v=fb884c835e"><summary aria-label="Stazioni">Stazioni</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Cerca una stazione…" aria-label="Cerca una stazione"><a class="all" href="../../it/">Tutte le stazioni (mappa)</a><p class="none" hidden>Nessuna stazione trovata</p><span class="dom">Pistemeter</span><a class="own" href="../../it/analyses/">Analisi</a></div></details>
     <nav class="modes" aria-label="Sezioni">
       <a href="../../it/gerlitzen/" aria-current="page">Neve e meteo</a>
       <a href="../../it/gerlitzen/pistes/">Piste</a>
@@ -245,7 +245,7 @@
     <h2>Gerlitzen Alpe: la località e le sue piste</h2>
     <p>Gerlitzen Alpe (Carinzia, Austria): 51 piste da sci, 37 km misurati, tra 610 e 1908 m di quota. Piste blu: 26 · piste rosse: 17 · piste nere: 7. <a href="../../it/gerlitzen/pistes/">Mappa ed elenco delle piste di Gerlitzen Alpe</a></p>
     <p>Le piste più lunghe: <a href="../../it/gerlitzen/pistes/skiroute-33-verbindungsweg-gerlitzen-blue/">Skiroute 33 Verbindungsweg</a> (3225 m), <a href="../../it/gerlitzen/pistes/talabfahrt-bodensdorf-skiroute-29-gerlitzen-black/">Talabfahrt Bodensdorf Skiroute 29</a> (2175 m), <a href="../../it/gerlitzen/pistes/klosterleabfahrt-i-gerlitzen-red/">Klösterleabfahrt I</a> (2080 m), <a href="../../it/gerlitzen/pistes/klosterleabfahrt-ii-gerlitzen-red/">Klösterleabfahrt II</a> (1868 m), <a href="../../it/gerlitzen/pistes/neugarten-hobbyrennstrecke-12-gerlitzen-red/">Neugarten Hobbyrennstrecke 12</a> (1404 m), <a href="../../it/gerlitzen/pistes/neugartenabfahrt-10-gerlitzen-red/">Neugartenabfahrt 10</a> (1364 m).</p>
-    <p>Bollettino neve e meteo delle località vicine: <a href="../../it/bad-kleinkirchheim/">Bad Kleinkirchheim</a>, <a href="../../it/nassfeld/">Nassfeld</a>, <a href="../../it/kreischberg/">Kreischberg</a>, <a href="../../it/katschberg/">Katschberg</a>, <a href="../../it/obertauern/">Obertauern</a>, <a href="../../it/gastein/">Ski Gastein – Schlossalm, Stubnerkogel, Graukogel</a>, <a href="../../it/le-corbier/">Le Corbier</a>.</p>
+    <p>Bollettino neve e meteo delle località vicine: <a href="../../it/bad-kleinkirchheim/">Bad Kleinkirchheim</a>, <a href="../../it/nassfeld/">Nassfeld</a>, <a href="../../it/kreischberg/">Kreischberg</a>, <a href="../../it/katschberg/">Katschberg</a>, <a href="../../it/grosseck-speiereck/">Grosseck-Speiereck</a>, <a href="../../it/obertauern/">Obertauern</a>, <a href="../../it/le-corbier/">Le Corbier</a>.</p>
   </div></section>
   <footer>
     <div class="wrap">
@@ -272,30 +272,30 @@
 
   <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
 
-  <script src="../../vendor/d3.min.js?v=fafcfcc954"></script>
-  <script src="../../vendor/maplibre-gl.js?v=fafcfcc954"></script>
+  <script src="../../vendor/d3.min.js?v=fb884c835e"></script>
+  <script src="../../vendor/maplibre-gl.js?v=fb884c835e"></script>
   <!-- Version stamp: bumped with every code change so browsers fetch all modules afresh (no stale mix of old and new code) -->
   <script type="importmap">
 {
     "imports": {
-      "../../assets/js/app.js": "../../assets/js/app.js?v=fafcfcc954",
-      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=fafcfcc954",
-      "../../assets/js/charts.js": "../../assets/js/charts.js?v=fafcfcc954",
-      "../../assets/js/config.js": "../../assets/js/config.js?v=fafcfcc954",
-      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=fafcfcc954",
-      "../../assets/js/data.js": "../../assets/js/data.js?v=fafcfcc954",
-      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=fafcfcc954",
-      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=fafcfcc954",
-      "../../assets/js/map.js": "../../assets/js/map.js?v=fafcfcc954",
-      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=fafcfcc954",
-      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=fafcfcc954",
-      "../../assets/js/trees.js": "../../assets/js/trees.js?v=fafcfcc954",
-      "../../assets/js/site.js": "../../assets/js/site.js?v=fafcfcc954"
+      "../../assets/js/app.js": "../../assets/js/app.js?v=fb884c835e",
+      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=fb884c835e",
+      "../../assets/js/charts.js": "../../assets/js/charts.js?v=fb884c835e",
+      "../../assets/js/config.js": "../../assets/js/config.js?v=fb884c835e",
+      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=fb884c835e",
+      "../../assets/js/data.js": "../../assets/js/data.js?v=fb884c835e",
+      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=fb884c835e",
+      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=fb884c835e",
+      "../../assets/js/map.js": "../../assets/js/map.js?v=fb884c835e",
+      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=fb884c835e",
+      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=fb884c835e",
+      "../../assets/js/trees.js": "../../assets/js/trees.js?v=fb884c835e",
+      "../../assets/js/site.js": "../../assets/js/site.js?v=fb884c835e"
     }
   }
   </script>
-  <script type="module" src="../../assets/js/install.js?v=fafcfcc954"></script>
-  <script type="module" src="../../assets/js/app.js?v=fafcfcc954"></script>
+  <script type="module" src="../../assets/js/install.js?v=fb884c835e"></script>
+  <script type="module" src="../../assets/js/app.js?v=fb884c835e"></script>
 <p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Pistemeter · © Hugues Lantuit · progetto personale · <a href="../../it/contact/" style="color:#9fc9ff">Contatti e note legali</a> · <a href="https://www.instagram.com/pistemeter/" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @pistemeter</a></p>
 </body>
 </html>

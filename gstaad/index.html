@@ -28,9 +28,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Gstaad Météo">
   <link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../vendor/maplibre-gl.css?v=fafcfcc954">
-  <link rel="stylesheet" href="../assets/css/app.css?v=fafcfcc954">
-  <link rel="stylesheet" href="../assets/css/site.css?v=fafcfcc954">
+  <link rel="stylesheet" href="../vendor/maplibre-gl.css?v=fb884c835e">
+  <link rel="stylesheet" href="../assets/css/app.css?v=fb884c835e">
+  <link rel="stylesheet" href="../assets/css/site.css?v=fb884c835e">
   <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -40,7 +40,7 @@
     <a class="brand" id="brand" href="../gstaad/" aria-label="Gstaad">
       <span><b id="brand-name">Gstaad</b><small>Berne, Suisse</small></span>
     </a>
-    <details class="villages" data-menu="../menu/fr-meteo.html?v=fafcfcc954"><summary aria-label="Stations">Stations</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Chercher une station…" aria-label="Chercher une station"><a class="all" href="../">Toutes les stations (carte)</a><p class="none" hidden>Aucune station trouvée</p><span class="dom">Pistemeter</span><a class="own" href="../analyses/">Analyses</a></div></details>
+    <details class="villages" data-menu="../menu/fr-meteo.html?v=fb884c835e"><summary aria-label="Stations">Stations</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Chercher une station…" aria-label="Chercher une station"><a class="all" href="../">Toutes les stations (carte)</a><p class="none" hidden>Aucune station trouvée</p><span class="dom">Pistemeter</span><a class="own" href="../analyses/">Analyses</a></div></details>
     <nav class="modes" aria-label="Rubriques">
       <a href="../gstaad/" aria-current="page">Neige &amp; météo</a>
       <a href="../gstaad/pistes/">Pistes</a>
@@ -245,7 +245,7 @@
     <h2>Gstaad : la station et ses pistes</h2>
     <p>Gstaad (Berne, Suisse) : 43 pistes de ski, 66 km mesurés, entre 944 et 2 152 m d’altitude. Pistes bleues : 17 · pistes rouges : 17 · pistes noires : 9. <a href="../gstaad/pistes/">Carte et liste des pistes de Gstaad</a></p>
     <p>Les plus longues pistes : <a href="../gstaad/pistes/87-wispile-eggli-blue/">87</a> (4 958 m), <a href="../gstaad/pistes/stillgelegt-blaue-41-hornberg-blue/">(stillgelegt) blaue 41</a> (4 034 m), <a href="../gstaad/pistes/82-wispile-eggli-blue/">82</a> (3 942 m), <a href="../gstaad/pistes/talabfahrt-zweisimmen-rinderberg-blue/">Talabfahrt Zweisimmen</a> (3 145 m), <a href="../gstaad/pistes/80-wispile-eggli-blue/">80</a> (3 049 m), <a href="../gstaad/pistes/parwengesattel-lengebrand-rinderberg-blue/">Parwengesattel - Lengebrand</a> (2 912 m).</p>
-    <p>Enneigement et météo des stations voisines : <a href="../adelboden-lenk/">Adelboden-Lenk</a>, <a href="../crans-montana/">Crans-Montana</a>, <a href="../villars-diablerets/">Villars-Gryon-Les Diablerets</a>, <a href="../saint-luc-chandolin/">Saint-Luc – Chandolin</a>, <a href="../grimentz-zinal/">Grimentz-Zinal</a>, <a href="../chatel/">Châtel</a>, <a href="../la-toussuire/">La Toussuire</a>.</p>
+    <p>Enneigement et météo des stations voisines : <a href="../adelboden-lenk/">Adelboden-Lenk</a>, <a href="../anzere/">Anzère</a>, <a href="../crans-montana/">Crans-Montana</a>, <a href="../leysin/">Leysin</a>, <a href="../villars-diablerets/">Villars-Gryon-Les Diablerets</a>, <a href="../leukerbad/">Leukerbad – Torrent</a>, <a href="../la-toussuire/">La Toussuire</a>.</p>
   </div></section>
   <footer>
     <div class="wrap">
@@ -272,30 +272,30 @@
 
   <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
 
-  <script src="../vendor/d3.min.js?v=fafcfcc954"></script>
-  <script src="../vendor/maplibre-gl.js?v=fafcfcc954"></script>
+  <script src="../vendor/d3.min.js?v=fb884c835e"></script>
+  <script src="../vendor/maplibre-gl.js?v=fb884c835e"></script>
   <!-- Version stamp: bumped with every code change so browsers fetch all modules afresh (no stale mix of old and new code) -->
   <script type="importmap">
 {
     "imports": {
-      "../assets/js/app.js": "../assets/js/app.js?v=fafcfcc954",
-      "../assets/js/bulletin.js": "../assets/js/bulletin.js?v=fafcfcc954",
-      "../assets/js/charts.js": "../assets/js/charts.js?v=fafcfcc954",
-      "../assets/js/config.js": "../assets/js/config.js?v=fafcfcc954",
-      "../assets/js/areas/index.js": "../assets/js/areas/index.js?v=fafcfcc954",
-      "../assets/js/data.js": "../assets/js/data.js?v=fafcfcc954",
-      "../assets/js/i18n.js": "../assets/js/i18n.js?v=fafcfcc954",
-      "../assets/i18n/index.js": "../assets/i18n/index.js?v=fafcfcc954",
-      "../assets/js/map.js": "../assets/js/map.js?v=fafcfcc954",
-      "../assets/js/snowpack.js": "../assets/js/snowpack.js?v=fafcfcc954",
-      "../assets/js/basemap.js": "../assets/js/basemap.js?v=fafcfcc954",
-      "../assets/js/trees.js": "../assets/js/trees.js?v=fafcfcc954",
-      "../assets/js/site.js": "../assets/js/site.js?v=fafcfcc954"
+      "../assets/js/app.js": "../assets/js/app.js?v=fb884c835e",
+      "../assets/js/bulletin.js": "../assets/js/bulletin.js?v=fb884c835e",
+      "../assets/js/charts.js": "../assets/js/charts.js?v=fb884c835e",
+      "../assets/js/config.js": "../assets/js/config.js?v=fb884c835e",
+      "../assets/js/areas/index.js": "../assets/js/areas/index.js?v=fb884c835e",
+      "../assets/js/data.js": "../assets/js/data.js?v=fb884c835e",
+      "../assets/js/i18n.js": "../assets/js/i18n.js?v=fb884c835e",
+      "../assets/i18n/index.js": "../assets/i18n/index.js?v=fb884c835e",
+      "../assets/js/map.js": "../assets/js/map.js?v=fb884c835e",
+      "../assets/js/snowpack.js": "../assets/js/snowpack.js?v=fb884c835e",
+      "../assets/js/basemap.js": "../assets/js/basemap.js?v=fb884c835e",
+      "../assets/js/trees.js": "../assets/js/trees.js?v=fb884c835e",
+      "../assets/js/site.js": "../assets/js/site.js?v=fb884c835e"
     }
   }
   </script>
-  <script type="module" src="../assets/js/install.js?v=fafcfcc954"></script>
-  <script type="module" src="../assets/js/app.js?v=fafcfcc954"></script>
+  <script type="module" src="../assets/js/install.js?v=fb884c835e"></script>
+  <script type="module" src="../assets/js/app.js?v=fb884c835e"></script>
 <p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Pistemeter · © Hugues Lantuit · projet personnel · <a href="../contact/" style="color:#9fc9ff">Contact et mentions légales</a> · <a href="https://www.instagram.com/pistemeter/" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @pistemeter</a></p>
 </body>
 </html>
