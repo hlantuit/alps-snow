@@ -1,0 +1,397 @@
+{
+ "generated": "2026-12-15T23:56:20.746Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.625,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 3,
+  "ddfS": 3.875,
+  "twMid": -0.156,
+  "tauCold": 97.5,
+  "rhoCold": 377.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Hirmentaz – Les Habères 1221 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "74134400",
+   "name": "Les Gets",
+   "z": 1530,
+   "slope": 0,
+   "aspect": null,
+   "km": 15,
+   "weight": 0.29
+  },
+  {
+   "id": "74286400",
+   "name": "Vacheresse",
+   "z": 790,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.2,
+   "weight": 0.28
+  },
+  {
+   "id": "74119003",
+   "name": "Évian",
+   "z": 725,
+   "slope": 0,
+   "aspect": null,
+   "km": 16.2,
+   "weight": 0.26
+  },
+  {
+   "id": "74014004",
+   "name": "Flaine",
+   "z": 1611,
+   "slope": 0,
+   "aspect": null,
+   "km": 31,
+   "weight": 0.08
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 712,
+   "stations": 4
+  },
+  {
+   "winter": "2023-24",
+   "observations": 859,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 863,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 864,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 221,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 15,
+    "calibrated": 14.9
+   },
+   "live": {
+    "default": 7,
+    "calibrated": 7.3
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 712,
+    "free": {
+     "default": 9.5,
+     "calibrated": 7
+    },
+    "live": {
+     "default": 6.7,
+     "calibrated": 6.8
+    },
+    "params": {
+     "k": 1.7,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 3.188,
+     "ddfS": 3.875,
+     "twMid": -0.188,
+     "tauCold": 63.75,
+     "rhoCold": 385
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 859,
+    "free": {
+     "default": 5.1,
+     "calibrated": 11.9
+    },
+    "live": {
+     "default": 4.4,
+     "calibrated": 4.6
+    },
+    "params": {
+     "k": 1.675,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2.375,
+     "ddfS": 5,
+     "twMid": -0.25,
+     "tauCold": 105,
+     "rhoCold": 392.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 863,
+    "free": {
+     "default": 6.2,
+     "calibrated": 6.2
+    },
+    "live": {
+     "default": 5.1,
+     "calibrated": 5.2
+    },
+    "params": {
+     "k": 1.675,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 3.188,
+     "ddfS": 3.75,
+     "twMid": -0.125,
+     "tauCold": 82.5,
+     "rhoCold": 375
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 864,
+    "free": {
+     "default": 27.9,
+     "calibrated": 26.2
+    },
+    "live": {
+     "default": 10.7,
+     "calibrated": 11.4
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 4.25,
+     "twMid": 0.719,
+     "tauCold": 210,
+     "rhoCold": 325
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 221,
+    "free": {
+     "default": 0.9,
+     "calibrated": 1.4
+    },
+    "live": {
+     "default": 0.8,
+     "calibrated": 1
+    },
+    "params": {
+     "k": 1.637,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 3.063,
+     "ddfS": 3.75,
+     "twMid": -0.156,
+     "tauCold": 97.5,
+     "rhoCold": 380
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 59,
+     "rmse": 6.2,
+     "bias": -3.3
+    },
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 217,
+     "rmse": 9,
+     "bias": -4.2
+    },
+    {
+     "id": "74119003",
+     "name": "Évian",
+     "z": 725,
+     "n": 218,
+     "rmse": 2.2,
+     "bias": -0.6
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine",
+     "z": 1611,
+     "n": 218,
+     "rmse": 6.4,
+     "bias": 1.5
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 85,
+     "rmse": 10.3,
+     "bias": 6.8
+    },
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 258,
+     "rmse": 2.6,
+     "bias": -0.7
+    },
+    {
+     "id": "74119003",
+     "name": "Évian",
+     "z": 725,
+     "n": 258,
+     "rmse": 1.6,
+     "bias": -0.3
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine",
+     "z": 1611,
+     "n": 258,
+     "rmse": 16.5,
+     "bias": 10.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 95,
+     "rmse": 6.6,
+     "bias": 2.1
+    },
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 254,
+     "rmse": 4,
+     "bias": -1.1
+    },
+    {
+     "id": "74119003",
+     "name": "Évian",
+     "z": 725,
+     "n": 257,
+     "rmse": 1.5,
+     "bias": -0.3
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine",
+     "z": 1611,
+     "n": 257,
+     "rmse": 12,
+     "bias": 4.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 99,
+     "rmse": 23.1,
+     "bias": -14.1
+    },
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 255,
+     "rmse": 4.1,
+     "bias": -1.2
+    },
+    {
+     "id": "74119003",
+     "name": "Évian",
+     "z": 725,
+     "n": 257,
+     "rmse": 1.4,
+     "bias": 0.3
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine",
+     "z": 1611,
+     "n": 253,
+     "rmse": 13.2,
+     "bias": 5.9
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "74286400",
+     "name": "Vacheresse",
+     "z": 790,
+     "n": 74,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "74119003",
+     "name": "Évian",
+     "z": 725,
+     "n": 74,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine",
+     "z": 1611,
+     "n": 73,
+     "rmse": 4,
+     "bias": 1.4
+    }
+   ]
+  }
+ ]
+}
