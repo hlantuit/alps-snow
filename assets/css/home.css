@@ -71,6 +71,8 @@ a:hover { text-decoration: underline; }
 .maplibregl-ctrl button .maplibregl-ctrl-icon { filter: invert(1) brightness(0.9); }
 .maplibregl-ctrl-attrib { background: rgba(5, 8, 15, 0.7) !important; color: var(--ink-3); }
 .maplibregl-ctrl-attrib a { color: var(--ink-2); }
+.maplibregl-ctrl-attrib .maplibregl-ctrl-attrib-inner { color: var(--ink-3); }
+.maplibregl-ctrl-attrib-button { filter: invert(1) brightness(0.9); }
 
 .list { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
 .list h2 { font-size: 20px; margin: 0 0 12px; }
@@ -87,10 +89,13 @@ a:hover { text-decoration: underline; }
   .top .pick { order: 3; flex-basis: 100%; }
   .top .pick input { width: 100%; }
   .top .langs { margin-left: auto; }
-  #alps-map { height: calc(100vh - 100px); min-height: 420px; }
-  .intro { left: 10px; right: 10px; bottom: 50px; max-width: none; padding: 12px 14px; }
+  /* The map leaves the bottom third of the screen to the page: a map as tall as the screen hid that anything follows
+     (svh: the height with the browser's bars shown). The title stands under it, not on it. */
+  #alps-map { height: calc(66vh - 94px); height: calc(66svh - 94px); min-height: 340px; }
+  .intro { position: static; max-width: none; padding: 14px 20px 0; background: none; border: 0; border-radius: 0; backdrop-filter: none; }
   .intro h1 { font-size: 18px; }
   .intro p:not(.hint) { display: none; }
+  .list.reads { padding-top: 14px; }
 }
 .btn-3d { font: 700 12px var(--font) !important; color: var(--ink) !important; letter-spacing: 0.04em; }
 .btn-3d[aria-pressed="true"] { background: var(--accent) !important; color: #071020 !important; }
