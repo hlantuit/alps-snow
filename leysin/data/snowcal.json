@@ -1,0 +1,414 @@
+{
+ "generated": "2026-12-16T03:03:34.431Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.55,
+  "dT": 0.75,
+  "grad": 0,
+  "ddfW": 0.1,
+  "ddfS": 3,
+  "twMid": -0.75,
+  "tauCold": 217.5,
+  "rhoCold": 425
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Leysin 1263 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "CDM",
+   "name": "Col des Mosses",
+   "z": 1412,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.7,
+   "weight": 0.49
+  },
+  {
+   "id": "CHA3",
+   "name": "Col de Bretaye",
+   "z": 1780,
+   "slope": 0,
+   "aspect": null,
+   "km": 5.1,
+   "weight": 0.65
+  },
+  {
+   "id": "CHA2",
+   "name": "Pierres Fendues",
+   "z": 2218,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.5,
+   "weight": 0.35
+  },
+  {
+   "id": "ALI2",
+   "name": "Chenau",
+   "z": 1708,
+   "slope": 0,
+   "aspect": null,
+   "km": 16.4,
+   "weight": 0.26
+  },
+  {
+   "id": "OBM2",
+   "name": "Obere Meiel",
+   "z": 2097,
+   "slope": 0,
+   "aspect": null,
+   "km": 18.1,
+   "weight": 0.22
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 218,
+   "stations": 1
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1029,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1194,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1281,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 370,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 47.7,
+    "calibrated": 43.8
+   },
+   "live": {
+    "default": 24.1,
+    "calibrated": 21
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 218,
+    "free": {
+     "default": 20,
+     "calibrated": 23.6
+    },
+    "live": {
+     "default": 12.3,
+     "calibrated": 10.8
+    },
+    "params": {
+     "k": 1.587,
+     "dT": 0.75,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3.125,
+     "twMid": -0.75,
+     "tauCold": 210,
+     "rhoCold": 435
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1029,
+    "free": {
+     "default": 40.9,
+     "calibrated": 65.8
+    },
+    "live": {
+     "default": 34,
+     "calibrated": 26.4
+    },
+    "params": {
+     "k": 1.387,
+     "dT": 0.188,
+     "grad": 0.388,
+     "ddfW": 0.1,
+     "ddfS": 3.875,
+     "twMid": -0.125,
+     "tauCold": 135,
+     "rhoCold": 382.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1194,
+    "free": {
+     "default": 38.3,
+     "calibrated": 21.9
+    },
+    "live": {
+     "default": 22.4,
+     "calibrated": 21.3
+    },
+    "params": {
+     "k": 1.587,
+     "dT": 1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 2.75,
+     "twMid": -0.719,
+     "tauCold": 251.25,
+     "rhoCold": 432.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1281,
+    "free": {
+     "default": 66.4,
+     "calibrated": 45.2
+    },
+    "live": {
+     "default": 20.3,
+     "calibrated": 19.5
+    },
+    "params": {
+     "k": 1.35,
+     "dT": 0.25,
+     "grad": 0,
+     "ddfW": 0.625,
+     "ddfS": 3.375,
+     "twMid": -0.594,
+     "tauCold": 153.75,
+     "rhoCold": 410
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 370,
+    "free": {
+     "default": 15.2,
+     "calibrated": 13.6
+    },
+    "live": {
+     "default": 9,
+     "calibrated": 9.2
+    },
+    "params": {
+     "k": 1.625,
+     "dT": 1,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3,
+     "twMid": -0.656,
+     "tauCold": 180,
+     "rhoCold": 445
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "ALI2",
+     "name": "Chenau",
+     "z": 1708,
+     "n": 218,
+     "rmse": 22.9,
+     "bias": 17.2
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "CDM",
+     "name": "Col des Mosses",
+     "z": 1412,
+     "n": 258,
+     "rmse": 6.9,
+     "bias": 2.7
+    },
+    {
+     "id": "CHA2",
+     "name": "Pierres Fendues",
+     "z": 2218,
+     "n": 258,
+     "rmse": 57.7,
+     "bias": 51.2
+    },
+    {
+     "id": "ALI2",
+     "name": "Chenau",
+     "z": 1708,
+     "n": 257,
+     "rmse": 20.9,
+     "bias": 15.7
+    },
+    {
+     "id": "OBM2",
+     "name": "Obere Meiel",
+     "z": 2097,
+     "n": 256,
+     "rmse": 20.4,
+     "bias": -4.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "CDM",
+     "name": "Col des Mosses",
+     "z": 1412,
+     "n": 257,
+     "rmse": 5,
+     "bias": 1.3
+    },
+    {
+     "id": "CHA3",
+     "name": "Col de Bretaye",
+     "z": 1780,
+     "n": 198,
+     "rmse": 13,
+     "bias": -6.1
+    },
+    {
+     "id": "CHA2",
+     "name": "Pierres Fendues",
+     "z": 2218,
+     "n": 225,
+     "rmse": 32.5,
+     "bias": 25.4
+    },
+    {
+     "id": "ALI2",
+     "name": "Chenau",
+     "z": 1708,
+     "n": 257,
+     "rmse": 8.4,
+     "bias": -1.5
+    },
+    {
+     "id": "OBM2",
+     "name": "Obere Meiel",
+     "z": 2097,
+     "n": 257,
+     "rmse": 40.1,
+     "bias": -34.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "CDM",
+     "name": "Col des Mosses",
+     "z": 1412,
+     "n": 255,
+     "rmse": 12.1,
+     "bias": -5
+    },
+    {
+     "id": "CHA3",
+     "name": "Col de Bretaye",
+     "z": 1780,
+     "n": 257,
+     "rmse": 26.1,
+     "bias": -19.3
+    },
+    {
+     "id": "CHA2",
+     "name": "Pierres Fendues",
+     "z": 2218,
+     "n": 257,
+     "rmse": 47.9,
+     "bias": -33.5
+    },
+    {
+     "id": "ALI2",
+     "name": "Chenau",
+     "z": 1708,
+     "n": 256,
+     "rmse": 23.7,
+     "bias": -17.7
+    },
+    {
+     "id": "OBM2",
+     "name": "Obere Meiel",
+     "z": 2097,
+     "n": 256,
+     "rmse": 64.5,
+     "bias": -54.4
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "CDM",
+     "name": "Col des Mosses",
+     "z": 1412,
+     "n": 75,
+     "rmse": 12.9,
+     "bias": -7.1
+    },
+    {
+     "id": "CHA3",
+     "name": "Col de Bretaye",
+     "z": 1780,
+     "n": 73,
+     "rmse": 12.5,
+     "bias": -7.3
+    },
+    {
+     "id": "CHA2",
+     "name": "Pierres Fendues",
+     "z": 2218,
+     "n": 74,
+     "rmse": 13.9,
+     "bias": -1.6
+    },
+    {
+     "id": "ALI2",
+     "name": "Chenau",
+     "z": 1708,
+     "n": 74,
+     "rmse": 7.1,
+     "bias": -3.5
+    },
+    {
+     "id": "OBM2",
+     "name": "Obere Meiel",
+     "z": 2097,
+     "n": 74,
+     "rmse": 13.3,
+     "bias": -7.5
+    }
+   ]
+  }
+ ]
+}
