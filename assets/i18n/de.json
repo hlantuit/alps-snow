@@ -3940,5 +3940,12 @@
  "Neige fraîche, arrivée": "Neuschnee, Ziel",
  "Rafales": "Böen",
  "Températures la plus basse et la plus haute entre 9 h et 17 h ; neige fraîche sur la journée entière. Moyenne des modèles corrigée avec les stations, calculée {0} ; les rafales valent pour le secteur, pas pour les crêtes.": "Tiefste und höchste Temperatur zwischen 9 und 17 Uhr; Neuschnee über den ganzen Tag. Mittel der Modelle, mit den Stationen korrigiert, berechnet {0}; die Böen gelten für das Gebiet, nicht für die Grate.",
- "Météo complète : {0}": "Vollständiges Wetter: {0}"
+ "Météo complète : {0}": "Vollständiges Wetter: {0}",
+ "Aujourd’hui": "Heute",
+ "Prévisions": "Prognose",
+ "Chercher une piste…": "Piste suchen…",
+ "Ouvrir la page de la piste": "Seite der Piste öffnen",
+ "Page d’essai : météo et pistes réunies.": "Testseite: Wetter und Pisten auf einer Seite.",
+ "Version actuelle": "Aktuelle Version",
+ "Chaque piste ouvre sa fiche sans quitter la page : neige, soleil, pente et météo.": "Jede Piste öffnet ihren Steckbrief, ohne die Seite zu verlassen: Schnee, Sonne, Neigung und Wetter."
 }

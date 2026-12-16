@@ -3940,5 +3940,12 @@
  "Neige fraîche, arrivée": "Verse sneeuw, finish",
  "Rafales": "Windstoten",
  "Températures la plus basse et la plus haute entre 9 h et 17 h ; neige fraîche sur la journée entière. Moyenne des modèles corrigée avec les stations, calculée {0} ; les rafales valent pour le secteur, pas pour les crêtes.": "Laagste en hoogste temperatuur tussen 9 en 17 uur; verse sneeuw over de hele dag. Gemiddelde van de modellen, gecorrigeerd met de stations, berekend {0}; de windstoten gelden voor het gebied, niet voor de bergkammen.",
- "Météo complète : {0}": "Volledig weerbericht: {0}"
+ "Météo complète : {0}": "Volledig weerbericht: {0}",
+ "Aujourd’hui": "Vandaag",
+ "Prévisions": "Verwachting",
+ "Chercher une piste…": "Piste zoeken…",
+ "Ouvrir la page de la piste": "Pagina van de piste openen",
+ "Page d’essai : météo et pistes réunies.": "Testpagina: weer en pistes op één pagina.",
+ "Version actuelle": "Huidige versie",
+ "Chaque piste ouvre sa fiche sans quitter la page : neige, soleil, pente et météo.": "Elke piste opent haar kaart zonder de pagina te verlaten: sneeuw, zon, helling en weer."
 }

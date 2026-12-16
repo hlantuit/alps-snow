@@ -9,6 +9,7 @@ import * as B from './bulletin.js';
 import { HAS_SHADE } from './basemap.js';
 import { dayWx } from './run-weather.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
+import { ONE } from './site.js';
 
 const HOUR = 3600e3;
 const $ = id => document.getElementById(id);
@@ -644,7 +645,7 @@ function renderMethods() {
 // ---------- map wiring ----------
 function initMap() {
   try {
-    S.map = createMap('map', { onReady: () => { S.mapReady = true; initSatToggle(); syncMap(); } });
+    S.map = createMap('map', { onReady: () => { S.mapReady = true; initSatToggle(); syncMap(); }, onRunClick: ONE ? id => { location.hash = '#/piste/' + encodeURIComponent(id); } : null });
   } catch (e) { console.error(e); $('map-loading').textContent = t('misc.error'); return; }
   document.querySelectorAll('input[name="snowlayer"]').forEach(r => r.addEventListener('change', () => {
     S.snowMode = r.value; S.modeChosen = true; stopPlay(); markMode(); syncMap();
@@ -839,6 +840,7 @@ async function main() {
   ['chart-48', 'chart-alt', 'chart-d15-daily', 'chart-d15-temp', 'chart-d15-cum', 'chart-cmp', 'chart-weekly', 'chart-monthly', 'chart-arch-cum', 'chart-arch-depth', 'chart-arch-totals', 'chart-stripes'].forEach(id => C.observe($(id)));
   initMap();
   initRunsToday($('runs-today'), S, WX_NAME);
+  if (ONE) import('./one.js').then(m => m.initOne(S)).catch(e => console.error('one page', e));
   renderCams(); renderMethods();
   D.fetchBaked('bulletin.json').then(b => { S.ai = b; renderBulletin(); });
   D.fetchBaked('resort.json').then(r => { S.resort = r; renderResort(); });
@@ -873,8 +875,8 @@ async function main() {
   renderSeason();
   // nav highlight
   const links = [...document.querySelectorAll('.nav a')];
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-40% 0px -55% 0px' });
-  ['now', 'h48', 'd15', 'models', 'season', 'cams', 'archive'].forEach(id => io.observe($(id)));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', (a.dataset.ids || a.getAttribute('href').slice(1)).split(' ').includes(e.target.id))); }), { rootMargin: '-40% 0px -55% 0px' });
+  ['now', 'h48', 'd15', 'models', 'season', 'cams', 'archive', ...(ONE ? ['runs-today', 'runs'] : [])].forEach(id => $(id) && io.observe($(id)));
   // keep a page left open current: everything live is fetched again every 30 minutes while it is visible
   setInterval(() => { if (!document.hidden && Date.now() - S.now > REFRESH) refresh(); }, 60e3);
   document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - S.now > REFRESH) refresh(); });

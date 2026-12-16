@@ -4,7 +4,7 @@ import { L, P, getLang, setLang, fmt, m, len, deg, pct, degPct, dur, monthName, 
 import { D, init, load, runName, unnamedNote, resortName, liftName, liftLabel, sunWord, winterSun, summary, slopeFeel, similar, runUrl } from './data.js';
 import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
-import { RUN, ROOT, pageUrl, dataUrl } from '../../js/site.js';
+import { RUN, ROOT, ONE, pageUrl, dataUrl } from '../../js/site.js';
 import { fcAt, wxAt, depthAt, villageFor, snowProfileOf } from '../../js/run-weather.js';
 import { DOMAIN_INFO, ALL_DOMAINS } from '../../js/config.js';
 import { A, RES, COUNTRY, OFFICIAL_LIST } from './area.js';
@@ -39,6 +39,7 @@ function setNav(k) { $$('#nav a').forEach(a => a.classList.toggle('on', a.datase
 
 // ---------- router ----------
 async function route() {
+  if (ONE) return routeOne();
   // A run page shows its run; any other view lives on the runs page. Old links #/piste/<id> go to the run's page.
   if (RUN && location.hash.length > 1) return location.replace(pageUrl('pistes') + location.hash);
   if (!RUN && location.hash.startsWith('#/piste/')) return location.replace(runUrl(decodeURIComponent(location.hash.slice(8))));
@@ -52,6 +53,29 @@ async function route() {
   try { await v(); } catch (e) { console.warn(e); app.innerHTML = `<div class="wrap empty">${L('Page introuvable.', 'Page not found.')} <a href="#/">${L('Retour à la carte', 'Back to the map')}</a></div>`; }
 }
 
+// One page (assets/js/one.js): the views show in the page's runs section, a run in the panel over the map. A hash that
+// does not start with #/ is one of the page's own anchors and changes nothing here.
+const ONE_NAV = ['', 'trouver', 'classements', 'itineraires', 'stations', 'comparer', 'methode'];
+let shown = null;
+async function routeOne() {
+  const h = decodeURIComponent(location.hash), run = h.match(/^#\/piste\/(.+)$/)?.[1];
+  if (run) {
+    try { await runPage(run); } catch (e) { console.warn(e); $('#run-body').innerHTML = `<p class="empty">${L('Page introuvable.', 'Page not found.')}</p>`; }
+    if (shown !== null) return;
+  }
+  const want = !run && h.startsWith('#/') ? h.slice(2) : shown ?? ''; if (want === shown) return;
+  const page = want.split('?')[0].split('/')[0], move = (want !== '' || shown !== null) && !run && shown?.split('?')[0] !== page;
+  const q = new URLSearchParams(want.split('?')[1] || ''); shown = want;
+  $('#runs-nav').innerHTML = ONE_NAV.map(k => `<a href="#/${k}" class="${k === page ? 'on' : ''}">${k ? NAV.find(n => n[0] === k)[1]() : L('Vue d’ensemble', 'Overview')}</a>`).join('');
+  const tab = $('#runs-nav .on'); if (tab) tab.parentNode.scrollLeft = tab.offsetLeft - tab.parentNode.offsetLeft - 40; // phones: the row scrolls sideways
+  if (mapApi) { mapApi.map.remove(); mapApi = null; }
+  app.style.minHeight = `${app.offsetHeight}px`; // keeps the page from jumping while a view loads
+  const views = { classements: () => rankings(q), itineraires: routesPage, stations: () => stations(q), comparer: () => compare(q), trouver: finder, methode: method };
+  try { await (views[page] || home)(); } catch (e) { console.warn(e); app.innerHTML = `<p class="empty">${L('Page introuvable.', 'Page not found.')}</p>`; }
+  app.style.minHeight = '';
+  if (move) $('#runs').scrollIntoView({ block: 'start' });
+}
+
 // ---------- home: map + key figures ----------
 const filt = { colours: new Set(['green', 'blue', 'red', 'black']), resort: '' };
 function home() {
@@ -60,7 +84,7 @@ function home() {
   const top = Math.max(...counted.map(r => r.zmax)); const bottom = Math.min(...counted.map(r => r.zmin));
   const longest = [...named].sort((a, b) => b.len - a.len), steep = [...named].filter(r => r.colour !== 'off').sort((a, b) => b.slope.s100 - a.slope.s100), sunny = [...named].filter(r => r.len >= 300).sort((a, b) => winterSun(b) - winterSun(a));
   const podium = (arr, val) => `<ol class="results">${arr.slice(0, 3).map((r, i) => `<li>${bib(i + 1)}<div class="who">${runA(r)}<small>${rs(r.resort)}</small></div><div class="val">${val(r)}</div><div class="gap"></div></li>`).join('')}</ol>`;
-  app.innerHTML = `
+  app.innerHTML = `${ONE ? '' : `
   <section class="hero"><div class="map-wrap"><div id="map"></div><div class="map-loading" id="map-loading">${L('Chargement du relief…', 'Loading terrain…')}</div>
     <div class="mapbar">
       <div class="search"><input type="search" id="q" placeholder="${L('Chercher une piste ou une remontée…', 'Search a run or a lift…')}" autocomplete="off" aria-label="${L('Chercher', 'Search')}"><div class="suggest" hidden></div></div>
@@ -70,7 +94,7 @@ function home() {
     </div>
     <div class="legend"><span>${dot('green')}${L('verte', 'green')}</span><span>${dot('blue')}${L('bleue', 'blue')}</span><span>${dot('red')}${L('rouge', 'red')}</span><span>${dot('black')}${L('noire', 'black')}</span><span>${liftKey('chair')}${L('télésiège', 'chairlift')}</span><span>${liftKey('gondola')}${L('télécabine', 'gondola')}</span><span>${liftKey('drag')}${L('téléski', 'drag lift')}</span></div>
     <div class="mapcard" id="mapcard" hidden></div>
-  </div></section>
+  </div></section>`}
   <section class="wrap section">
     <div class="kicker">${esc(T(A.kicker))}</div>
     <div class="head"><h1>${L('Toutes les pistes, mesurées une à une', 'Every run, measured one by one')}</h1></div>
@@ -98,6 +122,7 @@ function home() {
     <div class="grid g3">${D.resorts.map(r => `<a class="card" href="#/stations?r=${r.id}" style="color:inherit;text-decoration:none"><h3>${esc(r.name)}</h3><div class="muted num" style="font-size:13px">${fmt(r.runs)} ${L('pistes', 'runs')} · ${fmt(r.km, 1)} km · ${fmt(r.bottom)}–${fmt(r.top)} m</div><div style="margin-top:10px" data-bar="${r.id}"></div></a>`).join('')}</div>
   </section>`;
   D.resorts.forEach(r => C.colourBar($(`[data-bar="${r.id}"]`), r.byColour, r.km));
+  if (ONE) return; // the page has its own map
   // map
   mapApi = createMap($('#map'), { onClick: showCard, onReady: api => { api.map.once('idle', () => { const el = $('#map-loading'); if (el) el.style.opacity = 0; }); setTimeout(() => { const el = $('#map-loading'); if (el) el.style.opacity = 0; }, 6000); applyFilter(); } });
   $$('#chips button').forEach(b => b.onclick = () => { const c = b.dataset.c; filt.colours.has(c) ? filt.colours.delete(c) : filt.colours.add(c); b.classList.toggle('on'); applyFilter(); });
@@ -190,7 +215,7 @@ async function runPage(id) {
   ].join('');
   const linkList = (arr, kind) => arr.length ? `<ul class="links">${arr.map(([lid, d]) => `<li>${liftIco}<span>${esc(liftLabel(lid))}</span><small>${d < 30 ? L('directement', 'directly') : L('{0} de piste', '{0} of skiing', len(d))}</small></li>`).join('')}</ul>` : `<p class="note">${kind}</p>`;
   const runList = ids => ids.map(i => D.byId.get(i)).filter(Boolean).map(x => `<li>${dot(x.colour)}<a href="${runUrl(x.id)}">${esc(runName(x))}</a><small>${len(x.len)}</small></li>`).join('');
-  app.innerHTML = `<div class="wrap">
+  (ONE ? $('#run-body') : app).innerHTML = `<div class="wrap">
   <div class="runhead"><div class="flag ${r.colour}" style="--c:var(--${r.colour === 'unknown' ? 'ink-3' : r.colour})">${flagIco}</div>
     <div style="flex:1;min-width:240px"><div class="kicker">${L('Fiche piste', 'Run card')}</div><h1>${esc(runName(r))}</h1><div class="meta">${pillsHtml}</div></div>
     <div class="startfinish"><div><i>START</i><br>${fmt(r.top)} m</div><span class="faint">→</span><div><i>${L('ARRIVÉE', 'FINISH')}</i><br>${fmt(r.bottom)} m</div></div></div>
@@ -230,7 +255,7 @@ async function runPage(id) {
       <p class="note">${L('Indice indicatif (altitude et soleil d’hiver) ; la neige de culture et le damage changent beaucoup la réalité. Fonte : images Sentinel-2.', 'Indicative index (elevation and winter sun); snowmaking and grooming change a lot in reality. Melt-out: Sentinel-2 images.')}</p></div>
   </section>
   <section class="grid g2 section">
-    <div class="card"><h3>${L('Sur la carte', 'On the map')}</h3><div class="minimap" id="mini"></div></div>
+    ${ONE ? '' : `<div class="card"><h3>${L('Sur la carte', 'On the map')}</h3><div class="minimap" id="mini"></div></div>`}
     <div class="card"><h3>${L('Comment y aller, et après ?', 'How to get there, and then?')}</h3>
       <div class="caps" style="margin:6px 0 2px">${L('Pour rejoindre le départ', 'To reach the start')}</div>${linkList(r.access, L('Aucune remontée trouvée en amont (lacune possible de la carte).', 'No lift found upstream (possible map gap).'))}
       <div class="caps" style="margin:12px 0 2px">${L('En bas de la piste', 'At the bottom')}</div>${linkList(r.below, L('Pas de remontée à proximité de l’arrivée.', 'No lift near the finish.'))}
@@ -253,6 +278,7 @@ async function runPage(id) {
     C.bars($('#c-fam1'), [{ label: runName(r), v: r.drop, hl: true }, ...fam.map(f => ({ label: `${f.name} (${f.resort})`, v: f.drop }))]);
     C.bars($('#c-fam2'), [{ label: runName(r), v: r.slope.s100, hl: true }, ...fam.map(f => ({ label: `${f.name} (${f.resort})`, v: f.slope.s100 }))], { unit: '°' });
   }
+  if (ONE) return;
   const mini = createMap($('#mini'), { mini: true, onClick: x => { location.href = runUrl(x); }, onReady: api => { api.focus(r.id, 40); api.filter(p => p.id === r.id || true); } });
   mapApi = mini;
 }
@@ -343,7 +369,7 @@ async function routesPage() {
   <section class="wrap section"><div class="kicker blue">${RES ? L('Retour au village', 'Back to the village') : L('Retour en bas', 'Back down')}</div><h2>${RES ? L('Du sommet au front de neige', 'From the top to the village') : L('Du sommet au bas de chaque secteur', 'From the top to the bottom of each sector')}</h2><div class="grid g2" style="margin-top:12px">${vcards}</div></section>`;
   const q = await load('quality.json');
   const looseMarks = q.loose.filter(l => l.end).map(l => ({ type: 'Feature', properties: { k: 'loose' }, geometry: { type: 'Point', coordinates: l.at } }));
-  const map = createMap($('#rmap'), { mini: true, onClick: x => { location.href = runUrl(x); }, onReady: api => { api.marks(looseMarks); show('longest', false); } });
+  const map = createMap($('#rmap'), { mini: true, onClick: x => { location.href = ONE ? '#/piste/' + encodeURIComponent(x) : runUrl(x); }, onReady: api => { api.marks(looseMarks); show('longest', false); } });
   mapApi = map;
   const show = (id, scroll = true) => {
     const rt = R[id]; if (!rt || !map.ready) return; const f = routeFeatures(rt); const all = f.flatMap(x => x.geometry.coordinates);

@@ -105,7 +105,7 @@ function rampColor(v, ramp) { // ramp: [[value, colour], ...] ascending
 const depthColor = (cm, z) => (cm >= 1 ? rampColor(cm, DEPTH_RAMP.slice(1)) : bareAt(z));
 
 // ---------- map ----------
-export function createMap(container, { onReady } = {}) {
+export function createMap(container, { onReady, onRunClick } = {}) {
   addProtocol('snowgrid', snowTile); buildLuts();
   const bounds = SITE.map.bounds.flat();
   // a run's name under the pointer; a click opens its page
@@ -119,7 +119,7 @@ export function createMap(container, { onReady } = {}) {
     },
     sources: { snowgrid: { type: 'raster', tiles: ['snowgrid://{z}/{x}/{y}/0'], tileSize: 256, minzoom: 10, maxzoom: 14, bounds } },
     under: [{ id: 'snowgrid', type: 'raster', source: 'snowgrid', layout: { visibility: 'none' }, paint: { 'raster-fade-duration': 0, 'raster-resampling': 'linear' } }],
-    onRunClick: id => { location.href = pageUrl('pistes', id); },
+    onRunClick: onRunClick || (id => { location.href = pageUrl('pistes', id); }),
     onRunHover: (p, at) => { if (!p || !p.name) return tip.remove(); tip.setLngLat(at).setHTML(`<b></b>`).addTo(map); tip.getElement().querySelector('b').textContent = p.name; },
   });
   const map = base.map;
@@ -134,7 +134,7 @@ export function createMap(container, { onReady } = {}) {
   });
 
   return {
-    map,
+    map, base,
     // Paint the terrain by fresh snow amount as a function of elevation: amounts = [[z, cm], ...]
     setFreshSnow(amounts) {
       state.mode = 'fresh'; map.setLayoutProperty('snowgrid', 'visibility', 'none');

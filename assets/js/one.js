@@ -1,0 +1,103 @@
+// One page per resort (test version, /test/<village>/): the weather page, with the runs app (assets/pistes/) mounted in
+// its #runs section and a run's card in a panel over the map. The runs app is fetched only when its section comes near
+// the screen or a run is opened. Addresses: #/<view> for the runs tools, #/piste/<id> for a run; the page's own
+// sections keep plain anchors (#h48).
+import { L } from './i18n.js';
+import { ROOT, DOMAIN, PAGE_LANG, pageUrl } from './site.js';
+import { ALL_DOMAINS } from './config.js';
+
+const $ = id => document.getElementById(id);
+const COLS = ['green', 'blue', 'red', 'black'];
+const PHONE = matchMedia('(max-width: 760px)');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fold = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const isRun = h => h.startsWith('#/piste/');
+const runOf = () => { try { return isRun(location.hash) ? decodeURIComponent(location.hash.slice(8)) : null; } catch { return null; } };
+let S = null, app = null, openId = null, before = '', opener = null;
+
+const runsApp = () => app ||= import('../pistes/js/app.js').catch(e => {
+  app = null; console.error(e); const t = `<p class="empty">${L('Les données n’ont pas pu être chargées.', 'The data could not be loaded.')}</p>`;
+  $('app').innerHTML = t; if (openId) $('run-body').innerHTML = t;
+});
+const base = () => S.map?.base;
+
+export function initOne(state) {
+  S = state;
+  new IntersectionObserver((es, io) => { if (es.some(e => e.isIntersecting)) { io.disconnect(); runsApp(); } }, { rootMargin: '700px 0px' }).observe($('runs'));
+  mapTools();
+  document.addEventListener('click', links);
+  $('run-close').onclick = close;
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && openId) close(); });
+  addEventListener('hashchange', e => { const was = new URL(e.oldURL).hash; if (runOf() && !isRun(was)) before = was; sync(); });
+  sync();
+  // opened straight on the runs: stay there while the sections above fill in, until the reader moves
+  if (location.hash === '#runs' || (location.hash.startsWith('#/') && !runOf())) {
+    const go = () => $('runs').scrollIntoView({ behavior: 'instant' }), ro = new ResizeObserver(go), stop = () => ro.disconnect();
+    go(); ro.observe(document.body); setTimeout(stop, 10000);
+    for (const ev of ['wheel', 'touchstart', 'pointerdown', 'keydown']) addEventListener(ev, stop, { once: true, passive: true });
+  }
+}
+
+// the address decides what is open, so the browser's back button closes a run
+function sync() {
+  if (location.hash.startsWith('#/')) runsApp();
+  const id = runOf(), p = $('run-panel');
+  if (id === openId) return;
+  if (id) {
+    if (!openId) opener = document.activeElement;
+    $('run-full').href = pageUrl('pistes', id);
+    $('run-body').innerHTML = `<p class="empty">${L('Chargement…', 'Loading…')}</p>`;
+    p.hidden = false; p.scrollTop = 0; p.focus({ preventScroll: true });
+    base()?.loaded.then(b => {
+      if (runOf() !== id || !b.pistes?.features.some(f => f.properties.id === id)) return;
+      b.focus(id, PHONE.matches ? 50 : { top: 90, bottom: 90, left: Math.min(440, innerWidth * 0.3), right: Math.min(540, innerWidth * 0.42) });
+    });
+  } else { p.hidden = true; base()?.select(null); opener?.focus?.({ preventScroll: true }); opener = null; }
+  openId = id;
+}
+// back to the address the reader had before opening a run, without moving the page
+function close() { history.pushState(null, '', location.pathname + location.search + before); sync(); }
+
+// links to a run's page open the panel here, links to the runs page lead to the section, and links to the domain's
+// villages stay in the test version; a new tab (Ctrl, middle button) gets the real address
+function links(e) {
+  const a = e.target.closest?.('a[href]');
+  if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || a.id === 'run-full' || a.closest('.one-test, .langs')) return;
+  const u = new URL(a.href, location.href); if (u.origin !== location.origin) return;
+  const runs = new URL(pageUrl('pistes')).pathname, rest = u.pathname.startsWith(runs) ? u.pathname.slice(runs.length).replace(/\/$/, '') : null;
+  const to = rest === '' ? (u.hash.startsWith('#/') ? u.hash : '#runs') : rest && !rest.includes('/') ? '#/piste/' + rest : null;
+  if (to) { e.preventDefault(); if (location.hash === to && !isRun(to)) $('runs').scrollIntoView(); else location.hash = to; return; }
+  const pre = `${ROOT}${PAGE_LANG === 'fr' ? '' : PAGE_LANG + '/'}`;
+  const v = ALL_DOMAINS.find(d => d.id === DOMAIN)?.villages.find(x => new URL(`${pre}${x.id}/`).pathname === u.pathname);
+  if (v) { e.preventDefault(); location.href = `${pre}test/${v.id}/`; }
+}
+
+// on the map: search a run by name, and choose the colours shown
+function mapTools() {
+  const panel = $('map-panel'), on = new Set(COLS), ask = esc(L('Chercher une piste…', 'Search a run…'));
+  const find = document.createElement('div'); find.className = 'run-find';
+  find.innerHTML = `<input type="search" autocomplete="off" spellcheck="false" placeholder="${ask}" aria-label="${ask}"><div class="run-hits" hidden></div>
+    <div class="run-cols" role="group" aria-label="${esc(L('Couleur des pistes', 'Run colour'))}">${[['green', L('Vertes', 'Green')], ['blue', L('Bleues', 'Blue')], ['red', L('Rouges', 'Red')], ['black', L('Noires', 'Black')]].map(([c, t]) => `<button type="button" data-c="${c}" aria-pressed="true" title="${esc(t)}" aria-label="${esc(t)}"><i class="rt-dot ${c}"></i></button>`).join('')}</div>`;
+  panel.prepend(find);
+  const q = find.querySelector('input'), hits = find.querySelector('.run-hits');
+  find.querySelectorAll('.run-cols button').forEach(b => b.onclick = () => {
+    const c = b.dataset.c; on.has(c) ? on.delete(c) : on.add(c); b.setAttribute('aria-pressed', String(on.has(c)));
+    base()?.filter(p => (COLS.includes(p.c) ? on.has(p.c) : on.size === COLS.length));
+  });
+  q.oninput = () => {
+    const s = fold(q.value.trim()), seen = new Set();
+    const rows = s.length < 2 ? [] : (base()?.pistes?.features || []).map(f => f.properties)
+      .filter(p => p.name && fold(p.name).includes(s) && !seen.has(p.id) && seen.add(p.id))
+      .sort((a, b) => fold(a.name).indexOf(s) - fold(b.name).indexOf(s) || a.name.localeCompare(b.name)).slice(0, 8);
+    hits.hidden = !rows.length;
+    hits.innerHTML = rows.map(p => `<a href="${esc(pageUrl('pistes', p.id))}"><i class="rt-dot ${esc(p.c)}"></i>${esc(p.name)}</a>`).join('');
+  };
+  q.onkeydown = e => { if (e.key === 'Enter') hits.querySelector('a')?.click(); else if (e.key === 'Escape') { q.value = ''; hits.hidden = true; } };
+  hits.addEventListener('click', () => { hits.hidden = true; q.value = ''; });
+  // phones: the long list of layers folds away under its title
+  const h = panel.querySelector('h3'), b = document.createElement('button'); b.type = 'button'; b.className = 'layers-btn';
+  b.textContent = h.textContent; h.removeAttribute('data-i18n'); h.replaceChildren(b);
+  const unfold = open => { panel.classList.toggle('folded', !open); b.setAttribute('aria-expanded', String(open)); };
+  b.onclick = () => { if (PHONE.matches) unfold(panel.classList.contains('folded')); };
+  unfold(!PHONE.matches); PHONE.addEventListener('change', () => unfold(!PHONE.matches));
+}
