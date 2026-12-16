@@ -1,4 +1,5 @@
 {
+ "Vues récemment": "Viste di recente",
  "Ciel clair": "Cielo sereno",
  "Plutôt dégagé": "Per lo più sereno",
  "Partiellement nuageux": "Parzialmente nuvoloso",
@@ -2363,7 +2364,7 @@
  "Une erreur, une station à ajouter, une idée ? Écrivez à :": "Un errore, una stazione da aggiungere, un’idea? Scrivete a:",
  "Données personnelles": "Dati personali",
  "Le site est hébergé par GitHub Pages (GitHub Inc.), qui enregistre l’adresse IP des visiteurs pour la sécurité de son service. Les visites sont comptées par GoatCounter, sans cookie et sans données personnelles : seuls des totaux par page sont conservés.": "Il sito è ospitato da GitHub Pages (GitHub Inc.), che registra l’indirizzo IP dei visitatori per la sicurezza del servizio. Le visite sono contate da GoatCounter, senza cookie e senza dati personali: si conservano solo i totali per pagina.",
- "Cartes, relief et météo sont chargés directement par votre navigateur depuis les services cités plus bas, qui voient donc votre adresse IP. Le site n’utilise pas de cookie ; votre choix de langue et vos réglages restent dans votre navigateur (stockage local).": "Mappe, rilievo e meteo sono caricati dal vostro browser direttamente dai servizi elencati qui sotto, che vedono quindi il vostro indirizzo IP. Il sito non usa cookie; la scelta della lingua e le impostazioni restano nel vostro browser (memoria locale).",
+ "Cartes, relief et météo sont chargés directement par votre navigateur depuis les services cités plus bas, qui voient donc votre adresse IP. Le site n’utilise pas de cookie ; votre choix de langue, vos réglages et les dernières stations vues restent dans votre navigateur (stockage local).": "Mappe, rilievo e meteo sono caricati dal vostro browser direttamente dai servizi elencati qui sotto, che vedono quindi il vostro indirizzo IP. Il sito non usa cookie; la scelta della lingua, le impostazioni e le ultime stazioni viste restano nel vostro browser (memoria locale).",
  "Sources des données": "Fonti dei dati",
  "Les prix des forfaits sont relevés sur le site de chaque station ; les autres chiffres sont calculés à partir de ces données. Ils sont donnés sans garantie et ne remplacent ni le plan officiel des pistes, ni le balisage, ni le bulletin d’avalanches.": "I prezzi degli skipass sono rilevati sul sito di ogni stazione; gli altri numeri sono calcolati da questi dati. Sono forniti senza garanzia e non sostituiscono né la mappa ufficiale delle piste, né la segnaletica, né il bollettino valanghe.",
  "Liens externes": "Link esterni",

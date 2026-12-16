@@ -48,6 +48,7 @@ async function areaInfo(area) {
   return { ...m.SITE, D: m.DOMAIN_INFO, hasCams: m.CAMS.length > 0 || !!m.SITE.camsPage };
 }
 const { ALL_DOMAINS } = await import('../assets/js/config.js');
+const { TOWNS } = await import('../assets/js/areas/towns.js');
 
 function text(area, S, mode, lang, run = null, sector = '') {
   const l = lang; const region = Pin(l, S.region); const dof = S.D.of.fr, dn = S.D.name;
@@ -342,6 +343,24 @@ ${!dom && lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|
   fs.writeFileSync(path.join(p || '.', 'index.html'), stats(html));
   pages.push({ p, lang, landing: dom ? dom.id + '/' : '' });
 }
+// Every resort page by country, countries and resorts in the alphabetical order of the page's language: the order of the
+// header menu, the home search and the home list. An area with one page is listed under its own name, with the towns
+// people know it by (assets/js/areas/towns.js); the villages of a larger one by their names, with the area's beside.
+const areaKm = {};
+for (const d of ALL_DOMAINS) areaKm[d.id] = Math.round((readJson(`${d.id}/pistes/data/runs.json`)?.runs || []).filter(x => !x.liaison).reduce((t, x) => t + x.len, 0) / 1000);
+function resortsByCountry(lang) {
+  const cmp = new Intl.Collator(LOCALE[lang], { numeric: true, ignorePunctuation: true }).compare, name = (c, l = lang) => new Intl.DisplayNames([LOCALE[l]], { type: 'region' }).of(c);
+  const by = {};
+  for (const d of ALL_DOMAINS) for (const c of [d.country || 'FR', TOWNS[d.id]?.also].filter(Boolean)) {
+    const g = by[c] ||= { c, name: name(c), all: LANGS.map(l => name(c, l)).join(' '), areas: [], items: [] }; g.areas.push(d);
+    for (const v of d.villages) {
+      const t = TOWNS[v.id]?.t || [], x = TOWNS[v.id]?.x || [], area = v.name === d.name ? '' : d.name;
+      g.items.push({ id: v.id, n: v.name, d: area, r: Pin(lang, d.region), t, x, k: areaKm[d.id], u: pagePath(v.id, 'meteo', lang), sub: area || t.slice(0, 4).join(', ') });
+    }
+  }
+  for (const g of Object.values(by)) { g.areas.sort((a, b) => cmp(a.name, b.name)); g.items.sort((a, b) => cmp(a.n, b.n)); }
+  return Object.values(by).sort((a, b) => cmp(a.name, b.name));
+}
 for (const lang of LANGS) home(lang);
 
 // The site's home page (/, /en/, …): the Alps with a dot per ski area (assets/js/home.js), a menu of every resort, and
@@ -375,7 +394,7 @@ function home(lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = lang === 'fr' ? '' : lang + '/'; const R = lang === 'fr' ? '' : '../';
   const title = L('Météo, enneigement et pistes des stations de ski des Alpes — Pistemeter', 'Snow reports, weather and ski runs of Alpine ski resorts — Pistemeter');
   const desc = L('Enneigement, prévisions de neige à 15 jours et pistes mesurées une à une dans {0} domaines skiables des Alpes : France, Suisse, Autriche, Italie, Allemagne.', 'Snow reports, 15-day snow forecasts and every ski run measured in {0} ski areas of the Alps: France, Switzerland, Austria, Italy, Germany.', ALL_DOMAINS.length);
-  // Les Sybelles heads the home list and the drop-down (the owner's choice); the others in AREA_IDS order
+  // the map's dots: Les Sybelles first, so it always keeps its label (the owner's rule); the menus go by country, A-Z
   const FIRST = 'les-sybelles';
   const areas = [...ALL_DOMAINS].sort((a, b) => (b.id === FIRST) - (a.id === FIRST)).map(d => {
     const f = areaFacts(d, lang); const runsUrl = `${R}${pagePath(d.villages[0].id, 'meteo', lang)}#runs`;
@@ -389,9 +408,9 @@ function home(lang) {
     const lat = d.villages.reduce((t, v) => t + v.lat, 0) / d.villages.length, lon = d.villages.reduce((t, v) => t + v.lon, 0) / d.villages.length;
     return { d, f, runsUrl, card, lat, lon };
   });
-  // resort search (home.js): one entry per village weather page and per domain runs page; Les Sybelles first
-  const search = areas.flatMap(({ d, runsUrl }) => [...d.villages.map(v => ({ n: v.name, d: d.name, r: Pin(lang, d.region), u: `${R}${pagePath(v.id, 'meteo', lang)}`, k: 'w' })),
-    { n: d.name, d: d.name, r: Pin(lang, d.region), u: runsUrl, k: 'r' }]);
+  // resort search (home.js) and the list under the map: by country, A-Z
+  const countries = resortsByCountry(lang);
+  const search = countries.map(g => ({ c: g.c, name: g.name, all: g.all, items: g.items.map(({ u, ...e }) => ({ ...e, u: R + u })) }));
   const data = { relief: `${R}assets/img/alps-relief.jpg?v=${V}`, geo: `${R}assets/data/alps-geo.json?v=${V}`,
     attrib: L('Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières : Natural Earth · lacs © OpenStreetMap', 'Terrain: AWS Terrain Tiles (SRTM, EU-DEM…) · borders: Natural Earth · lakes © OpenStreetMap'),
     t3d: L('Relief en 3D : incliner et tourner la carte', '3D terrain: tilt and turn the map'), t2d: L('Revenir à la carte à plat', 'Back to the flat map'),
@@ -399,9 +418,11 @@ function home(lang) {
     snow: { json: `${R}snowmap/snow-map.json`, png: `${R}snowmap/snow-map.png`, title: L('Neige au sol', 'Snow on the ground'), how: L('Comment est faite cette carte ?', 'How is this map made?'), nodata: L('Pas de données : aucun village assez proche', 'No data: no village close enough'),
       note: L('Chaque village du site fait tourner un modèle de manteau neigeux (chutes, fonte, tassement), recalé sur les hauteurs de neige mesurées par les stations voisines. Les profils par altitude de {0} villages sont interpolés entre eux, altitude par altitude, sur un relief de 430 m. Terrain plat et dégagé : ni vent, ni avalanches, ni orientation, ni glaciers. Zones blanches : trop loin d’un village.',
         'Every village on the site runs a snowpack model (snowfall, melt, settling) adjusted to the snow depths measured at nearby stations. The altitude profiles of {0} villages are interpolated between them, altitude by altitude, on 430 m terrain. Flat open ground: no wind drift, avalanches, aspect or glaciers. Blank areas: too far from a village.') },
-    tw: L('neige et météo', 'snow and weather'), tr: L('pistes', 'runs'), none: L('Aucune station trouvée', 'No resort found') };
+    recent: L('Vues récemment', 'Recently viewed'), none: L('Aucune station trouvée', 'No resort found') };
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
-  const list = areas.map(({ d, f, runsUrl }) => `<li><b>${esc(d.name)}</b> <small>${esc(Pin(lang, d.region))} · ${esc(f.line)}</small><br>${esc(L('Neige et météo :', 'Snow and weather:'))} ${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(v.name)}</a>`).join(', ')} · <a href="${runsUrl}">${esc(L('Les pistes en chiffres', 'The runs in numbers'))}</a></li>`).join('');
+  const facts = Object.fromEntries(areas.map(a => [a.d.id, a]));
+  const list = countries.map(g => `<details class="ctry"><summary><h3>${esc(g.name)}</h3> <small>${g.items.length}</small></summary><ul>${g.areas.map(d => { const { f, runsUrl } = facts[d.id], t = d.villages.length < 2 ? (TOWNS[d.villages[0].id]?.t || []).join(', ') : '';
+    return `<li><b>${esc(d.name)}</b>${t ? ` <span>${esc(t)}</span>` : ''}<small>${esc(Pin(lang, d.region))} · ${esc(f.line)}</small><p>${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(d.villages.length < 2 ? L('Neige et météo', 'Snow and weather') : v.name)}</a>`).join(', ')} · <a href="${runsUrl}">${esc(L('Les pistes en chiffres', 'The runs in numbers'))}</a></p></li>`; }).join('')}</ul></details>`).join('');
   const html = `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
@@ -436,7 +457,7 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
       <div class="intro"><h1>${esc(L('Météo, neige et pistes des stations de ski des Alpes', 'Snow, weather and ski runs of the Alpine ski resorts'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
     </section>
     <section class="list reads"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2><ul>${analysisLinks(lang).map(([u, t]) => `<li><a href="${R}${p}${u}">${esc(t)} →</a></li>`).join('')}${fs.existsSync('content/analyses') ? `<li class="all"><a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a></li>` : ''}</ul></section>
-    <section class="list"><h2>${esc(L('Les stations', 'The resorts'))}</h2><ul>${list}</ul></section>
+    <section class="list resorts"><h2>${esc(L('Les stations', 'The resorts'))}</h2>${list}</section>
   </main>
   <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
   <script src="${R}vendor/maplibre-gl.js?v=${V}"></script>
@@ -763,15 +784,14 @@ await import('./analyses.mjs').then(m => m.buildAnalyses({ passFacts, readJson, 
 // contact and legal notice /contact/ (scripts/contact.mjs)
 buildContact({ esc, V, BASE, pages, stats });
 
-// the resorts menu of the page header (see header()): same order as the home page (Les Sybelles first, then
-// AREA_IDS), each domain's villages in a .grp so its heading hides with them when site.js filters; hrefs relative to
-// the site root (site.js prefixes the page's root)
-{
-  const ordered = [...ALL_DOMAINS].sort((a, b) => (b.id === 'les-sybelles') - (a.id === 'les-sybelles'));
-  fs.mkdirSync('menu', { recursive: true });
-  for (const lang of LANGS) {
-    fs.writeFileSync(`menu/${lang}-meteo.html`, ordered.map(d => `<div class="grp">${d.villages.length > 1 ? `<span class="dom">${esc(d.name)}</span>` : ''}${d.villages.map(v => `<a href="${pagePath(v.id, 'meteo', lang)}"${d.villages.length > 1 ? ' class="in"' : ''}>${esc(v.name)}</a>`).join('')}</div>`).join('\n'));
-  }
+// the resorts menu of the page header (see header()): every country, then its resorts A-Z (resortsByCountry()); site.js
+// adds the resorts seen lately and searches (data-*: what the search reads); hrefs
+// relative to the site root (site.js prefixes the page's root)
+fs.mkdirSync('menu', { recursive: true });
+for (const lang of LANGS) {
+  const at = (k, v) => v ? ` data-${k}="${esc(v)}"` : '';
+  fs.writeFileSync(`menu/${lang}-meteo.html`, resortsByCountry(lang).map(g => `<details class="ctry" name="ctry" data-c="${esc(g.all)}"><summary>${esc(g.name)} <small>${g.items.length}</small></summary>`
+    + g.items.map(e => `<a href="${e.u}" data-id="${e.id}"${at('d', e.d)}${at('r', e.r)}${at('t', e.t.join('|'))}${at('x', e.x.join('|'))}${at('k', e.k)}><b>${esc(e.n)}</b>${e.sub ? `<small>${esc(e.sub)}</small>` : ''}</a>`).join('') + '</details>').join('\n'));
 }
 // Sitemaps: one file may hold 50 000 addresses at most, so sitemap.xml is an index: the main pages with their language
 // versions, then the run pages, one file per language (their language versions are in the pages themselves). A run

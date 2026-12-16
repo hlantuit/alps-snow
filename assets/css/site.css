@@ -131,3 +131,24 @@
 .open-board .w { color: var(--ink-2); font-size: 15px; line-height: 1.3; } .open-board .w b { display: block; color: var(--ink); }
 .open-board ul { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; padding: 0; list-style: none; } .open-board li { display: flex; align-items: center; gap: 7px; font: 700 18px/1 var(--head, var(--font)); font-variant-numeric: tabular-nums; }
 .open-board li .dot { width: 27px; height: 19px; } .open-board li small { color: var(--ink-2); font-size: 15px; font-weight: 600; }
+
+/* the resorts menu: resorts seen lately, countries (site.js, menu/<lang>-meteo.html), search results (.hits) */
+.sitebar .villages > div { width: 340px; max-width: calc(100vw - 16px); box-sizing: border-box; }
+.sitebar .villages > div > *, .sitebar .villages .hits a { flex: none; }
+.sitebar .villages .hits, .sitebar .villages .recent { display: flex; flex-direction: column; }
+.sitebar .villages .recent { padding-bottom: 6px; margin-bottom: 6px; border-bottom: 1px solid var(--line-2); }
+.sitebar .villages a b { font-weight: 600; }
+.sitebar .villages a small { display: block; margin-top: 1px; font-size: 13px; font-weight: 500; line-height: 1.3; color: var(--ink-3); }
+.sitebar .villages .hits a.sel { color: var(--ink); background: rgba(170, 190, 208, 0.2); }
+.sitebar .villages .ctry summary { display: flex; align-items: center; gap: 8px; padding: 10px; border: 0; font-size: 15px; color: var(--ink); }
+.sitebar .villages .ctry summary:hover { background: rgba(170, 190, 208, 0.14); }
+.sitebar .villages .ctry summary small { font-size: 13px; font-weight: 500; color: var(--ink-3); }
+.sitebar .villages .ctry summary::after { content: '▸'; margin-left: auto; font-size: 13px; color: var(--ink-3); }
+.sitebar .villages .ctry[open] summary { position: sticky; top: 34px; background: var(--panel, #1b2530); }
+.sitebar .villages .ctry[open] summary::after { content: '▾'; }
+.sitebar .villages .ctry a { display: block; padding-left: 20px; }
+@media (max-width: 560px) {
+  .sitebar .villages { position: static; }
+  .sitebar .villages > div { left: 8px; right: 8px; top: 54px; width: auto; max-height: 75vh; max-height: 75svh; }
+  .sitebar .villages .vq { font-size: 16px; } /* below 16 px iPhones zoom in on the field */
+}

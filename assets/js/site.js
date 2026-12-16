@@ -5,6 +5,7 @@
 //   VILLAGE the weather page the Weather tab leads to (a runs page: the village last visited, else the default)
 // La Clusaz is its own domain and its only village. In Node (the data scripts) there is no document: AREA comes from
 // env SITE_ID and data paths stay relative to the working directory (the domain folder).
+import { searchResorts, recent, remember } from './resort-search.js';
 const H = typeof document !== 'undefined' ? document.documentElement : null;
 export const ROOT = H ? new URL('../../', import.meta.url).href : '';
 export const AREA = (H && H.dataset.area) || (typeof process !== 'undefined' && process.env && process.env.SITE_ID) || '';
@@ -33,41 +34,48 @@ if (H && MODE === 'pistes' && VILLAGE !== (H.dataset.village || AREA)) document.
 });
 // Each language has its own URL (for search engines); switching language follows the page's hreflang link.
 // The header's language links (one URL per language): remember the choice and keep the view (#hash)
-// resorts menu in the header: a search box filters the links (accents and case ignored; a domain's villages also match
-// on the domain's name), focused when the menu opens; Enter opens the first match
+// The resorts menu of the header, loaded on first opening (menu/<lang>-meteo.html, hrefs relative to the site root):
+// the resorts seen lately, then the countries (all closed, so they fit on one screen), each with its resorts A-Z. Typing replaces them
+// with the best matches (resort-search.js); arrows + Enter or click open one.
+if (H && MODE === 'meteo') remember(AREA);
 if (H) document.addEventListener('DOMContentLoaded', () => {
   const menu = document.querySelector('.sitebar details.villages'), q = menu?.querySelector('.vq'); if (!q) return;
-  const fold = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const box = q.parentNode, none = box.querySelector('.none');
+  const box = q.parentNode, none = box.querySelector('.none'), hits = document.createElement('div'); hits.className = 'hits'; hits.hidden = true; q.after(hits);
+  const T = { fr: 'Vues récemment', en: 'Recently viewed', de: 'Zuletzt angesehen', it: 'Viste di recente', nl: 'Onlangs bekeken' };
+  let items = [], sel = -1;
+  const row = (e, title = e.n, sub = e.sub) => { const a = document.createElement('a'), b = document.createElement('b'); a.href = e.u; b.textContent = title; a.append(b); if (sub) { const s = document.createElement('small'); s.textContent = sub; a.append(s); } return a; };
+  const mark = () => [...hits.children].forEach((a, i) => { a.classList.toggle('sel', i === sel); if (i === sel) a.scrollIntoView({ block: 'nearest' }); });
   const filter = () => {
-    const v = fold(q.value.trim()); let n = 0;
-    for (const el of box.querySelectorAll(':scope > .grp, :scope > a:not(.all)')) {
-      if (el.matches('.grp')) {
-        const dom = fold(el.querySelector('.dom')?.textContent || ''); let any = false;
-        for (const a of el.querySelectorAll('a')) { const ok = !v || dom.includes(v) || fold(a.textContent).includes(v); a.hidden = !ok; any ||= ok; if (ok) n++; }
-        el.hidden = !any;
-      } else if (!el.classList.contains('own')) { // runs pages: one link per domain
-        const ok = !v || fold(el.textContent).includes(v); el.hidden = !ok; if (ok) n++;
-      }
-    }
-    none.hidden = n > 0;
+    const on = !!q.value.trim(), found = on ? searchResorts(items, q.value).slice(0, 30) : [];
+    for (const el of box.children) if (el !== q && el !== hits && el !== none) el.hidden = on;
+    hits.replaceChildren(...found.map(e => row(e, e.hit || e.n, e.hit ? e.n : e.sub || e.r)));
+    hits.hidden = !found.length; none.hidden = !on || !items.length || found.length > 0; sel = found.length ? 0 : -1; mark(); if (on) box.scrollTop = 0;
   };
   q.addEventListener('input', filter);
-  q.addEventListener('keydown', e => { if (e.key === 'Enter') { const a = box.querySelector('.grp:not([hidden]) a:not([hidden]), :scope > a:not(.all):not([hidden])'); if (a) location.href = a.href; } });
-  // the list is loaded on first opening (menu/<lang>-<mode>.html, hrefs relative to the site root); the current
-  // page's entry is marked and scrolled into view
+  q.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { if (hits.hidden) return; e.preventDefault(); sel = Math.max(0, Math.min(hits.children.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1))); mark(); }
+    else if (e.key === 'Enter') { const a = hits.children[sel]; if (a) location.href = a.href; }
+    else if (e.key === 'Escape') { menu.open = false; menu.querySelector('summary').focus(); }
+  });
   let loaded = null;
   const load = () => loaded ||= fetch(menu.dataset.menu).then(r => r.ok ? r.text() : Promise.reject(new Error(r.status))).then(html => {
     none.insertAdjacentHTML('beforebegin', html);
-    const here = location.pathname, runs = MODE === 'pistes';
-    for (const a of box.querySelectorAll('.grp a, :scope > a:not(.all):not(.own)')) {
-      a.href = ROOT + a.getAttribute('href');
-      const p = new URL(a.href).pathname;
-      if (p === here || (runs && here.startsWith(p))) { a.setAttribute('aria-current', 'page'); requestAnimationFrame(() => { box.scrollTop = a.offsetTop - box.clientHeight / 2; }); }
+    const seen = {};
+    for (const a of box.querySelectorAll('.ctry a, .grp a')) { // .grp: the menu of pages built before 17 Dec 2026
+      a.href = ROOT + a.getAttribute('href'); const d = a.dataset, id = d.id || new URL(a.href).pathname.split('/').at(-2);
+      const e = { id, u: a.href, n: a.querySelector('b')?.textContent || a.textContent, sub: a.querySelector('small')?.textContent || '', d: d.d || a.parentNode.querySelector('.dom')?.textContent || '', r: d.r || '', t: (d.t || '').split('|').filter(Boolean), x: (d.x || '').split('|').filter(Boolean), c: a.parentNode.dataset.c || '', k: +d.k || 0 };
+      if (seen[id]) seen[id].c += ' ' + e.c; else items.push(seen[id] = e);
+      if (id === VILLAGE) { a.setAttribute('aria-current', 'page'); a.parentNode.classList.add('here'); }
     }
-    if (q.value) filter();
+    const last = recent().filter(id => id !== VILLAGE && seen[id]).slice(0, 4);
+    if (last.length) { const div = document.createElement('div'), h = document.createElement('span'); div.className = 'recent'; h.className = 'dom'; h.textContent = T[PAGE_LANG] || T.en; div.append(h, ...last.map(id => row(seen[id]))); (box.querySelector('.ctry') || none).before(div); }
+    // an opened country goes to the top, its own resort in view
+    box.querySelectorAll('.ctry').forEach(d => d.addEventListener('toggle', () => { if (!d.open) return; box.scrollTop = d.offsetTop - q.offsetHeight + 6;
+      const a = d.querySelector('[aria-current]'); if (a && a.offsetTop + a.offsetHeight > box.scrollTop + box.clientHeight) box.scrollTop = a.offsetTop - box.clientHeight / 2; }));
+    filter();
   }).catch(e => { loaded = null; console.warn('resorts menu:', e.message); });
   menu.addEventListener('toggle', () => { if (!menu.open) return; load(); if (matchMedia('(pointer: fine)').matches) q.focus(); });
+  document.addEventListener('click', e => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
 });
 if (H) document.addEventListener('click', e => {
   const a = e.target.closest && e.target.closest('a[data-lang]'); if (!a) return;

@@ -160,8 +160,11 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 - **Home page** (`/`, `/en/`, …): `home()` in build-pages + `assets/js/home.js` / `home.css`: a static relief image of
   the Alps (`assets/img/alps-relief.jpg`, rendered once by `scripts/make-alps-relief.py` from AWS Terrain Tiles, which
   have no CORS) with Natural Earth borders and lakes (`assets/data/alps-geo.json`), a dot per domain opening a card,
-  a resort search box (type-to-filter over villages / areas / regions, `search` in the home data; Les Sybelles first
-  when empty) and the same list as plain links. Cards: "Snow and weather" and "Runs" headings, pill buttons with a
+  a resort search box and the same list as plain links.
+  **Order of the resorts** (owner, 16 Dec 2026: an international site, no favourites first): header menu, home search and home list all use
+  `resortsByCountry()` in build-pages: countries, then resorts, A-Z in the page's language, countries closed; resorts seen lately on top. Search:
+  `assets/js/resort-search.js` (name, town, area, region, country; larger areas first). Areas named after a brand need their towns in
+  `assets/js/areas/towns.js` (Verbier for 4 Vallées, Kitzbühel for KitzSki): add an entry with every new area. Map labels keep Les Sybelles first. Cards: "Snow and weather" and "Runs" headings, pill buttons with a
   snowflake / slope icon. The runs map shows the area's `places` labels like the weather map.
   **Snow on the ground layer** (9 Dec 2026): `update-bulletin.mjs` writes each village's flat-ground depth per 100 m
   band (`data/<dataDir>snowprofile.json`, hourly); `scripts/make-snow-map.py` (own workflow `snow-map.yml`, started by every heartbeat, makes the map once a day
