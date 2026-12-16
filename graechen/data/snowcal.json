@@ -1,0 +1,438 @@
+{
+ "generated": "2026-12-16T11:43:56.962Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.188,
+  "dT": 2.375,
+  "grad": 0.463,
+  "ddfW": 3.5,
+  "ddfS": 2,
+  "twMid": -0.75,
+  "tauCold": 31.5,
+  "rhoCold": 437.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Grächen 1606 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "SIM",
+   "name": "Simplon-Dorf",
+   "z": 1465,
+   "slope": 0,
+   "aspect": null,
+   "km": 17.2,
+   "weight": 0.24
+  },
+  {
+   "id": "SAA2",
+   "name": "Seetal",
+   "z": 2480,
+   "slope": 0,
+   "aspect": null,
+   "km": 4.2,
+   "weight": 0.7
+  },
+  {
+   "id": "STN2",
+   "name": "Oberer Stelligletscher",
+   "z": 2914,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.4,
+   "weight": 0.54
+  },
+  {
+   "id": "SAA4",
+   "name": "Gibidum",
+   "z": 2680,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.5,
+   "weight": 0.45
+  },
+  {
+   "id": "SAA5",
+   "name": "Mälliga",
+   "z": 2952,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.6,
+   "weight": 0.32
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 653,
+   "stations": 3
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1164,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1237,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1283,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 351,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 34.9,
+    "calibrated": 27.6
+   },
+   "live": {
+    "default": 25.5,
+    "calibrated": 15.8
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 653,
+    "free": {
+     "default": 42.6,
+     "calibrated": 25.2
+    },
+    "live": {
+     "default": 26.2,
+     "calibrated": 13.6
+    },
+    "params": {
+     "k": 1.087,
+     "dT": 2.625,
+     "grad": 0.55,
+     "ddfW": 2.688,
+     "ddfS": 2,
+     "twMid": -0.75,
+     "tauCold": 27.75,
+     "rhoCold": 437.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1164,
+    "free": {
+     "default": 37.3,
+     "calibrated": 42.2
+    },
+    "live": {
+     "default": 34.1,
+     "calibrated": 19.9
+    },
+    "params": {
+     "k": 1.05,
+     "dT": 2.188,
+     "grad": 0.7,
+     "ddfW": 4.188,
+     "ddfS": 2.375,
+     "twMid": 0.438,
+     "tauCold": 24,
+     "rhoCold": 395
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1237,
+    "free": {
+     "default": 30.8,
+     "calibrated": 16.2
+    },
+    "live": {
+     "default": 20.8,
+     "calibrated": 15.5
+    },
+    "params": {
+     "k": 1.063,
+     "dT": 2.188,
+     "grad": 0.588,
+     "ddfW": 3.563,
+     "ddfS": 2,
+     "twMid": -0.75,
+     "tauCold": 46.5,
+     "rhoCold": 447.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1283,
+    "free": {
+     "default": 36.6,
+     "calibrated": 24.1
+    },
+    "live": {
+     "default": 23.1,
+     "calibrated": 14.7
+    },
+    "params": {
+     "k": 1.25,
+     "dT": 1.875,
+     "grad": 0.325,
+     "ddfW": 4.938,
+     "ddfS": 2,
+     "twMid": -0.75,
+     "tauCold": 24,
+     "rhoCold": 427.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 351,
+    "free": {
+     "default": 8.5,
+     "calibrated": 6.9
+    },
+    "live": {
+     "default": 6.9,
+     "calibrated": 6.3
+    },
+    "params": {
+     "k": 1.063,
+     "dT": 2.313,
+     "grad": 0.588,
+     "ddfW": 3.313,
+     "ddfS": 2,
+     "twMid": -0.75,
+     "tauCold": 35.25,
+     "rhoCold": 435
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "SAA2",
+     "name": "Seetal",
+     "z": 2480,
+     "n": 218,
+     "rmse": 12.8,
+     "bias": -5.8
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 217,
+     "rmse": 28,
+     "bias": -20.6
+    },
+    {
+     "id": "SAA4",
+     "name": "Gibidum",
+     "z": 2680,
+     "n": 218,
+     "rmse": 28.1,
+     "bias": -25.2
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "SIM",
+     "name": "Simplon-Dorf",
+     "z": 1465,
+     "n": 135,
+     "rmse": 26.8,
+     "bias": -11.8
+    },
+    {
+     "id": "SAA2",
+     "name": "Seetal",
+     "z": 2480,
+     "n": 256,
+     "rmse": 18.6,
+     "bias": 14.6
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 258,
+     "rmse": 20.7,
+     "bias": 16.2
+    },
+    {
+     "id": "SAA4",
+     "name": "Gibidum",
+     "z": 2680,
+     "n": 257,
+     "rmse": 16.3,
+     "bias": 3.1
+    },
+    {
+     "id": "SAA5",
+     "name": "Mälliga",
+     "z": 2952,
+     "n": 258,
+     "rmse": 35.7,
+     "bias": 27.1
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "SIM",
+     "name": "Simplon-Dorf",
+     "z": 1465,
+     "n": 244,
+     "rmse": 10,
+     "bias": -4.7
+    },
+    {
+     "id": "SAA2",
+     "name": "Seetal",
+     "z": 2480,
+     "n": 257,
+     "rmse": 18.2,
+     "bias": 13.9
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 222,
+     "rmse": 14.1,
+     "bias": 1.1
+    },
+    {
+     "id": "SAA4",
+     "name": "Gibidum",
+     "z": 2680,
+     "n": 257,
+     "rmse": 13.4,
+     "bias": -0.1
+    },
+    {
+     "id": "SAA5",
+     "name": "Mälliga",
+     "z": 2952,
+     "n": 257,
+     "rmse": 20.6,
+     "bias": -15.5
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "SIM",
+     "name": "Simplon-Dorf",
+     "z": 1465,
+     "n": 257,
+     "rmse": 8.8,
+     "bias": -3.5
+    },
+    {
+     "id": "SAA2",
+     "name": "Seetal",
+     "z": 2480,
+     "n": 257,
+     "rmse": 9,
+     "bias": 0.1
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 256,
+     "rmse": 33,
+     "bias": -23
+    },
+    {
+     "id": "SAA4",
+     "name": "Gibidum",
+     "z": 2680,
+     "n": 256,
+     "rmse": 19.1,
+     "bias": -14.5
+    },
+    {
+     "id": "SAA5",
+     "name": "Mälliga",
+     "z": 2952,
+     "n": 257,
+     "rmse": 23.7,
+     "bias": -15.3
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "SIM",
+     "name": "Simplon-Dorf",
+     "z": 1465,
+     "n": 76,
+     "rmse": 1.6,
+     "bias": -0.5
+    },
+    {
+     "id": "SAA2",
+     "name": "Seetal",
+     "z": 2480,
+     "n": 74,
+     "rmse": 5.3,
+     "bias": -1.2
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 74,
+     "rmse": 9,
+     "bias": 5.9
+    },
+    {
+     "id": "SAA4",
+     "name": "Gibidum",
+     "z": 2680,
+     "n": 53,
+     "rmse": 7.7,
+     "bias": -2.4
+    },
+    {
+     "id": "SAA5",
+     "name": "Mälliga",
+     "z": 2952,
+     "n": 74,
+     "rmse": 5.9,
+     "bias": -0.8
+    }
+   ]
+  }
+ ]
+}
