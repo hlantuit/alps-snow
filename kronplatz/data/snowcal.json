@@ -1,0 +1,397 @@
+{
+ "generated": "2026-12-16T22:13:07.688Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Kronplatz – Plan de Corones 834 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Province of Bolzano weather service, snow depth at 06 UTC (HS), CC0",
+ "stations": [
+  {
+   "id": "61690SF",
+   "name": "Badia Piz La Ila / Abtei Piz La Ila",
+   "z": 2050,
+   "slope": 0,
+   "aspect": null,
+   "km": 25.8,
+   "weight": 0.12
+  },
+  {
+   "id": "62270SF",
+   "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+   "z": 2297,
+   "slope": 0,
+   "aspect": null,
+   "km": 20.1,
+   "weight": 0.19
+  },
+  {
+   "id": "53200SF",
+   "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+   "z": 2155,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.5,
+   "weight": 0.27
+  },
+  {
+   "id": "45200SF",
+   "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+   "z": 2152,
+   "slope": 0,
+   "aspect": null,
+   "km": 22.1,
+   "weight": 0.16
+  },
+  {
+   "id": "54100SF",
+   "name": "Rein i.T. Tristenboden",
+   "z": 2450,
+   "slope": 0,
+   "aspect": null,
+   "km": 19.3,
+   "weight": 0.2
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1009,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1018,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1268,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 380,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.975,
+     "dT": 0.5,
+     "grad": 0.362,
+     "ddfW": 0.1,
+     "ddfS": 3.5,
+     "twMid": -0.719,
+     "tauCold": 27.75,
+     "rhoCold": 345
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1009,
+    "free": {
+     "default": 56.2,
+     "calibrated": 56.2
+    },
+    "live": {
+     "default": 25.7,
+     "calibrated": 25.7
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1018,
+    "free": {
+     "default": 45.2,
+     "calibrated": 45.2
+    },
+    "live": {
+     "default": 24.2,
+     "calibrated": 24.2
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1268,
+    "free": {
+     "default": 39.6,
+     "calibrated": 39.6
+    },
+    "live": {
+     "default": 16.3,
+     "calibrated": 16.3
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 380,
+    "free": {
+     "default": 10.9,
+     "calibrated": 10.9
+    },
+    "live": {
+     "default": 8,
+     "calibrated": 8
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "61690SF",
+     "name": "Badia Piz La Ila / Abtei Piz La Ila",
+     "z": 2050,
+     "n": 237,
+     "rmse": 40.1,
+     "bias": -28
+    },
+    {
+     "id": "62270SF",
+     "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+     "z": 2297,
+     "n": 258,
+     "rmse": 34,
+     "bias": -24.3
+    },
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 256,
+     "rmse": 77.3,
+     "bias": -64
+    },
+    {
+     "id": "45200SF",
+     "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+     "z": 2152,
+     "n": 258,
+     "rmse": 42.2,
+     "bias": -35.3
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "61690SF",
+     "name": "Badia Piz La Ila / Abtei Piz La Ila",
+     "z": 2050,
+     "n": 257,
+     "rmse": 34.9,
+     "bias": -25.8
+    },
+    {
+     "id": "62270SF",
+     "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+     "z": 2297,
+     "n": 248,
+     "rmse": 39.8,
+     "bias": -31.4
+    },
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 256,
+     "rmse": 57.9,
+     "bias": -45.3
+    },
+    {
+     "id": "45200SF",
+     "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+     "z": 2152,
+     "n": 257,
+     "rmse": 30.3,
+     "bias": -24.5
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "61690SF",
+     "name": "Badia Piz La Ila / Abtei Piz La Ila",
+     "z": 2050,
+     "n": 257,
+     "rmse": 30.7,
+     "bias": -21.3
+    },
+    {
+     "id": "62270SF",
+     "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+     "z": 2297,
+     "n": 257,
+     "rmse": 23,
+     "bias": -17.9
+    },
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 257,
+     "rmse": 38.3,
+     "bias": -30.3
+    },
+    {
+     "id": "45200SF",
+     "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+     "z": 2152,
+     "n": 257,
+     "rmse": 32.9,
+     "bias": -28.2
+    },
+    {
+     "id": "54100SF",
+     "name": "Rein i.T. Tristenboden",
+     "z": 2450,
+     "n": 240,
+     "rmse": 58.4,
+     "bias": -48.2
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "61690SF",
+     "name": "Badia Piz La Ila / Abtei Piz La Ila",
+     "z": 2050,
+     "n": 76,
+     "rmse": 8.4,
+     "bias": -6.5
+    },
+    {
+     "id": "62270SF",
+     "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
+     "z": 2297,
+     "n": 76,
+     "rmse": 7.2,
+     "bias": -5.1
+    },
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 76,
+     "rmse": 8.6,
+     "bias": -5.1
+    },
+    {
+     "id": "45200SF",
+     "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+     "z": 2152,
+     "n": 76,
+     "rmse": 8.7,
+     "bias": -6.8
+    },
+    {
+     "id": "54100SF",
+     "name": "Rein i.T. Tristenboden",
+     "z": 2450,
+     "n": 76,
+     "rmse": 17.5,
+     "bias": -11.4
+    }
+   ]
+  }
+ ]
+}
