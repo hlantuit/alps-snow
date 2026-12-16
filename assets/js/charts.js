@@ -266,7 +266,7 @@ export function altitudeChart(el, rows) {
     lg.append('stop').attr('offset', 0).attr('stop-color', 'rgba(223,243,255,.10)');
     lg.append('stop').attr('offset', 1).attr('stop-color', 'rgba(223,243,255,0)');
     const bg = defs.append('linearGradient').attr('id', 'barGrad').attr('x1', 0).attr('x2', 1);
-    bg.append('stop').attr('offset', 0).attr('stop-color', '#7fd4ff');
+    bg.append('stop').attr('offset', 0).attr('stop-color', '#dcebfa');
     bg.append('stop').attr('offset', 1).attr('stop-color', '#dff3ff');
     svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(4).tickSize(-(H - m.t - m.b)).tickFormat(''));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(4).tickSize(0).tickPadding(8).tickFormat(d => `${fmt(d)} cm`)).call(s => s.select('.domain').remove());
@@ -514,7 +514,7 @@ export function verificationTable(el, verif, metric) {
       const s = verif.scores[id][ld]; const v = s ? M.get(s) : null;
       if (v === null || v === undefined) { html += '<td class="na">·</td>'; return; }
       const bg = ramp(v); const lum = d3.hsl(bg).l; const isBest = !isBlend && best[li] !== null && v === best[li];
-      html += `<td style="background:${bg};color:${lum > 0.55 ? '#071020' : '#eaf1fb'};${isBest ? 'box-shadow:0 0 0 2px #ffffff inset;' : ''}" title="${name} · ${ld}">${fmt(v, M.digits)}</td>`;
+      html += `<td style="background:${bg};color:${lum > 0.55 ? '#11181f' : '#f3f5f6'};${isBest ? 'box-shadow:0 0 0 2px #ffffff inset;' : ''}" title="${name} · ${ld}">${fmt(v, M.digits)}</td>`;
     });
     html += '</tr>';
   });

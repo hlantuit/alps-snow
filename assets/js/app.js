@@ -9,6 +9,7 @@ import * as B from './bulletin.js';
 import { HAS_SHADE } from './basemap.js';
 import { dayWx } from './run-weather.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
+import { runStatus, openLine } from './run-status.js';
 import { ONE } from './site.js';
 
 const HOUR = 3600e3;
@@ -222,7 +223,7 @@ function renderResort() {
     : (L('Bulletin de la station', 'Resort report'));
   // The resort's snow depths are not shown: they carry no measurement time and no documented site (Lumiplan feed),
   // so they would contradict the dated Météo-France measurement above. Only the danger level and open runs are kept.
-  const pv = SITE.report || SITE.feedRuns || SITE.domain === SITE.id ? Object.values(R.pistes || {}) : []; const open = pv.reduce((a, p) => a + p.open, 0), tot = pv.reduce((a, p) => a + p.total, 0);
+  const pv = S.open ? [] : SITE.report || SITE.feedRuns || SITE.domain === SITE.id ? Object.values(R.pistes || {}) : []; const open = pv.reduce((a, p) => a + p.open, 0), tot = pv.reduce((a, p) => a + p.total, 0);
   $('resort-t2').textContent = [L('Bulletin Météo-France, {0}, relayé par la station', 'Météo-France bulletin, {0}, via the resort', P(SITE.ava)), tot ? (L('{0}/{1} pistes ouvertes', '{0}/{1} runs open', open, tot)) : ''].filter(Boolean).join(' · ');
   // the card opens Météo-France's page for the massif, with its avalanche bulletin (BERA, issued daily at 16 h)
   box.href = AVA_URL;
@@ -778,8 +779,12 @@ function fitHero() {
   const hero = $('now'), tl = $('timeline'), b = $('bulletin');
   if (tl) hero.style.setProperty('--tlh', `${tl.offsetHeight}px`);
   document.documentElement.style.setProperty('--bh', `${b && !b.hidden ? b.offsetHeight : 0}px`);
+  // tall enough for the weather card and the layers panel above the timeline
+  const low = Math.max(...['now-card', 'map-panel'].map(id => { const e = $(id); return e ? e.offsetTop + e.offsetHeight : 0; }));
+  if (tl && low) hero.style.setProperty('--cards', `${low + 14 + tl.offsetHeight}px`);
 }
 window.addEventListener('resize', () => requestAnimationFrame(fitHero));
+{ const ro = new ResizeObserver(() => requestAnimationFrame(fitHero)); ['now-card', 'map-panel'].forEach(id => $(id) && ro.observe($(id))); } // they grow as data comes in
 function paintDay() {
   const depth = S.snowMode === 'depth'; const w = S.days[S.day];
   document.querySelectorAll('#tl-control .day').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === S.day)));
@@ -844,6 +849,8 @@ async function main() {
   renderCams(); renderMethods();
   D.fetchBaked('bulletin.json').then(b => { S.ai = b; renderBulletin(); });
   D.fetchBaked('resort.json').then(r => { S.resort = r; renderResort(); });
+  // how many runs are open, where the resort says it: a line of its own in the weather card, instead of the report's count
+  runStatus().then(st => { const a = $('open-line'); if (!st || !a) return; S.open = st; a.innerHTML = openLine(st); a.hidden = false; renderResort(); fitHero(); });
   if (SITE.ava?.region) D.fetchBaked('avalanche.json').then(a => { S.ava = a; renderResort(); });
   const [verif, climate, cal] = await Promise.all([D.fetchBaked('verification.json'), D.fetchBaked('climate.json'), D.fetchBaked('snowcal.json')]);
   // snowpack constants fitted over past winters (scripts/calibrate-snowpack.mjs), used only if they beat the defaults

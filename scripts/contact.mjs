@@ -57,14 +57,14 @@ export function buildContact({ esc, V, BASE, pages, stats }) {
 ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}contact/">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}contact/">
   <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Pistemeter">
-  <meta name="theme-color" content="#05080f">
+  <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/analyses.css?v=${V}">
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <span class="pick"></span>
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>
@@ -86,6 +86,6 @@ export function footLine(html, BASE) {
   if (!lang || !can || !can.startsWith(BASE) || !LANGS.includes(lang)) return html;
   const R = '../'.repeat(can.slice(BASE.length).split('/').filter(Boolean).length);
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
-  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Pistemeter · © ${CONTACT.name} · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a> · <a href="${IG}" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @${CONTACT.instagram}</a></p>\n`;
+  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#11181f">Pistemeter · © ${CONTACT.name} · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a> · <a href="${IG}" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @${CONTACT.instagram}</a></p>\n`;
   const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + line + html.slice(i);
 }

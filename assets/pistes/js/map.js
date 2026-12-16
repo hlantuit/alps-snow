@@ -16,9 +16,9 @@ export function createMap(container, { mini = false, center = A.center, zoom = A
     gestures: getLang() === 'en' ? {} : { 'CooperativeGesturesHandler.WindowsHelpText': L('Ctrl + molette pour zoomer', 'Use Ctrl + scroll to zoom the map'), 'CooperativeGesturesHandler.MacHelpText': L('⌘ + molette pour zoomer', 'Use ⌘ + scroll to zoom the map'), 'CooperativeGesturesHandler.MobileHelpText': L('Deux doigts pour déplacer la carte', 'Use two fingers to move the map') },
     sources: { route: EMPTY(), marks: EMPTY() },
     over: [
-      { id: 'route-casing', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#05080f', 'line-width': 8, 'line-opacity': 0.8 } },
+      { id: 'route-casing', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#11181f', 'line-width': 8, 'line-opacity': 0.8 } },
       { id: 'route', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['case', ['==', ['get', 'k'], 1], '#ffffff', '#ffc861'], 'line-width': 4, 'line-dasharray': ['case', ['==', ['get', 'k'], 1], ['literal', [1, 1.5]], ['literal', [1, 0]]] } },
-      { id: 'marks', type: 'circle', source: 'marks', paint: { 'circle-radius': ['case', ['==', ['get', 'k'], 'loose'], 5, 6], 'circle-color': ['match', ['get', 'k'], 'loose', '#ffc861', 'start', '#2fc46b', 'end', '#e5333f', '#eaf1fb'], 'circle-stroke-color': '#05080f', 'circle-stroke-width': 2 } },
+      { id: 'marks', type: 'circle', source: 'marks', paint: { 'circle-radius': ['case', ['==', ['get', 'k'], 'loose'], 5, 6], 'circle-color': ['match', ['get', 'k'], 'loose', '#ffc861', 'start', '#2fc46b', 'end', '#e5333f', '#f3f5f6'], 'circle-stroke-color': '#11181f', 'circle-stroke-width': 2 } },
     ],
     onRunClick: onClick,
   });

@@ -332,7 +332,7 @@ ${out}
 ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${rel(l)}">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}${rel('fr') || p}">
   <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Pistemeter">${image ? `\n  <meta property="og:image" content="${BASE}${image}"><meta name="twitter:card" content="summary_large_image">` : ''}
-  <meta name="theme-color" content="#05080f">
+  <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/analyses.css?v=${V}">
@@ -341,7 +341,7 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <a class="pick blog" href="${R}${lang === 'fr' ? '' : lang + '/'}analyses/">${esc(L('Analyses', 'Analyses'))}</a>
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>

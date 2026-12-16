@@ -32,15 +32,15 @@ export function profile(el, P, { walls = [], s100at = null, splits = true, h = 2
   // split points like race intermediate times: 25 / 50 / 75 % of the length
   if (splits && P.at(-1)[0] > 600) [0.25, 0.5, 0.75].forEach((f, k) => {
     const d = P.at(-1)[0] * f; const p = P.reduce((b, q) => (Math.abs(q[0] - d) < Math.abs(b[0] - d) ? q : b));
-    F.g.append('line').attr('x1', x(p[0])).attr('x2', x(p[0])).attr('y1', y(p[1]) - 4).attr('y2', y(p[1]) - 16).attr('stroke', '#93a3b8').attr('stroke-width', 1);
+    F.g.append('line').attr('x1', x(p[0])).attr('x2', x(p[0])).attr('y1', y(p[1]) - 4).attr('y2', y(p[1]) - 16).attr('stroke', '#b3bec8').attr('stroke-width', 1);
     F.g.append('text').attr('x', x(p[0])).attr('y', y(p[1]) - 20).attr('text-anchor', 'middle').style('font-size', '9.5px').style('letter-spacing', '.12em').style('font-weight', 700).text(`INT ${k + 1}`);
   });
-  if (s100at !== null) { const p = P.reduce((b, q) => (Math.abs(q[0] - s100at) < Math.abs(b[0] - s100at) ? q : b)); F.g.append('circle').attr('cx', x(p[0])).attr('cy', y(p[1])).attr('r', 5).attr('fill', 'none').attr('stroke', '#eaf1fb').attr('stroke-width', 1.5); }
+  if (s100at !== null) { const p = P.reduce((b, q) => (Math.abs(q[0] - s100at) < Math.abs(b[0] - s100at) ? q : b)); F.g.append('circle').attr('cx', x(p[0])).attr('cy', y(p[1])).attr('r', 5).attr('fill', 'none').attr('stroke', '#f3f5f6').attr('stroke-width', 1.5); }
   F.g.append('g').attr('class', 'axis').attr('transform', `translate(0,${F.ih})`).call(d3.axisBottom(x).ticks(narrow ? 4 : 7).tickFormat(v => (P.at(-1)[0] >= 2000 ? fmt(v / 1000, 1) + ' km' : fmt(v) + ' m')));
   F.g.append('g').attr('class', 'axis').call(d3.axisLeft(y).ticks(5).tickFormat(v => fmt(v)));
   F.g.append('text').attr('x', -40).attr('y', -6).style('font-size', '10px').text(L('altitude (m)', 'elevation (m)'));
   // hover
-  const cur = F.g.append('g').style('display', 'none'); cur.append('line').attr('y1', 0).attr('y2', F.ih).attr('stroke', '#93a3b8').attr('stroke-dasharray', '2 3'); cur.append('circle').attr('r', 4).attr('fill', '#eaf1fb');
+  const cur = F.g.append('g').style('display', 'none'); cur.append('line').attr('y1', 0).attr('y2', F.ih).attr('stroke', '#b3bec8').attr('stroke-dasharray', '2 3'); cur.append('circle').attr('r', 4).attr('fill', '#f3f5f6');
   F.g.append('rect').attr('width', F.iw).attr('height', F.ih).attr('fill', 'transparent')
     .on('mousemove touchmove', ev => { const [mx] = d3.pointer(ev); const d = x.invert(mx); const p = P.reduce((b, q) => (Math.abs(q[0] - d) < Math.abs(b[0] - d) ? q : b)); cur.style('display', null).attr('transform', `translate(${x(p[0])},0)`); cur.select('circle').attr('cy', y(p[1]));
       showTip(ev, `${len(p[0])} · ${fmt(p[1])} m<br>${L('pente', 'slope')} <b>${deg(p[2])}</b> (${fmt(Math.tan(p[2] * Math.PI / 180) * 100)} %)`); })
@@ -59,7 +59,7 @@ export function slopeHist(el, hist, ref) {
   F.g.append('g').attr('class', 'gridline').call(d3.axisLeft(y).ticks(4).tickSize(-F.iw).tickFormat(''));
   F.g.selectAll('rect.b').data(hist).join('rect').attr('x', (_, i) => x(labels[i])).attr('width', x.bandwidth()).attr('y', v => y(v)).attr('height', v => F.ih - y(v)).attr('fill', (_, i) => slopeColour(i * 5)).attr('rx', 2)
     .on('mousemove', (ev, v) => { const i = hist.indexOf(v); showTip(ev, `${labels[i]}° : <b>${fmt(v)} %</b> ${L('de la piste', 'of the run')}`); }).on('mouseleave', hideTip);
-  if (ref) F.g.append('path').datum(ref).attr('fill', 'none').attr('stroke', '#eaf1fb').attr('stroke-width', 1.2).attr('stroke-dasharray', '3 3').attr('d', d3.line().curve(d3.curveStepAfter).x((_, i) => x(labels[i]) - x.step() * x.padding() / 2).y(v => y(v)));
+  if (ref) F.g.append('path').datum(ref).attr('fill', 'none').attr('stroke', '#f3f5f6').attr('stroke-width', 1.2).attr('stroke-dasharray', '3 3').attr('d', d3.line().curve(d3.curveStepAfter).x((_, i) => x(labels[i]) - x.step() * x.padding() / 2).y(v => y(v)));
   F.g.append('g').attr('class', 'axis').attr('transform', `translate(0,${F.ih})`).call(d3.axisBottom(x).tickFormat(v => v + '°'));
   F.g.append('g').attr('class', 'axis').call(d3.axisLeft(y).ticks(4).tickFormat(v => v + ' %'));
 }
@@ -81,10 +81,10 @@ export function compass(el, aspect, strength) {
   const lab = L('N E S O', 'N E S W').split(' ');
   el.innerHTML = `<svg viewBox="0 0 ${s} ${s}" class="compass" aria-hidden="true">
     <circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="#2b3b55"/>
-    <path d="M${c} ${c - r}v6M${c + r} ${c}h-6M${c} ${c + r}v-6M${c - r} ${c}h6" stroke="#5e6e85"/>
-    ${lab.map((t, i) => `<text x="${c + Math.sin(i * Math.PI / 2) * (r + 9)}" y="${c - Math.cos(i * Math.PI / 2) * (r + 9) + 4}" text-anchor="middle" fill="#93a3b8" font-size="10" font-weight="700">${t}</text>`).join('')}
+    <path d="M${c} ${c - r}v6M${c + r} ${c}h-6M${c} ${c + r}v-6M${c - r} ${c}h6" stroke="#8694a1"/>
+    ${lab.map((t, i) => `<text x="${c + Math.sin(i * Math.PI / 2) * (r + 9)}" y="${c - Math.cos(i * Math.PI / 2) * (r + 9) + 4}" text-anchor="middle" fill="#b3bec8" font-size="10" font-weight="700">${t}</text>`).join('')}
     <line x1="${c}" y1="${c}" x2="${c + Math.sin(a) * r * (0.45 + 0.5 * strength)}" y2="${c - Math.cos(a) * r * (0.45 + 0.5 * strength)}" stroke="#ffc861" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="${c}" cy="${c}" r="3" fill="#eaf1fb"/></svg>`;
+    <circle cx="${c}" cy="${c}" r="3" fill="#f3f5f6"/></svg>`;
 }
 
 // Several profiles on one chart, x = distance from the start, y = drop below the start
@@ -106,7 +106,7 @@ export function bars(el, items, { unit = '', d = 0, max } = {}) {
   const y = d3.scaleBand().domain(items.map((_, i) => i)).range([0, F.ih]).padding(0.28);
   items.forEach((it, i) => {
     F.g.append('rect').attr('x', 0).attr('y', y(i)).attr('height', y.bandwidth()).attr('width', Math.max(1, x(it.v))).attr('rx', 3).attr('fill', it.hl ? '#ffc861' : '#3b5578');
-    F.g.append('text').attr('x', -8).attr('y', y(i) + y.bandwidth() / 2 + 4).attr('text-anchor', 'end').style('font-weight', it.hl ? 800 : 500).style('fill', it.hl ? '#eaf1fb' : null).text(it.label.length > 24 ? it.label.slice(0, 23) + '…' : it.label);
+    F.g.append('text').attr('x', -8).attr('y', y(i) + y.bandwidth() / 2 + 4).attr('text-anchor', 'end').style('font-weight', it.hl ? 800 : 500).style('fill', it.hl ? '#f3f5f6' : null).text(it.label.length > 24 ? it.label.slice(0, 23) + '…' : it.label);
     F.g.append('text').attr('x', x(it.v) + 6).attr('y', y(i) + y.bandwidth() / 2 + 4).style('font-weight', 700).text(fmt(it.v, d) + unit);
   });
 }
@@ -114,5 +114,5 @@ export function bars(el, items, { unit = '', d = 0, max } = {}) {
 // Stacked bar: km per colour
 export function colourBar(el, byColour, total) {
   const order = ['green', 'blue', 'red', 'black', 'off'];
-  el.innerHTML = `<div style="display:flex;height:10px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.05)">${order.filter(c => byColour[c]).map(c => `<i title="${c}" style="width:${byColour[c].km / total * 100}%;background:var(--${c});${c === 'black' ? 'box-shadow:inset 0 0 0 1px rgba(235,242,255,.6)' : ''}"></i>`).join('')}</div>`;
+  el.innerHTML = `<div style="display:flex;height:10px;border-radius:2px;overflow:hidden;background:rgba(255,255,255,.05)">${order.filter(c => byColour[c]).map(c => `<i title="${c}" style="width:${byColour[c].km / total * 100}%;background:var(--${c});${c === 'black' ? 'box-shadow:inset 0 0 0 1px rgba(235,242,255,.6)' : ''}"></i>`).join('')}</div>`;
 }

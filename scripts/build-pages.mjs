@@ -189,7 +189,7 @@ function header(area, S, mode, lang, run, R) {
   // the logo leads to the home page (map of every resort); the resort's name next to it to its weather page
   return `  <header class="sitebar">
     <a class="home" href="${R}${lang === 'fr' ? '' : lang + '/'}" aria-label="${esc(L('Pistemeter : toutes les stations', 'Pistemeter: all resorts'))}" title="${esc(L('Toutes les stations', 'All resorts'))}">
-      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg><span class="home-t">Pistemeter</span></a>
+      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg><span class="home-t">Pistemeter</span></a>
     <a class="brand" id="brand" href="${weather}"${wAttr} aria-label="${esc(name)}">
       <span><b id="brand-name">${esc(name)}</b><small>${esc(sub)}</small></span>
     </a>${villages}
@@ -214,8 +214,7 @@ const villageRow = (area, S, lang, R) => {
 };
 const oneRuns = (S, lang) => `    <!-- ======================= Runs: assets/js/one.js mounts the runs app here ======================= -->
     <section class="block" id="runs">
-      <span class="overline">${esc(S.D.name)}</span>
-      <h2>${esc(Lin(lang, 'Toutes les pistes', 'All runs'))}</h2>
+      <div class="sh"><h2>${esc(Lin(lang, 'Toutes les pistes', 'All runs'))}</h2><span class="overline">${esc(S.D.name)}</span></div>
       <p class="lead">${esc(Lin(lang, 'Chaque piste ouvre sa fiche sans quitter la page : neige, soleil, pente et météo.', 'Each run opens its card without leaving the page: snow, sun, slope and weather.'))}</p>
       <nav class="runs-nav" id="runs-nav" aria-label="${esc(Lin(lang, 'Pistes', 'Runs'))}"></nav>
       <div class="runs-app" id="app"><p class="empty">${esc(Lin(lang, 'Chargement…', 'Loading…'))}</p></div>
@@ -326,10 +325,10 @@ function landing(lang, dom = null) {
   <link rel="canonical" href="${alt(lang)}">
 ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${alt(l)}">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${alt('fr')}">
-  <meta name="theme-color" content="#05080f">
+  <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
 ${!dom && lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|facebookexternalhit/i.test(navigator.userAgent))return;var L=${JSON.stringify(LANGS)},s=localStorage.getItem('alps-snow.lang'),n=(navigator.languages||[navigator.language||''])[0].slice(0,2).toLowerCase(),l=L.indexOf(s)>=0?s:L.indexOf(n)>=0?n:'fr';if(l!=='fr')location.replace(l+'/');}catch(e){}})();</script>
-` : ''}  <style>body{margin:0;background:#05080f;color:#eaf1fb;font:16px/1.6 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:48px 20px}a{color:#7fd4ff}h1{font-size:28px;margin:0 0 8px}p{color:#b9c6d8}li{margin:8px 0}.lang a{margin-right:10px}</style>
+` : ''}  <style>body{margin:0;background:#11181f;color:#f3f5f6;font:16px/1.6 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:48px 20px}a{color:#7fd4ff}h1{font-size:28px;margin:0 0 8px}p{color:#b9c6d8}li{margin:8px 0}.lang a{margin-right:10px}</style>
 </head>
 <body><main>
   <p class="lang">${LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}${dom ? dom.id + '/' : ''}" hreflang="${l}" title="${LANG_NAME[l]}" onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('')}${dom ? ` · <a href="${R}${lang === 'fr' ? '' : lang + '/'}">Pistemeter</a>` : ''}</p>
@@ -415,7 +414,7 @@ function home(lang) {
 ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === 'fr' ? '' : l + '/'}">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}">
   <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
-  <meta name="theme-color" content="#05080f">
+  <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Pistemeter', url: `${BASE}${p}`, description: desc, inLanguage: lang })}</script>
   <link rel="manifest" href="${R}manifest.webmanifest">
@@ -427,7 +426,7 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${p}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" href="${R}${p}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <div class="pick" role="search"><label class="sr" for="pick">${esc(L('Chercher une station', 'Search a resort'))}</label><input id="pick" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="pick-list" aria-autocomplete="list" placeholder="${esc(L('Chercher une station, un village…', 'Search a resort, a village…'))}"><ul id="pick-list" role="listbox" hidden></ul></div>
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>
@@ -509,7 +508,7 @@ function flagSvg(c, x, y) {
     AR: h('#74acdf', '#fff', '#74acdf') + '<circle cx="5" cy="3.5" r="0.8" fill="#f6b40e"/>',
     AU: '<rect width="10" height="7" fill="#012169"/><rect width="5" height="3.5" fill="#012169"/><path d="M0 0L5 3.5M5 0L0 3.5" stroke="#fff" stroke-width="0.7"/><path d="M2.5 0V3.5M0 1.75H5" stroke="#fff" stroke-width="1"/><path d="M2.5 0V3.5M0 1.75H5" stroke="#c8102e" stroke-width="0.5"/>' + star(2.5, 5.3, 0.9, '#fff') + star(7.6, 2, 0.55, '#fff') + star(7.6, 5.6, 0.55, '#fff') + star(8.8, 3.5, 0.5, '#fff'),
     NZ: '<rect width="10" height="7" fill="#012169"/><path d="M0 0L5 3.5M5 0L0 3.5" stroke="#fff" stroke-width="0.7"/><path d="M2.5 0V3.5M0 1.75H5" stroke="#fff" stroke-width="1"/><path d="M2.5 0V3.5M0 1.75H5" stroke="#c8102e" stroke-width="0.5"/>' + star(7.5, 1.6, 0.6, '#c8102e') + star(6.6, 3.4, 0.6, '#c8102e') + star(8.5, 3.2, 0.5, '#c8102e') + star(7.5, 5.6, 0.7, '#c8102e') };
-  return `<g class="flag" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><title>${c}</title>${F[c] || '<rect width="10" height="7" fill="#7f8da3"/>'}<rect width="10" height="7" fill="none" stroke="#05080f" stroke-width="0.8"/></g>`;
+  return `<g class="flag" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><title>${c}</title>${F[c] || '<rect width="10" height="7" fill="#7f8da3"/>'}<rect width="10" height="7" fill="none" stroke="#11181f" stroke-width="0.8"/></g>`;
 }
 function passFacts() {
   const P = readJson('assets/data/pass-prices.json');
@@ -726,7 +725,7 @@ ${W ? `    <p>${esc(L('Hors de la vue France, une seule méthode pour toutes les
 ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === 'fr' ? '' : l + '/'}forfaits/">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}forfaits/">
   <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
-  <meta name="theme-color" content="#05080f">
+  <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/passes.css?v=${V}">
@@ -734,7 +733,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <span class="pick"></span>
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>

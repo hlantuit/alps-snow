@@ -77,6 +77,11 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   (`assets/js/runs-today.js`, loads runs.json when near the screen; built only where at least `MIN_RANKED` = 12 named runs
   of 300 m or more exist) and a 3-day forecast card on every run page (`forecastCard`), from `fc` in snowprofile.json
   (`skiDays` in `assets/js/run-weather.js`, written hourly by update-bulletin.mjs: keep it small, 194 villages an hour).
+- **Look "piste signs"** (16 Dec 2026, owner's choice after a design review): flat dark slate (`--bg` #11181f, panels #1b2530), no glow, blur, shadow,
+  pills, capitals or letter-spacing, corners 4-6 px; Sofia Sans and Sofia Sans Semi Condensed (`--font`, `--head`, self-hosted, OFL). A section's title comes
+  first with its period beside it (`.sh`). The place name is a white direction sign (`.sitebar .brand b`), a run an arrow plate in its colour (`.dot`,
+  `.rt-dot`, in `site.css`), the chosen option a white sign. Closed runs: plate crossed in closure yellow (`.shut`, `--shut`), yellow label (`.st.closed`),
+  pale on the map; never green / red for open / closed, these are run colours. Counts: `openLine` (weather card), `openBoard` (runs overview).
 - Open and closed runs: `scripts/update-open.mjs` (job "open" of update-data.yml, hourly, 9:00–16:30 Paris only, since every feed says "closed" at night) writes `<domain>/data/open.json`;
   `assets/js/run-status.js` reads it (hidden after 26 h) for the map (pale runs), the run card, "Which runs today?", the overview and the finder. Sources: the Lumiplan map (areas with
   `runs.OFFICIAL`), open-piste (CC BY 4.0, credit required; `OPEN_PISTE` list), Open Data Hub South Tyrol (CC0; `HELD`: written but not shown until checked against the resorts). A run without

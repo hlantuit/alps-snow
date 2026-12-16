@@ -3958,6 +3958,7 @@
  "Les pistes signalées fermées {0} sont écartées ; l’état des autres peut changer dans la journée.": "Le piste segnalate come chiuse {0} sono escluse; lo stato delle altre può cambiare durante la giornata.",
  "Aucune piste n’était ouverte au dernier relevé ({0}).": "All’ultimo rilevamento ({0}) nessuna pista era aperta.",
  "Le site ne sait pas quelles pistes sont ouvertes ici : vérifiez auprès de la station.": "Il sito non sa quali piste sono aperte qui: verificate presso la stazione.",
+ "Pistes ouvertes {0}": "Piste aperte {0}",
  "Pistes ouvertes {0} : {1} sur {2}.": "Piste aperte {0}: {1} su {2}.",
  "Ouverture prévue : {0}.": "Apertura prevista: {0}.",
  "État donné par la station à ce moment-là ; il peut changer dans la journée.": "Stato comunicato dalla stazione in quel momento; può cambiare durante la giornata.",

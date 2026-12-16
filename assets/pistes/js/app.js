@@ -8,7 +8,7 @@ import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
 import { RUN, ROOT, ONE, pageUrl, dataUrl } from '../../js/site.js';
 import { fcAt, wxAt, depthAt, villageFor, snowProfileOf } from '../../js/run-weather.js';
-import { runStatus, statusWord, statusSource, OPEN_PISTE } from '../../js/run-status.js';
+import { runStatus, statusWord, statusSource, openBoard, OPEN_PISTE } from '../../js/run-status.js';
 import { DOMAIN_INFO, ALL_DOMAINS } from '../../js/config.js';
 import { A, RES, COUNTRY, OFFICIAL_LIST } from './area.js';
 // the terrain source named in the footer (HTML)
@@ -21,14 +21,15 @@ const app = $('#app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // legend keys drawn like the map's lifts (basemap.js): cable + pylon ticks, cable + cabin, dashed cable; stations at the ends
 const liftKey = c => `<svg class="lift" viewBox="0 0 22 10" aria-hidden="true"><line x1="3" y1="5" x2="19" y2="5" stroke="#e9f1fb" stroke-width="${c === 'gondola' ? 1.8 : 1.3}"${c === 'drag' ? ' stroke-dasharray="3 2"' : ''}/>${c === 'chair' ? '<line x1="9" y1="2.5" x2="9" y2="7.5" stroke="#e9f1fb"/><line x1="13" y1="2.5" x2="13" y2="7.5" stroke="#e9f1fb"/>' : c === 'gondola' ? '<rect x="8.5" y="2.5" width="5" height="5" rx="1" fill="#0b121c" stroke="#e9f1fb"/>' : ''}<circle cx="2.5" cy="5" r="1.8" fill="#0b121c" stroke="#e9f1fb"/><circle cx="19.5" cy="5" r="1.8" fill="#0b121c" stroke="#e9f1fb"/></svg>`;
-const dot = c => `<i class="dot ${c}"></i>`;
-const runA = r => r.name ? `<a href="${runUrl(r.id)}">${dot(r.colour)}${esc(r.name)}</a>` : `<span class="norun">${dot(r.colour)}${esc(runName(r))}</span>`; // unnamed runs have no page
+const dot = (c, id) => `<i class="dot ${c}${id && ST?.isShut(id) ? ' shut' : ''}"${id && ST?.isShut(id) ? ` title="${statusWord('closed')}"` : ''}></i>`;
+let ST = null; // the resort's last reading: a closed run's plate is crossed wherever the run is listed
+const runA = r => r.name ? `<a href="${runUrl(r.id)}">${dot(r.colour, r.id)}${esc(r.name)}</a>` : `<span class="norun">${dot(r.colour)}${esc(runName(r))}</span>`; // unnamed runs have no page
 const bib = (n, cls = '') => `<span class="bib ${n <= 3 ? 'p' + n : ''} ${cls}">${n}</span>`;
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const RESORT_SHORT = A.short || {}; // optional in the area files
 const rs = id => RESORT_SHORT[id] || resortName(id);
 const liftIco = `<svg class="lift-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5l20-3"/><path d="M12 3.5V10"/><rect x="7" y="10" width="10" height="7" rx="2"/><path d="M9 17v3M15 17v3"/></svg>`;
-const flagIco = `<svg viewBox="0 0 32 32" fill="none"><path d="M9 4v25" stroke="#eaf1fb" stroke-width="2" stroke-linecap="round"/><path d="M10 5h14l-3 5 3 5H10z" fill="#eaf1fb" opacity=".92"/></svg>`;
+const flagIco = `<svg viewBox="0 0 32 32" fill="none"><path d="M9 4v25" stroke="#f3f5f6" stroke-width="2" stroke-linecap="round"/><path d="M10 5h14l-3 5 3 5H10z" fill="#f3f5f6" opacity=".92"/></svg>`;
 // the header carries the site's menu: every view but this page's own lives on the village page
 const FWD = !ONE, onVillage = h => pageUrl('meteo') + h;
 const openRun = id => { location.href = ONE ? '#/piste/' + encodeURIComponent(id) : onVillage('#/piste/' + encodeURIComponent(id)); };
@@ -105,8 +106,7 @@ function home() {
     <div class="mapcard" id="mapcard" hidden></div>
   </div></section>`}
   <section class="wrap section">
-    <div class="kicker">${esc(T(A.kicker))}</div>
-    <div class="head"><h1>${L('Toutes les pistes, mesurées une à une', 'Every run, measured one by one')}</h1></div>
+    <div class="sh"><h1>${L('Toutes les pistes, mesurées une à une', 'Every run, measured one by one')}</h1><span class="kicker">${esc(T(A.kicker))}</span></div>
     <p class="lead">${esc(T(A.lead))}</p>
     <div class="board" style="margin-top:18px">
       <div><span>${OFFICIAL_LIST ? L('Pistes du plan officiel', 'Runs on the official map') : unnamed ? L('Pistes', 'Runs') : L('Pistes nommées', 'Named runs')}</span><b>${fmt(counted.length)}</b><em>${OFFICIAL_LIST ? L('noms et couleurs officiels', 'official names and colours') : unnamed ? L('dont {0} sans nom sur OpenStreetMap', '{0} of them unnamed in OpenStreetMap', unnamed) : L('noms et couleurs OpenStreetMap', 'OpenStreetMap names and colours')}</em></div>
@@ -117,10 +117,10 @@ function home() {
       <div><span>${RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')}</span><b>${D.resorts.length}</b><em>${esc(T(A.unitsNote))}</em></div>
     </div>${unnamed ? `
     <p class="note">${unnamedNote()}</p>` : ''}
-    <p class="note" id="open-now" hidden></p>
+    <div id="open-now" hidden></div>
   </section>
   <section class="wrap section">
-    <div class="head"><div><div class="kicker blue">${L('Podiums', 'Podiums')}</div><h2>${L('Les records du domaine', 'Ski-area records')}</h2></div><a class="btn" href="#/classements">${L('Tous les classements', 'All rankings')} →</a></div>
+    <div class="head"><div><div class="sh"><h2>${L('Les records du domaine', 'Ski-area records')}</h2><span class="kicker">${L('Podiums', 'Podiums')}</span></div></div><a class="btn" href="#/classements">${L('Tous les classements', 'All rankings')} →</a></div>
     <div class="grid g3">
       <div class="card"><h3>${L('Les plus longues', 'Longest')}</h3>${podium(longest, r => len(r.len))}</div>
       <div class="card"><h3>${L('Les plus raides', 'Steepest')}</h3>${podium(steep, r => deg(r.slope.s100))}<p class="note">${L('Pente moyenne du passage de 100 m le plus raide.', 'Mean slope of the steepest 100 m.')}</p></div>
@@ -128,13 +128,13 @@ function home() {
     </div>
   </section>
   <section class="wrap section">
-    <div class="head"><div><div class="kicker">${D.resorts.length < 2 ? (RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')) : RES ? L('{0} stations', '{0} resorts', D.resorts.length) : L('{0} secteurs', '{0} sectors', D.resorts.length)}</div><h2>${D.resorts.length < 2 ? (RES ? L('Un domaine, un village', 'One ski area, one village') : L('Un domaine, un secteur', 'One ski area, one sector')) : RES ? L('Un domaine, {0} villages', 'One ski area, {0} villages', D.resorts.length) : L('Un domaine, {0} secteurs', 'One ski area, {0} sectors', D.resorts.length)}</h2></div><a class="btn" href="#/stations">${RES ? L('Détail par station', 'Resort details') : L('Détail par secteur', 'Sector details')} →</a></div>
+    <div class="head"><div><div class="sh"><h2>${D.resorts.length < 2 ? (RES ? L('Un domaine, un village', 'One ski area, one village') : L('Un domaine, un secteur', 'One ski area, one sector')) : RES ? L('Un domaine, {0} villages', 'One ski area, {0} villages', D.resorts.length) : L('Un domaine, {0} secteurs', 'One ski area, {0} sectors', D.resorts.length)}</h2><span class="kicker">${D.resorts.length < 2 ? (RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')) : RES ? L('{0} stations', '{0} resorts', D.resorts.length) : L('{0} secteurs', '{0} sectors', D.resorts.length)}</span></div></div><a class="btn" href="#/stations">${RES ? L('Détail par station', 'Resort details') : L('Détail par secteur', 'Sector details')} →</a></div>
     <div class="grid g3">${D.resorts.map(r => `<a class="card" href="#/stations?r=${r.id}" style="color:inherit;text-decoration:none"><h3>${esc(r.name)}</h3><div class="muted num" style="font-size:13px">${fmt(r.runs)} ${L('pistes', 'runs')} · ${fmt(r.km, 1)} km · ${fmt(r.bottom)}–${fmt(r.top)} m</div><div style="margin-top:10px" data-bar="${r.id}"></div></a>`).join('')}</div>
   </section>`;
   D.resorts.forEach(r => C.colourBar($(`[data-bar="${r.id}"]`), r.byColour, r.km));
   runStatus().then(st => {
-    const p = $('#open-now'); if (!p || !st) return; const c = st.count; p.hidden = false;
-    p.innerHTML = `${st.running ? `<b>${L('Pistes ouvertes {0} : {1} sur {2}.', 'Runs open {0}: {1} of {2}.', st.when, fmt(c.open + c.part), fmt(c.open + c.part + c.plan + c.closed))}</b>${c.plan ? ` ${L('Ouverture prévue : {0}.', 'Due to open: {0}.', fmt(c.plan))}` : ''}` : L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', st.when)} ${statusSource(st)}`;
+    const p = $('#open-now'); if (!p || !st) return; p.hidden = false;
+    p.innerHTML = openBoard(st, D.runs);
   });
   if (ONE) return; // the page has its own map
   // map
@@ -229,10 +229,10 @@ async function runPage(id) {
     r.looseEnd ? `<span class="pill warn" title="${L('La fin de cette piste ne rejoint rien sur OSM (lacune probable de la carte)', 'This run’s end joins nothing on OSM (probably a map gap)')}">${L('connexion incertaine (OSM)', 'uncertain connection (OSM)')}</span>` : '',
   ].join('');
   const linkList = (arr, kind) => arr.length ? `<ul class="links">${arr.map(([lid, d]) => `<li>${liftIco}<span>${esc(liftLabel(lid))}</span><small>${d < 30 ? L('directement', 'directly') : L('{0} de piste', '{0} of skiing', len(d))}</small></li>`).join('')}</ul>` : `<p class="note">${kind}</p>`;
-  const runList = ids => ids.map(i => D.byId.get(i)).filter(Boolean).map(x => `<li>${dot(x.colour)}<a href="${runUrl(x.id)}">${esc(runName(x))}</a><small>${len(x.len)}</small></li>`).join('');
+  const runList = ids => ids.map(i => D.byId.get(i)).filter(Boolean).map(x => `<li>${dot(x.colour, x.id)}<a href="${runUrl(x.id)}">${esc(runName(x))}</a><small>${len(x.len)}</small></li>`).join('');
   (ONE ? $('#run-body') : app).innerHTML = `<div class="wrap">
   <div class="runhead"><div class="flag ${r.colour}" style="--c:var(--${r.colour === 'unknown' ? 'ink-3' : r.colour})">${flagIco}</div>
-    <div style="flex:1;min-width:240px"><div class="kicker">${L('Fiche piste', 'Run card')}</div><h1>${esc(runName(r))}</h1><div class="meta"><span id="run-open" hidden></span>${pillsHtml}</div></div>
+    <div style="flex:1;min-width:240px"><div class="sh"><h1>${esc(runName(r))}</h1><span class="kicker">${L('Fiche piste', 'Run card')}</span></div><div class="meta"><span id="run-open" hidden></span>${pillsHtml}</div></div>
     <div class="startfinish"><div><i>START</i><br>${fmt(r.top)} m</div><span class="faint">→</span><div><i>${L('ARRIVÉE', 'FINISH')}</i><br>${fmt(r.bottom)} m</div></div></div>
   <p class="summary">${summary(r)}</p>
   <section class="section"><div class="board">
@@ -323,14 +323,14 @@ function rankings(q) {
   const url = o => '#/classements?' + new URLSearchParams({ t: k, c: col, r: res, ...o });
   // surprises: hardest and easiest of each colour
   const surprise = COLOURS.map(c => { const p = D.named.filter(r => r.colour === c && r.len >= 250).sort((a, b) => b.score - a.score); return { c, hard: p[0], easy: p.at(-1) }; });
-  app.innerHTML = `<div class="wrap section"><div class="kicker">${L('Classements', 'Rankings')}</div><h1>${L('Le classement des pistes', 'The run standings')}</h1>
+  app.innerHTML = `<div class="wrap section"><div class="sh"><h1>${L('Le classement des pistes', 'The run standings')}</h1><span class="kicker">${L('Classements', 'Rankings')}</span></div>
   <p class="lead">${RES ? L('Comme un tableau de résultats : qui est la plus longue, la plus raide, la plus ensoleillée ? Filtrez par couleur ou par station.', 'Like a results board: which run is the longest, the steepest, the sunniest? Filter by colour or resort.') : L('Comme un tableau de résultats : qui est la plus longue, la plus raide, la plus ensoleillée ? Filtrez par couleur ou par secteur.', 'Like a results board: which run is the longest, the steepest, the sunniest? Filter by colour or sector.')}</p>
   <div class="tabs" style="margin-top:16px">${RANKINGS.filter(x => x.k !== 'melt' || D.named.some(r => r.melt)).map(x => `<button data-k="${x.k}" class="${x.k === k ? 'on' : ''}">${x.t()}</button>`).join('')}</div>
   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px"><div class="seg" id="fc"><button data-c="" class="${!col ? 'on' : ''}">${L('Toutes', 'All')}</button>${COLOURS.map(c => `<button data-c="${c}" class="${col === c ? 'on' : ''}">${dot(c)} ${colourName(c, true)}</button>`).join('')}</div>
   <select id="fr"><option value="">${RES ? L('Toutes les stations', 'All resorts') : L('Tous les secteurs', 'All sectors')}</option>${D.resorts.map(r => `<option value="${r.id}" ${res === r.id ? 'selected' : ''}>${esc(r.name)}</option>`).join('')}</select></div>
   <div class="card"><ol class="results">${list.map((r, i) => `<li>${bib(i + 1)}<div class="who">${runA(r)}<small>${rs(r.resort)}${r.sector ? ' · ' + esc(r.sector) : ''}</small></div><div class="val">${R.f(r)}</div><div class="gap">${i ? R.gap(R.v(list[0]), R.v(r)) : ''}</div></li>`).join('') || `<li class="empty">${L('Aucune piste.', 'No run.')}</li>`}</ol>${R.note ? `<p class="note">${R.note()}</p>` : ''}</div>
   </div>
-  <section class="wrap section"><div class="kicker blue">${L('Surprises', 'Surprises')}</div><h2>${L('Plus dures, ou plus faciles, que leur couleur', 'Harder, or easier, than their colour')}</h2>
+  <section class="wrap section"><div class="sh"><h2>${L('Plus dures, ou plus faciles, que leur couleur', 'Harder, or easier, than their colour')}</h2><span class="kicker">${L('Surprises', 'Surprises')}</span></div>
   <p class="lead">${L('L’indice de difficulté ne regarde que la pente. Voici les pistes qui sortent du lot dans chaque couleur.', 'The difficulty index only looks at slope. These runs stand out within each colour.')}</p>
   <div class="grid g4" style="margin-top:14px">${surprise.map(s => `<div class="card"><div class="caps">${dot(s.c)} ${colourPlural(s.c)}</div>
     ${s.hard ? `<p style="margin:10px 0 4px">${L('La {0} la plus dure', 'The hardest {0}', colourName(s.c))}</p><div style="font-weight:800">${runA(s.hard)}</div><div class="muted num" style="font-size:13px">${rs(s.hard.resort)} · ${fmt(s.hard.score, 1)}/10 · ${deg(s.hard.slope.s100)}</div>` : ''}
@@ -375,18 +375,18 @@ async function routesPage() {
   const vcards = vr.map(v => [routeCard(reg('vl-' + v.resort, v.longest), '', [rs(v.resort), RES ? L('La plus longue descente jusqu’au village', 'The longest descent to the village') : L('La plus longue descente jusqu’en bas du secteur', 'The longest descent to the bottom of the sector')], v.longest, RES ? L('Arrivée au front de neige ({0} m).', 'Finish at the front de neige ({0} m).', fmt(v.at[2])) : L('Arrivée en bas du secteur ({0} m).', 'Finish at the bottom of the sector ({0} m).', fmt(v.at[2]))),
     v.easiest ? routeCard(reg('ve-' + v.resort, v.easiest), 'blue', [rs(v.resort), RES ? L('Redescendre au village le plus facilement', 'The easiest way back to the village') : L('Redescendre en bas le plus facilement', 'The easiest way back down')], v.easiest, L('Du haut de {0}, {1}.', 'From the top of {0}, {1}.', liftLabel(v.easiest.fromLift), capName(v.easiest.cap))) : ''].join('')).join('');
   const missingTour = D.resorts.filter(r => routes.tour && !routes.tour.order.includes(r.id));
-  app.innerHTML = `<div class="wrap section"><div class="kicker">${L('Itinéraires', 'Routes')}</div><h1>${L('Les grandes descentes du domaine', 'The great descents of the area')}</h1>
+  app.innerHTML = `<div class="wrap section"><div class="sh"><h1>${L('Les grandes descentes du domaine', 'The great descents of the area')}</h1><span class="kicker">${L('Itinéraires', 'Routes')}</span></div>
   <p class="lead">${L('Le domaine vu comme un réseau : les pistes descendent, les remontées montent. Voici les records, les tours et un calculateur d’itinéraire.', 'The ski area as a network: runs go down, lifts go up. Here are the records, the tours and a route planner.')}</p></div>
   <div class="wrap"><div class="minimap" id="rmap" style="height:min(56vh,520px)"></div><p class="note" id="rmap-note">${L('Choisissez un itinéraire ci-dessous. Trait plein : piste ; pointillé : remontée. Points jaunes : fins de piste qui ne rejoignent rien sur OSM.', 'Pick a route below. Solid: run; dotted: lift. Yellow dots: run ends that join nothing on OSM.')}</p></div>
-  <section class="wrap section"><div class="kicker blue">${L('Calculateur', 'Planner')}</div><h2>${RES ? L('D’une station à l’autre', 'From one resort to another') : L('D’un secteur à l’autre', 'From one sector to another')}</h2>
+  <section class="wrap section"><div class="sh"><h2>${RES ? L('D’une station à l’autre', 'From one resort to another') : L('D’un secteur à l’autre', 'From one sector to another')}</h2><span class="kicker">${L('Calculateur', 'Planner')}</span></div>
     <div class="card" style="margin-top:12px"><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
       <label>${L('De', 'From')} <select id="pf">${D.resorts.map(r => `<option value="${r.id}">${esc(r.name)}</option>`).join('')}</select></label>
       <label>${L('à', 'to')} <select id="pt">${D.resorts.map((r, i) => `<option value="${r.id}" ${i === 4 ? 'selected' : ''}>${esc(r.name)}</option>`).join('')}</select></label>
       <div class="seg" id="pc">${[1, 2, 3, 4].map(c => `<button data-c="${c}" class="${c === 2 ? 'on' : ''}">${[null, dot('green'), dot('blue'), dot('red'), dot('black')][c]} ${[null, L('vertes', 'greens'), L('≤ bleues', '≤ blues'), L('≤ rouges', '≤ reds'), L('toutes', 'all')][c]}</button>`).join('')}</div>
       <button class="btn primary" id="pgo">${L('Calculer', 'Plan')}</button></div><div id="pres" style="margin-top:12px"></div></div></section>
-  <section class="wrap section"><div class="head"><div><div class="kicker">${L('Records', 'Records')}</div><h2>${L('Records et tours', 'Records and tours')}</h2></div></div><div class="grid g2">${cards}</div>
+  <section class="wrap section"><div class="head"><div><div class="sh"><h2>${L('Records et tours', 'Records and tours')}</h2><span class="kicker">${L('Records', 'Records')}</span></div></div></div><div class="grid g2">${cards}</div>
   ${missingTour.length ? `<p class="note">${L('Non atteintes par le tour : ', 'Not reached by the tour: ')}${missingTour.map(r => esc(r.name)).join(', ')} ${L('— sur OSM, les liaisons manquent ou ne se rejoignent pas (vérifier la carte).', '— on OSM the links are missing or do not join (map to check).')}</p>` : ''}</section>
-  <section class="wrap section"><div class="kicker blue">${RES ? L('Retour au village', 'Back to the village') : L('Retour en bas', 'Back down')}</div><h2>${RES ? L('Du sommet au front de neige', 'From the top to the village') : L('Du sommet au bas de chaque secteur', 'From the top to the bottom of each sector')}</h2><div class="grid g2" style="margin-top:12px">${vcards}</div></section>`;
+  <section class="wrap section"><div class="sh"><h2>${RES ? L('Du sommet au front de neige', 'From the top to the village') : L('Du sommet au bas de chaque secteur', 'From the top to the bottom of each sector')}</h2><span class="kicker">${RES ? L('Retour au village', 'Back to the village') : L('Retour en bas', 'Back down')}</span></div><div class="grid g2" style="margin-top:12px">${vcards}</div></section>`;
   const q = await load('quality.json');
   const looseMarks = q.loose.filter(l => l.end).map(l => ({ type: 'Feature', properties: { k: 'loose' }, geometry: { type: 'Point', coordinates: l.at } }));
   const map = createMap($('#rmap'), { mini: true, onClick: openRun, onReady: api => { api.marks(looseMarks); show('longest', false); } });
@@ -434,7 +434,7 @@ function stations(q) {
   const val = (x, k) => ({ name: x.name, len: x.len, drop: x.drop, top: x.top, mean: x.slope.mean, s100: x.slope.s100, score: x.score, sun: winterSun(x), snow: x.snow.idx }[k]);
   const sorted = [...rr].sort((a, b) => (sortK === 'name' ? a.name.localeCompare(b.name) : val(b, sortK) - val(a, sortK)));
   const ls = D.lifts.filter(l => l.resort === r.id);
-  app.innerHTML = `<div class="wrap section"><div class="kicker">${RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')}</div><h1>${esc(r.name)}</h1>
+  app.innerHTML = `<div class="wrap section"><div class="sh"><h1>${esc(r.name)}</h1><span class="kicker">${RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')}</span></div>
   <div class="tabs" style="margin-top:14px">${D.resorts.map(x => `<button data-r="${x.id}" class="${x.id === r.id ? 'on' : ''}">${esc(rs(x.id))}</button>`).join('')}</div>
   <div class="board"><div><span>${L('Pistes', 'Runs')}</span><b>${r.runs}</b></div><div><span>${L('Longueur', 'Length')}</span><b>${fmt(r.km, 1)}<small>km</small></b></div><div><span>${L('Altitudes', 'Elevations')}</span><b>${fmt(r.bottom)}–${fmt(r.top)}<small>m</small></b></div><div><span>${L('Remontées', 'Lifts')}</span><b>${r.lifts}</b></div>
     ${['green', 'blue', 'red', 'black'].map(c => `<div><span>${dot(c)} ${colourPlural(c)}</span><b>${r.byColour[c]?.n || 0}</b><em>${fmt(r.byColour[c]?.km || 0, 1)} km</em></div>`).join('')}</div>
@@ -462,7 +462,7 @@ async function compare(q) {
   const items = ids.map(i => (i.startsWith('f:') ? (() => { const f = famous.find(x => 'f:' + x.id === i); return { id: i, name: `${f.name} (${f.resort})`, colour: 'black', r: f, P: f.profile, famous: true }; })() : { id: i, name: runName(D.byId.get(i)), colour: D.byId.get(i).colour, r: D.byId.get(i), P: profiles[i] }));
   const setIds = a => { location.href = '#/comparer?ids=' + a.join(','); };
   const rows = [[L('Longueur', 'Length'), x => len(x.len)], [L('Dénivelé', 'Drop'), x => `${fmt(x.drop)} m`], [L('Départ', 'Top'), x => `${fmt(x.top)} m`], [L('Arrivée', 'Bottom'), x => `${fmt(x.bottom)} m`], [L('Pente moyenne', 'Mean slope'), x => deg(x.slope.mean)], [L('Max 100 m', 'Max 100 m'), x => deg(x.slope.s100)], [L('Max 50 m', 'Max 50 m'), x => deg(x.slope.s50)], [L('> 30°', '> 30°'), x => pct(x.share[30])], [L('Indice', 'Index'), x => `${fmt(x.score, 1)}/10`], [L('Soleil (déc.–fév.)', 'Sun (Dec–Feb)'), x => (x.sun ? `${fmt(winterSun(x), 1)} h` : '–')], [L('Orientation', 'Aspect'), x => aspectName(x.aspect8)]];
-  app.innerHTML = `<div class="wrap section"><div class="kicker">${L('Comparer', 'Compare')}</div><h1>${L('Face à face', 'Head to head')}</h1>
+  app.innerHTML = `<div class="wrap section"><div class="sh"><h1>${L('Face à face', 'Head to head')}</h1><span class="kicker">${L('Comparer', 'Compare')}</span></div>
   <p class="lead">${L('Jusqu’à quatre pistes côte à côte, y compris des pistes célèbres d’autres stations.', 'Up to four runs side by side, including famous runs from other resorts.')}</p>
   <div class="card" style="margin-top:14px"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${items.map((it, i) => `<span class="pill" style="border-color:${C.PALETTE[i]}">${dot(it.colour)}${esc(it.name)} <button data-rm="${i}" style="border:0;background:none;color:var(--ink-3);cursor:pointer">×</button></span>`).join('')}
     ${items.length < 4 ? `<div class="search" style="position:relative;flex:1 1 220px;max-width:320px"><input type="search" id="cq" placeholder="${L('Ajouter une piste…', 'Add a run…')}" style="width:100%"><div class="suggest" hidden></div></div>
@@ -476,9 +476,9 @@ async function compare(q) {
 }
 
 // ---------- finder ----------
-const FQ = { open: 'any', level: 'easy', sun: 'any', time: 'any', length: 'any', shape: 'any', resort: '' };
+const FQ = { open: null, level: 'easy', sun: 'any', time: 'any', length: 'any', shape: 'any', resort: '' };
 async function finder() {
-  const st = await runStatus(), can = st?.running;
+  const st = await runStatus(), can = st?.running; FQ.open ??= can ? 'yes' : 'any'; // closed runs are left out unless asked for
   const qs = [
     ['level', L('Votre niveau', 'Your level'), [['first', L('Premiers jours', 'First days')], ['easy', L('À l’aise sur les bleues', 'Happy on blues')], ['good', L('À l’aise sur les rouges', 'Happy on reds')], ['expert', L('Rien ne me fait peur', 'Bring it on')]]],
     ['sun', L('Soleil ou ombre ?', 'Sun or shade?'), [['any', L('Peu importe', 'Either')], ['sun', L('Soleil', 'Sun')], ['shade', L('Ombre (neige froide)', 'Shade (cold snow)')]]],
@@ -504,7 +504,7 @@ async function finder() {
     if (FQ.shape === 'varied') { s += r.regularity / 2 + r.walls.length * 0.5; if (r.walls.length) why.push(L('quelques passages raides', 'a few steep pitches')); }
     return { r, s, why };
   }).sort((a, b) => b.s - a.s).slice(0, 8);
-  app.innerHTML = `<div class="wrap section"><div class="kicker">${L('Trouve-moi une piste', 'Find me a run')}</div><h1>${L('Quelle piste pour vous ?', 'Which run for you?')}</h1>
+  app.innerHTML = `<div class="wrap section"><div class="sh"><h1>${L('Quelle piste pour vous ?', 'Which run for you?')}</h1><span class="kicker">${L('Trouve-moi une piste', 'Find me a run')}</span></div>
   <p class="lead">${L('Répondez à quelques questions, on cherche parmi toutes les pistes du domaine.', 'Answer a few questions and we search every run of the area.')}</p>
   <div class="grid g12" style="margin-top:16px"><div class="card">
   ${qs.map(([k, t, opts]) => `<div class="q"><div>${t}</div><div class="seg" data-q="${k}">${opts.map(([v, lab]) => `<button data-v="${v}" class="${FQ[k] === v ? 'on' : ''}">${lab}</button>`).join('')}</div></div>`).join('')}
@@ -522,7 +522,7 @@ async function finder() {
 async function method() {
   const q = await load('quality.json');
   const ex = [[8, L('piste de débutant, tapis', 'nursery slope')], [12, L('verte typique', 'typical green')], [17, L('bleue typique', 'typical blue')], [24, L('rouge typique', 'typical red')], [27, L('noire typique', 'typical black')], [35, L('très raide pour une piste', 'very steep for a run')]];
-  app.innerHTML = `<div class="wrap section prose"><div class="kicker">${L('Méthode', 'Method')}</div><h1>${L('D’où viennent les chiffres', 'Where the numbers come from')}</h1>
+  app.innerHTML = `<div class="wrap section prose"><div class="sh"><h1>${L('D’où viennent les chiffres', 'Where the numbers come from')}</h1><span class="kicker">${L('Méthode', 'Method')}</span></div>
   <h3>${L('Degrés ou pourcentage ?', 'Degrees or percent?')}</h3>
   <p>${L('Les pentes sont données en degrés, avec le pourcentage entre parenthèses (100 % = 45°). Repères mesurés sur le domaine :', 'Slopes are given in degrees, with the percentage alongside (100 % = 45°). Benchmarks measured on the area:')}</p>
   <table class="data" style="max-width:520px"><tbody>${ex.map(([d, t]) => `<tr><td>${t}</td><td>${deg(d)}</td><td>${degPct(d)}</td></tr>`).join('')}</tbody></table>
@@ -559,4 +559,4 @@ async function method() {
 $$('.lang button').forEach(b => b.onclick = () => { if (setLang(b.dataset.lang)) route(); });
 setLang(getLang());
 window.addEventListener('hashchange', route);
-init().then(route).catch(e => { console.error(e); app.innerHTML = `<div class="wrap empty">${L('Les données n’ont pas pu être chargées.', 'The data could not be loaded.')}</div>`; });
+init().then(async () => { ST = await Promise.race([runStatus(), new Promise(r => setTimeout(r, 2500, null))]); }).then(route).catch(e => { console.error(e); app.innerHTML = `<div class="wrap empty">${L('Les données n’ont pas pu être chargées.', 'The data could not be loaded.')}</div>`; });

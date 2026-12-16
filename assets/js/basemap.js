@@ -209,7 +209,7 @@ export function createBaseMap(container, opts = {}) {
         ...sources,
       },
       layers: [
-        { id: 'bg', type: 'background', paint: { 'background-color': '#0b1220' } },
+        { id: 'bg', type: 'background', paint: { 'background-color': '#11181f' } },
         { id: 'relief', type: 'color-relief', source: 'dem', paint: { 'color-relief-color': reliefExpr(BASE_STOPS), 'color-relief-opacity': 1 } },
         ...under,
         { id: 'hillshade', type: 'hillshade', source: 'dem', paint: {
@@ -247,7 +247,7 @@ export function createBaseMap(container, opts = {}) {
           'fill-extrusion-height': ['coalesce', ['get', 'h'], 6], 'fill-extrusion-base': 0, 'fill-extrusion-opacity': 0.92, 'fill-extrusion-vertical-gradient': true } },
         ...over,
       ],
-      sky: { 'sky-color': '#0a1430', 'horizon-color': '#24375c', 'fog-color': '#0b1220', 'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.5, 'fog-ground-blend': 0.75, 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 12, 0] },
+      sky: { 'sky-color': '#141d26', 'horizon-color': '#31414f', 'fog-color': '#11181f', 'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.5, 'fog-ground-blend': 0.75, 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 12, 0] },
     },
   });
   if (!mini) map.addControl(new maplibregl.NavigationControl({ visualizePitch: true, showCompass: true }), 'bottom-left');

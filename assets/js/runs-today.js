@@ -28,7 +28,7 @@ async function load() {
   renderRunsToday();
 }
 
-const list = (rows, val) => rows.length ? `<ol class="rt-list">${rows.map(x => `<li><a href="${pageUrl('pistes', x.r.id)}"><i class="rt-dot ${x.r.colour}"></i><span class="rt-n"><b>${esc(x.r.name)}</b><small>${st?.running && st.of(x.r.id) ? `<em class="rt-st ${st.of(x.r.id)}">${statusWord(st.of(x.r.id))}</em> · ` : ''}${esc(data.resorts[x.r.resort])} · ${fmt(x.r.top)} → ${zm(x.r.bottom)}</small></span>${val(x)}</a></li>`).join('')}</ol>` : `<p class="rt-none">${L('Aucune piste de cette couleur ne convient ce jour-là.', 'No run of this colour fits that day.')}</p>`;
+const list = (rows, val) => rows.length ? `<ol class="rt-list">${rows.map(x => `<li><a href="${pageUrl('pistes', x.r.id)}"><i class="rt-dot ${x.r.colour}"></i><span class="rt-n"><b>${esc(x.r.name)}</b><small>${st?.running && st.of(x.r.id) ? `<em class="st ${st.of(x.r.id)}">${statusWord(st.of(x.r.id))}</em> · ` : ''}${esc(data.resorts[x.r.resort])} · ${fmt(x.r.top)} → ${zm(x.r.bottom)}</small></span>${val(x)}</a></li>`).join('')}</ol>` : `<p class="rt-none">${L('Aucune piste de cette couleur ne convient ce jour-là.', 'No run of this colour fits that day.')}</p>`;
 // the ski day hour by hour: how much of the run is in the sun
 const strip = x => `<span class="rt-sun" aria-hidden="true">${x.sun.map(p => `<i style="--p:${p / 100}"></i>`).join('')}</span>`;
 
@@ -54,8 +54,7 @@ export function renderRunsToday() {
   const cm = v => `<span class="rt-v"><b>${fmt(v, 0)}</b> cm</span>`, hrs = x => `<span class="rt-v">${strip(x)}<b>${fmt(x.h, 1)}</b> h</span>`, tmp = x => `<span class="rt-v">${strip(x)}<b>${fmt(x.t1, 0)}</b> °C</span>`;
   const head = day.d === 0 ? L('Quelles pistes aujourd’hui ?', 'Which runs today?') : day.d === 1 ? L('Quelles pistes demain ?', 'Which runs tomorrow?') : L('Quelles pistes ?', 'Which runs?');
   const chip = (c, t) => `<button type="button" data-c="${c}" aria-pressed="${c === colour}">${c ? `<i class="rt-dot ${c}"></i>` : ''}${t}</button>`;
-  box.innerHTML = `<span class="overline">${esc(date)}</span>
-    <h2>${head}</h2>
+  box.innerHTML = `<div class="sh"><h2>${head}</h2><span class="overline">${esc(date)}</span></div>
     <p class="lead">${wx ? `${L('Temps prévu : {0}.', 'Forecast: {0}.', wxName(wx))} ` : ''}${L('Les pistes du domaine triées selon la neige, le soleil et le froid. Touchez une piste pour ouvrir sa fiche.', 'The area’s runs sorted by snow, sun and cold. Tap a run to open its page.')}</p>
     <div class="seg rt-seg" role="group" aria-label="${L('Couleur des pistes', 'Run colour')}">${chip('', L('Toutes', 'All'))}${chip('green', L('Vertes', 'Green'))}${chip('blue', L('Bleues', 'Blue'))}${chip('red', L('Rouges', 'Red'))}${chip('black', L('Noires', 'Black'))}</div>
     <div class="grid cols-3">

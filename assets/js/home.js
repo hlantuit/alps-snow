@@ -64,12 +64,12 @@ const map = new maplibregl.Map({
         attribution: '<a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">© Mapterhorn</a>' },
     },
     layers: [
-      { id: 'bg', type: 'background', paint: { 'background-color': '#05080f' } },
+      { id: 'bg', type: 'background', paint: { 'background-color': '#11181f' } },
       // the pre-rendered image: instant first paint while the tiles load
       { id: 'relief', type: 'raster', source: 'relief', paint: { 'raster-fade-duration': 0 } },
       // same colours as scripts/make-alps-relief.py: blue-black lowlands, slate mid-mountains, pale ice above ~2,600 m
       { id: 'colour', type: 'color-relief', source: 'dem', paint: { 'color-relief-color': ['interpolate', ['linear'], ['elevation'],
-        0, '#05080f', 1, '#111827', 600, '#1c273e', 1500, '#344566', 2100, '#5a7096', 2600, '#93a9c8', 3000, '#c3d3e8', 4000, '#eef4fc'] } },
+        0, '#11181f', 1, '#111827', 600, '#1c273e', 1500, '#344566', 2100, '#5a7096', 2600, '#93a9c8', 3000, '#c3d3e8', 4000, '#eef4fc'] } },
       { id: 'shade', type: 'hillshade', source: 'dem', paint: { 'hillshade-method': 'combined', 'hillshade-illumination-direction': 315,
         'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 5, 0.75, 10, 0.55, 13, 0.4],
         'hillshade-shadow-color': 'rgba(3,6,14,0.7)', 'hillshade-highlight-color': 'rgba(240,247,255,0.5)', 'hillshade-accent-color': 'rgba(3,6,14,0.25)' } },

@@ -57,7 +57,7 @@ export const LAPSE = -0.0065;
 
 
 // Models shown in the live comparison. Colours follow the model, never its rank
-// (validated categorical palette, dark surface #0f1726).
+// (validated categorical palette, dark surface #1b2530).
 export const MODELS = [
   { id: 'meteofrance_arome_france_hd', short: 'AROME HD', res: '1,3 km', org: 'Météo-France', color: '#338ced', hiRes: true, hours: 51 },
   { id: 'ecmwf_ifs', short: 'IFS', res: '9 km', org: 'ECMWF', color: '#e76624', hiRes: false, hours: 360 },
@@ -79,12 +79,12 @@ export const ENSEMBLES = [
 
 export const COLORS = {
   obs: '#ffc65c', // measurements
-  ink: '#eaf1fb',
-  ink2: '#93a3b8',
-  ink3: '#5e6e85',
+  ink: '#f3f5f6',
+  ink2: '#b3bec8',
+  ink3: '#8694a1',
   grid: '#1c2a40',
   axis: '#2b3b55',
-  surface: '#0f1726',
+  surface: '#1b2530',
   snow: '#dff3ff',
   snowDeep: '#7fd4ff',
   rain: '#3e8ef7',

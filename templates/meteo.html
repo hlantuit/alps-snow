@@ -6,7 +6,7 @@
   <title>{{TITLE}}</title>
   <meta name="description" content="{{DESC}}">
 {{HEAD}}
-  <meta name="theme-color" content="#05080f">
+  <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="{{R}}assets/img/favicon.svg" type="image/svg+xml">
   <!-- Home-screen "app": manifest for Android/Chrome, apple-touch-icon + meta for iPhone (Share → Sur l'écran d'accueil) -->
   <link rel="manifest" href="{{R}}manifest.webmanifest">
@@ -15,7 +15,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="{{APPNAME}}">
-  <link rel="preload" href="{{R}}assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{R}}assets/fonts/sofia-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{R}}vendor/maplibre-gl.css?v={{V}}">
   <link rel="stylesheet" href="{{R}}assets/css/app.css?v={{V}}">
   <link rel="stylesheet" href="{{R}}assets/css/site.css?v={{V}}">{{ONECSS}}
@@ -58,6 +58,7 @@
         <div class="ava" id="ava" aria-hidden="true"><b id="ava-n">–</b></div>
         <div><div class="t1" id="resort-t1"></div><div class="t2" id="resort-t2"></div></div>
       </a>
+      <a class="open-line" id="open-line" href="#runs" hidden></a>
       <div class="now-foot" id="now-foot"></div>
     </div>
 
@@ -96,8 +97,7 @@
   <main>{{RUNSTODAY}}
     <!-- ======================= 48 h ======================= -->
     <section class="block" id="h48">
-      <span class="overline">0 – 48 h</span>
-      <h2 data-i18n="h48.title">Les 48 prochaines heures</h2>
+      <div class="sh"><h2 data-i18n="h48.title">Les 48 prochaines heures</h2><span class="overline">0 – 48 h</span></div>
       <p class="lead" data-i18n="h48.lead"></p>
       <div class="kpis" id="kpis-48"></div>
       <div class="grid cols-12">
@@ -116,8 +116,7 @@
 
     <!-- ======================= 15 days ======================= -->
     <section class="block" id="d15">
-      <span class="overline">J+2 – J+15</span>
-      <h2 data-i18n="d15.title">Les 15 prochains jours</h2>
+      <div class="sh"><h2 data-i18n="d15.title">Les 15 prochains jours</h2><span class="overline">J+2 – J+15</span></div>
       <p class="lead" data-i18n="d15.lead">51 scénarios ECMWF.</p>
       <div class="kpis" id="kpis-15"></div>
       <div class="grid cols-12">
@@ -138,8 +137,7 @@
 
 {{ONERUNS}}    <!-- ======================= Models ======================= -->
     <section class="block" id="models">
-      <span class="overline" id="models-over">Vérification locale</span>
-      <h2 data-i18n="models.title">Quel modèle croire, et quand ?</h2>
+      <div class="sh"><h2 data-i18n="models.title">Quel modèle croire, et quand ?</h2><span class="overline" id="models-over">Vérification locale</span></div>
       <p class="lead" data-i18n="models.lead"></p>
       <div class="grid cols-12">
         <div class="card span-7">
@@ -162,8 +160,7 @@
 
     <!-- ======================= Season ======================= -->
     <section class="block" id="season">
-      <span class="overline" id="season-over">Semaines 1 – 6 · Mois 1 – 6</span>
-      <h2 data-i18n="season.title">Semaines et saison</h2>
+      <div class="sh"><h2 data-i18n="season.title">Semaines et saison</h2><span class="overline" id="season-over">Semaines 1 – 6 · Mois 1 – 6</span></div>
       <p class="lead" data-i18n="season.lead"></p>
       <div class="grid cols-12">
         <div class="card span-6">
@@ -180,16 +177,14 @@
 
     <!-- ======================= Webcams ======================= -->
     <section class="block" id="cams"{{NOCAMS}}>
-      <span class="overline">Live</span>
-      <h2 data-i18n="cams.title">Webcams</h2>
+      <div class="sh"><h2 data-i18n="cams.title">Webcams</h2><span class="overline">Live</span></div>
       <p class="lead" data-i18n="cams.lead"></p>
       <div class="cams" id="cam-grid"></div>
     </section>
 
     <!-- ======================= Archive ======================= -->
     <section class="block" id="archive">
-      <span class="overline" id="archive-over">1950 → 2026</span>
-      <h2 data-i18n="archive.title">Archives et réanalyse</h2>
+      <div class="sh"><h2 data-i18n="archive.title">Archives et réanalyse</h2><span class="overline" id="archive-over">1950 → 2026</span></div>
       <p class="lead" data-i18n="archive.lead"></p>
       <div class="grid cols-12">
         <div class="card span-7">
