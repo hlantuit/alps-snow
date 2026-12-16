@@ -55,7 +55,6 @@ if (H) document.addEventListener('DOMContentLoaded', () => {
   q.addEventListener('keydown', e => {
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { if (hits.hidden) return; e.preventDefault(); sel = Math.max(0, Math.min(hits.children.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1))); mark(); }
     else if (e.key === 'Enter') { const a = hits.children[sel]; if (a) location.href = a.href; }
-    else if (e.key === 'Escape') { menu.open = false; menu.querySelector('summary').focus(); }
   });
   let loaded = null;
   const load = () => loaded ||= fetch(menu.dataset.menu).then(r => r.ok ? r.text() : Promise.reject(new Error(r.status))).then(html => {
@@ -75,7 +74,20 @@ if (H) document.addEventListener('DOMContentLoaded', () => {
     filter();
   }).catch(e => { loaded = null; console.warn('resorts menu:', e.message); });
   menu.addEventListener('toggle', () => { if (!menu.open) return; load(); if (matchMedia('(pointer: fine)').matches) q.focus(); });
-  document.addEventListener('click', e => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+});
+// The header's menus (resorts, languages) close by themselves: press outside, Escape, focus moved elsewhere, the other
+// menu opened, or the mouse gone from them for a moment (not while a search is typed)
+if (H) document.addEventListener('DOMContentLoaded', () => {
+  const menus = [...document.querySelectorAll('.sitebar details.villages, .sitebar details.langs')];
+  for (const m of menus) {
+    let timer = 0; const typed = () => !!m.querySelector('.vq')?.value.trim();
+    m.addEventListener('pointerenter', () => clearTimeout(timer));
+    m.addEventListener('pointerleave', e => { clearTimeout(timer); if (e.pointerType === 'mouse' && m.open && !typed()) timer = setTimeout(() => { if (!typed()) m.open = false; }, 400); });
+    m.addEventListener('focusout', e => { if (e.relatedTarget && !m.contains(e.relatedTarget)) m.open = false; });
+    m.addEventListener('toggle', () => { if (m.open) menus.forEach(o => { if (o !== m) o.open = false; }); });
+  }
+  document.addEventListener('pointerdown', e => menus.forEach(m => { if (m.open && !m.contains(e.target)) m.open = false; }), true);
+  document.addEventListener('keydown', e => { const m = e.key === 'Escape' && menus.find(x => x.open); if (m) { m.open = false; m.querySelector('summary').focus(); } });
 });
 if (H) document.addEventListener('click', e => {
   const a = e.target.closest && e.target.closest('a[data-lang]'); if (!a) return;
