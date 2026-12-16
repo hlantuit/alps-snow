@@ -1,0 +1,299 @@
+{
+ "generated": "2026-12-16T13:46:08.851Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.2,
+  "dT": -1,
+  "grad": 0.2,
+  "ddfW": 0.688,
+  "ddfS": 5.625,
+  "twMid": 0.281,
+  "tauCold": 86.25,
+  "rhoCold": 270
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Kaunertaler Gletscher 2188 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "184",
+   "name": "Pitztaler Gletscher",
+   "z": 2864,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.3,
+   "weight": 0.33
+  },
+  {
+   "id": "121",
+   "name": "Nauders",
+   "z": 1330,
+   "slope": 0,
+   "aspect": null,
+   "km": 17.4,
+   "weight": 0.23
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 188,
+   "stations": 1
+  },
+  {
+   "winter": "2023-24",
+   "observations": 463,
+   "stations": 2
+  },
+  {
+   "winter": "2024-25",
+   "observations": 455,
+   "stations": 2
+  },
+  {
+   "winter": "2025-26",
+   "observations": 459,
+   "stations": 2
+  },
+  {
+   "winter": "2026-27",
+   "observations": 144,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 62.8,
+    "calibrated": 18.9
+   },
+   "live": {
+    "default": 16.2,
+    "calibrated": 14.4
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 188,
+    "free": {
+     "default": 3.6,
+     "calibrated": 6
+    },
+    "live": {
+     "default": 3.5,
+     "calibrated": 3.2
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -1,
+     "grad": 0.2,
+     "ddfW": 0.688,
+     "ddfS": 5.625,
+     "twMid": 0.313,
+     "tauCold": 86.25,
+     "rhoCold": 270
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 463,
+    "free": {
+     "default": 90.6,
+     "calibrated": 26.5
+    },
+    "live": {
+     "default": 20.3,
+     "calibrated": 18.9
+    },
+    "params": {
+     "k": 1.325,
+     "dT": -0.813,
+     "grad": 0.2,
+     "ddfW": 0.813,
+     "ddfS": 6.5,
+     "twMid": 0.625,
+     "tauCold": 45,
+     "rhoCold": 272.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 455,
+    "free": {
+     "default": 53.9,
+     "calibrated": 14
+    },
+    "live": {
+     "default": 18.5,
+     "calibrated": 13.1
+    },
+    "params": {
+     "k": 1.212,
+     "dT": -1,
+     "grad": 0.2,
+     "ddfW": 0.625,
+     "ddfS": 6.125,
+     "twMid": 0.063,
+     "tauCold": 82.5,
+     "rhoCold": 275
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 459,
+    "free": {
+     "default": 59.1,
+     "calibrated": 19.4
+    },
+    "live": {
+     "default": 14.2,
+     "calibrated": 15
+    },
+    "params": {
+     "k": 1.175,
+     "dT": -1,
+     "grad": 0.2,
+     "ddfW": 0.75,
+     "ddfS": 5.625,
+     "twMid": 0.875,
+     "tauCold": 56.25,
+     "rhoCold": 265
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 144,
+    "free": {
+     "default": 12,
+     "calibrated": 10
+    },
+    "live": {
+     "default": 5.7,
+     "calibrated": 5.2
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.875,
+     "grad": 0.2,
+     "ddfW": 0.438,
+     "ddfS": 5,
+     "twMid": -0.375,
+     "tauCold": 135,
+     "rhoCold": 275
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 188,
+     "rmse": 6,
+     "bias": 3.5
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 258,
+     "rmse": 24.6,
+     "bias": 3.7
+    },
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 205,
+     "rmse": 8,
+     "bias": 0.9
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 16.9,
+     "bias": -6.1
+    },
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 198,
+     "rmse": 4.4,
+     "bias": 0.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 257,
+     "rmse": 22,
+     "bias": -13.6
+    },
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 202,
+     "rmse": 7.3,
+     "bias": 3.4
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "184",
+     "name": "Pitztaler Gletscher",
+     "z": 2864,
+     "n": 74,
+     "rmse": 10.5,
+     "bias": 5.7
+    },
+    {
+     "id": "121",
+     "name": "Nauders",
+     "z": 1330,
+     "n": 70,
+     "rmse": 2.1,
+     "bias": -0.8
+    }
+   ]
+  }
+ ]
+}
