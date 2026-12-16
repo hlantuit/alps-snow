@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-16T06:13:42.892Z",
- "updated": "2026-12-16T07:13",
+ "fetched": "2026-12-16T07:13:55.222Z",
+ "updated": "2026-12-16T08:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=grandbornand&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "CHINAILLON",
    "z": 1300,
-   "total": 28,
-   "quality": "Dure",
+   "total": 22,
+   "quality": "Douce",
    "lastSnowfall": 12,
    "lastSnowfallDate": "11/12/2026",
    "avalancheLevel": 2
@@ -15,8 +15,8 @@
   {
    "name": "MONT-LACHAT",
    "z": 2100,
-   "total": 105,
-   "quality": "Dure",
+   "total": 100,
+   "quality": "Douce",
    "lastSnowfall": 20,
    "lastSnowfallDate": "23/11/2026",
    "avalancheLevel": 2
