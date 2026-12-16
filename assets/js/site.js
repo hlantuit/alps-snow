@@ -21,15 +21,15 @@ export const VILLAGE = (() => {
 export const PAGE_LANG = H ? H.lang : null;
 // On a run's own page (/<area>/pistes/<run>/): the run's id
 export const RUN = (H && H.dataset.run) || null;
-// Test version: weather and runs on one page (/test/<village>/, DOMAIN.onePage; assets/js/one.js)
+// A village page: weather and runs on one page (assets/js/one.js)
 export const ONE = !!(H && 'one' in H.dataset);
 // Address of a page: pageUrl('meteo') (this village's weather), pageUrl('pistes') (the domain's runs), pageUrl('pistes', runId)
 export const pageUrl = (mode, run = null, lang = PAGE_LANG) => `${ROOT}${lang && lang !== 'fr' ? lang + '/' : ''}${mode === 'pistes' ? `${DOMAIN}/pistes/` : `${VILLAGE}/`}${run ? encodeURIComponent(run) + '/' : ''}`;
 // Folder of the baked data of this domain: <root>/<domain>/data/ (weather) or <root>/<domain>/pistes/data/ (runs)
 export const dataUrl = (mode = 'meteo') => (H ? `${ROOT}${DOMAIN}/${mode === 'pistes' ? 'pistes/' : ''}data/` : 'data/');
-// On a runs page, the Weather tab and the brand lead to the village last visited
+// On a runs page, the menu and the brand lead to the village last visited
 if (H && MODE === 'pistes' && VILLAGE !== (H.dataset.village || AREA)) document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('a[data-weather]').forEach(a => { a.href = pageUrl('meteo'); });
+  document.querySelectorAll('a[data-weather]').forEach(a => { a.href = pageUrl('meteo') + a.hash; });
 });
 // Each language has its own URL (for search engines); switching language follows the page's hreflang link.
 // The header's language links (one URL per language): remember the choice and keep the view (#hash)

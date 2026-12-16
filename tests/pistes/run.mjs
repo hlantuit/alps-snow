@@ -14,6 +14,9 @@ const srv = live ? null : http.createServer((q, r) => { const p = path.join(root
 const AREA = process.env.AREA || 'la-clusaz';
 // pages are built by scripts/build-pages.mjs: /<area>/pistes/ (FR), /en/<area>/pistes/ (EN); LIVE = the site root URL
 const base = (lang = 'fr') => `${live || 'http://localhost:8766/'}${lang === 'fr' ? '' : lang + '/'}${AREA}/pistes/`;
+// the village page holds the runs tools (#/classements ...) and the run panel (#/piste/<id>); env VILLAGE, default the area's first
+const VILLAGE = process.env.VILLAGE || (await import('../../assets/js/config.js')).ALL_DOMAINS.find(d => d.id === AREA).villages[0].id;
+const village = (lang = 'fr') => `${live || 'http://localhost:8766/'}${lang === 'fr' ? '' : lang + '/'}${VILLAGE}/`;
 const dataDir = path.join(root, AREA, 'pistes', 'data');
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
 // fake GPS fix in the middle of the longest run, to test the "locate me" pill
@@ -36,22 +39,22 @@ if (!live) await page.route('**/*', async route => {
   misses.add(url.slice(0, 120)); return route.fulfill({ status: 404, body: '' });
 });
 const run = JSON.parse(fs.readFileSync(path.join(dataDir, 'runs.json'))).runs.filter(r => !r.liaison && r.name).sort((a, b) => b.len - a.len)[0];
-// a run has its own page (/<area>/pistes/<id>/); 'run-old' checks that old links #/piste/<id> forward to it
+// a run has its own page (/<area>/pistes/<id>/); old links #/piste/<id> and #/<view> of the runs page lead to the village page
 const pages = [['home', ''], ['run', encodeURIComponent(run.id) + '/'], ['run-old', '#/piste/' + run.id], ['rankings', '#/classements'], ['rankings-sun', '#/classements?t=sunny&c=blue'], ['routes', '#/itineraires'], ['resorts', '#/stations?r=balme'], ['compare', '#/comparer'], ['finder', '#/trouver'], ['method', '#/methode']];
 for (const lang of (process.env.LANGS || 'fr,en').split(',')) { // env LANGS=fr,en,de,it,nl
   for (const [name, hash] of pages) {
-    await page.goto(base(lang) + hash, { waitUntil: 'load' });
+    await page.goto((hash.startsWith('#') && name !== 'run-old' ? village(lang) : base(lang)) + hash, { waitUntil: 'load' });
     await page.waitForTimeout(+(process.env.WAIT || (name === 'home' || name === 'routes' || name.startsWith('run') ? 5000 : 1500)));
-    const h1 = await page.$eval('h1', e => e.textContent).catch(() => '(no h1)');
-    console.log(lang, name.padEnd(13), h1.slice(0, 70));
+    const h1 = await page.evaluate(() => (document.querySelector('#run-panel:not([hidden]) h1') || document.querySelector('#app h1, #app h2'))?.textContent || '(no heading)');
+    console.log(lang, name.padEnd(13), h1.slice(0, 70).padEnd(50), page.url().replace(/^https?:\/\/[^/]+/, ''));
     if (process.env.TEXT) fs.writeFileSync(`${out}/${lang}-${name}.txt`, await page.evaluate(() => [document.title, document.body.innerText].join('\n')));
-    if (lang === 'fr' || name === 'run') await page.screenshot({ path: `${out}/${lang}-${name}.png`, fullPage: true, timeout: 60000 });
+    if ((lang === 'fr' || name === 'run') && page.url().includes('/pistes/')) await page.screenshot({ path: `${out}/${lang}-${name}.png`, fullPage: true, timeout: 60000 });
   }
 }
-// from a run page, a section of the header (hash route) must open on the runs page, and EN must keep the run
+// from a run page, the menu must open the village page's section, and EN must keep the run
 await page.goto(base() + encodeURIComponent(run.id) + '/', { waitUntil: 'load' }); await page.waitForTimeout(2500);
-await page.click('#nav a[data-k="classements"]'); await page.waitForTimeout(2500);
-console.log('NAV from run ->', page.url().replace(/^https?:\/\/[^/]+/, ''), '|', await page.$eval('h1', e => e.textContent).catch(() => '(no h1)'));
+await page.click('#nav a[href$="#runs"]'); await page.waitForTimeout(6000);
+console.log('NAV from run ->', page.url().replace(/^https?:\/\/[^/]+/, ''), '| runs section at', await page.evaluate(() => Math.round(document.querySelector('#runs').getBoundingClientRect().top)), 'px');
 await page.goto(base() + encodeURIComponent(run.id) + '/', { waitUntil: 'load' }); await page.waitForTimeout(1500);
 await page.click('.langs summary'); await page.click('.langs a[data-lang="en"]'); await page.waitForTimeout(3000);
 console.log('LANG from run ->', page.url().replace(/^https?:\/\/[^/]+/, ''), '|', await page.$eval('h1', e => e.textContent).catch(() => '(no h1)'));

@@ -20,7 +20,7 @@ for (const l of LANGS) await loadDict(l);
 // Version stamp for cache busting: a hash of the code and templates (line endings and path separators normalised, so a
 // Windows checkout and the Actions runner agree), so pages only change when code or data change
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
-// The runs app's styles for the one-page version, where it sits inside the weather page: every rule limited to .runs-app
+// The runs app's styles for the village pages, where it sits inside the weather page: every rule limited to .runs-app
 const { scopeCss } = await import('./scope-css.mjs');
 { const f = 'assets/pistes/css/embed.css', css = scopeCss(fs.readFileSync('assets/pistes/css/app.css', 'utf8'));
   if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n') !== css) fs.writeFileSync(f, css); }
@@ -163,17 +163,14 @@ function head(area, S, mode, lang, tx, run = null) {
 // The header every page shares; R is the relative path back to the site root. `area` is the page's folder: the village
 // (weather) or the domain (runs). On runs pages the Weather links lead to the first village; site.js swaps in the
 // village last visited (data-weather).
-function header(area, S, mode, lang, run, R, one = false) {
-  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const here = l => R + (one ? onePath(area, l) : pagePath(area, mode, l, run));
+function header(area, S, mode, lang, run, R) {
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const here = l => R + pagePath(area, mode, l, run);
   const dom = ALL_DOMAINS.find(d => d.id === S.domain); const many = dom.villages.length > 1;
-  const weather = one ? here(lang) : `${R}${pagePath(mode === 'meteo' ? area : dom.villages[0].id, 'meteo', lang)}`; const wAttr = mode === 'pistes' ? ' data-weather' : '';
-  const sections = one
-    ? [['now', L('Aujourd’hui', 'Today'), 'now runs-today'], ['h48', L('Prévisions', 'Forecast'), 'h48 d15'], ['runs', L('Pistes', 'Runs')], ['season', L('Saison', 'Season'), 'models season'], ['cams', 'Webcams'], ['archive', L('Archives', 'Archive')]]
-      .map(([id, t, ids]) => `<a href="#${id}"${ids ? ` data-ids="${ids}"` : ''}>${esc(t)}</a>`).join('')
-    : mode === 'meteo'
-    ? [['now', L('Maintenant', 'Now')], ['h48', '48 h'], ['d15', L('15 jours', '15 days')], ['models', L('Modèles', 'Models')], ['season', L('Saison', 'Season')], ['cams', 'Webcams'], ['archive', L('Archives', 'Archive')]]
-      .map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join('')
-    : ''; // the runs app writes its own sections
+  const weather = `${R}${pagePath(mode === 'meteo' ? area : dom.villages[0].id, 'meteo', lang)}`; const wAttr = mode === 'pistes' ? ' data-weather' : '';
+  // one menu for both kinds of page; on a runs or run page its links lead to the village page (data-weather, see site.js)
+  const at = mode === 'meteo' ? '' : weather;
+  const sections = [['now', L('Aujourd’hui', 'Today'), 'now runs-today'], ['h48', L('Prévisions', 'Forecast'), 'h48 d15'], ['runs', L('Pistes', 'Runs')], ['season', L('Saison', 'Season'), 'models season'], ['cams', 'Webcams'], ['archive', L('Archives', 'Archive')]]
+    .map(([id, t, ids]) => `<a href="${at}#${id}"${ids && !at ? ` data-ids="${ids}"` : ''}${at ? wAttr : ''}${at && id === 'runs' ? ' class="on"' : ''}>${esc(t)}</a>`).join('');
   const name = mode === 'meteo' ? S.name : S.D.name; const sub = mode === 'meteo' && many ? S.D.name : Pin(lang, S.region);
   // every resort, grouped by domain (weather pages: the villages; runs pages: each domain's runs), and the map of the
   // Alps: a small menu of plain links, so search engines follow them too
@@ -183,7 +180,7 @@ function header(area, S, mode, lang, run, R, one = false) {
   // the pass and analyses pages at the bottom
   const LANG_R = `${R}${lang === 'fr' ? '' : lang + '/'}`;
   const villages = `
-    <details class="villages" data-menu="${R}menu/${lang}-${mode === 'pistes' ? 'pistes' : 'meteo'}.html?v=${V}"><summary aria-label="${esc(L('Stations', 'Resorts'))}">${esc(L('Stations', 'Resorts'))}</summary><div>`
+    <details class="villages" data-menu="${R}menu/${lang}-meteo.html?v=${V}"><summary aria-label="${esc(L('Stations', 'Resorts'))}">${esc(L('Stations', 'Resorts'))}</summary><div>`
     + `<input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="${esc(L('Chercher une station…', 'Search a resort…'))}" aria-label="${esc(L('Chercher une station', 'Search a resort'))}">`
     + `<a class="all" href="${LANG_R}">${esc(L('Toutes les stations (carte)', 'All resorts (map)'))}</a>`
     + `<p class="none" hidden>${esc(L('Aucune station trouvée', 'No resort found'))}</p>`
@@ -195,11 +192,7 @@ function header(area, S, mode, lang, run, R, one = false) {
       <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="10" fill="#0f1726" stroke="rgba(148,180,255,.25)"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg><span class="home-t">Pistemeter</span></a>
     <a class="brand" id="brand" href="${weather}"${wAttr} aria-label="${esc(name)}">
       <span><b id="brand-name">${esc(name)}</b><small>${esc(sub)}</small></span>
-    </a>${villages}${one ? '' : `
-    <nav class="modes" aria-label="${esc(L('Rubriques', 'Sections'))}">
-      <a href="${weather}"${wAttr}${mode === 'meteo' ? ' aria-current="page"' : ''}>${esc(L('Neige & météo', 'Snow & weather'))}</a>
-      <a href="${R}${pagePath(S.domain, 'pistes', lang)}"${mode === 'pistes' ? ' aria-current="page"' : ''}>${esc(L('Pistes', 'Runs'))}</a>
-    </nav>`}
+    </a>${villages}
     <nav class="nav" id="nav" aria-label="${esc(L('Dans cette page', 'On this page'))}">${sections}</nav>
     <nav class="site" aria-label="Pistemeter"><a href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a></nav>
     <details class="langs"><summary aria-label="Langue / Language: ${LANG_NAME[lang]}">${lang.toUpperCase()}</summary><div>${LANGS.map(l => `<a href="${here(l)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}><b>${l.toUpperCase()}</b> ${LANG_NAME[l]}</a>`).join('')}</div></details>
@@ -213,15 +206,11 @@ const { footLine, buildContact } = await import('./contact.mjs');
 // every page: GoatCounter tag + the one-line footer (personal project · contact and legal notice, scripts/contact.mjs)
 const stats = html => footLine(html.replace('</head>', '  <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</head>'), BASE);
 
-// One-page version (test, DOMAIN.onePage): the weather page with the runs app in it, at /test/<village>/. Kept out of
-// search engines and the sitemap; the current pages stay as they are.
-const onePath = (area, lang) => `${lang === 'fr' ? '' : lang + '/'}test/${area}/`;
-const oneHead = (area, lang) => ['  <meta name="robots" content="noindex">', `  <link rel="canonical" href="${BASE}${pagePath(area, 'meteo', lang)}">`,
-  ...LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${onePath(area, l)}">`)].join('\n');
-const oneNote = (area, S, lang, R) => {
-  const vs = ALL_DOMAINS.find(d => d.id === S.domain).villages;
-  return `\n  <div class="one-test"><span>${esc(Lin(lang, 'Page d’essai : météo et pistes réunies.', 'Test page: weather and runs in one.'))}</span> <a href="${R}${pagePath(area, 'meteo', lang)}">${esc(Lin(lang, 'Version actuelle', 'Current version'))} →</a>`
-    + (vs.length > 1 ? `<nav>${vs.map(v => `<a href="${R}${onePath(v.id, lang)}"${v.id === area ? ' aria-current="page"' : ''}>${esc(v.name)}</a>`).join('')}</nav>` : '') + '</div>';
+// A village page holds the weather and the runs: oneRuns() is the section the runs app mounts in, onePanel() the run card
+// over the map (assets/js/one.js). In areas with several villages a row of links under the header leads from one to the other.
+const villageRow = (area, S, lang, R) => {
+  const vs = ALL_DOMAINS.find(d => d.id === S.domain).villages; if (vs.length < 2) return '';
+  return `\n  <nav class="one-villages" aria-label="${esc(S.D.name)}"><b>${esc(S.D.name)}</b>${vs.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}"${v.id === area ? ' aria-current="page"' : ''}>${esc(v.name)}</a>`).join('')}</nav>`;
 };
 const oneRuns = (S, lang) => `    <!-- ======================= Runs: assets/js/one.js mounts the runs app here ======================= -->
     <section class="block" id="runs">
@@ -240,15 +229,15 @@ const onePanel = lang => `  <aside class="run-panel" id="run-panel" role="dialog
 `;
 const ONE_JS = ['assets/js/one.js', ...['app', 'area', 'charts', 'data', 'i18n', 'map'].map(f => `assets/pistes/js/${f}.js`)];
 
-function writePage(area, S, mode, lang, run = null, sector = '', one = false) {
-  const p = one ? onePath(area, lang) : pagePath(area, mode, lang, run?.id); const R = '../'.repeat(p.split('/').filter(Boolean).length);
+function writePage(area, S, mode, lang, run = null, sector = '') {
+  const one = mode === 'meteo', p = pagePath(area, mode, lang, run?.id); const R = '../'.repeat(p.split('/').filter(Boolean).length);
   const tx = text(area, S, mode, lang, run, sector);
   const html = T[mode].replace(/\{\{(\w+)\}\}/g, (_, k) => ({
-    R, V, LANG: lang, AREA: area, TITLE: esc(tx.title), DESC: esc(tx.desc), HEAD: one ? oneHead(area, lang) : head(area, S, mode, lang, tx, run?.id),
+    R, V, LANG: lang, AREA: area, TITLE: esc(tx.title), DESC: esc(tx.desc), HEAD: head(area, S, mode, lang, tx, run?.id),
     ONEATTR: one ? ' data-one' : '', ONERUNS: one ? oneRuns(S, lang) : '', ONEPANEL: one ? onePanel(lang) : '',
     ONEMAP: one ? ONE_JS.map(f => `\n      "${R}${f}": "${R}${f}?v=${V}",`).join('') : '',
     ONECSS: one ? ['assets/pistes/css/embed.css', 'assets/css/one.css'].map(f => `\n  <link rel="stylesheet" href="${R}${f}?v=${V}">`).join('') : '',
-    PRE: prerender(area, S, mode, lang, tx, run), HEADER: header(area, S, mode, lang, run?.id, R, one) + (one ? oneNote(area, S, lang, R) : ''), ABOUT: about(area, S, mode, lang, run, R),
+    PRE: prerender(area, S, mode, lang, tx, run), HEADER: header(area, S, mode, lang, run?.id, R) + (one ? villageRow(area, S, lang, R) : ''), ABOUT: about(area, S, mode, lang, run, R),
     RUNATTR: run ? ` data-run="${esc(run.id)}"` : '',
     DOMATTR: ((d) => ` data-domain="${d.id}" data-village="${d.villages[0].id}" data-villages="${d.villages.map(v => v.id).join(' ')}"`)(ALL_DOMAINS.find(d => d.id === S.domain)),
     APPNAME: esc(S.app || S.name), TOPLABEL: esc(`${S.top.name} ${fmtN(S.top.z, lang)} m`), BASEZ: `${fmtN(S.base.z, lang)} m`, SITENAME: esc(S.name), MAPLABEL: esc(S.D.mapLabel || ''), CREDITS: Pin(lang, S.D.credits) || '',
@@ -279,7 +268,7 @@ function writePage(area, S, mode, lang, run = null, sector = '', one = false) {
   })[k] ?? `{{${k}}}`);
   if (/\{\{\w+\}\}/.test(html)) throw new Error(`unfilled placeholder in ${p}: ${html.match(/\{\{\w+\}\}/)[0]}`);
   fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), stats(html));
-  if (!one) pages.push({ p, area, mode, lang, run: run?.id });
+  pages.push({ p, area, mode, lang, run: run?.id });
 }
 
 // The old address of a run: forwards at once to its page now (search engines read this as a move). Not in the sitemap.
@@ -292,9 +281,11 @@ function forward(p, to, canonical, lang, name) {
 
 for (const dom of ALL_DOMAINS) {
   if (ONLY && !ONLY.includes(dom.id)) continue;
-  for (const v of dom.villages) { const S = await areaInfo(v.id); for (const lang of LANGS) { writePage(v.id, S, 'meteo', lang); if (S.D.onePage) writePage(v.id, S, 'meteo', lang, null, '', true); } }
+  for (const v of dom.villages) { const S = await areaInfo(v.id); for (const lang of LANGS) writePage(v.id, S, 'meteo', lang); }
   const S = await areaInfo(dom.villages[0].id); // the runs pages: the domain, with its first village for coordinates
   for (const lang of LANGS) writePage(dom.id, S, 'pistes', lang);
+  // the test addresses of 16 Dec 2026 (/test/<village>/) lead to the village pages
+  if (dom.id === 'les-sybelles') for (const v of dom.villages) for (const lang of LANGS) { const u = pagePath(v.id, 'meteo', lang); forward(`${lang === 'fr' ? '' : lang + '/'}test/${v.id}`, `${lang === 'fr' ? '../../' : '../../../'}${u}`, BASE + u, lang, v.name); }
   // one page per named run; pages of runs that no longer exist are removed, or forward to the run they were joined to
   const j = readJson(`${dom.id}/pistes/data/runs.json`);
   const runs = (j?.runs || []).filter(r => r.name);
@@ -388,7 +379,7 @@ function home(lang) {
   // Les Sybelles heads the home list and the drop-down (the owner's choice); the others in AREA_IDS order
   const FIRST = 'les-sybelles';
   const areas = [...ALL_DOMAINS].sort((a, b) => (b.id === FIRST) - (a.id === FIRST)).map(d => {
-    const f = areaFacts(d, lang); const runsUrl = `${R}${pagePath(d.id, 'pistes', lang)}`;
+    const f = areaFacts(d, lang); const runsUrl = `${R}${pagePath(d.villages[0].id, 'meteo', lang)}#runs`;
     // card: two parallel sections, each a heading and pill buttons; a small icon says weather (snowflake) or runs (slope)
     const ICON_W = '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v13M2.4 4.75l11.2 6.5M2.4 11.25l11.2-6.5M6.2 2.6 8 4.2l1.8-1.6M6.2 13.4 8 11.8l1.8 1.6"/></svg>';
     const ICON_R = '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 13.5 6 6l2.5 3.5L11 4.5l3.5 9z"/><path d="M5 13.5c1.5-2 3.5-2.5 6-3"/></svg>';
@@ -567,7 +558,7 @@ function passes(lang) {
     undiscounted: L('plein tarif avant remise en ligne, jour de pointe ({0})', 'full price before the online discount, peak day ({0})', x.on ? dfmt(x.on) : ''),
     'range-max': L('haut de la fourchette publiée', 'top of the published range') })[x.basis];
   const notes = x => [...(x.basis ? [BASIS(x)] : []), ...(x.notes || []).map(k => NOTE[k]), ...(x.dynamic && !(x.notes || []).includes('dynamic') ? [NOTE.dynamic] : [])].filter(Boolean);
-  const runsUrl = x => x.d ? `${R}${pagePath(x.d.id, 'pistes', lang)}` : null;
+  const runsUrl = x => x.d ? `${R}${pagePath(x.d.villages[0].id, 'meteo', lang)}#runs` : null;
   const W = passWorld();
   const RN = { fr: L('France', 'France'), alpes: L('Alpes', 'Alps'), europe: L('Reste de l’Europe', 'Rest of Europe'), amerique: L('Amérique du Nord', 'North America'),
     japon: L('Japon', 'Japan'), sud: L('Hémisphère sud', 'Southern hemisphere'), monde: L('Monde', 'World') };

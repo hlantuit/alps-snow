@@ -77,12 +77,14 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   (`assets/js/runs-today.js`, loads runs.json when near the screen; built only where at least `MIN_RANKED` = 12 named runs
   of 300 m or more exist) and a 3-day forecast card on every run page (`forecastCard`), from `fc` in snowprofile.json
   (`skiDays` in `assets/js/run-weather.js`, written hourly by update-bulletin.mjs: keep it small, 194 villages an hour).
-- **One page per resort, TEST (16 Dec 2026, Les Sybelles only)**: `/test/<village>/` in five languages (noindex, not in the
-  sitemap), for areas with `onePage: true`. The weather page with the runs app in its `#runs` section (loaded when near the
-  screen) and a run's card in a panel over the map: `assets/js/one.js` + `assets/css/one.css`, `routeOne()` in the runs app,
-  `ONE` in site.js (`<html data-one>`), `one*` helpers in build-pages. Addresses `#/<view>`, `#/piste/<id>`. The build writes
-  `assets/pistes/css/embed.css` from app.css (scope-css.mjs): never edit it. The current pages are unchanged; replacing
-  them, or adding areas, needs the owner's go-ahead.
+- **One page per resort (16 Dec 2026, every area, owner's go-ahead)**: `/<village>/` holds the weather and the runs. The runs app
+  mounts in its `#runs` section (loaded when near the screen) and a run's card opens in a panel over the map:
+  `assets/js/one.js` + `assets/css/one.css`, `routeOne()` in the runs app, `ONE` in site.js (`<html data-one>`), `oneRuns` /
+  `onePanel` / `villageRow` in build-pages. Addresses `/<village>/#/<view>` and `#/piste/<id>`. `/<domain>/pistes/` and the run
+  pages stay as entry pages for search engines and shared links: same menu, and what is opened there leads to the village
+  page (`FWD` in the runs app; old `#/…` links too). The build writes `assets/pistes/css/embed.css` from app.css
+  (scope-css.mjs): never edit it. Opening a run in the panel is counted in GoatCounter under its run page's address.
+  Code goes online up to an hour before the pages are rebuilt: new behaviour must not break the pages of the last build.
 - **Rebase without `-X theirs`** when i18n files changed: it dropped 38 texts of another session (15 Dec). After a rebase
   run `i18n-catalogue.mjs --check`.
 - **School holidays post** (/analyses/vacances-scolaires/, 12 Dec 2026): `python -P scripts/holidays/build.py <cache>` →
@@ -165,9 +167,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   `manifest.webmanifest`. `<html data-area data-domain data-village data-villages>` tell `site.js` where it is. Each page has its own title, description, canonical,
   hreflang (incl. x-default), Open Graph, JSON-LD and a pre-rendered summary (removed by the app on start) for
   search engines. **Never edit the generated `index.html` files: edit the templates and rerun the build.**
-- One header for every page (`header()` in build-pages, styles in `assets/css/site.css`): area, Weather / Runs tabs,
-  the mode's sections (weather: static anchors; runs: written by the app into `#nav`), FR / EN as plain links.
-  Inside the runs app the other views stay hash routes of `/<area>/pistes/`; on a run page they forward there.
+- One header for every page (`header()` in build-pages, styles in `assets/css/site.css`): area, one menu (Today, Forecast, Runs, Season, Webcams, Archive),
+  the languages as plain links. On runs pages the menu links to the village page last visited (`data-weather`).
 - One map for both modes: `assets/js/basemap.js` (IGN relief decoded in the browser, hillshade, LiDAR, 3D, IGN lifts,
   buildings loaded only from zoom 12.5 and never on mini maps, the runs from `<area>/pistes/data/pistes.geojson`,
   hover halo, click). `assets/js/map.js` adds the snow layers (a run click opens its page); `assets/pistes/js/map.js`

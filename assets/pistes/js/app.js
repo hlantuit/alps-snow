@@ -1,4 +1,6 @@
-// Router and pages. Each run has its own page /<area>/pistes/<id>/ (RUN, from <html data-run>); the other views are hash
+// Router and pages. On a village page (ONE) this app fills the runs section and the run panel: see routeOne(). The
+// addresses of its own, /<area>/pistes/ and a page per run, are entry pages for search engines and shared links: what
+// you open from there leads to the village page (FWD). Each run has its own page /<area>/pistes/<id>/ (RUN, from <html data-run>); the other views are hash
 // routes of /<area>/pistes/: #/ (map), #/classements, #/itineraires, #/stations, #/comparer, #/trouver, #/methode
 import { L, P, getLang, setLang, fmt, m, len, deg, pct, degPct, dur, monthName, doyDate, colourName, colourPlural, aspectName, liftType, COLOURS } from './i18n.js';
 import { D, init, load, runName, unnamedNote, resortName, liftName, liftLabel, sunWord, winterSun, summary, slopeFeel, similar, runUrl } from './data.js';
@@ -26,20 +28,31 @@ const RESORT_SHORT = A.short || {}; // optional in the area files
 const rs = id => RESORT_SHORT[id] || resortName(id);
 const liftIco = `<svg class="lift-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5l20-3"/><path d="M12 3.5V10"/><rect x="7" y="10" width="10" height="7" rx="2"/><path d="M9 17v3M15 17v3"/></svg>`;
 const flagIco = `<svg viewBox="0 0 32 32" fill="none"><path d="M9 4v25" stroke="#eaf1fb" stroke-width="2" stroke-linecap="round"/><path d="M10 5h14l-3 5 3 5H10z" fill="#eaf1fb" opacity=".92"/></svg>`;
+// the header carries the site's menu: every view but this page's own lives on the village page
+const FWD = !ONE && !!$('#nav a'), onVillage = h => pageUrl('meteo') + h;
+const openRun = id => { location.href = ONE ? '#/piste/' + encodeURIComponent(id) : FWD ? onVillage('#/piste/' + encodeURIComponent(id)) : runUrl(id); };
+if (FWD) document.addEventListener('click', e => {
+  const a = e.target.closest?.('a[href]'); if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || a.closest('.sitebar')) return;
+  const u = new URL(a.href, location.href), base = new URL(pageUrl('pistes')); if (u.origin !== base.origin || !u.pathname.startsWith(base.pathname)) return;
+  const rest = u.pathname.slice(base.pathname.length).replace(/\/$/, ''), own = RUN && rest === encodeURIComponent(RUN);
+  const to = u.hash.startsWith('#/') ? u.hash : own || rest.includes('/') ? null : rest ? '#/piste/' + rest : '#runs';
+  if (to) { e.preventDefault(); location.href = onVillage(to); }
+});
 let mapApi = null; // the home map is kept alive between visits
 
 // ---------- shell ----------
 const NAV = [['', () => L('Carte', 'Map')], ['classements', () => L('Classements', 'Rankings')], ['itineraires', () => L('Itinéraires', 'Routes')], ['stations', () => (RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors'))], ['comparer', () => L('Comparer', 'Compare')], ['trouver', () => L('Trouve-moi une piste', 'Find me a run')], ['methode', () => L('Méthode', 'Method')]];
 function shell() {
-  $('#nav').innerHTML = NAV.map(([k, t]) => `<a href="${RUN ? pageUrl('pistes') : ''}#/${k}" data-k="${k}">${t()}</a>`).join('');
+  if (!FWD) $('#nav').innerHTML = NAV.map(([k, t]) => `<a href="${RUN ? pageUrl('pistes') : ''}#/${k}" data-k="${k}">${t()}</a>`).join('');
   $$('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === getLang()));
   $('#foot').innerHTML = (OFFICIAL_LIST ? L('Données libres : liste officielle des pistes <a href="{0}">{1}</a> (Lumiplan), tracés et remontées <a href="https://www.openstreetmap.org/copyright">© contributeurs OpenStreetMap</a> (ODbL), relief <a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD et RGE ALTI (Licence ouverte), neige Copernicus Sentinel-2. Site indépendant, sans lien avec les stations. Valeurs calculées : elles ne remplacent ni le plan officiel ni le balisage. <a href="{2}">{3} →</a>', 'Data: official run list <a href="{0}">{1}</a> (Lumiplan), lines and lifts <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL), terrain <a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD and RGE ALTI (Etalab Open Licence), snow Copernicus Sentinel-2. Independent site, not affiliated with the resorts. Computed values: they do not replace the official map or the markers on the slopes. <a href="{2}">{3} →</a>', A.official.url, A.official.host, pageUrl('meteo'), esc(T(A.weather))) : L('Données libres : tracés et remontées <a href="https://www.openstreetmap.org/copyright">© contributeurs OpenStreetMap</a> (ODbL), relief {0}, neige Copernicus Sentinel-2. Site indépendant, sans lien avec les stations. Valeurs calculées : elles ne remplacent ni le plan officiel ni le balisage. <a href="{1}">{2} →</a>', 'Data: lines and lifts <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL), terrain {0}, snow Copernicus Sentinel-2. Independent site, not affiliated with the resorts. Computed values: they do not replace the official map or the markers on the slopes. <a href="{1}">{2} →</a>', TERRAIN_SRC(), pageUrl('meteo'), esc(T(A.weather))));
 }
-function setNav(k) { $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.k === k)); }
+function setNav(k) { if (!FWD) $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.k === k)); }
 
 // ---------- router ----------
 async function route() {
   if (ONE) return routeOne();
+  if (FWD && location.hash.startsWith('#/') && location.hash.length > 2) return location.replace(onVillage(location.hash));
   // A run page shows its run; any other view lives on the runs page. Old links #/piste/<id> go to the run's page.
   if (RUN && location.hash.length > 1) return location.replace(pageUrl('pistes') + location.hash);
   if (!RUN && location.hash.startsWith('#/piste/')) return location.replace(runUrl(decodeURIComponent(location.hash.slice(8))));
@@ -148,7 +161,7 @@ function searchBox(input, box, pick) {
     const lifts = D.lifts.filter(l => l.name && norm(l.name).includes(s)).slice(0, 3).map(l => ({ name: l.name, href: '#/stations?r=' + l.resort, ico: liftIco, sub: liftType(l.type) }));
     items = [...runs, ...lifts]; draw();
   };
-  input.onkeydown = e => { if (!items.length) return; if (e.key === 'ArrowDown') { k = (k + 1) % items.length; draw(); e.preventDefault(); } else if (e.key === 'ArrowUp') { k = (k - 1 + items.length) % items.length; draw(); e.preventDefault(); } else if (e.key === 'Enter') { const it = items[Math.max(0, k)]; if (it.run && pick) { pick(it.run); box.hidden = true; } else location.href = it.href; } else if (e.key === 'Escape') { items = []; draw(); } };
+  input.onkeydown = e => { if (!items.length) return; if (e.key === 'ArrowDown') { k = (k + 1) % items.length; draw(); e.preventDefault(); } else if (e.key === 'ArrowUp') { k = (k - 1 + items.length) % items.length; draw(); e.preventDefault(); } else if (e.key === 'Enter') { const it = items[Math.max(0, k)]; if (it.run && pick) { pick(it.run); box.hidden = true; } else if (it.run) openRun(it.run.id); else location.href = it.href; } else if (e.key === 'Escape') { items = []; draw(); } };
   input.onblur = () => setTimeout(() => { box.hidden = true; }, 200);
 }
 
@@ -279,7 +292,7 @@ async function runPage(id) {
     C.bars($('#c-fam2'), [{ label: runName(r), v: r.slope.s100, hl: true }, ...fam.map(f => ({ label: `${f.name} (${f.resort})`, v: f.slope.s100 }))], { unit: '°' });
   }
   if (ONE) return;
-  const mini = createMap($('#mini'), { mini: true, onClick: x => { location.href = runUrl(x); }, onReady: api => { api.focus(r.id, 40); api.filter(p => p.id === r.id || true); } });
+  const mini = createMap($('#mini'), { mini: true, onClick: openRun, onReady: api => { api.focus(r.id, 40); api.filter(p => p.id === r.id || true); } });
   mapApi = mini;
 }
 
@@ -369,7 +382,7 @@ async function routesPage() {
   <section class="wrap section"><div class="kicker blue">${RES ? L('Retour au village', 'Back to the village') : L('Retour en bas', 'Back down')}</div><h2>${RES ? L('Du sommet au front de neige', 'From the top to the village') : L('Du sommet au bas de chaque secteur', 'From the top to the bottom of each sector')}</h2><div class="grid g2" style="margin-top:12px">${vcards}</div></section>`;
   const q = await load('quality.json');
   const looseMarks = q.loose.filter(l => l.end).map(l => ({ type: 'Feature', properties: { k: 'loose' }, geometry: { type: 'Point', coordinates: l.at } }));
-  const map = createMap($('#rmap'), { mini: true, onClick: x => { location.href = ONE ? '#/piste/' + encodeURIComponent(x) : runUrl(x); }, onReady: api => { api.marks(looseMarks); show('longest', false); } });
+  const map = createMap($('#rmap'), { mini: true, onClick: openRun, onReady: api => { api.marks(looseMarks); show('longest', false); } });
   mapApi = map;
   const show = (id, scroll = true) => {
     const rt = R[id]; if (!rt || !map.ready) return; const f = routeFeatures(rt); const all = f.flatMap(x => x.geometry.coordinates);

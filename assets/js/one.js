@@ -1,10 +1,9 @@
-// One page per resort (test version, /test/<village>/): the weather page, with the runs app (assets/pistes/) mounted in
+// A village page (/<village>/) holds everything about the resort: the weather, with the runs app (assets/pistes/) mounted in
 // its #runs section and a run's card in a panel over the map. The runs app is fetched only when its section comes near
 // the screen or a run is opened. Addresses: #/<view> for the runs tools, #/piste/<id> for a run; the page's own
 // sections keep plain anchors (#h48).
 import { L } from './i18n.js';
-import { ROOT, DOMAIN, PAGE_LANG, pageUrl, dataUrl } from './site.js';
-import { ALL_DOMAINS } from './config.js';
+import { pageUrl, dataUrl } from './site.js';
 
 const $ = id => document.getElementById(id);
 const COLS = ['green', 'blue', 'red', 'black'];
@@ -30,12 +29,21 @@ export function initOne(state) {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && openId) close(); });
   addEventListener('hashchange', e => { const was = new URL(e.oldURL).hash; if (runOf() && !isRun(was)) before = was; sync(); });
   sync();
-  // opened straight on the runs: stay there while the sections above fill in, until the reader moves
-  if (location.hash === '#runs' || (location.hash.startsWith('#/') && !runOf())) {
-    const go = () => $('runs').scrollIntoView({ behavior: 'instant' }), ro = new ResizeObserver(go), stop = () => ro.disconnect();
-    go(); ro.observe(document.body); setTimeout(stop, 10000);
-    for (const ev of ['wheel', 'touchstart', 'pointerdown', 'keydown']) addEventListener(ev, stop, { once: true, passive: true });
-  }
+  // opened straight on a section, or sent to one by the menu
+  const at = runOf() ? null : location.hash.startsWith('#/') ? $('runs') : $(location.hash.slice(1));
+  if (at) { at.scrollIntoView({ behavior: 'instant' }); hold(at); }
+  document.addEventListener('click', e => { const a = e.target.closest?.('#nav a[href^="#"]'); if (a) hold($(a.hash.slice(1))); });
+}
+
+// stay on a section while the ones above it fill in (the runs load when the page passes them), until the reader moves
+let release = null;
+function hold(at) {
+  release?.(); if (!at) return;
+  let first = true; // an observer always reports once at the start
+  const ro = new ResizeObserver(() => { if (first) first = false; else at.scrollIntoView({ behavior: 'instant' }); });
+  const evs = ['wheel', 'touchstart', 'pointerdown', 'keydown'], timer = setTimeout(() => release?.(), 10000);
+  release = () => { ro.disconnect(); clearTimeout(timer); evs.forEach(ev => removeEventListener(ev, release)); release = null; };
+  ro.observe(document.body); evs.forEach(ev => addEventListener(ev, release, { passive: true }));
 }
 
 // the address decides what is open, so the browser's back button closes a run
@@ -46,6 +54,7 @@ function sync() {
   if (id) {
     if (!openId) opener = document.activeElement;
     $('run-full').href = pageUrl('pistes', id);
+    try { window.goatcounter?.count?.({ path: new URL(pageUrl('pistes', id)).pathname }); } catch { /* visit counts only */ }
     $('run-body').innerHTML = `<p class="empty">${L('Chargement…', 'Loading…')}</p>`;
     p.hidden = false; p.scrollTop = 0; p.focus({ preventScroll: true });
     base()?.loaded.then(b => {
@@ -58,18 +67,14 @@ function sync() {
 // back to the address the reader had before opening a run, without moving the page
 function close() { history.pushState(null, '', location.pathname + location.search + before); sync(); }
 
-// links to a run's page open the panel here, links to the runs page lead to the section, and links to the domain's
-// villages stay in the test version; a new tab (Ctrl, middle button) gets the real address
+// links to a run's page open the panel here, links to the runs page lead to the section; a new tab (Ctrl, middle button) gets the real address
 function links(e) {
   const a = e.target.closest?.('a[href]');
-  if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || a.id === 'run-full' || a.closest('.one-test, .langs')) return;
+  if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || a.id === 'run-full' || a.closest('.langs')) return;
   const u = new URL(a.href, location.href); if (u.origin !== location.origin) return;
   const runs = new URL(pageUrl('pistes')).pathname, rest = u.pathname.startsWith(runs) ? u.pathname.slice(runs.length).replace(/\/$/, '') : null;
   const to = rest === '' ? (u.hash.startsWith('#/') ? u.hash : '#runs') : rest && !rest.includes('/') ? '#/piste/' + rest : null;
   if (to) { e.preventDefault(); if (location.hash === to && !isRun(to)) $('runs').scrollIntoView(); else location.hash = to; return; }
-  const pre = `${ROOT}${PAGE_LANG === 'fr' ? '' : PAGE_LANG + '/'}`;
-  const v = ALL_DOMAINS.find(d => d.id === DOMAIN)?.villages.find(x => new URL(`${pre}${x.id}/`).pathname === u.pathname);
-  if (v) { e.preventDefault(); location.href = `${pre}test/${v.id}/`; }
 }
 
 // on the map: search a run by name, and choose the colours shown
