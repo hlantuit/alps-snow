@@ -47,6 +47,11 @@
 }
 .runs-app .note { font-size: 13px; color: var(--ink-3); margin-top: 8px; }
 .runs-app .pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--line-2); color: var(--ink-2); white-space: nowrap; }
+.runs-app .pill.st::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.runs-app .st.open { color: #8fe0b0; }
+.runs-app .st.part, .runs-app .st.plan { color: var(--sun); }
+.runs-app .st.closed { color: #ff9a8a; }
+.runs-app .pill.st { border-color: currentColor; }
 .runs-app .pill.warn { color: var(--sun); border-color: rgba(255, 200, 97, 0.35); }
 .runs-app .pill.hard { color: #ff9a8a; border-color: rgba(255, 122, 89, 0.35); }
 .runs-app .pill.easy { color: #8fe0b0; border-color: rgba(47, 196, 107, 0.35); }
