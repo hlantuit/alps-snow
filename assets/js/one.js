@@ -3,7 +3,7 @@
 // the screen or a run is opened. Addresses: #/<view> for the runs tools, #/piste/<id> for a run; the page's own
 // sections keep plain anchors (#h48).
 import { L } from './i18n.js';
-import { ROOT, DOMAIN, PAGE_LANG, pageUrl } from './site.js';
+import { ROOT, DOMAIN, PAGE_LANG, pageUrl, dataUrl } from './site.js';
 import { ALL_DOMAINS } from './config.js';
 
 const $ = id => document.getElementById(id);
@@ -82,11 +82,15 @@ function mapTools() {
   const q = find.querySelector('input'), hits = find.querySelector('.run-hits');
   find.querySelectorAll('.run-cols button').forEach(b => b.onclick = () => {
     const c = b.dataset.c; on.has(c) ? on.delete(c) : on.add(c); b.setAttribute('aria-pressed', String(on.has(c)));
-    base()?.filter(p => (COLS.includes(p.c) ? on.has(p.c) : on.size === COLS.length));
+    base()?.loaded.then(m => m.filter(p => (COLS.includes(p.c) ? on.has(p.c) : on.size === COLS.length)));
   });
-  q.oninput = () => {
-    const s = fold(q.value.trim()), seen = new Set();
-    const rows = s.length < 2 ? [] : (base()?.pistes?.features || []).map(f => f.properties)
+  // the run list, read here too: on a slow phone the map takes a while to have it
+  let list = null;
+  const load = () => list ||= fetch(`${dataUrl('pistes')}pistes.geojson`).then(r => r.json()).then(g => g.features).catch(() => { list = null; return []; });
+  q.onfocus = load;
+  q.oninput = async () => {
+    const all = base()?.pistes?.features || await load(), s = fold(q.value.trim()), seen = new Set();
+    const rows = s.length < 2 ? [] : all.map(f => f.properties)
       .filter(p => p.name && fold(p.name).includes(s) && !seen.has(p.id) && seen.add(p.id))
       .sort((a, b) => fold(a.name).indexOf(s) - fold(b.name).indexOf(s) || a.name.localeCompare(b.name)).slice(0, 8);
     hits.hidden = !rows.length;
