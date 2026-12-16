@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-16T07:13:39.109Z",
- "updated": "2026-12-16T08:13",
+ "fetched": "2026-12-16T09:14:12.138Z",
+ "updated": "2026-12-16T10:14",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=aussois&lang=fr&isSoir=false",
  "stations": [
   {
@@ -26,8 +26,8 @@
    "z": 2190,
    "total": 40,
    "quality": "Dure",
-   "lastSnowfall": 60,
-   "lastSnowfallDate": "12/12/2026",
+   "lastSnowfall": 40,
+   "lastSnowfallDate": "16/12/2026",
    "avalancheLevel": 2
   }
  ],
