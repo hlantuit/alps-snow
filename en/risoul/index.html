@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-area="risoul" data-mode="meteo" data-domain="la-foret-blanche" data-village="vars" data-villages="vars risoul">
+<html lang="en" data-area="risoul" data-mode="meteo" data-domain="la-foret-blanche" data-village="vars" data-villages="vars risoul" data-one>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -28,9 +28,11 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Risoul Météo">
   <link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=b34117a16a">
-  <link rel="stylesheet" href="../../assets/css/app.css?v=b34117a16a">
-  <link rel="stylesheet" href="../../assets/css/site.css?v=b34117a16a">
+  <link rel="stylesheet" href="../../vendor/maplibre-gl.css?v=cff873a179">
+  <link rel="stylesheet" href="../../assets/css/app.css?v=cff873a179">
+  <link rel="stylesheet" href="../../assets/css/site.css?v=cff873a179">
+  <link rel="stylesheet" href="../../assets/pistes/css/embed.css?v=cff873a179">
+  <link rel="stylesheet" href="../../assets/css/one.css?v=cff873a179">
   <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -40,15 +42,12 @@
     <a class="brand" id="brand" href="../../en/risoul/" aria-label="Risoul">
       <span><b id="brand-name">Risoul</b><small>La Forêt Blanche</small></span>
     </a>
-    <details class="villages" data-menu="../../menu/en-meteo.html?v=b34117a16a"><summary aria-label="Resorts">Resorts</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Search a resort…" aria-label="Search a resort"><a class="all" href="../../en/">All resorts (map)</a><p class="none" hidden>No resort found</p><span class="dom">Pistemeter</span><a class="own" href="../../en/analyses/">Analyses</a></div></details>
-    <nav class="modes" aria-label="Sections">
-      <a href="../../en/risoul/" aria-current="page">Snow &amp; weather</a>
-      <a href="../../en/la-foret-blanche/pistes/">Runs</a>
-    </nav>
-    <nav class="nav" id="nav" aria-label="On this page"><a href="#now">Now</a><a href="#h48">48 h</a><a href="#d15">15 days</a><a href="#models">Models</a><a href="#season">Season</a><a href="#cams">Webcams</a><a href="#archive">Archive</a></nav>
+    <details class="villages" data-menu="../../menu/en-meteo.html?v=cff873a179"><summary aria-label="Resorts">Resorts</summary><div><input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="Search a resort…" aria-label="Search a resort"><a class="all" href="../../en/">All resorts (map)</a><p class="none" hidden>No resort found</p><span class="dom">Pistemeter</span><a class="own" href="../../en/analyses/">Analyses</a></div></details>
+    <nav class="nav" id="nav" aria-label="On this page"><a href="#now" data-ids="now runs-today">Today</a><a href="#h48" data-ids="h48 d15">Forecast</a><a href="#runs">Runs</a><a href="#season" data-ids="models season">Season</a><a href="#cams">Webcams</a><a href="#archive">Archive</a></nav>
     <nav class="site" aria-label="Pistemeter"><a href="../../en/analyses/">Analyses</a></nav>
     <details class="langs"><summary aria-label="Langue / Language: English">EN</summary><div><a href="../../risoul/" hreflang="fr" lang="fr" data-lang="fr"><b>FR</b> Français</a><a href="../../en/risoul/" hreflang="en" lang="en" data-lang="en" aria-current="true"><b>EN</b> English</a><a href="../../de/risoul/" hreflang="de" lang="de" data-lang="de"><b>DE</b> Deutsch</a><a href="../../it/risoul/" hreflang="it" lang="it" data-lang="it"><b>IT</b> Italiano</a><a href="../../nl/risoul/" hreflang="nl" lang="nl" data-lang="nl"><b>NL</b> Nederlands</a></div></details>
   </header>
+  <nav class="one-villages" aria-label="La Forêt Blanche"><b>La Forêt Blanche</b><a href="../../en/vars/">Vars</a><a href="../../en/risoul/" aria-current="page">Risoul</a></nav>
 
   <section id="prerender" class="wrap">
     <h1>Risoul: snow report and weather</h1>
@@ -170,6 +169,15 @@
       </div>
     </section>
 
+    <!-- ======================= Runs: assets/js/one.js mounts the runs app here ======================= -->
+    <section class="block" id="runs">
+      <span class="overline">La Forêt Blanche</span>
+      <h2>All runs</h2>
+      <p class="lead">Each run opens its card without leaving the page: snow, sun, slope and weather.</p>
+      <nav class="runs-nav" id="runs-nav" aria-label="Runs"></nav>
+      <div class="runs-app" id="app"><p class="empty">Loading…</p></div>
+    </section>
+
     <!-- ======================= Models ======================= -->
     <section class="block" id="models">
       <span class="overline" id="models-over">Vérification locale</span>
@@ -273,34 +281,45 @@
     </div>
   </footer>
 
+  <aside class="run-panel" id="run-panel" role="dialog" aria-label="Run card" tabindex="-1" hidden>
+    <div class="run-bar"><a id="run-full" href="#">Open the run’s page ↗</a><button type="button" id="run-close" aria-label="Close">×</button></div>
+    <div class="runs-app" id="run-body"></div>
+  </aside>
   <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
 
-  <script src="../../vendor/d3.min.js?v=b34117a16a"></script>
-  <script src="../../vendor/maplibre-gl.js?v=b34117a16a"></script>
+  <script src="../../vendor/d3.min.js?v=cff873a179"></script>
+  <script src="../../vendor/maplibre-gl.js?v=cff873a179"></script>
   <!-- Version stamp: bumped with every code change so browsers fetch all modules afresh (no stale mix of old and new code) -->
   <script type="importmap">
 {
     "imports": {
-      "../../assets/js/app.js": "../../assets/js/app.js?v=b34117a16a",
-      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=b34117a16a",
-      "../../assets/js/charts.js": "../../assets/js/charts.js?v=b34117a16a",
-      "../../assets/js/config.js": "../../assets/js/config.js?v=b34117a16a",
-      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=b34117a16a",
-      "../../assets/js/data.js": "../../assets/js/data.js?v=b34117a16a",
-      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=b34117a16a",
-      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=b34117a16a",
-      "../../assets/js/map.js": "../../assets/js/map.js?v=b34117a16a",
-      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=b34117a16a",
-      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=b34117a16a",
-      "../../assets/js/trees.js": "../../assets/js/trees.js?v=b34117a16a",
-      "../../assets/js/run-weather.js": "../../assets/js/run-weather.js?v=b34117a16a",
-      "../../assets/js/runs-today.js": "../../assets/js/runs-today.js?v=b34117a16a",
-      "../../assets/js/site.js": "../../assets/js/site.js?v=b34117a16a"
+      "../../assets/js/app.js": "../../assets/js/app.js?v=cff873a179",
+      "../../assets/js/bulletin.js": "../../assets/js/bulletin.js?v=cff873a179",
+      "../../assets/js/charts.js": "../../assets/js/charts.js?v=cff873a179",
+      "../../assets/js/config.js": "../../assets/js/config.js?v=cff873a179",
+      "../../assets/js/areas/index.js": "../../assets/js/areas/index.js?v=cff873a179",
+      "../../assets/js/data.js": "../../assets/js/data.js?v=cff873a179",
+      "../../assets/js/i18n.js": "../../assets/js/i18n.js?v=cff873a179",
+      "../../assets/i18n/index.js": "../../assets/i18n/index.js?v=cff873a179",
+      "../../assets/js/map.js": "../../assets/js/map.js?v=cff873a179",
+      "../../assets/js/snowpack.js": "../../assets/js/snowpack.js?v=cff873a179",
+      "../../assets/js/basemap.js": "../../assets/js/basemap.js?v=cff873a179",
+      "../../assets/js/trees.js": "../../assets/js/trees.js?v=cff873a179",
+      "../../assets/js/run-weather.js": "../../assets/js/run-weather.js?v=cff873a179",
+      "../../assets/js/runs-today.js": "../../assets/js/runs-today.js?v=cff873a179",
+      "../../assets/js/one.js": "../../assets/js/one.js?v=cff873a179",
+      "../../assets/pistes/js/app.js": "../../assets/pistes/js/app.js?v=cff873a179",
+      "../../assets/pistes/js/area.js": "../../assets/pistes/js/area.js?v=cff873a179",
+      "../../assets/pistes/js/charts.js": "../../assets/pistes/js/charts.js?v=cff873a179",
+      "../../assets/pistes/js/data.js": "../../assets/pistes/js/data.js?v=cff873a179",
+      "../../assets/pistes/js/i18n.js": "../../assets/pistes/js/i18n.js?v=cff873a179",
+      "../../assets/pistes/js/map.js": "../../assets/pistes/js/map.js?v=cff873a179",
+      "../../assets/js/site.js": "../../assets/js/site.js?v=cff873a179"
     }
   }
   </script>
-  <script type="module" src="../../assets/js/install.js?v=b34117a16a"></script>
-  <script type="module" src="../../assets/js/app.js?v=b34117a16a"></script>
+  <script type="module" src="../../assets/js/install.js?v=cff873a179"></script>
+  <script type="module" src="../../assets/js/app.js?v=cff873a179"></script>
 <p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#05080f">Pistemeter · © Hugues Lantuit · personal project · <a href="../../en/contact/" style="color:#9fc9ff">Contact and legal notice</a> · <a href="https://www.instagram.com/pistemeter/" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @pistemeter</a></p>
 </body>
 </html>
