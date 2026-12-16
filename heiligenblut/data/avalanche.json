@@ -1,1 +1,1 @@
-{"fetched":"2026-12-16T11:23:33.058Z","regions":{"AT-02-01-02-01":{"level":2,"sub":null,"levelHigh":3,"bound":2200,"validFrom":"2026-12-15T16:00:00+00:00","validTo":"2026-12-16T16:00:00+00:00","provider":"eaws"}}}
+{"fetched":"2026-12-16T12:21:22.612Z","regions":{"AT-02-01-02-01":{"level":2,"sub":null,"levelHigh":3,"bound":2000,"validFrom":"2026-12-14T16:00:00+00:00","validTo":"2026-12-15T16:00:00+00:00","provider":"eaws"}}}
