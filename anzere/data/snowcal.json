@@ -1,0 +1,413 @@
+{
+ "generated": "2026-12-16T04:42:06.170Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Anzère 1557 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "CDM",
+   "name": "Col des Mosses",
+   "z": 1412,
+   "slope": 0,
+   "aspect": null,
+   "km": 25.6,
+   "weight": 0.12
+  },
+  {
+   "id": "VDS2",
+   "name": "Donin du Jour",
+   "z": 2385,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.6,
+   "weight": 0.74
+  },
+  {
+   "id": "CON2",
+   "name": "Etang de Trente Pas",
+   "z": 2229,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.4,
+   "weight": 0.46
+  },
+  {
+   "id": "LAU2",
+   "name": "Trüttlisbergpass",
+   "z": 1970,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.6,
+   "weight": 0.3
+  },
+  {
+   "id": "DIA2",
+   "name": "Tsanfleuron",
+   "z": 2569,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.2,
+   "weight": 0.36
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1286,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1284,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1272,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 371,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.925,
+     "dT": 1.688,
+     "grad": 0.487,
+     "ddfW": 0.1,
+     "ddfS": 2.875,
+     "twMid": -0.75,
+     "tauCold": 93.75,
+     "rhoCold": 410
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1286,
+    "free": {
+     "default": 144.3,
+     "calibrated": 144.3
+    },
+    "live": {
+     "default": 52,
+     "calibrated": 52
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1284,
+    "free": {
+     "default": 91.2,
+     "calibrated": 91.2
+    },
+    "live": {
+     "default": 32.3,
+     "calibrated": 32.3
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1272,
+    "free": {
+     "default": 125.6,
+     "calibrated": 125.6
+    },
+    "live": {
+     "default": 36.2,
+     "calibrated": 36.2
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 371,
+    "free": {
+     "default": 34.4,
+     "calibrated": 34.4
+    },
+    "live": {
+     "default": 14.6,
+     "calibrated": 14.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "CDM",
+     "name": "Col des Mosses",
+     "z": 1412,
+     "n": 258,
+     "rmse": 13.2,
+     "bias": -7.1
+    },
+    {
+     "id": "VDS2",
+     "name": "Donin du Jour",
+     "z": 2385,
+     "n": 257,
+     "rmse": 173.5,
+     "bias": -152.9
+    },
+    {
+     "id": "CON2",
+     "name": "Etang de Trente Pas",
+     "z": 2229,
+     "n": 258,
+     "rmse": 161.4,
+     "bias": -139.1
+    },
+    {
+     "id": "LAU2",
+     "name": "Trüttlisbergpass",
+     "z": 1970,
+     "n": 255,
+     "rmse": 21.5,
+     "bias": -7.6
+    },
+    {
+     "id": "DIA2",
+     "name": "Tsanfleuron",
+     "z": 2569,
+     "n": 258,
+     "rmse": 136.4,
+     "bias": -115
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "CDM",
+     "name": "Col des Mosses",
+     "z": 1412,
+     "n": 257,
+     "rmse": 18.6,
+     "bias": -10.8
+    },
+    {
+     "id": "VDS2",
+     "name": "Donin du Jour",
+     "z": 2385,
+     "n": 257,
+     "rmse": 100.2,
+     "bias": -84.7
+    },
+    {
+     "id": "CON2",
+     "name": "Etang de Trente Pas",
+     "z": 2229,
+     "n": 256,
+     "rmse": 86.5,
+     "bias": -71.2
+    },
+    {
+     "id": "LAU2",
+     "name": "Trüttlisbergpass",
+     "z": 1970,
+     "n": 257,
+     "rmse": 19.6,
+     "bias": -11.2
+    },
+    {
+     "id": "DIA2",
+     "name": "Tsanfleuron",
+     "z": 2569,
+     "n": 257,
+     "rmse": 122.3,
+     "bias": -101.6
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "CDM",
+     "name": "Col des Mosses",
+     "z": 1412,
+     "n": 255,
+     "rmse": 26.5,
+     "bias": -17.2
+    },
+    {
+     "id": "VDS2",
+     "name": "Donin du Jour",
+     "z": 2385,
+     "n": 257,
+     "rmse": 136.9,
+     "bias": -119.8
+    },
+    {
+     "id": "CON2",
+     "name": "Etang de Trente Pas",
+     "z": 2229,
+     "n": 246,
+     "rmse": 137.1,
+     "bias": -119.7
+    },
+    {
+     "id": "LAU2",
+     "name": "Trüttlisbergpass",
+     "z": 1970,
+     "n": 257,
+     "rmse": 53.2,
+     "bias": -42.1
+    },
+    {
+     "id": "DIA2",
+     "name": "Tsanfleuron",
+     "z": 2569,
+     "n": 257,
+     "rmse": 146.3,
+     "bias": -126.6
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "CDM",
+     "name": "Col des Mosses",
+     "z": 1412,
+     "n": 75,
+     "rmse": 9.4,
+     "bias": -4.8
+    },
+    {
+     "id": "VDS2",
+     "name": "Donin du Jour",
+     "z": 2385,
+     "n": 74,
+     "rmse": 42.9,
+     "bias": -27.8
+    },
+    {
+     "id": "CON2",
+     "name": "Etang de Trente Pas",
+     "z": 2229,
+     "n": 74,
+     "rmse": 36.7,
+     "bias": -19.7
+    },
+    {
+     "id": "LAU2",
+     "name": "Trüttlisbergpass",
+     "z": 1970,
+     "n": 74,
+     "rmse": 9.9,
+     "bias": -4.8
+    },
+    {
+     "id": "DIA2",
+     "name": "Tsanfleuron",
+     "z": 2569,
+     "n": 74,
+     "rmse": 30.1,
+     "bias": -16.8
+    }
+   ]
+  }
+ ]
+}
