@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-16T06:13:34.774Z",
- "updated": "2026-12-16T07:13",
+ "fetched": "2026-12-16T07:13:38.605Z",
+ "updated": "2026-12-16T08:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
  "stations": [
   {
@@ -64,12 +64,12 @@
    "quality": "Fraîche",
    "lastSnowfall": 3,
    "lastSnowfallDate": "13/12/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   },
   {
    "name": "Grands Montets",
    "z": 2765,
-   "total": 280,
+   "total": 260,
    "quality": "Douce",
    "lastSnowfall": 5,
    "lastSnowfallDate": "13/12/2026",
