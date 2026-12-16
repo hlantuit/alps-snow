@@ -1,0 +1,348 @@
+{
+ "generated": "2026-12-16T08:41:08.101Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Mythenregion 605 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "EIN",
+   "name": "Einsiedeln",
+   "z": 911,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.9,
+   "weight": 0.29
+  },
+  {
+   "id": "YBR2",
+   "name": "Wanne",
+   "z": 1701,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.4,
+   "weight": 0.36
+  },
+  {
+   "id": "MUO2",
+   "name": "Rupperslaui",
+   "z": 2083,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.2,
+   "weight": 0.43
+  },
+  {
+   "id": "SCA3",
+   "name": "Alpler Tor",
+   "z": 2338,
+   "slope": 0,
+   "aspect": null,
+   "km": 16,
+   "weight": 0.26
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 774,
+   "stations": 3
+  },
+  {
+   "winter": "2024-25",
+   "observations": 771,
+   "stations": 3
+  },
+  {
+   "winter": "2025-26",
+   "observations": 771,
+   "stations": 3
+  },
+  {
+   "winter": "2026-27",
+   "observations": 298,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.425,
+     "dT": 2.188,
+     "grad": 0.25,
+     "ddfW": 0.163,
+     "ddfS": 2.25,
+     "twMid": -0.719,
+     "tauCold": 180,
+     "rhoCold": 402.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 774,
+    "free": {
+     "default": 66.6,
+     "calibrated": 66.6
+    },
+    "live": {
+     "default": 51.2,
+     "calibrated": 51.2
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 771,
+    "free": {
+     "default": 50.9,
+     "calibrated": 50.9
+    },
+    "live": {
+     "default": 31.8,
+     "calibrated": 31.8
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 771,
+    "free": {
+     "default": 74.4,
+     "calibrated": 74.4
+    },
+    "live": {
+     "default": 35.7,
+     "calibrated": 35.7
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 298,
+    "free": {
+     "default": 9.9,
+     "calibrated": 9.9
+    },
+    "live": {
+     "default": 8.6,
+     "calibrated": 8.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "YBR2",
+     "name": "Wanne",
+     "z": 1701,
+     "n": 258,
+     "rmse": 44.7,
+     "bias": 35.8
+    },
+    {
+     "id": "MUO2",
+     "name": "Rupperslaui",
+     "z": 2083,
+     "n": 258,
+     "rmse": 83.3,
+     "bias": -63.5
+    },
+    {
+     "id": "SCA3",
+     "name": "Alpler Tor",
+     "z": 2338,
+     "n": 258,
+     "rmse": 60.3,
+     "bias": -44.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "YBR2",
+     "name": "Wanne",
+     "z": 1701,
+     "n": 257,
+     "rmse": 7.7,
+     "bias": 1
+    },
+    {
+     "id": "MUO2",
+     "name": "Rupperslaui",
+     "z": 2083,
+     "n": 257,
+     "rmse": 72.5,
+     "bias": -60.6
+    },
+    {
+     "id": "SCA3",
+     "name": "Alpler Tor",
+     "z": 2338,
+     "n": 257,
+     "rmse": 41.3,
+     "bias": -32.8
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "YBR2",
+     "name": "Wanne",
+     "z": 1701,
+     "n": 257,
+     "rmse": 17.1,
+     "bias": -10
+    },
+    {
+     "id": "MUO2",
+     "name": "Rupperslaui",
+     "z": 2083,
+     "n": 257,
+     "rmse": 99.3,
+     "bias": -79.4
+    },
+    {
+     "id": "SCA3",
+     "name": "Alpler Tor",
+     "z": 2338,
+     "n": 257,
+     "rmse": 74.8,
+     "bias": -56.3
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "EIN",
+     "name": "Einsiedeln",
+     "z": 911,
+     "n": 76,
+     "rmse": 1.8,
+     "bias": 0.8
+    },
+    {
+     "id": "YBR2",
+     "name": "Wanne",
+     "z": 1701,
+     "n": 74,
+     "rmse": 6.1,
+     "bias": -2.6
+    },
+    {
+     "id": "MUO2",
+     "name": "Rupperslaui",
+     "z": 2083,
+     "n": 74,
+     "rmse": 12.6,
+     "bias": 4.1
+    },
+    {
+     "id": "SCA3",
+     "name": "Alpler Tor",
+     "z": 2338,
+     "n": 74,
+     "rmse": 13.5,
+     "bias": 7.2
+    }
+   ]
+  }
+ ]
+}
