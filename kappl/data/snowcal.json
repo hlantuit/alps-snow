@@ -1,0 +1,405 @@
+{
+ "generated": "2026-12-16T18:34:01.452Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.837,
+  "dT": -1,
+  "grad": 0.338,
+  "ddfW": 0.1,
+  "ddfS": 6.625,
+  "twMid": -0.75,
+  "tauCold": 221.25,
+  "rhoCold": 250
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Kappl 1261 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "14305",
+   "name": "Galzig",
+   "z": 2079,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.6,
+   "weight": 0.32
+  },
+  {
+   "id": "119",
+   "name": "St.Anton am Arlberg",
+   "z": 1304,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.4,
+   "weight": 0.39
+  },
+  {
+   "id": "14311",
+   "name": "Langen am Arlberg",
+   "z": 1221,
+   "slope": 0,
+   "aspect": null,
+   "km": 21.2,
+   "weight": 0.17
+  },
+  {
+   "id": "50",
+   "name": "Landeck",
+   "z": 796,
+   "slope": 0,
+   "aspect": null,
+   "km": 17.1,
+   "weight": 0.24
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 693,
+   "stations": 4
+  },
+  {
+   "winter": "2023-24",
+   "observations": 858,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 904,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 912,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 233,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 56.4,
+    "calibrated": 38.9
+   },
+   "live": {
+    "default": 23.5,
+    "calibrated": 13.4
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 693,
+    "free": {
+     "default": 62.2,
+     "calibrated": 25.7
+    },
+    "live": {
+     "default": 24.7,
+     "calibrated": 14.6
+    },
+    "params": {
+     "k": 1.725,
+     "dT": -1,
+     "grad": 0.35,
+     "ddfW": 0.1,
+     "ddfS": 6.625,
+     "twMid": -0.75,
+     "tauCold": 277.5,
+     "rhoCold": 250
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 858,
+    "free": {
+     "default": 65.2,
+     "calibrated": 69
+    },
+    "live": {
+     "default": 15.7,
+     "calibrated": 16
+    },
+    "params": {
+     "k": 2,
+     "dT": -1,
+     "grad": 0.8,
+     "ddfW": 0.1,
+     "ddfS": 6.375,
+     "twMid": -0.25,
+     "tauCold": 150,
+     "rhoCold": 295
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 904,
+    "free": {
+     "default": 45.1,
+     "calibrated": 17.4
+    },
+    "live": {
+     "default": 25,
+     "calibrated": 11.5
+    },
+    "params": {
+     "k": 1.712,
+     "dT": -1,
+     "grad": 0.425,
+     "ddfW": 0.1,
+     "ddfS": 6.375,
+     "twMid": -0.75,
+     "tauCold": 232.5,
+     "rhoCold": 250
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 912,
+    "free": {
+     "default": 57.2,
+     "calibrated": 26.2
+    },
+    "live": {
+     "default": 28.3,
+     "calibrated": 13
+    },
+    "params": {
+     "k": 1.625,
+     "dT": -1.063,
+     "grad": 0.512,
+     "ddfW": 0.1,
+     "ddfS": 6.75,
+     "twMid": -0.75,
+     "tauCold": 236.25,
+     "rhoCold": 250
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 233,
+    "free": {
+     "default": 36.5,
+     "calibrated": 7.1
+    },
+    "live": {
+     "default": 15.9,
+     "calibrated": 5.9
+    },
+    "params": {
+     "k": 1.825,
+     "dT": -1,
+     "grad": 0.35,
+     "ddfW": 0.1,
+     "ddfS": 6.625,
+     "twMid": -0.75,
+     "tauCold": 191.25,
+     "rhoCold": 250
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 173,
+     "rmse": 41.7,
+     "bias": -35.2
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 174,
+     "rmse": 4.6,
+     "bias": 2.3
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 175,
+     "rmse": 9.2,
+     "bias": -4.4
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 171,
+     "rmse": 0.7,
+     "bias": 0.1
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 214,
+     "rmse": 44.9,
+     "bias": 34.1
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 215,
+     "rmse": 15.3,
+     "bias": 7
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 214,
+     "rmse": 14.3,
+     "bias": -9.3
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 215,
+     "rmse": 2.9,
+     "bias": 0.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 251,
+     "rmse": 29.7,
+     "bias": -21.3
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 225,
+     "rmse": 6.4,
+     "bias": -0.2
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 223,
+     "rmse": 4.2,
+     "bias": 0.1
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 205,
+     "rmse": 0.9,
+     "bias": 0.3
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 256,
+     "rmse": 43,
+     "bias": -34.9
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 221,
+     "rmse": 8.5,
+     "bias": -1.8
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 231,
+     "rmse": 10.2,
+     "bias": -3.6
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 204,
+     "rmse": 2.7,
+     "bias": 0
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "14305",
+     "name": "Galzig",
+     "z": 2079,
+     "n": 21,
+     "rmse": 7.4,
+     "bias": -3.4
+    },
+    {
+     "id": "119",
+     "name": "St.Anton am Arlberg",
+     "z": 1304,
+     "n": 71,
+     "rmse": 3.7,
+     "bias": 1.6
+    },
+    {
+     "id": "14311",
+     "name": "Langen am Arlberg",
+     "z": 1221,
+     "n": 71,
+     "rmse": 11.4,
+     "bias": -4.8
+    },
+    {
+     "id": "50",
+     "name": "Landeck",
+     "z": 796,
+     "n": 70,
+     "rmse": 2.8,
+     "bias": -0.6
+    }
+   ]
+  }
+ ]
+}
