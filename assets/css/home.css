@@ -74,9 +74,6 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 .card .v a { padding: 5px 10px; border: 1px solid var(--line); border-radius: 4px; font-size: 14px; font-weight: 600; color: var(--ink); }
 .card .v a:hover { border-color: var(--accent); text-decoration: none; }
 .card .v a { display: inline-flex; align-items: center; gap: 6px; }
-.card .ic { width: 13px; height: 13px; flex: none; fill: none; stroke: var(--ink-3); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.card .v a:hover .ic { stroke: var(--accent); }
-.card .v a.runs { color: var(--accent); }
 
 .maplibregl-ctrl-group { background: #1b2530; border: 1px solid var(--line); }
 .maplibregl-ctrl-group button + button { border-top: 1px solid var(--line); }

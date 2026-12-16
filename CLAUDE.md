@@ -164,8 +164,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   **Order of the resorts** (owner, 16 Dec 2026: an international site, no favourites first): header menu, home search and home list all use
   `resortsByCountry()` in build-pages: countries, then resorts, A-Z in the page's language, countries closed; resorts seen lately on top. Search:
   `assets/js/resort-search.js` (name, town, area, region, country; larger areas first). Areas named after a brand need their towns in
-  `assets/js/areas/towns.js` (Verbier for 4 Vallées, Kitzbühel for KitzSki): add an entry with every new area. Map labels keep Les Sybelles first. Cards: "Snow and weather" and "Runs" headings, pill buttons with a
-  snowflake / slope icon. The runs map shows the area's `places` labels like the weather map.
+  `assets/js/areas/towns.js` (Verbier for 4 Vallées, Kitzbühel for KitzSki): add an entry with every new area. Map labels keep Les Sybelles first. Cards: one button per village page (snow, weather and runs are one page). The runs map shows the area's `places` labels like the weather map.
   **Snow on the ground layer** (9 Dec 2026): `update-bulletin.mjs` writes each village's flat-ground depth per 100 m
   band (`data/<dataDir>snowprofile.json`, hourly); `scripts/make-snow-map.py` (own workflow `snow-map.yml`, started by every heartbeat, makes the map once a day
   from 06:00 Paris, `--force` to redo) takes the median profile, spreads each village's departure from it with a 30 km

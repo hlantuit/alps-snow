@@ -397,16 +397,13 @@ function home(lang) {
   // the map's dots: Les Sybelles first, so it always keeps its label (the owner's rule); the menus go by country, A-Z
   const FIRST = 'les-sybelles';
   const areas = [...ALL_DOMAINS].sort((a, b) => (b.id === FIRST) - (a.id === FIRST)).map(d => {
-    const f = areaFacts(d, lang); const runsUrl = `${R}${pagePath(d.villages[0].id, 'meteo', lang)}#runs`;
-    // card: two parallel sections, each a heading and pill buttons; a small icon says weather (snowflake) or runs (slope)
-    const ICON_W = '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v13M2.4 4.75l11.2 6.5M2.4 11.25l11.2-6.5M6.2 2.6 8 4.2l1.8-1.6M6.2 13.4 8 11.8l1.8 1.6"/></svg>';
-    const ICON_R = '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 13.5 6 6l2.5 3.5L11 4.5l3.5 9z"/><path d="M5 13.5c1.5-2 3.5-2.5 6-3"/></svg>';
-    const vill = d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${ICON_W}${esc(v.name)}</a>`).join('');
-    const card = `<div class="card"><b>${esc(d.name)}</b><small>${esc(Pin(lang, d.region))}</small><p>${esc(f.line)}</p>${f.snow ? `<p class="snow">${esc(f.snow)}</p>` : ''}`
-      + `<div class="k">${esc(L('Neige et météo', 'Snow and weather'))}</div><div class="v">${vill}</div>`
-      + `<div class="k">${esc(L('Pistes', 'Runs'))}</div><div class="v"><a class="runs" href="${runsUrl}">${ICON_R}${esc(L('Les pistes en chiffres', 'The runs in numbers'))}</a></div></div>`;
+    const f = areaFacts(d, lang);
+    // card: one button per village page, which holds the snow, the weather and the runs
+    const all = L('Neige, météo et pistes', 'Snow, weather and runs'), one = d.villages.length < 2;
+    const vill = d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(one ? all : v.name)}</a>`).join('');
+    const card = `<div class="card"><b>${esc(d.name)}</b><small>${esc(Pin(lang, d.region))}</small><p>${esc(f.line)}</p>${f.snow ? `<p class="snow">${esc(f.snow)}</p>` : ''}${one ? '' : `<div class="k">${esc(all)}</div>`}<div class="v">${vill}</div></div>`;
     const lat = d.villages.reduce((t, v) => t + v.lat, 0) / d.villages.length, lon = d.villages.reduce((t, v) => t + v.lon, 0) / d.villages.length;
-    return { d, f, runsUrl, card, lat, lon };
+    return { d, f, card, lat, lon };
   });
   // resort search (home.js) and the list under the map: by country, A-Z
   const countries = resortsByCountry(lang);
@@ -421,8 +418,8 @@ function home(lang) {
     recent: L('Vues récemment', 'Recently viewed'), none: L('Aucune station trouvée', 'No resort found') };
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
   const facts = Object.fromEntries(areas.map(a => [a.d.id, a]));
-  const list = countries.map(g => `<details class="ctry"><summary><h3>${esc(g.name)}</h3> <small>${g.items.length}</small></summary><ul>${g.areas.map(d => { const { f, runsUrl } = facts[d.id], t = d.villages.length < 2 ? (TOWNS[d.villages[0].id]?.t || []).join(', ') : '';
-    return `<li><b>${esc(d.name)}</b>${t ? ` <span>${esc(t)}</span>` : ''}<small>${esc(Pin(lang, d.region))} · ${esc(f.line)}</small><p>${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(d.villages.length < 2 ? L('Neige et météo', 'Snow and weather') : v.name)}</a>`).join(', ')} · <a href="${runsUrl}">${esc(L('Les pistes en chiffres', 'The runs in numbers'))}</a></p></li>`; }).join('')}</ul></details>`).join('');
+  const list = countries.map(g => `<details class="ctry"><summary><h3>${esc(g.name)}</h3> <small>${g.items.length}</small></summary><ul>${g.areas.map(d => { const { f } = facts[d.id], t = d.villages.length < 2 ? (TOWNS[d.villages[0].id]?.t || []).join(', ') : '';
+    return `<li><b>${esc(d.name)}</b>${t ? ` <span>${esc(t)}</span>` : ''}<small>${esc(Pin(lang, d.region))} · ${esc(f.line)}</small><p>${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(d.villages.length < 2 ? L('Neige, météo et pistes', 'Snow, weather and runs') : v.name)}</a>`).join(', ')}</p></li>`; }).join('')}</ul></details>`).join('');
   const html = `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
