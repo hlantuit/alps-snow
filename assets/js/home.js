@@ -78,7 +78,9 @@ const map = new maplibregl.Map({
     ],
   },
   bounds: ALPS, fitBoundsOptions: { padding: 10 },
-  maxBounds: [[nw[0], se[1]], [se[0], nw[1]]], minZoom: 4.5, maxZoom: 14, maxPitch: 75,
+  // on a phone the map is taller than the Alps are: limits as narrow as the arc would zoom in until its ends (28 areas
+  // at its two ends) fall off the screen
+  maxBounds: matchMedia('(max-width: 640px)').matches ? [[nw[0], 38], [se[0], 53]] : [[nw[0], se[1]], [se[0], nw[1]]], minZoom: 4, maxZoom: 14, maxPitch: 75,
   dragRotate: false, pitchWithRotate: false, touchPitch: false, cooperativeGestures: matchMedia('(pointer: coarse)').matches,
   attributionControl: { compact: true, customAttribution: DATA.attrib },
 });
@@ -173,6 +175,7 @@ for (const a of DATA.areas) {
     popup.setLngLat([a.lon, a.lat]).setHTML(a.card).addTo(map);
   });
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([a.lon, a.lat]).addTo(map);
+  if (a.id === HOME) el.style.zIndex = 1; // its name may cover dots, never the other way round
   marks.push({ el, km: a.km || 0, home: a.id === HOME });
 }
 // labels never cover a dot or another label: Les Sybelles places its name first and always keeps it (the owner's
@@ -181,14 +184,17 @@ for (const a of DATA.areas) {
 function declutter() {
   const box = (el) => el.getBoundingClientRect();
   const hits = (r, list) => list.some(s => !(r.right + 4 < s.left || r.left - 4 > s.right || r.bottom + 2 < s.top || r.top - 2 > s.bottom));
+  const edge = box(map.getContainer()), cut = r => r.left < edge.left + 4 && r.right > edge.left || r.right > edge.right - 4 && r.left < edge.right; // a name cut by the map's edge
   const taken = marks.map(m => box(m.el.querySelector('i')));
   for (const m of [...marks].sort((a, b) => b.home - a.home || b.km - a.km)) {
     const span = m.el.querySelector('span'), own = box(m.el.querySelector('i')), others = taken.filter(t => t.x !== own.x || t.y !== own.y);
     m.el.classList.remove('nolabel', 'left');
-    if (!hits(box(span), others)) { taken.push(box(span)); continue; }
+    if (!cut(box(span)) && !hits(box(span), others)) { taken.push(box(span)); continue; }
     m.el.classList.add('left');
-    if (!hits(box(span), others) || m.home) { taken.push(box(span)); continue; }
+    if (!cut(box(span)) && !hits(box(span), others)) { taken.push(box(span)); continue; }
+    if (m.home) { if (cut(box(span))) m.el.classList.remove('left'); taken.push(box(span)); continue; }
     m.el.classList.remove('left'); m.el.classList.add('nolabel');
   }
 }
+declutter(); document.fonts?.ready.then(declutter); // before the terrain is there: a slow phone showed every name on top of the others
 map.on('load', declutter); map.on('moveend', declutter);
