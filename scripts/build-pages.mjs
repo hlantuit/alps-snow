@@ -169,7 +169,7 @@ function header(area, S, mode, lang, run, R) {
   const weather = `${R}${pagePath(mode === 'meteo' ? area : dom.villages[0].id, 'meteo', lang)}`; const wAttr = mode === 'pistes' ? ' data-weather' : '';
   // one menu for both kinds of page; on a runs or run page its links lead to the village page (data-weather, see site.js)
   const at = mode === 'meteo' ? '' : weather;
-  const sections = [['now', L('Aujourd’hui', 'Today'), 'now runs-today'], ['h48', L('Prévisions', 'Forecast'), 'h48 d15'], ['runs', L('Pistes', 'Runs')], ['season', L('Saison', 'Season'), 'models season'], ['cams', 'Webcams'], ['archive', L('Archives', 'Archive')]]
+  const sections = [['now', L('Aujourd’hui', 'Today'), 'now runs-today'], ['h48', L('Prévisions', 'Forecast'), 'h48 d15'], ['runs', L('Pistes', 'Runs')], ['season', L('Saison', 'Season'), 'models season'], ...(S.hasCams ? [['cams', 'Webcams']] : []), ['archive', L('Archives', 'Archive')]]
     .map(([id, t, ids]) => `<a href="${at}#${id}"${ids && !at ? ` data-ids="${ids}"` : ''}${at ? wAttr : ''}${at && id === 'runs' ? ' class="on"' : ''}>${esc(t)}</a>`).join('');
   const name = mode === 'meteo' ? S.name : S.D.name; const sub = mode === 'meteo' && many ? S.D.name : Pin(lang, S.region);
   // every resort, grouped by domain (weather pages: the villages; runs pages: each domain's runs), and the map of the
@@ -234,7 +234,7 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
   const tx = text(area, S, mode, lang, run, sector);
   const html = T[mode].replace(/\{\{(\w+)\}\}/g, (_, k) => ({
     R, V, LANG: lang, AREA: area, TITLE: esc(tx.title), DESC: esc(tx.desc), HEAD: head(area, S, mode, lang, tx, run?.id),
-    ONEATTR: one ? ' data-one' : '', ONERUNS: one ? oneRuns(S, lang) : '', ONEPANEL: one ? onePanel(lang) : '',
+    ONEATTR: one ? ' data-one' : '', NOCAMS: S.hasCams ? '' : ' hidden', ONERUNS: one ? oneRuns(S, lang) : '', ONEPANEL: one ? onePanel(lang) : '',
     ONEMAP: one ? ONE_JS.map(f => `\n      "${R}${f}": "${R}${f}?v=${V}",`).join('') : '',
     ONECSS: one ? ['assets/pistes/css/embed.css', 'assets/css/one.css'].map(f => `\n  <link rel="stylesheet" href="${R}${f}?v=${V}">`).join('') : '',
     PRE: prerender(area, S, mode, lang, tx, run), HEADER: header(area, S, mode, lang, run?.id, R) + (one ? villageRow(area, S, lang, R) : ''), ABOUT: about(area, S, mode, lang, run, R),
@@ -772,7 +772,6 @@ buildContact({ esc, V, BASE, pages, stats });
   fs.mkdirSync('menu', { recursive: true });
   for (const lang of LANGS) {
     fs.writeFileSync(`menu/${lang}-meteo.html`, ordered.map(d => `<div class="grp">${d.villages.length > 1 ? `<span class="dom">${esc(d.name)}</span>` : ''}${d.villages.map(v => `<a href="${pagePath(v.id, 'meteo', lang)}"${d.villages.length > 1 ? ' class="in"' : ''}>${esc(v.name)}</a>`).join('')}</div>`).join('\n'));
-    fs.writeFileSync(`menu/${lang}-pistes.html`, ordered.map(d => `<a href="${pagePath(d.id, 'pistes', lang)}">${esc(d.name)}</a>`).join('\n'));
   }
 }
 // Sitemaps: one file may hold 50 000 addresses at most, so sitemap.xml is an index: the main pages with their language

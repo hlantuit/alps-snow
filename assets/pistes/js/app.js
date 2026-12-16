@@ -29,8 +29,8 @@ const rs = id => RESORT_SHORT[id] || resortName(id);
 const liftIco = `<svg class="lift-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5l20-3"/><path d="M12 3.5V10"/><rect x="7" y="10" width="10" height="7" rx="2"/><path d="M9 17v3M15 17v3"/></svg>`;
 const flagIco = `<svg viewBox="0 0 32 32" fill="none"><path d="M9 4v25" stroke="#eaf1fb" stroke-width="2" stroke-linecap="round"/><path d="M10 5h14l-3 5 3 5H10z" fill="#eaf1fb" opacity=".92"/></svg>`;
 // the header carries the site's menu: every view but this page's own lives on the village page
-const FWD = !ONE && !!$('#nav a'), onVillage = h => pageUrl('meteo') + h;
-const openRun = id => { location.href = ONE ? '#/piste/' + encodeURIComponent(id) : FWD ? onVillage('#/piste/' + encodeURIComponent(id)) : runUrl(id); };
+const FWD = !ONE, onVillage = h => pageUrl('meteo') + h;
+const openRun = id => { location.href = ONE ? '#/piste/' + encodeURIComponent(id) : onVillage('#/piste/' + encodeURIComponent(id)); };
 if (FWD) document.addEventListener('click', e => {
   const a = e.target.closest?.('a[href]'); if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || a.closest('.sitebar')) return;
   const u = new URL(a.href, location.href), base = new URL(pageUrl('pistes')); if (u.origin !== base.origin || !u.pathname.startsWith(base.pathname)) return;
@@ -43,22 +43,17 @@ let mapApi = null; // the home map is kept alive between visits
 // ---------- shell ----------
 const NAV = [['', () => L('Carte', 'Map')], ['classements', () => L('Classements', 'Rankings')], ['itineraires', () => L('Itinéraires', 'Routes')], ['stations', () => (RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors'))], ['comparer', () => L('Comparer', 'Compare')], ['trouver', () => L('Trouve-moi une piste', 'Find me a run')], ['methode', () => L('Méthode', 'Method')]];
 function shell() {
-  if (!FWD) $('#nav').innerHTML = NAV.map(([k, t]) => `<a href="${RUN ? pageUrl('pistes') : ''}#/${k}" data-k="${k}">${t()}</a>`).join('');
   $$('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === getLang()));
   $('#foot').innerHTML = (OFFICIAL_LIST ? L('Données libres : liste officielle des pistes <a href="{0}">{1}</a> (Lumiplan), tracés et remontées <a href="https://www.openstreetmap.org/copyright">© contributeurs OpenStreetMap</a> (ODbL), relief <a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD et RGE ALTI (Licence ouverte), neige Copernicus Sentinel-2. Site indépendant, sans lien avec les stations. Valeurs calculées : elles ne remplacent ni le plan officiel ni le balisage. <a href="{2}">{3} →</a>', 'Data: official run list <a href="{0}">{1}</a> (Lumiplan), lines and lifts <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL), terrain <a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD and RGE ALTI (Etalab Open Licence), snow Copernicus Sentinel-2. Independent site, not affiliated with the resorts. Computed values: they do not replace the official map or the markers on the slopes. <a href="{2}">{3} →</a>', A.official.url, A.official.host, pageUrl('meteo'), esc(T(A.weather))) : L('Données libres : tracés et remontées <a href="https://www.openstreetmap.org/copyright">© contributeurs OpenStreetMap</a> (ODbL), relief {0}, neige Copernicus Sentinel-2. Site indépendant, sans lien avec les stations. Valeurs calculées : elles ne remplacent ni le plan officiel ni le balisage. <a href="{1}">{2} →</a>', 'Data: lines and lifts <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL), terrain {0}, snow Copernicus Sentinel-2. Independent site, not affiliated with the resorts. Computed values: they do not replace the official map or the markers on the slopes. <a href="{1}">{2} →</a>', TERRAIN_SRC(), pageUrl('meteo'), esc(T(A.weather))));
 }
-function setNav(k) { if (!FWD) $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.k === k)); }
 
 // ---------- router ----------
 async function route() {
   if (ONE) return routeOne();
   if (FWD && location.hash.startsWith('#/') && location.hash.length > 2) return location.replace(onVillage(location.hash));
-  // A run page shows its run; any other view lives on the runs page. Old links #/piste/<id> go to the run's page.
-  if (RUN && location.hash.length > 1) return location.replace(pageUrl('pistes') + location.hash);
-  if (!RUN && location.hash.startsWith('#/piste/')) return location.replace(runUrl(decodeURIComponent(location.hash.slice(8))));
   const h = RUN ? `piste/${RUN}` : decodeURIComponent(location.hash.replace(/^#\/?/, '')); const [page, arg] = [h.split('/')[0].split('?')[0], h.split('/').slice(1).join('/')];
   const q = new URLSearchParams(h.split('?')[1] || '');
-  shell(); setNav(page === 'piste' ? '' : page); $('.tip')?.setAttribute('hidden', '');
+  shell(); $('.tip')?.setAttribute('hidden', '');
   document.title = TITLE;
   const views = { '': home, piste: () => runPage(arg), classements: () => rankings(q), itineraires: routesPage, stations: () => stations(q), comparer: () => compare(q), trouver: finder, methode: method };
   const v = views[page] || home;
