@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-16T07:13:45.537Z",
- "updated": "2026-12-16T08:13",
+ "fetched": "2026-12-16T09:13:55.451Z",
+ "updated": "2026-12-16T10:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=morillon&lang=fr&isSoir=false",
  "stations": [
   {
@@ -19,7 +19,7 @@
    "quality": null,
    "lastSnowfall": 15,
    "lastSnowfallDate": "11/12/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   }
  ],
  "pistes": {}

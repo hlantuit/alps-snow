@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-16T07:14:02.901Z",
- "updated": "2026-12-16T08:13",
+ "fetched": "2026-12-16T09:14:33.299Z",
+ "updated": "2026-12-16T10:14",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=super-devoluy&lang=fr&isSoir=false",
  "stations": [
   {
@@ -10,7 +10,7 @@
    "quality": "Conditions variables",
    "lastSnowfall": 25,
    "lastSnowfallDate": "26/11/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 1
   },
   {
    "name": "Sommarel",
@@ -19,7 +19,7 @@
    "quality": "Conditions variables",
    "lastSnowfall": 10,
    "lastSnowfallDate": "11/12/2026",
-   "avalancheLevel": 3
+   "avalancheLevel": 2
   },
   {
    "name": "Jas",
@@ -28,7 +28,7 @@
    "quality": "Conditions variables",
    "lastSnowfall": 5,
    "lastSnowfallDate": "11/12/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 1
   }
  ],
  "pistes": {}
