@@ -1,0 +1,348 @@
+{
+ "generated": "2026-12-16T15:35:51.222Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.238,
+  "dT": -1.938,
+  "grad": 0.2,
+  "ddfW": 3,
+  "ddfS": 2.5,
+  "twMid": 0.563,
+  "tauCold": 24,
+  "rhoCold": 347.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Heiligenblut – Grossglockner 1237 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "213",
+   "name": "Sonnblick",
+   "z": 3109,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.3,
+   "weight": 0.46
+  },
+  {
+   "id": "43",
+   "name": "Kals",
+   "z": 1352,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.7,
+   "weight": 0.27
+  },
+  {
+   "id": "137",
+   "name": "Döllach",
+   "z": 1071,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.2,
+   "weight": 0.43
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 416,
+   "stations": 2
+  },
+  {
+   "winter": "2023-24",
+   "observations": 720,
+   "stations": 3
+  },
+  {
+   "winter": "2024-25",
+   "observations": 683,
+   "stations": 3
+  },
+  {
+   "winter": "2025-26",
+   "observations": 650,
+   "stations": 3
+  },
+  {
+   "winter": "2026-27",
+   "observations": 223,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 46,
+    "calibrated": 23.1
+   },
+   "live": {
+    "default": 20.5,
+    "calibrated": 17.5
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 416,
+    "free": {
+     "default": 4.3,
+     "calibrated": 3.2
+    },
+    "live": {
+     "default": 3.2,
+     "calibrated": 2.9
+    },
+    "params": {
+     "k": 1.3,
+     "dT": -1.25,
+     "grad": 0.2,
+     "ddfW": 2.313,
+     "ddfS": 2,
+     "twMid": 0.625,
+     "tauCold": 24,
+     "rhoCold": 365
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 720,
+    "free": {
+     "default": 57.5,
+     "calibrated": 29.9
+    },
+    "live": {
+     "default": 23.8,
+     "calibrated": 17.4
+    },
+    "params": {
+     "k": 1.475,
+     "dT": -1.438,
+     "grad": 0.2,
+     "ddfW": 3.188,
+     "ddfS": 3.875,
+     "twMid": 0.469,
+     "tauCold": 24,
+     "rhoCold": 370
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 683,
+    "free": {
+     "default": 51.4,
+     "calibrated": 24.9
+    },
+    "live": {
+     "default": 22.5,
+     "calibrated": 22
+    },
+    "params": {
+     "k": 1.212,
+     "dT": -1.938,
+     "grad": 0.2,
+     "ddfW": 2.875,
+     "ddfS": 2,
+     "twMid": 0.594,
+     "tauCold": 24,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 650,
+    "free": {
+     "default": 48.1,
+     "calibrated": 23.3
+    },
+    "live": {
+     "default": 23.8,
+     "calibrated": 20.3
+    },
+    "params": {
+     "k": 1.25,
+     "dT": -1.438,
+     "grad": 0.2,
+     "ddfW": 2.375,
+     "ddfS": 2.875,
+     "twMid": 0.625,
+     "tauCold": 24,
+     "rhoCold": 355
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 223,
+    "free": {
+     "default": 6.7,
+     "calibrated": 6.3
+    },
+    "live": {
+     "default": 5.7,
+     "calibrated": 5.1
+    },
+    "params": {
+     "k": 1.3,
+     "dT": -1.25,
+     "grad": 0.2,
+     "ddfW": 2.25,
+     "ddfS": 2,
+     "twMid": 0.563,
+     "tauCold": 24,
+     "rhoCold": 365
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 206,
+     "rmse": 3.1,
+     "bias": 1.1
+    },
+    {
+     "id": "137",
+     "name": "Döllach",
+     "z": 1071,
+     "n": 210,
+     "rmse": 3,
+     "bias": 0.3
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "213",
+     "name": "Sonnblick",
+     "z": 3109,
+     "n": 241,
+     "rmse": 29.4,
+     "bias": 13.5
+    },
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 235,
+     "rmse": 5.7,
+     "bias": 2.3
+    },
+    {
+     "id": "137",
+     "name": "Döllach",
+     "z": 1071,
+     "n": 244,
+     "rmse": 2.4,
+     "bias": 0.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "213",
+     "name": "Sonnblick",
+     "z": 3109,
+     "n": 247,
+     "rmse": 38,
+     "bias": -3.5
+    },
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 219,
+     "rmse": 4.3,
+     "bias": 2.2
+    },
+    {
+     "id": "137",
+     "name": "Döllach",
+     "z": 1071,
+     "n": 217,
+     "rmse": 1.8,
+     "bias": 0.9
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "213",
+     "name": "Sonnblick",
+     "z": 3109,
+     "n": 251,
+     "rmse": 35.2,
+     "bias": -7.9
+    },
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 214,
+     "rmse": 5.8,
+     "bias": -0.4
+    },
+    {
+     "id": "137",
+     "name": "Döllach",
+     "z": 1071,
+     "n": 185,
+     "rmse": 3.1,
+     "bias": -0.3
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "213",
+     "name": "Sonnblick",
+     "z": 3109,
+     "n": 76,
+     "rmse": 9.5,
+     "bias": 4.5
+    },
+    {
+     "id": "43",
+     "name": "Kals",
+     "z": 1352,
+     "n": 76,
+     "rmse": 2.4,
+     "bias": 0.6
+    },
+    {
+     "id": "137",
+     "name": "Döllach",
+     "z": 1071,
+     "n": 71,
+     "rmse": 2.9,
+     "bias": 0.5
+    }
+   ]
+  }
+ ]
+}
