@@ -299,6 +299,7 @@ h2 { font-size: clamp(30px, 4vw, 46px); line-height: 1.05; letter-spacing: -0.02
 .rt-sun { display: flex; gap: 2px; justify-content: flex-end; margin-bottom: 3px; }
 .rt-sun i { width: 6px; height: 12px; border-radius: 2px; background: linear-gradient(rgba(255, 200, 97, var(--p)), rgba(255, 200, 97, var(--p))), #1d2a42; }
 @media (max-width: 760px) { .rt-seg { gap: 0; } .rt-seg button { padding: 6px 8px; font-size: 12px; gap: 5px; } .rt-seg .rt-dot { width: 9px; height: 9px; } }
+.rt-st { font-style: normal; font-weight: 700; color: #8fe0b0; } .rt-st.plan, .rt-st.part { color: var(--sun, #ffc861); }
 .rt-none { color: var(--ink-3); font-size: 13px; padding: 14px 0; }
 .rt-all { margin: 14px 0 0; font-weight: 700; font-size: 14px; }
 

@@ -77,6 +77,10 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   (`assets/js/runs-today.js`, loads runs.json when near the screen; built only where at least `MIN_RANKED` = 12 named runs
   of 300 m or more exist) and a 3-day forecast card on every run page (`forecastCard`), from `fc` in snowprofile.json
   (`skiDays` in `assets/js/run-weather.js`, written hourly by update-bulletin.mjs: keep it small, 194 villages an hour).
+- Open and closed runs: `scripts/update-open.mjs` (job "open" of update-data.yml, hourly, 9:00–16:30 Paris only, since every feed says "closed" at night) writes `<domain>/data/open.json`;
+  `assets/js/run-status.js` reads it (hidden after 26 h) for the map (pale runs), the run card, "Which runs today?", the overview and the finder. Sources: the Lumiplan map (areas with
+  `runs.OFFICIAL`), open-piste (CC BY 4.0, credit required; `OPEN_PISTE` list), Open Data Hub South Tyrol (CC0; `HELD`: written but not shown until checked against the resorts). A run without
+  a status is unknown: never say "open". By hand: `ANYTIME=1 ONLY=les-sybelles MISS=1 node scripts/update-open.mjs` (do not commit evening readings).
 - **One page per resort (16 Dec 2026, every area, owner's go-ahead)**: `/<village>/` holds the weather and the runs. The runs app
   mounts in its `#runs` section (loaded when near the screen) and a run's card opens in a panel over the map:
   `assets/js/one.js` + `assets/css/one.css`, `routeOne()` in the runs app, `ONE` in site.js (`<html data-one>`), `oneRuns` /

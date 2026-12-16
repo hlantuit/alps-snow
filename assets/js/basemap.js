@@ -219,13 +219,13 @@ export function createBaseMap(container, opts = {}) {
         // Black runs get a light casing to stay visible on the dark map; the halo marks the hovered or selected run
         { id: 'pistes-casing', type: 'line', source: 'pistes', filter: ['==', ['get', 'c'], 'black'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: {
           'line-color': 'rgba(235,242,255,.75)', 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2, 14, 4, 17, 7],
-          'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.12, 1] } },
+          'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.12, ['boolean', ['feature-state', 'shut'], false], 0.25, 1] } },
         { id: 'pistes-halo', type: 'line', source: 'pistes', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#ffffff',
           'line-opacity': ['case', ['boolean', ['feature-state', 'sel'], false], 0.95, ['boolean', ['feature-state', 'hover'], false], 0.45, 0],
           'line-width': ['interpolate', ['linear'], ['zoom'], 11, 5, 14, 9, 17, 13] } },
         { id: 'pistes', type: 'line', source: 'pistes', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': PISTE_COLOUR,
           'line-width': ['interpolate', ['linear'], ['zoom'], 11, ['case', ['==', ['get', 'l'], 1], 0.6, 1.3], 14, ['case', ['==', ['get', 'l'], 1], 1.4, 2.6], 17, 4.5],
-          'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.12, 0.92] } },
+          'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.12, ['boolean', ['feature-state', 'shut'], false], 0.25, 0.92] } },
         { id: 'pistes-hit', type: 'line', source: 'pistes', paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': 16 } },
         // lifts as on a piste map: a pale cable with a tick per pylon and a block at each station. The type shows in the
         // pattern: chairlift = cable + pylon ticks; gondola / cable car = thicker cable + cabins; drag lift = dashed
@@ -310,6 +310,8 @@ export function createBaseMap(container, opts = {}) {
   api.fit = (b, padding = 60) => map.fitBounds(b, { padding, duration: 700, maxZoom: 15.2 });
   api.focus = (id, padding) => { api.select(id); api.fit(api.bboxOf(id), padding); };
   // dim every run that does not pass the filter
+  // closed runs stay on the map, pale (assets/js/run-status.js)
+  api.shut = is => { if (api.pistes) api.pistes.features.forEach((f, i) => map.setFeatureState({ source: 'pistes', id: i }, { shut: is(f.properties.id) })); };
   api.filter = keep => { if (api.pistes) api.pistes.features.forEach((f, i) => map.setFeatureState({ source: 'pistes', id: i }, { dim: !keep(f.properties) })); };
   api.setVisible = (layer, on) => {
     const ids = { buildings: ['buildings'], lifts: ['lifts', 'lifts-drag', 'lifts-marks', 'lifts-ends', 'lifts-hit'], pistes: ['pistes', 'pistes-casing', 'pistes-halo', 'pistes-hit'], lidar: ['lidar'] }[layer] || [layer];

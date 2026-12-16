@@ -4,11 +4,12 @@
 import { L, fmt, zm, locale } from './i18n.js';
 import { SITE, DOMAIN_INFO, ALL_DOMAINS } from './config.js';
 import { dataUrl, pageUrl } from './site.js';
+import { runStatus, statusWord, statusSource } from './run-status.js';
 import { skiDays, fcAt, rankable, villageFor, snowProfileOf, depthAt, sunRow } from './run-weather.js';
 
 const TOP = 5, COVER = 10;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-let box = null, S = null, wxName = null, data = null, near = false, colour = '';
+let st = null, box = null, S = null, wxName = null, data = null, near = false, colour = '';
 
 export function initRunsToday(el, state, WX) {
   box = el; S = state; wxName = WX; if (!box) return;
@@ -21,12 +22,13 @@ async function load() {
     const villages = ALL_DOMAINS.find(d => d.id === DOMAIN_INFO.id)?.villages || [];
     const of = Object.fromEntries(j.resorts.map(r => [r.id, villageFor(villages, r.village)]));
     const profs = Object.fromEntries(await Promise.all(villages.map(async v => [v.id, await snowProfileOf(dataUrl('meteo'), v)])));
+    st = await runStatus();
     data = { meta: j.meta, resorts: Object.fromEntries(j.resorts.map(r => [r.id, r.name])), runs: j.runs.filter(rankable), prof: id => profs[of[id]?.id] || Object.values(profs).find(Boolean) || null };
   } catch (e) { console.warn('runs today', e); data = null; box.hidden = true; return; }
   renderRunsToday();
 }
 
-const list = (rows, val) => rows.length ? `<ol class="rt-list">${rows.map(x => `<li><a href="${pageUrl('pistes', x.r.id)}"><i class="rt-dot ${x.r.colour}"></i><span class="rt-n"><b>${esc(x.r.name)}</b><small>${esc(data.resorts[x.r.resort])} · ${fmt(x.r.top)} → ${zm(x.r.bottom)}</small></span>${val(x)}</a></li>`).join('')}</ol>` : `<p class="rt-none">${L('Aucune piste de cette couleur ne convient ce jour-là.', 'No run of this colour fits that day.')}</p>`;
+const list = (rows, val) => rows.length ? `<ol class="rt-list">${rows.map(x => `<li><a href="${pageUrl('pistes', x.r.id)}"><i class="rt-dot ${x.r.colour}"></i><span class="rt-n"><b>${esc(x.r.name)}</b><small>${st?.running && st.of(x.r.id) ? `<em class="rt-st ${st.of(x.r.id)}">${statusWord(st.of(x.r.id))}</em> · ` : ''}${esc(data.resorts[x.r.resort])} · ${fmt(x.r.top)} → ${zm(x.r.bottom)}</small></span>${val(x)}</a></li>`).join('')}</ol>` : `<p class="rt-none">${L('Aucune piste de cette couleur ne convient ce jour-là.', 'No run of this colour fits that day.')}</p>`;
 // the ski day hour by hour: how much of the run is in the sun
 const strip = x => `<span class="rt-sun" aria-hidden="true">${x.sun.map(p => `<i style="--p:${p / 100}"></i>`).join('')}</span>`;
 
@@ -43,7 +45,7 @@ export function renderRunsToday() {
   // no snow on the ground in the model (summer, autumn): nothing to choose from
   if (!all.some(v => v >= COVER)) { box.hidden = true; return; }
   box.hidden = false;
-  const ok = rows.filter(x => x.low !== null && x.low >= COVER);
+  const ok = rows.filter(x => x.low !== null && x.low >= COVER && !st?.isShut(x.r.id));
   const snow = [...ok].sort((a, b) => b.low - a.low).slice(0, TOP);
   const sunny = [...ok].sort((a, b) => b.h - a.h).slice(0, TOP);
   const shade = [...ok].sort((a, b) => a.h - b.h || a.t1 - b.t1).slice(0, TOP);
@@ -61,7 +63,7 @@ export function renderRunsToday() {
       <div class="card"><h3>${L('Au soleil', 'In the sun')}</h3><p class="sub">${grey ? L('Ciel chargé ce jour-là : voici les pistes les plus ensoleillées si le ciel se dégage.', 'Grey skies that day: these are the sunniest runs if it clears.') : L('Heures de soleil direct par ciel clair, ombre des crêtes comprise.', 'Hours of direct sun under a clear sky, ridge shadows included.')}</p>${list(sunny, hrs)}</div>
       <div class="card"><h3>${L('À l’ombre', 'In the shade')}</h3><p class="sub">${L('Les pistes où le soleil touche le moins la neige. Température la plus haute de la journée à mi-piste.', 'The runs where the sun touches the snow least. Highest temperature of the day halfway down.')}</p>${list(shade, tmp)}</div>
     </div>
-    <p class="note">${L('Barres : soleil heure par heure, de {0} h à {1} h. Seules les pistes nommées de plus de 300 m avec au moins {2} cm de neige au sol sont classées. Le site ne sait pas quelles pistes sont ouvertes et ne compte ni la neige de culture ni le damage : vérifiez l’ouverture auprès de la station.', 'Bars: sun hour by hour, from {0}:00 to {1}:00. Only named runs over 300 m with at least {2} cm of snow on the ground are ranked. The site does not know which runs are open, and ignores snowmaking and grooming: check openings with the resort.', data.meta.hours[0], data.meta.hours.at(-1) + 1, COVER)}</p>
+    <p class="note">${L('Barres : soleil heure par heure, de {0} h à {1} h. Seules les pistes nommées de plus de 300 m avec au moins {2} cm de neige au sol sont classées. La neige de culture et le damage ne sont pas comptés.', 'Bars: sun hour by hour, from {0}:00 to {1}:00. Only named runs over 300 m with at least {2} cm of snow on the ground are ranked. Snowmaking and grooming are not counted.', data.meta.hours[0], data.meta.hours.at(-1) + 1, COVER)} ${st?.running ? `${L('Les pistes signalées fermées {0} sont écartées ; l’état des autres peut changer dans la journée.', 'Runs reported closed {0} are left out; the others can change during the day.', st.when)} ${statusSource(st)}` : st ? L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', st.when) : L('Le site ne sait pas quelles pistes sont ouvertes ici : vérifiez auprès de la station.', 'The site does not know which runs are open here: check with the resort.')}</p>
     <p class="rt-all"><a href="${pageUrl('pistes')}">${L('Toutes les pistes sur la carte', 'All runs on the map')} →</a></p>`;
   box.querySelectorAll('.rt-seg button').forEach(b => b.onclick = () => { colour = b.dataset.c; renderRunsToday(); box.querySelector(`.rt-seg button[data-c="${colour}"]`)?.focus({ preventScroll: true }); });
 }

@@ -8,6 +8,7 @@ import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
 import { RUN, ROOT, ONE, pageUrl, dataUrl } from '../../js/site.js';
 import { fcAt, wxAt, depthAt, villageFor, snowProfileOf } from '../../js/run-weather.js';
+import { runStatus, statusWord, statusSource, OPEN_PISTE } from '../../js/run-status.js';
 import { DOMAIN_INFO, ALL_DOMAINS } from '../../js/config.js';
 import { A, RES, COUNTRY, OFFICIAL_LIST } from './area.js';
 // the terrain source named in the footer (HTML)
@@ -116,6 +117,7 @@ function home() {
       <div><span>${RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')}</span><b>${D.resorts.length}</b><em>${esc(T(A.unitsNote))}</em></div>
     </div>${unnamed ? `
     <p class="note">${unnamedNote()}</p>` : ''}
+    <p class="note" id="open-now" hidden></p>
   </section>
   <section class="wrap section">
     <div class="head"><div><div class="kicker blue">${L('Podiums', 'Podiums')}</div><h2>${L('Les records du domaine', 'Ski-area records')}</h2></div><a class="btn" href="#/classements">${L('Tous les classements', 'All rankings')} →</a></div>
@@ -130,9 +132,13 @@ function home() {
     <div class="grid g3">${D.resorts.map(r => `<a class="card" href="#/stations?r=${r.id}" style="color:inherit;text-decoration:none"><h3>${esc(r.name)}</h3><div class="muted num" style="font-size:13px">${fmt(r.runs)} ${L('pistes', 'runs')} · ${fmt(r.km, 1)} km · ${fmt(r.bottom)}–${fmt(r.top)} m</div><div style="margin-top:10px" data-bar="${r.id}"></div></a>`).join('')}</div>
   </section>`;
   D.resorts.forEach(r => C.colourBar($(`[data-bar="${r.id}"]`), r.byColour, r.km));
+  runStatus().then(st => {
+    const p = $('#open-now'); if (!p || !st) return; const c = st.count; p.hidden = false;
+    p.innerHTML = `${st.running ? `<b>${L('Pistes ouvertes {0} : {1} sur {2}.', 'Runs open {0}: {1} of {2}.', st.when, fmt(c.open + c.part), fmt(c.open + c.part + c.plan + c.closed))}</b>${c.plan ? ` ${L('Ouverture prévue : {0}.', 'Due to open: {0}.', fmt(c.plan))}` : ''}` : L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', st.when)} ${statusSource(st)}`;
+  });
   if (ONE) return; // the page has its own map
   // map
-  mapApi = createMap($('#map'), { onClick: showCard, onReady: api => { api.map.once('idle', () => { const el = $('#map-loading'); if (el) el.style.opacity = 0; }); setTimeout(() => { const el = $('#map-loading'); if (el) el.style.opacity = 0; }, 6000); applyFilter(); } });
+  mapApi = createMap($('#map'), { onClick: showCard, onReady: api => { api.map.once('idle', () => { const el = $('#map-loading'); if (el) el.style.opacity = 0; }); setTimeout(() => { const el = $('#map-loading'); if (el) el.style.opacity = 0; }, 6000); applyFilter(); runStatus().then(st => { if (st?.running) api.shut(st.isShut); }); } });
   $$('#chips button').forEach(b => b.onclick = () => { const c = b.dataset.c; filt.colours.has(c) ? filt.colours.delete(c) : filt.colours.add(c); b.classList.toggle('on'); applyFilter(); });
   $('#resort').onchange = e => { filt.resort = e.target.value; applyFilter(); const r = D.resortById.get(filt.resort); if (r && mapApi) { const rr = D.named.filter(x => x.resort === r.id); mapApi.map.flyTo({ center: r.village, zoom: 13.2 }); } };
   let on3d = false; $('#b3d').onclick = () => { on3d = !on3d; $('#b3d').setAttribute('aria-pressed', on3d); $('#b3d').classList.toggle('primary', on3d); mapApi.set3d(on3d); };
@@ -205,10 +211,11 @@ function forecastCard(r, s, v) {
   box.hidden = false;
 }
 const pctRank = (r, f) => { const pool = D.named.filter(x => x.colour === r.colour && x.len >= 150); return Math.round(pool.filter(x => f(x) < f(r)).length / Math.max(1, pool.length - 1) * 100); };
+let runShown = null;
 async function runPage(id) {
   const r = D.byId.get(id); if (!r) throw new Error('no run ' + id);
   const [profiles, famous] = await Promise.all([load('profiles.json'), load('famous.json')]);
-  const P = profiles[r.id];
+  const P = profiles[r.id]; runShown = r.id;
   const cs = D.colourStats[r.colour];
   const rng = D.meta.colourRange?.[r.colour];
   const sw = sunWord(r);
@@ -225,7 +232,7 @@ async function runPage(id) {
   const runList = ids => ids.map(i => D.byId.get(i)).filter(Boolean).map(x => `<li>${dot(x.colour)}<a href="${runUrl(x.id)}">${esc(runName(x))}</a><small>${len(x.len)}</small></li>`).join('');
   (ONE ? $('#run-body') : app).innerHTML = `<div class="wrap">
   <div class="runhead"><div class="flag ${r.colour}" style="--c:var(--${r.colour === 'unknown' ? 'ink-3' : r.colour})">${flagIco}</div>
-    <div style="flex:1;min-width:240px"><div class="kicker">${L('Fiche piste', 'Run card')}</div><h1>${esc(runName(r))}</h1><div class="meta">${pillsHtml}</div></div>
+    <div style="flex:1;min-width:240px"><div class="kicker">${L('Fiche piste', 'Run card')}</div><h1>${esc(runName(r))}</h1><div class="meta"><span id="run-open" hidden></span>${pillsHtml}</div></div>
     <div class="startfinish"><div><i>START</i><br>${fmt(r.top)} m</div><span class="faint">→</span><div><i>${L('ARRIVÉE', 'FINISH')}</i><br>${fmt(r.bottom)} m</div></div></div>
   <p class="summary">${summary(r)}</p>
   <section class="section"><div class="board">
@@ -277,6 +284,11 @@ async function runPage(id) {
   <p class="note">${L('Source : ', 'Source: ')}${r.official === 'line' ? L('tracé du plan officiel {0} (Lumiplan), absent d’OpenStreetMap', 'line from the official {0} map (Lumiplan), missing from OpenStreetMap', T(A.official.of)) + (r.osm.length ? ' · ' : '') : ''}${r.osm.slice(0, 8).map(o => `<a href="https://www.openstreetmap.org/way/${o}">OSM ${o}</a>`).join(' · ')} — ${L('une erreur ? corrigez la carte OpenStreetMap, le site suivra.', 'a mistake? fix the OpenStreetMap map and the site will follow.')}</p>
   </div>`;
   snowNow(r, P);
+  runStatus().then(st => {
+    const p = $('#run-open'), k = st?.of(r.id); if (!p || !k || runShown !== r.id) return;
+    p.className = `pill st ${k}`; p.hidden = false; p.textContent = `${statusWord(k)[0].toUpperCase()}${statusWord(k).slice(1)} · ${st.when}`;
+    p.title = L('État donné par la station à ce moment-là ; il peut changer dans la journée.', 'As reported by the resort at that time; it can change during the day.');
+  });
   if (P) { C.profile($('#c-prof'), P, { walls: r.walls, s100at: r.slope.s100at }); C.slopeScale($('#c-scale')); }
   const ref = r.colour in D.colourStats ? (() => { const pool = D.named.filter(x => x.colour === r.colour && x.len >= 150); return r.hist.map((_, i) => pool.reduce((t, x) => t + x.hist[i], 0) / pool.length); })() : null;
   C.slopeHist($('#c-hist'), r.hist, ref);
@@ -464,19 +476,21 @@ async function compare(q) {
 }
 
 // ---------- finder ----------
-const FQ = { level: 'easy', sun: 'any', time: 'any', length: 'any', shape: 'any', resort: '' };
-function finder() {
+const FQ = { open: 'any', level: 'easy', sun: 'any', time: 'any', length: 'any', shape: 'any', resort: '' };
+async function finder() {
+  const st = await runStatus(), can = st?.running;
   const qs = [
     ['level', L('Votre niveau', 'Your level'), [['first', L('Premiers jours', 'First days')], ['easy', L('À l’aise sur les bleues', 'Happy on blues')], ['good', L('À l’aise sur les rouges', 'Happy on reds')], ['expert', L('Rien ne me fait peur', 'Bring it on')]]],
     ['sun', L('Soleil ou ombre ?', 'Sun or shade?'), [['any', L('Peu importe', 'Either')], ['sun', L('Soleil', 'Sun')], ['shade', L('Ombre (neige froide)', 'Shade (cold snow)')]]],
     ['time', L('Quand ?', 'When?'), [['any', L('Peu importe', 'Any time')], ['am', L('Le matin', 'Morning')], ['pm', L('L’après-midi', 'Afternoon')]]],
     ['length', L('Longueur', 'Length'), [['any', L('Peu importe', 'Either')], ['long', L('Longue', 'Long')], ['short', L('Courte', 'Short')]]],
     ['shape', L('Style', 'Style'), [['any', L('Peu importe', 'Either')], ['even', L('Régulière, pour enchaîner', 'Even, to link turns')], ['varied', L('Variée, avec du relief', 'Varied, with some pitches')]]],
+    ...(can ? [['open', L('Ouverte ?', 'Open?'), [['any', L('Peu importe', 'Either')], ['yes', L('Pas fermée {0}', 'Not closed {0}', st.when)]]]] : []),
   ];
   const range = { first: [0, 2.6], easy: [1.5, 4.8], good: [3.5, 7], expert: [5.5, 10] }[FQ.level];
   const cols = { first: ['green', 'blue'], easy: ['green', 'blue'], good: ['blue', 'red'], expert: ['red', 'black'] }[FQ.level];
-  const scored = D.named.filter(r => r.len >= 200 && cols.includes(r.colour) && (!FQ.resort || r.resort === FQ.resort)).map(r => {
-    let s = 0; const why = [];
+  const scored = D.named.filter(r => r.len >= 200 && cols.includes(r.colour) && (!FQ.resort || r.resort === FQ.resort) && !(can && FQ.open === 'yes' && st.isShut(r.id))).map(r => {
+    let s = 0; const why = []; if (can && st.of(r.id)) why.push(`<span class="st ${st.of(r.id)}">${statusWord(st.of(r.id))}</span>`);
     const mid = (range[0] + range[1]) / 2; s -= Math.abs(r.score - mid) * 1.2; if (r.score >= range[0] && r.score <= range[1]) why.push(L('à votre niveau', 'at your level')); else s -= 3;
     if (FQ.level === 'first' && r.flats.length) s -= 1.5 * r.flats.length;
     const ws = winterSun(r);
@@ -525,6 +539,8 @@ async function method() {
   <p>${L('L’indice 1–5 prend l’altitude du cinquième le plus bas de la piste, décalée selon le soleil d’hiver reçu (une pente plein sud fond comme un terrain plat 250 à 300 m plus bas ; une pente nord se comporte comme un terrain plus haut). Indicatif : la neige de culture et le damage ne sont pas modélisés. La date de fonte vient des images Sentinel-2 (classification « neige » à 20 m) des printemps 2019 à 2026 : c’est la date médiane où moins de la moitié de la piste reste blanche — souvent après la fermeture.', 'The 1–5 index takes the elevation of the lowest fifth of the run, shifted by the winter sun it gets (a south slope melts like flat ground 250–300 m lower; a north slope behaves like higher ground). Indicative: snowmaking and grooming are not modelled. The melt-out date comes from Sentinel-2 images (20 m “snow” class) of springs 2019–2026: the median date when less than half of the run is still white — often after closing.')}</p>
   <h3>${L('Itinéraires', 'Routes')}</h3>
   <p>${L('Le domaine est un graphe : chaque tronçon de piste va du point haut au point bas, chaque remontée du bas vers le haut. Durées : ski à allure tranquille (verte 16 km/h, bleue 22, rouge et noire 25), remontées à leur durée OSM ou à une vitesse type, plus 3 minutes d’attente. Aucune information d’ouverture ou de fermeture n’est utilisée.', 'The area is a graph: each piece of run goes from its high end to its low end, each lift from bottom to top. Times: relaxed skiing (green 16 km/h, blue 22, red and black 25), lifts at their OSM duration or a typical speed, plus a 3-minute wait. No opening or closing information is used.')}</p>
+  ${DOMAIN_INFO.runs?.OFFICIAL || DOMAIN_INFO.id in OPEN_PISTE ? `<h3>${L('Pistes ouvertes et fermées', 'Open and closed runs')}</h3>
+  <p>${L('L’état des pistes est celui que publie la station, relevé entre 9 h et 16 h 30 et rapproché de nos pistes par le nom, la couleur et le tracé. Le soir, le dernier relevé de la journée reste affiché avec son heure ; après une journée sans relevé, plus rien n’est affiché. Une piste sans état n’a pas été trouvée dans la liste de la station. Seul l’affichage sur place fait foi.', 'The state of the runs is what the resort publishes, read between 9:00 and 16:30 and matched to our runs by name, colour and line. In the evening the day’s last reading stays, with its time; after a day without a reading nothing is shown. A run without a state was not found in the resort’s list. Only the signs on the slopes count.')}</p>` : ''}
   <h3>${L('Qualité de la carte OSM', 'OSM map quality')}</h3>
   <p>${L('Carte OSM du {0} : {1} pistes nommées, {2} liaisons sans nom, {3} pistes découpées en plusieurs tronçons. Extrémités qui ne rejoignent rien (à vérifier, ce ne sont pas forcément des culs-de-sac) :', 'OSM map of {0}: {1} named runs, {2} unnamed links, {3} runs split into several pieces. Ends that join nothing (to check, not necessarily dead ends):', q.osmTimestamp?.slice(0, 10), q.runs, q.liaisons, q.splitRuns)}</p>${q.unnamedRuns ? `
   <p>${unnamedNote()}</p>` : ''}

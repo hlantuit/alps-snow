@@ -23,6 +23,33 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Open and closed runs of the areas with a readable run report (scripts/update-open.mjs): one small job of its own, so
+  # the state is online within minutes instead of after the long update. It only writes <domain>/data/open.json.
+  open:
+    if: contains(format(' {0} ', github.event.inputs.what), ' all ') || contains(format(' {0} ', github.event.inputs.what), ' bulletin ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/update-open.mjs
+      - name: Commit
+        run: |
+          git config user.name "alps-snow bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -- '*/data/open.json' || exit 0
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update open runs"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20))
+          done
+          exit 1
+
   # Four parts in parallel, each with every fourth domain (130 domains in one job took over an hour: the next hour's
   # run then replaced the queued one, 10 Dec 2026). Each part commits only its own domain folders; the "pages" job
   # then rebuilds the pages once from the result. The heavy yearly-archive tasks (climate, verification, snowcal) are

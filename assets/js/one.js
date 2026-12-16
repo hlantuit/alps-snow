@@ -4,6 +4,7 @@
 // sections keep plain anchors (#h48).
 import { L } from './i18n.js';
 import { pageUrl, dataUrl } from './site.js';
+import { runStatus } from './run-status.js';
 
 const $ = id => document.getElementById(id);
 const COLS = ['green', 'blue', 'red', 'black'];
@@ -88,6 +89,15 @@ function mapTools() {
   find.querySelectorAll('.run-cols button').forEach(b => b.onclick = () => {
     const c = b.dataset.c; on.has(c) ? on.delete(c) : on.add(c); b.setAttribute('aria-pressed', String(on.has(c)));
     base()?.loaded.then(m => m.filter(p => (COLS.includes(p.c) ? on.has(p.c) : on.size === COLS.length)));
+  });
+  // closed runs are pale on the map, where the resort says which runs are open
+  runStatus().then(async st => {
+    if (!st?.running) return;
+    const t = document.createElement('label'); t.className = 'toggle on run-shut';
+    t.innerHTML = `<input type="checkbox" checked><span>${esc(L('Pistes fermées en pâle', 'Closed runs pale'))}<small>${esc(st.when)}</small></span>`;
+    find.append(t); const box = t.querySelector('input'), m = await base()?.loaded;
+    const draw = () => { t.classList.toggle('on', box.checked); m?.shut(id => box.checked && st.isShut(id)); };
+    box.onchange = draw; draw();
   });
   // the run list, read here too: on a slow phone the map takes a while to have it
   let list = null;

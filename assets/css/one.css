@@ -48,9 +48,9 @@
 
 /* map: search and colours at the top of the layers panel */
 .run-find { position: relative; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
-.run-find input { width: 100%; font: inherit; font-size: 14px; color: var(--ink); background: rgba(5, 8, 15, .6); border: 1px solid var(--line-2); border-radius: 999px; padding: 9px 14px; outline: none; }
-.run-find input:focus { border-color: var(--glacier); }
-.run-find input::placeholder { color: var(--ink-2); }
+.run-find input[type=search] { width: 100%; font: inherit; font-size: 14px; color: var(--ink); background: rgba(5, 8, 15, .6); border: 1px solid var(--line-2); border-radius: 999px; padding: 9px 14px; outline: none; }
+.run-find input[type=search]:focus { border-color: var(--glacier); }
+.run-find input[type=search]::placeholder { color: var(--ink-2); }
 .run-hits { position: absolute; z-index: 9; top: 44px; left: 0; right: 0; padding: 6px; background: rgba(8, 13, 24, .98); border: 1px solid var(--line-2); border-radius: 14px; box-shadow: 0 12px 30px rgba(0, 0, 0, .5); }
 .run-hits a { display: flex; align-items: center; gap: 9px; padding: 9px 10px; border-radius: 9px; font-size: 13.5px; font-weight: 600; color: var(--ink); }
 .run-hits a:hover { background: rgba(148, 180, 255, .1); text-decoration: none; }
@@ -58,10 +58,11 @@
 .run-cols button { all: unset; cursor: pointer; display: grid; place-items: center; height: 32px; border-radius: 999px; border: 1px solid var(--line-2); background: rgba(148, 180, 255, .1); }
 .run-cols button[aria-pressed="false"] { background: none; opacity: .35; }
 .run-cols button:focus-visible { outline: 2px solid var(--glacier); outline-offset: 1px; }
+.run-shut { margin: 8px 0 0; } .run-shut small { display: block; font-weight: 500; font-size: 11.5px; color: var(--ink-3); }
 .layers-btn { all: unset; display: flex; width: 100%; }
 @media (max-width: 760px) {
   .map-panel { z-index: 7; }
-  .run-find input { font-size: 16px; } /* iPhones zoom in on smaller fields */
+  .run-find input[type=search] { font-size: 16px; } /* iPhones zoom in on smaller fields */
   .layers-btn { cursor: pointer; justify-content: space-between; padding: 6px 0; }
   .layers-btn::after { content: '▾'; font-size: 13px; transition: transform .2s; }
   .layers-btn[aria-expanded="true"]::after { transform: rotate(180deg); }
