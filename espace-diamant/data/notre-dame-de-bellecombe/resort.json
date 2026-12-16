@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-16T07:13:48.933Z",
- "updated": "2026-12-16T08:12",
+ "fetched": "2026-12-16T09:14:30.297Z",
+ "updated": "2026-12-16T10:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=espace-diamant&lang=fr&isSoir=false",
  "stations": [
   {
@@ -28,7 +28,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 8,
    "lastSnowfallDate": "14/12/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   },
   {
    "name": "Col des Saisies",
@@ -37,7 +37,7 @@
    "quality": "Fraîche",
    "lastSnowfall": 5,
    "lastSnowfallDate": "14/12/2026",
-   "avalancheLevel": 2
+   "avalancheLevel": 3
   },
   {
    "name": "ND de Bellecombe",
