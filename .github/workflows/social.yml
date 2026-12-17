@@ -161,3 +161,16 @@ jobs:
           git add social/${{ steps.plan.outputs.name }}.json
           git commit -m "Reel posted ${{ steps.plan.outputs.name }} $(date -u +%F)" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+      # Sunday's "What really fell" needs today's forecast at the snow stations. Open-Meteo limits requests per hour and often refuses
+      # it right after the radar's own (17 Dec 2026): try again every 20 minutes, once the post is out.
+      - name: Keep the forecast for Sunday
+        if: always() && steps.plan.outputs.what == 'radar' && steps.commit.outcome == 'success'
+        continue-on-error: true
+        run: |
+          fresh() { node -e "process.exit(require('./social/snow-forecast.json').made.slice(0,10)===new Date().toISOString().slice(0,10)?0:1)"; }
+          for i in 1 2 3 4; do fresh && echo 'kept' && break; [ $i = 1 ] || sleep 1200; node scripts/social/snow-check.mjs forecast || true; done
+          fresh || { echo '::warning::no forecast kept for Sunday'; exit 1; }
+          git add social/snow-forecast.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Forecast kept for Sunday $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
