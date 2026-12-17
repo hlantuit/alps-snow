@@ -1,0 +1,349 @@
+{
+ "generated": "2026-12-17T07:29:47.404Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Monterosa Ski 1559 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0; Arpa Piemonte snow depth at 06 UTC (only the days the service still serves; the bakes keep 100 days)",
+ "stations": [
+  {
+   "id": "GOR2",
+   "name": "Gornergratsee",
+   "z": 2953,
+   "slope": 0,
+   "aspect": null,
+   "km": 17.9,
+   "weight": 0.23
+  },
+  {
+   "id": "006",
+   "name": "Bocchetta Delle Pisse",
+   "z": 2410,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.6,
+   "weight": 0.3
+  },
+  {
+   "id": "007",
+   "name": "Passo Del Moro",
+   "z": 2820,
+   "slope": 0,
+   "aspect": null,
+   "km": 26.9,
+   "weight": 0.11
+  },
+  {
+   "id": "ZER2",
+   "name": "Triftchumme",
+   "z": 2752,
+   "slope": 0,
+   "aspect": null,
+   "km": 23.4,
+   "weight": 0.14
+  },
+  {
+   "id": "ZER4",
+   "name": "Stafelalp",
+   "z": 2408,
+   "slope": 0,
+   "aspect": null,
+   "km": 18.6,
+   "weight": 0.21
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 774,
+   "stations": 3
+  },
+  {
+   "winter": "2024-25",
+   "observations": 769,
+   "stations": 3
+  },
+  {
+   "winter": "2025-26",
+   "observations": 771,
+   "stations": 3
+  },
+  {
+   "winter": "2026-27",
+   "observations": 222,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.788,
+     "dT": 1.188,
+     "grad": 0.025,
+     "ddfW": 0.563,
+     "ddfS": 6.5,
+     "twMid": -0.563,
+     "tauCold": 24,
+     "rhoCold": 310
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 774,
+    "free": {
+     "default": 68.7,
+     "calibrated": 68.7
+    },
+    "live": {
+     "default": 34.5,
+     "calibrated": 34.5
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 769,
+    "free": {
+     "default": 35.9,
+     "calibrated": 35.9
+    },
+    "live": {
+     "default": 29.3,
+     "calibrated": 29.3
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 771,
+    "free": {
+     "default": 54,
+     "calibrated": 54
+    },
+    "live": {
+     "default": 29.6,
+     "calibrated": 29.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 222,
+    "free": {
+     "default": 12.2,
+     "calibrated": 12.2
+    },
+    "live": {
+     "default": 9.4,
+     "calibrated": 9.4
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "GOR2",
+     "name": "Gornergratsee",
+     "z": 2953,
+     "n": 258,
+     "rmse": 91.6,
+     "bias": -77.1
+    },
+    {
+     "id": "ZER2",
+     "name": "Triftchumme",
+     "z": 2752,
+     "n": 258,
+     "rmse": 62,
+     "bias": -51.9
+    },
+    {
+     "id": "ZER4",
+     "name": "Stafelalp",
+     "z": 2408,
+     "n": 258,
+     "rmse": 37.5,
+     "bias": -30.3
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "GOR2",
+     "name": "Gornergratsee",
+     "z": 2953,
+     "n": 257,
+     "rmse": 25,
+     "bias": -11.7
+    },
+    {
+     "id": "ZER2",
+     "name": "Triftchumme",
+     "z": 2752,
+     "n": 255,
+     "rmse": 44,
+     "bias": -34.1
+    },
+    {
+     "id": "ZER4",
+     "name": "Stafelalp",
+     "z": 2408,
+     "n": 257,
+     "rmse": 39.5,
+     "bias": -32.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "GOR2",
+     "name": "Gornergratsee",
+     "z": 2953,
+     "n": 257,
+     "rmse": 37,
+     "bias": -30.6
+    },
+    {
+     "id": "ZER2",
+     "name": "Triftchumme",
+     "z": 2752,
+     "n": 257,
+     "rmse": 86.9,
+     "bias": -69.3
+    },
+    {
+     "id": "ZER4",
+     "name": "Stafelalp",
+     "z": 2408,
+     "n": 257,
+     "rmse": 38,
+     "bias": -29.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "GOR2",
+     "name": "Gornergratsee",
+     "z": 2953,
+     "n": 74,
+     "rmse": 13.4,
+     "bias": -4.8
+    },
+    {
+     "id": "ZER2",
+     "name": "Triftchumme",
+     "z": 2752,
+     "n": 74,
+     "rmse": 14,
+     "bias": -1.7
+    },
+    {
+     "id": "ZER4",
+     "name": "Stafelalp",
+     "z": 2408,
+     "n": 74,
+     "rmse": 9.1,
+     "bias": -4.4
+    }
+   ]
+  }
+ ]
+}
