@@ -4,8 +4,8 @@
 // temperature and snow depth checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'tre-cime', name: '3 Zinnen Dolomites', country: 'IT', region: { fr: 'Haut-Adige, Italie', en: 'South Tyrol, Italy' },
   at: { fr: 'à 3 Zinnen Dolomites', en: 'at 3 Zinnen Dolomites' }, of: { fr: 'de 3 Zinnen Dolomites', en: 'of 3 Zinnen Dolomites' }, mapLabel: 'Relief de 3 Zinnen Dolomites',
-  credits: { fr: 'Stations <a href="https://meteo.provincia.bz.it/" target="_blank" rel="noopener">Province de Bolzano</a> et <a href="https://www.arpa.veneto.it/" target="_blank" rel="noopener">ARPAV</a>, données ouvertes',
-    en: '<a href="https://meteo.provincia.bz.it/" target="_blank" rel="noopener">Province of Bolzano</a> and <a href="https://www.arpa.veneto.it/" target="_blank" rel="noopener">ARPAV</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://meteo.provincia.bz.it/" target="_blank" rel="noopener">Province de Bolzano</a> et <a href="https://www.arpa.veneto.it/" target="_blank" rel="noopener">ARPAV</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://meteo.provincia.bz.it/" target="_blank" rel="noopener">Province of Bolzano</a> and <a href="https://www.arpa.veneto.it/" target="_blank" rel="noopener">ARPAV</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 46.6, w: 12.156, n: 46.77, e: 12.48 },
   snowAoi: [12.156, 46.6, 12.48, 46.77],
@@ -78,6 +78,9 @@ export const COMMON = {
     { src: 'arpav', id: '300001972', name: 'Monte Piana', elev: 2262, lat: 46.6134, lon: 12.2503 },
     { src: 'arpav', id: '300006343', name: 'Tre Cime di Lavaredo', elev: 2375, lat: 46.6176, lon: 12.3178 },
     { src: 'bz', id: '45200SF', name: 'Casies Malga Pfinn / Gsies Pfinnalm', elev: 2152, lat: 46.8417, lon: 12.2096 },
+    { src: 'tirol', id: 'leckfeldalm', name: 'Leckfeldalm', elev: 1920, lat: 46.72177, lon: 12.41249 },
+    { src: 'tirol', id: 'mosesgipfel', name: 'Mosesgipfel', elev: 2235, lat: 46.81764, lon: 12.32269 },
+    { src: 'tirol', id: 'raucheggen', name: 'Raucheggen', elev: 2217, lat: 46.80552, lon: 12.47195 },
   ],
   bounds: [[12.036, 46.52], [12.6, 46.85]],
   places: [

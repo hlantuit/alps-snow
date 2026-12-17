@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'kappl', name: 'Kappl', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Kappl', en: 'at Kappl' }, of: { fr: 'de Kappl', en: 'of Kappl' }, mapLabel: 'Relief de Kappl',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> et <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> and <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> et <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> and <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 47.052, w: 10.327, n: 47.096, e: 10.391 },
   snowAoi: [10.327, 47.052, 10.391, 47.096],
@@ -77,6 +77,14 @@ export const COMMON = {
     { src: 'geosphere', id: '119', name: 'St.Anton am Arlberg', elev: 1304, lat: 47.1314, lon: 10.2667 },
     { src: 'geosphere', id: '14311', name: 'Langen am Arlberg', elev: 1221, lat: 47.1317, lon: 10.1233 },
     { src: 'geosphere', id: '50', name: 'Landeck', elev: 796, lat: 47.1403, lon: 10.5636 },
+    { src: 'tirol', id: 'kappl', name: 'Kappl Sinsenergampen', elev: 2012, lat: 47.06064, lon: 10.34034 },
+    { src: 'tirol', id: 'dias', name: 'Dias', elev: 2380, lat: 47.07911, lon: 10.34524 },
+    { src: 'tirol', id: 'kappl_spidur_alpe', name: 'Kappl Spidur Alpe', elev: 2205, lat: 47.09232, lon: 10.4119 },
+    { src: 'tirol', id: 'medrig', name: 'Medrig-Zeinis', elev: 1985, lat: 47.0725, lon: 10.4828 },
+    { src: 'tirol', id: 'rendl', name: 'Rendl Riffel 1', elev: 1895, lat: 47.07774, lon: 10.2662 },
+    { src: 'tirol', id: 'gampberg', name: 'Gampberg', elev: 2153, lat: 47.11174, lon: 10.27135 },
+    { src: 'tirol', id: 'pischgraben', name: 'Pischgraben', elev: 2292, lat: 47.0182, lon: 10.26762 },
+    { src: 'tirol', id: 'serfaus', name: 'Serfaus Masner', elev: 2491, lat: 47.02011, lon: 10.48848 },
   ],
   bounds: [[10.207, 46.972], [10.511, 47.176]],
   places: [

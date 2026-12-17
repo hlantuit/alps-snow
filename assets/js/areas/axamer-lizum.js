@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'axamer-lizum', name: 'Axamer Lizum – Muttereralm', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Axamer Lizum – Muttereralm', en: 'at Axamer Lizum – Muttereralm' }, of: { fr: 'd’Axamer Lizum – Muttereralm', en: 'of Axamer Lizum – Muttereralm' }, mapLabel: 'Relief d’Axamer Lizum – Muttereralm',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 47.16, w: 11.241, n: 47.24, e: 11.4 },
   snowAoi: [11.241, 47.16, 11.4, 47.24],
@@ -78,6 +78,12 @@ export const COMMON = {
     { src: 'geosphere', id: '14701', name: 'Neustift/Milders', elev: 1007, lat: 47.1028, lon: 11.2919 },
     { src: 'geosphere', id: '87', name: 'Seefeld', elev: 1182, lat: 47.3248, lon: 11.1754 },
     { src: 'geosphere', id: '11706', name: 'Seefeld', elev: 1182, lat: 47.3248, lon: 11.1754 },
+    { src: 'tirol', id: 'axamer_lizum', name: 'Speicherteich Axamer Lizum', elev: 2103, lat: 47.1801, lon: 11.28801 },
+    { src: 'tirol', id: 'schlickeralm', name: 'Schlicker Alm', elev: 1645, lat: 47.15443, lon: 11.30321 },
+    { src: 'tirol', id: 'inzinger_alm', name: 'Inzinger Alm [Kaserboden]', elev: 1790, lat: 47.24056, lon: 11.14652 },
+    { src: 'tirol', id: 'seegrube', name: 'Seegrube', elev: 1921, lat: 47.30638, lon: 11.37793 },
+    { src: 'tirol', id: 'lampsenspitze', name: 'Lampsenspitze', elev: 2111, lat: 47.15349, lon: 11.12072 },
+    { src: 'tirol', id: 'maria_waldrast', name: 'Maria Waldrast', elev: 1590, lat: 47.12891, lon: 11.40788 },
   ],
   bounds: [[11.121, 47.08], [11.52, 47.32]],
   places: [

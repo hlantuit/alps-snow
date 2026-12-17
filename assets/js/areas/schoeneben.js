@@ -4,8 +4,8 @@
 // temperature and snow depth checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'schoeneben', name: 'Schöneben – Haideralm', country: 'IT', region: { fr: 'Haut-Adige, Italie', en: 'South Tyrol, Italy' },
   at: { fr: 'à Schöneben – Haideralm', en: 'at Schöneben – Haideralm' }, of: { fr: 'de Schöneben – Haideralm', en: 'of Schöneben – Haideralm' }, mapLabel: 'Relief de Schöneben – Haideralm',
-  credits: { fr: 'Stations <a href="https://meteo.provincia.bz.it/" target="_blank" rel="noopener">Province de Bolzano</a> et <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>, données ouvertes',
-    en: '<a href="https://meteo.provincia.bz.it/" target="_blank" rel="noopener">Province of Bolzano</a> and <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://meteo.provincia.bz.it/" target="_blank" rel="noopener">Province de Bolzano</a> et <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://meteo.provincia.bz.it/" target="_blank" rel="noopener">Province of Bolzano</a> and <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 46.752, w: 10.468, n: 46.841, e: 10.54 },
   snowAoi: [10.468, 46.752, 10.54, 46.841],
@@ -78,6 +78,9 @@ export const COMMON = {
     { src: 'bz', id: '02700SF', name: 'Clusio Kloangruebes / Schleis Kloangruebes', elev: 2460, lat: 46.7004, lon: 10.4324 },
     { src: 'slf', id: 'NAS2', name: 'Schlivèra', elev: 2350, lat: 46.815, lon: 10.2553 },
     { src: 'slf', id: 'OFE2', name: 'Murtaröl', elev: 2359, lat: 46.6317, lon: 10.2891 },
+    { src: 'tirol', id: 'nauders_ganderbild', name: 'Nauders Ganderbild', elev: 2150, lat: 46.86322, lon: 10.54434 },
+    { src: 'tirol', id: 'valdafur', name: 'Valdafur', elev: 2500, lat: 46.89163, lon: 10.5659 },
+    { src: 'tirol', id: 'gamoarbach', name: 'Gamoarbach', elev: 2581, lat: 46.90194, lon: 10.55477 },
   ],
   bounds: [[10.348, 46.672], [10.66, 46.921]],
   places: [

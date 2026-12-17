@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'skiwelt', name: 'SkiWelt Wilder Kaiser – Brixental', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à SkiWelt Wilder Kaiser – Brixental', en: 'at SkiWelt Wilder Kaiser – Brixental' }, of: { fr: 'de SkiWelt Wilder Kaiser – Brixental', en: 'of SkiWelt Wilder Kaiser – Brixental' }, mapLabel: 'Relief de SkiWelt Wilder Kaiser – Brixental',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m), widened to every built run (+0.005°)
   bbox: { s: 47.389, w: 12.07, n: 47.532, e: 12.325 },
   snowAoi: [12.07, 47.389, 12.325, 47.532],
@@ -78,6 +78,7 @@ export const COMMON = {
     { src: 'geosphere', id: '9019', name: 'Söll', elev: 697, lat: 47.5031, lon: 12.2003 },
     { src: 'geosphere', id: '118', name: 'Kitzbühel', elev: 772, lat: 47.4439, lon: 12.3892 },
     { src: 'geosphere', id: '12203', name: 'Kitzbühel', elev: 772, lat: 47.4439, lon: 12.3892 },
+    { src: 'tirol', id: 'norderbergalm', name: 'Norderbergalm', elev: 1405, lat: 47.43279, lon: 12.077 },
   ],
   bounds: [[11.95, 47.309], [12.445, 47.612]],
   places: [

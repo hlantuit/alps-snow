@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'ski-juwel', name: 'Ski Juwel Alpbachtal Wildschönau', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Ski Juwel Alpbachtal Wildschönau', en: 'at Ski Juwel Alpbachtal Wildschönau' }, of: { fr: 'de Ski Juwel Alpbachtal Wildschönau', en: 'of Ski Juwel Alpbachtal Wildschönau' }, mapLabel: 'Relief de Ski Juwel Alpbachtal Wildschönau',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m), widened to every built run (+0.005°)
   bbox: { s: 47.347, w: 11.914, n: 47.455, e: 12.116 },
   snowAoi: [11.914, 47.347, 12.116, 47.455],
@@ -74,6 +74,10 @@ export const COMMON = {
     { src: 'geosphere', id: '9019', name: 'Söll', elev: 697, lat: 47.5031, lon: 12.2003 },
     { src: 'geosphere', id: '42', name: 'Jenbach', elev: 529, lat: 47.3888, lon: 11.7581 },
     { src: 'geosphere', id: '11901', name: 'Jenbach', elev: 529, lat: 47.3888, lon: 11.7581 },
+    { src: 'tirol', id: 'alpbach_wiedersberger_horn', name: 'Alpbach Wiedersberger Horn', elev: 1834, lat: 47.36833, lon: 11.925 },
+    { src: 'tirol', id: 'kleinerbeil', name: 'Kleiner Beil', elev: 1880, lat: 47.35149, lon: 12.01605 },
+    { src: 'tirol', id: 'norderbergalm', name: 'Norderbergalm', elev: 1405, lat: 47.43279, lon: 12.077 },
+    { src: 'tirol', id: 'erfurterhuette', name: 'Erfurter Hütte', elev: 1824, lat: 47.44186, lon: 11.76213 },
   ],
   bounds: [[11.794, 47.267], [12.236, 47.535]],
   places: [

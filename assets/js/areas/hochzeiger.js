@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'hochzeiger', name: 'Hochzeiger', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Hochzeiger', en: 'at Hochzeiger' }, of: { fr: 'de Hochzeiger', en: 'of Hochzeiger' }, mapLabel: 'Relief de Hochzeiger',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 47.136, w: 10.739, n: 47.2, e: 10.803 },
   snowAoi: [10.739, 47.136, 10.803, 47.2],
@@ -72,6 +72,14 @@ export const COMMON = {
     { src: 'geosphere', id: '14631', name: 'Umhausen', elev: 1035, lat: 47.1392, lon: 10.9289 },
     { src: 'geosphere', id: '50', name: 'Landeck', elev: 796, lat: 47.1403, lon: 10.5636 },
     { src: 'geosphere', id: '14403', name: 'Landeck', elev: 796, lat: 47.1403, lon: 10.5636 },
+    { src: 'tirol', id: 'burgbach', name: 'Burgbach Mauchele', elev: 2097, lat: 47.1, lon: 10.795 },
+    { src: 'tirol', id: 'falkaunsalpe', name: 'Falkaunsalpe', elev: 2038, lat: 47.07149, lon: 10.76282 },
+    { src: 'tirol', id: 'hintere_fundusalm', name: 'Hintere Fundusalm', elev: 1960, lat: 47.11516, lon: 10.8905 },
+    { src: 'tirol', id: 'imst_obermarkteralm', name: 'Imst-Obermarkter Alm', elev: 1564, lat: 47.2556, lon: 10.68966 },
+    { src: 'tirol', id: 'muttekopfhuette', name: 'Muttekopfhütte', elev: 1935, lat: 47.26196, lon: 10.66884 },
+    { src: 'tirol', id: 'fiss_hd', name: 'Fiss', elev: 1506, lat: 47.05951, lon: 10.62161 },
+    { src: 'tirol', id: 'silberspitze', name: 'Silberspitze', elev: 1941, lat: 47.18467, lon: 10.56625 },
+    { src: 'tirol', id: 'fiss_urgtal', name: 'Fiss Urgtal', elev: 1855, lat: 47.0878, lon: 10.57313 },
   ],
   bounds: [[10.619, 47.056], [10.923, 47.28]],
   places: [

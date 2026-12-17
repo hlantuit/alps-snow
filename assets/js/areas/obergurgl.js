@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'obergurgl', name: 'Obergurgl-Hochgurgl', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Obergurgl-Hochgurgl', en: 'at Obergurgl-Hochgurgl' }, of: { fr: 'd’Obergurgl-Hochgurgl', en: 'of Obergurgl-Hochgurgl' }, mapLabel: 'Relief d’Obergurgl-Hochgurgl',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 46.841, w: 11.009, n: 46.91, e: 11.092 },
   snowAoi: [11.009, 46.841, 11.092, 46.91],
@@ -72,6 +72,12 @@ export const COMMON = {
   snowStations: [
     { src: 'geosphere', id: '184', name: 'Pitztaler Gletscher', elev: 2864, lat: 46.9271, lon: 10.8791 },
     { src: 'geosphere', id: '17315', name: 'Pitztaler Gletscher', elev: 2864, lat: 46.9271, lon: 10.8791 },
+    { src: 'tirol', id: 'obergurgl_sonn', name: 'Sonnbergalm', elev: 2529, lat: 46.87435, lon: 11.01038 },
+    { src: 'tirol', id: 'rosskar', name: 'Rosskar', elev: 2680, lat: 46.85953, lon: 11.04419 },
+    { src: 'tirol', id: 'vorderegg', name: 'Vorderegg', elev: 2200, lat: 46.8736, lon: 10.9211 },
+    { src: 'tirol', id: 'soelden_hd', name: 'Sölden', elev: 1382, lat: 46.96149, lon: 11.01289 },
+    { src: 'tirol', id: 'bartigesboedele', name: 'Bartiges Bödele', elev: 2104, lat: 46.96193, lon: 10.98346 },
+    { src: 'tirol', id: 'giggijoch', name: 'Giggijoch', elev: 2532, lat: 46.97298, lon: 10.96699 },
   ],
   bounds: [[10.889, 46.761], [11.212, 46.99]],
   places: [

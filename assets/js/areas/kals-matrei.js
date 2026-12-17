@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'kals-matrei', name: 'Großglockner Resort Kals-Matrei', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Großglockner Resort Kals-Matrei', en: 'at Großglockner Resort Kals-Matrei' }, of: { fr: 'de Großglockner Resort Kals-Matrei', en: 'of Großglockner Resort Kals-Matrei' }, mapLabel: 'Relief de Großglockner Resort Kals-Matrei',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 46.978, w: 12.531, n: 47.026, e: 12.654 },
   snowAoi: [12.531, 46.978, 12.654, 47.026],
@@ -74,6 +74,11 @@ export const COMMON = {
   snowStations: [
     { src: 'geosphere', id: '43', name: 'Kals', elev: 1352, lat: 47.0048, lon: 12.6465 },
     { src: 'geosphere', id: '15344', name: 'Kals', elev: 1352, lat: 47.0048, lon: 12.6465 },
+    { src: 'tirol', id: 'goldriedkessel', name: 'Goldried Kessel', elev: 2081, lat: 46.99001, lon: 12.58463 },
+    { src: 'tirol', id: 'figol', name: 'Kals am Großglockner-Figol', elev: 1743, lat: 47.01483, lon: 12.62608 },
+    { src: 'tirol', id: 'eselruecken', name: 'Eselrücken', elev: 2450, lat: 47.02286, lon: 12.41761 },
+    { src: 'tirol', id: 'landeggalm', name: 'Landeggalm', elev: 1705, lat: 47.08777, lon: 12.54746 },
+    { src: 'tirol', id: 'stveit_zischke', name: 'St Veit Zischke', elev: 2115, lat: 46.93735, lon: 12.42219 },
   ],
   bounds: [[12.411, 46.898], [12.774, 47.106]],
   places: [

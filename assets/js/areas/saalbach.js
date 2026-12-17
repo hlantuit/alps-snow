@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'saalbach', name: 'Skicircus Saalbach Hinterglemm Leogang Fieberbrunn', country: 'AT', region: { fr: 'Salzbourg, Autriche', en: 'Salzburg, Austria' },
   at: { fr: 'à Skicircus Saalbach Hinterglemm Leogang Fieberbrunn', en: 'at Skicircus Saalbach Hinterglemm Leogang Fieberbrunn' }, of: { fr: 'de Skicircus Saalbach Hinterglemm Leogang Fieberbrunn', en: 'of Skicircus Saalbach Hinterglemm Leogang Fieberbrunn' }, mapLabel: 'Relief de Skicircus Saalbach Hinterglemm Leogang Fieberbrunn',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m), widened to every built run (+0.005°)
   bbox: { s: 47.349, w: 12.528, n: 47.491, e: 12.768 },
   snowAoi: [12.528, 47.349, 12.768, 47.491],
@@ -77,6 +77,8 @@ export const COMMON = {
     { src: 'geosphere', id: '178', name: 'Hochfilzen', elev: 971, lat: 47.47, lon: 12.625 },
     { src: 'geosphere', id: '12351', name: 'Hochfilzen', elev: 971, lat: 47.47, lon: 12.625 },
     { src: 'geosphere', id: '195', name: 'Mittersill', elev: 783, lat: 47.2792, lon: 12.4958 },
+    { src: 'tirol', id: 'hochhoerndl', name: 'Hochhörndl', elev: 1769, lat: 47.4253, lon: 12.5589 },
+    { src: 'tirol', id: 'fieberbrunn_reckmoos', name: 'Fieberbrunn-Reckmoos', elev: 1379, lat: 47.43824, lon: 12.56301 },
   ],
   bounds: [[12.408, 47.269], [12.888, 47.571]],
   places: [

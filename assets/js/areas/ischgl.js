@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'ischgl', name: 'Silvretta Arena Ischgl – Samnaun', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Silvretta Arena Ischgl – Samnaun', en: 'at Silvretta Arena Ischgl – Samnaun' }, of: { fr: 'de Silvretta Arena Ischgl – Samnaun', en: 'of Silvretta Arena Ischgl – Samnaun' }, mapLabel: 'Relief de Silvretta Arena Ischgl – Samnaun',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> et <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> and <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> et <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> and <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m), widened to every built run (+0.005°)
   bbox: { s: 46.917, w: 10.274, n: 47.02, e: 10.41 },
   snowAoi: [10.274, 46.917, 10.41, 47.02],
@@ -78,6 +78,14 @@ export const COMMON = {
     { src: 'geosphere', id: '17102', name: 'Nauders', elev: 1330, lat: 46.8911, lon: 10.4969 },
     { src: 'geosphere', id: '119', name: 'St.Anton am Arlberg', elev: 1304, lat: 47.1314, lon: 10.2667 },
     { src: 'geosphere', id: '14302', name: 'St. Anton am Arlberg', elev: 1304, lat: 47.1314, lon: 10.2667 },
+    { src: 'tirol', id: 'pischgraben', name: 'Pischgraben', elev: 2292, lat: 47.0182, lon: 10.26762 },
+    { src: 'tirol', id: 'nachtweide', name: 'Nachtweide', elev: 2030, lat: 46.98262, lon: 10.30615 },
+    { src: 'tirol', id: 'kappl', name: 'Kappl Sinsenergampen', elev: 2012, lat: 47.06064, lon: 10.34034 },
+    { src: 'tirol', id: 'amadamsberg', name: 'Am Adamsberg', elev: 2303, lat: 46.98853, lon: 10.19871 },
+    { src: 'tirol', id: 'rendl', name: 'Rendl Riffel 1', elev: 1895, lat: 47.07774, lon: 10.2662 },
+    { src: 'tirol', id: 'predigberg', name: 'Predigberg', elev: 2354, lat: 46.96349, lon: 10.2165 },
+    { src: 'tirol', id: 'adamsberg', name: 'Adamsberg', elev: 2431, lat: 46.98478, lon: 10.19016 },
+    { src: 'tirol', id: 'dias', name: 'Dias', elev: 2380, lat: 47.07911, lon: 10.34524 },
   ],
   bounds: [[10.154, 46.837], [10.53, 47.1]],
   places: [

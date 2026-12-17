@@ -157,8 +157,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   `assets/js/snow-ranking.js`: ski areas by snow on the ground half-way up their runs, from `snowprofile.json` and `runs.json`. Les Sybelles row
   (`data-keep`) always in view. A wrong profile lands at the top: near a border, `snowStations` must include the neighbour country's stations
   (Ischgl used only Galzig, 20 km away in the Arlberg: 199 cm, with the Samnaun station 7 km away 78 cm). Providers can be mixed in one area. French stations may come from any département (`MF_DEPT` in obs.js) and a 07 UTC reading
-  stands in for a missing 06 UTC one: before 17 Dec 2026 both were dropped without a word (La Thuile ran on none). Every area was checked that day; still wrong: Tyrol
-  (Hochzeiger, Serfaus ×0.5, Ski Arlberg ×1.4), whose own stations (`ogd.geojson`, CC BY 4.0, asks to be told of the use) are not used yet.
+  stands in for a missing 06 UTC one: before 17 Dec 2026 both were dropped without a word (La Thuile ran on none). Every area was checked that day.
+  Tyrol has its own provider `tirol` (Land Tirol `ogd.geojson`, CC BY 4.0, fixed credit wording in `credits`): present values only, so the depths of past mornings
+  build up in obs.json. Test a change by hiding a station from the model (76 tests in Tyrol: typical error 11 cm, 17 cm before these stations).
 - **Adding a ski area:** write `assets/js/areas/<id>.js` (copy an existing one), add the id to `areas/index.js`,
   `mkdir <id>/data <id>/pistes/data`, run `node scripts/check-areas.mjs` (must show 0 errors), add the area's
   texts to de / it / nl.json, build. The first Actions runs fill its data (slow: S2 archive, runs pipeline). It then

@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'hochzillertal', name: 'Hochzillertal – Hochfügen', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Hochzillertal – Hochfügen', en: 'at Hochzillertal – Hochfügen' }, of: { fr: 'de Hochzillertal – Hochfügen', en: 'of Hochzillertal – Hochfügen' }, mapLabel: 'Relief de Hochzillertal – Hochfügen',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 47.237, w: 11.745, n: 47.299, e: 11.89 },
   snowAoi: [11.745, 47.237, 11.89, 47.299],
@@ -74,6 +74,12 @@ export const COMMON = {
     { src: 'geosphere', id: '15003', name: 'Mayrhofen', elev: 640, lat: 47.1625, lon: 11.8514 },
     { src: 'geosphere', id: '42', name: 'Jenbach', elev: 529, lat: 47.3888, lon: 11.7581 },
     { src: 'geosphere', id: '11901', name: 'Jenbach', elev: 529, lat: 47.3888, lon: 11.7581 },
+    { src: 'tirol', id: 'loassattel', name: 'Loassattel', elev: 1674, lat: 47.29946, lon: 11.76538 },
+    { src: 'tirol', id: 'sonntagskoepfl', name: 'Sonntagsköpfl', elev: 2060, lat: 47.27501, lon: 11.75209 },
+    { src: 'tirol', id: 'alpbach_wiedersberger_horn', name: 'Alpbach Wiedersberger Horn', elev: 1834, lat: 47.36833, lon: 11.925 },
+    { src: 'tirol', id: 'wildekrimml', name: 'Wilde Krimml', elev: 2124, lat: 47.26323, lon: 11.99519 },
+    { src: 'tirol', id: 'kleinerbeil', name: 'Kleiner Beil', elev: 1880, lat: 47.35149, lon: 12.01605 },
+    { src: 'tirol', id: 'brandberg_kolmhaus', name: 'Brandberg Kolmhaus', elev: 1845, lat: 47.17419, lon: 11.93664 },
   ],
   bounds: [[11.625, 47.157], [12.01, 47.379]],
   places: [

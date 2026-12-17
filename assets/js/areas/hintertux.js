@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'hintertux', name: 'Hintertuxer Gletscher', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Hintertuxer Gletscher', en: 'at Hintertuxer Gletscher' }, of: { fr: 'de Hintertuxer Gletscher', en: 'of Hintertuxer Gletscher' }, mapLabel: 'Relief de Hintertuxer Gletscher',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 47.042, w: 11.639, n: 47.12, e: 11.69 },
   snowAoi: [11.639, 47.042, 11.69, 47.12],
@@ -75,6 +75,10 @@ export const COMMON = {
     { src: 'geosphere', id: '16', name: 'Brenner', elev: 1412, lat: 47.0072, lon: 11.5108 },
     { src: 'geosphere', id: '14802', name: 'Brenner', elev: 1412, lat: 47.0072, lon: 11.5108 },
     { src: 'geosphere', id: '61', name: 'Mayrhofen', elev: 640, lat: 47.1625, lon: 11.8514 },
+    { src: 'tirol', id: 'wandspitze', name: 'Wandspitze', elev: 2490, lat: 47.12186, lon: 11.66197 },
+    { src: 'tirol', id: 'tuxerjoch', name: 'Tuxerjoch', elev: 2380, lat: 47.09315, lon: 11.64805 },
+    { src: 'tirol', id: 'wattener_lizum', name: 'Wattener Lizum', elev: 1970, lat: 47.17141, lon: 11.63896 },
+    { src: 'tirol', id: 'laemmerbichlalm', name: 'Lämmerbichlalm', elev: 2020, lat: 47.18127, lon: 11.75172 },
   ],
   bounds: [[11.519, 46.962], [11.81, 47.2]],
   places: [

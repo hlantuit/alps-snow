@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'nauders', name: 'Nauders', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Nauders', en: 'at Nauders' }, of: { fr: 'de Nauders', en: 'of Nauders' }, mapLabel: 'Relief de Nauders',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> et <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> and <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> et <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> and <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 46.81, w: 10.485, n: 46.9, e: 10.57 },
   snowAoi: [10.485, 46.81, 10.57, 46.9],
@@ -73,6 +73,11 @@ export const COMMON = {
     { src: 'slf', id: 'VIN2', name: 'Alpetta', elev: 2729, lat: 46.9318, lon: 10.4428 },
     { src: 'geosphere', id: '121', name: 'Nauders', elev: 1330, lat: 46.8911, lon: 10.4969 },
     { src: 'geosphere', id: '17102', name: 'Nauders', elev: 1330, lat: 46.8911, lon: 10.4969 },
+    { src: 'tirol', id: 'gamoarbach', name: 'Gamoarbach', elev: 2581, lat: 46.90194, lon: 10.55477 },
+    { src: 'tirol', id: 'nauders_ganderbild', name: 'Nauders Ganderbild', elev: 2150, lat: 46.86322, lon: 10.54434 },
+    { src: 'tirol', id: 'valdafur', name: 'Valdafur', elev: 2500, lat: 46.89163, lon: 10.5659 },
+    { src: 'tirol', id: 'spiss', name: 'Spiss', elev: 1675, lat: 46.96034, lon: 10.42738 },
+    { src: 'tirol', id: 'serfaus', name: 'Serfaus Masner', elev: 2491, lat: 47.02011, lon: 10.48848 },
   ],
   bounds: [[10.365, 46.73], [10.69, 46.98]],
   places: [

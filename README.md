@@ -65,7 +65,7 @@ Everything is open data or a free public service; no key is used in the page.
 | Forecasts, ensembles, archive | [Open-Meteo](https://open-meteo.com/) (ECMWF, Météo-France, MeteoSwiss, DWD and other models), CC BY 4.0 |
 | Stations (France) | Météo-France open data ([meteo.data.gouv.fr](https://meteo.data.gouv.fr/)), Licence Ouverte |
 | Stations (Switzerland) | MeteoSwiss ([opendata.swiss](https://opendata.swiss/)) and SLF IMIS snow stations |
-| Stations (Austria) | [GeoSphere Austria](https://data.hub.geosphere.at/), CC BY 4.0 |
+| Stations (Austria) | [GeoSphere Austria](https://data.hub.geosphere.at/), CC BY 4.0; snow depth in Tyrol: Datenquelle: Land Tirol - [data.tirol.gv.at](https://data.tirol.gv.at/), CC BY 4.0 |
 | Stations (Italy) | [Province of Bolzano](https://meteo.provincia.bz.it/) (CC0), [Meteotrentino](https://www.meteotrentino.it/), [ARPAV](https://www.arpa.veneto.it/), [Arpa Piemonte](https://www.arpa.piemonte.it/) (CC BY 4.0), [ARPA Lombardia](https://www.dati.lombardia.it/) (CC0); Aosta Valley: nearby Swiss stations |
 | Avalanche bulletins | Météo-France BRA, [SLF](https://www.slf.ch/), the Austrian and Italian services via [EAWS / avalanche.report](https://avalanche.report/) |
 | Seasonal outlook | Copernicus Climate Change Service (C3S) |

@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'lienz', name: 'Lienz – Zettersfeld & Hochstein', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Lienz – Zettersfeld & Hochstein', en: 'at Lienz – Zettersfeld & Hochstein' }, of: { fr: 'de Lienz – Zettersfeld & Hochstein', en: 'of Lienz – Zettersfeld & Hochstein' }, mapLabel: 'Relief de Lienz – Zettersfeld & Hochstein',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 46.79, w: 12.698, n: 46.88, e: 12.81 },
   snowAoi: [12.698, 46.79, 12.81, 46.88],
@@ -76,6 +76,9 @@ export const COMMON = {
     { src: 'geosphere', id: '137', name: 'Döllach', elev: 1071, lat: 46.9581, lon: 12.9025 },
     { src: 'geosphere', id: '18001', name: 'Döllach', elev: 1071, lat: 46.9581, lon: 12.9025 },
     { src: 'geosphere', id: '19711', name: 'Kornat', elev: 990, lat: 46.685, lon: 12.8889 },
+    { src: 'tirol', id: 'zettersfeld', name: 'Zettersfeld', elev: 1903, lat: 46.86692, lon: 12.79354 },
+    { src: 'tirol', id: 'karlsbader_huette', name: 'Karlsbader Hütte', elev: 2077, lat: 46.76643, lon: 12.79129 },
+    { src: 'tirol', id: 'compedal', name: 'Assling Compedal', elev: 1918, lat: 46.79851, lon: 12.61397 },
   ],
   bounds: [[12.578, 46.71], [12.93, 46.96]],
   places: [

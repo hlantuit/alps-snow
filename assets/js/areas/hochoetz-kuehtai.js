@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'hochoetz-kuehtai', name: 'Hochoetz – Kühtai', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Hochoetz – Kühtai', en: 'at Hochoetz – Kühtai' }, of: { fr: 'de Hochoetz – Kühtai', en: 'of Hochoetz – Kühtai' }, mapLabel: 'Relief de Hochoetz – Kühtai',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 47.171, w: 10.889, n: 47.238, e: 11.063 },
   snowAoi: [10.889, 47.171, 11.063, 47.238],
@@ -72,6 +72,9 @@ export const COMMON = {
   snowStations: [
     { src: 'geosphere', id: '136', name: 'Umhausen', elev: 1035, lat: 47.1392, lon: 10.9289 },
     { src: 'geosphere', id: '14631', name: 'Umhausen', elev: 1035, lat: 47.1392, lon: 10.9289 },
+    { src: 'tirol', id: 'gossenkoelle', name: 'Gossenkölle', elev: 2427, lat: 47.22788, lon: 11.00988 },
+    { src: 'tirol', id: 'hintere_fundusalm', name: 'Hintere Fundusalm', elev: 1960, lat: 47.11516, lon: 10.8905 },
+    { src: 'tirol', id: 'burgbach', name: 'Burgbach Mauchele', elev: 2097, lat: 47.1, lon: 10.795 },
   ],
   bounds: [[10.769, 47.091], [11.183, 47.318]],
   places: [

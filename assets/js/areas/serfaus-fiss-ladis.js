@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'serfaus-fiss-ladis', name: 'Serfaus-Fiss-Ladis', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Serfaus-Fiss-Ladis', en: 'at Serfaus-Fiss-Ladis' }, of: { fr: 'de Serfaus-Fiss-Ladis', en: 'of Serfaus-Fiss-Ladis' }, mapLabel: 'Relief de Serfaus-Fiss-Ladis',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m), widened to every built run (+0.005°)
   bbox: { s: 47.013, w: 10.496, n: 47.095, e: 10.68 },
   snowAoi: [10.496, 47.013, 10.68, 47.095],
@@ -73,6 +73,13 @@ export const COMMON = {
     { src: 'geosphere', id: '17102', name: 'Nauders', elev: 1330, lat: 46.8911, lon: 10.4969 },
     { src: 'geosphere', id: '50', name: 'Landeck', elev: 796, lat: 47.1403, lon: 10.5636 },
     { src: 'geosphere', id: '14403', name: 'Landeck', elev: 796, lat: 47.1403, lon: 10.5636 },
+    { src: 'tirol', id: 'fiss_hd', name: 'Fiss', elev: 1506, lat: 47.05951, lon: 10.62161 },
+    { src: 'tirol', id: 'fiss', name: 'Fiss', elev: 2097, lat: 47.06539, lon: 10.58465 },
+    { src: 'tirol', id: 'plojen', name: 'Plojen', elev: 2065, lat: 47.0414, lon: 10.55877 },
+    { src: 'tirol', id: 'fiss_urgtal', name: 'Fiss Urgtal', elev: 1855, lat: 47.0878, lon: 10.57313 },
+    { src: 'tirol', id: 'serfaus', name: 'Serfaus Masner', elev: 2491, lat: 47.02011, lon: 10.48848 },
+    { src: 'tirol', id: 'medrig', name: 'Medrig-Zeinis', elev: 1985, lat: 47.0725, lon: 10.4828 },
+    { src: 'tirol', id: 'falkaunsalpe', name: 'Falkaunsalpe', elev: 2038, lat: 47.07149, lon: 10.76282 },
   ],
   bounds: [[10.376, 46.933], [10.8, 47.175]],
   places: [

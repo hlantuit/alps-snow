@@ -515,7 +515,31 @@ async function alArchiveRows(id, sinceMs) {
 const arpal = { ...bakedProvider('arpal', { fr: 'ARPA Lombardia', en: 'ARPA Lombardia' }, alRows),
   async hourly(get, id, sinceKey, log = () => {}) { const r = await alArchiveRows(id, utcKey(sinceKey)); log(`station ${id} (ARPA Lombardia, archive + realtime): ${r.length} hours`); return toKeyed(r, sinceKey); } };
 
-export const PROVIDERS = { mf, meteoswiss, slf, geosphere, bz, tn, arpav, arpap, arpal, dwd };
+// Tyrol: stations of the avalanche warning service and the hydrographic service (open data of Land Tirol, CC BY 4.0,
+// "Datenquelle: Land Tirol - data.tirol.gv.at"), one GeoJSON for all, renewed several times an hour. It holds the present
+// value only, with its change over 24, 48 and 72 h: from these come the depths of the last mornings. A station's id is
+// its `plot` (a wind mast may share it: the one with a snow depth counts). Baked. Snow depth only; the depth nearest 06 UTC is kept, another hour of the day only until there is one.
+const TIROL = 'https://wiski.tirol.gv.at/lawine/produkte/ogd.geojson';
+const tirol = {
+  ...bakedProvider('tirol', { fr: 'Land Tirol', en: 'Land Tirol' }, async () => []),
+  daily06Source: undefined,
+  async daily06(ids, since, log = () => {}) { log(`${ids.length} stations of Land Tirol: no archive in the open file`); return []; },
+  async bake(id, prev) {
+    const f = JSON.parse(await textOnce(TIROL)).features.find(x => x.properties.plot === id && x.properties.HS !== null && x.properties.HS !== undefined); if (!f) throw new Error('no snow depth in the file');
+    const p = f.properties, time = Date.parse(p.date), hs = depth(p.HS);
+    if (hs === null || !Number.isFinite(time) || Date.now() - time > 24 * HOUR) throw new Error(`no snow depth since ${p.date}`);
+    const had = new Set((prev?.daily06 || []).map(r => r.time)), daily06 = [];
+    for (const [h, d] of [[0, 0], [24, num(p.HSD24)], [48, num(p.HSD48)], [72, num(p.HSD72)]]) {
+      if (d === null) continue;
+      const t = time - h * HOUR, six = Math.floor(t / (24 * HOUR)) * 24 * HOUR + 6 * HOUR, off = Math.abs(t - six);
+      const v = Math.round(hs - d); if (v < 0 || v > 600 || (off > 0.6 * HOUR && had.has(six)) || six > Date.now()) continue;
+      daily06.push({ time: six, hs: v, hn: null });
+    }
+    return { hourly: [{ time: Math.ceil(time / HOUR) * HOUR, t: num(p.LT), rr: null, hs, hn: null, ff: null, fxi: null, dd: null }], daily06 };
+  },
+};
+
+export const PROVIDERS = { mf, meteoswiss, slf, geosphere, bz, tn, tirol, arpav, arpap, arpal, dwd };
 export const srcOf = st => (st && typeof st === 'object' && st.src) || 'mf';
 export const idOf = st => (st && typeof st === 'object' ? st.id : st);
 export function provider(st) {

@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'zillertal-arena', name: 'Zillertal Arena', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Zillertal Arena', en: 'at Zillertal Arena' }, of: { fr: 'de Zillertal Arena', en: 'of Zillertal Arena' }, mapLabel: 'Relief de Zillertal Arena',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m), widened to every built run (+0.005°)
   bbox: { s: 47.191, w: 11.86, n: 47.306, e: 12.166 },
   snowAoi: [11.86, 47.191, 12.166, 47.306],
@@ -79,6 +79,11 @@ export const COMMON = {
     { src: 'geosphere', id: '12015', name: 'Alpbach', elev: 929, lat: 47.3967, lon: 11.9394 },
     { src: 'geosphere', id: '61', name: 'Mayrhofen', elev: 640, lat: 47.1625, lon: 11.8514 },
     { src: 'geosphere', id: '15003', name: 'Mayrhofen', elev: 640, lat: 47.1625, lon: 11.8514 },
+    { src: 'tirol', id: 'brandberg_kolmhaus', name: 'Brandberg Kolmhaus', elev: 1845, lat: 47.17419, lon: 11.93664 },
+    { src: 'tirol', id: 'wildekrimml', name: 'Wilde Krimml', elev: 2124, lat: 47.26323, lon: 11.99519 },
+    { src: 'tirol', id: 'sonntagskoepfl', name: 'Sonntagsköpfl', elev: 2060, lat: 47.27501, lon: 11.75209 },
+    { src: 'tirol', id: 'laemmerbichlalm', name: 'Lämmerbichlalm', elev: 2020, lat: 47.18127, lon: 11.75172 },
+    { src: 'tirol', id: 'loassattel', name: 'Loassattel', elev: 1674, lat: 47.29946, lon: 11.76538 },
   ],
   bounds: [[11.74, 47.111], [12.286, 47.386]],
   places: [

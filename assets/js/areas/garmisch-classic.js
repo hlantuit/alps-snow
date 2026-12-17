@@ -4,8 +4,8 @@
 // The Zugspitze glacier area (Zugspitzplatt) and the Eckbauer are separate areas: cut with OTHER_AREAS.
 export const DOMAIN = { id: 'garmisch-classic', name: 'Garmisch-Classic', country: 'DE', region: { fr: 'Bavière, Allemagne', en: 'Bavaria, Germany' },
   at: { fr: 'à Garmisch-Classic', en: 'at Garmisch-Classic' }, of: { fr: 'de Garmisch-Classic', en: 'of Garmisch-Classic' }, mapLabel: 'Relief de Garmisch-Classic',
-  credits: { fr: 'Stations <a href="https://opendata.dwd.de/" target="_blank" rel="noopener">Deutscher Wetterdienst</a>, données ouvertes',
-    en: '<a href="https://opendata.dwd.de/" target="_blank" rel="noopener">Deutscher Wetterdienst</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://opendata.dwd.de/" target="_blank" rel="noopener">Deutscher Wetterdienst</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://opendata.dwd.de/" target="_blank" rel="noopener">Deutscher Wetterdienst</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // OpenStreetMap lifts of the area span 47.436-47.482 N, 11.050-11.095 E; the box adds Garmisch-Partenkirchen
   bbox: { s: 47.428, w: 11.040, n: 47.495, e: 11.105 },
   snowAoi: [11.040, 47.428, 11.105, 47.495],
@@ -74,6 +74,7 @@ export const COMMON = {
   // snow-depth stations for the snowpack calibration
   snowStations: [
     { src: 'dwd', id: '01550', name: 'Garmisch-Partenkirchen', elev: 719, lat: 47.483, lon: 11.0621 },
+    { src: 'tirol', id: 'puitegg', name: 'Puitegg', elev: 1539, lat: 47.39484, lon: 11.15282 },
   ],
   bounds: [[10.92, 47.35], [11.22, 47.57]],
   places: [

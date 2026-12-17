@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'kitzski', name: 'KitzSki', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à KitzSki', en: 'at KitzSki' }, of: { fr: 'de KitzSki', en: 'of KitzSki' }, mapLabel: 'Relief de KitzSki',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m), widened to every built run (+0.005°)
   bbox: { s: 47.295, w: 12.27, n: 47.481, e: 12.47 },
   snowAoi: [12.27, 47.295, 12.47, 47.481],
@@ -77,6 +77,9 @@ export const COMMON = {
     { src: 'geosphere', id: '12203', name: 'Kitzbühel', elev: 772, lat: 47.4439, lon: 12.3892 },
     { src: 'geosphere', id: '195', name: 'Mittersill', elev: 783, lat: 47.2792, lon: 12.4958 },
     { src: 'geosphere', id: '12231', name: 'Mittersill', elev: 783, lat: 47.2792, lon: 12.4958 },
+    { src: 'tirol', id: 'kitzbuehler_horn', name: 'Kitzbüheler Horn', elev: 1710, lat: 47.46457, lon: 12.43678 },
+    { src: 'tirol', id: 'hochhoerndl', name: 'Hochhörndl', elev: 1769, lat: 47.4253, lon: 12.5589 },
+    { src: 'tirol', id: 'fieberbrunn_reckmoos', name: 'Fieberbrunn-Reckmoos', elev: 1379, lat: 47.43824, lon: 12.56301 },
   ],
   bounds: [[12.15, 47.215], [12.59, 47.561]],
   places: [

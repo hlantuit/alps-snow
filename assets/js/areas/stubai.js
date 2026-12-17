@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'stubai', name: 'Stubaier Gletscher', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Stubaier Gletscher', en: 'at Stubaier Gletscher' }, of: { fr: 'de Stubaier Gletscher', en: 'of Stubaier Gletscher' }, mapLabel: 'Relief de Stubaier Gletscher',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 46.95, w: 11.05, n: 47.021, e: 11.17 },
   snowAoi: [11.05, 46.95, 11.17, 47.021],
@@ -73,6 +73,14 @@ export const COMMON = {
     { src: 'geosphere', id: '184', name: 'Pitztaler Gletscher', elev: 2864, lat: 46.9271, lon: 10.8791 },
     { src: 'geosphere', id: '17315', name: 'Pitztaler Gletscher', elev: 2864, lat: 46.9271, lon: 10.8791 },
     { src: 'geosphere', id: '14701', name: 'Neustift/Milders', elev: 1007, lat: 47.1028, lon: 11.2919 },
+    { src: 'tirol', id: 'dresdnerhuette', name: 'Dresdner Hütte', elev: 2290, lat: 46.99698, lon: 11.13959 },
+    { src: 'tirol', id: 'schoeckbichl', name: 'Schöckbichl', elev: 2520, lat: 47.02735, lon: 11.17816 },
+    { src: 'tirol', id: 'stubaiergletscher', name: 'Eissee', elev: 2620, lat: 46.99483, lon: 11.11977 },
+    { src: 'tirol', id: 'franz_senn_huette', name: 'Franz-Senn-Hütte Kl Horntal', elev: 2503, lat: 47.096, lon: 11.16239 },
+    { src: 'tirol', id: 'gries_im_sulztal', name: 'Gries im Sulztal', elev: 1585, lat: 47.07098, lon: 11.02388 },
+    { src: 'tirol', id: 'soelden_hd', name: 'Sölden', elev: 1382, lat: 46.96149, lon: 11.01289 },
+    { src: 'tirol', id: 'elferspitze', name: 'Elferspitze', elev: 2142, lat: 47.07325, lon: 11.29091 },
+    { src: 'tirol', id: 'breiter_grieskogel', name: 'Breiter Grieskogel', elev: 2385, lat: 47.08395, lon: 11.02738 },
   ],
   bounds: [[10.93, 46.87], [11.29, 47.101]],
   places: [

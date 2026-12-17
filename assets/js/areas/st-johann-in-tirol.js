@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'st-johann-in-tirol', name: 'St. Johann in Tirol – Oberndorf', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à St. Johann in Tirol – Oberndorf', en: 'at St. Johann in Tirol – Oberndorf' }, of: { fr: 'de St. Johann in Tirol – Oberndorf', en: 'of St. Johann in Tirol – Oberndorf' }, mapLabel: 'Relief de St. Johann in Tirol – Oberndorf',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 47.47, w: 12.375, n: 47.53, e: 12.458 },
   snowAoi: [12.375, 47.47, 12.458, 47.53],
@@ -76,6 +76,9 @@ export const COMMON = {
     { src: 'geosphere', id: '12203', name: 'Kitzbühel', elev: 772, lat: 47.4439, lon: 12.3892 },
     { src: 'geosphere', id: '178', name: 'Hochfilzen', elev: 971, lat: 47.47, lon: 12.625 },
     { src: 'geosphere', id: '12351', name: 'Hochfilzen', elev: 971, lat: 47.47, lon: 12.625 },
+    { src: 'tirol', id: 'kitzbuehler_horn', name: 'Kitzbüheler Horn', elev: 1710, lat: 47.46457, lon: 12.43678 },
+    { src: 'tirol', id: 'fieberbrunn_reckmoos', name: 'Fieberbrunn-Reckmoos', elev: 1379, lat: 47.43824, lon: 12.56301 },
+    { src: 'tirol', id: 'hochhoerndl', name: 'Hochhörndl', elev: 1769, lat: 47.4253, lon: 12.5589 },
   ],
   bounds: [[12.255, 47.39], [12.578, 47.61]],
   places: [

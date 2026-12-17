@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'soelden', name: 'Sölden', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Sölden', en: 'at Sölden' }, of: { fr: 'de Sölden', en: 'of Sölden' }, mapLabel: 'Relief de Sölden',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m), widened to every built run (+0.005°)
   bbox: { s: 46.88, w: 10.871, n: 46.987, e: 11.083 },
   snowAoi: [10.871, 46.88, 11.083, 46.987],
@@ -73,6 +73,14 @@ export const COMMON = {
   snowStations: [
     { src: 'geosphere', id: '184', name: 'Pitztaler Gletscher', elev: 2864, lat: 46.9271, lon: 10.8791 },
     { src: 'geosphere', id: '17315', name: 'Pitztaler Gletscher', elev: 2864, lat: 46.9271, lon: 10.8791 },
+    { src: 'tirol', id: 'soelden_hd', name: 'Sölden', elev: 1382, lat: 46.96149, lon: 11.01289 },
+    { src: 'tirol', id: 'bartigesboedele', name: 'Bartiges Bödele', elev: 2104, lat: 46.96193, lon: 10.98346 },
+    { src: 'tirol', id: 'giggijoch', name: 'Giggijoch', elev: 2532, lat: 46.97298, lon: 10.96699 },
+    { src: 'tirol', id: 'stubaiergletscher', name: 'Eissee', elev: 2620, lat: 46.99483, lon: 11.11977 },
+    { src: 'tirol', id: 'obergurgl_sonn', name: 'Sonnbergalm', elev: 2529, lat: 46.87435, lon: 11.01038 },
+    { src: 'tirol', id: 'dresdnerhuette', name: 'Dresdner Hütte', elev: 2290, lat: 46.99698, lon: 11.13959 },
+    { src: 'tirol', id: 'gries_im_sulztal', name: 'Gries im Sulztal', elev: 1585, lat: 47.07098, lon: 11.02388 },
+    { src: 'tirol', id: 'rifflsee', name: 'Rifflsee Talstation Grubenkopf', elev: 2227, lat: 46.96259, lon: 10.85202 },
   ],
   bounds: [[10.751, 46.8], [11.203, 47.067]],
   places: [

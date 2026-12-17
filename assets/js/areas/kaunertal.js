@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'kaunertal', name: 'Kaunertaler Gletscher', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'au Kaunertaler Gletscher', en: 'at Kaunertaler Gletscher' }, of: { fr: 'du Kaunertaler Gletscher', en: 'of Kaunertaler Gletscher' }, mapLabel: 'Relief du Kaunertaler Gletscher',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data · <a href="https://data.tirol.gv.at/" target="_blank" rel="noopener">Datenquelle: Land Tirol - data.tirol.gv.at</a> (CC BY 4.0)' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 46.841, w: 10.683, n: 46.895, e: 10.73 },
   snowAoi: [10.683, 46.841, 10.73, 46.895],
@@ -71,6 +71,11 @@ export const COMMON = {
   snowStations: [
     { src: 'geosphere', id: '184', name: 'Pitztaler Gletscher', elev: 2864, lat: 46.9271, lon: 10.8791 },
     { src: 'geosphere', id: '121', name: 'Nauders', elev: 1330, lat: 46.8911, lon: 10.4969 },
+    { src: 'tirol', id: 'weisssee_lwd', name: 'Weisssee LWD', elev: 2480, lat: 46.87291, lon: 10.7144 },
+    { src: 'tirol', id: 'valdafur', name: 'Valdafur', elev: 2500, lat: 46.89163, lon: 10.5659 },
+    { src: 'tirol', id: 'gamoarbach', name: 'Gamoarbach', elev: 2581, lat: 46.90194, lon: 10.55477 },
+    { src: 'tirol', id: 'rifflsee', name: 'Rifflsee Talstation Grubenkopf', elev: 2227, lat: 46.96259, lon: 10.85202 },
+    { src: 'tirol', id: 'nauders_ganderbild', name: 'Nauders Ganderbild', elev: 2150, lat: 46.86322, lon: 10.54434 },
   ],
   bounds: [[10.563, 46.761], [10.85, 46.975]],
   places: [
