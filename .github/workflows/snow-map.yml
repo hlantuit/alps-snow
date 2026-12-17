@@ -3,8 +3,8 @@ name: Snow map
 # The home page's "snow on the ground" map (scripts/make-snow-map.py), on its own so that the long hourly
 # "Update data" run (over an hour with 130 areas) cannot hold it back. Started every hour by heartbeat.yml; the
 # script does nothing before 06:00 Paris or once today's map exists, so only the first beat after 06:00 makes it
-# (from the villages' snowprofile.json files committed by Update data, fresh ones only). Only snowmap/ is committed:
-# home.js loads the image at run time, no page rebuild is needed. By hand: Actions → Snow map → Run workflow
+# (from the villages' snowprofile.json files saved by Update data on the branch "live", fresh ones only). The map is
+# saved there too (scripts/live.sh), then publish.yml puts it online. By hand: Actions → Snow map → Run workflow
 # (force = redo today's map).
 on:
   workflow_dispatch:
@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # to start publish.yml
 
 concurrency:
   group: snow-map
@@ -27,6 +28,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: Fast-changing data (branch "live")
+        run: bash scripts/live.sh load
       - name: Due today?
         id: due
         run: |
@@ -43,16 +46,12 @@ jobs:
         run: |
           pip install --quiet numpy pillow requests
           python scripts/make-snow-map.py ${{ inputs.force == 'true' && '--force' || '' }}
-      - name: Commit
+      - name: Save and publish
         if: steps.due.outputs.run == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "alps-snow bot"
           git config user.email "actions@users.noreply.github.com"
-          git add snowmap/
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Snow map $(TZ=Europe/Paris date +%F)"
-          for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs && git push && exit 0
-            git rebase --abort 2>/dev/null; sleep 15
-          done
-          exit 1
+          bash scripts/live.sh save "Snow map $(TZ=Europe/Paris date +%F)" snowmap
+          gh workflow run publish.yml --ref main

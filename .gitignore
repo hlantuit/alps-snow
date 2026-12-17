@@ -4,3 +4,23 @@ node_modules/
 .s2cache/
 shots/
 __pycache__/
+# pages and sitemaps: written by scripts/build-pages.mjs, published by publish.yml, never committed
+index.html
+!/social/week/index.html
+!/test/**/index.html
+/menu/
+/sitemap*.xml
+# fast-changing data and Instagram media: on the branch "live" (scripts/live.sh, same list)
+/*/data/**/snowprofile.json
+/*/data/**/avalanche.json
+/*/data/**/obs.json
+/*/data/**/resort.json
+/*/data/**/open.json
+/*/data/**/history.json
+/*/data/**/bulletin.json
+/*/data/**/s2.json
+/*/data/**/s2-rgb.jpg
+/*/data/**/s2-snow.png
+/snowmap/snow-map.*
+/social/**/*.mp4
+/social/**/*.jpg

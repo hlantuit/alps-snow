@@ -5,7 +5,7 @@ GoatCounter code, localStorage keys and user-agents keep "alps-snow".
 
 Snow, weather and ski-run statistics for Alpine resorts, from free and open data, on GitHub Pages.
 
-- Site: https://pistemeter.com/ (old address hlantuit.github.io/alps-snow forwards; `CNAME` sets the domain: never delete it) · Repo: https://github.com/hlantuit/alps-snow (`main`, Pages from root)
+- Site: https://pistemeter.com/ (old address hlantuit.github.io/alps-snow forwards; `CNAME` sets the domain: never delete it) · Repo: https://github.com/hlantuit/alps-snow (`main`; GitHub Pages published by the workflow `publish.yml`)
 - Local: `C:\Users\hlantuit\Desktop\Projects\alps-snow`
 - Merges clusaz-meteo and clusaz-pistes (7 Dec 2026), then corbier-meteo and sybelles-pistes (8 Dec 2026). Their old CLAUDE.md files are in
   `docs/CLAUDE-clusaz-*.md` and still describe the methods, data sources and stations. The four old sites only redirect here
@@ -192,20 +192,28 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   in Actions). Scripts read and write relative to the working directory and take the domain from it: run weather
   scripts from `<domain>/` (env `SITE_ID=<village>` for per-village ones), runs scripts from `<domain>/pistes/`.
   `scripts/lib/` is CommonJS (its own package.json): the root package.json is `"type": "module"`.
-- Workflows: `heartbeat.yml` (hourly) → `update-data.yml` (4 parallel parts of every 4th domain, each committing its own
-  folders, then one `pages` job) + `snow-map.yml` + `backfill.yml` (climate / verification / snowcal for the few domains
+- **What is not on main** (17 Dec 2026; the repository grew 0.2-0.3 GB a day, GitHub recommends 10 GB at most):
+  1. Built pages (`index.html`, `menu/`, `sitemap*.xml`): gitignored. `publish.yml` builds and publishes them on every push to main and when a
+     data workflow starts it (a bot's push alone starts nothing: `gh workflow run publish.yml`). A few minutes after a push the pages are online too.
+     It publishes nothing if fewer than 40 000 pages are built or the site is over 950 MB (Pages limit 1 GB): the last site stays online.
+  2. Fast-changing data (`snowprofile`, `avalanche`, `obs`, `resort`, `open`, `history`, `bulletin`, `s2.json`, `s2-rgb.jpg`, `s2-snow.png`,
+     `snowmap/`) and Instagram media (`social/**/*.mp4`, `*.jpg`): on the branch `live`, always ONE commit without history. Get them with
+     `bash scripts/live.sh load`, save with `bash scripts/live.sh save "message" [area folders, snowmap, social]`. Never merge `live` into main, never
+     commit these files with `git add -f`. A new kind of fast-changing file goes into `scripts/live.sh` and `.gitignore`.
+- Workflows: `heartbeat.yml` (hourly) → `update-data.yml` (4 parallel parts of every 4th domain, each saving its own
+  folders, then one `pages` job that starts `publish.yml`) + `snow-map.yml` + `backfill.yml` (climate / verification / snowcal for the few domains
   whose file is oldest, picked by `scripts/backfill-pick.mjs`, attempts in `backfill-state.json`); `update-pistes.yml` monthly. Each loops over the domains
   (list from `ALL_DOMAINS` in config.js) in one job, then rebuilds the pages. `social.yml` (Thu 16:30 UTC): weekly
   "Snow radar" carousel (four 10 s videos 1080×1350: Alps, France, CH + DE, AT + IT; Chromium frames + ffmpeg; a 1080×1920 reel is the fallback) + FR/EN caption (`scripts/social/snow-radar.mjs` → `social/`), posted to Instagram @pistemeter by
   `scripts/social/post-instagram.mjs` with the repo secret `IG_TOKEN` (owner pastes it; never print it). Les Sybelles always on it.
   **A new blog post posts itself to Instagram** (same workflow, on push of a new `content/analyses/*/en.md`): one reel, made by
-  `blog-reel.mjs --slug`. So push a post only once it is final, with its built pages; `[no instagram]` in the commit message skips it.
+  `blog-reel.mjs --slug`. So push a post only once it is final (its pages are built by `publish.yml`); `[no instagram]` in the commit message skips it.
   `"social": "<CSS selector>"` in photo.json picks what the reel shows instead of the first chart.
 
 ## Working rules
 
-1. `git pull --rebase` before starting and before every push (a bot commits data and pages).
-2. After changing `assets/`, `templates/` or `vendor/`: `node scripts/build-pages.mjs` (the version stamp is a hash
+1. `git pull --rebase` before starting and before every push (a bot commits slow data); then `bash scripts/live.sh load` for the fast-changing data.
+2. After changing `assets/`, `templates/` or `vendor/`: `ONLY=<area> node scripts/build-pages.mjs` to look at it locally; do not commit pages (the version stamp is a hash
    of those folders; no bump script).
 3. `node --check` the changed JS.
 4. Render tests (offline fixtures for the forecasts in the weather test):

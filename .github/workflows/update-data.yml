@@ -2,8 +2,8 @@ name: Update data
 
 # All live forecasts are fetched by the visitor's browser (and again every 30 minutes while the page
 # stays open). This workflow refreshes what is baked into data/ (AI bulletin, archive, satellite image,
-# verification, map vectors, multi-system seasonal forecast) and commits it; GitHub Pages then
-# republishes the site. Runs are free for a public repository.
+# verification, map vectors, multi-system seasonal forecast) and saves it: the fast-changing files on the branch "live"
+# (scripts/live.sh), the rest on main; then it starts publish.yml, which builds and publishes the site. Runs are free for a public repository.
 # Started only by heartbeat.yml (hourly, with the tasks due that hour: hourly bulletin + resort; 11 & 15 UTC
 # Sentinel-2; 2nd of the month vectors; 14th seasonal; climate / verification / snowcal moved to backfill.yml) or by hand. Its former cron lines fired at the same minute as the heartbeat and
 # the second run's commit then collided with the first one's (failed run of 29 Nov 2026, 19:13 UTC).
@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # to start publish.yml
 
 concurrency:
   group: update-data
@@ -36,23 +37,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Fast-changing data (branch "live")
+        run: bash scripts/live.sh load
       - run: node scripts/update-open.mjs
-      - name: Commit
+      - name: Save and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "alps-snow bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -- '*/data/open.json' || exit 0
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Update open runs"
-          for i in 1 2 3 4 5 6; do
-            git pull --rebase -X theirs && git push && exit 0
-            git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20))
-          done
-          exit 1
+          bash scripts/live.sh save "Open runs"
+          gh workflow run publish.yml --ref main
 
   # Four parts in parallel, each with every fourth domain (130 domains in one job took over an hour: the next hour's
-  # run then replaced the queued one, 10 Dec 2026). Each part commits only its own domain folders; the "pages" job
-  # then rebuilds the pages once from the result. The heavy yearly-archive tasks (climate, verification, snowcal) are
+  # run then replaced the queued one, 10 Dec 2026). Each part saves only its own domain folders; the "pages" job
+  # then publishes the site once from the result. The heavy yearly-archive tasks (climate, verification, snowcal) are
   # baked a few domains at a time by backfill.yml; they stay here for runs by hand.
   update:
     runs-on: ubuntu-latest
@@ -71,6 +70,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Fast-changing data (branch "live")
+        run: bash scripts/live.sh load
 
       - name: Decide what to run
         id: plan
@@ -145,10 +146,12 @@ jobs:
               SITE_ID=$s node ../scripts/update-bulletin.mjs || echo "::warning::bulletin failed for $s"
             done); done
 
-      - name: Commit this part's domains
+      - name: Save this part's domains
         run: |
           git config user.name "alps-snow bot"
           git config user.email "actions@users.noreply.github.com"
+          bash scripts/live.sh save "Data (${{ steps.plan.outputs.what }}, part ${{ matrix.part }})" $DOMAINS
+          # the slow files (climate, buildings, seasonal…) stay on main
           git add -- $DOMAINS
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Update data (${{ steps.plan.outputs.what }}, part ${{ matrix.part }})"
@@ -164,25 +167,10 @@ jobs:
     needs: update
     if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main  # the parts' commits, not the commit the run started from
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Rebuild the static pages (pre-rendered summaries, sitemap)
-        run: node scripts/build-pages.mjs
-      - name: Commit
-        run: |
-          git config user.name "alps-snow bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Update pages"
-          for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs && git push && exit 0
-            git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20))
-          done
-          exit 1
+      - name: Publish the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run publish.yml --ref main

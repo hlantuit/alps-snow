@@ -12,6 +12,7 @@ on:
         default: false
 permissions:
   contents: write
+  actions: write  # to start publish.yml
 concurrency:
   group: update-data
   cancel-in-progress: false
@@ -32,6 +33,8 @@ jobs:
             */pistes/cache
           key: pistes-cache-${{ github.run_id }}
           restore-keys: pistes-cache-
+      - name: Fast-changing data (branch "live")
+        run: bash scripts/live.sh load
       - run: npm install --no-audit --no-fund
       - name: Runs data, domain by domain
         env:
@@ -42,13 +45,14 @@ jobs:
             (cd $d/pistes && mkdir -p cache data               && node ../../scripts/pistes/fetch-official.mjs               && node ../../scripts/pistes/fetch-osm.mjs               && { [ "$MELTOUT" != "true" ] || node ../../scripts/pistes/meltout.mjs; }               && if [ -f cache/skip ]; then echo 'no fresh OSM data, build skipped'; else node ../../scripts/pistes/build.mjs; fi)               || echo "::warning::runs update failed for $d"
             echo "::endgroup::"
           done
-      - name: Rebuild the static pages
-        run: node scripts/build-pages.mjs
-      - name: Commit
+      - name: Commit and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'alps-snow bot'
           git config user.email 'actions@users.noreply.github.com'
           git add -A
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
           git commit -m "Runs data: monthly refresh $(date -u +%F)"
-          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && gh workflow run publish.yml --ref main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          exit 1

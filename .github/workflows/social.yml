@@ -36,6 +36,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # to start publish.yml
 
 concurrency:
   group: social
@@ -44,11 +45,13 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 80
+    timeout-minutes: 150
     env:
       POST: ${{ github.event_name != 'workflow_dispatch' || inputs.post }}
     steps:
       - uses: actions/checkout@v4
+      - name: Fast-changing data and earlier media (branch "live")
+        run: bash scripts/live.sh load
       - name: What to post this week
         id: plan
         env:
@@ -96,12 +99,12 @@ jobs:
         env:
           SLUG: ${{ steps.plan.outputs.slug }}
         run: |
-          for i in $(seq 1 120); do
+          for i in $(seq 1 180); do
             ok=1
             for l in '' en/; do curl -sf -o /dev/null "https://pistemeter.com/${l}analyses/$SLUG/?t=$(date +%s)" || ok=0; done
             [ $ok = 1 ] && echo 'online' && exit 0; sleep 15
           done
-          echo "The page of $SLUG did not appear in 30 minutes"; exit 1
+          echo "The page of $SLUG did not appear in 45 minutes"; exit 1
       - name: Make the reel and caption
         id: make
         if: steps.plan.outputs.what != 'none'
@@ -113,26 +116,32 @@ jobs:
       - name: Commit the reel
         id: commit
         if: steps.plan.outputs.what != 'none' && steps.make.outputs.none != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           n=${{ steps.plan.outputs.name }}
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add social/$n*.mp4 social/$n.jpg social/$n.json
+          # videos and pictures: branch "live" (no history); the caption and the list of posts: main
+          bash scripts/live.sh save "Reel $n $(date -u +%F)" social
+          git add social/$n.json
           git commit -m "Reel $n $(date -u +%F)" || true
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          gh workflow run publish.yml --ref main
       # Instagram fetches the files itself: GitHub Pages serves them as video/mp4 and image/jpeg (raw.githubusercontent.com does
-      # not), so wait until Pages has published this commit's caption file, at most 15 minutes.
+      # not), so wait until Pages has published this commit's caption file, at most 45 minutes (publish.yml
+      # builds every page first, about 12 minutes, and may have another run before it).
       - name: Wait for GitHub Pages
         if: steps.commit.outcome == 'success' && env.POST == 'true'
         run: |
           n=${{ steps.plan.outputs.name }}
           want=$(node -p "require('./social/$n.json').generated")
-          for i in $(seq 1 90); do
+          for i in $(seq 1 270); do
             got=$(curl -s "https://pistemeter.com/social/$n.json?t=$(date +%s)" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).generated)}catch(e){console.log('')}})")
             [ "$got" = "$want" ] && echo "Pages is up to date" && exit 0; sleep 10
           done
-          echo 'Pages did not publish the reel in 15 minutes'; exit 1
+          echo 'Pages did not publish the reel in 45 minutes'; exit 1
       - name: Post to Instagram
         if: steps.commit.outcome == 'success' && env.POST == 'true'
         env:

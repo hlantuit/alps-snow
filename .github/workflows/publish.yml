@@ -1,0 +1,55 @@
+name: Publish site
+
+# Builds every page and publishes the site (GitHub Pages, source "GitHub Actions"): the code and slow data of main + the
+# fast-changing data of the branch "live" (scripts/live.sh) + the pages written by build-pages.mjs. Built pages are not
+# committed: with their history the repository grew by 0.2-0.3 GB a day (17 Dec 2026).
+# Runs on every push to main, and is started by the data workflows (a push made with GITHUB_TOKEN starts nothing).
+# If anything fails, the last published site stays online.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# one at a time; of several waiting, only the newest runs (it publishes everything)
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fast-changing data
+        run: bash scripts/live.sh load
+      - name: Build the pages
+        run: node scripts/build-pages.mjs
+      - name: Check before publishing
+        run: |
+          rm -rf node_modules
+          n=$(find . -name index.html -not -path './.git/*' | wc -l)
+          mb=$(du -sb --exclude=.git . | awk '{print int($1/1e6)}')
+          echo "$n pages, $mb MB" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$n" -ge 40000 ] || { echo "::error::only $n pages were built: not published"; exit 1; }
+          # GitHub Pages allows 1 GB
+          [ "$mb" -le 950 ] || { echo "::error::the site is $mb MB, GitHub Pages allows 1000: not published"; exit 1; }
+          [ "$mb" -le 880 ] || echo "::warning::the site is $mb MB; GitHub Pages allows 1000"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
