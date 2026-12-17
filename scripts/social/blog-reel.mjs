@@ -9,10 +9,11 @@
 // Usage: node scripts/social/blog-reel.mjs [--slug faune] [--site URL]   (env PLAYWRIGHT_DIR, FFMPEG)
 // Exits with "nothing left" (code 0, no files changed, output none=1 in GITHUB_OUTPUT) once every post has been posted.
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
+import { FONTS, MARK } from './lib.mjs'; // the site's look (piste signs)
 
 const arg = k => process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : null;
 const SITE = (arg('--site') || 'https://pistemeter.com').replace(/\/$/, '');
-const OUT = 'social', JSONF = path.join(OUT, 'blog-reel.json');
+const OUT = process.env.REEL_OUT || 'social', JSONF = 'social/blog-reel.json'; // REEL_OUT: a test, the post's record stays as it is
 const out = (k, v) => { if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
 
 // the queue: every post folder content/analyses/<date>-<slug>/, oldest first, minus those already posted
@@ -23,7 +24,7 @@ const posts = fs.readdirSync('content/analyses').filter(d => /^\d{4}-\d\d-\d\d-/
 const done = new Set(history.map(h => h.key));
 const post = arg('--slug') ? posts.find(p => p.slug === arg('--slug')) : posts.find(p => !done.has(p.slug));
 if (arg('--slug') && !post) throw new Error(`no post called ${arg('--slug')}`);
-if (post && arg('--slug') && done.has(post.slug)) { console.log(`already posted: ${post.slug}`); out('none', 1); process.exit(0); }
+if (post && arg('--slug') && done.has(post.slug) && !process.env.REEL_OUT) { console.log(`already posted: ${post.slug}`); out('none', 1); process.exit(0); }
 if (!post) { console.log('nothing left: every blog post has been posted'); out('none', 1); process.exit(0); }
 const photo = JSON.parse(fs.readFileSync(`content/analyses/${post.dir}/photo.json`, 'utf8'));
 
@@ -38,7 +39,7 @@ const read = async (lang, shot) => {
   if (!r.ok()) throw new Error(`${url}: ${r.status()}`);
   const meta = await pg.evaluate(() => ({ title: document.querySelector('h1')?.textContent.trim(), desc: document.querySelector('meta[property="og:description"]')?.content }));
   if (shot) {
-    await pg.addStyleTag({ content: '.zx{display:none!important} body{background:#0b1120}' });
+    await pg.addStyleTag({ content: '.zx{display:none!important} body{background:#11181f!important}' });
     let svg;
     if (photo.social) svg = pg.locator(photo.social).first();
     else {
@@ -68,29 +69,29 @@ const caption = [
 // ── reel: 1080 × 1920, 10 s at 30 fps; Instagram covers the top ~220 px, the bottom ~380 px and a column on the right ──
 const W = 1080, H = 1920, FPS = 30, DUR = 10;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const font = ['manrope-latin-wght-normal', 'manrope-latin-ext-wght-normal'].map(f => `@font-face{font-family:M;font-weight:200 800;src:url(data:font/woff2;base64,${fs.readFileSync(`assets/fonts/${f}.woff2`).toString('base64')}) format('woff2')}`).join('');
+const font = FONTS;
 const img = `data:image/jpeg;base64,${fs.readFileSync(photo.file).toString('base64')}`;
 const chart = `data:image/png;base64,${en.chart.toString('base64')}`;
 // two scenes: photo on top with the titles under it (0 – 3 s; the cover), then the titles move up and the chart fills the middle
 const PH = 900, MAXH = 780; // photo height; the chart's greatest height
 const ch = Math.min(MAXH, Math.round(900 * en.chartBox.height / en.chartBox.width)), cw = Math.round(ch * en.chartBox.width / en.chartBox.height);
 const html = `<html><head><style>${font}
-*{margin:0;box-sizing:border-box} body{width:${W}px;height:${H}px;overflow:hidden;background:#05080f;font-family:M,system-ui,sans-serif;color:#eaf4ff}
+*{margin:0;box-sizing:border-box} body{width:${W}px;height:${H}px;overflow:hidden;background:#11181f;font-family:'Sofia Sans',sans-serif;color:#f3f5f6}
 #pw{position:absolute;left:0;top:0;width:100%;height:${PH}px;overflow:hidden}
 #ph{position:absolute;inset:0;background:url(${img}) center/cover;transform-origin:50% 40%}
 .an{position:absolute;left:80px;right:140px}
-#k{font-size:28px;font-weight:700;letter-spacing:.28em;color:#8fb6ff;margin-bottom:26px}
-#t{top:0;font-size:${en.title.length > 60 ? 58 : en.title.length > 45 ? 64 : 74}px;font-weight:800;line-height:1.1}
-#ft{font-size:32px;font-weight:500;color:#cfe0f7;line-height:1.3;margin-top:22px}
-#c{position:absolute;left:${Math.round((W - cw) / 2) - 24}px;width:${cw + 48}px;padding:24px;border-radius:18px;background:#0b1120;border:1px solid #23324f}
+.mark{display:flex;align-items:center;gap:16px;font:700 34px/1 'Sofia Sans Semi Condensed';margin-bottom:26px}.mark svg{width:46px;height:46px}
+#t{top:0;font:800 ${en.title.length > 60 ? 68 : en.title.length > 45 ? 76 : 88}px/1.06 'Sofia Sans Semi Condensed'}
+#ft{font:600 36px/1.25 'Sofia Sans';color:#b3bec8;margin-top:20px}
+#c{position:absolute;left:${Math.round((W - cw) / 2) - 24}px;width:${cw + 48}px;padding:24px;background:#11181f}
 #c img{display:block;width:${cw - 2}px;height:auto}
-#n{font-size:28px;color:#cfe0f7}
-#e{font-size:40px;font-weight:800}
-#e small{display:block;font-size:26px;font-weight:500;color:#a9bddb;margin-top:8px}
-#cr{position:absolute;left:80px;top:${PH + 14}px;font-size:20px;color:#8090a8}
+#n{font-size:28px;color:#b3bec8}
+#e{font:700 46px/1.1 'Sofia Sans Semi Condensed'}
+#e small{display:block;font:600 28px/1.2 'Sofia Sans';color:#b3bec8;margin-top:8px}
+#cr{position:absolute;left:80px;top:${PH + 14}px;font-size:20px;color:#8694a1}
 </style></head><body>
 <div id="pw"><div id="ph"></div></div>
-<div class="an" id="t"><div id="k">PISTEMETER · ANALYSE</div>${esc(en.title)}<div id="ft">${esc(fr.title)}</div></div>
+<div class="an" id="t">${MARK}${esc(en.title)}<div id="ft">${esc(fr.title)}</div></div>
 <div id="c"><img src="${chart}"></div>
 <div class="an" id="n">${esc(photo.socialNote || '')}</div>
 <div class="an" id="e">Link in bio · lien en bio<small>Available in EN · FR · DE · NL · IT</small><small>pistemeter.com</small></div>
@@ -135,5 +136,5 @@ const ff = spawnSync(process.env.FFMPEG || 'ffmpeg', ['-y', '-loglevel', 'error'
   '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', path.join(OUT, 'blog-reel.mp4')], { stdio: 'inherit' });
 fs.rmSync(frames, { recursive: true, force: true });
 if (ff.status !== 0) throw new Error('ffmpeg failed');
-fs.writeFileSync(JSONF, JSON.stringify({ generated: new Date().toISOString(), key: post.slug, url: en.url, title: { en: en.title, fr: fr.title }, posted: null, history, caption }, null, 1));
+fs.writeFileSync(path.join(OUT, 'blog-reel.json'), JSON.stringify({ generated: new Date().toISOString(), key: post.slug, url: en.url, title: { en: en.title, fr: fr.title }, posted: null, history, caption }, null, 1));
 console.log(`blog reel: ${post.slug} (${posts.length - done.size - 1} more after this one)`);

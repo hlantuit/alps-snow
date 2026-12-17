@@ -1,0 +1,60 @@
+name: Instagram answer
+
+# The owner's answer to the weekly issue (social-week.yml): ok · ok except tue · no wed · new tue. Only the owner's comments count.
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  actions: write  # to start publish.yml
+  issues: write
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    if: github.event.comment.user.login == 'hlantuit' && github.event.issue.user.login == 'github-actions[bot]' && startsWith(github.event.issue.title, 'Instagram week of ') && !github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      WORDS: ${{ github.event.comment.body }}
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ github.event.issue.number }}
+      TITLE: ${{ github.event.issue.title }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fast-changing data and earlier media (branch "live")
+        run: bash scripts/live.sh load
+      - name: Is this week's issue still the current one?
+        id: now
+        run: |
+          [ "$TITLE" = "Instagram week of $(node -p "require('./social/week/week.json').monday")" ] && exit 0
+          echo "old=1" >> "$GITHUB_OUTPUT"; gh issue comment "$N" --body 'This week is over: nothing changed.'
+      - uses: actions/setup-node@v4
+        if: steps.now.outputs.old != '1' && contains(github.event.comment.body, 'ew ')
+        with:
+          node-version: '22'
+      - name: Playwright and ffmpeg
+        if: steps.now.outputs.old != '1' && contains(github.event.comment.body, 'ew ')
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1 >/dev/null
+          npx --prefix /tmp/pw playwright install --with-deps chromium
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Note the answer
+        if: steps.now.outputs.old != '1'
+        env:
+          PLAYWRIGHT_DIR: /tmp/pw/node_modules
+          ANSWER: /tmp/answer.md
+        run: |
+          node scripts/social/week.mjs reply "$WORDS"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash scripts/live.sh save "Instagram week: the owner's answer" social # pictures and videos: no history
+          git add social
+          git commit -m "Instagram week: the owner's answer" || true
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+          gh workflow run publish.yml --ref main
+          gh issue comment "$N" --body-file /tmp/answer.md

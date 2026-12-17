@@ -1,6 +1,6 @@
 name: Instagram posts
 
-# Every Thursday at 16:30 UTC (weekend planning), posted to Instagram (Pistemeter) as a Reel:
+# Every Thursday at 16:13 UTC (weekend planning; started by heartbeat.yml, again at 18:13 in case the first run failed), posted to Instagram (Pistemeter) as a Reel:
 # - ski season (15 November – 30 April): the "Snow radar", fresh snow forecast for the next 7 days in every ski area of the
 #   site, a carousel of four 10 s videos: Alps, France, Switzerland + Germany, Austria + Italy (social/snow-radar-1..4.mp4;
 #   the single vertical reel social/snow-radar.mp4 is the fallback; FR + EN caption in .json; scripts/social/snow-radar.mjs);
@@ -9,12 +9,11 @@ name: Instagram posts
 # And at any time of year, as soon as a new blog post is pushed (a new content/analyses/<date>-<slug>/en.md; edits to an old post do
 # nothing): its reel, once. Commit the built pages with the post: the run waits for the page to be online. Put [no instagram] in
 # the commit message to publish a post without it.
+# The other days of the week: social-week.yml (prepares), social-approve.yml (the owner's answer), social-daily.yml (posts).
 # Posting needs the repo secret IG_TOKEN (Meta system-user token from the app's Unified login, or an Instagram user token);
 # without it the run only makes the reel. It posts only as @pistemeter.
 # By hand: Actions → Instagram posts → Run workflow (what: auto / radar / blog; slug = one given blog post; post = false makes the reel only).
 on:
-  schedule:
-    - cron: '30 16 * * 4'
   push:
     branches: [main]
     paths: ['content/analyses/*/en.md']
@@ -72,7 +71,10 @@ jobs:
           echo "slug=$slug" >> "$GITHUB_OUTPUT"
           if [ "$what" = auto ]; then
             md=$(TZ=Europe/Paris date +%m%d); week=$(TZ=Europe/Paris date +%V)
-            if [ "$md" -ge 1115 ] || [ "$md" -le 0430 ]; then what=radar
+            if [ "$md" -ge 1115 ] || [ "$md" -le 0430 ]; then
+              what=radar
+              # the second start of the day: nothing to do when the first one has posted
+              node -e "const p=require('./social/snow-radar.json').posted;process.exit(p&&p.at.slice(0,10)===new Date().toISOString().slice(0,10)?0:1)" && what=none
             elif [ $((10#$week % 2)) -eq 0 ]; then what=blog
             else what=none; fi
           fi
@@ -112,7 +114,7 @@ jobs:
           PLAYWRIGHT_DIR: /tmp/pw/node_modules
           SLUG: ${{ steps.plan.outputs.slug }}
         run: |
-          if [ '${{ steps.plan.outputs.what }}' = radar ]; then node scripts/social/snow-radar.mjs; else node scripts/social/blog-reel.mjs ${SLUG:+--slug "$SLUG"}; fi
+          if [ '${{ steps.plan.outputs.what }}' = radar ]; then node scripts/social/snow-radar.mjs; node scripts/social/snow-check.mjs forecast || echo 'Forecast for Sunday not kept'; else node scripts/social/blog-reel.mjs ${SLUG:+--slug "$SLUG"}; fi
       - name: Commit the reel
         id: commit
         if: steps.plan.outputs.what != 'none' && steps.make.outputs.none != '1'
@@ -125,6 +127,7 @@ jobs:
           # videos and pictures: branch "live" (no history); the caption and the list of posts: main
           bash scripts/live.sh save "Reel $n $(date -u +%F)" social
           git add social/$n.json
+          if [ $n = snow-radar ] && [ -f social/snow-forecast.json ]; then git add social/snow-forecast.json; fi # for Sunday's "What really fell"
           git commit -m "Reel $n $(date -u +%F)" || true
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"

@@ -4,6 +4,8 @@
 // them). Without IG_TOKEN it only prints what it would post.
 // When the .json lists `slides` (file names next to it) and SLIDES_URL is set (public folder URL), they go out as one carousel,
 // videos in the given order; if Instagram refuses the carousel before publishing, the single Reel is posted instead.
+// When it lists `media` (the daily series, scripts/social/week.mjs): two or more .jpg go out as one picture carousel, a single .mp4 as a Reel,
+// read from SLIDES_URL; there is no other fallback.
 // The token is never printed. After posting, the token is refreshed (keeps it valid 60 more days); if Instagram ever returns a
 // different token string, the run summary says to paste the new one into the secret.
 import fs from 'node:fs';
@@ -20,7 +22,8 @@ const note = s => { console.log(s); if (summary) fs.appendFileSync(summary, s + 
 const FB = token && !token.startsWith('IG'); // a Facebook-style token
 const API = FB ? 'https://graph.facebook.com/v22.0' : 'https://graph.instagram.com/v22.0';
 if (!token) { note('IG_TOKEN not set: dry run, nothing posted.'); note('```\n' + j.caption + '\n```'); process.exit(0); }
-if (!video) throw new Error('VIDEO_URL missing');
+const url = f => `${process.env.SLIDES_URL}/${f}?v=${process.env.SHA || ''}`;
+if (!video && !(j.media && process.env.SLIDES_URL)) throw new Error('VIDEO_URL missing');
 const before = [j.posted, ...(j.history || [])].find(p => p && (p.key ?? p.days?.[0]) === key);
 if (before) { note(`Already posted: ${key} (${before.id}): skipped.`); process.exit(0); }
 
@@ -47,8 +50,20 @@ const ready = async id => { // a container is ready once Instagram has fetched a
   throw new Error('media container still not ready after 10 minutes');
 };
 const media = params => call('POST', `${API}/${me.user_id}/media`, params);
+// a run that stopped just after publishing has left no record: look at the account itself before posting the same thing again
+try {
+  const last = await call('GET', `${API}/${me.user_id}/media`, { fields: 'id,caption,timestamp', limit: '6' });
+  const twin = (last.data || []).find(m => Date.now() - Date.parse(m.timestamp) < 20 * 3600e3 && (m.caption || '').slice(0, 120) === j.caption.slice(0, 120));
+  if (twin) { note(`Already on Instagram: media ${twin.id}: recorded, not posted again.`); j.posted = { id: twin.id, at: twin.timestamp, kind: 'found', key, ...(j.days ? { days: j.days } : {}) }; if (Array.isArray(j.history)) j.history.push(j.posted); fs.writeFileSync(FILE, JSON.stringify(j, null, 1)); process.exit(0); }
+} catch (e) { note(`Could not read the latest posts (${e.message}).`); }
 let c = null, kind = 'reel';
-if (j.slides?.length > 1 && process.env.SLIDES_URL) try {
+if (j.media?.length > 1) {
+  const kids = []; for (const f of j.media) kids.push((await media({ is_carousel_item: 'true', image_url: url(f) })).id);
+  for (const id of kids) await ready(id);
+  c = await media({ media_type: 'CAROUSEL', children: kids.join(','), caption: j.caption }); await ready(c.id); kind = `${kids.length} pictures`;
+} else if (j.media) {
+  c = await media({ media_type: 'REELS', video_url: url(j.media[0]), ...(j.cover ? { cover_url: url(j.cover) } : {}), share_to_feed: 'true', caption: j.caption }); await ready(c.id);
+} else if (j.slides?.length > 1 && process.env.SLIDES_URL) try {
   const kids = [];
   for (const f of j.slides) kids.push((await media({ media_type: 'VIDEO', is_carousel_item: 'true', video_url: `${process.env.SLIDES_URL}/${f}?v=${process.env.SHA || ''}` })).id);
   for (const id of kids) await ready(id);

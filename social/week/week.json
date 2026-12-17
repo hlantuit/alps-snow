@@ -1,0 +1,87 @@
+{
+ "monday": "2026-12-21",
+ "made": "2026-12-17T19:06:42.470Z",
+ "days": {
+  "mon": {
+   "date": "2026-12-21",
+   "kind": "run",
+   "try": 1,
+   "ok": null,
+   "keys": [
+    "le-sauze/fontaine-ronde-super-sauze-red"
+   ],
+   "media": [
+    "mon.mp4"
+   ],
+   "cover": "mon.jpg",
+   "title": "Fontaine Ronde, Le Sauze",
+   "caption": "Fontaine Ronde, Le Sauze: 1.6 km down, and 28° on its steepest 100 metres. Have you skied it?\n\nA red run from 2,388 m to 2,050 m. The number is the slope where you are, read every 5 metres on a laser survey of the ground.\n\n—\n\nFontaine Ronde, Le Sauze : 1,6 km de descente, et 28° sur ses 100 mètres les plus raides. Vous l’avez skiée ?\n\nUne piste rouge de 2 388 m à 2 050 m. Le chiffre donne la pente là où vous êtes, lue tous les 5 mètres sur un relevé laser du terrain.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn, IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#ski #skiing #alps #alpes #pistes #skiresort #montagne #dataviz #lesauze #piste",
+   "refused": []
+  },
+  "tue": {
+   "date": "2026-12-22",
+   "kind": "guess",
+   "try": 1,
+   "ok": null,
+   "keys": [
+    "grand-domaine-alpe-d-huez/chez-roger-alpe-d-huez-green"
+   ],
+   "media": [
+    "tue-1.jpg",
+    "tue-2.jpg"
+   ],
+   "title": "Chez Roger, Alpe d'Huez Grand Domaine (green)",
+   "caption": "Green, blue, red or black? Say your colour in the comments, then swipe.\n\nIts steepest 100 metres are at 14°. The shape is true: nothing is stretched.\n\n—\n\nVerte, bleue, rouge ou noire ? Dites votre couleur en commentaire, puis balayez.\n\nSes 100 mètres les plus raides sont à 14°. La forme est vraie : rien n’est étiré.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#ski #skiing #alps #alpes #pistes #skiresort #montagne #dataviz #quiz #guess",
+   "refused": []
+  },
+  "wed": {
+   "date": "2026-12-23",
+   "kind": "duel",
+   "try": 1,
+   "ok": null,
+   "keys": [
+    "grand-domaine/les-creches-saint-francois-longchamp-red",
+    "les-sybelles/villarine-toussuire-red"
+   ],
+   "media": [
+    "wed.mp4"
+   ],
+   "cover": "wed.jpg",
+   "title": "Les Creches – Villarine",
+   "caption": "Les Creches (Le Grand Domaine) or Villarine (Les Sybelles): which is steeper? Send this to the friend who is sure they know.\n\nTwo red runs at the same scale. The yellow part is the steepest 100 metres of each.\n\n—\n\nLes Creches (Le Grand Domaine) ou Villarine (Les Sybelles) : laquelle est la plus raide ? Envoyez à l’ami qui est sûr de savoir.\n\nDeux pistes rouges à la même échelle. En jaune, les 100 mètres les plus raides de chacune.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#ski #skiing #alps #alpes #pistes #skiresort #montagne #dataviz #legranddomaine #lessybelles",
+   "refused": []
+  },
+  "fri": {
+   "date": "2026-12-25",
+   "kind": "sun",
+   "try": 1,
+   "ok": null,
+   "keys": [
+    "pizol"
+   ],
+   "media": [
+    "fri.mp4"
+   ],
+   "cover": "fri.jpg",
+   "title": "Pizol",
+   "caption": "Where is the sun at Pizol? Watch the shadows move across the mountain on 25 December.\n\nAt 9:00, 19 % of the runs are in the sun. The best moment is around 12:10, with 73 %. By 16:00 it is 0 %.\n\n—\n\nOù est le soleil à Pizol ? Regardez les ombres traverser la montagne le 25 décembre.\n\nÀ 9 h, 19 % des pistes sont au soleil. Le meilleur moment : vers 12 h 10, avec 73 %. À 16 h, il en reste 0 %.\n\nShadows computed from the terrain every 10 minutes, for a clear sky, without the forests · Ombres calculées sur le relief toutes les 10 minutes, par ciel clair, sans les forêts.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs: © OpenStreetMap contributors.\n\n#ski #skiing #alps #alpes #pistes #skiresort #montagne #dataviz #pizol #sun #soleil",
+   "refused": []
+  },
+  "sat": {
+   "date": "2026-12-26",
+   "kind": "mountain",
+   "try": 1,
+   "ok": null,
+   "keys": [
+    "espace-killy"
+   ],
+   "media": [
+    "sat-1.jpg",
+    "sat-2.jpg"
+   ],
+   "title": "Tignes – Val d'Isère",
+   "caption": "Tignes – Val d'Isère: every run, where it really is. Which one is yours?\n\n140 runs, 158 km measured, from 3,183 m down to 1,559 m. Swipe to see them all leave from the same point.\nSteepest 100 metres: Paquerettes, 36°. Longest run: Genepy, 4.5 km.\n\n—\n\nTignes – Val d'Isère : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?\n\n140 pistes, 158 km mesurés, de 3 183 m à 1 559 m. Balayez pour les voir toutes partir du même point.\nLes 100 mètres les plus raides : Paquerettes, 36°. La plus longue : Genepy, 4,5 km.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.\n\n#ski #skiing #alps #alpes #pistes #skiresort #montagne #dataviz #tignesvaldisere #pistemap #plandespistes",
+   "refused": []
+  }
+ }
+}

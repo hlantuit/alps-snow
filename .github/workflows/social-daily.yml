@@ -1,0 +1,84 @@
+name: Instagram daily
+
+# Posts the day's approved post (social/week/week.json; Sunday: "What really fell", made from the morning's readings) as @pistemeter.
+# Started by heartbeat.yml at 16:13 UTC and again at 18:13 in case the first run failed: what is already posted is skipped.
+# Thursday's snow radar and the reels of new blog posts: social.yml.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write  # to start publish.yml
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fast-changing data and earlier media (branch "live")
+        run: bash scripts/live.sh load
+      - name: Is it Sunday?
+        id: day
+        run: echo "sunday=$([ "$(TZ=Europe/Paris date +%u)" = 7 ] && echo 1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.day.outputs.sunday == '1'
+        with:
+          node-version: '22'
+      - name: Playwright and ffmpeg
+        if: steps.day.outputs.sunday == '1'
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1 >/dev/null
+          npx --prefix /tmp/pw playwright install --with-deps chromium
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Today's post
+        id: today
+        env:
+          PLAYWRIGHT_DIR: /tmp/pw/node_modules
+        run: node scripts/social/week.mjs today | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - name: Commit
+        id: commit
+        if: steps.today.outputs.none != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash scripts/live.sh save "Instagram post of $(date -u +%F)" social # pictures and videos: no history
+          git add social
+          git commit -m "Instagram post of $(date -u +%F)" || true
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+          gh workflow run publish.yml --ref main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      # Instagram fetches the files from GitHub Pages: wait until this commit is online
+      - name: Wait for GitHub Pages
+        if: steps.today.outputs.none != '1'
+        run: |
+          want=$(node -p "require('./social/week/today.json').generated")
+          for i in $(seq 1 360); do
+            curl -s "https://pistemeter.com/social/week/today.json?t=$(date +%s)" | grep -qF "$want" && echo online && exit 0; sleep 10
+          done
+          echo 'Pages did not publish the post in 60 minutes'; exit 1
+      - name: Post to Instagram
+        if: steps.today.outputs.none != '1'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          SOCIAL_JSON: social/week/today.json
+          SLIDES_URL: https://pistemeter.com/social/week
+          SHA: ${{ steps.commit.outputs.sha }}
+        run: node scripts/social/post-instagram.mjs
+      - name: Record the post
+        if: steps.today.outputs.none != '1'
+        run: |
+          node scripts/social/week.mjs posted
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash scripts/live.sh save "Instagram posted $(date -u +%F)" social # pictures and videos: no history
+          git add social
+          git commit -m "Instagram posted $(date -u +%F)" || true
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done

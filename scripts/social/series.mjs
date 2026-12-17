@@ -1,0 +1,228 @@
+// The daily Instagram series (week.mjs prepares them, post-instagram.mjs posts them):
+//   run       Monday     a flight down one run, with its slope where you are            reel 1080 × 1920
+//   guess     Tuesday    a run's true shape: green, blue, red or black?                 2 pictures 1080 × 1350
+//   duel      Wednesday  two runs at the same scale: which is steeper?                  reel
+//   sun       Friday     where the sun is on the runs, 9:00 to 16:00, that very day     reel
+//   mountain  Saturday   every run of one ski area, in 3D, then all from one start      2 pictures
+// (Thursday: snow-radar.mjs; Sunday: snow-check.mjs.) Each maker returns { keys, media, caption, title }.
+// Runs that are named with their colour come only from areas matched to the resort's own map (checkedAreas in lib.mjs).
+// "Steepest 100 m" = mean slope of the steepest 100 m along the run, the site's figure. Profiles are never stretched.
+import fs from 'node:fs'; import path from 'node:path';
+import * as L from './lib.mjs';
+const { esc, num, COLOUR, NAME, MARK, plate, place, CSS, W } = L;
+const TERRAIN = fs.readFileSync(new URL('./terrain.js', import.meta.url), 'utf8');
+const R_H = 1920, P_H = 1350;
+const doc = (h, body, js, css = '') => `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${CSS}body{width:${W}px;height:${h}px;position:relative}${css}</style></head><body>${body}<script>${js}</script></body></html>`;
+const J = x => JSON.stringify(x).replace(/</g, '\\u003c');
+const fig = (v, d = 0) => num(v, 'en', d);
+const km = (m, l) => `${num(m / 1000, l, 1)} km`;
+const deg = (v, l) => `${num(Math.round(v), l)}°`;
+const demCredit = a => (a.meta.dem.startsWith('IGN') ? 'IGN LiDAR HD' : 'national terrain models');
+const tags = (...x) => [...new Set(['#ski', '#skiing', '#alps', '#alpes', '#pistes', '#skiresort', '#montagne', '#dataviz', ...x.map(L.tag)])].slice(0, 14).join(' ');
+const tail = (credit, ...t) => ['', 'Every run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio.', L.LANGS, credit, '', tags(...t)].join('\n');
+const pickW = (rnd, list, w) => { const s = list.map(w), t = s.reduce((a, b) => a + b, 0); let q = rnd() * t; for (let i = 0; i < list.length; i++) if ((q -= s[i]) <= 0) return list[i]; return list.at(-1); };
+const where = (a, r) => { const v = a.resorts[r.resort]; return v && v !== a.name ? `${v} · ${a.name}` : a.name; };
+// the run's shape: distance along the ground, height and slope, every 5 m
+const shape = (a, r) => a.profiles[r.id];
+const pool = (min = 800) => L.checkedAreas().flatMap(id => { const a = L.area(id); return a.runs.filter(r => L.usable(r) && r.len >= min && shape(a, r)?.length > 20).map(r => ({ a, r })); });
+const key = x => `${x.a.id}/${x.r.id}`;
+const median = v => [...v].sort((a, b) => a - b)[v.length >> 1];
+const dstr = pts => pts.map(p => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join('L');
+const statRow = r => `<div class="stat"><b>${fig(Math.round(r.slope.s100))}°</b><span>steepest 100 m<br>100 m les plus raides</span></div><div class="stat"><b>${fig(r.len / 1000, 1)}<i>km</i></b><span>long<br>de long</span></div><div class="stat"><b>${fig(r.drop)}<i>m</i></b><span>drop<br>de dénivelé</span></div>`;
+
+// ── Monday: one run, measured ──
+export async function run(b, out, rnd, date, force) {
+  const gone = L.used(), lately = L.lately();
+  let c = pool(1400).filter(x => !gone.has(key(x)) && x.r.len < 4500 && x.r.slope.s100 >= 24 && x.r.climb < 15 && L.lineOf(x.a, x.r));
+  if (c.some(x => !lately.has(x.a.id))) c = c.filter(x => !lately.has(x.a.id));
+  const x = force ? pool(0).find(q => key(q) === force) : pickW(rnd, c, q => (q.r.slope.s100 - 20) ** 1.5 * Math.sqrt(q.r.drop) * Math.log(q.a.runs.length));
+  const { a, r } = x, line = L.lineOf(a, r), pr = shape(a, r);
+  const ll = line.reduce((m, p) => [Math.min(m[0], p[0]), Math.min(m[1], p[1]), Math.max(m[2], p[0]), Math.max(m[3], p[1])], [99, 99, -99, -99]);
+  const mid = [(ll[0] + ll[2]) / 2, (ll[1] + ll[3]) / 2], side = Math.round(Math.max(L.dist([ll[0], mid[1]], [ll[2], mid[1]]), L.dist([mid[0], ll[1]], [mid[0], ll[3]])) + 3600);
+  const near = a.runs.filter(o => o.id !== r.id && o.colour).map(o => ({ hex: COLOUR[o.colour], lines: a.geo.get(o.id)?.lines || [] }));
+  const VY = 466, VH = 690, PW = 880, sc = Math.min(PW / r.len, 210 / r.drop), zt = Math.max(...pr.map(p => p[1])), PH = Math.ceil(r.drop * sc) + 8;
+  const pts = pr.map(p => [p[0] * sc, (zt - p[1]) * sc]);
+  const html = doc(R_H, `
+<div class="abs" style="left:70px;top:226px">${MARK}</div>
+<div class="abs" style="left:70px;top:296px" data-fit>${plate(r.colour, r.name)}</div>
+<div class="abs" style="left:70px;top:400px;width:940px;font:600 34px/1.2 var(--font);color:var(--ink-2)" data-fit>${esc(where(a, r))}</div>
+<canvas id="v" class="abs" width="${W}" height="${VH}" style="left:0;top:${VY}px"></canvas>
+<div id="mk" class="abs" style="width:34px;height:34px;border-radius:50%;background:#fff;border:7px solid #11181f;outline:4px solid #fff"></div>
+<div class="abs" id="live" style="left:70px;top:1182px;display:flex;align-items:flex-end;gap:26px"><div id="now" style="font:800 132px/0.9 var(--head);min-width:190px"></div><div style="font:600 30px/1.25 var(--font);color:var(--ink-2);padding-bottom:8px">slope right here<br>pente à cet endroit</div></div>
+<svg class="abs" style="left:70px;top:1330px;overflow:visible" width="${PW}" height="${PH}"><path d="M0,${PH}L${dstr(pts)}L${pts.at(-1)[0].toFixed(1)},${PH}Z" fill="#26323e"/><path d="M${dstr(pts)}" fill="none" stroke="#8694a1" stroke-width="2.5"/><path id="done" fill="none" stroke="${r.colour === 'black' ? '#f3f5f6' : COLOUR[r.colour]}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle id="dot" r="12" fill="#fff" stroke="#11181f" stroke-width="4"/></svg>
+<div class="abs" id="sum" style="left:70px;top:1174px;display:flex;gap:60px">${statRow(r)}</div>
+<div class="abs foot" style="left:70px;top:${1330 + PH + 18}px;width:850px"><b>Slope read every 5 m on a laser survey of the ground.<br>Pente lue tous les 5 m sur un relevé laser du terrain.</b><br>True scale · ${esc(demCredit(a))}, Mapterhorn · © OpenStreetMap</div>`, `${TERRAIN}
+const LINE=${J(line)},NEAR=${J(near)},HEX='${COLOUR[r.colour]}',PR=${J(pr)},PTS=${J(pts)},$=i=>document.getElementById(i);window.ready=false;
+(async()=>{try{
+const T=await TE.load(${mid[0]},${mid[1]},${side},1000,15),tex=TE.canvas(TE.relief(T),6000),px=6000/${side};
+TE.runs(tex,T,NEAR,8*px,.6,1.5);TE.runs(tex,T,[{hex:HEX,lines:[LINE]}],15*px,1,1.45);
+const V=TE.view($('v'),T,tex,{fog:[.72,.99]}),zAt=(x,y)=>T.at(x/T.side+.5,.5-y/T.side);
+// the line every 5 m or so; the marker follows it, the camera a smoothed copy
+const P=LINE.map(p=>TE.xyz(T,...p)),acc=[0];for(let i=1;i<P.length;i++)acc.push(acc[i-1]+Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));
+const tot=acc.at(-1),M=Math.ceil(tot/5),S=[];for(let k=0,i=0;k<=M;k++){const d=tot*k/M;while(i<P.length-2&&acc[i+1]<d)i++;const f=Math.min(1,(d-acc[i])/((acc[i+1]-acc[i])||1));S.push([0,1].map(q=>P[i][q]+(P[i+1][q]-P[i][q])*f));}
+const smooth=(A,w)=>A.map((_,k)=>{let s=0,o=A[0].map(()=>0);for(let j=-3*w;j<=3*w;j+=Math.max(1,w>>3)){const q=Math.exp(-j*j/(2*w*w)),v=A[Math.min(A.length-1,Math.max(0,k+j))];s+=q;v.forEach((c,i)=>o[i]+=c*q);}return o.map(c=>c/s);});
+const C=smooth(S,34),D=smooth(C.map((c,k)=>{const a=C[Math.max(0,k-30)],b=C[Math.min(M,k+60)],l=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[(b[0]-a[0])/l,(b[1]-a[1])/l];}),60),Z=smooth(C.map(c=>[zAt(c[0],c[1])]),40).map(v=>v[0]);
+const eyes=smooth(C.map((c,k)=>{const l=Math.hypot(...D[k])||1,e=[c[0]-D[k][0]/l*470,c[1]-D[k][1]/l*470];let z=Z[k]+390;for(let q=0;q<=6;q++){const x=e[0]+(c[0]-e[0])*q/10,y=e[1]+(c[1]-e[1])*q/10;z=Math.max(z,zAt(x,y)+190-q*18);}return[...e,z];}),40);
+// at the end: the whole run seen from the valley, far enough to hold it
+const a=S[0],z=S.at(-1),c=[(a[0]+z[0])/2,(a[1]+z[1])/2],l0=Math.hypot(z[0]-a[0],z[1]-a[1])||1,dir=[(z[0]-a[0])/l0,(z[1]-a[1])/l0],zm=(P[0][2]+P.at(-1)[2])/2;let far=null;
+for(let q=900;q<9000;q+=100){far=[c[0]+dir[0]*q*.8,c[1]+dir[1]*q*.8,zm+q*.7];V.draw(far,[c[0],c[1],zm]);if(P.every(p=>{const s=V.project(p);return s[2]>0&&s[0]>90&&s[0]<${W - 90}&&s[1]>60&&s[1]<${VH - 50};}))break;}
+const ease=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x);},mix=(a,b,f)=>a.map((v,i)=>v+(b[i]-v)*f),T0=.9,T1=10.2;
+window.render=t=>{
+ const f=Math.min(1,Math.max(0,(t-T0)/(T1-T0))),k=Math.round(f*M),end=ease((t-T1-.2)/1.9),l=Math.hypot(...D[k])||1;
+ V.draw(mix(eyes[k],far,end),mix([C[k][0]+D[k][0]/l*130,C[k][1]+D[k][1]/l*130,Z[k]-25],[c[0],c[1],zm],end));
+ const s=V.project([...S[k],zAt(...S[k])+4]);$('mk').style.left=(s[0]-17)+'px';$('mk').style.top=(${VY}+s[1]-17)+'px';$('mk').style.opacity=end>.3?0:1;
+ const i=Math.round(f*(PR.length-1));$('now').textContent=Math.round(PR[i][2])+'°';$('dot').setAttribute('cx',PTS[i][0]);$('dot').setAttribute('cy',PTS[i][1]);$('done').setAttribute('d','M'+PTS.slice(0,i+1).map(q=>q[0].toFixed(1)+','+q[1].toFixed(1)).join('L'));
+ $('sum').style.opacity=ease((t-T1-.6)/.5);$('live').style.opacity=1-ease((t-T1-.1)/.4);};
+window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})();`);
+  const pg = await L.page(b, html, R_H); await L.film(pg, path.join(out, 'mon.mp4'), R_H, 14, 13.8); await pg.close();
+  return { keys: [key(x)], media: ['mon.mp4'], cover: 'mon.jpg', title: `${L.tidy(r.name)}, ${a.name}`, caption: [
+    `${L.tidy(r.name)}, ${a.name}: ${km(r.len, 'en')} down, and ${deg(r.slope.s100, 'en')} on its steepest 100 metres. Have you skied it?`, '',
+    `A ${NAME[r.colour][0]} run from ${num(r.top)} m to ${num(r.bottom)} m. The number is the slope where you are, read every 5 metres on a laser survey of the ground.`, '', '—', '',
+    `${L.tidy(r.name)}, ${a.name} : ${km(r.len, 'fr')} de descente, et ${deg(r.slope.s100, 'fr')} sur ses 100 mètres les plus raides. Vous l’avez skiée ?`, '',
+    `Une piste ${NAME[r.colour][1]} de ${num(r.top, 'fr')} m à ${num(r.bottom, 'fr')} m. Le chiffre donne la pente là où vous êtes, lue tous les 5 mètres sur un relevé laser du terrain.`,
+    tail(`Terrain: Mapterhorn, ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, a.name, 'piste')].join('\n') };
+}
+
+// ── Tuesday: guess the colour ──
+export async function guess(b, out, rnd) {
+  const all = pool(400), gone = L.used(), med = Object.fromEntries(Object.keys(COLOUR).map(c => [c, median(all.filter(x => x.r.colour === c).map(x => x.r.slope.s100))]));
+  const looks = r => Object.keys(med).reduce((p, c) => (Math.abs(med[c] - r.slope.s100) < Math.abs(med[p] - r.slope.s100) ? c : p), 'green');
+  // two weeks out of three the steepness points to another colour than the sign; otherwise people would learn the trick
+  const trick = rnd() < 0.67, c = all.filter(x => !gone.has(key(x)) && x.r.len >= 700 && x.r.len <= 3500 && x.r.climb < 10 && (looks(x.r) !== x.r.colour) === trick);
+  const x = pickW(rnd, c, q => Math.log(q.a.runs.length) * (trick ? Math.abs(med[q.r.colour] - q.r.slope.s100) ** 1.5 : 1)), { a, r } = x, pr = shape(a, r);
+  const PW = 900, sc = Math.min(PW / r.len, 430 / r.drop), zt = Math.max(...pr.map(p => p[1])), pts = pr.map(p => [p[0] * sc, (zt - p[1]) * sc]), PH = r.drop * sc, PX = (PW - r.len * sc) / 2;
+  const svg = `<svg width="${PW}" height="${Math.ceil(PH) + 20}" style="overflow:visible;display:block"><g transform="translate(${PX} 6)"><path d="M0,${PH + 12}L${dstr(pts)}L${pts.at(-1)[0]},${PH + 12}Z" fill="#26323e"/><path d="M${dstr(pts)}" fill="none" stroke="#f3f5f6" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/></g></svg>`;
+  const q1 = doc(P_H, `<div class="abs" style="left:70px;top:64px">${MARK}</div><div class="abs" style="left:70px;top:146px"><h1>What colour is this run?<small>De quelle couleur est cette piste ?</small></h1></div>
+<div class="abs" style="left:90px;top:${350 + Math.max(0, (440 - PH) / 2)}px">${svg}</div><div class="abs" style="left:70px;top:862px;display:flex;gap:70px">${statRow(r)}</div>
+<div class="abs" style="left:70px;top:1080px;display:flex;gap:26px">${[['green', 'Green'], ['blue', 'Blue'], ['red', 'Red'], ['black', 'Black']].map(([k, t]) => plate(k, t)).join('')}</div>
+<div class="abs foot" style="left:70px;top:1236px;width:940px"><b>Measured every 5 m on a laser survey of the ground. True shape.</b> Answer on the next picture.<br><b>Mesurée tous les 5 m sur un relevé laser. Forme réelle.</b> Réponse sur l’image suivante.</div>`, '');
+  // the answer: every checked run by colour along the steepness axis, this one marked
+  const xs = v => (Math.min(42, Math.max(4, v)) - 4) / 38 * 790, rows = ['green', 'blue', 'red', 'black'];
+  const dots = rows.map((k, i) => { const y = 60 + i * 96, j = L.rng(k); return `<text x="0" y="${y + 9}" font-size="28" font-weight="600" fill="#b3bec8">${['Green', 'Blue', 'Red', 'Black'][i]}</text>` + all.filter(q => q.r.colour === k).map(q => `<circle cx="${(120 + xs(q.r.slope.s100)).toFixed(1)}" cy="${(y + (j() - 0.5) * 50).toFixed(1)}" r="5" fill="${COLOUR[k]}" fill-opacity="${k === 'black' ? 1 : 0.75}" ${k === 'black' ? 'stroke="#b3bec8" stroke-width="1.5"' : ''}/>`).join('') + (k === r.colour ? `<circle cx="${120 + xs(r.slope.s100)}" cy="${y}" r="17" fill="${COLOUR[k]}" stroke="#fff" stroke-width="6"/>` : ''); }).join('');
+  const axis = [10, 20, 30, 40].map(v => `<line x1="${120 + xs(v)}" x2="${120 + xs(v)}" y1="14" y2="400" stroke="#33414e" stroke-width="2"/><text x="${120 + xs(v)}" y="436" text-anchor="middle" font-size="26" fill="#8694a1">${v}°</text>`).join('');
+  const same = all.filter(q => q.r.colour === r.colour && q.r !== r), lower = same.filter(q => q.r.slope.s100 < r.slope.s100).length / same.length, up = lower >= 0.5, pc = Math.round((up ? lower : 1 - lower) * 100), n = L.checkedAreas().length;
+  const q2 = doc(P_H, `<div class="abs" style="left:70px;top:64px">${MARK}</div><div class="abs" style="left:70px;top:150px" data-fit>${plate(r.colour, r.name)}</div><div class="abs" style="left:70px;top:258px;width:940px;font:600 34px/1.2 var(--font);color:var(--ink-2)" data-fit>${esc(where(a, r))}</div>
+<div class="abs" style="left:70px;top:342px;width:940px;font:800 54px/1.12 var(--head)">It is ${NAME[r.colour][0]}, and ${up ? 'steeper' : 'gentler'} than ${pc} % of the ${NAME[r.colour][0]} runs we checked.<div class="fr" style="font:600 34px/1.25 var(--font);margin-top:16px">Elle est ${NAME[r.colour][1]}, et plus ${up ? 'raide' : 'douce'} que ${pc} % des pistes ${NAME[r.colour][1]}s vérifiées.</div></div>
+<svg class="abs" style="left:70px;top:640px;font-family:'Sofia Sans'" width="940" height="450">${axis}${dots}</svg>
+<div class="abs" style="left:70px;top:1104px;width:940px;font:600 28px/1.3 var(--font);color:var(--ink-2)">Slope of the steepest 100 m, ${num(all.length)} runs in ${n} French ski areas<br>Pente des 100 m les plus raides, ${num(all.length, 'fr')} pistes de ${n} domaines français</div>
+<div class="abs foot" style="left:70px;top:1204px;width:940px">A resort grades a run as a whole: width, traffic and grooming count too.<br>Une station classe la piste entière : largeur, passage et damage comptent aussi.<br>Terrain: ${esc(demCredit(a))} · runs: © OpenStreetMap, colours checked on the resorts’ maps</div>`, '');
+  for (const [i, h] of [q1, q2].entries()) { const pg = await L.page(b, h, P_H); await L.still(pg, path.join(out, `tue-${i + 1}.jpg`), P_H); await pg.close(); }
+  return { keys: [key(x)], media: ['tue-1.jpg', 'tue-2.jpg'], title: `${L.tidy(r.name)}, ${a.name} (${NAME[r.colour][0]})`, caption: [
+    'Green, blue, red or black? Say your colour in the comments, then swipe.', '', `Its steepest 100 metres are at ${deg(r.slope.s100, 'en')}. The shape is true: nothing is stretched.`, '', '—', '',
+    'Verte, bleue, rouge ou noire ? Dites votre couleur en commentaire, puis balayez.', '', `Ses 100 mètres les plus raides sont à ${deg(r.slope.s100, 'fr')}. La forme est vraie : rien n’est étiré.`,
+    tail(`Terrain: ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, 'quiz', 'guess')].join('\n') };
+}
+
+// ── Wednesday: duel ──
+export async function duel(b, out, rnd) {
+  const gone = L.used(), c = pool(1200).filter(x => !gone.has(key(x)) && x.r.climb < 15 && x.r.len < 5500 && ['red', 'black'].includes(x.r.colour) && x.a.runs.length >= 40), w = q => (q.r.slope.s100 - 14) ** 2 * Math.log(q.a.runs.length);
+  let A, B; // a fair rival: same colour, another area, close in length, with a clear but not crushing difference in steepness
+  for (let i = 0; i < 50 && !B; i++) {
+    A = pickW(rnd, c, w); const riv = c.filter(q => q.a.id !== A.a.id && q.r.colour === A.r.colour && q.r.len / A.r.len > 0.7 && q.r.len / A.r.len < 1.43 && Math.abs(Math.round(q.r.slope.s100) - Math.round(A.r.slope.s100)) >= 2 && Math.abs(q.r.slope.s100 - A.r.slope.s100) <= 8);
+    if (riv.length) B = pickW(rnd, riv, w);
+  }
+  if (!B) throw new Error('no fair pair left for the duel');
+  const two = [A, B], maxL = Math.max(A.r.len, B.r.len), maxD = Math.max(A.r.drop, B.r.drop), sc = Math.min(880 / maxL, 300 / maxD), H = maxD * sc + 8;
+  const blocks = two.map(({ a, r }, i) => {
+    const pr = shape(a, r), zt = Math.max(...pr.map(p => p[1])), pts = pr.map(p => [p[0] * sc, (zt - p[1]) * sc]), at = Math.max(0, r.slope.s100at - 50), st = pts.filter((_, k) => pr[k][0] >= at && pr[k][0] <= at + 100);
+    return { pts, html: `<div class="abs" style="left:70px;top:${462 + i * 430}px;width:940px"><div style="display:flex;align-items:center;gap:22px" data-fit>${plate(r.colour, r.name, 1)}<span style="font:600 30px/1.15 var(--font);color:var(--ink-2);white-space:nowrap">${esc(a.name)}</span></div>
+<svg width="880" height="${H + 6}" style="overflow:visible;display:block;margin-top:${24 + (300 - maxD * sc) / 2}px"><path d="M0,${H}L${dstr(pts)}L${pts.at(-1)[0].toFixed(1)},${H}Z" fill="#26323e"/><path d="M${dstr(pts)}" fill="none" stroke="#8694a1" stroke-width="4"/><path class="st" d="M${dstr(st)}" fill="none" stroke="#ffc861" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle class="dot" r="15" fill="#fff" stroke="#11181f" stroke-width="5"/></svg></div>` };
+  });
+  const row = (en, fr, f, win) => `<div class="row" style="display:grid;grid-template-columns:300px 275px 275px;align-items:center;border-top:2px solid var(--line);height:72px"><span style="font:600 25px/1.12 var(--font);color:var(--ink-2)">${en}<br>${fr}</span>${two.map((q, i) => `<b style="font:800 50px/1 var(--head);color:${win && win(q.r) > win(two[1 - i].r) ? '#ffc861' : 'var(--ink)'}">${f(q.r)}</b>`).join('')}</div>`;
+  const html = doc(R_H, `<div class="abs" style="left:70px;top:226px">${MARK}</div><div class="abs" style="left:70px;top:296px"><h1 style="font-size:80px">Which is steeper?<small>Laquelle est la plus raide ?</small></h1></div>${blocks.map(q => q.html).join('')}
+<div class="abs" id="tb" style="left:70px;top:1304px;width:850px"><div style="display:grid;grid-template-columns:300px 275px 275px;font:700 28px/1.1 var(--head);padding-bottom:10px;align-items:end"><span></span>${two.map(q => `<span style="padding-right:16px">${esc(q.r.name)}</span>`).join('')}</div>${row('Steepest 100 m', '100 m les plus raides', r => deg(r.slope.s100), r => r.slope.s100)}${row('Length', 'Longueur', r => `${fig(r.len / 1000, 1)} km`)}${row('Drop', 'Dénivelé', r => `${fig(r.drop)} m`)}</div>
+<div class="abs" id="q" style="left:70px;top:1340px;font:600 34px/1.35 var(--font);color:var(--ink-2)">Same scale, same speed, measured every 5 m.<br>Même échelle, même vitesse, mesurées tous les 5 m.</div>`, `
+const P=${J(blocks.map(q => q.pts))},D=[...document.querySelectorAll('.dot')],S=[...document.querySelectorAll('.st')],R=[...document.querySelectorAll('.row')],$=i=>document.getElementById(i),ez=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x);};
+const LM=Math.max(...P.map(p=>p.at(-1)[0]));
+window.render=t=>{const x=LM*Math.min(1,Math.max(0,(t-.8)/5.4));P.forEach((p,i)=>{let k=p.findIndex(q=>q[0]>=x);if(k<0)k=p.length-1;D[i].setAttribute('cx',p[k][0]);D[i].setAttribute('cy',p[k][1]);S[i].style.opacity=ez((t-6.6)/.5);});$('q').style.opacity=1-ez((t-6.3)/.3);$('tb').style.opacity=ez((t-6.7)/.4);R.forEach((e,i)=>e.style.opacity=ez((t-[7.9,7,7.4][i])/.4));};window.render(0);`);
+  const pg = await L.page(b, html, R_H); await L.film(pg, path.join(out, 'wed.mp4'), R_H, 12, 0.2); await pg.close();
+  return { keys: two.map(key), media: ['wed.mp4'], cover: 'wed.jpg', title: `${L.tidy(A.r.name)} – ${L.tidy(B.r.name)}`, caption: [
+    `${L.tidy(A.r.name)} (${A.a.name}) or ${L.tidy(B.r.name)} (${B.a.name}): which is steeper? Send this to the friend who is sure they know.`, '', `Two ${NAME[A.r.colour][0]} runs at the same scale. The yellow part is the steepest 100 metres of each.`, '', '—', '',
+    `${L.tidy(A.r.name)} (${A.a.name}) ou ${L.tidy(B.r.name)} (${B.a.name}) : laquelle est la plus raide ? Envoyez à l’ami qui est sûr de savoir.`, '', `Deux pistes ${NAME[A.r.colour][1]}s à la même échelle. En jaune, les 100 mètres les plus raides de chacune.`,
+    tail(`Terrain: ${demCredit(A.a)}. Runs: © OpenStreetMap contributors.`, A.a.name, B.a.name)].join('\n') };
+}
+
+// ── areas for the whole-area posts: compact enough for one view, with enough runs ──
+const box = a => { const p = a.runs.flatMap(r => a.geo.get(r.id)?.lines.flat() || []), m = p.reduce((q, c) => [Math.min(q[0], c[0]), Math.min(q[1], c[1]), Math.max(q[2], c[0]), Math.max(q[3], c[1])], [99, 99, -99, -99]), c = [(m[0] + m[2]) / 2, (m[1] + m[3]) / 2]; return { c, side: Math.max(L.dist([m[0], c[1]], [m[2], c[1]]), L.dist([c[0], m[1]], [c[0], m[3]])) }; };
+const pickArea = (rnd, kind, max, weight, force) => {
+  if (force) return { a: L.area(force), ...box(L.area(force)) };
+  const gone = L.used(kind), lately = L.lately(), all = L.DOMS.map(d => L.area(d.id)).filter(a => a.runs.filter(r => !r.liaison).length >= 35).map(a => ({ a, ...box(a), w: weight(a) })).filter(q => q.side < max && q.w > 0);
+  const c = [all.filter(q => !gone.has(q.a.id) && !lately.has(q.a.id)), all.filter(q => !lately.has(q.a.id)), all].find(x => x.length); // once every area has had its turn, start again
+  return pickW(rnd, c, q => q.w);
+};
+// how much the sun moves in that month: from the site's own hourly sun table, 9:00 to 15:00; under 45 points there is nothing to watch
+const sunSwing = (a, month) => { const H = a.meta.hours, m = { 12: 0, 1: 1, 2: 2, 3: 3, 4: 4 }[month] ?? 4; let t = 0; const s = H.map(() => 0); for (const r of a.runs) if (!r.liaison && r.sun) { t += r.len; r.sun.grid[m].forEach((v, i) => (s[i] += v * r.len)); } const v = s.map(x => x / t).filter((_, i) => H[i] >= 9 && H[i] <= 15), d = Math.max(...v) - Math.min(...v); return d >= 45 ? (d - 35) * Math.log(a.runs.length) : 0; };
+const day = (date, l) => new Intl.DateTimeFormat(l === 'fr' ? 'fr-FR' : 'en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${date}T12:00Z`));
+
+// ── Friday: where is the sun? ──
+export async function sun(b, out, rnd, date, force) {
+  const { a, c, side: s0 } = pickArea(rnd, 'sun', 11000, a => sunSwing(a, +date.slice(5, 7)), force), side = s0 * 1.14 + 300, pad = 9000, big = side + 2 * pad, N = Math.min(1900, Math.round(720 / side * big)), VH = 920;
+  const lines = a.runs.filter(r => !r.liaison).flatMap(r => a.geo.get(r.id)?.lines || []);
+  const off = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hour12: false }).format(new Date(`${date}T12:00Z`)) - 12;
+  const html = doc(R_H, `<div class="abs" style="left:70px;top:226px">${MARK}</div><div class="abs" style="left:70px;top:292px" data-fit>${place(a.name)}</div>
+<canvas id="v" class="abs" width="1080" height="${VH}" style="left:0;top:384px"></canvas>
+<div class="abs" style="left:70px;top:1326px;width:850px;display:flex;justify-content:space-between;align-items:flex-end"><div id="clk" style="font:800 124px/0.9 var(--head)"></div><div style="text-align:right"><div id="pc" style="font:800 74px/1 var(--head);color:#ffc861"></div><div style="font:600 27px/1.2 var(--font);color:var(--ink-2);margin-top:6px">of the runs in the sun<br>des pistes au soleil</div></div></div>
+<svg class="abs" id="g" style="left:70px;top:1480px;overflow:visible" width="850" height="60"></svg>
+<div class="abs foot" style="left:70px;top:1560px;width:850px"><b>Shadows cast by the terrain itself, computed every 10 minutes.<br>Ombres portées du relief, calculées toutes les 10 minutes.</b><br>${day(date, 'en')} · ${day(date, 'fr')}, clear sky · Mapterhorn, © OpenStreetMap</div>`, `${TERRAIN}
+const LINES=${J(lines)},$=i=>document.getElementById(i);window.ready=false;
+(async()=>{try{
+const N=${N},T=await TE.load(${c[0]},${c[1]},${big},N,13),w=Math.round(N*${side}/${big}),a0=(N-w)>>1,a1=a0+w;let zmax=0;for(const v of T.h)zmax=Math.max(zmax,v);
+const day0=Date.parse('${date}T00:00Z')-${off}*36e5,STEP=10,K=[],X=1080,Y0=(X-${VH})/2,inWin=(lo,la)=>{const[u,v]=T.uv(lo,la);return[(u*N-a0)/w,(v*N-a0)/w];};
+const pts=[];for(const l of LINES)for(let i=1;i<l.length;i++){const A=inWin(...l[i-1]),B=inWin(...l[i]),d=Math.hypot(B[0]-A[0],B[1]-A[1])*${side},m=Math.max(1,Math.round(d/25));for(let k=0;k<m;k++)pts.push([A[0]+(B[0]-A[0])*k/m,A[1]+(B[1]-A[1])*k/m,A[0]+(B[0]-A[0])*(k+1)/m,A[1]+(B[1]-A[1])*(k+1)/m,d/m]);}
+const tot=pts.reduce((s,p)=>s+p[4],0);
+for(let m=540;m<=960;m+=STEP){
+ const s=TE.sun(day0+m*6e4,${c[1]},${c[0]}),lit=s.alt>.3?TE.shadow(T,s.az,s.alt,zmax,a0,a1):new Uint8Array(w*w),cv=document.createElement('canvas');cv.width=cv.height=w;
+ const g=cv.getContext('2d'),im=g.createImageData(w,w),r=Math.PI/180,lx=Math.sin(s.az*r)*Math.cos(s.alt*r),ly=-Math.cos(s.az*r)*Math.cos(s.alt*r),lz=Math.sin(s.alt*r);
+ for(let j=0;j<w;j++)for(let i=0;i<w;i++){const q=(j+a0)*N+i+a0,p=(j*w+i)*4,dx=(T.h[q+1]-T.h[q-1])/(2*T.cell),dy=(T.h[q+N]-T.h[q-N])/(2*T.cell),k=1/Math.hypot(dx,dy,1),sun=(-dx*lx-dy*ly+lz)*k,sky=.3+k*.6+(dx+dy)*k*.35;
+  const A=lit[j*w+i]&&sun>0?.34+.74*Math.pow(sun,.8):0;
+  im.data[p]=20+30*sky+200*A;im.data[p+1]=29+38*sky+182*A;im.data[p+2]=43+50*sky+152*A;im.data[p+3]=255;}
+ g.putImageData(im,0,0);const full=document.createElement('canvas');full.width=X;full.height=${VH};const f=full.getContext('2d');f.imageSmoothingQuality='high';f.drawImage(cv,0,-Y0,X,X);f.lineCap='round';
+ let on=0;const st=pts.map(p=>{const i=Math.min(w-1,Math.max(0,((p[0]+p[2])/2*w)|0)),j=Math.min(w-1,Math.max(0,((p[1]+p[3])/2*w)|0));const v=lit[j*w+i];if(v)on+=p[4];return v;});
+ for(const[v,col,lw]of[[2,'#11181f',8.5],[0,'#8ea3b7',4],[1,'#ffb400',5.5]]){f.strokeStyle=col;f.lineWidth=lw;f.beginPath();pts.forEach((p,i)=>{if(v===2||st[i]===v){f.moveTo(p[0]*X,p[1]*X-Y0);f.lineTo(p[2]*X,p[3]*X-Y0);}});f.stroke();}
+ K.push({m,full,pc:on/tot});}
+window.K=K.map(k=>[k.m,k.pc]);
+const gx=m=>(m-540)/420*850,gy=p=>58-p*54,v=$('v').getContext('2d'),line=K.map(k=>gx(k.m).toFixed(1)+','+gy(k.pc).toFixed(1)).join('L');
+window.render=t=>{const x=Math.min(1,Math.max(0,(t-.6)/9.4))*(K.length-1),i=Math.min(K.length-2,x|0),f=x-i,m=540+x*STEP,p=K[i].pc+(K[i+1].pc-K[i].pc)*f,r=Math.round(m/5)*5;
+ v.globalAlpha=1;v.drawImage(K[i].full,0,0);v.globalAlpha=f;v.drawImage(K[i+1].full,0,0);
+ $('clk').textContent=(r/60|0)+':'+String(r%60).padStart(2,'0');$('pc').textContent=Math.round(p*100)+' %';
+ $('g').innerHTML='<path d="M0,58L'+line+'L850,58Z" fill="#33414e"/><path d="M'+line+'" fill="none" stroke="#8694a1" stroke-width="3"/><line x1="'+gx(m)+'" x2="'+gx(m)+'" y1="0" y2="58" stroke="#ffc861" stroke-width="4"/><circle cx="'+gx(m)+'" cy="'+gy(p)+'" r="10" fill="#ffc861"/>';};
+window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})();`);
+  const pg = await L.page(b, html, R_H), K = await pg.evaluate(() => window.K); await L.film(pg, path.join(out, 'fri.mp4'), R_H, 11, 5); await pg.close();
+  const best = K.reduce((p, k) => (k[1] > p[1] ? k : p)), hm = (m, l) => `${(m / 60) | 0}${l === 'fr' ? ' h ' : ':'}${String(m % 60).padStart(2, '0')}`, pct = v => Math.round(v * 100);
+  return { keys: [a.id], media: ['fri.mp4'], cover: 'fri.jpg', title: a.name, curve: K, caption: [
+    `Where is the sun at ${a.name}? Watch the shadows move across the mountain on ${day(date, 'en')}.`, '', `At 9:00, ${pct(K[0][1])} % of the runs are in the sun. The best moment is around ${hm(best[0])}, with ${pct(best[1])} %. By 16:00 it is ${pct(K.at(-1)[1])} %.`, '', '—', '',
+    `Où est le soleil à ${a.name} ? Regardez les ombres traverser la montagne le ${day(date, 'fr')}.`, '', `À 9 h, ${pct(K[0][1])} % des pistes sont au soleil. Le meilleur moment : vers ${hm(best[0], 'fr')}, avec ${pct(best[1])} %. À 16 h, il en reste ${pct(K.at(-1)[1])} %.`, '', 'Shadows computed from the terrain every 10 minutes, for a clear sky, without the forests · Ombres calculées sur le relief toutes les 10 minutes, par ciel clair, sans les forêts.',
+    tail('Terrain: Mapterhorn. Runs: © OpenStreetMap contributors.', a.name, 'sun', 'soleil')].join('\n') };
+}
+
+// ── Saturday: one mountain, every run ──
+export async function mountain(b, out, rnd, date, force) {
+  const checked = new Set(L.checkedAreas()); // "every run" is only said of areas matched to the resort's own map: elsewhere OpenStreetMap can miss half of them
+  const { a, c, side: s0 } = pickArea(rnd, 'mountain', 16000, a => (checked.has(a.id) ? a.runs.length : 0), force), side = s0 + 5000, runs = a.runs.filter(r => !r.liaison && r.colour && a.geo.has(r.id)), kmAll = runs.reduce((s, r) => s + r.len, 0) / 1000;
+  const VH = 960, top = Math.max(...runs.map(r => r.zmax)), low = Math.min(...runs.map(r => r.zmin)), draw = runs.map(r => ({ hex: COLOUR[r.colour], lines: a.geo.get(r.id).lines }));
+  const p1 = doc(P_H, `<div class="abs" style="left:70px;top:52px">${MARK}</div><div class="abs" style="left:70px;top:118px" data-fit>${place(a.name)}</div><canvas id="v" class="abs" width="${W}" height="${VH}" style="left:0;top:206px"></canvas>
+<div class="abs" style="left:70px;top:1186px;display:flex;gap:60px"><div class="stat"><b>${runs.length}</b><span>runs · pistes</span></div><div class="stat"><b>${fig(kmAll)}<i>km</i></b><span>measured · mesurés</span></div><div class="stat"><b>${fig(top - low)}<i>m</i></b><span>top to bottom · de haut en bas</span></div></div>
+<div class="abs foot" style="left:70px;top:1306px">Terrain: Mapterhorn · runs: © OpenStreetMap</div>`, `${TERRAIN}
+const RUNS=${J(draw)};window.ready=false;(async()=>{try{
+const T=await TE.load(${c[0]},${c[1]},${side},1300,14),tex=TE.canvas(TE.relief(T),4096),px=4096/${side};TE.runs(tex,T,RUNS,Math.max(24,${s0}/230)*px,1,1.6);
+const V=TE.view(document.getElementById('v'),T,tex,{fog:[.66,.98]}),P=RUNS.flatMap(r=>r.lines.flat().filter((_,i)=>i%3==0).map(p=>TE.xyz(T,...p)));
+// seen from below: from the side most runs come down to
+let dx=0,dy=0;for(const r of RUNS)for(const l of r.lines)for(let i=1;i<l.length;i++){const a=TE.xyz(T,...l[i-1]),b=TE.xyz(T,...l[i]),s=a[2]>=b[2]?1:-1;dx+=s*(b[0]-a[0]);dy+=s*(b[1]-a[1]);}const l=Math.hypot(dx,dy)||1;dx/=l;dy/=l;
+const zm=P.reduce((s,p)=>s+p[2],0)/P.length;let to=[0,0,zm];
+for(let d=3000;d<50000;d+=200){const e=[to[0]+dx*d*.76,to[1]+dy*d*.76,zm+d*.65];V.draw(e,to,34);let q=[1e9,1e9,-1e9,-1e9];for(const p of P){const s=V.project(p);q=[Math.min(q[0],s[0]),Math.min(q[1],s[1]),Math.max(q[2],s[0]),Math.max(q[3],s[1])];}if(q[2]-q[0]<985&&q[3]-q[1]<${VH - 115}){/* centre the runs, then one more look */const a=(q[0]+q[2])/2-540,b=(q[1]+q[3])/2-${VH / 2 + 10},k=d*2*Math.tan(17*Math.PI/180)/${VH};to=[to[0]-dy*a*k+dx*b*k*1.4,to[1]+dx*a*k+dy*b*k*1.4,zm];const e2=[to[0]+dx*d*.76,to[1]+dy*d*.76,zm+d*.65];V.draw(e2,to,34);break;}}
+window.ready=true;}catch(e){window.ready=String(e.stack||e);}})();`);
+  // the same runs, all leaving from one point: across = distance, down = height lost, true scale
+  const sh = runs.filter(r => shape(a, r)).map(r => ({ r, p: shape(a, r) })), mL = sh.map(s => s.p.at(-1)[0]).sort((x, y) => x - y)[Math.floor((sh.length - 1) * 0.95)], cut = sh.filter(s => s.p.at(-1)[0] > mL * 1.02).length, mD = Math.max(...sh.map(s => s.p[0][1] - Math.min(...s.p.filter(v => v[0] <= mL).map(v => v[1])))), sc = Math.min(930 / mL, 720 / mD), order = ['green', 'blue', 'red', 'black'];
+  const fan = [...sh].sort((x, y) => order.indexOf(x.r.colour) - order.indexOf(y.r.colour)).map(({ r, p }) => { const d = `M${dstr(p.filter((_, i) => i % 3 === 0 || i === p.length - 1).map(v => [v[0] * sc, (p[0][1] - v[1]) * sc]))}`; return (r.colour === 'black' ? `<path d="${d}" stroke="#dfe5ea" stroke-width="5.5"/>` : '') + `<path d="${d}" stroke="${COLOUR[r.colour]}" stroke-width="3.2"/>`; }).join('');
+  const named = runs.filter(r => r.name && r.slope?.s100 && r.len >= 300), st = [...named].sort((x, y) => y.slope.s100 - x.slope.s100)[0], lg = [...named].sort((x, y) => y.len - x.len)[0];
+  const line = (t, r, v) => `<span style="white-space:nowrap">${t}</span><div style="display:flex;align-items:center;gap:20px">${plate(r.colour, r.name, 1)}<b style="color:var(--ink);font:800 42px/1 var(--head);white-space:nowrap">${v}</b></div>`;
+  const p2 = doc(P_H, `<div class="abs" style="left:70px;top:52px">${MARK}</div><div class="abs" style="left:70px;top:124px"><h1 style="font-size:66px">The same ${sh.length} runs, one start<small style="font-size:36px">Les mêmes ${sh.length} pistes, d’un seul départ</small></h1></div>
+<svg class="abs" style="left:75px;top:${290 + Math.max(0, (770 - mD * sc) / 2)}px;overflow:visible" width="930" height="${mD * sc}"><defs><linearGradient id="m"><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="k" maskUnits="userSpaceOnUse" x="-20" y="-20" width="980" height="1200"><rect x="-20" y="-20" width="980" height="1200" fill="url(#m)"/></mask></defs><g ${cut ? 'mask="url(#k)"' : ''} fill="none" stroke-linejoin="round" stroke-linecap="round">${fan}</g><circle r="11" fill="#fff"/></svg>
+<div class="abs" style="left:70px;top:1100px;width:950px;display:grid;grid-template-columns:auto 1fr;gap:16px 24px;align-items:center;font:600 30px/1.15 var(--font);color:var(--ink-2)" data-fit>${line('Steepest · raide', st, deg(st.slope.s100))}${line('Longest · longue', lg, `${fig(lg.len / 1000, 1)} km`)}</div>
+<div class="abs foot" style="left:70px;top:1262px;width:940px">Across: distance, down: height lost, true scale.${cut ? ` ${cut === 1 ? 'The longest run goes' : `The ${cut} longest go`} on past the edge.` : ''}<br><b>Every run measured every 5 m on a laser survey · mesurées tous les 5 m, relevé laser</b></div>`, '');
+  for (const [i, h] of [p1, p2].entries()) { const pg = await L.page(b, h, P_H); await L.still(pg, path.join(out, `sat-${i + 1}.jpg`), P_H); await pg.close(); }
+  return { keys: [a.id], media: ['sat-1.jpg', 'sat-2.jpg'], title: a.name, caption: [
+    `${a.name}: every run, where it really is. Which one is yours?`, '', `${runs.length} runs, ${num(kmAll)} km measured, from ${num(top)} m down to ${num(low)} m. Swipe to see them all leave from the same point.`, `Steepest 100 metres: ${L.tidy(st.name)}, ${deg(st.slope.s100, 'en')}. Longest run: ${L.tidy(lg.name)}, ${km(lg.len, 'en')}.`, '', '—', '',
+    `${a.name} : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?`, '', `${runs.length} pistes, ${num(kmAll, 'fr')} km mesurés, de ${num(top, 'fr')} m à ${num(low, 'fr')} m. Balayez pour les voir toutes partir du même point.`, `Les 100 mètres les plus raides : ${L.tidy(st.name)}, ${deg(st.slope.s100, 'fr')}. La plus longue : ${L.tidy(lg.name)}, ${km(lg.len, 'fr')}.`,
+    tail('Terrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.', a.name, 'pistemap', 'plandespistes')].join('\n') };
+}

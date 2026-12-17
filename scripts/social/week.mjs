@@ -1,0 +1,58 @@
+// The week's Instagram posts: prepared on Sunday, approved by the owner, then posted one a day.
+//   node scripts/social/week.mjs prepare [monday]        makes Monday, Tuesday, Wednesday, Friday and Saturday (series.mjs) in social/week/
+//   node scripts/social/week.mjs reply "<the owner's words>"   ok · ok except tue · no wed · new tue (a new one is made and waits for an ok)
+//   node scripts/social/week.mjs today                   today's post as social/week/today.json (Sunday's is made now); output none=1 when nothing is due
+//   node scripts/social/week.mjs posted                  after post-instagram.mjs: notes it in week.json and history.json
+// Nothing is ever posted without `ok: true` in week.json, except Thursday's snow radar (social.yml) and Sunday's check, made from that day's figures.
+// social/week/index.html shows the week (not indexed, not linked). Env TODAY=YYYY-MM-DD for a test.
+import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import * as L from './lib.mjs'; import * as S from './series.mjs';
+const DIR = 'social/week', FILE = `${DIR}/week.json`, DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], KIND = { mon: 'run', tue: 'guess', wed: 'duel', fri: 'sun', sat: 'mountain' };
+const LABEL = { mon: 'Monday: one run, measured', tue: 'Tuesday: guess the colour', wed: 'Wednesday: duel', thu: 'Thursday: snow radar', fri: 'Friday: where is the sun?', sat: 'Saturday: one mountain, every run', sun: 'Sunday: what really fell' };
+const [cmd, ...rest] = process.argv.slice(2), out = (k, v) => { console.log(`${k}=${v}`); if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
+const today = process.env.TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()), add = (d, n) => new Date(Date.parse(`${d}T12:00Z`) + n * 864e5).toISOString().slice(0, 10), dow = d => (new Date(`${d}T12:00Z`).getUTCDay() + 6) % 7;
+const load = () => JSON.parse(fs.readFileSync(FILE, 'utf8')), save = w => { fs.writeFileSync(FILE, JSON.stringify(w, null, 1)); page(w); };
+
+async function make(w, days) {
+  fs.mkdirSync(DIR, { recursive: true });
+  for (const d of days) { // a fresh browser for each: the 3D scenes use a lot of memory
+    const old = w.days[d], n = (old?.try || 0) + 1, date = add(w.monday, DAYS.indexOf(d));
+    L.pending.length = 0; L.pending.push(...Object.values(w.days), ...(old?.refused || []).map(keys => ({ kind: KIND[d], keys })));
+    let p; for (let i = 0; !p; i++) { const b = await L.browser(); try { p = await S[KIND[d]](b, DIR, L.rng(`${date}/${n}`), date); } catch (e) { if (i === 1) throw e; console.error(`${d}: ${e.message.split('\n')[0]}, once more`); } finally { await b.close().catch(() => {}); } }
+    delete p.curve;
+    w.days[d] = { date, kind: KIND[d], try: n, ok: null, ...p, refused: [...(old?.refused || []), ...(old ? [old.keys] : [])] }; console.log(`${d}: ${p.title}`);
+  }
+}
+function page(w) {
+  const day = d => new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${d}T12:00Z`)), v = encodeURIComponent(w.made);
+  const block = d => { const p = w.days[d]; if (!p) return `<section><h2>${LABEL[d]}</h2><p>Made on the day, from that day's figures.</p></section>`;
+    return `<section><h2>${LABEL[d]} <em class="${p.ok === false ? 'no' : ''}">${p.posted ? 'posted' : p.ok ? 'approved' : p.ok === false ? 'will not be posted' : 'waiting for your ok'}</em></h2><p>${day(p.date)} · ${L.esc(p.title)}</p><div class="m">${p.media.map(f => (f.endsWith('.mp4') ? `<video controls playsinline muted loop preload="metadata" poster="${p.cover}?v=${v}" src="${f}?v=${v}"></video>` : `<img src="${f}?v=${v}" alt="">`)).join('')}</div><details><summary>Caption</summary><pre>${L.esc(p.caption)}</pre></details></section>`; };
+  fs.writeFileSync(`${DIR}/index.html`, `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Instagram, week of ${day(w.monday)}</title><style>@font-face{font-family:'Sofia Sans';font-weight:200 900;src:url(../../assets/fonts/sofia-sans-latin-wght-normal.woff2)}@font-face{font-family:'Sofia Sans Semi Condensed';font-weight:200 900;src:url(../../assets/fonts/sofia-sans-semi-condensed-latin-wght-normal.woff2)}body{margin:0 auto;max-width:900px;padding:24px 16px 60px;background:#11181f;color:#f3f5f6;font:18px/1.45 'Sofia Sans',system-ui,sans-serif}h1,h2{font-family:'Sofia Sans Semi Condensed',system-ui,sans-serif;line-height:1.1}h1{font-size:38px}h2{font-size:27px;margin:44px 0 4px}em{font:600 16px/1 'Sofia Sans',system-ui;color:#11181f;background:#f3f5f6;padding:4px 9px;border-radius:4px;vertical-align:middle}em.no{background:#ffd630}p{margin:0 0 12px;color:#b3bec8}.m{display:flex;gap:10px;flex-wrap:wrap}video,img{width:min(100%,400px);display:block;background:#1b2530}pre{white-space:pre-wrap;font:inherit;color:#b3bec8}summary{cursor:pointer;margin-top:10px}</style></head><body><h1>Instagram, week of ${day(w.monday)}</h1><p>Answer in the GitHub issue: ok · ok except tue · new wed</p>${DAYS.map(block).join('')}</body></html>`);
+}
+
+if (cmd === 'prepare') {
+  const monday = rest[0] || add(today, 7 - dow(today)); if (dow(monday) !== 0) throw new Error(`${monday} is not a Monday`);
+  if (fs.existsSync(FILE) && load().monday === monday) { out('none', 1); process.exit(0); } // already prepared: a second start changes nothing
+  const w = { monday, made: new Date().toISOString(), days: {} }; await make(w, Object.keys(KIND)); save(w); out('monday', monday);
+} else if (cmd === 'reply') {
+  const w = load(), t = rest.join(' ').toLowerCase().trim(), days = s => Object.keys(w.days).filter(d => new RegExp(`\\b${d}`).test(s) && !w.days[d].posted);
+  const m = t.match(/^(ok|yes|oui|no|non|new)\b(.*)$/s); let say;
+  if (!m) say = 'I did not understand. Answer with: ok · ok except tue · no wed · new tue';
+  else if (m[1] === 'new') { const d = days(m[2]); if (!d.length) say = 'Which day? For example: new tue'; else { await make(w, d); w.made = new Date().toISOString(); say = `New: ${d.map(x => `${LABEL[x].split(':')[0]} (${w.days[x].title})`).join(', ')}. Look at it, then answer ok.`; } }
+  else if (/^no/.test(m[1])) { const d = days(m[2]); for (const x of d.length ? d : Object.keys(w.days)) if (!w.days[x].posted) w.days[x].ok = false; }
+  else { const except = /except|sauf|not|but|pas/.test(m[2]), d = days(m[2]); if (m[2].trim().length > 1 && !d.length) say = 'Which day? For example: ok except tue'; else for (const x of Object.keys(w.days)) if (!w.days[x].posted) { if (!d.length) w.days[x].ok ??= true; else if (except) w.days[x].ok = !d.includes(x); else if (d.includes(x)) w.days[x].ok = true; } }
+  say ??= Object.entries(w.days).map(([d, p]) => `- ${LABEL[d]}: ${p.posted ? 'posted' : p.ok ? 'goes out' : p.ok === false ? 'will not be posted' : 'waiting for your ok'}`).join('\n');
+  save(w); if (process.env.ANSWER) fs.writeFileSync(process.env.ANSWER, say); console.log(say);
+} else if (cmd === 'today') {
+  const d = DAYS[dow(today)], T = `${DIR}/today.json`, none = s => { console.log(s); out('none', 1); process.exit(0); }; let p;
+  const key = `${today}/${d}`; if (L.history().some(h => h.key === key)) none('already posted today');
+  if (d === 'thu') none('Thursday: the snow radar (social.yml)');
+  if (d === 'sun') {
+    const md = today.slice(5); if (md < '11-15' && md > '04-30') none('no snow check in summer');
+    const r = spawnSync(process.execPath, ['scripts/social/snow-check.mjs', 'check', DIR], { stdio: 'inherit' }); if (r.status !== 0) throw new Error('snow check failed'); p = JSON.parse(fs.readFileSync(`${DIR}/sun.json`, 'utf8'));
+  } else { p = fs.existsSync(FILE) ? load().days[d] : null; if (!p || p.date !== today) none('nothing prepared for today'); if (p.ok !== true) none(`${p.title}: not approved, not posted`); }
+  fs.writeFileSync(T, JSON.stringify({ generated: new Date().toISOString(), key, kind: p.kind, keys: p.keys, media: p.media, cover: p.cover, title: p.title, caption: p.caption, posted: null }, null, 1)); out('title', p.title);
+} else if (cmd === 'posted') {
+  const p = JSON.parse(fs.readFileSync(`${DIR}/today.json`, 'utf8')); if (!p.posted) throw new Error('nothing was posted');
+  const h = fs.existsSync(L.HISTORY) ? JSON.parse(fs.readFileSync(L.HISTORY, 'utf8')) : []; if (!h.some(x => x.key === p.key)) h.push({ key: p.key, kind: p.kind, keys: p.keys, title: p.title, id: p.posted.id }); fs.writeFileSync(L.HISTORY, JSON.stringify(h, null, 1));
+  const d = p.key.slice(11); if (fs.existsSync(FILE)) { const w = load(); if (w.days[d]?.date === p.key.slice(0, 10)) { w.days[d].posted = p.posted.id; save(w); } }
+} else throw new Error('prepare | reply | today | posted');

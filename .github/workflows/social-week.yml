@@ -1,0 +1,75 @@
+name: Instagram week
+
+# Sunday morning (started by heartbeat.yml): prepares next week's posts (scripts/social/week.mjs, series.mjs) in social/week/ and opens
+# an issue for the owner, who looks at them on https://pistemeter.com/social/week/ and answers "ok" (see social-approve.yml).
+# Without an answer nothing is posted, except Thursday's snow radar and Sunday's check. A second start in the same week changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      monday:
+        description: 'Monday of the week to prepare (YYYY-MM-DD); empty = next week'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+  actions: write  # to start publish.yml
+  issues: write
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  week:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fast-changing data and earlier media (branch "live")
+        run: bash scripts/live.sh load
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Playwright and ffmpeg
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1 >/dev/null
+          npx --prefix /tmp/pw playwright install --with-deps chromium
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Make the posts
+        id: make
+        env:
+          PLAYWRIGHT_DIR: /tmp/pw/node_modules
+          MONDAY: ${{ inputs.monday }}
+        run: node scripts/social/week.mjs prepare $MONDAY
+      - name: Commit
+        if: steps.make.outputs.none != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash scripts/live.sh save "Instagram week prepared $(date -u +%F)" social # pictures and videos: no history
+          git add social
+          git commit -m "Instagram week prepared $(date -u +%F)" || true
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+          gh workflow run publish.yml --ref main
+      - name: Ask the owner
+        if: steps.make.outputs.none != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          M: ${{ steps.make.outputs.monday }}
+        run: |
+          {
+            echo "Next week's posts are ready: https://pistemeter.com/social/week/ (online about half an hour after this message)."
+            echo
+            node -e "const w=require('./social/week/week.json');for(const[d,p]of Object.entries(w.days))console.log('- **'+d+'** '+p.title)"
+            echo
+            echo "Answer here:"
+            echo '- `ok`: all of them go out'
+            echo '- `ok except tue`: all but Tuesday'
+            echo '- `new tue`: another one for Tuesday, then `ok`'
+            echo
+            echo "Thursday's snow radar and Sunday's forecast check are made on the day. Without an answer, the others are not posted."
+          } > /tmp/issue.md
+          gh issue create --title "Instagram week of $M" --body-file /tmp/issue.md --assignee hlantuit
