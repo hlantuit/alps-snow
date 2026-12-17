@@ -82,7 +82,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   first with its period beside it (`.sh`). The place name is a white direction sign (`.sitebar .brand b`), a run an arrow plate in its colour (`.dot`,
   `.rt-dot`, in `site.css`), the chosen option a white sign. Closed runs: plate crossed in closure yellow (`.shut`, `--shut`), yellow label (`.st.closed`),
   pale on the map; never green / red for open / closed, these are run colours. Counts: `openLine` (weather card), `openBoard` (runs overview).
-- Open and closed runs: `scripts/update-open.mjs` (job "open" of update-data.yml, hourly, 9:00–16:30 Paris only, since every feed says "closed" at night) writes `<domain>/data/open.json`;
+- Open and closed runs: `scripts/update-open.mjs` (job "open" of update-data.yml, hourly, 7:00–16:30 Paris only (before 9:00 only Lumiplan areas that have announced the day's runs), since every feed says "closed" at night) writes `<domain>/data/open.json`;
   `assets/js/run-status.js` reads it (hidden after 26 h) for the map (pale runs), the run card, "Which runs today?", the overview and the finder. Sources: the Lumiplan map (areas with
   `runs.OFFICIAL`), open-piste (CC BY 4.0, credit required; `OPEN_PISTE` list), Open Data Hub South Tyrol (CC0; `HELD`: written but not shown until checked against the resorts). A run without
   a status is unknown: never say "open". By hand: `ANYTIME=1 ONLY=les-sybelles MISS=1 node scripts/update-open.mjs` (do not commit evening readings).

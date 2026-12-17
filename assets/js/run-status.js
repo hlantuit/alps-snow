@@ -26,7 +26,8 @@ function read(j) {
   if (!by.size) return null;
   const count = { open: (j.open || []).length, part: (j.part || []).length, plan: (j.plan || []).length, closed: (j.closed || []).length };
   const running = count.open + count.part + count.plan > 0; // an area that is not open yet: nothing to sort out
-  return { of: id => by.get(id) || null, isShut: id => running && by.get(id) === 'closed', running, count, when: when(at), source: j.source };
+  const early = count.plan > count.open + count.part; // in the morning a resort announces runs before it opens them
+  return { early, of: id => by.get(id) || null, isShut: id => running && by.get(id) === 'closed', running, count, when: when(at), source: j.source };
 }
 const day = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
 function when(at) {
@@ -34,13 +35,13 @@ function when(at) {
   return day(at) === day(Date.now()) ? L('aujourd’hui à {0}', 'today at {0}', h) : L('hier à {0}', 'yesterday at {0}', h);
 }
 export const statusWord = k => ({ open: L('ouverte', 'open'), part: L('partiellement ouverte', 'partly open'), plan: L('ouverture prévue', 'due to open'), closed: L('fermée', 'closed') })[k] || '';
-const openWords = s => (s.running ? L('Pistes ouvertes {0}', 'Runs open {0}', s.when) : L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', s.when));
-const openSum = s => [s.count.open + s.count.part, s.count.open + s.count.part + s.count.plan + s.count.closed];
+const openWords = s => (s.early ? L('Pistes annoncées pour la journée, relevé {0}', 'Runs due to open, read {0}', s.when) : s.running ? L('Pistes ouvertes {0}', 'Runs open {0}', s.when) : L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', s.when));
+const openSum = s => [s.count.open + s.count.part + (s.early ? s.count.plan : 0), s.count.open + s.count.part + s.count.plan + s.count.closed];
 // how many runs are open, for the weather card
 export const openLine = s => (s.running ? `<b class="num">${openSum(s).map(n => fmt(n)).join('/')}</b> ${openWords(s)}` : openWords(s));
 // the same with the count of each colour (runs: the area's run list) and the source
 export function openBoard(s, runs) {
-  const by = ['green', 'blue', 'red', 'black'].map(c => { const k = runs.filter(r => r.colour === c).map(r => s.of(r.id)).filter(Boolean); return [c, k.filter(x => x === 'open' || x === 'part').length, k.length]; }).filter(x => x[2]);
-  return `<div class="open-board">${s.running ? `<span class="n">${fmt(openSum(s)[0])}<small>/${fmt(openSum(s)[1])}</small></span>` : ''}<span class="w"><b>${openWords(s)}</b>${s.count.plan ? L('Ouverture prévue : {0}.', 'Due to open: {0}.', fmt(s.count.plan)) : ''}</span>${s.running ? `<ul>${by.map(([c, o, n]) => `<li><i class="dot ${c}"></i><span>${o}<small>/${n}</small></span></li>`).join('')}</ul>` : ''}</div><p class="note">${statusSource(s)}</p>`;
+  const by = ['green', 'blue', 'red', 'black'].map(c => { const k = runs.filter(r => r.colour === c).map(r => s.of(r.id)).filter(Boolean); return [c, k.filter(x => x === 'open' || x === 'part' || s.early && x === 'plan').length, k.length]; }).filter(x => x[2]);
+  return `<div class="open-board">${s.running ? `<span class="n">${fmt(openSum(s)[0])}<small>/${fmt(openSum(s)[1])}</small></span>` : ''}<span class="w"><b>${openWords(s)}</b>${s.count.plan && !s.early ? L('Ouverture prévue : {0}.', 'Due to open: {0}.', fmt(s.count.plan)) : ''}</span>${s.running ? `<ul>${by.map(([c, o, n]) => `<li><i class="dot ${c}"></i><span>${o}<small>/${n}</small></span></li>`).join('')}</ul>` : ''}</div><p class="note">${statusSource(s)}</p>`;
 }
 export const statusSource = s => (s.source === 'open-piste' ? L('Source : <a href="https://open-piste.raed.dev">open-piste</a> (CC BY 4.0), d’après les bulletins Lumiplan des stations.', 'Source: <a href="https://open-piste.raed.dev">open-piste</a> (CC BY 4.0), from the resorts’ Lumiplan reports.') : L('Source : plan interactif de la station (Lumiplan).', 'Source: the resort’s interactive map (Lumiplan).'));
