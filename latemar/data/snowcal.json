@@ -1,0 +1,326 @@
+{
+ "generated": "2026-12-17T17:05:14.943Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.35,
+  "dT": 0.25,
+  "grad": 0.375,
+  "ddfW": 0.1,
+  "ddfS": 5.125,
+  "twMid": 0.281,
+  "tauCold": 105,
+  "rhoCold": 342.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Latemar – Obereggen – Pampeago – Predazzo 1575 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Province of Bolzano weather service, snow depth at 06 UTC (HS), CC0; Meteotrentino snow depth at 06 UTC (only the days the service still serves; the bakes keep 100 days)",
+ "stations": [
+  {
+   "id": "78480SF",
+   "name": "Nova Ponente Obereggen / Deutschnofen Obereggen",
+   "z": 2125,
+   "slope": 0,
+   "aspect": null,
+   "km": 2.9,
+   "weight": 0.79
+  },
+  {
+   "id": "T0094",
+   "name": "Passo Costalunga",
+   "z": 1750,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.2,
+   "weight": 0.55
+  },
+  {
+   "id": "78110MS",
+   "name": "Passo di Costalunga / Karerpass",
+   "z": 1715,
+   "slope": 0,
+   "aspect": null,
+   "km": 6.5,
+   "weight": 0.58
+  },
+  {
+   "id": "T0104",
+   "name": "Passo Valles",
+   "z": 2032,
+   "slope": 0,
+   "aspect": null,
+   "km": 22.1,
+   "weight": 0.16
+  },
+  {
+   "id": "T0103",
+   "name": "Passo Rolle",
+   "z": 2012,
+   "slope": 0,
+   "aspect": null,
+   "km": 22.7,
+   "weight": 0.15
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 213,
+   "stations": 1
+  },
+  {
+   "winter": "2023-24",
+   "observations": 516,
+   "stations": 2
+  },
+  {
+   "winter": "2024-25",
+   "observations": 514,
+   "stations": 2
+  },
+  {
+   "winter": "2025-26",
+   "observations": 514,
+   "stations": 2
+  },
+  {
+   "winter": "2026-27",
+   "observations": 154,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 24,
+    "calibrated": 11.8
+   },
+   "live": {
+    "default": 9.1,
+    "calibrated": 7.8
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 213,
+    "free": {
+     "default": 15,
+     "calibrated": 5.6
+    },
+    "live": {
+     "default": 5.1,
+     "calibrated": 5.6
+    },
+    "params": {
+     "k": 1.337,
+     "dT": 0.063,
+     "grad": 0.375,
+     "ddfW": 0.1,
+     "ddfS": 5.25,
+     "twMid": 0.062,
+     "tauCold": 105,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 516,
+    "free": {
+     "default": 33.7,
+     "calibrated": 18.3
+    },
+    "live": {
+     "default": 13,
+     "calibrated": 10.4
+    },
+    "params": {
+     "k": 1.413,
+     "dT": 0.188,
+     "grad": 0.475,
+     "ddfW": 0.438,
+     "ddfS": 4.75,
+     "twMid": 0.688,
+     "tauCold": 71.25,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 514,
+    "free": {
+     "default": 19.9,
+     "calibrated": 8.3
+    },
+    "live": {
+     "default": 7.4,
+     "calibrated": 7.4
+    },
+    "params": {
+     "k": 1.225,
+     "dT": -0.313,
+     "grad": 0.338,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": 0.156,
+     "tauCold": 120,
+     "rhoCold": 340
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 514,
+    "free": {
+     "default": 22.1,
+     "calibrated": 9.7
+    },
+    "live": {
+     "default": 7.9,
+     "calibrated": 6.7
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.688,
+     "grad": 0.313,
+     "ddfW": 0.163,
+     "ddfS": 6,
+     "twMid": -0.25,
+     "tauCold": 120,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 154,
+    "free": {
+     "default": 8.5,
+     "calibrated": 5
+    },
+    "live": {
+     "default": 5.4,
+     "calibrated": 4.7
+    },
+    "params": {
+     "k": 1.313,
+     "dT": 0,
+     "grad": 0.412,
+     "ddfW": 0.1,
+     "ddfS": 5.375,
+     "twMid": 0,
+     "tauCold": 105,
+     "rhoCold": 345
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "78110MS",
+     "name": "Passo di Costalunga / Karerpass",
+     "z": 1715,
+     "n": 213,
+     "rmse": 5.6,
+     "bias": -2.5
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "78480SF",
+     "name": "Nova Ponente Obereggen / Deutschnofen Obereggen",
+     "z": 2125,
+     "n": 258,
+     "rmse": 10.5,
+     "bias": 0
+    },
+    {
+     "id": "78110MS",
+     "name": "Passo di Costalunga / Karerpass",
+     "z": 1715,
+     "n": 258,
+     "rmse": 7.1,
+     "bias": -4
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "78480SF",
+     "name": "Nova Ponente Obereggen / Deutschnofen Obereggen",
+     "z": 2125,
+     "n": 257,
+     "rmse": 8.1,
+     "bias": -3.8
+    },
+    {
+     "id": "78110MS",
+     "name": "Passo di Costalunga / Karerpass",
+     "z": 1715,
+     "n": 257,
+     "rmse": 5.4,
+     "bias": -0.4
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "78480SF",
+     "name": "Nova Ponente Obereggen / Deutschnofen Obereggen",
+     "z": 2125,
+     "n": 257,
+     "rmse": 9.8,
+     "bias": -7.1
+    },
+    {
+     "id": "78110MS",
+     "name": "Passo di Costalunga / Karerpass",
+     "z": 1715,
+     "n": 257,
+     "rmse": 6.2,
+     "bias": -1.6
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "78480SF",
+     "name": "Nova Ponente Obereggen / Deutschnofen Obereggen",
+     "z": 2125,
+     "n": 77,
+     "rmse": 6.2,
+     "bias": -4.9
+    },
+    {
+     "id": "78110MS",
+     "name": "Passo di Costalunga / Karerpass",
+     "z": 1715,
+     "n": 77,
+     "rmse": 2.9,
+     "bias": -2
+    }
+   ]
+  }
+ ]
+}
