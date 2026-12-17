@@ -6,9 +6,27 @@ import { AREA, DOMAIN as PAGE_DOMAIN } from './site.js';
 import { AREA_IDS } from './areas/index.js';
 import { PAGES, fotoCams } from './webcams.js';
 
-// every area file, loaded with this module's version stamp (?v=…) so browsers never mix old and new
+// Area files are loaded with this module's version stamp (?v=…) so browsers never mix old and new.
+// Node scripts load every area. A page loads its own only (<html data-domain>): until 17 Dec 2026 it loaded all 160, and
+// one refused request (GitHub Pages answers 503 now and then) left it empty.
 const V = (() => { try { return new URL(import.meta.url).search.match(/[?&](v=[^&]*)/)?.[0].slice(1) ?? ''; } catch { return ''; } })();
-const DOMAINS = await Promise.all(AREA_IDS.map(id => import(`./areas/${id}.js${V ? '?' + V : ''}`)));
+const IN_PAGE = typeof document !== 'undefined';
+// in a page, a failed file is asked for again, at another address: browsers may remember a failed import
+const load = async id => {
+  for (let n = 0; ; n++) {
+    const q = [V, n && `try=${n}`].filter(Boolean).join('&');
+    try { return await import(`./areas/${id}.js${q ? '?' + q : ''}`); } catch (e) {
+      if (!IN_PAGE || n === 3) throw e;
+      await new Promise(r => setTimeout(r, 400 * 3 ** n));
+    }
+  }
+};
+const loadAll = async () => {
+  if (!IN_PAGE) return Promise.all(AREA_IDS.map(load));
+  // a page that does not name a known area: every file, without those that fail
+  return (await Promise.allSettled(AREA_IDS.map(load))).filter(r => r.status === 'fulfilled').map(r => r.value);
+};
+const DOMAINS = IN_PAGE && AREA_IDS.includes(PAGE_DOMAIN) ? [await load(PAGE_DOMAIN)] : await loadAll();
 const domainOfResort = id => DOMAINS.find(d => d.RESORTS[id]);
 const pick = () => {
   let id = null;
@@ -30,6 +48,7 @@ export const DOMAIN_INFO = D.DOMAIN;
 export const COUNTRY = D.DOMAIN.country || 'FR';
 // the villages of this domain (the workflows loop over them for the per-village files)
 export const SITE_IDS = Object.keys(D.RESORTS);
+// every domain in Node; in a page only its own (the home page and the menu have their own lists, made by build-pages)
 export const ALL_DOMAINS = DOMAINS.map(d => ({ ...d.DOMAIN, villages: Object.values(d.RESORTS).map(r => ({ id: r.id, name: r.name, short: r.short || r.name, lat: r.lat, lon: r.lon, base: r.base.z, top: r.top.z, dataDir: r.dataDir || '', report: !!r.report })) }));
 export const SITE = {
   ...D.COMMON,

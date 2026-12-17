@@ -13,11 +13,16 @@ const vw = +(process.env.VW || 1440), vh = +(process.env.VH || 900);
 const ctx = await browser.newContext({ viewport: { width: vw, height: vh }, deviceScaleFactor: +(process.env.DPR || 1) });
 const page = await ctx.newPage();
 const errors = []; const misses = new Set();
+// BLOCK=all|id1,id2: those ski areas' files (assets/js/areas/<id>.js) answer 503, 'all' = every area but the page's own; BLOCK_ONCE=id: 503 on the first request only
+const areaFiles = []; const block = (process.env.BLOCK || '').split(',').filter(Boolean), once = new Set((process.env.BLOCK_ONCE || '').split(',').filter(Boolean));
+const blocked = async id => once.delete(id) || block.includes(id) || (block[0] === 'all' && id !== await page.evaluate(() => document.documentElement.dataset.domain));
 page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') errors.push(`[${m.type()}] ${m.text()}`); });
 page.on('pageerror', e => errors.push('[pageerror] ' + e.message));
 await page.route('**/*', async route => {
   const url = route.request().url();
   const json = o => route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(o) });
+  const area = url.match(/\/assets\/js\/areas\/(.+)\.js/)?.[1];
+  if (area && area !== 'index') { areaFiles.push(area); if (await blocked(area)) return route.fulfill({ status: 503, body: '' }); }
   if (url.startsWith('http://localhost:8765')) return route.continue();
   if (url.includes('historical-forecast-api.open-meteo.com')) return process.env.HIST_FAIL ? route.fulfill({ status: 429, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ error: true, reason: 'Daily API request limit exceeded. Please try again tomorrow.' }) }) : json(F.historical(url, now)); // HIST_FAIL=1: Open-Meteo quota refusal
   if (url.includes('api.open-meteo.com/v1/forecast') && !url.includes('models=')) return json(F.cloudLayers(url, now)); // pressure-level clouds
@@ -54,5 +59,6 @@ if (!process.env.HERO_ONLY) {
   await page.screenshot({ path: `${out}/full.png`, fullPage: true, timeout: 180000 });
   for (const id of ['h48', 'd15', 'models', 'season', 'archive']) { const el = await page.$('#' + id); if (el) await el.screenshot({ path: `${out}/${id}.png`, timeout: 20000 }).catch(e => console.log('shot ' + id + ': ' + e.message.split('\n')[0])); }
 }
+console.log(`AREA FILES: ${areaFiles.length} requests, ${new Set(areaFiles).size} files`);
 console.log('ERRORS:\n' + errors.slice(0, 30).join('\n')); console.log('MISSES:\n' + [...misses].join('\n'));
 await browser.close(); srv.close();

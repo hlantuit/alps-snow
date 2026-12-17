@@ -239,6 +239,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
    `cd tests/meteo && NODE_PATH=$(npm root -g) node run.mjs ../.. <out>` (env `LANG_EN=1`, `TEXT=1`) and
    `NODE_PATH=$(npm root -g) node tests/pistes/run.mjs . <out>`; env `AREA=<village>` (weather) or `AREA=<domain>` (runs). "ERRORS:" may only show 404s of baked files not yet
    produced (bulletin.json, seasonal-c3s.json); "MISSES:" empty.
+   A page loads its own area file only (`ALL_DOMAINS` holds every area in Node, one in the browser); check with `BLOCK=all` (the other
+   areas' files answer 503) or `BLOCK_ONCE=<domain>` (its own fails once): the page must render, "AREA FILES:" counts the requests.
 5. Commit, `git pull --rebase && git push`, check the live pages for console errors.
 6. Text: `L('fr', 'en', ...args)` with constant strings and `{0}` placeholders (config texts: `{ fr, en }` objects). A translation
    takes the English string's placeholders, so French-only fragments ("des Sybelles") go in their own argument. After

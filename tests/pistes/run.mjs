@@ -26,11 +26,16 @@ const lline = lf.geometry.coordinates.sort((a, b) => b.length - a.length)[0]; co
 const ctx = await browser.newContext({ viewport: { width: +(process.env.VW || 1400), height: +(process.env.VH || 900) }, geolocation: { longitude: glon, latitude: glat, accuracy: 15 }, permissions: ['geolocation'] });
 const page = await ctx.newPage();
 const errors = []; const misses = new Set();
+// BLOCK=all|id1,id2: those ski areas' files (assets/js/areas/<id>.js) answer 503, 'all' = every area but the page's own; BLOCK_ONCE=id: 503 on the first request only
+const areaFiles = []; const block = (process.env.BLOCK || '').split(',').filter(Boolean), once = new Set((process.env.BLOCK_ONCE || '').split(',').filter(Boolean));
+const blocked = async id => once.delete(id) || block.includes(id) || (block[0] === 'all' && id !== await page.evaluate(() => document.documentElement.dataset.domain));
 page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') errors.push(`[${m.type()}] ${m.text()}`); });
 page.on('pageerror', e => errors.push('[pageerror] ' + e.message));
 page.on('response', r => { if (r.status() >= 400) errors.push(`[http ${r.status()}] ${r.url().slice(0, 140)}`); });
 if (!live) await page.route('**/*', async route => {
   const url = route.request().url();
+  const area = url.match(/\/assets\/js\/areas\/(.+)\.js/)?.[1];
+  if (area && area !== 'index') { areaFiles.push(area); if (await blocked(area)) return route.fulfill({ status: 503, body: '' }); }
   if (url.startsWith('http://localhost:8766')) return route.continue();
   if (url.includes('data.geopf.fr/wms-r')) return route.fulfill({ status: 200, contentType: 'image/geotiff', headers: { 'access-control-allow-origin': '*' }, body: F.geotiff(url) });
   if (url.includes('tiles.mapterhorn.com')) return route.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, body: terrariumPng });
@@ -63,5 +68,6 @@ await page.click('.maplibregl-ctrl-geolocate').catch(e => errors.push('[locate] 
 console.log('LOCATE expected', longest.name, '->', await page.$eval('.here', e => (e.hidden ? '(hidden) ' : '') + e.textContent).catch(() => '(no pill)'));
 await page.screenshot({ path: `${out}/locate.png` });
 if (process.env.PROBE) console.log('PROBE', await page.evaluate(process.env.PROBE));
+console.log(`AREA FILES: ${areaFiles.length} requests, ${new Set(areaFiles).size} files`);
 console.log('ERRORS:\n' + [...new Set(errors)].slice(0, 40).join('\n')); console.log('MISSES:\n' + [...misses].join('\n'));
 await browser.close(); srv?.close();
