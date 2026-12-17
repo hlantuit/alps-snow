@@ -1,0 +1,317 @@
+{
+ "generated": "2026-12-17T02:23:30.577Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Livigno 1819 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "ARPA Lombardia snow depth at 06 UTC (only the days the service still serves; the bakes keep 100 days); SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "86/85/84",
+   "name": "Valdidentro Monte Trela",
+   "z": 2330,
+   "slope": 0,
+   "aspect": null,
+   "km": 11,
+   "weight": 0.4
+  },
+  {
+   "id": "8027/8029/8028/11760",
+   "name": "Livigno La Vallaccia",
+   "z": 2660,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.9,
+   "weight": 0.52
+  },
+  {
+   "id": "22678/22671/22682/22683",
+   "name": "Livigno Mottolino",
+   "z": 1869,
+   "slope": 0,
+   "aspect": null,
+   "km": 0.7,
+   "weight": 0.95
+  },
+  {
+   "id": "BER2",
+   "name": "Motta Bianca",
+   "z": 2447,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.5,
+   "weight": 0.27
+  },
+  {
+   "id": "OFE2",
+   "name": "Murtaröl",
+   "z": 2359,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.9,
+   "weight": 0.27
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 514,
+   "stations": 2
+  },
+  {
+   "winter": "2024-25",
+   "observations": 513,
+   "stations": 2
+  },
+  {
+   "winter": "2025-26",
+   "observations": 514,
+   "stations": 2
+  },
+  {
+   "winter": "2026-27",
+   "observations": 148,
+   "stations": 2
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.762,
+     "dT": 2.688,
+     "grad": 0.8,
+     "ddfW": 0.1,
+     "ddfS": 2.625,
+     "twMid": -0.75,
+     "tauCold": 24,
+     "rhoCold": 415
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 514,
+    "free": {
+     "default": 74.2,
+     "calibrated": 74.2
+    },
+    "live": {
+     "default": 42.3,
+     "calibrated": 42.3
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 513,
+    "free": {
+     "default": 42.9,
+     "calibrated": 42.9
+    },
+    "live": {
+     "default": 15.5,
+     "calibrated": 15.5
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 514,
+    "free": {
+     "default": 50,
+     "calibrated": 50
+    },
+    "live": {
+     "default": 14.6,
+     "calibrated": 14.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 148,
+    "free": {
+     "default": 6,
+     "calibrated": 6
+    },
+    "live": {
+     "default": 5.2,
+     "calibrated": 5.2
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "BER2",
+     "name": "Motta Bianca",
+     "z": 2447,
+     "n": 257,
+     "rmse": 95.2,
+     "bias": -68.4
+    },
+    {
+     "id": "OFE2",
+     "name": "Murtaröl",
+     "z": 2359,
+     "n": 257,
+     "rmse": 42.9,
+     "bias": -28.3
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "BER2",
+     "name": "Motta Bianca",
+     "z": 2447,
+     "n": 256,
+     "rmse": 48,
+     "bias": -30.4
+    },
+    {
+     "id": "OFE2",
+     "name": "Murtaröl",
+     "z": 2359,
+     "n": 257,
+     "rmse": 36.8,
+     "bias": -29.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "BER2",
+     "name": "Motta Bianca",
+     "z": 2447,
+     "n": 257,
+     "rmse": 58.4,
+     "bias": -45.7
+    },
+    {
+     "id": "OFE2",
+     "name": "Murtaröl",
+     "z": 2359,
+     "n": 257,
+     "rmse": 39.5,
+     "bias": -31.7
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "BER2",
+     "name": "Motta Bianca",
+     "z": 2447,
+     "n": 74,
+     "rmse": 4.8,
+     "bias": -0.6
+    },
+    {
+     "id": "OFE2",
+     "name": "Murtaröl",
+     "z": 2359,
+     "n": 74,
+     "rmse": 7.1,
+     "bias": -4.3
+    }
+   ]
+  }
+ ]
+}
