@@ -1,0 +1,397 @@
+{
+ "generated": "2026-12-17T14:10:33.273Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Klausberg 1055 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Province of Bolzano weather service, snow depth at 06 UTC (HS), CC0",
+ "stations": [
+  {
+   "id": "53200SF",
+   "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+   "z": 2155,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.2,
+   "weight": 0.36
+  },
+  {
+   "id": "50360SF",
+   "name": "Predoi Malga Merbe / Prettau Merbalm",
+   "z": 2006,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.9,
+   "weight": 0.37
+  },
+  {
+   "id": "66100SF",
+   "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+   "z": 2050,
+   "slope": 0,
+   "aspect": null,
+   "km": 24.3,
+   "weight": 0.13
+  },
+  {
+   "id": "54100SF",
+   "name": "Rein i.T. Tristenboden",
+   "z": 2450,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.9,
+   "weight": 0.34
+  },
+  {
+   "id": "45200SF",
+   "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+   "z": 2152,
+   "slope": 0,
+   "aspect": null,
+   "km": 24.8,
+   "weight": 0.13
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1002,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1027,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1268,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 385,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -1,
+     "grad": 0.388,
+     "ddfW": 1.063,
+     "ddfS": 5.75,
+     "twMid": 0.094,
+     "tauCold": 108.75,
+     "rhoCold": 357.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1002,
+    "free": {
+     "default": 43.1,
+     "calibrated": 43.1
+    },
+    "live": {
+     "default": 18.6,
+     "calibrated": 18.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1027,
+    "free": {
+     "default": 39.9,
+     "calibrated": 39.9
+    },
+    "live": {
+     "default": 12.9,
+     "calibrated": 12.9
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1268,
+    "free": {
+     "default": 34.7,
+     "calibrated": 34.7
+    },
+    "live": {
+     "default": 11.1,
+     "calibrated": 11.1
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 385,
+    "free": {
+     "default": 9.8,
+     "calibrated": 9.8
+    },
+    "live": {
+     "default": 5.4,
+     "calibrated": 5.4
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 256,
+     "rmse": 48.5,
+     "bias": -38.8
+    },
+    {
+     "id": "50360SF",
+     "name": "Predoi Malga Merbe / Prettau Merbalm",
+     "z": 2006,
+     "n": 258,
+     "rmse": 48.2,
+     "bias": -37.5
+    },
+    {
+     "id": "66100SF",
+     "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+     "z": 2050,
+     "n": 230,
+     "rmse": 28,
+     "bias": -17.8
+    },
+    {
+     "id": "45200SF",
+     "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+     "z": 2152,
+     "n": 258,
+     "rmse": 14.2,
+     "bias": -10.4
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 256,
+     "rmse": 46.7,
+     "bias": -36.9
+    },
+    {
+     "id": "50360SF",
+     "name": "Predoi Malga Merbe / Prettau Merbalm",
+     "z": 2006,
+     "n": 257,
+     "rmse": 40,
+     "bias": -29.6
+    },
+    {
+     "id": "66100SF",
+     "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+     "z": 2050,
+     "n": 257,
+     "rmse": 34,
+     "bias": -23.5
+    },
+    {
+     "id": "45200SF",
+     "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+     "z": 2152,
+     "n": 257,
+     "rmse": 19,
+     "bias": -16.2
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 257,
+     "rmse": 31.2,
+     "bias": -25.4
+    },
+    {
+     "id": "50360SF",
+     "name": "Predoi Malga Merbe / Prettau Merbalm",
+     "z": 2006,
+     "n": 257,
+     "rmse": 33.7,
+     "bias": -26.1
+    },
+    {
+     "id": "66100SF",
+     "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+     "z": 2050,
+     "n": 257,
+     "rmse": 15.8,
+     "bias": -11.6
+    },
+    {
+     "id": "54100SF",
+     "name": "Rein i.T. Tristenboden",
+     "z": 2450,
+     "n": 240,
+     "rmse": 45.5,
+     "bias": -37.8
+    },
+    {
+     "id": "45200SF",
+     "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+     "z": 2152,
+     "n": 257,
+     "rmse": 26.3,
+     "bias": -23.3
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 77,
+     "rmse": 7.6,
+     "bias": -5.1
+    },
+    {
+     "id": "50360SF",
+     "name": "Predoi Malga Merbe / Prettau Merbalm",
+     "z": 2006,
+     "n": 77,
+     "rmse": 6.7,
+     "bias": -4.8
+    },
+    {
+     "id": "66100SF",
+     "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+     "z": 2050,
+     "n": 77,
+     "rmse": 4.7,
+     "bias": -1.2
+    },
+    {
+     "id": "54100SF",
+     "name": "Rein i.T. Tristenboden",
+     "z": 2450,
+     "n": 77,
+     "rmse": 15.4,
+     "bias": -10.5
+    },
+    {
+     "id": "45200SF",
+     "name": "Casies Malga Pfinn / Gsies Pfinnalm",
+     "z": 2152,
+     "n": 77,
+     "rmse": 7.8,
+     "bias": -6.8
+    }
+   ]
+  }
+ ]
+}
