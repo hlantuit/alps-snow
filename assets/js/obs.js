@@ -8,32 +8,56 @@ import { API, MF_RESOURCES } from './config.js';
 const utcKey = k => Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, +k.slice(6, 8), +k.slice(8, 10));
 const ms = v => (v !== null && v !== undefined ? v * 3.6 : null); // m/s -> km/h
 
-// Météo-France hourly observations through the data.gouv.fr tabular API (resource ids per département: area `MF`)
+// Météo-France hourly observations through the data.gouv.fr tabular API: one file per département, the first two digits
+// of a station's number. An area may use stations of several départements, or French ones from across the border (its
+// own `MF` is only the fallback for a département missing here).
+const MF_DEPT = {
+  '74': { latest: 'ecc5739f-2e98-4600-a1c4-79e05a7991c9', previous: '1932d367-8922-4eab-9faa-439ab4947753' },
+  '73': { latest: '7c18ae09-a2bb-49f5-9f0d-990bc8df78ef', previous: '10fcc3fa-d8cf-4b5d-bdda-e758939defdf' },
+  '38': { latest: '98414f57-6983-40a8-9d6d-2eecdd2b7807', previous: 'eb4773a8-04d6-4cd4-a09e-8c19d1bfd0d4' },
+  '05': { latest: '053768ac-e0ce-4305-8d4a-c6d043ed5525', previous: '75e05a20-891b-457d-9f9d-958642494517' },
+  '06': { latest: '1eb49075-5855-4390-a23f-0ecae7113fbd', previous: 'ab53afc4-ad61-482b-a1ec-1f5f34df2930' },
+  '04': { latest: '7d9c4e73-68b8-4e93-97a6-0f94feb21e50', previous: '47b1abb6-bd3a-4f1b-993d-79ea8b499044' },
+};
+const mfFile = (id, kind) => (MF_DEPT[String(id).slice(0, 2)] || MF_RESOURCES)?.[kind];
 const mf = {
   credit: { fr: 'Météo-France', en: 'Météo-France' },
   async recent(get, id, hours) {
-    const u = new URL(`${API.tabular}/${MF_RESOURCES.latest}/data/`);
+    const u = new URL(`${API.tabular}/${mfFile(id, 'latest')}/data/`);
     u.searchParams.set('NUM_POSTE__exact', id); u.searchParams.set('AAAAMMJJHH__sort', 'desc');
     u.searchParams.set('page_size', String(Math.min(200, hours)));
     const j = await get(u.toString());
     return (j.data || []).map(r => ({ time: utcKey(String(r.AAAAMMJJHH)), t: r.T, rr: r.RR1, hs: r.NEIGETOT, hn: r.HNEIGEF, ff: ms(r.FF), fxi: ms(r.FXI), dd: r.DD })).reverse();
   },
   async snowDaily(get, ids, keys) {
+    const files = {}; for (const id of ids) (files[mfFile(id, 'latest')] ??= []).push(id);
+    const parts = await Promise.allSettled(Object.entries(files).map(([file, xs]) => mf.snowDailyIn(get, file, xs, keys)));
+    if (parts.every(p => p.status === 'rejected')) throw parts[0]?.reason || new Error('no station');
+    return parts.flatMap(p => p.value || []);
+  },
+  // Many stations are read at 07 UTC on some days: that reading stands in for a missing 06 UTC one, under the 06 UTC time
+  async snowDailyIn(get, file, ids, keys) {
+    const next = k => new Date(utcKey(k) + 3600e3).toISOString().slice(0, 13).replace(/[-T]/g, '');
+    const keyFor = new Map(keys.flatMap(k => [[next(k), k], [k, k]]));
     const page = n => {
-      const u = new URL(`${API.tabular}/${MF_RESOURCES.latest}/data/`);
-      u.searchParams.set('NUM_POSTE__in', ids.join(',')); u.searchParams.set('AAAAMMJJHH__in', keys.join(','));
+      const u = new URL(`${API.tabular}/${file}/data/`);
+      u.searchParams.set('NUM_POSTE__in', ids.join(',')); u.searchParams.set('AAAAMMJJHH__in', [...keyFor.keys()].join(',')); u.searchParams.set('NEIGETOT__isnotnull', '');
       u.searchParams.set('page_size', '200'); u.searchParams.set('page', String(n));
       return get(u.toString());
     };
     const first = await page(1);
     const pages = Math.min(5, Math.ceil(((first.meta && first.meta.total) || 0) / 200));
     const rest = await Promise.all([...Array(Math.max(0, pages - 1))].map((_, i) => page(i + 2).catch(() => ({ data: [] }))));
-    return [first, ...rest].flatMap(j => j.data || []).filter(r => r.NEIGETOT !== null && r.NEIGETOT !== undefined)
-      .map(r => ({ station: String(r.NUM_POSTE), time: utcKey(String(r.AAAAMMJJHH)), hs: r.NEIGETOT }));
+    const out = new Map();
+    for (const r of [first, ...rest].flatMap(j => j.data || [])) {
+      const at = String(r.AAAAMMJJHH), k = keyFor.get(at); if (!k || r.NEIGETOT === null || r.NEIGETOT === undefined) continue;
+      const id = `${r.NUM_POSTE} ${k}`; if (at === k || !out.has(id)) out.set(id, { station: String(r.NUM_POSTE), time: utcKey(k), hs: r.NEIGETOT });
+    }
+    return [...out.values()];
   },
   async hourly(get, id, sinceKey, log = () => {}) {
     const rows = {};
-    for (const rid of [MF_RESOURCES.previous, MF_RESOURCES.latest]) {
+    for (const rid of [mfFile(id, 'previous'), mfFile(id, 'latest')]) {
       const u = new URL(`${API.tabular}/${rid}/data/`);
       u.searchParams.set('NUM_POSTE__exact', id); u.searchParams.set('AAAAMMJJHH__greater', sinceKey); u.searchParams.set('page_size', '200');
       let next = u.toString(); let pages = 0;

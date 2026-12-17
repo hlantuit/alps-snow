@@ -74,6 +74,8 @@ export const COMMON = {
   snowStations: [
     { src: 'mf', id: '73176400', name: 'La Rosière', elev: 1867, lat: 45.629833, lon: 6.848333, manual: true, slope: 11, aspect: 223 },
     { src: 'mf', id: '73054401', name: 'Les Arcs', elev: 2040, lat: 45.573333, lon: 6.826667, manual: true, slope: 15, aspect: 284 },
+    // the only one at the height of the runs
+    { src: 'mf', id: '73176401', name: 'La Rosière 2 200 m (auto)', elev: 2200, lat: 45.642333, lon: 6.856167 },
   ],
   bounds: [[6.746, 45.57], [7.081, 45.804]],
   places: [
