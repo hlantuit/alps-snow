@@ -6,7 +6,7 @@
    "date": "2026-12-21",
    "kind": "run",
    "try": 1,
-   "ok": null,
+   "ok": true,
    "keys": [
     "le-sauze/fontaine-ronde-super-sauze-red"
    ],
@@ -22,7 +22,7 @@
    "date": "2026-12-22",
    "kind": "guess",
    "try": 1,
-   "ok": null,
+   "ok": true,
    "keys": [
     "grand-domaine-alpe-d-huez/chez-roger-alpe-d-huez-green"
    ],
@@ -38,7 +38,7 @@
    "date": "2026-12-23",
    "kind": "duel",
    "try": 1,
-   "ok": null,
+   "ok": true,
    "keys": [
     "grand-domaine/les-creches-saint-francois-longchamp-red",
     "les-sybelles/villarine-toussuire-red"
@@ -55,7 +55,7 @@
    "date": "2026-12-25",
    "kind": "sun",
    "try": 1,
-   "ok": null,
+   "ok": true,
    "keys": [
     "pizol"
    ],
@@ -71,7 +71,7 @@
    "date": "2026-12-26",
    "kind": "mountain",
    "try": 1,
-   "ok": null,
+   "ok": true,
    "keys": [
     "espace-killy"
    ],
