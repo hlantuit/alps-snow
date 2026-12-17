@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:07:47.357Z",
+ "generated": "2026-12-17T19:13:20.211Z",
  "days": [
   "2026-12-18",
   "2026-12-19",
@@ -56,7 +56,7 @@
    "name": "San Martino di Castrozza",
    "rank": 3,
    "top": 175,
-   "base": 56,
+   "base": 58,
    "zTop": 2618,
    "zBase": 1466,
    "bestDay": "2026-12-20"
@@ -86,7 +86,7 @@
    "name": "Aprica",
    "rank": 6,
    "top": 150,
-   "base": 30,
+   "base": 28,
    "zTop": 2251,
    "zBase": 1175,
    "bestDay": "2026-12-20"
@@ -116,7 +116,7 @@
    "name": "Isola 2000",
    "rank": 9,
    "top": 135,
-   "base": 86,
+   "base": 88,
    "zTop": 2600,
    "zBase": 2010,
    "bestDay": "2026-12-20"
@@ -126,7 +126,7 @@
    "name": "3 Zinnen Dolomites",
    "rank": 10,
    "top": 122,
-   "base": 6,
+   "base": 7,
    "zTop": 2220,
    "zBase": 1301,
    "bestDay": "2026-12-20"
@@ -136,7 +136,7 @@
    "name": "Pontedilegno-Tonale",
    "rank": 11,
    "top": 122,
-   "base": 17,
+   "base": 16,
    "zTop": 2997,
    "zBase": 1245,
    "bestDay": "2026-12-20"
@@ -146,7 +146,7 @@
    "name": "Orcières Merlette",
    "rank": 12,
    "top": 114,
-   "base": 67,
+   "base": 68,
    "zTop": 2733,
    "zBase": 1850,
    "bestDay": "2026-12-19"
@@ -156,7 +156,7 @@
    "name": "Latemar",
    "rank": 13,
    "top": 107,
-   "base": 21,
+   "base": 22,
    "zTop": 2423,
    "zBase": 1575,
    "bestDay": "2026-12-20"
@@ -182,9 +182,19 @@
    "bestDay": "2026-12-20"
   },
   {
+   "id": "riserva-bianca",
+   "name": "Riserva Bianca",
+   "rank": 16,
+   "top": 100,
+   "base": 53,
+   "zTop": 2049,
+   "zBase": 985,
+   "bestDay": "2026-12-18"
+  },
+  {
    "id": "alta-badia",
    "name": "Alta Badia",
-   "rank": 16,
+   "rank": 17,
    "top": 100,
    "base": 13,
    "zTop": 2525,
@@ -194,7 +204,7 @@
   {
    "id": "arabba",
    "name": "Arabba – Marmolada",
-   "rank": 17,
+   "rank": 18,
    "top": 100,
    "base": 105,
    "zTop": 3242,
@@ -202,21 +212,11 @@
    "bestDay": "2026-12-20"
   },
   {
-   "id": "riserva-bianca",
-   "name": "Riserva Bianca",
-   "rank": 18,
-   "top": 100,
-   "base": 53,
-   "zTop": 2049,
-   "zBase": 985,
-   "bestDay": "2026-12-18"
-  },
-  {
    "id": "val-di-fassa",
    "name": "Val di Fassa",
    "rank": 19,
    "top": 99,
-   "base": 8,
+   "base": 9,
    "zTop": 2941,
    "zBase": 1449,
    "bestDay": "2026-12-20"
@@ -225,8 +225,8 @@
    "id": "mondole",
    "name": "Mondolè Ski",
    "rank": 20,
-   "top": 94,
-   "base": 97,
+   "top": 93,
+   "base": 96,
    "zTop": 2082,
    "zBase": 1291,
    "bestDay": "2026-12-18"
@@ -246,7 +246,7 @@
    "name": "Puy-Saint-Vincent",
    "rank": 22,
    "top": 92,
-   "base": 75,
+   "base": 74,
    "zTop": 2671,
    "zBase": 1600,
    "bestDay": "2026-12-19"
@@ -256,7 +256,7 @@
    "name": "Serre Chevalier",
    "rank": 23,
    "top": 90,
-   "base": 8,
+   "base": 9,
    "zTop": 2770,
    "zBase": 1207,
    "bestDay": "2026-12-20"
@@ -296,7 +296,7 @@
    "name": "Le Seignus",
    "rank": 27,
    "top": 83,
-   "base": 18,
+   "base": 17,
    "zTop": 2415,
    "zBase": 1523,
    "bestDay": "2026-12-19"
@@ -316,7 +316,7 @@
    "name": "Bormio",
    "rank": 29,
    "top": 83,
-   "base": 3,
+   "base": 2,
    "zTop": 3018,
    "zBase": 1214,
    "bestDay": "2026-12-20"
@@ -386,7 +386,7 @@
    "name": "Monterosa Ski",
    "rank": 36,
    "top": 78,
-   "base": 24,
+   "base": 23,
    "zTop": 3897,
    "zBase": 1559,
    "bestDay": "2026-12-20"
@@ -402,9 +402,19 @@
    "bestDay": "2026-12-20"
   },
   {
+   "id": "le-grand-bornand",
+   "name": "Le Grand-Bornand",
+   "rank": 38,
+   "top": 77,
+   "base": 27,
+   "zTop": 2034,
+   "zBase": 1270,
+   "bestDay": "2026-12-19"
+  },
+  {
    "id": "les-7-laux",
    "name": "Les 7 Laux",
-   "rank": 38,
+   "rank": 39,
    "top": 76,
    "base": 34,
    "zTop": 2374,
@@ -414,22 +424,12 @@
   {
    "id": "katschberg",
    "name": "Katschberg",
-   "rank": 39,
+   "rank": 40,
    "top": 75,
    "base": 38,
    "zTop": 2210,
    "zBase": 1642,
    "bestDay": "2026-12-21"
-  },
-  {
-   "id": "le-grand-bornand",
-   "name": "Le Grand-Bornand",
-   "rank": 40,
-   "top": 75,
-   "base": 26,
-   "zTop": 2034,
-   "zBase": 1270,
-   "bestDay": "2026-12-19"
   },
   {
    "id": "grand-massif",
@@ -446,15 +446,25 @@
    "name": "L’Alpe du Grand Serre",
    "rank": 42,
    "top": 72,
-   "base": 19,
+   "base": 20,
    "zTop": 2165,
    "zBase": 1376,
    "bestDay": "2026-12-20"
   },
   {
+   "id": "villard-de-lans-correncon",
+   "name": "Villard-de-Lans",
+   "rank": 43,
+   "top": 71,
+   "base": 26,
+   "zTop": 2055,
+   "zBase": 1155,
+   "bestDay": "2026-12-22"
+  },
+  {
    "id": "savognin",
    "name": "Savognin",
-   "rank": 43,
+   "rank": 44,
    "top": 71,
    "base": 4,
    "zTop": 2696,
@@ -462,41 +472,31 @@
    "bestDay": "2026-12-20"
   },
   {
-   "id": "villard-de-lans-correncon",
-   "name": "Villard-de-Lans",
-   "rank": 44,
-   "top": 70,
-   "base": 26,
-   "zTop": 2055,
-   "zBase": 1155,
-   "bestDay": "2026-12-22"
+   "id": "bad-kleinkirchheim",
+   "name": "Bad Kleinkirchheim",
+   "rank": 45,
+   "top": 69,
+   "base": 1,
+   "zTop": 2127,
+   "zBase": 1072,
+   "bestDay": "2026-12-21"
   },
   {
    "id": "valberg",
    "name": "Valberg",
-   "rank": 45,
-   "top": 70,
+   "rank": 46,
+   "top": 69,
    "base": 46,
    "zTop": 2020,
    "zBase": 1677,
    "bestDay": "2026-12-18"
   },
   {
-   "id": "bad-kleinkirchheim",
-   "name": "Bad Kleinkirchheim",
-   "rank": 46,
-   "top": 69,
-   "base": 0,
-   "zTop": 2127,
-   "zBase": 1072,
-   "bestDay": "2026-12-21"
-  },
-  {
    "id": "grand-domaine-alpe-d-huez",
    "name": "Alpe d'Huez Grand Domaine",
    "rank": 47,
    "top": 69,
-   "base": 14,
+   "base": 17,
    "zTop": 3318,
    "zBase": 1240,
    "bestDay": "2026-12-20"
@@ -526,7 +526,7 @@
    "name": "Les Orres",
    "rank": 50,
    "top": 68,
-   "base": 27,
+   "base": 26,
    "zTop": 2709,
    "zBase": 1666,
    "bestDay": "2026-12-19"
@@ -535,7 +535,7 @@
    "id": "soelden",
    "name": "Sölden",
    "rank": 51,
-   "top": 67,
+   "top": 68,
    "base": 1,
    "zTop": 3265,
    "zBase": 1350,
@@ -612,23 +612,23 @@
    "bestDay": "2026-12-20"
   },
   {
+   "id": "hirmentaz",
+   "name": "Hirmentaz – Les Habères",
+   "rank": 59,
+   "top": 59,
+   "base": 28,
+   "zTop": 1604,
+   "zBase": 1221,
+   "bestDay": "2026-12-20"
+  },
+  {
    "id": "hintertux",
    "name": "Hintertuxer Gletscher",
-   "rank": 59,
+   "rank": 60,
    "top": 58,
    "base": 7,
    "zTop": 3245,
    "zBase": 1485,
-   "bestDay": "2026-12-20"
-  },
-  {
-   "id": "hirmentaz",
-   "name": "Hirmentaz – Les Habères",
-   "rank": 60,
-   "top": 58,
-   "base": 28,
-   "zTop": 1604,
-   "zBase": 1221,
    "bestDay": "2026-12-20"
   },
   {
@@ -676,7 +676,7 @@
    "name": "Montgenèvre",
    "rank": 65,
    "top": 55,
-   "base": 44,
+   "base": 42,
    "zTop": 2589,
    "zBase": 1860,
    "bestDay": "2026-12-20"
@@ -695,7 +695,7 @@
    "id": "mayrhofen",
    "name": "Mayrhofen",
    "rank": 67,
-   "top": 54,
+   "top": 55,
    "base": 0,
    "zTop": 2468,
    "zBase": 637,
@@ -742,9 +742,19 @@
    "bestDay": "2026-12-20"
   },
   {
+   "id": "espace-diamant",
+   "name": "Espace Diamant",
+   "rank": 72,
+   "top": 50,
+   "base": 15,
+   "zTop": 2057,
+   "zBase": 1190,
+   "bestDay": "2026-12-20"
+  },
+  {
    "id": "engelberg-titlis",
    "name": "Engelberg-Titlis",
-   "rank": 72,
+   "rank": 73,
    "top": 50,
    "base": 16,
    "zTop": 3039,
@@ -754,7 +764,7 @@
   {
    "id": "obersaxen",
    "name": "Obersaxen Mundaun",
-   "rank": 73,
+   "rank": 74,
    "top": 50,
    "base": 33,
    "zTop": 2269,
@@ -764,22 +774,12 @@
   {
    "id": "gerlitzen",
    "name": "Gerlitzen Alpe",
-   "rank": 74,
+   "rank": 75,
    "top": 50,
    "base": 0,
    "zTop": 1909,
    "zBase": 535,
    "bestDay": "2026-12-21"
-  },
-  {
-   "id": "espace-diamant",
-   "name": "Espace Diamant",
-   "rank": 75,
-   "top": 49,
-   "base": 15,
-   "zTop": 2057,
-   "zBase": 1190,
-   "bestDay": "2026-12-20"
   },
   {
    "id": "belalp",
@@ -832,19 +832,9 @@
    "bestDay": "2026-12-20"
   },
   {
-   "id": "pila",
-   "name": "Pila",
-   "rank": 81,
-   "top": 48,
-   "base": 32,
-   "zTop": 2718,
-   "zBase": 1794,
-   "bestDay": "2026-12-20"
-  },
-  {
    "id": "jungfrau",
    "name": "Jungfrau Ski Region",
-   "rank": 82,
+   "rank": 81,
    "top": 48,
    "base": 12,
    "zTop": 2955,
@@ -852,11 +842,21 @@
    "bestDay": "2026-12-20"
   },
   {
+   "id": "pila",
+   "name": "Pila",
+   "rank": 82,
+   "top": 48,
+   "base": 32,
+   "zTop": 2718,
+   "zBase": 1794,
+   "bestDay": "2026-12-20"
+  },
+  {
    "id": "la-thuile",
    "name": "La Thuile",
    "rank": 83,
    "top": 48,
-   "base": 24,
+   "base": 23,
    "zTop": 2760,
    "zBase": 1441,
    "bestDay": "2026-12-20"
@@ -876,7 +876,7 @@
    "name": "Ski Gastein",
    "rank": 85,
    "top": 47,
-   "base": 0,
+   "base": 1,
    "zTop": 2294,
    "zBase": 1011,
    "bestDay": "2026-12-21"
@@ -946,7 +946,7 @@
    "name": "Heiligenblut",
    "rank": 92,
    "top": 44,
-   "base": 0,
+   "base": 1,
    "zTop": 2921,
    "zBase": 1237,
    "bestDay": "2026-12-21"
@@ -976,7 +976,7 @@
    "name": "4 Vallées",
    "rank": 95,
    "top": 42,
-   "base": 19,
+   "base": 18,
    "zTop": 3304,
    "zBase": 1491,
    "bestDay": "2026-12-20"
@@ -1066,7 +1066,7 @@
    "name": "Aussois",
    "rank": 104,
    "top": 39,
-   "base": 12,
+   "base": 11,
    "zTop": 2700,
    "zBase": 1530,
    "bestDay": "2026-12-20"
@@ -1142,23 +1142,23 @@
    "bestDay": "2026-12-20"
   },
   {
-   "id": "graechen",
-   "name": "Grächen",
-   "rank": 112,
-   "top": 37,
-   "base": 27,
-   "zTop": 2864,
-   "zBase": 1606,
-   "bestDay": "2026-12-20"
-  },
-  {
    "id": "flumserberg",
    "name": "Flumserberg",
-   "rank": 113,
+   "rank": 112,
    "top": 37,
    "base": 29,
    "zTop": 2217,
    "zBase": 1389,
+   "bestDay": "2026-12-20"
+  },
+  {
+   "id": "graechen",
+   "name": "Grächen",
+   "rank": 113,
+   "top": 37,
+   "base": 27,
+   "zTop": 2864,
+   "zBase": 1606,
    "bestDay": "2026-12-20"
   },
   {
@@ -1206,7 +1206,7 @@
    "name": "Paradiski",
    "rank": 118,
    "top": 34,
-   "base": 17,
+   "base": 18,
    "zTop": 3226,
    "zBase": 1730,
    "bestDay": "2026-12-20"
@@ -1216,7 +1216,7 @@
    "name": "Val Cenis",
    "rank": 119,
    "top": 34,
-   "base": 5,
+   "base": 4,
    "zTop": 2743,
    "zBase": 1400,
    "bestDay": "2026-12-20"
@@ -1266,7 +1266,7 @@
    "name": "Sainte-Foy Tarentaise",
    "rank": 124,
    "top": 28,
-   "base": 11,
+   "base": 12,
    "zTop": 2622,
    "zBase": 1520,
    "bestDay": "2026-12-20"
@@ -1316,7 +1316,7 @@
    "name": "Tignes – Val d'Isère",
    "rank": 129,
    "top": 25,
-   "base": 14,
+   "base": 13,
    "zTop": 3456,
    "zBase": 1820,
    "bestDay": "2026-12-20"
@@ -1375,8 +1375,8 @@
    "id": "silvretta-montafon",
    "name": "Silvretta Montafon",
    "rank": 135,
-   "top": 20,
-   "base": 0,
+   "top": 21,
+   "base": 1,
    "zTop": 2371,
    "zBase": 689,
    "bestDay": "2026-12-20"
@@ -1556,7 +1556,7 @@
    "name": "Saalbach-Hinterglemm",
    "rank": 153,
    "top": 12,
-   "base": 3,
+   "base": 4,
    "zTop": 2088,
    "zBase": 998,
    "bestDay": "2026-12-21"
@@ -1632,5 +1632,5 @@
    "bestDay": "2026-12-21"
   }
  ],
- "caption": "339 cm of fresh snow coming to Nassfeld ❄️ Where are you skiing this week?\n\n❄️ Snow radar · 18 Dec – 24 Dec\nUp to 339 cm of fresh snow forecast at the top of Nassfeld (1,999 m), most of it on Sunday.\n\n1. Nassfeld: 339 cm top · 0 cm base\n2. Ski Civetta: 182 cm top · 1 cm base\n3. San Martino di Castrozza: 175 cm top · 56 cm base\n4. Skiarea Campiglio: 172 cm top · 127 cm base\n5. Paganella: 167 cm top · 2 cm base\n… Les Sybelles: 65 cm top · 22 cm base\n\nHeaviest day across the Alps: Sunday 20 December.\n\n👉 Swipe: France · Switzerland & Germany · Austria & Italy\n\n—\n\n❄️ Radar neige · 18 déc. – 24 déc.\nJusqu’à 339 cm de neige fraîche prévus au sommet de Nassfeld (1 999 m), surtout dimanche.\n\n1. Nassfeld : 339 cm en haut · 0 cm en bas\n2. Ski Civetta : 182 cm en haut · 1 cm en bas\n3. San Martino di Castrozza : 175 cm en haut · 56 cm en bas\n4. Skiarea Campiglio : 172 cm en haut · 127 cm en bas\n5. Paganella : 167 cm en haut · 2 cm en bas\n… Les Sybelles : 65 cm en haut · 22 cm en bas\n\nPlus grosse journée sur les Alpes : dimanche 20 décembre.\n\n👉 Balayez : France · Suisse et Allemagne · Autriche et Italie\n\nOn Sunday we publish how far off this forecast was, against the snow stations. · Dimanche, nous publions l’écart entre cette prévision et les stations de mesure.\nForecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day: link in bio.\n🌍 Available in EN · FR · DE · NL · IT\n\n#ski #skiing #snow #powder #alps #snowforecast #neige #alpes #schnee #skifahren #sciare #nassfeld #skicivetta #sanmartinodicastrozza #lessybelles"
+ "caption": "339 cm of fresh snow coming to Nassfeld ❄️ Where are you skiing this week?\n\n❄️ Snow radar · 18 Dec – 24 Dec\nUp to 339 cm of fresh snow forecast at the top of Nassfeld (1,999 m), most of it on Sunday.\n\n1. Nassfeld: 339 cm top · 0 cm base\n2. Ski Civetta: 182 cm top · 1 cm base\n3. San Martino di Castrozza: 175 cm top · 58 cm base\n4. Skiarea Campiglio: 172 cm top · 127 cm base\n5. Paganella: 167 cm top · 2 cm base\n… Les Sybelles: 65 cm top · 22 cm base\n\nHeaviest day across the Alps: Sunday 20 December.\n\n👉 Swipe: France · Switzerland & Germany · Austria & Italy\n\n—\n\n❄️ Radar neige · 18 déc. – 24 déc.\nJusqu’à 339 cm de neige fraîche prévus au sommet de Nassfeld (1 999 m), surtout dimanche.\n\n1. Nassfeld : 339 cm en haut · 0 cm en bas\n2. Ski Civetta : 182 cm en haut · 1 cm en bas\n3. San Martino di Castrozza : 175 cm en haut · 58 cm en bas\n4. Skiarea Campiglio : 172 cm en haut · 127 cm en bas\n5. Paganella : 167 cm en haut · 2 cm en bas\n… Les Sybelles : 65 cm en haut · 22 cm en bas\n\nPlus grosse journée sur les Alpes : dimanche 20 décembre.\n\n👉 Balayez : France · Suisse et Allemagne · Autriche et Italie\n\nOn Sunday we publish how far off this forecast was, against the snow stations. · Dimanche, nous publions l’écart entre cette prévision et les stations de mesure.\nForecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day: link in bio.\n🌍 Available in EN · FR · DE · NL · IT\n\n#ski #skiing #snow #powder #alps #snowforecast #neige #alpes #schnee #skifahren #sciare #nassfeld #skicivetta #sanmartinodicastrozza #lessybelles"
 }
