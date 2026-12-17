@@ -1,1 +1,1 @@
-{"fetched":"2026-12-17T15:22:32.740Z","regions":{"IT-32-TN-04":{"level":1,"sub":null,"levelHigh":2,"bound":2400,"validFrom":"2026-12-16T16:00:00+00:00","validTo":"2026-12-17T16:00:00+00:00","provider":"eaws"}}}
+{"fetched":"2026-12-17T16:14:35.815Z","regions":{"IT-32-TN-04":{"level":2,"sub":null,"levelHigh":3,"bound":null,"validFrom":"2026-12-17T16:00:00+00:00","validTo":"2026-12-18T16:00:00+00:00","provider":"eaws"}}}
