@@ -1,11 +1,11 @@
 # CLAUDE.md — alps-snow
 
-The site is called **Pistemeter** (renamed from "Alps Snow" on 14 Dec 2026; Instagram @pistemeter). The repo, the URL
-(hlantuit.github.io/alps-snow), the GoatCounter code, localStorage keys and user-agents keep "alps-snow".
+The site is called **Pistemeter** (renamed from "Alps Snow" on 14 Dec 2026; Instagram @pistemeter). The repo, the
+GoatCounter code, localStorage keys and user-agents keep "alps-snow".
 
 Snow, weather and ski-run statistics for Alpine resorts, from free and open data, on GitHub Pages.
 
-- Site: https://hlantuit.github.io/alps-snow/ · Repo: https://github.com/hlantuit/alps-snow (`main`, Pages from root)
+- Site: https://pistemeter.com/ (old address hlantuit.github.io/alps-snow forwards; `CNAME` sets the domain: never delete it) · Repo: https://github.com/hlantuit/alps-snow (`main`, Pages from root)
 - Local: `C:\Users\hlantuit\Desktop\Projects\alps-snow`
 - Merges clusaz-meteo and clusaz-pistes (7 Dec 2026), then corbier-meteo and sybelles-pistes (8 Dec 2026). Their old CLAUDE.md files are in
   `docs/CLAUDE-clusaz-*.md` and still describe the methods, data sources and stations. The four old sites only redirect here

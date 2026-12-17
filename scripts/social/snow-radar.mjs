@@ -157,7 +157,7 @@ ${[0, 1, 2, 3].map(i => `<path d="M${300 - i * 90},${780} C${300 - i * 90},${420
 </g>
 ${bars}
 <g class="an" data-s="${T0 + STEP * k + 1.2}" data-dy="10">
-  <text x="${x0}" y="1585" class="f">Forecast Open-Meteo · hlantuit.github.io/alps-snow · EN FR DE NL IT</text>
+  <text x="${x0}" y="1585" class="f">Forecast Open-Meteo · pistemeter.com · EN FR DE NL IT</text>
 </g>
 </svg>`;
 // one frame: every element eases in from its start time (data-s); the headline and the bar values count up
@@ -206,7 +206,7 @@ ${svg.match(/<defs>[\s\S]*?<\/defs>/)[0].replace('</style>', '.gh{font-size:26px
 <g class="an" data-s="1.7" data-dy="14"><text x="${x0}" y="508" class="bl">${esc(SHORT[best.name] || best.name)}</text>
   <text x="${x0}" y="550" class="s">${isDry ? 'dry week · semaine sèche' : `${n0(best.top.z, 'en')} m · ${esc(fmtD(best.bestDay, 'en', { weekday: 'long' }))}`}</text></g>
 ${body}
-<g class="an" data-s="${(T0 + STEP * n + 0.6).toFixed(2)}" data-dy="10"><text x="${x0}" y="1316" class="f">Forecast Open-Meteo · hlantuit.github.io/alps-snow · EN FR DE NL IT</text></g>
+<g class="an" data-s="${(T0 + STEP * n + 0.6).toFixed(2)}" data-dy="10"><text x="${x0}" y="1316" class="f">Forecast Open-Meteo · pistemeter.com · EN FR DE NL IT</text></g>
 </svg>`;
 };
 

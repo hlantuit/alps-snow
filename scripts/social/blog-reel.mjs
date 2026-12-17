@@ -11,7 +11,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
 
 const arg = k => process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : null;
-const SITE = (arg('--site') || 'https://hlantuit.github.io/alps-snow').replace(/\/$/, '');
+const SITE = (arg('--site') || 'https://pistemeter.com').replace(/\/$/, '');
 const OUT = 'social', JSONF = path.join(OUT, 'blog-reel.json');
 const out = (k, v) => { if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
 
@@ -93,7 +93,7 @@ const html = `<html><head><style>${font}
 <div class="an" id="t"><div id="k">PISTEMETER · ANALYSE</div>${esc(en.title)}<div id="ft">${esc(fr.title)}</div></div>
 <div id="c"><img src="${chart}"></div>
 <div class="an" id="n">${esc(photo.socialNote || '')}</div>
-<div class="an" id="e">Link in bio · lien en bio<small>Available in EN · FR · DE · NL · IT</small><small>hlantuit.github.io/alps-snow</small></div>
+<div class="an" id="e">Link in bio · lien en bio<small>Available in EN · FR · DE · NL · IT</small><small>pistemeter.com</small></div>
 <div id="cr">Photo: ${esc(photo.author)}, ${esc(photo.license)}</div>
 <script>
 const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3), $ = id => document.getElementById(id);

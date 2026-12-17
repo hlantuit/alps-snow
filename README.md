@@ -2,7 +2,7 @@
 
 **Snow, weather and ski-run statistics for 62 Alpine ski areas, built only from free and open data.**
 
-→ **[hlantuit.github.io/alps-snow](https://hlantuit.github.io/alps-snow/)** · in French, English, German, Italian and Dutch
+→ **[pistemeter.com](https://pistemeter.com/)** · in French, English, German, Italian and Dutch
 
 ![The home map: one dot per ski area, France and Switzerland](docs/img/home.jpg)
 
@@ -37,10 +37,10 @@ are kept, with their official names and colours.
 
 ### Analyses
 
-- **[Ski passes: what does one kilometre of run cost?](https://hlantuit.github.io/alps-snow/en/forfaits/)** —
+- **[Ski passes: what does one kilometre of run cost?](https://pistemeter.com/en/forfaits/)** —
   day-pass prices against measured run length, for the French areas and about 125 resorts worldwide
   (Alps, Pyrenees, Scandinavia, North America, Japan, southern hemisphere), all measured with one method.
-- **[Blog](https://hlantuit.github.io/alps-snow/en/analyses/)** — what the data say: how many kilometres of runs
+- **[Blog](https://pistemeter.com/en/analyses/)** — what the data say: how many kilometres of runs
   resorts really have (compared with the resorts' own figures and with Christoph Schrahe's counts), and what a
   kilometre of run costs.
 

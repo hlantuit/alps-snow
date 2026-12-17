@@ -14,7 +14,7 @@
 import { zoomButton } from './chart-zoom.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 
-export const BASE = 'https://hlantuit.github.io/alps-snow/';
+export const BASE = 'https://pistemeter.com/';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin, Pin, loadDict } from '../assets/i18n/index.js';
 for (const l of LANGS) await loadDict(l);
 // Version stamp for cache busting: a hash of the code and templates (line endings and path separators normalised, so a

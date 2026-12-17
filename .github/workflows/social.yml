@@ -98,7 +98,7 @@ jobs:
         run: |
           for i in $(seq 1 120); do
             ok=1
-            for l in '' en/; do curl -sf -o /dev/null "https://hlantuit.github.io/alps-snow/${l}analyses/$SLUG/?t=$(date +%s)" || ok=0; done
+            for l in '' en/; do curl -sf -o /dev/null "https://pistemeter.com/${l}analyses/$SLUG/?t=$(date +%s)" || ok=0; done
             [ $ok = 1 ] && echo 'online' && exit 0; sleep 15
           done
           echo "The page of $SLUG did not appear in 30 minutes"; exit 1
@@ -129,7 +129,7 @@ jobs:
           n=${{ steps.plan.outputs.name }}
           want=$(node -p "require('./social/$n.json').generated")
           for i in $(seq 1 90); do
-            got=$(curl -s "https://hlantuit.github.io/alps-snow/social/$n.json?t=$(date +%s)" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).generated)}catch(e){console.log('')}})")
+            got=$(curl -s "https://pistemeter.com/social/$n.json?t=$(date +%s)" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).generated)}catch(e){console.log('')}})")
             [ "$got" = "$want" ] && echo "Pages is up to date" && exit 0; sleep 10
           done
           echo 'Pages did not publish the reel in 15 minutes'; exit 1
@@ -138,10 +138,10 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           SOCIAL_JSON: social/${{ steps.plan.outputs.name }}.json
-          VIDEO_URL: https://hlantuit.github.io/alps-snow/social/${{ steps.plan.outputs.name }}.mp4?v=${{ steps.commit.outputs.sha }}
-          SLIDES_URL: https://hlantuit.github.io/alps-snow/social
+          VIDEO_URL: https://pistemeter.com/social/${{ steps.plan.outputs.name }}.mp4?v=${{ steps.commit.outputs.sha }}
+          SLIDES_URL: https://pistemeter.com/social
           SHA: ${{ steps.commit.outputs.sha }}
-          COVER_URL: https://hlantuit.github.io/alps-snow/social/${{ steps.plan.outputs.name }}.jpg?v=${{ steps.commit.outputs.sha }}
+          COVER_URL: https://pistemeter.com/social/${{ steps.plan.outputs.name }}.jpg?v=${{ steps.commit.outputs.sha }}
         run: node scripts/social/post-instagram.mjs
       - name: Record the post
         if: steps.commit.outcome == 'success' && env.POST == 'true'
