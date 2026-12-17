@@ -499,16 +499,24 @@ async function latestStill(cam, size) {
   for (const s of slots) { try { await loadImg(s.url); return { src: s.url, time: s.t }; } catch (e) { /* not uploaded yet: try the previous slot */ } }
   throw new Error('no recent image');
 }
-const camLabel = c => ({ t: P(c), s: P({ fr: c.subFr, en: c.subEn }) });
+const camLabel = c => ({ t: P(c), s: c.z ? zm(c.z) : P({ fr: c.subFr, en: c.subEn }) });
 const hhmm = ms => new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ms));
 function camButtons(c, live) {
   if (!c.page) return `<a class="go" href="${c.link}" target="_blank" rel="noopener">${new URL(c.link).hostname} ↗</a>`;
   return `<button type="button" class="go live-btn" data-live="${live ? 1 : 0}">${live ? (L('Image fixe', 'Still')) : (L('● Direct', '● Live'))}</button><a class="go" href="${c.page}" target="_blank" rel="noopener">Skaping ↗</a>`;
 }
 function renderCams() {
-  const grid = $('cam-grid');
+  const grid = $('cam-grid'), credit = CAMS.some(c => c.credit);
+  if (credit || !CAMS.length) $('cams').querySelector('.lead').textContent = credit
+    ? L('La dernière image de chaque caméra, mise à jour toutes les 10 minutes. Un clic sur l’image ouvre la caméra.', 'The latest image from each camera, refreshed every 10 minutes. Click a picture to open the camera.')
+    : L('Les caméras en direct sont sur le site de la station ou de la vallée.', 'The live cameras are on the website of the resort or the valley.');
+  if (SITE.camsPage) {
+    let a = $('cams-page');
+    if (!a) { grid.insertAdjacentHTML('afterend', '<p class="cams-page"><a id="cams-page" target="_blank" rel="noopener"></a></p>'); a = $('cams-page'); }
+    a.href = SITE.camsPage; a.textContent = `${L('Toutes les webcams : {0}', 'All webcams: {0}', new URL(SITE.camsPage).hostname.replace(/^www\./, ''))} ↗`;
+  }
   if (!grid.dataset.built) {
-    grid.innerHTML = CAMS.map(c => `<figure class="cam" data-id="${c.id}">
+    grid.innerHTML = CAMS.map(c => `<figure class="cam${c.credit ? ' credit' : ''}" data-id="${c.id}">
       <div class="still${c.path ? ' pano' : ''}"><div class="ph">${L('Chargement…', 'Loading…')}</div></div>
       <figcaption><span><span class="t"></span><span class="s"></span><span class="when"></span></span><span class="acts"></span></figcaption></figure>`).join('');
     grid.dataset.built = '1';
@@ -541,7 +549,7 @@ async function refreshStills() {
     try {
       const r = await latestStill(c, window.innerWidth < 700 ? 'mini' : 'small');
       el.dataset.time = r.time ?? '';
-      if (c.still) { box.innerHTML = `<a href="${r.src}" target="_blank" rel="noopener"><img src="${r.src}" alt="${camLabel(c).t}" referrerpolicy="no-referrer"></a>`; return; }
+      if (c.still) { box.innerHTML = `<a href="${c.credit ? c.link : r.src}" target="_blank" rel="noopener"><img src="${r.src}" alt="${camLabel(c).t}" referrerpolicy="no-referrer"></a>`; return; }
       if (c.thumb) box.innerHTML = `<img src="${r.src}" alt="${camLabel(c).t}" referrerpolicy="no-referrer"><span class="play" aria-hidden="true"><svg width="18" height="20" viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg></span>`;
       else {
         const keep = box.querySelector('.scroller'); const left = keep ? keep.scrollLeft : null;

@@ -3067,7 +3067,7 @@
  "Annaberg im Lammertal": "Annaberg im Lammertal",
  "Höhbühel": "Höhbühel",
  "Törleck": "Törleck",
- "https://www.dachstein-west.at/": "https://www.dachstein-west.at/",
+ "https://www.dachstein.at/": "https://www.dachstein.at/",
  "région Tennengebirge, Gosaukamm": "regio Tennengebirge, Gosaukamm",
  "à Folgaria – Lavarone (Alpe Cimbra)": "in Folgaria – Lavarone (Alpe Cimbra)",
  "de Folgaria – Lavarone (Alpe Cimbra)": "van Folgaria – Lavarone (Alpe Cimbra)",
@@ -3968,5 +3968,8 @@
  "Pas fermée {0}": "Niet gesloten {0}",
  "Pistes ouvertes et fermées": "Open en gesloten pistes",
  "Pistes annoncées pour la journée, relevé {0}": "Pistes aangekondigd voor vandaag, stand {0}",
- "L’état des pistes est celui que publie la station, relevé entre 7 h et 16 h 30 et rapproché de nos pistes par le nom, la couleur et le tracé. Le soir, le dernier relevé de la journée reste affiché avec son heure ; après une journée sans relevé, plus rien n’est affiché. Une piste sans état n’a pas été trouvée dans la liste de la station. Seul l’affichage sur place fait foi.": "De status van de pistes is die welke het skigebied publiceert, opgehaald tussen 7.00 en 16.30 uur en aan onze pistes gekoppeld op naam, kleur en verloop. ’s Avonds blijft de laatste meting van de dag staan, met het tijdstip; na een dag zonder meting wordt niets meer getoond. Een piste zonder status is niet gevonden in de lijst van het skigebied. Alleen de borden ter plaatse zijn bindend."
+ "L’état des pistes est celui que publie la station, relevé entre 7 h et 16 h 30 et rapproché de nos pistes par le nom, la couleur et le tracé. Le soir, le dernier relevé de la journée reste affiché avec son heure ; après une journée sans relevé, plus rien n’est affiché. Une piste sans état n’a pas été trouvée dans la liste de la station. Seul l’affichage sur place fait foi.": "De status van de pistes is die welke het skigebied publiceert, opgehaald tussen 7.00 en 16.30 uur en aan onze pistes gekoppeld op naam, kleur en verloop. ’s Avonds blijft de laatste meting van de dag staan, met het tijdstip; na een dag zonder meting wordt niets meer getoond. Een piste zonder status is niet gevonden in de lijst van het skigebied. Alleen de borden ter plaatse zijn bindend.",
+ "La dernière image de chaque caméra, mise à jour toutes les 10 minutes. Un clic sur l’image ouvre la caméra.": "Het nieuwste beeld van elke camera, elke 10 minuten bijgewerkt. Klik op een beeld om de camera te openen.",
+ "Les caméras en direct sont sur le site de la station ou de la vallée.": "De livecamera’s staan op de website van het skigebied of het dal.",
+ "Toutes les webcams : {0}": "Alle webcams: {0}"
 }

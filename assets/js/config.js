@@ -4,6 +4,7 @@
 // scripts use env SITE_ID, else the domain folder they run from (<domain>/ or <domain>/pistes/).
 import { AREA, DOMAIN as PAGE_DOMAIN } from './site.js';
 import { AREA_IDS } from './areas/index.js';
+import { PAGES, fotoCams } from './webcams.js';
 
 // every area file, loaded with this module's version stamp (?v=…) so browsers never mix old and new
 const V = (() => { try { return new URL(import.meta.url).search.match(/[?&](v=[^&]*)/)?.[0].slice(1) ?? ''; } catch { return ''; } })();
@@ -39,6 +40,7 @@ export const SITE = {
   // distance from the village to the automatic station, as quoted in the texts ("à 4 km")
   // a village may name its own Météo-France stations (nivo, auto, stations), else the domain's
   auto: ((a) => ({ ...a, km: a.km ?? Math.max(1, Math.round(km(R, a))) }))(R.auto || D.COMMON.auto),
+  camsPage: R.camsPage || PAGES[R.id],
   map: { ...R.map, bounds: D.COMMON.bounds },
 };
 export const MF_RESOURCES = D.MF;
@@ -50,7 +52,8 @@ export const DOMAIN_STATIONS = (() => {
   const seen = new Map(); for (const s of all) { const k = `${s.src || 'mf'}:${s.id}`; if (!seen.has(k)) seen.set(k, s); }
   return [...seen.values()];
 })();
-export const CAMS = D.cams(R.id);
+// the area's own list, then the cameras of webcams.js
+export const CAMS = [...D.cams(R.id), ...fotoCams(R.id)];
 // Hourly lapse rate used to move model temperatures between elevations (K per m)
 export const LAPSE = -0.0065;
 

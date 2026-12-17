@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'dachstein-west', name: 'Dachstein West', country: '
   },
   runsApp: {
     unit: 'sector', center: [13.452, 47.559], zoom: 11.7,
-    official: { url: 'https://www.dachstein-west.at/', host: 'dachstein-west.at', of: { fr: 'de Dachstein West', en: 'Dachstein West' } },
+    official: { url: 'https://www.dachstein.at/', host: 'dachstein.at', of: { fr: 'de Dachstein West', en: 'Dachstein West' } },
     short: {gosau:'Gosau',russbach:'Russbach',annaberg:'Annaberg'},
     kicker: { fr: 'Dachstein West en chiffres', en: 'Dachstein West in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Dachstein West, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
@@ -58,7 +58,7 @@ export const RESORTS = {
       { z: 1616, fr: 'Törleck', en: 'Törleck' },
     ],
     map: { center: [13.452, 47.559], zoom: 11.6 },
-    resortPage: { fr: 'https://www.dachstein-west.at/', en: 'https://www.dachstein-west.at/' },
+    resortPage: { fr: 'https://www.dachstein.at/', en: 'https://www.dachstein.at/' },
     // EAWS avalanche bulletin (Lawinenwarndienst Salzburg), micro-region AT-05-16 "Tennengebirge, Gosaukamm" at the village
     ava: { fr: 'région Tennengebirge, Gosaukamm', en: 'Tennengebirge, Gosaukamm region', region: 'AT-05-16', provider: 'eaws', service: 'Lawinenwarndienst Salzburg', url: 'https://lawine.salzburg.at/' },
     avaMassif: null,

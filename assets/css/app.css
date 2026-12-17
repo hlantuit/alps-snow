@@ -327,6 +327,14 @@ h2 { font-size: clamp(28px, 3vw, 34px); line-height: 1.1; font-weight: 800; marg
 .cam .still { position: absolute; inset: 0; }
 .cam .still > img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .cam .ph { position: absolute; inset: 0; display: grid; place-items: center; color: var(--ink-3); font-size: 14px; padding: 20px; text-align: center; }
+/* foto-webcam.eu: the whole 16:9 picture, caption below it (their terms: no crop, visible link) */
+.cam.credit { aspect-ratio: auto; }
+.cam.credit .still { position: relative; inset: auto; aspect-ratio: 16 / 9; }
+.cam.credit .still img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.cam.credit figcaption { position: static; align-items: center; padding: 10px 14px; background: none; }
+.cams:empty { display: none; }
+.cams-page { margin: 14px 0 0; }
+.cams-page a { display: inline-block; font-weight: 700; padding: 9px 14px; border-radius: 4px; border: 1px solid var(--line-2); }
 .cam .scroller { position: absolute; inset: 0; overflow-x: auto; overflow-y: hidden; cursor: grab; scrollbar-width: none; touch-action: pan-x; }
 .cam .scroller::-webkit-scrollbar { display: none; }
 .cam .scroller.drag { cursor: grabbing; }

@@ -3067,7 +3067,7 @@
  "Annaberg im Lammertal": "Annaberg im Lammertal",
  "Höhbühel": "Höhbühel",
  "Törleck": "Törleck",
- "https://www.dachstein-west.at/": "https://www.dachstein-west.at/",
+ "https://www.dachstein.at/": "https://www.dachstein.at/",
  "région Tennengebirge, Gosaukamm": "regione Tennengebirge, Gosaukamm",
  "à Folgaria – Lavarone (Alpe Cimbra)": "a Folgaria – Lavarone (Alpe Cimbra)",
  "de Folgaria – Lavarone (Alpe Cimbra)": "di Folgaria – Lavarone (Alpe Cimbra)",
@@ -3968,5 +3968,8 @@
  "Pas fermée {0}": "Non chiusa {0}",
  "Pistes ouvertes et fermées": "Piste aperte e chiuse",
  "Pistes annoncées pour la journée, relevé {0}": "Piste annunciate per la giornata, rilevamento {0}",
- "L’état des pistes est celui que publie la station, relevé entre 7 h et 16 h 30 et rapproché de nos pistes par le nom, la couleur et le tracé. Le soir, le dernier relevé de la journée reste affiché avec son heure ; après une journée sans relevé, plus rien n’est affiché. Une piste sans état n’a pas été trouvée dans la liste de la station. Seul l’affichage sur place fait foi.": "Lo stato delle piste è quello pubblicato dalla stazione, rilevato tra le 7 e le 16.30 e abbinato alle nostre piste per nome, colore e tracciato. La sera resta visibile l’ultimo rilevamento della giornata con la sua ora; dopo un giorno senza rilevamenti non viene mostrato più nulla. Una pista senza stato non è stata trovata nell’elenco della stazione. Fa fede solo la segnaletica sul posto."
+ "L’état des pistes est celui que publie la station, relevé entre 7 h et 16 h 30 et rapproché de nos pistes par le nom, la couleur et le tracé. Le soir, le dernier relevé de la journée reste affiché avec son heure ; après une journée sans relevé, plus rien n’est affiché. Une piste sans état n’a pas été trouvée dans la liste de la station. Seul l’affichage sur place fait foi.": "Lo stato delle piste è quello pubblicato dalla stazione, rilevato tra le 7 e le 16.30 e abbinato alle nostre piste per nome, colore e tracciato. La sera resta visibile l’ultimo rilevamento della giornata con la sua ora; dopo un giorno senza rilevamenti non viene mostrato più nulla. Una pista senza stato non è stata trovata nell’elenco della stazione. Fa fede solo la segnaletica sul posto.",
+ "La dernière image de chaque caméra, mise à jour toutes les 10 minutes. Un clic sur l’image ouvre la caméra.": "L’ultima immagine di ogni webcam, aggiornata ogni 10 minuti. Un clic sull’immagine apre la webcam.",
+ "Les caméras en direct sont sur le site de la station ou de la vallée.": "Le webcam in diretta sono sul sito della stazione o della valle.",
+ "Toutes les webcams : {0}": "Tutte le webcam: {0}"
 }

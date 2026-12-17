@@ -3067,7 +3067,7 @@
  "Annaberg im Lammertal": "Annaberg im Lammertal",
  "Höhbühel": "Höhbühel",
  "Törleck": "Törleck",
- "https://www.dachstein-west.at/": "https://www.dachstein-west.at/",
+ "https://www.dachstein.at/": "https://www.dachstein.at/",
  "région Tennengebirge, Gosaukamm": "Region Tennengebirge, Gosaukamm",
  "à Folgaria – Lavarone (Alpe Cimbra)": "in Folgaria – Lavarone (Alpe Cimbra)",
  "de Folgaria – Lavarone (Alpe Cimbra)": "von Folgaria – Lavarone (Alpe Cimbra)",
@@ -3968,5 +3968,8 @@
  "Pas fermée {0}": "Nicht geschlossen {0}",
  "Pistes ouvertes et fermées": "Offene und geschlossene Pisten",
  "Pistes annoncées pour la journée, relevé {0}": "Für heute angekündigte Pisten, Stand {0}",
- "L’état des pistes est celui que publie la station, relevé entre 7 h et 16 h 30 et rapproché de nos pistes par le nom, la couleur et le tracé. Le soir, le dernier relevé de la journée reste affiché avec son heure ; après une journée sans relevé, plus rien n’est affiché. Une piste sans état n’a pas été trouvée dans la liste de la station. Seul l’affichage sur place fait foi.": "Der Zustand der Pisten ist der vom Skigebiet veröffentlichte, zwischen 7 und 16.30 Uhr abgefragt und über Name, Farbe und Verlauf unseren Pisten zugeordnet. Am Abend bleibt der letzte Stand des Tages mit seiner Uhrzeit stehen; nach einem Tag ohne Abfrage wird nichts mehr angezeigt. Eine Piste ohne Angabe wurde in der Liste des Skigebiets nicht gefunden. Massgebend ist nur die Beschilderung vor Ort."
+ "L’état des pistes est celui que publie la station, relevé entre 7 h et 16 h 30 et rapproché de nos pistes par le nom, la couleur et le tracé. Le soir, le dernier relevé de la journée reste affiché avec son heure ; après une journée sans relevé, plus rien n’est affiché. Une piste sans état n’a pas été trouvée dans la liste de la station. Seul l’affichage sur place fait foi.": "Der Zustand der Pisten ist der vom Skigebiet veröffentlichte, zwischen 7 und 16.30 Uhr abgefragt und über Name, Farbe und Verlauf unseren Pisten zugeordnet. Am Abend bleibt der letzte Stand des Tages mit seiner Uhrzeit stehen; nach einem Tag ohne Abfrage wird nichts mehr angezeigt. Eine Piste ohne Angabe wurde in der Liste des Skigebiets nicht gefunden. Massgebend ist nur die Beschilderung vor Ort.",
+ "La dernière image de chaque caméra, mise à jour toutes les 10 minutes. Un clic sur l’image ouvre la caméra.": "Das neueste Bild jeder Kamera, alle 10 Minuten aktualisiert. Ein Klick auf das Bild öffnet die Kamera.",
+ "Les caméras en direct sont sur le site de la station ou de la vallée.": "Die Live-Kameras sind auf der Website des Skigebiets oder des Tals.",
+ "Toutes les webcams : {0}": "Alle Webcams: {0}"
 }
