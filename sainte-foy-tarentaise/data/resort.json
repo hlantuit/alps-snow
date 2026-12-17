@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-17T07:13:37.973Z",
- "updated": "2026-12-17T08:12",
+ "fetched": "2026-12-17T08:13:52.273Z",
+ "updated": "2026-12-17T09:13",
  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sainte-foy-tarentaise&lang=fr&isSoir=false",
  "stations": [
   {
    "name": "Sainte Foy Tarentaise",
    "z": 1550,
-   "total": 30,
+   "total": 28,
    "quality": "Neige damée",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
@@ -15,7 +15,7 @@
   {
    "name": "Arpettaz",
    "z": 2100,
-   "total": 70,
+   "total": 68,
    "quality": "Neige damée",
    "lastSnowfall": null,
    "lastSnowfallDate": null,
