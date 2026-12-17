@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:36:15.661Z",
+ "generated": "2026-12-17T06:29:06.056Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 76,
+   "observations": 77,
    "stations": 1
   }
  ],
@@ -123,14 +123,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.688,
-     "dT": 0.188,
-     "grad": 0.487,
-     "ddfW": 1.25,
+     "k": 1.637,
+     "dT": 0.25,
+     "grad": 0.563,
+     "ddfW": 1.125,
      "ddfS": 6.75,
-     "twMid": -0.719,
-     "tauCold": 116.25,
-     "rhoCold": 335
+     "twMid": -0.656,
+     "tauCold": 112.5,
+     "rhoCold": 332.5
     }
    },
    {
@@ -201,10 +201,10 @@
    },
    {
     "winter": "2026-27",
-    "n": 76,
+    "n": 77,
     "free": {
-     "default": 11.2,
-     "calibrated": 11.2
+     "default": 11.3,
+     "calibrated": 11.3
     },
     "live": {
      "default": 6.6,
@@ -275,9 +275,9 @@
      "id": "74200MS",
      "name": "Alpe di Siusi Zallinger / Seiser Alm Zallinger",
      "z": 2055,
-     "n": 76,
-     "rmse": 11.2,
-     "bias": -10.5
+     "n": 77,
+     "rmse": 11.3,
+     "bias": -10.6
     }
    ]
   }
