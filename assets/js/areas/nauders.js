@@ -4,8 +4,8 @@
 // checked), EAWS micro-region of the avalanche bulletin at the village.
 export const DOMAIN = { id: 'nauders', name: 'Nauders', country: 'AT', region: { fr: 'Tyrol, Autriche', en: 'Tyrol, Austria' },
   at: { fr: 'à Nauders', en: 'at Nauders' }, of: { fr: 'de Nauders', en: 'of Nauders' }, mapLabel: 'Relief de Nauders',
-  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a>, données ouvertes',
-    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> stations, open data' },
+  credits: { fr: 'Stations <a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> et <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>, données ouvertes',
+    en: '<a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> and <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> stations, open data' },
   // box of the OpenStreetMap runs and lifts (0.5-99.5 % of their vertices, +800 m)
   bbox: { s: 46.81, w: 10.485, n: 46.9, e: 10.57 },
   snowAoi: [10.485, 46.81, 10.57, 46.9],
@@ -68,6 +68,9 @@ export const COMMON = {
   stations: [AUTO],
   // snow-depth stations for the snowpack calibration
   snowStations: [
+    // across the border, where the nearest measurements are (the own country's stations are in another snow climate)
+    { src: 'slf', id: 'SMN2', name: 'Ravaischer Salaas', elev: 2512, lat: 46.9564, lon: 10.3383 },
+    { src: 'slf', id: 'VIN2', name: 'Alpetta', elev: 2729, lat: 46.9318, lon: 10.4428 },
     { src: 'geosphere', id: '121', name: 'Nauders', elev: 1330, lat: 46.8911, lon: 10.4969 },
     { src: 'geosphere', id: '17102', name: 'Nauders', elev: 1330, lat: 46.8911, lon: 10.4969 },
   ],

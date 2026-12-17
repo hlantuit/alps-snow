@@ -1,0 +1,44 @@
+/* "Where is the snow?" (/enneigement/): the table of scripts/snow-ranking.mjs */
+.snowrank { max-width: 980px; margin: 0 auto; padding: 32px 20px 60px; }
+.snowrank h1 { font-size: 36px; line-height: 1.1; margin: 0 0 10px; }
+.snowrank h2 { font-size: 24px; line-height: 1.15; margin: 38px 0 8px; }
+.snowrank p { max-width: 760px; margin: 0 0 12px; color: var(--ink-2); }
+.snowrank .lede { font-size: 19px; line-height: 1.45; color: var(--ink); margin-bottom: 4px; }
+.snowrank .when, .snowrank .src { font-size: 14px; color: var(--ink-3); }
+.snowrank .old { padding: 12px 16px; border-radius: 6px; background: #1b2530; color: var(--ink); }
+.snowrank button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.snowrank button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.snowrank .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 14px; }
+.snowrank .chips button { padding: 6px 12px; border-radius: 4px; background: #1b2530; color: var(--ink-2); font-size: 15px; font-weight: 600; }
+.snowrank .chips small { color: var(--ink-3); font-weight: 400; font-size: 13px; }
+.snowrank .chips button:hover { color: var(--ink); background: #2a3643; }
+.snowrank .chips [aria-pressed="true"], .snowrank .chips [aria-pressed="true"]:hover { background: var(--ink); color: #11181f; }
+.snowrank .chips [aria-pressed="true"] small { color: #3b4753; }
+.snowrank .wrap { border-radius: 6px; background: #1b2530; }
+.snowrank table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.3; }
+.snowrank th, .snowrank td { padding: 9px 12px; text-align: left; vertical-align: top; font-weight: 400; border-bottom: 1px solid rgba(170, 190, 208, 0.14); }
+.snowrank tbody tr:last-child > * { border-bottom: 0; }
+.snowrank tbody tr:hover { background: #222e3a; }
+.snowrank tr[hidden], .snowrank tr.more { display: none; }
+.snowrank thead th { vertical-align: bottom; color: var(--ink-2); font-size: 14px; font-weight: 600; }
+.snowrank thead button:hover { color: var(--ink); text-decoration: underline; }
+.snowrank thead [aria-sort] button { color: var(--ink); } .snowrank thead [aria-sort] button::after { content: ' ▾'; }
+.snowrank small { display: block; color: var(--ink-3); font-size: 13px; font-weight: 400; } .snowrank .chips small { display: inline; }
+.snowrank .n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; } .snowrank .r { width: 1%; color: var(--ink-3); }
+.snowrank tbody th a { font-weight: 700; color: var(--ink); } .snowrank td b { font: 700 18px/1.2 var(--head); color: var(--ink); }
+.snowrank .mid { width: 150px; } .snowrank .mid b { font-size: 21px; } .snowrank .mid i { display: block; height: 4px; margin: 5px 0 0 auto; background: var(--accent); }
+.snowrank .all { margin-top: 14px; padding: 9px 16px; border-radius: 4px; background: var(--ink); color: #11181f; font-weight: 700; }
+.snowrank .all[hidden] { display: none; }
+/* phones: two lines per area, its name with the half-way depth, then the three other figures; the headings become sort buttons */
+@media (max-width: 640px) {
+  .snowrank { padding: 22px 12px 44px; } .snowrank h1 { font-size: 28px; } .snowrank .lede { font-size: 17px; }
+  .snowrank table, .snowrank tbody { display: block; }
+  .snowrank thead { display: block; } .snowrank thead tr { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 10px 12px; border-bottom: 1px solid rgba(170, 190, 208, 0.14); }
+  .snowrank thead th { padding: 0; border: 0; vertical-align: top; } .snowrank thead .n { text-align: left; } .snowrank thead th:not([data-k]) { display: none; } .snowrank thead button { padding: 4px 0; }
+  .snowrank tbody tr { display: grid; grid-template-columns: 30px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.3fr); gap: 6px 10px; padding: 11px 12px; border-bottom: 1px solid rgba(170, 190, 208, 0.14); }
+  .snowrank tbody tr > * { padding: 0; border: 0; width: auto; }
+  .snowrank tbody .r { grid-area: 1 / 1; text-align: left; } .snowrank tbody th { grid-area: 1 / 2 / 2 / 4; } .snowrank tbody .mid { grid-area: 1 / 4; width: auto; }
+  .snowrank tbody td[data-l] { text-align: left; font-size: 15px; } .snowrank tbody td[data-l] b { font-size: 16px; } .snowrank tbody td[data-l] small { display: none; }
+  .snowrank tbody td[data-l]:nth-child(4) { grid-column: 2; } .snowrank tbody td[data-l]:last-child { text-align: right; }
+  .snowrank tbody td[data-l]::before { content: attr(data-l); display: block; color: var(--ink-3); font-size: 13px; }
+}

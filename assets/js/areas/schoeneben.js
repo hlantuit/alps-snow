@@ -70,6 +70,9 @@ export const COMMON = {
   stations: [NIVO, AUTO],
   // snow-depth stations for the snowpack calibration
   snowStations: [
+    // across the border, where the nearest measurements are (the own country's stations are in another snow climate)
+    { src: 'slf', id: 'VIN2', name: 'Alpetta', elev: 2729, lat: 46.9318, lon: 10.4428 },
+    { src: 'slf', id: 'SMN2', name: 'Ravaischer Salaas', elev: 2512, lat: 46.9564, lon: 10.3383 },
     { src: 'bz', id: '00390SF', name: 'Curon Belpiano / Graun Schöneben', elev: 2040, lat: 46.8064, lon: 10.4979 },
     { src: 'bz', id: '01080SF', name: 'Melago Monte Pratzen / Melag Pratznerberg', elev: 2450, lat: 46.8468, lon: 10.6247 },
     { src: 'bz', id: '02700SF', name: 'Clusio Kloangruebes / Schleis Kloangruebes', elev: 2460, lat: 46.7004, lon: 10.4324 },

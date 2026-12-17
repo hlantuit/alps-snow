@@ -7,8 +7,8 @@
 // Positions and elevations: IGN (geocoder, RGE ALTI); stations: Météo-France hourly data of département 74 (8 Dec 2026).
 export const DOMAIN = { id: 'portes-du-soleil', name: 'Les Portes du Soleil', region: { fr: 'Chablais, Haute-Savoie', en: 'Chablais, Haute-Savoie' },
   at: { fr: 'aux Portes du Soleil', en: 'in Les Portes du Soleil' }, of: { fr: 'des Portes du Soleil', en: 'of Les Portes du Soleil' }, mapLabel: 'Relief des Portes du Soleil',
-  credits: { fr: 'Webcams <a href="https://www.skaping.com/portes-du-soleil/les-gets" target="_blank" rel="noopener">Skaping</a>, <a href="https://www.chatel.com/webcams/" target="_blank" rel="noopener">Châtel</a>, <a href="https://www.lesgets.com/webcams/" target="_blank" rel="noopener">Les Gets</a>, <a href="https://www.avoriaz.com/webcam/" target="_blank" rel="noopener">Avoriaz</a> (Trinum / Webcam-hd) · bulletin de la station Lumiplan',
-    en: 'Webcams <a href="https://www.skaping.com/portes-du-soleil/les-gets" target="_blank" rel="noopener">Skaping</a>, <a href="https://www.chatel.com/webcams/" target="_blank" rel="noopener">Châtel</a>, <a href="https://www.lesgets.com/webcams/" target="_blank" rel="noopener">Les Gets</a>, <a href="https://www.avoriaz.com/webcam/" target="_blank" rel="noopener">Avoriaz</a> (Trinum / Webcam-hd) · resort report Lumiplan' },
+  credits: { fr: 'Webcams <a href="https://www.skaping.com/portes-du-soleil/les-gets" target="_blank" rel="noopener">Skaping</a>, <a href="https://www.chatel.com/webcams/" target="_blank" rel="noopener">Châtel</a>, <a href="https://www.lesgets.com/webcams/" target="_blank" rel="noopener">Les Gets</a>, <a href="https://www.avoriaz.com/webcam/" target="_blank" rel="noopener">Avoriaz</a> (Trinum / Webcam-hd) · bulletin de la station Lumiplan · station <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>',
+    en: 'Webcams <a href="https://www.skaping.com/portes-du-soleil/les-gets" target="_blank" rel="noopener">Skaping</a>, <a href="https://www.chatel.com/webcams/" target="_blank" rel="noopener">Châtel</a>, <a href="https://www.lesgets.com/webcams/" target="_blank" rel="noopener">Les Gets</a>, <a href="https://www.avoriaz.com/webcam/" target="_blank" rel="noopener">Avoriaz</a> (Trinum / Webcam-hd) · resort report Lumiplan · station <a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a>' },
   // ---- the box of the domain (lon/lat): map, IGN vectors, OpenStreetMap runs, Sentinel-2 snow ----
   // Mont Chéry above Les Gets (west) to Super-Châtel / Le Morclan (east), Plateau de Nyon (south) to Châtel (north).
   // A rectangle cannot follow the border: its south-east corner takes in some Swiss land (Champéry, Les Crosets,
@@ -174,6 +174,8 @@ export const COMMON = {
   // Météo-France stations measuring snow depth in and around the domain (French side), used to calibrate the
   // snow-on-the-ground map; slope (°) and aspect (direction faced, ° from N) from IGN RGE ALTI over ±50 m
   snowStations: [
+    // across the border, where the nearest measurements are (the own country's stations are in another snow climate)
+    { src: 'slf', id: 'ILI2', name: 'Les Collines', elev: 2022, lat: 46.1914, lon: 6.8278 },
     { id: '74191406', name: 'Avoriaz', elev: 1768, lat: 46.186167, lon: 6.779833, manual: true, slope: 18, aspect: 32 },
     { id: '74134400', name: 'Les Gets', elev: 1530, lat: 46.165833, lon: 6.659167, manual: true, slope: 10, aspect: 122 },
     { id: '74063405', name: 'Châtel', elev: 1700, lat: 46.225167, lon: 6.797167, manual: true, slope: 17, aspect: 227 },

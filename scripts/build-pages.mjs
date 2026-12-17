@@ -140,6 +140,7 @@ function about(area, S, mode, lang, run, R) {
   const near = others.slice(0, 6), syb = others.find(x => x.d.id === 'les-sybelles'); if (syb && !near.includes(syb)) near.push(syb);
   out.push(`<p>${esc(mode === 'meteo' ? Lin(l, 'Enneigement et météo des stations voisines :', 'Snow reports and weather of nearby resorts:') : Lin(l, 'Pistes des domaines voisins :', 'Ski runs of nearby areas:'))} ${
     near.map(({ d, v }) => mode === 'meteo' ? `<a href="${R}${pagePath(v.v.id, 'meteo', l)}">${esc(v.v.name)}</a>` : `<a href="${R}${pagePath(d.id, 'pistes', l)}">${esc(d.name)}</a>`).join(', ')}.</p>`);
+  if (mode === 'meteo') out.push(`<p><a href="${R}${l === 'fr' ? '' : l + '/'}${RANK_PATH}">${esc(Lin(l, 'Où y a-t-il le plus de neige ? Le classement du jour des stations des Alpes', 'Where is the most snow? Today’s ranking of the Alpine resorts'))}</a></p>`);
   return `  <section class="about-resort"><div>\n    ${out.join('\n    ')}\n  </div></section>`;
 }
 
@@ -204,6 +205,7 @@ function header(area, S, mode, lang, run, R) {
 const { rankable, MIN_RANKED } = await import('../assets/js/run-weather.js');
 const ranked = {}; const rankedRuns = id => (ranked[id] ??= (readJson(`${id}/pistes/data/runs.json`)?.runs || []).filter(rankable).length); // "runs today" block: enough named runs?
 const { footLine, buildContact } = await import('./contact.mjs');
+const { RANK_PATH, buildSnowRanking } = await import('./snow-ranking.mjs');
 // every page: GoatCounter tag + the one-line footer (personal project · contact and legal notice, scripts/contact.mjs)
 const stats = html => footLine(html.replace('</head>', '  <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</head>'), BASE);
 
@@ -453,7 +455,7 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Météo, neige et pistes des stations de ski des Alpes', 'Snow, weather and ski runs of the Alpine ski resorts'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
     </section>
-    <section class="list reads"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2><ul>${analysisLinks(lang).map(([u, t]) => `<li><a href="${R}${p}${u}">${esc(t)} →</a></li>`).join('')}${fs.existsSync('content/analyses') ? `<li class="all"><a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a></li>` : ''}</ul></section>
+    <section class="list reads"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2><ul><li><a href="${R}${p}${RANK_PATH}">${esc(L('Où y a-t-il de la neige ? Le classement des stations aujourd’hui', 'Where is the snow? Today’s ranking of the resorts'))} →</a></li>${analysisLinks(lang).map(([u, t]) => `<li><a href="${R}${p}${u}">${esc(t)} →</a></li>`).join('')}${fs.existsSync('content/analyses') ? `<li class="all"><a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a></li>` : ''}</ul></section>
     <section class="list resorts"><h2>${esc(L('Les stations', 'The resorts'))}</h2>${list}</section>
   </main>
   <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
@@ -776,6 +778,8 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
   pages.push({ p, lang, landing: 'forfaits/' });
 }
 if (fs.existsSync('assets/data/pass-prices.json')) for (const lang of LANGS) passes(lang);
+// "Where is the snow?": the ski areas ranked by snow on the ground
+buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS, pagePath });
 // the blog /analyses/ (scripts/analyses.mjs, posts in content/analyses/)
 await import('./analyses.mjs').then(m => m.buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, pages, pagePath }));
 // contact and legal notice /contact/ (scripts/contact.mjs)

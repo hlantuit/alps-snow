@@ -153,6 +153,10 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Optional `verify` station: scored by `update-verification.mjs` instead of `auto` (Axamer Lizum: Patscherkofel, as
   Hungerburg's archive starts 1 Dec 2026). The script needs ≥ 2000 cold-season hours (exit 2, no archive) and every model
   answering (exit 3, Open-Meteo quota); Meteotrentino and Arpa Piemonte stations have no open archive.
+- **Snow ranking** (`/enneigement/`, 17 Dec 2026): `scripts/snow-ranking.mjs` (page, five languages, rebuilt with every publication) +
+  `assets/js/snow-ranking.js`: ski areas by snow on the ground half-way up their runs, from `snowprofile.json` and `runs.json`. Les Sybelles row
+  (`data-keep`) always in view. A wrong profile lands at the top: near a border, `snowStations` must include the neighbour country's stations
+  (Ischgl used only Galzig, 20 km away in the Arlberg: 199 cm, with the Samnaun station 7 km away 78 cm). Providers can be mixed in one area.
 - **Adding a ski area:** write `assets/js/areas/<id>.js` (copy an existing one), add the id to `areas/index.js`,
   `mkdir <id>/data <id>/pistes/data`, run `node scripts/check-areas.mjs` (must show 0 errors), add the area's
   texts to de / it / nl.json, build. The first Actions runs fill its data (slow: S2 archive, runs pipeline). It then
