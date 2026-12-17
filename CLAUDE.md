@@ -184,6 +184,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   buildings loaded only from zoom 12.5 and never on mini maps, the runs from `<area>/pistes/data/pistes.geojson`,
   hover halo, click). `assets/js/map.js` adds the snow layers (a run click opens its page); `assets/pistes/js/map.js`
   adds routes, marks and "locate me".
+- **Major mountains** (owner, 17 Dec 2026): the 17 peaks of `assets/js/major-peaks.js` (same list as the ski atlas; do not add any) are named on
+  every map whose view they fall in. Resort maps: `labelMajorPeaks` in basemap.js, never hidden, a colliding summit or lift-station label goes instead.
+  Home map: `nameSummits` in home.js places them after Les Sybelles and before the other resorts. No names on mini maps.
 - `assets/js/` weather app; `assets/pistes/` runs app; `assets/js/site.js` reads area / mode / language from
   `<html lang data-area data-mode>` and gives the data folder (`dataUrl()`). Switching language follows the
   hreflang link (one URL per language).

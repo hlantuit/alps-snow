@@ -3,6 +3,7 @@
 // build-pages.mjs, in the page's language): its villages' weather pages and its runs.
 /* global maplibregl */
 import { searchResorts, fold, recent } from './resort-search.js';
+import { MAJOR_PEAKS } from './major-peaks.js';
 const DATA = JSON.parse(document.getElementById('home-data').textContent);
 // resort search (resort-search.js): type part of a resort, town, ski area, region or country name; arrows + Enter or
 // click open the page. Empty field: the resorts seen lately, then the countries; a country unfolds its resorts A-Z.
@@ -170,6 +171,15 @@ for (const [name, lon, lat] of CITIES) {
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([lon, lat]).addTo(map);
 }
 
+// the major mountains: a small triangle on the summit and its name, always shown (declutter() only picks the side); the
+// height from zoom 8, where there is room for it
+const summits = MAJOR_PEAKS.map(p => {
+  const el = document.createElement('div'); el.className = 'summit';
+  el.innerHTML = `<i></i><span>${p.name}<small> ${new Intl.NumberFormat(document.documentElement.lang || 'fr').format(p.z)} m</small></span>`;
+  new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([p.lon, p.lat]).addTo(map);
+  return el;
+});
+
 let open = null; const marks = []; const HOME = 'les-sybelles';
 const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '300px', offset: 14, className: 'area-pop' });
 popup.on('close', () => { open?.classList.remove('on'); open = null; });
@@ -188,13 +198,34 @@ for (const a of DATA.areas) {
 }
 // labels never cover a dot or another label: Les Sybelles places its name first and always keeps it (the owner's
 // rule: always visible on a map, in the same style as the others); then the larger area first, to the right of its
-// dot, else to the left; with no room the name shows on hover only (until zoomed in)
+// dot, else to the left; with no room the name shows on hover only (until zoomed in). The major mountains come right
+// after Les Sybelles and are never dropped: the side where the name covers least
+const SIDES = ['r', 'l', 't', 'b', 'tr', 'tl', 'br', 'bl'];
 function declutter() {
   const box = (el) => el.getBoundingClientRect();
   const hits = (r, list) => list.some(s => !(r.right + 4 < s.left || r.left - 4 > s.right || r.bottom + 2 < s.top || r.top - 2 > s.bottom));
   const edge = box(map.getContainer()), cut = r => r.left < edge.left + 4 && r.right > edge.left || r.right > edge.right - 4 && r.left < edge.right; // a name cut by the map's edge
   const taken = marks.map(m => box(m.el.querySelector('i')));
+  const over = (r, list, pad) => list.reduce((t, s) => t + Math.max(0, Math.min(r.right, s.right) - Math.max(r.left, s.left) + pad) * Math.max(0, Math.min(r.bottom, s.bottom) - Math.max(r.top, s.top) + pad), 0);
+  const nameSummits = () => {
+    map.getContainer().classList.toggle('near', map.getZoom() >= 8); map.getContainer().classList.toggle('mid', map.getZoom() >= 5.5);
+    const dots = taken.slice(0, marks.length), names = [...taken.slice(marks.length), ...[...map.getContainer().querySelectorAll('.maplibregl-ctrl-group')].map(box)], tris = summits.map(el => box(el.querySelector('i')));
+    summits.forEach((el, k) => {
+      const span = el.querySelector('span'); let best = null;
+      for (const side of SIDES) {
+        el.dataset.side = side; const r = box(span);
+        // another name (or a map button) is worst to cover, then the map's edge, then a dot or a triangle
+        const cost = over(r, names, 2) * 50 + (cut(r) ? 2000 : 0) + over(r, dots, 1) + over(r, tris.filter((t, j) => j !== k), 1) * 3;
+        if (!best || cost < best.cost) best = { side, r, cost };
+        if (!cost) break;
+      }
+      el.dataset.side = best.side; names.push(best.r); taken.push(best.r);
+    });
+    taken.push(...tris);
+  };
+  let named = false;
   for (const m of [...marks].sort((a, b) => b.home - a.home || b.km - a.km)) {
+    if (!m.home && !named) { named = true; nameSummits(); }
     const span = m.el.querySelector('span'), own = box(m.el.querySelector('i')), others = taken.filter(t => t.x !== own.x || t.y !== own.y);
     m.el.classList.remove('nolabel', 'left');
     if (!cut(box(span)) && !hits(box(span), others)) { taken.push(box(span)); continue; }

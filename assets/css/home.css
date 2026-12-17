@@ -43,13 +43,26 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 .top .langs a[aria-current] { background: var(--ink); color: #11181f; text-decoration: none; }
 
 .hero { position: relative; }
-#alps-map { height: calc(100vh - 57px); min-height: 460px; max-height: 1000px; background: var(--bg); }
+#alps-map { isolation: isolate; /* its labels stay under the title card */ height: calc(100vh - 57px); min-height: 460px; max-height: 1000px; background: var(--bg); }
 .intro { position: absolute; left: 22px; bottom: 26px; max-width: 420px; padding: 18px 20px; background: var(--bg); border-radius: 6px; pointer-events: none; }
 .intro h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.12; }
 .intro p { margin: 0 0 6px; color: var(--ink-2); font-size: 15px; }
 .intro .hint { color: var(--accent); margin: 0; font-size: 14px; font-weight: 600; }
 
 .city { color: rgba(220, 230, 245, 0.55); font: 500 12px var(--font); pointer-events: none; text-shadow: 0 1px 3px #000; white-space: nowrap; }
+/* major mountains (assets/js/major-peaks.js): a triangle on the summit and the name in italics, never hidden */
+.summit { width: 10px; height: 9px; pointer-events: none; z-index: 1; } /* above the dots, whose own name comes on top when pointed at */
+.area:hover, .area.on { z-index: 2; }
+.summit i { display: block; width: 10px; height: 9px; background: #fff; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.summit span { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); white-space: nowrap; font: italic 600 13px/1.2 var(--head); color: #fff; text-shadow: 0 0 2px #11181f, 0 0 3px #11181f, 0 1px 3px #11181f; }
+.summit small { display: none; font-size: 12px; font-weight: 500; }
+.near .summit small { display: inline; }
+.summit[data-side$="l"] span { left: auto; right: 13px; }
+.summit[data-side="t"] span, .summit[data-side="b"] span { left: 50%; right: auto; transform: translateX(-50%); }
+.summit[data-side^="t"] span { top: auto; bottom: 9px; }
+.summit[data-side^="b"] span { top: 10px; }
+.summit[data-side="tr"] span, .summit[data-side="br"] span { left: 6px; transform: none; }
+.summit[data-side="tl"] span, .summit[data-side="bl"] span { right: 6px; transform: none; }
 .area { --r: 14px; display: flex; /* no position here: MapLibre's .maplibregl-marker must stay absolute, or the dots stack in flow and drift south */ align-items: center; gap: 7px; padding: 0; border: 0; background: none; cursor: pointer; font: 700 13px var(--font); color: var(--ink); }
 /* flat marker: white dot, thin dark ring; the name in a small dark label */
 .area i { width: var(--r); height: var(--r); border-radius: 50%; background: #fff; border: 2px solid #11181f; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); transition: transform 0.15s, background 0.15s; }
@@ -109,6 +122,8 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 .resorts li p { margin: 6px 0 0; }
 
 @media (max-width: 640px) {
+  #alps-map:not(.mid) .summit span { font-size: 11px; } /* the whole arc on a phone */
+  #alps-map:not(.mid) .summit i { width: 8px; height: 7px; margin: 1px; }
   .top { flex-wrap: wrap; gap: 8px 10px; padding: 8px 12px; }
   .top .pick { order: 3; flex-basis: 100%; }
   .top .pick input { width: 100%; }

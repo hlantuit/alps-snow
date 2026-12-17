@@ -3,7 +3,8 @@
 // layers below the hillshade; the runs pages add the selected run, routes and marks on top.
 import { dataUrl } from './site.js';
 import { COUNTRY, DOMAIN_INFO } from './config.js';
-import { L } from './i18n.js';
+import { L, fmt } from './i18n.js';
+import { labelMajorPeaks } from './major-peaks.js';
 
 const maplibregl = window.maplibregl;
 const WMS = 'https://data.geopf.fr/wms-r', WMTS = 'https://data.geopf.fr/wmts';
@@ -255,6 +256,7 @@ export function createBaseMap(container, opts = {}) {
   if (window.ResizeObserver) new ResizeObserver(() => map.resize()).observe(typeof container === 'string' ? document.getElementById(container) : container);
 
   const api = { map, ready: false };
+  if (!mini) labelMajorPeaks(map, tileBounds, fmt); // no names on mini maps
   const get = async (url, opt) => { try { const r = await fetch(url, opt); return r.ok ? r.json() : null; } catch (e) { return null; } };
   // runs and lifts first (small); buildings (several MB) only once someone zooms in far enough to see them
   api.loaded = new Promise(resolve => map.on('load', async () => {
