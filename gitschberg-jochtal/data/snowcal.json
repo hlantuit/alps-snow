@@ -1,0 +1,372 @@
+{
+ "generated": "2026-12-18T05:26:57.409Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Gitschberg Jochtal 1414 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Province of Bolzano weather service, snow depth at 06 UTC (HS), CC0",
+ "stations": [
+  {
+   "id": "66100SF",
+   "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+   "z": 2050,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.6,
+   "weight": 0.35
+  },
+  {
+   "id": "80100SF",
+   "name": "Pennes Val Tramin / Pens Tramintal",
+   "z": 2100,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.6,
+   "weight": 0.3
+  },
+  {
+   "id": "53200SF",
+   "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+   "z": 2155,
+   "slope": 0,
+   "aspect": null,
+   "km": 20,
+   "weight": 0.19
+  },
+  {
+   "id": "31810SF",
+   "name": "Ladurns",
+   "z": 1960,
+   "slope": 0,
+   "aspect": null,
+   "km": 26.9,
+   "weight": 0.11
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 0,
+   "stations": 0
+  },
+  {
+   "winter": "2023-24",
+   "observations": 997,
+   "stations": 4
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1026,
+   "stations": 4
+  },
+  {
+   "winter": "2025-26",
+   "observations": 993,
+   "stations": 4
+  },
+  {
+   "winter": "2026-27",
+   "observations": 308,
+   "stations": 4
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": null,
+    "calibrated": null
+   },
+   "live": {
+    "default": null,
+    "calibrated": null
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 0,
+    "free": {
+     "default": null,
+     "calibrated": null
+    },
+    "live": {
+     "default": null,
+     "calibrated": null
+    },
+    "params": {
+     "k": 1.75,
+     "dT": -0.813,
+     "grad": 0.475,
+     "ddfW": 0.813,
+     "ddfS": 5.5,
+     "twMid": 1.063,
+     "tauCold": 33.75,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 997,
+    "free": {
+     "default": 67.3,
+     "calibrated": 67.3
+    },
+    "live": {
+     "default": 20.6,
+     "calibrated": 20.6
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1026,
+    "free": {
+     "default": 48.5,
+     "calibrated": 48.5
+    },
+    "live": {
+     "default": 21.4,
+     "calibrated": 21.4
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 993,
+    "free": {
+     "default": 31.4,
+     "calibrated": 31.4
+    },
+    "live": {
+     "default": 8.7,
+     "calibrated": 8.7
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 308,
+    "free": {
+     "default": 8.3,
+     "calibrated": 8.3
+    },
+    "live": {
+     "default": 5.7,
+     "calibrated": 5.7
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 2,
+     "ddfS": 5,
+     "twMid": 0.75,
+     "tauCold": 120,
+     "rhoCold": 350
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": []
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "66100SF",
+     "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+     "z": 2050,
+     "n": 230,
+     "rmse": 47.6,
+     "bias": -35.8
+    },
+    {
+     "id": "80100SF",
+     "name": "Pennes Val Tramin / Pens Tramintal",
+     "z": 2100,
+     "n": 255,
+     "rmse": 77.2,
+     "bias": -58.8
+    },
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 256,
+     "rmse": 71.8,
+     "bias": -60.3
+    },
+    {
+     "id": "31810SF",
+     "name": "Ladurns",
+     "z": 1960,
+     "n": 256,
+     "rmse": 83.1,
+     "bias": -66.3
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "66100SF",
+     "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+     "z": 2050,
+     "n": 257,
+     "rmse": 41,
+     "bias": -29.6
+    },
+    {
+     "id": "80100SF",
+     "name": "Pennes Val Tramin / Pens Tramintal",
+     "z": 2100,
+     "n": 256,
+     "rmse": 50.5,
+     "bias": -34.2
+    },
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 256,
+     "rmse": 54.8,
+     "bias": -43.5
+    },
+    {
+     "id": "31810SF",
+     "name": "Ladurns",
+     "z": 1960,
+     "n": 257,
+     "rmse": 53.3,
+     "bias": -38.6
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "66100SF",
+     "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+     "z": 2050,
+     "n": 257,
+     "rmse": 24.1,
+     "bias": -18
+    },
+    {
+     "id": "80100SF",
+     "name": "Pennes Val Tramin / Pens Tramintal",
+     "z": 2100,
+     "n": 244,
+     "rmse": 31,
+     "bias": -22.8
+    },
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 257,
+     "rmse": 40.3,
+     "bias": -32.4
+    },
+    {
+     "id": "31810SF",
+     "name": "Ladurns",
+     "z": 1960,
+     "n": 235,
+     "rmse": 35.1,
+     "bias": -25.2
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "66100SF",
+     "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
+     "z": 2050,
+     "n": 77,
+     "rmse": 5.7,
+     "bias": -2.2
+    },
+    {
+     "id": "80100SF",
+     "name": "Pennes Val Tramin / Pens Tramintal",
+     "z": 2100,
+     "n": 77,
+     "rmse": 7.8,
+     "bias": -4.2
+    },
+    {
+     "id": "53200SF",
+     "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
+     "z": 2155,
+     "n": 77,
+     "rmse": 9.5,
+     "bias": -5.9
+    },
+    {
+     "id": "31810SF",
+     "name": "Ladurns",
+     "z": 1960,
+     "n": 77,
+     "rmse": 13.2,
+     "bias": -7.9
+    }
+   ]
+  }
+ ]
+}
