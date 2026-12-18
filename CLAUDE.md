@@ -226,7 +226,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   (`social-approve.yml`, only the owner's comments count); `social-daily.yml` posts at 16:13 UTC, again at 18:13 if the first run failed. **Nothing goes out without
   that ok** except the radar and Sunday's check (live figures). Media go through `live.sh save`, then publish.yml (about half an hour until online). All are started by heartbeat.yml: GitHub's own cron ran hours late. Posted: `social/history.json` (nothing repeats).
   Runs named with their colour, and "every run", only from areas matched to the resort's map (`checkedAreas()`). Test: `try.mjs <kind> <out> [seed] [date] [area]`, `STILLS=0,5`.
-  Each post shows its scientific level by one quiet line on how it was measured (`.foot b`), never by a claim or a comparison with other sites (owner, 17 Dec 2026).
+  Captions in EN, FR and DE (Swiss spelling, numbers de-CH; owner, 18 Dec 2026); pictures stay EN + FR. Each post shows its scientific level by one quiet line on how it was measured (`.foot b`), never by a claim or a comparison with other sites (owner, 17 Dec 2026).
   After four weeks (mid-January 2027) compare shares, saves and comments and drop the two weakest series.
 
 ## Working rules

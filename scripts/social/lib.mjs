@@ -8,7 +8,7 @@ export const FPS = 30, W = 1080;
 export const COLOUR = { green: '#12934b', blue: '#1f6fe0', red: '#e02f34', black: '#000000' };
 export const NAME = { green: ['green', 'verte'], blue: ['blue', 'bleue'], red: ['red', 'rouge'], black: ['black', 'noire'] };
 export const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
-export const num = (x, lang = 'en', d = 0) => (+x).toLocaleString(lang === 'fr' ? 'fr-FR' : 'en-GB', { minimumFractionDigits: d, maximumFractionDigits: d });
+export const num = (x, lang = 'en', d = 0) => (+x).toLocaleString(lang === 'fr' ? 'fr-FR' : lang === 'de' ? 'de-CH' : 'en-GB', { minimumFractionDigits: d, maximumFractionDigits: d });
 export const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
 export const LANGS = '🌍 Available in EN · FR · DE · NL · IT';
 

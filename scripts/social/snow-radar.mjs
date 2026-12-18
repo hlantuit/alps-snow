@@ -77,10 +77,11 @@ const extra = home && home.rank > TOPN ? home : null;
 const max = rows[0].topCm, dry = max < 5;
 
 // ── texts ──
-const fmtD = (d, lang, o) => new Intl.DateTimeFormat(lang === 'fr' ? 'fr-FR' : 'en-GB', { timeZone: 'UTC', ...o }).format(new Date(d + 'T12:00:00Z'));
+const loc = lang => (lang === 'fr' ? 'fr-FR' : lang === 'de' ? 'de-CH' : 'en-GB');
+const fmtD = (d, lang, o) => new Intl.DateTimeFormat(loc(lang), { timeZone: 'UTC', ...o }).format(new Date(d + 'T12:00:00Z'));
 const span = lang => `${fmtD(days[0], lang, { day: 'numeric', month: 'short' })} – ${fmtD(days.at(-1), lang, { day: 'numeric', month: 'short' })}`;
 const cm = x => `${Math.round(x)} cm`;
-const n0 = (x, lang) => Math.round(x).toLocaleString(lang === 'fr' ? 'fr-FR' : 'en-GB');
+const n0 = (x, lang) => Math.round(x).toLocaleString(loc(lang));
 const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
 const top5 = rows.slice(0, 5);
 // the country pages. Oberstdorf-Kleinwalsertal spans the border and counts as Germany here; Malbun (Liechtenstein) goes with Switzerland
@@ -106,11 +107,18 @@ const caption = (() => {
        '', ...top5.map((r, i) => `${i + 1}. ${r.name} : ${cm(r.topCm)} en haut · ${cm(r.baseCm)} en bas`),
        ...(home && home.rank > 5 ? [`… ${home.name} : ${cm(home.topCm)} en haut · ${cm(home.baseCm)} en bas`] : []),
        '', `Plus grosse journée sur les Alpes : ${fmtD(peakDay, 'fr', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
-  const foot = ['', 'On Sunday we publish how far off this forecast was, against the snow stations. · Dimanche, nous publions l’écart entre cette prévision et les stations de mesure.', 'Forecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day: link in bio.', '🌍 Available in EN · FR · DE · NL · IT',
+  const de = dry
+    ? [`❄️ Schneeradar · ${span('de')}`, `Trockene Woche in den Alpen: höchstens ${cm(max)} am Gipfel von ${rows[0].name}. Eine gute Woche für präparierte Pisten und Sonne.`]
+    : [`❄️ Schneeradar · ${span('de')}`, `Bis zu ${cm(max)} Neuschnee am Gipfel von ${rows[0].name} (${n0(rows[0].top.z, 'de')} m) erwartet, das meiste am ${fmtD(rows[0].bestDay, 'de', { weekday: 'long' })}.`,
+       '', ...top5.map((r, i) => `${i + 1}. ${r.name}: ${cm(r.topCm)} oben · ${cm(r.baseCm)} unten`),
+       ...(home && home.rank > 5 ? [`… ${home.name}: ${cm(home.topCm)} oben · ${cm(home.baseCm)} unten`] : []),
+       '', `Stärkster Tag in den Alpen: ${fmtD(peakDay, 'de', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
+  const foot = ['', 'On Sunday we publish how far off this forecast was, against the snow stations. · Dimanche, nous publions l’écart entre cette prévision et les stations de mesure. · Am Sonntag zeigen wir, wie weit diese Prognose von den Schneestationen abwich.', 'Forecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day: link in bio.', '🌍 Available in EN · FR · DE · NL · IT',
     '', ['#ski', '#skiing', '#snow', '#powder', '#alps', '#snowforecast', '#neige', '#alpes', '#schnee', '#skifahren', '#sciare', ...top5.slice(0, 3).map(r => tag(r.name)), tag('Les Sybelles')].filter((x, i, a) => a.indexOf(x) === i).join(' ')];
   en.push('', '👉 Swipe: France · Switzerland & Germany · Austria & Italy');
   fr.push('', '👉 Balayez : France · Suisse et Allemagne · Autriche et Italie');
-  return [...en, '', '—', '', ...fr, ...foot].join('\n');
+  de.push('', '👉 Wischen: Frankreich · Schweiz und Deutschland · Österreich und Italien');
+  return [...en, '', '—', '', ...fr, '', '—', '', ...de, ...foot].join('\n');
 })();
 
 // ── reel: vertical video 1080 × 1920, 10 s at 30 fps, drawn frame by frame in Chromium and encoded by ffmpeg ──

@@ -53,15 +53,15 @@ const read = async (lang, shot) => {
   }
   await pg.close(); return { ...meta, url };
 };
-const en = await read('en', true), fr = await read('fr', false);
+const en = await read('en', true), fr = await read('fr', false), de = await read('de', false).catch(() => null); // German: in the caption when the post has a German page
 if (!en.title || !fr.title) throw new Error('title missing on the published page');
 
 // ── texts ──
 const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
 const caption = [
-  `📊 ${en.title}`, '', en.desc, '', '—', '', `📊 ${fr.title}`, '', fr.desc, '',
+  `📊 ${en.title}`, '', en.desc, '', '—', '', `📊 ${fr.title}`, '', fr.desc, '', ...(de?.title ? ['—', '', `📊 ${de.title}`, '', de.desc, ''] : []),
   '🌍 Available in EN · FR · DE · NL · IT',
-  'Full analysis with every ski area: link in bio · Analyse complète, toutes les stations : lien en bio.',
+  'Full analysis with every ski area: link in bio · Analyse complète, toutes les stations : lien en bio · Ganze Analyse mit allen Skigebieten: Link in der Bio.',
   `Photo: ${photo.author}, ${photo.license} (${photo.site}).`,
   '', ['#ski', '#skiing', '#alps', '#alpes', '#skiresort', '#data', '#dataviz', '#neige', '#montagne', tag('Les Sybelles')].join(' '),
 ].join('\n');
