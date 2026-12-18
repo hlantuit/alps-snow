@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-10T17:12:46.588Z",
+ "generated": "2026-12-18T16:39:17.894Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.163,
+  "k": 1.175,
   "dT": -0.063,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 5.625,
-  "twMid": -0.219,
-  "tauCold": 138.75,
+  "ddfS": 5.75,
+  "twMid": -0.25,
+  "tauCold": 135,
   "rhoCold": 447.5
  },
  "defaults": {
@@ -131,19 +131,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 270,
-   "stations": 7
+   "observations": 353,
+   "stations": 9
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 35.5,
-    "calibrated": 34.6
+    "default": 35.3,
+    "calibrated": 33.7
    },
    "live": {
-    "default": 23.9,
-    "calibrated": 22.7
+    "default": 23.8,
+    "calibrated": 22.6
    }
   },
   "heldOut": [
@@ -165,7 +165,7 @@
      "ddfW": 0.1,
      "ddfS": 5.875,
      "twMid": -0.406,
-     "tauCold": 138.75,
+     "tauCold": 142.5,
      "rhoCold": 450
     }
    },
@@ -174,21 +174,21 @@
     "n": 1480,
     "free": {
      "default": 34.8,
-     "calibrated": 49.7
+     "calibrated": 47.7
     },
     "live": {
      "default": 26.8,
-     "calibrated": 25.1
+     "calibrated": 25
     },
     "params": {
-     "k": 1.3,
-     "dT": 0,
+     "k": 1.275,
+     "dT": 0.188,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.25,
-     "twMid": 0.031,
-     "tauCold": 60,
-     "rhoCold": 397.5
+     "ddfS": 5.75,
+     "twMid": 0.219,
+     "tauCold": 75,
+     "rhoCold": 400
     }
    },
    {
@@ -196,20 +196,20 @@
     "n": 1569,
     "free": {
      "default": 30.3,
-     "calibrated": 24.5
+     "calibrated": 24.3
     },
     "live": {
      "default": 21,
      "calibrated": 21.2
     },
     "params": {
-     "k": 1.087,
-     "dT": -0.313,
+     "k": 1.1,
+     "dT": -0.25,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.5,
-     "twMid": -0.375,
-     "tauCold": 157.5,
+     "ddfS": 5.625,
+     "twMid": -0.313,
+     "tauCold": 153.75,
      "rhoCold": 450
     }
    },
@@ -218,11 +218,11 @@
     "n": 1597,
     "free": {
      "default": 43.9,
-     "calibrated": 34.3
+     "calibrated": 34.1
     },
     "live": {
      "default": 26.5,
-     "calibrated": 23.6
+     "calibrated": 23.7
     },
     "params": {
      "k": 1,
@@ -231,20 +231,20 @@
      "ddfW": 0.1,
      "ddfS": 5.125,
      "twMid": 0.188,
-     "tauCold": 112.5,
-     "rhoCold": 400
+     "tauCold": 123.75,
+     "rhoCold": 402.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 270,
+    "n": 353,
     "free": {
-     "default": 8.9,
-     "calibrated": 9.4
+     "default": 11.2,
+     "calibrated": 10.8
     },
     "live": {
-     "default": 8.4,
-     "calibrated": 9.1
+     "default": 10.5,
+     "calibrated": 10.8
     },
     "params": {
      "k": 1.163,
@@ -269,24 +269,24 @@
      "name": "Courchevel",
      "z": 1780,
      "n": 159,
-     "rmse": 26.1,
-     "bias": -23.3
+     "rmse": 26.2,
+     "bias": -23.4
     },
     {
      "id": "73015400",
      "name": "Méribel-Mottaret",
      "z": 1700,
      "n": 141,
-     "rmse": 21.3,
-     "bias": -18.6
+     "rmse": 21.8,
+     "bias": -19
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
      "n": 147,
-     "rmse": 36.9,
-     "bias": 31.6
+     "rmse": 36.7,
+     "bias": 31.4
     },
     {
      "id": "73257001",
@@ -301,16 +301,16 @@
      "name": "Orelle",
      "z": 2356,
      "n": 148,
-     "rmse": 25.2,
-     "bias": 19.3
+     "rmse": 25.9,
+     "bias": 20.1
     },
     {
      "id": "73150400",
      "name": "La Plagne",
      "z": 1980,
      "n": 217,
-     "rmse": 13.4,
-     "bias": -7.3
+     "rmse": 13.2,
+     "bias": -7.4
     }
    ]
   },
@@ -322,56 +322,56 @@
      "name": "Courchevel",
      "z": 1780,
      "n": 155,
-     "rmse": 13.6,
-     "bias": -7.9
+     "rmse": 14,
+     "bias": -8.3
     },
     {
      "id": "73015400",
      "name": "Méribel-Mottaret",
      "z": 1700,
      "n": 141,
-     "rmse": 9.6,
-     "bias": -3.1
+     "rmse": 9.8,
+     "bias": -3.6
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
      "n": 128,
-     "rmse": 72.4,
-     "bias": 68.9
+     "rmse": 72.1,
+     "bias": 68.4
     },
     {
      "id": "73257005",
      "name": "Val Thorens (auto)",
      "z": 2277,
      "n": 258,
-     "rmse": 47.2,
-     "bias": 41.4
+     "rmse": 47.7,
+     "bias": 41.9
     },
     {
      "id": "73257001",
      "name": "Saint-Martin-de-Belleville",
      "z": 1443,
      "n": 258,
-     "rmse": 6.8,
-     "bias": 3.7
+     "rmse": 6.7,
+     "bias": 3.6
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 118,
-     "rmse": 74.7,
-     "bias": 73.7
+     "rmse": 75.7,
+     "bias": 74.8
     },
     {
      "id": "73150004",
      "name": "La Plagne (auto)",
      "z": 2120,
      "n": 258,
-     "rmse": 41,
-     "bias": 33.9
+     "rmse": 41.3,
+     "bias": 34.2
     },
     {
      "id": "73150400",
@@ -379,7 +379,7 @@
      "z": 1980,
      "n": 164,
      "rmse": 19,
-     "bias": 15.5
+     "bias": 15.7
     }
    ]
   },
@@ -391,7 +391,7 @@
      "name": "Courchevel",
      "z": 1780,
      "n": 146,
-     "rmse": 21.9,
+     "rmse": 21.8,
      "bias": -19.7
     },
     {
@@ -400,14 +400,14 @@
      "z": 1700,
      "n": 140,
      "rmse": 13.4,
-     "bias": -10.3
+     "bias": -10.5
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
      "n": 125,
-     "rmse": 43.2,
+     "rmse": 43.3,
      "bias": 38.5
     },
     {
@@ -415,48 +415,48 @@
      "name": "Val Thorens",
      "z": 2283,
      "n": 105,
-     "rmse": 39.6,
-     "bias": -37.8
+     "rmse": 38.7,
+     "bias": -37
     },
     {
      "id": "73257005",
      "name": "Val Thorens (auto)",
      "z": 2277,
      "n": 257,
-     "rmse": 21.3,
-     "bias": -16.9
+     "rmse": 20.9,
+     "bias": -16.6
     },
     {
      "id": "73257001",
      "name": "Saint-Martin-de-Belleville",
      "z": 1443,
      "n": 257,
-     "rmse": 10.8,
-     "bias": 6.2
+     "rmse": 10.6,
+     "bias": 6.1
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 130,
-     "rmse": 12.8,
-     "bias": -0.3
+     "rmse": 12.9,
+     "bias": 0.5
     },
     {
      "id": "73150004",
      "name": "La Plagne (auto)",
      "z": 2120,
      "n": 257,
-     "rmse": 12,
-     "bias": 3.4
+     "rmse": 11.9,
+     "bias": 3.8
     },
     {
      "id": "73150400",
      "name": "La Plagne",
      "z": 1980,
      "n": 152,
-     "rmse": 15.1,
-     "bias": -7.2
+     "rmse": 14.7,
+     "bias": -6.7
     }
    ]
   },
@@ -468,7 +468,7 @@
      "name": "Courchevel",
      "z": 1780,
      "n": 134,
-     "rmse": 39.8,
+     "rmse": 39.7,
      "bias": -37
     },
     {
@@ -477,63 +477,63 @@
      "z": 1700,
      "n": 149,
      "rmse": 18.7,
-     "bias": -15.6
+     "bias": -15.5
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
      "n": 115,
-     "rmse": 20.6,
-     "bias": 15.3
+     "rmse": 20.9,
+     "bias": 15.6
     },
     {
      "id": "73257405",
      "name": "Val Thorens",
      "z": 2283,
      "n": 150,
-     "rmse": 38.1,
-     "bias": -29.1
+     "rmse": 37.4,
+     "bias": -28.5
     },
     {
      "id": "73257005",
      "name": "Val Thorens (auto)",
      "z": 2277,
      "n": 257,
-     "rmse": 16.2,
-     "bias": -0.2
+     "rmse": 15.8,
+     "bias": 0.1
     },
     {
      "id": "73257001",
      "name": "Saint-Martin-de-Belleville",
      "z": 1443,
      "n": 253,
-     "rmse": 8.3,
-     "bias": 2.9
+     "rmse": 8,
+     "bias": 2.8
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 143,
-     "rmse": 10.4,
-     "bias": 0.6
+     "rmse": 10.5,
+     "bias": 1.2
     },
     {
      "id": "73150004",
      "name": "La Plagne (auto)",
      "z": 2120,
      "n": 257,
-     "rmse": 17.5,
-     "bias": -2.2
+     "rmse": 17.2,
+     "bias": -2
     },
     {
      "id": "73150400",
      "name": "La Plagne",
      "z": 1980,
      "n": 139,
-     "rmse": 39.1,
-     "bias": -37.3
+     "rmse": 38.8,
+     "bias": -37
     }
    ]
   },
@@ -544,57 +544,73 @@
      "id": "73227400",
      "name": "Courchevel",
      "z": 1780,
-     "n": 16,
+     "n": 24,
      "rmse": 6.5,
-     "bias": -4
+     "bias": -4.7
     },
     {
      "id": "73015400",
      "name": "Méribel-Mottaret",
      "z": 1700,
-     "n": 18,
-     "rmse": 4,
-     "bias": -1.9
+     "n": 25,
+     "rmse": 3.8,
+     "bias": -1.8
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
-     "n": 14,
-     "rmse": 13.2,
-     "bias": 10.6
+     "n": 21,
+     "rmse": 16.4,
+     "bias": 14.1
     },
     {
      "id": "73257405",
      "name": "Val Thorens",
      "z": 2283,
-     "n": 16,
-     "rmse": 15.2,
-     "bias": 9.9
+     "n": 23,
+     "rmse": 12.9,
+     "bias": 8.1
     },
     {
      "id": "73257005",
      "name": "Val Thorens (auto)",
      "z": 2277,
-     "n": 68,
-     "rmse": 9.8,
-     "bias": 4.2
+     "n": 76,
+     "rmse": 9.4,
+     "bias": 4
     },
     {
      "id": "73257001",
      "name": "Saint-Martin-de-Belleville",
      "z": 1443,
-     "n": 69,
-     "rmse": 2.7,
-     "bias": -0.9
+     "n": 77,
+     "rmse": 3.1,
+     "bias": -1.4
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 15,
+     "rmse": 16.2,
+     "bias": 14
     },
     {
      "id": "73150004",
      "name": "La Plagne (auto)",
      "z": 2120,
-     "n": 69,
-     "rmse": 13,
-     "bias": -5.3
+     "n": 77,
+     "rmse": 13.8,
+     "bias": -6.8
+    },
+    {
+     "id": "73150400",
+     "name": "La Plagne",
+     "z": 1980,
+     "n": 15,
+     "rmse": 14.9,
+     "bias": -14.4
     }
    ]
   }
