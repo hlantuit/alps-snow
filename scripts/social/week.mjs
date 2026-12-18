@@ -2,6 +2,7 @@
 //   node scripts/social/week.mjs prepare [monday]        makes Monday, Tuesday, Wednesday, Friday and Saturday (series.mjs) in social/week/
 //   node scripts/social/week.mjs reply "<the owner's words>"   ok · ok except tue · no wed · new tue (a new one is made and waits for an ok)
 //   node scripts/social/week.mjs today                   today's post as social/week/today.json (Sunday's is made now); output none=1 when nothing is due
+// week.json may also hold `extra`: posts for days outside the week (date, ok, media in a subfolder), posted the same way.
 //   node scripts/social/week.mjs posted                  after post-instagram.mjs: notes it in week.json and history.json
 // Nothing is ever posted without `ok: true` in week.json, except Thursday's snow radar (social.yml) and Sunday's check, made from that day's figures.
 // social/week/index.html shows the week (not indexed, not linked). Env TODAY=YYYY-MM-DD for a test.
@@ -49,10 +50,10 @@ if (cmd === 'prepare') {
   if (d === 'sun') {
     const md = today.slice(5); if (md < '11-15' && md > '04-30') none('no snow check in summer');
     const r = spawnSync(process.execPath, ['scripts/social/snow-check.mjs', 'check', DIR], { stdio: 'inherit' }); if (r.status !== 0) throw new Error('snow check failed'); p = JSON.parse(fs.readFileSync(`${DIR}/sun.json`, 'utf8'));
-  } else { p = fs.existsSync(FILE) ? load().days[d] : null; if (!p || p.date !== today) none('nothing prepared for today'); if (p.ok !== true) none(`${p.title}: not approved, not posted`); }
+  } else { const w = fs.existsSync(FILE) ? load() : null; p = w?.extra?.find(x => x.date === today) || w?.days[d]; if (!p || p.date !== today) none('nothing prepared for today'); if (p.ok !== true) none(`${p.title}: not approved, not posted`); }
   fs.writeFileSync(T, JSON.stringify({ generated: new Date().toISOString(), key, kind: p.kind, keys: p.keys, media: p.media, cover: p.cover, title: p.title, caption: p.caption, posted: null }, null, 1)); out('title', p.title);
 } else if (cmd === 'posted') {
   const p = JSON.parse(fs.readFileSync(`${DIR}/today.json`, 'utf8')); if (!p.posted) throw new Error('nothing was posted');
   const h = fs.existsSync(L.HISTORY) ? JSON.parse(fs.readFileSync(L.HISTORY, 'utf8')) : []; if (!h.some(x => x.key === p.key)) h.push({ key: p.key, kind: p.kind, keys: p.keys, title: p.title, id: p.posted.id }); fs.writeFileSync(L.HISTORY, JSON.stringify(h, null, 1));
-  const d = p.key.slice(11); if (fs.existsSync(FILE)) { const w = load(); if (w.days[d]?.date === p.key.slice(0, 10)) { w.days[d].posted = p.posted.id; save(w); } }
+  const d = p.key.slice(11); if (fs.existsSync(FILE)) { const w = load(); const x = w.extra?.find(e => e.date === p.key.slice(0, 10)) || (w.days[d]?.date === p.key.slice(0, 10) ? w.days[d] : null); if (x) { x.posted = p.posted.id; save(w); } }
 } else throw new Error('prepare | reply | today | posted');
