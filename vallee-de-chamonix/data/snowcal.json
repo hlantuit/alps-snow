@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:37:45.545Z",
+ "generated": "2026-12-18T22:05:01.081Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -131,19 +131,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 416,
-   "stations": 7
+   "observations": 484,
+   "stations": 8
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 33.5,
-    "calibrated": 41.2
+    "default": 33.6,
+    "calibrated": 43.8
    },
    "live": {
     "default": 24.4,
-    "calibrated": 24.6
+    "calibrated": 24.9
    }
   },
   "heldOut": [
@@ -152,21 +152,21 @@
     "n": 1219,
     "free": {
      "default": 15,
-     "calibrated": 12.6
+     "calibrated": 12.2
     },
     "live": {
      "default": 12,
-     "calibrated": 12
+     "calibrated": 11.8
     },
     "params": {
-     "k": 0.975,
-     "dT": -0.063,
+     "k": 0.963,
+     "dT": -0.188,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.125,
-     "twMid": -0.156,
+     "ddfS": 4.25,
+     "twMid": -0.125,
      "tauCold": 157.5,
-     "rhoCold": 395
+     "rhoCold": 387.5
     }
    },
    {
@@ -174,21 +174,21 @@
     "n": 1854,
     "free": {
      "default": 38.4,
-     "calibrated": 63.8
+     "calibrated": 69.3
     },
     "live": {
      "default": 30.9,
-     "calibrated": 32
+     "calibrated": 32.7
     },
     "params": {
      "k": 1.125,
-     "dT": -0.063,
+     "dT": -0.25,
      "grad": 0,
-     "ddfW": 0.1,
-     "ddfS": 6,
-     "twMid": 1.469,
-     "tauCold": 116.25,
-     "rhoCold": 405
+     "ddfW": 0.35,
+     "ddfS": 6.375,
+     "twMid": 1.938,
+     "tauCold": 112.5,
+     "rhoCold": 402.5
     }
    },
    {
@@ -196,21 +196,21 @@
     "n": 1875,
     "free": {
      "default": 24.7,
-     "calibrated": 24
+     "calibrated": 23.5
     },
     "live": {
      "default": 20.1,
      "calibrated": 21
     },
     "params": {
-     "k": 0.9,
-     "dT": -0.5,
+     "k": 0.912,
+     "dT": -0.438,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 3.875,
-     "twMid": -0.375,
-     "tauCold": 180,
-     "rhoCold": 387.5
+     "twMid": -0.313,
+     "tauCold": 176.25,
+     "rhoCold": 385
     }
    },
    {
@@ -218,33 +218,33 @@
     "n": 1914,
     "free": {
      "default": 43.8,
-     "calibrated": 40.6
+     "calibrated": 42.6
     },
     "live": {
      "default": 27.5,
-     "calibrated": 25.9
+     "calibrated": 26.3
     },
     "params": {
-     "k": 0.925,
+     "k": 0.938,
      "dT": -0.313,
-     "grad": 0.013,
-     "ddfW": 0.625,
-     "ddfS": 5.5,
-     "twMid": 0.156,
-     "tauCold": 127.5,
-     "rhoCold": 387.5
+     "grad": 0,
+     "ddfW": 1.313,
+     "ddfS": 5.25,
+     "twMid": 0.563,
+     "tauCold": 131.25,
+     "rhoCold": 382.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 416,
+    "n": 484,
     "free": {
-     "default": 29.5,
-     "calibrated": 30.9
+     "default": 31,
+     "calibrated": 32.6
     },
     "live": {
-     "default": 21.4,
-     "calibrated": 22.3
+     "default": 21,
+     "calibrated": 22
     },
     "params": {
      "k": 0.988,
@@ -560,57 +560,65 @@
      "id": "74056417",
      "name": "La Flégère",
      "z": 1850,
-     "n": 11,
-     "rmse": 62.8,
-     "bias": -61.7
+     "n": 19,
+     "rmse": 58,
+     "bias": -57.1
+    },
+    {
+     "id": "74056416",
+     "name": "Lognan",
+     "z": 1970,
+     "n": 12,
+     "rmse": 44.8,
+     "bias": -44.6
     },
     {
      "id": "74056400",
      "name": "Chamonix-Obs",
      "z": 1043,
-     "n": 61,
-     "rmse": 0.9,
-     "bias": -0.2
+     "n": 69,
+     "rmse": 1.7,
+     "bias": -0.6
     },
     {
      "id": "74056001",
      "name": "Chamonix",
      "z": 1042,
-     "n": 69,
-     "rmse": 0.9,
-     "bias": -0.2
+     "n": 77,
+     "rmse": 1.8,
+     "bias": -0.7
     },
     {
      "id": "74056005",
      "name": "Le Tour",
      "z": 1500,
-     "n": 69,
-     "rmse": 20.1,
-     "bias": -10.1
+     "n": 77,
+     "rmse": 22.9,
+     "bias": -13.2
     },
     {
      "id": "74290003",
      "name": "Vallorcine",
      "z": 1326,
-     "n": 69,
-     "rmse": 14.9,
-     "bias": -7.7
+     "n": 77,
+     "rmse": 17.4,
+     "bias": -10.2
     },
     {
      "id": "74056405",
      "name": "Aiguilles Rouges",
      "z": 2365,
-     "n": 69,
-     "rmse": 37.5,
-     "bias": 26
+     "n": 77,
+     "rmse": 40.2,
+     "bias": 29.4
     },
     {
      "id": "74056421",
      "name": "Couvercle",
      "z": 2758,
-     "n": 68,
-     "rmse": 18.8,
-     "bias": -1
+     "n": 76,
+     "rmse": 21.2,
+     "bias": -4.5
     }
    ]
   }
