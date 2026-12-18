@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:26:57.409Z",
+ "generated": "2026-12-18T06:25:51.376Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -86,7 +86,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 308,
+   "observations": 312,
    "stations": 4
   }
  ],
@@ -192,14 +192,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 308,
+    "n": 312,
     "free": {
-     "default": 8.3,
-     "calibrated": 8.3
+     "default": 8.6,
+     "calibrated": 8.6
     },
     "live": {
-     "default": 5.7,
-     "calibrated": 5.7
+     "default": 5.9,
+     "calibrated": 5.9
     },
     "params": {
      "k": 1,
@@ -338,33 +338,33 @@
      "id": "66100SF",
      "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
      "z": 2050,
-     "n": 77,
-     "rmse": 5.7,
-     "bias": -2.2
+     "n": 78,
+     "rmse": 5.8,
+     "bias": -2.3
     },
     {
      "id": "80100SF",
      "name": "Pennes Val Tramin / Pens Tramintal",
      "z": 2100,
-     "n": 77,
-     "rmse": 7.8,
-     "bias": -4.2
+     "n": 78,
+     "rmse": 7.9,
+     "bias": -4.3
     },
     {
      "id": "53200SF",
      "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
      "z": 2155,
-     "n": 77,
-     "rmse": 9.5,
-     "bias": -5.9
+     "n": 78,
+     "rmse": 9.8,
+     "bias": -6.1
     },
     {
      "id": "31810SF",
      "name": "Ladurns",
      "z": 1960,
-     "n": 77,
-     "rmse": 13.2,
-     "bias": -7.9
+     "n": 78,
+     "rmse": 13.8,
+     "bias": -8.2
     }
    ]
   }
