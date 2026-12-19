@@ -1,0 +1,26 @@
+{
+ "fetched": "2026-12-19T20:13:29.304Z",
+ "updated": "2026-12-19T21:12",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chatel&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Chatel - Sommet",
+   "z": 2200,
+   "total": 90,
+   "quality": "Fraîche",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": 1
+  },
+  {
+   "name": "Chatel - Station",
+   "z": 1100,
+   "total": 5,
+   "quality": "Fraîche",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": null
+  }
+ ],
+ "pistes": {}
+}

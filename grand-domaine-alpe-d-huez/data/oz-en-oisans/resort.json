@@ -1,0 +1,17 @@
+{
+ "fetched": "2026-12-19T07:13:55.335Z",
+ "updated": "2026-12-19T08:13",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=vaujany&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Dôme des Rousses",
+   "z": 2800,
+   "total": 108,
+   "quality": "Douce",
+   "lastSnowfall": null,
+   "lastSnowfallDate": null,
+   "avalancheLevel": 2
+  }
+ ],
+ "pistes": {}
+}
