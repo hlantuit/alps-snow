@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:35:49.804Z",
+ "generated": "2026-12-19T12:12:20.952Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 209,
-   "stations": 3
+   "observations": 263,
+   "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 34.6,
-    "calibrated": 43.2
+    "default": 34.4,
+    "calibrated": 42.9
    },
    "live": {
-    "default": 17.5,
-    "calibrated": 15.5
+    "default": 17.4,
+    "calibrated": 15.4
    }
   },
   "heldOut": [
@@ -138,17 +138,17 @@
     },
     "live": {
      "default": 13,
-     "calibrated": 10.6
+     "calibrated": 10.5
     },
     "params": {
-     "k": 0.988,
-     "dT": 0.063,
+     "k": 0.975,
+     "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 3.75,
      "twMid": -0.75,
      "tauCold": 217.5,
-     "rhoCold": 390
+     "rhoCold": 385
     }
    },
    {
@@ -178,7 +178,7 @@
     "n": 1279,
     "free": {
      "default": 20.3,
-     "calibrated": 22.1
+     "calibrated": 22
     },
     "live": {
      "default": 14.3,
@@ -192,7 +192,7 @@
      "ddfS": 3.125,
      "twMid": -0.75,
      "tauCold": 225,
-     "rhoCold": 387.5
+     "rhoCold": 385
     }
    },
    {
@@ -200,33 +200,33 @@
     "n": 1275,
     "free": {
      "default": 51.4,
-     "calibrated": 50.3
+     "calibrated": 50.2
     },
     "live": {
      "default": 22.3,
      "calibrated": 20
     },
     "params": {
-     "k": 0.813,
-     "dT": 0.063,
+     "k": 0.8,
+     "dT": 0,
      "grad": 0.05,
      "ddfW": 0.1,
      "ddfS": 3.875,
      "twMid": -0.438,
      "tauCold": 195,
-     "rhoCold": 365
+     "rhoCold": 357.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 209,
+    "n": 263,
     "free": {
-     "default": 9.1,
-     "calibrated": 11.5
+     "default": 7.6,
+     "calibrated": 9.9
     },
     "live": {
-     "default": 8.2,
-     "calibrated": 9.3
+     "default": 6.5,
+     "calibrated": 7.4
     },
     "params": {
      "k": 0.975,
@@ -483,26 +483,34 @@
    "winter": "2026-27",
    "stations": [
     {
+     "id": "73034002",
+     "name": "Beaufort-sur-Doron",
+     "z": 1036,
+     "n": 30,
+     "rmse": 2.2,
+     "bias": -0.7
+    },
+    {
      "id": "73093001",
      "name": "Grande Parei (Nivose)",
      "z": 2260,
-     "n": 70,
-     "rmse": 10.7,
-     "bias": 0.2
+     "n": 78,
+     "rmse": 11.9,
+     "bias": -1.8
     },
     {
      "id": "73132003",
      "name": "Col des Saisies",
      "z": 1614,
-     "n": 69,
-     "rmse": 9.7,
-     "bias": -4.4
+     "n": 77,
+     "rmse": 10.5,
+     "bias": -5.5
     },
     {
      "id": "73054001",
      "name": "Bourg-Saint-Maurice",
      "z": 865,
-     "n": 70,
+     "n": 78,
      "rmse": 0,
      "bias": 0
     }
