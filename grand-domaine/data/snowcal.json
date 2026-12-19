@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:32:52.106Z",
+ "generated": "2026-12-19T13:04:45.491Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -104,19 +104,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 104,
-   "stations": 3
+   "observations": 140,
+   "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 26.7,
-    "calibrated": 27.9
+    "default": 26.5,
+    "calibrated": 28.2
    },
    "live": {
-    "default": 16.6,
-    "calibrated": 16.1
+    "default": 16.5,
+    "calibrated": 16
    }
   },
   "heldOut": [
@@ -138,8 +138,8 @@
      "ddfW": 0.1,
      "ddfS": 4,
      "twMid": -0.75,
-     "tauCold": 191.25,
-     "rhoCold": 345
+     "tauCold": 195,
+     "rhoCold": 347.5
     }
    },
    {
@@ -147,21 +147,21 @@
     "n": 842,
     "free": {
      "default": 37,
-     "calibrated": 32.5
+     "calibrated": 33.9
     },
     "live": {
      "default": 18.3,
-     "calibrated": 16.9
+     "calibrated": 16.8
     },
     "params": {
-     "k": 0.713,
-     "dT": -0.813,
+     "k": 0.75,
+     "dT": -0.375,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.625,
-     "twMid": -0.531,
+     "ddfS": 5.5,
+     "twMid": -0.031,
      "tauCold": 157.5,
-     "rhoCold": 370
+     "rhoCold": 390
     }
    },
    {
@@ -182,7 +182,7 @@
      "ddfW": 0.1,
      "ddfS": 3.625,
      "twMid": -0.75,
-     "tauCold": 198.75,
+     "tauCold": 195,
      "rhoCold": 345
     }
    },
@@ -191,7 +191,7 @@
     "n": 848,
     "free": {
      "default": 29,
-     "calibrated": 40.8
+     "calibrated": 40.9
     },
     "live": {
      "default": 18.2,
@@ -199,25 +199,25 @@
     },
     "params": {
      "k": 0.5,
-     "dT": -1.063,
+     "dT": -0.938,
      "grad": 0,
      "ddfW": 1.125,
-     "ddfS": 7.375,
-     "twMid": 0.344,
-     "tauCold": 202.5,
-     "rhoCold": 345
+     "ddfS": 6.875,
+     "twMid": 0.563,
+     "tauCold": 206.25,
+     "rhoCold": 340
     }
    },
    {
     "winter": "2026-27",
-    "n": 104,
+    "n": 140,
     "free": {
-     "default": 18.2,
-     "calibrated": 7.4
+     "default": 13.6,
+     "calibrated": 11.7
     },
     "live": {
-     "default": 4.5,
-     "calibrated": 4.8
+     "default": 5.6,
+     "calibrated": 7.4
     },
     "params": {
      "k": 0.787,
@@ -450,28 +450,36 @@
    "winter": "2026-27",
    "stations": [
     {
+     "id": "73024400",
+     "name": "Valmorel",
+     "z": 1333,
+     "n": 14,
+     "rmse": 5.7,
+     "bias": -3.6
+    },
+    {
      "id": "73257001",
      "name": "Saint-Martin-de-Belleville",
      "z": 1443,
-     "n": 70,
-     "rmse": 8,
-     "bias": 4.1
+     "n": 78,
+     "rmse": 8.7,
+     "bias": 5
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
-     "n": 15,
-     "rmse": 27.1,
-     "bias": 23.5
+     "n": 22,
+     "rmse": 28.8,
+     "bias": 26.3
     },
     {
      "id": "73015400",
      "name": "Méribel-Mottaret",
      "z": 1700,
-     "n": 19,
-     "rmse": 18.8,
-     "bias": 13.5
+     "n": 26,
+     "rmse": 17.3,
+     "bias": 13
     }
    ]
   }
