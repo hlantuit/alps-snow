@@ -1,0 +1,520 @@
+{
+ "generated": "2026-12-19T02:48:28.377Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.5,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 1.25,
+  "ddfS": 5.75,
+  "twMid": -0.75,
+  "tauCold": 153.75,
+  "rhoCold": 407.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Praz de Lys 1470 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr",
+ "stations": [
+  {
+   "id": "74134400",
+   "name": "Les Gets",
+   "z": 1530,
+   "slope": 10,
+   "aspect": 122,
+   "km": 5.8,
+   "weight": 0.62
+  },
+  {
+   "id": "74191003",
+   "name": "Le Pléney (auto)",
+   "z": 1515,
+   "slope": 14,
+   "aspect": 62,
+   "km": 8.4,
+   "weight": 0.5
+  },
+  {
+   "id": "74191406",
+   "name": "Avoriaz",
+   "z": 1768,
+   "slope": 18,
+   "aspect": 32,
+   "km": 15.5,
+   "weight": 0.27
+  },
+  {
+   "id": "74252001",
+   "name": "Saint-Sigismond",
+   "z": 1020,
+   "slope": 15,
+   "aspect": 199,
+   "km": 8,
+   "weight": 0.51
+  },
+  {
+   "id": "74014004",
+   "name": "Flaine (auto)",
+   "z": 1611,
+   "slope": 9,
+   "aspect": 292,
+   "km": 18.1,
+   "weight": 0.22
+  },
+  {
+   "id": "74014400",
+   "name": "Flaine",
+   "z": 1620,
+   "slope": 26,
+   "aspect": 255,
+   "km": 18,
+   "weight": 0.22
+  },
+  {
+   "id": "74136005",
+   "name": "Le Grand-Bornand (auto)",
+   "z": 1430,
+   "slope": 11,
+   "aspect": 350,
+   "km": 21.4,
+   "weight": 0.17
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 1205,
+   "stations": 7
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1386,
+   "stations": 7
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1363,
+   "stations": 7
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1371,
+   "stations": 7
+  },
+  {
+   "winter": "2026-27",
+   "observations": 214,
+   "stations": 3
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 25.9,
+    "calibrated": 23.6
+   },
+   "live": {
+    "default": 16,
+    "calibrated": 16.2
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 1205,
+    "free": {
+     "default": 11.2,
+     "calibrated": 13.1
+    },
+    "live": {
+     "default": 11.1,
+     "calibrated": 10.3
+    },
+    "params": {
+     "k": 1.525,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.25,
+     "ddfS": 5.625,
+     "twMid": -0.75,
+     "tauCold": 165,
+     "rhoCold": 417.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1386,
+    "free": {
+     "default": 14.4,
+     "calibrated": 23
+    },
+    "live": {
+     "default": 13.2,
+     "calibrated": 13.1
+    },
+    "params": {
+     "k": 1.675,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.75,
+     "ddfS": 6.5,
+     "twMid": -0.594,
+     "tauCold": 97.5,
+     "rhoCold": 417.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1363,
+    "free": {
+     "default": 22.8,
+     "calibrated": 19.2
+    },
+    "live": {
+     "default": 17.8,
+     "calibrated": 18.5
+    },
+    "params": {
+     "k": 1.462,
+     "dT": 0.125,
+     "grad": 0,
+     "ddfW": 0.75,
+     "ddfS": 6.125,
+     "twMid": -0.75,
+     "tauCold": 153.75,
+     "rhoCold": 402.5
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1371,
+    "free": {
+     "default": 43.2,
+     "calibrated": 34.2
+    },
+    "live": {
+     "default": 20.8,
+     "calibrated": 21.3
+    },
+    "params": {
+     "k": 1.113,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.563,
+     "ddfS": 4.5,
+     "twMid": 0.031,
+     "tauCold": 195,
+     "rhoCold": 352.5
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 214,
+    "free": {
+     "default": 7,
+     "calibrated": 11.1
+    },
+    "live": {
+     "default": 4.6,
+     "calibrated": 5.2
+    },
+    "params": {
+     "k": 1.538,
+     "dT": 0.188,
+     "grad": 0,
+     "ddfW": 0.938,
+     "ddfS": 5.625,
+     "twMid": -0.75,
+     "tauCold": 150,
+     "rhoCold": 400
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 59,
+     "rmse": 7.5,
+     "bias": -6
+    },
+    {
+     "id": "74191003",
+     "name": "Le Pléney (auto)",
+     "z": 1515,
+     "n": 218,
+     "rmse": 9,
+     "bias": -0.4
+    },
+    {
+     "id": "74191406",
+     "name": "Avoriaz",
+     "z": 1768,
+     "n": 134,
+     "rmse": 26.9,
+     "bias": 20.3
+    },
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 218,
+     "rmse": 3.5,
+     "bias": -0.9
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 218,
+     "rmse": 12.3,
+     "bias": 7.6
+    },
+    {
+     "id": "74014400",
+     "name": "Flaine",
+     "z": 1620,
+     "n": 140,
+     "rmse": 13.7,
+     "bias": 10.3
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 218,
+     "rmse": 14.4,
+     "bias": -9.7
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 85,
+     "rmse": 8.9,
+     "bias": -7.9
+    },
+    {
+     "id": "74191003",
+     "name": "Le Pléney (auto)",
+     "z": 1515,
+     "n": 258,
+     "rmse": 12.6,
+     "bias": 7.5
+    },
+    {
+     "id": "74191406",
+     "name": "Avoriaz",
+     "z": 1768,
+     "n": 126,
+     "rmse": 31.5,
+     "bias": 29.1
+    },
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 258,
+     "rmse": 3.7,
+     "bias": -1.1
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 258,
+     "rmse": 14,
+     "bias": 9.2
+    },
+    {
+     "id": "74014400",
+     "name": "Flaine",
+     "z": 1620,
+     "n": 143,
+     "rmse": 25.2,
+     "bias": 22.4
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 258,
+     "rmse": 30.5,
+     "bias": -19.6
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 95,
+     "rmse": 5.3,
+     "bias": -0.6
+    },
+    {
+     "id": "74191003",
+     "name": "Le Pléney (auto)",
+     "z": 1515,
+     "n": 257,
+     "rmse": 12.4,
+     "bias": 6.2
+    },
+    {
+     "id": "74191406",
+     "name": "Avoriaz",
+     "z": 1768,
+     "n": 112,
+     "rmse": 42.1,
+     "bias": -26.8
+    },
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 257,
+     "rmse": 2.4,
+     "bias": -0.8
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 257,
+     "rmse": 9.1,
+     "bias": 3.3
+    },
+    {
+     "id": "74014400",
+     "name": "Flaine",
+     "z": 1620,
+     "n": 128,
+     "rmse": 24.8,
+     "bias": 14.7
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 257,
+     "rmse": 27,
+     "bias": -18.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "74134400",
+     "name": "Les Gets",
+     "z": 1530,
+     "n": 99,
+     "rmse": 28.9,
+     "bias": -22.2
+    },
+    {
+     "id": "74191003",
+     "name": "Le Pléney (auto)",
+     "z": 1515,
+     "n": 251,
+     "rmse": 9.1,
+     "bias": 0.7
+    },
+    {
+     "id": "74191406",
+     "name": "Avoriaz",
+     "z": 1768,
+     "n": 122,
+     "rmse": 42.4,
+     "bias": -37.9
+    },
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 257,
+     "rmse": 2.9,
+     "bias": -0.1
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 253,
+     "rmse": 9.9,
+     "bias": 0.8
+    },
+    {
+     "id": "74014400",
+     "name": "Flaine",
+     "z": 1620,
+     "n": 135,
+     "rmse": 12.6,
+     "bias": 5
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 254,
+     "rmse": 50.2,
+     "bias": -36.8
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "74252001",
+     "name": "Saint-Sigismond",
+     "z": 1020,
+     "n": 61,
+     "rmse": 0,
+     "bias": 0
+    },
+    {
+     "id": "74014004",
+     "name": "Flaine (auto)",
+     "z": 1611,
+     "n": 76,
+     "rmse": 6,
+     "bias": -2.3
+    },
+    {
+     "id": "74136005",
+     "name": "Le Grand-Bornand (auto)",
+     "z": 1430,
+     "n": 77,
+     "rmse": 23.4,
+     "bias": -13.6
+    }
+   ]
+  }
+ ]
+}
