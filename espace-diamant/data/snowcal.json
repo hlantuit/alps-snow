@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:36:42.902Z",
+ "generated": "2026-12-19T10:13:18.611Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -113,18 +113,18 @@
   },
   {
    "winter": "2026-27",
-   "observations": 129,
-   "stations": 2
+   "observations": 168,
+   "stations": 3
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 32.8,
-    "calibrated": 34.6
+    "default": 32.7,
+    "calibrated": 34.8
    },
    "live": {
-    "default": 17.5,
+    "default": 17.4,
     "calibrated": 16.3
    }
   },
@@ -138,17 +138,17 @@
     },
     "live": {
      "default": 16.5,
-     "calibrated": 14.4
+     "calibrated": 14.2
     },
     "params": {
      "k": 1.125,
-     "dT": -0.188,
+     "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.75,
-     "twMid": -0.25,
-     "tauCold": 180,
-     "rhoCold": 447.5
+     "ddfS": 4.5,
+     "twMid": -0.063,
+     "tauCold": 187.5,
+     "rhoCold": 440
     }
    },
    {
@@ -156,7 +156,7 @@
     "n": 1176,
     "free": {
      "default": 25.5,
-     "calibrated": 52.6
+     "calibrated": 52.7
     },
     "live": {
      "default": 18.9,
@@ -169,8 +169,8 @@
      "ddfW": 0.1,
      "ddfS": 5.625,
      "twMid": 1.469,
-     "tauCold": 198.75,
-     "rhoCold": 415
+     "tauCold": 195,
+     "rhoCold": 412.5
     }
    },
    {
@@ -178,20 +178,20 @@
     "n": 1084,
     "free": {
      "default": 24.6,
-     "calibrated": 18.1
+     "calibrated": 18.2
     },
     "live": {
      "default": 13.2,
-     "calibrated": 15.4
+     "calibrated": 15.3
     },
     "params": {
-     "k": 1.1,
+     "k": 1.113,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 4,
-     "twMid": -0.063,
-     "tauCold": 206.25,
+     "twMid": -0.094,
+     "tauCold": 202.5,
      "rhoCold": 392.5
     }
    },
@@ -200,33 +200,33 @@
     "n": 1083,
     "free": {
      "default": 48.7,
-     "calibrated": 37.9
+     "calibrated": 38.8
     },
     "live": {
      "default": 21.2,
-     "calibrated": 20.7
+     "calibrated": 21
     },
     "params": {
-     "k": 0.863,
-     "dT": -0.063,
+     "k": 0.825,
+     "dT": -0.125,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.875,
-     "twMid": 0.5,
-     "tauCold": 225,
-     "rhoCold": 330
+     "ddfS": 5,
+     "twMid": 0.594,
+     "tauCold": 206.25,
+     "rhoCold": 307.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 129,
+    "n": 168,
     "free": {
-     "default": 7.7,
-     "calibrated": 8.5
+     "default": 7.6,
+     "calibrated": 8
     },
     "live": {
-     "default": 4.3,
-     "calibrated": 4.4
+     "default": 4.1,
+     "calibrated": 4.2
     },
     "params": {
      "k": 1.087,
@@ -494,9 +494,17 @@
      "id": "73132003",
      "name": "Col des Saisies",
      "z": 1614,
-     "n": 68,
-     "rmse": 9.1,
-     "bias": -4.4
+     "n": 77,
+     "rmse": 10.4,
+     "bias": -5.8
+    },
+    {
+     "id": "73034002",
+     "name": "Beaufort",
+     "z": 1036,
+     "n": 30,
+     "rmse": 2.4,
+     "bias": -0.8
     },
     {
      "id": "74173402",
