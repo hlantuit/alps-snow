@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:30:58.368Z",
+ "generated": "2026-12-19T01:35:18.214Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -113,7 +113,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 298,
+   "observations": 322,
    "stations": 5
   }
  ],
@@ -121,7 +121,7 @@
   "rmseCm": {
    "free": {
     "default": 26.6,
-    "calibrated": 28.5
+    "calibrated": 28.2
    },
    "live": {
     "default": 13.2,
@@ -156,21 +156,21 @@
     "n": 1535,
     "free": {
      "default": 16.3,
-     "calibrated": 40.4
+     "calibrated": 39.9
     },
     "live": {
      "default": 12.7,
-     "calibrated": 12.6
+     "calibrated": 12.8
     },
     "params": {
-     "k": 1.25,
-     "dT": -0.75,
+     "k": 1.288,
+     "dT": -0.625,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 5.75,
-     "twMid": -0.75,
-     "tauCold": 153.75,
-     "rhoCold": 360
+     "twMid": -0.719,
+     "tauCold": 146.25,
+     "rhoCold": 362.5
     }
    },
    {
@@ -213,20 +213,20 @@
      "ddfW": 0.1,
      "ddfS": 4.625,
      "twMid": -0.031,
-     "tauCold": 168.75,
+     "tauCold": 172.5,
      "rhoCold": 332.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 298,
+    "n": 322,
     "free": {
-     "default": 5.3,
-     "calibrated": 7.6
+     "default": 5.7,
+     "calibrated": 7.8
     },
     "live": {
-     "default": 5.1,
-     "calibrated": 5.4
+     "default": 5.2,
+     "calibrated": 5.6
     },
     "params": {
      "k": 1.2,
@@ -502,25 +502,25 @@
      "id": "73132003",
      "name": "Col des Saisies",
      "z": 1614,
-     "n": 68,
-     "rmse": 12.2,
-     "bias": -5.9
+     "n": 76,
+     "rmse": 13.3,
+     "bias": -7.4
     },
     {
      "id": "74056001",
      "name": "Chamonix",
      "z": 1042,
-     "n": 69,
-     "rmse": 0.9,
-     "bias": -0.2
+     "n": 77,
+     "rmse": 1.8,
+     "bias": -0.7
     },
     {
      "id": "73093001",
      "name": "Grande Parei (Nivose)",
      "z": 2260,
-     "n": 69,
-     "rmse": 10.2,
-     "bias": 1.4
+     "n": 77,
+     "rmse": 10.3,
+     "bias": 0.1
     }
    ]
   }
