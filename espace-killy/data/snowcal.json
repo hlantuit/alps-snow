@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T03:45:20.113Z",
+ "generated": "2026-12-19T05:59:18.027Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -122,19 +122,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 304,
-   "stations": 6
+   "observations": 361,
+   "stations": 7
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 28.7,
+    "default": 28.6,
     "calibrated": 34.3
    },
    "live": {
-    "default": 22.5,
-    "calibrated": 21.7
+    "default": 22.4,
+    "calibrated": 21.5
    }
   },
   "heldOut": [
@@ -143,21 +143,21 @@
     "n": 839,
     "free": {
      "default": 25.5,
-     "calibrated": 20.2
+     "calibrated": 20.1
     },
     "live": {
      "default": 20.7,
-     "calibrated": 19.5
+     "calibrated": 19.4
     },
     "params": {
      "k": 1,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.125,
-     "twMid": 0.469,
-     "tauCold": 198.75,
-     "rhoCold": 395
+     "ddfS": 6.25,
+     "twMid": 0.5,
+     "tauCold": 191.25,
+     "rhoCold": 392.5
     }
    },
    {
@@ -165,21 +165,21 @@
     "n": 1628,
     "free": {
      "default": 32,
-     "calibrated": 51.9
+     "calibrated": 52.4
     },
     "live": {
      "default": 26,
-     "calibrated": 25.4
+     "calibrated": 25.1
     },
     "params": {
-     "k": 1.2,
+     "k": 1.188,
      "dT": 0,
-     "grad": 0,
+     "grad": 0.013,
      "ddfW": 0.875,
      "ddfS": 7.875,
-     "twMid": 0.719,
+     "twMid": 0.781,
      "tauCold": 86.25,
-     "rhoCold": 365
+     "rhoCold": 367.5
     }
    },
    {
@@ -187,21 +187,21 @@
     "n": 1610,
     "free": {
      "default": 24.9,
-     "calibrated": 24.8
+     "calibrated": 24.6
     },
     "live": {
      "default": 15.8,
-     "calibrated": 16.1
+     "calibrated": 16
     },
     "params": {
      "k": 0.988,
-     "dT": 0,
+     "dT": -0.063,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.25,
-     "twMid": 0.563,
-     "tauCold": 232.5,
-     "rhoCold": 432.5
+     "ddfS": 6.375,
+     "twMid": 0.5,
+     "tauCold": 217.5,
+     "rhoCold": 427.5
     }
    },
    {
@@ -209,33 +209,33 @@
     "n": 1630,
     "free": {
      "default": 31.5,
-     "calibrated": 27.3
+     "calibrated": 27.2
     },
     "live": {
      "default": 26.3,
-     "calibrated": 24.6
+     "calibrated": 24.5
     },
     "params": {
-     "k": 0.988,
+     "k": 1,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.5,
-     "twMid": 0.563,
-     "tauCold": 202.5,
+     "ddfS": 6.625,
+     "twMid": 0.531,
+     "tauCold": 187.5,
      "rhoCold": 405
     }
    },
    {
     "winter": "2026-27",
-    "n": 304,
+    "n": 361,
     "free": {
-     "default": 19.8,
-     "calibrated": 21.2
+     "default": 19.9,
+     "calibrated": 21.1
     },
     "live": {
-     "default": 13.7,
-     "calibrated": 14.4
+     "default": 13.8,
+     "calibrated": 14.2
     },
     "params": {
      "k": 1,
@@ -511,49 +511,57 @@
      "id": "73296400",
      "name": "Tignes",
      "z": 2080,
-     "n": 13,
-     "rmse": 29.5,
-     "bias": -29.5
+     "n": 19,
+     "rmse": 27.4,
+     "bias": -26.9
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
-     "n": 69,
-     "rmse": 14.5,
-     "bias": -7.7
+     "n": 77,
+     "rmse": 15.1,
+     "bias": -8.8
     },
     {
      "id": "73304404",
      "name": "Val d'Isère",
      "z": 1854,
-     "n": 17,
-     "rmse": 19.2,
-     "bias": -17.4
+     "n": 25,
+     "rmse": 19.1,
+     "bias": -17.8
     },
     {
      "id": "73304005",
      "name": "Val d'Isère (auto)",
      "z": 1850,
-     "n": 67,
-     "rmse": 10.6,
-     "bias": -5.8
+     "n": 75,
+     "rmse": 11.8,
+     "bias": -7.2
     },
     {
      "id": "73296406",
      "name": "Le Chevril (Nivose)",
      "z": 2559,
-     "n": 69,
-     "rmse": 11.5,
-     "bias": 4.3
+     "n": 77,
+     "rmse": 11.6,
+     "bias": 4.9
     },
     {
      "id": "73071403",
      "name": "Bellecôte (Nivose)",
      "z": 2992,
-     "n": 69,
-     "rmse": 23.4,
-     "bias": -16
+     "n": 77,
+     "rmse": 24.9,
+     "bias": -18
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 11,
+     "rmse": 24.5,
+     "bias": -20.5
     }
    ]
   }
