@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-11T11:27:42.031Z",
+ "generated": "2026-12-19T16:09:24.046Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.313,
-  "dT": 0.125,
-  "grad": 0.4,
+  "k": 1.337,
+  "dT": -0.125,
+  "grad": 0.35,
   "ddfW": 0.1,
-  "ddfS": 5.375,
-  "twMid": -0.031,
-  "tauCold": 86.25,
-  "rhoCold": 375
+  "ddfS": 5.75,
+  "twMid": -0.25,
+  "tauCold": 78.75,
+  "rhoCold": 372.5
  },
  "defaults": {
   "k": 1,
@@ -104,19 +104,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 203,
-   "stations": 3
+   "observations": 257,
+   "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 47.8,
-    "calibrated": 29.1
+    "default": 47.7,
+    "calibrated": 28.1
    },
    "live": {
     "default": 19.5,
-    "calibrated": 17.3
+    "calibrated": 17.2
    }
   },
   "heldOut": [
@@ -125,21 +125,21 @@
     "n": 1043,
     "free": {
      "default": 42.8,
-     "calibrated": 18.8
+     "calibrated": 18.9
     },
     "live": {
      "default": 19.4,
-     "calibrated": 16.4
+     "calibrated": 16
     },
     "params": {
-     "k": 1.438,
-     "dT": 0.188,
+     "k": 1.375,
+     "dT": -0.125,
      "grad": 0.275,
      "ddfW": 0.1,
-     "ddfS": 5.125,
-     "twMid": -0.406,
-     "tauCold": 90,
-     "rhoCold": 385
+     "ddfS": 5.75,
+     "twMid": -0.219,
+     "tauCold": 86.25,
+     "rhoCold": 382.5
     }
    },
    {
@@ -147,21 +147,21 @@
     "n": 1079,
     "free": {
      "default": 48.1,
-     "calibrated": 47.2
+     "calibrated": 45.2
     },
     "live": {
      "default": 26.7,
-     "calibrated": 23.9
+     "calibrated": 24.2
     },
     "params": {
      "k": 1.2,
-     "dT": -0.438,
-     "grad": 0.625,
+     "dT": -0.5,
+     "grad": 0.6,
      "ddfW": 0.1,
      "ddfS": 7.75,
-     "twMid": 1.688,
-     "tauCold": 24,
-     "rhoCold": 352.5
+     "twMid": 1.594,
+     "tauCold": 31.5,
+     "rhoCold": 360
     }
    },
    {
@@ -169,21 +169,21 @@
     "n": 1080,
     "free": {
      "default": 38.9,
-     "calibrated": 14.5
+     "calibrated": 14.4
     },
     "live": {
      "default": 14.3,
-     "calibrated": 12.4
+     "calibrated": 12.1
     },
     "params": {
-     "k": 1.512,
+     "k": 1.525,
      "dT": 0.438,
-     "grad": 0.263,
+     "grad": 0.237,
      "ddfW": 0.1,
-     "ddfS": 4.75,
-     "twMid": -0.281,
+     "ddfS": 4.875,
+     "twMid": -0.125,
      "tauCold": 108.75,
-     "rhoCold": 387.5
+     "rhoCold": 390
     }
    },
    {
@@ -191,33 +191,33 @@
     "n": 1105,
     "free": {
      "default": 61.9,
-     "calibrated": 26.9
+     "calibrated": 26.6
     },
     "live": {
      "default": 17,
-     "calibrated": 15.7
+     "calibrated": 15.6
     },
     "params": {
-     "k": 1.325,
-     "dT": -0.375,
-     "grad": 0.3,
+     "k": 1.3,
+     "dT": -0.438,
+     "grad": 0.313,
      "ddfW": 0.1,
-     "ddfS": 6.5,
-     "twMid": -0.625,
-     "tauCold": 30,
-     "rhoCold": 360
+     "ddfS": 6.625,
+     "twMid": -0.531,
+     "tauCold": 27.75,
+     "rhoCold": 355
     }
    },
    {
     "winter": "2026-27",
-    "n": 203,
+    "n": 257,
     "free": {
-     "default": 7.3,
-     "calibrated": 6
+     "default": 20,
+     "calibrated": 10.9
     },
     "live": {
-     "default": 6,
-     "calibrated": 5.9
+     "default": 10.7,
+     "calibrated": 10.7
     },
     "params": {
      "k": 1.288,
@@ -242,48 +242,48 @@
      "name": "La Norma",
      "z": 1985,
      "n": 218,
-     "rmse": 14.3,
-     "bias": 1.1
+     "rmse": 14.6,
+     "bias": 1.6
     },
     {
      "id": "73157400",
      "name": "Val Fréjus",
      "z": 2208,
      "n": 119,
-     "rmse": 20.2,
-     "bias": -15.6
+     "rmse": 20.3,
+     "bias": -15.5
     },
     {
      "id": "73144404",
      "name": "Val Cenis (La Berche)",
      "z": 2101,
      "n": 122,
-     "rmse": 23.4,
-     "bias": -20.6
+     "rmse": 23.1,
+     "bias": -20.2
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 148,
-     "rmse": 13.8,
-     "bias": -9
+     "rmse": 14.1,
+     "bias": -9.5
     },
     {
      "id": "73040005",
      "name": "Bessans",
      "z": 1731,
      "n": 218,
-     "rmse": 18.6,
-     "bias": -13.5
+     "rmse": 17.9,
+     "bias": -13
     },
     {
      "id": "73040400",
      "name": "Bessans (nivo)",
      "z": 1713,
      "n": 218,
-     "rmse": 24.6,
-     "bias": -18.7
+     "rmse": 24,
+     "bias": -18.2
     }
    ]
   },
@@ -295,48 +295,48 @@
      "name": "La Norma",
      "z": 1985,
      "n": 258,
-     "rmse": 26.4,
-     "bias": 20.8
+     "rmse": 27.3,
+     "bias": 21.7
     },
     {
      "id": "73157400",
      "name": "Val Fréjus",
      "z": 2208,
      "n": 92,
-     "rmse": 20.6,
-     "bias": 11.1
+     "rmse": 20.9,
+     "bias": 11.5
     },
     {
      "id": "73144404",
      "name": "Val Cenis (La Berche)",
      "z": 2101,
      "n": 96,
-     "rmse": 29.7,
-     "bias": -11.3
+     "rmse": 29.3,
+     "bias": -10.5
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 118,
-     "rmse": 36.2,
-     "bias": 32.4
+     "rmse": 36,
+     "bias": 32.1
     },
     {
      "id": "73040005",
      "name": "Bessans",
      "z": 1731,
      "n": 258,
-     "rmse": 25.9,
-     "bias": -13.5
+     "rmse": 24.7,
+     "bias": -12.4
     },
     {
      "id": "73040400",
      "name": "Bessans (nivo)",
      "z": 1713,
      "n": 257,
-     "rmse": 28.1,
-     "bias": -17.9
+     "rmse": 26.7,
+     "bias": -16.8
     }
    ]
   },
@@ -348,24 +348,24 @@
      "name": "La Norma",
      "z": 1985,
      "n": 257,
-     "rmse": 14.2,
-     "bias": 8.5
+     "rmse": 14.6,
+     "bias": 8.9
     },
     {
      "id": "73157400",
      "name": "Val Fréjus",
      "z": 2208,
      "n": 85,
-     "rmse": 11.2,
-     "bias": -1.2
+     "rmse": 11,
+     "bias": -1.3
     },
     {
      "id": "73144404",
      "name": "Val Cenis (La Berche)",
      "z": 2101,
      "n": 97,
-     "rmse": 8.8,
-     "bias": -2.5
+     "rmse": 8.6,
+     "bias": -2.1
     },
     {
      "id": "73194401",
@@ -373,23 +373,23 @@
      "z": 2356,
      "n": 130,
      "rmse": 16.3,
-     "bias": 2.9
+     "bias": 2.1
     },
     {
      "id": "73040005",
      "name": "Bessans",
      "z": 1731,
      "n": 254,
-     "rmse": 7.5,
-     "bias": -2.8
+     "rmse": 6.8,
+     "bias": -1.9
     },
     {
      "id": "73040400",
      "name": "Bessans (nivo)",
      "z": 1713,
      "n": 257,
-     "rmse": 11.6,
-     "bias": -8.1
+     "rmse": 10.6,
+     "bias": -7.2
     }
    ]
   },
@@ -401,8 +401,8 @@
      "name": "La Norma",
      "z": 1985,
      "n": 256,
-     "rmse": 9.7,
-     "bias": -4.6
+     "rmse": 9.2,
+     "bias": -4.1
     },
     {
      "id": "73157400",
@@ -410,39 +410,39 @@
      "z": 2208,
      "n": 97,
      "rmse": 37.2,
-     "bias": -34.4
+     "bias": -34.5
     },
     {
      "id": "73144404",
      "name": "Val Cenis (La Berche)",
      "z": 2101,
      "n": 95,
-     "rmse": 28.1,
-     "bias": -26.4
+     "rmse": 27.7,
+     "bias": -26
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 143,
-     "rmse": 12.8,
-     "bias": -6.6
+     "rmse": 13.1,
+     "bias": -7.3
     },
     {
      "id": "73040005",
      "name": "Bessans",
      "z": 1731,
      "n": 257,
-     "rmse": 8.7,
-     "bias": -4.2
+     "rmse": 8.5,
+     "bias": -3.6
     },
     {
      "id": "73040400",
      "name": "Bessans (nivo)",
      "z": 1713,
      "n": 257,
-     "rmse": 13,
-     "bias": -8.8
+     "rmse": 12.3,
+     "bias": -8.2
     }
    ]
   },
@@ -453,25 +453,41 @@
      "id": "73322001",
      "name": "La Norma",
      "z": 1985,
-     "n": 70,
-     "rmse": 4.9,
-     "bias": 0.6
+     "n": 78,
+     "rmse": 5,
+     "bias": 1.1
+    },
+    {
+     "id": "73144404",
+     "name": "Val Cenis (La Berche)",
+     "z": 2101,
+     "n": 14,
+     "rmse": 20.9,
+     "bias": -20.5
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 16,
+     "rmse": 7.7,
+     "bias": 4.6
     },
     {
      "id": "73040005",
      "name": "Bessans",
      "z": 1731,
-     "n": 70,
+     "n": 78,
      "rmse": 4.7,
-     "bias": -2.3
+     "bias": -2.5
     },
     {
      "id": "73040400",
      "name": "Bessans (nivo)",
      "z": 1713,
-     "n": 63,
-     "rmse": 9.5,
-     "bias": -5.3
+     "n": 71,
+     "rmse": 10,
+     "bias": -6.2
     }
    ]
   }
