@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-11T12:33:35.360Z",
+ "generated": "2026-12-19T17:15:55.506Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 1.163,
-  "dT": -0.313,
+  "dT": -0.688,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 5.125,
-  "twMid": -0.375,
+  "ddfS": 6,
+  "twMid": -0.719,
   "tauCold": 206.25,
-  "rhoCold": 392.5
+  "rhoCold": 402.5
  },
  "defaults": {
   "k": 1,
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 154,
-   "stations": 3
+   "observations": 206,
+   "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 29.3,
-    "calibrated": 18.3
+    "default": 29.2,
+    "calibrated": 18.4
    },
    "live": {
     "default": 14.5,
-    "calibrated": 13.2
+    "calibrated": 13.3
    }
   },
   "heldOut": [
@@ -134,21 +134,21 @@
     "n": 884,
     "free": {
      "default": 22.5,
-     "calibrated": 14.4
+     "calibrated": 14.6
     },
     "live": {
      "default": 17.7,
-     "calibrated": 13.8
+     "calibrated": 14
     },
     "params": {
-     "k": 1.175,
-     "dT": -0.5,
+     "k": 1.188,
+     "dT": -0.688,
      "grad": 0,
-     "ddfW": 0.1,
-     "ddfS": 5.375,
-     "twMid": -0.688,
-     "tauCold": 217.5,
-     "rhoCold": 405
+     "ddfW": 0.188,
+     "ddfS": 5.875,
+     "twMid": -0.75,
+     "tauCold": 213.75,
+     "rhoCold": 417.5
     }
    },
    {
@@ -156,21 +156,21 @@
     "n": 1079,
     "free": {
      "default": 24,
-     "calibrated": 18.7
+     "calibrated": 18.8
     },
     "live": {
      "default": 13.4,
      "calibrated": 13
     },
     "params": {
-     "k": 1.2,
-     "dT": -0.5,
+     "k": 1.212,
+     "dT": -0.375,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 5.625,
-     "twMid": -0.531,
-     "tauCold": 176.25,
-     "rhoCold": 365
+     "twMid": -0.344,
+     "tauCold": 165,
+     "rhoCold": 367.5
     }
    },
    {
@@ -178,7 +178,7 @@
     "n": 1101,
     "free": {
      "default": 22.6,
-     "calibrated": 16.9
+     "calibrated": 16.8
     },
     "live": {
      "default": 12.2,
@@ -191,7 +191,7 @@
      "ddfW": 0.1,
      "ddfS": 5.5,
      "twMid": -0.594,
-     "tauCold": 195,
+     "tauCold": 198.75,
      "rhoCold": 432.5
     }
    },
@@ -200,33 +200,33 @@
     "n": 1075,
     "free": {
      "default": 43.7,
-     "calibrated": 22.7
+     "calibrated": 23.3
     },
     "live": {
      "default": 15.9,
-     "calibrated": 15.4
+     "calibrated": 15.6
     },
     "params": {
-     "k": 1.087,
-     "dT": -0.063,
-     "grad": 0,
+     "k": 1.05,
+     "dT": -0.25,
+     "grad": 0.025,
      "ddfW": 0.1,
-     "ddfS": 5.375,
-     "twMid": 0.031,
-     "tauCold": 195,
-     "rhoCold": 360
+     "ddfS": 5.75,
+     "twMid": -0.031,
+     "tauCold": 198.75,
+     "rhoCold": 357.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 154,
+    "n": 206,
     "free": {
-     "default": 4.5,
-     "calibrated": 3.8
+     "default": 10.2,
+     "calibrated": 7.4
     },
     "live": {
-     "default": 3.8,
-     "calibrated": 3.7
+     "default": 6.7,
+     "calibrated": 6.4
     },
     "params": {
      "k": 1.15,
@@ -251,8 +251,8 @@
      "name": "Les Karellis",
      "z": 1603,
      "n": 108,
-     "rmse": 20.4,
-     "bias": -16.7
+     "rmse": 19.9,
+     "bias": -16.2
     },
     {
      "id": "73013002",
@@ -268,7 +268,7 @@
      "z": 1573,
      "n": 218,
      "rmse": 6.2,
-     "bias": -0.1
+     "bias": 0.4
     },
     {
      "id": "73194401",
@@ -276,15 +276,15 @@
      "z": 2356,
      "n": 148,
      "rmse": 12.4,
-     "bias": -9.2
+     "bias": -9
     },
     {
      "id": "73306403",
      "name": "Valloire",
      "z": 2295,
      "n": 118,
-     "rmse": 15.9,
-     "bias": 12.4
+     "rmse": 16.2,
+     "bias": 12.5
     },
     {
      "id": "73307400",
@@ -292,15 +292,15 @@
      "z": 1788,
      "n": 131,
      "rmse": 10.6,
-     "bias": -0.2
+     "bias": 0.3
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
      "n": 147,
-     "rmse": 16.7,
-     "bias": 13.3
+     "rmse": 17,
+     "bias": 13.6
     }
    ]
   },
@@ -312,56 +312,56 @@
      "name": "Les Karellis",
      "z": 1603,
      "n": 96,
-     "rmse": 9.7,
-     "bias": -6.8
+     "rmse": 9,
+     "bias": -5.9
     },
     {
      "id": "73013002",
      "name": "Albiez-Montrond",
      "z": 1633,
      "n": 258,
-     "rmse": 4.8,
-     "bias": -1.4
+     "rmse": 4.6,
+     "bias": -0.9
     },
     {
      "id": "73242003",
      "name": "Saint-Jean-d'Arves",
      "z": 1573,
      "n": 258,
-     "rmse": 6.8,
-     "bias": 3.2
+     "rmse": 7.1,
+     "bias": 3.5
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 118,
-     "rmse": 19.5,
-     "bias": 10.3
+     "rmse": 20.5,
+     "bias": 10.4
     },
     {
      "id": "73306403",
      "name": "Valloire",
      "z": 2295,
      "n": 107,
-     "rmse": 25,
-     "bias": 23.1
+     "rmse": 25.4,
+     "bias": 23.5
     },
     {
      "id": "73307400",
      "name": "Valmeinier",
      "z": 1788,
      "n": 114,
-     "rmse": 10.6,
-     "bias": 5.5
+     "rmse": 11,
+     "bias": 6.6
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
      "n": 128,
-     "rmse": 32.6,
-     "bias": 29
+     "rmse": 33.5,
+     "bias": 30.1
     }
    ]
   },
@@ -374,55 +374,55 @@
      "z": 1603,
      "n": 105,
      "rmse": 11.3,
-     "bias": 1.6
+     "bias": 2.4
     },
     {
      "id": "73013002",
      "name": "Albiez-Montrond",
      "z": 1633,
      "n": 257,
-     "rmse": 5.3,
-     "bias": 0.9
+     "rmse": 5.4,
+     "bias": 1.3
     },
     {
      "id": "73242003",
      "name": "Saint-Jean-d'Arves",
      "z": 1573,
      "n": 256,
-     "rmse": 17.2,
-     "bias": 9.7
+     "rmse": 17.7,
+     "bias": 10
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 130,
-     "rmse": 18,
-     "bias": -16.5
+     "rmse": 17.9,
+     "bias": -16.3
     },
     {
      "id": "73306403",
      "name": "Valloire",
      "z": 2295,
      "n": 112,
-     "rmse": 9.5,
-     "bias": -6.9
+     "rmse": 9.4,
+     "bias": -6.7
     },
     {
      "id": "73307400",
      "name": "Valmeinier",
      "z": 1788,
      "n": 116,
-     "rmse": 18.7,
-     "bias": 9.3
+     "rmse": 19.2,
+     "bias": 10.5
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
      "n": 125,
-     "rmse": 25.3,
-     "bias": 19.4
+     "rmse": 26.4,
+     "bias": 20.7
     }
    ]
   },
@@ -434,8 +434,8 @@
      "name": "Les Karellis",
      "z": 1603,
      "n": 99,
-     "rmse": 27.8,
-     "bias": -22.9
+     "rmse": 27.1,
+     "bias": -22.3
     },
     {
      "id": "73013002",
@@ -443,47 +443,47 @@
      "z": 1633,
      "n": 254,
      "rmse": 11.1,
-     "bias": -6.1
+     "bias": -5.8
     },
     {
      "id": "73242003",
      "name": "Saint-Jean-d'Arves",
      "z": 1573,
      "n": 257,
-     "rmse": 7.9,
-     "bias": 1.8
+     "rmse": 7.7,
+     "bias": 2.2
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 143,
-     "rmse": 23.3,
-     "bias": -20.5
+     "rmse": 23.9,
+     "bias": -21.4
     },
     {
      "id": "73306403",
      "name": "Valloire",
      "z": 2295,
      "n": 105,
-     "rmse": 16.5,
-     "bias": -1.1
+     "rmse": 16,
+     "bias": -1.4
     },
     {
      "id": "73307400",
      "name": "Valmeinier",
      "z": 1788,
      "n": 102,
-     "rmse": 13.7,
-     "bias": -4.4
+     "rmse": 13.2,
+     "bias": -3.8
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
      "n": 115,
-     "rmse": 10.2,
-     "bias": 1.2
+     "rmse": 10,
+     "bias": 1.6
     }
    ]
   },
@@ -494,25 +494,41 @@
      "id": "73013002",
      "name": "Albiez-Montrond",
      "z": 1633,
-     "n": 69,
-     "rmse": 3.3,
-     "bias": -1.3
+     "n": 77,
+     "rmse": 3,
+     "bias": -0.9
     },
     {
      "id": "73242003",
      "name": "Saint-Jean-d'Arves",
      "z": 1573,
-     "n": 70,
-     "rmse": 4.6,
-     "bias": -1.5
+     "n": 78,
+     "rmse": 3.9,
+     "bias": -1.1
+    },
+    {
+     "id": "73194401",
+     "name": "Orelle",
+     "z": 2356,
+     "n": 16,
+     "rmse": 6.7,
+     "bias": 2.8
+    },
+    {
+     "id": "73307400",
+     "name": "Valmeinier",
+     "z": 1788,
+     "n": 13,
+     "rmse": 12.4,
+     "bias": -11.1
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
-     "n": 15,
-     "rmse": 4.3,
-     "bias": 0.5
+     "n": 22,
+     "rmse": 6.5,
+     "bias": 3.6
     }
    ]
   }
