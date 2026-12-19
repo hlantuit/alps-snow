@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T04:41:50.944Z",
+ "generated": "2026-12-19T07:16:09.752Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 360,
-   "stations": 6
+   "observations": 419,
+   "stations": 7
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 31.6,
-    "calibrated": 39.1
+    "default": 31.4,
+    "calibrated": 37.8
    },
    "live": {
-    "default": 25.1,
-    "calibrated": 25.3
+    "default": 25,
+    "calibrated": 25
    }
   },
   "heldOut": [
@@ -156,21 +156,21 @@
     "n": 1610,
     "free": {
      "default": 35.5,
-     "calibrated": 60.3
+     "calibrated": 58.1
     },
     "live": {
      "default": 26.3,
-     "calibrated": 31.5
+     "calibrated": 31.1
     },
     "params": {
-     "k": 1.025,
-     "dT": -0.563,
+     "k": 1.012,
+     "dT": -0.813,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 7.875,
-     "twMid": 1.531,
-     "tauCold": 67.5,
-     "rhoCold": 390
+     "ddfS": 8.25,
+     "twMid": 1.063,
+     "tauCold": 63.75,
+     "rhoCold": 385
     }
    },
    {
@@ -178,33 +178,11 @@
     "n": 1608,
     "free": {
      "default": 25.3,
-     "calibrated": 24.1
+     "calibrated": 23.6
     },
     "live": {
      "default": 19.1,
-     "calibrated": 17.8
-    },
-    "params": {
-     "k": 0.988,
-     "dT": 0,
-     "grad": 0,
-     "ddfW": 0.1,
-     "ddfS": 5.625,
-     "twMid": -0.063,
-     "tauCold": 153.75,
-     "rhoCold": 447.5
-    }
-   },
-   {
-    "winter": "2025-26",
-    "n": 1612,
-    "free": {
-     "default": 37.8,
-     "calibrated": 30.5
-    },
-    "live": {
-     "default": 32.1,
-     "calibrated": 28.8
+     "calibrated": 17.7
     },
     "params": {
      "k": 1,
@@ -213,20 +191,42 @@
      "ddfW": 0.1,
      "ddfS": 5.75,
      "twMid": -0.094,
-     "tauCold": 116.25,
-     "rhoCold": 422.5
+     "tauCold": 146.25,
+     "rhoCold": 445
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1612,
+    "free": {
+     "default": 37.8,
+     "calibrated": 30.4
+    },
+    "live": {
+     "default": 32.1,
+     "calibrated": 28.7
+    },
+    "params": {
+     "k": 1,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": -0.094,
+     "tauCold": 127.5,
+     "rhoCold": 425
     }
    },
    {
     "winter": "2026-27",
-    "n": 360,
+    "n": 419,
     "free": {
-     "default": 18.1,
-     "calibrated": 21.6
+     "default": 17.2,
+     "calibrated": 20.2
     },
     "live": {
-     "default": 16.7,
-     "calibrated": 16.9
+     "default": 15.7,
+     "calibrated": 15.8
     },
     "params": {
      "k": 1,
@@ -454,49 +454,57 @@
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
-     "n": 15,
-     "rmse": 23.8,
-     "bias": -16.1
+     "n": 23,
+     "rmse": 23.9,
+     "bias": -18.5
     },
     {
      "id": "73054001",
      "name": "Bourg-Saint-Maurice",
      "z": 865,
-     "n": 69,
+     "n": 77,
      "rmse": 0,
      "bias": 0
+    },
+    {
+     "id": "73054401",
+     "name": "Les Arcs",
+     "z": 2040,
+     "n": 11,
+     "rmse": 8,
+     "bias": -1.4
     },
     {
      "id": "73093001",
      "name": "Grande Parei (Nivose)",
      "z": 2260,
-     "n": 69,
-     "rmse": 11.6,
-     "bias": -4.4
+     "n": 77,
+     "rmse": 12.7,
+     "bias": -6
     },
     {
      "id": "73296406",
      "name": "Le Chevril (Nivose)",
      "z": 2559,
-     "n": 69,
-     "rmse": 26,
-     "bias": 17
+     "n": 77,
+     "rmse": 29.3,
+     "bias": 20.2
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
-     "n": 69,
-     "rmse": 7.7,
-     "bias": -1.1
+     "n": 77,
+     "rmse": 8.7,
+     "bias": -0.4
     },
     {
      "id": "73071403",
      "name": "Bellecôte (Nivose)",
      "z": 2992,
-     "n": 69,
-     "rmse": 14.9,
-     "bias": -6
+     "n": 77,
+     "rmse": 14.7,
+     "bias": -5.6
     }
    ]
   }
