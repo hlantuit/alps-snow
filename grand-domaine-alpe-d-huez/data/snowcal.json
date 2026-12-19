@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T13:33:04.893Z",
+ "generated": "2026-12-19T19:04:50.073Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.025,
-  "dT": -1.125,
+  "k": 1,
+  "dT": -1.625,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 5.125,
-  "twMid": 0.125,
-  "tauCold": 157.5,
+  "ddfS": 5.875,
+  "twMid": -0.25,
+  "tauCold": 174,
   "rhoCold": 450
  },
  "defaults": {
@@ -131,18 +131,18 @@
   },
   {
    "winter": "2026-27",
-   "observations": 152,
-   "stations": 3
+   "observations": 202,
+   "stations": 6
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 48.8,
-    "calibrated": 34.5
+    "default": 48.7,
+    "calibrated": 35
    },
    "live": {
-    "default": 29.8,
+    "default": 29.7,
     "calibrated": 28.6
    }
   },
@@ -152,19 +152,19 @@
     "n": 965,
     "free": {
      "default": 36.1,
-     "calibrated": 18.5
+     "calibrated": 18.1
     },
     "live": {
      "default": 17.3,
-     "calibrated": 16.6
+     "calibrated": 16.2
     },
     "params": {
      "k": 0.975,
-     "dT": -1.938,
+     "dT": -1.563,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 5.5,
-     "twMid": -0.75,
+     "twMid": -0.063,
      "tauCold": 180,
      "rhoCold": 450
     }
@@ -174,20 +174,20 @@
     "n": 1348,
     "free": {
      "default": 49.8,
-     "calibrated": 43.2
+     "calibrated": 44.5
     },
     "live": {
      "default": 32,
-     "calibrated": 31.2
+     "calibrated": 31.8
     },
     "params": {
-     "k": 1.175,
-     "dT": -1.063,
+     "k": 1.163,
+     "dT": -1,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.75,
-     "twMid": 0.406,
-     "tauCold": 95.25,
+     "ddfS": 7,
+     "twMid": 0.781,
+     "tauCold": 97.5,
      "rhoCold": 450
     }
    },
@@ -196,20 +196,20 @@
     "n": 1383,
     "free": {
      "default": 38.7,
-     "calibrated": 23.5
+     "calibrated": 23.9
     },
     "live": {
      "default": 23.1,
-     "calibrated": 22.2
+     "calibrated": 22
     },
     "params": {
-     "k": 0.988,
-     "dT": -1.563,
+     "k": 0.963,
+     "dT": -1.625,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5,
-     "twMid": -0.344,
-     "tauCold": 172.5,
+     "ddfS": 5.5,
+     "twMid": -0.031,
+     "tauCold": 185.25,
      "rhoCold": 450
     }
    },
@@ -218,33 +218,33 @@
     "n": 1419,
     "free": {
      "default": 64,
-     "calibrated": 43.2
+     "calibrated": 43.3
     },
     "live": {
      "default": 39.8,
-     "calibrated": 37.7
+     "calibrated": 37.8
     },
     "params": {
-     "k": 0.9,
+     "k": 0.875,
      "dT": -1.625,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.25,
-     "twMid": -0.375,
-     "tauCold": 174,
+     "ddfS": 5.75,
+     "twMid": 0.031,
+     "tauCold": 196.5,
      "rhoCold": 405
     }
    },
    {
     "winter": "2026-27",
-    "n": 152,
+    "n": 202,
     "free": {
-     "default": 14.9,
-     "calibrated": 13.6
+     "default": 25.8,
+     "calibrated": 18
     },
     "live": {
-     "default": 11.2,
-     "calibrated": 11.9
+     "default": 12.6,
+     "calibrated": 13.3
     },
     "params": {
      "k": 1,
@@ -269,56 +269,56 @@
      "name": "L'Alpe d'Huez",
      "z": 1860,
      "n": 137,
-     "rmse": 15.1,
-     "bias": -11.8
+     "rmse": 14.3,
+     "bias": -10.2
     },
     {
      "id": "38191002",
      "name": "L'Alpe d'Huez (altiport)",
      "z": 1860,
      "n": 218,
-     "rmse": 17.5,
-     "bias": 9.8
+     "rmse": 18.8,
+     "bias": 11.1
     },
     {
      "id": "38527400",
      "name": "Vaujany",
      "z": 1720,
      "n": 118,
-     "rmse": 13.8,
-     "bias": -0.4
+     "rmse": 14.3,
+     "bias": 1.7
     },
     {
      "id": "38289401",
      "name": "Oz (L'Olmet)",
      "z": 1350,
      "n": 123,
-     "rmse": 13.6,
-     "bias": -9.7
+     "rmse": 13.2,
+     "bias": -9.2
     },
     {
      "id": "38020400",
      "name": "Auris-en-Oisans",
      "z": 1600,
      "n": 114,
-     "rmse": 14.9,
-     "bias": -11.7
+     "rmse": 13.3,
+     "bias": -9.6
     },
     {
      "id": "38253400",
      "name": "Les 2 Alpes (La Toura)",
      "z": 2550,
      "n": 133,
-     "rmse": 38,
-     "bias": -30.4
+     "rmse": 38.3,
+     "bias": -30.6
     },
     {
      "id": "73280402",
      "name": "Saint-Sorlin 2 090 m",
      "z": 2090,
      "n": 122,
-     "rmse": 13.7,
-     "bias": -0.2
+     "rmse": 14.2,
+     "bias": 1
     }
    ]
   },
@@ -330,56 +330,56 @@
      "name": "L'Alpe d'Huez",
      "z": 1860,
      "n": 140,
-     "rmse": 10.1,
-     "bias": 5
+     "rmse": 11.5,
+     "bias": 7.6
     },
     {
      "id": "38191002",
      "name": "L'Alpe d'Huez (altiport)",
      "z": 1860,
      "n": 258,
-     "rmse": 34.1,
-     "bias": 26.9
+     "rmse": 35.9,
+     "bias": 28.4
     },
     {
      "id": "38191408",
      "name": "L'Alpe d'Huez 2 350 m",
      "z": 2340,
      "n": 59,
-     "rmse": 47.2,
-     "bias": 45.6
+     "rmse": 46.4,
+     "bias": 44.7
     },
     {
      "id": "38527400",
      "name": "Vaujany",
      "z": 1720,
      "n": 125,
-     "rmse": 11.9,
-     "bias": 7.8
+     "rmse": 15,
+     "bias": 11.9
     },
     {
      "id": "38289401",
      "name": "Oz (L'Olmet)",
      "z": 1350,
      "n": 128,
-     "rmse": 19.6,
-     "bias": -16.4
+     "rmse": 18.3,
+     "bias": -15.3
     },
     {
      "id": "38020400",
      "name": "Auris-en-Oisans",
      "z": 1600,
      "n": 118,
-     "rmse": 19.9,
-     "bias": -11.5
+     "rmse": 17.4,
+     "bias": -7.6
     },
     {
      "id": "38005402",
      "name": "L'Aigleton (nivose)",
      "z": 2240,
      "n": 258,
-     "rmse": 83.6,
-     "bias": -68.7
+     "rmse": 84.2,
+     "bias": -68
     },
     {
      "id": "38253400",
@@ -387,15 +387,15 @@
      "z": 2550,
      "n": 147,
      "rmse": 29.8,
-     "bias": 20.4
+     "bias": 20.5
     },
     {
      "id": "73280402",
      "name": "Saint-Sorlin 2 090 m",
      "z": 2090,
      "n": 115,
-     "rmse": 56,
-     "bias": 55.1
+     "rmse": 57.4,
+     "bias": 56.5
     }
    ]
   },
@@ -407,56 +407,56 @@
      "name": "L'Alpe d'Huez",
      "z": 1860,
      "n": 142,
-     "rmse": 23.2,
-     "bias": -17.1
+     "rmse": 22.6,
+     "bias": -16.2
     },
     {
      "id": "38191002",
      "name": "L'Alpe d'Huez (altiport)",
      "z": 1860,
      "n": 257,
-     "rmse": 22.4,
-     "bias": 14.9
+     "rmse": 23,
+     "bias": 15.5
     },
     {
      "id": "38191408",
      "name": "L'Alpe d'Huez 2 350 m",
      "z": 2340,
      "n": 123,
-     "rmse": 14.7,
-     "bias": 2.6
+     "rmse": 14.8,
+     "bias": 2.4
     },
     {
      "id": "38527400",
      "name": "Vaujany",
      "z": 1720,
      "n": 111,
-     "rmse": 12.3,
-     "bias": 7.5
+     "rmse": 13.7,
+     "bias": 9.4
     },
     {
      "id": "38289401",
      "name": "Oz (L'Olmet)",
      "z": 1350,
      "n": 110,
-     "rmse": 7.6,
-     "bias": -5.5
+     "rmse": 6.5,
+     "bias": -3.9
     },
     {
      "id": "38020400",
      "name": "Auris-en-Oisans",
      "z": 1600,
      "n": 123,
-     "rmse": 16.8,
-     "bias": 9.2
+     "rmse": 18.7,
+     "bias": 11.4
     },
     {
      "id": "38005402",
      "name": "L'Aigleton (nivose)",
      "z": 2240,
      "n": 257,
-     "rmse": 67.2,
-     "bias": -51.8
+     "rmse": 67.5,
+     "bias": -52
     },
     {
      "id": "38253400",
@@ -464,15 +464,15 @@
      "z": 2550,
      "n": 144,
      "rmse": 19.4,
-     "bias": -10.3
+     "bias": -10.8
     },
     {
      "id": "73280402",
      "name": "Saint-Sorlin 2 090 m",
      "z": 2090,
      "n": 116,
-     "rmse": 12.6,
-     "bias": -0.5
+     "rmse": 12.7,
+     "bias": -0.7
     }
    ]
   },
@@ -484,72 +484,72 @@
      "name": "L'Alpe d'Huez",
      "z": 1860,
      "n": 142,
-     "rmse": 51.2,
-     "bias": -45.4
+     "rmse": 51.1,
+     "bias": -45.2
     },
     {
      "id": "38191002",
      "name": "L'Alpe d'Huez (altiport)",
      "z": 1860,
      "n": 256,
-     "rmse": 17.9,
-     "bias": -7.3
+     "rmse": 17.4,
+     "bias": -7.4
     },
     {
      "id": "38191408",
      "name": "L'Alpe d'Huez 2 350 m",
      "z": 2340,
      "n": 128,
-     "rmse": 29.6,
-     "bias": 20.3
+     "rmse": 29.7,
+     "bias": 20.8
     },
     {
      "id": "38527400",
      "name": "Vaujany",
      "z": 1720,
      "n": 119,
-     "rmse": 36,
-     "bias": -33.2
+     "rmse": 35.7,
+     "bias": -33
     },
     {
      "id": "38289401",
      "name": "Oz (L'Olmet)",
      "z": 1350,
      "n": 130,
-     "rmse": 33.1,
-     "bias": -28.5
+     "rmse": 30,
+     "bias": -25.7
     },
     {
      "id": "38020400",
      "name": "Auris-en-Oisans",
      "z": 1600,
      "n": 127,
-     "rmse": 22.8,
-     "bias": -14.2
+     "rmse": 22,
+     "bias": -12.5
     },
     {
      "id": "38005402",
      "name": "L'Aigleton (nivose)",
      "z": 2240,
      "n": 257,
-     "rmse": 94.3,
-     "bias": -79
+     "rmse": 94,
+     "bias": -78.5
     },
     {
      "id": "38253400",
      "name": "Les 2 Alpes (La Toura)",
      "z": 2550,
      "n": 154,
-     "rmse": 53.5,
-     "bias": 49.8
+     "rmse": 53.2,
+     "bias": 49.6
     },
     {
      "id": "73280402",
      "name": "Saint-Sorlin 2 090 m",
      "z": 2090,
      "n": 106,
-     "rmse": 20.4,
-     "bias": -15
+     "rmse": 19.8,
+     "bias": -14.3
     }
    ]
   },
@@ -557,28 +557,52 @@
    "winter": "2026-27",
    "stations": [
     {
+     "id": "38191400",
+     "name": "L'Alpe d'Huez",
+     "z": 1860,
+     "n": 14,
+     "rmse": 22.9,
+     "bias": -22.7
+    },
+    {
      "id": "38191002",
      "name": "L'Alpe d'Huez (altiport)",
      "z": 1860,
-     "n": 70,
-     "rmse": 7,
+     "n": 78,
+     "rmse": 6.9,
      "bias": -1.4
+    },
+    {
+     "id": "38527400",
+     "name": "Vaujany",
+     "z": 1720,
+     "n": 10,
+     "rmse": 19,
+     "bias": -18.6
+    },
+    {
+     "id": "38289401",
+     "name": "Oz (L'Olmet)",
+     "z": 1350,
+     "n": 11,
+     "rmse": 11.2,
+     "bias": -10.9
     },
     {
      "id": "38005402",
      "name": "L'Aigleton (nivose)",
      "z": 2240,
-     "n": 69,
+     "n": 70,
      "rmse": 22.7,
-     "bias": -11.4
+     "bias": -11.1
     },
     {
      "id": "38253400",
      "name": "Les 2 Alpes (La Toura)",
      "z": 2550,
-     "n": 13,
-     "rmse": 15.8,
-     "bias": 14.5
+     "n": 19,
+     "rmse": 17.5,
+     "bias": 16.2
     }
    ]
   }
