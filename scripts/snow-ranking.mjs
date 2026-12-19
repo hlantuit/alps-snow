@@ -67,6 +67,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
   <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
   <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="${R}assets/img/favicon-96.png" sizes="96x96" type="image/png">
   <script type="application/ld+json">${JSON.stringify(ld[0]).replace(/</g, '\\u003c')}</script>
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/snow-ranking.css?v=${V}">

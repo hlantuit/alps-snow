@@ -334,6 +334,7 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
   <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Pistemeter">${image ? `\n  <meta property="og:image" content="${BASE}${image}"><meta name="twitter:card" content="summary_large_image">` : ''}
   <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="${R}assets/img/favicon-96.png" sizes="96x96" type="image/png">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/analyses.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/chartzoom.css?v=${V}">
