@@ -1938,9 +1938,7 @@
  "Forfait 1 jour, médiane": "Skipass giornaliero, mediana",
  "km de pistes, médiane": "km di piste, mediana",
  "€/km, médiane": "€/km, mediana",
- "Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté. Les Sybelles en repère.": "Un punto per paese: prezzo mediano dello skipass giornaliero contro i km di piste mediani dei {0} skipass in classifica qui sotto; la dimensione del punto segue il loro numero (n), i segmenti vanno dal primo al terzo quartile. I {1} skipass senza prezzo o senza dimensione misurata sono esclusi. Les Sybelles come riferimento.",
  "Médianes par pays, arrondies à l’euro ; en petit, du premier au troisième quartile. Un pays à un ou deux forfaits n’est qu’un exemple, pas une moyenne nationale.": "Mediane per paese, arrotondate all’euro; in piccolo, dal primo al terzo quartile. Un paese con uno o due skipass è solo un esempio, non una media nazionale.",
- "Les Sybelles (France) en repère, hors classement.": "Les Sybelles (Francia) come riferimento, fuori classifica.",
  "Prix arrondis à l’euro près.": "Prezzi arrotondati all’euro.",
  "Analyses : ce que disent les données des stations": "Analisi: cosa dicono i dati delle stazioni",
  "Prix du forfait au-dessus ou au-dessous de la tendance selon la taille": "Prezzo dello skipass sopra o sotto la tendenza per grandezza",
@@ -4055,9 +4053,10 @@
  "Le plus de neige fraîche d’ici {0}": "Più neve fresca entro {0}",
  "Neige fraîche d’ici {0}": "Neve fresca entro {0}",
  "Pas de chute prévue": "Nessuna nevicata prevista",
- "Les Sybelles aujourd’hui": "Les Sybelles oggi",
- "{0} · +{1} cm d’ici {2}": "{0} · +{1} cm entro {2}",
  "Aujourd’hui dans les Alpes": "Oggi nelle Alpi",
  "mis à jour à {0}": "aggiornato alle {0}",
- "Le classement de l’enneigement": "La classifica della neve"
+ "Le classement de l’enneigement": "La classifica della neve",
+ "Le plus de neige en bas des pistes": "Più neve in fondo alle piste",
+ "en bas des pistes, {0} m": "in fondo alle piste, {0} m",
+ "Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté.": "Un punto per paese: prezzo mediano dello skipass giornaliero contro i km di piste mediani dei {0} skipass in classifica qui sotto; la dimensione del punto segue il loro numero (n), i segmenti vanno dal primo al terzo quartile. I {1} skipass senza prezzo o senza dimensione misurata sono esclusi."
 }

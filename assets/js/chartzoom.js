@@ -117,8 +117,8 @@ function scatterView(src, box) {
     tip: c.querySelector('title')?.textContent || c.dataset.n,
     flag: c.parentNode.querySelector('.flag')?.innerHTML || '', fc: c.parentNode.querySelector('.flag title')?.textContent || '',
   }));
-  // labels in order of importance: Les Sybelles (always shown), those the small chart shows, then by size
-  const order = [...dots.filter(d => d.id === home), ...dots.filter(d => d.id !== home && d.lab), ...dots.filter(d => d.id !== home && !d.lab).sort((a, b) => b.km - a.km)];
+  // labels in order of importance: those the small chart shows, then by size
+  const order = [...dots.filter(d => d.lab), ...dots.filter(d => !d.lab).sort((a, b) => b.km - a.km)];
   const axisName = src.querySelector('text.a')?.textContent || '', refName = src.querySelector('text.ref-l')?.textContent || '';
   const yt0 = [...src.querySelectorAll('text.t[text-anchor="end"]')].map(t => t.textContent).find(t => /\d/.test(t)) || '';
   const unit = yt0.replace(/^[\d\s.,  ]+/, ''); // "€"

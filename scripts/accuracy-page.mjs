@@ -2,18 +2,17 @@
 // snow on the ground of every village tested against each nearby station, with that station left out of the model's
 // correction (scripts/accuracy.mjs). Today's tests, the same by country, the largest misses, and the typical error of
 // every day since 21 December 2026 (snowmap/accuracy.json, one line a day, written by snow-map.yml). Only how it was
-// measured and how far off it is: no claim, no comparison with other sites (owner, 17 Dec 2026). Les Sybelles always shown.
+// measured and how far off it is: no claim, no comparison with other sites (owner, 17 Dec 2026).
 import fs from 'node:fs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 import { accuracyNow, MIN_CM } from './accuracy.mjs';
 import { RANK_PATH } from './snow-ranking.mjs';
 export const ACC_PATH = 'precision/';
-const HOME = 'les-sybelles', MIN_TESTS = Number(process.env.ACC_MIN_TESTS || 30); // ACC_MIN_TESTS: lower it for a local test
+const MIN_TESTS = Number(process.env.ACC_MIN_TESTS || 30); // ACC_MIN_TESTS: lower it for a local test
 
 export async function buildAccuracy({ esc, V, BASE, OGIMG, pages, stats, domains }) {
   const a = await accuracyNow(domains), s = a.all, ok = s.n >= MIN_TESTS;
   const hist = (() => { try { return JSON.parse(fs.readFileSync('snowmap/accuracy.json', 'utf8')).days || []; } catch { return []; } })();
-  const home = a.tests.filter(t => t.domain === HOME);
   const misses = [...a.tests].sort((x, y) => Math.abs(y.est - y.hs) - Math.abs(x.est - x.hs)).slice(0, 10);
   for (const lang of LANGS) {
     const L = (fr, en, ...x) => Lin(lang, fr, en, ...x), pre = l => (l === 'fr' ? '' : l + '/'), p = pre(lang) + ACC_PATH, R = '../'.repeat(p.split('/').filter(Boolean).length);
@@ -23,9 +22,6 @@ export async function buildAccuracy({ esc, V, BASE, OGIMG, pages, stats, domains
     const title = L('Quelle est la précision de nos hauteurs de neige ? Le test du jour', 'How accurate are our snow depths? Today’s test');
     const desc = L('Chaque jour, la neige au sol calculée pour chaque station est comparée aux mesures des stations météo voisines, chacune retirée du modèle à son tour : écart typique, écart par pays et plus grands écarts.', 'Every day, the snow on the ground computed for each resort is compared with the measurements of nearby weather stations, each one taken out of the model in turn: typical error, error by country and largest misses.');
     const row = (name, x, keep) => `<tr${keep ? ' class="keep"' : ''}><th scope="row">${esc(name)}</th><td class="n">${n(x.n)}</td><td class="n">${n(x.medAbs)} cm</td><td class="n">${x.nRatio ? n(x.median, 2) : '–'}</td><td class="n">${x.nRatio >= 5 ? `${n(x.p10, 2)} – ${n(x.p90, 2)}` : '–'}</td></tr>`;
-    const homeRow = home.length ? (() => { const x = { n: home.length, medAbs: null, nRatio: 0 }; const e = home.map(t => Math.abs(t.est - t.hs)).sort((u, v) => u - v), r = home.filter(t => t.hs >= MIN_CM).map(t => t.est / t.hs).sort((u, v) => u - v);
-      x.medAbs = e[(e.length - 1) >> 1] / 2 + e[e.length >> 1] / 2; x.nRatio = r.length; if (r.length) { x.median = r[(r.length - 1) >> 1] / 2 + r[r.length >> 1] / 2; x.p10 = r[0]; x.p90 = r.at(-1); }
-      return row('Les Sybelles', x, true); })() : '';
     // the typical error of each day (from the second day on)
     let chart = '';
     if (hist.length >= 2) {
@@ -50,7 +46,6 @@ export async function buildAccuracy({ esc, V, BASE, OGIMG, pages, stats, domains
     <div class="wrap"><table><thead><tr><th scope="col"></th><th scope="col" class="n">${esc(L('Tests', 'Tests'))}</th><th scope="col" class="n">${esc(L('Écart typique', 'Typical error'))}</th><th scope="col" class="n">${esc(L('Estimation ÷ mesure', 'Estimate ÷ measurement'))}<small>${esc(L('médiane', 'median'))}</small></th><th scope="col" class="n">${esc(L('Huit tests sur dix', 'Eight tests in ten'))}</th></tr></thead><tbody>
 ${row(L('Toutes les Alpes', 'All the Alps'), s)}
 ${Object.entries(a.byCountry).sort((x, y) => y[1].n - x[1].n).map(([c, x]) => row(land(c), x)).join('\n')}
-${homeRow}
     </tbody></table></div>
     <h2>${esc(L('Les plus grands écarts du jour', 'Today’s largest misses'))}</h2>
     <div class="wrap"><table><thead><tr><th scope="col">${esc(L('Station de mesure', 'Measuring station'))}</th><th scope="col" class="n">${esc(L('Altitude', 'Elevation'))}</th><th scope="col" class="n">${esc(L('Mesuré', 'Measured'))}</th><th scope="col" class="n">${esc(L('Modèle sans elle', 'Model without it'))}</th></tr></thead><tbody>

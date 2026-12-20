@@ -208,7 +208,6 @@ for (const a of DATA.areas) {
     popup.setLngLat([a.lon, a.lat]).setHTML(a.card).addTo(map);
   });
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([a.lon, a.lat]).addTo(map);
-  if (a.id === HOME) el.style.zIndex = 1; // its name may cover dots, never the other way round
   marks.push({ el, km: a.km || 0, home: a.id === HOME });
 }
 // labels never cover a dot or another label: Les Sybelles places its name first and always keeps it (the owner's
@@ -238,15 +237,14 @@ function declutter() {
     });
     taken.push(...tris);
   };
-  let named = false;
-  for (const m of [...marks].sort((a, b) => b.home - a.home || b.km - a.km)) {
-    if (!m.home && !named) { named = true; nameSummits(); }
+  nameSummits();
+  // biggest areas first; Les Sybelles counts a little bigger than it is (a slight boost, no longer forced: owner, 20 Dec 2026)
+  for (const m of [...marks].sort((a, b) => b.km * (b.home ? 1.5 : 1) - a.km * (a.home ? 1.5 : 1))) {
     const span = m.el.querySelector('span'), own = box(m.el.querySelector('i')), others = taken.filter(t => t.x !== own.x || t.y !== own.y);
     m.el.classList.remove('nolabel', 'left');
     if (!cut(box(span)) && !hits(box(span), others)) { taken.push(box(span)); continue; }
     m.el.classList.add('left');
     if (!cut(box(span)) && !hits(box(span), others)) { taken.push(box(span)); continue; }
-    if (m.home) { if (cut(box(span))) m.el.classList.remove('left'); taken.push(box(span)); continue; }
     m.el.classList.remove('left'); m.el.classList.add('nolabel');
   }
 }

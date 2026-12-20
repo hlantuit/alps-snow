@@ -1,5 +1,5 @@
 // "Where is the snow?" (/enneigement/, baked by scripts/snow-ranking.mjs): country buttons, sorting by a column heading,
-// the first rows with "show all". Les Sybelles (data-keep) stays in view. Figures over 48 h old are replaced by a note.
+// the first rows with "show all". Figures over 48 h old are replaced by a note.
 const main = document.querySelector('.snowrank'), table = main.querySelector('table'), body = table.tBodies[0], all = main.querySelector('.all');
 const rows = [...body.rows], first = +table.dataset.first; let country = '', open = false;
 if (Date.now() - +main.dataset.time > 48 * 3600e3) { main.querySelector('.old').hidden = false; main.querySelector('.now').hidden = true; main.querySelector('.lede').hidden = true; }

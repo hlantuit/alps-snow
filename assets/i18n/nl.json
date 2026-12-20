@@ -1938,9 +1938,7 @@
  "Forfait 1 jour, médiane": "Dagpas, mediaan",
  "km de pistes, médiane": "km piste, mediaan",
  "€/km, médiane": "€/km, mediaan",
- "Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté. Les Sybelles en repère.": "Eén punt per land: mediane prijs van de dagpas tegen mediane km piste van de {0} hieronder gerangschikte passen; de puntgrootte volgt hun aantal (n), de streepjes lopen van het eerste tot het derde kwartiel. De {1} passen zonder prijs of zonder gemeten grootte zijn weggelaten. Les Sybelles ter referentie.",
  "Médianes par pays, arrondies à l’euro ; en petit, du premier au troisième quartile. Un pays à un ou deux forfaits n’est qu’un exemple, pas une moyenne nationale.": "Medianen per land, afgerond op de euro; klein: eerste tot derde kwartiel. Een land met één of twee passen is een voorbeeld, geen landelijk gemiddelde.",
- "Les Sybelles (France) en repère, hors classement.": "Les Sybelles (Frankrijk) ter referentie, niet gerangschikt.",
  "Prix arrondis à l’euro près.": "Prijzen afgerond op hele euro’s.",
  "Analyses : ce que disent les données des stations": "Analyses: wat de gegevens van de skigebieden zeggen",
  "Prix du forfait au-dessus ou au-dessous de la tendance selon la taille": "Skipasprijs boven of onder de groottetrend",
@@ -4055,9 +4053,10 @@
  "Le plus de neige fraîche d’ici {0}": "Meeste verse sneeuw tot {0}",
  "Neige fraîche d’ici {0}": "Verse sneeuw tot {0}",
  "Pas de chute prévue": "Geen sneeuwval verwacht",
- "Les Sybelles aujourd’hui": "Les Sybelles vandaag",
- "{0} · +{1} cm d’ici {2}": "{0} · +{1} cm tot {2}",
  "Aujourd’hui dans les Alpes": "Vandaag in de Alpen",
  "mis à jour à {0}": "bijgewerkt om {0}",
- "Le classement de l’enneigement": "De sneeuwranglijst"
+ "Le classement de l’enneigement": "De sneeuwranglijst",
+ "Le plus de neige en bas des pistes": "Meeste sneeuw onderaan de pistes",
+ "en bas des pistes, {0} m": "onderaan de pistes, {0} m",
+ "Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté.": "Eén punt per land: mediane prijs van de dagpas tegen mediane km piste van de {0} hieronder gerangschikte passen; de puntgrootte volgt hun aantal (n), de streepjes lopen van het eerste tot het derde kwartiel. De {1} passen zonder prijs of zonder gemeten grootte zijn weggelaten."
 }

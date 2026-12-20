@@ -137,9 +137,9 @@ function about(area, S, mode, lang, run, R) {
     }
     out.push('</details>');
   }
-  // the six nearest villages of other ski areas, and Les Sybelles always (the owner's choice)
+  // the six nearest villages of other ski areas
   const others = ALL_DOMAINS.filter(d => d.id !== dom.id).map(d => ({ d, v: d.villages.map(v => ({ v, km: kmBetween(S, v) })).sort((a, b) => a.km - b.km)[0] })).sort((a, b) => a.v.km - b.v.km);
-  const near = others.slice(0, 6), syb = others.find(x => x.d.id === 'les-sybelles'); if (syb && !near.includes(syb)) near.push(syb);
+  const near = others.slice(0, 6);
   out.push(`<p>${esc(mode === 'meteo' ? Lin(l, 'Enneigement et météo des stations voisines :', 'Snow reports and weather of nearby resorts:') : Lin(l, 'Pistes des domaines voisins :', 'Ski runs of nearby areas:'))} ${
     near.map(({ d, v }) => mode === 'meteo' ? `<a href="${R}${pagePath(v.v.id, 'meteo', l)}">${esc(v.v.name)}</a>` : `<a href="${R}${pagePath(d.id, 'pistes', l)}">${esc(d.name)}</a>`).join(', ')}.</p>`);
   if (mode === 'meteo') out.push(`<p><a href="${R}${l === 'fr' ? '' : l + '/'}${RANK_PATH}">${esc(Lin(l, 'Où y a-t-il le plus de neige ? Le classement du jour des stations des Alpes', 'Where is the most snow? Today’s ranking of the Alpine resorts'))}</a></p>`);
@@ -396,8 +396,9 @@ function analysisLinks(lang) {
   return out;
 }
 // "Today in the Alps": three figures above the home map, from the same snow profiles as the /enneigement/ ranking (built
-// once, all languages): the area with the most snow half-way up, the most fresh snow over the next three days, and
-// Les Sybelles (always in view, the owner's rule). Nothing when fewer than 20 areas have fresh profiles.
+// once, all languages): the area with the most snow half-way up, the most fresh snow over the next three days, and the
+// most snow at the bottom of the runs (skiing back to the village; another area than the first card). Nothing when fewer
+// than 20 areas have fresh profiles.
 var TODAY; // var: home() runs above this line
 function todayStrip(lang, R, p) {
   if (TODAY === undefined) { const t = snowRows(ALL_DOMAINS); TODAY = t.rows.length >= 20 ? t : null; }
@@ -407,14 +408,14 @@ function todayStrip(lang, R, p) {
   const link = d => `${R}${d.villages.length > 1 ? `${p}${d.id}/` : pagePath(d.villages[0].id, 'meteo', lang)}`;
   const fmt = (o, t) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
   const mid = r => L('à mi-pistes, {0} m', 'half-way up, {0} m', n(Math.round(r.h[1] / 10) * 10));
-  const deep = rows[0], fresh = rows.filter(r => r.fresh != null).sort((a, b) => b.fresh - a.fresh)[0], syb = rows.find(r => r.d.id === 'les-sybelles');
+  const deep = rows[0], fresh = rows.filter(r => r.fresh != null).sort((a, b) => b.fresh - a.fresh)[0], low = [...rows].sort((a, b) => b.cm[0] - a.cm[0]).find(r => r !== deep);
   const card = (k, r, big, sub) => `<a class="tday" href="${link(r.d)}"><span class="k">${k}</span><b class="v">${big}</b><span class="nm">${esc(r.d.name)}</span><small>${sub}</small></a>`;
   const until = days.length ? fmt({ weekday: 'long' }, days.at(-1) + 'T12:00Z') : '';
   const cards = [
     card(esc(L('Le plus de neige au sol', 'Most snow on the ground')), deep, `${n(deep.cm[1])}<i> cm</i>`, esc(mid(deep))),
     fresh && fresh.fresh >= 1 ? card(esc(L('Le plus de neige fraîche d’ici {0}', 'Most fresh snow by {0}', until)), fresh, `+${n(fresh.fresh)}<i> cm</i>`, esc(mid(fresh)))
       : `<div class="tday"><span class="k">${esc(L('Neige fraîche d’ici {0}', 'Fresh snow by {0}', until))}</span><b class="v">0<i> cm</i></b><span class="nm">${esc(L('Pas de chute prévue', 'No snowfall forecast'))}</span></div>`,
-    syb ? card(esc(L('Les Sybelles aujourd’hui', 'Les Sybelles today')), syb, `${n(syb.cm[1])}<i> cm</i>`, esc(syb.fresh >= 1 ? L('{0} · +{1} cm d’ici {2}', '{0} · +{1} cm by {2}', mid(syb), n(syb.fresh), until) : mid(syb))) : '',
+    low ? card(esc(L('Le plus de neige en bas des pistes', 'Most snow at the bottom of the runs')), low, `${n(low.cm[0])}<i> cm</i>`, esc(L('en bas des pistes, {0} m', 'bottom of the runs, {0} m', n(Math.round(low.h[0] / 10) * 10)))) : '',
   ].join('');
   return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div></section>`;
 }
@@ -422,9 +423,8 @@ function home(lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = lang === 'fr' ? '' : lang + '/'; const R = lang === 'fr' ? '' : '../';
   const title = L('Météo, enneigement et pistes des stations de ski des Alpes — Pistemeter', 'Snow reports, weather and ski runs of Alpine ski resorts — Pistemeter');
   const desc = L('Enneigement, prévisions de neige à 15 jours et pistes mesurées une à une dans {0} domaines skiables des Alpes : France, Suisse, Autriche, Italie, Allemagne.', 'Snow reports, 15-day snow forecasts and every ski run measured in {0} ski areas of the Alps: France, Switzerland, Austria, Italy, Germany.', ALL_DOMAINS.length);
-  // the map's dots: Les Sybelles first, so it always keeps its label (the owner's rule); the menus go by country, A-Z
-  const FIRST = 'les-sybelles';
-  const areas = [...ALL_DOMAINS].sort((a, b) => (b.id === FIRST) - (a.id === FIRST)).map(d => {
+  // the map's dots (home.js labels them by size, with a slight boost for Les Sybelles); the menus go by country, A-Z
+  const areas = [...ALL_DOMAINS].map(d => {
     const f = areaFacts(d, lang);
     // card: one button per village page, which holds the snow, the weather and the runs
     const all = L('Neige, météo et pistes', 'Snow, weather and runs'), one = d.villages.length < 2;
@@ -616,10 +616,7 @@ function passes(lang) {
 
   function block(g) {
     const all = g.all; const rows = all.filter(x => x.perKm != null).sort((a, b) => a.perKm - b.perKm); const missing = all.filter(x => x.perKm == null);
-    // Les Sybelles on every chart (owner's rule): a region without it gets its OSM dot as a reference, labelled like the
-    // others but left out of the ranking, the findings and the counts
-    const ref = g.id !== 'fr' && !rows.some(x => x.id === HOME) ? W.rows.find(x => x.id === HOME && x.perKm != null) : null;
-    const pts = ref ? [...rows, ref] : rows;
+    const pts = rows;
     const COVER = x => x.covers === 'full' ? L('tout le domaine', 'whole area') : x.covers === 'local' ? (x.secNames ? L('secteur : {0}', 'sector: {0}', x.secNames.join(', ')) : L('une partie du domaine mesuré', 'part of the measured area'))
       : x.country === 'FR' ? L('domaine plus grand (côté français seul mesuré)', 'larger area (French side only measured)') : L('le forfait couvre aussi d’autres domaines', 'the pass also covers other areas');
     // scatter: km of runs (log scale) against price
@@ -628,10 +625,10 @@ function passes(lang) {
     const pMax = Math.ceil(Math.max(...pts.map(x => x.price), 60) / 10) * 10 + 5, pMin = Math.max(0, Math.floor(Math.min(...pts.map(x => x.price)) / 10) * 10 - 5);
     const X = v => m.l + (Math.log(v / kmMin) / Math.log(kmMax / kmMin)) * (W_ - m.l - m.r), Y = v => H - m.b - (v - pMin) / (pMax - pMin) * (H - m.t - m.b);
     const xt = [5, 10, 20, 30, 50, 100, 200, 300, 500, 1000].filter(v => v >= kmMin && v <= kmMax), yt = []; const ys = pMax - pMin > 120 ? 20 : 10; for (let v = Math.ceil(pMin / ys) * ys; v <= pMax; v += ys) yt.push(v);
-    // labels, placed greedily so that none covers a dot or another label (right of the dot, else left, else none): Les
-    // Sybelles first, so it is always labelled, in the same style as the others (the owner's rule for every chart and
-    // map); then the five best and five worst value, the five largest, then any other that still fits
-    const order = [...pts.filter(x => x.id === HOME), ...rows.slice(0, 5), ...rows.slice(-5), ...[...rows].sort((a, b) => b.km - a.km).slice(0, 5), ...rows];
+    // labels, placed greedily so that none covers a dot or another label (right of the dot, else left, else none): the
+    // five best and five worst value, the five largest, Les Sybelles when it is on the chart (a slight boost, owner
+    // 20 Dec 2026: no longer forced), then any other that still fits
+    const order = [...rows.slice(0, 5), ...rows.slice(-5), ...[...rows].sort((a, b) => b.km - a.km).slice(0, 5), ...rows.filter(x => x.id === HOME), ...rows];
     // country flags: once the ranking holds more than one country, a small flag at each dot's top right (owner: subtle)
     const countries = [...new Set(pts.map(x => x.country))]; const flags = countries.length > 1;
     const boxes = pts.flatMap(x => [[X(x.km) - 7, Y(x.price) - 7, X(x.km) + 7, Y(x.price) + 7], ...(flags ? [[X(x.km) + 4, Y(x.price) - 12, X(x.km) + 14, Y(x.price) - 5]] : [])]); const lab = new Map();
@@ -641,7 +638,7 @@ function passes(lang) {
       const cx = X(x.km), cy = Y(x.price), w = x.name.length * 6.6 + 4;
       for (const side of [1, -1]) {
         const b = side > 0 ? [cx + 8, cy - 8, cx + 9 + w, cy + 7] : [cx - 9 - w, cy - 8, cx - 8, cy + 7];
-        if (!clash(b) || (x.id === HOME && side < 0)) { lab.set(x.id, side); boxes.push(b); break; }
+        if (!clash(b)) { lab.set(x.id, side); boxes.push(b); break; }
       }
     }
     const a0 = (x, inner) => runsUrl(x) ? `<a href="${runsUrl(x)}">${inner}</a>` : `<g>${inner}</g>`;
@@ -667,7 +664,7 @@ ${pts.filter(x => lab.has(x.id)).map(x => a0(x, `<text x="${(X(x.km) + lab.get(x
         const r = rows.filter(x => x.country === c), P = r.map(x => x.price), K = r.map(x => x.km);
         return { c, n: r.length, p: q(P, 0.5), p1: q(P, 0.25), p3: q(P, 0.75), k: q(K, 0.5), k1: q(K, 0.25), k3: q(K, 0.75), pk: q(r.map(x => x.perKm), 0.5) };
       }).sort((a, b) => a.pk - b.pk);
-      const syb = rows.find(x => x.id === HOME);
+      const syb = null; // no Les Sybelles reference dot (owner, 20 Dec 2026)
       const kA = Math.min(...C.map(x => x.k1), syb ? syb.km : Infinity) * 0.8, kB = Math.max(...C.map(x => x.k3), syb ? syb.km : 0) * 1.15;
       const pA = Math.floor(Math.min(...C.map(x => x.p1), syb ? syb.price : Infinity) / 10) * 10 - 5, pB = Math.ceil(Math.max(...C.map(x => x.p3), syb ? syb.price : 0) / 10) * 10 + 5;
       const XC = v => m.l + (Math.log(v / kA) / Math.log(kB / kA)) * (W_ - m.l - m.r), YC = v => H - m.b - (v - pA) / (pB - pA) * (H - m.t - m.b);
@@ -676,7 +673,7 @@ ${pts.filter(x => lab.has(x.id)).map(x => a0(x, `<text x="${(X(x.km) + lab.get(x
       for (let v = Math.ceil(pA / ysc) * ysc; v <= pB; v += ysc) ytc.push(v);
       const tip = x => `${x.c} — n = ${x.n} · ${n(Math.round(x.p))} € · ${n(Math.round(x.k))} km · ${n(x.pk, 2)} €/km`;
       // labels (flag, code, n): right of the dot, else left, above or below, whichever covers no dot or label (else the
-      // one covering fewest); Les Sybelles placed first
+      // one covering fewest)
       const pts2 = [...(syb ? [{ id: HOME, X: XC(syb.km), Y: YC(syb.price), r: 5, t: syb.name, w: syb.name.length * 6.6 + 4, fl: 0 }] : []),
         ...C.map(x => ({ id: x.c, X: XC(x.k), Y: YC(x.p), r: rad(x.n), t: `${x.c} · ${x.n}`, w: (x.c.length + 3 + String(x.n).length) * 6.6 + 13, fl: 13 }))];
       const bx = pts2.map(o => [o.X - o.r, o.Y - o.r, o.X + o.r, o.Y + o.r]), at = new Map();
@@ -709,7 +706,7 @@ ${pts2.map(lbl).join('\n')}
 ${C.map(x => `<tr><td><svg class="fl" viewBox="0 0 10 7" aria-hidden="true">${flagSvg(x.c, 0, 0)}</svg> ${x.c}</td><td class="n">${x.n}</td><td class="n">${n(Math.round(x.p))} €${x.n > 1 ? qr(x.p1, x.p3) : ''}</td><td class="n">${n(Math.round(x.k))}${x.n > 1 ? qr(x.k1, x.k3) : ''}</td><td class="n">${n(x.pk, 2)}</td></tr>`).join('\n')}
 </tbody></table>`;
       byCountry = `<h2>${esc(L('Par pays', 'By country'))}</h2>
-    <figure>${zoomButton(L, esc)}${svg2}<figcaption>${esc(L('Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté. Les Sybelles en repère.', 'One dot per country: median 1-day pass price against median km of runs of the {0} passes ranked below; dot size follows their number (n), the whiskers run from the first to the third quartile. The {1} passes without a price or a measured size are left out. Les Sybelles shown for reference.', rows.length, all.length - rows.length))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}</figcaption></figure>
+    <figure>${zoomButton(L, esc)}${svg2}<figcaption>${esc(L('Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté.', 'One dot per country: median 1-day pass price against median km of runs of the {0} passes ranked below; dot size follows their number (n), the whiskers run from the first to the third quartile. The {1} passes without a price or a measured size are left out.', rows.length, all.length - rows.length))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}</figcaption></figure>
     <p class="hint">${esc(L('Médianes par pays, arrondies à l’euro ; en petit, du premier au troisième quartile. Un pays à un ou deux forfaits n’est qu’un exemple, pas une moyenne nationale.', 'Medians by country, rounded to the euro; in small type, first to third quartile. A country with one or two passes is an example, not a national average.'))}</p>
     <div class="wrap">${tbl}</div>`;
     }
@@ -745,7 +742,7 @@ ${rows.map((x, i) => `<tr data-id="${x.id}">${td(i + 1, i + 1)}<td data-v="${esc
     const sizeNote = g.id === 'fr' ? '' : `<p class="hint">${esc(L('Taille mesurée sur OpenStreetMap pour toutes les stations, françaises comprises (voir la méthode) : les km diffèrent de la vue France.', 'Size measured on OpenStreetMap for every resort, French ones included (see the method): the km differ from the France view.'))}</p>`;
     return `<section class="reg" id="${g.id}" data-reg="${g.id}"${g.id === 'fr' ? '' : ' hidden'}>
     ${find ? `<ul class="find">${find}</ul>` : ''}
-    <figure>${zoomButton(L, esc)}${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}${ref ? ` ${esc(L('Les Sybelles (France) en repère, hors classement.', 'Les Sybelles (France) shown for reference, not ranked.'))}` : ''}${flagKey}</figcaption></figure>
+    <figure>${zoomButton(L, esc)}${svg}<figcaption>${esc(L('Chaque point est un domaine ; plus il est bas et à droite, plus on a de pistes pour son argent. Point creux : le forfait ne couvre pas exactement le domaine mesuré.', 'Each dot is a ski area; the lower and further right, the more runs for the money. Hollow dot: the pass does not cover exactly the measured area.'))} ${esc(L('Ligne pointillée : 1 € par kilomètre de piste.', 'Dashed line: 1 € per kilometre of run.'))}${flagKey}</figcaption></figure>
     ${byCountry}
     <h2>${esc(L('Classement', 'Ranking'))} · ${esc(RN[g.id])}</h2>
     <p class="hint">${esc(L('Prix arrondis à l’euro près.', 'Prices rounded to the nearest euro.'))} ${esc(L('Cliquez sur un en-tête pour trier.', 'Click a heading to sort.'))}</p>${sizeNote}

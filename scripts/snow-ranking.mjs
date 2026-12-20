@@ -3,12 +3,12 @@
 // assets/js/snow-ranking.js. Figures: each village's snow profile (snowprofile.json, flat open ground, model adjusted to
 // the stations) read at three heights of the area's runs. Half-way = as many km of run above as below; bottom / top leave
 // out the lowest / highest 5 % of the km. An area with several villages takes the mean of their profiles.
-// Les Sybelles is always in view, whatever the filter (the owner's rule). Profiles over 48 h old are left out.
+// Profiles over 48 h old are left out.
 import fs from 'node:fs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin, Pin } from '../assets/i18n/index.js';
 import { depthAt, fcAt } from '../assets/js/run-weather.js';
 export const RANK_PATH = 'enneigement/';
-const HOUR = 3600e3, FIRST = 30, HOME = 'les-sybelles';
+const HOUR = 3600e3, FIRST = 30;
 const read = p => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
 const mean = a => a.reduce((t, x) => t + x, 0) / a.length;
 
@@ -47,7 +47,7 @@ export function buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains, p
     const link = d => `${R}${d.villages.length > 1 ? `${pre(lang)}${d.id}/` : pagePath(d.villages[0].id, 'meteo', lang)}`;
     const where = d => { const c = land(d.country || 'FR'), g = Pin(lang, d.region) || ''; return !g ? c : g.includes(c) ? g : `${g}, ${c}`; }; // some regions name their country
     const cell = (r, i, t) => `<td class="n" data-l="${esc(t)}" data-v="${r.cm[i].toFixed(1)}"><b>${n(r.cm[i])}</b> cm<small>${n(Math.round(r.h[i] / 10) * 10)} m</small></td>`;
-    const tr = (r, i) => `<tr data-c="${r.d.country || 'FR'}"${r.d.id === HOME ? ' data-keep' : ''}${i >= FIRST && r.d.id !== HOME ? ' class="more"' : ''}><td class="n r">${i + 1}</td><th scope="row"><a href="${link(r.d)}">${esc(r.d.name)}</a><small>${esc(where(r.d))}${r.measured ? '' : ` · ${esc(L('modèle seul, sans station proche', 'model only, no station nearby'))}`}</small></th>`
+    const tr = (r, i) => `<tr data-c="${r.d.country || 'FR'}"${i >= FIRST ? ' class="more"' : ''}><td class="n r">${i + 1}</td><th scope="row"><a href="${link(r.d)}">${esc(r.d.name)}</a><small>${esc(where(r.d))}${r.measured ? '' : ` · ${esc(L('modèle seul, sans station proche', 'model only, no station nearby'))}`}</small></th>`
       + `<td class="n mid" data-v="${r.cm[1].toFixed(1)}"><b>${n(r.cm[1])}</b> cm<small>${n(Math.round(r.h[1] / 10) * 10)} m</small><i style="width:${Math.round(100 * r.cm[1] / max)}%"></i></td>${cell(r, 0, L('En bas', 'Bottom'))}${cell(r, 2, L('En haut', 'Top'))}<td class="n" data-l="${esc(L('Neige attendue', 'Snow to come'))}" data-v="${r.fresh === null ? -1 : r.fresh.toFixed(1)}">${r.fresh === null ? '–' : r.fresh < 1 ? '0 cm' : `<b>+${n(r.fresh)}</b> cm`}</td></tr>`;
     const th = (k, t, s, cur) => `<th scope="col" class="n" data-k="${k}"${cur ? ' aria-sort="descending"' : ''}><button type="button">${esc(t)}</button>${s ? `<small>${esc(s)}</small>` : ''}</th>`;
     const span = days.length ? `${day(days[0])} – ${day(days.at(-1))}` : '';
