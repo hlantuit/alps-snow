@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-11T21:33:57.578Z",
+ "generated": "2026-12-20T05:38:39.985Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.65,
-  "dT": -0.75,
-  "grad": 0,
+  "k": 1.538,
+  "dT": -1,
+  "grad": 0.037,
   "ddfW": 0.1,
   "ddfS": 5.25,
-  "twMid": 0.375,
+  "twMid": 0.281,
   "tauCold": 24,
-  "rhoCold": 340
+  "rhoCold": 330
  },
  "defaults": {
   "k": 1,
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 271,
-   "stations": 4
+   "observations": 306,
+   "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 58.7,
+    "default": 58.5,
     "calibrated": 23.5
    },
    "live": {
     "default": 22.4,
-    "calibrated": 20.7
+    "calibrated": 20.8
    }
   },
   "heldOut": [
@@ -134,21 +134,21 @@
     "n": 692,
     "free": {
      "default": 48.2,
-     "calibrated": 23.3
+     "calibrated": 23.6
     },
     "live": {
      "default": 11.5,
-     "calibrated": 12.3
+     "calibrated": 12.5
     },
     "params": {
-     "k": 1.575,
-     "dT": -0.5,
-     "grad": 0.05,
+     "k": 1.5,
+     "dT": -0.75,
+     "grad": 0.075,
      "ddfW": 0.1,
      "ddfS": 5.375,
-     "twMid": 0.813,
+     "twMid": 0.594,
      "tauCold": 24,
-     "rhoCold": 345
+     "rhoCold": 335
     }
    },
    {
@@ -156,21 +156,21 @@
     "n": 1347,
     "free": {
      "default": 70.7,
-     "calibrated": 26
+     "calibrated": 25.7
     },
     "live": {
      "default": 29,
-     "calibrated": 23.5
+     "calibrated": 23.6
     },
     "params": {
-     "k": 1.663,
-     "dT": -0.875,
+     "k": 1.688,
+     "dT": -0.5,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.25,
-     "twMid": 0.438,
+     "ddfS": 4.75,
+     "twMid": 0.688,
      "tauCold": 24,
-     "rhoCold": 335
+     "rhoCold": 332.5
     }
    },
    {
@@ -178,21 +178,21 @@
     "n": 1347,
     "free": {
      "default": 55.5,
-     "calibrated": 23.6
+     "calibrated": 23.8
     },
     "live": {
      "default": 21.1,
-     "calibrated": 22.2
+     "calibrated": 22.3
     },
     "params": {
      "k": 1.488,
-     "dT": -0.75,
+     "dT": -0.5,
      "grad": 0.1,
      "ddfW": 0.1,
-     "ddfS": 5,
-     "twMid": 0.594,
+     "ddfS": 4.625,
+     "twMid": 0.844,
      "tauCold": 24,
-     "rhoCold": 332.5
+     "rhoCold": 327.5
     }
    },
    {
@@ -200,33 +200,33 @@
     "n": 1335,
     "free": {
      "default": 57.9,
-     "calibrated": 21.3
+     "calibrated": 21.2
     },
     "live": {
      "default": 21.7,
-     "calibrated": 20.6
+     "calibrated": 21
     },
     "params": {
-     "k": 1.563,
-     "dT": -1.063,
-     "grad": 0.013,
+     "k": 1.65,
+     "dT": -0.5,
+     "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.125,
-     "twMid": 0.25,
+     "ddfS": 4.625,
+     "twMid": 0.656,
      "tauCold": 24,
-     "rhoCold": 337.5
+     "rhoCold": 342.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 271,
+    "n": 306,
     "free": {
-     "default": 27.6,
-     "calibrated": 19.7
+     "default": 28.7,
+     "calibrated": 21.2
     },
     "live": {
-     "default": 13.5,
-     "calibrated": 14.7
+     "default": 14.6,
+     "calibrated": 14.3
     },
     "params": {
      "k": 1.538,
@@ -251,40 +251,40 @@
      "name": "Puy-Saint-Vincent",
      "z": 1680,
      "n": 102,
-     "rmse": 24.2,
-     "bias": -22.4
+     "rmse": 25.3,
+     "bias": -23.6
     },
     {
      "id": "05101001",
      "name": "Pelvoux",
      "z": 1270,
      "n": 138,
-     "rmse": 21.3,
-     "bias": -13.1
+     "rmse": 21,
+     "bias": -12.8
     },
     {
      "id": "05079400",
      "name": "Le Monêtier-les-Bains",
      "z": 2185,
      "n": 119,
-     "rmse": 30.1,
-     "bias": -26.2
+     "rmse": 31,
+     "bias": -27.3
     },
     {
      "id": "05133400",
      "name": "Chantemerle",
      "z": 1905,
      "n": 115,
-     "rmse": 10.4,
-     "bias": -5.8
+     "rmse": 11.5,
+     "bias": -7.4
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
      "n": 218,
-     "rmse": 6.3,
-     "bias": -3.1
+     "rmse": 6,
+     "bias": -2.9
     }
    ]
   },
@@ -296,56 +296,56 @@
      "name": "Puy-Saint-Vincent",
      "z": 1680,
      "n": 107,
-     "rmse": 13.4,
-     "bias": -8.2
+     "rmse": 13,
+     "bias": -7.9
     },
     {
      "id": "05101001",
      "name": "Pelvoux",
      "z": 1270,
      "n": 225,
-     "rmse": 7.4,
-     "bias": -3.4
+     "rmse": 7,
+     "bias": -3.1
     },
     {
      "id": "05079400",
      "name": "Le Monêtier-les-Bains",
      "z": 2185,
      "n": 116,
-     "rmse": 17.5,
-     "bias": 9
+     "rmse": 17.1,
+     "bias": 7.8
     },
     {
      "id": "05133400",
      "name": "Chantemerle",
      "z": 1905,
      "n": 125,
-     "rmse": 52.2,
-     "bias": 46.9
+     "rmse": 51.7,
+     "bias": 46.6
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
      "n": 258,
-     "rmse": 4.5,
-     "bias": 1.9
+     "rmse": 4.7,
+     "bias": 2.1
     },
     {
      "id": "05096404",
      "name": "Orcières (Nivose)",
      "z": 2280,
      "n": 258,
-     "rmse": 34.5,
-     "bias": 25.6
+     "rmse": 33,
+     "bias": 24
     },
     {
      "id": "38375402",
      "name": "Les Écrins (nivose)",
      "z": 2970,
      "n": 258,
-     "rmse": 33.7,
-     "bias": -13.7
+     "rmse": 32.3,
+     "bias": -10.7
     }
    ]
   },
@@ -357,56 +357,56 @@
      "name": "Puy-Saint-Vincent",
      "z": 1680,
      "n": 119,
-     "rmse": 18,
-     "bias": -16.1
+     "rmse": 18.3,
+     "bias": -16.4
     },
     {
      "id": "05101001",
      "name": "Pelvoux",
      "z": 1270,
      "n": 212,
-     "rmse": 8.9,
-     "bias": -4.2
+     "rmse": 8.5,
+     "bias": -4
     },
     {
      "id": "05079400",
      "name": "Le Monêtier-les-Bains",
      "z": 2185,
      "n": 130,
-     "rmse": 35.4,
-     "bias": -32.7
+     "rmse": 37.4,
+     "bias": -34.7
     },
     {
      "id": "05133400",
      "name": "Chantemerle",
      "z": 1905,
      "n": 116,
-     "rmse": 27.8,
-     "bias": 20.5
+     "rmse": 26.2,
+     "bias": 18.8
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
      "n": 256,
-     "rmse": 3.4,
-     "bias": 1
+     "rmse": 3.7,
+     "bias": 1.2
     },
     {
      "id": "05096404",
      "name": "Orcières (Nivose)",
      "z": 2280,
      "n": 257,
-     "rmse": 13.5,
-     "bias": -2.8
+     "rmse": 14.1,
+     "bias": -3.7
     },
     {
      "id": "38375402",
      "name": "Les Écrins (nivose)",
      "z": 2970,
      "n": 257,
-     "rmse": 39.3,
-     "bias": 33.2
+     "rmse": 42.3,
+     "bias": 36.8
     }
    ]
   },
@@ -418,56 +418,56 @@
      "name": "Puy-Saint-Vincent",
      "z": 1680,
      "n": 107,
-     "rmse": 11.4,
-     "bias": -6.1
+     "rmse": 14.3,
+     "bias": -10.3
     },
     {
      "id": "05101001",
      "name": "Pelvoux",
      "z": 1270,
      "n": 212,
-     "rmse": 14.3,
-     "bias": -7.3
+     "rmse": 12.9,
+     "bias": -5.9
     },
     {
      "id": "05079400",
      "name": "Le Monêtier-les-Bains",
      "z": 2185,
      "n": 121,
-     "rmse": 19.6,
-     "bias": 13.2
+     "rmse": 18.7,
+     "bias": 12.7
     },
     {
      "id": "05133400",
      "name": "Chantemerle",
      "z": 1905,
      "n": 127,
-     "rmse": 23.8,
-     "bias": 15.3
+     "rmse": 21.2,
+     "bias": 12.5
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
      "n": 254,
-     "rmse": 12.7,
-     "bias": 7.7
+     "rmse": 14.4,
+     "bias": 8.9
     },
     {
      "id": "05096404",
      "name": "Orcières (Nivose)",
      "z": 2280,
      "n": 257,
-     "rmse": 32,
-     "bias": 26.1
+     "rmse": 31.5,
+     "bias": 25.7
     },
     {
      "id": "38375402",
      "name": "Les Écrins (nivose)",
      "z": 2970,
      "n": 257,
-     "rmse": 44,
-     "bias": -29.4
+     "rmse": 42.7,
+     "bias": -28
     }
    ]
   },
@@ -479,32 +479,40 @@
      "name": "Pelvoux",
      "z": 1270,
      "n": 61,
-     "rmse": 5.1,
-     "bias": -1.7
+     "rmse": 4.8,
+     "bias": -1.5
+    },
+    {
+     "id": "05133400",
+     "name": "Chantemerle",
+     "z": 1905,
+     "n": 11,
+     "rmse": 19.5,
+     "bias": 19.2
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
-     "n": 70,
-     "rmse": 2.4,
-     "bias": 0.2
+     "n": 78,
+     "rmse": 2.9,
+     "bias": 0.8
     },
     {
      "id": "05096404",
      "name": "Orcières (Nivose)",
      "z": 2280,
-     "n": 70,
-     "rmse": 18.6,
-     "bias": 12
+     "n": 78,
+     "rmse": 19.2,
+     "bias": 13.3
     },
     {
      "id": "38375402",
      "name": "Les Écrins (nivose)",
      "z": 2970,
-     "n": 70,
-     "rmse": 43.5,
-     "bias": -23.9
+     "n": 78,
+     "rmse": 46.7,
+     "bias": -28.2
     }
    ]
   }
