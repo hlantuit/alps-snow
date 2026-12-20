@@ -73,7 +73,8 @@ const allDays = days.map((d, j) => rows.reduce((s, r, k) => s + snowOf(arr[2 * d
 const peakDay = days[allDays.indexOf(Math.max(...allDays))];
 
 const shown = rows.slice(0, TOPN); const home = rows.find(r => r.id === HOME);
-const extra = home && home.rank > TOPN ? home : null;
+// Les Sybelles is not forced in (owner, 20 Dec 2026): only a slight boost, shown below the list when it nearly makes it (3 places)
+const NEAR = 3, extra = home && home.rank > TOPN && home.rank <= TOPN + NEAR ? home : null;
 const max = rows[0].topCm, dry = max < 5;
 
 // ── texts ──
@@ -86,7 +87,7 @@ const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Z
 const top5 = rows.slice(0, 5);
 // the country pages. Oberstdorf-Kleinwalsertal spans the border and counts as Germany here; Malbun (Liechtenstein) goes with Switzerland
 const land = r => r.id.startsWith('oberstdorf') ? 'DE' : r.country === 'LI' ? 'CH' : r.country;
-const of = (c, n) => rows.filter(r => land(r) === c).map((r, i) => ({ ...r, rank: i + 1 })).filter((r, i) => i < n || r.id === HOME);
+const of = (c, n) => rows.filter(r => land(r) === c).map((r, i) => ({ ...r, rank: i + 1 })).filter((r, i) => i < n || (r.id === HOME && i < n + 2));
 const nDE = Math.min(3, rows.filter(r => land(r) === 'DE').length);
 const PAGES = [
   { title: 'Snow radar', fr: 'Radar neige', groups: [{ rows: [...shown, ...(extra ? [extra] : [])] }] },
@@ -96,25 +97,25 @@ const PAGES = [
 ];
 const caption = (() => {
   const en = dry
-    ? [`☀️ ${[...new Set([rows[0].name, home?.name].filter(Boolean))].join(', ')}: a dry week in the Alps. Where to ski anyway?`, '', `❄️ Snow radar · ${span('en')}`, `A dry week across the Alps: at most ${cm(max)} at the top of ${rows[0].name}. Good week for groomers and sunshine.`]
+    ? [`☀️ ${rows[0].name}: a dry week in the Alps. Where to ski anyway?`, '', `❄️ Snow radar · ${span('en')}`, `A dry week across the Alps: at most ${cm(max)} at the top of ${rows[0].name}. Good week for groomers and sunshine.`]
     : [`${cm(max)} of fresh snow coming to ${rows[0].name} ❄️ Where are you skiing this week?`, '', `❄️ Snow radar · ${span('en')}`, `Up to ${cm(max)} of fresh snow forecast at the top of ${rows[0].name} (${n0(rows[0].top.z, 'en')} m), most of it on ${fmtD(rows[0].bestDay, 'en', { weekday: 'long' })}.`,
        '', ...top5.map((r, i) => `${i + 1}. ${r.name}: ${cm(r.topCm)} top · ${cm(r.baseCm)} base`),
-       ...(home && home.rank > 5 ? [`… ${home.name}: ${cm(home.topCm)} top · ${cm(home.baseCm)} base`] : []),
+       ...(home && home.rank > 5 && home.rank <= 5 + NEAR ? [`… ${home.name}: ${cm(home.topCm)} top · ${cm(home.baseCm)} base`] : []),
        '', `Heaviest day across the Alps: ${fmtD(peakDay, 'en', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
   const fr = dry
     ? [`❄️ Radar neige · ${span('fr')}`, `Semaine sèche sur les Alpes : au plus ${cm(max)} au sommet de ${rows[0].name}. Bonne semaine pour les pistes damées et le soleil.`]
     : [`❄️ Radar neige · ${span('fr')}`, `Jusqu’à ${cm(max)} de neige fraîche prévus au sommet de ${rows[0].name} (${n0(rows[0].top.z, 'fr')} m), surtout ${fmtD(rows[0].bestDay, 'fr', { weekday: 'long' })}.`,
        '', ...top5.map((r, i) => `${i + 1}. ${r.name} : ${cm(r.topCm)} en haut · ${cm(r.baseCm)} en bas`),
-       ...(home && home.rank > 5 ? [`… ${home.name} : ${cm(home.topCm)} en haut · ${cm(home.baseCm)} en bas`] : []),
+       ...(home && home.rank > 5 && home.rank <= 5 + NEAR ? [`… ${home.name} : ${cm(home.topCm)} en haut · ${cm(home.baseCm)} en bas`] : []),
        '', `Plus grosse journée sur les Alpes : ${fmtD(peakDay, 'fr', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
   const de = dry
     ? [`❄️ Schneeradar · ${span('de')}`, `Trockene Woche in den Alpen: höchstens ${cm(max)} am Gipfel von ${rows[0].name}. Eine gute Woche für präparierte Pisten und Sonne.`]
     : [`❄️ Schneeradar · ${span('de')}`, `Bis zu ${cm(max)} Neuschnee am Gipfel von ${rows[0].name} (${n0(rows[0].top.z, 'de')} m) erwartet, das meiste am ${fmtD(rows[0].bestDay, 'de', { weekday: 'long' })}.`,
        '', ...top5.map((r, i) => `${i + 1}. ${r.name}: ${cm(r.topCm)} oben · ${cm(r.baseCm)} unten`),
-       ...(home && home.rank > 5 ? [`… ${home.name}: ${cm(home.topCm)} oben · ${cm(home.baseCm)} unten`] : []),
+       ...(home && home.rank > 5 && home.rank <= 5 + NEAR ? [`… ${home.name}: ${cm(home.topCm)} oben · ${cm(home.baseCm)} unten`] : []),
        '', `Stärkster Tag in den Alpen: ${fmtD(peakDay, 'de', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
   const foot = ['', 'On Sunday we publish how far off this forecast was, against the snow stations. · Dimanche, nous publions l’écart entre cette prévision et les stations de mesure. · Am Sonntag zeigen wir, wie weit diese Prognose von den Schneestationen abwich.', 'Forecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day: link in bio.', '🌍 Available in EN · FR · DE · NL · IT',
-    '', [...top5.slice(0, 2).map(r => tag(r.name)), tag('Les Sybelles'), '#enneigement', '#skialpes'].filter((x, i, a) => a.indexOf(x) === i).slice(0, 5).join(' ')];
+    '', [...top5.slice(0, 3).map(r => tag(r.name)), '#enneigement', '#skialpes'].filter((x, i, a) => a.indexOf(x) === i).slice(0, 5).join(' ')];
   en.push('', '👉 Swipe: France · Switzerland & Germany · Austria & Italy');
   fr.push('', '👉 Balayez : France · Suisse et Allemagne · Autriche et Italie');
   de.push('', '👉 Wischen: Frankreich · Schweiz und Deutschland · Österreich und Italien');

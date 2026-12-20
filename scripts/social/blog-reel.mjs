@@ -1,6 +1,6 @@
 // Off-season Instagram post (account Pistemeter): a 10 s vertical reel made from the next blog post (/analyses/) not yet
 // posted, oldest first. The post's CC0 / public-domain photo slowly zooms above its title (never any text on the photo), then
-// makes way for the post's first chart that shows Les Sybelles (else its first chart), then "link in bio". Writes social/blog-reel.mp4, social/blog-reel.jpg
+// makes way for the post's first chart, then "link in bio". Writes social/blog-reel.mp4, social/blog-reel.jpg
 // (cover) and social/blog-reel.json (caption EN then FR, `key` = the post's slug, `history` = every post already posted,
 // filled in by post-instagram.mjs). Title, description and chart are read from the published pages, as people see them.
 // In season too, a new post gets its reel as soon as it is published: .github/workflows/social.yml passes its slug (--slug).
@@ -45,7 +45,7 @@ const read = async (lang, shot) => {
     else {
       const figs = pg.locator('figure:not(.hero)');
       const n = await figs.count(); if (!n) throw new Error(`${url}: no chart`);
-      let k = 0; for (let i = 0; i < n; i++) if (/Sybelles/.test(await figs.nth(i).textContent())) { k = i; break; }
+      const k = 0; // the post's first chart
       svg = figs.nth(k).locator(':scope > svg').first(); // the chart alone, without its caption
     }
     meta.chart = await svg.screenshot({ type: 'png' });
@@ -63,7 +63,7 @@ const caption = [
   '🌍 Available in EN · FR · DE · NL · IT',
   'Full analysis with every ski area: link in bio · Analyse complète, toutes les stations : lien en bio · Ganze Analyse mit allen Skigebieten: Link in der Bio.',
   `Photo: ${photo.author}, ${photo.license} (${photo.site}).`,
-  '', ['#skialpes', '#pistemeter', tag('Les Sybelles'), '#dataviz'].join(' '),
+  '', ['#skialpes', '#pistemeter', '#dataviz'].join(' '),
 ].join('\n');
 
 // ── reel: 1080 × 1920, 10 s at 30 fps; Instagram covers the top ~220 px, the bottom ~380 px and a column on the right ──
