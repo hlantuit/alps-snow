@@ -284,7 +284,7 @@
  "Chercher": "Zoeken",
  "Station": "Skidorp",
  "Secteur": "Sector",
- "Toutes les stations": "Alle skidorpen",
+ "Toutes les stations": "Alle skigebieden",
  "Tous les secteurs": "Alle sectoren",
  "verte": "groen",
  "bleue": "blauw",
@@ -4049,5 +4049,15 @@
  "Ombres des montagnes calculées sur le relief jusqu’à 25 km, par ciel dégagé.": "Schaduw van de bergen berekend uit het reliëf tot 25 km ver, bij onbewolkte hemel.",
  "Soutenir Pistemeter": "Steun Pistemeter",
  "Le site est gratuit, sans publicité ni abonnement, et le restera. Les dons volontaires aident à couvrir ses frais.": "De site is gratis, zonder reclame of abonnement, en dat blijft zo. Vrijwillige donaties helpen de kosten te dekken.",
- "Faire un don": "Doneren"
+ "Faire un don": "Doneren",
+ "à mi-pistes, {0} m": "halverwege de pistes, {0} m",
+ "Le plus de neige au sol": "Meeste sneeuw op de grond",
+ "Le plus de neige fraîche d’ici {0}": "Meeste verse sneeuw tot {0}",
+ "Neige fraîche d’ici {0}": "Verse sneeuw tot {0}",
+ "Pas de chute prévue": "Geen sneeuwval verwacht",
+ "Les Sybelles aujourd’hui": "Les Sybelles vandaag",
+ "{0} · +{1} cm d’ici {2}": "{0} · +{1} cm tot {2}",
+ "Aujourd’hui dans les Alpes": "Vandaag in de Alpen",
+ "mis à jour à {0}": "bijgewerkt om {0}",
+ "Le classement de l’enneigement": "De sneeuwranglijst"
 }

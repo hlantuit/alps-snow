@@ -207,7 +207,7 @@ function header(area, S, mode, lang, run, R) {
 const { rankable, MIN_RANKED } = await import('../assets/js/run-weather.js');
 const ranked = {}; const rankedRuns = id => (ranked[id] ??= (readJson(`${id}/pistes/data/runs.json`)?.runs || []).filter(rankable).length); // "runs today" block: enough named runs?
 const { footLine, buildContact } = await import('./contact.mjs');
-const { RANK_PATH, buildSnowRanking } = await import('./snow-ranking.mjs');
+const { RANK_PATH, buildSnowRanking, snowRows } = await import('./snow-ranking.mjs');
 // every page: GoatCounter tag + the one-line footer (personal project · contact and legal notice, scripts/contact.mjs)
 const stats = html => footLine(html.replace('</head>', '  <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</head>'), BASE);
 
@@ -395,6 +395,29 @@ function analysisLinks(lang) {
   if (fs.existsSync('assets/data/pass-prices.json')) out.push(['forfaits/', L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas')]);
   return out;
 }
+// "Today in the Alps": three figures above the home map, from the same snow profiles as the /enneigement/ ranking (built
+// once, all languages): the area with the most snow half-way up, the most fresh snow over the next three days, and
+// Les Sybelles (always in view, the owner's rule). Nothing when fewer than 20 areas have fresh profiles.
+var TODAY; // var: home() runs above this line
+function todayStrip(lang, R, p) {
+  if (TODAY === undefined) { const t = snowRows(ALL_DOMAINS); TODAY = t.rows.length >= 20 ? t : null; }
+  if (!TODAY) return '';
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), { rows, days, time } = TODAY;
+  const n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)).replace(/\u202f/g, '\u00a0');
+  const link = d => `${R}${d.villages.length > 1 ? `${p}${d.id}/` : pagePath(d.villages[0].id, 'meteo', lang)}`;
+  const fmt = (o, t) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
+  const mid = r => L('à mi-pistes, {0} m', 'half-way up, {0} m', n(Math.round(r.h[1] / 10) * 10));
+  const deep = rows[0], fresh = rows.filter(r => r.fresh != null).sort((a, b) => b.fresh - a.fresh)[0], syb = rows.find(r => r.d.id === 'les-sybelles');
+  const card = (k, r, big, sub) => `<a class="tday" href="${link(r.d)}"><span class="k">${k}</span><b class="v">${big}</b><span class="nm">${esc(r.d.name)}</span><small>${sub}</small></a>`;
+  const until = days.length ? fmt({ weekday: 'long' }, days.at(-1) + 'T12:00Z') : '';
+  const cards = [
+    card(esc(L('Le plus de neige au sol', 'Most snow on the ground')), deep, `${n(deep.cm[1])}<i> cm</i>`, esc(mid(deep))),
+    fresh && fresh.fresh >= 1 ? card(esc(L('Le plus de neige fraîche d’ici {0}', 'Most fresh snow by {0}', until)), fresh, `+${n(fresh.fresh)}<i> cm</i>`, esc(mid(fresh)))
+      : `<div class="tday"><span class="k">${esc(L('Neige fraîche d’ici {0}', 'Fresh snow by {0}', until))}</span><b class="v">0<i> cm</i></b><span class="nm">${esc(L('Pas de chute prévue', 'No snowfall forecast'))}</span></div>`,
+    syb ? card(esc(L('Les Sybelles aujourd’hui', 'Les Sybelles today')), syb, `${n(syb.cm[1])}<i> cm</i>`, esc(syb.fresh >= 1 ? L('{0} · +{1} cm d’ici {2}', '{0} · +{1} cm by {2}', mid(syb), n(syb.fresh), until) : mid(syb))) : '',
+  ].join('');
+  return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div></section>`;
+}
 function home(lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = lang === 'fr' ? '' : lang + '/'; const R = lang === 'fr' ? '' : '../';
   const title = L('Météo, enneigement et pistes des stations de ski des Alpes — Pistemeter', 'Snow reports, weather and ski runs of Alpine ski resorts — Pistemeter');
@@ -456,6 +479,7 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
   </header>
   <main>
     <nav class="favs" id="favs" hidden></nav>
+    ${todayStrip(lang, R, p)}
     <section class="hero">
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Météo, neige et pistes des stations de ski des Alpes', 'Snow, weather and ski runs of the Alpine ski resorts'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>

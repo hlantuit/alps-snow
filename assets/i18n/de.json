@@ -284,7 +284,7 @@
  "Chercher": "Suchen",
  "Station": "Ort",
  "Secteur": "Sektor",
- "Toutes les stations": "Alle Orte",
+ "Toutes les stations": "Alle Skigebiete",
  "Tous les secteurs": "Alle Sektoren",
  "verte": "Grüne",
  "bleue": "Blaue",
@@ -4049,5 +4049,15 @@
  "Ombres des montagnes calculées sur le relief jusqu’à 25 km, par ciel dégagé.": "Bergschatten aus dem Gelände bis 25 km Entfernung berechnet, bei wolkenlosem Himmel.",
  "Soutenir Pistemeter": "Pistemeter unterstützen",
  "Le site est gratuit, sans publicité ni abonnement, et le restera. Les dons volontaires aident à couvrir ses frais.": "Die Seite ist kostenlos, ohne Werbung und ohne Abo, und bleibt es. Freiwillige Spenden helfen, ihre Kosten zu decken.",
- "Faire un don": "Spenden"
+ "Faire un don": "Spenden",
+ "à mi-pistes, {0} m": "auf halber Pistenhöhe, {0} m",
+ "Le plus de neige au sol": "Am meisten Schnee",
+ "Le plus de neige fraîche d’ici {0}": "Am meisten Neuschnee bis {0}",
+ "Neige fraîche d’ici {0}": "Neuschnee bis {0}",
+ "Pas de chute prévue": "Kein Schneefall erwartet",
+ "Les Sybelles aujourd’hui": "Les Sybelles heute",
+ "{0} · +{1} cm d’ici {2}": "{0} · +{1} cm bis {2}",
+ "Aujourd’hui dans les Alpes": "Heute in den Alpen",
+ "mis à jour à {0}": "aktualisiert um {0}",
+ "Le classement de l’enneigement": "Die Schneerangliste"
 }
