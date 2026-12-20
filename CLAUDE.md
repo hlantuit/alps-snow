@@ -160,6 +160,14 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   stands in for a missing 06 UTC one: before 17 Dec 2026 both were dropped without a word (La Thuile ran on none). Every area was checked that day.
   Tyrol has its own provider `tirol` (Land Tirol `ogd.geojson`, CC BY 4.0, fixed credit wording in `credits`): present values only, so the depths of past mornings
   build up in obs.json. Test a change by hiding a station from the model (76 tests in Tyrol: typical error 11 cm, 17 cm before these stations).
+- **Accuracy test** (`/precision/`, 20 Dec 2026): `scripts/accuracy.mjs` leaves each station out of the snow model's correction in turn
+  (from `check` in snowprofile.json: id, z, measured, modelled before correction, distance weight, time) and compares with its reading;
+  `accuracy-page.mjs` builds the page with every publication; `snow-map.yml` appends one line a day to `snowmap/accuracy.json` (live branch).
+  Partial test: k and dT are still fitted with all stations (said on the page). Local test: `ACC_MIN_TESTS=5`.
+- **Sharing and reach** (20 Dec 2026): per-area preview picture `assets/img/share/<domain>.jpg` (`python scripts/make-share-cards.py [ids]`,
+  rerun for new areas) used as og:image; share button `assets/js/share.js`; RSS `/<lang>/analyses/feed.xml`; IndexNow after each publication
+  (`scripts/indexnow.mjs`, public key file in the root: keep it); snow widget `/widget/?r=<village>&l=<lang>` (`scripts/widget.mjs`,
+  `assets/js/widget.js`, no visit counter). Contact address contact@pistemeter.com is forwarded by Cloudflare Email Routing.
 - **Adding a ski area:** write `assets/js/areas/<id>.js` (copy an existing one), add the id to `areas/index.js`,
   `mkdir <id>/data <id>/pistes/data`, run `node scripts/check-areas.mjs` (must show 0 errors), add the area's
   texts to de / it / nl.json, build. The first Actions runs fill its data (slow: S2 archive, runs pipeline). It then
