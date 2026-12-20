@@ -1,11 +1,11 @@
 // Contact and legal notice (/contact/, /en/contact/, …): who runs the site, how to reach them, privacy, data credits.
 // One page per language; the footer line written into every page by stats() in build-pages links here.
-// CONTACT.user / domain: the email address (null: no mailbox yet, the page points to Instagram; 20 Dec 2026).
+// CONTACT.user / domain: the email address (null: the page points to Instagram). contact@ is forwarded by Cloudflare Email Routing (20 Dec 2026).
 // CONTACT.address: a postal (c/o) address for the § 18 MStV notice; null until the owner has one.
 import fs from 'node:fs'; import path from 'node:path';
 import { LANGS, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 
-export const CONTACT = { name: 'Hugues Lantuit', user: null, domain: null, address: null, instagram: 'pistemeter' };
+export const CONTACT = { name: 'Hugues Lantuit', user: 'contact', domain: 'pistemeter.com', address: null, instagram: 'pistemeter' };
 const IG = `https://www.instagram.com/${CONTACT.instagram}/`;
 
 export function buildContact({ esc, V, BASE, pages, stats }) {
