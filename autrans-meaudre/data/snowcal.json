@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T18:32:46.281Z",
+ "generated": "2026-12-20T01:37:42.971Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -104,7 +104,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 280,
+   "observations": 312,
    "stations": 4
   }
  ],
@@ -115,7 +115,7 @@
     "calibrated": 27.6
    },
    "live": {
-    "default": 16,
+    "default": 15.9,
     "calibrated": 16.6
    }
   },
@@ -147,21 +147,21 @@
     "n": 1159,
     "free": {
      "default": 17.8,
-     "calibrated": 26.4
+     "calibrated": 26.7
     },
     "live": {
      "default": 8.6,
      "calibrated": 9.2
     },
     "params": {
-     "k": 1.1,
+     "k": 1.113,
      "dT": 0.438,
      "grad": 0,
      "ddfW": 0.625,
      "ddfS": 2.625,
-     "twMid": -0.219,
+     "twMid": -0.25,
      "tauCold": 146.25,
-     "rhoCold": 362.5
+     "rhoCold": 365
     }
    },
    {
@@ -205,19 +205,19 @@
      "ddfS": 5.375,
      "twMid": 0.906,
      "tauCold": 172.5,
-     "rhoCold": 342.5
+     "rhoCold": 340
     }
    },
    {
     "winter": "2026-27",
-    "n": 280,
+    "n": 312,
     "free": {
-     "default": 3.5,
+     "default": 3.6,
      "calibrated": 4.2
     },
     "live": {
-     "default": 2,
-     "calibrated": 1.9
+     "default": 2.9,
+     "calibrated": 2.8
     },
     "params": {
      "k": 1.012,
@@ -453,7 +453,7 @@
      "id": "38548001",
      "name": "Villard-de-Lans",
      "z": 1027,
-     "n": 70,
+     "n": 78,
      "rmse": 0,
      "bias": 0
     },
@@ -461,7 +461,7 @@
      "id": "38187400",
      "name": "Le Gua (nivose)",
      "z": 1646,
-     "n": 70,
+     "n": 78,
      "rmse": 4.5,
      "bias": -2
     },
@@ -469,17 +469,17 @@
      "id": "38472403",
      "name": "Col de Porte (nivose)",
      "z": 1325,
-     "n": 70,
-     "rmse": 0.6,
-     "bias": -0.2
+     "n": 78,
+     "rmse": 1.5,
+     "bias": 0.2
     },
     {
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
-     "n": 70,
-     "rmse": 7.4,
-     "bias": -3.2
+     "n": 78,
+     "rmse": 7.6,
+     "bias": -3.8
     }
    ]
   }
