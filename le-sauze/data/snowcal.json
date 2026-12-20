@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:02:38.938Z",
+ "generated": "2026-12-20T13:24:36.230Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -8,9 +8,9 @@
   "grad": 0,
   "ddfW": 0.1,
   "ddfS": 5.875,
-  "twMid": 0.625,
+  "twMid": 0.594,
   "tauCold": 24,
-  "rhoCold": 415
+  "rhoCold": 417.5
  },
  "defaults": {
   "k": 1,
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 209,
-   "stations": 3
+   "observations": 253,
+   "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 43.9,
-    "calibrated": 31.4
+    "default": 43.8,
+    "calibrated": 28.8
    },
    "live": {
     "default": 24.2,
-    "calibrated": 23.8
+    "calibrated": 23.3
    }
   },
   "heldOut": [
@@ -138,17 +138,17 @@
     },
     "live": {
      "default": 17.6,
-     "calibrated": 19.5
+     "calibrated": 19.4
     },
     "params": {
-     "k": 1.5,
-     "dT": -0.25,
+     "k": 1.488,
+     "dT": -0.438,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.625,
-     "twMid": 0.781,
+     "ddfS": 5.75,
+     "twMid": 0.531,
      "tauCold": 24,
-     "rhoCold": 415
+     "rhoCold": 412.5
     }
    },
    {
@@ -156,21 +156,21 @@
     "n": 1156,
     "free": {
      "default": 48.7,
-     "calibrated": 38.3
+     "calibrated": 32.1
     },
     "live": {
      "default": 25.8,
-     "calibrated": 23.7
+     "calibrated": 21.9
     },
     "params": {
-     "k": 1.775,
-     "dT": -0.938,
+     "k": 1.825,
+     "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 8.875,
-     "twMid": 1.063,
+     "ddfS": 6.75,
+     "twMid": 1.219,
      "tauCold": 24,
-     "rhoCold": 435
+     "rhoCold": 440
     }
    },
    {
@@ -178,21 +178,21 @@
     "n": 1185,
     "free": {
      "default": 38.7,
-     "calibrated": 22.9
+     "calibrated": 20.2
     },
     "live": {
      "default": 20.1,
-     "calibrated": 18.2
+     "calibrated": 18.3
     },
     "params": {
-     "k": 1.275,
-     "dT": -1,
+     "k": 1.525,
+     "dT": -0.188,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.875,
-     "twMid": 1.156,
+     "ddfS": 5.375,
+     "twMid": 0.656,
      "tauCold": 24,
-     "rhoCold": 392.5
+     "rhoCold": 417.5
     }
    },
    {
@@ -200,33 +200,33 @@
     "n": 1141,
     "free": {
      "default": 47.7,
-     "calibrated": 34.7
+     "calibrated": 34.8
     },
     "live": {
      "default": 30.7,
-     "calibrated": 31.8
+     "calibrated": 31.7
     },
     "params": {
-     "k": 1.675,
-     "dT": 0.125,
+     "k": 1.65,
+     "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5,
-     "twMid": -0.063,
+     "ddfS": 5.125,
+     "twMid": -0.156,
      "tauCold": 24,
-     "rhoCold": 412.5
+     "rhoCold": 410
     }
    },
    {
     "winter": "2026-27",
-    "n": 209,
+    "n": 253,
     "free": {
-     "default": 10.5,
-     "calibrated": 20.8
+     "default": 13.8,
+     "calibrated": 19.4
     },
     "live": {
-     "default": 5.8,
-     "calibrated": 5.5
+     "default": 11.3,
+     "calibrated": 11.8
     },
     "params": {
      "k": 1.863,
@@ -251,8 +251,8 @@
      "name": "Pra Loup",
      "z": 2100,
      "n": 98,
-     "rmse": 24.8,
-     "bias": -20.9
+     "rmse": 25,
+     "bias": -21.1
     },
     {
      "id": "04019001",
@@ -260,31 +260,31 @@
      "z": 1155,
      "n": 213,
      "rmse": 1.4,
-     "bias": 0.3
+     "bias": 0.2
     },
     {
      "id": "04006400",
      "name": "La Foux d’Allos",
      "z": 1900,
      "n": 114,
-     "rmse": 53.2,
-     "bias": -51
+     "rmse": 53.3,
+     "bias": -51.2
     },
     {
      "id": "05098402",
      "name": "Les Orres",
      "z": 1895,
      "n": 95,
-     "rmse": 17.8,
-     "bias": -16.7
+     "rmse": 18,
+     "bias": -16.9
     },
     {
      "id": "06120400",
      "name": "Auron",
      "z": 1910,
      "n": 84,
-     "rmse": 24.3,
-     "bias": -18.8
+     "rmse": 24.4,
+     "bias": -18.9
     }
    ]
   },
@@ -296,15 +296,15 @@
      "name": "Pra Loup",
      "z": 2100,
      "n": 85,
-     "rmse": 27.2,
-     "bias": 8.4
+     "rmse": 27.1,
+     "bias": 7.8
     },
     {
      "id": "04019001",
      "name": "Barcelonnette",
      "z": 1155,
      "n": 247,
-     "rmse": 2.3,
+     "rmse": 2.4,
      "bias": -0.7
     },
     {
@@ -312,40 +312,40 @@
      "name": "Restefond (Nivose)",
      "z": 2550,
      "n": 258,
-     "rmse": 21.6,
-     "bias": 16.9
+     "rmse": 20.9,
+     "bias": 16
     },
     {
      "id": "04006400",
      "name": "La Foux d’Allos",
      "z": 1900,
      "n": 114,
-     "rmse": 20.8,
-     "bias": 1.2
+     "rmse": 20.9,
+     "bias": 0.6
     },
     {
      "id": "05044400",
      "name": "Parpaillon (Nivose)",
      "z": 2545,
      "n": 258,
-     "rmse": 38.1,
-     "bias": 31.8
+     "rmse": 37.4,
+     "bias": 31.1
     },
     {
      "id": "05098402",
      "name": "Les Orres",
      "z": 1895,
      "n": 101,
-     "rmse": 22.2,
-     "bias": 18.6
+     "rmse": 21.8,
+     "bias": 18
     },
     {
      "id": "06120400",
      "name": "Auron",
      "z": 1910,
      "n": 93,
-     "rmse": 28.5,
-     "bias": 9.7
+     "rmse": 28.4,
+     "bias": 9.2
     }
    ]
   },
@@ -357,8 +357,8 @@
      "name": "Pra Loup",
      "z": 2100,
      "n": 107,
-     "rmse": 25.4,
-     "bias": -23.8
+     "rmse": 25.7,
+     "bias": -24
     },
     {
      "id": "04019001",
@@ -373,40 +373,40 @@
      "name": "Restefond (Nivose)",
      "z": 2550,
      "n": 257,
-     "rmse": 12.3,
-     "bias": 8.7
+     "rmse": 12.1,
+     "bias": 8.5
     },
     {
      "id": "04006400",
      "name": "La Foux d’Allos",
      "z": 1900,
      "n": 115,
-     "rmse": 35.9,
-     "bias": -33.5
+     "rmse": 36.2,
+     "bias": -33.8
     },
     {
      "id": "05044400",
      "name": "Parpaillon (Nivose)",
      "z": 2545,
      "n": 257,
-     "rmse": 18.4,
-     "bias": 13.8
+     "rmse": 18.2,
+     "bias": 13.6
     },
     {
      "id": "05098402",
      "name": "Les Orres",
      "z": 1895,
      "n": 103,
-     "rmse": 17.1,
-     "bias": -11.2
+     "rmse": 17.4,
+     "bias": -11.5
     },
     {
      "id": "06120400",
      "name": "Auron",
      "z": 1910,
      "n": 101,
-     "rmse": 18.1,
-     "bias": -8.8
+     "rmse": 18.3,
+     "bias": -9.1
     }
    ]
   },
@@ -418,8 +418,8 @@
      "name": "Pra Loup",
      "z": 2100,
      "n": 101,
-     "rmse": 36.5,
-     "bias": -31.7
+     "rmse": 37.1,
+     "bias": -32.3
     },
     {
      "id": "04019001",
@@ -434,40 +434,40 @@
      "name": "Restefond (Nivose)",
      "z": 2550,
      "n": 257,
-     "rmse": 38.7,
-     "bias": 32.8
+     "rmse": 38.3,
+     "bias": 32.5
     },
     {
      "id": "04006400",
      "name": "La Foux d’Allos",
      "z": 1900,
      "n": 109,
-     "rmse": 65.8,
-     "bias": -58.9
+     "rmse": 66.1,
+     "bias": -59.2
     },
     {
      "id": "05044400",
      "name": "Parpaillon (Nivose)",
      "z": 2545,
      "n": 257,
-     "rmse": 22.3,
-     "bias": 16.5
+     "rmse": 22,
+     "bias": 16.2
     },
     {
      "id": "05098402",
      "name": "Les Orres",
      "z": 1895,
      "n": 98,
-     "rmse": 27.2,
-     "bias": -22.5
+     "rmse": 27.4,
+     "bias": -22.8
     },
     {
      "id": "06120400",
      "name": "Auron",
      "z": 1910,
      "n": 76,
-     "rmse": 34.5,
-     "bias": -31.3
+     "rmse": 34.8,
+     "bias": -31.6
     }
    ]
   },
@@ -475,28 +475,36 @@
    "winter": "2026-27",
    "stations": [
     {
+     "id": "04019404",
+     "name": "Pra Loup",
+     "z": 2100,
+     "n": 17,
+     "rmse": 12.3,
+     "bias": 4
+    },
+    {
      "id": "04019001",
      "name": "Barcelonnette",
      "z": 1155,
-     "n": 69,
-     "rmse": 0.1,
+     "n": 78,
+     "rmse": 0,
      "bias": 0
     },
     {
      "id": "04096401",
      "name": "Restefond (Nivose)",
      "z": 2550,
-     "n": 70,
-     "rmse": 22.8,
-     "bias": 17.1
+     "n": 79,
+     "rmse": 22.7,
+     "bias": 17.7
     },
     {
      "id": "05044400",
      "name": "Parpaillon (Nivose)",
      "z": 2545,
-     "n": 70,
-     "rmse": 29.4,
-     "bias": 21.7
+     "n": 79,
+     "rmse": 30.7,
+     "bias": 23.7
     }
    ]
   }
