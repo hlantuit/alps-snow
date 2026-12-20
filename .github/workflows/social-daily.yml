@@ -71,6 +71,7 @@ jobs:
           SOCIAL_JSON: social/week/today.json
           SLIDES_URL: https://pistemeter.com/social/week
           SHA: ${{ steps.commit.outputs.sha }}
+          IG_TRIAL: '1'  # single videos (Mon, Wed, Fri) go out as trial reels, shown first to non-followers (owner, 20 Dec 2026); picture posts are not affected
         run: node scripts/social/post-instagram.mjs
       - name: Record the post
         if: steps.today.outputs.none != '1'
