@@ -16,5 +16,14 @@
   ],
   "title": "Les 2 Alpes",
   "id": "17879420745649756"
+ },
+ {
+  "key": "2026-12-20/sun",
+  "kind": "check",
+  "keys": [
+   "2026-12-18"
+  ],
+  "title": "Forecast against measured, 18–20 December",
+  "id": "18135928504696055"
  }
 ]
