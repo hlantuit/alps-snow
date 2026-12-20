@@ -10,7 +10,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 const FILES = [
   ...['assets/js', 'assets/js/areas', 'assets/pistes/js'].flatMap(d => fs.readdirSync(d).filter(f => f.endsWith('.js')).map(f => `${d}/${f}`)),
-  'scripts/build-pages.mjs', 'scripts/analyses.mjs', 'scripts/records.mjs', 'scripts/wildlife.mjs', 'scripts/holidays.mjs', 'scripts/carbon.mjs', 'scripts/contact.mjs', 'scripts/snow-ranking.mjs',
+  'scripts/build-pages.mjs', 'scripts/analyses.mjs', 'scripts/records.mjs', 'scripts/wildlife.mjs', 'scripts/holidays.mjs', 'scripts/carbon.mjs', 'scripts/contact.mjs', 'scripts/snow-ranking.mjs', 'scripts/accuracy-page.mjs',
 ];
 const cat = {}; const bad = [];
 const STR = String.raw`'(?:[^'\\\n]|\\.)*'|"(?:[^"\\\n]|\\.)*"|` + '`(?:[^`\\\\$]|\\\\.)*`';

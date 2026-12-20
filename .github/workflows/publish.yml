@@ -53,3 +53,10 @@ jobs:
           path: .
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Tell search engines what changed (IndexNow)
+        # new or changed blog posts of this push, and once a day (06 UTC) the pages whose figures change daily;
+        # Bing, Yandex, Seznam, Naver (scripts/indexnow.mjs). Never stops the workflow.
+        continue-on-error: true
+        env:
+          COMMITS: ${{ toJSON(github.event.commits) }}
+        run: node scripts/indexnow.mjs

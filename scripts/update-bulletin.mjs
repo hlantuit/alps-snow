@@ -54,7 +54,10 @@ try {
   pack = SP.runSnowpack({ hist, bands: cons, fcTime: fc.time, obs: SP.snowObservations(rows, obs, now), now });
   // flat-ground snow depth per 100 m band now, for the daily Alps snow map of the home page (scripts/make-snow-map.py)
   fs.mkdirSync(`data/${SITE.dataDir}`, { recursive: true });
-  fs.writeFileSync(`data/${SITE.dataDir}snowprofile.json`, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length, fc: skiDays(cons, days, SITE.base.z, SITE.top.z) }));
+  fs.writeFileSync(`data/${SITE.dataDir}snowprofile.json`, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length,
+    // per station used: [id, elevation, measured cm, modelled cm before the station correction, distance weight, time]: the
+    // daily accuracy page (scripts/accuracy.mjs) recomputes the correction without each station and compares with its reading
+    check: pack.fit.stations.map(p => [p.station, p.z, Math.round(p.hs), Math.round(p.hm * 10) / 10, Math.round(p.wd * 1000) / 1000, p.time]), fc: skiDays(cons, days, SITE.base.z, SITE.top.z) }));
   const last = [...obs].reverse().find(o => o.hs !== null && o.hs !== undefined);
   if (last) obsHs = { cm: last.hs, where: SITE.auto.name, time: last.time };
 } catch (e) { log('snowpack failed', e.message); }

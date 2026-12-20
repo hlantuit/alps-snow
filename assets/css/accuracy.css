@@ -1,0 +1,27 @@
+/* "How far off are the snow figures?" (/precision/): scripts/accuracy-page.mjs */
+.acc { max-width: 980px; margin: 0 auto; padding: 32px 20px 60px; }
+.acc h1 { font-size: 36px; line-height: 1.1; margin: 0 0 10px; }
+.acc h2 { font-size: 24px; line-height: 1.15; margin: 38px 0 8px; }
+.acc p { max-width: 760px; margin: 0 0 12px; color: var(--ink-2); }
+.acc .lede { font-size: 19px; line-height: 1.45; color: var(--ink); margin-bottom: 4px; }
+.acc .when, .acc .src, .acc .hint { font-size: 14px; color: var(--ink-3); }
+.acc .figs { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 6px; }
+.acc .figs div { min-width: 150px; padding: 12px 16px; border-radius: 6px; background: #1b2530; }
+.acc .figs b { display: block; font: 700 30px/1.1 var(--head); color: var(--ink); }
+.acc .figs span { display: block; margin-top: 4px; font-size: 14px; color: var(--ink-2); }
+.acc .wrap { border-radius: 6px; background: #1b2530; overflow-x: auto; }
+.acc table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.3; }
+.acc th, .acc td { padding: 9px 12px; text-align: left; vertical-align: top; font-weight: 400; border-bottom: 1px solid rgba(170, 190, 208, 0.14); }
+.acc tbody tr:last-child > * { border-bottom: 0; }
+.acc thead th { vertical-align: bottom; color: var(--ink-2); font-size: 14px; font-weight: 600; }
+.acc tbody th { color: var(--ink); font-weight: 700; }
+.acc tr.keep { background: #222e3a; }
+.acc small { display: block; color: var(--ink-3); font-size: 13px; }
+.acc .n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.acc figure { margin: 14px 0 6px; padding: 12px; border-radius: 6px; background: #1b2530; }
+.acc figure svg { display: block; width: 100%; height: auto; }
+.acc figcaption { margin-top: 8px; font-size: 14px; color: var(--ink-3); }
+@media (max-width: 640px) {
+  .acc { padding: 22px 12px 44px; } .acc h1 { font-size: 28px; } .acc .lede { font-size: 17px; }
+  .acc th, .acc td { padding: 8px 9px; font-size: 15px; } .acc .figs div { min-width: 0; flex: 1 1 40%; }
+}

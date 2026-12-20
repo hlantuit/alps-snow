@@ -79,6 +79,8 @@ function text(area, S, mode, lang, run = null, sector = '') {
 
 // the preview picture of shared links: the relief of the Alps, no text on it
 const OGIMG = `<meta property="og:site_name" content="Pistemeter"><meta property="og:image" content="${BASE}assets/img/alps-relief.jpg"><meta name="twitter:card" content="summary_large_image">`;
+// resort, runs and run pages: the area's own card (relief, runs, name; scripts/make-share-cards.py), else the Alps
+const ogImg = id => fs.existsSync(`assets/img/share/${id}.jpg`) ? `<meta property="og:site_name" content="Pistemeter"><meta property="og:image" content="${BASE}assets/img/share/${id}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">` : OGIMG;
 function prerender(area, S, mode, lang, tx, run = null) {
   const l = lang; const out = [`<h1>${esc(tx.h1)}</h1>`, `<p>${esc(tx.desc)}</p>`];
   const dom = S.domain;
@@ -157,7 +159,7 @@ function head(area, S, mode, lang, tx, run = null) {
   return [
     `  <link rel="canonical" href="${url}">`, alt, `  <link rel="alternate" hreflang="x-default" href="${BASE}${pagePath(area, mode, 'fr', run)}">`,
     `  <meta property="og:type" content="website">`, `  <meta property="og:title" content="${esc(tx.title)}">`, `  <meta property="og:description" content="${esc(tx.desc)}">`,
-    `  <meta property="og:url" content="${url}">`, `  <meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}`,
+    `  <meta property="og:url" content="${url}">`, `  <meta property="og:locale" content="${OG_LOCALE[lang]}">${ogImg(S.domain)}`,
     `  <script type="application/ld+json">${JSON.stringify(ld)}</script>`,
   ].join('\n');
 }
@@ -784,8 +786,12 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
 if (fs.existsSync('assets/data/pass-prices.json')) for (const lang of LANGS) passes(lang);
 // "Where is the snow?": the ski areas ranked by snow on the ground
 buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS, pagePath });
+// "How accurate are our snow depths?": each station left out of the model in turn (scripts/accuracy-page.mjs)
+await import('./accuracy-page.mjs').then(m => m.buildAccuracy({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS }));
 // the blog /analyses/ (scripts/analyses.mjs, posts in content/analyses/)
 await import('./analyses.mjs').then(m => m.buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, pages, pagePath }));
+// the snow widget other sites embed /widget/ (scripts/widget.mjs, assets/js/widget.js)
+await import('./widget.mjs').then(m => m.buildWidget({ V, BASE, domains: ALL_DOMAINS, pagePath }));
 // contact and legal notice /contact/ (scripts/contact.mjs)
 buildContact({ esc, V, BASE, pages, stats });
 

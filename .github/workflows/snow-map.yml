@@ -46,6 +46,14 @@ jobs:
         run: |
           pip install --quiet numpy pillow requests
           python scripts/make-snow-map.py ${{ inputs.force == 'true' && '--force' || '' }}
+      - uses: actions/setup-node@v4
+        if: steps.due.outputs.run == '1'
+        with:
+          node-version: '22'
+      - name: Accuracy test of the day
+        if: steps.due.outputs.run == '1'
+        # each station left out of the snow model in turn; one line a day in snowmap/accuracy.json (page /precision/)
+        run: node scripts/accuracy.mjs || echo "accuracy test failed"
       - name: Save and publish
         if: steps.due.outputs.run == '1'
         env:

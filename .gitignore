@@ -12,6 +12,7 @@ index.html
 /sitemap*.xml
 /analyses/feed.xml
 /*/analyses/feed.xml
+/widget/resorts.json
 # fast-changing data and Instagram media: on the branch "live" (scripts/live.sh, same list)
 /*/data/**/snowprofile.json
 /*/data/**/avalanche.json
@@ -24,5 +25,6 @@ index.html
 /*/data/**/s2-rgb.jpg
 /*/data/**/s2-snow.png
 /snowmap/snow-map.*
+/snowmap/accuracy.json
 /social/**/*.mp4
 /social/**/*.jpg

@@ -95,6 +95,12 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .fav-star:hover svg { stroke: var(--ink); }
 .fav-star[aria-pressed="true"] svg { fill: #f2c94c; stroke: #f2c94c; }
 .fav-star:focus-visible { outline: 2px solid var(--accent); }
+.share-btn { flex: none; margin: -3px -6px 0 2px; padding: 4px; background: none; border: 0; border-radius: 4px; cursor: pointer; line-height: 0; }
+.share-btn svg { fill: none; stroke: var(--ink-2); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.share-btn:hover svg { stroke: var(--ink); }
+.share-btn:focus-visible { outline: 2px solid var(--accent); }
+.share-btn .sh-b, .share-btn.done .sh-a { display: none; }
+.share-btn.done .sh-b { display: inline; stroke: var(--ink); }
 .now-updated { color: var(--ink-3); font-size: 12.5px; margin-top: 2px; }
 .now-main { display: flex; align-items: flex-end; gap: 16px; margin: 10px 0 4px; }
 .hero-figure { font: 600 66px/.95 var(--head); }
