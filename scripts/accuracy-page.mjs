@@ -1,7 +1,7 @@
 // "How far off are the snow figures?" (/precision/, /en/precision/, …), rebuilt with the site (about every hour): the
 // snow on the ground of every village tested against each nearby station, with that station left out of the model's
 // correction (scripts/accuracy.mjs). Today's tests, the same by country, the largest misses, and the typical error of
-// every day since 20 December 2026 (snowmap/accuracy.json, one line a day, written by snow-map.yml). Only how it was
+// every day since 21 December 2026 (snowmap/accuracy.json, one line a day, written by snow-map.yml). Only how it was
 // measured and how far off it is: no claim, no comparison with other sites (owner, 17 Dec 2026). Les Sybelles always shown.
 import fs from 'node:fs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
@@ -36,7 +36,7 @@ export async function buildAccuracy({ esc, V, BASE, OGIMG, pages, stats, domains
       chart = `<h2>${esc(L('Jour après jour', 'Day after day'))}</h2>
     <figure><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Écart typique de chaque jour', 'Typical error of each day'))}">${grid}<polyline fill="none" stroke="#bfe6ff" stroke-width="2.5" points="${hist.map((d, i) => `${X(i).toFixed(1)},${Y(d.medAbs).toFixed(1)}`).join(' ')}"/>${hist.map((d, i) => `<circle cx="${X(i).toFixed(1)}" cy="${Y(d.medAbs).toFixed(1)}" r="3" fill="#bfe6ff"><title>${esc(fmt({ day: 'numeric', month: 'short' }, d.date + 'T12:00Z'))} · ${n(d.medAbs)} cm · ${n(d.n)}</title></circle>`).join('')}${ticks}</svg>
     <figcaption>${esc(L('Écart typique (médiane des écarts, en cm) des tests de chaque matin.', 'Typical error (median of the differences, in cm) of each morning’s tests.'))}</figcaption></figure>`;
-    } else chart = `<p class="hint">${esc(L('Le relevé jour après jour commence le 20 décembre 2026 ; sa courbe apparaîtra ici dès le deuxième jour.', 'The day-by-day record starts on 20 December 2026; its curve will appear here from the second day.'))}</p>`;
+    } else chart = `<p class="hint">${esc(L('Le relevé jour après jour commence le 21 décembre 2026 ; sa courbe apparaîtra ici dès le deuxième jour.', 'The day-by-day record starts on 21 December 2026; its curve will appear here from the second day.'))}</p>`;
     const langs = LANGS.map(l => `<a href="${R}${pre(l)}${ACC_PATH}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
     const body = ok ? `
     <p class="lede">${esc(L('Aujourd’hui, {0} mesures de {1} stations ont été comparées au modèle calculé sans elles. Écart typique : {2} cm.', 'Today {0} readings at {1} stations were compared with the model computed without them. Typical error: {2} cm.', n(s.n), n(s.stations), n(s.medAbs)))}</p>
