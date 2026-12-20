@@ -5,7 +5,7 @@
 //   VILLAGE the weather page the Weather tab leads to (a runs page: the village last visited, else the default)
 // La Clusaz is its own domain and its only village. In Node (the data scripts) there is no document: AREA comes from
 // env SITE_ID and data paths stay relative to the working directory (the domain folder).
-import { searchResorts, recent, remember } from './resort-search.js';
+import { searchResorts, recent, remember, favs, toggleFav } from './resort-search.js';
 const H = typeof document !== 'undefined' ? document.documentElement : null;
 export const ROOT = H ? new URL('../../', import.meta.url).href : '';
 export const AREA = (H && H.dataset.area) || (typeof process !== 'undefined' && process.env && process.env.SITE_ID) || '';
@@ -38,6 +38,17 @@ if (H && MODE === 'pistes' && VILLAGE !== (H.dataset.village || AREA)) document.
 // the resorts seen lately, then the countries (all closed, so they fit on one screen), each with its resorts A-Z. Typing replaces them
 // with the best matches (resort-search.js); arrows + Enter or click open one.
 if (H && MODE === 'meteo') remember(AREA);
+// "My resorts": the star next to the page title adds the resort to the visitor's list (browser only, no account),
+// shown first in the resorts menu and on the home page
+const FAV_T = { fr: 'Mes stations', en: 'My resorts', de: 'Meine Skigebiete', it: 'Le mie stazioni', nl: 'Mijn skigebieden' };
+const FAV_ADD = { fr: 'Ajouter à mes stations', en: 'Add to my resorts', de: 'Zu meinen Skigebieten hinzufügen', it: 'Aggiungi alle mie stazioni', nl: 'Toevoegen aan mijn skigebieden' };
+const FAV_DEL = { fr: 'Retirer de mes stations', en: 'Remove from my resorts', de: 'Aus meinen Skigebieten entfernen', it: 'Togli dalle mie stazioni', nl: 'Verwijderen uit mijn skigebieden' };
+if (H && MODE === 'meteo') document.addEventListener('DOMContentLoaded', () => {
+  const b = document.getElementById('fav-star'); if (!b) return;
+  const show = on => { const t = (on ? FAV_DEL : FAV_ADD); b.setAttribute('aria-pressed', String(on)); b.title = t[PAGE_LANG] || t.en; b.setAttribute('aria-label', b.title); };
+  show(favs().includes(AREA)); b.hidden = false;
+  b.addEventListener('click', () => show(toggleFav(AREA)));
+});
 if (H) document.addEventListener('DOMContentLoaded', () => {
   const menu = document.querySelector('.sitebar details.villages'), q = menu?.querySelector('.vq'); if (!q) return;
   const box = q.parentNode, none = box.querySelector('.none'), hits = document.createElement('div'); hits.className = 'hits'; hits.hidden = true; q.after(hits);
@@ -66,8 +77,9 @@ if (H) document.addEventListener('DOMContentLoaded', () => {
       if (seen[id]) seen[id].c += ' ' + e.c; else items.push(seen[id] = e);
       if (id === VILLAGE) { a.setAttribute('aria-current', 'page'); a.parentNode.classList.add('here'); }
     }
-    const last = recent().filter(id => id !== VILLAGE && seen[id]).slice(0, 4);
-    if (last.length) { const div = document.createElement('div'), h = document.createElement('span'); div.className = 'recent'; h.className = 'dom'; h.textContent = T[PAGE_LANG] || T.en; div.append(h, ...last.map(id => row(seen[id]))); (box.querySelector('.ctry') || none).before(div); }
+    const mine = favs().filter(id => seen[id]), last = recent().filter(id => id !== VILLAGE && seen[id] && !mine.includes(id)).slice(0, 4);
+    const group = (ids, title) => { if (!ids.length) return; const div = document.createElement('div'), h = document.createElement('span'); div.className = 'recent'; h.className = 'dom'; h.textContent = title[PAGE_LANG] || title.en; div.append(h, ...ids.map(id => row(seen[id]))); (box.querySelector('.ctry') || none).before(div); };
+    group(mine, FAV_T); group(last, T);
     // an opened country goes to the top, its own resort in view
     box.querySelectorAll('.ctry').forEach(d => d.addEventListener('toggle', () => { if (!d.open) return; box.scrollTop = d.offsetTop - q.offsetHeight + 6;
       const a = d.querySelector('[aria-current]'); if (a && a.offsetTop + a.offsetHeight > box.scrollTop + box.clientHeight) box.scrollTop = a.offsetTop - box.clientHeight / 2; }));

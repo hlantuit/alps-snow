@@ -89,6 +89,13 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .now-card { position: absolute; z-index: 5; left: clamp(14px, 3vw, 36px); top: clamp(14px, 3vw, 32px); width: min(400px, calc(100% - 28px)); padding: 18px 22px 14px; }
 .now-card .eyebrow { color: var(--ink); font-size: 18px; font-weight: 700; }
 .live-dot { display: none; }
+.now-card .eyebrow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.fav-star { flex: none; margin: -3px -6px 0 0; padding: 4px; background: none; border: 0; border-radius: 4px; cursor: pointer; line-height: 0; }
+.fav-star svg { fill: none; stroke: var(--ink-2); stroke-width: 1.6; stroke-linejoin: round; }
+.fav-star:hover svg { stroke: var(--ink); }
+.fav-star[aria-pressed="true"] svg { fill: #f2c94c; stroke: #f2c94c; }
+.fav-star:focus-visible { outline: 2px solid var(--accent); }
+.now-updated { color: var(--ink-3); font-size: 12.5px; margin-top: 2px; }
 .now-main { display: flex; align-items: flex-end; gap: 16px; margin: 10px 0 4px; }
 .hero-figure { font: 600 66px/.95 var(--head); }
 .hero-figure sup { font-size: 24px; font-weight: 500; vertical-align: top; margin-left: 2px; color: var(--ink-2); }

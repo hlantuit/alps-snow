@@ -2,7 +2,7 @@
 // lakes) and a dot per ski area, sized by the length of its runs. A dot opens the area's card (baked by
 // build-pages.mjs, in the page's language): its villages' weather pages and its runs.
 /* global maplibregl */
-import { searchResorts, fold, recent } from './resort-search.js';
+import { searchResorts, fold, recent, favs } from './resort-search.js';
 import { MAJOR_PEAKS } from './major-peaks.js';
 const DATA = JSON.parse(document.getElementById('home-data').textContent);
 // resort search (resort-search.js): type part of a resort, town, ski area, region or country name; arrows + Enter or
@@ -21,8 +21,11 @@ const DATA = JSON.parse(document.getElementById('home-data').textContent);
   const render = () => {
     const q = fold(input.value.trim()); let html = '';
     if (q) { shown = searchResorts(items, input.value).slice(0, 40); html = shown.map((e, k) => row(e, k, q)).join('') || `<li class="none">${escH(DATA.none)}</li>`; } else {
-      shown = recent().map(id => seen[id]).filter(Boolean).slice(0, 4);
-      if (shown.length) html = `<li class="head" role="presentation">${escH(DATA.recent)}</li>${shown.map((e, k) => row(e, k)).join('')}<li class="sep" role="presentation"></li>`;
+      const mine = favs().map(id => seen[id]).filter(Boolean), last = recent().filter(id => !favs().includes(id)).map(id => seen[id]).filter(Boolean).slice(0, 4);
+      shown = [...mine, ...last];
+      if (mine.length && DATA.favs) html += `<li class="head" role="presentation">${escH(DATA.favs)}</li>${mine.map((e, k) => row(e, k)).join('')}`;
+      if (last.length) html += `<li class="head" role="presentation">${escH(DATA.recent)}</li>${last.map((e, k) => row(e, k + mine.length)).join('')}`;
+      if (shown.length) html += '<li class="sep" role="presentation"></li>';
       for (const g of GROUPS) {
         const k = shown.push({ g }) - 1, on = open === g.c;
         html += `<li role="option" id="pk${k}" class="land${on ? ' on' : ''}" aria-selected="false" aria-expanded="${on}" data-k="${k}"><b>${escH(g.name)}</b><small>${g.items.length}</small></li>`;
@@ -50,6 +53,18 @@ const DATA = JSON.parse(document.getElementById('home-data').textContent);
   list.addEventListener('mousedown', ev => { ev.preventDefault(); const li = ev.target.closest('li[role=option]'); if (li) go(+li.dataset.k); });
   list.addEventListener('mousemove', ev => { const li = ev.target.closest('li[role=option]'); if (li && +li.dataset.k !== sel) { sel = +li.dataset.k; mark(false); } });
   input.addEventListener('blur', () => setTimeout(close, 120));
+}
+// "My resorts" (starred on a resort page, kept in the browser): a row of links above the map
+{
+  const nav = document.getElementById('favs'), byId = {};
+  for (const g of (DATA.search[0]?.items ? DATA.search : [])) for (const e of g.items) byId[e.id] ||= e;
+  const mine = favs().map(id => byId[id]).filter(Boolean);
+  if (nav && mine.length && DATA.favs) {
+    nav.setAttribute('aria-label', DATA.favs);
+    const h = document.createElement('span'); h.className = 'favs-h'; h.textContent = DATA.favs;
+    nav.append(h, ...mine.map(e => { const a = document.createElement('a'); a.href = e.u; a.textContent = e.n; return a; }));
+    nav.hidden = false;
+  }
 }
 
 const geo = await (await fetch(DATA.geo)).json();

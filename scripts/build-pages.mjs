@@ -418,7 +418,7 @@ function home(lang) {
     snow: { json: `${R}snowmap/snow-map.json`, png: `${R}snowmap/snow-map.png`, title: L('Neige au sol', 'Snow on the ground'), how: L('Comment est faite cette carte ?', 'How is this map made?'), nodata: L('Pas de données : aucun village assez proche', 'No data: no village close enough'),
       note: L('Chaque village du site fait tourner un modèle de manteau neigeux (chutes, fonte, tassement), recalé sur les hauteurs de neige mesurées par les stations voisines. Les profils par altitude de {0} villages sont interpolés entre eux, altitude par altitude, sur un relief de 430 m. Terrain plat et dégagé : ni vent, ni avalanches, ni orientation, ni glaciers. Zones blanches : trop loin d’un village.',
         'Every village on the site runs a snowpack model (snowfall, melt, settling) adjusted to the snow depths measured at nearby stations. The altitude profiles of {0} villages are interpolated between them, altitude by altitude, on 430 m terrain. Flat open ground: no wind drift, avalanches, aspect or glaciers. Blank areas: too far from a village.') },
-    recent: L('Vues récemment', 'Recently viewed'), none: L('Aucune station trouvée', 'No resort found') };
+    recent: L('Vues récemment', 'Recently viewed'), favs: L('Mes stations', 'My resorts'), none: L('Aucune station trouvée', 'No resort found') };
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
   const facts = Object.fromEntries(areas.map(a => [a.d.id, a]));
   const list = countries.map(g => `<details class="ctry"><summary><h3>${esc(g.name)}</h3> <small>${g.items.length}</small></summary><ul>${g.areas.map(d => { const { f } = facts[d.id], t = d.villages.length < 2 ? (TOWNS[d.villages[0].id]?.t || []).join(', ') : '';
@@ -453,6 +453,7 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
     <nav class="langs" aria-label="Langue / Language">${langs}</nav>
   </header>
   <main>
+    <nav class="favs" id="favs" hidden></nav>
     <section class="hero">
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Météo, neige et pistes des stations de ski des Alpes', 'Snow, weather and ski runs of the Alpine ski resorts'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>

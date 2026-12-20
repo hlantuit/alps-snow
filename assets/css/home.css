@@ -155,3 +155,11 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 .snow-legend summary { cursor: pointer; color: var(--accent); font-size: 12px; }
 .snow-legend details p { margin: 4px 0 0; white-space: normal; font-size: 12px; color: var(--ink-2); }
 @media (max-width: 640px) { .snow-legend { max-width: 240px; } .snow-legend .ramp span { width: 24px; } }
+
+/* "My resorts": the visitor's starred resorts, a row above the map */
+.favs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 8px clamp(12px, 3vw, 28px); border-bottom: 1px solid var(--line, #2a3542); }
+.favs[hidden] { display: none; }
+.favs-h { color: var(--ink-3); font-size: 13px; margin-right: 4px; }
+.favs-h::before { content: '★ '; color: #f2c94c; }
+.favs a { color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 600; padding: 4px 10px; border-radius: 4px; background: #1b2530; }
+.favs a:hover { background: #24313f; }

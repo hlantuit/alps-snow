@@ -27,3 +27,7 @@ export function searchResorts(items, text) {
 const KEY = 'alps-snow.recent';
 export const recent = () => { try { const v = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(v) ? v.filter(x => typeof x === 'string') : []; } catch { return []; } };
 export const remember = id => { try { localStorage.setItem(KEY, JSON.stringify([id, ...recent().filter(x => x !== id)].slice(0, 6))); } catch { /* private mode */ } };
+// Resorts starred by the visitor ("My resorts"), kept in the browser only, in the order they were added
+const FKEY = 'alps-snow.favs';
+export const favs = () => { try { const v = JSON.parse(localStorage.getItem(FKEY)); return Array.isArray(v) ? v.filter(x => typeof x === 'string') : []; } catch { return []; } };
+export const toggleFav = id => { const f = favs(), on = !f.includes(id); try { localStorage.setItem(FKEY, JSON.stringify(on ? [...f, id] : f.filter(x => x !== id))); } catch { /* private mode */ } return on; };

@@ -40,7 +40,8 @@
     <div class="map-loading" id="map-loading" data-i18n="map.loading">{{LOADREL}}</div>
 
     <div class="now-card glass" id="now-card">
-      <h1 class="eyebrow"><span class="live-dot"></span><span data-i18n="now.title">{{SITENAME}} : météo et neige, maintenant</span></h1>
+      <h1 class="eyebrow"><span class="live-dot"></span><span data-i18n="now.title">{{SITENAME}} : météo et neige, maintenant</span><button type="button" class="fav-star" id="fav-star" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg></button></h1>
+      <div class="now-updated" id="now-updated"></div>
       <div class="now-main">
         <div class="hero-figure num" id="now-temp">–<sup>°C</sup></div>
         <div class="now-cond"><strong id="now-cond">…</strong><span id="now-where">{{BASEZ}}</span></div>

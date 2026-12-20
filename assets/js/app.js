@@ -149,6 +149,9 @@ function renderNow() {
   const pick = ['meteofrance_arome_france_hd', 'meteoswiss_icon_seamless', 'icon_d2'].map(id => S.fc.series[id]).find(s => s && s.weather_code && s.weather_code[i] !== null);
   const code = pick ? pick.weather_code[i] : null;
   $('now-temp').innerHTML = `${fmt(d.t, 0)}<sup>°C</sup>`;
+  // when the page last fetched the forecasts (refreshed every 30 minutes while it is open), in the Alps' time
+  const upd = $('now-updated'); if (upd) upd.textContent = L('Mis à jour à {0} · actualisé toutes les 30 min', 'Updated at {0} · refreshed every 30 min',
+    new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(S.now)));
   $('now-cond').textContent = code !== null ? wmoText(code) : '';
   $('now-where').textContent = `${SITE.base.name}, ${zm(BZ)} · ${L('prévision corrigée', 'bias-corrected forecast')}`;
   $('now-summit-label').textContent = `${SITE.top.name} ${zm(TZ)}`;

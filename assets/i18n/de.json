@@ -4003,5 +4003,9 @@
  "Sources : prévisions": "Quellen: Vorhersagen von",
  "Land Tirol": "Land Tirol",
  "mesures de neige : Météo-France, MétéoSuisse, SLF, GeoSphere Austria, DWD, provinces de Bolzano et de Trente, Land Tirol, Arpa Piémont, Arpal, Arpav": "Schneemessungen: Météo-France, MeteoSchweiz, SLF, GeoSphere Austria, DWD, Provinzen Bozen und Trient, Land Tirol, Arpa Piemonte, Arpal, Arpav",
- "La carte de la neige au sol dans les Alpes": "Die Karte der Schneehöhen in den Alpen"
+ "La carte de la neige au sol dans les Alpes": "Die Karte der Schneehöhen in den Alpen",
+ "Mes stations": "Meine Skigebiete",
+ "Mis à jour à {0} · actualisé toutes les 30 min": "Aktualisiert um {0} · alle 30 Min. neu geladen",
+ "Ajouter à mes stations": "Zu meinen Skigebieten hinzufügen",
+ "Retirer de mes stations": "Aus meinen Skigebieten entfernen"
 }
