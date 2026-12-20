@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-11T22:54:16.380Z",
+ "generated": "2026-12-20T06:55:44.351Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.337,
-  "dT": -0.563,
+  "k": 1.35,
+  "dT": -0.5,
   "grad": 0,
   "ddfW": 0.1,
   "ddfS": 5.5,
-  "twMid": 0.5,
+  "twMid": 0.438,
   "tauCold": 24,
-  "rhoCold": 417.5
+  "rhoCold": 415
  },
  "defaults": {
   "k": 1,
@@ -113,15 +113,15 @@
   },
   {
    "winter": "2026-27",
-   "observations": 344,
+   "observations": 384,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 38.7,
-    "calibrated": 23.5
+    "default": 38.6,
+    "calibrated": 23.4
    },
    "live": {
     "default": 20,
@@ -134,21 +134,21 @@
     "n": 595,
     "free": {
      "default": 37.5,
-     "calibrated": 18.7
+     "calibrated": 18.8
     },
     "live": {
      "default": 9.2,
      "calibrated": 9.6
     },
     "params": {
-     "k": 1.275,
-     "dT": -0.875,
+     "k": 1.262,
+     "dT": -0.688,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.5,
-     "twMid": 0.188,
+     "ddfS": 5.125,
+     "twMid": 0.406,
      "tauCold": 24,
-     "rhoCold": 412.5
+     "rhoCold": 407.5
     }
    },
    {
@@ -156,21 +156,21 @@
     "n": 1204,
     "free": {
      "default": 47.8,
-     "calibrated": 30.3
+     "calibrated": 29.9
     },
     "live": {
      "default": 24.1,
-     "calibrated": 21.2
+     "calibrated": 21.5
     },
     "params": {
-     "k": 1.6,
-     "dT": 0.25,
+     "k": 1.563,
+     "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.875,
-     "twMid": 1.438,
+     "ddfS": 6.125,
+     "twMid": 1.219,
      "tauCold": 24,
-     "rhoCold": 440
+     "rhoCold": 432.5
     }
    },
    {
@@ -178,21 +178,21 @@
     "n": 1175,
     "free": {
      "default": 36.1,
-     "calibrated": 17.2
+     "calibrated": 17.3
     },
     "live": {
      "default": 17,
-     "calibrated": 14.9
+     "calibrated": 15
     },
     "params": {
-     "k": 1.288,
-     "dT": -0.688,
+     "k": 1.262,
+     "dT": -0.875,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.5,
-     "twMid": 0.406,
+     "ddfS": 5.625,
+     "twMid": 0.281,
      "tauCold": 24,
-     "rhoCold": 415
+     "rhoCold": 412.5
     }
    },
    {
@@ -200,32 +200,32 @@
     "n": 1455,
     "free": {
      "default": 36.9,
-     "calibrated": 24.4
+     "calibrated": 24.5
     },
     "live": {
      "default": 23.6,
      "calibrated": 18
     },
     "params": {
-     "k": 1.238,
+     "k": 1.225,
      "dT": -1,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.125,
-     "twMid": 0.063,
+     "ddfS": 5,
+     "twMid": 0.094,
      "tauCold": 24,
      "rhoCold": 407.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 344,
+    "n": 384,
     "free": {
-     "default": 13.3,
-     "calibrated": 17.3
+     "default": 13,
+     "calibrated": 17.6
     },
     "live": {
-     "default": 7.3,
+     "default": 7.8,
      "calibrated": 7
     },
     "params": {
@@ -251,31 +251,31 @@
      "name": "Risoul",
      "z": 2050,
      "n": 73,
-     "rmse": 21.4,
-     "bias": -19
+     "rmse": 21.1,
+     "bias": -18.7
     },
     {
      "id": "05098402",
      "name": "Les Orres",
      "z": 1895,
      "n": 95,
-     "rmse": 19.9,
-     "bias": -18.7
+     "rmse": 20.4,
+     "bias": -19.2
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
      "n": 218,
-     "rmse": 14.7,
-     "bias": -8.2
+     "rmse": 15.3,
+     "bias": -8.9
     },
     {
      "id": "05046001",
      "name": "Embrun",
      "z": 873,
      "n": 209,
-     "rmse": 1.4,
+     "rmse": 1.3,
      "bias": 0
     }
    ]
@@ -288,40 +288,40 @@
      "name": "Risoul",
      "z": 2050,
      "n": 95,
-     "rmse": 20.6,
-     "bias": -2.3
+     "rmse": 20.7,
+     "bias": -3.7
     },
     {
      "id": "05044400",
      "name": "Parpaillon (Nivose)",
      "z": 2545,
      "n": 258,
-     "rmse": 39.7,
-     "bias": 34
+     "rmse": 39.3,
+     "bias": 33.5
     },
     {
      "id": "05026400",
      "name": "Ceillac",
      "z": 1665,
      "n": 247,
-     "rmse": 8.5,
-     "bias": -3.6
+     "rmse": 8.8,
+     "bias": -4.1
     },
     {
      "id": "05098402",
      "name": "Les Orres",
      "z": 1895,
      "n": 101,
-     "rmse": 15.4,
-     "bias": -3.8
+     "rmse": 16.1,
+     "bias": -5.9
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
      "n": 256,
-     "rmse": 8.2,
-     "bias": 3
+     "rmse": 7.1,
+     "bias": 1.5
     },
     {
      "id": "05046001",
@@ -341,40 +341,40 @@
      "name": "Risoul",
      "z": 2050,
      "n": 79,
-     "rmse": 23,
-     "bias": -21
+     "rmse": 22.9,
+     "bias": -20.9
     },
     {
      "id": "05044400",
      "name": "Parpaillon (Nivose)",
      "z": 2545,
      "n": 257,
-     "rmse": 14.7,
-     "bias": 9.9
+     "rmse": 15.1,
+     "bias": 10.1
     },
     {
      "id": "05026400",
      "name": "Ceillac",
      "z": 1665,
      "n": 234,
-     "rmse": 8.5,
-     "bias": 5.4
+     "rmse": 7.3,
+     "bias": 4.4
     },
     {
      "id": "05098402",
      "name": "Les Orres",
      "z": 1895,
      "n": 103,
-     "rmse": 20.8,
-     "bias": -13.7
+     "rmse": 21.1,
+     "bias": -13.9
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
      "n": 257,
-     "rmse": 5.9,
-     "bias": -1.6
+     "rmse": 6.1,
+     "bias": -2
     },
     {
      "id": "05046001",
@@ -395,47 +395,47 @@
      "z": 2050,
      "n": 101,
      "rmse": 34.5,
-     "bias": -29.8
+     "bias": -30
     },
     {
      "id": "05044400",
      "name": "Parpaillon (Nivose)",
      "z": 2545,
      "n": 257,
-     "rmse": 20.9,
-     "bias": 17
+     "rmse": 21,
+     "bias": 17.1
     },
     {
      "id": "05026400",
      "name": "Ceillac",
      "z": 1665,
      "n": 242,
-     "rmse": 10.8,
-     "bias": 5.1
+     "rmse": 10.5,
+     "bias": 4.9
     },
     {
      "id": "05098402",
      "name": "Les Orres",
      "z": 1895,
      "n": 98,
-     "rmse": 27.1,
-     "bias": -21.7
+     "rmse": 26.7,
+     "bias": -21.3
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
      "n": 257,
-     "rmse": 11.9,
-     "bias": 5.2
+     "rmse": 12,
+     "bias": 5.3
     },
     {
      "id": "05157004",
      "name": "Saint-Véran",
      "z": 1964,
      "n": 257,
-     "rmse": 15,
-     "bias": 9.4
+     "rmse": 15.1,
+     "bias": 9.6
     },
     {
      "id": "05046001",
@@ -454,39 +454,39 @@
      "id": "05044400",
      "name": "Parpaillon (Nivose)",
      "z": 2545,
-     "n": 70,
-     "rmse": 25.5,
-     "bias": 18.3
+     "n": 78,
+     "rmse": 26.7,
+     "bias": 20
     },
     {
      "id": "05026400",
      "name": "Ceillac",
      "z": 1665,
-     "n": 64,
-     "rmse": 6.5,
+     "n": 72,
+     "rmse": 6.3,
      "bias": -3.2
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
-     "n": 70,
-     "rmse": 3.8,
-     "bias": 0.6
+     "n": 78,
+     "rmse": 3.9,
+     "bias": 0.7
     },
     {
      "id": "05157004",
      "name": "Saint-Véran",
      "z": 1964,
-     "n": 70,
-     "rmse": 6.4,
-     "bias": 3.6
+     "n": 78,
+     "rmse": 6.8,
+     "bias": 4.2
     },
     {
      "id": "05046001",
      "name": "Embrun",
      "z": 873,
-     "n": 70,
+     "n": 78,
      "rmse": 0,
      "bias": 0
     }
