@@ -802,13 +802,13 @@ function dayWeather(w) {
 const WX_NAME = k => ({ sun: () => L('ensoleillé', 'sunny'), part: () => L('éclaircies', 'sunny spells'), cloud: () => L('nuageux', 'cloudy'), snow: () => L('neige', 'snow'), rain: () => L('pluie', 'rain'), mixed: () => L('pluie et neige', 'rain and snow') })[k]?.() ?? '';
 const CLOUD = 'M4.6 11.2h7.1a2.6 2.6 0 0 0 .2-5.2 3.6 3.6 0 0 0-6.9-.6A2.9 2.9 0 0 0 4.6 11.2z';
 const CLOUD_HI = 'M4.6 9.4h7.1a2.4 2.4 0 0 0 .2-4.8 3.4 3.4 0 0 0-6.5-.6A2.7 2.7 0 0 0 4.6 9.4z';
-const WX_ICON = {
-  sun: '<circle cx="8" cy="8" r="2.7"/><path d="M8 1.6v1.6M8 12.8v1.6M1.6 8h1.6M12.8 8h1.6M3.5 3.5l1.1 1.1M11.4 11.4l1.1 1.1M3.5 12.5l1.1-1.1M11.4 4.6l1.1-1.1"/>',
-  part: '<path d="M6.2 4.3a2.4 2.4 0 0 1 3.5 1.1M5.8 1.9v1M2.5 5.3h1M3.4 2.8l.7.7"/><path d="' + CLOUD + '"/>',
+const WX_ICON = { // class "a": the part drawn in colour (sun, snowflakes, raindrops)
+  sun: '<g class="a"><circle cx="8" cy="8" r="2.7"/><path d="M8 1.6v1.6M8 12.8v1.6M1.6 8h1.6M12.8 8h1.6M3.5 3.5l1.1 1.1M11.4 11.4l1.1 1.1M3.5 12.5l1.1-1.1M11.4 4.6l1.1-1.1"/></g>',
+  part: '<path class="a" d="M6.2 4.3a2.4 2.4 0 0 1 3.5 1.1M5.8 1.9v1M2.5 5.3h1M3.4 2.8l.7.7"/><path d="' + CLOUD + '"/>',
   cloud: '<path d="' + CLOUD + '"/>',
-  snow: '<path d="' + CLOUD_HI + '"/><path d="M5.5 12v.01M8 13.5v.01M10.5 12v.01M6.7 14.8v.01M9.3 14.8v.01" stroke-width="1.9"/>',
-  rain: '<path d="' + CLOUD_HI + '"/><path d="M5.6 11.6l-.7 1.8M8.2 11.6l-.7 1.8M10.8 11.6l-.7 1.8"/>',
-  mixed: '<path d="' + CLOUD_HI + '"/><path d="M5.6 11.6l-.7 1.8M10.8 11.6l-.7 1.8"/><path d="M8 13v.01" stroke-width="1.9"/>',
+  snow: '<path d="' + CLOUD_HI + '"/><path class="a" d="M5.5 12v.01M8 13.5v.01M10.5 12v.01M6.7 14.8v.01M9.3 14.8v.01" stroke-width="1.9"/>',
+  rain: '<path d="' + CLOUD_HI + '"/><path class="a r" d="M5.6 11.6l-.7 1.8M8.2 11.6l-.7 1.8M10.8 11.6l-.7 1.8"/>',
+  mixed: '<path d="' + CLOUD_HI + '"/><path class="a r" d="M5.6 11.6l-.7 1.8M10.8 11.6l-.7 1.8"/><path class="a" d="M8 13v.01" stroke-width="1.9"/>',
 };
 // Paint the selected day on the map and in the read-out
 // Keep the map above the docked day strip, and the hero within the first screen under the bulletin
