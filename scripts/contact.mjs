@@ -2,10 +2,12 @@
 // One page per language; the footer line written into every page by stats() in build-pages links here.
 // CONTACT.user / domain: the email address (null: the page points to Instagram). contact@ is forwarded by Cloudflare Email Routing (20 Dec 2026).
 // CONTACT.address: the postal address for the § 18 MStV notice (owner, 20 Dec 2026).
+// CONTACT.donate: the owner's donation page (Liberapay or GitHub Sponsors). Null: no donation link anywhere. When set, the
+// footer of every page and the contact page show one quiet link; the site stays non-commercial (donations only, 20 Dec 2026).
 import fs from 'node:fs'; import path from 'node:path';
 import { LANGS, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 
-export const CONTACT = { name: 'Hugues Lantuit', user: 'contact', domain: 'pistemeter.com', address: 'Tieckstr. 8, 10115 Berlin', instagram: 'pistemeter' };
+export const CONTACT = { name: 'Hugues Lantuit', user: 'contact', domain: 'pistemeter.com', address: 'Tieckstr. 8, 10115 Berlin', instagram: 'pistemeter', donate: null };
 const IG = `https://www.instagram.com/${CONTACT.instagram}/`;
 
 export function buildContact({ esc, V, BASE, pages, stats }) {
@@ -37,7 +39,9 @@ export function buildContact({ esc, V, BASE, pages, stats }) {
     <p>${CONTACT.user ? `${esc(L('Une erreur, une station à ajouter, une idée ? Écrivez à :', 'An error, a resort to add, an idea? Write to:'))} ${mail}`
       : `${esc(L('Une erreur, une station à ajouter, une idée ? Écrivez-nous sur Instagram :', 'An error, a resort to add, an idea? Message us on Instagram:'))} <a href="${IG}" target="_blank" rel="noopener">@${CONTACT.instagram}</a>`}</p>
     <p>${esc(L('Le radar neige de la semaine et nos analyses en vidéo : Instagram', 'The weekly snow radar and our analyses as videos: Instagram'))} <a href="${IG}" target="_blank" rel="noopener me">@${CONTACT.instagram}</a></p>
-    <p>${esc(L('La neige de votre station sur votre site, gratuitement :', 'Your resort’s snow on your website, free of charge:'))} <a href="${R}widget/">${esc(L('le widget', 'the widget'))}</a></p>
+    ${CONTACT.donate ? `<h2>${esc(L('Soutenir Pistemeter', 'Support Pistemeter'))}</h2>
+    <p>${esc(L('Le site est gratuit, sans publicité ni abonnement, et le restera. Les dons volontaires aident à couvrir ses frais.', 'The site is free, with no advertising or subscription, and will stay that way. Voluntary donations help cover its costs.'))} <a href="${CONTACT.donate}" target="_blank" rel="noopener">${esc(L('Faire un don', 'Make a donation'))}</a></p>
+` : ''}    <p>${esc(L('La neige de votre station sur votre site, gratuitement :', 'Your resort’s snow on your website, free of charge:'))} <a href="${R}widget/">${esc(L('le widget', 'the widget'))}</a></p>
     <h2>${esc(L('Données personnelles', 'Personal data'))}</h2>
     <p>${esc(L('Le site est hébergé par GitHub Pages (GitHub Inc.), qui enregistre l’adresse IP des visiteurs pour la sécurité de son service. Les visites sont comptées par GoatCounter, sans cookie et sans données personnelles : seuls des totaux par page sont conservés.', 'The site is hosted on GitHub Pages (GitHub Inc.), which logs visitors’ IP addresses to keep its service secure. Visits are counted by GoatCounter, without cookies and without personal data: only totals per page are kept.'))}</p>
     <p>${esc(L('Cartes, relief et météo sont chargés directement par votre navigateur depuis les services cités plus bas, qui voient donc votre adresse IP. Le site n’utilise pas de cookie ; votre choix de langue, vos réglages et les dernières stations vues restent dans votre navigateur (stockage local).', 'Maps, terrain and weather are loaded by your browser directly from the services listed below, which therefore see your IP address. The site uses no cookies; your language choice, settings and recently viewed resorts stay in your browser (local storage).'))}</p>
@@ -90,6 +94,6 @@ export function footLine(html, BASE) {
   if (!lang || !can || !can.startsWith(BASE) || !LANGS.includes(lang)) return html;
   const R = '../'.repeat(can.slice(BASE.length).split('/').filter(Boolean).length);
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
-  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#11181f">Pistemeter · © ${CONTACT.name} · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a> · <a href="${IG}" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @${CONTACT.instagram}</a></p>\n`;
+  const line = `<p class="site-legal" style="margin:0;padding:18px 16px 26px;text-align:center;font:13px/1.5 system-ui,sans-serif;color:#7f8ba3;background:#11181f">Pistemeter · © ${CONTACT.name} · ${L('projet personnel', 'personal project')} · <a href="${R}${lang === 'fr' ? '' : lang + '/'}contact/" style="color:#9fc9ff">${L('Contact et mentions légales', 'Contact and legal notice')}</a> · <a href="${IG}" target="_blank" rel="noopener me" style="color:#9fc9ff">Instagram @${CONTACT.instagram}</a>${CONTACT.donate ? ` · <a href="${CONTACT.donate}" target="_blank" rel="noopener" style="color:#9fc9ff">${L('Soutenir Pistemeter', 'Support Pistemeter')}</a>` : ''}</p>\n`;
   const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + line + html.slice(i);
 }
