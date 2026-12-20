@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-15T20:31:23.460Z",
- "key": "co2-semaine-de-ski",
- "url": "https://hlantuit.github.io/alps-snow/en/analyses/co2-semaine-de-ski/",
+ "generated": "2026-12-20T08:16:05.367Z",
+ "key": "vacances-scolaires",
+ "url": "https://pistemeter.com/en/analyses/vacances-scolaires/",
  "title": {
-  "en": "The CO₂ of a ski week: the journey counts, not the lifts",
-  "fr": "Le CO₂ d’une semaine de ski : c’est le trajet qui compte, pas les remontées"
+  "en": "When are the slopes full? School holidays in 13 countries, week by week",
+  "fr": "Quand les pistes sont-elles pleines ? Les vacances scolaires de 13 pays, semaine par semaine"
  },
- "posted": {
-  "id": "18112807352380022",
-  "at": "2026-12-15T20:33:25.838Z",
-  "kind": "reel",
-  "key": "co2-semaine-de-ski"
- },
+ "posted": null,
  "history": [
   {
    "id": "18112807352380022",
@@ -20,5 +15,5 @@
    "key": "co2-semaine-de-ski"
   }
  ],
- "caption": "📊 The CO₂ of a ski week: the journey counts, not the lifts\n\nFrom 26 European cities to 143 Alpine ski areas: what a week’s skiing emits by train, car or plane, next to a week at the beach. With a calculator.\n\n—\n\n📊 Le CO₂ d’une semaine de ski : c’est le trajet qui compte, pas les remontées\n\nDe 26 villes d’Europe à 143 domaines skiables des Alpes : ce qu’émet une semaine de ski en train, en voiture ou en avion, à côté d’une semaine à la plage. Avec un calculateur.\n\nFull analysis with every ski area, in 5 languages · Analyse complète, toutes les stations, en 5 langues: link in bio / lien en bio.\nPhoto: My another account, CC0 (Wikimedia Commons).\n\n#ski #skiing #alps #alpes #skiresort #data #dataviz #neige #montagne #lessybelles"
+ "caption": "📊 When are the slopes full? School holidays in 13 countries, week by week\n\nThe 2026–27 school calendars of 198 regions and the origin of each resort’s guests: the weeks when the Alpine ski areas fill up, and the quiet ones.\n\n—\n\n📊 Quand les pistes sont-elles pleines ? Les vacances scolaires de 13 pays, semaine par semaine\n\nLes calendriers scolaires 2026-2027 de 198 régions et l’origine des clients de chaque station : les semaines où les domaines des Alpes se remplissent, et les semaines calmes.\n\n—\n\n📊 Wann sind die Pisten voll? Die Schulferien von 13 Ländern, Woche für Woche\n\nDie Schulkalender 2026/27 von 198 Regionen und die Herkunft der Gäste jedes Skigebiets: die Wochen, in denen sich die Alpen füllen, und die ruhigen Wochen.\n\n🌍 Available in EN · FR · DE · NL · IT\nFull analysis with every ski area: link in bio · Analyse complète, toutes les stations : lien en bio · Ganze Analyse mit allen Skigebieten: Link in der Bio.\nPhoto: DimiTalen, CC0 (Wikimedia Commons).\n\n#ski #skiing #alps #alpes #skiresort #data #dataviz #neige #montagne #lessybelles"
 }
