@@ -50,6 +50,10 @@ const ready = async id => { // a container is ready once Instagram has fetched a
   throw new Error('media container still not ready after 10 minutes');
 };
 const media = params => call('POST', `${API}/${me.user_id}/media`, params);
+// an optional extra (alt text, trial reel): if Instagram refuses it, the same container is asked again without it
+const mediaTry = async (params, extra, what) => { if (!Object.keys(extra).length) return media(params); try { return await media({ ...params, ...extra }); } catch (e) { note(`${what} refused (${e.message}): sent without it.`); return media(params); } };
+// trial reel (shown first to people who do not follow the account), only with IG_TRIAL=1; Instagram shares it to followers when it does well
+const trial = process.env.IG_TRIAL === '1' ? { trial_params: JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' }) } : {};
 // a run that stopped just after publishing has left no record: look at the account itself before posting the same thing again
 try {
   const last = await call('GET', `${API}/${me.user_id}/media`, { fields: 'id,caption,timestamp', limit: '6' });
@@ -58,11 +62,11 @@ try {
 } catch (e) { note(`Could not read the latest posts (${e.message}).`); }
 let c = null, kind = 'reel';
 if (j.media?.length > 1) {
-  const kids = []; for (const f of j.media) kids.push((await media({ is_carousel_item: 'true', image_url: url(f) })).id);
+  const kids = []; for (const [i, f] of j.media.entries()) kids.push((await mediaTry({ is_carousel_item: 'true', image_url: url(f) }, j.alt?.[i] ? { alt_text: j.alt[i] } : {}, 'Alt text')).id);
   for (const id of kids) await ready(id);
   c = await media({ media_type: 'CAROUSEL', children: kids.join(','), caption: j.caption }); await ready(c.id); kind = `${kids.length} pictures`;
 } else if (j.media) {
-  c = await media({ media_type: 'REELS', video_url: url(j.media[0]), ...(j.cover ? { cover_url: url(j.cover) } : {}), share_to_feed: 'true', caption: j.caption }); await ready(c.id);
+  c = await mediaTry({ media_type: 'REELS', video_url: url(j.media[0]), ...(j.cover ? { cover_url: url(j.cover) } : {}), share_to_feed: 'true', caption: j.caption }, trial, 'Trial reel'); await ready(c.id); if (trial.trial_params) kind = 'trial reel';
 } else if (j.slides?.length > 1 && process.env.SLIDES_URL) try {
   const kids = [];
   for (const f of j.slides) kids.push((await media({ media_type: 'VIDEO', is_carousel_item: 'true', video_url: `${process.env.SLIDES_URL}/${f}?v=${process.env.SHA || ''}` })).id);
@@ -71,7 +75,7 @@ if (j.media?.length > 1) {
   await ready(m.id); c = m; kind = `carousel of ${kids.length}`;
 } catch (e) { note(`Carousel refused (${e.message}): posting the single Reel instead.`); }
 if (!c) {
-  c = await media({ media_type: 'REELS', video_url: video, ...(cover ? { cover_url: cover } : {}), share_to_feed: 'true', caption: j.slides ? j.caption.replace(/\n\n👉[^\n]*/g, '') : j.caption });
+  c = await mediaTry({ media_type: 'REELS', video_url: video, ...(cover ? { cover_url: cover } : {}), share_to_feed: 'true', caption: j.slides ? j.caption.replace(/\n\n👉[^\n]*/g, '') : j.caption }, trial, 'Trial reel'); if (trial.trial_params) kind = 'trial reel';
   await ready(c.id);
 }
 // nothing falls back after this point: a publish call that fails may still have gone out

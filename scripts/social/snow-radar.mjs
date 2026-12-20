@@ -96,7 +96,7 @@ const PAGES = [
 ];
 const caption = (() => {
   const en = dry
-    ? [`☀️ A dry week in the Alps: where to ski anyway?`, '', `❄️ Snow radar · ${span('en')}`, `A dry week across the Alps: at most ${cm(max)} at the top of ${rows[0].name}. Good week for groomers and sunshine.`]
+    ? [`☀️ ${[...new Set([rows[0].name, home?.name].filter(Boolean))].join(', ')}: a dry week in the Alps. Where to ski anyway?`, '', `❄️ Snow radar · ${span('en')}`, `A dry week across the Alps: at most ${cm(max)} at the top of ${rows[0].name}. Good week for groomers and sunshine.`]
     : [`${cm(max)} of fresh snow coming to ${rows[0].name} ❄️ Where are you skiing this week?`, '', `❄️ Snow radar · ${span('en')}`, `Up to ${cm(max)} of fresh snow forecast at the top of ${rows[0].name} (${n0(rows[0].top.z, 'en')} m), most of it on ${fmtD(rows[0].bestDay, 'en', { weekday: 'long' })}.`,
        '', ...top5.map((r, i) => `${i + 1}. ${r.name}: ${cm(r.topCm)} top · ${cm(r.baseCm)} base`),
        ...(home && home.rank > 5 ? [`… ${home.name}: ${cm(home.topCm)} top · ${cm(home.baseCm)} base`] : []),
@@ -114,7 +114,7 @@ const caption = (() => {
        ...(home && home.rank > 5 ? [`… ${home.name}: ${cm(home.topCm)} oben · ${cm(home.baseCm)} unten`] : []),
        '', `Stärkster Tag in den Alpen: ${fmtD(peakDay, 'de', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
   const foot = ['', 'On Sunday we publish how far off this forecast was, against the snow stations. · Dimanche, nous publions l’écart entre cette prévision et les stations de mesure. · Am Sonntag zeigen wir, wie weit diese Prognose von den Schneestationen abwich.', 'Forecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day: link in bio.', '🌍 Available in EN · FR · DE · NL · IT',
-    '', ['#ski', '#skiing', '#snow', '#powder', '#alps', '#snowforecast', '#neige', '#alpes', '#schnee', '#skifahren', '#sciare', ...top5.slice(0, 3).map(r => tag(r.name)), tag('Les Sybelles')].filter((x, i, a) => a.indexOf(x) === i).join(' ')];
+    '', [...top5.slice(0, 2).map(r => tag(r.name)), tag('Les Sybelles'), '#enneigement', '#skialpes'].filter((x, i, a) => a.indexOf(x) === i).slice(0, 5).join(' ')];
   en.push('', '👉 Swipe: France · Switzerland & Germany · Austria & Italy');
   fr.push('', '👉 Balayez : France · Suisse et Allemagne · Autriche et Italie');
   de.push('', '👉 Wischen: Frankreich · Schweiz und Deutschland · Österreich und Italien');

@@ -51,7 +51,7 @@ if (cmd === 'prepare') {
     const md = today.slice(5); if (md < '11-15' && md > '04-30') none('no snow check in summer');
     const r = spawnSync(process.execPath, ['scripts/social/snow-check.mjs', 'check', DIR], { stdio: 'inherit' }); if (r.status !== 0) throw new Error('snow check failed'); p = JSON.parse(fs.readFileSync(`${DIR}/sun.json`, 'utf8'));
   } else { const w = fs.existsSync(FILE) ? load() : null; p = w?.extra?.find(x => x.date === today) || w?.days[d]; if (!p || p.date !== today) none('nothing prepared for today'); if (p.ok !== true) none(`${p.title}: not approved, not posted`); }
-  fs.writeFileSync(T, JSON.stringify({ generated: new Date().toISOString(), key, kind: p.kind, keys: p.keys, media: p.media, cover: p.cover, title: p.title, caption: p.caption, posted: null }, null, 1)); out('title', p.title);
+  fs.writeFileSync(T, JSON.stringify({ generated: new Date().toISOString(), key, kind: p.kind, keys: p.keys, media: p.media, cover: p.cover, alt: p.alt, title: p.title, caption: p.caption, posted: null }, null, 1)); out('title', p.title);
 } else if (cmd === 'posted') {
   const p = JSON.parse(fs.readFileSync(`${DIR}/today.json`, 'utf8')); if (!p.posted) throw new Error('nothing was posted');
   const h = fs.existsSync(L.HISTORY) ? JSON.parse(fs.readFileSync(L.HISTORY, 'utf8')) : []; if (!h.some(x => x.key === p.key)) h.push({ key: p.key, kind: p.kind, keys: p.keys, title: p.title, id: p.posted.id }); fs.writeFileSync(L.HISTORY, JSON.stringify(h, null, 1));

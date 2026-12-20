@@ -18,7 +18,8 @@ const fig = (v, d = 0) => num(v, 'en', d);
 const km = (m, l) => `${num(m / 1000, l, 1)} km`;
 const deg = (v, l) => `${num(Math.round(v), l)}°`;
 const demCredit = a => (a.meta.dem.startsWith('IGN') ? 'IGN LiDAR HD' : 'national terrain models');
-const tags = (...x) => [...new Set(['#ski', '#skiing', '#alps', '#alpes', '#pistes', '#skiresort', '#montagne', '#dataviz', ...x.map(L.tag)])].slice(0, 14).join(' ');
+// 3 to 5 specific hashtags: the ski areas shown, then the region; never a long list of generic ones
+const tags = (...x) => [...new Set([...x.map(L.tag), '#skialpes', '#pistemeter'])].slice(0, 5).join(' ');
 // German (Swiss spelling, ss): the run colours as adjectives, 'eine rote Piste', 'zwei rote Pisten'
 const DE = { green: 'grüne', blue: 'blaue', red: 'rote', black: 'schwarze' };
 const tail = (credit, ...t) => ['', 'Every run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.', L.LANGS, credit, '', tags(...t)].join('\n');
@@ -84,7 +85,7 @@ window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})
     `Une piste ${NAME[r.colour][1]} de ${num(r.top, 'fr')} m à ${num(r.bottom, 'fr')} m. Le chiffre donne la pente là où vous êtes, lue tous les 5 mètres sur un relevé laser du terrain.`, '', '—', '',
     `${L.tidy(r.name)}, ${a.name}: ${km(r.len, 'de')} Abfahrt und ${deg(r.slope.s100, 'de')} auf den steilsten 100 Metern. Schon gefahren?`, '',
     `Eine ${DE[r.colour]} Piste von ${num(r.top, 'de')} m bis ${num(r.bottom, 'de')} m. Die Zahl zeigt das Gefälle dort, wo Sie gerade sind, alle 5 Meter aus einer Laservermessung des Geländes.`,
-    tail(`Terrain: Mapterhorn, ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, a.name, 'piste')].join('\n') };
+    tail(`Terrain: Mapterhorn, ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, ...new Set([a.name, a.resorts[r.resort] || a.name]))].join('\n') };
 }
 
 // ── Tuesday: guess the colour ──
@@ -112,10 +113,11 @@ export async function guess(b, out, rnd) {
 <div class="abs foot" style="left:70px;top:1204px;width:940px">A resort grades a run as a whole: width, traffic and grooming count too.<br>Une station classe la piste entière : largeur, passage et damage comptent aussi.<br>Terrain: ${esc(demCredit(a))} · runs: © OpenStreetMap, colours checked on the resorts’ maps</div>`, '');
   for (const [i, h] of [q1, q2].entries()) { const pg = await L.page(b, h, P_H); await L.still(pg, path.join(out, `tue-${i + 1}.jpg`), P_H); await pg.close(); }
   return { keys: [key(x)], media: ['tue-1.jpg', 'tue-2.jpg'], title: `${L.tidy(r.name)}, ${a.name} (${NAME[r.colour][0]})`, caption: [
-    'Green, blue, red or black? Say your colour in the comments, then swipe.', '', `Its steepest 100 metres are at ${deg(r.slope.s100, 'en')}. The shape is true: nothing is stretched.`, '', '—', '',
-    'Verte, bleue, rouge ou noire ? Dites votre couleur en commentaire, puis balayez.', '', `Ses 100 mètres les plus raides sont à ${deg(r.slope.s100, 'fr')}. La forme est vraie : rien n’est étiré.`, '', '—', '',
+    `${where(a, r)}: green, blue, red or black? Say your colour in the comments, then swipe.`, '', `Its steepest 100 metres are at ${deg(r.slope.s100, 'en')}. The shape is true: nothing is stretched.`, '', '—', '',
+    `${where(a, r)} : verte, bleue, rouge ou noire ? Dites votre couleur en commentaire, puis balayez.`, '', `Ses 100 mètres les plus raides sont à ${deg(r.slope.s100, 'fr')}. La forme est vraie : rien n’est étiré.`, '', '—', '',
     'Grün, blau, rot oder schwarz? Schreiben Sie Ihre Farbe in die Kommentare, dann wischen.', '', `Ihre steilsten 100 Meter haben ${deg(r.slope.s100, 'de')}. Die Form ist echt: nichts ist gestreckt.`,
-    tail(`Terrain: ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, 'quiz', 'guess')].join('\n') };
+    tail(`Terrain: ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, ...new Set([a.name, a.resorts[r.resort] || a.name]))].join('\n'),
+    alt: [`Profile of a ski run at ${where(a, r)}, true scale: ${fig(r.len / 1000, 1)} km long, ${fig(r.drop)} m drop, ${deg(r.slope.s100, 'en')} on its steepest 100 m. Which colour is it?`, `Answer: a ${NAME[r.colour][0]} run. Steepest 100 m of ${num(all.length)} runs in French ski areas, by colour, this run marked.`] };
 }
 
 // ── Wednesday: duel ──
@@ -199,7 +201,7 @@ window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})
     `Where is the sun at ${a.name}? Watch the shadows move across the mountain on ${day(date, 'en')}.`, '', `At 9:00, ${pct(K[0][1])} % of the runs are in the sun. The best moment is around ${hm(best[0])}, with ${pct(best[1])} %. By 16:00 it is ${pct(K.at(-1)[1])} %.`, '', '—', '',
     `Où est le soleil à ${a.name} ? Regardez les ombres traverser la montagne le ${day(date, 'fr')}.`, '', `À 9 h, ${pct(K[0][1])} % des pistes sont au soleil. Le meilleur moment : vers ${hm(best[0], 'fr')}, avec ${pct(best[1])} %. À 16 h, il en reste ${pct(K.at(-1)[1])} %.`, '', '—', '',
     `Wo ist die Sonne in ${a.name}? Sehen Sie zu, wie die Schatten am ${day(date, 'de')} über den Berg wandern.`, '', `Um 9 Uhr liegen ${pct(K[0][1])} % der Pisten in der Sonne. Am besten ist es gegen ${hm(best[0], 'de')}, mit ${pct(best[1])} %. Um 16 Uhr sind es noch ${pct(K.at(-1)[1])} %.`, '', 'Shadows computed from the terrain every 10 minutes, for a clear sky, without the forests · Ombres calculées sur le relief toutes les 10 minutes, par ciel clair, sans les forêts · Schatten alle 10 Minuten aus dem Relief berechnet, bei klarem Himmel, ohne Wald.',
-    tail('Terrain: Mapterhorn. Runs: © OpenStreetMap contributors.', a.name, 'sun', 'soleil')].join('\n') };
+    tail('Terrain: Mapterhorn. Runs: © OpenStreetMap contributors.', a.name, 'skisoleil')].join('\n') };
 }
 
 // ── Saturday: one mountain, every run ──
@@ -232,5 +234,6 @@ window.ready=true;}catch(e){window.ready=String(e.stack||e);}})();`);
     `${a.name}: every run, where it really is. Which one is yours?`, '', `${runs.length} runs, ${num(kmAll)} km measured, from ${num(top)} m down to ${num(low)} m. Swipe to see them all leave from the same point.`, `Steepest 100 metres: ${L.tidy(st.name)}, ${deg(st.slope.s100, 'en')}. Longest run: ${L.tidy(lg.name)}, ${km(lg.len, 'en')}.`, '', '—', '',
     `${a.name} : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?`, '', `${runs.length} pistes, ${num(kmAll, 'fr')} km mesurés, de ${num(top, 'fr')} m à ${num(low, 'fr')} m. Balayez pour les voir toutes partir du même point.`, `Les 100 mètres les plus raides : ${L.tidy(st.name)}, ${deg(st.slope.s100, 'fr')}. La plus longue : ${L.tidy(lg.name)}, ${km(lg.len, 'fr')}.`, '', '—', '',
     `${a.name}: alle Pisten, dort wo sie wirklich liegen. Welche ist Ihre?`, '', `${runs.length} Pisten, ${num(kmAll, 'de')} km vermessen, von ${num(top, 'de')} m bis ${num(low, 'de')} m. Wischen Sie, um alle vom selben Punkt starten zu sehen.`, `Steilste 100 Meter: ${L.tidy(st.name)}, ${deg(st.slope.s100, 'de')}. Längste Piste: ${L.tidy(lg.name)}, ${km(lg.len, 'de')}.`,
-    tail('Terrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.', a.name, 'pistemap', 'plandespistes')].join('\n') };
+    tail('Terrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.', a.name, 'plandespistes')].join('\n'),
+    alt: [`3D view of ${a.name} with its ${runs.length} runs coloured green, blue, red and black: ${num(kmAll)} km, ${num(top)} m down to ${num(low)} m.`, `Profiles of the ${sh.length} runs of ${a.name} drawn from one start point, true scale. Steepest 100 m: ${L.tidy(st.name)}, ${deg(st.slope.s100, 'en')}. Longest: ${L.tidy(lg.name)}, ${km(lg.len, 'en')}.`] };
 }

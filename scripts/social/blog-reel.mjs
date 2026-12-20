@@ -63,7 +63,7 @@ const caption = [
   '🌍 Available in EN · FR · DE · NL · IT',
   'Full analysis with every ski area: link in bio · Analyse complète, toutes les stations : lien en bio · Ganze Analyse mit allen Skigebieten: Link in der Bio.',
   `Photo: ${photo.author}, ${photo.license} (${photo.site}).`,
-  '', ['#ski', '#skiing', '#alps', '#alpes', '#skiresort', '#data', '#dataviz', '#neige', '#montagne', tag('Les Sybelles')].join(' '),
+  '', ['#skialpes', '#pistemeter', tag('Les Sybelles'), '#dataviz'].join(' '),
 ].join('\n');
 
 // ── reel: 1080 × 1920, 10 s at 30 fps; Instagram covers the top ~220 px, the bottom ~380 px and a column on the right ──
