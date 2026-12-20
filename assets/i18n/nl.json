@@ -4038,5 +4038,13 @@
  "Mesures de neige : Météo-France, MétéoSuisse, SLF, GeoSphere Austria, DWD, provinces de Bolzano et de Trente, Land Tirol, Arpa Piémont, Arpal, Arpav": "Sneeuwmetingen: Météo-France, MeteoSwiss, SLF, GeoSphere Austria, DWD, provincies Bolzano en Trento, Land Tirol, Arpa Piemonte, Arpal, Arpav",
  "prévisions": "verwachtingen",
  "La neige de votre station sur votre site, gratuitement :": "De sneeuw van je skigebied op je website, gratis:",
- "le widget": "de widget"
+ "le widget": "de widget",
+ "Soleil et ombre": "Zon en schaduw",
+ "ciel dégagé": "onbewolkt",
+ "soleil à {0}°": "zon op {0}°",
+ "lever {0}, coucher {1}": "opkomst {0}, ondergang {1}",
+ "Plein soleil": "Volle zon",
+ "Soleil rasant": "Laagstaande zon",
+ "Ombre": "Schaduw",
+ "Ombres des montagnes calculées sur le relief jusqu’à 25 km, par ciel dégagé.": "Schaduw van de bergen berekend uit het reliëf tot 25 km ver, bij onbewolkte hemel."
 }

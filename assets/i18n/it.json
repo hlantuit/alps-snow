@@ -4038,5 +4038,13 @@
  "Mesures de neige : Météo-France, MétéoSuisse, SLF, GeoSphere Austria, DWD, provinces de Bolzano et de Trente, Land Tirol, Arpa Piémont, Arpal, Arpav": "Misure di neve: Météo-France, MeteoSvizzera, SLF, GeoSphere Austria, DWD, province di Bolzano e Trento, Land Tirol, Arpa Piemonte, Arpal, Arpav",
  "prévisions": "previsioni",
  "La neige de votre station sur votre site, gratuitement :": "La neve della tua stazione sul tuo sito, gratis:",
- "le widget": "il widget"
+ "le widget": "il widget",
+ "Soleil et ombre": "Sole e ombra",
+ "ciel dégagé": "cielo sereno",
+ "soleil à {0}°": "sole a {0}°",
+ "lever {0}, coucher {1}": "alba {0}, tramonto {1}",
+ "Plein soleil": "Pieno sole",
+ "Soleil rasant": "Sole radente",
+ "Ombre": "Ombra",
+ "Ombres des montagnes calculées sur le relief jusqu’à 25 km, par ciel dégagé.": "Ombre delle montagne calcolate dal rilievo fino a 25 km, con cielo sereno."
 }

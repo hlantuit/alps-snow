@@ -3,7 +3,7 @@ import { COUNTRY, SITE, MODELS, COLORS, CAMS, SKAPING_S3 } from './config.js';
 import { t, fmt, zm, getLang, setLang, applyStatic, L, P, locale } from './i18n.js';
 import * as D from './data.js';
 import * as C from './charts.js';
-import { createMap, SNOW_RAMP, SNOW_CLASSES, DEPTH_RAMP, BARE_COLOR } from './map.js';
+import { createMap, SNOW_RAMP, SNOW_CLASSES, DEPTH_RAMP, BARE_COLOR, sunPos } from './map.js';
 import * as SP from './snowpack.js';
 import * as B from './bulletin.js';
 import { HAS_SHADE } from './basemap.js';
@@ -721,6 +721,7 @@ function syncMap() {
     leg.innerHTML = `<div class="legend" style="margin:4px 8px"><span class="k"><span class="sq" style="background:#dff3ff"></span>${t('leg.snow')}</span><span class="k"><span class="sq" style="background:#ffd27a"></span>${L('Limite', 'Line')}</span><span class="k"><span class="sq" style="background:#1b4f8f"></span>${t('leg.rain')}</span></div>`;
     return;
   }
+  if (S.snowMode === 'sun') { paintSun(ctl, lab, val, tools, leg); return; }
   const depth = S.snowMode === 'depth';
   S.day = Math.min(S.day, DAYS - 1);
   // header: title, day/total switch, play
@@ -767,6 +768,31 @@ function syncMap() {
     + (depth ? `<div class="swatch-ramp" style="background:linear-gradient(90deg,${grad})"></div><div class="ramp-labels">${ticks.map(x => `<span>${x}</span>`).join('')}</div>`
       : `<div class="snow-classes">${SNOW_CLASSES.map(([lo, c], i) => `<span><i style="background:${c}"></i>${i < SNOW_CLASSES.length - 1 ? lo : `${lo}+`}</span>`).join('')}<em>cm</em></div>`)
     + `${note ? `<div class="ramp-labels" style="margin:6px 8px 4px;display:block;line-height:1.35">${note}</div>` : ''}`;
+}
+// Sun and shade (clear sky) for today, every 15 minutes between sunrise and sunset at the resort; starts at the current
+// time, or late morning when the sun is down. The map recomputes the shadows when the slider stops moving.
+function paintSun(ctl, lab, val, tools, leg) {
+  stopPlay(); tools.innerHTML = '';
+  const [lon, lat] = SITE.map.center, Q = 15 * 60e3;
+  const day0 = new Date(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(S.now)) + 'T00:00:00Z').getTime() - 2 * HOUR; // ≤ local midnight
+  let rise = null, set = null;
+  for (let ms = day0; ms < day0 + 30 * HOUR; ms += Q) { const up = sunPos(ms, lat, lon).alt > 0; if (up && rise === null) rise = ms; if (!up && rise !== null) { set = ms - Q; break; } }
+  if (rise === null) { rise = day0 + 10 * HOUR; set = day0 + 14 * HOUR; }
+  const n = Math.round((set - rise) / Q);
+  if (S.sunAt === undefined || S.sunAt < rise || S.sunAt > set) S.sunAt = S.now >= rise && S.now <= set ? Math.round(S.now / Q) * Q : rise + Math.round(n * 0.4) * Q;
+  lab.innerHTML = `${L('Soleil et ombre', 'Sun and shade')}<small>${L('ciel dégagé', 'clear sky')}</small>`;
+  ctl.innerHTML = `<input type="range" min="0" max="${n}" step="1" value="${Math.round((S.sunAt - rise) / Q)}" aria-label="${t('map.hour')}" style="margin:8px 0 4px">`;
+  const input = ctl.querySelector('input'); let timer = null;
+  const fmtT = ms => new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ms));
+  const apply = draw => {
+    S.sunAt = rise + +input.value * Q; input.style.setProperty('--p', `${(+input.value / n) * 100}%`);
+    const p = sunPos(S.sunAt, lat, lon), deg = Math.round(p.alt * 180 / Math.PI);
+    val.innerHTML = `${fmtT(S.sunAt)} · <b>${L('soleil à {0}°', 'sun at {0}°', deg)}</b> <span style="color:var(--ink-2)">(${L('lever {0}, coucher {1}', 'sunrise {0}, sunset {1}', fmtT(rise), fmtT(set))})</span>`;
+    clearTimeout(timer); if (draw) S.map.setSun(S.sunAt); else timer = setTimeout(() => S.map.setSun(S.sunAt), 180);
+  };
+  input.addEventListener('input', () => apply(false)); apply(true); fitHero();
+  leg.innerHTML = `<div class="legend" style="margin:4px 8px"><span class="k"><span class="sq" style="background:#fff3d6"></span>${L('Plein soleil', 'Full sun')}</span><span class="k"><span class="sq" style="background:#8fa6c4"></span>${L('Soleil rasant', 'Low sun')}</span><span class="k"><span class="sq" style="background:#0d1a2e"></span>${L('Ombre', 'Shade')}</span></div>`
+    + `<div class="ramp-labels" style="margin:4px 8px;display:block;line-height:1.35">${L('Ombres des montagnes calculées sur le relief jusqu’à 25 km, par ciel dégagé.', 'Mountain shadows computed from the terrain up to 25 km away, for a clear sky.')}</div>`;
 }
 // Weather of a forecast day, at the village, from the blended forecast: precipitation decides snow / rain / mixed,
 // otherwise the daytime (09–17 h) cloud cover decides sun / sun and cloud / cloud. Drawn as a small line icon.
