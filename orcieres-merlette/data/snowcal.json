@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T00:49:33.448Z",
+ "generated": "2026-12-20T09:26:48.608Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 268,
+   "observations": 295,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 30.1,
-    "calibrated": 21.4
+    "default": 30,
+    "calibrated": 21.2
    },
    "live": {
-    "default": 19,
-    "calibrated": 17.4
+    "default": 18.9,
+    "calibrated": 17.3
    }
   },
   "heldOut": [
@@ -156,21 +156,21 @@
     "n": 1178,
     "free": {
      "default": 31,
-     "calibrated": 27.4
+     "calibrated": 27
     },
     "live": {
      "default": 19.2,
-     "calibrated": 19.2
+     "calibrated": 19.3
     },
     "params": {
      "k": 1.15,
-     "dT": -0.75,
+     "dT": -0.938,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 7.25,
-     "twMid": 0.344,
-     "tauCold": 27.75,
-     "rhoCold": 382.5
+     "ddfS": 7.625,
+     "twMid": 0.156,
+     "tauCold": 42.75,
+     "rhoCold": 402.5
     }
    },
    {
@@ -178,20 +178,20 @@
     "n": 1180,
     "free": {
      "default": 30.9,
-     "calibrated": 16.7
+     "calibrated": 16.4
     },
     "live": {
      "default": 14.9,
-     "calibrated": 14
+     "calibrated": 13.7
     },
     "params": {
-     "k": 1.012,
+     "k": 1.038,
      "dT": -0.063,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.625,
-     "twMid": 0.938,
-     "tauCold": 65.25,
+     "ddfS": 4.875,
+     "twMid": 0.906,
+     "tauCold": 54,
      "rhoCold": 417.5
     }
    },
@@ -200,33 +200,33 @@
     "n": 1219,
     "free": {
      "default": 34.3,
-     "calibrated": 22.5
+     "calibrated": 22.4
     },
     "live": {
      "default": 24,
-     "calibrated": 20
+     "calibrated": 19.9
     },
     "params": {
      "k": 0.963,
-     "dT": -0.063,
+     "dT": -0.125,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.375,
-     "twMid": 1.094,
+     "ddfS": 4.5,
+     "twMid": 1.031,
      "tauCold": 39,
      "rhoCold": 382.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 268,
+    "n": 295,
     "free": {
-     "default": 5.8,
-     "calibrated": 5.6
+     "default": 6.5,
+     "calibrated": 5.4
     },
     "live": {
-     "default": 5.3,
-     "calibrated": 4.3
+     "default": 5.6,
+     "calibrated": 4.2
     },
     "params": {
      "k": 1.05,
@@ -470,15 +470,15 @@
      "id": "05096404",
      "name": "Orcières (Nivose)",
      "z": 2280,
-     "n": 70,
-     "rmse": 7.3,
-     "bias": -0.2
+     "n": 79,
+     "rmse": 7,
+     "bias": -0.6
     },
     {
      "id": "05145002",
      "name": "Saint-Jean-Saint-Nicolas",
      "z": 1210,
-     "n": 70,
+     "n": 79,
      "rmse": 0.1,
      "bias": 0
     },
@@ -486,8 +486,8 @@
      "id": "05064403",
      "name": "Les Portes-en-Valgaudemar",
      "z": 1270,
-     "n": 67,
-     "rmse": 2,
+     "n": 76,
+     "rmse": 1.8,
      "bias": -0.6
     },
     {
