@@ -1,10 +1,11 @@
 // Contact and legal notice (/contact/, /en/contact/, …): who runs the site, how to reach them, privacy, data credits.
 // One page per language; the footer line written into every page by stats() in build-pages links here.
+// CONTACT.user / domain: the email address (null: no mailbox yet, the page points to Instagram; 20 Dec 2026).
 // CONTACT.address: a postal (c/o) address for the § 18 MStV notice; null until the owner has one.
 import fs from 'node:fs'; import path from 'node:path';
 import { LANGS, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 
-export const CONTACT = { name: 'Hugues Lantuit', user: 'pistemeter', domain: 'gmail.com', address: null, instagram: 'pistemeter' };
+export const CONTACT = { name: 'Hugues Lantuit', user: null, domain: null, address: null, instagram: 'pistemeter' };
 const IG = `https://www.instagram.com/${CONTACT.instagram}/`;
 
 export function buildContact({ esc, V, BASE, pages, stats }) {
@@ -33,7 +34,8 @@ export function buildContact({ esc, V, BASE, pages, stats }) {
     <p>${esc(L('Pistemeter est un projet personnel et non commercial de {0}. Il n’est lié à aucune station, à aucun exploitant de remontées mécaniques ni à aucun employeur, et ne contient pas de publicité.', 'Pistemeter is a personal, non-commercial project by {0}. It is not linked to any resort, lift operator or employer, and carries no advertising.', CONTACT.name))}</p>
     <p>${esc(L('Responsable du contenu (§ 18 al. 2 MStV) : {0}', 'Responsible for the content (§ 18 (2) MStV): {0}', CONTACT.name))}${CONTACT.address ? `<br>${esc(CONTACT.address)}` : ''}</p>
     <h2>${esc(L('Contact', 'Contact'))}</h2>
-    <p>${esc(L('Une erreur, une station à ajouter, une idée ? Écrivez à :', 'An error, a resort to add, an idea? Write to:'))} ${mail}</p>
+    <p>${CONTACT.user ? `${esc(L('Une erreur, une station à ajouter, une idée ? Écrivez à :', 'An error, a resort to add, an idea? Write to:'))} ${mail}`
+      : `${esc(L('Une erreur, une station à ajouter, une idée ? Écrivez-nous sur Instagram :', 'An error, a resort to add, an idea? Message us on Instagram:'))} <a href="${IG}" target="_blank" rel="noopener">@${CONTACT.instagram}</a>`}</p>
     <p>${esc(L('Le radar neige de la semaine et nos analyses en vidéo : Instagram', 'The weekly snow radar and our analyses as videos: Instagram'))} <a href="${IG}" target="_blank" rel="noopener me">@${CONTACT.instagram}</a></p>
     <h2>${esc(L('Données personnelles', 'Personal data'))}</h2>
     <p>${esc(L('Le site est hébergé par GitHub Pages (GitHub Inc.), qui enregistre l’adresse IP des visiteurs pour la sécurité de son service. Les visites sont comptées par GoatCounter, sans cookie et sans données personnelles : seuls des totaux par page sont conservés.', 'The site is hosted on GitHub Pages (GitHub Inc.), which logs visitors’ IP addresses to keep its service secure. Visits are counted by GoatCounter, without cookies and without personal data: only totals per page are kept.'))}</p>
