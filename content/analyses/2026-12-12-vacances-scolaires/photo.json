@@ -12,5 +12,6 @@
   "de": "Skifahrer und Skischulgruppen am Fuss der Lifte, Les Eucherts, La Rosière",
   "it": "Sciatori e corsi di sci radunati ai piedi degli impianti, Les Eucherts, La Rosière",
   "nl": "Skiërs en skiklassen verzameld aan de voet van de liften, Les Eucherts, La Rosière"
- }
+ },
+ "social": "figure:not(.hero) > svg"
 }
