@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T04:54:35.822Z",
+ "generated": "2026-12-20T14:56:28.054Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 1.2,
-  "dT": -0.938,
+  "dT": -1,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 8.125,
-  "twMid": 1.125,
-  "tauCold": 91.5,
-  "rhoCold": 432.5
+  "ddfS": 8.25,
+  "twMid": 1.063,
+  "tauCold": 95.25,
+  "rhoCold": 437.5
  },
  "defaults": {
   "k": 1,
@@ -104,19 +104,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 206,
+   "observations": 232,
    "stations": 3
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 36.2,
-    "calibrated": 20.4
+    "default": 36.1,
+    "calibrated": 20.3
    },
    "live": {
     "default": 20.9,
-    "calibrated": 16.8
+    "calibrated": 16.7
    }
   },
   "heldOut": [
@@ -125,21 +125,21 @@
     "n": 977,
     "free": {
      "default": 39.6,
-     "calibrated": 16.9
+     "calibrated": 16.8
     },
     "live": {
      "default": 21.1,
-     "calibrated": 14.7
+     "calibrated": 14.5
     },
     "params": {
-     "k": 1.188,
-     "dT": -1,
+     "k": 1.2,
+     "dT": -0.938,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 8.25,
-     "twMid": 1.063,
-     "tauCold": 105,
-     "rhoCold": 447.5
+     "twMid": 1.125,
+     "tauCold": 101.25,
+     "rhoCold": 450
     }
    },
    {
@@ -169,7 +169,7 @@
     "n": 990,
     "free": {
      "default": 26.7,
-     "calibrated": 12.5
+     "calibrated": 12.6
     },
     "live": {
      "default": 16.3,
@@ -182,8 +182,8 @@
      "ddfW": 0.1,
      "ddfS": 8,
      "twMid": 1.156,
-     "tauCold": 99,
-     "rhoCold": 445
+     "tauCold": 106.5,
+     "rhoCold": 450
     }
    },
    {
@@ -191,33 +191,33 @@
     "n": 1006,
     "free": {
      "default": 24.5,
-     "calibrated": 18.7
+     "calibrated": 18.3
     },
     "live": {
      "default": 15.8,
-     "calibrated": 13.9
+     "calibrated": 14
     },
     "params": {
-     "k": 1.238,
-     "dT": -0.813,
+     "k": 1.212,
+     "dT": -0.938,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 7.625,
-     "twMid": 1.094,
-     "tauCold": 90,
-     "rhoCold": 417.5
+     "ddfS": 7.75,
+     "twMid": 1,
+     "tauCold": 101.25,
+     "rhoCold": 420
     }
    },
    {
     "winter": "2026-27",
-    "n": 206,
+    "n": 232,
     "free": {
-     "default": 11.8,
-     "calibrated": 17.4
+     "default": 12.7,
+     "calibrated": 17.5
     },
     "live": {
-     "default": 7.7,
-     "calibrated": 7.5
+     "default": 9.6,
+     "calibrated": 8.7
     },
     "params": {
      "k": 1.2,
@@ -242,8 +242,8 @@
      "name": "Isola 2000",
      "z": 1912,
      "n": 160,
-     "rmse": 17.3,
-     "bias": -14.4
+     "rmse": 17.2,
+     "bias": -14.3
     },
     {
      "id": "06073005",
@@ -251,15 +251,15 @@
      "z": 1912,
      "n": 218,
      "rmse": 16.4,
-     "bias": -12
+     "bias": -11.9
     },
     {
      "id": "06153400",
      "name": "Millefonts",
      "z": 2430,
      "n": 218,
-     "rmse": 14.8,
-     "bias": 1.8
+     "rmse": 15,
+     "bias": 1.9
     },
     {
      "id": "06120400",
@@ -282,8 +282,8 @@
      "name": "Valberg",
      "z": 1630,
      "n": 79,
-     "rmse": 11.6,
-     "bias": -4.4
+     "rmse": 11.7,
+     "bias": -4.3
     }
    ]
   },
@@ -295,48 +295,48 @@
      "name": "Isola 2000",
      "z": 1912,
      "n": 117,
-     "rmse": 33.2,
-     "bias": -27.5
+     "rmse": 33,
+     "bias": -27.3
     },
     {
      "id": "06073005",
      "name": "Isola 2000 (auto)",
      "z": 1912,
      "n": 258,
-     "rmse": 21.3,
-     "bias": -13.8
+     "rmse": 21.2,
+     "bias": -13.7
     },
     {
      "id": "06153400",
      "name": "Millefonts",
      "z": 2430,
      "n": 258,
-     "rmse": 25.8,
-     "bias": 19.1
+     "rmse": 25.9,
+     "bias": 19.3
     },
     {
      "id": "06120400",
      "name": "Auron",
      "z": 1910,
      "n": 93,
-     "rmse": 18.1,
-     "bias": -14.1
+     "rmse": 18,
+     "bias": -13.9
     },
     {
      "id": "06094002",
      "name": "Péone",
      "z": 1784,
      "n": 258,
-     "rmse": 17,
-     "bias": 8
+     "rmse": 17.2,
+     "bias": 8.1
     },
     {
      "id": "06094400",
      "name": "Valberg",
      "z": 1630,
      "n": 11,
-     "rmse": 8.7,
-     "bias": -2.8
+     "rmse": 8.6,
+     "bias": -2.5
     }
    ]
   },
@@ -348,24 +348,24 @@
      "name": "Isola 2000",
      "z": 1912,
      "n": 132,
-     "rmse": 11.4,
-     "bias": 4.2
+     "rmse": 11.6,
+     "bias": 4.3
     },
     {
      "id": "06073005",
      "name": "Isola 2000 (auto)",
      "z": 1912,
      "n": 257,
-     "rmse": 8.2,
-     "bias": -2.1
+     "rmse": 8.3,
+     "bias": -2
     },
     {
      "id": "06153400",
      "name": "Millefonts",
      "z": 2430,
      "n": 257,
-     "rmse": 13.7,
-     "bias": 8.5
+     "rmse": 13.8,
+     "bias": 8.6
     },
     {
      "id": "06120400",
@@ -373,15 +373,15 @@
      "z": 1910,
      "n": 101,
      "rmse": 14.2,
-     "bias": -11.2
+     "bias": -11.1
     },
     {
      "id": "06094002",
      "name": "Péone",
      "z": 1784,
      "n": 243,
-     "rmse": 19.1,
-     "bias": 11.7
+     "rmse": 19.3,
+     "bias": 11.8
     }
    ]
   },
@@ -393,8 +393,8 @@
      "name": "Isola 2000",
      "z": 1912,
      "n": 128,
-     "rmse": 15.7,
-     "bias": -0.5
+     "rmse": 15.8,
+     "bias": -0.6
     },
     {
      "id": "06073005",
@@ -418,7 +418,7 @@
      "z": 1910,
      "n": 76,
      "rmse": 16.6,
-     "bias": 7.4
+     "bias": 7.3
     },
     {
      "id": "06094002",
@@ -426,15 +426,15 @@
      "z": 1784,
      "n": 257,
      "rmse": 29.1,
-     "bias": 18.9
+     "bias": 18.8
     },
     {
      "id": "06094400",
      "name": "Valberg",
      "z": 1630,
      "n": 33,
-     "rmse": 19.4,
-     "bias": 12.8
+     "rmse": 19.6,
+     "bias": 12.9
     }
    ]
   },
@@ -445,25 +445,25 @@
      "id": "06073005",
      "name": "Isola 2000 (auto)",
      "z": 1912,
-     "n": 69,
-     "rmse": 7.9,
-     "bias": 4.4
+     "n": 78,
+     "rmse": 7.6,
+     "bias": 4.2
     },
     {
      "id": "06153400",
      "name": "Millefonts",
      "z": 2430,
-     "n": 67,
-     "rmse": 27.8,
-     "bias": 18.9
+     "n": 75,
+     "rmse": 28.4,
+     "bias": 20.4
     },
     {
      "id": "06094002",
      "name": "Péone",
      "z": 1784,
-     "n": 70,
-     "rmse": 6.5,
-     "bias": 4.2
+     "n": 79,
+     "rmse": 6.8,
+     "bias": 4.5
     }
    ]
   }
