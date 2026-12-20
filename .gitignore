@@ -10,6 +10,8 @@ index.html
 !/test/**/index.html
 /menu/
 /sitemap*.xml
+/analyses/feed.xml
+/*/analyses/feed.xml
 # fast-changing data and Instagram media: on the branch "live" (scripts/live.sh, same list)
 /*/data/**/snowprofile.json
 /*/data/**/avalanche.json

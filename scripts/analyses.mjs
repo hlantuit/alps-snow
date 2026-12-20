@@ -338,6 +338,7 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/analyses.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/chartzoom.css?v=${V}">
+  <link rel="alternate" type="application/rss+xml" title="Pistemeter · ${esc(L('Analyses', 'Analyses'))}" href="${BASE}${lang === 'fr' ? '' : lang + '/'}analyses/feed.xml">
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
 <body>
@@ -388,6 +389,28 @@ ${others.length ? `    <h2>${esc(L('Autres analyses', 'More analyses'))}</h2><ul
     page(lang, p, l => `${pre(l)}analyses/`, { title, desc, body, type: 'website',
       ld: { '@context': 'https://schema.org', '@type': 'Blog', name: title, description: desc, inLanguage: lang, url: `${BASE}${p}`, blogPost: mine.map(x => ({ '@type': 'BlogPosting', headline: x.langs[lang].title, datePublished: x.date, url: `${BASE}${pre(lang)}analyses/${x.slug}/` })) } });
     pages.push({ p, lang, landing: 'analyses/' });
+    // RSS feed of the language's posts (newest first), linked from every blog page: readers and aggregators pick up new posts
+    const x8 = v => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const rfc = x => new Date(`${x.date}T${x.time || '12:00'}:00Z`).toUTCString();
+    fs.writeFileSync(path.join(p, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>${x8(`Pistemeter · ${L('Analyses', 'Analyses')}`)}</title>
+  <link>${BASE}${p}</link>
+  <atom:link href="${BASE}${p}feed.xml" rel="self" type="application/rss+xml"/>
+  <description>${x8(desc)}</description>
+  <language>${lang}</language>
+${mine.slice(0, 30).map(x => `  <item>
+    <title>${x8(x.langs[lang].title)}</title>
+    <link>${BASE}${pre(lang)}analyses/${x.slug}/</link>
+    <guid isPermaLink="true">${BASE}${pre(lang)}analyses/${x.slug}/</guid>
+    <pubDate>${rfc(x)}</pubDate>
+    <description>${x8(x.langs[lang].description)}</description>${x.photo ? `
+    <enclosure url="${BASE}${x.photo.file}" type="image/jpeg" length="${fs.statSync(x.photo.file).size}"/>` : ''}
+  </item>`).join('\n')}
+</channel>
+</rss>
+`);
   }
   return posts;
 }
