@@ -62,9 +62,14 @@ try {
 } catch (e) { note(`Could not read the latest posts (${e.message}).`); }
 let c = null, kind = 'reel';
 if (j.media?.length > 1) {
-  const kids = []; for (const [i, f] of j.media.entries()) kids.push((await mediaTry({ is_carousel_item: 'true', image_url: url(f) }, j.alt?.[i] ? { alt_text: j.alt[i] } : {}, 'Alt text')).id);
-  for (const id of kids) await ready(id);
-  c = await media({ media_type: 'CAROUSEL', children: kids.join(','), caption: j.caption }); await ready(c.id); kind = `${kids.length} pictures`;
+  // with the pictures' alt text first; if anything in it fails (a refused field, a container in ERROR), the whole carousel again without
+  const carousel = async withAlt => {
+    const kids = []; for (const [i, f] of j.media.entries()) kids.push((await media({ is_carousel_item: 'true', image_url: url(f), ...(withAlt && j.alt?.[i] ? { alt_text: j.alt[i] } : {}) })).id);
+    for (const id of kids) await ready(id);
+    const m = await media({ media_type: 'CAROUSEL', children: kids.join(','), caption: j.caption }); await ready(m.id); kind = `${kids.length} pictures`; return m;
+  };
+  if (j.alt?.length) try { c = await carousel(true); } catch (e) { note(`Carousel with alt text failed (${e.message}): again without it.`); }
+  c ??= await carousel(false);
 } else if (j.media) {
   c = await mediaTry({ media_type: 'REELS', video_url: url(j.media[0]), ...(j.cover ? { cover_url: url(j.cover) } : {}), share_to_feed: 'true', caption: j.caption }, trial, 'Trial reel'); await ready(c.id); if (trial.trial_params) kind = 'trial reel';
 } else if (j.slides?.length > 1 && process.env.SLIDES_URL) try {
