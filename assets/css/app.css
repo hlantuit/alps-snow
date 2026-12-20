@@ -387,7 +387,7 @@ footer p { margin: 0 0 8px; }
   .hero::after { display: none; }
   .now-card, .map-panel { position: relative; inset: auto; transform: none; width: auto; margin: 12px; }
   .view-switch { margin-left: auto; }
-  .map-panel { order: 3; }
+  .map-panel { order: 1; } .timeline { order: 2; } /* the layers right under the map, then the time slider */
   .now-card { order: -1; }
   .grid.cols-2 { grid-template-columns: 1fr; }
   .cams { grid-template-columns: 1fr; }
