@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:05:59.333Z",
+ "generated": "2026-12-21T05:23:16.119Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -86,19 +86,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 142,
+   "observations": 158,
    "stations": 2
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 35.4,
-    "calibrated": 28.8
+    "default": 35.3,
+    "calibrated": 28.6
    },
    "live": {
-    "default": 21.6,
-    "calibrated": 21.1
+    "default": 21.5,
+    "calibrated": 21.4
    }
   },
   "heldOut": [
@@ -111,16 +111,16 @@
     },
     "live": {
      "default": 16.5,
-     "calibrated": 17.2
+     "calibrated": 17.3
     },
     "params": {
-     "k": 1.475,
-     "dT": 0.188,
-     "grad": 0.275,
-     "ddfW": 2.063,
-     "ddfS": 6,
-     "twMid": 0.594,
-     "tauCold": 75,
+     "k": 1.425,
+     "dT": -0.188,
+     "grad": 0.313,
+     "ddfW": 2.313,
+     "ddfS": 6.125,
+     "twMid": 0.219,
+     "tauCold": 78.75,
      "rhoCold": 392.5
     }
    },
@@ -129,21 +129,21 @@
     "n": 717,
     "free": {
      "default": 27.9,
-     "calibrated": 30.4
+     "calibrated": 30.3
     },
     "live": {
      "default": 17,
      "calibrated": 15.4
     },
     "params": {
-     "k": 1.7,
+     "k": 1.725,
      "dT": 0.188,
-     "grad": 0.188,
-     "ddfW": 3.938,
+     "grad": 0.175,
+     "ddfW": 4.063,
      "ddfS": 5.625,
      "twMid": 2.094,
      "tauCold": 24,
-     "rhoCold": 367.5
+     "rhoCold": 370
     }
    },
    {
@@ -151,21 +151,21 @@
     "n": 696,
     "free": {
      "default": 26.4,
-     "calibrated": 27.2
+     "calibrated": 27.4
     },
     "live": {
      "default": 19.9,
-     "calibrated": 20.1
+     "calibrated": 21.2
     },
     "params": {
-     "k": 1.95,
+     "k": 1.988,
      "dT": -0.375,
-     "grad": 0.013,
-     "ddfW": 5.375,
+     "grad": 0,
+     "ddfW": 5.563,
      "ddfS": 5.5,
      "twMid": 0.031,
      "tauCold": 24,
-     "rhoCold": 370
+     "rhoCold": 375
     }
    },
    {
@@ -173,33 +173,33 @@
     "n": 688,
     "free": {
      "default": 55,
-     "calibrated": 37.7
+     "calibrated": 37.4
     },
     "live": {
      "default": 31.5,
-     "calibrated": 30.6
+     "calibrated": 30.7
     },
     "params": {
-     "k": 1.337,
-     "dT": 0.313,
-     "grad": 0.3,
-     "ddfW": 0.813,
-     "ddfS": 4.875,
-     "twMid": -0.281,
+     "k": 1.375,
+     "dT": 0.563,
+     "grad": 0.287,
+     "ddfW": 0.75,
+     "ddfS": 4.75,
+     "twMid": -0.094,
      "tauCold": 41.25,
-     "rhoCold": 365
+     "rhoCold": 367.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 142,
+    "n": 158,
     "free": {
-     "default": 3.1,
-     "calibrated": 1.9
+     "default": 3.7,
+     "calibrated": 2
     },
     "live": {
-     "default": 1.9,
-     "calibrated": 1.9
+     "default": 2.1,
+     "calibrated": 2
     },
     "params": {
      "k": 1.475,
@@ -371,15 +371,15 @@
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
-     "n": 71,
-     "rmse": 2.6,
-     "bias": -0.4
+     "n": 79,
+     "rmse": 3,
+     "bias": -0.2
     },
     {
      "id": "38269004",
      "name": "La Mure (Radôme)",
      "z": 885,
-     "n": 71,
+     "n": 79,
      "rmse": 0,
      "bias": 0
     }
