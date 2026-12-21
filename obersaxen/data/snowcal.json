@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T03:07:15.820Z",
+ "generated": "2026-12-21T17:56:29.975Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.4,
-  "dT": 0,
+  "k": 1.413,
+  "dT": 0.063,
   "grad": 0.8,
-  "ddfW": 3.313,
+  "ddfW": 3.188,
   "ddfS": 5,
-  "twMid": 0.219,
-  "tauCold": 54,
+  "twMid": 0.281,
+  "tauCold": 46.5,
   "rhoCold": 365
  },
  "defaults": {
@@ -95,18 +95,18 @@
   },
   {
    "winter": "2026-27",
-   "observations": 332,
+   "observations": 385,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 60.7,
-    "calibrated": 25.4
+    "default": 60.5,
+    "calibrated": 25.2
    },
    "live": {
-    "default": 28,
+    "default": 27.8,
     "calibrated": 19.8
    }
   },
@@ -120,17 +120,17 @@
     },
     "live": {
      "default": 3.4,
-     "calibrated": 4
+     "calibrated": 3.9
     },
     "params": {
      "k": 1.4,
-     "dT": 0,
+     "dT": 0.063,
      "grad": 0.8,
-     "ddfW": 3.313,
-     "ddfS": 5,
-     "twMid": 0.219,
-     "tauCold": 54,
-     "rhoCold": 365
+     "ddfW": 3.25,
+     "ddfS": 4.875,
+     "twMid": 0.281,
+     "tauCold": 50.25,
+     "rhoCold": 362.5
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1290,
     "free": {
      "default": 82,
-     "calibrated": 29
+     "calibrated": 28.9
     },
     "live": {
      "default": 32.7,
-     "calibrated": 22.1
+     "calibrated": 22
     },
     "params": {
-     "k": 1.587,
-     "dT": 1.563,
+     "k": 1.6,
+     "dT": 1.688,
      "grad": 0.8,
-     "ddfW": 2.5,
+     "ddfW": 2.375,
      "ddfS": 3,
-     "twMid": 1.156,
-     "tauCold": 65.25,
-     "rhoCold": 385
+     "twMid": 1.281,
+     "tauCold": 54,
+     "rhoCold": 382.5
     }
    },
    {
@@ -167,14 +167,14 @@
      "calibrated": 20.8
     },
     "params": {
-     "k": 1.5,
+     "k": 1.512,
      "dT": 0,
      "grad": 0.8,
-     "ddfW": 3.313,
+     "ddfW": 3.5,
      "ddfS": 5.625,
-     "twMid": 0.188,
+     "twMid": 0.219,
      "tauCold": 24,
-     "rhoCold": 382.5
+     "rhoCold": 385
     }
    },
    {
@@ -182,11 +182,11 @@
     "n": 1285,
     "free": {
      "default": 59.5,
-     "calibrated": 29.7
+     "calibrated": 29.5
     },
     "live": {
      "default": 30,
-     "calibrated": 20
+     "calibrated": 20.2
     },
     "params": {
      "k": 1.275,
@@ -196,19 +196,19 @@
      "ddfS": 6,
      "twMid": 2.25,
      "tauCold": 24,
-     "rhoCold": 350
+     "rhoCold": 347.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 332,
+    "n": 385,
     "free": {
-     "default": 12.6,
-     "calibrated": 11.4
+     "default": 17.8,
+     "calibrated": 12
     },
     "live": {
-     "default": 8.7,
-     "calibrated": 9.7
+     "default": 10,
+     "calibrated": 10.4
     },
     "params": {
      "k": 1.45,
@@ -246,7 +246,7 @@
      "name": "Disentis",
      "z": 1197,
      "n": 258,
-     "rmse": 6.8,
+     "rmse": 6.9,
      "bias": -3.1
     },
     {
@@ -254,32 +254,32 @@
      "name": "Val Miez",
      "z": 2191,
      "n": 258,
-     "rmse": 15,
-     "bias": 6.9
+     "rmse": 15.3,
+     "bias": 7.1
     },
     {
      "id": "VLS2",
      "name": "Alp Calasa",
      "z": 2064,
      "n": 258,
-     "rmse": 18.6,
-     "bias": 14.3
+     "rmse": 18.9,
+     "bias": 14.5
     },
     {
      "id": "CMA2",
      "name": "La Fuorcla",
      "z": 2325,
      "n": 258,
-     "rmse": 31.7,
-     "bias": 22.6
+     "rmse": 32.1,
+     "bias": 22.9
     },
     {
      "id": "MUT2",
      "name": "Mutten",
      "z": 2481,
      "n": 258,
-     "rmse": 37.6,
-     "bias": -26.5
+     "rmse": 36.9,
+     "bias": -26.2
     }
    ]
   },
@@ -299,7 +299,7 @@
      "name": "Val Miez",
      "z": 2191,
      "n": 257,
-     "rmse": 23.8,
+     "rmse": 24,
      "bias": 15.1
     },
     {
@@ -307,7 +307,7 @@
      "name": "Alp Calasa",
      "z": 2064,
      "n": 257,
-     "rmse": 15.6,
+     "rmse": 15.5,
      "bias": 11
     },
     {
@@ -345,7 +345,7 @@
      "z": 2191,
      "n": 257,
      "rmse": 10.9,
-     "bias": -1.8
+     "bias": -1.7
     },
     {
      "id": "VLS2",
@@ -353,22 +353,22 @@
      "z": 2064,
      "n": 257,
      "rmse": 10.2,
-     "bias": 5.6
+     "bias": 5.7
     },
     {
      "id": "CMA2",
      "name": "La Fuorcla",
      "z": 2325,
      "n": 257,
-     "rmse": 28.9,
-     "bias": -16.4
+     "rmse": 28.7,
+     "bias": -16.3
     },
     {
      "id": "MUT2",
      "name": "Mutten",
      "z": 2481,
      "n": 257,
-     "rmse": 44.6,
+     "rmse": 44.4,
      "bias": -31
     }
    ]
@@ -380,41 +380,41 @@
      "id": "DIS",
      "name": "Disentis",
      "z": 1197,
-     "n": 72,
-     "rmse": 4.4,
-     "bias": -2
+     "n": 81,
+     "rmse": 5.4,
+     "bias": -2.7
     },
     {
      "id": "TUM2",
      "name": "Val Miez",
      "z": 2191,
-     "n": 70,
-     "rmse": 9.1,
-     "bias": 2.2
+     "n": 81,
+     "rmse": 9.3,
+     "bias": 1.6
     },
     {
      "id": "VLS2",
      "name": "Alp Calasa",
      "z": 2064,
-     "n": 70,
-     "rmse": 6.6,
-     "bias": 3.6
+     "n": 81,
+     "rmse": 9.9,
+     "bias": 5.7
     },
     {
      "id": "CMA2",
      "name": "La Fuorcla",
      "z": 2325,
-     "n": 50,
-     "rmse": 13.8,
-     "bias": 11.5
+     "n": 61,
+     "rmse": 13.1,
+     "bias": 9.8
     },
     {
      "id": "MUT2",
      "name": "Mutten",
      "z": 2481,
-     "n": 70,
-     "rmse": 17.1,
-     "bias": 11.4
+     "n": 81,
+     "rmse": 16.4,
+     "bias": 8.8
     }
    ]
   }
