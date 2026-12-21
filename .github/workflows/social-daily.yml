@@ -6,6 +6,10 @@ name: Instagram daily
 on:
   workflow_dispatch:
 
+# AUTO_OK: '1' = a post nobody answered goes out on its own if it passes scripts/social/checks.mjs (owner, 21 Dec 2026); '0' = only after an explicit ok
+env:
+  AUTO_OK: '0'
+
 permissions:
   contents: write
   actions: write  # to start publish.yml
@@ -41,6 +45,15 @@ jobs:
           PLAYWRIGHT_DIR: /tmp/pw/node_modules
         run: node scripts/social/week.mjs today | tee -a "$GITHUB_STEP_SUMMARY"
         shell: bash
+      - name: Say why it waits
+        if: steps.today.outputs.held != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WHY: ${{ steps.today.outputs.held }}
+        run: |
+          M=$(node -p "require('./social/week/week.json').monday")
+          N=$(gh issue list --state open --search "in:title \"Instagram week of $M\"" --json number -q '.[0].number')
+          [ -n "$N" ] && gh issue comment "$N" --body "Today's post was not posted on its own: $WHY. Answer \`ok\` (or \`ok $(TZ=Europe/Paris date +%a | tr A-Z a-z)\`) to post it at the next run."
       - name: Commit
         id: commit
         if: steps.today.outputs.none != '1'

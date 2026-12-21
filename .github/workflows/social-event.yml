@@ -10,6 +10,15 @@ on:
         description: 'Make a post even without an event (test)'
         type: boolean
         default: false
+      mode:
+        description: 'check: look for an event (morning) · due: post the day''s event post if nobody answered (hourly)'
+        type: choice
+        options: [check, due]
+        default: check
+
+# AUTO_OK: '1' = a post nobody answered goes out on its own if it passes scripts/social/checks.mjs (owner, 21 Dec 2026); '0' = only after an explicit ok
+env:
+  AUTO_OK: '0'
 
 permissions:
   contents: write
@@ -32,11 +41,13 @@ jobs:
         with:
           node-version: '22'
       - name: Playwright
+        if: inputs.mode != 'due'
         run: |
           mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1 >/dev/null
           npx --prefix /tmp/pw playwright install --with-deps chromium
       - name: Look for an event
         id: ev
+        if: inputs.mode != 'due'
         env:
           PLAYWRIGHT_DIR: /tmp/pw/node_modules
         run: node scripts/social/snow-event.mjs check ${{ inputs.force && '--force' || '' }}
@@ -68,6 +79,52 @@ jobs:
             node -p "require('./social/event/event.json').caption"
             echo '```'
             echo
-            echo 'Answer `ok` to post it now, `no` to drop it. Without an answer it is not posted; after tomorrow it can no longer be posted.'
+            if [ "$AUTO_OK" = 1 ]; then echo 'It goes out on its own in two hours if the automatic checks pass. Answer `no` to drop it, `ok` to post it now.'
+            else echo 'Answer `ok` to post it now, `no` to drop it. Without an answer it is not posted; after tomorrow it can no longer be posted.'; fi
           } > /tmp/issue.md
           gh issue create --title "Instagram snowfall event $D" --body-file /tmp/issue.md --assignee hlantuit
+
+      # hourly (mode due): today's event post, nobody answered, two hours old, checks passed
+      - name: Is an event post due?
+        id: due
+        if: inputs.mode == 'due'
+        run: node scripts/social/snow-event.mjs due
+      - name: Say why it waits
+        if: steps.due.outputs.held != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WHY: ${{ steps.due.outputs.held }}
+        run: |
+          D=$(node -p "require('./social/event/event.json').date")
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add social/event/event.json && git commit -m "Instagram snowfall event held" && for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+          N=$(gh issue list --state open --search "in:title \"Instagram snowfall event $D\"" --json number -q '.[0].number')
+          [ -n "$N" ] && gh issue comment "$N" --body "Not posted on its own: $WHY. Answer \`ok\` to post it anyway."
+      - name: Wait for the pictures on GitHub Pages
+        if: steps.due.outputs.due == '1'
+        run: |
+          D=$(node -p "require('./social/event/event.json').date")
+          for i in $(seq 1 360); do curl -sfI "https://pistemeter.com/social/event/$D/ev-2.jpg" >/dev/null && echo online && exit 0; sleep 10; done
+          echo 'Pages did not publish the pictures in 60 minutes'; exit 1
+      - name: Post to Instagram
+        if: steps.due.outputs.due == '1'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          SOCIAL_JSON: social/event/event.json
+          SLIDES_URL: https://pistemeter.com/social/event
+          SHA: ${{ github.sha }}
+        run: node scripts/social/post-instagram.mjs
+      - name: Record the post
+        if: steps.due.outputs.due == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D=$(node -p "require('./social/event/event.json').date")
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add social/event/event.json
+          git commit -m "Instagram snowfall event posted on its own" || true
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+          N=$(gh issue list --state open --search "in:title \"Instagram snowfall event $D\"" --json number -q '.[0].number')
+          [ -n "$N" ] && gh issue close "$N" --comment "Posted on its own (no answer, checks passed): $(node -p "require('./social/event/event.json').posted?.id || '?'")"

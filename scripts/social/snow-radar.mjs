@@ -9,7 +9,7 @@
 // Forecast: Open-Meteo (best-match models), hourly temperature and precipitation, one request for all points; each point gets
 // the area's height (top: highest village's top lift, base: lowest village's bottom) so Open-Meteo downscales the temperature.
 // Snow: precipitation × snow fraction (1 at ≤ 0 °C, 0 at ≥ 2 °C, linear between), 1 mm of water = 1 cm of new snow.
-// Les Sybelles: shown below the list only when it nearly makes it (owner, 20 Dec 2026); the video opens on the finished chart.
+// Les Sybelles: like any other area, shown only when it makes the list (owner, 21 Dec 2026); the video opens on the finished chart.
 // Usage: node scripts/social/snow-radar.mjs [--fixture file.json]   (env PLAYWRIGHT_DIR: where the playwright package is; FFMPEG: ffmpeg binary)
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
 import { ALL_DOMAINS } from '../../assets/js/config.js';
@@ -73,8 +73,9 @@ const allDays = days.map((d, j) => rows.reduce((s, r, k) => s + snowOf(arr[2 * d
 const peakDay = days[allDays.indexOf(Math.max(...allDays))];
 
 const shown = rows.slice(0, TOPN); const home = rows.find(r => r.id === HOME);
-// Les Sybelles is not forced in (owner, 20 Dec 2026): only a slight boost, shown below the list when it nearly makes it (3 places)
-const NEAR = 3, extra = home && home.rank > TOPN && home.rank <= TOPN + NEAR ? home : null;
+// Les Sybelles is treated like every other area (owner, 21 Dec 2026: shown only if absolutely needed); NEAR = 0 keeps the old near-miss line off
+const NEAR = 0, extra = // no boost any more: Les Sybelles only when it makes the list itself (owner, 21 Dec 2026: "only if absolutely needed")
+  home && home.rank > TOPN && home.rank <= TOPN + NEAR ? home : null;
 const max = rows[0].topCm, dry = max < 5;
 
 // ── texts ──
@@ -87,7 +88,7 @@ const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Z
 const top5 = rows.slice(0, 5);
 // the country pages. Oberstdorf-Kleinwalsertal spans the border and counts as Germany here; Malbun (Liechtenstein) goes with Switzerland
 const land = r => r.id.startsWith('oberstdorf') ? 'DE' : r.country === 'LI' ? 'CH' : r.country;
-const of = (c, n) => rows.filter(r => land(r) === c).map((r, i) => ({ ...r, rank: i + 1 })).filter((r, i) => i < n || (r.id === HOME && i < n + 2));
+const of = (c, n) => rows.filter(r => land(r) === c).map((r, i) => ({ ...r, rank: i + 1 })).filter((r, i) => i < n);
 const nDE = Math.min(3, rows.filter(r => land(r) === 'DE').length);
 const PAGES = [
   { title: 'Snow radar', fr: 'Radar neige', groups: [{ rows: [...shown, ...(extra ? [extra] : [])] }] },

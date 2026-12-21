@@ -1,6 +1,6 @@
 name: Instagram snowfall event answer
 
-# The owner's answer to a snowfall-event issue (social-event.yml): "ok" posts it now, "no" drops it. Only the owner's comments count.
+# The owner's answer to a snowfall-event issue (social-event.yml): "ok" posts it now (even a held one), "no" drops it. Only the owner's comments count.
 on:
   issue_comment:
     types: [created]
@@ -36,7 +36,12 @@ jobs:
           AGE=$(( ($(date -u +%s) - $(date -u -d "$D" +%s)) / 86400 ))
           if [ "$TITLE" != "Instagram snowfall event $D" ]; then gh issue comment "$N" --body 'A newer event replaced this one: nothing posted.'; exit 0; fi
           if [ "$P" = true ]; then gh issue comment "$N" --body 'Already posted.'; exit 0; fi
-          if [ "$W" = no ]; then gh issue close "$N" --comment 'Dropped: not posted.'; exit 0; fi
+          if [ "$W" = no ]; then
+            node -e "const f='social/event/event.json',j=require('./'+f);j.ok=false;require('fs').writeFileSync(f,JSON.stringify(j,null,1))"
+            git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add social/event/event.json; git commit -m 'Instagram snowfall event: the owner said no' || true
+            for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+            gh issue close "$N" --comment 'Dropped: not posted.'; exit 0; fi
           if [ "$W" != ok ]; then gh issue comment "$N" --body 'Answer `ok` to post, `no` to drop.'; exit 0; fi
           if [ $AGE -gt 1 ]; then gh issue close "$N" --comment "Too late: the forecast is from $D. Not posted."; exit 0; fi
           echo "post=1" >> "$GITHUB_OUTPUT"; echo "d=$D" >> "$GITHUB_OUTPUT"

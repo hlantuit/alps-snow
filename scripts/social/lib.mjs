@@ -1,6 +1,6 @@
 // Shared by the Instagram posts (scripts/social/*.mjs): the site's look "piste signs" (flat slate, Sofia Sans, white direction signs, arrow plates
 // in the run's colour), the run data, the terrain engine's loader, and the film / still writers (Chromium frames + ffmpeg).
-// Rules: no text ever on a map, a 3D view or a photo; Les Sybelles on every chart that lists resorts, in the same style as the others.
+// Rules: no text ever on a map, a 3D view or a photo; Les Sybelles only where a post needs it, like any other area (owner, 21 Dec 2026).
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
 import { ALL_DOMAINS } from '../../assets/js/config.js';
 

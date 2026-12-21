@@ -6,10 +6,13 @@
 // Thresholds chosen from four winters of archived forecasts (2022-23 to 2025-26, Open-Meteo, the same rule at each area's top):
 // see the comment at THRESHOLDS. At most one event post every GAP days, and never two for the same storm.
 // When there is one: two pictures 1080 × 1350 in social/event/<date>/ and its post in social/event/event.json (ok: null).
-// Nothing is posted here: the owner answers "ok" in the GitHub issue the workflow opens (social-event-approve.yml posts it then).
+// Nothing is posted here. The owner answers "ok" (posts now) or "no" in the GitHub issue the workflow opens (social-event-approve.yml).
+// With AUTO_OK=1 (owner, 21 Dec 2026) a post nobody answered goes out on its own two hours after it was made, the same day, if it passes
+// checks.mjs; one that fails waits for an explicit ok.
 //   node scripts/social/snow-event.mjs check [--date YYYY-MM-DD] [--force]   prints event=1 (GITHUB_OUTPUT) when a post was made
+//   node scripts/social/snow-event.mjs due     prints due=1 when today's post may go out on its own now, held=<why> when a check failed
 import fs from 'node:fs'; import path from 'node:path';
-import * as L from './lib.mjs';
+import * as L from './lib.mjs'; import { check } from './checks.mjs';
 const { esc, num, MARK, CSS, W } = L;
 
 // THRESHOLDS (see the header). Archive, Nov–Apr, at most one post every 4 days: ≥ 50 cm would have fired 18 / 24 / 9 / 16 times in
@@ -20,6 +23,19 @@ const FILE = 'social/event/event.json', arg = k => (process.argv.includes(k) ? p
 const today = arg('--date') || new Date().toISOString().slice(0, 10), force = process.argv.includes('--force');
 const out = (k, v) => { if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
 const say = s => { console.log(s); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, s + '\n'); };
+
+if (process.argv[2] === 'due') {
+  const j = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : null, why = s => { say(s); process.exit(0); };
+  if (!j?.date || j.posted) why('No event post waiting.');
+  if (j.ok === false) why('The owner said no.');
+  if (j.date !== today) why(`The event post of ${j.date} is too old to go out on its own.`);
+  if (j.held) why(`Held, waits for the owner's ok: ${j.held}`);
+  if (j.ok !== true && process.env.AUTO_OK !== '1') why('Waiting for the owner\'s ok (automatic posting is off).');
+  if (j.ok !== true && Date.now() - Date.parse(j.made) < 2 * 3600e3) why('Made less than two hours ago: waiting for an answer.');
+  const bad = j.ok === true ? [] : check(j, 'social/event', [...L.history(), ...(j.history || []).map(h => ({ ...h, title: undefined }))]);
+  if (bad.length) { j.held = bad.join('; '); fs.writeFileSync(FILE, JSON.stringify(j, null, 1)); out('held', j.held); why(`Not posted on its own: ${j.held}`); }
+  out('due', 1); why(`Goes out now: ${j.title}`);
+}
 
 // every area: its top lift, its forecast at that height, day by day
 const rows = [];
@@ -71,10 +87,10 @@ const caption = [
 
 // ── pictures: the answer at the top (the number, then the areas), never text over a map or photo ──
 const doc = b => `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${CSS}body{width:${W}px;height:1350px;position:relative}</style></head><body>${b}</body></html>`;
-const mx = Math.max(10, top[0]?.cm48 || 10), BX = v => Math.max(4, v / mx * 470);
+const mx = Math.max(10, top[0]?.cm48 || 10), BX = v => Math.max(4, v / mx * 400);
 const p1 = doc(`<div class="abs" style="left:70px;top:56px">${MARK}</div>
 <div class="abs" style="left:70px;top:132px;width:950px;font:800 ${kind === 'wide' ? 72 : 96}px/1.02 var(--head)">${kind === 'wide' ? `${nWide} areas, ${WIDE_CM}+ cm` : cm(A.cm48)}<div style="font:700 40px/1.15 var(--head);margin-top:14px">${kind === 'wide' ? 'The season’s first real snow' : `in 48 hours at ${esc(A.name)}`}</div><div class="fr" style="font:600 32px/1.25 var(--font);margin-top:8px;color:var(--ink-2)">${kind === 'wide' ? 'Les premières vraies neiges de la saison' : `en 48 heures à ${esc(A.name)}`} · ${esc(span('fr'))}</div></div>
-${top.map((r, i) => `<div class="abs" style="left:70px;top:${452 + i * 72}px;width:950px;height:64px"><div style="position:absolute;left:0;top:10px;width:330px;font:700 31px/1.1 var(--head);white-space:nowrap;overflow:hidden" data-fit>${esc(r.name)}</div><div style="position:absolute;left:345px;top:12px;height:34px;width:${BX(r.cm48)}px;background:#f3f5f6"></div><div style="position:absolute;left:${345 + BX(r.cm48) + 14}px;top:8px;font:800 34px/42px var(--head);white-space:nowrap">${cm(r.cm48)}</div></div>`).join('')}
+${top.map((r, i) => `<div class="abs" style="left:70px;top:${452 + i * 72}px;width:950px;height:64px"><div style="position:absolute;left:0;top:10px;width:430px;font:700 29px/1.1 var(--head);white-space:nowrap;overflow:hidden" data-fit>${esc(r.name)}</div><div style="position:absolute;left:445px;top:12px;height:34px;width:${BX(r.cm48)}px;background:#f3f5f6"></div><div style="position:absolute;left:${445 + BX(r.cm48) + 14}px;top:8px;font:800 34px/42px var(--head);white-space:nowrap">${cm(r.cm48)}</div></div>`).join('')}
 <div class="abs foot" style="left:70px;top:1196px;width:950px">Fresh snow forecast at each area’s top lift, the 48 hours with the most snow.<br>Neige fraîche prévue au sommet de chaque domaine, sur les 48 heures les plus neigeuses.<br>Forecast: Pistemeter, from Open-Meteo models</div>`);
 // picture 2: day by day for the five snowiest areas, and where rain turns to snow
 const D = A.day.map(x => x.date), B = 170 / Math.max(5, ...top.slice(0, 5).flatMap(r => r.day.map(x => x.cm)));

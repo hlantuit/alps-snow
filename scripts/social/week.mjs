@@ -4,9 +4,11 @@
 //   node scripts/social/week.mjs today                   today's post as social/week/today.json (Sunday's is made now); output none=1 when nothing is due
 // week.json may also hold `extra`: posts for days outside the week (date, ok, media in a subfolder), posted the same way.
 //   node scripts/social/week.mjs posted                  after post-instagram.mjs: notes it in week.json and history.json
-// Nothing is ever posted without `ok: true` in week.json, except Thursday's snow radar (social.yml) and Sunday's check, made from that day's figures.
+// Approval (owner, 21 Dec 2026): with AUTO_OK=1 a post nobody answered (ok: null) goes out from Monday 12:00 UTC of its week, if it passes
+// checks.mjs; one that fails waits for an explicit ok (output held=<why>). `no` always wins. Without AUTO_OK only `ok: true` is posted.
+// Thursday's snow radar (social.yml) and Sunday's check are made from that day's figures and need no ok.
 // social/week/index.html shows the week (not indexed, not linked). Env TODAY=YYYY-MM-DD for a test.
-import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import * as L from './lib.mjs'; import * as S from './series.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import * as L from './lib.mjs'; import * as S from './series.mjs'; import { check } from './checks.mjs';
 const DIR = 'social/week', FILE = `${DIR}/week.json`, DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], KIND = { mon: 'run', tue: 'guess', wed: 'duel', fri: 'sun', sat: 'mountain' };
 const LABEL = { mon: 'Monday: one run, measured', tue: 'Tuesday: guess the colour', wed: 'Wednesday: duel', thu: 'Thursday: snow radar', fri: 'Friday: where is the sun?', sat: 'Saturday: one mountain, every run', sun: 'Sunday: what really fell' };
 const [cmd, ...rest] = process.argv.slice(2), out = (k, v) => { console.log(`${k}=${v}`); if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
@@ -36,10 +38,10 @@ if (cmd === 'prepare') {
   const w = { monday, made: new Date().toISOString(), days: {} }; await make(w, Object.keys(KIND)); save(w); out('monday', monday);
 } else if (cmd === 'reply') {
   const w = load(), t = rest.join(' ').toLowerCase().trim(), days = s => Object.keys(w.days).filter(d => new RegExp(`\\b${d}`).test(s) && !w.days[d].posted);
-  const m = t.match(/^(ok|yes|oui|no|non|new)\b(.*)$/s); let say;
+  const m = t.match(/^(ok|yes|oui|no|non|skip|new)\b(.*)$/s); let say;
   if (!m) say = 'I did not understand. Answer with: ok · ok except tue · no wed · new tue';
   else if (m[1] === 'new') { const d = days(m[2]); if (!d.length) say = 'Which day? For example: new tue'; else { await make(w, d); w.made = new Date().toISOString(); say = `New: ${d.map(x => `${LABEL[x].split(':')[0]} (${w.days[x].title})`).join(', ')}. Look at it, then answer ok.`; } }
-  else if (/^no/.test(m[1])) { const d = days(m[2]); for (const x of d.length ? d : Object.keys(w.days)) if (!w.days[x].posted) w.days[x].ok = false; }
+  else if (/^(no|skip)/.test(m[1])) { const d = days(m[2]); for (const x of d.length ? d : Object.keys(w.days)) if (!w.days[x].posted) w.days[x].ok = false; }
   else { const except = /except|sauf|not|but|pas/.test(m[2]), d = days(m[2]); if (m[2].trim().length > 1 && !d.length) say = 'Which day? For example: ok except tue'; else for (const x of Object.keys(w.days)) if (!w.days[x].posted) { if (!d.length) w.days[x].ok ??= true; else if (except) w.days[x].ok = !d.includes(x); else if (d.includes(x)) w.days[x].ok = true; } }
   say ??= Object.entries(w.days).map(([d, p]) => `- ${LABEL[d]}: ${p.posted ? 'posted' : p.ok ? 'goes out' : p.ok === false ? 'will not be posted' : 'waiting for your ok'}`).join('\n');
   save(w); if (process.env.ANSWER) fs.writeFileSync(process.env.ANSWER, say); console.log(say);
@@ -50,7 +52,14 @@ if (cmd === 'prepare') {
   if (d === 'sun') {
     const md = today.slice(5); if (md < '11-15' && md > '04-30') none('no snow check in summer');
     const r = spawnSync(process.execPath, ['scripts/social/snow-check.mjs', 'check', DIR], { stdio: 'inherit' }); if (r.status !== 0) throw new Error('snow check failed'); p = JSON.parse(fs.readFileSync(`${DIR}/sun.json`, 'utf8'));
-  } else { const w = fs.existsSync(FILE) ? load() : null; p = w?.extra?.find(x => x.date === today) || w?.days[d]; if (!p || p.date !== today) none('nothing prepared for today'); if (p.ok !== true) none(`${p.title}: not approved, not posted`); }
+  } else { const w = fs.existsSync(FILE) ? load() : null; p = w?.extra?.find(x => x.date === today) || w?.days[d]; if (!p || p.date !== today) none('nothing prepared for today'); if (p.ok === false) none(`${p.title}: the owner said no, not posted`);
+    if (p.ok !== true) { // nobody answered
+      if (process.env.AUTO_OK !== '1') none(`${p.title}: not approved, not posted`);
+      if (Date.now() < Date.parse(`${w.monday}T12:00:00Z`)) none(`${p.title}: no answer yet, goes out on its own from Monday 12:00 UTC`);
+      const bad = check({ ...p, key }, DIR, L.history());
+      if (bad.length) { out('held', bad.join('; ').replace(/\n/g, ' ')); none(`${p.title}: not posted on its own, it needs your ok: ${bad.join('; ')}`); }
+      console.log(`${p.title}: no answer, checks passed, goes out on its own`);
+    } }
   fs.writeFileSync(T, JSON.stringify({ generated: new Date().toISOString(), key, kind: p.kind, keys: p.keys, media: p.media, cover: p.cover, alt: p.alt, title: p.title, caption: p.caption, posted: null }, null, 1)); out('title', p.title);
 } else if (cmd === 'posted') {
   const p = JSON.parse(fs.readFileSync(`${DIR}/today.json`, 'utf8')); if (!p.posted) throw new Error('nothing was posted');
