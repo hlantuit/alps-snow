@@ -232,7 +232,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   `snow-check.mjs` (Thursday's forecast kept in `social/snow-forecast.json`, Sunday's readings), `week.mjs` (prepare / reply / today / posted).
   Sunday 6 UTC `social-week.yml` makes the week in `social/week/` and opens a GitHub issue; the owner answers `ok`, `ok except tue`, `new tue`
   (`social-approve.yml`, only the owner's comments count); `social-daily.yml` posts at 16:13 UTC, again at 18:13 if the first run failed. **Approval** (owner, 21 Dec 2026: "automate the ok"): with `AUTO_OK: '1'` (env at the top of
-  social-daily / social-week / social-event.yml; **'0' until the owner confirms it in chat**) a post nobody answered goes out on its own (week: from Monday 12:00 UTC;
+  social-daily / social-week / social-event.yml; '1' since 21 Dec 2026, owner's yes in chat) a post nobody answered goes out on its own (week: from Monday 12:00 UTC;
   event posts: two hours after they are made) if it passes `scripts/social/checks.mjs` (caption in EN — FR — DE, ≤ 2200 characters, ≤ 5 hashtags, no
   undefined / NaN, snow 0–600 cm, media present at 1080 px and 3–90 s, not posted before); a post that fails waits for an explicit ok and the issue says why.
   `no tue` / `skip tue` / `new tue` always win. With '0' nothing goes out without an ok, except the radar and Sunday's check (live figures). Media go through `live.sh save`, then publish.yml (about half an hour until online). All are started by heartbeat.yml: GitHub's own cron ran hours late. Posted: `social/history.json` (nothing repeats).
