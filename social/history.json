@@ -25,5 +25,14 @@
   ],
   "title": "Forecast against measured, 18–20 December",
   "id": "18135928504696055"
+ },
+ {
+  "key": "2026-12-21/mon",
+  "kind": "run",
+  "keys": [
+   "le-sauze/fontaine-ronde-super-sauze-red"
+  ],
+  "title": "Fontaine Ronde, Le Sauze",
+  "id": "17907513216612023"
  }
 ]
