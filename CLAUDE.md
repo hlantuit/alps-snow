@@ -235,6 +235,12 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   that ok** except the radar and Sunday's check (live figures). Media go through `live.sh save`, then publish.yml (about half an hour until online). All are started by heartbeat.yml: GitHub's own cron ran hours late. Posted: `social/history.json` (nothing repeats).
   Runs named with their colour, and "every run", only from areas matched to the resort's map (`checkedAreas()`). Test: `try.mjs <kind> <out> [seed] [date] [area]`, `STILLS=0,5`.
   Les Sybelles is no longer forced into posts (owner, 20 Dec 2026): only a slight boost when it nearly makes a list, left out when it has no data. Reach (owner, 20 Dec 2026): first caption line names the ski areas shown; 3–5 specific hashtags (areas, #skialpes, #enneigement), no generic ones; picture carousels carry alt text (`alt` in the post .json); trial reels with IG_TRIAL=1: on in social-daily.yml for the Mon/Wed/Fri videos since 20 Dec 2026 (owner); off for the radar and blog reels. Captions in EN, FR and DE (Swiss spelling, numbers de-CH; owner, 18 Dec 2026); pictures stay EN + FR. Each post shows its scientific level by one quiet line on how it was measured (`.foot b`), never by a claim or a comparison with other sites (owner, 17 Dec 2026).
+  **Reels open on the answer** (owner, 21 Dec 2026): the first second shows the final frame (the run's numbers, the sunniest moment, the blog's chart, the
+  radar's finished chart), then the animation plays (`hook` in `L.film`). Wednesday's duel is a quiz and keeps its question first.
+  **Snowfall events** (owner, 21 Dec 2026): `social-event.yml` (heartbeat 6:13 / 9:13 UTC) runs `snow-event.mjs check`: from every area's `fc` in snowprofile.json
+  at its top lift, ≥ 60 cm in 48 h somewhere, or the season's first snow of ≥ 10 cm at 40 % of areas (thresholds from four archived winters, in the script),
+  at most one every 4 days. It makes two pictures (`social/event/<date>/`, `social/event/event.json`) and opens an issue; the owner's `ok` there posts it
+  (`social-event-approve.yml`), `no` drops it; too late after one day. Test: `node scripts/social/snow-event.mjs check --force` (do not commit its output).
   After four weeks (mid-January 2027) compare shares, saves and comments and drop the two weakest series.
 
 ## Working rules

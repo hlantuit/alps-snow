@@ -94,11 +94,13 @@ export async function still(pg, file, h) {
   for (let i = 0; ; i++) try { await pg.screenshot({ path: file, timeout: 180000, type: 'jpeg', quality: 93, clip: { x: 0, y: 0, width: W, height: h } }); return; } catch (e) { if (i === 2) throw e; await new Promise(r => setTimeout(r, 5000)); }
 }
 // a silent MP4 from window.render(t); the cover is the frame at `cover` seconds
-export async function film(pg, file, h, dur, cover) {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'reel-')), N = Math.round(dur * FPS), only = process.env.STILLS ? new Set(process.env.STILLS.split(',').map(s => Math.min(N - 1, Math.round(+s * FPS)))) : null;
+// hook: a time whose frame holds the answer (the number, the finished map): the reel opens on it for 1 s, then plays from the start
+// (owner, 21 Dec 2026: the first second shows the answer, never a title card)
+export async function film(pg, file, h, dur, cover, hook = null) {
+  const HK = hook == null ? 0 : FPS, dir = fs.mkdtempSync(path.join(os.tmpdir(), 'reel-')), N = Math.round(dur * FPS) + HK, only = process.env.STILLS ? new Set(process.env.STILLS.split(',').map(s => Math.min(N - 1, Math.round(+s * FPS)))) : null;
   for (let f = 0; f < N; f++) {
     if (only && !only.has(f)) continue;
-    await pg.evaluate(t => window.render(t), f / FPS);
+    await pg.evaluate(t => window.render(t), f < HK ? hook : (f - HK) / FPS);
     const out = only ? file.replace(/\.mp4$/, `-t${(f / FPS).toFixed(1)}.jpg`) : path.join(dir, `f${String(f).padStart(4, '0')}.jpg`);
     await pg.screenshot({ path: out, timeout: 180000, type: 'jpeg', quality: 93, clip: { x: 0, y: 0, width: W, height: h } });
   }

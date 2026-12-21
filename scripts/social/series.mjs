@@ -77,7 +77,7 @@ window.render=t=>{
  const i=Math.round(f*(PR.length-1));$('now').textContent=Math.round(PR[i][2])+'°';$('dot').setAttribute('cx',PTS[i][0]);$('dot').setAttribute('cy',PTS[i][1]);$('done').setAttribute('d','M'+PTS.slice(0,i+1).map(q=>q[0].toFixed(1)+','+q[1].toFixed(1)).join('L'));
  $('sum').style.opacity=ease((t-T1-.6)/.5);$('live').style.opacity=1-ease((t-T1-.1)/.4);};
 window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})();`);
-  const pg = await L.page(b, html, R_H); await L.film(pg, path.join(out, 'mon.mp4'), R_H, 14, 13.8); await pg.close();
+  const pg = await L.page(b, html, R_H); await L.film(pg, path.join(out, 'mon.mp4'), R_H, 14, 13.8, 13.8); await pg.close(); // opens on the whole run and its numbers
   return { keys: [key(x)], media: ['mon.mp4'], cover: 'mon.jpg', title: `${L.tidy(r.name)}, ${a.name}`, caption: [
     `${L.tidy(r.name)}, ${a.name}: ${km(r.len, 'en')} down, and ${deg(r.slope.s100, 'en')} on its steepest 100 metres. Have you skied it?`, '',
     `A ${NAME[r.colour][0]} run from ${num(r.top)} m to ${num(r.bottom)} m. The number is the slope where you are, read every 5 metres on a laser survey of the ground.`, '', '—', '',
@@ -195,7 +195,8 @@ window.render=t=>{const x=Math.min(1,Math.max(0,(t-.6)/9.4))*(K.length-1),i=Math
  $('clk').textContent=(r/60|0)+':'+String(r%60).padStart(2,'0');$('pc').textContent=Math.round(p*100)+' %';
  $('g').innerHTML='<path d="M0,58L'+line+'L850,58Z" fill="#33414e"/><path d="M'+line+'" fill="none" stroke="#8694a1" stroke-width="3"/><line x1="'+gx(m)+'" x2="'+gx(m)+'" y1="0" y2="58" stroke="#ffc861" stroke-width="4"/><circle cx="'+gx(m)+'" cy="'+gy(p)+'" r="10" fill="#ffc861"/>';};
 window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})();`);
-  const pg = await L.page(b, html, R_H), K = await pg.evaluate(() => window.K); await L.film(pg, path.join(out, 'fri.mp4'), R_H, 11, 5); await pg.close();
+  const pg = await L.page(b, html, R_H), K = await pg.evaluate(() => window.K), kb = K.reduce((p, k, i) => (k[1] > K[p][1] ? i : p), 0);
+  await L.film(pg, path.join(out, 'fri.mp4'), R_H, 11, 5, 0.6 + 9.4 * kb / (K.length - 1)); await pg.close(); // opens on the sunniest moment
   const best = K.reduce((p, k) => (k[1] > p[1] ? k : p)), hm = (m, l) => `${(m / 60) | 0}${l === 'fr' ? ' h ' : l === 'de' ? '.' : ':'}${String(m % 60).padStart(2, '0')}${l === 'de' ? ' Uhr' : ''}`, pct = v => Math.round(v * 100);
   return { keys: [a.id], media: ['fri.mp4'], cover: 'fri.jpg', title: a.name, curve: K, caption: [
     `Where is the sun at ${a.name}? Watch the shadows move across the mountain on ${day(date, 'en')}.`, '', `At 9:00, ${pct(K[0][1])} % of the runs are in the sun. The best moment is around ${hm(best[0])}, with ${pct(best[1])} %. By 16:00 it is ${pct(K.at(-1)[1])} %.`, '', '—', '',

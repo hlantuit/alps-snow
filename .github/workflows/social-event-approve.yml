@@ -1,0 +1,67 @@
+name: Instagram snowfall event answer
+
+# The owner's answer to a snowfall-event issue (social-event.yml): "ok" posts it now, "no" drops it. Only the owner's comments count.
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    if: github.event.comment.user.login == 'hlantuit' && github.event.issue.user.login == 'github-actions[bot]' && startsWith(github.event.issue.title, 'Instagram snowfall event ') && !github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      WORDS: ${{ github.event.comment.body }}
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ github.event.issue.number }}
+      TITLE: ${{ github.event.issue.title }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read the answer
+        id: a
+        run: |
+          D=$(node -p "require('./social/event/event.json').date"); P=$(node -p "!!require('./social/event/event.json').posted")
+          W=$(echo "$WORDS" | tr 'A-Z' 'a-z' | sed 's/^[[:space:]]*//' | cut -c1-2)
+          AGE=$(( ($(date -u +%s) - $(date -u -d "$D" +%s)) / 86400 ))
+          if [ "$TITLE" != "Instagram snowfall event $D" ]; then gh issue comment "$N" --body 'A newer event replaced this one: nothing posted.'; exit 0; fi
+          if [ "$P" = true ]; then gh issue comment "$N" --body 'Already posted.'; exit 0; fi
+          if [ "$W" = no ]; then gh issue close "$N" --comment 'Dropped: not posted.'; exit 0; fi
+          if [ "$W" != ok ]; then gh issue comment "$N" --body 'Answer `ok` to post, `no` to drop.'; exit 0; fi
+          if [ $AGE -gt 1 ]; then gh issue close "$N" --comment "Too late: the forecast is from $D. Not posted."; exit 0; fi
+          echo "post=1" >> "$GITHUB_OUTPUT"; echo "d=$D" >> "$GITHUB_OUTPUT"
+      - name: Wait for the pictures on GitHub Pages
+        if: steps.a.outputs.post == '1'
+        run: |
+          for i in $(seq 1 360); do
+            curl -sfI "https://pistemeter.com/social/event/${{ steps.a.outputs.d }}/ev-2.jpg" >/dev/null && echo online && exit 0; sleep 10
+          done
+          echo 'Pages did not publish the pictures in 60 minutes'; exit 1
+      - name: Post to Instagram
+        if: steps.a.outputs.post == '1'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          SOCIAL_JSON: social/event/event.json
+          SLIDES_URL: https://pistemeter.com/social/event
+          SHA: ${{ github.sha }}
+        run: node scripts/social/post-instagram.mjs
+      - name: Record the post
+        if: steps.a.outputs.post == '1'
+        run: |
+          node -e "const f='social/event/event.json',j=require('./'+f);j.ok=true;require('fs').writeFileSync(f,JSON.stringify(j,null,1))"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add social/event/event.json
+          git commit -m "Instagram snowfall event posted" || true
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+          gh issue close "$N" --comment "Posted: $(node -p "require('./social/event/event.json').posted?.id || '?'")"

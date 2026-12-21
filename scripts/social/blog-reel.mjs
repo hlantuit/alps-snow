@@ -124,13 +124,14 @@ await pg.setContent(html); await pg.evaluate(() => Promise.all([document.fonts.r
 for (let w = cw; await pg.evaluate(() => window.layout()) > 1560 && w > 400; w -= 20) await pg.evaluate(([w, W]) => {
   const c = document.getElementById('c'); c.style.width = `${w + 28}px`; c.style.left = `${(W - w - 28) / 2}px`; c.firstElementChild.style.width = `${w - 22}px`;
 }, [w, W]);
-const N = FPS * DUR;
+// the first second shows the finished chart (owner, 21 Dec 2026: the answer first, never a title card), then the reel plays from the photo
+const HK = FPS, N = FPS * DUR + HK;
 for (let f = 0; f < N; f++) {
-  await pg.evaluate(t => window.render(t), f / FPS);
+  await pg.evaluate(t => window.render(t), f < HK ? DUR - 0.05 : (f - HK) / FPS);
   await pg.screenshot({ path: path.join(frames, `f${String(f).padStart(4, '0')}.jpg`), type: 'jpeg', quality: 92 });
 }
 await b.close();
-fs.copyFileSync(path.join(frames, `f${String(Math.round(2.8 * FPS)).padStart(4, '0')}.jpg`), path.join(OUT, 'blog-reel.jpg'));
+fs.copyFileSync(path.join(frames, `f${String(HK + Math.round(2.8 * FPS)).padStart(4, '0')}.jpg`), path.join(OUT, 'blog-reel.jpg'));
 const ff = spawnSync(process.env.FFMPEG || 'ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(frames, 'f%04d.jpg'),
   '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-vf', 'scale=in_range=full:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-profile:v', 'high', '-crf', '20',
   '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', path.join(OUT, 'blog-reel.mp4')], { stdio: 'inherit' });

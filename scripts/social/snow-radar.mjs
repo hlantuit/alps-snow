@@ -9,7 +9,7 @@
 // Forecast: Open-Meteo (best-match models), hourly temperature and precipitation, one request for all points; each point gets
 // the area's height (top: highest village's top lift, base: lowest village's bottom) so Open-Meteo downscales the temperature.
 // Snow: precipitation × snow fraction (1 at ≤ 0 °C, 0 at ≥ 2 °C, linear between), 1 mm of water = 1 cm of new snow.
-// Les Sybelles is always on the chart, in the same style as the others.
+// Les Sybelles: shown below the list only when it nearly makes it (owner, 20 Dec 2026); the video opens on the finished chart.
 // Usage: node scripts/social/snow-radar.mjs [--fixture file.json]   (env PLAYWRIGHT_DIR: where the playwright package is; FFMPEG: ffmpeg binary)
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
 import { ALL_DOMAINS } from '../../assets/js/config.js';
@@ -250,7 +250,7 @@ async function film(markup, h, name, { hold = 0, poster = false } = {}) {
   fs.rmSync(frames, { recursive: true, force: true });
   if (ff.status !== 0) throw new Error(`ffmpeg failed: ${name}`);
 }
-await film(svg, H, 'snow-radar', { poster: true });
+await film(svg, H, 'snow-radar', { hold: HOLD, poster: true }); // opens on the finished chart too
 const slides = [];
 try { for (const [i, pg] of PAGES.entries()) { const name = `snow-radar-${i + 1}`; await film(pageSvg(pg), SH, name, { hold: HOLD }); slides.push(`${name}.mp4`); }
 } catch (e) { console.error(`country pages failed (${e.message}): the single reel goes out`); slides.length = 0; }

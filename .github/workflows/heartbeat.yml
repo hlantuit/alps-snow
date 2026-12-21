@@ -59,6 +59,8 @@ jobs:
             else gh workflow run social-daily.yml --ref main; fi
           fi
           if [ $DOW -eq 0 ] && { [ $H -eq 6 ] || [ $H -eq 9 ]; }; then gh workflow run social-week.yml --ref main; fi
+          # every morning: a big snowfall in the forecast makes an extra post, posted only after the owner's ok (social-event.yml)
+          if [ $H -eq 6 ] || [ $H -eq 9 ]; then gh workflow run social-event.yml --ref main; fi
 
       - name: Wait for the next hh:13 UTC
         run: |

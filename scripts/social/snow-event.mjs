@@ -1,0 +1,92 @@
+// Snowfall-event post (Instagram, an extra on top of the daily series; owner, 21 Dec 2026). Run every morning by social-event.yml.
+// Reads the site's own 3-day forecast of every ski area (<id>/data/snowprofile.json, saved hourly by "Update data" on the branch
+// "live": fresh snow per day at every 200 m of height), takes each area's top lift, and looks for
+//   - a big fall: at least BIG cm in 48 h at the top of some area, or
+//   - the season's first widespread snow: at least WIDE_SHARE of the areas with WIDE_CM cm or more in 48 h, the first time since 1 October.
+// Thresholds chosen from four winters of archived forecasts (2022-23 to 2025-26, Open-Meteo, the same rule at each area's top):
+// see the comment at THRESHOLDS. At most one event post every GAP days, and never two for the same storm.
+// When there is one: two pictures 1080 × 1350 in social/event/<date>/ and its post in social/event/event.json (ok: null).
+// Nothing is posted here: the owner answers "ok" in the GitHub issue the workflow opens (social-event-approve.yml posts it then).
+//   node scripts/social/snow-event.mjs check [--date YYYY-MM-DD] [--force]   prints event=1 (GITHUB_OUTPUT) when a post was made
+import fs from 'node:fs'; import path from 'node:path';
+import * as L from './lib.mjs';
+const { esc, num, MARK, CSS, W } = L;
+
+// THRESHOLDS (see the header). Archive, Nov–Apr, at most one post every 4 days: ≥ 50 cm would have fired 18 / 24 / 9 / 16 times in
+// 2022-23 / 23-24 / 24-25 / 25-26, ≥ 60 cm 14 / 20 / 7 / 12, ≥ 80 cm 6 / 13 / 5 / 6. 60 cm: about two a month, more in a snowy winter.
+// 40 % of areas with ≥ 10 cm in 48 h was first reached on 3 Nov 2022, 1 Nov 2023, 19 Nov 2024, 1 Nov 2025 (the archive starts 1 Nov).
+export const BIG = 60, WIDE_CM = 10, WIDE_SHARE = 0.4, GAP = 4;
+const FILE = 'social/event/event.json', arg = k => (process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : null);
+const today = arg('--date') || new Date().toISOString().slice(0, 10), force = process.argv.includes('--force');
+const out = (k, v) => { if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
+const say = s => { console.log(s); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, s + '\n'); };
+
+// every area: its top lift, its forecast at that height, day by day
+const rows = [];
+for (const d of L.DOMS) {
+  const f = `${d.id}/data/snowprofile.json`; if (!fs.existsSync(f)) continue;
+  const p = JSON.parse(fs.readFileSync(f, 'utf8')); if (!p.fc?.days?.length || Date.now() - Date.parse(p.time) > 36 * 3600e3) continue; // only fresh forecasts
+  const top = Math.max(...d.villages.filter(v => v.top != null).map(v => v.top)); if (!isFinite(top)) continue;
+  const [z0, z1] = p.fc.z, at = c => { if (!c?.length) return 0; const step = (z1 - z0) / (c.length - 1), i = Math.min(c.length - 1, Math.max(0, Math.floor((top - z0) / step + 1e-9))); return c[i] || 0; };
+  const day = p.fc.days.map(x => ({ date: x.date, cm: at(x.cm), line: x.line }));
+  let best = 0, from = 0; for (let i = 0; i + 1 < day.length; i++) { const s = day[i].cm + day[i + 1].cm; if (s > best) { best = s; from = i; } }
+  if (day.length === 1) best = day[0].cm;
+  rows.push({ id: d.id, name: L.short(d.name), country: d.country || 'FR', top, day, cm48: best, from });
+}
+rows.sort((a, b) => b.cm48 - a.cm48);
+if (rows.length < 40) { say(`Only ${rows.length} areas with a fresh forecast: no event check today.`); process.exit(0); }
+// history: what was posted (post-instagram.mjs appends { id, at, kind, key: 'event/<date>' }); `ev` (big / wide) is added here
+const prev = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : { history: [] };
+const hist = (prev.history || []).map(h => ({ ...h, date: h.date || h.key?.slice(6), ev: h.ev || (h.key === prev.key ? prev.ev : undefined) }));
+if (!force && prev.date === today && !prev.posted) { say(`Today's event post is already made (${prev.title}): waiting for the owner's ok.`); process.exit(0); }
+const season = (today.slice(5) >= '10-01' ? today.slice(0, 4) : String(+today.slice(0, 4) - 1)) + '-10-01';
+const wide = rows.filter(r => r.cm48 >= WIDE_CM).length / rows.length, firstWide = wide >= WIDE_SHARE && !hist.some(h => h.ev === 'wide' && h.date >= season);
+const big = rows[0].cm48 >= BIG, last = hist.at(-1), days = last ? (Date.parse(today) - Date.parse(last.date)) / 864e5 : 99;
+say(`${rows.length} areas; largest 48 h fall at the top: ${rows[0].name} ${Math.round(rows[0].cm48)} cm; ${Math.round(wide * 100)} % of areas ≥ ${WIDE_CM} cm${last ? `; last event post ${last.date}` : ''}`);
+const kind = firstWide ? 'wide' : big ? 'big' : null;
+if (!force && (!kind || days < GAP)) { say(kind ? `An event, but the last event post was ${days} days ago (minimum ${GAP}): nothing made.` : 'No snowfall event.'); process.exit(0); }
+
+// ── texts ──
+const loc = l => (l === 'fr' ? 'fr-FR' : l === 'de' ? 'de-CH' : 'en-GB');
+const dname = (date, l, o = { weekday: 'long' }) => new Intl.DateTimeFormat(loc(l), { timeZone: 'UTC', ...o }).format(new Date(`${date}T12:00Z`));
+const top = rows.filter(r => r.cm48 >= 1).slice(0, 10), A = rows[0], when = A.day[A.from], when2 = A.day[A.from + 1] || when;
+const span = l => (when2 === when ? dname(when.date, l) : `${dname(when.date, l)}${l === 'fr' ? '–' : '–'}${dname(when2.date, l)}`);
+const cm = v => `${Math.round(v)} cm`;
+const nWide = rows.filter(r => r.cm48 >= WIDE_CM).length;
+const named = top.slice(0, 3).map(r => r.name);
+const head = {
+  en: kind === 'wide' ? `First real snow of the season: ${nWide} ski areas get ${WIDE_CM} cm or more` : `Up to ${cm(A.cm48)} of fresh snow in 48 hours at ${A.name}`,
+  fr: kind === 'wide' ? `Premières vraies neiges de la saison : ${nWide} domaines à ${WIDE_CM} cm ou plus` : `Jusqu’à ${cm(A.cm48)} de neige fraîche en 48 heures à ${A.name}`,
+  de: kind === 'wide' ? `Der erste richtige Schnee der Saison: ${nWide} Skigebiete mit ${WIDE_CM} cm oder mehr` : `Bis zu ${cm(A.cm48)} Neuschnee in 48 Stunden in ${A.name}`,
+};
+const list = l => top.slice(0, 5).map((r, i) => `${i + 1}. ${r.name}${l === 'fr' ? ' : ' : ': '}${cm(r.cm48)}`);
+const caption = [
+  `${named.join(', ')}: ${head.en.charAt(0).toLowerCase() + head.en.slice(1)}, ${span('en')}.`, '', ...list('en'), '', `Forecast at the top lift of each area, for the 48 hours with the most snow.`, '', '—', '',
+  `${head.fr}, ${span('fr')}.`, '', ...list('fr'), '', `Prévision au sommet de chaque domaine, sur les 48 heures les plus neigeuses.`, '', '—', '',
+  `${head.de}, ${span('de')}.`, '', ...list('de'), '', `Prognose an der Bergstation jedes Skigebiets, für die 48 Stunden mit dem meisten Schnee.`, '',
+  'Snow forecast for every resort: pistemeter.com, link in bio · Prévisions de toutes les stations : lien en bio · Prognosen für jedes Skigebiet: Link in der Bio.', L.LANGS,
+  'Forecast: Pistemeter, from Open-Meteo models (ECMWF, Météo-France, MeteoSwiss, DWD…).', '',
+  [...new Set([...named.slice(0, 3).map(L.tag), '#neige', '#skialpes'])].slice(0, 5).join(' '),
+].join('\n');
+
+// ── pictures: the answer at the top (the number, then the areas), never text over a map or photo ──
+const doc = b => `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${CSS}body{width:${W}px;height:1350px;position:relative}</style></head><body>${b}</body></html>`;
+const mx = Math.max(10, top[0]?.cm48 || 10), BX = v => Math.max(4, v / mx * 470);
+const p1 = doc(`<div class="abs" style="left:70px;top:56px">${MARK}</div>
+<div class="abs" style="left:70px;top:132px;width:950px;font:800 ${kind === 'wide' ? 72 : 96}px/1.02 var(--head)">${kind === 'wide' ? `${nWide} areas, ${WIDE_CM}+ cm` : cm(A.cm48)}<div style="font:700 40px/1.15 var(--head);margin-top:14px">${kind === 'wide' ? 'The season’s first real snow' : `in 48 hours at ${esc(A.name)}`}</div><div class="fr" style="font:600 32px/1.25 var(--font);margin-top:8px;color:var(--ink-2)">${kind === 'wide' ? 'Les premières vraies neiges de la saison' : `en 48 heures à ${esc(A.name)}`} · ${esc(span('fr'))}</div></div>
+${top.map((r, i) => `<div class="abs" style="left:70px;top:${452 + i * 72}px;width:950px;height:64px"><div style="position:absolute;left:0;top:10px;width:330px;font:700 31px/1.1 var(--head);white-space:nowrap;overflow:hidden" data-fit>${esc(r.name)}</div><div style="position:absolute;left:345px;top:12px;height:34px;width:${BX(r.cm48)}px;background:#f3f5f6"></div><div style="position:absolute;left:${345 + BX(r.cm48) + 14}px;top:8px;font:800 34px/42px var(--head);white-space:nowrap">${cm(r.cm48)}</div></div>`).join('')}
+<div class="abs foot" style="left:70px;top:1196px;width:950px">Fresh snow forecast at each area’s top lift, the 48 hours with the most snow.<br>Neige fraîche prévue au sommet de chaque domaine, sur les 48 heures les plus neigeuses.<br>Forecast: Pistemeter, from Open-Meteo models</div>`);
+// picture 2: day by day for the five snowiest areas, and where rain turns to snow
+const D = A.day.map(x => x.date), B = 170 / Math.max(5, ...top.slice(0, 5).flatMap(r => r.day.map(x => x.cm)));
+const p2 = doc(`<div class="abs" style="left:70px;top:56px">${MARK}</div><div class="abs" style="left:70px;top:132px;width:950px"><h1 style="font-size:64px">When it falls<small>Quand elle tombe · Wann er fällt</small></h1></div>
+${top.slice(0, 5).map((r, i) => `<div class="abs" style="left:70px;top:${330 + i * 168}px;width:950px"><div style="font:700 32px/1 var(--head)">${esc(r.name)}<span style="font:500 24px/1 var(--font);color:var(--ink-3)"> · ${num(r.top)} m</span></div><div style="display:flex;gap:20px;margin-top:16px">${r.day.map(x => `<div style="width:300px"><div style="display:flex;align-items:center;gap:12px;height:40px"><div style="width:${Math.max(4, x.cm * B)}px;height:28px;background:#f3f5f6;flex:none"></div><b style="font:800 30px/1 var(--head);white-space:nowrap">${cm(x.cm)}</b></div><div style="font:600 21px/1.2 var(--font);color:var(--ink-2);white-space:nowrap;margin-top:6px">${esc(dname(x.date, 'en', { weekday: 'short', day: 'numeric' }))}${x.line ? ` · snow from ${num(x.line[1])} m` : ''}</div></div>`).join('')}</div></div>`).join('')}
+<div class="abs foot" style="left:70px;top:1196px;width:950px">“Snow from”: the height above which it falls as snow (neige à partir de · Schnee ab).<br>Forecast: Pistemeter, from Open-Meteo models</div>`);
+const dir = path.join('social/event', today); fs.mkdirSync(dir, { recursive: true });
+const b = await L.browser();
+try { for (const [i, h] of [p1, p2].entries()) { const pg = await L.page(b, h, 1350); await L.still(pg, path.join(dir, `ev-${i + 1}.jpg`), 1350); await pg.close(); } } finally { await b.close(); }
+const post = { date: today, ev: kind, key: `event/${today}`, keys: [A.id], media: [`${today}/ev-1.jpg`, `${today}/ev-2.jpg`], title: head.en,
+  alt: [`${head.en}, ${span('en')}: forecast fresh snow at the top lift of the ten snowiest ski areas.`, `Day by day forecast of fresh snow for the five snowiest ski areas, with the height above which it falls as snow.`],
+  caption, ok: null, posted: null, made: new Date().toISOString() };
+fs.mkdirSync('social/event', { recursive: true });
+fs.writeFileSync(FILE, JSON.stringify({ ...post, history: hist }, null, 1));
+say(`Made: ${head.en} (${span('en')}).`); out('event', 1); out('title', head.en);

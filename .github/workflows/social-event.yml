@@ -1,0 +1,73 @@
+name: Instagram snowfall event
+
+# Every morning (heartbeat.yml, 6:13 UTC, again at 9:13): looks in the site's own 3-day forecasts for a big snowfall or the season's
+# first widespread snow (scripts/social/snow-event.mjs, thresholds there). When there is one it makes an extra post and opens an issue;
+# nothing goes out until the owner answers "ok" there (social-event-approve.yml).
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Make a post even without an event (test)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write  # to start publish.yml
+  issues: write
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fast-changing data and earlier media (branch "live")
+        run: bash scripts/live.sh load
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Playwright
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1 >/dev/null
+          npx --prefix /tmp/pw playwright install --with-deps chromium
+      - name: Look for an event
+        id: ev
+        env:
+          PLAYWRIGHT_DIR: /tmp/pw/node_modules
+        run: node scripts/social/snow-event.mjs check ${{ inputs.force && '--force' || '' }}
+      - name: Commit and ask the owner
+        if: steps.ev.outputs.event == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          T: ${{ steps.ev.outputs.title }}
+        run: |
+          D=$(node -p "require('./social/event/event.json').date")
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash scripts/live.sh save "Instagram snowfall event $D" social # pictures: no history
+          git add social
+          git commit -m "Instagram snowfall event $D" || true
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
+          gh workflow run publish.yml --ref main
+          # an older event issue still open is stale now
+          for n in $(gh issue list --state open --search 'in:title "Instagram snowfall event"' --json number -q '.[].number'); do
+            gh issue close "$n" --comment 'Replaced by a newer event: not posted.'; done
+          {
+            echo "A snowfall event in the forecast: **$T**"
+            echo
+            echo "Pictures (online about half an hour after this message):"
+            echo "- https://pistemeter.com/social/event/$D/ev-1.jpg"
+            echo "- https://pistemeter.com/social/event/$D/ev-2.jpg"
+            echo
+            echo '```'
+            node -p "require('./social/event/event.json').caption"
+            echo '```'
+            echo
+            echo 'Answer `ok` to post it now, `no` to drop it. Without an answer it is not posted; after tomorrow it can no longer be posted.'
+          } > /tmp/issue.md
+          gh issue create --title "Instagram snowfall event $D" --body-file /tmp/issue.md --assignee hlantuit
