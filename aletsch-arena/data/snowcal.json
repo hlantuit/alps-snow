@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T19:22:06.594Z",
- "used": true,
- "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "generated": "2026-12-21T12:32:35.532Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
-  "k": 1.15,
-  "dT": 1.875,
-  "grad": 0.6,
-  "ddfW": 0.1,
-  "ddfS": 3.25,
-  "twMid": -0.75,
-  "tauCold": 183.75,
-  "rhoCold": 450
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 352,
+   "observations": 405,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 66.8,
-    "calibrated": 58.5
+    "default": 66.6,
+    "calibrated": 67.6
    },
    "live": {
-    "default": 47.6,
-    "calibrated": 46.5
+    "default": 47.5,
+    "calibrated": 47.5
    }
   },
   "heldOut": [
@@ -116,21 +116,21 @@
     "n": 215,
     "free": {
      "default": 106,
-     "calibrated": 73.1
+     "calibrated": 72.3
     },
     "live": {
      "default": 19,
-     "calibrated": 23.2
+     "calibrated": 23.3
     },
     "params": {
-     "k": 1.175,
-     "dT": 2.25,
-     "grad": 0.575,
+     "k": 1.163,
+     "dT": 2.188,
+     "grad": 0.588,
      "ddfW": 0.1,
-     "ddfS": 2.875,
-     "twMid": -0.75,
-     "tauCold": 202.5,
-     "rhoCold": 447.5
+     "ddfS": 3,
+     "twMid": -0.688,
+     "tauCold": 210,
+     "rhoCold": 450
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1163,
     "free": {
      "default": 82.7,
-     "calibrated": 85.3
+     "calibrated": 108.5
     },
     "live": {
      "default": 74.6,
-     "calibrated": 72.3
+     "calibrated": 74.9
     },
     "params": {
-     "k": 1.2,
-     "dT": 1.188,
-     "grad": 0.563,
-     "ddfW": 0.1,
-     "ddfS": 4.125,
-     "twMid": -0.719,
-     "tauCold": 27.75,
-     "rhoCold": 330
+     "k": 1.25,
+     "dT": -0.563,
+     "grad": 0.287,
+     "ddfW": 3.188,
+     "ddfS": 6.125,
+     "twMid": 1.406,
+     "tauCold": 24,
+     "rhoCold": 307.5
     }
    },
    {
@@ -160,20 +160,20 @@
     "n": 1200,
     "free": {
      "default": 46.5,
-     "calibrated": 30.8
+     "calibrated": 30.9
     },
     "live": {
      "default": 29.2,
-     "calibrated": 28.6
+     "calibrated": 28.5
     },
     "params": {
-     "k": 1.125,
+     "k": 1.15,
      "dT": 1.875,
-     "grad": 0.625,
+     "grad": 0.588,
      "ddfW": 0.1,
      "ddfS": 2.875,
-     "twMid": -0.719,
-     "tauCold": 176.25,
+     "twMid": -0.688,
+     "tauCold": 183.75,
      "rhoCold": 450
     }
    },
@@ -182,33 +182,33 @@
     "n": 1266,
     "free": {
      "default": 67,
-     "calibrated": 53.1
+     "calibrated": 51.2
     },
     "live": {
      "default": 38.7,
      "calibrated": 38.4
     },
     "params": {
-     "k": 1.387,
-     "dT": 1.188,
-     "grad": 0.275,
-     "ddfW": 4.625,
+     "k": 1.275,
+     "dT": 1.313,
+     "grad": 0.412,
+     "ddfW": 3.875,
      "ddfS": 3.25,
      "twMid": -0.75,
-     "tauCold": 105,
-     "rhoCold": 417.5
+     "tauCold": 135,
+     "rhoCold": 435
     }
    },
    {
     "winter": "2026-27",
-    "n": 352,
+    "n": 405,
     "free": {
-     "default": 12.3,
-     "calibrated": 12
+     "default": 20.9,
+     "calibrated": 18.6
     },
     "live": {
-     "default": 9.1,
-     "calibrated": 10.1
+     "default": 16.4,
+     "calibrated": 15.3
     },
     "params": {
      "k": 1.163,
@@ -233,8 +233,8 @@
      "name": "Bortelsee",
      "z": 2517,
      "n": 215,
-     "rmse": 69.1,
-     "bias": -46.7
+     "rmse": 106,
+     "bias": -83.2
     }
    ]
   },
@@ -246,40 +246,40 @@
      "name": "Simplon-Dorf",
      "z": 1465,
      "n": 135,
-     "rmse": 26.8,
-     "bias": -11.4
+     "rmse": 23.8,
+     "bias": -9
     },
     {
      "id": "EGH2",
      "name": "Flesch",
      "z": 2500,
      "n": 258,
-     "rmse": 55.9,
-     "bias": 47.3
+     "rmse": 22.1,
+     "bias": -1.1
     },
     {
      "id": "BEL2",
      "name": "Belalp",
      "z": 2554,
      "n": 258,
-     "rmse": 53.8,
-     "bias": 40.1
+     "rmse": 20.2,
+     "bias": -13.4
     },
     {
      "id": "MUN2",
      "name": "Chiematte",
      "z": 2205,
      "n": 258,
-     "rmse": 38.9,
-     "bias": 25.6
+     "rmse": 20.6,
+     "bias": 7.9
     },
     {
      "id": "BOR2",
      "name": "Bortelsee",
      "z": 2517,
      "n": 254,
-     "rmse": 138.2,
-     "bias": -98.2
+     "rmse": 199.6,
+     "bias": -147.9
     }
    ]
   },
@@ -291,7 +291,7 @@
      "name": "Simplon-Dorf",
      "z": 1465,
      "n": 244,
-     "rmse": 9.2,
+     "rmse": 8.5,
      "bias": 2.4
     },
     {
@@ -299,32 +299,32 @@
      "name": "Flesch",
      "z": 2500,
      "n": 192,
-     "rmse": 24,
-     "bias": 15.7
+     "rmse": 20.6,
+     "bias": -15.5
     },
     {
      "id": "BEL2",
      "name": "Belalp",
      "z": 2554,
      "n": 257,
-     "rmse": 24.9,
-     "bias": 8.4
+     "rmse": 37.5,
+     "bias": -31.4
     },
     {
      "id": "MUN2",
      "name": "Chiematte",
      "z": 2205,
      "n": 257,
-     "rmse": 23.6,
-     "bias": -11.8
+     "rmse": 38.8,
+     "bias": -24.4
     },
     {
      "id": "BOR2",
      "name": "Bortelsee",
      "z": 2517,
      "n": 250,
-     "rmse": 51.6,
-     "bias": -35.2
+     "rmse": 90.2,
+     "bias": -70.8
     }
    ]
   },
@@ -336,40 +336,40 @@
      "name": "Simplon-Dorf",
      "z": 1465,
      "n": 257,
-     "rmse": 6.8,
-     "bias": -0.8
+     "rmse": 7.9,
+     "bias": 1.5
     },
     {
      "id": "EGH2",
      "name": "Flesch",
      "z": 2500,
      "n": 247,
-     "rmse": 14.9,
-     "bias": 6.3
+     "rmse": 29.6,
+     "bias": -23.4
     },
     {
      "id": "BEL2",
      "name": "Belalp",
      "z": 2554,
      "n": 257,
-     "rmse": 20.9,
-     "bias": -11.8
+     "rmse": 55,
+     "bias": -46
     },
     {
      "id": "MUN2",
      "name": "Chiematte",
      "z": 2205,
      "n": 254,
-     "rmse": 27.6,
-     "bias": -18.3
+     "rmse": 45.8,
+     "bias": -36.5
     },
     {
      "id": "BOR2",
      "name": "Bortelsee",
      "z": 2517,
      "n": 251,
-     "rmse": 95.2,
-     "bias": -77.5
+     "rmse": 134.1,
+     "bias": -109.2
     }
    ]
   },
@@ -380,41 +380,41 @@
      "id": "SIM",
      "name": "Simplon-Dorf",
      "z": 1465,
-     "n": 72,
-     "rmse": 1.7,
-     "bias": -0.5
+     "n": 81,
+     "rmse": 4.7,
+     "bias": 0.8
     },
     {
      "id": "EGH2",
      "name": "Flesch",
      "z": 2500,
-     "n": 70,
-     "rmse": 6.5,
-     "bias": 0.3
+     "n": 81,
+     "rmse": 9.5,
+     "bias": -0.7
     },
     {
      "id": "BEL2",
      "name": "Belalp",
      "z": 2554,
-     "n": 70,
-     "rmse": 6.3,
-     "bias": 0.1
+     "n": 81,
+     "rmse": 16.3,
+     "bias": -5.4
     },
     {
      "id": "MUN2",
      "name": "Chiematte",
      "z": 2205,
-     "n": 70,
-     "rmse": 18.5,
-     "bias": -10
+     "n": 81,
+     "rmse": 27.2,
+     "bias": -15.2
     },
     {
      "id": "BOR2",
      "name": "Bortelsee",
      "z": 2517,
-     "n": 70,
-     "rmse": 10.5,
-     "bias": -5.5
+     "n": 81,
+     "rmse": 33.5,
+     "bias": -16.1
     }
    ]
   }
