@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-13T07:17:18.342Z",
+ "generated": "2026-12-21T22:32:10.877Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.262,
-  "dT": 0.375,
+  "k": 1.25,
+  "dT": 0.438,
   "grad": 0.8,
   "ddfW": 0.1,
-  "ddfS": 3.75,
-  "twMid": -0.688,
-  "tauCold": 54,
-  "rhoCold": 367.5
+  "ddfS": 3.625,
+  "twMid": -0.625,
+  "tauCold": 61.5,
+  "rhoCold": 362.5
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 353,
+   "observations": 405,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 59.3,
+    "default": 59.2,
     "calibrated": 35.3
    },
    "live": {
-    "default": 28.7,
-    "calibrated": 19.1
+    "default": 28.6,
+    "calibrated": 19.3
    }
   },
   "heldOut": [
@@ -129,8 +129,8 @@
      "ddfW": 0.1,
      "ddfS": 3.625,
      "twMid": -0.625,
-     "tauCold": 54,
-     "rhoCold": 360
+     "tauCold": 61.5,
+     "rhoCold": 362.5
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1284,
     "free": {
      "default": 87.9,
-     "calibrated": 58.8
+     "calibrated": 59
     },
     "live": {
      "default": 46.9,
-     "calibrated": 30.8
+     "calibrated": 31.1
     },
     "params": {
-     "k": 1.788,
+     "k": 1.825,
      "dT": 0.25,
-     "grad": 0.613,
-     "ddfW": 3.063,
-     "ddfS": 3.375,
+     "grad": 0.563,
+     "ddfW": 3.125,
+     "ddfS": 3.25,
      "twMid": 0.219,
-     "tauCold": 33.75,
-     "rhoCold": 385
+     "tauCold": 41.25,
+     "rhoCold": 380
     }
    },
    {
@@ -164,17 +164,17 @@
     },
     "live": {
      "default": 14,
-     "calibrated": 12
+     "calibrated": 12.2
     },
     "params": {
-     "k": 1.262,
+     "k": 1.25,
      "dT": 0.625,
      "grad": 0.8,
      "ddfW": 0.1,
-     "ddfS": 3.75,
-     "twMid": -0.5,
-     "tauCold": 61.5,
-     "rhoCold": 367.5
+     "ddfS": 3.625,
+     "twMid": -0.531,
+     "tauCold": 72.75,
+     "rhoCold": 365
     }
    },
    {
@@ -182,33 +182,33 @@
     "n": 1285,
     "free": {
      "default": 47.6,
-     "calibrated": 24.9
+     "calibrated": 24.8
     },
     "live": {
      "default": 20.5,
-     "calibrated": 12.4
+     "calibrated": 12.2
     },
     "params": {
-     "k": 1.3,
-     "dT": -1.063,
-     "grad": 0.725,
-     "ddfW": 1.938,
-     "ddfS": 7.875,
-     "twMid": 0.969,
-     "tauCold": 24,
-     "rhoCold": 402.5
+     "k": 1.238,
+     "dT": -1.563,
+     "grad": 0.8,
+     "ddfW": 3.25,
+     "ddfS": 8.875,
+     "twMid": 0.781,
+     "tauCold": 31.5,
+     "rhoCold": 405
     }
    },
    {
     "winter": "2026-27",
-    "n": 353,
+    "n": 405,
     "free": {
-     "default": 15.2,
-     "calibrated": 7.2
+     "default": 21.4,
+     "calibrated": 9.8
     },
     "live": {
-     "default": 6.6,
-     "calibrated": 7
+     "default": 9.8,
+     "calibrated": 9
     },
     "params": {
      "k": 1.25,
@@ -246,7 +246,7 @@
      "name": "Scuol",
      "z": 1304,
      "n": 258,
-     "rmse": 16.6,
+     "rmse": 16.7,
      "bias": -10.1
     },
     {
@@ -255,31 +255,31 @@
      "z": 2350,
      "n": 258,
      "rmse": 52.9,
-     "bias": 43.8
+     "bias": 43.9
     },
     {
      "id": "VSC2",
      "name": "Trigl",
      "z": 2914,
      "n": 256,
-     "rmse": 28.7,
-     "bias": -17.5
+     "rmse": 29.3,
+     "bias": -17
     },
     {
      "id": "SMN2",
      "name": "Ravaischer Salaas",
      "z": 2512,
      "n": 254,
-     "rmse": 17.1,
-     "bias": -8.2
+     "rmse": 17.3,
+     "bias": -8.1
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 258,
-     "rmse": 40.4,
-     "bias": 29
+     "rmse": 40.1,
+     "bias": 29.2
     }
    ]
   },
@@ -291,7 +291,7 @@
      "name": "Scuol",
      "z": 1304,
      "n": 257,
-     "rmse": 12.7,
+     "rmse": 12.8,
      "bias": -7
     },
     {
@@ -299,16 +299,16 @@
      "name": "Schlivèra",
      "z": 2350,
      "n": 257,
-     "rmse": 6.2,
-     "bias": 0.3
+     "rmse": 6.4,
+     "bias": 0.5
     },
     {
      "id": "VSC2",
      "name": "Trigl",
      "z": 2914,
      "n": 255,
-     "rmse": 18.6,
-     "bias": -7
+     "rmse": 18.9,
+     "bias": -6.7
     },
     {
      "id": "SMN2",
@@ -316,15 +316,15 @@
      "z": 2512,
      "n": 257,
      "rmse": 14.7,
-     "bias": -10.6
+     "bias": -10.5
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 257,
-     "rmse": 13.7,
-     "bias": 1.4
+     "rmse": 13.5,
+     "bias": 1.5
     }
    ]
   },
@@ -345,31 +345,31 @@
      "z": 2350,
      "n": 257,
      "rmse": 8.9,
-     "bias": -1.7
+     "bias": -1.5
     },
     {
      "id": "VSC2",
      "name": "Trigl",
      "z": 2914,
      "n": 257,
-     "rmse": 27.8,
-     "bias": -20.8
+     "rmse": 27.4,
+     "bias": -20.4
     },
     {
      "id": "SMN2",
      "name": "Ravaischer Salaas",
      "z": 2512,
      "n": 257,
-     "rmse": 25.7,
-     "bias": -13.8
+     "rmse": 25.6,
+     "bias": -13.6
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 257,
-     "rmse": 27.2,
-     "bias": -21
+     "rmse": 27.1,
+     "bias": -20.7
     }
    ]
   },
@@ -380,41 +380,41 @@
      "id": "SCU",
      "name": "Scuol",
      "z": 1304,
-     "n": 73,
-     "rmse": 6.6,
-     "bias": -3.3
+     "n": 81,
+     "rmse": 7.3,
+     "bias": -4.2
     },
     {
      "id": "NAS2",
      "name": "Schlivèra",
      "z": 2350,
-     "n": 70,
+     "n": 81,
      "rmse": 7,
-     "bias": -0.5
+     "bias": -0.4
     },
     {
      "id": "VSC2",
      "name": "Trigl",
      "z": 2914,
-     "n": 70,
-     "rmse": 4.5,
-     "bias": -0.2
+     "n": 81,
+     "rmse": 6.6,
+     "bias": -1.4
     },
     {
      "id": "SMN2",
      "name": "Ravaischer Salaas",
      "z": 2512,
-     "n": 70,
-     "rmse": 7.4,
-     "bias": 5.6
+     "n": 81,
+     "rmse": 9.2,
+     "bias": 4
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
-     "n": 70,
-     "rmse": 13.6,
-     "bias": -3.3
+     "n": 81,
+     "rmse": 23.4,
+     "bias": -9.4
     }
    ]
   }
