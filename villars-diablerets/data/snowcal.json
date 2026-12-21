@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T23:14:31.085Z",
+ "generated": "2026-12-21T16:01:50.281Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 351,
+   "observations": 404,
    "stations": 5
   }
  ],
@@ -123,14 +123,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.575,
-     "dT": 0.75,
-     "grad": 0.15,
+     "k": 1.65,
+     "dT": 1.25,
+     "grad": 0.113,
      "ddfW": 0.1,
-     "ddfS": 3.125,
-     "twMid": -0.688,
-     "tauCold": 157.5,
-     "rhoCold": 390
+     "ddfS": 2.875,
+     "twMid": -0.188,
+     "tauCold": 168.75,
+     "rhoCold": 397.5
     }
    },
    {
@@ -201,14 +201,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 351,
+    "n": 404,
     "free": {
-     "default": 16.2,
-     "calibrated": 16.2
+     "default": 21.1,
+     "calibrated": 21.1
     },
     "live": {
-     "default": 9.7,
-     "calibrated": 9.7
+     "default": 10.2,
+     "calibrated": 10.2
     },
     "params": {
      "k": 1,
@@ -363,41 +363,41 @@
      "id": "CDM",
      "name": "Col des Mosses",
      "z": 1412,
-     "n": 72,
-     "rmse": 4.7,
-     "bias": -2
+     "n": 81,
+     "rmse": 5.1,
+     "bias": -2.5
     },
     {
      "id": "CHA3",
      "name": "Col de Bretaye",
      "z": 1780,
-     "n": 69,
-     "rmse": 12.7,
-     "bias": -6.9
+     "n": 80,
+     "rmse": 16.6,
+     "bias": -10.1
     },
     {
      "id": "CHA2",
      "name": "Pierres Fendues",
      "z": 2218,
-     "n": 70,
-     "rmse": 17.1,
-     "bias": -3.8
+     "n": 81,
+     "rmse": 25.4,
+     "bias": -10.4
     },
     {
      "id": "DIA2",
      "name": "Tsanfleuron",
      "z": 2569,
-     "n": 70,
-     "rmse": 24.8,
-     "bias": -11.4
+     "n": 81,
+     "rmse": 33.4,
+     "bias": -18.6
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
-     "n": 70,
-     "rmse": 23.4,
-     "bias": -13.4
+     "n": 81,
+     "rmse": 24.4,
+     "bias": -15.8
     }
    ]
   }
