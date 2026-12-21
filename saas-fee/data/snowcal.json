@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T18:54:21.620Z",
+ "generated": "2026-12-21T11:44:55.934Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.212,
-  "dT": -0.438,
+  "k": 1.2,
+  "dT": -0.5,
   "grad": 0,
   "ddfW": 0.1,
   "ddfS": 3.625,
-  "twMid": -0.375,
+  "twMid": -0.438,
   "tauCold": 24,
-  "rhoCold": 312.5
+  "rhoCold": 310
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 331,
+   "observations": 384,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 50.6,
-    "calibrated": 43.7
+    "default": 50.4,
+    "calibrated": 43.2
    },
    "live": {
-    "default": 39.9,
-    "calibrated": 39.4
+    "default": 39.7,
+    "calibrated": 39.3
    }
   },
   "heldOut": [
@@ -116,7 +116,7 @@
     "n": 639,
     "free": {
      "default": 40.4,
-     "calibrated": 27.1
+     "calibrated": 27.3
     },
     "live": {
      "default": 19.5,
@@ -128,9 +128,9 @@
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 4,
-     "twMid": -0.469,
+     "twMid": -0.438,
      "tauCold": 24,
-     "rhoCold": 317.5
+     "rhoCold": 320
     }
    },
    {
@@ -138,18 +138,18 @@
     "n": 1285,
     "free": {
      "default": 65.2,
-     "calibrated": 61.8
+     "calibrated": 61
     },
     "live": {
      "default": 55.4,
-     "calibrated": 55.4
+     "calibrated": 55.5
     },
     "params": {
-     "k": 1.462,
+     "k": 1.438,
      "dT": 0.5,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 3.625,
+     "ddfS": 3.375,
      "twMid": -0.75,
      "tauCold": 24,
      "rhoCold": 295
@@ -164,7 +164,7 @@
     },
     "live": {
      "default": 37.5,
-     "calibrated": 35.4
+     "calibrated": 35.5
     },
     "params": {
      "k": 1.2,
@@ -174,7 +174,7 @@
      "ddfS": 3.25,
      "twMid": -0.438,
      "tauCold": 37.5,
-     "rhoCold": 315
+     "rhoCold": 317.5
     }
    },
    {
@@ -182,33 +182,33 @@
     "n": 1283,
     "free": {
      "default": 50.9,
-     "calibrated": 40.7
+     "calibrated": 40.8
     },
     "live": {
      "default": 36.1,
-     "calibrated": 36
+     "calibrated": 35.9
     },
     "params": {
-     "k": 1.2,
-     "dT": -0.625,
+     "k": 1.175,
+     "dT": -0.875,
      "grad": 0,
-     "ddfW": 0.225,
-     "ddfS": 4,
-     "twMid": -0.313,
+     "ddfW": 0.125,
+     "ddfS": 4.25,
+     "twMid": -0.531,
      "tauCold": 24,
-     "rhoCold": 330
+     "rhoCold": 327.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 331,
+    "n": 384,
     "free": {
-     "default": 7.8,
-     "calibrated": 10.7
+     "default": 9.4,
+     "calibrated": 12.8
     },
     "live": {
-     "default": 7.2,
-     "calibrated": 7.2
+     "default": 8.7,
+     "calibrated": 8.8
     },
     "params": {
      "k": 1.188,
@@ -241,16 +241,16 @@
      "name": "Gibidum",
      "z": 2680,
      "n": 218,
-     "rmse": 34,
-     "bias": -30.9
+     "rmse": 34.2,
+     "bias": -31
     },
     {
      "id": "SAA2",
      "name": "Seetal",
      "z": 2480,
      "n": 218,
-     "rmse": 17.8,
-     "bias": 3.1
+     "rmse": 17.7,
+     "bias": 3
     }
    ]
   },
@@ -270,32 +270,32 @@
      "name": "Gibidum",
      "z": 2680,
      "n": 257,
-     "rmse": 25.1,
-     "bias": 16.5
+     "rmse": 24.6,
+     "bias": 16.1
     },
     {
      "id": "SAA5",
      "name": "Mälliga",
      "z": 2952,
      "n": 258,
-     "rmse": 22,
-     "bias": 14.4
+     "rmse": 21.8,
+     "bias": 13.9
     },
     {
      "id": "SAA2",
      "name": "Seetal",
      "z": 2480,
      "n": 256,
-     "rmse": 61.1,
-     "bias": 46.5
+     "rmse": 60.6,
+     "bias": 46
     },
     {
      "id": "SPN3",
      "name": "Wenghorn",
      "z": 2424,
      "n": 256,
-     "rmse": 122.5,
-     "bias": -90.4
+     "rmse": 123,
+     "bias": -90.8
     }
    ]
   },
@@ -307,7 +307,7 @@
      "name": "Zermatt",
      "z": 1638,
      "n": 257,
-     "rmse": 14.6,
+     "rmse": 14.7,
      "bias": -5.1
     },
     {
@@ -316,31 +316,31 @@
      "z": 2680,
      "n": 257,
      "rmse": 16.4,
-     "bias": 0.6
+     "bias": 0.8
     },
     {
      "id": "SAA5",
      "name": "Mälliga",
      "z": 2952,
      "n": 257,
-     "rmse": 19.1,
-     "bias": 13.1
+     "rmse": 18.9,
+     "bias": 12.7
     },
     {
      "id": "SAA2",
      "name": "Seetal",
      "z": 2480,
      "n": 257,
-     "rmse": 35.7,
-     "bias": 20.6
+     "rmse": 35.4,
+     "bias": 20.3
     },
     {
      "id": "SPN3",
      "name": "Wenghorn",
      "z": 2424,
      "n": 257,
-     "rmse": 76.2,
-     "bias": -63.2
+     "rmse": 76.5,
+     "bias": -63.4
     }
    ]
   },
@@ -361,15 +361,15 @@
      "z": 2680,
      "n": 256,
      "rmse": 15.8,
-     "bias": -3.4
+     "bias": -3.5
     },
     {
      "id": "SAA5",
      "name": "Mälliga",
      "z": 2952,
      "n": 257,
-     "rmse": 32.5,
-     "bias": -24.8
+     "rmse": 32.7,
+     "bias": -25
     },
     {
      "id": "SAA2",
@@ -384,7 +384,7 @@
      "name": "Wenghorn",
      "z": 2424,
      "n": 256,
-     "rmse": 86.5,
+     "rmse": 86.6,
      "bias": -73.6
     }
    ]
@@ -396,41 +396,41 @@
      "id": "ZER",
      "name": "Zermatt",
      "z": 1638,
-     "n": 72,
-     "rmse": 3.8,
-     "bias": -2
+     "n": 81,
+     "rmse": 4.5,
+     "bias": -2.6
     },
     {
      "id": "SAA4",
      "name": "Gibidum",
      "z": 2680,
-     "n": 49,
-     "rmse": 15.8,
-     "bias": 13.8
+     "n": 60,
+     "rmse": 17.8,
+     "bias": 15.7
     },
     {
      "id": "SAA5",
      "name": "Mälliga",
      "z": 2952,
-     "n": 70,
-     "rmse": 6.7,
-     "bias": 4.3
+     "n": 81,
+     "rmse": 7.4,
+     "bias": 4.7
     },
     {
      "id": "SAA2",
      "name": "Seetal",
      "z": 2480,
-     "n": 70,
-     "rmse": 7.4,
-     "bias": 5.6
+     "n": 81,
+     "rmse": 11.1,
+     "bias": 7.8
     },
     {
      "id": "SPN3",
      "name": "Wenghorn",
      "z": 2424,
-     "n": 70,
-     "rmse": 6.7,
-     "bias": -1.9
+     "n": 81,
+     "rmse": 10.4,
+     "bias": -4.2
     }
    ]
   }
