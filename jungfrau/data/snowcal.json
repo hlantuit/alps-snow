@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:31:21.443Z",
+ "generated": "2026-12-21T03:16:39.272Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 314,
+   "observations": 338,
    "stations": 5
   }
  ],
@@ -123,14 +123,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.025,
+     "k": 1.012,
      "dT": 3,
      "grad": 0.8,
-     "ddfW": 1.35,
+     "ddfW": 1.225,
      "ddfS": 2.125,
      "twMid": -0.75,
-     "tauCold": 105,
-     "rhoCold": 392.5
+     "tauCold": 93.75,
+     "rhoCold": 387.5
     }
    },
    {
@@ -201,14 +201,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 314,
+    "n": 338,
     "free": {
-     "default": 7,
-     "calibrated": 7
+     "default": 8.7,
+     "calibrated": 8.7
     },
     "live": {
-     "default": 5.9,
-     "calibrated": 5.9
+     "default": 7.1,
+     "calibrated": 7.1
     },
     "params": {
      "k": 1,
@@ -363,7 +363,7 @@
      "id": "INT",
      "name": "Interlaken",
      "z": 578,
-     "n": 71,
+     "n": 79,
      "rmse": 0,
      "bias": 0
     },
@@ -371,33 +371,33 @@
      "id": "MAE2",
      "name": "Itramen",
      "z": 2162,
-     "n": 70,
-     "rmse": 6.1,
-     "bias": 3.9
+     "n": 74,
+     "rmse": 9.4,
+     "bias": 5.5
     },
     {
      "id": "LHO2",
      "name": "Russisprung",
      "z": 2150,
-     "n": 70,
-     "rmse": 10.1,
-     "bias": 5.9
+     "n": 74,
+     "rmse": 13.1,
+     "bias": 7.5
     },
     {
      "id": "FIR2",
      "name": "Schmidigen-Bidmeren",
      "z": 2111,
-     "n": 70,
-     "rmse": 3.8,
-     "bias": 0
+     "n": 74,
+     "rmse": 3.2,
+     "bias": 0.6
     },
     {
      "id": "SCH2",
      "name": "Türliboden",
      "z": 2332,
-     "n": 33,
-     "rmse": 11.2,
-     "bias": 2.2
+     "n": 37,
+     "rmse": 10.8,
+     "bias": 1.6
     }
    ]
   }
