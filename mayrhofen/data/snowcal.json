@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T23:34:41.189Z",
+ "generated": "2026-12-22T17:16:22.245Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.2,
-  "dT": -0.688,
-  "grad": 0.05,
-  "ddfW": 1.5,
-  "ddfS": 5.375,
-  "twMid": 0.625,
-  "tauCold": 123.75,
+  "k": 1.212,
+  "dT": -0.438,
+  "grad": 0.037,
+  "ddfW": 1.25,
+  "ddfS": 5.25,
+  "twMid": 0.688,
+  "tauCold": 116.25,
   "rhoCold": 332.5
  },
  "defaults": {
@@ -61,6 +61,42 @@
    "aspect": null,
    "km": 1.1,
    "weight": 0.91
+  },
+  {
+   "id": "brandberg_kolmhaus",
+   "name": "Brandberg Kolmhaus",
+   "z": 1845,
+   "slope": 0,
+   "aspect": null,
+   "km": 5.7,
+   "weight": 0.62
+  },
+  {
+   "id": "laemmerbichlalm",
+   "name": "Lämmerbichlalm",
+   "z": 2020,
+   "slope": 0,
+   "aspect": null,
+   "km": 9,
+   "weight": 0.47
+  },
+  {
+   "id": "wildekrimml",
+   "name": "Wilde Krimml",
+   "z": 2124,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.8,
+   "weight": 0.29
+  },
+  {
+   "id": "sonntagskoepfl",
+   "name": "Sonntagsköpfl",
+   "z": 2060,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.9,
+   "weight": 0.29
   }
  ],
  "winters": [
@@ -86,15 +122,15 @@
   },
   {
    "winter": "2026-27",
-   "observations": 226,
+   "observations": 262,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 10.6,
-    "calibrated": 8.1
+    "default": 10.5,
+    "calibrated": 8
    },
    "live": {
     "default": 5.1,
@@ -107,7 +143,7 @@
     "n": 373,
     "free": {
      "default": 4.2,
-     "calibrated": 3.6
+     "calibrated": 3.5
     },
     "live": {
      "default": 3.1,
@@ -120,8 +156,8 @@
      "ddfW": 1.313,
      "ddfS": 5.375,
      "twMid": 0.625,
-     "tauCold": 135,
-     "rhoCold": 327.5
+     "tauCold": 127.5,
+     "rhoCold": 330
     }
    },
    {
@@ -129,20 +165,20 @@
     "n": 639,
     "free": {
      "default": 12.6,
-     "calibrated": 11.5
+     "calibrated": 11.4
     },
     "live": {
      "default": 6.8,
-     "calibrated": 7.8
+     "calibrated": 7.9
     },
     "params": {
-     "k": 1.35,
+     "k": 1.337,
      "dT": -0.063,
      "grad": 0.063,
      "ddfW": 0.563,
-     "ddfS": 5.125,
-     "twMid": 0.625,
-     "tauCold": 97.5,
+     "ddfS": 5,
+     "twMid": 0.656,
+     "tauCold": 90,
      "rhoCold": 345
     }
    },
@@ -155,17 +191,17 @@
     },
     "live": {
      "default": 5.3,
-     "calibrated": 5.2
+     "calibrated": 5.1
     },
     "params": {
-     "k": 1.175,
-     "dT": -0.75,
-     "grad": 0.05,
-     "ddfW": 1.875,
-     "ddfS": 5,
-     "twMid": 0.813,
+     "k": 1.137,
+     "dT": -0.688,
+     "grad": 0.037,
+     "ddfW": 1.563,
+     "ddfS": 5.125,
+     "twMid": 0.75,
      "tauCold": 120,
-     "rhoCold": 337.5
+     "rhoCold": 335
     }
    },
    {
@@ -173,33 +209,33 @@
     "n": 695,
     "free": {
      "default": 10.3,
-     "calibrated": 6.4
+     "calibrated": 6.5
     },
     "live": {
      "default": 4.9,
      "calibrated": 4.8
     },
     "params": {
-     "k": 1.212,
-     "dT": -0.438,
+     "k": 1.2,
+     "dT": -0.563,
      "grad": 0.025,
-     "ddfW": 1.438,
-     "ddfS": 5.5,
-     "twMid": 0.719,
-     "tauCold": 116.25,
+     "ddfW": 1.563,
+     "ddfS": 5.375,
+     "twMid": 0.656,
+     "tauCold": 108.75,
      "rhoCold": 332.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 226,
+    "n": 262,
     "free": {
-     "default": 1.3,
-     "calibrated": 1.7
+     "default": 1.4,
+     "calibrated": 2.1
     },
     "live": {
-     "default": 1.3,
-     "calibrated": 1.2
+     "default": 1.4,
+     "calibrated": 1.3
     },
     "params": {
      "k": 1.212,
@@ -224,7 +260,7 @@
      "name": "Schmirn",
      "z": 1464,
      "n": 177,
-     "rmse": 8.1,
+     "rmse": 7.9,
      "bias": 4.3
     },
     {
@@ -232,8 +268,8 @@
      "name": "Mayrhofen",
      "z": 640,
      "n": 196,
-     "rmse": 2,
-     "bias": 0.7
+     "rmse": 1.9,
+     "bias": 0.6
     }
    ]
   },
@@ -245,7 +281,7 @@
      "name": "Hintertux",
      "z": 1505,
      "n": 219,
-     "rmse": 8.3,
+     "rmse": 8.2,
      "bias": 0.1
     },
     {
@@ -253,7 +289,7 @@
      "name": "Schmirn",
      "z": 1464,
      "n": 202,
-     "rmse": 19.3,
+     "rmse": 19.5,
      "bias": 15
     },
     {
@@ -261,8 +297,8 @@
      "name": "Mayrhofen",
      "z": 640,
      "n": 218,
-     "rmse": 2.5,
-     "bias": -0.1
+     "rmse": 2.9,
+     "bias": -0.3
     }
    ]
   },
@@ -274,7 +310,7 @@
      "name": "Hintertux",
      "z": 1505,
      "n": 211,
-     "rmse": 17.7,
+     "rmse": 17.5,
      "bias": -13
     },
     {
@@ -282,8 +318,8 @@
      "name": "Schmirn",
      "z": 1464,
      "n": 217,
-     "rmse": 5.3,
-     "bias": -0.9
+     "rmse": 5.2,
+     "bias": -0.7
     },
     {
      "id": "61",
@@ -291,7 +327,7 @@
      "z": 640,
      "n": 211,
      "rmse": 1.4,
-     "bias": 0.1
+     "bias": 0
     }
    ]
   },
@@ -304,15 +340,15 @@
      "z": 1505,
      "n": 242,
      "rmse": 11.2,
-     "bias": -7.7
+     "bias": -7.8
     },
     {
      "id": "14825",
      "name": "Schmirn",
      "z": 1464,
      "n": 226,
-     "rmse": 5.3,
-     "bias": -0.6
+     "rmse": 5.2,
+     "bias": -0.5
     },
     {
      "id": "61",
@@ -331,33 +367,33 @@
      "id": "14912",
      "name": "Hintertux",
      "z": 1505,
-     "n": 71,
-     "rmse": 3.6,
-     "bias": 0.8
+     "n": 80,
+     "rmse": 4.1,
+     "bias": 1.2
     },
     {
      "id": "14825",
      "name": "Schmirn",
      "z": 1464,
-     "n": 73,
-     "rmse": 3.4,
-     "bias": 1.8
+     "n": 82,
+     "rmse": 4,
+     "bias": 2.1
     },
     {
      "id": "61",
      "name": "Mayrhofen",
      "z": 640,
-     "n": 71,
-     "rmse": 1.1,
-     "bias": 0.3
+     "n": 80,
+     "rmse": 0.9,
+     "bias": 0.2
     },
     {
      "id": "15003",
      "name": "Mayrhofen",
      "z": 640,
-     "n": 11,
-     "rmse": 0.7,
-     "bias": 0.3
+     "n": 20,
+     "rmse": 0.5,
+     "bias": 0.2
     }
    ]
   }
