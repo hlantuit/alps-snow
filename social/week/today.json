@@ -1,20 +1,19 @@
 {
- "generated": "2026-12-21T16:13:30.517Z",
- "key": "2026-12-21/mon",
- "kind": "run",
+ "generated": "2026-12-22T16:13:39.711Z",
+ "key": "2026-12-22/tue",
+ "kind": "guess",
  "keys": [
-  "le-sauze/fontaine-ronde-super-sauze-red"
+  "grand-domaine-alpe-d-huez/chez-roger-alpe-d-huez-green"
  ],
  "media": [
-  "mon.mp4"
+  "tue-1.jpg",
+  "tue-2.jpg"
  ],
- "cover": "mon.jpg",
- "title": "Fontaine Ronde, Le Sauze",
- "caption": "Fontaine Ronde, Le Sauze: 1.6 km down, and 28° on its steepest 100 metres. Have you skied it?\n\nA red run from 2,388 m to 2,050 m. The number is the slope where you are, read every 5 metres on a laser survey of the ground.\n\n—\n\nFontaine Ronde, Le Sauze : 1,6 km de descente, et 28° sur ses 100 mètres les plus raides. Vous l’avez skiée ?\n\nUne piste rouge de 2 388 m à 2 050 m. Le chiffre donne la pente là où vous êtes, lue tous les 5 mètres sur un relevé laser du terrain.\n\n—\n\nFontaine Ronde, Le Sauze: 1.6 km Abfahrt und 28° auf den steilsten 100 Metern. Schon gefahren?\n\nEine rote Piste von 2'388 m bis 2'050 m. Die Zahl zeigt das Gefälle dort, wo Sie gerade sind, alle 5 Meter aus einer Laservermessung des Geländes.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn, IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#lesauze #supersauze #skialpes #pistemeter",
- "posted": {
-  "id": "17907513216612023",
-  "at": "2026-12-21T16:27:43.454Z",
-  "kind": "trial reel",
-  "key": "2026-12-21/mon"
- }
+ "alt": [
+  "Profile of a ski run at L'Alpe d'Huez · Alpe d'Huez Grand Domaine, true scale: 2.6 km long, 336 m drop, 14° on its steepest 100 m. Which colour is it?",
+  "Answer: a green run. Steepest 100 m of the runs checked in French ski areas, by colour, this run marked."
+ ],
+ "title": "Chez Roger, Alpe d'Huez Grand Domaine (green)",
+ "caption": "L'Alpe d'Huez · Alpe d'Huez Grand Domaine: green, blue, red or black? Say your colour in the comments, then swipe.\n\nIts steepest 100 metres are at 14°. The shape is true: nothing is stretched.\n\n—\n\nL'Alpe d'Huez · Alpe d'Huez Grand Domaine : verte, bleue, rouge ou noire ? Dites votre couleur en commentaire, puis balayez.\n\nSes 100 mètres les plus raides sont à 14°. La forme est vraie : rien n’est étiré.\n\n—\n\nL'Alpe d'Huez · Alpe d'Huez Grand Domaine: grün, blau, rot oder schwarz? Schreiben Sie Ihre Farbe in die Kommentare, dann wischen.\n\nIhre steilsten 100 Meter haben 14°. Die Form ist echt: nichts ist gestreckt.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#alpedhuezgranddomaine #lalpedhuez #skialpes #pistemeter",
+ "posted": null
 }
