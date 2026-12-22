@@ -4058,5 +4058,9 @@
  "Le classement de l’enneigement": "Die Schneerangliste",
  "Le plus de neige en bas des pistes": "Am meisten Schnee unten an den Pisten",
  "en bas des pistes, {0} m": "unten an den Pisten, {0} m",
- "Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté.": "Ein Punkt pro Land: medianer Preis des Tagespasses gegen mediane Pistenkilometer der {0} unten rangierten Pässe; die Punktgrösse folgt ihrer Anzahl (n), die Striche reichen vom ersten bis zum dritten Quartil. Die {1} Pässe ohne Preis oder ohne gemessene Grösse sind nicht berücksichtigt."
+ "Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté.": "Ein Punkt pro Land: medianer Preis des Tagespasses gegen mediane Pistenkilometer der {0} unten rangierten Pässe; die Punktgrösse folgt ihrer Anzahl (n), die Striche reichen vom ersten bis zum dritten Quartil. Die {1} Pässe ohne Preis oder ohne gemessene Grösse sind nicht berücksichtigt.",
+ "Neige sur les pistes : modèle corrigé par les stations de mesure voisines et testé contre elles chaque jour.": "Schnee auf den Pisten: ein Modell, korrigiert mit nahen Messstationen und täglich an ihnen getestet.",
+ "Écart typique : {0} cm.": "Typische Abweichung: {0} cm.",
+ "Le test du jour": "Der Test des Tages",
+ "Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.": "Diese Schneehöhen werden täglich an {0} Messstationen getestet: typische Abweichung {1} cm."
 }

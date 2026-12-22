@@ -168,6 +168,8 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 .today { padding: 10px clamp(12px, 3vw, 28px) 12px; border-bottom: 1px solid var(--line, #2a3542); }
 .today-h { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--ink-2, #aab6c4); letter-spacing: .02em; }
 .today-h small { margin-left: 8px; font-weight: 400; color: var(--ink-3, #7f8ba3); }
+.today-m { margin: 8px 0 0; font-size: 12px; line-height: 1.45; color: var(--ink-3, #7f8ba3); }
+.today-m a { color: inherit; text-decoration: underline; text-decoration-color: rgba(170,190,208,.35); text-underline-offset: 2px; white-space: nowrap; }
 .today-c { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 8px; }
 .tday { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "k k" "v nm" "v s"; column-gap: 12px; align-items: baseline; padding: 8px 12px; border-radius: 6px; background: #151e27; color: var(--ink, #e8edf2); text-decoration: none; min-width: 0; }
 a.tday:hover { background: #1d2833; }

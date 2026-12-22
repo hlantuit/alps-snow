@@ -208,6 +208,22 @@ const { rankable, MIN_RANKED } = await import('../assets/js/run-weather.js');
 const ranked = {}; const rankedRuns = id => (ranked[id] ??= (readJson(`${id}/pistes/data/runs.json`)?.runs || []).filter(rankable).length); // "runs today" block: enough named runs?
 const { footLine, buildContact } = await import('./contact.mjs');
 const { RANK_PATH, buildSnowRanking, snowRows } = await import('./snow-ranking.mjs');
+// today's typical error of the modelled snow on the runs (the /precision/ test, scripts/accuracy.mjs), for the quiet method
+// lines on the resort pages and under the home page's "Today in the Alps". Today's tests when there are enough, else the last
+// saved day if it is at most 2 days old, else nothing (the lines then say how it is tested, without a number).
+const ACC = await (async () => {
+  const { accuracyNow } = await import('./accuracy.mjs'), { ACC_PATH } = await import('./accuracy-page.mjs');
+  let a = null; try { a = (await accuracyNow(ALL_DOMAINS)).all; } catch { }
+  if (!a || a.n < 30) { const d = (readJson('snowmap/accuracy.json')?.days || []).at(-1); a = d && Date.now() - Date.parse(d.date + 'T12:00Z') < 2.5 * 864e5 ? d : null; }
+  return { path: ACC_PATH, medAbs: a?.medAbs ?? null, stations: a?.stations ?? null };
+})();
+const accN = (lang, v) => new Intl.NumberFormat(LOCALE[lang], { maximumFractionDigits: 0 }).format(v);
+function methodLine(lang, R) {
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), p = lang === 'fr' ? '' : lang + '/';
+  const t = L('Neige sur les pistes : modèle corrigé par les stations de mesure voisines et testé contre elles chaque jour.', 'Snow on the runs: a model corrected with nearby measuring stations and tested against them every day.')
+    + (ACC.medAbs != null ? ' ' + L('Écart typique : {0} cm.', 'Typical error: {0} cm.', accN(lang, ACC.medAbs)) : '');
+  return `<p class="method">${esc(t)} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>`;
+}
 // every page: GoatCounter tag + the one-line footer (personal project · contact and legal notice, scripts/contact.mjs)
 const stats = html => footLine(html.replace('</head>', '  <script data-goatcounter="https://alps-snow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</head>'), BASE);
 
@@ -242,6 +258,7 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
     ONEMAP: one ? ONE_JS.map(f => `\n      "${R}${f}": "${R}${f}?v=${V}",`).join('') : '',
     ONECSS: one ? ['assets/pistes/css/embed.css', 'assets/css/one.css'].map(f => `\n  <link rel="stylesheet" href="${R}${f}?v=${V}">`).join('') : '',
     PRE: prerender(area, S, mode, lang, tx, run), HEADER: header(area, S, mode, lang, run?.id, R) + (one ? villageRow(area, S, lang, R) : ''), ABOUT: about(area, S, mode, lang, run, R),
+    METHOD: one ? methodLine(lang, R) : '',
     RUNATTR: run ? ` data-run="${esc(run.id)}"` : '',
     DOMATTR: ((d) => ` data-domain="${d.id}" data-village="${d.villages[0].id}" data-villages="${d.villages.map(v => v.id).join(' ')}"`)(ALL_DOMAINS.find(d => d.id === S.domain)),
     APPNAME: esc(S.app || S.name), TOPLABEL: esc(`${S.top.name} ${fmtN(S.top.z, lang)} m`), BASEZ: `${fmtN(S.base.z, lang)} m`, SITENAME: esc(S.name), MAPLABEL: esc(S.D.mapLabel || ''), CREDITS: Pin(lang, S.D.credits) || '',
@@ -417,7 +434,7 @@ function todayStrip(lang, R, p) {
       : `<div class="tday"><span class="k">${esc(L('Neige fraîche d’ici {0}', 'Fresh snow by {0}', until))}</span><b class="v">0<i> cm</i></b><span class="nm">${esc(L('Pas de chute prévue', 'No snowfall forecast'))}</span></div>`,
     low ? card(esc(L('Le plus de neige en bas des pistes', 'Most snow at the bottom of the runs')), low, `${n(low.cm[0])}<i> cm</i>`, esc(L('en bas des pistes, {0} m', 'bottom of the runs, {0} m', n(Math.round(low.h[0] / 10) * 10)))) : '',
   ].join('');
-  return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div></section>`;
+  return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div>${ACC.medAbs != null && ACC.stations ? `<p class="today-m">${esc(L('Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
 }
 function home(lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = lang === 'fr' ? '' : lang + '/'; const R = lang === 'fr' ? '' : '../';

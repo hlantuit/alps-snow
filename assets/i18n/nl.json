@@ -4058,5 +4058,9 @@
  "Le classement de l’enneigement": "De sneeuwranglijst",
  "Le plus de neige en bas des pistes": "Meeste sneeuw onderaan de pistes",
  "en bas des pistes, {0} m": "onderaan de pistes, {0} m",
- "Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté.": "Eén punt per land: mediane prijs van de dagpas tegen mediane km piste van de {0} hieronder gerangschikte passen; de puntgrootte volgt hun aantal (n), de streepjes lopen van het eerste tot het derde kwartiel. De {1} passen zonder prijs of zonder gemeten grootte zijn weggelaten."
+ "Un point par pays : prix médian du forfait 1 jour contre km de pistes médians des {0} forfaits classés ci-dessous ; la taille du point suit leur nombre (n), les traits vont du premier au troisième quartile. Les {1} forfaits sans prix ou sans taille mesurée sont laissés de côté.": "Eén punt per land: mediane prijs van de dagpas tegen mediane km piste van de {0} hieronder gerangschikte passen; de puntgrootte volgt hun aantal (n), de streepjes lopen van het eerste tot het derde kwartiel. De {1} passen zonder prijs of zonder gemeten grootte zijn weggelaten.",
+ "Neige sur les pistes : modèle corrigé par les stations de mesure voisines et testé contre elles chaque jour.": "Sneeuw op de pistes: een model, gecorrigeerd met nabije meetstations en er elke dag tegen getest.",
+ "Écart typique : {0} cm.": "Typische afwijking: {0} cm.",
+ "Le test du jour": "De test van vandaag",
+ "Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.": "Deze hoogtes worden elke dag getest tegen {0} meetstations: typische afwijking {1} cm."
 }
