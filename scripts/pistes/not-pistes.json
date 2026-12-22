@@ -1,0 +1,772 @@
+{
+"_about": "OSM ways left out of the runs as ski routes or abandoned runs; made by audit/osm-pistes/make-not-pistes.py from the official-source audit of 22 Dec 2026 (see audit/osm-pistes/REPORT.md)",
+"schoeneben": {
+"1130752096": "not a piste (snowpark)"
+},
+"obergurgl": {
+"95137705": "ski route (name)",
+"445868191": "official ski route",
+"777486423": "ski route (OSM tag)",
+"871957816": "official ski route",
+"1552088360": "official ski route"
+},
+"heiligenblut": {
+"52313316": "official ski route",
+"54609769": "official ski route",
+"54610113": "official ski route",
+"404141213": "official ski route",
+"404141214": "official ski route",
+"404141215": "official ski route",
+"446074392": "official ski route",
+"736541580": "official ski route",
+"1126070759": "official ski route",
+"1126074860": "official ski route"
+},
+"4-vallees": {
+"30121810": "official ski route",
+"316835946": "official ski route",
+"446319375": "official ski route",
+"1155973771": "not a piste (snowpark)",
+"1155973772": "not a piste (snowpark)"
+},
+"via-lattea": {
+"24987685": "not a piste (road)",
+"233543585": "not a piste (road)",
+"233543586": "not a piste (road)",
+"329352334": "ski route (OSM tag)",
+"331545652": "not a piste (road)",
+"396378589": "abandoned",
+"663578510": "abandoned",
+"668954367": "not a piste (road)",
+"668954368": "not a piste (road)",
+"721759795": "ski route (OSM tag)",
+"721759798": "ski route (OSM tag)",
+"764632524": "ski route (OSM tag)",
+"770919958": "ski route (OSM tag)",
+"770922043": "not a piste (road)",
+"1021446558": "not a piste (road)",
+"1021446559": "not a piste (road)",
+"1021447617": "not a piste (road)",
+"1021765318": "not a piste (road)",
+"1022967149": "ski route (OSM tag)"
+},
+"gstaad": {
+"34203408": "ski route (OSM tag)",
+"34206280": "abandoned",
+"95407312": "abandoned",
+"95407330": "abandoned",
+"95407333": "abandoned",
+"95407353": "abandoned",
+"1422974274": "abandoned",
+"1422974275": "abandoned",
+"1422974276": "abandoned",
+"1422974277": "abandoned",
+"1422974278": "abandoned",
+"1422976147": "abandoned",
+"1422976148": "abandoned",
+"1422976149": "abandoned",
+"1422976150": "abandoned"
+},
+"unterbaech-eischoll": {
+"576185142": "abandoned",
+"913594940": "official ski route",
+"946751090": "abandoned",
+"946751091": "abandoned"
+},
+"mythenregion": {
+"198421051": "official ski route",
+"328471741": "ski route (name)",
+"328471742": "ski route (name)"
+},
+"tre-cime": {
+"239198586": "official ski route",
+"292912229": "official ski route",
+"309129815": "official ski route",
+"775818163": "official ski route",
+"777529489": "official ski route",
+"777529490": "official ski route",
+"1323926012": "official ski route"
+},
+"see-paznaun": {
+"51852520": "official ski route",
+"51852521": "official ski route",
+"1016649551": "official ski route",
+"1016649553": "official ski route",
+"1365819697": "official ski route",
+"1580734676": "ski route (OSM tag)",
+"1580734677": "ski route (OSM tag)",
+"1580734678": "ski route (OSM tag)"
+},
+"kitzski": {
+"30853973": "official ski route",
+"115117583": "official ski route",
+"183009202": "official ski route",
+"229219551": "official ski route",
+"229220044": "official ski route",
+"229220048": "official ski route",
+"311339389": "official ski route",
+"311339391": "official ski route",
+"320430167": "official ski route",
+"325687051": "official ski route",
+"325687902": "official ski route",
+"332347449": "official ski route",
+"332971324": "official ski route",
+"364620631": "official ski route",
+"364620632": "official ski route",
+"364621241": "official ski route",
+"368650480": "official ski route",
+"371592730": "official ski route",
+"371592731": "official ski route",
+"475593125": "official ski route",
+"547439924": "official ski route",
+"768998531": "official ski route",
+"768998532": "official ski route",
+"1037424943": "not a piste (race course)",
+"1324043460": "official ski route",
+"1472105874": "official ski route",
+"1551211795": "official ski route",
+"1551211796": "official ski route"
+},
+"bad-kleinkirchheim": {
+"49807002": "official ski route",
+"141813047": "official ski route",
+"141827182": "official ski route",
+"141827196": "official ski route",
+"144783341": "official ski route",
+"195719015": "ski route (name)",
+"248905941": "official ski route",
+"248905956": "official ski route",
+"368375281": "official ski route",
+"368376350": "official ski route",
+"368376351": "official ski route",
+"390634402": "official ski route",
+"674096023": "ski route (name)",
+"674096476": "ski route (name)",
+"1041940950": "official ski route",
+"1041940951": "official ski route",
+"1041940953": "official ski route",
+"1091342073": "official ski route",
+"1337684289": "official ski route",
+"1584234636": "official ski route",
+"1584234637": "official ski route",
+"1584234638": "ski route (name)"
+},
+"adelboden-lenk": {
+"148806240": "not a piste (race course)",
+"148806242": "official ski route",
+"949439185": "ski route (name)"
+},
+"saint-luc-chandolin": {
+"50538678": "official ski route",
+"51572136": "official ski route",
+"109341750": "official ski route",
+"808216562": "ski route (name)",
+"1019461385": "official ski route",
+"1368417733": "ski route (name)",
+"1551951725": "official ski route",
+"1551951726": "ski route (name)"
+},
+"ski-juwel": {
+"672526672": "official ski route",
+"980712695": "official ski route",
+"980712696": "official ski route",
+"980712698": "official ski route",
+"984871803": "ski route (OSM tag)",
+"1467058052": "official ski route",
+"1552537531": "ski route (name)"
+},
+"axamer-lizum": {
+"30926699": "official ski route",
+"93697061": "official ski route",
+"93697079": "official ski route",
+"93697080": "official ski route",
+"93697085": "official ski route",
+"657212840": "not a piste (race course)",
+"1149365174": "not a piste (snowpark)",
+"1552518899": "official ski route"
+},
+"damuels-mellau": {
+"49289156": "official ski route",
+"49289158": "official ski route",
+"49293788": "official ski route",
+"75650694": "official ski route",
+"724002964": "official ski route",
+"724006618": "official ski route",
+"1378688825": "official ski route",
+"1430710648": "official ski route",
+"1430710649": "official ski route",
+"1430710650": "official ski route",
+"1430710651": "official ski route",
+"1431383699": "ski route (name)",
+"1431383717": "official ski route",
+"1431383718": "official ski route",
+"1431383719": "official ski route",
+"1431383720": "official ski route",
+"1431383721": "official ski route",
+"1431383722": "official ski route",
+"1431383730": "official ski route",
+"1447735729": "official ski route",
+"1459674498": "official ski route",
+"1492228443": "official ski route",
+"1494370130": "official ski route",
+"1508373690": "official ski route",
+"1508373691": "official ski route",
+"1525502298": "official ski route",
+"1525515414": "official ski route",
+"1590516564": "ski route (name)"
+},
+"flims-laax": {
+"29992713": "not a piste (snowpark)",
+"30071023": "ski route (OSM tag)",
+"472412518": "ski route (OSM tag)"
+},
+"mayrhofen": {
+"331870822": "official ski route",
+"331870824": "official ski route",
+"390227704": "official ski route"
+},
+"stubai": {
+"29184483": "official ski route",
+"29208625": "official ski route",
+"29208711": "official ski route",
+"29236047": "official ski route",
+"29380332": "official ski route",
+"29380425": "official ski route",
+"29380522": "ski route (OSM tag)",
+"29422802": "official ski route",
+"41756859": "official ski route",
+"200813091": "official ski route",
+"237438618": "official ski route",
+"408700703": "official ski route",
+"448339717": "official ski route",
+"448339720": "official ski route",
+"448339722": "official ski route",
+"771082304": "official ski route",
+"792183363": "official ski route",
+"904819831": "official ski route",
+"1041796047": "official ski route",
+"1363955136": "official ski route"
+},
+"saas-fee": {
+"30724110": "official ski route",
+"31353352": "official ski route",
+"31353582": "official ski route",
+"50563074": "official ski route",
+"1148782741": "abandoned",
+"1148782744": "official ski route",
+"1508002335": "abandoned"
+},
+"hochoetz-kuehtai": {
+"23548166": "official ski route",
+"675118341": "official ski route",
+"704826457": "official ski route",
+"704826458": "official ski route",
+"704826459": "official ski route",
+"764208093": "official ski route",
+"1028649774": "ski route (OSM tag)",
+"1028649790": "ski route (OSM tag)",
+"1382318020": "official ski route",
+"1468706921": "ski route (OSM tag)",
+"1578274755": "ski route (OSM tag)",
+"1578277671": "ski route (OSM tag)",
+"1578277672": "ski route (OSM tag)"
+},
+"ski-arlberg": {
+"29714189": "not a piste (race course)",
+"29714207": "official ski route",
+"29714753": "official ski route",
+"31776783": "official ski route",
+"31776784": "official ski route",
+"46732268": "official ski route",
+"46732303": "ski route (OSM tag)",
+"48199771": "official ski route",
+"54255147": "official ski route",
+"56222603": "official ski route",
+"56222604": "ski route (OSM tag)",
+"89863319": "ski route (OSM tag)",
+"92503900": "official ski route",
+"92519661": "official ski route",
+"92734979": "ski route (OSM tag)",
+"100855771": "official ski route",
+"100856570": "official ski route",
+"100867107": "ski route (OSM tag)",
+"148855679": "official ski route",
+"148855685": "ski route (OSM tag)",
+"149174683": "official ski route",
+"149488240": "official ski route",
+"156122722": "official ski route",
+"167168337": "official ski route",
+"167168339": "official ski route",
+"182013016": "official ski route",
+"197101480": "official ski route",
+"197101481": "official ski route",
+"197645453": "official ski route",
+"197645699": "official ski route",
+"197646345": "official ski route",
+"203370167": "official ski route",
+"203370168": "official ski route",
+"203370169": "official ski route",
+"203763851": "ski route (name)",
+"208439205": "official ski route",
+"251692373": "ski route (OSM tag)",
+"251699531": "official ski route",
+"251699532": "official ski route",
+"251701334": "ski route (OSM tag)",
+"251701335": "ski route (OSM tag)",
+"252508734": "official ski route",
+"252508736": "official ski route",
+"253933668": "ski route (OSM tag)",
+"253937508": "official ski route",
+"320455409": "official ski route",
+"527160812": "ski route (name)",
+"549661077": "official ski route",
+"567126722": "official ski route",
+"569406003": "official ski route",
+"580231918": "official ski route",
+"580582712": "official ski route",
+"580582715": "official ski route",
+"580671971": "official ski route",
+"580671980": "official ski route",
+"580672007": "ski route (OSM tag)",
+"582632354": "ski route (OSM tag)",
+"583657859": "official ski route",
+"663301169": "ski route (name)",
+"663301170": "ski route (name)",
+"697827548": "ski route (name)",
+"853522664": "official ski route",
+"1230958849": "official ski route",
+"1249870422": "not a piste (race course)",
+"1249870423": "ski route (name)",
+"1249870424": "ski route (name)",
+"1324045963": "ski route (OSM tag)",
+"1357051325": "official ski route",
+"1383333136": "official ski route",
+"1383600032": "ski route (name)",
+"1384291369": "official ski route",
+"1384291371": "official ski route",
+"1384435867": "official ski route",
+"1551998081": "official ski route",
+"1551999949": "official ski route"
+},
+"hochzeiger": {
+"1576930825": "ski route (OSM tag)",
+"1576930826": "ski route (OSM tag)",
+"1576930828": "ski route (OSM tag)"
+},
+"villars-diablerets": {
+"29279571": "abandoned",
+"29279573": "abandoned",
+"29279578": "abandoned",
+"29279579": "abandoned",
+"29279580": "abandoned",
+"29279581": "abandoned",
+"29279582": "abandoned",
+"29279583": "abandoned",
+"29279584": "abandoned",
+"29279586": "abandoned",
+"29279587": "abandoned",
+"29279588": "abandoned",
+"29279589": "abandoned",
+"29279593": "abandoned",
+"29279596": "abandoned",
+"29279597": "abandoned",
+"29279599": "abandoned",
+"29279603": "abandoned",
+"29279604": "abandoned",
+"29279606": "abandoned",
+"29279609": "abandoned",
+"32609509": "abandoned",
+"124801139": "abandoned",
+"124801140": "abandoned",
+"125752357": "abandoned",
+"688249121": "abandoned",
+"688249122": "abandoned",
+"690949555": "official ski route",
+"690949556": "official ski route",
+"690949557": "official ski route",
+"690949558": "official ski route",
+"690950770": "not a piste (race course)",
+"690950782": "official ski route",
+"690950783": "official ski route",
+"690950784": "official ski route",
+"1191707088": "abandoned",
+"1551978646": "abandoned",
+"1551978647": "abandoned",
+"1551978648": "abandoned",
+"1551979611": "abandoned",
+"1551979612": "abandoned"
+},
+"serfaus-fiss-ladis": {
+"135511871": "official ski route",
+"264586230": "official ski route",
+"264599745": "official ski route",
+"264599747": "official ski route",
+"264603801": "official ski route",
+"514257955": "official ski route",
+"606177967": "official ski route",
+"660923136": "official ski route",
+"660923137": "official ski route",
+"660923138": "official ski route",
+"661604619": "official ski route",
+"661814714": "official ski route",
+"1016896174": "official ski route",
+"1016896178": "official ski route",
+"1016896179": "official ski route",
+"1020245871": "official ski route",
+"1032074905": "official ski route",
+"1043670504": "official ski route",
+"1409200596": "official ski route"
+},
+"skiwelt": {
+"127000123": "ski route (OSM tag)",
+"143209264": "abandoned",
+"155182814": "official ski route",
+"196812687": "ski route (OSM tag)",
+"196812688": "ski route (OSM tag)",
+"325799561": "official ski route",
+"325804402": "abandoned",
+"329578560": "ski route (name)",
+"399207937": "official ski route",
+"400070716": "official ski route",
+"400070727": "official ski route",
+"400505504": "official ski route",
+"448478286": "official ski route",
+"1390216831": "official ski route",
+"1541024347": "abandoned",
+"1541024348": "abandoned",
+"1576925406": "ski route (OSM tag)",
+"1576926401": "ski route (OSM tag)"
+},
+"hochzillertal": {
+"48630394": "official ski route",
+"748405240": "official ski route",
+"748405241": "ski route (name)"
+},
+"belalp": {
+"23603119": "official ski route",
+"1323244551": "abandoned"
+},
+"jungfrau": {
+"31342284": "official ski route",
+"468000311": "ski route (OSM tag)",
+"566820418": "not a piste (race course)",
+"1354416953": "not a piste (snowpark)"
+},
+"soelden": {
+"49730416": "official ski route",
+"208631911": "ski route (OSM tag)",
+"317837036": "official ski route",
+"317891880": "official ski route",
+"317891881": "official ski route",
+"432852849": "official ski route",
+"1090332420": "abandoned",
+"1225950539": "ski route (OSM tag)",
+"1241398897": "ski route (OSM tag)",
+"1315020997": "ski route (OSM tag)",
+"1576731369": "ski route (OSM tag)",
+"1576732232": "ski route (OSM tag)",
+"1576733792": "ski route (OSM tag)",
+"1576735065": "ski route (OSM tag)"
+},
+"garmisch-classic": {
+"444903136": "official ski route",
+"801869606": "official ski route",
+"911873772": "official ski route"
+},
+"engelberg-titlis": {
+"29384762": "official ski route",
+"51885975": "official ski route",
+"51885978": "official ski route",
+"52315349": "not a piste (race course)"
+},
+"zauchensee": {
+"405739194": "official ski route"
+},
+"bardonecchia": {
+"44410242": "not a piste (snowpark)",
+"66404751": "not a piste (snowpark)",
+"520798122": "not a piste (road)"
+},
+"kaprun": {
+"953542405": "ski route (OSM tag)"
+},
+"schmitten": {
+"104516943": "official ski route",
+"104878007": "official ski route",
+"104878012": "official ski route",
+"115245717": "official ski route",
+"542465919": "official ski route",
+"712730694": "official ski route",
+"739671048": "official ski route",
+"1456228266": "ski route (name)",
+"1551921487": "official ski route"
+},
+"aletsch-arena": {
+"473997348": "official ski route",
+"642621605": "official ski route",
+"1117250899": "official ski route",
+"1117250901": "official ski route"
+},
+"obersaxen": {
+"1418375285": "abandoned",
+"1418376887": "abandoned",
+"1418376888": "abandoned",
+"1418376889": "abandoned",
+"1418376890": "abandoned",
+"1418376893": "abandoned"
+},
+"lienz": {
+"206020743": "official ski route",
+"1584203676": "not a piste (race course)"
+},
+"cervinia": {
+"1305881375": "ski route (OSM tag)"
+},
+"dachstein-west": {
+"48125921": "official ski route",
+"154579326": "official ski route",
+"377114419": "not a piste (race course)",
+"1452651405": "official ski route",
+"1452651406": "official ski route",
+"1452653979": "official ski route"
+},
+"la-thuile": {
+"267776864": "not a piste (road)",
+"267776865": "not a piste (road)",
+"322511162": "not a piste (road)",
+"322511163": "not a piste (road)",
+"955695678": "not a piste (road)",
+"1234964964": "not a piste (road)"
+},
+"pizol": {
+"659550768": "official ski route"
+},
+"hintertux": {
+"4388480": "official ski route",
+"4388481": "official ski route",
+"796573637": "official ski route",
+"796573639": "official ski route",
+"796573640": "official ski route",
+"796573641": "official ski route",
+"1136727115": "official ski route",
+"1459379408": "official ski route"
+},
+"san-pellegrino": {
+"493450871": "abandoned"
+},
+"hochkoenig": {
+"737467013": "ski route (name)"
+},
+"les-karellis": {
+"136122784": "not a piste (race course)"
+},
+"gerlitzen": {
+"713709629": "official ski route",
+"1426374371": "ski route (name)",
+"1426374372": "ski route (name)",
+"1426375596": "ski route (name)",
+"1426390165": "ski route (name)",
+"1426390166": "official ski route",
+"1426390168": "official ski route",
+"1426390169": "ski route (name)",
+"1587205537": "ski route (name)",
+"1587206561": "ski route (name)",
+"1587206562": "ski route (name)"
+},
+"kappl": {
+"137366356": "official ski route",
+"145615692": "ski route (OSM tag)",
+"146220016": "ski route (OSM tag)",
+"146480377": "official ski route",
+"303923917": "ski route (OSM tag)",
+"303923918": "ski route (OSM tag)",
+"303923919": "ski route (OSM tag)",
+"1580750434": "ski route (OSM tag)",
+"1580750435": "ski route (OSM tag)",
+"1580750436": "ski route (OSM tag)",
+"1580750437": "ski route (OSM tag)"
+},
+"leysin": {
+"71433102": "abandoned",
+"1457073588": "abandoned"
+},
+"galibier-thabor": {
+"48520869": "not a piste (race course)",
+"904590535": "not a piste (race course)",
+"1136302059": "not a piste (race course)"
+},
+"steinplatte": {
+"671103354": "ski route (OSM tag)"
+},
+"areches-beaufort": {
+"1513934120": "not a piste (race course)"
+},
+"portes-du-soleil": {
+"49511431": "abandoned",
+"258907447": "not a piste (race course)",
+"1255615313": "not a piste (snowpark)"
+},
+"oberstdorf-kleinwalsertal": {
+"33241023": "official ski route",
+"33241135": "official ski route",
+"33400358": "not a piste (snowpark)",
+"194111191": "official ski route",
+"1360726592": "official ski route"
+},
+"flumserberg": {
+"50894902": "official ski route",
+"292487583": "official ski route",
+"383441351": "official ski route"
+},
+"wildkogel": {
+"48646421": "ski route (OSM tag)"
+},
+"auron": {
+"148762522": "not a piste (race course)",
+"148810062": "not a piste (race course)"
+},
+"serre-chevalier": {
+"34079962": "not a piste (race course)",
+"254508045": "not a piste (race course)",
+"656001608": "not a piste (race course)",
+"1098902717": "not a piste (race course)"
+},
+"snow-space-salzburg": {
+"725214654": "ski route (OSM tag)"
+},
+"hoch-ybrig": {
+"562318174": "not a piste (race course)"
+},
+"leukerbad": {
+"1234923971": "not a piste (snowpark)"
+},
+"san-martino": {
+"58178101": "not a piste (road)"
+},
+"davos-klosters": {
+"103827963": "not a piste (race course)",
+"405913495": "not a piste (race course)"
+},
+"nassfeld": {
+"560738960": "not a piste (race course)",
+"1584286345": "ski route (name)",
+"1584286346": "ski route (name)",
+"1584286347": "ski route (name)"
+},
+"cortina": {
+"909088241": "abandoned",
+"909120044": "abandoned",
+"924137987": "abandoned"
+},
+"la-rosiere": {
+"23860468": "not a piste (race course)"
+},
+"chamrousse": {
+"296191624": "not a piste (race course)",
+"1450134111": "not a piste (race course)"
+},
+"le-seignus": {
+"277427525": "not a piste (race course)"
+},
+"nauders": {
+"156255227": "official ski route"
+},
+"ischgl": {
+"1460267739": "not a piste (race course)"
+},
+"villard-de-lans-correncon": {
+"321657797": "not a piste (race course)"
+},
+"les-3-vallees": {
+"1137348805": "not a piste (race course)",
+"1435092771": "not a piste (race course)",
+"1451292719": "not a piste (race course)"
+},
+"silvretta-montafon": {
+"100007388": "ski route (name)",
+"137206198": "ski route (OSM tag)",
+"137216301": "ski route (OSM tag)",
+"137216303": "ski route (OSM tag)",
+"137216304": "ski route (OSM tag)",
+"137219033": "ski route (name)",
+"137219047": "ski route (OSM tag)",
+"443742699": "ski route (OSM tag)",
+"669045986": "ski route (name)",
+"1361435867": "ski route (OSM tag)"
+},
+"grossarl-dorfgastein": {
+"1324991883": "ski route (OSM tag)"
+},
+"vallee-de-chamonix": {
+"217801719": "not a piste (race course)"
+},
+"aprica": {
+"1125830283": "abandoned"
+},
+"arosa-lenzerheide": {
+"32043878": "not a piste (race course)",
+"471235662": "not a piste (race course)",
+"574761205": "not a piste (race course)",
+"923957091": "not a piste (snowpark)"
+},
+"saalbach": {
+"105066246": "ski route (name)",
+"178062034": "abandoned",
+"334660426": "ski route (name)",
+"760003936": "not a piste (race course)",
+"1152344703": "ski route (name)",
+"1456228266": "ski route (name)",
+"1551695826": "ski route (name)",
+"1551695829": "ski route (name)",
+"1551695831": "ski route (name)",
+"1551695832": "ski route (name)",
+"1551695833": "ski route (name)",
+"1551695834": "ski route (name)",
+"1551698790": "ski route (name)"
+},
+"valfrejus": {
+"252887824": "not a piste (race course)"
+},
+"zermatt": {
+"1132496345": "official ski route"
+},
+"grand-massif": {
+"1531523819": "abandoned",
+"1531523820": "abandoned"
+},
+"st-moritz": {
+"469481005": "ski route (OSM tag)",
+"698803262": "ski route (OSM tag)"
+},
+"grimentz-zinal": {
+"33205621": "official ski route",
+"33475843": "official ski route",
+"808216562": "official ski route",
+"909450037": "official ski route",
+"1551949710": "official ski route"
+},
+"brandnertal": {
+"1584204150": "official ski route"
+},
+"superdevoluy": {
+"1149436539": "not a piste (race course)"
+},
+"alpe-du-grand-serre": {
+"213145942": "not a piste (race course)"
+},
+"livigno": {
+"49764840": "not a piste (race course)",
+"761337655": "ski route (name)"
+},
+"zillertal-arena": {
+"663439021": "official ski route",
+"689324310": "official ski route",
+"1099422635": "official ski route",
+"1259204618": "ski route (OSM tag)",
+"1260597705": "ski route (OSM tag)",
+"1473359407": "not a piste (race course)"
+},
+"st-johann-in-tirol": {
+"1564814936": "ski route (OSM tag)"
+}
+}

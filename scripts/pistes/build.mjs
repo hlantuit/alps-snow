@@ -1,7 +1,7 @@
 // Builds every statistic of the site from cache/osm.json (OpenStreetMap) and the IGN RGE ALTI (fetched and cached in
 // cache/dem). Writes data/*.json. Usage: node scripts/fetch-osm.mjs && node scripts/build.mjs
 import fs from 'node:fs';
-import { EXCLUDE_DIFFICULTY, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN } from './config.mjs';
+import { EXCLUDE_DIFFICULTY, NOT_PISTES, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN } from './config.mjs';
 import { updateMoved } from './lib/moved.mjs';
 import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS, BZDTM, TINITALY } from './lib/geo.mjs';
 
@@ -23,12 +23,13 @@ const mid = c => c[Math.floor(c.length / 2)];
 const inBox = (p, b) => !(b.s != null && p[1] < b.s) && !(b.n != null && p[1] > b.n) && !(b.w != null && p[0] < b.w) && !(b.e != null && p[0] > b.e);
 const dropped = c => DROP.some(b => c.every(p => inBox(p, b)));
 const inside = c => { const m = mid(c); return !(KEEP.s && m[1] < KEEP.s) && !(KEEP.n && m[1] > KEEP.n) && !(KEEP.w && m[0] < KEEP.w) && !(KEEP.e && m[0] > KEEP.e) && !others.some(r => inRing(m, r)) && !dropped(c); };
-const ways = [], areas = [], lifts = [];
+const ways = [], areas = [], lifts = [], notPistes = [];
 for (const e of osm.elements) {
   if (e.type !== 'way' || !e.geometry || !e.tags) continue;
   const c = coordsOf(e); if (!inside(c)) continue;
   if (e.tags['piste:type'] === 'downhill') {
     if (EXCLUDE_DIFFICULTY.has(e.tags['piste:difficulty']) || EXCLUDE_NAMES.test(e.tags.name || e.tags['piste:name'] || '')) continue;
+    if (NOT_PISTES.has(e.id)) { notPistes.push(e.id); continue; } // ski route or abandoned run (official-source audit)
     const closed = e.nodes[0] === e.nodes.at(-1);
     const d = e.tags['piste:difficulty'] || '';
     const rec = { osm: e.id, name: (e.tags.name || e.tags['piste:name'] || '').trim(), d, colour: COLOUR[d] || 'unknown', coords: c, nodes: e.nodes, groomed: e.tags['piste:grooming'] || '', lit: e.tags.lit === 'yes' || e.tags['piste:lit'] === 'yes' };
@@ -566,6 +567,7 @@ const resorts = RESORTS.map(r => {
 });
 const quality = {
   osmTimestamp: osm.osm3s?.timestamp_osm_base, ways: ways.length, areas: areas.length, runs: named.filter(r => r.name).length, unnamedRuns: named.filter(r => !r.name).length || undefined, liaisons: runs.length - named.length,
+  notPistes: notPistes.length || undefined, // OSM ways left out as ski routes / abandoned runs (NOT_PISTES)
   unnamedWays: ways.filter(w => !w.name).length, splitRuns: named.filter(r => r.parts > 1).length,
   mixedNames: Object.entries(ways.reduce((m, w) => { if (w.name) (m[w.name] ??= new Set()).add(w.colour); return m; }, {})).filter(([, s]) => s.size > 1).map(([n, s]) => [n, [...s]]),
   loose: loose.filter(l => !l.nearLift).map(l => { const w = ways[l.wi]; const g = G(l.node); const isEnd = segs.some(s => s.b === g.id); return { at: l.at, name: w.name || null, colour: w.colour, osm: w.osm, end: isEnd }; }),

@@ -31,6 +31,12 @@ export const UNNAMED_AS_RUNS = !!DOMAIN_INFO.runs.UNNAMED_AS_RUNS, UNNAMED_MIN_M
 export const NOT_A_LIFT = new Set(['station', 'pylon', 'zip_line', 'goods', 'explosive', 'avalanche', 'service', 'proposed', 'planned', 'construction', 'abandoned', 'disused', 'demolished', 'dismantled', 'razed', 'removed', 'no']);
 // Left out on purpose everywhere: off-piste routes (OSM piste:difficulty=freeride, shown orange).
 export const EXCLUDE_DIFFICULTY = new Set(['freeride', 'extreme']);
+// OSM ways that are ski routes or abandoned runs by the official-source audit (audit/osm-pistes/REPORT.md, 22 Dec 2026):
+// left out of the runs. Made by audit/osm-pistes/make-not-pistes.py; a way the official sources list as a piste is never
+// in it (e.g. Mont-Fort at Verbier, tagged backcountry in OSM). Re-run the audit before adding a rule by tag alone.
+import fs from 'node:fs';
+const NP = JSON.parse(fs.readFileSync(new URL('./not-pistes.json', import.meta.url), 'utf8'));
+export const NOT_PISTES = new Map(Object.entries(NP[DOMAIN_INFO.id] || {}).map(([k, v]) => [+k, v]));
 
 // Famous French runs, computed with the same method (OSM + IGN). `match` is a regex on the OSM name.
 export const FAMOUS = [
