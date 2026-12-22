@@ -3,6 +3,8 @@
 // "live": fresh snow per day at every 200 m of height), takes each area's top lift, and looks for
 //   - a big fall: at least BIG cm in 48 h at the top of some area, or
 //   - the season's first widespread snow: at least WIDE_SHARE of the areas with WIDE_CM cm or more in 48 h, the first time since 1 October.
+//     Only in October–November: the history knows only our own posts, so later in the season 'first' could be false
+//     (22 Dec 2026: 'first real snow of the season' was held, the archive shows the first one comes by 19 Nov).
 // Thresholds chosen from four winters of archived forecasts (2022-23 to 2025-26, Open-Meteo, the same rule at each area's top):
 // see the comment at THRESHOLDS. At most one event post every GAP days, and never two for the same storm.
 // When there is one: two pictures 1080 × 1350 in social/event/<date>/ and its post in social/event/event.json (ok: null).
@@ -56,7 +58,7 @@ const prev = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : {
 const hist = (prev.history || []).map(h => ({ ...h, date: h.date || h.key?.slice(6), ev: h.ev || (h.key === prev.key ? prev.ev : undefined) }));
 if (!force && prev.date === today && !prev.posted) { say(`Today's event post is already made (${prev.title}): waiting for the owner's ok.`); process.exit(0); }
 const season = (today.slice(5) >= '10-01' ? today.slice(0, 4) : String(+today.slice(0, 4) - 1)) + '-10-01';
-const wide = rows.filter(r => r.cm48 >= WIDE_CM).length / rows.length, firstWide = wide >= WIDE_SHARE && !hist.some(h => h.ev === 'wide' && h.date >= season);
+const wide = rows.filter(r => r.cm48 >= WIDE_CM).length / rows.length, firstWide = wide >= WIDE_SHARE && today.slice(5) >= '10-01' && today.slice(5) <= '11-30' && !hist.some(h => h.ev === 'wide' && h.date >= season);
 const big = rows[0].cm48 >= BIG, last = hist.at(-1), days = last ? (Date.parse(today) - Date.parse(last.date)) / 864e5 : 99;
 say(`${rows.length} areas; largest 48 h fall at the top: ${rows[0].name} ${Math.round(rows[0].cm48)} cm; ${Math.round(wide * 100)} % of areas ≥ ${WIDE_CM} cm${last ? `; last event post ${last.date}` : ''}`);
 const kind = firstWide ? 'wide' : big ? 'big' : null;
