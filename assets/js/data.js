@@ -96,6 +96,27 @@ export async function fetchModels() {
   return { time, series, gridElevation: j.elevation };
 }
 
+// ---------- The same models as issued the day before ----------
+// Open-Meteo previous runs: every hour of the last two days as each model forecast it one day earlier, at the same
+// place and elevation as fetchModels, de-biased like a one-day lead. For the now card's line comparing yesterday's
+// forecast with what the station measured (app.js renderYesterday).
+const PREV_VARS = ['temperature_2m', 'relative_humidity_2m', 'precipitation', 'freezing_level_height', 'snowfall_height'];
+export async function fetchPreviousDay(calib) {
+  const j = await getJSON(`${API.previous}?` + qs({
+    latitude: SITE.lat, longitude: SITE.lon, elevation: SITE.elev,
+    hourly: PREV_VARS.map(v => `${v}_previous_day1`).join(','), models: MODELS.map(m => m.id).join(','),
+    past_days: 2, forecast_days: 1, timeformat: 'unixtime', timezone: 'GMT',
+  }));
+  const time = j.hourly.time.map(s => s * 1000), series = {};
+  for (const m of MODELS) {
+    const s = {}; for (const v of PREV_VARS) s[v] = j.hourly[`${v}_previous_day1_${m.id}`] || null;
+    if (!s.temperature_2m || !s.temperature_2m.some(x => x !== null)) continue;
+    s.tCorr = s.temperature_2m.map((v, i) => v === null ? null : v - calib.tBias(m.id, 1, new Date(time[i]).getUTCHours()));
+    series[m.id] = s;
+  }
+  return { time, series };
+}
+
 // ---------- Cloud layers: above or below the clouds ----------
 // Cloud cover and height of the pressure levels from 1000 to 600 hPa (Open-Meteo best match at the village, 7 days),
 // to tell a sea of clouds under the top station (sun up there) from summits in the cloud (flat light).

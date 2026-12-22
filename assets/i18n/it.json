@@ -4062,5 +4062,8 @@
  "Neige sur les pistes : modèle corrigé par les stations de mesure voisines et testé contre elles chaque jour.": "Neve sulle piste: un modello corretto con le stazioni di misura vicine e verificato ogni giorno su di esse.",
  "Écart typique : {0} cm.": "Scarto tipico: {0} cm.",
  "Le test du jour": "Il test del giorno",
- "Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.": "Queste altezze sono verificate ogni giorno su {0} stazioni di misura: scarto tipico {1} cm."
+ "Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.": "Queste altezze sono verificate ogni giorno su {0} stazioni di misura: scarto tipico {1} cm.",
+ "Dernières 24 h à {0} ({1}), prévu la veille : {2} à {3} °C ; mesuré : {4} à {5} °C.": "Ultime 24 h a {0} ({1}), previste il giorno prima: da {2} a {3} °C; misurate: da {4} a {5} °C.",
+ "Neige fraîche prévue {0} cm ; mesurée {1} cm ({2}).": "Neve fresca prevista {0} cm; misurata {1} cm ({2}).",
+ "Précipitations prévues {0} mm ; mesurées {1} mm.": "Precipitazioni previste {0} mm; misurate {1} mm."
 }

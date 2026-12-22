@@ -124,6 +124,7 @@ export const API = {
   seasonal: 'https://seasonal-api.open-meteo.com/v1/seasonal',
   archive: 'https://archive-api.open-meteo.com/v1/archive',
   historical: 'https://historical-forecast-api.open-meteo.com/v1/forecast',
+  previous: 'https://previous-runs-api.open-meteo.com/v1/forecast',
   tabular: 'https://tabular-api.data.gouv.fr/api/resources',
   ignWms: 'https://data.geopf.fr/wms-r',
   ignWmts: 'https://data.geopf.fr/wmts',

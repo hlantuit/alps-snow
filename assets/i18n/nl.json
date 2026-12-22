@@ -4062,5 +4062,8 @@
  "Neige sur les pistes : modèle corrigé par les stations de mesure voisines et testé contre elles chaque jour.": "Sneeuw op de pistes: een model, gecorrigeerd met nabije meetstations en er elke dag tegen getest.",
  "Écart typique : {0} cm.": "Typische afwijking: {0} cm.",
  "Le test du jour": "De test van vandaag",
- "Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.": "Deze hoogtes worden elke dag getest tegen {0} meetstations: typische afwijking {1} cm."
+ "Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.": "Deze hoogtes worden elke dag getest tegen {0} meetstations: typische afwijking {1} cm.",
+ "Dernières 24 h à {0} ({1}), prévu la veille : {2} à {3} °C ; mesuré : {4} à {5} °C.": "Laatste 24 u in {0} ({1}), de dag ervoor voorspeld: {2} tot {3} °C; gemeten: {4} tot {5} °C.",
+ "Neige fraîche prévue {0} cm ; mesurée {1} cm ({2}).": "Verse sneeuw voorspeld {0} cm; gemeten {1} cm ({2}).",
+ "Précipitations prévues {0} mm ; mesurées {1} mm.": "Neerslag voorspeld {0} mm; gemeten {1} mm."
 }

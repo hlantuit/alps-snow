@@ -141,7 +141,37 @@ function renderBulletin() {
 }
 
 // ---------- renderers ----------
+// Yesterday's forecast against the measurement, one quiet line under the method line: the last 24 hours at the
+// automatic station as the models forecast them the day before (same weights and bias correction as the page's own
+// forecast, at the station's height): temperature range, then fresh snow when the snow observer reported it in that
+// window, else precipitation when either side has 1 mm or more. Hidden when fewer than 18 of the 24 hours can be compared.
+function renderYesterday() {
+  const el = $('yday'); if (!el) return; el.hidden = true;
+  if (!S.prev || !S.obs || !S.calib) return;
+  const w = (id, _l, k) => S.calib.weight(id, 1, k);
+  const at = z => new Map(D.consensus(S.prev, z, w, S.now).filter(d => d.n).map(d => [d.time, d]));
+  const fa = at(SITE.auto.elev), withT = S.obs.filter(o => o.t !== null && o.t !== undefined && fa.has(o.time));
+  if (!withT.length) return;
+  const end = withT.at(-1).time, hrs = withT.filter(o => o.time > end - 24 * HOUR);
+  if (hrs.length < 18) return;
+  const ft = hrs.map(o => fa.get(o.time).t), mt = hrs.map(o => o.t), r0 = v => fmt(Math.round(v), 0);
+  let txt = L('Dernières 24 h à {0} ({1}), prévu la veille : {2} à {3} °C ; mesuré : {4} à {5} °C.', 'Last 24 h at {0} ({1}), as forecast the day before: {2} to {3} °C; measured: {4} to {5} °C.',
+    SITE.auto.short, zm(SITE.auto.elev), r0(Math.min(...ft)), r0(Math.max(...ft)), r0(Math.min(...mt)), r0(Math.max(...mt)));
+  const mm = v => fmt(v, v < 10 ? 1 : 0);
+  const hn = S.obsC && [...S.obsC].reverse().find(o => o.hn !== null && o.hn !== undefined && o.time > end - 30 * HOUR);
+  const fn = hn && at(SITE.nivo.elev), fnH = fn ? [...fn.values()].filter(d => d.time > hn.time - 24 * HOUR && d.time <= hn.time) : [];
+  if (fnH.length >= 22) txt += ' ' + L('Neige fraîche prévue {0} cm ; mesurée {1} cm ({2}).', 'Fresh snow forecast {0} cm; measured {1} cm ({2}).', fmt(fnH.reduce((a, d) => a + (d.cm || 0), 0), 0), fmt(hn.hn, 0), SITE.nivo.name);
+  else {
+    const rr = hrs.filter(o => o.rr !== null && o.rr !== undefined);
+    if (rr.length >= 18) {
+      const pf = rr.reduce((a, o) => a + (fa.get(o.time).p || 0), 0), pm = rr.reduce((a, o) => a + o.rr, 0);
+      if (Math.max(pf, pm) >= 1) txt += ' ' + L('Précipitations prévues {0} mm ; mesurées {1} mm.', 'Precipitation forecast {0} mm; measured {1} mm.', mm(pf), mm(pm));
+    }
+  }
+  el.textContent = txt; el.hidden = false;
+}
 function renderNow() {
+  renderYesterday();
   const c = S.cons[BZ]; if (!c) return;
   const i = c.findIndex(d => d.time >= S.now - HOUR / 2); const d = c[Math.max(0, i)];
   const sum = S.cons[TZ][Math.max(0, i)];
@@ -903,6 +933,7 @@ async function main() {
   try {
     D.fetchCloudLayers().then(c => { S.clouds = c; if (S.mapReady && document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
     S.fc = D.applyCalibration(await D.fetchModels(), S.calib, S.now);
+    D.fetchPreviousDay(S.calib).then(p => { S.prev = p; renderYesterday(); }).catch(e => console.warn('previous day', e));
     computeConsensus(); computeBands();
     renderNow(); renderKpis48(); render48(); renderModels(); renderBulletin(); renderRunsToday();
     Promise.allSettled([histP, snowP, obsP]).then(([h, s]) => {
