@@ -1,13 +1,13 @@
 // Contact and legal notice (/contact/, /en/contact/, …): who runs the site, how to reach them, privacy, data credits.
 // One page per language; the footer line written into every page by stats() in build-pages links here.
 // CONTACT.user / domain: the email address (null: the page points to Instagram). contact@ is forwarded by Cloudflare Email Routing (20 Dec 2026).
-// CONTACT.address: the postal address for the § 18 MStV notice (owner, 20 Dec 2026).
+// CONTACT.address: postal address under the § 18 MStV line; removed at the owner's request (22 Dec 2026): keep null.
 // CONTACT.donate: the owner's donation page (Liberapay or GitHub Sponsors). Null: no donation link anywhere. When set, the
 // footer of every page and the contact page show one quiet link; the site stays non-commercial (donations only, 20 Dec 2026).
 import fs from 'node:fs'; import path from 'node:path';
 import { LANGS, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 
-export const CONTACT = { name: 'Hugues Lantuit', user: 'contact', domain: 'pistemeter.com', address: 'Tieckstr. 8, 10115 Berlin', instagram: 'pistemeter', donate: null };
+export const CONTACT = { name: 'Hugues Lantuit', user: 'contact', domain: 'pistemeter.com', address: null, instagram: 'pistemeter', donate: null };
 const IG = `https://www.instagram.com/${CONTACT.instagram}/`;
 
 export function buildContact({ esc, V, BASE, pages, stats }) {
