@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-13T10:57:00.124Z",
+ "generated": "2026-12-22T02:11:42.313Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.313,
-  "dT": -0.313,
-  "grad": 0.537,
-  "ddfW": 1.875,
+  "k": 1.363,
+  "dT": -0.25,
+  "grad": 0.475,
+  "ddfW": 1.75,
   "ddfS": 4.125,
-  "twMid": -0.75,
-  "tauCold": 33.75,
-  "rhoCold": 435
+  "twMid": -0.719,
+  "tauCold": 27.75,
+  "rhoCold": 430
  },
  "defaults": {
   "k": 1,
@@ -77,19 +77,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 213,
+   "observations": 243,
    "stations": 3
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 64.8,
-    "calibrated": 39.7
+    "default": 64.5,
+    "calibrated": 40.1
    },
    "live": {
-    "default": 27.4,
-    "calibrated": 19
+    "default": 27.2,
+    "calibrated": 18.8
    }
   },
   "heldOut": [
@@ -98,21 +98,21 @@
     "n": 206,
     "free": {
      "default": 85.1,
-     "calibrated": 35
+     "calibrated": 35.1
     },
     "live": {
      "default": 18.2,
      "calibrated": 17.3
     },
     "params": {
-     "k": 1.262,
-     "dT": 0.25,
-     "grad": 0.537,
-     "ddfW": 0.625,
+     "k": 1.238,
+     "dT": 0.375,
+     "grad": 0.588,
+     "ddfW": 0.438,
      "ddfS": 3.625,
      "twMid": -0.75,
      "tauCold": 24,
-     "rhoCold": 430
+     "rhoCold": 432.5
     }
    },
    {
@@ -120,21 +120,21 @@
     "n": 516,
     "free": {
      "default": 74.1,
-     "calibrated": 46.2
+     "calibrated": 48.1
     },
     "live": {
      "default": 28,
-     "calibrated": 16.6
+     "calibrated": 16.2
     },
     "params": {
-     "k": 1.25,
-     "dT": -0.688,
-     "grad": 0.8,
-     "ddfW": 3.313,
-     "ddfS": 4.375,
-     "twMid": -0.75,
+     "k": 1.337,
+     "dT": -0.125,
+     "grad": 0.738,
+     "ddfW": 1.813,
+     "ddfS": 4.25,
+     "twMid": -0.719,
      "tauCold": 24,
-     "rhoCold": 420
+     "rhoCold": 432.5
     }
    },
    {
@@ -142,21 +142,21 @@
     "n": 575,
     "free": {
      "default": 32.3,
-     "calibrated": 21.4
+     "calibrated": 22.5
     },
     "live": {
      "default": 13.5,
-     "calibrated": 10.8
+     "calibrated": 10.9
     },
     "params": {
-     "k": 1.275,
-     "dT": -0.688,
-     "grad": 0.588,
-     "ddfW": 2,
-     "ddfS": 4.25,
+     "k": 1.387,
+     "dT": -1.125,
+     "grad": 0.412,
+     "ddfW": 2.875,
+     "ddfS": 4.5,
      "twMid": -0.75,
      "tauCold": 24,
-     "rhoCold": 427.5
+     "rhoCold": 420
     }
    },
    {
@@ -164,33 +164,33 @@
     "n": 769,
     "free": {
      "default": 77.7,
-     "calibrated": 50.4
+     "calibrated": 50.1
     },
     "live": {
      "default": 38.1,
-     "calibrated": 26.3
+     "calibrated": 26.2
     },
     "params": {
-     "k": 1.225,
-     "dT": -0.813,
-     "grad": 0.563,
+     "k": 1.2,
+     "dT": -0.875,
+     "grad": 0.6,
      "ddfW": 4.875,
-     "ddfS": 5,
-     "twMid": 0.281,
+     "ddfS": 5.125,
+     "twMid": 0.25,
      "tauCold": 24,
      "rhoCold": 420
     }
    },
    {
     "winter": "2026-27",
-    "n": 213,
+    "n": 243,
     "free": {
-     "default": 7.9,
-     "calibrated": 11.7
+     "default": 10,
+     "calibrated": 12.1
     },
     "live": {
-     "default": 7.4,
-     "calibrated": 8.6
+     "default": 7.8,
+     "calibrated": 9.5
     },
     "params": {
      "k": 1.288,
@@ -215,8 +215,8 @@
      "name": "Wildsee",
      "z": 2468,
      "n": 206,
-     "rmse": 28.9,
-     "bias": -17.1
+     "rmse": 29.5,
+     "bias": -17.6
     }
    ]
   },
@@ -228,16 +228,16 @@
      "name": "Wildsee",
      "z": 2468,
      "n": 258,
-     "rmse": 28.6,
-     "bias": 21.7
+     "rmse": 28.2,
+     "bias": 21.4
     },
     {
      "id": "TAM3",
      "name": "Schaftäli",
      "z": 2166,
      "n": 258,
-     "rmse": 24.4,
-     "bias": 18.7
+     "rmse": 25.4,
+     "bias": 19.8
     }
    ]
   },
@@ -257,16 +257,16 @@
      "name": "Wildsee",
      "z": 2468,
      "n": 257,
-     "rmse": 15.4,
-     "bias": 9
+     "rmse": 15,
+     "bias": 8.6
     },
     {
      "id": "TAM3",
      "name": "Schaftäli",
      "z": 2166,
      "n": 257,
-     "rmse": 26.1,
-     "bias": 15.3
+     "rmse": 26.6,
+     "bias": 15.8
     }
    ]
   },
@@ -279,23 +279,23 @@
      "z": 556,
      "n": 255,
      "rmse": 2.3,
-     "bias": -0.3
+     "bias": -0.2
     },
     {
      "id": "TAM2",
      "name": "Wildsee",
      "z": 2468,
      "n": 257,
-     "rmse": 57.4,
-     "bias": -36.6
+     "rmse": 57.8,
+     "bias": -36.9
     },
     {
      "id": "TAM3",
      "name": "Schaftäli",
      "z": 2166,
      "n": 257,
-     "rmse": 12.1,
-     "bias": 5.3
+     "rmse": 12.5,
+     "bias": 5.9
     }
    ]
   },
@@ -306,25 +306,25 @@
      "id": "CHU",
      "name": "Chur",
      "z": 556,
-     "n": 73,
-     "rmse": 0.8,
+     "n": 81,
+     "rmse": 0.7,
      "bias": -0.2
     },
     {
      "id": "TAM2",
      "name": "Wildsee",
      "z": 2468,
-     "n": 70,
-     "rmse": 13.2,
-     "bias": 9.1
+     "n": 81,
+     "rmse": 12.7,
+     "bias": 7.8
     },
     {
      "id": "TAM3",
      "name": "Schaftäli",
      "z": 2166,
-     "n": 70,
-     "rmse": 6.9,
-     "bias": 2.8
+     "n": 81,
+     "rmse": 7.9,
+     "bias": 2.4
     }
    ]
   }
