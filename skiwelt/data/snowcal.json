@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:03:50.752Z",
+ "generated": "2026-12-22T09:22:21.866Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -70,6 +70,15 @@
    "aspect": null,
    "km": 16.9,
    "weight": 0.24
+  },
+  {
+   "id": "norderbergalm",
+   "name": "Norderbergalm",
+   "z": 1405,
+   "slope": 0,
+   "aspect": null,
+   "km": 12,
+   "weight": 0.37
   }
  ],
  "winters": [
@@ -95,7 +104,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 311,
+   "observations": 340,
    "stations": 5
   }
  ],
@@ -103,11 +112,11 @@
   "rmseCm": {
    "free": {
     "default": 6.5,
-    "calibrated": 6.8
+    "calibrated": 6.9
    },
    "live": {
     "default": 4.1,
-    "calibrated": 3.7
+    "calibrated": 3.8
    }
   },
   "heldOut": [
@@ -123,14 +132,14 @@
      "calibrated": 3.4
     },
     "params": {
-     "k": 1.125,
-     "dT": 0.188,
+     "k": 1.113,
+     "dT": 0.125,
      "grad": 0,
-     "ddfW": 1.125,
+     "ddfW": 1.188,
      "ddfS": 3.875,
-     "twMid": 0.438,
-     "tauCold": 135,
-     "rhoCold": 347.5
+     "twMid": 0.469,
+     "tauCold": 131.25,
+     "rhoCold": 345
     }
    },
    {
@@ -138,21 +147,21 @@
     "n": 1075,
     "free": {
      "default": 3.4,
-     "calibrated": 8.8
+     "calibrated": 9.2
     },
     "live": {
      "default": 3.4,
-     "calibrated": 3.1
+     "calibrated": 3.7
     },
     "params": {
-     "k": 1.212,
-     "dT": 0.063,
-     "grad": 0.087,
-     "ddfW": 0.813,
+     "k": 1.163,
+     "dT": 0.313,
+     "grad": 0.1,
+     "ddfW": 0.188,
      "ddfS": 3.625,
-     "twMid": 0.563,
-     "tauCold": 116.25,
-     "rhoCold": 350
+     "twMid": 0.438,
+     "tauCold": 108.75,
+     "rhoCold": 347.5
     }
    },
    {
@@ -201,14 +210,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 311,
+    "n": 340,
     "free": {
-     "default": 1.6,
+     "default": 1.7,
      "calibrated": 1.5
     },
     "live": {
      "default": 1.5,
-     "calibrated": 1.4
+     "calibrated": 1.5
     },
     "params": {
      "k": 1.113,
@@ -412,15 +421,15 @@
      "id": "12216",
      "name": "Hahnenkamm-Sonnenrast",
      "z": 1667,
-     "n": 65,
-     "rmse": 4.7,
-     "bias": -1.9
+     "n": 74,
+     "rmse": 5.1,
+     "bias": -2.4
     },
     {
      "id": "214",
      "name": "Söll",
      "z": 697,
-     "n": 58,
+     "n": 59,
      "rmse": 0.4,
      "bias": 0
     },
@@ -428,7 +437,7 @@
      "id": "9019",
      "name": "Söll",
      "z": 697,
-     "n": 58,
+     "n": 59,
      "rmse": 0.4,
      "bias": 0
     },
@@ -436,16 +445,16 @@
      "id": "118",
      "name": "Kitzbühel",
      "z": 772,
-     "n": 65,
-     "rmse": 1,
+     "n": 74,
+     "rmse": 1.1,
      "bias": -0.3
     },
     {
      "id": "12203",
      "name": "Kitzbühel",
      "z": 772,
-     "n": 65,
-     "rmse": 1,
+     "n": 74,
+     "rmse": 1.1,
      "bias": -0.3
     }
    ]
