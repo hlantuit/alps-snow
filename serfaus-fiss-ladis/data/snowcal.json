@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-13T19:57:43.627Z",
+ "generated": "2026-12-22T13:03:41.589Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.1,
-  "dT": -0.688,
+  "k": 1.113,
+  "dT": -0.75,
   "grad": 0,
-  "ddfW": 0.563,
-  "ddfS": 5.125,
-  "twMid": 0.813,
+  "ddfW": 0.625,
+  "ddfS": 5,
+  "twMid": 0.781,
   "tauCold": 116.25,
   "rhoCold": 350
  },
@@ -61,6 +61,69 @@
    "aspect": null,
    "km": 12,
    "weight": 0.37
+  },
+  {
+   "id": "fiss_hd",
+   "name": "Fiss",
+   "z": 1506,
+   "slope": 0,
+   "aspect": null,
+   "km": 2.6,
+   "weight": 0.8
+  },
+  {
+   "id": "fiss",
+   "name": "Fiss",
+   "z": 2097,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.7,
+   "weight": 0.73
+  },
+  {
+   "id": "plojen",
+   "name": "Plojen",
+   "z": 2065,
+   "slope": 0,
+   "aspect": null,
+   "km": 4.1,
+   "weight": 0.71
+  },
+  {
+   "id": "fiss_urgtal",
+   "name": "Fiss Urgtal",
+   "z": 1855,
+   "slope": 0,
+   "aspect": null,
+   "km": 6.3,
+   "weight": 0.59
+  },
+  {
+   "id": "serfaus",
+   "name": "Serfaus Masner",
+   "z": 2491,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.8,
+   "weight": 0.44
+  },
+  {
+   "id": "medrig",
+   "name": "Medrig-Zeinis",
+   "z": 1985,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.7,
+   "weight": 0.41
+  },
+  {
+   "id": "falkaunsalpe",
+   "name": "Falkaunsalpe",
+   "z": 2038,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.6,
+   "weight": 0.35
   }
  ],
  "winters": [
@@ -86,14 +149,14 @@
   },
   {
    "winter": "2026-27",
-   "observations": 268,
+   "observations": 304,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 6.6,
+    "default": 6.7,
     "calibrated": 3.7
    },
    "live": {
@@ -114,13 +177,13 @@
      "calibrated": 2.2
     },
     "params": {
-     "k": 1.125,
-     "dT": -0.688,
+     "k": 1.137,
+     "dT": -0.875,
      "grad": 0,
-     "ddfW": 0.563,
+     "ddfW": 0.688,
      "ddfS": 5.25,
-     "twMid": 0.781,
-     "tauCold": 120,
+     "twMid": 0.719,
+     "tauCold": 116.25,
      "rhoCold": 350
     }
    },
@@ -151,21 +214,21 @@
     "n": 806,
     "free": {
      "default": 7.2,
-     "calibrated": 2.8
+     "calibrated": 2.7
     },
     "live": {
      "default": 2.2,
      "calibrated": 1.8
     },
     "params": {
-     "k": 1.113,
+     "k": 1.087,
      "dT": -0.75,
      "grad": 0,
-     "ddfW": 0.688,
+     "ddfW": 0.625,
      "ddfS": 5.125,
      "twMid": 0.781,
      "tauCold": 112.5,
-     "rhoCold": 352.5
+     "rhoCold": 350
     }
    },
    {
@@ -173,33 +236,33 @@
     "n": 812,
     "free": {
      "default": 6.1,
-     "calibrated": 4.5
+     "calibrated": 4.6
     },
     "live": {
      "default": 3.2,
      "calibrated": 2.9
     },
     "params": {
-     "k": 1.1,
-     "dT": -0.688,
+     "k": 1.125,
+     "dT": -0.75,
      "grad": 0,
-     "ddfW": 0.625,
-     "ddfS": 5.25,
-     "twMid": 0.813,
+     "ddfW": 0.75,
+     "ddfS": 5.125,
+     "twMid": 0.844,
      "tauCold": 112.5,
      "rhoCold": 350
     }
    },
    {
     "winter": "2026-27",
-    "n": 268,
+    "n": 304,
     "free": {
-     "default": 3.1,
+     "default": 4.4,
      "calibrated": 2.2
     },
     "live": {
      "default": 2.4,
-     "calibrated": 2.3
+     "calibrated": 2.2
     },
     "params": {
      "k": 1.087,
@@ -225,7 +288,7 @@
      "z": 1330,
      "n": 188,
      "rmse": 3.9,
-     "bias": 1.5
+     "bias": 1.4
     },
     {
      "id": "17102",
@@ -233,7 +296,7 @@
      "z": 1330,
      "n": 188,
      "rmse": 3.9,
-     "bias": 1.5
+     "bias": 1.4
     },
     {
      "id": "50",
@@ -261,16 +324,16 @@
      "name": "Nauders",
      "z": 1330,
      "n": 205,
-     "rmse": 4.5,
-     "bias": 1.6
+     "rmse": 4.6,
+     "bias": 1.7
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 205,
-     "rmse": 4.5,
-     "bias": 1.6
+     "rmse": 4.6,
+     "bias": 1.7
     },
     {
      "id": "50",
@@ -298,7 +361,7 @@
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 3.9,
+     "rmse": 4,
      "bias": -2.2
     },
     {
@@ -306,7 +369,7 @@
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 3.9,
+     "rmse": 4,
      "bias": -2.2
     },
     {
@@ -351,7 +414,7 @@
      "name": "Landeck",
      "z": 796,
      "n": 204,
-     "rmse": 2.7,
+     "rmse": 2.6,
      "bias": -0.4
     },
     {
@@ -359,7 +422,7 @@
      "name": "Landeck",
      "z": 796,
      "n": 204,
-     "rmse": 2.7,
+     "rmse": 2.6,
      "bias": -0.4
     }
    ]
@@ -371,33 +434,33 @@
      "id": "121",
      "name": "Nauders",
      "z": 1330,
-     "n": 67,
-     "rmse": 1.2,
-     "bias": -0.1
+     "n": 76,
+     "rmse": 1.8,
+     "bias": -0.5
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
-     "n": 67,
-     "rmse": 1.2,
-     "bias": -0.1
+     "n": 76,
+     "rmse": 1.8,
+     "bias": -0.5
     },
     {
      "id": "50",
      "name": "Landeck",
      "z": 796,
-     "n": 67,
-     "rmse": 2.6,
-     "bias": -0.6
+     "n": 76,
+     "rmse": 2.4,
+     "bias": -0.5
     },
     {
      "id": "14403",
      "name": "Landeck",
      "z": 796,
-     "n": 67,
-     "rmse": 2.6,
-     "bias": -0.6
+     "n": 76,
+     "rmse": 2.4,
+     "bias": -0.5
     }
    ]
   }
