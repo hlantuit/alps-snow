@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-13T16:50:14.434Z",
+ "generated": "2026-12-22T07:21:22.744Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.087,
-  "dT": -0.313,
+  "k": 1.05,
+  "dT": -1,
   "grad": 0,
-  "ddfW": 0.1,
-  "ddfS": 5.125,
-  "twMid": -0.094,
-  "tauCold": 138.75,
-  "rhoCold": 340
+  "ddfW": 0.875,
+  "ddfS": 4.5,
+  "twMid": 0.219,
+  "tauCold": 146.25,
+  "rhoCold": 350
  },
  "defaults": {
   "k": 1,
@@ -70,6 +70,24 @@
    "aspect": null,
    "km": 16.7,
    "weight": 0.25
+  },
+  {
+   "id": "hochhoerndl",
+   "name": "Hochhörndl",
+   "z": 1769,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.2,
+   "weight": 0.55
+  },
+  {
+   "id": "fieberbrunn_reckmoos",
+   "name": "Fieberbrunn-Reckmoos",
+   "z": 1379,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.8,
+   "weight": 0.52
   }
  ],
  "winters": [
@@ -95,18 +113,18 @@
   },
   {
    "winter": "2026-27",
-   "observations": 259,
+   "observations": 304,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 11.5,
-    "calibrated": 10.7
+    "default": 11.7,
+    "calibrated": 10.6
    },
    "live": {
-    "default": 5.4,
+    "default": 5.5,
     "calibrated": 5
    }
   },
@@ -116,21 +134,21 @@
     "n": 972,
     "free": {
      "default": 7.8,
-     "calibrated": 5
+     "calibrated": 6.3
     },
     "live": {
      "default": 4.6,
-     "calibrated": 4.7
+     "calibrated": 4.4
     },
     "params": {
-     "k": 1.163,
-     "dT": -0.375,
+     "k": 1.137,
+     "dT": -1,
      "grad": 0,
-     "ddfW": 0.25,
-     "ddfS": 4,
-     "twMid": -0.156,
+     "ddfW": 1.25,
+     "ddfS": 2.875,
+     "twMid": 0.438,
      "tauCold": 142.5,
-     "rhoCold": 337.5
+     "rhoCold": 355
     }
    },
    {
@@ -138,21 +156,21 @@
     "n": 1079,
     "free": {
      "default": 9.3,
-     "calibrated": 14.5
+     "calibrated": 13.2
     },
     "live": {
      "default": 4.6,
-     "calibrated": 4.5
+     "calibrated": 4.6
     },
     "params": {
      "k": 1.087,
-     "dT": -1,
-     "grad": 0.013,
-     "ddfW": 0.75,
-     "ddfS": 5.5,
-     "twMid": 0.875,
+     "dT": -0.938,
+     "grad": 0,
+     "ddfW": 0.563,
+     "ddfS": 5.75,
+     "twMid": 0.594,
      "tauCold": 108.75,
-     "rhoCold": 360
+     "rhoCold": 362.5
     }
    },
    {
@@ -167,12 +185,12 @@
      "calibrated": 4.4
     },
     "params": {
-     "k": 1.075,
+     "k": 1.063,
      "dT": -0.938,
      "grad": 0,
-     "ddfW": 1.813,
+     "ddfW": 1.875,
      "ddfS": 4.25,
-     "twMid": 0.594,
+     "twMid": 0.75,
      "tauCold": 138.75,
      "rhoCold": 352.5
     }
@@ -182,33 +200,33 @@
     "n": 1047,
     "free": {
      "default": 13.1,
-     "calibrated": 11
+     "calibrated": 10.8
     },
     "live": {
      "default": 7.3,
-     "calibrated": 6.4
+     "calibrated": 6.2
     },
     "params": {
-     "k": 1.075,
+     "k": 1,
      "dT": -1,
      "grad": 0.025,
-     "ddfW": 1.063,
-     "ddfS": 5,
-     "twMid": 0.188,
-     "tauCold": 142.5,
-     "rhoCold": 347.5
+     "ddfW": 0.938,
+     "ddfS": 4.75,
+     "twMid": 0.5,
+     "tauCold": 146.25,
+     "rhoCold": 350
     }
    },
    {
     "winter": "2026-27",
-    "n": 259,
+    "n": 304,
     "free": {
-     "default": 5.3,
-     "calibrated": 5
+     "default": 10,
+     "calibrated": 9.1
     },
     "live": {
-     "default": 3.9,
-     "calibrated": 3.5
+     "default": 6,
+     "calibrated": 5.7
     },
     "params": {
      "k": 1.15,
@@ -233,40 +251,40 @@
      "name": "Saalbach",
      "z": 975,
      "n": 218,
-     "rmse": 3.3,
-     "bias": -0.3
+     "rmse": 3.2,
+     "bias": 0
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
      "n": 218,
-     "rmse": 3.3,
-     "bias": -0.3
+     "rmse": 3.2,
+     "bias": 0
     },
     {
      "id": "178",
      "name": "Hochfilzen",
      "z": 971,
      "n": 184,
-     "rmse": 6.1,
-     "bias": 2
+     "rmse": 5.4,
+     "bias": 2.4
     },
     {
      "id": "12351",
      "name": "Hochfilzen",
      "z": 971,
      "n": 184,
-     "rmse": 6.1,
-     "bias": 2
+     "rmse": 5.4,
+     "bias": 2.4
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 168,
-     "rmse": 5.1,
-     "bias": 2.5
+     "rmse": 8.1,
+     "bias": 4
     }
    ]
   },
@@ -278,40 +296,40 @@
      "name": "Saalbach",
      "z": 975,
      "n": 211,
-     "rmse": 7.5,
-     "bias": 3.3
+     "rmse": 8.4,
+     "bias": 4.5
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
      "n": 211,
-     "rmse": 7.5,
-     "bias": 3.3
+     "rmse": 8.4,
+     "bias": 4.5
     },
     {
      "id": "178",
      "name": "Hochfilzen",
      "z": 971,
      "n": 219,
-     "rmse": 6.5,
-     "bias": 2.1
+     "rmse": 6.7,
+     "bias": 3.2
     },
     {
      "id": "12351",
      "name": "Hochfilzen",
      "z": 971,
      "n": 219,
-     "rmse": 6.5,
-     "bias": 2.1
+     "rmse": 6.7,
+     "bias": 3.2
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 219,
-     "rmse": 7.7,
-     "bias": 3.6
+     "rmse": 6.3,
+     "bias": 2.9
     }
    ]
   },
@@ -323,40 +341,40 @@
      "name": "Saalbach",
      "z": 975,
      "n": 154,
-     "rmse": 5.3,
-     "bias": -3.2
+     "rmse": 7.8,
+     "bias": -5.1
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
      "n": 154,
-     "rmse": 5.3,
-     "bias": -3.2
+     "rmse": 7.8,
+     "bias": -5.1
     },
     {
      "id": "178",
      "name": "Hochfilzen",
      "z": 971,
      "n": 210,
-     "rmse": 3.9,
-     "bias": -0.7
+     "rmse": 4.2,
+     "bias": -2.2
     },
     {
      "id": "12351",
      "name": "Hochfilzen",
      "z": 971,
      "n": 210,
-     "rmse": 3.9,
-     "bias": -0.7
+     "rmse": 4.2,
+     "bias": -2.2
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 189,
-     "rmse": 3.1,
-     "bias": 1.2
+     "rmse": 2.6,
+     "bias": 0.4
     }
    ]
   },
@@ -368,40 +386,40 @@
      "name": "Saalbach",
      "z": 975,
      "n": 209,
-     "rmse": 9.8,
-     "bias": -5
+     "rmse": 12.4,
+     "bias": -6.9
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
      "n": 209,
-     "rmse": 9.8,
-     "bias": -5
+     "rmse": 12.4,
+     "bias": -6.9
     },
     {
      "id": "178",
      "name": "Hochfilzen",
      "z": 971,
      "n": 209,
-     "rmse": 7.1,
-     "bias": 0.3
+     "rmse": 7.2,
+     "bias": -1.5
     },
     {
      "id": "12351",
      "name": "Hochfilzen",
      "z": 971,
      "n": 209,
-     "rmse": 7.1,
-     "bias": 0.3
+     "rmse": 7.2,
+     "bias": -1.5
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 211,
-     "rmse": 3.4,
-     "bias": 0.1
+     "rmse": 4.2,
+     "bias": -0.2
     }
    ]
   },
@@ -412,41 +430,41 @@
      "id": "83",
      "name": "Saalbach",
      "z": 975,
-     "n": 45,
-     "rmse": 2.9,
-     "bias": -1.5
+     "n": 54,
+     "rmse": 2.3,
+     "bias": -0.4
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
-     "n": 45,
-     "rmse": 2.9,
-     "bias": -1.5
+     "n": 54,
+     "rmse": 2.3,
+     "bias": -0.4
     },
     {
      "id": "178",
      "name": "Hochfilzen",
      "z": 971,
-     "n": 62,
-     "rmse": 7.8,
-     "bias": -2.9
+     "n": 71,
+     "rmse": 11.1,
+     "bias": -5.3
     },
     {
      "id": "12351",
      "name": "Hochfilzen",
      "z": 971,
-     "n": 62,
-     "rmse": 7.8,
-     "bias": -2.9
+     "n": 71,
+     "rmse": 11.1,
+     "bias": -5.3
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
-     "n": 45,
-     "rmse": 2.4,
-     "bias": -0.7
+     "n": 54,
+     "rmse": 2.9,
+     "bias": 0.1
     }
    ]
   }
