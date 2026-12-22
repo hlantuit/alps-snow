@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T00:50:16.741Z",
+ "generated": "2026-12-22T19:04:50.855Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -43,6 +43,78 @@
    "aspect": null,
    "km": 11,
    "weight": 0.4
+  },
+  {
+   "id": "soelden_hd",
+   "name": "Sölden",
+   "z": 1382,
+   "slope": 0,
+   "aspect": null,
+   "km": 0.7,
+   "weight": 0.94
+  },
+  {
+   "id": "bartigesboedele",
+   "name": "Bartiges Bödele",
+   "z": 2104,
+   "slope": 0,
+   "aspect": null,
+   "km": 1.9,
+   "weight": 0.85
+  },
+  {
+   "id": "giggijoch",
+   "name": "Giggijoch",
+   "z": 2532,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.2,
+   "weight": 0.76
+  },
+  {
+   "id": "stubaiergletscher",
+   "name": "Eissee",
+   "z": 2620,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.4,
+   "weight": 0.46
+  },
+  {
+   "id": "obergurgl_sonn",
+   "name": "Sonnbergalm",
+   "z": 2529,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.3,
+   "weight": 0.43
+  },
+  {
+   "id": "dresdnerhuette",
+   "name": "Dresdner Hütte",
+   "z": 2290,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.9,
+   "weight": 0.4
+  },
+  {
+   "id": "gries_im_sulztal",
+   "name": "Gries im Sulztal",
+   "z": 1585,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.7,
+   "weight": 0.38
+  },
+  {
+   "id": "rifflsee",
+   "name": "Rifflsee Talstation Grubenkopf",
+   "z": 2227,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.2,
+   "weight": 0.36
   }
  ],
  "winters": [
@@ -68,7 +140,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 144,
+   "observations": 160,
    "stations": 2
   }
  ],
@@ -96,14 +168,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.5,
+     "k": 1.512,
      "dT": -0.188,
-     "grad": 0.425,
+     "grad": 0.4,
      "ddfW": 0.1,
-     "ddfS": 5.375,
+     "ddfS": 4.875,
      "twMid": -0.719,
-     "tauCold": 45,
-     "rhoCold": 280
+     "tauCold": 27.75,
+     "rhoCold": 272.5
     }
    },
    {
@@ -174,14 +246,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 144,
+    "n": 160,
     "free": {
-     "default": 18.3,
-     "calibrated": 18.3
+     "default": 21.4,
+     "calibrated": 21.4
     },
     "live": {
-     "default": 6.1,
-     "calibrated": 6.1
+     "default": 6,
+     "calibrated": 6
     },
     "params": {
      "k": 1,
@@ -272,17 +344,17 @@
      "id": "184",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 72,
-     "rmse": 18.3,
-     "bias": -14
+     "n": 80,
+     "rmse": 21.4,
+     "bias": -16.6
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 72,
-     "rmse": 18.3,
-     "bias": -14
+     "n": 80,
+     "rmse": 21.4,
+     "bias": -16.6
     }
    ]
   }
