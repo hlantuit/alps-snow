@@ -1,0 +1,52 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Lac,red,349,,Lac,,red,,name,high,match,31670143
+L'Évêque,black,1220,skiroute,L'évêque,,black,,name,high,match,31670637
+Bédina,black,752,,Bédina,,black,,name,high,match,48425578 48425799 1420837172 1420837175
+Russule,blue,707,,Russule,,blue,,name,high,match,48425796 673895425
+Souchette Inférieure,green,2143,,Souchette inférieure,,green,,name,high,match,48425797 48425798 48435354 294941280 365633850 855639361 974832560 974832561 1371061873 1371061875
+Souchette Supérieure,blue,555,,Souchette supérieure,,blue,,name,high,match,48435226 365633851 855639362 1086264283 1372624579
+P'tits Loups,green,225,,P'tits Loups,,green,,name,high,match,48435658
+Bolet,red,672,,Bolet,,red,,name,high,match,48435660
+Cabris,blue,814,abandoned,Cabris,,blue,,name,high,match,48435945 352030413 673895428 1421576767
+Girolle Inférieure,blue,810,,Girolle inférieure,,blue,,name,high,match,48435959 1354504069 1354504070 1354504071
+Rosée des Prés,blue,2872,,Rosée des prés,,blue,,name,high,match,48714780 682131075
+Chanterelle Pleynet Rouge,red,502,,Chanterelle Pleynet rouge,,red,,name,high,match,48714782
+Vallons du Pra,black,4074,,Vallons du Pra,,black,,name,high,match,50948059 102867826 858843781
+Jas du Lièvre,red,1167,,Jas du lièvre,,red,,name,high,match,99552967
+Ardoisière,red,445,,Ardoisière,,red,,name,high,match,160387535
+Charbonnière,blue,860,,Charbonnière,,blue,,name,high,match,244704875 294813798 294813799 1090457805 1163038488 1372624625 1372624626
+Balcon,green,400,,Balcon,,green,,name,high,match,294813806
+Rhodos,black,904,skiroute,Rhodos,,black,,name,high,match,294813810 858843784
+Roche Noire,red,1419,,Roche noire,,red,,name,high,match,294813811
+Cèpe,blue,945,,Cèpe,,blue,,name,high,match,343184403
+Jasse,black,735,skiroute,Jasse,,black,,name,high,match,343426102
+Pouta Inférieure,red,902,,Pouta inférieure,,red,,name,high,match,343426103 365633849
+Oursière,blue,1797,,Oursière,,blue,,name,high,match,475654710 559878028 763235981
+Plan du Pra,black,1327,,Plan du Pra,,black,,name,high,match,609795074 673893880
+Girolle Supérieure,red,177,,Girolle supérieure,,red,,name,high,match,682131072
+La Biche,blue,1203,,La Biche,,blue,,name,high,match,755582881 787916640
+Pouta Supérieure,black,405,,Pouta supérieure,,black,,name,high,match,1020975903
+,,,,Plan du Pra inférieure,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Oursière inférieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Oursière supérieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Plan du Pra supérieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Parcours de la taupe,,green,,,high,"official, missing in our data",
+,,,,Parcours de l'écureuil,,blue,,,high,"official, missing in our data",
+,,,,Blanchons,,green,,,high,"official, missing in our data",
+,,,,Chanterelle Pipay,,green,,,high,"official, missing in our data",
+,,,,Marcassins,,green,,,high,"official, missing in our data",
+,,,,Mataru inférieure,,red,,,high,"official, missing in our data",
+,,,,Mataru supérieure,,red,,,high,"official, missing in our data",
+,,,,Chanterelle Pleynet verte,,green,,,high,"official, missing in our data",
+,,,,Oursons,,green,,,high,"official, missing in our data",
+,,,,Coulemelle inférieure,,blue,,,high,"official, missing in our data",
+,,,,Coulemelle supérieure,,blue,,,high,"official, missing in our data",
+,,,,Crêt Granier,,blue,,,high,"official, missing in our data",
+,,,,Chanterelle Prapoutel,,green,,,high,"official, missing in our data",
+,,,,Plan,,green,,,high,"official, missing in our data",
+,,,,Armillaire inférieure,,red,,,high,"official, missing in our data",
+,,,,Armillaire supérieure,,red,,,high,"official, missing in our data",
+,,,,Chamois Supérieure,,red,,,high,"official, missing in our data",
+,,,,Chamois inférieure,,red,,,high,"official, missing in our data",
+,,,,Clapierre inférieure,,red,,,high,"official, missing in our data",
+,,,,Clapierre supérieure,,red,,,high,"official, missing in our data",

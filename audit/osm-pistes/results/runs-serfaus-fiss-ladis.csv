@@ -1,0 +1,130 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Südabfahrt,blue,1864,,Südabfahrt,89,blue,,name,high,match,22329097 22329124 49430418 209268356 260347717
+Mittelabfahrt,blue,2567,,Mittelabfahrt,90,blue,,name,high,match,22329098 609420058 1016896169 1054180974 1312661607
+Waldabfahrt,red,2440,,Waldabfahrt Serfaus,92,red,,ref,high,match,22329134 1026918198 1026918199 1243994676 1580301748
+Scheidabfahrt,red,1620,,Scheidabfahrt,121,red,,name,high,match,24403159 1486163393
+Obere Scheidabfahrt,black,1427,,Obere Scheidabfahrt,116,black,,name,high,match,24403162
+Planseggabfahrt,red,1864,,Planseggabfahrt,108,red,,name,high,match,24403169 1032018676
+110 - Kerbboden,red,775,,,,,,,,not on official source,24403170
+Albkopfabfahrt,red,897,,Alpkopfabfahrt,96,red,,fuzzy,high,match,24403175 1012690309 1012707815 1580301749
+Gampenabfahrt,blue,513,,Gampenabfahrt,99,blue,,name,high,match,24403177 1016896168
+Bärenpiste,blue,887,,,,,,,,not on official source,24403255 24403259
+Stierlerhüttenabfahrt,blue,282,,Stierlehütteabfahrt,98,blue,,fuzzy,high,match,24403256 815632907
+Puinzabfahrt,red,557,,Puinzabfahrt,75,red,,name,high,match,24403310
+Sattel-Süd-Serfaus,blue,2063,,Sattel-Süd-Serfaus,85,blue,,name,high,match,24403311 49430419 111529273 209266676
+Trujeabfahrt,red,1975,,Trujeabfahrt,129,red,,name,high,match,29462613 33630102 1014016359 1043670503
+Waldabfahrt,red,1574,,Waldabfahrt Waldbahn,70,red,,ref,high,match,29462961 209266699 390047129 777908304 1037341664
+Schöngampabfahrt,red,1517,,Schöngampabfahrt,18,red,,name,high,match,33078660
+Winkelabfahrt,blue,683,,Winklabfahrt,6,blue,,fuzzy,high,match,33078663 245926505
+Jöchlpiste,blue,1025,,Jöchlpiste,20,blue,,name,high,match,33085121 209254713 1026959379
+Plazörabfahrt,red,1749,,Plazörabfahrt,21,red,,name,high,match,33085123 33085140 52918118 209253505
+Urgabfahrt,red,2070,,Urgabfahrt,28,red,,name,high,match,33085133 209217325 1014122479
+Zwölferabfahrt,red,1474,,,,,,,,not on official source,33085137 209253518
+Gfallabfahrt,black,730,,Gfallabfahrt,67,black,,name,high,match,33085151
+Zwischenholzabfahrt,red,819,,Zwischenholzabfahrt,50,red,,name,high,match,33085154 1016896176 1034312417
+Möser-Wonne,blue,690,,,,,,,,not on official source,33085156
+Sattel-Süd Abfahrt,red,712,,Sattel-Süd Abfahrt,74,red,,name,high,match,33085157 1486285787
+Rastabfahrt,blue,1007,,Rastabfahrt,65,blue,,name,high,match,33085158 49430424 52915319 209266679 209266695 209266703 1014039478 1014039481 1014039483 1027694980
+Langwieseabfahrt,red,1339,,Langwieseabfahrt,49,red,,name,high,match,33085162 33085164 1580300146
+Pezid-Abfahrt,black,1104,,Pezid-Abfahrt,143,black,,name,high,match,33630091
+Arzköpflabfahrt,red,1650,,Arzköpflabfahrt,123,red,,name,high,match,33630099 37482449 1016922665 1034468533
+Böderkopfabfahrt,red,1262,,Böderkopfabfahrt,122,red,,name,high,match,33630100 209272372
+Tscheinabfahrt,black,1095,,Tscheinabfahrt,126,black,,name,high,match,33630103
+Fissabfahrt,blue,790,,Fissabfahrt,72,blue,,name,high,match,33630104 198189008 209266678 209266697 1014028382 1014039486 1037341665
+Möseralmabfahrt,blue,1755,,Möseralmabfahrt,64,blue,,name,high,match,37847494 1014039480
+Westhang,red,660,,Westhang,19,red,,name,high,match,46613915 209217323
+Gondeabfahrt,red,1355,,Gondeabfahrt,68,red,,name,high,match,49430412 1014039485
+Harbalobabfahrt,red,1444,,Harbalobabfahrt,81,red,,name,high,match,49430415 52908102 725105597
+Zanbodenabfahrt,blue,195,,Zanbodenabfahrt,105,blue,,name,high,match,49430416 725105592 725105593
+Königsleithe-Abfahrt,red,1025,,Königsleithe-Abfahrt,84,red,,name,high,match,49430417
+Puinzabfahrt,red,225,,Puinzabfahrt,75,red,,name,high,match,49430423
+Direttissima,black,830,,Direttissima,56,black,,name,high,match,49430428
+Schönjochabfahrt,red,2009,,Schönjochabfahrt,52,red,,name,high,match,49430429 1014039488
+Schönjochabfahrt West,red,985,,Schönjochabfahrt West,55,black,,name,high,colour differs,49430431
+Schönjochabfahrt West,black,1074,,Schönjochabfahrt West,55,black,,name,high,match,49430432
+Peischlkopfabfahrt,red,1585,,Peischlkopfabfahrt,133,red,,name,high,match,49605402 51824741
+Ladisabfahrt,blue,2222,,Ladisabfahrt,1,blue,,name,high,match,50831976
+Poschiabfahrt,blue,319,,Poschiabfahrt,5,blue,,name,high,match,50831978
+Almabfahrt,red,1554,,Almabfahrt,22,red,,name,high,match,50831979 209217318
+Extrem,black,583,,,,,,,,not on official source,51011263
+Lazidabfahrt,black,924,,Lazidabfahrt,124,black,,name,high,match,51824730 51824744 51824745 1498308299
+Peischlkopfabfahrt,black,620,,Peischlkopfabfahrt,133,red,,name,high,colour differs,51824747
+Hohe-Pleis-Abfahrt,black,755,,Hohe-Pleis-Abfahrt,128,black,,name,high,match,51824749
+Gampleabfahrt,blue,400,,Gampleabfahrt,130,blue,,name,high,match,51824751
+110 - Kerbboden,black,247,,Kerbabfahrt,110,black,,ref,high,match,51824752
+Moosabfahrt,red,539,,Moosabfahrt,138,red,,name,high,match,52891549 1016257860
+Lawensabfahrt,blue,2415,,Lawensabfahrt,131,blue,,name,high,match,52893630 1026914400
+Skiweg Laustal,blue,1619,,,,,,,,not on official source,52901109 702230173 1014016363 1584210377
+Seableabfahrt,red,1780,,Seablesabfahrt,104,red,,fuzzy,high,match,52907519 725105596
+Kerbbodenbabfahrt,red,1664,,Kerbbodenabfahrt,60,red,,fuzzy,high,match,52908097
+Sattelabfahrt,red,1067,,Sattelabfahrt,73,red,,name,high,match,52908103 264584265 1486285786
+Wonneabfahrt,red,1149,,Wonneabfahrt,51,red,,name,high,match,52916150
+Zanbodenabfahrt,blue,1375,,Zanbodenabfahrt,105,blue,,name,high,match,111529270 725105595 1013020753
+Seableabfahrt,blue,755,,Seablesabfahrt,104,red,,fuzzy,high,colour differs,111529271
+Plansegg-Direkt,red,699,,Plansegg-Direkt,106,red,,name,high,match,111529274
+Fidriolabfahrt,blue,257,,,,,,,,not on official source,135309787 560769029
+Adlerroute,black,1285,skiroute,Adlerroute,30,skiroute,,name,high,"official ski route, we count a piste",135511871 264599745 264599747 1016896174 1409200596
+Lazid-Nord-Abfahrt,black,1279,,Lazid-Nord-Abfahrt,125,black,,name,high,match,156106214 815632914
+Wonneabfahrt,blue,52,,Wonneabfahrt,51,red,,name,high,colour differs,198184238
+Genussabfahrt,black,1445,,Genussabfahrt,16,red,,name,high,colour differs,209217320 1014122476
+Sportabfahrt,black,477,,Sportabfahrt,17,black,,name,high,match,209217324
+Naggalunabfahrt,red,1099,,Naggalunabfahrt,15,red,,name,high,match,209220462
+Adlerpiste,black,1242,,Adlerpiste,29,black,,name,high,match,209254197
+Frommesabfahrt,red,5132,,Frommesabfahrt,7,red,,name,high,match,209259549 209259550 209259558 209259563 209259565 209259566 228358132 368984528 1027758389 1490716391
+Arrez-Non-Stop,blue,2259,,Arrez-Non-Stop,148,blue,,name,high,match,209272360
+Lange Abfahrt,red,1149,,Lange Abfahrt,8,red,,name,high,match,245926507
+Lazid x-dream,black,583,,Lazid x-dream,127,black,,name,high,match,264582580
+Schleifplattenroute,black,460,skiroute,Schleifplattenroute,117,skiroute,,name,high,"official ski route, we count a piste",264586230
+Jochabfahrt,red,2465,,Jochabfahrt,80,red,,name,high,match,264599742 264599743
+Zwölfer-Sportiv,black,989,,,,,,,,not on official source,264599748
+Kamikaze,black,832,skiroute,Kamikaze,57,skiroute,,name,high,"official ski route, we count a piste",264603801
+Kerbboden Süd,red,655,,Kerbboden Süd,61,red,,name,high,match,406217981
+Gristabfahrt,red,1480,,Gristabfahrt,83,red,,name,high,match,441599584
+Kuhalmroute,red,2315,skiroute,Kuhalmroute,47,skiroute,,name,high,"official ski route, we count a piste",514257955 606177967 1016896178 1016896179 1032074905
+Zirbenabfahrt,red,578,,Zirbenabfahrt,23,red,,name,high,match,516487385 1027694978
+Powder Nose,red,629,skiroute,Powder Nose,66,skiroute,,name,high,"official ski route, we count a piste",660923136
+Old Sattel,red,497,skiroute,Old Sattel,69,skiroute,,name,high,"official ski route, we count a piste",660923137
+Skyline,red,1153,skiroute,Skyline,10,skiroute,,name,high,"official ski route, we count a piste",660923138
+Edelbachroute,black,1792,skiroute,Edelbachroute,82,skiroute,,name,high,"official ski route, we count a piste",661604619
+Malfristabfahrt,red,690,,Malfristabfahrt,109,red,,name,high,match,661814708
+Schiltiroute,red,1188,skiroute,Schiltiroute,53,skiroute,,name,high,"official ski route, we count a piste",661814714
+Zanbodenabfahrt,red,792,,Zanbodenabfahrt,105,blue,,name,high,colour differs,725105594
+Plötzaabfahrt,red,824,,,,,,,,not on official source,766761516
+Steinegg-Möseralm,blue,878,,Steinegg-Möseralm,62,blue,,name,high,match,1014039491
+Langwieseabfahrt,blue,204,,Langwieseabfahrt,49,red,,name,high,colour differs,1014039492
+Lawens Direkt,red,895,,Lawens-Direkt,132,red,,name,high,match,1014303261
+Mittlere Scheidabfahrt,red,917,,Mittlere Scheidabfahrt,118,red,,name,high,match,1014303263
+Harbalobabfahrt,black,202,,Harbalobabfahrt,81,red,,name,high,colour differs,1016906058 1486169693
+Malfristabfahrt,red,229,,Malfristabfahrt,109,red,,name,high,match,1016919230
+Planseggroute,red,845,skiroute,Planseggroute,107,skiroute,,name,high,"official ski route, we count a piste",1020245871
+Bertas Homerun,blue,260,,,,,,,,not on official source,1026672442
+Gratabfahrt,red,944,,Gratabfahrt,31,red,,name,high,match,1026951099
+Skiweg zur Seealm Hög,blue,762,,,,,,,,not on official source,1027076525
+139 - Moosroute,black,220,skiroute,Moosroute,139,skiroute,,name,high,"official ski route, we count a piste",1043670504
+Trujeabfahrt,black,167,,Trujeabfahrt,129,red,,name,high,colour differs,1044667912
+Variante,red,183,,,,,,,,not on official source,1071071539
+Obere Scheidabfahrt,red,152,,Obere Scheidabfahrt,116,black,,name,high,colour differs,1486163396
+Schönjochabfahrt,black,154,,Schönjochabfahrt,52,red,,name,high,colour differs,1486288660
+,,,,Übungsland,3,blue,,,high,"official, missing in our data",
+,,,,12er Abfahrt,26,red,,,high,"official, missing in our data",
+,,,,12er Sportiv,27,black,,,high,"official, missing in our data",
+,,,,Skiweg Scheid-Laustal,115,red,,,high,"official, missing in our data",
+,,,,Pezidroute,144,skiroute,,,high,"official, missing in our data",
+,,,,Arrezjochabfahrt,152,red,,,high,"official, missing in our data",
+,,,,Masner-Alm-Abfahrt,153,black,,,high,"official, missing in our data",
+,,,,Masnerjochabfahrt,154,black,,,high,"official, missing in our data",
+,,,,Masnerabfahrt,155,red,,,high,"official, missing in our data",
+,,,,Hexenseeabfahrt,158,red,,,high,"official, missing in our data",
+,,,,Masnerkopfabfahrt,160,black,,,high,"official, missing in our data",
+,,,,Mindersabfahrt,162,red,,,high,"official, missing in our data",
+,,,,Mindersjochabfahrt,163,red,,,high,"official, missing in our data",
+,,,,Skiweg Scheid-Lazid,,blue,,,high,"official, missing in our data",
+,,,,Speedstrecke,,red,,,high,"official, missing in our data",
+,,,,Verbindungstrecke Plazör,,red,,,high,"official, missing in our data",
+,,,,Frommes Extrem,9,black,,,high,"official, missing in our data",
+,,,,Möser-Wonnelift,63,blue,,,high,"official, missing in our data",
+,,,,Plötza Abfahrt,137,red,,,high,"official, missing in our data",
+,,,,Pezid-Vertikal,145,black,,,high,"official, missing in our data",
+,,,,FIS-Strecke,,red,,,high,"official, missing in our data",
+,,,,Kids Train,,red,,,high,"official, missing in our data",
+,,,,Trailpark Waldbahn,,red,,,high,"official, missing in our data",

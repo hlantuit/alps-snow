@@ -1,0 +1,413 @@
+{
+ "domain": "orcieres-merlette",
+ "checked": "partial",
+ "why_not_full": "raster map only (live status is a Digisnow MQTT widget, no readable list); several green beginner runs at the front de neige are drawn without names",
+ "runs_source": "raster",
+ "sources": [
+  {
+   "url": "https://www.orcieres.com/activites/hiver/ski/domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": {
+  "green": 10,
+  "blue": 17,
+  "red": 18,
+  "black": 7,
+  "skiroute": null,
+  "source": "https://www.orcieres.com/activites/hiver/ski/domaine-skiable/"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Marmotte",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Merlette",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Lutins",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Merlette",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Rocher",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Merlette",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Bouquetins",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Pépés",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Le Goulet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Botte Croze",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Merlette",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Mézelle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Merlette",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Chardonnets",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Merlette",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Blanchon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Merlette",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Baniols",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Merlette",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Charpenet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Vallons",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Py-Marty",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Merlette",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Rochasson",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rocherousse – Estaris",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Sirènes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rocherousse – Estaris",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Prelles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rocherousse – Estaris",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Freissinières",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rocherousse – Estaris",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Gnourou",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rocherousse – Estaris",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Lauzières",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Provençaux",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Marches",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Méollion",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Clots",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Gendarmes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Camile Ricou",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg",
+   "note": "competition run (marked *)"
+  },
+  {
+   "ref": null,
+   "name": "Jartoux",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Favue",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Crêtes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Bartavelle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Manrouse",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Le Gourou",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rocherousse – Estaris",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Galleron",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rocherousse – Estaris",
+   "conf": "low",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg",
+   "note": "solid red line beside the cross-country / sledge loops at Rocherousse; could be a link"
+  },
+  {
+   "ref": null,
+   "name": "Les Jalabres",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rocherousse – Estaris",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Stade Rochasson",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rocherousse – Estaris",
+   "conf": "low",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg",
+   "note": "race stadium (red), may not be counted as a run"
+  },
+  {
+   "ref": null,
+   "name": "Pierre Noire",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Rocher blanc",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Sirac",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Méollion",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Portettes",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Hommes",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Bêche",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Drouvet",
+   "conf": "high",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg"
+  }
+ ],
+ "notes": "52 runs per the resort (10/17/18/7); no km total found on orcieres.com. Names and colours read from the 2026-27 raster map (4000+ px, readable). Green: only 3 named (Marmotte, Lutins, Rocher) vs 10 official; the other greens are unnamed beginner loops (Tapis Étoile, front de neige). Left out: dotted cross-country loops (one also named Rochasson, Rocherousse), Boarder cross Alizée Baron, Stade de Slalom Valentin Giraud-Moine, ski-touring itineraries (Pointe de Méollion, Lac des Estaris), pedestrian paths. \"La Croze des Hommes\" and \"La Muande\" are lifts."
+}

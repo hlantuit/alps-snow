@@ -1,0 +1,758 @@
+{
+ "domain": "ski-juwel",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://skijuwel.com/de/winter/lifte-und-pisten",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 114,
+  "green": null,
+  "blue": 31,
+  "red": 54,
+  "black": 13,
+  "skiroute": 16,
+  "scope": "whole domain",
+  "source": "https://skijuwel.com/de/winter/lifte-und-pisten",
+  "note": "\"114 Pistenkilometer: 31 km leicht, 54 km mittel, 13 km schwer, 16 km Skirouten\""
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://skijuwel.com/de/winter/lifte-und-pisten",
+  "total": 80,
+  "note": "live status \"Pisten 63 / 80 geöffnet\""
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Guggwiesenabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Koglmoosabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Riedmann I Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Riedmann II Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Schießhüttlabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Stenzerabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Übungslift Niederau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Übungslift Tennladen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Ungnadenabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "1",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "2",
+   "name": "Schatzberg Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "2a",
+   "name": "Verbindung Thalerkogel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "3",
+   "name": "Thalerkogel Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "4",
+   "name": "Hohlriederalm Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "5a",
+   "name": "Panorama Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "5",
+   "name": "Verbindung Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "6",
+   "name": "Verbindung Hahnkopf Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "6a",
+   "name": "Zwergen Trail",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "7",
+   "name": "Hahnkopf Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "8",
+   "name": "Hahnkopf Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "9",
+   "name": "Gipfel Abfahrt I",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "10",
+   "name": "Gipfel Abfahrt I+II",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "11",
+   "name": "Gipfel Abfahrt II",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "12",
+   "name": "Gernalm Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "13",
+   "name": "Wurmegg Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "15",
+   "name": "Hochberg Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "16",
+   "name": "Gipfel Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "17",
+   "name": "Verbindung Markbachjoch",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "18",
+   "name": "Verbindung Lanerköpfl",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "20",
+   "name": "Renn- und Trainingscenter",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "21",
+   "name": "Kropfrader Abfahrt I",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "23",
+   "name": "Mittermoos Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "24b",
+   "name": "Hochmuth Schneise",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "24",
+   "name": "Talabfahrt Tennladen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "27",
+   "name": "Skiroute Thierbach",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "41",
+   "name": "FIS Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "42",
+   "name": "Schoberried Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "43",
+   "name": "Unterhausalm Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "44",
+   "name": "Ast Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "46",
+   "name": "Familien Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "46a",
+   "name": "Familien Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "46b",
+   "name": "Skiweg Familien Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "47a",
+   "name": "Gmah Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "47",
+   "name": "Inneralpbach Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "47b",
+   "name": "Skiweg Kafnerhäuslberg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "50",
+   "name": "Brandegg Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "52",
+   "name": "Zu- und Abfahrt Hornlift 2000",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "53",
+   "name": "Horn Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "53a",
+   "name": "Horn Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "55a",
+   "name": "Wiedersberg Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "57",
+   "name": "Baumgarten Abfahrt II",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "58",
+   "name": "Abfahrt 2000",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "60",
+   "name": "Kohlgruben Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "61",
+   "name": "Kohlgrubenlift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "62",
+   "name": "Mulden Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "62b",
+   "name": "Mulden Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "62a",
+   "name": "Skiweg Kohlgrube",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "63",
+   "name": "Hornboden Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "67a",
+   "name": "Galtenberg Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "67",
+   "name": "Pögl Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "68",
+   "name": "Skiroute Steilhang",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "71",
+   "name": "Familien Abfahrt Reitherkogel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "74",
+   "name": "Brandach Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Abfahrt Kramsach",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": null,
+   "name": "Pfarrerfeldabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "1a",
+   "name": "Talabfahrt Variante I",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "1b",
+   "name": "Talabfahrt Variante II",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "19",
+   "name": "Märchenwiesen Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "25",
+   "name": "Skiroute Stöck",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "26",
+   "name": "Skiroute Sixtwiese",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "28",
+   "name": "Skiroute Mühltal",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "41a",
+   "name": "FIS Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "44a",
+   "name": "Zufahrt Unterhausalm Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "49",
+   "name": "Gmahkopf Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "54",
+   "name": "Horn Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "55",
+   "name": "Wiedersberg Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "56",
+   "name": "Baumgarten Abfahrt I",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "66",
+   "name": "Skiroute Baumgarten",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "72",
+   "name": "Nord Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  },
+  {
+   "ref": "73",
+   "name": "Nissel Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://skijuwel.com/de/winter/lifte-und-pisten"
+  }
+ ],
+ "notes": "Run list = the resort's live status table (type, name, number); no lengths, no sectors in the static page (mountains: Schatzberg, Markbachjoch, Wiedersberger Horn, Reither Kogel). The list includes the Reither Kogel (Reith im Alpbachtal, lifts R1-R5; runs such as Brandach Abfahrt 74, Nord Abfahrt 72, Nissel Abfahrt 73, Familien Abfahrt Reitherkogel 71, Abfahrt Kramsach, Pfarrerfeldabfahrt) and village practice lifts, which are not connected to the main area. Two runs share name and differ in ref: Familien Abfahrt 46/46a, FIS Abfahrt 41/41a, Horn Abfahrt 53/53a/54 etc."
+}

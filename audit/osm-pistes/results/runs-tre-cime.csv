@@ -1,0 +1,133 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+13 - Helm Vierschach - 13 - Elmo Versciaco,red,3715,,,,,,,,not on official source,54237928 1231999981 1231999982
+Porzen,red,1403,,Porzen,5,red,1475.0,name,high,match,54239025 1231999993 1323926013
+10,red,1340,,,,,,,,not on official source,54239044 1231999998
+Bad Moos - Rotwand,blue,3373,,Bad Moos - Rotwand,3,blue,4232.0,name,high,match,54239046 1231999994 1231999996 1231999997
+Rotwandwiesen,blue,559,,Rotwandwiesen,4,blue,909.0,name,high,match,54239048
+Porzen variante,blue,697,,Porzen,5,red,1475.0,name,high,colour differs,54239051
+12 - Hahnspiel  -  12 - Gallo,red,440,,,,,,,,not on official source,54360473
+"Variante ""S"" Versciaco",black,240,,"Variante ""S"" Versciaco",13a,black,304.0,name,high,match,54360661
+11a - Kristlerhang,black,1094,,,,,,,,not on official source,54457361 773742064
+11- Helm Sexten,red,1072,,,,,,,,not on official source,54457362 1232000001 1232000002
+Holzriese II,black,743,,Holzriese II,3b,black,790.0,name,high,match,54457366
+4b,blue,249,,,,,,,,not on official source,70846399 79058737 79058740 79058746 239200618 239200622 776226866 776226867
+Holzriese I,black,523,,Holzriese I,3a,black,667.0,name,high,match,79058761
+12b,red,730,,,,,,,,not on official source,231609291 778025195
+11- Helm Sexten,red,119,,,,,,,,not on official source,231615102
+11- Helm Sexten  -  11 - Elmo Sesto,red,560,,,,,,,,not on official source,231615111
+11- Helm Sexten  -  11 - Elmo Sesto,red,314,,,,,,,,not on official source,231615113
+I - Skiweg Unesco,blue,4472,,Skiweg UNESCO,I,skiroute,4720.0,fuzzy,low,"official ski route, we count a piste",239198586 292912229 777529489 777529490 1323926012
+21 - Untertal,red,564,,Untertal,21,red,770.0,name,high,match,245597674
+22 - Lärchen,blue,835,,,,,,,,not on official source,245597679
+19 - Haunold,red,1145,,Haunold,19,red,3400.0,name,high,match,245597680
+19a - Haunold West,blue,1660,,Haunold West,19a,blue,3394.0,name,high,match,245597681
+18a - Skiweg Raut,blue,533,,Skiweg Raut,18a,blue,318.0,name,high,match,245607053
+13b - Raut Vierschach,black,1449,,,,,,,,not on official source,245607056
+18 - Übungshang Raut,blue,810,,Uebungshang Raut,18,blue,456.0,fuzzy,high,match,245607057 1231999980
+16 - Helm  -  16 - Elmo,blue,787,,,,,,,,not on official source,245607059
+7 - Bruggerleite,blue,302,,,,,,,,not on official source,245610100 539304871
+6,blue,458,,,,,,,,not on official source,245610104
+1 - Kreuzberg,blue,245,,Kreuzberg,1,red,575.0,name,high,colour differs,245610110
+Drei Zinnen - Tre Cime,red,2350,,,,,,,,not on official source,292474097
+Stiergarten - Orto del Toro,black,1014,,,,,,,,not on official source,292474098
+Tre Picchi,red,1605,,,,,,,,not on official source,308126714 1231999988
+Pies,red,1524,,,,,,,,not on official source,308126717 1481396361
+Pra' di guardiani,black,515,,Pra dei Guardiani,50d,black,585.0,fuzzy,high,match,308126719
+Tabiadel,black,1229,,Tabiadel,50e,black,1032.0,name,high,match,308126721
+Campo,blue,3577,,Campo,50,blue,3097.0,name,high,match,308126722 308126864 1481396360
+Campo Scuola,blue,359,,Campo Scuola,51,blue,386.0,name,high,match,308128673 775975779 776226878
+II - Popera,blue,4354,,Popera,II,skiroute,5180.0,fuzzy,low,"official ski route, we count a piste",309129815 775818163
+11a - Kristlerhang,red,72,,,,,,,,not on official source,539304866 777529479
+7b - Verbindung Bruggerleite,blue,175,,,,,,,,not on official source,539304867 539304868
+7a - Verbindung Bruggerleite,blue,317,,,,,,,,not on official source,539304870
+11b - Hahnspieleck Var.,black,262,,,,,,,,not on official source,568757427
+III - Skiweg Kreuzbergpass-Signaue,blue,4137,,,,,,,,not on official source,639915753
+10a,blue,770,,,,,,,,not on official source,699935948
+10b,blue,468,,,,,,,,not on official source,699935950
+11 - Kristlerhang,red,1518,,,,,,,,not on official source,773742065 777529468 1231999987
+Moos-Sexten 41c,blue,1405,,,,,,,,not on official source,773742066
+Helm,blue,1337,,Helm,16a,blue,2221.0,name,high,match,773781089 778025202 1233496280
+Europa Unita,black,1149,,Europa Unita,50b,black,1128.0,name,high,match,775975780 308126720
+2 - Marc Giradelli,red,475,,Marc Girardelli,2,red,565.0,fuzzy,high,match,775984730
+6b,blue,35,,,,,,,,not on official source,776226818
+6b,blue,324,,,,,,,,not on official source,776226820
+3,red,120,,,,,,,,not on official source,776226855
+3,red,134,,,,,,,,not on official source,776226856
+Kids race,red,384,,Kids Race,4a,red,762.0,name,high,match,776226874
+41b,blue,629,,,,,,,,not on official source,776522150 776522149 776522151
+Stiergarten - Orto del Toro,red,105,,,,,,,,not on official source,776522171
+15 - Übungslift - 15 - Esercizio di sollevamento,blue,545,,,,,,,,not on official source,778025181 1231985800 1233496279 1233496281
+Direttissima,red,243,,Direttissima,16e,red,463.0,name,high,match,778025184
+14 - Mittelstation,red,1404,,Mittelstation,14,red,1420.0,name,high,match,778025185 1231999984
+11c - Hanhspieleck Sexten,red,275,,,,,,,,not on official source,778025187
+Steilhang,black,283,,Steilhang,16c,black,365.0,name,high,match,778025207
+Helm II,red,645,,Helm II,16b,red,956.0,name,high,match,778025208
+12a - Training Hahnspiel,red,395,,,,,,,,not on official source,778025210
+23 - Erschbaum,blue,262,,Erschbaum,23,blue,230.0,name,high,match,784239592
+19b - Mandoriese,black,375,,Mandoriese,19b,black,314.0,name,high,match,784239621
+20 - Doris,blue,1018,,Doris,20,blue,1508.0,name,high,match,784239626
+16 - Helm - 16 - Elmo,blue,264,,,,,,,,not on official source,788241248 1232000003
+Stiergarten - Orto del Toro,blue,329,,,,,,,,not on official source,1147609542
+Drei Zinnen 41a - Tre Cime 41a,blue,323,,,,,,,,not on official source,1147610934
+Drei Zinnen 41a - Tre Cime 41a,blue,265,,,,,,,,not on official source,1147610935
+Helm Vierschach - Elmo Versciaco,red,245,,,,,,,,not on official source,1231999983
+1 - Kreuzberg,red,355,,Kreuzberg,1,red,575.0,name,high,match,1231999990
+2 - Marc Giradelli,blue,34,,Marc Girardelli,2,red,565.0,fuzzy,high,colour differs,1231999991
+Parfal,blue,715,,Parfal,10c,blue,700.0,name,high,match,1323926015
+II - Popera Verlängerung,blue,4293,,,,,,,,not on official source,1463179197
+Schuss,black,285,,Schuss,16d,black,365.0,name,high,match,1493071564
+Familienvariante Vierschach,blue,310,,Familienvariante Vierschach,13c,blue,300.0,name,high,match,1493079304
+,,,,Porzen Variante,5b,red,227.0,base name,high,"official part, covered by one OSM run",
+,,,,Brugger,7,blue,330.0,,high,"official, missing in our data",
+,,,,Connection Helmjet,7b,blue,660.0,,high,"official, missing in our data",
+,,,,Crosspiste Kameriot,39a,blue,640.0,,high,"official, missing in our data",
+,,,,Crosspiste Sonnleiten,38b,red,380.0,,high,"official, missing in our data",
+,,,,Doris II,20a,blue,1346.0,,high,"official, missing in our data",
+,,,,Tre Cime,41,red,2415.0,,high,"official, missing in our data",
+,,,,Hahnspiel,12,red,777.0,,high,"official, missing in our data",
+,,,,Hahnspieleck - Sesto,11b,black,580.0,,high,"official, missing in our data",
+,,,,Hahnspiel-Eck Variante,11c,red,277.0,,high,"official, missing in our data",
+,,,,Hahnspielhuette,12b,red,1423.0,,high,"official, missing in our data",
+,,,,Hasenkoepfl,16,blue,2956.0,,high,"official, missing in our data",
+,,,,Heinrich Harrer,6a,blue,531.0,,high,"official, missing in our data",
+,,,,M.Elmo - Stiergarten,11,red,3842.0,,high,"official, missing in our data",
+,,,,M. Elmo - Versciaco,13,red,5786.0,,high,"official, missing in our data",
+,,,,Kameriot,39,blue,640.0,,high,"official, missing in our data",
+,,,,Kids Ski Cross,21b,red,195.0,,high,"official, missing in our data",
+,,,,Kristlerhang - Sesto,11a,black,2785.0,,high,"official, missing in our data",
+,,,,Laerchen,22,blue,670.0,,high,"official, missing in our data",
+,,,,Moos,6,blue,442.0,,high,"official, missing in our data",
+,,,,Moos- Rotwand,6b,blue,344.0,,high,"official, missing in our data",
+,,,,Moso-Sesto,41c,blue,3670.0,,high,"official, missing in our data",
+,,,,Olperls Funslope,16g,blue,300.0,,high,"official, missing in our data",
+,,,,Olperl Weg,16f,blue,400.0,,high,"official, missing in our data",
+,,,,Raut Versciaco,13b,black,3310.0,,high,"official, missing in our data",
+,,,,Rienz,27,blue,1000.0,,high,"official, missing in our data",
+,,,,Rienz Ski School,25,blue,400.0,,high,"official, missing in our data",
+,,,,Pista da slittino M. Baranci,R2,black,,,high,"official, missing in our data",
+,,,,Pista da slittino Croda Rossa,R1,black,,,high,"official, missing in our data",
+,,,,Rudi Rentier Weg,10a,blue,587.0,,high,"official, missing in our data",
+,,,,Signaue,10,red,2095.0,,high,"official, missing in our data",
+,,,,Signaue II,10b,blue,2765.0,,high,"official, missing in our data",
+,,,,Skiweg Signaue-Kreuzberg,III,skiroute,4720.0,,low,"official, missing in our data",
+,,,,Sonnleiten,38,red,1400.0,,high,"official, missing in our data",
+,,,,Sonnleiten,38a,red,1100.0,,high,"official, missing in our data",
+,,,,Stiergarten,40,black,2415.0,,high,"official, missing in our data",
+,,,,Stiergarten - Sesto,11,red,2053.0,,high,"official, missing in our data",
+,,,,Trainingspiste Hahnspiel,12a,red,618.0,,high,"official, missing in our data",
+,,,,Trainingspiste Porzen,5a,red,1433.0,,high,"official, missing in our data",
+,,,,Trainingspiste Trenker,26a,red,1000.0,,high,"official, missing in our data",
+,,,,Trainingspiste - Untertal,21a,red,770.0,,high,"official, missing in our data",
+,,,,Trenker,26,red,1500.0,,high,"official, missing in our data",
+,,,,Tre Picchi - Talstation,50a,red,2035.0,,high,"official, missing in our data",
+,,,,Uebungslift,15,blue,1324.0,,high,"official, missing in our data",
+,,,,Uebungslift,15a,blue,1324.0,,high,"official, missing in our data",
+,,,,Uebungslift II,15b,red,500.0,,high,"official, missing in our data",
+,,,,Variante Family Tre Cime,41a,blue,600.0,,high,"official, missing in our data",
+,,,,Variante Family Drei Zinnen,41b,blue,630.0,,high,"official, missing in our data",
+,,,,Verbindung Rotwandwiesen,4b,blue,227.0,,high,"official, missing in our data",
+,,,,Collegamento Versciaco,,blue,,,high,"official, missing in our data",
+,,,,Collegamento Versciaco - Treno,,blue,100.0,,high,"official, missing in our data",
+,,,,Waldheim I,8,blue,700.0,,high,"official, missing in our data",
+,,,,Waldheim I/bis,9,blue,700.0,,high,"official, missing in our data",
+,,,,Wiese,17,blue,150.0,,high,"official, missing in our data",

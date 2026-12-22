@@ -1,0 +1,231 @@
+{
+ "domain": "kaunertal",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.kaunertaler-gletscher.at/kaunertal-skigebiet",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 55,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Kaunertaler Gletscher (Fendels, on the same pass, not included)",
+  "source": "https://www.kaunertaler-gletscher.at/kaunertal-skigebiet",
+  "note": "\"55 gepflegte Pistenkilometer, 36 km Variantenabfahrten\"; the 36 km of variants (freeride) are not counted here. No split by colour."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 9,
+  "red": 7,
+  "black": 5,
+  "skiroute": 0,
+  "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html (counted)"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Murml",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "2",
+   "name": "Kanonenrohr",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "3",
+   "name": "Nörder West",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "4",
+   "name": "Nörder Ost",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "5",
+   "name": "Promenade",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "7",
+   "name": "Express",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "8",
+   "name": "Weißseegenuss",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "9",
+   "name": "Eisschwung",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "10",
+   "name": "Weißseeclassic",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "11",
+   "name": "Black Ibex",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "12",
+   "name": "Ferner Ost",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "14",
+   "name": "Südtirolerweg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "15",
+   "name": "Karles-Easy",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "16",
+   "name": "Karles-Expert",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "17",
+   "name": "Vronipiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "18",
+   "name": "Wiesejaggl",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "19",
+   "name": "Vronitunnel",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "20",
+   "name": "Freier Fall",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "21",
+   "name": "Adlerpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "22",
+   "name": "Schmugglerin",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  },
+  {
+   "ref": "23",
+   "name": "Wallfahrer",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kaunertaler Gletscher",
+   "conf": "high",
+   "source": "https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html"
+  }
+ ],
+ "notes": "Run list = \"Pisten am Kaunertaler Gletscher\" status table (updated 21.12.2026), difficulty Leicht/Mittel/Schwer -> blue/red/black. No lengths. Refs 6 and 13 absent. Left out (not downhill runs): R Rodelbahn Sonnleiten; F Funslope bei Piste Nr. 15 / Karlesjochbahn; S Snowpark Kaunertal; T Tubingbahn beim Gletscherrestaurant; x Gletscherstraße: Mautstelle - Ochsenalm; z Gletscherstraße: Ochsenalm - Gletscherparkplatz. Freeride variants are not listed by name."
+}

@@ -1,0 +1,788 @@
+{
+ "domain": "folgaria",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/skiarea-folgaria-lavarone/46-0.html",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 104,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Skiarea Folgaria-Lavarone (Alpe Cimbra)",
+  "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/skiarea-folgaria-lavarone/46-0.html",
+  "note": "\"104 km distribuiti tra 66 piste\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Maso Spilzi",
+   "colour": "blue",
+   "length_m": 2020,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "1b",
+   "name": "Mora-Costa",
+   "colour": "blue",
+   "length_m": 2830,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "1c",
+   "name": "Mora-Ortesino",
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "2",
+   "name": "Dosso della Madonna I",
+   "colour": "blue",
+   "length_m": 780,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "2b",
+   "name": "Campo Scuola Costa",
+   "colour": "blue",
+   "length_m": 180,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "3",
+   "name": "Dosso della Madonna II",
+   "colour": "red",
+   "length_m": 250,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "4",
+   "name": "Ortesino",
+   "colour": "red",
+   "length_m": 1100,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "5",
+   "name": "Stella d'Italia",
+   "colour": "blue",
+   "length_m": 1620,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "5b",
+   "name": "Stella d'Italia facile",
+   "colour": "blue",
+   "length_m": 1710,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "5c",
+   "name": "Sommo Alto - Ortesino",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Folgaria - Ortesino - Costa",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "6",
+   "name": "Francolini",
+   "colour": "red",
+   "length_m": 3200,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "7",
+   "name": "Baby Fondo Grande",
+   "colour": "blue",
+   "length_m": 240,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "7b",
+   "name": "Primi Passi Fondo Grande",
+   "colour": "blue",
+   "length_m": 120,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "8",
+   "name": "Salizzona",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "9",
+   "name": "Panoramica",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "9b",
+   "name": "Sommo Alto - Fondo Piccolo",
+   "colour": "blue",
+   "length_m": 1440,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "10",
+   "name": "Martinella Nord",
+   "colour": "black",
+   "length_m": 1100,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "10b",
+   "name": "Agonistica",
+   "colour": "black",
+   "length_m": 1100,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "10c",
+   "name": "Martinella Nord facile",
+   "colour": "blue",
+   "length_m": 2900,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "31",
+   "name": "Coston - Fiorentini",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "30",
+   "name": "Fiorentini",
+   "colour": "red",
+   "length_m": 700,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "29",
+   "name": "Larici",
+   "colour": "red",
+   "length_m": 580,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "28b",
+   "name": "Primi Passi Coston",
+   "colour": "blue",
+   "length_m": 30,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "28",
+   "name": "Coston",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "27b",
+   "name": "Variante Tre Sassi",
+   "colour": "blue",
+   "length_m": 650,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "27",
+   "name": "Tre Sassi",
+   "colour": "black",
+   "length_m": 450,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "26c",
+   "name": "Costa d'Agra - Piovernetta",
+   "colour": "red",
+   "length_m": 1950,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "26b",
+   "name": "Val delle Lanze facile",
+   "colour": "blue",
+   "length_m": 2180,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "26",
+   "name": "Val delle Lanze",
+   "colour": "red",
+   "length_m": 2100,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "25b",
+   "name": "Skiweg Costa d'Agra",
+   "colour": "blue",
+   "length_m": 950,
+   "sector": "Folgaria - Fiorentini - Costa d'Agra",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "25",
+   "name": "Pioverna",
+   "colour": "red",
+   "length_m": 1350,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "24d",
+   "name": "Termental Coe",
+   "colour": "blue",
+   "length_m": 510,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "23d",
+   "name": "Skiweg Coe - Piovernetta",
+   "colour": "blue",
+   "length_m": 760,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "24",
+   "name": "Termental",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "23c",
+   "name": "Leite",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "23b",
+   "name": "Plaut - Bus de la Nef",
+   "colour": "blue",
+   "length_m": 1570,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "23",
+   "name": "Plaut",
+   "colour": "blue",
+   "length_m": 620,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "22",
+   "name": "Variante Rainer",
+   "colour": "black",
+   "length_m": 1270,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "21",
+   "name": "Rainer",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "20b",
+   "name": "Primi Passi Fondo Piccolo",
+   "colour": "blue",
+   "length_m": 100,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "19",
+   "name": "Passo Coe",
+   "colour": "blue",
+   "length_m": 1350,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "18c",
+   "name": "Cengio Rosso facile",
+   "colour": "blue",
+   "length_m": 430,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "18",
+   "name": "Cengio Rosso",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "17c",
+   "name": "Cargaore facile",
+   "colour": "blue",
+   "length_m": 1150,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "17b",
+   "name": "Cargaore Variante",
+   "colour": "red",
+   "length_m": 860,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "17",
+   "name": "Cargaore",
+   "colour": "blue",
+   "length_m": 860,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "16c",
+   "name": "Trugalait Cengio",
+   "colour": "red",
+   "length_m": 860,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "16b",
+   "name": "Trugalait facile",
+   "colour": "blue",
+   "length_m": 650,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "16",
+   "name": "Trugalait",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "15d",
+   "name": "Cima Spill - Fondo Grande",
+   "colour": "red",
+   "length_m": 1720,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "15c",
+   "name": "Cima Spill - Fondo Piccolo",
+   "colour": "red",
+   "length_m": 810,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "15b",
+   "name": "Fondo Piccolo 4 Facile",
+   "colour": "blue",
+   "length_m": 980,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "15",
+   "name": "Fondo Piccolo 4",
+   "colour": "red",
+   "length_m": 520,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "14b",
+   "name": "Fondo Piccolo - Fondo Grande",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "14a",
+   "name": "Martinella - Fondo Piccolo",
+   "colour": "blue",
+   "length_m": 1600,
+   "sector": "Folgaria - Fondo Grande - Francolini",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "13",
+   "name": "Slalom Toll",
+   "colour": "red",
+   "length_m": 1720,
+   "sector": "Folgaria - Serrada",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "12c",
+   "name": "Campo Scuola Martinella",
+   "colour": "blue",
+   "length_m": 330,
+   "sector": "Folgaria - Serrada",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "12b",
+   "name": "Campo Scuola Serrada",
+   "colour": "blue",
+   "length_m": 120,
+   "sector": "Folgaria - Serrada",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "12",
+   "name": "Serrada",
+   "colour": "blue",
+   "length_m": 2640,
+   "sector": "Folgaria - Serrada",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "11",
+   "name": "Pragrant",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Folgaria - Serrada",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "24c",
+   "name": "Campo Scuola Coe",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "24b",
+   "name": "Boarder Cross Coe",
+   "colour": "red",
+   "length_m": 700,
+   "sector": "Folgaria - Alpe di Folgaria",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "20",
+   "name": "Baby Fondo Piccolo",
+   "colour": "blue",
+   "length_m": 230,
+   "sector": "Folgaria - Fondo Piccolo",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html"
+  },
+  {
+   "ref": "23",
+   "name": "Vesan Primi Passi",
+   "colour": "blue",
+   "length_m": 50,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "22",
+   "name": "Vezzena",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "20",
+   "name": "Campo Scuola Basson",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "19",
+   "name": "Fratelle",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "18",
+   "name": "Rivetta",
+   "colour": "red",
+   "length_m": 1550,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "17",
+   "name": "Torion",
+   "colour": "blue",
+   "length_m": 3400,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "16",
+   "name": "Avez del Prinzep",
+   "colour": "black",
+   "length_m": 2300,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "15",
+   "name": "Nannufaro - skiweg collegamento",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "14",
+   "name": "Ninfea - skiweg collegamento",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "13",
+   "name": "Vivaio - skiweg collegamento",
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "12",
+   "name": "Laghetto - skiweg collegamento",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "11",
+   "name": "Le Cogole",
+   "colour": "blue",
+   "length_m": 2100,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "10",
+   "name": "Ust",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "9",
+   "name": "Prack",
+   "colour": "blue",
+   "length_m": 1150,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "8",
+   "name": "Sonneck",
+   "colour": "blue",
+   "length_m": 1100,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "7",
+   "name": "Bertoldi",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "6",
+   "name": "Le Stock",
+   "colour": "blue",
+   "length_m": 2200,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "5",
+   "name": "Tablat",
+   "colour": "red",
+   "length_m": 1850,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "2",
+   "name": "Cisk 1-2",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  },
+  {
+   "ref": "1",
+   "name": "Masador 1-2",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Lavarone",
+   "conf": "high",
+   "source": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html"
+  }
+ ],
+ "notes": "Run tables of the Alpe Cimbra tourism board (Folgaria-Fiorentini incl. Serrada, Fondo Grande, Fondo Piccolo, Ortesino-Costa, Alpe di Folgaria, Fiorentini-Costa d'Agra; Ski Center Lavarone incl. Passo Vezzena). Excluded rows: Mazinga Snowpark, Tubing 1-2, Moos pista slitte. 66 runs advertised; table has more rows incl. campi scuola, skiweg links."
+}

@@ -1,0 +1,257 @@
+{
+ "domain": "garmisch-classic",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/zugspitzbahn_garmisch?show=lifts,slopes",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://zugspitze.de/en/Our-mountain-worlds/Winter/Garmisch-Classic-ski-area",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 40,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Garmisch-Classic (Hausberg, Kreuzeck, Alpspitze)",
+  "source": "https://zugspitze.de/en/Our-mountain-worlds/Winter/Garmisch-Classic-ski-area",
+  "note": "\"a total of 40 kilometres of ski runs\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Kochelberg-Abfahrt oben",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "1",
+   "name": "Kochelberg-Abfahrt unten",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "10",
+   "name": "Kreuzjoch-Hexenkessel Skiweg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "11",
+   "name": "Hexenkessel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "12",
+   "name": "Oberer Skiweg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "13",
+   "name": "Mittlerer Skiweg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "14",
+   "name": "Rimmlermoos-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "15",
+   "name": "Osterfelder-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "16",
+   "name": "Bernadein-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "17",
+   "name": "Längenfelder Abfahrt I",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "18",
+   "name": "Längenfelder Abfahrt II",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "19",
+   "name": "Hochalmweg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Horn-Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Standard-Tonihütten-Abfahrt",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Olympia Abfahrt oben",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Olympia Abfahrt unten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "5a",
+   "name": "Kandahar-Abfahrt oben",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "5a",
+   "name": "Kandahar-Abfahrt unten",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "5b",
+   "name": "Kandahar-Abfahrt oben",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "5b",
+   "name": "Kandahar-Abfahrt unten",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "6",
+   "name": "Bayernhaus-Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "7",
+   "name": "Kreuzwankl-Abfahrten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "8",
+   "name": "Trögllifthang",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  },
+  {
+   "ref": "9",
+   "name": "Kreuzwankl-Umfahrung",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/zugspitzbahn_garmisch/data?lang=de"
+  }
+ ],
+ "notes": "Intermaps feed embedded on zugspitze.de; several runs split into oben/unten parts (1 Kochelberg, 4 Olympia, 5a/5b Kandahar) as on the source. 3 Standard-Tonihütten-Abfahrt is a Skiroute. No lengths in feed."
+}

@@ -1,0 +1,37 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Marmottes,blue,1850,,Marmottes,,blue,,name,high,match,213145937
+Grand Pré,red,764,,Grand Pré,,red,,name,high,match,213145938
+Combe Belle,blue,1769,,Combe Belle,,blue,,name,high,match,213145939
+Le Mur,black,672,,Le Mur,,black,,name,low,match,213145940
+Serriou,red,1679,abandoned,Serriou,,red,,name,high,match,213145941 261461553 262570625 262572157 262572158
+Stade,blue,505,,,,,,,,not on official source,213145942
+Mollaret,green,1145,,Mollaret,,green,,name,medium,match,213145943
+Gentianes,blue,1630,,Gentianes,,blue,,name,medium,match,213145944 262089269
+Bergers,blue,640,,Bergers,,blue,,name,high,match,213145947
+Baby,green,230,,Baby,,green,,name,high,match,213145948
+Tétras,red,665,,Tétras,,red,,name,high,match,213145951
+Fayards,blue,1045,,Fayards,,blue,,name,high,match,213145953
+Jean Morel,blue,860,,,,,,,,not on official source,213145955
+Bambins,green,200,,Bambins,,green,,name,high,match,213145956
+Auche,red,1515,,Auche,,red,,name,high,match,261461548
+Blanche,red,1085,,Blanche,,red,,name,high,match,261461549
+Clots,blue,1333,,Clots,,blue,,name,high,match,261461550
+Lava,red,748,,Lava,,red,,name,high,match,261461551
+Rhodos,red,517,,Rhodos,,red,,name,high,match,261461552
+Vallons,red,2020,,Vallons,,red,,name,high,match,261461554
+Les Écureuils,green,602,,,,,,,,not on official source,261509353
+Fontaine Froide,red,1299,,Fontaine Froide,,red,,name,high,match,262089263 262753149
+Garcine,blue,1274,abandoned,Garcine,,blue,,name,high,match,262089266 263516489 263516490 263516491
+Roue,black,660,,Roue,,black,,name,high,match,262241974
+Crêtes,blue,883,,Crêtes,,blue,,name,high,match,262570620
+Laudent,blue,1499,,Laudent,,blue,,name,high,match,262570621 262753151
+Les Lacs,blue,535,,Les Lacs,,blue,,name,high,match,262570622
+Puits,red,798,,Puits,,red,,name,high,match,262570623
+Samby,blue,925,,Samby,,blue,,name,high,match,262570624
+45e parallèle,blue,509,,45ème Parallèle,,blue,,fuzzy,high,match,262570627
+Marais,blue,460,,Marais,,blue,,name,high,match,262676985
+Grand Vent,blue,908,,Grand Vent,,blue,,name,high,match,262753161
+Jas,blue,595,,Jas,,blue,,name,high,match,262865528
+Rifs,black,1598,skiroute,Rifs,,black,,name,low,match,1442204438
+,,,,Cytrières,,red,,,low,"official, missing in our data",
+,,,,J. Morel,,blue,,,high,"official, missing in our data",

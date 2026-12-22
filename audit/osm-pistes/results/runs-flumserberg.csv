@@ -1,0 +1,68 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Prodkamm-Prodalppiste,red,1979,,Prodkamm-Prodalppiste,02,red,,name,high,match,23517907 885142919 1028511357 1028511358
+Edypiste,red,1374,,Edypiste,04,red,,name,high,match,23517910 46262576 885142920
+Twärchammgratpiste,red,713,,Twärchammgratpiste,06,red,,name,high,match,23517912
+Twärchammpiste,red,1292,,Twärchammpiste,07,red,,name,high,match,23517913 23517915 23517916 23517917 885465005 885465009 1028511364 1028511366
+Geissrückenpiste,blue,833,,Geissrückenpiste,23a,blue,,name,high,match,23517919
+Chuewegpiste,black,844,,Chuewegpiste,09,black,,name,high,match,23517921
+Stellipiste,red,473,,Stellipiste,23,red,,name,high,match,23517923 1028511371
+Arvepiste,red,1375,,Obersässpiste,20,red,,ref,high,match,23517925 1028511368
+Grueb-Seebenpiste,red,2025,,Grueb-Seebenpiste,21,red,,name,high,match,23517926 1028511370
+Sächserpiste,black,1388,,Sächserpiste,40,black,,name,high,match,23517927 23517928 1255028517
+Seebenpiste,red,600,,Seebenpiste,22,red,,name,high,match,23517930
+Vorderleistpiste,black,1049,,Vorderleistpiste,41,black,,name,high,match,23517934 1028511382 1028511383 1028514754
+Spigapiste,red,3597,,Spigapiste,01,red,,name,high,match,23517937
+Obersässpiste,red,977,,Obersässpiste,20,red,,name,high,match,23521057 551418211 1255028510
+Verbindungspiste Prodalp,red,535,,,,,,,,not on official source,26411890
+Chrüzpiste,blue,1675,,Talabfahrt Tannenboden-Chrüzpiste,20,blue,,ref,high,match,46262573 46262575
+Tannenheimhangpiste,black,317,,Tannenheimhangpiste,03a,black,,name,high,match,49129558
+Schlunapiste,black,218,,Rennpiste Seeben,22a,black,,ref,high,match,50894883
+Luggäpiste,red,780,,Luggäpiste,24,red,,name,high,match,50894884
+Arvetal,red,178,,Arvetal,20c,red,,name,high,match,50894888
+C-Piste,red,852,,C-Piste,05,red,,name,high,match,50894898
+Haldenpiste,black,939,,Haldenpiste,11,skiroute,,name,low,"official ski route, we count a piste",50894902 383441351
+Mittenwaldpisten,blue,597,,Mittenwaldpisten,10,blue,,name,high,match,50894904 50894905 1028511377 1028511378
+Untere Rennpiste,blue,480,,,,,,,,not on official source,50894910 1028511376
+Waldpiste-Chrüz,red,1202,,Waldpiste-Chrüz,26,red,,name,high,match,145474055
+Stellitälipiste,blue,2030,,Stellitälipiste,25,blue,,name,high,match,269280101
+Cuncelspiste,red,940,,Cuncelspiste,32,red,,name,high,match,269280102
+Plattispiste,red,387,,Plattispiste,39,red,,name,high,match,269280103
+Breitmantelpiste,black,1955,,Breitmantelpiste,42,black,,name,high,match,269280104
+Zigerfurgglenpiste,red,1228,,Zigerfurgglenpiste,43,red,,name,high,match,269280105
+Twärchamm Verbindungspiste,red,204,,Twärchamm Verbindungspiste,04a,red,,name,high,match,292487581 885465018
+Chalchofenpiste,black,959,,Chalchofenpiste,27,skiroute,,name,high,"official ski route, we count a piste",292487583
+Tannenboden Gafrida,blue,370,,,,,,,,not on official source,336117467 553180013 553180015 553180016 1199354666
+Verbindungspiste Mittenwald,blue,353,,Verbindungspiste Mittenwald,03b,blue,,name,high,match,383441383
+Schwammkopfpisten,blue,727,,Schwammkopfpisten,14,blue,,name,high,match,383583394 383583395 383583396 383583397 383583398 1028514756 1028514760
+Madilspiste,blue,243,,Madilspiste,15,blue,,name,high,match,383583399
+Fuchsnipiste,red,470,,Fuchsnipiste,38,red,,name,high,match,384802584
+Panüölpiste,red,1129,,Panüölpiste,30,red,,name,high,match,401272404 1028511379 1028511380
+Untere Rennpiste,red,1502,,,,,,,,not on official source,551419918 1028511374
+Untere Nordabfahrt Piste,red,978,,Untere Nordabfahrtpiste,08,red,,fuzzy,high,match,885142922 1028511361
+Bösplangpiste,black,120,,Bösplangpiste,07b,black,,name,high,match,885465008
+Spigapiste,red,69,,Spigapiste,01,red,,name,high,match,885465011
+Spigapiste,red,160,,Spigapiste,01,red,,name,high,match,885465012
+Sagenweg,red,139,,,,,,,,not on official source,885465014
+Sagenweg,red,160,,,,,,,,not on official source,885465016
+Prodalp-Schnabel,red,478,,Prodalp-Schnabel,01b,red,,name,high,match,1028511356
+Twärchammgratpiste,red,158,,Twärchammgratpiste,06,red,,name,high,match,1028511360
+Vorderleistpiste,black,233,,Vorderleistpiste,41,black,,name,high,match,1028511381 1255028537
+Spigapiste,red,150,,Spigapiste,01,red,,name,high,match,1255028532
+Sagenweg,red,217,,,,,,,,not on official source,1255028534 1427081847
+,,,,Arvetal,20b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Übungsland Prodalp,61,blue,,,high,"official, missing in our data",
+,,,,Tannenbodenpiste,13,blue,,,high,"official, missing in our data",
+,,,,Sennenstubepiste,12,blue,,,high,"official, missing in our data",
+,,,,Talabfahrt Tannenheim-Rennpiste,03,red,,,high,"official, missing in our data",
+,,,,Talabfahrt Tannenheim-Cafrida,01a,red,,,high,"official, missing in our data",
+,,,,Übungsland Tannenboden,62,blue,,,high,"official, missing in our data",
+,,,,HäxäWäldli,51,skiroute,,,high,"official, missing in our data",
+,,,,Verbindungspiste Twärchamm-Stelli,07a,red,,,high,"official, missing in our data",
+,,,,Galgnipiste,24a,red,,,high,"official, missing in our data",
+,,,,Umfahrung Grueb,21a,red,,,high,"official, missing in our data",
+,,,,Verbindung Chrüzböden,04b,red,,,high,"official, missing in our data",
+,,,,Kanonenleitung,20a,red,,,high,"official, missing in our data",
+,,,,Sächserpiste-Grueb,40a,black,,,high,"official, missing in our data",
+,,,,Verbindung,02a,red,,,high,"official, missing in our data",
+,,,,Talabfahrt Oberterzen-Terzaabfahrt,50,skiroute,,,high,"official, missing in our data",
+,,,,Verbindungspiste Zigerfurgglen-Panüöl,43a,red,,,high,"official, missing in our data",

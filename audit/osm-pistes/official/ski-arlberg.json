@@ -1,0 +1,2088 @@
+{
+ "domain": "ski-arlberg",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://skiarlberg.intermaps.com/skiarlberg/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiarlberg.at/en/winter/ski-resort",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 301,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Ski Arlberg (St. Anton–St. Christoph–Stuben, Lech–Oberlech–Zürs, Warth-Schröcken)",
+  "source": "https://www.skiarlberg.at/en/winter/ski-resort",
+  "note": "\"301 km of slopes\" (facts page); live status says 300 km. Not split by colour; unclear whether ski routes are included. Also \"more than 200 km of powder-snow descents\" (freeride, not runs)."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 77,
+  "red": 55,
+  "black": 18,
+  "skiroute": 54,
+  "source": "https://www.skiarlberg.at/en/live-info/ski-runs (counted from the live list, POST /en/live-info/table/slopes?regionId=3&loadMore=1)"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Rendl - Talabfahrt",
+   "colour": "red",
+   "length_m": 4357,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "3",
+   "name": "Wannele",
+   "colour": "skiroute",
+   "length_m": 1758,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "5",
+   "name": "Gampberg Direkte",
+   "colour": "black",
+   "length_m": 611,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "6",
+   "name": "Gampberg",
+   "colour": "red",
+   "length_m": 2651,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "7",
+   "name": "Restauranthang",
+   "colour": "skiroute",
+   "length_m": 502,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "8",
+   "name": "Gampbergloch",
+   "colour": "red",
+   "length_m": 807,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "9",
+   "name": "Übungswiese",
+   "colour": "blue",
+   "length_m": 360,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "10",
+   "name": "Maass",
+   "colour": "skiroute",
+   "length_m": 705,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "11",
+   "name": "Salzböden",
+   "colour": "blue",
+   "length_m": 1952,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "13",
+   "name": "Wasserloch",
+   "colour": "blue",
+   "length_m": 340,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "14",
+   "name": "Riffel 1",
+   "colour": "blue",
+   "length_m": 2432,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "15",
+   "name": "Riffelkar",
+   "colour": "blue",
+   "length_m": 1071,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "16",
+   "name": "Riffelscharte",
+   "colour": "skiroute",
+   "length_m": 648,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "25",
+   "name": "Hinterer Stock",
+   "colour": "red",
+   "length_m": 825,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "26",
+   "name": "Stock",
+   "colour": "blue",
+   "length_m": 2937,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "27",
+   "name": "Hopplweg",
+   "colour": "blue",
+   "length_m": 3420,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "28",
+   "name": "Mattunbahn Zufahrt",
+   "colour": "blue",
+   "length_m": 472,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "29",
+   "name": "Grün - St. Anton",
+   "colour": "red",
+   "length_m": 1822,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "31",
+   "name": "Stallmähder - Fang",
+   "colour": "blue",
+   "length_m": 5329,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "33",
+   "name": "Nasserein",
+   "colour": "red",
+   "length_m": 1178,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "40",
+   "name": "Mattun",
+   "colour": "skiroute",
+   "length_m": 2547,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "43",
+   "name": "Fasch",
+   "colour": "blue",
+   "length_m": 2209,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "44",
+   "name": "Gstans",
+   "colour": "red",
+   "length_m": 3080,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "50",
+   "name": "Zammermoos - St. Anton",
+   "colour": "blue",
+   "length_m": 3521,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "51",
+   "name": "Osthang",
+   "colour": "skiroute",
+   "length_m": 1652,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "52",
+   "name": "Kandahar Galzig",
+   "colour": "black",
+   "length_m": 2146,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "53",
+   "name": "Seichböden",
+   "colour": "blue",
+   "length_m": 978,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "54",
+   "name": "Oberloch",
+   "colour": "skiroute",
+   "length_m": 823,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "55",
+   "name": "Steissbachtal",
+   "colour": "blue",
+   "length_m": 1174,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "56",
+   "name": "Steissbachtal Zufahrt",
+   "colour": "blue",
+   "length_m": 1150,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "57",
+   "name": "Steissbachtal Arlenrain",
+   "colour": "red",
+   "length_m": 847,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "58",
+   "name": "Arlensattel",
+   "colour": "black",
+   "length_m": 966,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "59",
+   "name": "Schwarze Wand",
+   "colour": "blue",
+   "length_m": 1124,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "60",
+   "name": "Skiweg Tanzböden",
+   "colour": "blue",
+   "length_m": 1409,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "61",
+   "name": "Tanzböden",
+   "colour": "blue",
+   "length_m": 1434,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "62",
+   "name": "Tanzböden Direkte",
+   "colour": "red",
+   "length_m": 379,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "63",
+   "name": "Osthang Einfahrt",
+   "colour": "blue",
+   "length_m": 2689,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "64",
+   "name": "St. Christoph",
+   "colour": "blue",
+   "length_m": 3516,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "65",
+   "name": "Maiensee",
+   "colour": "blue",
+   "length_m": 2514,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "66",
+   "name": "Arlbergpassroute",
+   "colour": "skiroute",
+   "length_m": 1428,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "75",
+   "name": "Arlbergfilmrinne",
+   "colour": "skiroute",
+   "length_m": 970,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "76",
+   "name": "Arlenmähder",
+   "colour": "blue",
+   "length_m": 2141,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "78",
+   "name": "Ulmerhütte",
+   "colour": "blue",
+   "length_m": 1474,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "79",
+   "name": "Schindlerhänge",
+   "colour": "skiroute",
+   "length_m": 844,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "80",
+   "name": "Innere Schweinströge",
+   "colour": "blue",
+   "length_m": 1181,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "85",
+   "name": "Valfagehrjoch",
+   "colour": "red",
+   "length_m": 1665,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "86",
+   "name": "Schindlerkar",
+   "colour": "skiroute",
+   "length_m": 2237,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "87",
+   "name": "Schindlerkar Steilhang",
+   "colour": "skiroute",
+   "length_m": 779,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "88",
+   "name": "Untere Schweinströge",
+   "colour": "skiroute",
+   "length_m": 549,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "90",
+   "name": "Mattunjoch",
+   "colour": "skiroute",
+   "length_m": 1262,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "91",
+   "name": "Knoppenkar",
+   "colour": "skiroute",
+   "length_m": 478,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "92",
+   "name": "Vallugagrat",
+   "colour": "red",
+   "length_m": 924,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "100",
+   "name": "Valfagehr",
+   "colour": "blue",
+   "length_m": 3370,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "102",
+   "name": "Rauztobel",
+   "colour": "blue",
+   "length_m": 2530,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "103",
+   "name": "Mittelstation–Rauz-Stuben",
+   "colour": "red",
+   "length_m": 2460,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "106",
+   "name": "Albona",
+   "colour": "red",
+   "length_m": 1920,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "107",
+   "name": "Sonnleiten",
+   "colour": "red",
+   "length_m": 2620,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "120",
+   "name": "Hexenboden Standard",
+   "colour": "red",
+   "length_m": 675,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "122",
+   "name": "Pazieltal",
+   "colour": "red",
+   "length_m": 1344,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "123",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": 3897,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "125",
+   "name": "Hexenboden Direkte",
+   "colour": "red",
+   "length_m": 1761,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "126",
+   "name": "Obere Familienabfahrt",
+   "colour": "blue",
+   "length_m": 1498,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "127",
+   "name": "Trittalp",
+   "colour": "blue",
+   "length_m": 402,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "128",
+   "name": "Übungshang",
+   "colour": "blue",
+   "length_m": 2484,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "134",
+   "name": "Balmen",
+   "colour": "red",
+   "length_m": 3801,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "138",
+   "name": "Skiweg Ochsenboden",
+   "colour": "red",
+   "length_m": 740,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "144",
+   "name": "Muggengrat - Täli",
+   "colour": "red",
+   "length_m": 4250,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "145",
+   "name": "Muggengrat - Zürsersee",
+   "colour": "blue",
+   "length_m": 2226,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "150",
+   "name": "Muggengrat",
+   "colour": "blue",
+   "length_m": 621,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "153",
+   "name": "Mähder",
+   "colour": "red",
+   "length_m": 2364,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "154",
+   "name": "Sonnenberg",
+   "colour": "skiroute",
+   "length_m": 892,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "155",
+   "name": "Seekopf Run",
+   "colour": "skiroute",
+   "length_m": 786,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "157",
+   "name": "Seekopf Standard",
+   "colour": "blue",
+   "length_m": 2655,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "158",
+   "name": "Hohe Standard",
+   "colour": "red",
+   "length_m": 1153,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "170",
+   "name": "Madloch - Zug",
+   "colour": "skiroute",
+   "length_m": 4139,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "171",
+   "name": "Rinderhütte",
+   "colour": "skiroute",
+   "length_m": 775,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "172",
+   "name": "Madloch - Zug",
+   "colour": "skiroute",
+   "length_m": 485,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "177",
+   "name": "Zugertobel",
+   "colour": "skiroute",
+   "length_m": 3731,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "180",
+   "name": "Monzabonsee",
+   "colour": "blue",
+   "length_m": 2740,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "181",
+   "name": "Steinmännle",
+   "colour": "red",
+   "length_m": 1660,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "185",
+   "name": "Schüttboden-Zürs",
+   "colour": "blue",
+   "length_m": 1450,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "200",
+   "name": "Kriegeralpe-Oberlech-Lech",
+   "colour": "blue",
+   "length_m": 5160,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "201",
+   "name": "Schlegelkopf-Rud Alpe-Lech",
+   "colour": "blue",
+   "length_m": 3614,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "203",
+   "name": "Osthang",
+   "colour": "skiroute",
+   "length_m": 1257,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "204",
+   "name": "Nordhang",
+   "colour": "skiroute",
+   "length_m": 696,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "207",
+   "name": "Hinterwies-Rud Alpe",
+   "colour": "blue",
+   "length_m": 1441,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "208",
+   "name": "Waldabfahrt-Oberlech",
+   "colour": "blue",
+   "length_m": 1250,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "209",
+   "name": "Slalomhang",
+   "colour": "red",
+   "length_m": 700,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "210",
+   "name": "Grubenalpe-Oberlech-Lech",
+   "colour": "blue",
+   "length_m": 2665,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "211",
+   "name": "Schlosskopf",
+   "colour": "skiroute",
+   "length_m": 300,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "212",
+   "name": "Schlosskopf-Lech",
+   "colour": "blue",
+   "length_m": 1590,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "218",
+   "name": "Flühen",
+   "colour": "blue",
+   "length_m": 810,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "220",
+   "name": "Furka-Steinmähder",
+   "colour": "blue",
+   "length_m": 1394,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "221",
+   "name": "Liezen",
+   "colour": "skiroute",
+   "length_m": 835,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "222",
+   "name": "Furkawang",
+   "colour": "skiroute",
+   "length_m": 652,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "227",
+   "name": "Speed Sulzen",
+   "colour": "red",
+   "length_m": 954,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "235",
+   "name": "Mohnenmähder",
+   "colour": "blue",
+   "length_m": 2889,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "237",
+   "name": "Seeli",
+   "colour": "blue",
+   "length_m": 757,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "238",
+   "name": "Hasensprung",
+   "colour": "blue",
+   "length_m": 950,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "239",
+   "name": "zur Hasensprungbahn",
+   "colour": "blue",
+   "length_m": 250,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "240",
+   "name": "Mohnenmähder",
+   "colour": "red",
+   "length_m": 1350,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "242",
+   "name": "Muttamahd",
+   "colour": "skiroute",
+   "length_m": 449,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "251",
+   "name": "Salober",
+   "colour": "black",
+   "length_m": 1900,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "252",
+   "name": "Flühli",
+   "colour": "black",
+   "length_m": 850,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "254",
+   "name": "Schöniplätz",
+   "colour": "blue",
+   "length_m": 3100,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "255",
+   "name": "Körbersee",
+   "colour": "blue",
+   "length_m": 1250,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "257",
+   "name": "Spielboden",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "258",
+   "name": "Auenfeld (Anschluss Lech Zürs)",
+   "colour": "red",
+   "length_m": 3200,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "259",
+   "name": "Sunnamahd",
+   "colour": "blue",
+   "length_m": 2300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "260",
+   "name": "Kuchl",
+   "colour": "red",
+   "length_m": 750,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "261",
+   "name": "Kuchl + Körb",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "266",
+   "name": "Wannenkopf",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "267",
+   "name": "Wartherhorn",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "269",
+   "name": "Dorfabfahrt",
+   "colour": "blue",
+   "length_m": 550,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "270",
+   "name": "Luchere",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "272",
+   "name": "Wartherhorn",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "273",
+   "name": "Wartherhorn",
+   "colour": "black",
+   "length_m": 1000,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "274",
+   "name": "Rennstrecke Wartherhorn",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "276",
+   "name": "Steffisfall",
+   "colour": "black",
+   "length_m": 300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "280",
+   "name": "Holzboden",
+   "colour": "black",
+   "length_m": 1000,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "281",
+   "name": "Holzboden",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "282",
+   "name": "Jägeralpe",
+   "colour": "blue",
+   "length_m": 3600,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "284",
+   "name": "Stapf",
+   "colour": "blue",
+   "length_m": 2100,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "285",
+   "name": "Stapf",
+   "colour": "black",
+   "length_m": 300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "290",
+   "name": "Abfahrt Warth",
+   "colour": "blue",
+   "length_m": 3700,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "291",
+   "name": "Bremstel",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "292",
+   "name": "Karhorn",
+   "colour": "red",
+   "length_m": 1100,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "293",
+   "name": "Karhorn",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "294",
+   "name": "Hochalpe",
+   "colour": "blue",
+   "length_m": 1450,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "301",
+   "name": "Walserschuss",
+   "colour": "skiroute",
+   "length_m": 500,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "302",
+   "name": "Walserstutz",
+   "colour": "skiroute",
+   "length_m": 300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "303",
+   "name": "Wolfegg",
+   "colour": "skiroute",
+   "length_m": 1300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "305",
+   "name": "Adler",
+   "colour": "skiroute",
+   "length_m": 1100,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "307",
+   "name": "Sichelmahd",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "308",
+   "name": "Falken",
+   "colour": "skiroute",
+   "length_m": 500,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "309",
+   "name": "Älpele (Dorf Schröcken)",
+   "colour": "skiroute",
+   "length_m": 4000,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": null,
+   "name": "Piste Angerlift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": null,
+   "name": "Piste Walchlift",
+   "colour": "blue",
+   "length_m": 1480,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": null,
+   "name": "Piste Rauzlift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "243",
+   "name": "Weibermahd",
+   "colour": "blue",
+   "length_m": 1025,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": null,
+   "name": "Piste Fun Slope",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": null,
+   "name": "Piste Kindlisfeldlift",
+   "colour": "blue",
+   "length_m": 578,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": null,
+   "name": "Piste Muldenlift",
+   "colour": "blue",
+   "length_m": 578,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": null,
+   "name": "Piste Nassereinlift",
+   "colour": "blue",
+   "length_m": 580,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": null,
+   "name": "Piste Übungslifte Gampen I + II",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "140",
+   "name": "Balmen unten",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "67",
+   "name": "Bachseite",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "2",
+   "name": "Tobel",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "4",
+   "name": "Tobelroute",
+   "colour": "skiroute",
+   "length_m": 513,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "12",
+   "name": "Stanton Speed",
+   "colour": "red",
+   "length_m": 333,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "30",
+   "name": "Platti Standard",
+   "colour": "black",
+   "length_m": 2298,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "32",
+   "name": "Eisfall",
+   "colour": "skiroute",
+   "length_m": 326,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "34",
+   "name": "Fang",
+   "colour": "black",
+   "length_m": 2355,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "41",
+   "name": "Kapall",
+   "colour": "skiroute",
+   "length_m": 1532,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "42",
+   "name": "Kandahar - Kapall",
+   "colour": "black",
+   "length_m": 1002,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "77",
+   "name": "Pfannenbach",
+   "colour": "red",
+   "length_m": 1848,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "101",
+   "name": "Pfannenköpfe",
+   "colour": "skiroute",
+   "length_m": 2460,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "103",
+   "name": "Mittelstation–Rauz-Stuben",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "104",
+   "name": "Mittelstation - Passage - Stuben",
+   "colour": "red",
+   "length_m": 3830,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "105",
+   "name": "Seelehang",
+   "colour": "red",
+   "length_m": 2940,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "121",
+   "name": "Tonisböden",
+   "colour": "red",
+   "length_m": 477,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "124",
+   "name": "Südhang",
+   "colour": "red",
+   "length_m": 307,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "129",
+   "name": "Tobelmähder",
+   "colour": "skiroute",
+   "length_m": 674,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "135",
+   "name": "Hübner Hang",
+   "colour": "skiroute",
+   "length_m": 785,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "136",
+   "name": "Skiweg Trittkopf",
+   "colour": "skiroute",
+   "length_m": 665,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "137",
+   "name": "Zwischenabfahrt",
+   "colour": "red",
+   "length_m": 724,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "139",
+   "name": "Ochsenboden",
+   "colour": "skiroute",
+   "length_m": 2170,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "151",
+   "name": "Jazzi",
+   "colour": "red",
+   "length_m": 1829,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "152",
+   "name": "Tanzböden",
+   "colour": "skiroute",
+   "length_m": 649,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "156",
+   "name": "Linherabfahrt",
+   "colour": "red",
+   "length_m": 1040,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "159",
+   "name": "Madlochalm",
+   "colour": "blue",
+   "length_m": 2561,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "160",
+   "name": "Wiesele",
+   "colour": "skiroute",
+   "length_m": 2089,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "165",
+   "name": "Madloch - Zürsersee",
+   "colour": "red",
+   "length_m": 1982,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "173",
+   "name": "Madloch - Lech",
+   "colour": "skiroute",
+   "length_m": 2519,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "178",
+   "name": "Zuppert",
+   "colour": "skiroute",
+   "length_m": 1892,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "182",
+   "name": "Rossgraben",
+   "colour": "skiroute",
+   "length_m": 1056,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "183",
+   "name": "Kurtschuss",
+   "colour": "red",
+   "length_m": 300,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "184",
+   "name": "Schüttboden",
+   "colour": "blue",
+   "length_m": 590,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "202",
+   "name": "Südhang",
+   "colour": "skiroute",
+   "length_m": 1524,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "215",
+   "name": "Langerzug",
+   "colour": "black",
+   "length_m": 4520,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "216",
+   "name": "Tannegg",
+   "colour": "skiroute",
+   "length_m": 1420,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "217",
+   "name": "Schafalp",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "223",
+   "name": "Steinmähder",
+   "colour": "red",
+   "length_m": 1641,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "224",
+   "name": "Steinmähder",
+   "colour": "red",
+   "length_m": 649,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "226",
+   "name": "Geißrück",
+   "colour": "red",
+   "length_m": 710,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "226",
+   "name": "Geißrück",
+   "colour": "skiroute",
+   "length_m": 680,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "228",
+   "name": "Furkamähder",
+   "colour": "red",
+   "length_m": 759,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "229",
+   "name": "Furkamähder",
+   "colour": "red",
+   "length_m": 293,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "236",
+   "name": "Michischuss",
+   "colour": "red",
+   "length_m": 1434,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "241",
+   "name": "Bergeralpe",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Lech – Oberlech – Zürs",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "extreme ski route"
+  },
+  {
+   "ref": "253",
+   "name": "Ochsakopf",
+   "colour": "black",
+   "length_m": 1700,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "262",
+   "name": "Gamssprung",
+   "colour": "black",
+   "length_m": 1150,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "264",
+   "name": "Schöniplatz",
+   "colour": "red",
+   "length_m": 300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "268",
+   "name": "Graueggen",
+   "colour": "black",
+   "length_m": 500,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "271",
+   "name": "Wartherhorn",
+   "colour": "black",
+   "length_m": 300,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "274",
+   "name": "Wartherhorn",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "275",
+   "name": "Kleinhörnle",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": "283",
+   "name": "Walserschuss",
+   "colour": "black",
+   "length_m": 1800,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "challenging"
+  },
+  {
+   "ref": "286",
+   "name": "Jägeralpe",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "304",
+   "name": "Bildegg",
+   "colour": "skiroute",
+   "length_m": 1100,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": "307",
+   "name": "Skiroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Warth-Schröcken",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "ski route"
+  },
+  {
+   "ref": null,
+   "name": "Piste Nasserein-Kinderpark",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  },
+  {
+   "ref": "108",
+   "name": "Direktzufahrt Albona",
+   "colour": "red",
+   "length_m": 593,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "high",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "medium difficulty"
+  },
+  {
+   "ref": null,
+   "name": "Paulis Abenteuerland",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "St. Anton – St. Christoph – Stuben",
+   "conf": "medium",
+   "source": "https://www.skiarlberg.at/en/live-info/ski-runs",
+   "difficulty_label": "easy"
+  }
+ ],
+ "notes": "Run list = Ski Arlberg live status table (all regions). Colours from its difficulty label: easy=blue, medium=red, challenging=black; \"ski route\" and \"extreme ski route\" both -> skiroute (difficulty_label keeps which). Lengths from the Intermaps feed of the same map (joined by Intermaps id), not shown on the site itself. Sector: Lech–Zürs from the site's region filter; St. Anton vs Warth-Schröcken from numbering (<250 / >=250), conf medium for Warth. Unnumbered \"Piste <lift>\" practice slopes are St. Anton. Dropped: ['(empty name row)']"
+}

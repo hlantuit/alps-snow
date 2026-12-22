@@ -1,0 +1,62 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Raccordo Couis-Grimondet,red,600,,Grimondet,17,red,,ref,high,match,44581887 917788101 917788102
+Variante Grimondet,red,1525,,Grimondet,17,red,,name,high,match,44581888 917788100
+Grimod,blue,5025,,Grimod,15,blue,,name,high,match,44581889 44581891 44581893 107695177 917788086 917788087 917788088 917788089
+Resselin,black,592,,Resselin,11,black,,name,high,match,44581892 917788094 917788095
+Plan Praz,red,1179,,Plan Praz,26,red,,name,high,match,44581896
+Grimondet,red,1725,,Grimondet,17,red,,name,high,match,44581899 107695204 917788099
+La Chatelaine,blue,333,,La Chatelaine,5,blue,,name,high,match,44581905
+La Châtelaine,blue,1615,,La Chatelaine,5,blue,,name,high,match,44581908
+Couis 1,red,2053,,Couis 1,9,red,,name,high,match,44581909 44581911 44581912
+Couis 2,red,1830,,Couis 2,16,red,,name,high,match,44581914 44581915 917788097 917788098
+Bellevue,black,1054,,Bellevue,10,black,,name,high,match,107695175 917788093
+Raccordo,red,305,,Raccordo n. 2-3,2-3,red,,fuzzy,high,match,107695176
+Du Bois (Renato Rosa),red,2097,,Du Bois (Renato Rosa),2,red,,name,high,match,107695178
+Chamolé,red,2339,,Chamolé,1,red,,name,high,match,107695180 107695181
+Gorraz,red,1714,,Gorraz,3,red,,name,high,match,107695182 917788071
+La Châtelaine,blue,678,,La Chatelaine,5,blue,,name,high,match,107695184
+Plan Perdu,red,1040,,Plan Perdu,4,red,,name,high,match,107695185
+La Nouva,red,1010,,La Nouva,6,red,,name,high,match,107695186
+Plan de l'Eyvie,red,847,,Plan de L'Eve,7,blue,,fuzzy,high,colour differs,107695188
+Tsa Creuisa,black,788,,Tsa Creuisa,8,black,,name,high,match,107695191
+Du Lac (Luciano Poli),red,1122,,Du Lac (Luciano Poli),12,red,,name,high,match,107695193 917788074
+Leissé,red,1245,,Leissé,13,red,,name,high,match,107695196
+Prè Noir,red,2183,,Pré Noir,14,red,,name,high,match,107695202 917788080 917788081
+Lo Goil,red,1740,,Lo Goil,19,red,,name,high,match,107695209
+Variante Lo Goli,red,295,,Variante Lo Goil,19a,red,,ref,high,match,107695215
+Half Pipe,red,247,,,,,,,,not on official source,107695218
+Alpage,red,702,,Alpage,22,red,,name,high,match,107695227
+Pista Gare Basso,red,500,,Pista gare basso,23,red,,name,high,match,107695237
+Pista Gare Alto,red,1040,,Pista gare alto,24,red,,name,high,match,107695247
+Snowpark,red,605,,Snowpark,25,red,,name,high,match,107695253
+Platta de Grevon,black,2027,,Platta de Grevon,27,black,,name,high,match,107695264 665034265 917788091 917788092
+Raccordo,red,707,,Raccordo n. 2-3,2-3,red,,fuzzy,high,match,107695267
+Raccordo Gorraz-Grimod,red,175,,,,,,,,not on official source,107695269
+Raccordo Grimod-Prè Noir,red,620,,,,,,,,not on official source,107695271 917788084
+Platta de Grevon,red,110,,Platta de Grevon,27,black,,name,high,colour differs,571354740
+Plan Perdu-Gorraz,red,262,,,,,,,,not on official source,571354741
+Gorraz-Plan Perdu,red,242,,,,,,,,not on official source,571354742
+Baby Pila,blue,220,,Baby Pila,20,blue,,name,high,match,571633940
+Raccordo Couis 1,red,1645,,,,,,,,not on official source,665034264 917788072 917788073
+Raccordo,red,474,,Raccordo n. 2-3,2-3,red,,fuzzy,high,match,917788070
+Raccordo,red,275,,Raccordo n. 2-3,2-3,red,,fuzzy,high,match,917788075
+Variante Cousin 1,red,182,,,,,,,,not on official source,917788076
+Variante Du Lac,red,355,,,,,,,,not on official source,917788077
+Variante Leissé,red,340,,Leissé,13,red,,name,high,match,917788078
+Raccordo Pré Noir-Leissé,red,112,,,,,,,,not on official source,917788082
+Raccordo Pré Noir-Leissé,red,134,,,,,,,,not on official source,917788083
+Grimod,red,68,,Grimod,15,blue,,name,high,colour differs,917788085
+Raccordo,black,127,,Raccordo n. 2-3,2-3,red,,fuzzy,high,colour differs,917788090
+16 Couis 2,red,315,,Couis 2,16,red,,name,high,match,917788096
+Rientro Villaggio,blue,342,,Rientro villaggio,29,blue,,name,high,match,917788105
+Raccordo,red,644,,Raccordo n. 2-3,2-3,red,,fuzzy,high,match,1356358982
+8 Tsa Creusia,black,568,,Tsa Creuisa,8,black,,ref,high,match,1387054960 1387054961 1387054962
+9a,black,275,,,9a,black,,ref,high,match,1387054963
+9b,black,367,,,9b,black,,ref,high,match,1387055313
+,,,,Variante Grimondet,18,red,,base name,high,"official part, covered by one OSM run",
+,,,,Raccordo n. 2-3-4-5,2-3,blue,,,high,"official, missing in our data",
+,,,,Raccordo n. 6-27-9-7,6-2,blue,,,high,"official, missing in our data",
+,,,,Raccordo 15-14,15-1,red,,,high,"official, missing in our data",
+,,,,Fun Park Chacard,28,blue,,,high,"official, missing in our data",
+,,,,Fun Slope,30,red,,,high,"official, missing in our data",
+,,,,Skiweg 9-10-19,9-10,red,,,high,"official, missing in our data",

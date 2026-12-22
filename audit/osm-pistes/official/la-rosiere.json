@@ -1,0 +1,395 @@
+{
+ "domain": "la-rosiere",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.larosiere.net/ouverture-des-pistes/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.larosiere.net/le-domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 156,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Espace San Bernardo (La Rosière + La Thuile, FR + IT)",
+  "source": "https://www.larosiere.net/le-domaine-skiable/",
+  "note": "'156 km de pistes certifiées' for the whole cross-border domain; shares given: 45 % green/blue, 40 % red, 15 % black. No French-side km published on the pages read."
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "Escargot",
+   "colour": "green",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Clarines",
+   "colour": "green",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Manessier",
+   "colour": "green",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Foret",
+   "colour": "green",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Libellule",
+   "colour": "green",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Dahu",
+   "colour": "green",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Cabri",
+   "colour": "green",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Lutins",
+   "colour": "green",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Rouvinettes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Tetras",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Renard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Perdrix",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Papillon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Gelinotte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Marmottons",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Myrtilles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Fontaine Froide",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes Petit-Bois",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Roc Noir",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Ecudets",
+   "colour": "black",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Ecureuil",
+   "colour": "black",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Marcassin",
+   "colour": "black",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Chevreuil",
+   "colour": "black",
+   "length_m": null,
+   "sector": "La Rosière",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Belette",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Mouflon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Lauzes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Carabiniers",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Faisan",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Blaireau",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Blanchot",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Traversette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Bouquetin",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Elan",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Fort – Traversette",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "2800",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mont-Valaisan",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Bouleaux",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mont-Valaisan",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Combe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mont-Valaisan",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Galinette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mont-Valaisan",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Lac",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mont-Valaisan",
+   "conf": "high",
+   "source": "https://www.larosiere.net/ouverture-des-pistes/"
+  }
+ ],
+ "notes": "French sectors of the live status page only: La Rosière, Fort (Traversette) and Mont-Valaisan. Left out: sector 'Belvédère – Piccolo San Bernardo' (Italian-numbered runs on the col / La Thuile side), Les Suches–Chaz Dura, Argillien–Arnouvaz, La Thuile–Les Suches (Italy), ski-touring routes, and fun zones: FAMILY PARK, ESPACE LUDIQUE DU PETIT SAINT BERNARD, FUNCROSS, BOARDERCROSS DU FORT. '2800' is a red run named by its altitude. No lengths on the page."
+}

@@ -1,0 +1,288 @@
+{
+ "domain": "les-karellis",
+ "checked": "partial",
+ "why_not_full": "No text run list with colours; names from the Digisnow map asset ids, colours read from the raster map (1832x1184 px).",
+ "runs_source": "raster",
+ "sources": [
+  {
+   "url": "https://www.karellis.com/plan-des-pistes/",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://leskarellis.digisnow.app/img/map/7/original.jpg",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://leskarellis.digisnow.app/v1/widget-map/7",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.karellis.com/domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 60,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.karellis.com/domaine-skiable/",
+  "note": "\"60 km de pistes damées\"; map says 125 ha of marked pistes"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "La Somma",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Arpons",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Mottes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Mottes Rouges",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "medium",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Crêtes",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Copies",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Le Vinouve",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Talière",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "La Combe des Chamois",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "low",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "La Rama",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Enfers",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "La Côte des Agneaux",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Bachaches",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "low",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Fontagnoux",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Le Stade",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "medium",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Embrunes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Vordaches",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Vordaches bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Le Guetton",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "La Ponsonnière",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Le Lac",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "La Combe de la Rama",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Achères",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Les Gentianes",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Karellis",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Pramol",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Albanne",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  },
+  {
+   "ref": null,
+   "name": "Le Vé",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Albanne",
+   "conf": "high",
+   "source": "https://leskarellis.digisnow.app/img/map/7/original.jpg"
+  }
+ ],
+ "notes": "Map legend says \"29 pistes\" (total only). Labels on the map are short (\"mottes\", \"lac\"); full names from the Digisnow asset ids (Les-Mottes, Les-Mottes-Rouges, Le-Stade = \"stade de slalom\", La-Combe-des-Chamois = \"les chamois\"). Left out: Snow-Park, Piste-de-Luge. Mottes appears twice: blue (Les Mottes) and red (Les Mottes Rouges)."
+}

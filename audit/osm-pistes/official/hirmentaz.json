@@ -1,0 +1,410 @@
+{
+ "domain": "hirmentaz",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "pdf-text",
+ "sources": [
+  {
+   "url": "https://hirmentaz-bellevaux.com/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf",
+   "kind": "pdf_map",
+   "season": "2024-25 (still the map linked on the site in 2026-27)",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://hirmentaz-bellevaux.com/ouverture-pistes-et-remontees-mecaniques/contenu_5164.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 50,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Hirmentaz + Les Habères",
+  "source": "https://hirmentaz-bellevaux.com/",
+  "note": "\"Les Habères offre 18 pistes supplémentaires, soit un total de 50 km de pistes\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Les Mouilles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "2",
+   "name": "La Fougère",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "3",
+   "name": "Le Palet Roulant",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "6",
+   "name": "Les Mottaz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "7",
+   "name": "Le Perry",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "8",
+   "name": "Les Fourmis",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "9",
+   "name": "Les Marmottes",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "10",
+   "name": "L'Écureuil",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "11",
+   "name": "Les Corbeaux",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "12",
+   "name": "Les Brettaz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "13",
+   "name": "La Plagne",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "14",
+   "name": "Les Clus",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "15",
+   "name": "Les Incarnes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "16",
+   "name": "Les Myrtilles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "17",
+   "name": "Les Tétras",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "18",
+   "name": "Les Airelles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "19",
+   "name": "Les Rhodos",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "20",
+   "name": "Hirmentaz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "21",
+   "name": "Les Ouergnes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "22",
+   "name": "Pin Sylvestre",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "23",
+   "name": "Les Feulattes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "24",
+   "name": "Les Droits",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "25",
+   "name": "Les Grands Prés",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bellevaux-Hirmentaz",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "1",
+   "name": "Piou Piou ESF",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "2",
+   "name": "Le Perce Neige",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "3",
+   "name": "L'Etang",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "4",
+   "name": "Le Bois Noir",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "5",
+   "name": "La 1964",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "6",
+   "name": "Le Darandet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "7",
+   "name": "Les Aralles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "8",
+   "name": "Les Routes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "9",
+   "name": "La Forêt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "10",
+   "name": "La Frastaz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "11",
+   "name": "Le Replan",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "12",
+   "name": "La Grolle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "13",
+   "name": "La Combe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "14",
+   "name": "Les Marmottes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "15",
+   "name": "Les Crêtes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "16",
+   "name": "Les Gentianes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "17",
+   "name": "Les Alpages",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  },
+  {
+   "ref": "18",
+   "name": "Les Fontaines",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Habères",
+   "conf": "high",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf"
+  }
+ ],
+ "notes": "Numbered run legend of the joint Hirmentaz - Les Habères map (text layer, legend text colour = run colour; numbers restart per side, so refs are per sector). Left out: Hirmentaz 4 Snowpark, 5 Boarder Cross, 26 Piste Piétonne; Habères 19 Itinéraire Randonnée. The Hirmentaz opening page (2026-27) lists the same Hirmentaz names plus \"Liaison avec les Habères\", \"Fil neige le Dahu\", \"La fougère\" and \"Les Mouilles\"; it has no colours. Map dated 2024-25. Les Marmottes exists on both sides (green at Hirmentaz, blue at Les Habères)."
+}

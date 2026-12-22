@@ -1,0 +1,94 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Gruobenalp,blue,1454,,Gruobenalp,40,blue,,name,high,match,20011883 664905297
+Furka Rechts,red,895,,Furka - Right,19,red,,ref,high,match,20011886
+Weissfluhjoch - Parsennhütte,blue,2652,,Totalp Weissfluhjoch-Parsennhütte,15,blue,,ref,high,match,20011888
+Standard - Höhenweg,red,1992,,Standard - Höhenweg,4,red,,name,high,match,20011895
+Gipfel Ost - Wasserscheide,black,642,,Gipfel Ost - Wasserscheide,2,black,,name,high,match,20011903
+Obersäss - Schifer,red,2312,,Obersäss - Schifer,22,red,,name,high,match,20011910
+Kreuzweg - Klosters,red,7235,,,,,,,,not on official source,20011915
+Rütipromenade,red,39,,,,,,,,not on official source,25812369
+Bobbahnstrasse,blue,2877,,,,,,,,not on official source,26127345 285765397 641248036 856257880 856257882 955244260 955244261
+Weissfluhjoch - Kreuzweg,red,1882,,Weissfluhjoch - Kreuzweg,17,red,,name,high,match,29257592
+Parsennhütte - Gruobenalp,blue,1157,,Parsennhütte - Gruobenalp,42,blue,,name,high,match,29258637
+Mäder Rechts,red,995,,Mäder right,43,red,,ref,high,match,29258921
+Höhenweg - Davos,black,520,,Höhenweg - Davos | Valley descent,7,black,,ref,low,match,29260654
+Clavadeler Piste,blue,1370,,Clavadeler slope,9,blue,,ref,high,match,29262316 30093057 318481557 1348694966
+Jakobshorn,blue,634,,Clavadeler slope,9,blue,,ref,high,match,29262318 626918024
+Jatzpiste,red,1153,,Jatz slope,11,red,,ref,high,match,29262637
+Jakobshorn Standard,blue,2170,,Jakobshorn Standard,8,blue,,name,high,match,29262638 29262639 51526684 51780515 120726705 1348694967
+Usser Isch,red,893,,Usser Isch,6,red,,name,high,match,29262642 103676623 154483809 1498176785 1498176786
+Traverse,blue,280,,Traverse,4,blue,,name,high,match,29263244 633724399
+Bräma (schwarz/rot),black,429,,Bräma (black/red),1,black,,ref,high,match,29263252
+Waldabfahrt,blue,142,,Waldabfahrt | Descent,3,blue,,ref,low,match,29263258
+Bräma (schwarz/rot),red,1410,,,,,,,,not on official source,30093055
+Gämpen - Davos,blue,1095,,Gämpen - Davos | valley descent,10,blue,,ref,low,match,30093058
+Skischul Run,blue,2267,,Skischul Run,6,blue,,name,high,match,30718126
+Meierhofertäli,blue,1702,,Meierhofertäli,11,blue,,name,high,match,30718131 30718132
+Hirtenhütte - Schwarzseealp,red,1240,,Hirtenhütte - Schwarzseealp,45b,red,,name,high,match,30718136 52447184 664905310
+Gämpeweg,blue,208,,,,,,,,not on official source,31065238 1300692585 1300692586
+Furka Links,red,899,,Furka - Left,20,red,,ref,high,match,32446254 670532282
+Seetäli,red,1293,,Seetäli,30,red,,name,high,match,32446256
+Schwarzseealp,red,2262,,Schwarzseealp,45a,red,,name,high,match,32446257 51360465 670532286 670532290
+Hochroute - Casanna Alp,red,2228,,Hochroute - Casanna Alp,47,red,,name,high,match,32446258
+Mäder Direkt,red,367,,Mäder Direct,44,red,,ref,high,match,32446259
+Jakobshorn Nord,black,635,,Jakobshorn Nord,5,black,,name,high,match,40383531 97419649
+Kreuzweg - Gauder - Schifer,red,4975,,Kreuzweg - Gauder - Schifer,24,red,,name,high,match,49179378 103676632
+Gipfel Nord - Kreuzweg,black,2170,,Gipfel Nord - Kreuzweg,1,black,,name,high,match,49179440
+10,red,4692,,Schlappin valley run,10,red,,ref,low,match,49180509
+Höhenweg - Davos 2,black,1784,,Usser Isch,7,black,,ref,high,match,51360456
+Casanna Alp - Schifer,red,1139,,Casanna Alp - Schifer,23,red,,name,high,match,51423868
+Dorftäli,blue,1129,,,,,,,,not on official source,51510596
+Hauptertäli,blue,1087,,Hauptertäli,3,blue,,name,high,match,51510597 664905294
+Usser Isch,black,290,,Usser Isch,7,black,,name,high,match,51510755
+Nüllischgratweg,red,680,,Nülli,9,red,,ref,high,match,51564637
+Furka - Kreuzweg,red,413,,Furka - Kreuzweg,18,red,,name,high,match,51686942 397690970 556112636 1053265311
+Schwarzseealp - Klosters,red,2635,,Schwarzseealp - Klosters | Valley descent,49,red,,ref,low,match,51686944
+Meierhof - Wolfgang,black,2294,,Meierhof - Wolfgang | Valley descent,13,black,,ref,low,match,51879561
+Traverse,blue,1334,,Traverse,4,blue,,name,high,match,52006147 104184826 120726767 1013440502 1498176783
+Speed-Strecke,red,330,,,,,,,,not on official source,95346675
+Schifer - Serneus,red,4664,,,,,,,,not on official source,103676622
+Boardercross,blue,1265,,,,,,,,not on official source,103827963
+Waldabfahrt,blue,3060,,Waldabfahrt | Descent,3,blue,,ref,low,match,117012121 122572084
+Rinerhornstrasse,blue,1117,,Rieder | Valley descent,2,blue,,ref,low,match,120726707 959783257
+Ischalp,blue,440,,,,,,,,not on official source,120726727
+Schifer - Küblis,red,5495,,,,,,,,not on official source,122579225 478618025 664905287 1110052668 1110052670
+Gämpeweg,blue,1380,,,,,,,,not on official source,240083372 285599930 608112933 1348694953 1348694954 1348694955 1348694956 1348694957 1348694958 1348694959 1348694960
+Rennstrecke,blue,324,,,,,,,,not on official source,405913495
+Bünda Buckelpiste,red,254,,,,,,,,not on official source,405913503
+Furkastrasse,blue,927,,Gruobenalp - Right,41,blue,,ref,high,match,556112640 664905301 664905302 664905304 664905308 664905309
+4,red,1358,,,,,,,,not on official source,641248037 1443365280 1443367198
+Gruobenalp - Wolfgang,black,3299,,Gruobenalp - Wolfgang | Valley descent,16,black,,ref,low,match,655982483
+Verbindungsweg,red,1010,,Connecting slope 22/21 Klosters,22a,red,,ref,high,match,664905286
+49,red,865,,,,,,,,not on official source,914485609
+Bräma (rot),red,1525,,Bräma (red),2,red,,ref,high,match,1013440501 1498176784
+Clavadeleralpstrasse,blue,300,,,,,,,,not on official source,1083803993
+Traverse,blue,7,,Traverse,4,blue,,name,high,match,1083803994
+Davos Vertical,black,985,,Davos Vertical | Descent,42,black,,ref,low,match,1202616660
+Clavadeleralpstrasse,blue,69,,,,,,,,not on official source,1348694962
+Gämpen - Davos,blue,594,,Gämpen - Davos | valley descent,10,blue,,ref,low,match,1348694963
+Talabfahrt Gämpen,blue,58,,Gämpen - Davos | valley descent,10,blue,,ref,low,match,1348694979
+3,blue,680,,Trainer,3,blue,,ref,high,match,1433129890 1433129891 1433129892
+6,red,1557,,Ruchläger,6,red,,ref,high,match,1443094217 1444770328 1444770329
+1,blue,295,,,,,,,,not on official source,1443365281
+3,red,179,,,,,,,,not on official source,1443365282
+4,blue,3139,,Bärnet,4,blue,,ref,high,match,1444770312 1444770313 1444770314 1444770320
+9,red,3144,,Schafcalanda,9,red,,ref,high,match,1444770315 1444770317 1444770318
+8,red,1353,,Madrisa,8,red,,ref,high,match,1444770316
+7,black,1258,,Direttissima,7,black,,ref,high,match,1444770319
+2,black,1524,,Fis,2,black,,ref,high,match,1444770321
+3b,blue,505,,Hof Slope,3b,blue,,ref,high,match,1444770322
+1,red,1383,,Standard,1,red,,ref,high,match,1444770323 1444770324
+5,red,1303,,Glatteggen,5,red,,ref,high,match,1444770325
+5a (Rennpiste),red,637,,Glatteggen Racecourse,5a,red,,ref,high,match,1444770326
+3a,blue,520,,Glatteggen Connection,3a,blue,,ref,high,match,1444770327
+3,blue,390,,Trainer | Kids park,3,blue,,ref,high,match,1584224459
+18,red,950,,Race course - Standard,18,red,,ref,high,match,1584224460
+,,,,Kreuzweg - Klosters | Valley descent,21,red,,,low,"official, missing in our data",
+,,,,Spina | Valley descent,4,red,,,low,"official, missing in our data",
+,,,,Juonli,5,red,,,high,"official, missing in our data",
+,,,,Wang,6,red,,,high,"official, missing in our data",
+,,,,Standard,8,blue,,,high,"official, missing in our data",
+,,,,Hubel,13,red,,,high,"official, missing in our data",
+,,,,Bodma,7,black,,,high,"official, missing in our data",
+,,,,Brand - Rinerhorn | Valley descent,10,black,,,low,"official, missing in our data",
+,,,,Rügg - Valley station Hubel,11,blue,,,high,"official, missing in our data",

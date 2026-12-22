@@ -1,0 +1,193 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Les Sangliers,red,1945,,Les Sangliers,,red,,name,high,match,23235270 344817920 344817921
+Coudray,blue,888,,COUDRAY,,blue,,name,high,match,23235352
+Arcosses,red,722,,ARCOSSES,,red,,name,high,match,23235376
+Foret,blue,1258,,FORET,,blue,,name,high,match,23235541 23237793 32474154
+Franck Piccard,red,995,,FRANCK PICCARD,,red,,name,high,match,23235721
+Blanchots,green,1969,,BLANCHOTS,,green,,name,high,match,23235734
+Fretes,blue,1990,,FRETES,,blue,,name,high,match,23237735
+Borlat,blue,1674,,BORLAT,,blue,,name,high,match,23238265
+Arête,blue,1685,,Arête,,blue,,name,high,match,23238280
+Grattary,blue,1375,,GRATTARY,,blue,,name,high,match,23238303 245937834
+Challiers,green,767,,CHALLIERS,,green,,name,high,match,29106560 99273679 99273687 99273695
+Varins,blue,1068,,Varins,,blue,,name,high,match,31364883
+La Rosiere,green,685,,La Rosiere,,green,,name,high,match,31365418
+Les Tendues,blue,1074,,Les Tendues,,blue,,name,high,match,31423354 262582885
+La Gelinotte,blue,1329,,La Gelinotte,,blue,,name,high,match,31424650 245845738
+Ban. Rouge,red,1409,,Ban. Rouge,,red,,name,high,match,31425403
+La Pierre,red,372,,La Pierre,,red,,name,high,match,31425462 908154435
+Les Bernards,blue,1399,,Les Bernards,,blue,,name,high,match,31425734
+Olvet,red,874,,Olvet,,red,,name,high,match,31425888
+La Belette,green,2995,,La Belette,,green,,name,high,match,31426110 238211433
+Reguet,blue,727,,Reguet,,blue,,name,high,match,31426420
+Quarts,blue,744,,Quarts,,blue,,name,high,match,31426446 633282843 633282846 633282849
+Le Coq de Bruyere,red,510,,Le Coq de Bruyere,,red,,name,high,match,31426566
+Les Rhodos,red,554,,Les Rhodos,,red,,name,high,match,31426910 31426931
+Ban Rouge,black,418,,Ban Rouge,,black,,name,high,match,31427185
+Basse Combe,blue,2950,,Basse Combe,,blue,,name,high,match,31427235 262583417 908155246 1126173145 1126173149 1173817662 1173817663
+La Boute,red,1224,,La Boute,,red,,name,high,match,31427265 31427391 908155245
+La Boulangère,red,920,,La Boulangère,,red,,name,high,match,31427815
+Ebranchet,black,857,,Ebranchet,,black,,name,high,match,31427936
+La Thuile,blue,2360,,La Thuile,,blue,,name,high,match,31427950
+Le Renard,blue,1789,,Le Renard,,blue,,name,high,match,31427985
+Carrets,green,1299,,CARRETS,,green,,name,high,match,32473664
+Aiglon,green,737,,AIGLON,,green,,name,high,match,32473665
+Hirondelles,red,989,,HIRONDELLES,,red,,name,high,match,32474153
+Sapin,blue,868,,SAPIN,,blue,,name,high,match,32474159
+Perdrix,black,1072,,PERDRIX,,black,,name,high,match,32474160
+Lanches,red,1250,,LANCHES BAS,,red,,fuzzy,high,match,32474164
+Vardache,blue,820,,VARDACHE,,blue,,name,high,match,32474166
+Verdette,red,723,,Verdette,,red,,name,high,match,32951132
+Le Chevreuil,red,1239,,Le Chevreuil,,red,,name,high,match,32951138
+Ecureuils,blue,1350,,ECUREUILS,,blue,,name,high,match,32951504 99097048
+Bleue des Gueux,blue,612,,Bleue des Gueux,,blue,,name,high,match,32978265
+Alpages,red,847,,ALPAGES,,red,,name,high,match,32978842
+Les Baches,blue,1173,,Les Baches,,blue,,name,high,match,33172340 517640434 517640435 788484361
+Rouge Mont Rond,red,739,,Rouge Mont Rond,,red,,name,high,match,33172797
+Teux,blue,522,,Teux,,blue,,name,high,match,33172799 908101364
+Chamois,red,865,,CHAMOIS,,red,,name,high,match,99097011
+Eterlou,red,880,,ETERLOU,,red,,name,high,match,99097014
+Grande Combe,blue,1828,,GRANDE COMBE,,blue,,name,high,match,99097026
+Bergerie,blue,2313,,BERGERIE,,blue,,name,high,match,99097031
+Choucas,blue,619,,CHOUCAS,,blue,,name,high,match,99097039
+Chevreuils,blue,1965,,CHEVREUILS,,blue,,name,high,match,99097042
+Kamikaze,black,790,,KAMIKAZE,,black,,name,high,match,99097051
+Chenavelle,blue,1612,,CHENAVELLE,,blue,,name,high,match,99273663 1376495489 1376495490
+Gypaete,red,590,,GYPAETE,,red,,name,high,match,99273664 238208870
+Les Crozats,blue,1175,,Les Crozats,,blue,,name,high,match,99273665
+Belier,black,829,,BELIER,,black,,name,high,match,99273667
+Sapinette,blue,370,,SAPINETTE,,blue,,name,high,match,99273668
+Lezette,blue,882,,LEZETTE,,blue,,name,high,match,99273670
+Cascade Bas,red,2005,,Cascade Bas,,red,,name,high,match,99273672 245713893
+Les 3 Coins,blue,837,,Les 3 Coins,,blue,,name,high,match,99273676
+Plan Corbet,green,1130,,PLAN CORBET,,green,,name,high,match,99273680 675048258 787734570 1516694244
+Tetras,blue,1059,,TETRAS,,blue,,name,high,match,99273681
+Renards,blue,809,,RENARDS,,blue,,name,high,match,99273682 1516694248
+Pechette,red,959,,PECHETTE,,red,,name,high,match,99273686
+Bleue du Vores,blue,1040,,Bleue du Vores,,blue,,name,high,match,99273693 910794255
+Boetet,green,482,,BOETET,,green,,name,high,match,99273696 1516694238 1516694261
+Bolchu,blue,653,,BOLCHU,,blue,,name,high,match,99273697
+Le Dahu,green,1485,,Le Dahu,,green,,name,high,match,238208869 910784265
+Combe Noire,green,729,,Combe Noire,,green,,name,high,match,245334355
+Cret du Midi,red,472,,Cret du Midi,,red,,name,high,match,245602233
+Quezet,red,548,,Quezet,,red,,name,high,match,245602234
+Grande Roche,red,793,,Grande Roche,,red,,name,high,match,245713897
+Plan,black,1075,,PLAN,,black,,name,high,match,245713898 245896168 318935426 908104225
+Rouge du Vores,red,1080,,Rouge du Vores,,red,,name,high,match,245751646 245751647 910794258
+Terret,green,284,,Terret,,green,,name,high,match,245841411
+Noire des Gueux,black,365,,Noire des Gueux,,black,,name,high,match,245896164
+Les Lapins,blue,999,,Les Lapins,,blue,,name,high,match,245896165
+Bleue du Lac,blue,835,,Bleue du Lac,,blue,,name,high,match,245896167
+Daoust,red,552,,DAOUST,,red,,name,high,match,245937833
+Ruine,blue,753,,RUINE,,blue,,name,high,match,245937836
+La Chapelle,blue,2224,,La Chapelle,,blue,,name,high,match,246013782 524776501 524776503 959711015 959711016
+Coqs,blue,659,,COQS,,blue,,name,high,match,246017129
+Acces Chenavelle,blue,365,,ACCES CHENAVELLE,,blue,,name,high,match,246017130 1516694247
+Marie Bochet,blue,1359,,MARIE BOCHET,,blue,,name,high,match,246036858
+Bouquetins,black,1143,,BOUQUETINS,,black,,name,high,match,246054120 1360606992
+Rosieres,blue,1317,,ROSIERES,,blue,,name,high,match,246054121 1132424840
+Les Alpages,blue,930,,Les Alpages,,blue,,name,high,match,246195783
+Les Brigadiers,green,1480,,Les Brigadiers,,green,,name,high,match,246195786 246195787
+Les Chalets Brules,red,783,,Les Chalets Brules,,red,,name,high,match,246195788
+Les Chardons,red,1053,,Les Chardons,,red,,name,high,match,246269133
+Crestera,green,1082,,Crestera,,green,,name,high,match,246269993
+Passage,blue,630,,Passage,,blue,,name,high,match,246269994
+Retour Station,green,2444,,Retour Station,,green,,name,high,match,246336298
+Les Auges,red,1194,,Les Auges,,red,,name,high,match,246344013
+La Varoche,blue,888,,La Varoche,,blue,,name,high,match,246886245
+Les Déserts,blue,1377,,Les Déserts,,blue,,name,high,match,246886246
+Maison Neuve,blue,460,,Maison Neuve,,blue,,name,high,match,246886247
+Paravy,red,762,,Paravy,,red,,name,high,match,246886248
+Petit Pont,red,480,,Petit Pont,,red,,name,high,match,246886249
+Le Nant Rouge,blue,778,,Le Nant Rouge,,blue,,name,high,match,262123546 1516694250
+Du Soir,blue,912,,Du Soir,,blue,,name,high,match,262582884
+Beaufortaine,blue,539,,BEAUFORTAINE,,blue,,name,high,match,262811212
+Ruan,red,1729,,RUAN,,red,,name,high,match,318935246
+Drosera,blue,2014,,DROSERA,,blue,,name,high,match,318935546
+Cave,red,1604,,CAVE,,red,,name,high,match,318935638
+Ballevard,red,2000,,Ballevard,,red,,name,high,match,327314611
+Entre Deux Nants,red,745,,Entre Deux Nants,,red,,name,high,match,327314616
+La Criée,blue,1755,,La Criée,,blue,,name,high,match,327314617
+Grange,green,1489,,Grange,,green,,name,high,match,327314620 1132424846
+Les Rhodos.,green,2058,,Les Rhodos.,,green,,name,high,match,327314623
+La Gentiane,blue,940,,La Gentiane,,blue,,name,high,match,328219169
+Planay,blue,3640,,PLANAY,,blue,,name,high,match,368491630 371857238 788550982 1034621564 1034621565 1034621566 1034621569 1035448804 1035449954 1415957183 1415957185 1415957188 1415957189
+Baby,green,290,,Baby,,green,,name,high,match,632562108
+Les Chars,red,995,,Les Chars,,red,,name,high,match,632562109
+Les Berouds,blue,589,,Les Berouds,,blue,,name,high,match,632562110
+Serasson,blue,879,,Serasson,,blue,,name,high,match,632562112 632562116 908154433
+Petit Tétras,blue,455,,Petit Tétras,,blue,,name,high,match,632562113 632562115
+Combe Blanche,blue,358,,Combe Blanche,,blue,,name,high,match,632562114
+Frachette,blue,730,,Frachette,,blue,,name,high,match,632562121
+L'Ecureuil,green,223,,L'Ecureuil,,green,,name,high,match,633282837
+Jonction Mont Rond,blue,1202,,Jonction Mont Rond,,blue,,name,high,match,633282857
+Corbel,red,355,,Corbel,,red,,name,high,match,769007034
+Liaison Periots-Covetan,blue,919,,LIAISON PERIOTS-COVETAN,,blue,,name,high,match,1055328028
+Thomas Fanara,red,648,,Thomas Fanara,,red,,name,high,match,1079818893
+Chevechette,red,500,,CHEVECHETTE,,red,,name,high,match,1360606991
+Cancalaise,blue,400,,CANCALAISE,,blue,,name,high,match,1430238723
+La Marmotte,green,319,,La Marmotte,,green,,name,high,match,1451360006
+Stade,red,720,,Stade,,red,,name,high,match,1516694233
+,,,,CHAPELLE,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,LANCHES HAUT,,red,,base name,high,"official part, covered by one OSM run",
+,,,,SANGLIERS,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Combe 1,,green,,base name,high,"official part, covered by one OSM run",
+,,,,Combe 2,,green,,base name,high,"official part, covered by one OSM run",
+,,,,Retour Station,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Cascade Haut,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Le Gypaete,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Grand Bois,,green,,,high,"official, missing in our data",
+,,,,Petit bois,,green,,,high,"official, missing in our data",
+,,,,Petits Champions,,green,,,high,"official, missing in our data",
+,,,,Piste Enfants,,green,,,high,"official, missing in our data",
+,,,,Prarian,,green,,,high,"official, missing in our data",
+,,,,Snowpark,,blue,,,high,"official, missing in our data",
+,,,,Boardercross François Place,,red,,,high,"official, missing in our data",
+,,,,SKI DE NUIT,,green,,,high,"official, missing in our data",
+,,,,DAGUET,,green,,,high,"official, missing in our data",
+,,,,ESPACE DEBUTANT AIGLON,,green,,,high,"official, missing in our data",
+,,,,ESPACE INITIATION BOETET,,green,,,high,"official, missing in our data",
+,,,,ESPACE INITIATION PIERRE A L'ANE,,green,,,high,"official, missing in our data",
+,,,,LES FEES,,green,,,high,"official, missing in our data",
+,,,,LIAISON BAS GENTIANES-BAS BISANNE,,green,,,high,"official, missing in our data",
+,,,,LIAISON CARRETS-FORET,,green,,,high,"official, missing in our data",
+,,,,LIAISON FORET-CARRETS,,green,,,high,"official, missing in our data",
+,,,,LIAISON TROLLIERS-COQS,,green,,,high,"official, missing in our data",
+,,,,LUTINS,,green,,,high,"official, missing in our data",
+,,,,ACCES GRATTARY-BRICHOU,,blue,,,high,"official, missing in our data",
+,,,,ACCES MARMOTTES-TK GENTIANES,,blue,,,high,"official, missing in our data",
+,,,,ACCES SIGNAL-TK GENTIANES,,blue,,,high,"official, missing in our data",
+,,,,BELLEVUE,,blue,,,high,"official, missing in our data",
+,,,,BICHETTE,,blue,,,high,"official, missing in our data",
+,,,,CAMPANULES,,blue,,,high,"official, missing in our data",
+,,,,COUDRAY VARIANTE FACILE,,blue,,,high,"official, missing in our data",
+,,,,ESPACE INITIATION MANANT,,blue,,,high,"official, missing in our data",
+,,,,LES ESSERTS,,blue,,,high,"official, missing in our data",
+,,,,LIAISON CHARDONS-LEGETTE,,blue,,,high,"official, missing in our data",
+,,,,LIAISON CREST VOLAND LE CERNIX,,blue,,,high,"official, missing in our data",
+,,,,LIAISON ECUREUILS-BERGERIE,,blue,,,high,"official, missing in our data",
+,,,,LIAISON RUAN-DROSERA,,blue,,,high,"official, missing in our data",
+,,,,LIAISON TROLLIERS-LEZETTE,,blue,,,high,"official, missing in our data",
+,,,,MANANT,,blue,,,high,"official, missing in our data",
+,,,,TRAVERSEE DES HALLES,,blue,,,high,"official, missing in our data",
+,,,,TROLLIERS - ACCES BRICHOU,,blue,,,high,"official, missing in our data",
+,,,,TROLLIERS PARTIE HAUTE,,blue,,,high,"official, missing in our data",
+,,,,BARME,,red,,,high,"official, missing in our data",
+,,,,LIAISON BELLEVUE-CAVE,,red,,,high,"official, missing in our data",
+,,,,LIAISON CHEVREUILS-ETERLOU,,red,,,high,"official, missing in our data",
+,,,,STADE CHAMOIS,,red,,,high,"official, missing in our data",
+,,,,STADE HIRONDELLES,,red,,,high,"official, missing in our data",
+,,,,Biolles 1,,green,,,high,"official, missing in our data",
+,,,,Biolles 2,,green,,,high,"official, missing in our data",
+,,,,Opoualand Mont-Rond,,green,,,high,"official, missing in our data",
+,,,,Bleue du Plan,,blue,,,high,"official, missing in our data",
+,,,,Jonction Praz,,blue,,,high,"official, missing in our data",
+,,,,L'Alpage,,red,,,high,"official, missing in our data",
+,,,,Rouge du Plan,,red,,,high,"official, missing in our data",
+,,,,Rouvier,,red,,,high,"official, missing in our data",
+,,,,Opoualand,,green,,,high,"official, missing in our data",
+,,,,Stade de Slalom,,blue,,,high,"official, missing in our data",
+,,,,Mans,,blue,,,high,"official, missing in our data",
+,,,,Montagnette,,blue,,,high,"official, missing in our data",
+,,,,De L'enfant,,red,,,high,"official, missing in our data",
+,,,,La Petite Caste,,red,,,high,"official, missing in our data",

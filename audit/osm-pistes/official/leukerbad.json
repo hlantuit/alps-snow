@@ -1,0 +1,236 @@
+{
+ "domain": "leukerbad",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=web-wi",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 50,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Torrent (Leukerbad ski area)",
+  "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=web-wi",
+  "note": "infosnow report: \"26 from 50 km open\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1a",
+   "name": "Rennpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "1",
+   "name": "Gonenstein",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "9",
+   "name": "Lingelen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "13",
+   "name": "Waldpiste FIS",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "14",
+   "name": "Flaschenhalde",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "3a",
+   "name": "Reservoir",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "3",
+   "name": "Rinderhalde",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "5",
+   "name": "Schwalbennest",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "2",
+   "name": "Kumme",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "4",
+   "name": "Alter Stafel FIS",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "11",
+   "name": "Torrentalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "20",
+   "name": "Freeride Direttissima",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi",
+   "note": "yellow icon, named Freeride on the source"
+  },
+  {
+   "ref": "2",
+   "name": "Waldpiste",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "1",
+   "name": "Obere Sektion",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "3",
+   "name": "Untere Sektion",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "7",
+   "name": "Torrenthotel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "8",
+   "name": "Plampulet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "12",
+   "name": "Planedri",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "15",
+   "name": "Talabfahrt nach Leukerbad",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  },
+  {
+   "ref": "21",
+   "name": "Freeride Tschantamaria",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi",
+   "note": "yellow icon, named Freeride on the source"
+  },
+  {
+   "ref": "22",
+   "name": "Freeride Torrentstafel",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi",
+   "note": "yellow icon, named Freeride on the source"
+  },
+  {
+   "ref": "16",
+   "name": "Talstation",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Torrent - Rinderhütte",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=48&tab=map-wi"
+  }
+ ],
+ "notes": "Ref 1 used for both \"Obere Sektion\" (blue) and \"Gonenstein\" (red) on the infosnow map; ref 3 for \"Untere Sektion\" (blue) and \"Rinderhalde\" (red). Refs 20-22 Freeride are yellow (kept as skiroute). Gemmi has no downhill runs."
+}

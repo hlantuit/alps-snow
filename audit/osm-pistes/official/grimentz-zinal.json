@@ -1,0 +1,439 @@
+{
+ "domain": "grimentz-zinal",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.valdanniviers.ch/fr/Z30511/domaine-rmgz",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "26",
+   "name": "St-Jean",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "02",
+   "name": "Avoin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "01a",
+   "name": "Meyes",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "01",
+   "name": "Forêt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16b",
+   "name": "LONA inférieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16a",
+   "name": "LONA supérieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14b",
+   "name": "Tsa inférieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Bonvin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15a",
+   "name": "Croix",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Les Crêts",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "08",
+   "name": "Panorama",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "07a",
+   "name": "Lacs",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "04",
+   "name": "Pachio",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Abondance",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "07",
+   "name": "Tsarva",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "05",
+   "name": "Chaché",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "05a",
+   "name": "Lona",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Becs",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Vallon d'Orzival",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30",
+   "name": "Chamois",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "48b",
+   "name": "Aigle",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "48a",
+   "name": "Aigle.",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "45",
+   "name": "Tsigere",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42",
+   "name": "Chiesso",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47",
+   "name": "Coupe du Monde",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43",
+   "name": "Pylone 6",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "41",
+   "name": "Barthelemy",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "39",
+   "name": "Skiathlon",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "31",
+   "name": "Arête",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "33",
+   "name": "Col",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "32",
+   "name": "Face",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38",
+   "name": "Gouilles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40",
+   "name": "Tsarmettaz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "34",
+   "name": "Angle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "36",
+   "name": "Ecole",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "46",
+   "name": "Durand",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "44",
+   "name": "Crete",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "35",
+   "name": "Goulet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "37",
+   "name": "Combe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Zinal – Sorebois",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14c",
+   "name": "ABC",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14a",
+   "name": "Tsa supérieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Tsayèt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13a",
+   "name": "Les Couloirs supérieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13b",
+   "name": "Les Couloirs inférieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "06",
+   "name": "Visivi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "03",
+   "name": "Marenda",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grimentz",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=169&tab=map-wi&lang=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. grimentz-zinal.ch redirects to valdanniviers.ch (no km figure found there); its embedded infosnow map id 169 covers Grimentz, Zinal and Vercorin (infosnow id 56 'Grimentz - Zinal' redirects to 169). Vercorin runs dropped as outside our sectors: 5 Tracuit; 12 Bisse; 13 Bisse; 10 Sigeroulaz; 8 Crêt - Sigeroulaz; 7 Crêt - Sigeroulaz; 9 Sigeroulaz - Vercorin; 6 Crêt - Chardon; 4 Canyon; 1 Brentaz; 2 Cabanon; 3 Mont - Major; 11 Sigeroulaz - Tracui. Sector from numbering: Grimentz 01-26 (zero-padded), Zinal-Sorebois 30-48. 12 Tsayèt and 25/26 (Abondance, St-Jean) assigned to Grimentz."
+}

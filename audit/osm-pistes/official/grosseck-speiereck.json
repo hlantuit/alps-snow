@@ -1,0 +1,221 @@
+{
+ "domain": "grosseck-speiereck",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://speiereck.at/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://api.speiereck.at/graphql",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://live.speiereck.at/schneeberichte.json",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 50,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Grosseck / Speiereck / Mauterndorf",
+  "source": "https://live.speiereck.at/schneeberichte.json",
+  "note": "live report \"PistenOffenGesamt\": 50 (km); site description also says 50 km. Per-run distances on the site sum to 47.4 km"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://live.speiereck.at/schneeberichte.json",
+  "total": 19,
+  "note": "\"AnzahlPistenGesamt\": 19"
+ },
+ "runs": [
+  {
+   "ref": "1a",
+   "name": "Waldabfahrt Mauterndorf",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "1b",
+   "name": "Direttissima Mauterndorf",
+   "colour": "red",
+   "length_m": 5700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "2a",
+   "name": "Almabfahrt St. Michael",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "2b",
+   "name": "Almabfahrt St. Michael",
+   "colour": "red",
+   "length_m": 7200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "3a",
+   "name": "Grosseck Abfahrt",
+   "colour": "blue",
+   "length_m": 3800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "3b",
+   "name": "Steilhang Grosseck",
+   "colour": "red",
+   "length_m": 1700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "4a",
+   "name": "Panorama Abfahrt",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "4b",
+   "name": "Unterer Steilhang Speiereck",
+   "colour": "black",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "4c",
+   "name": "Gipfelsteilhang",
+   "colour": "black",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "4d",
+   "name": "Speiereckmulde",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "5b",
+   "name": "Trogalmseen Abfahrt",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "5c",
+   "name": "Sonnenhang mittel",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "6a",
+   "name": "Trogautobahn",
+   "colour": "blue",
+   "length_m": 4000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "7a",
+   "name": "Stockerbodenabfahrt",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "7b",
+   "name": "Stockerboden-Trogalm Abfahrt",
+   "colour": "blue",
+   "length_m": 2200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "8a",
+   "name": "Uebungshang Mauterndorf I",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "8b",
+   "name": "Uebungshang Mauterndorf II",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "10a",
+   "name": "Petersbruendl-Trainingspiste I",
+   "colour": "red",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  },
+  {
+   "ref": "10b",
+   "name": "Petersbruendl-Trainingspiste II",
+   "colour": "red",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://api.speiereck.at/graphql"
+  }
+ ],
+ "notes": "Run list from the site's own data API (the JSON behind speiereck.at live page: shortId, name, difficulty, distance in km). No ski routes listed (freeride terrain not marked as runs). Names are written with ue for ü as on the source."
+}

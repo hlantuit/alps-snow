@@ -1,0 +1,317 @@
+{
+ "domain": "gitschberg-jochtal",
+ "checked": "partial",
+ "why_not_full": "run list = ODH Dolomiti Superski feed, not cross-checked run by run against the resort piste map (dolomitisuperski.com answers 403 to scripts)",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.gitschberg-jochtal.com/winter/das-skigebiet",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 55,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.gitschberg-jochtal.com/winter/das-skigebiet",
+  "note": "55 Pistenkilometer"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "22",
+   "name": "Breiteben",
+   "colour": "blue",
+   "length_m": 1500.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215935"
+  },
+  {
+   "ref": "28",
+   "name": "Brunner",
+   "colour": "blue",
+   "length_m": 2200.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215937"
+  },
+  {
+   "ref": null,
+   "name": "Connection Slope Brunner",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_2159311",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Connection Slope Brunner Huber",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_1767954799",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "29",
+   "name": "Family Slope",
+   "colour": "blue",
+   "length_m": 2200.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_66006220"
+  },
+  {
+   "ref": "25",
+   "name": "Gaisraste",
+   "colour": "red",
+   "length_m": 4100.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215947"
+  },
+  {
+   "ref": "13",
+   "name": "Gimmy Fun Ride",
+   "colour": "blue",
+   "length_m": 1200.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_40864229"
+  },
+  {
+   "ref": "20",
+   "name": "Gitsch",
+   "colour": "red",
+   "length_m": 1800.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215948"
+  },
+  {
+   "ref": "8",
+   "name": "Hinterberg",
+   "colour": "red",
+   "length_m": 4300.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215952"
+  },
+  {
+   "ref": "6",
+   "name": "Joechl",
+   "colour": "black",
+   "length_m": 2900.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215951"
+  },
+  {
+   "ref": "26",
+   "name": "Kanonenrohr",
+   "colour": "red",
+   "length_m": 900.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215953"
+  },
+  {
+   "ref": "16",
+   "name": "Kids Cross Jochtal",
+   "colour": "blue",
+   "length_m": 800.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_1758886626"
+  },
+  {
+   "ref": "5",
+   "name": "Mitterling",
+   "colour": "black",
+   "length_m": 1300.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215956"
+  },
+  {
+   "ref": "21",
+   "name": "Mitterwiese",
+   "colour": "blue",
+   "length_m": 2200.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215957"
+  },
+  {
+   "ref": "24",
+   "name": "Nesselwiese",
+   "colour": "red",
+   "length_m": 2900.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215936"
+  },
+  {
+   "ref": "11",
+   "name": "Panorama",
+   "colour": "blue",
+   "length_m": 2900.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215960"
+  },
+  {
+   "ref": "27",
+   "name": "Pobist",
+   "colour": "blue",
+   "length_m": 1900.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215968"
+  },
+  {
+   "ref": "14",
+   "name": "Restaurant",
+   "colour": "blue",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215973"
+  },
+  {
+   "ref": "2",
+   "name": "Schilling",
+   "colour": "blue",
+   "length_m": 1700.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215974"
+  },
+  {
+   "ref": "3",
+   "name": "Schwandt",
+   "colour": "red",
+   "length_m": 2200.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215975"
+  },
+  {
+   "ref": "10",
+   "name": "Seepiste",
+   "colour": "blue",
+   "length_m": 3100.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215976"
+  },
+  {
+   "ref": "23b",
+   "name": "Sergerwiese",
+   "colour": "red",
+   "length_m": 1900.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215977"
+  },
+  {
+   "ref": "10",
+   "name": "Skimovie",
+   "colour": "blue",
+   "length_m": 200.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_1760706865",
+   "note": "GPS position invalid in ODH"
+  },
+  {
+   "ref": "9",
+   "name": "Sonnenhang",
+   "colour": "red",
+   "length_m": 3200.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215980"
+  },
+  {
+   "ref": "12",
+   "name": "Steinermandl",
+   "colour": "black",
+   "length_m": 3200.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215981"
+  },
+  {
+   "ref": "15",
+   "name": "Steinermandl II",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_1758888042"
+  },
+  {
+   "ref": "4",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": 3900.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215983"
+  },
+  {
+   "ref": "1",
+   "name": "Tasa",
+   "colour": "blue",
+   "length_m": 1400.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_215984"
+  },
+  {
+   "ref": "8b",
+   "name": "Trainingspiste",
+   "colour": "red",
+   "length_m": 650.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_2159310"
+  },
+  {
+   "ref": "23A",
+   "name": "Wastl Huber",
+   "colour": "red",
+   "length_m": 2100.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_40835666"
+  },
+  {
+   "ref": "30",
+   "name": "Wastl Huber II",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 70",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:10_1758888181"
+  }
+ ],
+ "notes": "Runs from Open Data Hub South Tyrol, Dolomiti Superski feed (CC0, licence holder dolomitisuperski.com), records urn:odhactivitypoi:dss:slope:*. Difficulty 2/4/6 mapped to blue/red/black (checked on Gran Risa, Saslong, Vallon, Erta = 6 = black). DSS splits runs into segments and lists connections ('Collegamento', 'Raccordo', onlyForExport=true) as separate records; several runs share a number. Inactive records and snowparks excluded. length_m = DSS DistanceLength (null for some records). dolomitisuperski.com itself answers 403 to scripted requests, so the feed could not be compared with the DSS web map; DSS region 10 skiresort 70 only (Plose and Villnöss/Feldthurns excluded). LTS (South Tyrol tourism) has 25 of these runs with the same numbers. DSS lengths sum ~58 km. Excluded records: {\"rid 69 not in scope\": 18, \"rid 74 not in scope\": 2, \"rid 73 not in scope\": 1, \"rid 72 not in scope\": 1, \"rid 1725629570 not in scope\": 1}"
+}

@@ -1,0 +1,41 @@
+{
+ "domain": "les-7-laux",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.les7laux.com/hiver/ski-alpin-nordique-autres-glisses/ski/le-domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.les7laux.com/app/uploads/les-sept-laux/2026/02/PLAN-DES-PISTES-2026-7L.pdf",
+   "kind": "pdf_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 120,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Prapoutel, Pipay, Le Pleynet)",
+  "source": "https://www.les7laux.com/hiver/ski-alpin-nordique-autres-glisses/ski/le-domaine-skiable/",
+  "note": "\"plus de 120 km de pistes\""
+ },
+ "official_counts": {
+  "green": 11,
+  "blue": 14,
+  "red": 20,
+  "black": 7,
+  "skiroute": null,
+  "source": "https://www.les7laux.com/hiver/ski-alpin-nordique-autres-glisses/ski/le-domaine-skiable/"
+ },
+ "runs": [],
+ "notes": "Page says \"53 pistes dont 11 vertes, 14 bleues, 20 rouges et 7 noires\" (sums to 52) plus 7 extra black \"freeski\" runs."
+}

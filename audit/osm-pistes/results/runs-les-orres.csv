@@ -1,0 +1,51 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Liaison Myrtilles-Écureuil,black,325,,,,,,,,not on official source,85827301
+Liaison Myrtilles-Edelweiss,red,190,,,,,,,,not on official source,85827302
+Edelweiss 2,green,3515,,Edelweiss 2,,green,,name,high,match,85827305
+Cembros,red,779,,Cembros,,red,,name,high,match,86246123
+Horrible,black,618,,Horrible,,black,600,name,high,match,86246129
+Liaison Gentianes-Pousterle,red,645,,,,,,,,not on official source,86246135 86246190
+Gentianes,red,1595,,Gentianes,,red,1600,name,high,match,86246144 1167758121
+Liaison Fontaines-Marmottes,green,190,,,,,,,,not on official source,86246179
+Bois Méan,green,363,,Bois Méan,,green,300,name,high,match,86246183
+Génépi,red,789,,Génépi,,red,800,name,high,match,86246201
+Clos de guis,red,963,,Clos de Guis,,red,,name,high,match,86246205
+Soldanelle,red,1415,,Soldanelle,,red,1500,name,high,match,86246234
+Vallon des Fontaines,red,1337,,Vallon des Fontaines,,red,1200,name,high,match,86246242 1487033462
+Homme de pierre,red,1392,,Homme de Pierre,,red,1400,name,high,match,86246266
+Perdrix,black,407,,Perdrix,,black,600,name,high,match,95976518
+Riou Sec,green,505,,Riou Sec,,green,,name,high,match,95976547 1425995164
+Galopins,green,464,,Galopins,,green,270,name,high,match,95976557 1487033459
+Orivette,blue,1589,,Orivette,,blue,,name,high,match,95976564
+intermédiaire,red,260,,,,,,,,not on official source,97845544
+Silène,green,900,,Silène,,green,640,name,high,match,97845566
+Le détour,blue,1425,,Le détour,,blue,1400,name,high,match,97845568
+Rolande,red,913,,Rolande,,red,,name,high,match,97845591
+Portette,red,755,,Portette,,red,1600,name,high,match,97845599
+Stade,red,737,,Stade,,red,700,name,high,match,97845603
+Liaison Soldanelle-Coqs,red,337,,,,,,,,not on official source,97845622
+Grand'cabane,red,3460,,Grand Cabane,,red,3400,name,high,match,97845623
+Pralonguet,red,295,,Pralonguet,,red,,name,high,match,98104447
+Pousterle,black,1527,,Pousterle,,black,2000,name,high,match,98104449
+Faucons,red,715,,Faucon,,red,700,fuzzy,high,match,98104487
+Blanchon,black,435,,Blanchon,,black,500,name,high,match,146492541
+Bergerie,red,775,,Bergerie,,red,1400,name,high,match,146492542
+Cairn,blue,1472,,Cairn,,blue,1400,name,high,match,146492544
+Crêtes,blue,2208,,Crêtes,,blue,2200,name,high,match,146492551 1167758118 1167758124
+Écureuil,black,700,,Ecureuil,,black,700,name,high,match,161021882
+Myrtilles,red,1495,,Myrtilles,,red,1500,name,high,match,161021885
+Poussins,green,545,,Poussins,,green,,name,high,match,330564904 1425995168 1487033458
+Marmottes,green,2140,,Marmottes,,green,2100,name,high,match,605376379
+Fontaines,green,1110,,Fontaines,,green,1800,name,high,match,759781481
+Le Guet,red,1115,,Le Guet,,red,1200,name,high,match,759781482
+Liaison Crêtes-Cairn,red,360,,,,,,,,not on official source,777835023
+Clos Sereis,red,2020,,Clos Sereis,,red,2100,name,high,match,777835024
+Prébois,green,797,,Prébois,,green,830,name,high,match,1155453539
+Portette,red,199,,Portette,,red,1600,name,high,match,1167758120
+Portette,red,335,,Portette,,red,1600,name,high,match,1167758122
+Bergerie,red,420,,Bergerie,,red,1400,name,high,match,1167758123
+Fontaines,red,577,,Fontaines,,green,1800,name,high,colour differs,1425995165
+Perdrix,red,145,,Perdrix,,black,600,name,high,colour differs,1487033451
+Edelweiss 1,green,833,,Edelweiss 1,,green,,name,high,match,1487033452
+Coqs,red,775,,Coqs,,blue,,name,high,colour differs,1487033453
+Coqs,blue,1493,,Coqs,,blue,,name,high,match,1487033461

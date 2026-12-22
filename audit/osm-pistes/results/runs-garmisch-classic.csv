@@ -1,0 +1,29 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Längenfelder Abfahrt I,red,1362,,Längenfelder Abfahrt I,17,red,,name,high,match,23940435 62090705 202429912 1456703723
+Kochelberg-Abfahrt,red,2948,,Kochelberg-Abfahrt oben,1,red,,ref,high,match,33876169 135273590 801991919 1062648474
+Kreuzwankl-Umfahrung,blue,1443,,Kreuzwankl-Umfahrung,9,blue,,name,high,match,36376477 799275102 801940713 911873769 912172500 1279203181
+Kandahar-Abfahrt,black,3345,,Kandahar-Abfahrt oben,5b,black,,ref,high,match,100995049 256613604 383068630 799124724 1472589095 1472589096
+Olympia Abfahrt,red,2825,,Olympia Abfahrt oben,4,blue,,fuzzy,high,colour differs,135200908 799275103 1147663033
+Horn-Abfahrt,black,817,,Horn-Abfahrt,2,black,,name,high,match,202429914
+Längenfelder Abfahrt II,red,693,,Längenfelder Abfahrt II,18,red,,name,high,match,202429931 213197922 213197923 1147663041
+Osterfelder-Abfahrt,red,1580,,Osterfelder-Abfahrt,15,red,,name,high,match,205541421 475173539 1147663042 1147663044 1254192144
+Bernadein-Abfahrt,red,1234,,Bernadein-Abfahrt,16,red,,name,high,match,213197919
+Hochalmweg,blue,1155,,Hochalmweg,19,blue,,name,high,match,213197920 912173775 1148324459 1456703724 1456703725
+Mittlerer Skiweg,blue,1169,,Mittlerer Skiweg,13,blue,,name,high,match,307094347 799275107 1147663035 1147663036
+Kreuzjoch-Hexenkessel,blue,824,,,,,,,,not on official source,307094529
+Bayernhaus-Abfahrt,blue,1265,,Bayernhaus-Abfahrt,6,blue,,name,high,match,324023191 801940714 801940715 801940718
+Oberer Skiweg,blue,280,,Oberer Skiweg,12,blue,,name,high,match,438324246 799170755
+Standard-Tonihütten Abfahrt,red,2398,,Standard-Tonihütten-Abfahrt,3,skiroute,,name,high,"official ski route, we count a piste",444903136 801869606 911873772
+Horn-Abfahrt,red,903,,Horn-Abfahrt,2,black,,name,high,colour differs,661170208
+Kreuzwankl-Abfahrt,blue,1085,,,,,,,,not on official source,799170758 799281762 1020776788 1020776789 1020776790 1020776795 1020776798
+Hexenkessel,red,440,,Hexenkessel,11,red,,name,high,match,1018463937 1018463939
+Trögllifthang,red,353,,Trögllifthang,8,red,,name,high,match,1020776791
+Rimmlermoos-Abfahrt,blue,335,,Rimmlermoos-Abfahrt,14,red,,name,high,colour differs,1020776801 1020776802 1062648472 1062648473
+Olympia Abfahrt,blue,445,,Olympia Abfahrt oben,4,blue,,fuzzy,high,match,1147663034
+,,,,Kochelberg-Abfahrt unten,1,red,,base name,high,"official part, covered by one OSM run",
+,,,,Olympia Abfahrt unten,4,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Kandahar-Abfahrt oben,5a,black,,base name,high,"official part, covered by one OSM run",
+,,,,Kandahar-Abfahrt unten,5a,black,,base name,high,"official part, covered by one OSM run",
+,,,,Kandahar-Abfahrt unten,5b,black,,base name,high,"official part, covered by one OSM run",
+,,,,Kreuzjoch-Hexenkessel Skiweg,10,blue,,,high,"official, missing in our data",
+,,,,Kreuzwankl-Abfahrten,7,blue,,,high,"official, missing in our data",

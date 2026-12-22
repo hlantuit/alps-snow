@@ -1,0 +1,191 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Eggl,blue,858,,Eggl,15,blue,,name,high,match,30853380 521264152 521264153
+Hornköpfl-Süd,red,1159,,Hornköpfle-Süd-Geschwindigkeitsmessung,13,red,,ref,high,match,30853382
+Skiroute 56 Schwarzkogel,black,3549,skiroute-by-name,Schwarzkogel,56,skiroute,,ref,high,"official ski route, we count a piste",30853973 1324043460
+Kampen,red,3534,,Kampen,22,red,,name,high,match,30854125
+Hochsaukaser,black,1125,,Hochsaukaser,55,black,,name,high,match,30858188 30860532
+Ganslernhang,red,195,,,,,,,,not on official source,30860855
+Griesalm,black,2190,,Griesalm,23,black,,name,high,match,30900307
+Jufen,red,710,,Jufen,24,red,,name,high,match,30900308 510433889
+Direttissima,black,1618,,Direttissima,38,black,,name,high,match,30900309 30900310 30900317 510433888 702275128
+Streiteck,blue,3392,,,,,,,,not on official source,30900313 30900319 364622316 1344553556 1344553557 1361000523 1361000524 1361000525
+Hahnenkamm,blue,1280,,Hahnenkamm,36,blue,,name,high,match,30900770 369375237 510780095 1315883218
+Melkalm,blue,1928,,Melkalm,37,blue,,name,high,match,30900772 432920489 432920491 432920493
+Jufen-Steilhang,black,467,,Jufen-Steilhang,16b,black,,name,high,match,30902539
+Silberstube,blue,1220,,,,,,,,not on official source,30902541 330754231 330754235 368642982 1323450715 1354443791
+Schroll-Skirast,blue,2720,,Schroll-Skirast,31,blue,,name,high,match,30903071
+Bärenbadkogel II,blue,1942,,Bärenbadkogel II,64,blue,,name,high,match,32267775 434343627
+Kaser,blue,4710,,Kaser + 26a Kaser,26,blue,,ref,high,match,47039743 320040031 372062822 1354443786
+Fleck,blue,5927,,Fleck,25,blue,,name,high,match,77244852 325441752 329742715 1315883219 1320392701 1590630349
+Pass Thurn Direktabfahrt,blue,6563,,Pass Thurn Direktabfahrt,76,blue,,name,high,match,85390112 115117560 115117571 154471866 154482958 534926763 1361000527
+Kapellenabfahrt,red,1105,,Kapellenabfahrt,19,red,,name,high,match,90190612 145012977 399046602
+Skiroute 32a Hieslegg,red,1759,skiroute-by-name,Hieslegg+32a Hieslegg,32,red,,fuzzy,high,match,90647712
+Kasereck,blue,1243,,Kasereck,29a,blue,,name,high,match,90647721 145012973 320431350 371560801 1354429711
+Verbindung - Trattenbach,red,685,,,,,,,,not on official source,91081512
+Trattenbach,red,2490,,Trattenbach,68,red,,name,high,match,91081520 115117562 434343625 1354487310
+Resterkogel,blue,1247,,Resterkogel,70b,blue,,name,high,match,91081521 534926762 1584718396
+Jägerwurz,blue,2367,,Jägerwurz,66,blue,,name,high,match,91081522 145012974 371592727 1361000526
+Breitmoos,red,2879,,Breitmoos,77,red,,name,high,match,91081525
+Hanglalm - Resterkogel,blue,1247,,Hanglalm-Resterkogel,72b,blue,,name,high,match,91081528
+Pengelstein II,blue,2875,,Pengelstein II,30,blue,,name,high,match,91087227 145012982 371560800 371560802 541396249 541396251 1346483587
+Hieslegg,red,1118,,Hieslegg+32a Hieslegg,32,red,,ref,high,match,94961889 474426157
+Bärenbadkogel II,black,1165,,Bärenbadkogel II,63,black,,name,high,match,115117565
+Resterkogel,red,908,,Resterkogel,71,red,,name,high,match,115117567 534926758 1584718394
+Zweitausender,red,1970,,Zweitausender,75,red,,name,high,match,115117575 154482953
+Resterkogel-Hanglalm,blue,1753,,Resterkogel-Hanglalm,71b,blue,,name,high,match,115117579 1354487331
+Rettenstein,black,814,skiroute,Rettenstein,69,skiroute,,name,high,"official ski route, we count a piste",115117583
+Sun Kid Resterhöhe,blue,115,,,,,,,,not on official source,115330787
+Bärenbadkogel I,red,1330,,Bärenbadkogel I,62,red,,name,high,match,145012979 320989203 371929097
+Ochsalm,black,2665,,Ochsalm,43,black,,name,high,match,149949038
+Powder Heaven,black,1120,,Powder Heaven,17,black,,name,high,match,149949042 479614752
+Wagstätt/Wurzhöhe,red,2787,,Wagstätt/Wurzhöhe,60,red,,name,high,match,149949046 320001443 330826918 371592726 371927278 568686175
+Wurzhöhe Süd,blue,2750,,Wurzhöhe-Süd,67,blue,,name,high,match,149949051 568686169
+Asten,blue,5180,,Asten,20,blue,,name,high,match,150132238 318839613 318839614
+Brunn,blue,4277,,,,,,,,not on official source,150132241 364619008 1354429707 1354429708 1354429709
+Obwiesen,black,1827,skiroute,Obwiesen,39,red,,name,high,colour differs,150132246
+Hartkaser,blue,1449,,Hartkaser,73,blue,,name,high,match,154471864 154523859 364619015
+Hartkaser mittel,red,1130,,Hartkaser,74,red,,ref,high,match,154471865
+Zweitausender,black,1045,,Zweitausender,75a,black,,name,high,match,154482954
+Hanglalm,red,488,,Hanglalm,72a,red,,name,high,match,154523852
+Streif-Rennstrecke,black,360,,Streif-Rennstrecke,21,skiroute,,name,high,"official ski route, we count a piste",183009202
+Kaser-Nord,red,1793,,Kaser Nord,40,red,,name,high,match,198903416 568734952
+Kaser,black,145,,Kaser Nord,40,red,,fuzzy,high,colour differs,198903417
+Wurzhöhe Süd,red,255,,Wurzhöhe-Süd,67,blue,,name,high,colour differs,207469202
+Streif-Rennstrecke,black,314,,Streif-Rennstrecke,21,skiroute,,name,high,"official ski route, we count a piste",229219551 229220048
+Streif Familienabfahrt,red,4743,,Streif-Familienabfahrt,21,red,,name,high,match,229219552 229220049 319921373 319923954 364619005 371927264 547439925 956695996 956695997
+Streif-Rennstrecke,black,515,,Streif-Rennstrecke,21,skiroute,,name,high,"official ski route, we count a piste",229220044
+Pengelstein Süd,red,1768,skiroute,Pengelstein-Süd,34,skiroute,,name,high,"official ski route, we count a piste",311339389 311339391 368650480 768998531 768998532
+Walde,blue,1090,,Streif Familienabfahrt,21,blue,,ref,high,match,319921374 956695992 956695993 956695994 956695995 1005821141
+Seidlalmhang,black,287,,Seidlalmhang,21b,black,,name,high,match,319923956
+Waldehang,black,318,,Waldehang,21a,black,,name,high,match,319923958
+Rasmusleiten,blue,539,,,,,,,,not on official source,319923961 547439926 547439927 1037424944
+Verbindung - Hausleiten,red,520,,,,,,,,not on official source,319925856
+Verbindung - Hausleiten,blue,520,,,,,,,,not on official source,319925860
+Streif-Rennstrecke (nur während Rennen präpariert),black,449,skiroute,Streif-Rennstrecke,21,skiroute,,ref,high,"official ski route, we count a piste",320430167
+Gaisberg,red,1520,,Gaisberg,41,red,,name,high,match,325184322
+Gaisberg,black,1535,,Gaisberg,41,red,,name,high,colour differs,325184323
+Fleck,red,1050,,Fleck,25a,red,,name,high,match,325191555
+Kaser,red,654,skiroute,Kaser Nord,40,red,,fuzzy,high,match,325191973 510780097 1551211793
+Trattalm,blue,145,,,,,,,,not on official source,325289730 325289732
+Rote Teufel Trainingsstrecke,red,695,,Rote-Teufel-Rennstrecke,12,red,,ref,high,match,325289734
+Brunellenfeld,red,1340,,Brunellenfeld,1,red,,name,high,match,325289741 521264154 558869044 622407122
+Hornköpfl,red,412,,Hornköpfle - West,14,red,,ref,high,match,325289743
+Hagstein,blue,5797,,Hagstein,3,blue,,name,high,match,325289750 325289757
+Pletzerwald,blue,962,,Pletzerwald,2a,blue,,name,high,match,325289753
+Selboden,black,1080,skiroute,Sedlboden,90,skiroute,,ref,high,"official ski route, we count a piste",325687051
+Skiroute Giggling,black,4234,skiroute-by-name,Giggling,33,skiroute,,name,high,"official ski route, we count a piste",325687902 1551211795
+Marchenwald,blue,120,,,,,,,,not on official source,330751393
+Starthaus,blue,79,,,,,,,,not on official source,330751394
+Brunn-Kälberwald,red,2023,,Brunn-Kälberwald,27b,blue,,name,high,colour differs,330987254 364307382 510433890 1323450712
+Sun Kid Aschau,blue,80,,,,,,,,not on official source,331714211
+Sun Kid Aschau,blue,258,,,,,,,,not on official source,331714212 331714213
+Pengelstein Süd,black,3440,skiroute,Pengelstein-Süd,34,skiroute,,name,high,"official ski route, we count a piste",332347449
+Stuckkogel,black,1402,skiroute,Stuckkogel,52,skiroute,,name,high,"official ski route, we count a piste",332971324
+Bichlalm-Standard,blue,3235,,Bichlalm-Standard,50,blue,,name,high,match,349891840 364620630
+Zweitausender,black,700,skiroute,Zweitausender,75a,black,,name,high,match,364300049
+Kaser,unknown,364,skiroute,Kaser Nord,40,red,,fuzzy,high,colour differs,364619007
+Hieslegg,blue,379,,,,,,,,not on official source,364619009
+Hieslegg,blue,40,,,,,,,,not on official source,364619010
+Pengelstein II,red,220,,Pengelstein II,30,blue,,name,high,colour differs,364619012
+Hanglalm,blue,1850,,Hanglalm,72,blue,,name,high,match,364619014 569722828 1361000530
+Resterhöhe,red,2445,,Resterhöhe,70,red,,name,high,match,364619021 364619025 1027313869 1354487319 1354487320 1354487326
+Pass Thurn,blue,323,,,,,,,,not on official source,364619024
+Bichlalm-Süd,black,1023,skiroute,Bichlalm-Süd,50a,skiroute,,name,high,"official ski route, we count a piste",364620631
+Golf,black,2488,skiroute,Golf,51,skiroute,,name,high,"official ski route, we count a piste",364620632
+Horn-Standard,black,2303,skiroute,Horn-Standart,6,skiroute,,ref,high,"official ski route, we count a piste",364621241
+Schatzer,blue,325,,,,,,,,not on official source,364621391
+Brunn-Steilhang,black,485,,Brunn-Steilhang,27c,black,,name,high,match,364622317
+Waldehang,black,205,,Waldehang,21a,black,,name,high,match,368650479
+Übungswiese,blue,719,,,,,,,,not on official source,369895189 522944936 522944939
+Talsen,red,1645,,Talsen (AR),61,red,,ref,high,match,371592728 568686164
+Skiroute Alte Wacht,red,1852,skiroute-by-name,Skiroute Alte Wacht,,skiroute,,name,high,"official ski route, we count a piste",371592730 371592731 1551211796
+Sonnenrast,blue,1294,,Sonnenrast,18,blue,,name,high,match,371927267
+Kaser-Fleck,blue,1647,,Kaser-Fleck,25b,blue,,name,high,match,371927277
+Bärenbadkogel Nord,red,543,,Bärenbadkogel-Nord,65,red,,name,high,match,371927279
+SunKid,blue,44,,,,,,,,not on official source,372064747
+Bärenbadkogel Nord,red,2234,,Bärenbadkogel-Nord,65,red,,name,high,match,434343626
+Mini Streif,blue,112,,,,,,,,not on official source,474426155
+Verbindung - Rasmusleiten,blue,149,,,,,,,,not on official source,474426156
+Unterberg,red,2680,skiroute,Unterberg,5,skiroute,,name,high,"official ski route, we count a piste",475593125
+Asten,red,214,,Asten,20,blue,,name,high,colour differs,510433884
+Larchenhang,black,949,,Lärchenhang,2,black,,name,high,match,510780101
+Resterhöhe/ Resterkogel,red,718,,,,,,,,not on official source,534926761
+Streif-Rennstrecke,red,509,,Streif-Rennstrecke,21,skiroute,,name,high,"official ski route, we count a piste",547439924
+Kaser-Fleck,red,734,,Kaser-Fleck,25b,blue,,name,high,colour differs,548403609 1551211794
+Alpenhaus,blue,597,,,,,,,,not on official source,579029875
+Raintal,black,1355,,Raintal,4a,black,,name,high,match,622407115 720155230
+Hornköpfl direkt,black,665,,Hornköpfl direkt,11,black,,name,high,match,622407117 720155231
+Raintal,red,1610,,Raintal,4,red,,name,high,match,622407119
+Skiroute Resterkogel,black,1195,skiroute-by-name,Resterkogel,71,red,,name,high,colour differs,1000099469 1551211797
+Streif-Rennstrecke (nur während Rennen präpariert),black,80,,,,,,,,not on official source,1037424943
+Fleck,red,335,,Fleck,25a,red,,name,high,match,1315883220
+Pengelstein II,red,40,,Pengelstein II,30,blue,,name,high,colour differs,1354429705
+Skimovie Strecke,blue,394,,,,,,,,not on official source,1354429715
+Talsenhöhe,blue,214,,,,,,,,not on official source,1379131565
+Hieslegg,red,449,,Hieslegg+32a Hieslegg,32,red,,ref,high,match,1471122715
+Streif-Rennstrecke (nur während Rennen präpariert),black,159,skiroute,Streif-Rennstrecke,21,skiroute,,ref,high,"official ski route, we count a piste",1472105874
+32,red,627,,Hieslegg+32a Hieslegg,32,red,,ref,high,match,1577194171
+Skiroute,red,634,skiroute,,,,,,,not on official source (skiroute in OSM),1577194172
+,,,,Resterkogel,71a,red,,base name,high,"official part, covered by one OSM run",
+,,,,Hornköpfl direkt,11a,black,,base name,high,"official part, covered by one OSM run",
+,,,,Skiroute Pengelstein,,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Zweitausender,75,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Streiteck+16a Streiteck,16,blue,,,high,"official, missing in our data",
+,,,,Brunn + 27a Brunn,27,blue,,,high,"official, missing in our data",
+,,,,Silberstube+28a Silberstube,28,blue,,,high,"official, missing in our data",
+,,,,Kasereck+29a Kasereck,29,blue,,,high,"official, missing in our data",
+,,,,Rennstrecke Gaisberg,42,black,,,high,"official, missing in our data",
+,,,,Übungswiese Reith II,,blue,,,high,"official, missing in our data",
+,,,,Hartkaser-Hanglalm,73a,blue,,,high,"official, missing in our data",
+,,,,Hanglalm-Hartkaser,72c,blue,,,high,"official, missing in our data",
+,,,,Hartkaser-Zweitausender,74a,red,,,high,"official, missing in our data",
+,,,,Kaser-Krin,26b,skiroute,,,high,"official, missing in our data",
+,,,,Alpenrosenabfahrt,110,red,2166,,high,"official, missing in our data",
+,,,,Hollernabfahrt,110a,blue,2841,,high,"official, missing in our data",
+,,,,Ellmererabfahrt,110b,red,2325,,high,"official, missing in our data",
+,,,,Windau Abfahrt,111,blue,5034,,high,"official, missing in our data",
+,,,,Alpe Seite,112,black,1273,,high,"official, missing in our data",
+,,,,Steindlabfahrt,113,blue,918,,high,"official, missing in our data",
+,,,,Talkaserabfahrt I,114,red,843,,high,"official, missing in our data",
+,,,,Neuhögenabfahrt,117,blue,1363,,high,"official, missing in our data",
+,,,,Fleidingabfahrt,117a,red,1959,,high,"official, missing in our data",
+,,,,Fleiding Nord Skiweg,117b,blue,796,,high,"official, missing in our data",
+,,,,Höhningerabfahrt,117b,blue,786,,high,"official, missing in our data",
+,,,,Windaubergabfahrt I,118,red,1647,,high,"official, missing in our data",
+,,,,Windaubergabfahrt II,118a,red,1629,,high,"official, missing in our data",
+,,,,Gampenkogelabfahrt I,119,red,1001,,high,"official, missing in our data",
+,,,,Gampenkogelabfahrt II,119a,blue,1700,,high,"official, missing in our data",
+,,,,Ki-West Abfahrt,120,red,4693,,high,"official, missing in our data",
+,,,,Übungswiese Schneeberg,126,blue,1235,,high,"official, missing in our data",
+,,,,Familienabfahrt,110c,blue,1556,,high,"official, missing in our data",
+,,,,Skiroute Hampfer,,skiroute,1781,,high,"official, missing in our data",
+,,,,Skiroute Schrandl,,skiroute,4683,,high,"official, missing in our data",
+,,,,Laubkogel Abfahrt,115,blue,1330,,high,"official, missing in our data",
+,,,,Übungswiese Samerfeld,125,blue,457,,high,"official, missing in our data",
+,,,,Umfahrung Alpe Seite,110,red,854,,high,"official, missing in our data",
+,,,,Trainingsstrecke,114,red,716,,high,"official, missing in our data",
+,,,,Ki-West Abfahrt Steilhang Haas-Höhe,120,black,301,,high,"official, missing in our data",
+,,,,Schneeberg,126,blue,455,,high,"official, missing in our data",
+,,,,Alte Mittelstation bis Kälberpoint,,blue,482,,high,"official, missing in our data",
+,,,,Bichling Abfahrt,,blue,777,,high,"official, missing in our data",
+,,,,Fun Park boarders playground,,red,1474,,high,"official, missing in our data",
+,,,,Kasbühelweg,,red,1066,,high,"official, missing in our data",
+,,,,Schiweg Fleiding,,blue,905,,high,"official, missing in our data",
+,,,,Verbindung Neuhögen - Fleiding,,blue,649,,high,"official, missing in our data",
+,,,,Schiweg Mayerhof,,blue,224,,high,"official, missing in our data",
+,,,,Skiweg Chor - Talkaser,,blue,825,,high,"official, missing in our data",
+,,,,Verbindung Fleidingabfahrt zur 111er Abfahrt,,blue,540,,high,"official, missing in our data",
+,,,,Trapberg Abfahrt,,red,1003,,high,"official, missing in our data",
+,,,,Verbindung 110 zur Skiwiese,,blue,318,,high,"official, missing in our data",
+,,,,Verbindung Chor Mittel/Hollernabfahrt,,blue,299,,high,"official, missing in our data",
+,,,,Verbindung Samerfeld,,blue,290,,high,"official, missing in our data",
+,,,,Verbindung Übungswiese zur Alpenrosenbahn,,blue,440,,high,"official, missing in our data",
+,,,,Zufahrt Funpark,,blue,164,,high,"official, missing in our data",
+,,,,Fun Park - BIG Playground,119d,red,3219,,high,"official, missing in our data",
+,,,,Neuhögen Steilhang,117a,red,152,,high,"official, missing in our data",
+,,,,Skiweg Schneeberg Berg,126,blue,86,,high,"official, missing in our data",
+,,,,110 Umfahrung Dorferwald,110c,blue,103,,high,"official, missing in our data",
+,,,,Gampenkogel Abfahrt II Umfahrung,119a,blue,759,,high,"official, missing in our data",
+,,,,Mini Playground,,blue,303,,high,"official, missing in our data",
+,,,,Verbindung 110d Familienabfahrt - 110a Hollernabfahrt,,blue,97,,high,"official, missing in our data",
+,,,,Talkaserabfahrt II,114,red,535,,high,"official, missing in our data",

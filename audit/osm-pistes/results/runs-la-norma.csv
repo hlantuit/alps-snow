@@ -1,0 +1,40 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Arlette,red,1809,,L'Arlette,,red,,name,high,match,145484178 832339699
+Sainte-Anne,green,4045,,,,,,,,not on official source,145484189 1368170909 1368170910
+Blanchons,green,369,,Les Blanchons,,green,,name,high,match,145484191 837536763 837626747 837898780
+Clot,red,1600,no-difficulty,Le Clot,,black,,name,high,colour differs,145484194 837596933 1509499653 1509499656
+Forêt,red,1775,,La Forêt,,red,,name,high,match,145484196
+Carrelet,blue,523,,Carrelet,,blue,,name,high,match,145484198
+Granges,green,244,,Retour des Granges,,green,,fuzzy,high,match,145484201
+Granges,blue,230,,Retour des Granges,,green,,fuzzy,high,colour differs,145484203
+Retour Granges,green,537,,Retour des Granges,,green,,name,high,match,145484206
+Mélèzes,blue,635,,Les Mélèzes,,blue,,name,high,match,145484207
+Granges,red,200,,Retour des Granges,,green,,fuzzy,high,colour differs,145484212
+Stade,red,470,,Le Stade,,red,,name,high,match,145484216
+Arcosses,black,998,skiroute,Les Arcosses,,black,,name,high,match,146511979 1551198148
+Piniers,blue,2005,,Les Piniers,,blue,,name,high,match,146511980
+Route de le Repose,green,2000,,Route de la Repose,,green,,name,high,match,146511981
+Norma II,black,335,,,,,,,,not on official source,255277731
+Perdrix,red,615,,Les Perdrix,,red,,name,high,match,255278743
+Crêtes,red,1410,,Les Crêtes,,red,,name,high,match,255278744
+Combe,green,464,,La Combe,,green,,name,high,match,262040502 832312311
+Marmottes,blue,1152,,Les Marmottes,,blue,,name,high,match,329132036
+Pracarra,red,1003,,Le Pracara,,red,,fuzzy,high,match,332533768
+Chalets,red,1340,,Les Chalets,,black,,name,high,colour differs,467294055
+Tétras,red,322,,Le Tétras,,red,,name,high,match,832312312
+Crêtes,red,299,,Les Crêtes,,red,,name,high,match,832339702 832364961
+Norma I,red,910,,,,,,,,not on official source,832373149 837532871
+Myrtilles,green,434,,Les Myrtilles,,blue,,name,high,colour differs,832717194
+Adrenaline,red,380,,Adrénaline,,red,,name,high,match,837532255
+Gentianes,blue,692,,Les Gentianes,,blue,,name,high,match,837536761
+Fontaine aux Oisseaux,blue,300,,Fontaine aux oiseaux,,blue,,fuzzy,high,match,837600560
+Avenières,green,209,,Avenières,,green,,name,high,match,837603769
+Cerfs,red,404,,Les Cerfs,,red,,name,high,match,837609271
+Myrtilles,blue,339,,Les Myrtilles,,blue,,name,high,match,837626567
+Les Amis de Timo,green,254,,,,,,,,not on official source,1509125666
+,,,,Norma 1,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Norma 2,,black,,base name,high,"official part, covered by one OSM run",
+,,,,Grange 1,,green,,,high,"official, missing in our data",
+,,,,Ste Anne,,green,,,high,"official, missing in our data",
+,,,,Grange 2,,blue,,,high,"official, missing in our data",
+,,,,Stade Fontaine,,blue,,,high,"official, missing in our data",

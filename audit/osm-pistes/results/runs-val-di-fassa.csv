@@ -1,0 +1,89 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Pian Frataces,red,2939,,Pian Frataces,6,red,2265.0,name,high,match,24310197 32212413 32559639 32559644 32559645 893003620
+Salvan,blue,1150,,Salvan,3a,blue,1000.0,name,high,match,29503599
+Buffaure di Sotto,red,748,,Buffaure di sotto,3b,red,730.0,name,high,match,29503600 1030955550
+Buffaure Panorama,red,5350,,Buffaure Panorama,1a,red,5100.0,name,high,match,29503601 168921392
+Martinelli,red,995,,,,,,,,not on official source,30005092 30005097 51980340 151422773 263014398 1337140556
+Sas Betit,blue,1800,,,,,,,,not on official source,30005103
+Tomba,black,570,,,,,,,,not on official source,30792445
+Vajolet 1,blue,1475,,Vajolet 1,8,blue,1500.0,name,high,match,30792447
+3-Tre,red,2763,,3-Tre,11,red,3303.0,name,high,match,32211809 1337140559
+Col dei Rossi,red,1630,,Col dei Rossi,5,red,1673.0,name,high,match,32212416
+Vernel,red,2460,,Vernel,2,red,727.0,name,high,match,32212417 199413987
+Belvedere I,red,1475,,Belvedere,3,blue,792.0,fuzzy,high,colour differs,32212418 1017390946 1017390947 1021622342 1456070859 1456070864
+Maria,blue,884,,,,,,,,not on official source,32212420 199486646 209194333
+Arabba,blue,1790,,,,,,,,not on official source,32547909
+Belvedere II,red,1240,,Belvedere,3,blue,792.0,fuzzy,high,colour differs,32547984
+Sass Becè,red,1205,,Sass Becé,1,red,1657.0,name,high,match,42690313 135176800
+Salei,red,653,,Salei,14,red,737.0,name,high,match,49068272
+Pradel-Salei-Grohmann,red,250,,,,,,,,not on official source,49068397 135176805
+Orsa Maggiore,red,2135,,Orsa Maggiore,12,red,2100.0,name,high,match,49357312
+collegamento Col Rodella - Gabia,blue,144,,Collegamento Col Rodella - Gabia,,blue,,name,high,match,52037873
+Gabia,blue,382,,Gabia,,blue,250.0,name,high,match,52038151 1222219835
+3-Tre variante Agonistica,red,607,,3-Tre var. agonistica,11,red,680.0,fuzzy,high,match,52038524
+Gardeccia,red,450,,,,,,,,not on official source,52085632
+Roseal,red,949,,Roseal,14,red,1000.0,name,high,match,84653317
+Sasso di Rocca 1,red,654,,Sasso di Rocca 1,13a,red,650.0,name,high,match,84653319
+Roseal 2,red,335,,Roseal,14,red,1000.0,fuzzy,high,match,84653330
+Sella Brunech,red,1249,,Sella Brunech,11,red,1650.0,name,high,match,84653335
+Pala del Geiger,red,713,,Pala del Geiger,5,red,698.0,name,high,match,84656019
+Mortic,red,960,,,,,,,,not on official source,86960120
+Valvacin,red,1529,,Valvacin,2a,red,1640.0,name,high,match,88188231
+Delle Baite,blue,605,,,,,,,,not on official source,92326853
+Canazei,red,1470,,Canazei,6bis,red,1595.0,name,high,match,98477486 262804072 262804075
+Città dei Sassi,blue,1170,,,,,,,,not on official source,136634377 476055686
+Rientro Buffaure,red,40,,,,,,,,not on official source,168921404
+Belvedere,blue,814,,Belvedere,3,blue,792.0,name,high,match,199413989 837232178
+Variante Marmotte,red,467,,Variante Marmotte,1 b,red,353.0,name,high,match,199413991
+Gonzaga,red,559,,Gonzaga,8,red,507.0,name,high,match,199483828
+Ciampac,black,2259,,,,,,,,not on official source,208093053 208093056
+Thöni,red,2785,,Thoeni,1,red,4500.0,fuzzy,high,match,208093057
+Rodella,red,60,,Rodella,12,red,915.0,name,high,match,208293533
+Pordoi,red,975,,Pordoi,7,red,948.0,name,high,match,208293535
+Variante Super Red,red,455,,Variante Super Red,4b,red,327.0,name,high,match,209194340
+Cigolade,blue,1953,,Cigolade,6,blue,1500.0,name,high,match,231319847 1025917605
+Variante Roseal,black,255,,Roseal,14,red,1000.0,name,high,colour differs,261902466
+Prà Martin,red,1070,,Pra Martin,5,red,1200.0,name,high,match,261902469
+Rodella 3 / Tre,red,35,,,,,,,,not on official source,262804078
+Sass Becé,red,40,,Sass Becé,1,red,1657.0,name,high,match,262804547
+Campo Scuola Ciampedie,blue,358,,Campo scuola Ciampedie,3,blue,500.0,name,high,match,328527599
+Aloch SL,black,958,,,,,,,,not on official source,328528000
+Sasso di Rocca 2,red,629,,Sasso di Rocca 2,13b,red,650.0,name,high,match,331371635
+Vulcano,black,1909,,Vulcano,1b,black,2000.0,name,high,match,331371637
+Rodella,red,843,,Rodella,12,red,915.0,name,high,match,332290597
+Ciampedie - Pian Pecei,blue,925,,Ciampedie - Pian Pecei,4,blue,900.0,name,high,match,335033076 1155880554 1155880555
+Grohmann,red,570,,Grohmann,15,red,607.0,name,high,match,444739750
+collegamento Col Rodella,red,137,,Collegamento Col Rodella,,red,,name,high,match,475335391
+collegamento Gabia,blue,117,,Collegamento Gabia,,blue,,name,high,match,674493145
+Cinque Dita,red,1104,,Cinque Dita,13,red,1166.0,name,high,match,837250287 1337140560 1337140561
+Aloch Checene,red,673,,Aloch Variante Checene,8,red,630.0,name,high,match,839380272
+Thöni,blue,955,,Thoeni,1,red,4500.0,fuzzy,high,colour differs,839380273
+Vajolet 2,blue,1662,,Vajolet 2,7,blue,2000.0,name,high,match,839380274 1155880553
+Valvacin B,red,750,,Valvacin B,2b,red,747.0,name,high,match,904657336
+collegamento - Roseal - Sella Brunech,red,360,,Pista di collegamento - Roseal - Sella Brunech,,red,500.0,name,high,match,904658808
+Thöni,black,305,,Thoeni,1,red,4500.0,fuzzy,high,colour differs,904659816
+Raccordo 1,red,452,,Raccordo,,,,fuzzy,low,match,1014605484
+Diego,black,1485,,Diego,9,black,1359.0,name,high,match,1014922696
+Baby Buffaure,blue,140,,Baby Buffaure,4,blue,180.0,name,high,match,1030955552
+Aloch GS,black,945,,,,,,,,not on official source,1156102426
+Variante il Muro,black,225,,Variante Il Muro,2 b,black,292.0,name,high,match,1337112296
+3-Tre,black,503,,3-Tre,11,red,3303.0,name,high,colour differs,1337140555
+,,,,Variante Sella Brunech,,black,248.0,base name,high,"official part, covered by one OSM run",
+,,,,3-Tre - Mortic,11bis,red,978.0,,high,"official, missing in our data",
+,,,,Alberto Tomba,2,black,900.0,,high,"official, missing in our data",
+,,,,Aloch,7,black,1000.0,,high,"official, missing in our data",
+,,,,Avisio Fraina,,blue,220.0,,high,"official, missing in our data",
+,,,,Campo scuola Col da Faè,,blue,130.0,,high,"official, missing in our data",
+,,,,Ciampac - Alba,10,black,2200.0,,high,"official, missing in our data",
+,,,,Col de Lin,,blue,300.0,,high,"official, missing in our data",
+,,,,Collegamento Ciampedie - Thoeni,9,red,500.0,,high,"official, missing in our data",
+,,,,Delle Baite - Campo scuola,15,blue,500.0,,high,"official, missing in our data",
+,,,,SkiFunArena Canazei,,,400.0,,low,"official, missing in our data",
+,,,,Gherdecia,4,red,2292.0,,high,"official, missing in our data",
+,,,,Pian Frataces - Gherdecia - Sass Becè,,red,200.0,,high,"official, missing in our data",
+,,,,Variante Gare,5 b,red,257.0,,high,"official, missing in our data",
+,,,,Verbindung Col dei Rossi,,red,500.0,,high,"official, missing in our data",
+,,,,Verbindung Pecol,,red,200.0,,high,"official, missing in our data",
+,,,,Pista di collegamento - Roseal,,red,500.0,,high,"official, missing in our data",
+,,,,Pista di collegamento - Sella Brunech,,red,500.0,,high,"official, missing in our data",
+,,,,Pista di collegamento - Sella Brunech - Orsa Maggiore,,red,500.0,,high,"official, missing in our data",

@@ -1,0 +1,26 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+FIS-Piste,red,1340,,FIS-Piste,2,red,,name,high,match,8203446 562318184
+Talabfahrt Laucheren,blue,2859,,Talabfahrt Laucheren,11,blue,,name,high,match,29147798 29147864 29147865 562318189 773597467
+Laucherentobel,red,767,,Laucherentobel,8,red,,name,high,match,29292984
+Hesisbol,red,975,,Hesisbol,5,red,,name,high,match,29293040 562318182
+Stäfel,blue,899,,Stäfel,4,red,,name,low,colour differs,29293075 562318178 562318183
+Melchboden,blue,1853,,Melchboden,3,blue,,name,high,match,29293096 46890934 46891332 46891778 562318177 562318179 562318186
+Berggeisttobel,red,308,,Berggeisttobel,9,red,,name,high,match,29293144 773597469
+Nätschboden,blue,1987,,Nätschboden,7,blue,,name,high,match,29293236 46891473 46891477
+Talabfahrt Weglosen,black,3337,,Talabfahrt Weglosen,1,black,,name,high,match,29463621
+Steinboden,red,1042,,Steinboden,10,red,,name,high,match,29498923 562318190 562318191
+Stäfel,red,783,,Stäfel,4,red,,name,low,match,46892211
+Skisafari Laucherenstöckli-Illgau,red,3132,,,,,,,,not on official source,198421051
+Skicross,red,679,,,,,,,,not on official source,562318174
+Chüeband,black,835,,Chüeband,6,black,,name,high,match,562318181
+Berggeisttobel,red,699,,Berggeisttobel,9,red,,name,high,match,562318192
+Laucherentobel;Berggeisttobel,red,613,,,,,,,,not on official source,562318193
+Laucherentobel,red,710,,Laucherentobel,8,red,,name,high,match,562318194
+Skisafari,blue,528,,,,,,,,not on official source,562318195
+Skisafari Laucherenstöckli-Ibergeregg,blue,980,,,,,,,,not on official source,773597473 773597477 773597478
+Fuederegg,blue,255,,Fuederegg,,blue,,name,high,match,1348698970
+,,,,Trainingspiste,,red,,,high,"official, missing in our data",
+,,,,Kinderlift,,blue,,,high,"official, missing in our data",
+,,,,Abfahrtsroute Illgau (Skisafari),12,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrsroute Ibergeregg,12,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrtsroute Laucheren,12,skiroute,,,high,"official, missing in our data",

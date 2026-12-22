@@ -1,0 +1,342 @@
+{
+ "domain": "axamer-lizum",
+ "checked": "partial",
+ "why_not_full": "Muttereralm sector not extracted: its Intermaps map (winter.intermaps.com/muttereralm) holds only summer trails, and muttereralm.at/winter/skifahren only says blue and red runs, a kids slope and a snowpark (no list, no km).",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/axamer_lizum/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.axamer-lizum.at/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/muttereralm/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.muttereralm.at/winter/skifahren",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 40,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Axamer Lizum only",
+  "source": "https://www.axamer-lizum.at/",
+  "note": "\"40 Kilometer perfekt präparierte Pisten\"; no split by colour. Muttereralm not included."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 11,
+  "red": 13,
+  "black": 1,
+  "skiroute": 7,
+  "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en (counted)"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Olympia Abfahrt Damen",
+   "colour": "blue",
+   "length_m": 3200,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "1a",
+   "name": "Skiweg Damenabfahrt",
+   "colour": "blue",
+   "length_m": 620,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "Hoadl I",
+   "colour": "red",
+   "length_m": 2050,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "2a",
+   "name": "Skiweg Abfahrt 2",
+   "colour": "red",
+   "length_m": 260,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "3",
+   "name": "Olympia Riesenslalom Herren",
+   "colour": "red",
+   "length_m": 3150,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "3a",
+   "name": "Skiweg Olympiabahn",
+   "colour": "blue",
+   "length_m": 640,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "4",
+   "name": "Olympia Riesenslalom Damen",
+   "colour": "red",
+   "length_m": 2150,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "4a",
+   "name": "Skiweg Abfahrt 4",
+   "colour": "blue",
+   "length_m": 100,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Karleitenabfahrt",
+   "colour": "red",
+   "length_m": 2450,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "5a",
+   "name": "Skiweg Riesenslalom Herren",
+   "colour": "blue",
+   "length_m": 280,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "6",
+   "name": "Schönbodenabfahrt",
+   "colour": "red",
+   "length_m": 1250,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "7",
+   "name": "Pleisenabfahrt",
+   "colour": "red",
+   "length_m": 1750,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "9",
+   "name": "Kaserwald I",
+   "colour": "blue",
+   "length_m": 550,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Götzner Abfahrt",
+   "colour": "red",
+   "length_m": 6400,
+   "sector": "Axamer Lizum",
+   "conf": "medium",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "9a",
+   "name": "Kaserwald II",
+   "colour": "blue",
+   "length_m": 550,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Start Abfahrt Herren",
+   "colour": "skiroute",
+   "length_m": 750,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Mittelstation Steilhang",
+   "colour": "skiroute",
+   "length_m": 1600,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "18",
+   "name": "Olympiaslalom Birgitzköpfl",
+   "colour": "skiroute",
+   "length_m": 650,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "19",
+   "name": "Axamer Abfahrt",
+   "colour": "skiroute",
+   "length_m": 5900,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "5c",
+   "name": "Karleiten Talabfahrt",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "2b",
+   "name": "Skiweg Abfahrt 3",
+   "colour": "blue",
+   "length_m": 380,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Talbodenabfahrt",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "4b",
+   "name": "Skiweg Karleiten",
+   "colour": "blue",
+   "length_m": 320,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "3b",
+   "name": "Schrägfahrt I",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "3c",
+   "name": "Schrägfahrt II",
+   "colour": "red",
+   "length_m": 140,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Start Damenabfahrt",
+   "colour": "black",
+   "length_m": 750,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Pleisen Steilhang",
+   "colour": "red",
+   "length_m": 580,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Olympia Riesenslalom Birgitzköpfl",
+   "colour": "skiroute",
+   "length_m": 1230,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "4c",
+   "name": "Skiweg Abfahrt 5",
+   "colour": "blue",
+   "length_m": 320,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "11a",
+   "name": "Götzner Grube",
+   "colour": "skiroute",
+   "length_m": 400,
+   "sector": "Axamer Lizum",
+   "conf": "medium",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": "1b",
+   "name": "Damen Zielschuss",
+   "colour": "red",
+   "length_m": 380,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Axamer Kögele - Skiroute",
+   "colour": "skiroute",
+   "length_m": 5760,
+   "sector": "Axamer Lizum",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/axamer_lizum/data?lang=en"
+  }
+ ],
+ "notes": "Axamer Lizum sector from its Intermaps feed (data of 2026-12-20). \"11 Götzner Abfahrt\" is typed \"Slopes, Ski routes, Intermediate\" in the ski-route category and \"11a Götzner Grube\" \"Ski routes, Intermediate\": both recorded as skiroute, conf medium. \"Axamer Kögele - Skiroute\" appeared twice (same length), kept once. Skipped: []"
+}

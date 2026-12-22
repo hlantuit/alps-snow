@@ -1,0 +1,56 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Valeis,red,820,,Valeis,15,red,,name,high,match,30496400 659550761 906998646 906998647 909395814 909395850
+Verbindungspiste,blue,185,,Verbindungspiste,4,blue,,name,high,match,30496506
+Chli Täli,blue,792,,Chli Täli,14,red,,name,high,colour differs,30496513
+See-Egg,blue,3383,,See-Egg,2,blue,,name,high,match,30496532 907035014 909395815 909395816
+Schwamm,red,1293,,Schwamm,11,red,,name,high,match,30496582 909395819
+Dreieck,red,1844,,Dreieck,18,red,,name,high,match,30674792 659550748 906998631 909395812 909395854
+SAC-Piste,blue,724,,SAC-Piste,5,blue,,name,high,match,30674798
+Suntigweid,blue,498,,Suntigweid,8,blue,,name,high,match,475606093
+Arvenegg,black,998,,Arvenegg,21,black,,name,high,match,475606094 909395817
+Gaffia-Furt,blue,1545,,Gaffia-Furt,6,blue,,name,high,match,616267332 659550754 906998634
+Talabfahrt,black,2119,,Schwiffiggler,24,black,,ref,high,match,659550746
+Gartinis,black,1079,,Gartinis,22,black,,name,high,match,659550747
+Übungslift Furt,blue,275,,Übungslift Furt,7,blue,,name,high,match,659550751
+17 Vreni Schneider Run,red,445,,Adler Piste,17,red,,ref,high,match,659550757
+Wissi Stei,red,673,,Wissi Stei,16,red,,name,high,match,659550759
+Verbindungspiste,blue,635,,Verbindungspiste,4,blue,,name,high,match,659550762 659550773
+FIS-Piste,black,610,,FIS Piste,20,black,,name,high,match,659550764
+Schwarzwald,black,545,,Schwarzwald,38,skiroute,,name,high,"official ski route, we count a piste",659550768
+Zanuz,red,2477,,Zanuz,12,red,,name,high,match,659550770
+Prodboden,blue,398,,Prodboden,1,blue,,name,high,match,659550771 659550772
+Pardielstrasse,blue,1105,,,,,,,,not on official source,823100639 909395818
+Tritt,red,2172,,Tritt,13,red,,name,high,match,906916955 906916960
+Verbindungspiste,blue,140,,Verbindungspiste,4,blue,,name,high,match,906916956
+Pardielstrasse,blue,219,,,,,,,,not on official source,906916957
+Pardielstrasse,blue,552,,,,,,,,not on official source,906916966
+Mittelsäss,blue,130,,Mittelsäss,9b,blue,,name,high,match,906916967
+Mittelsäss,blue,30,,Mittelsäss,9b,blue,,name,high,match,906916968
+Trainingsstrecke,red,970,,Adler Piste,17,red,,ref,high,match,906998636 906998637 906998639 906998641 906998657 909395813 1034266506
+Chli Täli,blue,30,,Chli Täli,14,red,,name,high,colour differs,906998642
+Täli,blue,1095,,Täli,3,blue,,name,high,match,906998644
+Tempo-Messstrecke,blue,149,,,,,,,,not on official source,906998649
+Valeis,blue,74,,Valeis,15,red,,name,high,colour differs,906998652
+Wissi Stei,blue,45,,Wissi Stei,16,red,,name,high,colour differs,906998659
+Vreni Schneider Run,red,103,,,,,,,,not on official source,907017612
+Vreni Schneider Run,red,35,,,,,,,,not on official source,907017613
+Mittelsäss,blue,110,,Mittelsäss,9b,blue,,name,high,match,907035013
+Mittelsäss,blue,90,,Mittelsäss,9b,blue,,name,high,match,909395820
+25,black,367,,Alpina Couloir,25,black,,ref,high,match,1549780367
+6b,blue,650,,Kappeler,6b,blue,,ref,high,match,1549780369
+,,,,Abfahrt Zanuz,32,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Tritt-Zanuz,12b,red,,,high,"official, missing in our data",
+,,,,See Egg-Tritt,13b,red,,,high,"official, missing in our data",
+,,,,Waldweg,9,blue,,,high,"official, missing in our data",
+,,,,Twärchamm-Piste,10,blue,,,high,"official, missing in our data",
+,,,,Trainingspiste Schwamm,11b,red,,,high,"official, missing in our data",
+,,,,untere Adler Piste,17b,red,,,high,"official, missing in our data",
+,,,,Schneise,18b,red,,,high,"official, missing in our data",
+,,,,Soldanella,19,red,,,high,"official, missing in our data",
+,,,,Kinderhang,1b,blue,,,high,"official, missing in our data",
+,,,,Talabfahrt,23,black,,,high,"official, missing in our data",
+,,,,Abfahrt Jona,31,skiroute,,,high,"official, missing in our data",
+,,,,Couloir,34,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrt Grosses Täli,36,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrt Wangs,37,skiroute,,,high,"official, missing in our data",
+,,,,Obersäss,8b,blue,,,high,"official, missing in our data",

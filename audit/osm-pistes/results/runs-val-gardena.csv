@@ -1,0 +1,234 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Frara - Val Setus,red,639,,Frara - Val Setus,,red,500.0,name,high,match,24310615
+Fermeda 1,red,1945,,Fermeda 1,,red,2600.0,name,high,match,29919966 29920096
+Pitla Pela Variante,red,419,,Pitla Pela,,red,1300.0,name,high,match,29920101
+Gran Pela,black,395,,Gran Pela,,black,520.0,name,high,match,29920155
+Ciampinoi 3,black,1573,,Ciampinoi 3,,black,2600.0,name,high,match,30001889
+Ciampinoi - Piza Pranseies,red,135,,Ciampinoi - Piza Pranseies,,red,140.0,name,high,match,30001890
+Ciampinoi 5,red,702,,Ciampinoi 5,,red,1800.0,name,high,match,30001896
+Saslong,black,3259,,Saslong,,black,3400.0,name,high,match,30002144
+Saslong B,red,2348,,Saslong B,,red,2300.0,name,high,match,30002173 1254633172
+Tremor,black,809,,,,,,,,not on official source,30002342
+Piz Sella 5,red,1838,,Piz Sella 5,,red,1500.0,name,high,match,30002730 30002733 331580158 1149728471 1489167619
+Plan de Gralba,blue,603,,Plan de Gralba,,blue,350.0,name,high,match,30002736 30002738 49067236 1131113014
+Martinelli,red,995,,Martinelli,,red,1220.0,name,high,match,30005092 30005097 51980340 151422773 263014398 1337140556
+Sas Betit,blue,1800,,Sas Betit,,blue,750.0,name,high,match,30005103
+Tramans,red,1478,,Tramans,,red,2000.0,name,high,match,30007267 1213884862
+Alpha,black,1383,,Alpha,,black,1800.0,name,high,match,30007395
+Bravo,red,2000,,Bravo,,red,2500.0,name,high,match,30007527
+Pitla Pela,red,792,,Pitla Pela,,red,1300.0,name,high,match,30120249
+Ciampinoi 4,red,2610,,Ciampinoi 4,,red,2800.0,name,high,match,30121435 690517085
+Ciampinoi 6,red,959,,Ciampinoi 6,,red,1200.0,name,high,match,30121441
+Collegamento Alpha - Bravo,red,85,,Collegamento Alpha - Bravo,,black,250.0,name,high,colour differs,30122272
+La Longia - Furnes,red,3129,,La Longia - Furnes,,red,5750.0,name,high,match,30136518
+Colraiser - Fermeda,blue,745,,Colraiser - Fermeda,,blue,1000.0,name,high,match,30213203 688738729 1483653801
+Dantercepies - Selva,blue,94,,Dantercepies - Selva,,blue,700.0,name,high,match,30421855 48966880
+Dantercëpies - Sëlva,blue,670,,Dantercepies - Selva,,blue,700.0,name,high,match,30421857
+Vallelunga,black,833,,Vallelunga,,black,1000.0,name,high,match,32196077
+Cir,black,2167,,Cir,,black,3300.0,name,high,match,32196964
+Dantercëpies,red,2487,,Dantercepies,,red,3000.0,name,high,match,32196965
+Panorama,red,375,,Panorama,,red,400.0,name,high,match,32196968 688722806
+3-Tre,red,2763,,,,,,,,not on official source,32211809 1337140559
+Val Setus,red,360,,Val Setus,,red,600.0,name,high,match,32548148
+Collegamento Ciampinoi - Costabella,red,610,,Collegamento Ciampinoi - Costabella,13,red,1166.0,name,high,match,32558580
+Dantercëpies,blue,695,,Dantercepies,,blue,700.0,name,high,match,32558799
+Pian Frataces,red,1694,,,,,,,,not on official source,32559639 32559644 893003620
+Costabella Variante,blue,195,,Variante Costabella,,blue,250.0,name,high,match,41990865
+Terza Punta,red,308,,Terza Punta,,red,500.0,name,high,match,41990868 1485820115
+Sef,blue,930,,Sef,,blue,450.0,name,high,match,42439059 690193672
+Sole,blue,608,,,,,,,,not on official source,44283169 49067234
+Piz Seteur - Comici,red,340,,Piz Seteur - Comici,,red,450.0,name,high,match,44283171
+Campo Freina,red,330,,Campo Freina,,red,400.0,name,high,match,46775212 1485820116
+Paprika,black,925,,,,,,,,not on official source,48752533
+Larciunei,blue,325,,Larciunei,,blue,400.0,name,high,match,48966877
+Gran Paradiso - Piz Seteur,red,199,,Gran Paradiso - Piz Seteur,,blue,700.0,name,high,colour differs,49067235
+Salei,red,653,,Salei,14,red,737.0,name,high,match,49068272
+Pradel-Salei-Grohmann,red,250,,Pradel-Salei-Grohmann,,red,150.0,name,high,match,49068397 135176805
+3-Tre variante Agonistica,red,607,,,,,,,,not on official source,52038524
+Catores,black,684,,Catores,,black,900.0,name,high,match,52330700
+Panorama 14,blue,1560,,Panorama 14,14,blue,1450.0,name,high,match,52331797
+Steger - Panorama,blue,948,,Steger  - Panorama,58,blue,1180.0,name,high,match,52331798
+Bamby - Steger Dellai,red,694,,Bamby - Steger Dellai,59,red,780.0,name,high,match,52331799
+Panorama - Laurin,red,925,,Panorama - Laurin,15,red,1000.0,name,high,match,52331800
+Laurin - Paradiso,blue,1422,,Laurin - Paradiso,10,blue,1000.0,name,high,match,52331801
+Monte Piz,red,1095,,Monte Piz,55,red,1250.0,name,high,match,52331802
+Puflatsch Alpin,red,1320,,Puflatsch Alpin,76,red,1800.0,name,high,match,52331803
+Euro 69,blue,825,,Euro 69,69,blue,770.0,name,high,match,52331804
+Puflatsch Freccia,black,530,,Puflatsch Freccia,78,black,600.0,name,high,match,52331806
+Mezdí - Sanon 1,red,868,,Mezdí - Sanon 1,43,red,1680.0,name,high,match,52331807
+Monte Piz - Icaro - Leo Demetz,blue,297,,Monte Piz - Leo Demetz,46,blue,250.0,fuzzy,high,match,52331808
+Sanon 1,red,569,,Sanon 1,51,red,560.0,name,high,match,52331809
+Leo Demetz,red,610,,Leo Demetz,47,red,700.0,name,high,match,52331810
+Risaccia,blue,455,,Risaccia,,blue,600.0,name,high,match,86870887
+Dantercepies - Risaccia,blue,260,,Dantercepies - Risaccia,,blue,500.0,name,high,match,86870892
+Frainella,red,455,,Frainella,,red,600.0,name,high,match,86870898
+Sochers,red,677,,Sochers,,red,700.0,name,high,match,86929522
+Mortic,red,960,,,,,,,,not on official source,86960120
+Dantercepies Variante,blue,688,,Dantercepies,,blue,700.0,name,high,match,95423750
+Canazei,red,1470,,,,,,,,not on official source,98477486
+Collegamento Ciampinoi,red,305,,,,,,,,not on official source,105211604 1149687830
+Nives,blue,312,,Nives,,blue,350.0,name,high,match,114131055
+Spacca Ossi / Funtanes,red,1575,,Spacca Ossi / Funtanes,,red,1000.0,name,high,match,135176792
+Gardena,red,1644,,,,,,,,not on official source,135176793
+Città dei Sassi,blue,1290,,Città dei Sassi,,blue,1600.0,name,high,match,136634377 476055686 691535373 852016326
+Frara,red,1223,,,,,,,,not on official source,145024395
+Pista dell'Orso,blue,804,,Pista dell'Orso,,blue,900.0,name,high,match,145024397
+Panorama - Paradiso,blue,615,,Panorama - Paradiso,16,blue,1200.0,name,high,match,150856545
+Steger,red,1110,,Steger,57,red,1170.0,name,high,match,150856547
+Euro 70,red,683,,Euro 70,70,red,780.0,name,high,match,150856559 1473384973
+Schiappen-Sella,blue,1693,,Schiappen - Sella,,blue,1000.0,name,high,match,151422782 1131113013
+Spitzbühl 1,red,1060,,Spitzbühl 1,1,red,1130.0,name,high,match,151999946
+Spitzbühl 2,red,862,,Spitzbühl 2,2,red,590.0,name,high,match,151999947
+Spitzbühl 4,blue,655,,Spitzbühl 4,4,blue,1425.0,name,high,match,151999948
+Spitzbühl 3,red,1135,,Spitzbühl 3,3,red,450.0,name,high,match,151999949
+Laurin Monte - Spitzbühl,red,1268,,Laurin Monte - Spitzbühl,6,red,1250.0,name,high,match,152010397
+Paradiso,blue,1360,,Paradiso,17,blue,1400.0,name,high,match,152010399
+Punta d'Oro 2,red,1228,,Punta d'Oro 2,20,red,1000.0,name,high,match,152010400
+Punta d'Oro 1,red,1807,,Punta d'Oro 1,19,red,2100.0,name,high,match,152010403
+Punta d`Oro - Floralpina,red,1354,,Punta d`Oro - Floralpina,20,red,1480.0,name,high,match,152010404
+Floralpina - Florian,blue,105,,Floralpina - Florian,29,red,250.0,name,high,colour differs,152010407
+Floralpina - Florian,blue,154,,Floralpina - Florian,29,red,250.0,name,high,colour differs,152010409
+Florian 1,red,2322,,Florian 1,30,red,2200.0,name,high,match,152010410 1215098015
+Floralpina - Punta d`Oro,red,384,,Floralpina - Punta d`Oro,31,red,300.0,name,high,match,152010412
+Florian 2,red,469,,Florian 2,33,red,430.0,name,high,match,152010415
+Bamby - Euro,blue,565,,Bamby - Euro,65,blue,1550.0,name,high,match,152010416
+Laurin 1,blue,1007,,Laurin 1,7,blue,1215.0,name,high,match,152010419
+Laurin 2,red,1499,,Laurin 2,8,red,1452.0,name,high,match,152010420
+Euro - Spitzbühl,red,993,,Euro - Spitzbühl,75,red,1300.0,name,high,match,152014852
+Bullaccia - Strega,red,253,,Bullaccia - Strega,79,red,250.0,name,high,match,152014858
+Strega 2,red,644,,Strega 2,83,red,700.0,name,high,match,152014859
+Hexe - Puflatsch long,red,124,,,,,,,,not on official source,152014861
+Comici II,red,400,,Comici II,,red,500.0,name,high,match,208264697 688721688
+Rodella,red,60,,Rodella,12,red,915.0,name,high,match,208293533
+Biancaneve,blue,320,,Biancaneve,,blue,430.0,name,high,match,208580614
+Catores - Fermeda,red,470,,Catores - Fermeda,,red,500.0,name,high,match,208580622
+Piz Seteur - Sotsaslong,red,153,,,,,,,,not on official source,208719721
+Sotsaslong,blue,1005,,Sotsaslong,,blue,1400.0,name,high,match,208719722 678450748
+Curona,blue,775,,Curona,,blue,1400.0,name,high,match,208728569
+Florian - Zallinger - Floralpina,red,3938,,Florian - Zallinger - Floralpina,34,red,3900.0,name,high,match,208732386
+Fungeia - Campo Freina,blue,585,,Fungeia - Campo Freina,,blue,400.0,name,high,match,209187035
+Cadepunt,blue,334,,Cadepunt,,blue,370.0,name,high,match,239435467
+Mezdì - Cabinovia Ortisei,blue,518,,Mezdì - Cabinovia Ortisei,41,blue,545.0,name,high,match,245617418
+Ludy,blue,275,,Ludy,38,blue,320.0,name,high,match,245617420 245617421
+Furdenan 2,blue,157,,Furdenan 2,,blue,450.0,name,high,match,245617424
+Palmer - Furdenan,blue,110,,Palmer - Furdenan,,blue,80.0,name,high,match,245617425
+Furdenan - Palmer,blue,560,,Furdenan - Palmer,,blue,150.0,name,high,match,245617426
+Resciesa - Furnes,red,2560,,Resciesa - Furnes,,red,3800.0,name,high,match,245617860
+Parallel 2,blue,620,,Parallel 2,,blue,630.0,name,high,match,245618872
+Cendevaves 2,blue,342,,Cendevaves 2,,blue,500.0,name,high,match,245618874
+Fermeda 2,red,1295,,Fermeda 2,,red,700.0,name,high,match,255038647
+Floralpina 1,blue,1198,,Floralpina 27,27,blue,1350.0,fuzzy,high,match,255159933
+Floralpina 2,red,1269,,Floralpina 27,27,blue,1350.0,fuzzy,high,colour differs,255159936
+Laurin - Panorama,blue,849,,Laurin - Panorama,9,blue,800.0,name,high,match,255159938
+Collegamento Alpha - Bravo,black,109,,Collegamento Alpha - Bravo,,black,250.0,name,high,match,315940719
+Puntea 1,blue,379,,Puntea 1,,blue,400.0,name,high,match,330502539
+Plran de Gralba,blue,33,,Plan de Gralba,,blue,350.0,fuzzy,high,match,331580163
+Rodella,red,843,,Rodella,12,red,915.0,name,high,match,332290597
+Grohmann,red,570,,Grohmann,15,red,607.0,name,high,match,444739750
+Plan de Tieja,blue,194,,Plan Da Tieja,,blue,300.0,fuzzy,high,match,444742003
+Pudra,blue,100,,Pudra,,blue,880.0,name,high,match,475278813
+Pudra,blue,354,,Pudra,,blue,880.0,name,high,match,475278814
+Strega 1,blue,668,,Strega 1,80,blue,700.0,name,high,match,475848953
+Gran Paradiso - Sotsaslong,blue,119,,,,,,,,not on official source,476048943
+Eurotel 1,blue,497,,Eurotel 1,73,blue,420.0,name,high,match,482283890
+Piz Secteur - Gran Paradiso,red,338,,Piz Seteur - Gran Paradiso,13,red,1200.0,fuzzy,high,match,550253466
+Gran Paradiso - Piz Seteur,black,134,,Gran Paradiso - Piz Seteur,,blue,700.0,name,high,colour differs,658691911
+collegamento Gabia,blue,117,,,,,,,,not on official source,674493145
+Gran Paradiso,blue,1374,,Gran Paradiso,,blue,1000.0,name,high,match,678450750 691031972
+Collegamento Furdenan - Cabinovia Ortisei,blue,422,,Collegamento Furdenan - cabinovia Ortisei,,blue,450.0,name,high,match,684475121
+Piz Sella 5,black,344,,Piz Sella 5,,black,800.0,name,high,match,688721689
+Frea,red,749,,Frea,,red,1000.0,name,high,match,688722807 1125405609 1129643443
+Cendevaves 1,blue,338,,Cendevaves 1,,blue,500.0,name,high,match,688731791
+Puntea 2,blue,338,,Puntea 2,,blue,400.0,name,high,match,688731792
+Parallel 1,blue,638,,Parallel 1,,blue,630.0,name,high,match,688731794
+La Longia,red,3247,,La Longia,,red,5750.0,name,high,match,688739193 1483654492
+Falk,red,1395,,Falk,,red,1900.0,name,high,match,688901821
+Funivia Ortisei - Mezdí,blue,594,,Funivia Ortisei - Mezdí,36,blue,520.0,name,high,match,689001374
+Fungeia,red,199,,,,,,,,not on official source,689324360
+Sef - Gran Paradiso,blue,499,,Gran Paradiso,,blue,1000.0,fuzzy,high,match,690193673
+Sef,red,818,,Sef,,red,2800.0,name,high,match,690227910
+Plan de Gralba,blue,168,,Plan de Gralba,,blue,350.0,name,high,match,690227915
+Costabella,red,637,,Costabella,,red,500.0,name,high,match,690233348 799067930
+Collegamento Saslong B,red,695,,Collegamento Saslong - Pista B,,red,480.0,name,high,match,690712455 690712458
+Pilat,red,4590,,Pilat,,red,4703.0,name,high,match,691012574 987160553 1239279485
+Col Raiser - Plan de Tieja,red,605,,Col Raiser - Plan Da Tieja,,blue,1000.0,fuzzy,high,colour differs,699932220 1483642121
+Euro - Laurin - Spitzbühl,red,354,,,,,,,,not on official source,795230338
+Puflatsch Race,black,1258,,Puflatsch Race,77,black,1120.0,name,high,match,795230340 1337360699
+Leo Demetz - Mezdí,blue,1205,,Leo Demetz - Mezdí,44,blue,1100.0,name,high,match,814912656 1483661798
+Mezdi,black,329,,Mezdì,39,black,957.0,name,high,match,814912658
+Sanon 2,blue,855,,Sanon 2,50,blue,555.0,name,high,match,814912659
+Scuola Sci - Eurotel 1 - Panorama,blue,489,,Scuola Sci - Eurotel 1 - Panorama,74,blue,461.0,name,high,match,814916727
+Laurin Valle - Spitzbühl,red,485,,Laurin Valle - Spitzbühl,5,red,500.0,name,high,match,814916728
+Bamby,red,454,,Bamby,60,red,420.0,name,high,match,814916730
+Furdenan 1,blue,474,,Furdenan 1,,blue,450.0,name,high,match,831944265
+La Ria,black,865,,La Ria,,black,1110.0,name,high,match,836294511
+Cinque Dita,red,1104,,Cinque Dita,13,red,1166.0,name,high,match,837250287 1337140560 1337140561
+Pilat Direttissima,black,279,,,,,,,,not on official source,987880369
+Piz Seteur - Città dei Sassi,blue,325,,Piz Seteur - Città dei Sassi,,blue,400.0,name,high,match,1014922697
+Sochers 2,red,614,,Sochers 2,,red,740.0,name,high,match,1124159184
+Paradiso - Bamby,blue,84,,Paradiso - Bamby,,blue,500.0,name,high,match,1131213247
+Euro - Laurin - Spitzbühl,red,30,,,,,,,,not on official source,1132432475
+Al Sole - Mezdí,blue,325,,Al Sole - Mezdí,48,blue,580.0,name,high,match,1132441961
+Al Sole,blue,440,,Al Sole,48,blue,480.0,name,high,match,1132441962
+Mickey Mouse,blue,95,,Mickey Mouse,,blue,50.0,name,high,match,1210291741
+Charly,blue,3733,,Charly,,red,3600.0,name,high,colour differs,1213013909
+Tschucky,blue,298,,Tschucky,,blue,400.0,name,high,match,1213013917
+Comici - Tramans,red,567,,Comici - Tramans,,red,600.0,name,high,match,1213013918
+Collegamento Ronc - Furdenan,blue,404,,Collegamento Ronc-Furdenan,,blue,380.0,name,high,match,1225013106
+Dantercëpies Variante,red,622,,Dantercepies,,red,3000.0,name,high,match,1229470252
+Paprika - Comici I,red,234,,Paprika - Comici1,13,red,1166.0,fuzzy,high,match,1231665956
+Paprika,red,405,,,,,,,,not on official source,1231665959
+Verbindung Monte Pana-Saslong,black,967,,,,,,,,not on official source,1239280934
+Verbindung Saslong-Sesselbahn Monte Pana,red,564,,,,,,,,not on official source,1239280935
+Dorfabfahrt,blue,458,,,,,,,,not on official source,1254613202
+Mezdí,red,33,,Mezdí,40,blue,300.0,name,high,colour differs,1257998132
+Mezdí,blue,590,,Mezdí,40,blue,300.0,name,high,match,1312391169
+3-Tre,black,503,,,,,,,,not on official source,1337140555
+Skiweg Skilift Nives - La Poza,blue,680,,Skiweg Skilift Nives - La Poza,,blue,1000.0,name,high,match,1417548451 1417548452 1417548453
+Skiweg Skilift Nives - La Poza,blue,579,,Skiweg Skilift Nives - La Poza,,blue,1000.0,name,high,match,1417548455 1417548456 1417549592
+Skiweg Skilift Nives - La Poza,blue,108,,Skiweg Skilift Nives - La Poza,,blue,1000.0,name,high,match,1417549594
+Pilat,blue,140,,Pilat,,red,4703.0,name,high,colour differs,1417550132
+La Ciampinoi,black,537,,La Ciampinoi,,black,515.0,name,high,match,1454195066
+Colraiser,red,2334,,Colraiser,,red,3900.0,name,high,match,1483641409
+Fermeda - S. Cristina,blue,1484,,Fermeda - S.Cristina,,blue,1500.0,name,high,match,1483653802
+Seceda - Fermeda,red,433,,Seceda - Fermeda,,red,600.0,name,high,match,1483653995
+Monte Fermeda,red,400,,,,,,,,not on official source,1483654069
+Palmer,blue,132,,Palmer,,blue,300.0,name,high,match,1483658249
+Leo Demetz - Sanon,blue,763,,Leo Demetz - Sanon,45,blue,500.0,name,high,match,1483661796
+Leo Demetz - Sanon,red,160,,Leo Demetz - Sanon,45,blue,500.0,name,high,colour differs,1483661797
+Pista del Lupo,blue,280,,Pista del Lupo,,blue,600.0,name,high,match,1484632344
+Cir - Ria,red,235,,Cir-Ria,,red,600.0,name,high,match,1484632637
+La Ria,black,143,,La Ria,,black,1110.0,name,high,match,1484636494
+Mezdí - Leo Demetz,red,520,,Mezdí - Leo Demetz,,red,1200.0,name,high,match,1491357903
+Panorama 13,red,250,,Panorama 13,13,red,1450.0,name,high,match,1493964378
+,,,,Ciampinoi 5 - variante,,red,450.0,base name,high,"official part, covered by one OSM run",
+,,,,Pitla Pela Variante,,red,300.0,base name,high,"official part, covered by one OSM run",
+,,,,Val Setus,,red,400.0,base name,high,"official part, covered by one OSM run",
+,,,,Bamby - Laurin,,red,500.0,,high,"official, missing in our data",
+,,,,Monte Fermeda - Stazione a Monte Seceda,,red,530.0,,high,"official, missing in our data",
+,,,,Daniela,,red,400.0,,high,"official, missing in our data",
+,,,,Dantercepies-collegamento,,red,20.0,,high,"official, missing in our data",
+,,,,Dantercepies-collegamento,,red,20.0,,high,"official, missing in our data",
+,,,,Direttissima,,black,350.0,,high,"official, missing in our data",
+,,,,Skilift Castelrotto,,blue,500.0,,high,"official, missing in our data",
+,,,,Floralpina 28,28,red,1300.0,,high,"official, missing in our data",
+,,,,Gabia,,blue,250.0,,high,"official, missing in our data",
+,,,,Strega - Puflatsch lunga,84,red,131.0,,high,"official, missing in our data",
+,,,,Panorama - Eurotel,,red,500.0,,high,"official, missing in our data",
+,,,,Paprica,,black,1100.0,,high,"official, missing in our data",
+,,,,Piza Pranseies - Ciampinoi,,red,150.0,,high,"official, missing in our data",
+,,,,Piz Seteur-Plan de Gralba,,red,250.0,,high,"official, missing in our data",
+,,,,Sasso Levante,,red,1300.0,,high,"official, missing in our data",
+,,,,Passo Sella,,red,300.0,,high,"official, missing in our data",
+,,,,Sole/Piz Seteur,,blue,700.0,,high,"official, missing in our data",
+,,,,Speedtrap Punta d´oro,,black,300.0,,high,"official, missing in our data",
+,,,,Val Setus - Cir,,blue,300.0,,high,"official, missing in our data",
+,,,,Val,,blue,1150.0,,high,"official, missing in our data",
+,,,,Verbindung Florian - Floralpina,,blue,150.0,,high,"official, missing in our data",
+,,,,Collegamento Freina - Costabella,13,red,1166.0,,high,"official, missing in our data",
+,,,,Collegamento Gran Paradiso - Città dei Sassi,,blue,1800.0,,high,"official, missing in our data",
+,,,,collegamento - risaccia dantercepies,,blue,200.0,,high,"official, missing in our data",
+,,,,Collegamento Saslong - Sochers,13,red,1200.0,,high,"official, missing in our data",
+,,,,Verbindung Seiser Alm - Panorama,,blue,500.0,,high,"official, missing in our data",
+,,,,Pista di collegamento Gran Paradiso - Sotsasslong,13,red,200.0,,high,"official, missing in our data",
+,,,,Collegamento Ortisei,,blue,600.0,,high,"official, missing in our data",

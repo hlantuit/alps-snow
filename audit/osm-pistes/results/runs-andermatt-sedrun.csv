@@ -1,0 +1,125 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Bernhard Russi Run,black,1599,,,,,,,,not on official source,30919922
+Anschluss Lutersee,red,289,,Anschluss Lutersee,76a,,,name,low,match,30919924
+Lara Gut,red,628,,Lara Gut,74,,,name,low,match,30923282 47998125
+Sonnenpiste,red,3640,,Sonnenpiste,70,,,name,low,match,30923462 1577456942
+Gurschenalp Standard,blue,1085,,Gurschenalp Standard,73,,,name,low,match,30923499 38682297 554991518 1161169379
+Mühle,red,547,,Mühle,77b,,,name,low,match,30923764
+Nutzenfluh,black,157,,Nutzenfluh,77a,,,name,low,match,30923801
+Sudada,blue,242,,,,,,,,not on official source,30987594 671148214
+Clavadi,blue,1180,,Clavadi,48,,,name,low,match,30987595 205995536 205995537 671148211 1574741333
+Dieni,blue,70,,Dieni,47,,,name,low,match,30987597
+Milez,red,1268,,Milez,44,,,name,low,match,30987598 30987599 31954940 31954945 31954947 671148215 671328003
+Tegia Gronda,red,715,,Tegia Gronda,41,,,name,low,match,30987600 671148217
+Mulinatsch,red,2228,,,,,,,,not on official source,30987601 31954936 31954946 1175626564 1175626565
+Tegia dil nurser,red,50,,,,,,,,not on official source,30987602
+Ursera,red,1224,,Ursera,35,,,name,low,match,30987603 31954949 31954950 31954951 31954953 659166942 671328005
+Calmut,black,380,,Calmut,38,,,name,low,match,30987604
+Tiarms,red,1330,,Tiarms,37,,,name,low,match,30987605 671148219
+Strem,blue,490,,Strem,52,,,name,low,match,31736703 31736708
+Salins,blue,718,,,,,,,,not on official source,31736704 856748815 1213411045
+Valtgeva,blue,237,,Valtgeva,50,,,name,low,match,31736705 31736706 31736707
+Alpsu,red,385,,Alpsu,36,,,name,low,match,31736713
+Dieni,blue,995,,Dieni,47,,,name,low,match,31954931 671328002 1022379137 1175626569
+Planatsch,blue,1055,,Planatsch,46,,,name,low,match,31954933 1022379138 1022379139 1175626567 1175626568
+Tegia dil nurser,red,472,,,,,,,,not on official source,31954941
+Stiarls,red,1238,,Stiarls,39,,,name,low,match,31954948 51195699 671328020 671328021
+Österreicherloch,black,315,,Österreicherloch,74a,,,name,low,match,38682298
+Lutersee,black,1305,,Lutersee,75,,,name,low,match,47998116 47998126 554991509
+Mändli-Rennpiste,red,682,,Rennpiste Mändli,73a,,,fuzzy,low,match,47998117 1161169375
+Gurschengrätli,red,95,,Gurschengrätli,70a,,,name,low,match,47998123
+Talabfahrt,red,2563,,,,,,,,not on official source,49179523 554991511 624083706 1161169384
+Plaunca Lai Alv,red,1175,,Plaunca Lai Alv,122,,,name,low,match,93905648 151945483 1022099958
+Péz Ault,red,1443,,Péz Ault,130,,,name,low,match,93905649 151945487 1350360134
+Caischavedra,black,615,,,,,,,,not on official source,93905651
+Gendusas,blue,1460,,Gendusas,110,,,name,low,match,93905653 93905654 151026673
+Via Gendusas,red,337,,,,,,,,not on official source,150960348 722605671
+Coligiaziun ost,red,253,,Coligiaziun ost,151,,,name,low,match,150960352
+Via Gendusas,blue,133,,,,,,,,not on official source,151945473
+La Paliu,blue,695,,La Paliu,111,,,name,low,match,151945474
+Coligiaziun vest,red,748,,Coligiaziun vest,152,,,name,low,match,151945475 1022099932 1022099933 1022099934
+Panorama,blue,1775,,,,,,,,not on official source,151945476 151945479
+Parlets,red,578,,Parlets,150,,,name,low,match,151945477
+Dadens,red,1220,,Dadens,140,,,name,low,match,151945478 1022099931 1022099945 1022099946
+Pista da coursa,red,724,,Pista da cuorsa,124,,,fuzzy,low,match,151945485 1022099960
+Panorama,blue,354,,,,,,,,not on official source,151945488
+Via Plaun Menisch,black,2625,,,,,,,,not on official source,263541291 263541292 263541294 316156742 1349796956
+Val Segnas,blue,4130,,Val Segnas - Talabfahrt,102,,,name,low,match,263541299 856748812
+Gurschengrätli,blue,183,,Gurschengrätli,70a,,,name,low,match,266508993 554991516
+Val Uors,blue,488,,,,,,,,not on official source,323479557
+Globi,blue,267,,,,,,,,not on official source,323479558 1022099948 1022099950 1022099957
+Lochbarake,blue,3050,,Lochbarake,2,,,name,low,match,554703500 554703534 554703542 554703565 835295030 1469024881
+Passstrasse,blue,4644,,Passstrasse,1,,,name,low,match,554703503 554703505 554703552 554703553 554703555 554703556 554703557 554703559 554703562 619876728 1448269225 1520583280 1520583281
+Unterstafel,red,705,,,,,,,,not on official source,554703510 554703522 554703523 1022379136
+Bördli,blue,519,,Bördli,14,,,name,low,match,554703511 554703525
+Mosaik,blue,699,,Mosaik,17,,,name,low,match,554703512
+Grossboden,blue,1115,,,,,,,,not on official source,554703513 554703520 554703530
+Russengraben,blue,547,,Russengraben,18,,,name,low,match,554703514
+Stöckli,blue,973,,Stöckli,3a,,,name,low,match,554703516 554703529
+Alte Stäfel,blue,350,,Alte Stäfel,27a,,,name,low,match,554703517
+Hinter Bördli,blue,370,,Hinter Bördli,13a,,,name,low,match,554703518
+Glatt Blätz,black,1002,,Glatt Blätz,6,,,name,low,match,554703531 554703532
+Dürstelenhängli,red,170,,Dürstelenhängli,2a,,,name,low,match,554703543
+Huhn,blue,540,,Huhn,1a,,,name,low,match,554703548
+Stümpeli,blue,125,,Stümpeli,2b,,,name,low,match,554703549
+Moos,red,389,,,,,,,,not on official source,554703561
+Transit,blue,1142,,Transit,27,,,name,low,match,554703566
+Gletscherabfahrt,black,920,,,,,,,,not on official source,554991514
+Lutersee Traverse,red,84,,Lutersee Traverse,76,,,name,low,match,554991519
+Gletscherchele,black,1584,,Gletscherchele,71a,,,name,low,match,554991522 1577456941
+Hinter Felli,red,2604,,Hinter Felli,30,,,name,low,match,565775591
+Vorder Felli,black,535,,Vorder Felli,28,,,name,low,match,565775600
+Steilstufe,red,1448,,Steilstufe,26,,,name,low,match,565775605 565775611
+Lutersee-Vorder Felli,blue,838,,Lutersee - Vorder Felli,20,,,name,low,match,565775616 1165053176
+Kanonenrohr,blue,329,,,,,,,,not on official source,671148212
+Bahnhofverbindung,blue,48,,,,,,,,not on official source,671148213
+Platten,red,415,,Platten,24,,,name,low,match,671148221 671148222
+Lochstafel,blue,1120,,Lochstafel,3,,,name,low,match,671148226 671148227 1350006607 1457806014
+Dunkel Rot,black,205,,Dunkel Rot,17a,,,name,low,match,671148229
+Cuolm da Vi,blue,857,,Cuolm da Vi,160,,,name,low,match,761076494 936284619 1022099930 1022099940 1022099941
+Segnas,blue,787,,Segnas - Talabfahrt,103,,,name,low,match,856748813
+Coligiaziun ost,red,35,,Coligiaziun ost,151,,,name,low,match,1022099936
+Scursanida,blue,230,,Scursanida,121,,,name,low,match,1022099944
+La Paliu,blue,277,,La Paliu,111,,,name,low,match,1022099947
+Caischvedra,blue,74,,,,,,,,not on official source,1022099951 1022099952
+Péz Ault,red,62,,Péz Ault,130,,,name,low,match,1022099959
+Bar Nevada,blue,144,,,,,,,,not on official source,1022099961
+La Val,black,123,,La Val - Talabfahrt,100,,,name,low,match,1022099963
+La Val,black,254,,La Val - Talabfahrt,100,,,name,low,match,1025313765
+La Val,black,310,,La Val - Talabfahrt,100,,,name,low,match,1053184946
+Valgeva,blue,178,,Valtgeva,50,,,fuzzy,low,match,1154047243
+Cungieri,blue,3075,,,,,,,,not on official source,1154047249 1154047257 1157697594
+Péz Ault Variante,red,490,,Péz Ault,130,,,name,low,match,1154047262 1350360135
+Plaunca Lai Alv: La Nera,black,535,,Plaunca Lai Alv La Nera,125,,,name,low,match,1154047263 1350018313
+Bordercross,blue,408,,,,,,,,not on official source,1154056507
+Globi-Rennpiste,blue,165,,,,,,,,not on official source,1154056509
+Matti,blue,120,,,,,,,,not on official source,1154077319 1154077320 1154077321 1154077323 1154077324 1154077325
+Matti Rennpiste,blue,109,,,,,,,,not on official source,1154077322
+Aline-Run,blue,358,,,,,,,,not on official source,1154077326
+Gutschenalp,black,142,,Gurschenalp,73b,,,fuzzy,low,match,1161169377
+Val da greps,red,570,,Val da greps,43,,,name,low,match,1165052921
+Talabfahrt,black,139,,,,,,,,not on official source,1176272014
+Bahnhof,blue,208,,,,,,,,not on official source,1349796960
+Großboden rechts,blue,478,,Grossboden rechts,13,,,fuzzy,low,match,1349796961
+Schneemangel-Ausstieg,red,72,,,,,,,,not on official source,1349798000
+Rennpiste Unterstafel,red,133,,Rennpiste Unterstafel,11,,,name,low,match,1364846290
+Mändli Rennpiste,red,245,,Rennpiste Mändli,73a,,,fuzzy,low,match,1457770162
+Gurschenalp Quere,blue,330,,,,,,,,not on official source,1457806009
+,,,,Clavadi,48a,,,base name,low,"official part, covered by one OSM run",
+,,,,Péz Ault Variante,131,,,base name,low,"official part, covered by one OSM run",
+,,,,La Val - Talabfahrt,101,,,base name,low,"official part, covered by one OSM run",
+,,,,Plaunca Lai Alv Variante,123,,,base name,low,"official part, covered by one OSM run",
+,,,,Lutersee Abfahrten,75a,,,,low,"official, missing in our data",
+,,,,Talabfahrt,77,,,,low,"official, missing in our data",
+,,,,Gletscherabfahrt / Bernhard Russi Run,71,,,,low,"official, missing in our data",
+,,,,Gurschenstock Abfahrt,72,,,,low,"official, missing in our data",
+,,,,Grind Abfahrt,1c,,,,low,"official, missing in our data",
+,,,,Rüti,1d,,,,low,"official, missing in our data",
+,,,,Zielegg,4a,,,,low,"official, missing in our data",
+,,,,Gstriel,4,,,,low,"official, missing in our data",
+,,,,Zubringer Unterstafel,11a,,,,low,"official, missing in our data",
+,,,,Grossboden links,13b,,,,low,"official, missing in our data",
+,,,,Schijenstock Abfahrt,25,,,,low,"official, missing in our data",
+,,,,Harte Plangge Abfahrt,29,,,,low,"official, missing in our data",
+,,,,Rennpiste Mulinatsch,45,,,,low,"official, missing in our data",
+,,,,Pardi/Acletta - Talabfahrt,104,,,,low,"official, missing in our data",

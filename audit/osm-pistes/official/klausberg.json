@@ -1,0 +1,331 @@
+{
+ "domain": "klausberg",
+ "checked": "partial",
+ "why_not_full": "no run lengths (ODH LTS records are reduced); no km figure for Klausberg alone found",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=lts&odhtagfilter=piste&pagesize=3000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiworldahrntal.it/de/winter/information/allgemein/geoeffnete-pisten-lifte/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiworldahrntal.it/de/winter/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "5b",
+   "name": "Abendleite | Almboden",
+   "name_it": "Abendleite | Almboden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi3b5c9124e1a3cf9e200dfb8557138d39"
+  },
+  {
+   "ref": "5",
+   "name": "Almboden",
+   "name_it": "Almboden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoie076fd2425df4b1c0075590b6ba2af74"
+  },
+  {
+   "ref": "3b",
+   "name": "Baurschaft | Sonnen",
+   "name_it": "Baurschaft | Sonnen",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi75435bad0144e034e529806384d0e6dd"
+  },
+  {
+   "ref": "7",
+   "name": "Brugger",
+   "name_it": "Brugger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoie92408301085fa07691ca8310881e9ee"
+  },
+  {
+   "ref": "5a",
+   "name": "Dino Funline | Almboden",
+   "name_it": "Dino Funline | Almboden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi4e0093fddade648be8152f5c21e71cd0"
+  },
+  {
+   "ref": "8a",
+   "name": "Dureck | K2",
+   "name_it": "Dureck | K2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi2f661c83160d93041e6c0a5c8489cc68"
+  },
+  {
+   "ref": "4d",
+   "name": "Family 1 | Panorama",
+   "name_it": "Family 1 | Panorama",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi9975b0f7fbd97ecb8dc92ac8b58b5c13"
+  },
+  {
+   "ref": "4a",
+   "name": "Family 2 | Panorama",
+   "name_it": "Family 2 | Panorama",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi383f5ef8d9f314268c0d37e14173a14f"
+  },
+  {
+   "ref": "4b",
+   "name": "Family 3 | Panorama",
+   "name_it": "Family 3 | Panorama",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi26cfb410fd96c7e4abdd7c607ba9c3d7"
+  },
+  {
+   "ref": "8e",
+   "name": "Gamsboden | K2",
+   "name_it": "Gamsboden | K2",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoib85259778058681a48df5f3ec0c8a00e"
+  },
+  {
+   "ref": "6",
+   "name": "Goasleitn | Steinhauslift",
+   "name_it": "Goasleitn | Steinhauslift",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoie2b4918f2d09e289ffa2d33cee26027b"
+  },
+  {
+   "ref": "2a",
+   "name": "Hexenschuss | K1",
+   "name_it": "Hexenschuss | K1",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoic0d0652b097aa2e2683165fba81cb15a"
+  },
+  {
+   "ref": "8f",
+   "name": "Hosenscheisserweg | K2",
+   "name_it": "Hosenscheisserweg | K2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi4523d4a0e283519733ae3ab0e86a6784"
+  },
+  {
+   "ref": "4e",
+   "name": "Kernaweg | Panorama",
+   "name_it": "Kernaweg | Panorama",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi44c5562add296c25a3bbdca7038f54e4"
+  },
+  {
+   "ref": "8",
+   "name": "Klaussee II | K2",
+   "name_it": "Klaussee II | K2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi6173c5aa37cf479ec402ba31645ec6fa"
+  },
+  {
+   "ref": "2",
+   "name": "Klaussee I | K1",
+   "name_it": "Klaussee I | K1",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi1d8dfbc453abb9f1d9cd64cd4a6d8cdb"
+  },
+  {
+   "ref": "3e",
+   "name": "Kristall | Sonnen",
+   "name_it": "Kristall | Sonnen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi5b9ba6cbb0f71f170aba636506024fa5"
+  },
+  {
+   "ref": "3a",
+   "name": "Lärchen | Sonnen",
+   "name_it": "Lärchen | Sonnen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi95abebf8a66e143a3dd29c6f29348d93"
+  },
+  {
+   "ref": "8h",
+   "name": "Latschenpiste | K2",
+   "name_it": "Latschenpiste | K2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoifaa7970d1a2ae4ebe985e0ac40a1837d"
+  },
+  {
+   "ref": "8g",
+   "name": "Murmelweg | K2",
+   "name_it": "Murmelweg | K2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi399bbeb6fc9908e883c1bb0504545267"
+  },
+  {
+   "ref": "4c",
+   "name": "Panorama 1",
+   "name_it": "Panorama 1",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi3cca3f457911a93571f6d894c727f404"
+  },
+  {
+   "ref": "4",
+   "name": "Panorama 2",
+   "name_it": "Panorama 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi410b67685363a608b1e46aaa713886b4"
+  },
+  {
+   "ref": "8d",
+   "name": "Sattelhorn | K2",
+   "name_it": "Sattelhorn | K2",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi9e850bf56ca05d6b23b7319c48bf2253"
+  },
+  {
+   "ref": "3c",
+   "name": "Skiweg Moaregg | Sonnen",
+   "name_it": "Skiweg Moaregg | Sonnen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoiadd5c414fe727f69caffa07b5b246684"
+  },
+  {
+   "ref": "3d",
+   "name": "S-Line | Sonnen",
+   "name_it": "S-Line | Sonnen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi6a1020d9736a567bc424c529213bb76a"
+  },
+  {
+   "ref": "3",
+   "name": "Sonnen 1",
+   "name_it": "Sonnen 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi5d9308c21a6bf974c997628a7c082d4b"
+  },
+  {
+   "ref": "3f",
+   "name": "Sonnen 2",
+   "name_it": "Sonnen 2",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoibf80cd54857e9bf21f555c69a5714d79"
+  },
+  {
+   "ref": "8s",
+   "name": "Speedline | K2",
+   "name_it": "Speedline | K2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoiefadc80b00c3c572d2c5c832992bd346"
+  },
+  {
+   "ref": "1",
+   "name": "Talabfahrt Klausberg",
+   "name_it": "Discesa a valle Klausberg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoic46adf6533d5d82e443fc3d870b3fd04"
+  },
+  {
+   "ref": "1c",
+   "name": "Weissnbachl | Talabfahrt",
+   "name_it": "Weissnbachl | Discesa a valle",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoif35ef502dbd480709b29370bf310eeaa"
+  }
+ ],
+ "notes": "Open Data Hub, LTS/IDM South Tyrol activity records (CC0); colour from SmgTags blau/rot/schwarz. Selected by start/arrival point in our bbox. The resort status page (Skiworld Ahrntal) embeds the same LTS record ids and names. Excluded: Rodelbahnen, snowparks, Kinderskipark. \"Rodel- und Skiroute Luttach\" (9/9a, shared sledge and ski route to Luttach) excluded with the sledge runs - the comparison may want to treat it as a skiroute. Skiworld Ahrntal publishes 76 km for 4 areas only."
+}

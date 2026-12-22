@@ -1,0 +1,226 @@
+{
+ "domain": "hinterstoder",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/hinterstoder/data?lang=de",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://skisport.com/hinterstoder/de/skigebiet",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 40,
+  "green": null,
+  "blue": 12,
+  "red": 18,
+  "black": 10,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://skisport.com/hinterstoder/de/skigebiet",
+  "note": "\"40 Pistenkilometer: 12 km blaue, 18 km rote, 10 km schwarze\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": 4100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "1a",
+   "name": "Piste Finale",
+   "colour": "red",
+   "length_m": 600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "2a",
+   "name": "Weltcupabfahrt Hannes Trinkl oben",
+   "colour": "black",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Hirschkogelabfahrt",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "5",
+   "name": "Sonnkogelabfahrt",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "6",
+   "name": "Standardabfahrt",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "6a",
+   "name": "Carvingpiste",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "7",
+   "name": "Almabfahrt",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "8",
+   "name": "Wertungsabfahrt",
+   "colour": "black",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "9",
+   "name": "Lärchenhangpiste",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "10",
+   "name": "Inferno Piste",
+   "colour": "black",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "11",
+   "name": "Hösskogelabfahrt",
+   "colour": "black",
+   "length_m": 1400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "12",
+   "name": "Route Riesenschneise",
+   "colour": "skiroute",
+   "length_m": 1800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "13",
+   "name": "Panoramapisten",
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "14",
+   "name": "Schulliftpisten",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "15",
+   "name": "Ahornpiste",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "5a",
+   "name": "Skiweg zur Weltcupabfahrt",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "2a",
+   "name": "Weltcupabfahrt Hannes Trinkl mitte",
+   "colour": "black",
+   "length_m": 1100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de"
+  },
+  {
+   "ref": "2a",
+   "name": "Weltcupabfahrt Hannes Trinkl unten",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hinterstoder/data?lang=de",
+   "note": "Talabfahrt"
+  }
+ ],
+ "notes": "Run list from the resort's Intermaps live-status feed (embedded interactive map). Colours from the feed's difficulty (leicht=blue, mittel=red, schwer=black; Skirouten=skiroute). Lengths only where the feed gives one. The feed has no sector field (sector null). Snowparks/funparks, sledge runs, cross-country, winter walks left out. Exact duplicates (same name and colour, repeated map layers) merged. Feed lastUpdate 2026-12-22T08:39:23."
+}

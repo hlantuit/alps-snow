@@ -1,0 +1,53 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Pernante Limonetto,red,1904,,Pernante Limonetto,36,red,980,name,high,match,44640723
+Cabanaira Cresta,black,1807,,,,,,,,not on official source,44640731
+Pancani - Pian del leone,red,2373,,,,,,,,not on official source,44640733
+Panice,red,1217,,Panice/Snowpark,20,red,1480,ref,high,match,44640734 401804210 401804211
+Lagone Belvedere,red,580,,Lagone - Belvedere,19a,red,1500,name,high,match,44640831
+Alpetta,black,724,,Alpetta,15,black,1900,name,high,match,44643025
+Alpetta Olimpica,black,1358,,Alpetta Olimpica,15a alta,black,1900,name,high,match,44643026
+Pian del Sole,red,1203,,Pian del Sole,13,red,1300,name,high,match,44643027
+Lagone,red,979,,Lagone,19,red,680,name,high,match,44643028
+Laghetti,red,755,,Laghetti,17,red,1800,name,high,match,44643029 1323870157
+Alpetta - Pian del Sole,blue,564,,,,,,,,not on official source,44643031
+Seggiovia Sole,red,3190,,Seggiovia del Sole,10,red,3470,name,high,match,44643032
+Olimpica Giacomo Marro,black,1512,,Olimpica Giacomo Marro,16,black,1600,name,high,match,44643034 1323870158
+Raccordo Sole Belvedere,red,515,,Raccordo Sole Belvedere,18a,red,300,name,high,match,44643035
+Gegia,blue,538,,Maneggio Bassa,7,blue,215,ref,high,match,44643039 44643040
+Cabanaira,black,500,,Cabanaira,26 bassa,black,2700,name,high,match,44643480
+Strada Forti,blue,3870,,Strada forti,35a,blue,5200,name,high,match,44643481 134200871
+Carosello,blue,680,,Carosello,28,blue,480,name,high,match,44643482
+Gorba,red,495,,Gorba,32,red,870,name,high,match,44643483
+Gorba,blue,30,,Gorba,32,red,870,name,high,colour differs,44643484
+Giorgio Armand,black,625,,Giorgio Armand,33,black,870,name,high,match,44643485
+Guido Machetto,black,784,,Guido Machetto,31,black,1350,name,high,match,401804193
+Plateau,red,655,,,,,,,,not on official source,401804194
+Vallone dei Pastori,red,1264,,Vallone dei Pastori,30a bassa,red,,name,high,match,401804195
+Eugenio Segre,red,890,,Eugenio Segre,30,red,1540,name,high,match,401804196
+Marmotte diretta,black,390,,,,,,,,not on official source,401804199
+Pernante Alta,red,457,,Pernante Alta,36a,red,385,name,high,match,401804200
+Morel,red,842,,Morel,40 alta,red,1200,name,high,match,401804203
+Morel diretta,black,252,,Morel Diretta,40a,black,600,name,high,match,401804204
+Cabanaira,black,575,,Cabanaira,26 bassa,black,2700,name,high,match,401804208
+Pancani agonistica,red,605,,Pancani Agonistica,22,black,900,name,high,colour differs,401804209
+Pernante agonistica,black,800,,Pernante Agonistica,37a,black,1300,name,high,match,401804212
+Belvedere,red,699,,Belvedere,18,red,1680,name,high,match,401804213
+Fun Slope,red,250,,Baracca Verde,11,red,300,ref,high,match,1323870159
+Pernante centrale,red,830,,Pernante Centrale,37,red,2700,name,high,match,1475526534
+,,,,Alpetta Olimpica,15a bassa,black,900,base name,high,"official part, covered by one OSM run",
+,,,,Vallone dei Pastori,30a alta,black,1594,base name,high,"official part, covered by one OSM run",
+,,,,Morel,40 bassa,red,,base name,high,"official part, covered by one OSM run",
+,,,,Pancani,21 alta,red,1300,,high,"official, missing in our data",
+,,,,Pian del Leone,21 bassa,red,,,high,"official, missing in our data",
+,,,,Pancani Cabanaira,24,red,1440,,high,"official, missing in our data",
+,,,,Cabanaira (Taglio Niculin),26 alta,black,,,high,"official, missing in our data",
+,,,,Cresta,27 alta,black,1440,,high,"official, missing in our data",
+,,,,Cresta Plateau,27 bassa,black,,,high,"official, missing in our data",
+,,,,Bebè,29,red,300,,high,"official, missing in our data",
+,,,,Colle di Tenda Plateau,30b,red,500,,high,"official, missing in our data",
+,,,,Stradina Gorba,32a,blue,400,,high,"official, missing in our data",
+,,,,Del Colle,35,red,3540,,high,"official, missing in our data",
+,,,,Morel Agonistica,40b,red,600,,high,"official, missing in our data",
+,,,,Campo Scuola 1400 (riservato scuole sci),43,blue,35,,high,"official, missing in our data",
+,,,,Maneggio Alta,7,red,305,,high,"official, missing in our data",
+,,,,Campo Scuola Maneggio,7 bis,blue,75,,high,"official, missing in our data",

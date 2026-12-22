@@ -1,0 +1,306 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Silleralmabfahrt,red,1828,,,,,,,,not on official source,20463716 30066149 155344072 330983878 391480861 766281082
+Osthang - Abfahrten,blue,733,,Osthang Abfahrten,64,blue,1709,name,high,match,28927424 1354501237
+Abfahrt Hochlechen,red,1358,,Abfahrt Hochlechen,60,red,1597,name,high,match,28927525
+Kummeralmbahn Abfahrt,red,1114,,Kummereralmbahn Abfahrt,69,red,1130,fuzzy,high,match,28927631 331449940
+Verbindung Ostlift - Tanzboden,blue,318,,Verbinung Ostlift - Tanzboden,99c,blue,512,fuzzy,high,match,28927663
+Tanzboden Abfahrt,blue,785,,Tanzboden Abfahrt,99a,blue,245,name,high,match,28948920 53559325 207182250 399327995
+Tanzboden Abfahrt,red,243,,Tanzboden Abfahrt,99a,blue,245,name,high,colour differs,28948921
+Köglbahn,blue,1353,,Köglbahn,97b,blue,2127,name,high,match,28949114 155182819 155851707 1354724994
+Aualm - Abfahrten,red,1208,,Aualm - Abfahrten,71,red,2652,name,high,match,28949171 1246397172
+2c Südabfahrt-Hohe Salve,black,450,,Südabfahrt-Hohe Salve,2c,black,491,name,high,match,28949176
+Foischingabfahrt a,blue,1670,,Foischingabfahrt,25a,blue,2472,fuzzy,high,match,28949234
+24a Schernthannabfahrt,red,1265,,Schernthannabfahrt,24a,red,2282,name,high,match,28949240 263215025 399121281 399257453
+Black Eagle,black,725,,,,,,,,not on official source,28949249
+Rigi - Kraftalm,blue,748,,Rigi-Kraftalm,"30,31",blue,1550,name,high,match,28949250
+Kälberalm Abfahrt,red,1448,,Kälberalm Abfahrt,2,red,3257,name,high,match,28949261
+20 - Talabfahrt Hopfgarten a,red,2575,,Talabfahrt Hopfgarten,20a,red,3293,ref,high,match,29979896
+Hochsöll,red,1845,,,,,,,,not on official source,29979980
+Keatabfahrt,red,1462,,Keatabfahrt,43,red,2882,name,high,match,30066072 47679135 47679144 139561868
+Verbindung Muldenlift-Kummeralmbahn,red,592,,Verbindung Muldenlift-Kummereralmbahn,69,red,1343,fuzzy,high,match,30072187
+Kaiserexpress,blue,830,,Kaiserexpress,96,blue,625,name,high,match,30072365
+Verbindung Südhang Aualm,blue,452,,Verbindung Südhang Aualm,0,blue,531,name,high,match,30072571
+Verbindung Osthang Berg -Südhang,red,660,,Verbindung Osthang Berg - Südhang,0,blue,350,name,high,colour differs,30680870
+Verbindung Aualm-Osthang,blue,1169,,Verbindung Aualm - Osthang,65a,blue,581,name,high,match,30680872 1484102615
+Filzboden Abfahrt,blue,685,,Filzboden Abfahrt,7a,blue,232,name,high,match,30681126
+25b - Foischingabfahrt b,blue,519,,,,,,,,not on official source,30681165
+26 - Skiweg Klaus,blue,637,,,,,,,,not on official source,30681367 1229187155
+Rigiabfahrt,red,953,,,,,,,,not on official source,30681368 570374039 1471104093
+Hohe Salve - Rigi,red,1029,,Hohe Salve - Rigi,22,red,1043,name,high,match,30681419 263312372
+Verbindung Eiberg - Aualm,red,798,,Verbindung Eiberg - Aualm,71a,blue,728,name,high,colour differs,30743158
+Joch Abfahrt,red,2215,,Joch Abfahrt,6,red,2165,name,high,match,30833951 476069755
+Alpe Seite,black,1045,,Alpe Seite,112,black,1273,name,high,match,30834456 391480841
+Talkaserabfahrt,red,653,,Talkaserabfahrt I,114,red,843,ref,high,match,30834652 156164529
+Skiabfahrt Windau,blue,5285,,Skiabfahrt Windau,111,blue,5034,name,high,match,30834729 479846378 1150757752 1150757753
+Gampenkogelabfahrt I,red,834,,Gampenkogelabfahrt I,119,red,1001,name,high,match,30835142 400794339
+Gampenkogelabfahrt II,blue,955,,Gampenkogelabfahrt II,119a,blue,1700,name,high,match,30835143 155815359
+Rigi-Mittelstation Hopfgarten,red,1055,,Rigi-Mittelstation Hopfgarten,21c,red,1235,name,high,match,47679128 263221717
+Salvenmoos,blue,488,,,,,,,,not on official source,47679133 263228359
+Rinnerabfahrt,blue,754,,Rinnerabfahrt,46,blue,2030,name,high,match,47679139 404300394
+Hohe Salve - Kraftalmabfahrt,red,860,,Hohe Salve - Kraftalmabfahrt,40,red,1391,name,high,match,47679142
+Kummeralmbahn Abfahrt II,red,839,,Kummereralmbahn Abfahrt II,69a,red,1418,fuzzy,high,match,48389737 329700736
+Kaiserexpress,red,459,,Kaiserexpress,96a,red,854,name,high,match,48389911
+Brandstadl Talabfahrt,black,352,,Brandstadl Talabfahrt,60,black,1637,name,high,match,48390675
+Brandstadl Talabfahrt 4EUB,black,288,,,,,,,,not on official source,48390676
+Talabfahrt Itter,red,3230,,Talabfahrt Itter,30,red,3443,name,high,match,50592417
+Keat - Antlasseeabfahrt,blue,2887,,,,,,,,not on official source,50592419 1468572310
+Ostlift - Abfahrt,blue,478,,Ostlift - Abfahrt,65,blue,1513,name,high,match,53553845 331502429
+Brandstadl Familienabfahrt Heralm,blue,2257,,,,,,,,not on official source,53569494
+Verbindung Ellmau - Going,red,1033,,Verbindung Ellmau - Going,100d,red,2193,name,high,match,91115532
+Bärenlift Abfahrt,blue,389,,,,,,,,not on official source,91115533
+Kirchbichl Abfahrt,blue,443,,,,,,,,not on official source,91115541
+Ellmau Zentrum,red,947,,,,,,,,not on official source,91115542
+Langmoos,red,1300,skiroute,,,,,,,not on official source (skiroute in OSM),127000123 196812687 196812688
+Brandstadl Talabfahrt Knollern,blue,1930,,,,,,,,not on official source,142924726
+Hagerjoch Abfahrten,blue,1863,abandoned,,,,,,,not on official source (abandoned in OSM),143209264 325804402
+Verbindung Eiberg - Mulden,red,550,,Verbindung Eiberg Mulden,70a,red,298,name,high,match,148569102
+Eiberg I Abfahrten,red,443,,,,,,,,not on official source,154529933
+Hartkaiserbahn Talabfahrt,black,529,,Hartkaiserbahn Talabfahrt,80b,black,548,name,high,match,154529935
+Kaslach Abfahrt,black,2090,,Kaslach Abfahrt,1,black,2793,name,high,match,154530694 666276556
+Hausberg,red,2674,,Hausberg,90,red,2998,name,high,match,154535325
+Hausberg,blue,195,,Hausberg,90,red,2998,name,high,colour differs,154535327
+Vetterstätt Abfahrten,red,880,,,,,,,,not on official source,155065339 155065341
+Wagnerfeld Abfahrt,blue,553,,,,,,,,not on official source,155065343
+Hartkaiserbahn Talabfahrt,blue,3730,,Talabfahrt Hartkaiserbahn,80,blue,3623,name,high,match,155182810 202440080
+Skiroute 80c nach Ellmau,red,1844,skiroute,80c nach Ellmau,80c,skiroute,,name,high,"official ski route, we count a piste",155182814 448478286 1390216831
+Hartkaiserbahn Talabfahrt,red,1692,,Talabfahrt Hartkaiserbahn,80,blue,3623,name,high,colour differs,155182818
+Tanzer Abfahrt,blue,4135,,Tanzer Abfahrt,1c,blue,3493,name,high,match,155182824
+Joch Abfahrt,blue,880,skiroute,Joch Abfahrt,6,red,2165,name,high,colour differs,155182825
+Verbindung Übungslift Berg - Ellmau/Going,blue,458,,Verbindung Übungslift Berg - Ellmau/Going,78,blue,232,name,high,match,155344063
+Hochbrixen Abfahrt,blue,1759,,Hochbrixen Abfahrt,2a,blue,2805,name,high,match,155344098 570482390
+Schusterbühel Abfahrt,blue,434,,Schusterbühel Abfahrt,17,blue,913,name,high,match,155771803 155851712
+Skiweg Fleiding Nord,blue,1225,,Skiweg Fleiding Nord,117b,blue,796,name,high,match,155775238
+Laubkogel Abfahrt,blue,219,,Laubkogel Abfahrt,115,blue,1330,name,high,match,155775244 155775246 156164527 766730389 1211104406
+Almbahn,blue,1298,,Almbahn,98,blue,2687,name,high,match,155851709
+Zinsbergabfahrt,blue,1855,,Zinsbergabfahrt,3,blue,3479,name,high,match,155865307 264599140 737322093 1471102178
+Alpenrosenabfahrt,red,1790,,Alpenrosenabfahrt,110,red,2166,name,high,match,156156676
+Götschen Abfahrt,red,2252,,Götschen Abfahrt,16a,red,2323,name,high,match,156164517
+Kandleralm Abfahrt,red,5008,,Kandleralm Abfahrt,11,red,5237,name,high,match,156164534
+Brandstadl Talabfahrt Schwarzach,blue,1220,,,,,,,,not on official source,207174484
+25a Foischingabfahrt,blue,497,,Foischingabfahrt,25a,blue,2472,name,high,match,263215023
+24a Schernthann,blue,188,,,,,,,,not on official source,263215024
+Rinnerabfahrt,red,189,,Rinnerabfahrt,46,blue,2030,name,high,colour differs,263231135
+Hohe Salve - Rigi - Mittelstation,red,169,,,,,,,,not on official source,263288778
+Hexen6er-Abfahrt,red,1178,,Hexen6er-Abfahrt,45,red,1880,name,high,match,263313008
+Skiweg Tanzboden - Kaiserexpress,blue,598,,,,,,,,not on official source,264599148
+Kaslach Abfahrt,red,442,,Kaslach Abfahrt,1,black,2793,name,high,colour differs,267567477 1246330836
+Hexen6er,red,475,,Hexen6er-Abfahrt,45,red,1880,name,high,match,267568347
+Stöcklabfahrt,blue,530,,Stöcklabfahrt,44,blue,782,name,high,match,305605177 329629013
+Holzalm Abfahrt,blue,2258,,Holzalm Abfahrt,6a,blue,3805,name,high,match,325798454 476085398 766302670 1354501234
+Skiroute Hampfer,red,1653,skiroute,Skiroute Hampfer,0,skiroute,1781,name,high,"official ski route, we count a piste",325799561
+Kälberalm Südabfahrt,red,1165,,Kälberalm Südabfahrt,2b,red,1469,name,high,match,327269964
+31,blue,274,,,,,,,,not on official source,329572590 1244011415
+Kraftalm - Kasbichl b,red,430,,Kraftalm - Kasbichl,31b,red,532,fuzzy,high,match,329576755
+Skiroute 31,red,397,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),329578560
+Hohe Salve - Rigi,blue,254,,Hohe Salve - Rigi,22,red,1043,name,high,colour differs,329582779
+Hohe Salve - Rigi,red,74,,Hohe Salve - Rigi,22,red,1043,name,high,match,329582784
+Lärchenhang,black,458,,,,,,,,not on official source,329582785 399124210
+Übungswiese Schneeberg,blue,590,,Übungswiese Schneeberg,126,blue,1235,name,high,match,329586503
+Familienabfahrt,blue,1914,,Familienabfahrt,40,blue,3830,name,high,match,329586504 330856975 391480858 400863657
+Südhang - Abfahrten,red,630,,Südhang Abfahrten,66,red,2436,name,high,match,329703677
+Knollnabfahrt,blue,414,,Knollnabfahrt,57,blue,455,name,high,match,329842531
+"31, 31a, 31b",red,154,,,,,,,,not on official source,330027374
+Keat-Antlasseeabfahrt,blue,282,,,,,,,,not on official source,330194414
+Übungswiese Samerfeld,blue,618,,Übungswiese Samerfeld,125,blue,457,name,high,match,330855440 391480843 1150751335 1150751336
+Ki-West Abfahrt,black,315,,Ki-West Abfahrt,120,red,4693,name,high,colour differs,330857552
+Foischingabfahrt,blue,855,,Foischingabfahrt,25a,blue,2472,name,high,match,330962421 839468606
+2 Kälberalm Abfahrt,red,124,,Kälberalm Abfahrt,2,red,3257,name,high,match,330977185
+Babylift - Abfahrt,blue,103,,Babylift - Abfahrt,77,blue,234,name,high,match,331304252
+Verbindung Südhang Osthang,blue,672,,Verbindung Südhang Osthang,67a,blue,756,name,high,match,331304253 331503406
+Skimovie Strecke,red,228,,Skimovie Strecke,66,red,350,name,high,match,331304255
+Verbindung Eiberg - Ellmau/Going,blue,820,,Verbindung Eiberg - Ellmau/Going,97-99,blue,851,name,high,match,331453199
+Eiberg II - Abfahrten,red,544,,,,,,,,not on official source,331453200
+Verbindung Osthang-Südhang,blue,1000,,Verbindung Osthang-Südhang,66a,blue,958,name,high,match,331502248
+Brandstadl Talabfahrt Abfahrt S,black,630,,Brandstadl Talabfahrt Abfahrt S,60,black,792,name,high,match,331505449
+Übungslift Hochbrixen Abfahrt,blue,165,,Übungslift Hochbrixen Abfahrt,9,blue,167,name,high,match,391480801
+Skischullift Abfahrt,blue,140,,Skischullift Abfahrt,10,blue,160,name,high,match,391480803
+Talabfahrt Hopfgarten,blue,370,,Talabfahrt Hopfgarten,20a,red,3293,name,high,colour differs,391480825
+Übungswiese Sammerfeld,blue,288,,Übungswiese Samerfeld,125,blue,457,ref,high,match,391480844
+Hochsöll Foisching,blue,3505,,,,,,,,not on official source,391480853 404300395
+Windaubergabfahrt I,red,1115,,Windaubergabfahrt I,118a,red,1647,name,high,match,397807808 397908877
+Fleidingabfahrt,red,1488,,Fleidingabfahrt,117a,red,1959,name,high,match,397908347 400790833
+Ki-West Abfahrt,red,4692,,Ki-West Abfahrt,120,red,4693,name,high,match,397908879 400794340
+Schernthannabfahrt,red,70,,Schernthannabfahrt,24a,red,2282,name,high,match,399121282
+Hohe Salve - Rigi - Mittelstation,red,249,,,,,,,,not on official source,399121283 404226063
+Hexen6er,red,79,,Hexen6er-Abfahrt,45,red,1880,name,high,match,399127098
+Black Pipe,black,303,skiroute,Black Pipe,42b,skiroute,510,name,high,"official ski route, we count a piste",399207937
+Brixen Abfahrt,red,1484,,Brixen Abfahrt,1b,red,2604,name,high,match,399314262
+Tanzboden Abfahrt,red,208,,Tanzboden Abfahrt,99a,blue,245,name,high,colour differs,399327992
+Köglbahn,red,597,,Köglbahn,97,red,1023,name,high,match,399334118
+Köglbahn,red,655,,Köglbahn,97,red,1023,name,high,match,399487407
+Almbahn,red,810,,Almbahn,98a,red,1846,name,high,match,399487412
+Skiroute 80d Jägerhütte bis Einmüdnung 80c,red,892,skiroute,80d Skiroute Jägerhütte bis Einmündung 80c,80d,skiroute,900,fuzzy,high,"official ski route, we count a piste",400070716
+nach Ellmau,blue,1400,,80c nach Ellmau,80c,skiroute,,name,high,"official ski route, we count a piste",400070727
+Verbindung Tanzboden - Scheffau,blue,414,,Verbindung Tanzboden - Scheffau,62,skiroute,388,name,high,"official ski route, we count a piste",400505504
+Neuhögen Abfahrt,blue,707,,Neuhögen Abfahrt,117,blue,1363,name,high,match,400675622
+Höhninger Abfahrt,red,405,,Höhninger Abfahrt,117b,blue,786,name,high,colour differs,400786559
+Steindlabfahrt,blue,915,,Steindlabfahrt,113,blue,918,name,high,match,400862070
+Ellmererabfahrt,red,1605,,Ellmererabfahrt,110b,red,2325,name,high,match,400862071
+Brandstadl Abfahrt Heralm,blue,77,,,,,,,,not on official source,400864430
+Schmiedalm,red,1248,,Schmiedalm,88,red,1704,name,high,match,404240724
+Rigi - Kraftalm Skiweg,blue,863,,Rigi - Kraftalm Skiweg,"30,31",blue,830,name,high,match,404304339
+Poldangerabfahrt,blue,113,,,,,,,,not on official source,404309637
+Hollernabfahrt,blue,2510,,Hollernabfahrt,110a,blue,2841,name,high,match,404313101
+Ellmis 6er,blue,1365,,Ellmis 6er,91,blue,1789,name,high,match,440339176
+Sternfeld Abfahrten,blue,135,,,,,,,,not on official source,440357125
+Übungslift Abfahrt,blue,117,,,,,,,,not on official source,440602696
+Bodenschmiedfeld,blue,60,,Zauberteppich Bodenschmied,27b,blue,156,ref,high,match,440603408
+Mulden Abfahrten,red,539,,Mulden - Abfahrten,70,red,500,name,high,match,440607200
+zur Almbahn,blue,1468,,zur Almbahn,98b,blue,882,name,high,match,440610509
+Högerfeld,blue,93,,,,,,,,not on official source,441572866
+Kaiser-Übungslift,blue,128,,,,,,,,not on official source,441573022
+Übungslift Berg Abfahrt,blue,170,,Übungslift Berg Abfahrt,78,blue,566,name,high,match,441579924
+Skiweg Hartkaiser Talabfahrt,blue,675,,,,,,,,not on official source,443355651
+51b Silleralmschiweg,red,200,,,,,,,,not on official source,465528451
+Kandleralm Abfahrt,black,260,,Kandleralm Abfahrt,11,red,5237,name,high,colour differs,479846369
+Neuhögen Abfahrt,blue,1102,,Neuhögen Abfahrt,117,blue,1363,name,high,match,765993192
+Höhninger Abfahrt,blue,718,,Höhninger Abfahrt,117b,blue,786,name,high,match,765993194
+Fleidingabfahrt,red,618,,Fleidingabfahrt,117a,red,1959,name,high,match,765993197
+Filzboden Abfahrt,red,1172,,Filzboden Abfahrt,7a,red,1665,name,high,match,766281083
+Filzboden Abfahrt,red,2065,,Filzboden Abfahrt,7a,red,1665,name,high,match,766302671
+Verbindung Filzboden - Aualm,red,425,,Verbindung Filzboden - Aualm,72,red,291,name,high,match,766302672
+Kasbühelweg,red,1957,,Kasbühelweg,0,red,1066,name,high,match,1137971576 1137971578 1137971579
+Trapbergabfahrt,red,679,,,,,,,,not on official source,1137971577
+Verbindung Chor Mittel/Hollernabfahrt,blue,267,,Verbindung Chor Mittel/Hollernabfahrt,0,blue,299,name,high,match,1206656289
+Rigi - Kraftalm,red,370,,Rigi-Kraftalm,"30,31",blue,1550,name,high,colour differs,1246142746
+Geschwindigkeits-Messstrecke Filzboden,red,163,,Geschwindigkeitsmessstrecke Brixen,7,blue,227,fuzzy,high,colour differs,1246330841
+87 Ranhart,red,484,,Ranhart,87,red,800,name,high,match,1246397178
+Hartkaiserbahn Talabfahrt,red,530,,Talabfahrt Hartkaiserbahn,80,blue,3623,name,high,colour differs,1246397180
+80a,red,24,,,,,,,,not on official source,1246397183
+Hohe Salve - Rigi - Mittelstation,blue,29,,,,,,,,not on official source,1249072499
+Holzalm Abfahrt,red,175,,Holzalm Abfahrt,6a,blue,3805,name,high,colour differs,1354501236
+Funslope,blue,350,,Funslope,0,blue,630,name,high,match,1354501242 1354501243 1354501244
+Geschwindigkeitsmessstrecke,red,70,,Geschwindigkeitsmessstrecke Brixen,7,blue,227,fuzzy,high,colour differs,1354690647
+87 Ranhart,red,479,,Ranhart,87,red,800,name,high,match,1390220271
+87a Umfahrung Seppenbauer,blue,663,,,,,,,,not on official source,1390220272 1390220273
+Foischingabfahrt c,blue,580,,Foischingabfahrt,25a,blue,2472,fuzzy,high,match,1446219282
+2a,blue,225,,,,,,,,not on official source,1468560720
+Kandleralm Abfahrt,black,254,,Kandleralm Abfahrt,11,red,5237,name,high,colour differs,1468564028
+Neuhögen Abfahrt,blue,425,,Neuhögen Abfahrt,117,blue,1363,name,high,match,1468567329
+87,red,204,abandoned,,,,,,,not on official source (abandoned in OSM),1541024347
+87a,blue,115,abandoned,,,,,,,not on official source (abandoned in OSM),1541024348
+31,red,370,,,,,,,,not on official source,1576924868
+Skiroute 18,black,583,skiroute,,,,,,,not on official source (skiroute in OSM),1576925406
+Skiroute 60,black,694,skiroute,,,,,,,not on official source (skiroute in OSM),1576926401
+118,red,770,,Windaubergabfahrt II,118,red,1629,ref,high,match,1576929400
+,,,,Joch Abfahrt,6b,skiroute,1513,base name,high,"official part, covered by one OSM run",
+,,,,Filzboden Abfahrt,7,red,3764,base name,high,"official part, covered by one OSM run",
+,,,,Rigi-Mittelstation Hopfgarten,21a,red,2579,base name,high,"official part, covered by one OSM run",
+,,,,Rigi-Mittelstation Hopfgarten,21b,red,1775,base name,high,"official part, covered by one OSM run",
+,,,,Schernthannabfahrt,24b,red,727,base name,high,"official part, covered by one OSM run",
+,,,,Foischingabfahrt,25b,blue,1040,base name,high,"official part, covered by one OSM run",
+,,,,Foischingabfahrt,25c,blue,857,base name,high,"official part, covered by one OSM run",
+,,,,Kraftalm - Kasbichl,31a,blue,1688,base name,high,"official part, covered by one OSM run",
+,,,,Kraftalm - Kasbichl,31a,red,267,base name,high,"official part, covered by one OSM run",
+,,,,Ellmis 6er,91a,red,654,base name,high,"official part, covered by one OSM run",
+,,,,Kaiserexpress,96b,blue,1786,base name,high,"official part, covered by one OSM run",
+,,,,Köglbahn,97c,blue,1053,base name,high,"official part, covered by one OSM run",
+,,,,Köglbahn,97d,blue,309,base name,high,"official part, covered by one OSM run",
+,,,,Brandstadl Skiroute,60,skiroute,450,base name,high,"official part, covered by one OSM run",
+,,,,Brandstadl Talabfahrt,61,blue,1890,base name,high,"official part, covered by one OSM run",
+,,,,Familienabfahrt,110c,blue,1556,base name,high,"official part, covered by one OSM run",
+,,,,Skiweg Fleiding,0,blue,905,base name,high,"official part, covered by one OSM run",
+,,,,Talkaserabfahrt II,114,red,535,base name,high,"official part, covered by one OSM run",
+,,,,Umfahrung,7,red,530,,high,"official, missing in our data",
+,,,,Streif,1a,skiroute,1853,,high,"official, missing in our data",
+,,,,Rennstrecke Brixen,2,red,624,,high,"official, missing in our data",
+,,,,Poldanger Abfahrt,4,blue,703,,high,"official, missing in our data",
+,,,,Umfahrung Marast,11,red,1054,,high,"official, missing in our data",
+,,,,Direttissima - Jochbahn,18,skiroute,882,,high,"official, missing in our data",
+,,,,Umfahrung Otten,6a,blue,560,,high,"official, missing in our data",
+,,,,Talabfahrt Hopfgarten Umfahrung Skiroute,20b,skiroute,1245,,high,"official, missing in our data",
+,,,,Skiweg Schernthann Wildbichl - Foisching,"24,25",blue,750,,high,"official, missing in our data",
+,,,,Skiroute Klaus,26,skiroute,638,,high,"official, missing in our data",
+,,,,Zauberteppich Högerfeld,27a,blue,184,,high,"official, missing in our data",
+,,,,Tellerschlepplift-Salvista Abfahrt,33,blue,437,,high,"official, missing in our data",
+,,,,Piste Kleine Salve,30a,blue,620,,high,"official, missing in our data",
+,,,,Skiroute Hexen6er-Kasbichl,31c,skiroute,320,,high,"official, missing in our data",
+,,,,Talabfahrt Söll,40a,red,2436,,high,"official, missing in our data",
+,,,,Black Eagle (Gipfelabfahrt),42,black,936,,high,"official, missing in our data",
+,,,,Gipfel - Hangbrücke,42a,black,780,,high,"official, missing in our data",
+,,,,Trainingsstrecke Keat,43,red,651,,high,"official, missing in our data",
+,,,,Skiweg Keat Siller - Hochsöll,43a,blue,3290,,high,"official, missing in our data",
+,,,,Hexenwelle,0,red,333,,high,"official, missing in our data",
+,,,,Boardercross - Red Viper,0,red,320,,high,"official, missing in our data",
+,,,,Hans im Glück Abfahrt,47,blue,1484,,high,"official, missing in our data",
+,,,,Hans im Glück Skiparcours,0,red,854,,high,"official, missing in our data",
+,,,,Siller-Keat,51,red,1841,,high,"official, missing in our data",
+,,,,Siller-Keat,51a,red,2747,,high,"official, missing in our data",
+,,,,Skiweg (Silleralmschiweg),51b,skiroute,1188,,high,"official, missing in our data",
+,,,,Hexenteppich Abfahrt,58,blue,120,,high,"official, missing in our data",
+,,,,Trainingsstrecke Stöckl,0,blue,219,,high,"official, missing in our data",
+,,,,Talabfahrt bis Mittelstation,80,red,,,high,"official, missing in our data",
+,,,,Ellmi´s Zauberteppich Abfahrt III,89c,blue,18,,high,"official, missing in our data",
+,,,,Harmstätt,80a,red,449,,high,"official, missing in our data",
+,,,,Talabfahrt Fraunwalden,80c,skiroute,3070,,high,"official, missing in our data",
+,,,,Schmiedalm zur Rübezahlalm,80e,skiroute,2026,,high,"official, missing in our data",
+,,,,Tanzbodenbahn,99,blue,608,,high,"official, missing in our data",
+,,,,Tanzbodenbahn,99b,red,879,,high,"official, missing in our data",
+,,,,Freeride Strecke,97e,skiroute,471,,high,"official, missing in our data",
+,,,,Trainingsstrecke Ellmau,0,red,462,,high,"official, missing in our data",
+,,,,Jägerhütte Umfahrung,80f,blue,608,,high,"official, missing in our data",
+,,,,Asten,97a,red,292,,high,"official, missing in our data",
+,,,,Marcherlift,81,blue,881,,high,"official, missing in our data",
+,,,,Zauberteppich Vetterstätt,82,blue,130,,high,"official, missing in our data",
+,,,,Vetterstättlift,84,red,1606,,high,"official, missing in our data",
+,,,,Vetterstättlift,84,blue,2093,,high,"official, missing in our data",
+,,,,nach Ellmau Zentrum,84a,red,1116,,high,"official, missing in our data",
+,,,,Bärenlift / Metzger Abfahrt,85,blue,355,,high,"official, missing in our data",
+,,,,Kirchbichllift,86,blue,496,,high,"official, missing in our data",
+,,,,Ellmi's Zauberteppich Abfahrt I,89a,blue,150,,high,"official, missing in our data",
+,,,,Ellmi's Zauberteppich Abfahrt II,89b,blue,65,,high,"official, missing in our data",
+,,,,Astbergbahn Talabfahrt Viehap,100,red,770,,high,"official, missing in our data",
+,,,,Astbergbahn Talabfahrt,100a,red,520,,high,"official, missing in our data",
+,,,,Astbergbahn Talabfahrt Hollenau,100b,blue,2591,,high,"official, missing in our data",
+,,,,Umfahrung Steilhang,100c,blue,231,,high,"official, missing in our data",
+,,,,Sonnenlift,102a,blue,1651,,high,"official, missing in our data",
+,,,,Sonnenlift,102,red,985,,high,"official, missing in our data",
+,,,,Sonnenliftpiste,102b,blue,604,,high,"official, missing in our data",
+,,,,Maxilift,107,blue,180,,high,"official, missing in our data",
+,,,,Zauberteppich Astberg,108,blue,693,,high,"official, missing in our data",
+,,,,Verbindung Köglbahn-Almbahn,0,blue,318,,high,"official, missing in our data",
+,,,,Verbindung Tanzboden - Osthang,64a,blue,400,,high,"official, missing in our data",
+,,,,Wellenbahn,0,blue,358,,high,"official, missing in our data",
+,,,,Abfahrt Funpark Kaiserpark,99,red,449,,high,"official, missing in our data",
+,,,,Steilhang,80a,red,1170,,high,"official, missing in our data",
+,,,,Speicherteich Hartkaiser rot,80a,red,630,,high,"official, missing in our data",
+,,,,nach Scheffau,62,red,200,,high,"official, missing in our data",
+,,,,Verbindung Dorf,0,blue,844,,high,"official, missing in our data",
+,,,,Verbindung Ostlift - Übungslift Berg,78,blue,385,,high,"official, missing in our data",
+,,,,Moderer Skiroute,63,skiroute,3535,,high,"official, missing in our data",
+,,,,Eiberg I Abfahrt,67,red,2327,,high,"official, missing in our data",
+,,,,Eiberg II - Abfahrt,67,red,1788,,high,"official, missing in our data",
+,,,,Skiroute Hochalm,72,skiroute,519,,high,"official, missing in our data",
+,,,,Übungslift Dorf - Abfahrt,79,blue,245,,high,"official, missing in our data",
+,,,,Kinderkaiserland,0,blue,136,,high,"official, missing in our data",
+,,,,Skiweg Kummereralm,0,blue,437,,high,"official, missing in our data",
+,,,,Überfahrt Südhang,0,blue,186,,high,"official, missing in our data",
+,,,,Verbindung Parkplatz 4 - 4 EUB,0,blue,126,,high,"official, missing in our data",
+,,,,Verbindung Brandstadl Tanzboden,99,blue,388,,high,"official, missing in our data",
+,,,,Hochfeld I-Schwoich,73,blue,679,,high,"official, missing in our data",
+,,,,Hochfeld II-Schwoich,73,red,431,,high,"official, missing in our data",
+,,,,Übungspiste Hochfeld-Schwoich,74,blue,129,,high,"official, missing in our data",
+,,,,Umfahrung Alpe Seite,110,red,854,,high,"official, missing in our data",
+,,,,Fun Park - Big Playground ©,119d,red,3219,,high,"official, missing in our data",
+,,,,Trainingsstrecke Talkaser,114,red,716,,high,"official, missing in our data",
+,,,,Schneeberg,126,blue,455,,high,"official, missing in our data",
+,,,,Alte Mittelstation bis Kälberpoint,0,blue,482,,high,"official, missing in our data",
+,,,,Bichling Abfahrt,0,blue,777,,high,"official, missing in our data",
+,,,,Gampenkogel Abfahrt II Umfahrung,119a,blue,759,,high,"official, missing in our data",
+,,,,Verbindung Neuhögen - Fleiding,0,blue,649,,high,"official, missing in our data",
+,,,,Skiweg Mayerhof,0,blue,224,,high,"official, missing in our data",
+,,,,Skiroute Schrandl,0,skiroute,4683,,high,"official, missing in our data",
+,,,,Skiweg Chor - Talkaser,0,blue,825,,high,"official, missing in our data",
+,,,,Verbindung Fleidingabfahrt zur 111er Abfahrt,0,blue,540,,high,"official, missing in our data",
+,,,,Trapberg Abfahrt,0,red,1003,,high,"official, missing in our data",
+,,,,Verbindung Samerfeld,0,blue,290,,high,"official, missing in our data",
+,,,,Verbindung Übungswiese zur Alpenrosenbahn,0,blue,440,,high,"official, missing in our data",
+,,,,Zufahrt Funpark,0,blue,164,,high,"official, missing in our data",
+,,,,Mini Playground ©,0,blue,303,,high,"official, missing in our data",
+,,,,Fun Park - Jump-Line,119b,red,3219,,high,"official, missing in our data",
+,,,,Fun Park - Jib-Line,119c,red,,,high,"official, missing in our data",
+,,,,Neuhögen Steilhang,117a,red,152,,high,"official, missing in our data",
+,,,,110 d Verbindung Familienabfahrt - 110a Hollernabfahrt,0,blue,97,,high,"official, missing in our data",
+,,,,Ki-West Abfahrt Steilhang Haas Höhe,120,black,301,,high,"official, missing in our data",
+,,,,Umfahrung Dorferwald,110,blue,103,,high,"official, missing in our data",
+,,,,Skiweg Schneeberg Berg,126,blue,86,,high,"official, missing in our data",

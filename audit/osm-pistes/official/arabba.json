@@ -1,0 +1,373 @@
+{
+ "domain": "arabba",
+ "checked": "partial",
+ "why_not_full": "run list = ODH Dolomiti Superski feed, not cross-checked run by run against the resort piste map (dolomitisuperski.com answers 403 to scripts)",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "46",
+   "name": "Alpenrose",
+   "colour": "red",
+   "length_m": 1324.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759334"
+  },
+  {
+   "ref": "7",
+   "name": "Antercrëp",
+   "colour": "red",
+   "length_m": 1004.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215791"
+  },
+  {
+   "ref": "45",
+   "name": "Arabba",
+   "colour": "blue",
+   "length_m": 1764.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759345"
+  },
+  {
+   "ref": "22",
+   "name": "Avoie",
+   "colour": "blue",
+   "length_m": 671.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215773"
+  },
+  {
+   "ref": "60",
+   "name": "Bellunese",
+   "colour": "red",
+   "length_m": 12000.0,
+   "sector": "DSS skiresort 65",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215798"
+  },
+  {
+   "ref": "40",
+   "name": "Belvedere 1",
+   "colour": "red",
+   "length_m": 1536.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759355"
+  },
+  {
+   "ref": "41",
+   "name": "Belvedere 2",
+   "colour": "red",
+   "length_m": 1130.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759369"
+  },
+  {
+   "ref": "21",
+   "name": "Burz",
+   "colour": "black",
+   "length_m": 1052.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215777"
+  },
+  {
+   "ref": "29",
+   "name": "Campolongo",
+   "colour": "red",
+   "length_m": 1245.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215778"
+  },
+  {
+   "ref": "52",
+   "name": "Campo Scuola",
+   "colour": "blue",
+   "length_m": 2389.0,
+   "sector": "DSS skiresort 65",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215771"
+  },
+  {
+   "ref": "30",
+   "name": "Cherz 1",
+   "colour": "blue",
+   "length_m": 1350.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215779"
+  },
+  {
+   "ref": "31",
+   "name": "Cherz 2",
+   "colour": "red",
+   "length_m": 1300.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215780"
+  },
+  {
+   "ref": "65",
+   "name": "Finau",
+   "colour": "black",
+   "length_m": 1200.0,
+   "sector": "DSS skiresort 65",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215813"
+  },
+  {
+   "ref": "3",
+   "name": "Fodoma",
+   "colour": "black",
+   "length_m": 2740.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759380"
+  },
+  {
+   "ref": "33",
+   "name": "Incisa",
+   "colour": "blue",
+   "length_m": 2100.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215784"
+  },
+  {
+   "ref": "32",
+   "name": "La Vizza",
+   "colour": "red",
+   "length_m": 2300.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_12044650"
+  },
+  {
+   "ref": "27",
+   "name": "Le Pale",
+   "colour": "red",
+   "length_m": 1265.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215774"
+  },
+  {
+   "ref": "42",
+   "name": "Maria",
+   "colour": "blue",
+   "length_m": 706.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759393"
+  },
+  {
+   "ref": "8",
+   "name": "Mesola",
+   "colour": "blue",
+   "length_m": 1203.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215789"
+  },
+  {
+   "ref": "6",
+   "name": "Ornella",
+   "colour": "red",
+   "length_m": 3637.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215790"
+  },
+  {
+   "ref": "50",
+   "name": "Padon",
+   "colour": "red",
+   "length_m": 1895.0,
+   "sector": "DSS skiresort 65",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_12045706"
+  },
+  {
+   "ref": "34",
+   "name": "Pista del Sole",
+   "colour": "blue",
+   "length_m": 2950.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215795"
+  },
+  {
+   "ref": "25",
+   "name": "Plan Boè",
+   "colour": "blue",
+   "length_m": 163.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_612504"
+  },
+  {
+   "ref": "4",
+   "name": "Pordoi",
+   "colour": "blue",
+   "length_m": 2491.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759405"
+  },
+  {
+   "ref": "11",
+   "name": "Portados",
+   "colour": "red",
+   "length_m": 791.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759413"
+  },
+  {
+   "ref": "14",
+   "name": "Raccordo Salere - Alpenrose",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759462"
+  },
+  {
+   "ref": "38",
+   "name": "Rientro",
+   "colour": "blue",
+   "length_m": 5218.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_65186381"
+  },
+  {
+   "ref": "26",
+   "name": "Rientro",
+   "colour": "blue",
+   "length_m": 1294.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_612505"
+  },
+  {
+   "ref": "39",
+   "name": "Rutort",
+   "colour": "blue",
+   "length_m": 955.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215804"
+  },
+  {
+   "ref": "1",
+   "name": "Salere",
+   "colour": "red",
+   "length_m": 1973.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759434"
+  },
+  {
+   "ref": "9",
+   "name": "Sass De La Vegla",
+   "colour": "blue",
+   "length_m": 952.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215806",
+   "name_de": "Sass de la Vegla"
+  },
+  {
+   "ref": "24",
+   "name": "Savinè",
+   "colour": "red",
+   "length_m": 1021.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_612624"
+  },
+  {
+   "ref": "5",
+   "name": "Sourasass",
+   "colour": "black",
+   "length_m": 2984.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759444"
+  },
+  {
+   "ref": "53",
+   "name": "Val d'Arei",
+   "colour": "blue",
+   "length_m": 888.0,
+   "sector": "DSS skiresort 65",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215772"
+  },
+  {
+   "ref": "23",
+   "name": "Variante Avoie",
+   "colour": "blue",
+   "length_m": 390.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_612506"
+  },
+  {
+   "ref": "28",
+   "name": "Variante Le Pale",
+   "colour": "red",
+   "length_m": 383.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_12793027"
+  },
+  {
+   "ref": "13",
+   "name": "Variante Ornella",
+   "colour": "black",
+   "length_m": 190.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1762759427"
+  },
+  {
+   "ref": "35",
+   "name": "Variante Sole",
+   "colour": "blue",
+   "length_m": 310.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_215794"
+  },
+  {
+   "ref": "23",
+   "name": "Collegamento Arabba",
+   "colour": "blue",
+   "length_m": 390.0,
+   "sector": "DSS skiresort 55",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:6_1769001842",
+   "name_de": "Verbindung Arabba",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  }
+ ],
+ "notes": "Runs from Open Data Hub South Tyrol, Dolomiti Superski feed (CC0, licence holder dolomitisuperski.com), records urn:odhactivitypoi:dss:slope:*. Difficulty 2/4/6 mapped to blue/red/black (checked on Gran Risa, Saslong, Vallon, Erta = 6 = black). DSS splits runs into segments and lists connections ('Collegamento', 'Raccordo', onlyForExport=true) as separate records; several runs share a number. Inactive records and snowparks excluded. length_m = DSS DistanceLength (null for some records). dolomitisuperski.com itself answers 403 to scripted requests, so the feed could not be compared with the DSS web map; Includes Marmolada (DSS skiresort 65). No resort km figure found on arabba.it."
+}

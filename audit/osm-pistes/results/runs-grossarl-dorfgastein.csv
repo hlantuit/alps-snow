@@ -1,0 +1,59 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Familien,blue,1630,,Familien,3,blue,1800,name,high,match,23404324 29576279 449377708 449379352 449379354 449809803 449812432
+Skiweg,blue,635,,Skiweg,1,blue,4200,name,high,match,23404585
+Bergstraße,blue,2705,,Skiweg,1,blue,4200,ref,high,match,23404623 198062481 649984052
+Finstergrube,red,1184,,Finstergrube,4,red,2500,name,high,match,23404681 453775551
+Ortsabfahrt,red,1670,,Ortsabfahrt und Panoramabahn,4a,red,1900,ref,high,match,23404741 449377707 449818261 1185556357 1213805299 1213805302
+Familien,blue,1819,,Familien,3,blue,1800,name,high,match,23404742 98497722 1213805306 1274362568
+Kühhager,red,937,,,,,,,,not on official source,29553759 92908763 178996923
+Standard,red,977,,Standard,2,red,900,name,high,match,29553761 51706170
+RSL Kreuzkogel,red,739,,RSL Kreuzkogel,9,red,1500,name,high,match,29553762 29553765
+Sennleitn 1+2,red,1208,,Sennleiten 1+2,8,red,2800,ref,high,match,29553767 178988017 178988020 178988021 178988024 178996924 573518842
+Hedegg,red,852,,Hedegg,6a,red,1300,name,high,match,31018702 1185556381 1274362569
+RSL Rodelberg,red,999,,RSL Rodelberg,5a,red,1200,name,high,match,31019103 449821609 449821610
+Himmelreich,red,1205,,Himmelreich,10,red,1200,name,high,match,32479733 32479735 449812430
+Roslehenalm,unknown,44,no-difficulty,Roslehenalm,11,red,3600,name,high,colour differs,92908758
+Bergstraße,unknown,305,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),92908769
+Wengerhochalmbahn - Talstation,blue,1385,,Wengerhochalmbahn - Talstation,D1d,blue,2000,name,high,match,173342330 1053039648 1053039649 1053039650
+Bergstraße,blue,814,,Skiweg,1,blue,4200,ref,high,match,178988001
+Familienabfahrt Kristall,blue,1980,,Familienabfahrt Kristall,D7a,blue,2450,name,high,match,178996841 1053039619 1053039620 1053039622 1053039624 1053039626
+Gratabfahrt,blue,679,,Gratabfahrt,D11,blue,700,name,high,match,178996913 449823756
+Fulseck,red,347,,Fulseck,D3a,red,500,name,high,match,178996922
+Familien,blue,1670,,Familien,3,blue,1800,name,high,match,179001992 1185556363
+Roslehenalm,red,1264,,Roslehenalm,11,red,3600,name,high,match,198062468 1185605648 1185605649
+Bergstraße,red,925,,,,,,,,not on official source,198062479
+Harbach,red,104,,RSL Harbach,6,red,1500,ref,high,match,386993461
+Lärchenhang,black,544,,Lärchenhang,7,black,800,name,high,match,449379353
+Skiweg,blue,515,,Skiweg,1,blue,4200,name,high,match,449812427 1125949962
+Harbach,red,1379,,RSL Harbach,6,red,1500,ref,high,match,449818260
+Rauchleit'n,blue,252,,Gastis Schneepark,D12,blue,450,ref,high,match,451394471 1053039651 1053039652 1053039653
+Hochbrand RSL,red,1343,,RSL Hochbrand,5,red,2100,ref,high,match,453776872
+Fischbacherwiese,blue,327,,Fischbacherwiese,,blue,400,name,high,match,453777508
+Fischbacherwiese,blue,245,,Fischbacherwiese,,blue,400,name,high,match,749197897 912864135 1080719669
+Gruberwaldweg,red,678,,Gruberwald,D5,red,1600,ref,high,match,1053039627 1053039628
+Fulseck Gipfelexpress,red,1289,,Fulseck - Gipfelexpress,D1,red,2700,name,high,match,1053039629 1053039630
+Gletscherabfahrt,red,738,,Gletscherabfahrt,D4,red,1800,name,high,match,1053039632 1053039633 1053039634 1053039635
+Grabnerabfahrt,blue,1079,,Grabnerabfahrt,D2,blue,2600,name,high,match,1053039636 1053039639
+Verbindungsweg,red,330,,,,,,,,not on official source,1053039637
+Heumoospiste,red,234,,Heumoospiste,D10,red,500,name,high,match,1053039638
+Gipfelexpress Mittelstation,red,698,,,,,,,,not on official source,1053039640
+Mittelstation Wengerhochalmbahn,red,742,,Mittelstation-Wengerhochalmbahn,D1c,red,2800,name,high,match,1053039641
+Familienabfahrt Brandlalm,blue,2003,,Familienabfahrt Brandalm,D7b,blue,2600,ref,high,match,1053039642 1053039644 1053039645
+FIS Wengeralm,red,1139,,FIS Wengeralm,D6,red,1500,name,high,match,1053039643
+Familienabfahrt Mühlwinkel,blue,1537,,Familienabfahrt Mühlwinkel,D7c,blue,1800,name,high,match,1053039646 1053039647
+Buckelpiste,black,335,,Buckelpiste,D9,black,600,name,high,match,1053420096
+Adrenalin,black,363,skiroute,Adrenalien,D13,black,300,fuzzy,high,match,1053420097
+Skiweg,blue,398,,Skiweg,1,blue,4200,name,high,match,1185556358
+Familien,blue,177,,Familien,3,blue,1800,name,high,match,1185556359
+Familien,red,284,,Familien,3,blue,1800,name,high,colour differs,1185556360 1185556365
+11 Roslehenalm,red,54,,Roslehenalm,11,red,3600,name,high,match,1185605652
+11 Roslehenalm,red,1055,,Roslehenalm,11,red,3600,name,high,match,1213805301
+11,red,89,,Roslehenalm,11,red,3600,ref,high,match,1213805304
+Heimalm,black,1535,skiroute,,,,,,,not on official source (skiroute in OSM),1324991883
+,,,,Skiweg,1a,blue,1000,base name,high,"official part, covered by one OSM run",
+,,,,Familien,3a,blue,2500,base name,high,"official part, covered by one OSM run",
+,,,,Familien,3b,blue,3500,base name,high,"official part, covered by one OSM run",
+,,,,Schuhflickerpiste,D2a,blue,700,,high,"official, missing in our data",
+,,,,Kühhageralm,D3d,red,2300,,high,"official, missing in our data",
+,,,,Familienabfahrt Gruberwaldweg,D8,blue,2700,,high,"official, missing in our data",
+,,,,Skiroute Kreuzkogel,12,skiroute,900,,high,"official, missing in our data",

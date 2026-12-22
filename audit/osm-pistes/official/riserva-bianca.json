@@ -1,0 +1,448 @@
+{
+ "domain": "riserva-bianca",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://riservabianca.it/impianti-piste",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://riservabianca.it/info",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 80,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Limone Piemonte + Limonetto)",
+  "source": "https://riservabianca.it/impianti-piste",
+  "note": "\"41 piste che si sviluppano lungo 80km di piste\""
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 4,
+  "red": 21,
+  "black": 11,
+  "skiroute": 0,
+  "source": "https://riservabianca.it/impianti-piste",
+  "note": "Text: \"11 piste difficili ... 4 tracciati facili ... le restanti 21 piste sono di livello intermedio\" (=36), while the same page says 41 runs and the live counter says \"Piste aperte x su 45\". Counts are inconsistent on the resort's own page."
+ },
+ "runs": [
+  {
+   "ref": "10",
+   "name": "Seggiovia del Sole",
+   "colour": "red",
+   "length_m": 3470,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "11",
+   "name": "Baracca Verde",
+   "colour": "red",
+   "length_m": 300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "13",
+   "name": "Pian del Sole",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "15",
+   "name": "Alpetta",
+   "colour": "black",
+   "length_m": 1900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "15a alta",
+   "name": "Alpetta Olimpica",
+   "colour": "black",
+   "length_m": 1900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "15a bassa",
+   "name": "Alpetta Olimpica",
+   "colour": "black",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "16",
+   "name": "Olimpica Giacomo Marro",
+   "colour": "black",
+   "length_m": 1600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "17",
+   "name": "Laghetti",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "18",
+   "name": "Belvedere",
+   "colour": "red",
+   "length_m": 1680,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "18a",
+   "name": "Raccordo Sole Belvedere",
+   "colour": "red",
+   "length_m": 300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "19",
+   "name": "Lagone",
+   "colour": "red",
+   "length_m": 680,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "19a",
+   "name": "Lagone - Belvedere",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "20",
+   "name": "Panice/Snowpark",
+   "colour": "red",
+   "length_m": 1480,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "21 alta",
+   "name": "Pancani",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "21 bassa",
+   "name": "Pian del Leone",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "22",
+   "name": "Pancani Agonistica",
+   "colour": "black",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "24",
+   "name": "Pancani Cabanaira",
+   "colour": "red",
+   "length_m": 1440,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "26 alta",
+   "name": "Cabanaira (Taglio Niculin)",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "26 bassa",
+   "name": "Cabanaira",
+   "colour": "black",
+   "length_m": 2700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "27 alta",
+   "name": "Cresta",
+   "colour": "black",
+   "length_m": 1440,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "27 bassa",
+   "name": "Cresta Plateau",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "28",
+   "name": "Carosello",
+   "colour": "blue",
+   "length_m": 480,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "29",
+   "name": "Bebè",
+   "colour": "red",
+   "length_m": 300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "30",
+   "name": "Eugenio Segre",
+   "colour": "red",
+   "length_m": 1540,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "30a alta",
+   "name": "Vallone dei Pastori",
+   "colour": "black",
+   "length_m": 1594,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "30a bassa",
+   "name": "Vallone dei Pastori",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "30b",
+   "name": "Colle di Tenda Plateau",
+   "colour": "red",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "31",
+   "name": "Guido Machetto",
+   "colour": "black",
+   "length_m": 1350,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "32",
+   "name": "Gorba",
+   "colour": "red",
+   "length_m": 870,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "32a",
+   "name": "Stradina Gorba",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "33",
+   "name": "Giorgio Armand",
+   "colour": "black",
+   "length_m": 870,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "35",
+   "name": "Del Colle",
+   "colour": "red",
+   "length_m": 3540,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "35a",
+   "name": "Strada forti",
+   "colour": "blue",
+   "length_m": 5200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "36",
+   "name": "Pernante Limonetto",
+   "colour": "red",
+   "length_m": 980,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "36a",
+   "name": "Pernante Alta",
+   "colour": "red",
+   "length_m": 385,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "37",
+   "name": "Pernante Centrale",
+   "colour": "red",
+   "length_m": 2700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "37a",
+   "name": "Pernante Agonistica",
+   "colour": "black",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "40 alta",
+   "name": "Morel",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "40 bassa",
+   "name": "Morel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "40a",
+   "name": "Morel Diretta",
+   "colour": "black",
+   "length_m": 600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "40b",
+   "name": "Morel Agonistica",
+   "colour": "red",
+   "length_m": 600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "43",
+   "name": "Campo Scuola 1400 (riservato scuole sci)",
+   "colour": "blue",
+   "length_m": 35,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "7",
+   "name": "Maneggio Alta",
+   "colour": "red",
+   "length_m": 305,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "7",
+   "name": "Maneggio Bassa",
+   "colour": "blue",
+   "length_m": 215,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  },
+  {
+   "ref": "7 bis",
+   "name": "Campo Scuola Maneggio",
+   "colour": "blue",
+   "length_m": 75,
+   "sector": null,
+   "conf": "high",
+   "source": "https://riservabianca.it/impianti-piste"
+  }
+ ],
+ "notes": "Run list of the resort page (45 entries, each with number, difficulty class cerchio-blu/rosso/nero, length). Sector (Limone vs Limonetto) not given per run, left null. Several numbers are split into \"alta\"/\"bassa\" parts; parts with length 0 m on the site are given length null (the length is on the other part). 15a Alpetta Olimpica \"alta\" repeats 1900 m, the same as 15 Alpetta (possibly a copy). 30a Vallone dei Pastori: alta black, bassa red. Includes school areas (Campo Scuola 1400, Campo Scuola Maneggio) and \"Panice/Snowpark\" (20, a red run with the snowpark)."
+}

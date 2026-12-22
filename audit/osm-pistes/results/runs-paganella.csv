@@ -1,0 +1,38 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Cacciatori 2,red,1627,,Cacciatori 2,M,red,1900,name,high,match,90938852
+Olimpionica 3,red,1415,,Olimpionica 3,G,red,1500,name,high,match,90938854 90938855
+Rindole,blue,105,,Rindole,T,blue,600,name,high,match,90938856
+Olimpionica 2 (H),black,1170,,Olimpionica 2,H,black,1200,ref,high,match,90938858
+Olimpionica 1,red,1440,,Olimpionica 1,I,red,2300,name,high,match,90938859
+Cacciatori 1,blue,2768,,Cacciatori 1,L,blue,2900,name,high,match,90938860
+Rindole,blue,325,,Rindole,T,blue,600,name,high,match,90938861
+Sant'Antonio 1,blue,1030,,San Antonio 1,P,blue,1300,ref,high,match,90940506
+Gaggia,red,452,,Gaggia,S,blue,1800,name,high,colour differs,91036485
+Laghet,blue,419,,Laghet,U,blue,400,name,high,match,91036487
+Gaggia,red,770,,Gaggia,S,blue,1800,name,high,colour differs,91036790
+Dosso Larici,red,2555,,Dosso Larici,C,red,2700,name,high,match,91095431 268865053
+Traliccio,red,472,,Malga Zambana (Traliccio),F,red,600,ref,high,match,91095433
+Tre-Tre (selletta),red,878,,Tre-tre (Selletta),E,red,1100,name,high,match,91095434
+La Rocca,red,1727,,La Rocca,A,red,1900,name,high,match,91095435 91095442
+Panoramica,red,637,,Panoramica,D,red,900,name,high,match,91095437 103118896
+Nuvola Rossa,red,3070,,Nuvola Rossa,V,red,3500,name,high,match,91095443 198372896
+Salare,blue,877,,Salare,W,blue,1200,name,high,match,91097045
+Skiweg conca d'argento,blue,918,,Skiweg Conca d'Argento,O,blue,700,name,high,match,91097052
+Sant'Antonio 2,red,564,,San Antonio 2,J,red,600,ref,high,match,103118890
+Paganella 2,red,1647,,Paganella 2,Q,red,2900,name,high,match,103118901
+Skiweg lo Scoiattolo,blue,534,,Skiweg Lo Scoiattolo,X,blue,600,name,high,match,198372895
+Olimpionica 2,black,92,,Olimpionica 2,H,black,1200,name,high,match,203774864
+Campo Scuola Rolly Marchi,blue,525,,Meriz,B,blue,600,ref,high,match,227342281
+Teresat,blue,254,,Teresat,R,blue,400,name,high,match,227347794
+Lupetto,red,835,,Lupetto,Z,red,1400,name,high,match,660266697
+Jana Granda (N),red,1930,,Jana Granda,N,red,1900,name,high,match,767890436
+Gallo Cedrone,red,499,,,,,,,,not on official source,767890438
+Orsetto Bianco,blue,245,,Orsetto Bianco,Y,blue,200,name,high,match,1559403634
+,,,,Rindole Variante,T1,blue,200,base name,high,"official part, covered by one OSM run",
+,,,,Skiweg La Rocca,A1,red,300,,high,"official, missing in our data",
+,,,,Skiweg Dosso Larici,C1,red,300,,high,"official, missing in our data",
+,,,,Raccordo Gallo Cedrone,N1,red,400,,high,"official, missing in our data",
+,,,,Raccordo Conca d'Argento,O1,red,200,,high,"official, missing in our data",
+,,,,Skiweg Nuvola Rossa,V1,red,400,,high,"official, missing in our data",
+,,,,Pista Cerbiatto (Molveno),,blue,100,,high,"official, missing in our data",
+,,,,Pista Pradel (Molveno),,red,800,,high,"official, missing in our data",

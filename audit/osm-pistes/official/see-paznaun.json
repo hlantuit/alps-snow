@@ -1,0 +1,308 @@
+{
+ "domain": "see-paznaun",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/kappl_see/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.kappl-see.com/en/winter/ski-area",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 43.5,
+  "green": null,
+  "blue": 9.5,
+  "red": 25,
+  "black": 8,
+  "skiroute": null,
+  "scope": "See only",
+  "source": "https://www.kappl-see.com/en/winter/ski-area",
+  "note": "\"See adds another 43.5 kilometres ... 9.5 km of blue, 25 km of red and 8 km of black runs\" (sum 42.5). Ski routes not given."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 7,
+  "red": 10,
+  "black": 3,
+  "skiroute": 6,
+  "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope (counted, Village = See)"
+ },
+ "runs": [
+  {
+   "ref": "21",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "14",
+   "name": "Almwiese",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "31",
+   "name": "Ascherhüttenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "3",
+   "name": "Brückenschuss",
+   "colour": "black",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "15",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "40",
+   "name": "Furglerblickabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "24",
+   "name": "Gratabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "23",
+   "name": "Kanonenrohr",
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "20",
+   "name": "Medrigalmabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "10",
+   "name": "Night Skiing",
+   "colour": "black",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "32",
+   "name": "Pfaffenhofenroute",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "22",
+   "name": "Rossmoosabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "25",
+   "name": "Rossmooswaldabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "16",
+   "name": "Übungsgelände",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "1",
+   "name": "valley run",
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "30",
+   "name": "Versingabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "12",
+   "name": "Zeinisabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "11",
+   "name": "Zeiniswaldabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "33",
+   "name": "Adrenalin (Skiroute)",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "36",
+   "name": "Bodenroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "26",
+   "name": "Buckelpiste",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "35",
+   "name": "Hinterkopfroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "41",
+   "name": "Steinbockroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "2",
+   "name": "valley run",
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "13",
+   "name": "Zeiniseck",
+   "colour": "red",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "34",
+   "name": "Zwischenbachroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "See – Medrigjoch",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  }
+ ],
+ "notes": "Run list from the TVB Paznaun-Ischgl open-facilities page for Kappl & See, filtered on its Village column. Letters E/M/S = easy/medium/difficult; \"E. route\" = ski route (type_label). Lengths from the Intermaps feed kappl_see (joined by id) where given. See refs repeat (e.g. 14, 15, 16, 10-13 are used by both villages; \"1 valley run\" and \"2 valley run\" in See). Ref 21 has no name on the list."
+}

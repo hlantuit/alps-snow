@@ -1,0 +1,152 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+22,red,4360,,Grindel,22,red,4070,ref,high,match,31342259
+Hambiel,blue,1400,,Hambiel,11,blue,1750,name,high,match,31342260
+9,red,1402,,Furggi,9,red,2010,ref,high,match,31342262 1348290654
+Gemsberg,blue,2194,,Gemsberg,10,blue,2920,name,high,match,31342263 1356483790
+9 Furggi,red,150,,Furggi,9,red,2010,name,high,match,31342271
+9,red,240,,Furggi,9,red,2010,ref,high,match,31342272
+3 Berme,blue,1245,,Berme,3,blue,3280,name,high,match,31342274 31342277 1053270984 1354416954
+6 Schreckfeld-Egg,black,200,,Schreckfeld - Egg,6,black,1070,name,high,match,31342283
+20 Bort-Chapf,black,2923,,Bort - Chapf,20,skiroute,2920,name,low,"official ski route, we count a piste",31342284
+Lauberhorn Weltcup-Abfahrt,black,4087,,Lauberhorn-Start - Hanneggbrücke,45,black,3290,ref,high,match,52331677 670568314 670568315 670568317
+Lauberhorn,red,1240,,Lauberhorn,42,red,2040,name,high,match,52331678 660098049 673701863
+26,red,1265,,Punchball,26,red,2050,ref,high,match,52331679 98626850
+Mittelegg,red,1602,,Mittelegg,34,red,2050,name,high,match,52331680
+Black - Rock,black,1785,,Black - Rock,32,black,2160,name,high,match,52331681 566821790 1135274124
+22,blue,8560,no-difficulty,Brandegg - Grindelwald Grund,22,blue,2730,ref,high,match,52331682 98626151 158683995 318273143 1408724229 1436268447
+Stöckipiste,black,1370,,Stöckipiste,41,black,1700,name,high,match,52331684
+Allmend - Wengen Dorf,blue,1753,,Allmend - Wengen Dorf,36,blue,2280,name,high,match,52331686 372675237 670568346 670568347 1235506035
+Grathula,black,660,,Grathula,1,black,650,name,high,match,52331690
+Standard Innerwengen,red,1438,,Standard Innerwengen,43,red,1380,name,high,match,52331693 1428239795
+Lauberhorn Weltcup Slalom,black,578,,Lauberhorn Weltcup Slalom,47,black,1020,name,high,match,52331694 670742485
+Huussengg,red,669,,Huussengg,46,red,790,name,high,match,52331695
+Einfahrtspiste,black,505,,Einfahrtspiste,41a,black,550,name,high,match,52331696
+Engi,red,1885,,Engi,44,red,2160,name,high,match,52331698 98626851 670568311 670568312 1373006738
+13,red,1728,,Honegg - Seeli,13,red,2280,ref,high,match,52331701
+15,red,1045,,Inberg,15,red,2160,ref,high,match,52331702
+21,red,7253,,Kleine Scheidegg - Grindelwald Grund,21,red,3410,ref,high,match,52331703 158694610 372108314 670742476 673701879 673701885 673701887 673701899 673701900 1372674073 1454706192
+21 Stählisboden-Kirche,blue,1425,,Bort - Mühlebach,21,blue,3520,ref,high,match,69078365 1234869213 1234869214
+12,blue,2044,,Rohr,12,blue,1820,ref,high,match,98625896 1372674071
+25,blue,329,,Phenix,25,blue,1810,ref,high,match,98626852
+Phenix,blue,24,,Phenix,25,blue,1810,name,high,match,98626853
+Bärhaag,red,1975,,Bärhaag,11,red,4310,name,high,match,155328717
+11,blue,2029,,,,,,,,not on official source,155330151
+10,black,1505,,,,,,,,not on official source,155330152
+8,blue,645,,,,,,,,not on official source,155330156 208096191
+Schattwald,blue,1888,,Schattwald,24,blue,2160,name,high,match,158686724
+55,black,238,,,,,,,,not on official source,206163032 1085650263 1085650264
+15,red,1037,,,,,,,,not on official source,208096170 1454949886
+9,black,443,,,,,,,,not on official source,208096171
+17,black,820,,,,,,,,not on official source,208096172
+16,black,1143,,,,,,,,not on official source,208096173
+14,black,430,,,,,,,,not on official source,208096174
+Palace-Run,red,1288,,Palace-Run,5,red,2310,name,high,match,208096175
+Stellifluh,red,150,,Stellifluh,13,red,260,name,high,match,208096177
+Maulerhubel,blue,685,,Maulerhubel,4,blue,1670,name,high,match,208096179
+8,blue,468,,,,,,,,not on official source,208096185
+Winteregg-Oberberg,red,640,,Winteregg - Oberberg,1,red,1540,name,high,match,208096190
+Dreistern,blue,1913,,Dreistern,2,blue,2570,name,high,match,208096193
+Maulerhubel Carving,blue,603,,,,,,,,not on official source,208096194
+Hindenburg,blue,2135,,Hindenburg,20,blue,3850,name,high,match,208114564
+Suppenalp,red,725,,,,,,,,not on official source,208114565
+Allmi,red,943,,Allmi,7,blue,1800,name,high,colour differs,208114568
+Finel,red,1070,,Finel,25,red,1860,name,high,match,208114573 208114581
+Kandahar,black,624,,Kandahar,21,black,1160,name,high,match,208114578 208114579
+Gimmeln,red,975,,Gimmeln,24,red,2950,name,high,match,208114582
+Schilt Apollo,red,1859,,,,,,,,not on official source,208114584
+Wintertal,blue,972,,Wintertal,26,blue,1280,name,high,match,208114585
+Bob Run,blue,910,,Bob-Run,6,blue,3210,name,high,match,208114586
+13,blue,949,,Bärgelegg,13,blue,3130,ref,high,match,231634591 254635059
+Innerbärgel,red,893,,Innerbärgel,12,red,1150,name,high,match,254635052
+8 Distelboden,blue,1979,,Distelboden,8,blue,1770,name,high,match,254635055
+16 Faxhubel west,black,523,,Faxhubel West,16,black,1050,name,high,match,254635058
+Mettlen,blue,12,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),318273139
+Wengernalp - Wixi,blue,924,,Wengernalp - Wixi,37,blue,1020,name,high,match,372090872
+36,blue,1939,,Allmend - Wengen Dorf,36,blue,2280,ref,high,match,372093360
+Wengernalp - Allmend,blue,2804,,Wengernalp - Allmend,36,blue,3750,name,high,match,372093361 372108311 384437558 384437559 670568323 670568324 670568331 670568340 670568341 1428239796
+Figeler,blue,160,,,,,,,,not on official source,372108308
+35,red,852,,Moos,35,red,1020,ref,high,match,372108312
+Brandegg - Aspen,red,595,,Brandegg - Aspen,23,red,2390,name,high,match,372764387
+31,blue,1054,,Schwarzen,31,blue,1400,ref,high,match,378213682
+25,blue,1418,,Phenix,25,blue,1810,ref,high,match,378213684
+Schwarzen,black,348,,Schwarzen,31,black,1600,name,high,match,384437557
+Bodmi,blue,255,,Bodmi,,blue,820,name,high,match,397698954
+5 Bort Direct,black,969,,Bort direkt,5,black,2580,ref,high,match,397703367
+2 Oberjoch - rot,red,597,,Oberjoch rot,1,red,2110,name,high,match,397703368
+23,blue,1825,,Aspen - Grindelwald Grund,23,blue,2260,ref,high,match,464721207
+21 Bort-Muhlebach,blue,2618,,Bort - Mühlebach,21,blue,3520,name,high,match,467898493
+5 Bort Direkt,black,1195,,Bort direkt,5,black,2580,name,high,match,467898496
+27 Gimmeln-Gimmelwald,black,1263,skiroute,,,,,,,not on official source (skiroute in OSM),468000311
+Stepfi,red,4983,,Stepfi,23,red,6070,name,high,match,552863597
+Skicross piste,black,924,,,,,,,,not on official source,566820418
+12,black,359,,,,,,,,not on official source,566822761
+53,blue,569,,,,,,,,not on official source,566884121
+Punchball,red,235,,Punchball,26,red,2050,name,high,match,670568301
+Speedcheck Arven Kleine Scheidegg,red,294,,,,,,,,not on official source,670742479
+Bielwaldweg,red,449,,,,,,,,not on official source,673701820 673701896 673701897
+23,red,400,,Brandegg - Aspen,23,red,2390,ref,high,match,673701821
+Variante Inferno,black,1428,,,,,,,,not on official source,867905443
+Variante Inferno,black,679,,,,,,,,not on official source,867905444
+1 Oberjoch,blue,2092,,Oberjoch blau,1,blue,2580,ref,high,match,1322451877 1354416952
+9 Furggi,red,43,,Furggi,9,red,2010,name,high,match,1354255392
+Oberjoch Funpark,blue,617,,,,,,,,not on official source,1354416953
+10 Gemsberg,blue,205,,Gemsberg,10,blue,2920,name,high,match,1356483791
+21,red,297,,Kleine Scheidegg - Grindelwald Grund,21,red,3410,ref,high,match,1372674072
+26,red,618,,Punchball,26,red,2050,ref,high,match,1373020652
+25,blue,90,,Phenix,25,blue,1810,ref,high,match,1382013227
+Finel,blue,180,,Finel,25,red,1860,name,high,colour differs,1484035743
+,,,,Wengernalp - Allmend,36b,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Wengernalp - Allmend,36a,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Berme,3a,blue,3280,base name,high,"official part, covered by one OSM run",
+,,,,Gemsberg West,14,skiroute,1050,base name,low,"official part, covered by one OSM run",
+,,,,Gimmeln,23,blue,1670,base name,high,"official part, covered by one OSM run",
+,,,,Holenstein - Grindelwald Grund,3,red,3070,,high,"official, missing in our data",
+,,,,Männlichenlift Talst. - Holenstein,3,red,1600,,high,"official, missing in our data",
+,,,,Männlichen,3,red,3070,,high,"official, missing in our data",
+,,,,Skilift Tschuggen - Aspen,21,red,3730,,high,"official, missing in our data",
+,,,,Arven - Skilift Tschuggen,21,red,2500,,high,"official, missing in our data",
+,,,,Männlichen -> Scheidegg,18,red,450,,high,"official, missing in our data",
+,,,,Scheidegg -> Männlichen,21,red,,,high,"official, missing in our data",
+,,,,Kleine Scheidegg - Arven,21,red,1710,,high,"official, missing in our data",
+,,,,Eggboden,4,red,3290,,high,"official, missing in our data",
+,,,,Distelboden,5,red,1040,,high,"official, missing in our data",
+,,,,Sattelegg,7,red,2510,,high,"official, missing in our data",
+,,,,Gummi Süd,8,red,2280,,high,"official, missing in our data",
+,,,,Loogler,11,red,1030,,high,"official, missing in our data",
+,,,,Männlichen Holenstein (Eggboden),3,red,550,,high,"official, missing in our data",
+,,,,Gummi Süd,8b,red,,,high,"official, missing in our data",
+,,,,Arven - Brandegg,22,blue,5090,,high,"official, missing in our data",
+,,,,Kleine Scheidegg - Wengernalp,36,blue,2160,,high,"official, missing in our data",
+,,,,Wasserwendi Slow-Slope,2,blue,3190,,high,"official, missing in our data",
+,,,,Läger,6,blue,3050,,high,"official, missing in our data",
+,,,,Kleine Scheidegg - Arven,22,blue,1710,,high,"official, missing in our data",
+,,,,Kleine Scheidegg - Wixi,36,blue,,,high,"official, missing in our data",
+,,,,Gratbort,1,black,620,,high,"official, missing in our data",
+,,,,Oh - God,27,black,900,,high,"official, missing in our data",
+,,,,Lauberhorn Weltcupstrecke,45,black,,,high,"official, missing in our data",
+,,,,Hanneggbrücke - Innerwengen,45,black,1370,,high,"official, missing in our data",
+,,,,Gummi Nord,16,skiroute,500,,low,"official, missing in our data",
+,,,,Eggboden,4b,skiroute,,,low,"official, missing in our data",
+,,,,Tirrli,4,red,350,,high,"official, missing in our data",
+,,,,Faxhubel Ost,7,red,1530,,high,"official, missing in our data",
+,,,,Oberjoch Steilhang,2,red,,,high,"official, missing in our data",
+,,,,Üsserbärgel,3,blue,1050,,high,"official, missing in our data",
+,,,,Stählisboden - Mühlebach,22,blue,500,,high,"official, missing in our data",
+,,,,Mühlebach - Kirche,21,blue,1520,,high,"official, missing in our data",
+,,,,Hohwald - Bärgelegg,10,blue,,,high,"official, missing in our data",
+,,,,Bort direkt,5a,skiroute,,,low,"official, missing in our data",
+,,,,Lauterbrunnen,3,red,8990,,high,"official, missing in our data",
+,,,,Bietenhorn,15,red,1540,,high,"official, missing in our data",
+,,,,Suppen / Rad,22,red,1030,,high,"official, missing in our data",
+,,,,Engetal,11,blue,3850,,high,"official, missing in our data",
+,,,,Riggli,8,blue,1610,,high,"official, missing in our data",
+,,,,Schilthorn Abfahrt,10,black,1930,,high,"official, missing in our data",
+,,,,Kanonenrohr - Mürren,16,black,1670,,high,"official, missing in our data",
+,,,,Bond,12,black,510,,high,"official, missing in our data",
+,,,,Buckelpiste,9,black,1030,,high,"official, missing in our data",
+,,,,FIS,15b,black,1160,,high,"official, missing in our data",
+,,,,Muttleren,14,black,900,,high,"official, missing in our data",
+,,,,Direttissima,9,black,940,,high,"official, missing in our data",
+,,,,FIS,17,black,1090,,high,"official, missing in our data",
+,,,,Abfahrtsroute Gimmelwald,27,skiroute,1280,,high,"official, missing in our data",
+,,,,Abfahrtsroute Finel,,skiroute,,,high,"official, missing in our data",

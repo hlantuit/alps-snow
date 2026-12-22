@@ -1,0 +1,575 @@
+{
+ "domain": "monterosa",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://monterosaski.eu/snow-report/gressoney-lt",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://monterosaski.eu/in-tempo-reale/skirama/monterosa-ski-3-valli",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": {
+  "green": null,
+  "blue": 14,
+  "red": 37,
+  "black": 9,
+  "skiroute": 0,
+  "source": "sum of the counters \"Piste blu/rosse/nere aperte x / n\" on the three snow-report pages (Champoluc 4/12/2, Gressoney-La-Trinité 2/19/3, Alagna 8/6/4)"
+ },
+ "runs": [
+  {
+   "ref": "C1",
+   "name": "Del Bosco",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C10",
+   "name": "Del Lago",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C11",
+   "name": "Del Monte",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C13",
+   "name": "Liaison",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C14",
+   "name": "Del Colle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C15",
+   "name": "Dei Larici",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C16",
+   "name": "Pian De La Sal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C18",
+   "name": "Baby Ciarcerio",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C19",
+   "name": "Sw Crest",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C2",
+   "name": "Campo Scuola Crest",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C3",
+   "name": "Ostafa 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C4",
+   "name": "Ostafa 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C5",
+   "name": "Sarezza",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C5V",
+   "name": "Sarezza Variante",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C6",
+   "name": "Sarezza-Contenery",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C7",
+   "name": "Belvedere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C8",
+   "name": "Ciosal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "C9",
+   "name": "Contenery",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Champoluc – Frachey",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc"
+  },
+  {
+   "ref": "B1",
+   "name": "Pistone Betta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "B10",
+   "name": "Sant'Anna Village",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "B11",
+   "name": "Diretta Staffal Allenamento",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "B2",
+   "name": "Betta 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "B3",
+   "name": "Nera",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "B5",
+   "name": "Diretta Stafal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "B6",
+   "name": "Delle Marmotte",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "B8",
+   "name": "FUN SLOPE Parte Alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "B9",
+   "name": "FUN SLOPE Parte Bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G10",
+   "name": "Chamois",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G11",
+   "name": "Collegamento Gabiet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G12",
+   "name": "Collegamento Ricka",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G13",
+   "name": "Seehorn",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G14",
+   "name": "Salati 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G3",
+   "name": "JOLANDA parte alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G3",
+   "name": "JOLANDA parte bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G4",
+   "name": "Jolanda 1",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G5",
+   "name": "Alpe Ricka",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G6",
+   "name": "Moos",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G7",
+   "name": "Salati",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G7A",
+   "name": "Salati Variante",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G8",
+   "name": "Salati 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "G9",
+   "name": "Snow Park Castore",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Gressoney – Stafal",
+   "conf": "high",
+   "source": "https://monterosaski.eu/snow-report/gressoney-lt"
+  },
+  {
+   "ref": "V1",
+   "name": "Alagna",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V11",
+   "name": "Baite",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V11A",
+   "name": "Baite Variante 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V11B",
+   "name": "Baite Variante 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V12",
+   "name": "Canalone",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V12A",
+   "name": "Canalone Variante",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V13",
+   "name": "Campo Scuola Wold",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V14",
+   "name": "Raccordo Cimalegna",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V15",
+   "name": "Campo Scuola Pianalunga",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V2",
+   "name": "Mullero",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V3",
+   "name": "Olen",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V4",
+   "name": "Cimalegna",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V4A",
+   "name": "Bodwitch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V4B",
+   "name": "Variante Bodwitch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V4C",
+   "name": "Variante Laghetti",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V6",
+   "name": "Mullero Competition",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V7",
+   "name": "Raccordo Competition",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  },
+  {
+   "ref": "V9",
+   "name": "Mullero Variante",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Alagna Valsesia",
+   "conf": "high",
+   "source": "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  }
+ ],
+ "notes": "Run tables of the per-resort snow reports (loaded by JavaScript; read in a browser): Champoluc-Frachey (C refs), Gressoney-La-Trinité = Stafal B refs + Gabiet G refs, Alagna (V refs). Colour from the site class apertura-impianti__difficult--blue/red/black. Satellite areas (Gressoney-Saint-Jean, Antagnod, Brusson, Champorcher, Alpe di Mera) left out. Left out: ski-touring itineraries marked \"Skialp\" (Colle Bettaforca, Colle Betta, Passo dei Salati) and MURMELTIER (ref SB, a sledge run; the Gressoney red counter 19 includes it, so the red count above is one too high for skiing). Includes Snow Park Castore (blue, G9), Fun Slope (B8/B9), school areas (Campo Scuola). Names converted from capitals to title case. No km figure published on monterosaski.eu."
+}

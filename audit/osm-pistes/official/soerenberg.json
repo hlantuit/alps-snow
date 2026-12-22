@@ -1,0 +1,254 @@
+{
+ "domain": "soerenberg",
+ "checked": "partial",
+ "why_not_full": "colour of 3 closed runs (3 Variante Wald, 6c, 7) not readable",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.siscontrol.ch/s088/sismap/soerenberg/2",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.soerenberg.ch/de/infos-service/bergbahnen/pistenplan",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "19",
+   "name": "Steinetli - Platz (Schwandhoger)",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Sörenberg Platz",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "9",
+   "name": "Dorfpiste",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "10",
+   "name": "Grossmutter",
+   "colour": "blue",
+   "length_m": 3700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "11",
+   "name": "Schönisei",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "8b",
+   "name": "AG 2 - Dorf",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "11c",
+   "name": "Schönisei",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "6",
+   "name": "Talabfahrt Rossweid",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Rothorn",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "4",
+   "name": "Hinterschwarzenegg - Steinetli (altes Trassee)",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "21",
+   "name": "Steinetli - Rossweid",
+   "colour": "red",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "1",
+   "name": "Sonnenpiste Eisee",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "4b",
+   "name": "Hinterschwarzenegg - Steinetli",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "5",
+   "name": "Hinterschwarzenegg - Steinetli (Fluepiste)",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "20",
+   "name": "Steinetli - Schwarzenegg",
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": null,
+   "name": "Hundsknubel - Schwarzenegg",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "2",
+   "name": "Eisee",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "22",
+   "name": "Rossweid - Steinetli",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "8",
+   "name": "Schwarzenegg - AG 2",
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "3",
+   "name": "Talabfahrt Rothorn",
+   "colour": "black",
+   "length_m": 4000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": "18",
+   "name": "Schwand - Platz",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2"
+  },
+  {
+   "ref": null,
+   "name": "Hundsknubel",
+   "colour": "black",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2",
+   "note": "\"Piste wird nicht maschinell präpariert\" (not groomed); drawn solid black"
+  },
+  {
+   "ref": "3",
+   "name": "Variante Wald",
+   "colour": null,
+   "length_m": 1200,
+   "sector": null,
+   "conf": "low",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2",
+   "note": "closed; colour not readable (label grey, no drawn line found)"
+  },
+  {
+   "ref": "6c",
+   "name": "Schwand - Dorf",
+   "colour": null,
+   "length_m": 1000,
+   "sector": null,
+   "conf": "low",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2",
+   "note": "closed; colour not readable (label grey, no drawn line found)"
+  },
+  {
+   "ref": "7",
+   "name": "Hüsili",
+   "colour": null,
+   "length_m": 500,
+   "sector": null,
+   "conf": "low",
+   "source": "https://www.siscontrol.ch/s088/sismap/soerenberg/2",
+   "note": "closed; colour not readable (label grey, no drawn line found)"
+  }
+ ],
+ "notes": "SISmap (siscontrol) of Sörenberg: name + length from each run's info panel, colour from the drawn line when selected (blue/red/black; dashed black = sledge/cross-country, excluded: Schlittelweg Rossweid-Dorf, Schlittelstrasse Schwand, Salwideli Loipe, \"30 Dorf - Schönenboden\" 8 km dashed). Ref 3 is used for both \"Talabfahrt Rothorn\" and \"Variante Wald\". No official km total found."
+}

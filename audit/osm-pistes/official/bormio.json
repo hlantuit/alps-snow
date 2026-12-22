@@ -1,0 +1,313 @@
+{
+ "domain": "bormio",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.bormioski.eu/info-impianti-e-piste/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.bormioski.eu/wp-content/uploads/2025/11/Mappa_2025.pdf",
+   "kind": "pdf_map",
+   "season": "2025-26",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 50,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Bormio ski area (probably Bormio 2000/3000 only; the status table also has an S. Colombano filter, so scope not certain)",
+  "source": "https://www.bormioski.eu/info-impianti-e-piste/",
+  "note": "\"Km di piste DISPONIBILI a Bormio: 30 di 50 totali\"; includes or excludes the 22 skiweg: not stated"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 10,
+  "red": 13,
+  "black": 7,
+  "skiroute": 0,
+  "source": "https://www.bormioski.eu/info-impianti-e-piste/",
+  "note": "\"30 piste (10 blu, 13 rosse, 7 nere), 22 skiweg (piste di collegamento)\", plus 1 snowpark, 1 funslope, 3 school areas"
+ },
+ "runs": [
+  {
+   "ref": "A1",
+   "name": "Stelvio",
+   "colour": "red",
+   "length_m": 750,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "A2",
+   "name": "Stelvio",
+   "colour": "black",
+   "length_m": 1098,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "A3",
+   "name": "Stelvio",
+   "colour": "black",
+   "length_m": 901,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "A4",
+   "name": "Stelvio",
+   "colour": "red",
+   "length_m": 572,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "B1",
+   "name": "Heaven 3000",
+   "colour": "red",
+   "length_m": 1834,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "B2",
+   "name": "Muro Heaven 3000",
+   "colour": "black",
+   "length_m": 372,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "C1",
+   "name": "Bimbi al Sole",
+   "colour": "red",
+   "length_m": 511,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "C2",
+   "name": "Bimbi al Sole",
+   "colour": "red",
+   "length_m": 709,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "C3",
+   "name": "Bimbi al Sole",
+   "colour": "red",
+   "length_m": 1532,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "D",
+   "name": "Cevedale",
+   "colour": "black",
+   "length_m": 489,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "E",
+   "name": "Ortles",
+   "colour": "blue",
+   "length_m": 697,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "F1",
+   "name": "Praimont",
+   "colour": "red",
+   "length_m": 336,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "F2",
+   "name": "Praimont",
+   "colour": "red",
+   "length_m": 1101,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "F3",
+   "name": "Praimont",
+   "colour": "red",
+   "length_m": 753,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "G",
+   "name": "Variante Praimont 1",
+   "colour": "blue",
+   "length_m": 502,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "H",
+   "name": "Variante Praimont 2",
+   "colour": "blue",
+   "length_m": 223,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "I",
+   "name": "Variante Praimont 3",
+   "colour": "red",
+   "length_m": 678,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "J",
+   "name": "S. Ambrogio",
+   "colour": "black",
+   "length_m": 495,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "K",
+   "name": "Muro Stella Alpina",
+   "colour": "black",
+   "length_m": 601,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "L",
+   "name": "Stella Alpina",
+   "colour": "red",
+   "length_m": 1008,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "M",
+   "name": "Betulle",
+   "colour": "black",
+   "length_m": 1283,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "N",
+   "name": "Panoramica",
+   "colour": "blue",
+   "length_m": 695,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "O",
+   "name": "La Rocca",
+   "colour": "blue",
+   "length_m": 868,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "Q",
+   "name": "Ermellini 1",
+   "colour": "blue",
+   "length_m": 566,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "R",
+   "name": "Ermellini 2",
+   "colour": "blue",
+   "length_m": 197,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "S",
+   "name": "Canalino Fontanalonga",
+   "colour": "red",
+   "length_m": 464,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "T",
+   "name": "Scoiattoli 1",
+   "colour": "blue",
+   "length_m": 366,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "U",
+   "name": "Scoiattoli 2",
+   "colour": "blue",
+   "length_m": 476,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "V",
+   "name": "Genziana",
+   "colour": "red",
+   "length_m": 1062,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  },
+  {
+   "ref": "W",
+   "name": "Bosco Basso",
+   "colour": "blue",
+   "length_m": 1408,
+   "sector": "Bormio 2000 – Cima Bianca",
+   "conf": "high",
+   "source": "https://www.bormioski.eu/info-impianti-e-piste/"
+  }
+ ],
+ "notes": "Run table of the live status page (filter \"Bormio\"; the S. Colombano rows, a separate ski area, left out). Same 30 lettered pieces as the run list on the official PDF map 2025 (A1-A4 Stelvio ... W Bosco Basso). The 30 entries match the official count exactly (10 blue / 13 red / 7 black); runs split into numbered pieces (A1-A4 Stelvio, C1-C3, F1-F3) are counted as separate runs by the resort. Lengths in m from the table (written with \".\" as thousands separator). The 22 skiweg (link paths), Snowpark The Jungle and Funslope Valbella are not named in the list and are left out."
+}

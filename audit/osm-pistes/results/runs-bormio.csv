@@ -1,0 +1,56 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Genziana,red,1474,,Genziana,V,red,1062,name,high,match,32488306 32488659 808149257 808149258 1108065657 1135776901
+Ortles,red,768,,Ortles,E,blue,697,name,high,colour differs,32488471
+Cevedale (ex Ferrari),black,538,,,,,,,,not on official source,32488472
+Praimont 1,red,330,no-difficulty,Variante Praimont 1,G,blue,502,name,high,colour differs,32488513 1133549298 1133554892
+Praimont 3,red,1160,,Variante Praimont 3,I,red,678,name,high,match,32488514 32488626
+Bimbi al Sole 3,red,2314,,Bimbi al Sole,C1,red,511,fuzzy,high,match,32488557 808149256 1135773930 1360977767 1360977768
+Stella Alpina 4,red,909,,Stella Alpina,L,red,1008,fuzzy,high,match,32488558
+Canalino Fontanalonga,red,505,,Canalino Fontanalonga,S,red,464,name,high,match,32488628
+Bosco Basso,blue,1524,,Bosco Basso,W,blue,1408,name,high,match,83629510
+Ermellini 1,blue,695,,Ermellini 1,Q,blue,566,name,high,match,94707548 393006698
+Stelvio 3,black,930,,Stelvio,A2,black,1098,fuzzy,high,match,99014981
+Muro Heaven 3000,black,613,,Muro Heaven 3000,B2,black,372,name,high,match,99016133
+Stella Alpina 3,red,542,,Stella Alpina,L,red,1008,fuzzy,high,match,99016134
+Skiweg Praimont - Rocca,red,409,,,,,,,,not on official source,122109172 1133993920
+Skiweg Palo 2,red,2192,,,,,,,,not on official source,122109202 1108120775 1133558112 1133559635
+Scoiattoli 1,blue,385,,Scoiattoli 1,T,blue,366,name,high,match,157911594
+Stelvio 1,red,775,,Stelvio,A1,red,750,fuzzy,high,match,758513277
+Stelvio 2,black,988,,Stelvio,A2,black,1098,fuzzy,high,match,758513278
+Betulle,black,1224,,Betulle,M,black,1283,name,high,match,767637488 767991975
+Heaven 3000,red,1237,,Heaven 3000,B1,red,1834,name,high,match,767637491 1133541564
+La Rocca,blue,922,,La Rocca,O,blue,868,name,high,match,808149255 1133559637 1134617860 1134966993 1360977773
+Skiweg Pagetta,red,415,,,,,,,,not on official source,808149259 1135774827
+Bimbi al Sole 1,red,162,,Bimbi al Sole,C1,red,511,fuzzy,high,match,1108120763 1133544513
+Scoiattoli 2,blue,434,,Scoiattoli 2,U,blue,476,name,high,match,1108125549 1135764523
+Stelvio 4,red,509,,Stelvio,A1,red,750,fuzzy,high,match,1132989165
+Stella Alpina 1,black,123,,Stella Alpina,L,red,1008,fuzzy,high,colour differs,1133526932
+Stella Alpina 1,black,37,,Stella Alpina,L,red,1008,fuzzy,high,colour differs,1133526934
+Stella Alpina 1,red,85,,Stella Alpina,L,red,1008,fuzzy,high,match,1133526935
+Heaven 3000,red,183,,Heaven 3000,B1,red,1834,name,high,match,1133544514
+Bimbi Al Sole 1,red,468,,Bimbi al Sole,C1,red,511,fuzzy,high,match,1133548193
+Bimbi al Sole 2,red,250,,Bimbi al Sole,C1,red,511,fuzzy,high,match,1133548194
+Skiweg Palo 2,red,74,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1133554888 1133554889
+Praimont 2,red,365,,Variante Praimont 2,H,blue,223,name,high,colour differs,1133554891
+Sant'Ambrogio 1,red,890,,,,,,,,not on official source,1133564661 1133890450 1133890453
+Sant'Ambrogio 2,red,35,,,,,,,,not on official source,1133931717
+Sant'Ambrogio 2,red,300,,,,,,,,not on official source,1133934154 1135286716 1135286717
+Ermellini 2,blue,374,,Ermellini 2,R,blue,197,name,high,match,1133935308 1360977766
+Skiweg Bormio,blue,345,,,,,,,,not on official source,1134970962
+Nevada,blue,233,,,,,,,,not on official source,1135764520 1135764522
+Campo Scuola Marmotta,blue,115,,,,,,,,not on official source,1135791968
+Campo Scuola Gipeto,blue,89,,,,,,,,not on official source,1135791970
+Stelvio 3,black,434,,Stelvio,A2,black,1098,fuzzy,high,match,1196009338
+Stella Alpina 1,red,60,,Stella Alpina,L,red,1008,fuzzy,high,match,1373332768
+Variante Praimont 1,blue,555,,Variante Praimont 1,G,blue,502,name,high,match,1592293562
+,,,,Stelvio,A3,black,901,base name,high,"official part, covered by one OSM run",
+,,,,Stelvio,A4,red,572,base name,high,"official part, covered by one OSM run",
+,,,,Bimbi al Sole,C2,red,709,base name,high,"official part, covered by one OSM run",
+,,,,Bimbi al Sole,C3,red,1532,base name,high,"official part, covered by one OSM run",
+,,,,Praimont,F1,red,336,base name,high,"official part, covered by one OSM run",
+,,,,Praimont,F2,red,1101,base name,high,"official part, covered by one OSM run",
+,,,,Praimont,F3,red,753,base name,high,"official part, covered by one OSM run",
+,,,,Cevedale,D,black,489,,high,"official, missing in our data",
+,,,,S. Ambrogio,J,black,495,,high,"official, missing in our data",
+,,,,Muro Stella Alpina,K,black,601,,high,"official, missing in our data",
+,,,,Panoramica,N,blue,695,,high,"official, missing in our data",

@@ -1,0 +1,258 @@
+{
+ "domain": "hochzeiger",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/hochzeiger/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.hochzeiger.com/de/skigebiet-hochzeiger.html",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 54,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.hochzeiger.com/de/skigebiet-hochzeiger.html",
+  "note": "\"54 km gefahren bzw. 40 km in Fall-Linie berechnet\" (54 km skied length, 40 km fall line). No split by colour."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 4,
+  "red": 12,
+  "black": 5,
+  "skiroute": 3,
+  "source": "https://winter.intermaps.com/hochzeiger/data?lang=en (counted)"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Familien-Abfahrt",
+   "colour": "blue",
+   "length_m": 4000,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "1a",
+   "name": "Familien-Abfahrt",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "FIS-Abfahrt",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "2a",
+   "name": "Tal-Abfahrt",
+   "colour": "red",
+   "length_m": 1100,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "3",
+   "name": "Benni Raich-Abfahrt",
+   "colour": "black",
+   "length_m": 4600,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "4",
+   "name": "Rotmoos-Abfahrt",
+   "colour": "black",
+   "length_m": 2200,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Kanonenrohr-Abfahrt",
+   "colour": "black",
+   "length_m": 2200,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "6",
+   "name": "Zollberg-Abfahrt",
+   "colour": "red",
+   "length_m": 1700,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "7",
+   "name": "Sechszeiger-Abfahrt",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "8",
+   "name": "Kalbenalm-Abfahrt",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "9",
+   "name": "Niederjöchl-Abfahrt",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Panorama-Abfahrt",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Zirben-Abfahrt",
+   "colour": "red",
+   "length_m": 3900,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Zirbenfall-Abfahrt",
+   "colour": "black",
+   "length_m": 1500,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "A",
+   "name": "Buckelpiste",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "B",
+   "name": "Hochzeigerloch",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "C",
+   "name": "Narrenkopf",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "1b",
+   "name": "Familien-Abfahrt",
+   "colour": "blue",
+   "length_m": 4500,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "1c",
+   "name": "Tal-Abfahrt",
+   "colour": "blue",
+   "length_m": 4900,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "2b",
+   "name": "Tal-Abfahrt",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "10a",
+   "name": "Panorama-Abfahrt",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "6a",
+   "name": "Zollberg-Abfahrt",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "9a",
+   "name": "Niederjöchl-Abfahrt",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  },
+  {
+   "ref": "12a",
+   "name": "Zirbenfall-Abfahrt",
+   "colour": "black",
+   "length_m": 500,
+   "sector": "Hochzeiger",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/hochzeiger/data?lang=en"
+  }
+ ],
+ "notes": "Intermaps feed of the resort map (linked from hochzeiger.com). Ski routes A, B, C have no length. Skipped (not runs): []"
+}

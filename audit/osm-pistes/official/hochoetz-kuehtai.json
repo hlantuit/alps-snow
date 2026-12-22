@@ -1,0 +1,556 @@
+{
+ "domain": "hochoetz-kuehtai",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 91.7,
+  "green": null,
+  "blue": 18.0,
+  "red": 57.4,
+  "black": 11.4,
+  "skiroute": 4.9,
+  "scope": "Region Oetz = Hochoetz + Kühtai (joint ski pass; not linked by lifts)",
+  "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+  "note": "Ötztal Tourismus live status (slopes card), totals by difficulty as published; total includes ski routes"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 13,
+  "red": 22,
+  "black": 9,
+  "skiroute": 8,
+  "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes (counted from the status list)"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Brunnenkopf Sued",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 1-Brunnenkopf Sued"
+  },
+  {
+   "ref": "2",
+   "name": "Brunnenkopf",
+   "colour": "red",
+   "length_m": 3600,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 2-Brunnenkopf"
+  },
+  {
+   "ref": "3",
+   "name": "Skiweg Mohrenkopf",
+   "colour": "blue",
+   "length_m": 1600,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 3-Skiweg Mohrenkopf"
+  },
+  {
+   "ref": "4",
+   "name": "Kuehtaile",
+   "colour": "red",
+   "length_m": 3600,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 4-Kuehtaile"
+  },
+  {
+   "ref": "5",
+   "name": "Mittelstationsabfahrt",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 5-Mittelstationsabfahrt"
+  },
+  {
+   "ref": "6",
+   "name": "Zirbenlift Sued",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 6-Zirbenlift Sued"
+  },
+  {
+   "ref": "7",
+   "name": "Skiweg Balbach Kuehtaile",
+   "colour": "blue",
+   "length_m": 4300,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 7-Skiweg Balbach Kuehtaile"
+  },
+  {
+   "ref": "8",
+   "name": "Mohrenkopf",
+   "colour": "black",
+   "length_m": 1300,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 8-Mohrenkopf"
+  },
+  {
+   "ref": "9",
+   "name": "Talabfahrt Ochsengarten",
+   "colour": "red",
+   "length_m": 4900,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 9-Talabfahrt Ochsengarten"
+  },
+  {
+   "ref": "10",
+   "name": "Balbach",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 10-Balbach"
+  },
+  {
+   "ref": "11",
+   "name": "Balbach Sued",
+   "colour": "blue",
+   "length_m": 5200,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 11-Balbach Sued"
+  },
+  {
+   "ref": "12",
+   "name": "Wetterkreuz",
+   "colour": "black",
+   "length_m": 1700,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 12-Wetterkreuz"
+  },
+  {
+   "ref": "13",
+   "name": "Wetterkreuz Familie",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 13-Wetterkreuz Familie"
+  },
+  {
+   "ref": "14",
+   "name": "Balbach-Ochsengarten",
+   "colour": "black",
+   "length_m": 1000,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Piste Nr 14-Balbach-Ochsengarten"
+  },
+  {
+   "ref": "1",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 800,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Skiroute 1"
+  },
+  {
+   "ref": "2",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 400,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Skiroute 2"
+  },
+  {
+   "ref": "3",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 200,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Skiroute 3"
+  },
+  {
+   "ref": "4",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 700,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Skiroute 4"
+  },
+  {
+   "ref": "5",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 400,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Skiroute 5"
+  },
+  {
+   "ref": "6",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 800,
+   "sector": "Hochoetz",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Skiroute 6"
+  },
+  {
+   "ref": "1",
+   "name": "HochAlter",
+   "colour": "red",
+   "length_m": 3200,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "1 HochAlter"
+  },
+  {
+   "ref": "2",
+   "name": "HochAlter",
+   "colour": "red",
+   "length_m": 2300,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "2 HochAlter"
+  },
+  {
+   "ref": "3",
+   "name": "HochAlter",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "3 HochAlter"
+  },
+  {
+   "ref": "4",
+   "name": "Gaiskogel",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "4 Gaiskogel"
+  },
+  {
+   "ref": "4a",
+   "name": "Gaiskogel",
+   "colour": "black",
+   "length_m": 200,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "4a Gaiskogel"
+  },
+  {
+   "ref": "5",
+   "name": "Gaiskogel",
+   "colour": "black",
+   "length_m": 1500,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "5 Gaiskogel"
+  },
+  {
+   "ref": "6",
+   "name": "Gaiskogel",
+   "colour": "black",
+   "length_m": 1500,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "6 Gaiskogel"
+  },
+  {
+   "ref": "7",
+   "name": "Wiesberg",
+   "colour": "black",
+   "length_m": 700,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "7 Wiesberg"
+  },
+  {
+   "ref": "8",
+   "name": "Wiesberg",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "8 Wiesberg"
+  },
+  {
+   "ref": "9",
+   "name": "Gaiskogel",
+   "colour": "red",
+   "length_m": 300,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "9 Gaiskogel"
+  },
+  {
+   "ref": "10",
+   "name": "DreiSeen",
+   "colour": "red",
+   "length_m": 5700,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "10 DreiSeen"
+  },
+  {
+   "ref": "10",
+   "name": "Wiesberg",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "10 Wiesberg"
+  },
+  {
+   "ref": "11",
+   "name": "Alpenrosen",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "11 Alpenrosen"
+  },
+  {
+   "ref": "12",
+   "name": "Alpenrosen",
+   "colour": "red",
+   "length_m": 4300,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "12 Alpenrosen"
+  },
+  {
+   "ref": "13",
+   "name": "HoheMut-Alpenrosen",
+   "colour": "red",
+   "length_m": 2600,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "13 HoheMut-Alpenrosen"
+  },
+  {
+   "ref": "14",
+   "name": "HoheMut",
+   "colour": "black",
+   "length_m": 1700,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "14 HoheMut"
+  },
+  {
+   "ref": "15",
+   "name": "KaiserBahn",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "15 KaiserBahn"
+  },
+  {
+   "ref": "16",
+   "name": "KaiserBahn",
+   "colour": "red",
+   "length_m": 3400,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "16 KaiserBahn"
+  },
+  {
+   "ref": "17",
+   "name": "Schwarzmoos",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "17 Schwarzmoos"
+  },
+  {
+   "ref": "18",
+   "name": "Schwarzmoos",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "18 Schwarzmoos"
+  },
+  {
+   "ref": null,
+   "name": "Kpark",
+   "colour": "red",
+   "length_m": 3200,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Kpark"
+  },
+  {
+   "ref": null,
+   "name": "KühTeppich-Übungshang",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "KühTeppich-Übungshang"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Loisl´s Schirm",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Skiweg Loisl´s Schirm"
+  },
+  {
+   "ref": null,
+   "name": "Sonnenlift-Übungshang",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Sonnenlift-Übungshang"
+  },
+  {
+   "ref": null,
+   "name": "Sonnenlift-Skiweg",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Sonnenlift-Skiweg"
+  },
+  {
+   "ref": null,
+   "name": "StartBahn-Skiweg",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "StartBahn-Skiweg"
+  },
+  {
+   "ref": null,
+   "name": "StartBahn-Übungshang Ost",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "StartBahn-Übungshang Ost"
+  },
+  {
+   "ref": null,
+   "name": "StartBahn-Übungshang West",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "StartBahn-Übungshang West"
+  },
+  {
+   "ref": "1",
+   "name": "Gaiskogel",
+   "colour": "skiroute",
+   "length_m": 1100,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Skiroute 1 Gaiskogel"
+  },
+  {
+   "ref": "2",
+   "name": "Hohe Mut",
+   "colour": "skiroute",
+   "length_m": 300,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Skiroute 2 Hohe Mut"
+  },
+  {
+   "ref": null,
+   "name": "WiesBerg-FreeStyle",
+   "colour": "black",
+   "length_m": 1800,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "WiesBerg-FreeStyle"
+  },
+  {
+   "ref": null,
+   "name": "Wunderteppich-Übungshang",
+   "colour": "blue",
+   "length_m": 100,
+   "sector": "Kühtai",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130507&card=slopes",
+   "official_title": "Wunderteppich-Übungshang"
+  }
+ ],
+ "notes": "Status list gives a ref, sometimes a name, colour and length per run. Hochoetz and Kühtai each number from 1: use sector with ref. Kühtai includes practice slopes and ski paths (Skiweg), a fun park \"Kpark\" (red) and \"WiesBerg-FreeStyle\" (black), kept as listed."
+}

@@ -1,0 +1,153 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Le Rouge,blue,913,,Rouge,,blue,,name,high,match,23153651 397808976 1136752807
+Lac,red,205,,,,,,,,not on official source,23153667
+Lac,blue,1165,,,,,,,,not on official source,23153669 23214323 23214324 256281778 1053563775
+Col Brunet,blue,245,,,,,,,,not on official source,23153688
+Tortin - Siviez,blue,2230,,Tortin-Siviez,,blue,,name,high,match,23153690
+Col Brunet,red,634,,,,,,,,not on official source,23153695 314117020 835512512 835512513 1359636852
+Combe,red,1107,,Combe,,red,,name,high,match,23153702 314117009 911831636
+Mont-Fort,black,1692,skiroute,Mont-Fort,,black,,name,high,match,23154700 911728620 913302980 1488507300
+Combe du Nord,red,1385,,Combe du Nord,,red,,name,high,match,23154708 213215500
+Nord,blue,683,,,,,,,,not on official source,23154711
+Gentianes - La Chaux,red,3892,,,,,,,,not on official source,23157562 23214320 354023416 354023421 354023423 446319346 446319353 446319371 696225604 911728621 973258502 973258503
+La Chaux,blue,1180,,Chaux,,blue,,name,high,match,23214318 911735423 1053564350 1455055836
+Medran,red,130,,Route de Médran,,blue,,name,high,colour differs,23214321
+Chassoure - Lacs,red,687,,,,,,,,not on official source,23214325
+Combatseline,red,1845,,Combatseline,,red,,name,high,match,24448708
+Mix,red,525,,,,,,,,not on official source,24448831
+Les Profs,black,995,,Piste des Profs,,black,,name,high,match,24448833
+Route des Planards,blue,1644,,Planards,,red,,name,high,colour differs,27356178
+Route des Ruinettes,blue,4825,,,,,,,,not on official source,27360607 28302786 28427815 29187887 444857282 694977330 911831630 912698203 1359845984 1412659819 1412659820 1412659822
+La Pasay FIS,black,1500,,,,,,,,not on official source,27416152 255543758 257010023
+Hattey,red,1085,,Hattey,,red,,name,high,match,28198917 28427264 28767894 30122144 444857248
+Grand Tsaï,red,874,,,,,,,,not on official source,28234450 28234451 51783733 913320064
+Moneyeu,blue,744,,,,,,,,not on official source,28234453 1410953761
+Pissevache,black,180,,,,,,,,not on official source,28234454
+Sur le Six,red,700,,,,,,,,not on official source,28234455
+La Pasay,black,618,,,,,,,,not on official source,28234728 28830975
+Moay,red,502,,,,,,,,not on official source,28234729 31141999 1101789758 1410957112
+Les Esserts,blue,379,,Esserts,,blue,,name,high,match,28283143
+Saxon,red,1427,,Saxon,,red,,name,high,match,28770272 910556926
+Esserts-Le Rouge,blue,465,,,,,,,,not on official source,28836907
+Chemin de Moay,blue,3643,,,,,,,,not on official source,28880868 130309764 1055020860 1055020861
+Moay,blue,337,,,,,,,,not on official source,28880869
+Greppon Blanc 1&2 sup.,red,1954,,,,,,,,not on official source,29272083 49840091 1571169682
+Crêtes,red,410,,Les Crêtes,,black,,name,high,colour differs,29288692
+Les Chottes,red,2283,,Les Chottes,,red,,name,high,match,29288955 31153993 49837485 49837487 49837796
+Route de la Croix de Coeur,blue,2368,,,,,,,,not on official source,30077405 910556929
+Fontanet,red,695,,Fontanet,,red,,name,high,match,30121241 354023428
+Clambin,blue,1034,skiroute,Clambin,,skiroute,,name,high,"official ski route, we count a piste",30121810
+La Joc,blue,1193,,JOC,,blue,,name,high,match,31153958
+Greppon Blanc 1&2 inf.,red,2754,,,,,,,,not on official source,31154000 31154017 1571169099 1578280335 1578280337
+Greppon Blanc 3,black,408,,,,,,,,not on official source,31154001
+Variante Pracondu,blue,722,,Variante Pracondu,,blue,,name,high,match,31721391
+Grande Jean-Pierre,red,2119,,,,,,,,not on official source,31721392
+L'Etherolla,black,1590,,Ethérolla,,black,,name,high,match,31727569
+Trabanta,blue,1787,,Trabanta,,blue,,name,high,match,31728088 49838649 49908461 49914652 164815003 544530679 544535247
+Cœur inférieur,red,1175,,Cœur inférieur,,red,,name,high,match,37606347 40891592
+Greppon Blanc 1&2 sup.,black,705,,,,,,,,not on official source,39525794
+Plan du Fou - Siviez,red,2672,,Plan du Fou - Siviez,,red,,name,high,match,40370384 49965184 765822401 912693093
+Bambino,blue,248,,Bambino,,blue,,name,high,match,40370388 74118461
+Altiport,blue,2378,,,,,,,,not on official source,40891595 1366026471 1366032702
+Col,red,500,,,,,,,,not on official source,40892546
+Attelas,red,2570,,Attelas,,red,,name,high,match,40892547 911831628 911831640 911831641 911831644 911831646 912694616 912695019 1359813772
+Pissevache,red,630,,,,,,,,not on official source,42981923
+Les Moulins,blue,310,,Moulins,,blue,,name,high,match,47001958
+Les Mayens,red,2615,,Les Mayens,,red,,name,high,match,49837007 49837019 49913451 74118405 267831679
+Tsa,blue,2137,,Tsa,,red,,name,high,colour differs,49837235
+Tsa,red,1419,,Tsa,,red,,name,high,match,49837375 49837398
+La Meina,red,923,,La Meina,,red,,name,high,match,49838211
+Les Drus,blue,434,,Les Drus,,blue,,name,high,match,49908389 544535248
+Trabanta,blue,500,,Trabanta,,blue,,name,high,match,49914607
+Piccolo,blue,30,,Piccolo,,blue,,name,high,match,49914728
+Cheminée,red,1060,,Cheminée,,red,,name,high,match,68710480
+Route de Balavaux,red,437,,,,,,,,not on official source,70451907 912543977
+Piste de l'Ours,red,2165,,Piste de l'Ours,,red,,name,high,match,74118451
+Chemin de Clambin,blue,532,skiroute,,,,,,,not on official source (skiroute in OSM),114439028
+Gentianes,red,462,,Gentianes,,red,,name,high,match,135754699
+Greppon Blanc 1&2 sup.,red,634,,,,,,,,not on official source,144003893
+Alpage,red,194,,L'Alpage,,blue,,name,high,colour differs,147632057
+Tracouet - Prarion,red,1327,,Tracouet - Prarion,,red,,name,high,match,149737724 912543980 912543982
+Les Masses,red,1595,,Les Masses,,red,,name,high,match,164815006
+Cœur supérieur,blue,810,,Cœur supérieur,,red,,name,high,colour differs,213213219
+Chemin de Daboné,blue,367,,,,,,,,not on official source,225824356 397808978 397808979
+Variante Pracondu,blue,530,,Variante Pracondu,,blue,,name,high,match,231704350 912543993 912693094
+Fontanet,red,418,,Fontanet,,red,,name,high,match,239184143 444857249
+La Pasay,red,444,,,,,,,,not on official source,255543780
+Moneyeu,blue,1810,,,,,,,,not on official source,255543782 1410955442
+FIS,black,3099,,,,,,,,not on official source,256281779 1359845983
+Pissevache,red,790,,,,,,,,not on official source,256810884
+Pissevache,red,189,,,,,,,,not on official source,257010030
+La Dent,blue,692,,La Dent,,blue,,name,high,match,263316707 912543960 912543984
+La Nationale,red,1183,,La Nationale,,red,,name,high,match,263316709 912543957 912543964 912543973 912543975
+Route de Pracondu,blue,187,,Variante Pracondu,,blue,,name,high,match,270064634
+Les Esserts,red,1154,,Esserts,,blue,,name,high,colour differs,303590047
+Gentianes-Tortin,red,85,,Gentianes-Tortin,,skiroute,,name,high,"official ski route, we count a piste",316835946 446319375
+Novelly,red,455,,Novelly,,red,,name,high,match,334203363
+Theytaz 2,red,978,,Theytaz 2,,red,,name,high,match,544535241 544535242
+Trabanta,red,235,,Trabanta,,blue,,name,high,colour differs,544535243
+Muraz,red,1049,,Muraz,,red,,name,high,match,544535244 1029551863
+Les Crêtes,black,675,,Les Crêtes,,black,,name,high,match,544535245
+Plan du Fou - Fontaines - Prarion,black,1975,,,,,,,,not on official source,683587711
+Plan du Fou - Fontaines,black,129,,Plan du Fou – Fontaines,,black,,name,high,match,761801229 912543979
+Fontaines - Prarion,black,162,,Fontaines - Prarion,,black,,name,high,match,761801234
+Cœur supérieur,red,748,,Cœur supérieur,,red,,name,high,match,910556930
+Bleue à Fernand,blue,1590,,Bleue à Fernand,,blue,,name,high,match,911735420
+Greppon Blanc 1&2 sup.,black,629,,,,,,,,not on official source,911838593
+Tortin,blue,33,,,,,,,,not on official source,911838598
+Alpage,blue,1175,,L'Alpage,,blue,,name,high,match,912543972
+Tracouet - Prarion,red,54,,Tracouet - Prarion,,red,,name,high,match,912543978
+Petite Jean-Pierre,blue,294,,,,,,,,not on official source,912543986
+Petit Vallon,blue,418,,Petit Vallon,,blue,,name,high,match,1029551864 1155973769
+Les Masses,black,185,,Les Masses,,red,,name,high,colour differs,1029551865
+Piccolo,blue,282,,Piccolo,,blue,,name,high,match,1029551868
+Slow Vallon,blue,63,,,,,,,,not on official source,1029551869 1155973770
+Baby-Jorasse,blue,119,,,,,,,,not on official source,1041104675
+Grands Creux,blue,735,,Grand Creux,,blue,,fuzzy,high,match,1136826661
+Les Drus,red,363,,Les Drus,,blue,,name,high,colour differs,1155973768
+Snowpark,blue,813,,,,,,,,not on official source,1155973771 1155973772
+Jean Blanc (itineraire),red,1920,skiroute,,,,,,,not on official source (skiroute in OSM),1375779129 1519056896 1519056897 1519056898 1578280900
+Moneyeu,blue,43,,,,,,,,not on official source,1410955440
+,,,,Chaux,,red,,base name,high,"official part, covered by one OSM run",
+,,,,FIS - inférieure,,black,,base name,high,"official part, covered by one OSM run",
+,,,,FIS - supérieure,,black,,base name,high,"official part, covered by one OSM run",
+,,,,Greppon Blanc piste de liaison,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Plan du Fou - Les Fontaines,,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Chassoure-Tortin,,skiroute,,,high,"official, missing in our data",
+,,,,Col des Mines,,skiroute,,,high,"official, missing in our data",
+,,,,Etiértses,,blue,,,high,"official, missing in our data",
+,,,,FIS - intermédiaire,,black,,,high,"official, missing in our data",
+,,,,Lacs,,blue,,,high,"official, missing in our data",
+,,,,Lacs,,red,,,high,"official, missing in our data",
+,,,,Lacs,,black,,,high,"official, missing in our data",
+,,,,Lacs II,,red,,,high,"official, missing in our data",
+,,,,Mont-Gelé-Chaux,,skiroute,,,high,"official, missing in our data",
+,,,,Mont-Gelé-Tortin (Grande Journée),,skiroute,,,high,"official, missing in our data",
+,,,,Tsarbonné,,red,,,high,"official, missing in our data",
+,,,,Vallon d'Arbi,,skiroute,,,high,"official, missing in our data",
+,,,,Croix de coeur - Planards,,blue,,,high,"official, missing in our data",
+,,,,Etablons,,red,,,high,"official, missing in our data",
+,,,,Planards-Carrefour,,blue,,,high,"official, missing in our data",
+,,,,Planards-Esserts,,red,,,high,"official, missing in our data",
+,,,,Route du Marteau,,blue,,,high,"official, missing in our data",
+,,,,Sud,,red,,,high,"official, missing in our data",
+,,,,Taillay,,blue,,,high,"official, missing in our data",
+,,,,Tournelle,,red,,,high,"official, missing in our data",
+,,,,Baby-lift Siviez,,blue,,,high,"official, missing in our data",
+,,,,Cabane,,red,,,high,"official, missing in our data",
+,,,,Gentianes téléski,,red,,,high,"official, missing in our data",
+,,,,"Greppon Blanc piste de téléskis, partie inférieure (III)",,red,,,high,"official, missing in our data",
+,,,,"Greppon Blanc, piste des téléskis, partie supérieure (I et II)",,black,,,high,"official, missing in our data",
+,,,,"Greppon Blanc, piste du télésiège (III)",,black,,,high,"official, missing in our data",
+,,,,Inalpe,,blue,,,high,"official, missing in our data",
+,,,,Jean-Pierre-rouge,,red,,,high,"official, missing in our data",
+,,,,L'Eteygeon,,skiroute,,,high,"official, missing in our data",
+,,,,La Jean-Pierre,,blue,,,high,"official, missing in our data",
+,,,,La petite Combe,,skiroute,,,high,"official, missing in our data",
+,,,,Matze,,red,,,high,"official, missing in our data",
+,,,,Patiefray,,red,,,high,"official, missing in our data",
+,,,,Siviez,,red,,,high,"official, missing in our data",
+,,,,Tapis roulant Tracouet,,blue,,,high,"official, missing in our data",
+,,,,Theytaz 1 ( Slow zone),,blue,,,high,"official, missing in our data",
+,,,,Tracouet - bas de piste,,red,,,high,"official, missing in our data",
+,,,,Tracouet - Hte Nendaz par Alpage,,red,,,high,"official, missing in our data",

@@ -1,0 +1,928 @@
+{
+ "domain": "ischgl",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/silvretta_arena/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.ischgl.com/en/winter/silvretta-arena",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 239,
+  "green": null,
+  "blue": 47,
+  "red": 140,
+  "black": 47,
+  "skiroute": null,
+  "scope": "whole Silvretta Arena Ischgl/Samnaun (AT + CH sides)",
+  "source": "https://www.ischgl.com/en/winter/silvretta-arena",
+  "note": "\"239 kilometres of groomed ski runs\"; categories 47 km blue, 140 km red, 47 km black (sum 234). Ski routes not given."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 20,
+  "red": 41,
+  "black": 17,
+  "skiroute": 10,
+  "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope (counted)"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Idalp - middle station Silvrettabahn A1",
+   "colour": "red",
+   "length_m": 17000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "1",
+   "name": "middle station Silvrettabahn A1 - Ischgl",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "1a",
+   "name": "valley run - Pardatschgrat",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "2",
+   "name": "Idalp - Höllboden",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "2a",
+   "name": "Idalp - Nachtweide valley",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "2b",
+   "name": "ideal for beginners",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "3",
+   "name": "Idalp - middle station Fimba",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "4",
+   "name": "F1 mountain - middle station A2",
+   "colour": "black",
+   "length_m": 5000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "5",
+   "name": "Pardatschgrat Westabf. - middlestation A2",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "4a",
+   "name": "Velilleckbahn mountain - Velilleckbahn valley",
+   "colour": "black",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "5a",
+   "name": "Pardatschgrat",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "6",
+   "name": "Pardatschgrat - Idalp",
+   "colour": "blue",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "6a",
+   "name": "Pardatschgrat - Velill",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "7",
+   "name": "Velilltal - Velilleckbahn valley",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "7a",
+   "name": "Velilleckbahn valley - Pardatschgrat valley",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "8",
+   "name": "Velillbahn mountain - Idalp",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "10",
+   "name": "Flimjoch - Idalp",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "11",
+   "name": "Idjoch - Idalp",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "12",
+   "name": "Idjoch - Höllboden",
+   "colour": "red",
+   "length_m": 8000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "13",
+   "name": "Greitspitze - Idalp",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "13",
+   "name": "start piste eleven",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "14",
+   "name": "Greitspitze - Idjoch",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "14a",
+   "name": "Greitspitz - Höllkar",
+   "colour": "black",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "14b",
+   "name": "Greitspitze - Höllkar",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "15",
+   "name": "Greitspitze - Höllkar",
+   "colour": "black",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "20",
+   "name": "Palinkopf - Palinkopfbahn valley",
+   "colour": "black",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "21",
+   "name": "Zeblasbahn mountain- Zeblasbahn valley",
+   "colour": "black",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "22",
+   "name": "Palinkopf - Palinkopfbahn valley",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "23",
+   "name": "Palinkopf valley - Höllboden",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "24",
+   "name": "Höllkarbahn mountain - Höllkarbahn valley",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "25",
+   "name": "Sassgalun - Höllboden",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "30",
+   "name": "Sassgalun - Paznauner Thaya",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "31",
+   "name": "Sassgalun - Paznauner Thaya",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "32",
+   "name": "Höllspitz - Restaurant Schwarzwand",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "33",
+   "name": "Palinkopf - Paznauner Thaya",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "34",
+   "name": "Bodenalpbahn Bergstation - Paznauner Thaya",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "34",
+   "name": "Höllspitz - Bodenalpbahn Bergstation",
+   "colour": "black",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "35",
+   "name": "Höllspitz - Paznauner Thaya",
+   "colour": "black",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "36",
+   "name": "Paznauner Thaya - Bodenalp",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "37",
+   "name": "Bodenalpbahn mountain - A3 middle station",
+   "colour": "red",
+   "length_m": 9000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "38",
+   "name": "Höllspitzbahn mountain - Gampen",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "40",
+   "name": "Palinkopf - Gampenalp",
+   "colour": "red",
+   "length_m": 8000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "40a",
+   "name": "Palinkopf - Gampenalp",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "40b",
+   "name": "Gampenbahn valley - Bodenalpe",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "40c",
+   "name": "Gampenalp",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "60",
+   "name": "Alp Trida - Samnaun Compatsch",
+   "colour": "blue",
+   "length_m": 7000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "62",
+   "name": "Viderjoch - Alp Trida",
+   "colour": "blue",
+   "length_m": 4000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "62b",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "63",
+   "name": "Idjoch - Alp Trida",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "64",
+   "name": "Idjoch - Alp Trida Eck",
+   "colour": "blue",
+   "length_m": 4000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "65",
+   "name": "Visnitzbahn mountain - Alp Trida",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "66",
+   "name": "Visnitzbahn mountain - Mullerbahn mountain",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "67",
+   "name": "Mullerbahn mountain - Alp Trida",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "68",
+   "name": "Muller mountain - Muller valley",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "68a",
+   "name": "Muller mountain - Muller valley",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "69",
+   "name": "Alp Trida Eck - Alp Trida",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "69a",
+   "name": "Alp Trida Eck - Alp Trida",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "69b",
+   "name": "Alp Trida Eck - Alp Trida",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "70",
+   "name": "Greitspitze - Salaas",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "71",
+   "name": "Viderjochbahn mountain - Alp Trida Eck",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "72",
+   "name": "Greitspitze - 72a",
+   "colour": "black",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "72a",
+   "name": "Idjoch - Alp Trida Eck",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "76",
+   "name": "Grivaleabahn mountain - Gravaleabahn valley",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "80",
+   "name": "piste to samnaun village",
+   "colour": "red",
+   "length_m": 10000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "80a",
+   "name": "Samnaun valley – valley station Ravaisch",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "80c",
+   "name": null,
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "80b",
+   "name": "Samnaun Dorf – Talstation Ravaisch",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": null,
+   "name": "Mathon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": null,
+   "name": "Musella",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "3a",
+   "name": "Idalp - middle station A3",
+   "colour": "skiroute",
+   "length_m": 2000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "D. route"
+  },
+  {
+   "ref": "7a",
+   "name": "Velill valley",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "9",
+   "name": "Flimjoch Mountain - Idalp",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "D. route"
+  },
+  {
+   "ref": "12a",
+   "name": "Idjoch - Höllkar",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "14c",
+   "name": "Greitspitze - Höllkar",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "26",
+   "name": "Höllkar",
+   "colour": "skiroute",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "D. route"
+  },
+  {
+   "ref": "26a",
+   "name": "Höllkar",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "D. route"
+  },
+  {
+   "ref": "39",
+   "name": "Palinkopf - Gampenalp",
+   "colour": "skiroute",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "40a",
+   "name": "Gampenalp",
+   "colour": "skiroute",
+   "length_m": 3000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "41",
+   "name": "Palinkopf - Piz Val Gronda Tal",
+   "colour": "black",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "41",
+   "name": "Palinkopf - Piz Val Gronda Tal",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "42",
+   "name": "Piz Val Gronda Bergstation - Piz Val Gronda Talstation",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "42",
+   "name": "Val Gronda mountain- Val Gronda valley",
+   "colour": "skiroute",
+   "length_m": 4000,
+   "sector": "Ischgl – Idalp",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "61",
+   "name": "Grivaleabahn valley - Samnaun Compatsch",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "62a",
+   "name": "Viderjoch - Alp Trida",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "65a",
+   "name": "Visnitzbahn mountain - Alp Trida",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "68b",
+   "name": "Muller mountain station - Alp Trida",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "70a",
+   "name": "Greitspitze - Alp Trida Eck",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "81",
+   "name": "Zeblasbahn mountain - Samnaun",
+   "colour": "black",
+   "length_m": 4000,
+   "sector": "Samnaun",
+   "conf": "high",
+   "source": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=slope",
+   "type_label": "Difficult"
+  }
+ ],
+ "notes": "Run list from the TVB Paznaun-Ischgl open-facilities page (88 entries: E/M/S letters = easy/medium/difficult; \"E. route\" and \"D. route\" = ski routes, kept as type_label). Lengths from the Intermaps feed of the same map (joined by its id): rounded to whole km, and run 1 \"Idalp - middle station\" is given 17 km, clearly not a single run length. Sector from numbering: 60-81 = Samnaun (CH), others Ischgl; Mathon and Musella (beginner areas, no ref) sector unknown. Duplicated refs (1, 13, 34, 41, 42, 7a, 40a) are distinct entries on the official list."
+}

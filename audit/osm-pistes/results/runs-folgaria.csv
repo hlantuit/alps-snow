@@ -1,0 +1,94 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Avez del Prinzep,black,1403,,Avez del Prinzep,16,black,2300,name,high,match,24987937
+Pra Grant,red,414,,Pragrant,11,red,1600,ref,high,match,50364566
+Slalom Toll,red,664,,Slalom Toll,13,red,1720,name,high,match,50364568
+Pra Grant,red,772,,Pragrant,11,red,1600,ref,high,match,50364579
+Cima Spill,red,483,,Fondo Piccolo 4,15,red,520,ref,high,match,50823788
+Cargaore,blue,497,,Cargaore,17,blue,860,name,high,match,50823791
+Collegamento Fondo Piccolo-Fondo Grande,blue,1215,,Fondo Piccolo - Fondo Grande,14b,blue,1200,ref,high,match,50823793 753260224 753260225
+Salizzona,red,930,,Salizzona,8,red,1000,name,high,match,50824057
+Ust,red,687,,Ust,10,red,1900,name,high,match,96579228
+Bertoldi,blue,225,,Bertoldi,7,blue,1300,name,high,match,96579231
+Le Stock,blue,1440,,Le Stock,6,blue,2200,name,high,match,96579232
+Tablat,red,952,,Tablat,5,red,1850,name,high,match,96579233
+Sonneck,blue,433,,Sonneck,8,blue,1100,name,high,match,96579235
+Skiweg Nannufaro,blue,83,,Nannufaro - skiweg collegamento,15,blue,500,ref,high,match,96693485
+Cengio Rosso,red,1130,,Cengio Rosso,18,red,1000,name,high,match,96821946 226563619
+Trugalait,red,849,,Trugalait,16,red,500,name,high,match,96821947 258608507 1365099365
+Passo Coe,blue,1172,,Passo Coe,19,blue,1350,name,high,match,96823316
+Larici,red,868,,Larici,29,red,580,name,high,match,96883647
+Fiorentini,red,619,,Fiorentini,30,red,700,name,high,match,96883651
+Dosso del gallo,red,1808,,,,,,,,not on official source,96883660
+Stella d'Italia,blue,1515,,Stella d'Italia,5,blue,1620,name,high,match,96887649
+Collegamento Mora-Costa,blue,1700,,Mora-Costa,1b,blue,2830,ref,high,match,96887650
+Panoramica,blue,935,,Panoramica,9,red,2500,name,high,colour differs,96887651
+Maso Spilzi,blue,1855,,Maso Spilzi,1,blue,2020,name,high,match,96887652
+Ortesino,red,1032,,Ortesino,4,red,1100,name,high,match,96887654
+Collegamento Mora-Ortesino,blue,1117,,Mora-Ortesino,1c,blue,1400,ref,high,match,96887656
+Francolini,red,2033,,Francolini,6,red,3200,name,high,match,96887657
+Baby Fondo Grande,blue,270,,Baby Fondo Grande,7,blue,240,name,high,match,96887658
+Martinella Nord,black,960,,Martinella Nord,10,black,1100,name,high,match,97158610 327412034
+Collegamento Fondo Grande-Fondo Piccolo,blue,785,,Sommo Alto - Fondo Piccolo,9b,blue,1440,ref,high,match,97177046
+Dosso della Madonna 2,red,260,,Dosso della Madonna II,3,red,250,ref,high,match,97177173
+Vezzena,blue,937,,Vezzena,22,blue,1500,name,high,match,103308853
+Collegamento Martinella-Fondo Piccolo,blue,1598,,Martinella - Fondo Piccolo,14a,blue,1600,ref,high,match,128666993
+Serrada,blue,2762,,Serrada,12,blue,2640,name,high,match,128666994
+Rivetta,red,572,,Rivetta,18,red,1550,name,high,match,181514508
+Torion,blue,1408,,Torion,17,blue,3400,name,high,match,181770817
+Pioverna,red,1260,,Pioverna,25,red,1350,name,high,match,182261361
+Rives Rosso,red,1940,,,,,,,,not on official source,182261363
+Baby Coe,blue,168,,Skiweg Coe - Piovernetta,23d,blue,760,ref,high,match,182261368
+Termental,blue,1022,,Termental,24,blue,1000,name,high,match,182261369
+Leite,red,600,,Leite,23c,red,600,name,high,match,211959294
+Variante Rainer,black,174,,Variante Rainer,22,black,1270,name,high,match,226726733
+Skiweg Costa D'Agra,blue,1355,,Skiweg Costa d'Agra,25b,blue,950,name,high,match,258608506
+Variante Tre Sassi,blue,659,,Variante Tre Sassi,27b,blue,650,name,high,match,262016851
+Stella d'Italia facile,blue,590,,Stella d'Italia facile,5b,blue,1710,name,high,match,262016853
+Le Cogole,blue,1210,,Le Cogole,11,blue,2100,name,high,match,278003886
+Baby,blue,175,,,,,,,,not on official source,278118272
+Skiweg Laghetto,blue,308,,Laghetto - skiweg collegamento,12,blue,900,ref,high,match,278118274
+Lait primi passi 1-2,blue,50,,Campo Scuola Basson,20,blue,300,ref,high,match,278118276
+Skiweg Vivaio,blue,400,,Vivaio - skiweg collegamento,13,blue,1700,ref,high,match,278118280
+Skiweg Vivaio,blue,113,,Vivaio - skiweg collegamento,13,blue,1700,ref,high,match,278118281
+Collegamento,blue,644,,,,,,,,not on official source,327412033 1365099370
+Tre Sassi,black,249,,Tre Sassi,27,black,450,name,high,match,752309589
+Fratelle,blue,1114,,Fratelle,19,blue,1800,name,high,match,1021989350
+Le Cogole,blue,169,,Le Cogole,11,blue,2100,name,high,match,1021989352
+Baby Costa,blue,160,,,,,,,,not on official source,1105237472
+Campo Scuola Fondo Grande,blue,85,,,,,,,,not on official source,1105237476
+Prack,blue,545,,Prack,9,blue,1150,name,high,match,1134821369
+Dosso della Madonna 1,blue,759,,Dosso della Madonna I,2,blue,780,ref,high,match,1267916038
+Pioverna,blue,105,,Pioverna,25,red,1350,name,high,colour differs,1333763349
+Skiweg Ninfea,blue,338,,Ninfea - skiweg collegamento,14,blue,800,ref,high,match,1482455857
+,,,,Rainer,21,red,1900,base name,high,"official part, covered by one OSM run",
+,,,,Cargaore Variante,17b,red,860,base name,high,"official part, covered by one OSM run",
+,,,,Campo Scuola Costa,2b,blue,180,,high,"official, missing in our data",
+,,,,Sommo Alto - Ortesino,5c,red,2500,,high,"official, missing in our data",
+,,,,Primi Passi Fondo Grande,7b,blue,120,,high,"official, missing in our data",
+,,,,Agonistica,10b,black,1100,,high,"official, missing in our data",
+,,,,Martinella Nord facile,10c,blue,2900,,high,"official, missing in our data",
+,,,,Coston - Fiorentini,31,red,2000,,high,"official, missing in our data",
+,,,,Primi Passi Coston,28b,blue,30,,high,"official, missing in our data",
+,,,,Coston,28,red,1900,,high,"official, missing in our data",
+,,,,Costa d'Agra - Piovernetta,26c,red,1950,,high,"official, missing in our data",
+,,,,Val delle Lanze facile,26b,blue,2180,,high,"official, missing in our data",
+,,,,Val delle Lanze,26,red,2100,,high,"official, missing in our data",
+,,,,Termental Coe,24d,blue,510,,high,"official, missing in our data",
+,,,,Plaut - Bus de la Nef,23b,blue,1570,,high,"official, missing in our data",
+,,,,Plaut,23,blue,620,,high,"official, missing in our data",
+,,,,Primi Passi Fondo Piccolo,20b,blue,100,,high,"official, missing in our data",
+,,,,Cengio Rosso facile,18c,blue,430,,high,"official, missing in our data",
+,,,,Cargaore facile,17c,blue,1150,,high,"official, missing in our data",
+,,,,Trugalait Cengio,16c,red,860,,high,"official, missing in our data",
+,,,,Trugalait facile,16b,blue,650,,high,"official, missing in our data",
+,,,,Cima Spill - Fondo Grande,15d,red,1720,,high,"official, missing in our data",
+,,,,Cima Spill - Fondo Piccolo,15c,red,810,,high,"official, missing in our data",
+,,,,Fondo Piccolo 4 Facile,15b,blue,980,,high,"official, missing in our data",
+,,,,Campo Scuola Martinella,12c,blue,330,,high,"official, missing in our data",
+,,,,Campo Scuola Serrada,12b,blue,120,,high,"official, missing in our data",
+,,,,Campo Scuola Coe,24c,blue,300,,high,"official, missing in our data",
+,,,,Boarder Cross Coe,24b,red,700,,high,"official, missing in our data",
+,,,,Baby Fondo Piccolo,20,blue,230,,high,"official, missing in our data",
+,,,,Vesan Primi Passi,23,blue,50,,high,"official, missing in our data",
+,,,,Cisk 1-2,2,blue,300,,high,"official, missing in our data",
+,,,,Masador 1-2,1,blue,700,,high,"official, missing in our data",

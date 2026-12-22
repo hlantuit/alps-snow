@@ -1,0 +1,113 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Jandri 5,blue,1258,,JANDRI 5,,blue,,name,high,match,23425166 1421709523 1421709529 1421709537 1421709550
+Jandri 4,blue,2764,,JANDRI 4,,blue,,name,high,match,23425167 487854443 660937154 1421709483 1421709511 1421709513 1421709514 1421709515 1421709517 1421709518
+Ecrins,blue,1160,,ECRINS,,blue,,name,high,match,23425168 1421709556 1421709557
+Funiculaire 1,blue,602,,FUNICULAIRE 1,,blue,,name,high,match,23425170 1421709521 1421765183
+Mura,blue,1567,,MURA,,blue,,name,high,match,23425173 1338591179 1421709516 1421709520 1421709551 1421709555
+Breche,red,1428,,BRECHE,,red,,name,high,match,23425183 48429028 1421709508 1421709509
+Lac Noir,blue,1273,,LAC NOIR,,blue,,name,high,match,23425337 660937158 1421709482
+Jandri 2,blue,2879,no-difficulty,JANDRI 2,,blue,,name,high,match,23425342 644382965 644393970 1421709577 1421709578 1421709583 1421709584 1421709585 1421709586 1421709587 1421709588 1421709591
+Bellecombe 3,blue,670,,BELLECOMBE 3,,blue,,name,high,match,23425343 1421709493
+Cote Rouge,red,347,,COTE ROUGE,,red,,name,high,match,30483259
+Acces Lauze,blue,189,,ACCES LAUZE,,blue,,name,high,match,30483266
+Puy Salié,blue,437,,PUY SALIÉ,,blue,,name,high,match,30483269
+Lac Mantel,red,480,,LAC MANTEL,,red,,name,high,match,30483280
+Envers,blue,552,,ENVERS,,blue,,name,high,match,30483298 660937157 1421709491
+Bellecombe 2,blue,949,,BELLECOMBE 2,,blue,,name,high,match,30483313 487854440 1421709492 1421709495 1421709496 1421709497 1421709613
+Bellecombe 5,black,1334,no-difficulty,BELLECOMBE 5,,black,,name,high,match,30483317 30483333 644381160 644381166 644382187 1057093222 1421709494 1421709582
+Sautet,blue,1180,,SAUTET,,blue,,name,high,match,30483319 1421709503 1421709572 1421709574 1421709576 1421709581
+Fee,red,1333,,FEE,,red,,name,high,match,30483325 1421709568 1421709570
+Vallons du Diable,red,2685,,VALLONS DU DIABLE,,red,,name,high,match,30483335 643786947 660937147
+Valentin,black,1605,no-difficulty,VALENTIN,,black,,name,high,match,30483348 219397413 219409064 1056902539 1421995389 1421995390
+Thuit 4,black,293,skiroute,THUIT 4,,black,,name,high,match,30483356 44625697 1421709605 1421709608
+Thuit 2,blue,1269,,THUIT 2,,blue,,name,high,match,30483358 1421709590 1421709592 1421709593 1421709595 1421709596
+Bellecombe 1,blue,1138,,BELLECOMBE 1,,blue,,name,high,match,30483359 644393971
+Mont de Lans,red,1225,,MONT DE LANS,,red,,name,high,match,30483380
+Acces Petite Aiguille,blue,888,abandoned,ACCES PETITE AIGUILLE,,blue,,name,high,match,30483391 238496602
+Cote,blue,1003,no-difficulty,COTE,,blue,,name,high,match,30483399 30483401 627777396
+Vallee Blanche,green,2315,no-difficulty,VALLEE BLANCHE,,green,,name,high,match,30483419 627777395 1247722742 1247722743 1247722744 1247723470 1247723471 1263598194 1263598195
+Vallee Blanche 1,blue,2944,no-difficulty,VALLEE BLANCHE 1,,blue,,name,high,match,30483423 644455236 1091761937 1091767772
+Super Venosc,blue,859,no-difficulty,SUPER VENOSC,,blue,,name,high,match,30483456 930510571
+Pierre Grosse,black,1377,abandoned,PIERRE GROSSE,,black,,name,high,match,30483472 44625693 44625695 1421709510
+Serre-Palas,red,413,,SERRE-PALAS,,red,,name,high,match,30483475 1338591178 1421709484
+Grand Creux,blue,634,,GRAND CREUX,,blue,,name,high,match,30483482
+Signal,blue,1664,,SIGNAL,,blue,,name,high,match,44607343 1421709552 1421709554
+Emparis,red,1045,,EMPARIS,,red,,name,high,match,44625691 1421709569
+Thuit 3,red,495,,THUIT 3,,red,,name,high,match,44626173
+Jandri 3,blue,1035,,JANDRI 3,,blue,,name,high,match,44626287 660937153 660937155 660937156 660937159 1421709485 1421709486 1421709502 1421709504 1421709579
+Vallons du Diable 1,red,1492,,VALLONS DU DIABLE 1,,red,,name,high,match,44633634 660937146 1421709501
+Les Whoops du Jandri,blue,1323,,LES WHOOPS DU JANDRI,,blue,,name,high,match,48429029 1424134668
+Cote Borel,black,570,skiroute,COTE BOREL,,black,,name,high,match,48429033
+Toura,blue,269,,TOURA,,blue,,name,high,match,48429617 1421709481
+Acces Toura 2600,blue,1739,,ACCES TOURA 2600,,blue,,name,high,match,48429935 660937160 1421709487 1421709488 1421709489 1421709490 1421709498 1421709499 1421709500
+La Roux,blue,2400,,LA ROUX,,blue,,name,high,match,48429941 487854441 643786879 643786885 1421709566 1421709567
+Lauze,blue,750,,LAUZE,,blue,,name,high,match,67354931 1421709541
+Jandri 1,blue,2355,,JANDRI 1,,blue,,name,high,match,219275197 660937149 1422286955
+Cretes,blue,1235,,CRETES,,blue,,name,high,match,219397411
+Petites Cretes,green,1842,,PETITES CRETES,,green,,name,high,match,219397414 643745486 1421997661 1421997662
+Super Diable,black,627,,SUPER DIABLE,,black,,name,high,match,219397416 900851105
+Gours,blue,2054,,GOURS,,blue,,name,high,match,219398248 1421709506 1421709507 1421709558 1421709559 1421709560
+Espace d'Apprentissage des Vikings,green,355,,ESPACE D'APPRENTISSAGE DES VIKINGS,,green,,name,high,match,219409061 219409076
+Champame,green,469,,CHAMPAME,,green,,name,high,match,219409065 1421995381 1421995382 1422286286
+Acces Vallee Blanche,green,1100,,ACCES VALLEE BLANCHE,,green,,name,high,match,219409066 238287346 238287347 238415228 238415229 238419021 238419025 660937148 1421702980 1421995385 1421995387
+Espace d'Apprentissage des Coolidges,green,290,,ESPACE D'APPRENTISSAGE DES COOLIDGES,,green,,name,high,match,219409069 219409079 263828147 1427102780
+Accès Bosquets,blue,228,,ACCÈS BOSQUETS,,blue,,name,high,match,219409071 219409077
+Diable 1,black,1307,skiroute,DIABLE 1,,black,,name,high,match,219409078
+Acces 1800,green,193,,ACCES 1800,,green,,name,high,match,415433739
+Diable 2,black,1529,skiroute,DIABLE 2,,black,,name,high,match,487854439 1421989201
+Acces Thuit-Cretes,blue,1495,,ACCES THUIT-CRETES,,blue,,name,high,match,643786889 1421709601 1421709604 1421709607 1423298966 1423298967
+Baucé,blue,1443,,BAUCÉ,,blue,,name,high,match,643786913
+Petit Diable,blue,1084,,PETIT DIABLE,,blue,,name,high,match,643786940 1421989202
+Clots,red,283,no-difficulty,CLOTS,,red,,name,high,match,643845743 1421709505
+Aymes,black,379,,AYMES,,black,,name,high,match,643845744
+La Balade du Jandri,blue,715,,LA BALADE DU JANDRI,,blue,,name,high,match,644350141 644350142
+Acces Village,green,1712,abandoned,ACCES VILLAGE,,green,,name,high,match,644444951 1421995383 1421995386 1421995395 1424114716
+Bellecombe 4,red,315,,BELLECOMBE 4,,red,,name,high,match,660937151
+Les Whoops de Bellecombe,blue,193,,LES WHOOPS DE BELLECOMBE,,blue,,name,high,match,660937152
+Demoiselles,green,3045,,DEMOISELLES,,green,,name,high,match,889266247 1026455290 1421995393 1421995394 1421996698
+Pied Moutet,red,773,no-difficulty,PIED MOUTET,,red,,name,high,match,930510574 930510575 930510576 930510577
+Sure,blue,1430,,SURE,,blue,,name,high,match,1026455310 1421709563 1421709565
+Muretouse,blue,1705,,MURETOUSE,,blue,,name,high,match,1050013640 1421709544 1421709545 1421709546 1422100722
+Vallee Blanche 2,red,660,,VALLEE BLANCHE 2,,red,,name,high,match,1247722741
+Acces Super Venosc,green,787,,ACCES SUPER VENOSC,,green,,name,high,match,1263598196
+Roche Mantel,red,800,,ROCHE MANTEL,,red,,name,high,match,1358495564 1421709553
+Acces Belvedere,blue,417,,ACCES BELVEDERE,,blue,,name,high,match,1358497137 1421709534 1421709535 1421709539 1421709540 1422989743
+Puy Salié 3,blue,1089,,PUY SALIÉ 3,,blue,,name,high,match,1358497833 1421709548
+Soreiller,blue,22,,SOREILLER,,blue,,name,high,match,1421709524
+Lavanche,red,14,skiroute,LAVANCHE,,red,,name,high,match,1421709561 1423300239
+Zone Débutants,green,314,,ZONE DÉBUTANTS,,green,,name,high,match,1421765187
+Acces Lutins,blue,415,,ACCES LUTINS,,blue,,name,high,match,1422286634 1422286635 1422286956
+Espace d'Apprentissage des Cretes,green,593,,ESPACE D'APPRENTISSAGE DES CRETES,,green,,name,high,match,
+Easy Park,blue,1008,,,,,,,,not on official source,
+Park Avenue,blue,990,,,,,,,,not on official source,
+Slalom Parallele,blue,273,,,,,,,,not on official source,
+Aiguilles Rouges,red,757,,AIGUILLES ROUGES,,red,,name,high,match,
+,,,,DIABLE,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,DIABLE,,black,,base name,high,"official part, covered by one OSM run",
+,,,,BELLECOMBE,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,THUIT,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,FUNICULAIRE 2,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,JANDRI,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,ACCES 2 ALPES,,green,,,high,"official, missing in our data",
+,,,,ESPACE D'APPRENTISSAGE DES BOSQUETS,,green,,,high,"official, missing in our data",
+,,,,LUTINS,,blue,,,high,"official, missing in our data",
+,,,,OREE DES PISTES,,blue,,,high,"official, missing in our data",
+,,,,COTE BRUNE STADE DE SLALOM,,red,,,high,"official, missing in our data",
+,,,,MUZELLE,,blue,,,high,"official, missing in our data",
+,,,,DESCENTE,,red,,,high,"official, missing in our data",
+,,,,L'Y,,black,,,high,"official, missing in our data",
+,,,,ACCES SAGNES,,blue,,,high,"official, missing in our data",
+,,,,BELLE ETOILE,,blue,,,high,"official, missing in our data",
+,,,,GRAND NORD,,blue,,,high,"official, missing in our data",
+,,,,RACHAS,,blue,,,high,"official, missing in our data",
+,,,,SAGNES,,blue,,,high,"official, missing in our data",
+,,,,COMBES,,red,,,high,"official, missing in our data",
+,,,,COURBE,,red,,,high,"official, missing in our data",
+,,,,DEVERSOIR,,red,,,high,"official, missing in our data",
+,,,,TETE MOUTE,,red,,,high,"official, missing in our data",
+,,,,CHALMETTE,,black,,,high,"official, missing in our data",
+,,,,GRAND COULOIR,,black,,,high,"official, missing in our data",
+,,,,ESPACE D'APPRENTISSAGE 3200,,green,,,high,"official, missing in our data",
+,,,,ACCES FUNICULAIRE,,blue,,,high,"official, missing in our data",
+,,,,SELLE,,black,,,high,"official, missing in our data",
+,,,,LE FIOC,,blue,,,high,"official, missing in our data",

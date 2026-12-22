@@ -1,0 +1,1292 @@
+{
+ "domain": "kitzski",
+ "checked": "partial",
+ "why_not_full": "KitzSki own piste-status page is client-rendered (not readable without JS); run list taken from the KitzSki Intermaps live feed (names, refs, difficulty, few lengths). No sector per run. Colour split of km not found on an official page.",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/kitzski/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.kitzski.at/de/aktuelle-info/pistenstatus.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.kitzbuehel.com/en/activities/ski-resort/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 233,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole KitzSki",
+  "source": "https://www.kitzbuehel.com/en/activities/ski-resort/",
+  "note": "233 km of runs per Kitzbuehel tourism board (includes ski routes; not verified on kitzski.at, which is JS-only). Not read directly: found via search snippet."
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Brunellenfeld",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "Lärchenhang",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "2a",
+   "name": "Pletzerwald",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "3",
+   "name": "Hagstein",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "4",
+   "name": "Raintal",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Rote-Teufel-Rennstrecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Hornköpfle-Süd-Geschwindigkeitsmessung",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Hornköpfle - West",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Eggl",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Streiteck+16a Streiteck",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "16b",
+   "name": "Jufen-Steilhang",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Powder Heaven",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "18",
+   "name": "Sonnenrast",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "19",
+   "name": "Kapellenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "20",
+   "name": "Asten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Streif-Familienabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "22",
+   "name": "Kampen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "23",
+   "name": "Griesalm",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "24",
+   "name": "Jufen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Fleck",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "25a",
+   "name": "Fleck",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "26",
+   "name": "Kaser + 26a Kaser",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "27",
+   "name": "Brunn + 27a Brunn",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "28",
+   "name": "Silberstube+28a Silberstube",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "29",
+   "name": "Kasereck+29a Kasereck",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "29a",
+   "name": "Kasereck",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "30",
+   "name": "Pengelstein II",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "31",
+   "name": "Schroll-Skirast",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "32",
+   "name": "Hieslegg+32a Hieslegg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "36",
+   "name": "Hahnenkamm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "37",
+   "name": "Melkalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "38",
+   "name": "Direttissima",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "39",
+   "name": "Obwiesen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "40",
+   "name": "Kaser Nord",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "41",
+   "name": "Gaisberg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "42",
+   "name": "Rennstrecke Gaisberg",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "43",
+   "name": "Ochsalm",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "55",
+   "name": "Hochsaukaser",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "60",
+   "name": "Wagstätt/Wurzhöhe",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "61",
+   "name": "Talsen (AR)",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "62",
+   "name": "Bärenbadkogel I",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "63",
+   "name": "Bärenbadkogel II",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "64",
+   "name": "Bärenbadkogel II",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "65",
+   "name": "Bärenbadkogel-Nord",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "66",
+   "name": "Jägerwurz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "67",
+   "name": "Wurzhöhe-Süd",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "68",
+   "name": "Trattenbach",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "70",
+   "name": "Resterhöhe",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "71",
+   "name": "Resterkogel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "72",
+   "name": "Hanglalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "72a",
+   "name": "Hanglalm",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "73",
+   "name": "Hartkaser",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "74",
+   "name": "Hartkaser",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "75a",
+   "name": "Zweitausender",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "76",
+   "name": "Pass Thurn Direktabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "77",
+   "name": "Breitmoos",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Übungswiese Reith II",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "21a",
+   "name": "Waldehang",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "25b",
+   "name": "Kaser-Fleck",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Streif Familienabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "27b",
+   "name": "Brunn-Kälberwald",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "27c",
+   "name": "Brunn-Steilhang",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "50",
+   "name": "Bichlalm-Standard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "21b",
+   "name": "Seidlalmhang",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "71b",
+   "name": "Resterkogel-Hanglalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "73a",
+   "name": "Hartkaser-Hanglalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "72c",
+   "name": "Hanglalm-Hartkaser",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "71a",
+   "name": "Resterkogel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "70b",
+   "name": "Resterkogel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "72b",
+   "name": "Hanglalm-Resterkogel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "74a",
+   "name": "Hartkaser-Zweitausender",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "4a",
+   "name": "Raintal",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Hornköpfl direkt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "11a",
+   "name": "Hornköpfl direkt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Skiroute Alte Wacht",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Skiroute Pengelstein",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Streif-Rennstrecke",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "26b",
+   "name": "Kaser-Krin",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "33",
+   "name": "Giggling",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "34",
+   "name": "Pengelstein-Süd",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Unterberg",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "50a",
+   "name": "Bichlalm-Süd",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "51",
+   "name": "Golf",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "52",
+   "name": "Stuckkogel",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "56",
+   "name": "Schwarzkogel",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "6",
+   "name": "Horn-Standart",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "69",
+   "name": "Rettenstein",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "75",
+   "name": "Zweitausender",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "75",
+   "name": "Zweitausender",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "90",
+   "name": "Sedlboden",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "110",
+   "name": "Alpenrosenabfahrt",
+   "colour": "red",
+   "length_m": 2166,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "110a",
+   "name": "Hollernabfahrt",
+   "colour": "blue",
+   "length_m": 2841,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "110b",
+   "name": "Ellmererabfahrt",
+   "colour": "red",
+   "length_m": 2325,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "111",
+   "name": "Windau Abfahrt",
+   "colour": "blue",
+   "length_m": 5034,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "112",
+   "name": "Alpe Seite",
+   "colour": "black",
+   "length_m": 1273,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "113",
+   "name": "Steindlabfahrt",
+   "colour": "blue",
+   "length_m": 918,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "114",
+   "name": "Talkaserabfahrt I",
+   "colour": "red",
+   "length_m": 843,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "117",
+   "name": "Neuhögenabfahrt",
+   "colour": "blue",
+   "length_m": 1363,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "117a",
+   "name": "Fleidingabfahrt",
+   "colour": "red",
+   "length_m": 1959,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "117b",
+   "name": "Fleiding Nord Skiweg",
+   "colour": "blue",
+   "length_m": 796,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "117b",
+   "name": "Höhningerabfahrt",
+   "colour": "blue",
+   "length_m": 786,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "118",
+   "name": "Windaubergabfahrt I",
+   "colour": "red",
+   "length_m": 1647,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "118a",
+   "name": "Windaubergabfahrt II",
+   "colour": "red",
+   "length_m": 1629,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "119",
+   "name": "Gampenkogelabfahrt I",
+   "colour": "red",
+   "length_m": 1001,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "119a",
+   "name": "Gampenkogelabfahrt II",
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "120",
+   "name": "Ki-West Abfahrt",
+   "colour": "red",
+   "length_m": 4693,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "126",
+   "name": "Übungswiese Schneeberg",
+   "colour": "blue",
+   "length_m": 1235,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "110c",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": 1556,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Skiroute Hampfer",
+   "colour": "skiroute",
+   "length_m": 1781,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Skiroute Schrandl",
+   "colour": "skiroute",
+   "length_m": 4683,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "115",
+   "name": "Laubkogel Abfahrt",
+   "colour": "blue",
+   "length_m": 1330,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "125",
+   "name": "Übungswiese Samerfeld",
+   "colour": "blue",
+   "length_m": 457,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "110",
+   "name": "Umfahrung Alpe Seite",
+   "colour": "red",
+   "length_m": 854,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "114",
+   "name": "Trainingsstrecke",
+   "colour": "red",
+   "length_m": 716,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "120",
+   "name": "Ki-West Abfahrt Steilhang Haas-Höhe",
+   "colour": "black",
+   "length_m": 301,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "126",
+   "name": "Schneeberg",
+   "colour": "blue",
+   "length_m": 455,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Alte Mittelstation bis Kälberpoint",
+   "colour": "blue",
+   "length_m": 482,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Bichling Abfahrt",
+   "colour": "blue",
+   "length_m": 777,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Fun Park boarders playground",
+   "colour": "red",
+   "length_m": 1474,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Kasbühelweg",
+   "colour": "red",
+   "length_m": 1066,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Schiweg Fleiding",
+   "colour": "blue",
+   "length_m": 905,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Neuhögen - Fleiding",
+   "colour": "blue",
+   "length_m": 649,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Schiweg Mayerhof",
+   "colour": "blue",
+   "length_m": 224,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Chor - Talkaser",
+   "colour": "blue",
+   "length_m": 825,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Fleidingabfahrt zur 111er Abfahrt",
+   "colour": "blue",
+   "length_m": 540,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Trapberg Abfahrt",
+   "colour": "red",
+   "length_m": 1003,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung 110 zur Skiwiese",
+   "colour": "blue",
+   "length_m": 318,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Chor Mittel/Hollernabfahrt",
+   "colour": "blue",
+   "length_m": 299,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Samerfeld",
+   "colour": "blue",
+   "length_m": 290,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Übungswiese zur Alpenrosenbahn",
+   "colour": "blue",
+   "length_m": 440,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Zufahrt Funpark",
+   "colour": "blue",
+   "length_m": 164,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "119d",
+   "name": "Fun Park - BIG Playground",
+   "colour": "red",
+   "length_m": 3219,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "117a",
+   "name": "Neuhögen Steilhang",
+   "colour": "red",
+   "length_m": 152,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "126",
+   "name": "Skiweg Schneeberg Berg",
+   "colour": "blue",
+   "length_m": 86,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "110c",
+   "name": "110 Umfahrung Dorferwald",
+   "colour": "blue",
+   "length_m": 103,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "119a",
+   "name": "Gampenkogel Abfahrt II Umfahrung",
+   "colour": "blue",
+   "length_m": 759,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Mini Playground",
+   "colour": "blue",
+   "length_m": 303,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung 110d Familienabfahrt - 110a Hollernabfahrt",
+   "colour": "blue",
+   "length_m": 97,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  },
+  {
+   "ref": "114",
+   "name": "Talkaserabfahrt II",
+   "colour": "red",
+   "length_m": 535,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzski/data?lang=en"
+  }
+ ],
+ "notes": "Feed lastUpdate 2026-12-22T11:44:06. Two entries typed Slopes, Ski routes, Difficult (sub-id 2631) recorded as skiroute. Combined names like \"16 Streiteck+16a Streiteck\" kept as one feed item under ref 16. Some entries are unnumbered (Schiweg Fleiding, Verbindung Samerfeld, Mini Playground, practice meadows)."
+}

@@ -1,0 +1,48 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Großsee Piste,blue,430,,Großsee-Pisten,11,blue,1100,ref,high,match,24613897
+Schneiderkogel Piste,black,453,,Schneiderkogel-Pisten,16,black,1300,ref,high,match,24613900
+Scharten Piste,blue,565,,Scharten Pisten,19,blue,650,ref,high,match,24613906
+Lärchkogel Piste,red,225,,Lärchkogel-Piste Ost,13,red,350,ref,high,match,24613908
+Tauplitzsee Piste,blue,245,,Tauplitzsee-Pisten,7,blue,550,ref,high,match,24613917 203793422
+Schneiderkogel Piste,blue,945,,Schneiderkogel ab Schartenlift,17,blue,800,ref,high,match,24614499
+Schneiderkogel-Großsee,red,1030,,Schneiderkogel-Großsee,15,red,1700,name,high,match,24614501
+Tauplitzalm Plateauweg,blue,200,,Verbindungsweg Lärchkogel-Lawinenstein,18,blue,,ref,high,match,24614507 614772580
+Lawienenstein-Gipfellift II,blue,500,,Lawinenstein-Gipfellift II,26,blue,500,ref,high,match,24614516
+Talabfahrt Tauplitz,red,1455,,Talabfahrt Tauplitz,1,black,1200,name,high,colour differs,24614523
+Talabfahrt Tauplitz,black,380,,Talabfahrt Tauplitz,1,black,1200,name,high,match,24614524
+Lärchkoel Piste,red,380,,,,,,,,not on official source,24615321
+Tauplitzalm Plateauweg,blue,307,,,,,,,,not on official source,24615323 203260153 203793419 513939209 717186428 855613451
+Mitterstein Piste,blue,1150,no-difficulty,Umfahrung Mitterstein ab Mittelstation,29,blue,2500,ref,high,match,30483608 30483609 95985870
+Thomannweg Pichlarn,blue,34,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),30578873
+Großseelift,red,342,,Großsee-Piste Ost,9,red,500,ref,high,match,48657935
+Großsee Piste,red,179,,Großsee-Piste West,10,red,600,ref,high,match,48657936
+Verbindung Talabfahrt Tauplitz-Bad Mitterndorf,red,894,,Verbindung Talabfahrt Tauplitz - Bad Mitterndorf,3,red,1500,name,high,match,95985872
+Mitterstein Piste,black,342,,,,,,,,not on official source,95985874
+Mitterstein Piste,black,350,,Mittersteinpiste,27,black,800,ref,high,match,95985879 103335405
+Mitterstein Piste,red,1395,,Mittersteinpiste,27,red,1900,ref,high,match,95985883 95985886
+Lärchkogel Piste,red,205,,Lärchkogel-Piste West,12,red,400,ref,high,match,144999411
+Mitterstein Piste,blue,1500,,Umfahrung Mitterstein ab Mittelstation,29,blue,2500,ref,high,match,149569325
+Mitterstein Piste,blue,417,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),149569327
+Lawinenstein Piste,red,1400,,Lawinenstein-Pisten,23,red,2000,ref,high,match,153188759
+Talabfahrt Bad Mitterndorf,blue,2784,,Talabfahrt Bad Mitterndorf,2,blue,3000,name,high,match,203260155
+Talabfahrt Tauplitz,red,1022,,Talabfahrt Tauplitz,1,black,1200,name,high,colour differs,203647363
+Talabfahrt Tauplitz,red,432,,Talabfahrt Tauplitz,1,black,1200,name,high,colour differs,203647364
+Talabfahrt Tauplitz,red,470,,Talabfahrt Tauplitz,1,black,1200,name,high,colour differs,203647366
+Hollauspiste,blue,103,,Hollhaus-Piste,21,blue,150,ref,high,match,203647373
+Skiweg Berstation-Tauplitzsee-Großsee,blue,465,,Skiweg Bergstation-Tauplitzsee-Großsee,6,blue,1000,ref,high,match,203793420
+Lawinenstein-Gipfel I,blue,260,,Lawinenstein-Gipfel I,25,blue,400,name,high,match,321523839
+,,,,Talabfahrt Tauplitz bis Mittelstation,1a,red,500,,high,"official, missing in our data",
+,,,,Grafenwiese,G,blue,900,,high,"official, missing in our data",
+,,,,Talabfahrt Tauplitz Ort,1,red,8000,,high,"official, missing in our data",
+,,,,Lopernalmabfahrt,28,red,1200,,high,"official, missing in our data",
+,,,,Umfahrung Mitterstein bis Mittelstation,29,blue,500,,high,"official, missing in our data",
+,,,,Skiweg Talabfahrt,1,blue,1000,,high,"official, missing in our data",
+,,,,Mittersteinpiste ab Mittelstation,27,red,2000,,high,"official, missing in our data",
+,,,,,29a,blue,1500,,high,"official, missing in our data",
+,,,,Spechtenseelift,,red,1400,,high,"official, missing in our data",
+,,,,Spechtensee,,,,,low,"official, missing in our data",
+,,,,Lawinenstein-Pisten,23a,red,1000,,high,"official, missing in our data",
+,,,,Tauplitzsee-Pisten,8,blue,350,,high,"official, missing in our data",
+,,,,Skiweg Lawinenstein zum Parkplatz,23d,blue,700,,high,"official, missing in our data",
+,,,,Lärchkogel-Pisten,14,blue,700,,high,"official, missing in our data",
+,,,,Schneiderkogel Pisten bis Schartenlift,17,blue,800,,high,"official, missing in our data",

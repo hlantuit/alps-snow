@@ -1,0 +1,27 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Plampulet,red,1250,,Plampulet,8,red,,name,high,match,525015489 1305784022
+Lingelen,red,1288,,Lingelen,9,red,,name,high,match,525015491
+Planedri,red,1833,,Planedri,12,red,,name,high,match,525015500 1044750675 1044750676 1234276672
+Feuillerette,black,4109,,Talabfahrt nach Leukerbad,15,black,,ref,high,match,525120457 779907202 933788232 1044750672 1044750673
+Kumme,blue,1304,,Kumme,2,blue,,name,high,match,525120463 779907204 1234276668
+Gonenstein,red,982,,Gonenstein,1,red,,name,high,match,779907206 1044750674 1234276670
+Alter Stafel FIS,black,373,,Alter Stafel FIS,4,black,,name,high,match,779909431
+Torrenthotel,red,635,,Torrenthotel,7,red,,name,high,match,779909433
+Rennpiste,red,527,,Rennpiste,1a,red,,name,high,match,779909435 1234276669
+Torrentalp,red,1400,,Torrentalp,11,red,,name,high,match,779909437 1234276675
+Waldpiste FIS,red,1148,,Waldpiste FIS,13,red,,name,high,match,779909438 1234276671 1348968884
+Erli Obere Sektion,blue,500,,Obere Sektion,1,blue,,ref,high,match,779909440
+Talstation Luftseilbahn,black,1023,,Talstation,16,black,,ref,high,match,933788233 1353635205 1353635206
+Schwalbennest,blue,768,,Schwalbennest,5,blue,,name,high,match,1044750678 1234276665
+Alter Stafel FIS,black,505,,Alter Stafel FIS,4,black,,name,high,match,1044750679
+Rinderhalde,red,1465,,Rinderhalde,3,red,,name,high,match,1234276666
+Reservoir,black,257,,Reservoir,3a,black,,name,high,match,1234276667
+Flachenhalde,black,380,,Flaschenhalde,14,black,,ref,high,match,1234276673
+Flaschenhalde,black,925,,Flaschenhalde,14,black,,name,high,match,1234276674
+Erli Unter Sektion,blue,200,,Untere Sektion,3,blue,,ref,high,match,1234276676
+Snowpark,unknown,382,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1234923971
+Feuillerette,unknown,115,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1234930290
+,,,,Freeride Direttissima,20,skiroute,,,high,"official, missing in our data",
+,,,,Waldpiste,2,skiroute,,,high,"official, missing in our data",
+,,,,Freeride Tschantamaria,21,skiroute,,,high,"official, missing in our data",
+,,,,Freeride Torrentstafel,22,skiroute,,,high,"official, missing in our data",

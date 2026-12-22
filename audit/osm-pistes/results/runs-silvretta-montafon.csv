@@ -1,0 +1,128 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+35,black,387,,,35,black,,ref,high,match,30249207
+30,blue,739,,,30,blue,,ref,high,match,30249211 49341470
+23,red,980,,,23,red,,ref,high,match,30249213
+21,red,2025,,,21,red,,ref,high,match,30757886
+2,red,299,,,,,,,,not on official source,37418713 137219035
+42,red,1190,,,42,red,,ref,high,match,47309145
+62,blue,760,,,62,blue,,ref,high,match,49264253 49342780 137206219
+28,blue,952,,,28,blue,,ref,high,match,49266553
+29,red,620,,,29,red,,ref,high,match,49270235
+Garfescha,blue,4410,,Talabfahrt Garfrescha,20f,blue,,fuzzy,high,match,49271311 153334474 153334475 218441753 365593183 441253449 441253450 1182834853 1329188159 1329188160 1329188161 1329188164 1329188165 1329188168 1329188169 1329188170 1329188171 1329188172 1329205562 1329205563
+20d,black,990,,Talabfahrt,20d,black,,ref,high,match,49271314
+34,red,615,,,34,red,,ref,high,match,49275283
+40,blue,2350,,,40,blue,,ref,high,match,49293581 49596615 1455784861 1455784862 137214922
+44,black,2120,,Black Scorpion,44,black,,ref,high,match,49293586
+26,blue,509,,,26,blue,,ref,high,match,49293592 49596617
+50,blue,1780,,,50,blue,,ref,high,match,49293593
+27,red,1077,,,27,red,,ref,high,match,49341468 578793631
+20a,blue,3495,,,20a,blue,,ref,high,match,49341471 49596607 137214933 137214944
+55,black,835,,,55,black,,ref,high,match,49342027 1551209625
+33,red,2035,,,33,red,,ref,high,match,49342779 137214964
+1a,red,1289,,,1a,red,,ref,high,match,49511024 137219024 137219032 137219044 1361439009
+1d,black,3003,,Talabfahrt Schruns,1d,black,,ref,high,match,49511025
+10,blue,2845,,,10,blue,,ref,high,match,49511028 50302828 98486522 137219030 307737536 437201453
+13,blue,999,,,13,blue,,ref,high,match,49511033 98486520
+4,red,935,,,4,red,,ref,high,match,49511039
+3,black,1075,,Black Scorpion,3,black,,ref,high,match,49511042
+1b,blue,564,,,1b,blue,,ref,high,match,49511043 98486497 98486518 98486529
+2a,black,785,,,2a,black,,ref,high,match,49511044 52489473 98486493 98486503 137219045 671073756
+43,red,1640,,,43,red,,ref,high,match,49596588 137206182 137206207
+20a,black,299,,,20a,black,,ref,high,match,49596601
+12,blue,1624,,,12,blue,,ref,high,match,50302827 98486510 98486513
+9,blue,1300,,,9,blue,,ref,high,match,52489476 137219037 206377127
+7,red,950,,,,,,,,not on official source,52489477 137219041 332974977
+8,black,692,,,8,black,,ref,high,match,52489478
+6,blue,1460,,,6,blue,,ref,high,match,52489479 137219012 137219027
+60c Talabfahrt Gaschurn,red,764,,Talabfahrt Gaschurn,60c,red,,name,high,match,52527245 817868956
+17,red,1178,,,,,,,,not on official source,98486506
+54,black,489,,Black Scorpion,54,black,,ref,high,match,98498004
+53,red,255,,,53,red,,ref,high,match,98498027
+36,red,554,,,36,red,,ref,high,match,98498031
+61,red,468,,,61,red,,ref,high,match,98498034
+53,red,445,,,53,red,,ref,high,match,98498036
+Skiroute R1e,blue,3045,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),100007388
+Garfescha,blue,38,,Talabfahrt Garfrescha,20f,blue,,fuzzy,high,match,127677865 127677866 174731977
+20e,blue,1039,,Talabfahrt Valisera,20e,blue,,ref,high,match,128960094
+64,red,274,,,64,red,,ref,high,match,137206172
+60b - Talabfahrt Gaschurn,blue,678,,Talabfahrt Gaschurn,60c,red,,name,high,colour differs,137206176 817868961
+62,blue,120,,,62,blue,,ref,high,match,137206184
+R60c - Talabfahrt Gaschurn,red,758,skiroute,,,,,,,not on official source (skiroute in OSM),137206198
+24,blue,1443,,,24,blue,,ref,high,match,137206201
+51,blue,1682,,,51,blue,,ref,high,match,137206227
+20f,blue,527,,Talabfahrt Garfrescha,20f,blue,,ref,high,match,137214915
+25,black,425,,,25,black,,ref,high,match,137214939
+41,red,680,,,41,red,,ref,high,match,137214948 1455784863
+20b,blue,195,,,20b,blue,,ref,high,match,137214960
+65,black,415,,Black Scorpion,65,black,,ref,high,match,137216300
+Skiroute R60b Burg,black,78,skiroute,,,,,,,not on official source (skiroute in OSM),137216301
+Skiroute R60b Burg,red,603,skiroute,,,,,,,not on official source (skiroute in OSM),137216303
+Skiroute 66 Zigjam,red,2844,skiroute,,,,,,,not on official source (skiroute in OSM),137216304
+63,blue,220,,,63,blue,,ref,high,match,137216305
+19,blue,325,,,,,,,,not on official source,137218996
+1c,blue,2214,,,1c,blue,,ref,high,match,137219001
+8,red,59,,,,,,,,not on official source,137219021
+11,red,985,,,11,red,,ref,high,match,137219023
+Skiroute R1,black,233,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),137219033
+1a,black,393,skiroute,,,,,,,not on official source (skiroute in OSM),137219047
+60b Talabfahrt Gaschurn,red,1450,,Talabfahrt Gaschurn,60c,red,,name,high,match,150102467 1455784855
+Skitunnel,blue,482,,,,,,,,not on official source,173555219
+1a,blue,1194,,,,,,,,not on official source,173555246
+Skischulgelände,blue,180,,,,,,,,not on official source,206376632
+5,black,482,,Black Scorpion,5,black,,ref,high,match,443730500
+R2 Kälbersee,black,615,skiroute,,,,,,,not on official source (skiroute in OSM),443742699
+Skiroute 23 - Latschau-Tschagguns,blue,2537,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),669045986
+20c,blue,585,,,20c,blue,,ref,high,match,737879786 737879789
+60b - Talabfahrt Gaschurn,black,365,,Talabfahrt Gaschurn,60c,red,,name,high,colour differs,817868957
+60b - Talabfahrt Gaschurn,blue,658,,Talabfahrt Gaschurn,60c,red,,name,high,colour differs,817868958
+60b Talabfahrt Gaschurn,blue,357,,Talabfahrt Gaschurn,60c,red,,name,high,colour differs,817868959
+60b - Talabfahrt Gaschurn,black,229,,Talabfahrt Gaschurn,60c,red,,name,high,colour differs,817868960
+60b Talabfahrt Gaschurn,blue,415,,Talabfahrt Gaschurn,60c,red,,name,high,colour differs,817868962
+60b,black,225,,,60b,black,,ref,high,match,1361435866
+Skiroute R60a Burg,black,417,skiroute,,,,,,,not on official source (skiroute in OSM),1361435867
+46,black,228,,,46,black,,ref,high,match,1443347055
+Talabfahrt Gaschurn,red,865,,Talabfahrt Gaschurn,60c,red,,name,high,match,1455784854 1456258718
+41,red,289,,,41,red,,ref,high,match,1455784864
+40,blue,323,,,40,blue,,ref,high,match,1455784865
+Funcross,red,1000,,,,,,,,not on official source,1552413678
+,,,,Skiweg Silbertal,R1e,skiroute,,,high,"official, missing in our data",
+,,,,,2b,red,,,high,"official, missing in our data",
+,,,,,14,blue,,,high,"official, missing in our data",
+,,,,,19,black,,,high,"official, missing in our data",
+,,,,ÜL Kapell,,blue,,,high,"official, missing in our data",
+,,,,,R1,skiroute,,,high,"official, missing in our data",
+,,,,,R2,skiroute,,,high,"official, missing in our data",
+,,,,,R3,skiroute,,,high,"official, missing in our data",
+,,,,,R4,skiroute,,,high,"official, missing in our data",
+,,,,,R5,skiroute,,,high,"official, missing in our data",
+,,,,,R11,skiroute,,,high,"official, missing in our data",
+,,,,,R13,skiroute,,,high,"official, missing in our data",
+,,,,,R19,skiroute,,,high,"official, missing in our data",
+,,,,Talabfahrt,20d,blue,,,high,"official, missing in our data",
+,,,,,21,blue,,,high,"official, missing in our data",
+,,,,,30,red,,,high,"official, missing in our data",
+,,,,,31,red,,,high,"official, missing in our data",
+,,,,,40,red,,,high,"official, missing in our data",
+,,,,unterer Abschnitt,42,red,,,high,"official, missing in our data",
+,,,,,45,blue,,,high,"official, missing in our data",
+,,,,,46,red,,,high,"official, missing in our data",
+,,,,,60a,blue,,,high,"official, missing in our data",
+,,,,,60b,red,,,high,"official, missing in our data",
+,,,,,70,blue,,,high,"official, missing in our data",
+,,,,,71,blue,,,high,"official, missing in our data",
+,,,,ÜL Vallüla,,blue,,,high,"official, missing in our data",
+,,,,,R20,skiroute,,,high,"official, missing in our data",
+,,,,,R21,skiroute,,,high,"official, missing in our data",
+,,,,,R22,skiroute,,,high,"official, missing in our data",
+,,,,,R23,skiroute,,,high,"official, missing in our data",
+,,,,,R25,skiroute,,,high,"official, missing in our data",
+,,,,,R27,skiroute,,,high,"official, missing in our data",
+,,,,,R44,skiroute,,,high,"official, missing in our data",
+,,,,,R45,skiroute,,,high,"official, missing in our data",
+,,,,,R46,skiroute,,,high,"official, missing in our data",
+,,,,,R53,skiroute,,,high,"official, missing in our data",
+,,,,,R55,skiroute,,,high,"official, missing in our data",
+,,,,,R60a,skiroute,,,high,"official, missing in our data",
+,,,,,R60b,skiroute,,,high,"official, missing in our data",
+,,,,,R60c,skiroute,,,high,"official, missing in our data",
+,,,,,R66,skiroute,,,high,"official, missing in our data",

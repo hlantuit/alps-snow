@@ -1,0 +1,79 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Belvedere,blue,1115,,Belvedere 7,7,blue,1200.0,fuzzy,high,match,29550590 47375296 466119422 668347863
+Ruipa,blue,1952,,Ruipa,20,blue,890.0,name,high,match,29552826 106092206
+Pracken,blue,899,,Pracken,19,blue,892.0,name,high,match,29552885
+Gassl,red,2943,,Gassl,21,red,3320.0,name,high,match,29559236 106092207 106096080
+Alpen,blue,1348,,Alpen,18,blue,1756.0,name,high,match,29559575 106092243
+Marchner,blue,1824,,Marchner,28,blue,2280.0,name,high,match,31724460 94801266
+Pré da Peres 32 V,red,602,,,,,,,,not on official source,31724461
+Pre da Peres 32,red,832,,Pre da Peres,32,black,1067.0,fuzzy,high,colour differs,31724462
+Col Toron,red,260,,Col Toron,34,red,1782.0,name,high,match,31724463
+Piz de Plaies,red,1250,,Piz de Plaies,41,red,2310.0,name,high,match,31724466
+Corn,blue,690,,Corn,38,blue,765.0,name,high,match,47747545
+Seewiese,red,1154,,Seewiese,2,red,2550.0,name,high,match,52082336
+Herrnegg,black,4250,,Herrnegg,4,black,5100.0,name,high,match,52082337
+Costa,blue,890,,,,,,,,not on official source,52083543 106092171 106092252 460342744 460342745 460342746
+Rara,red,402,,,,,,,,not on official source,52083545
+Rara 31,blue,790,,Rara 31,31,blue,911.0,name,high,match,52083546 106092159 106092191 106092216
+Rara 33,red,193,,Rara 33,33,red,818.0,name,high,match,52083547
+Col Toron,red,1620,,Col Toron,34,red,1782.0,name,high,match,52083647 498830852
+Erta,black,1408,,Erta,40,black,1610.0,name,high,match,52083942
+Seewiese,red,585,,Seewiese,2,red,2550.0,name,high,match,82284880 1481689094
+Lumen,red,1958,,Lumen,0,red,,name,high,match,106092160
+Arndt,blue,213,,Arndt,22,red,2028.0,name,high,colour differs,106092161
+Furcia 9,blue,2209,,Furcia 9,9,blue,2702.0,name,high,match,106092163 106092168 106092231 423114199
+Furcia 9A - Picio Jarú,blue,835,,,,,,,,not on official source,106092172
+Plateau,blue,1229,,Plateau,6,blue,1114.0,name,high,match,106092174 106092212
+Olang 2,blue,1114,,Olang 2,5,blue,1200.0,name,high,match,106092180
+Furcia 9 B,blue,467,,Furcia 9,9,blue,2702.0,fuzzy,high,match,106092183 498827777
+Spitzhorn,blue,1620,,Spitzhorn,17,blue,1730.0,name,high,match,106092186 143758585
+Sonne,blue,744,,Sonne,10,blue,900.0,name,high,match,106092189
+Korer,blue,1115,,Korer 1,14,blue,1100.0,fuzzy,high,match,106092195 106092261 396518414
+Cianross,red,354,,Cianross,37,red,465.0,name,high,match,106092201
+Piculin,black,1870,,Piculin,45,black,2000.0,name,high,match,106092215 331114848 331114849
+Trasse,black,490,,Trasse,2A,black,1300.0,name,high,match,106092217
+Pedagà,blue,1090,,Pedagà,39,blue,720.0,name,high,match,106092223 106092259
+Rara,blue,104,,,,,,,,not on official source,106092236
+Costa - Ruis,blue,335,,,,,,,,not on official source,106092244
+Pre da Peres 32,blue,53,,Pre da Peres,32,black,1067.0,fuzzy,high,colour differs,106092253 562020555
+Sonne,red,690,,Sonne,10,blue,900.0,name,high,colour differs,106092255 498832689 499068196
+Furcia 12,red,2185,,Furcia 12,12,red,2427.0,name,high,match,106092263 331114847 396514757 465911336
+Furcia 9A,blue,679,,Furcia 9,9,blue,2702.0,fuzzy,high,match,106092268
+Pramstall,red,1240,,Pramstall,3,red,2000.0,name,high,match,106096059 106110473
+Sylvester,black,4125,,Sylvester,1,black,4950.0,name,high,match,106096081
+Marchner 2,red,425,,Marchner,28,blue,2280.0,fuzzy,high,colour differs,143758043
+Ried,red,5118,,Ried,16a,red,300.0,name,high,match,143758049 886956936
+0,blue,668,,,,,,,,not on official source,150413423 1580241670
+Ried,blue,638,,Ried,16a,red,300.0,name,high,colour differs,257534201
+Hinterberg,blue,1769,,Hinterberg,27,blue,2900.0,name,high,match,460342756
+Lorenzi,blue,1335,,Lorenzi,24,blue,1334.0,name,high,match,473852203
+Miara,blue,1794,,Miara,36,blue,1976.0,name,high,match,475297635
+Furcia 12 A,red,787,,Furcia 12,12,red,2427.0,fuzzy,high,match,498824547
+Pre da Peres 32R,black,865,,,,,,,,not on official source,498829696
+Pre da Peres 32,black,48,,Pre da Peres,32,black,1067.0,fuzzy,high,match,562020557
+Ried,black,340,,Ried,16a,red,300.0,name,high,colour differs,886956937
+Ried,blue,350,,Ried,16a,red,300.0,name,high,colour differs,886956938
+Arndt,red,1385,,Arndt,22,red,2028.0,name,high,match,888898029
+Rara,blue,702,,,,,,,,not on official source,951228040 951228041 1210996026
+Sorega,black,532,,,,,,,,not on official source,1109985091
+2d Weiden,blue,665,,,,,,,,not on official source,1319731601
+2a,black,1152,,,,,,,,not on official source,1580241665
+0 Lumen,red,1160,,Lumen,0,red,,name,high,match,1580241667
+25 Dolomiti,blue,1249,,Dolomiti,25,blue,1500.0,name,high,match,1580244396
+,,,,Korer 2,15,blue,1100.0,base name,high,"official part, covered by one OSM run",
+,,,,Ried,16,red,7000.0,base name,high,"official part, covered by one OSM run",
+,,,,Trasse,2B,black,600.0,base name,high,"official part, covered by one OSM run",
+,,,,Antermoia,59,blue,800.0,,high,"official, missing in our data",
+,,,,Belvedere 8,8,blue,1400.0,,high,"official, missing in our data",
+,,,,Kronplatz 2000 - Kronplatz 1,,blue,35.0,,high,"official, missing in our data",
+,,,,Bus - Piculin,,blue,,,high,"official, missing in our data",
+,,,,Costa 29,29,blue,923.0,,high,"official, missing in our data",
+,,,,Costa 30,30,blue,790.0,,high,"official, missing in our data",
+,,,,Kronplatz 2000 - Kronplatz 1,,blue,,,high,"official, missing in our data",
+,,,,Miara - Trans Bronta,,blue,,,high,"official, missing in our data",
+,,,,Nordica Ski Arena Pre da Peres,32R,black,866.0,,high,"official, missing in our data",
+,,,,Sonne 11,11,red,1000.0,,high,"official, missing in our data",
+,,,,Collegamento Connection Furcia,,blue,,,high,"official, missing in our data",
+,,,,Collegamento Plan de Corones monte,,blue,,,high,"official, missing in our data",
+,,,,Collegamento San Vigilio,,blue,,,high,"official, missing in our data",
+,,,,Collegamento San Vigilio,,blue,,,high,"official, missing in our data",

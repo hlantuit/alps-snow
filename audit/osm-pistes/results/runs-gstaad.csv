@@ -1,0 +1,92 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+34,blue,938,,Horneggli-Schönried,34,blue,,ref,high,match,34167725
+37,red,724,,Horneggli-Läger,37,red,,ref,high,match,34203405 34319208
+ehemalige blaue Piste Nr. 30,blue,1070,skiroute,,,,,,,not on official source (skiroute in OSM),34203408 95407333
+ehemalige blaue Piste Nr. 30,blue,1325,abandoned,,,,,,,not on official source (abandoned in OSM),34206280
+36,red,1415,,Hornfluh-Gfell-Läger,36,red,,ref,high,match,34319207
+Hühnerspiel,blue,2023,,,,,,,,not on official source,34325250
+Saanerslochgrat - Chaltebrunne (Verbindungspiste),red,1290,,Saanerslochgrat-Chaltebrunne (Verbindungspiste),22,blue,,name,high,colour differs,34375130
+Parwengesattel - Chaltebrunne (Verbindungspiste),red,1210,,Parwengesattel-Chaltebrunne (Verbindungspiste),21,blue,,name,high,colour differs,34411741
+5,red,938,,,,,,,,not on official source,34411771 1462649804
+Parwengesattel - Lengebrand,blue,2912,,Parwengesattel-Lengebrand,03,blue,,name,high,match,34485994
+Parwengesattel - Chalberweid,red,2309,,Parwengesattel-Chalberweid,05,red,,name,high,match,34486000
+Chübeli - Oeschseite,blue,1700,,Chübeli-Oeschseite,15,blue,,name,high,match,34560162
+Chälen,black,1120,,Chälen,06,black,,name,high,match,34560664
+81,red,1374,,Stand-Chalberhöni,81,red,,ref,high,match,86249801
+87,blue,4958,,,,,,,,not on official source,86249805 95407359
+82,blue,3942,,Les Gouilles-Chalberhöni,82,blue,,ref,high,match,86249806
+Talabfahrt Zweisimmen,blue,3145,,Talabfahrt Zweisimmen,09,blue,,name,high,match,86249809
+80,blue,3049,,Skiweg Chalberhöni,80,blue,,ref,high,match,92938531 1314723110
+85,blue,927,,,,,,,,not on official source,95407307
+(stillgelegt) blaue 41,blue,4034,abandoned,,,,,,,not on official source (abandoned in OSM),95407312 1422976149
+Büelti - Oeschseite,blue,1240,,Büelti-Oeschseite,13,blue,,name,high,match,95407315
+83,red,2847,,Les Gouilles-Chalberhöni,83,red,,ref,high,match,95407325
+84,red,909,,,,,,,,not on official source,95407327 95407370
+(stillgelegt) blaue 45,blue,830,abandoned,,,,,,,not on official source (abandoned in OSM),95407330
+(stillgelegt) blaue 46,blue,1319,abandoned,,,,,,,not on official source (abandoned in OSM),95407353
+Horneggli - Schönried,red,1295,,Horneggli-Schönried,38,red,,name,high,match,95407386
+Ostgrat West,black,1614,,Ostgrat West,11,black,,name,high,match,95409404 95409409
+Chalberweid,red,825,,Chalberweid,04,red,,name,high,match,95411753
+Tiger Run,black,1712,,Tiger Run,56,black,,name,high,match,525008890
+Moosfangstrasse,blue,430,,,,,,,,not on official source,783373360 1488531081 1488531082
+79,black,1422,,Stand-Chalberhöni,79,black,,ref,high,match,1314723111 1314723112
+89,black,1263,,,,,,,,not on official source,1314726631
+86,black,685,,,,,,,,not on official source,1314726632
+88,black,267,,,,,,,,not on official source,1314726633
+(stillgelegt),blue,508,abandoned,,,,,,,not on official source (abandoned in OSM),1422974274
+(stillgelegt) schwarze 40,black,2540,abandoned,,,,,,,not on official source (abandoned in OSM),1422974275 1422974276 1422974277
+(stillgelegt) rote 47,red,634,abandoned,,,,,,,not on official source (abandoned in OSM),1422974278
+(stillgelegt) rote 48,red,677,abandoned,,,,,,,not on official source (abandoned in OSM),1422976147
+(stillgelegt) roe 49,red,684,abandoned,,,,,,,not on official source (abandoned in OSM),1422976148
+(stillgelegt) rote 51,red,1985,abandoned,,,,,,,not on official source (abandoned in OSM),1422976150
+39,black,415,,Läger,39,black,,ref,high,match,1422977386
+36,red,540,,Hornfluh-Gfell-Läger,36,red,,ref,high,match,1422977388
+28,red,493,,Hühnerspiel-Hornberg,28,red,,ref,high,match,1462649802
+,,,,Parwengesattel-Lengebrand,02,red,,base name,high,"official part, covered by one OSM run",
+,,,,Ostgrat,07,red,,base name,high,"official part, covered by one OSM run",
+,,,,Ostgrat-Lengebrand {Rinderberg Ronda},08,black,,,high,"official, missing in our data",
+,,,,Rinderberg-Eggweid,10,blue,,,high,"official, missing in our data",
+,,,,Birrmoos,12,blue,,,high,"official, missing in our data",
+,,,,Parwengesattel-Chaltebrunne,20,red,,,high,"official, missing in our data",
+,,,,Chübeli,16,red,,,high,"official, missing in our data",
+,,,,Saanerslochgrat-Chübeli-Saanenwald,25,blue,,,high,"official, missing in our data",
+,,,,Saanerslochgrat-Saanenwald,24,blue,,,high,"official, missing in our data",
+,,,,Hornberg-Lochstafel,26,blue,,,high,"official, missing in our data",
+,,,,Hühnerspiel-Lochstafel,27,blue,,,high,"official, missing in our data",
+,,,,Hornfluh-Hornberg-Saanenwald,29,blue,,,high,"official, missing in our data",
+,,,,Horneggli-Saanenwald,31,blue,,,high,"official, missing in our data",
+,,,,Talabfahrt Schönried,32,blue,,,high,"official, missing in our data",
+,,,,Horevorschess-Schönried,33,red,,,high,"official, missing in our data",
+,,,,Horevorschess,35,black,,,high,"official, missing in our data",
+,,,,Horneggli Verbingungspiste,47,red,,,high,"official, missing in our data",
+,,,,Talabfahrt Wasserngrat-Bissen,55,red,,,high,"official, missing in our data",
+,,,,Talabfahrt Wasserngrat-Bissen,57,red,,,high,"official, missing in our data",
+,,,,Trainingspiste,58,red,,,high,"official, missing in our data",
+,,,,Neue Matte,68,blue,,,high,"official, missing in our data",
+,,,,Zückerli,67,blue,,,high,"official, missing in our data",
+,,,,Rütti-Gstaad,62,blue,,,high,"official, missing in our data",
+,,,,Bodme-Rütti Bergstation,61,red,,,high,"official, missing in our data",
+,,,,Wispile-Bodme,63,red,,,high,"official, missing in our data",
+,,,,Wispile-Bodme,64,black,,,high,"official, missing in our data",
+,,,,Stand-Wispile,65,blue,,,high,"official, missing in our data",
+,,,,Talabfahrt Eggli-Gstaad,70,red,,,high,"official, missing in our data",
+,,,,Eggli-Schopfen,73,blue,,,high,"official, missing in our data",
+,,,,Eggli-Saanen,76,blue,,,high,"official, missing in our data",
+,,,,Stand-Eggli,46,blue,,,high,"official, missing in our data",
+,,,,Lätzi Rossfälli,74,blue,,,high,"official, missing in our data",
+,,,,Stand-Fang,75,blue,,,high,"official, missing in our data",
+,,,,Schopfen-Fäng (Verbindungspiste),77,blue,,,high,"official, missing in our data",
+,,,,La Verra,89,black,,,high,"official, missing in our data",
+,,,,Les Romonts,86,black,,,high,"official, missing in our data",
+,,,,Charles-Louis,85,blue,,,high,"official, missing in our data",
+,,,,Les Gouilles-Rougemont,87,blue,,,high,"official, missing in our data",
+,,,,Videmanette-Les Gouilles,84,red,,,high,"official, missing in our data",
+,,,,Videmanette-Les Gouilles,88,black,,,high,"official, missing in our data",
+,,,,Talabfahrt Saanenmöser,23,blue,,,high,"official, missing in our data",
+,,,,Hornberg-Lochstafel,30,red,,,high,"official, missing in our data",
+,,,,Lochstafel,17,red,,,high,"official, missing in our data",
+,,,,Lauenen Blau,90,blue,,,high,"official, missing in our data",
+,,,,Lauenen Rot,92,red,,,high,"official, missing in our data",
+,,,,Gsteig Blau,91,blue,,,high,"official, missing in our data",
+,,,,Gsteig Rot,93,red,,,high,"official, missing in our data",
+,,,,Piste 1,01,blue,,,low,"official, missing in our data",

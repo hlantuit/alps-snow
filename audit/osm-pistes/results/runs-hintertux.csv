@@ -1,0 +1,46 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Tuxerjoch,blue,1680,,Tuxerjoch beschneit,17,blue,,ref,high,match,4388466
+Schwarze Pfanne,red,4275,,,,,,,,not on official source,4388467 27069370 69221830
+Gletscherzunge,blue,1110,,Gletscherzunge,13a,skiroute,,name,high,"official ski route, we count a piste",4388480 1136727115 1459379408
+Gletscherzunge,red,1615,skiroute,Gletscherzunge,13a,skiroute,,name,high,"official ski route, we count a piste",4388481 796573637 796573641
+Spannagelabfahrt,red,3055,,,,,,,,not on official source,4388482 29219134 97871912 97871940 1459391243
+Keesboden,red,1099,,Moräne beschneit,2a,red,,ref,high,match,4388483 390192458 390192459
+Schlegeis,black,904,,,6,black,,ref,high,match,4388485
+Sonnenhang,black,662,skiroute,,,,,,,not on official source (skiroute in OSM),4388488
+Waldabfahrt (manchmal präpariert),red,2173,skiroute,,,,,,,not on official source (skiroute in OSM),8143546
+Tuxer Fernerhaus,red,1825,,Tuxerfernerhaus,3,red,,ref,high,match,8143551 89838102 97871911 97871928 1482024019
+Kaserer,red,1329,,Kaserer,11,red,,name,high,match,8402380 28523414 28523417 97871920 1482024022 1482024024
+Gefrorene Wand,red,904,,Gefrorene Wand,4,red,,name,high,match,25141824 1263277959 1263277960 1263277961 1418347899
+Olperer 2,blue,1345,,Olperer II,9a,blue,,ref,high,match,28523418
+Olperer 1,red,964,,,9,red,,ref,high,match,28523419
+Olperer 1,blue,1027,,Olperer I,9,blue,,ref,high,match,28523420 97871916
+Höllscharte,blue,1380,,Höllscharte,12,blue,,name,high,match,28523427 97871932 1459379388 1482024025
+Schlegeis,red,1725,,,6,red,,ref,high,match,29159898 1319225844 1319225845 1458657046
+Riepensattel,red,699,,Riepensattel,5,red,,name,high,match,97871914 390192462 1151610982
+Gefrorene Wand,red,293,,Gefrorene Wand,4,red,,name,high,match,97871929
+Höllscharte,blue,744,,Höllscharte,12,blue,,name,high,match,97871938
+Kaserereck,blue,539,,Kaserereck,11a,red,,name,high,colour differs,97871945 390185348
+Tuxer Fernerhaus,blue,1070,,,3,blue,,ref,high,match,97871952 1136727118 1459391237
+Tuxerjoch,red,610,,Tuxerjoch beschneit,17a,red,,ref,high,match,107405340
+Ramsmoos,blue,560,,Ramsmoos - beschneit,15,blue,,ref,high,match,107406251 796574779
+Mahlgrube,blue,469,,Mahlgrube beschneit,16,blue,,ref,high,match,107406255
+Eissattel,blue,1260,,,,,,,,not on official source,202867173
+Höllscharte,blue,89,,Höllscharte,12,blue,,name,high,match,390185347
+Kaserereck,red,1485,,Kaserereck,11a,red,,name,high,match,390192457 1256326881 1482024023
+Olperer,blue,135,,Olperer I,9,blue,,ref,high,match,390192460 390192461
+1 Schwarze Pfanne,red,510,,schwarze Pfanne - beschneit,1,red,,ref,high,match,394469912
+Haxenbrecher,black,1710,,Lärmstange,13,black,,ref,high,match,796573638 1136727114 1574928491 1574928492
+Unterm Eisbruch,red,970,skiroute,Unterm Eisbruch,2,skiroute,,name,high,"official ski route, we count a piste",796573639 796573640
+Tuxerjoch,black,243,,,17b,black,,ref,high,match,1106528374
+Tuxer Fernerhaus,blue,1185,,,3a,blue,,ref,high,match,1123171419 1328584169 1482024021
+Slalomhang,red,629,,Slalomhang,8,red,,name,high,match,1136727117
+3 Tuxer Fernerhaus,blue,254,,,3,blue,,ref,high,match,1459379392
+Tuxer Fernerhaus,blue,465,,Tuxerfernerhaus,3,red,,fuzzy,high,colour differs,1459379393
+,,,,,14,blue,,,high,"official, missing in our data",
+,,,,Bugglpiste,8a,black,,,high,"official, missing in our data",
+,,,,Skiroute,11b,skiroute,,,high,"official, missing in our data",
+,,,,,2b,black,,,high,"official, missing in our data",
+,,,,Waldabfahrt,1a,skiroute,,,high,"official, missing in our data",
+,,,,,10,blue,,,high,"official, missing in our data",
+,,,,,13,blue,,,high,"official, missing in our data",
+,,,,Spannagelabfahrt beschneit,2,red,,,high,"official, missing in our data",

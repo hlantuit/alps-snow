@@ -1,0 +1,636 @@
+{
+ "domain": "davos-klosters",
+ "checked": "partial",
+ "why_not_full": "Live list has all numbered runs per area with a 3-level difficulty (easy/medium/hard) but does not mark yellow downhill routes; the official facts list 18 yellow routes (51 km) in our four areas, which are absent or folded into blue/red/black here. The interactive map (siscontrol sismap) holds the full data but its feed could not be read.",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.davosklostersmountains.ch/en/mountains/recent-news/company/facts-and-figures",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 244,
+  "green": null,
+  "blue": 66,
+  "red": 105,
+  "black": 33,
+  "skiroute": 51,
+  "scope": "Parsenn + Jakobshorn + Rinerhorn + Madrisa (Pischa, 3 km yellow, left out); sum of the per-area tables",
+  "source": "https://www.davosklostersmountains.ch/en/mountains/recent-news/company/facts-and-figures",
+  "note": "Per area (blue/red/black/yellow km): Parsenn 23/64/16/23 =115; Jakobshorn 25/12/3/11 =53; Rinerhorn 12/20/8/10 =48; Madrisa 6/9/6/7 =28. Whole company: 253 km, 81 runs (incl. Pischa)."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 19,
+  "red": 33,
+  "black": 13,
+  "skiroute": 18,
+  "source": "https://www.davosklostersmountains.ch/en/mountains/recent-news/company/facts-and-figures"
+ },
+ "runs": [
+  {
+   "ref": "2",
+   "name": "Gipfel Ost - Wasserscheide",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "4",
+   "name": "Standard - Höhenweg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "7",
+   "name": "Höhenweg - Davos | Valley descent",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "11",
+   "name": "Meierhofertäli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "15",
+   "name": "Totalp Weissfluhjoch-Parsennhütte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "16",
+   "name": "Gruobenalp - Wolfgang | Valley descent",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "17",
+   "name": "Weissfluhjoch - Kreuzweg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "18",
+   "name": "Furka - Kreuzweg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "19",
+   "name": "Furka - Right",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "21",
+   "name": "Kreuzweg - Klosters | Valley descent",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "22",
+   "name": "Obersäss - Schifer",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "22a",
+   "name": "Connecting slope 22/21 Klosters",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "23",
+   "name": "Casanna Alp - Schifer",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "24",
+   "name": "Kreuzweg - Gauder - Schifer",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "1",
+   "name": "Gipfel Nord - Kreuzweg",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "3",
+   "name": "Hauptertäli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "6",
+   "name": "Skischul Run",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "13",
+   "name": "Meierhof - Wolfgang | Valley descent",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "20",
+   "name": "Furka - Left",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "30",
+   "name": "Seetäli",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Davos",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "40",
+   "name": "Gruobenalp",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Parsenn Klosters",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "41",
+   "name": "Gruobenalp - Right",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Parsenn Klosters",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "42",
+   "name": "Parsennhütte - Gruobenalp",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Parsenn Klosters",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "43",
+   "name": "Mäder right",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Klosters",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "44",
+   "name": "Mäder Direct",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Klosters",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "45b",
+   "name": "Hirtenhütte - Schwarzseealp",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Klosters",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "45a",
+   "name": "Schwarzseealp",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Klosters",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "47",
+   "name": "Hochroute - Casanna Alp",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Klosters",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "49",
+   "name": "Schwarzseealp - Klosters | Valley descent",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Parsenn Klosters",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "1",
+   "name": "Bräma (black/red)",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "4",
+   "name": "Traverse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "5",
+   "name": "Jakobshorn Nord",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "6",
+   "name": "Usser Isch",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "7",
+   "name": "Usser Isch",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "8",
+   "name": "Jakobshorn Standard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "9",
+   "name": "Clavadeler slope",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "10",
+   "name": "Gämpen - Davos | valley descent",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "11",
+   "name": "Jatz slope",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "42",
+   "name": "Davos Vertical | Descent",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "2",
+   "name": "Bräma (red)",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "3",
+   "name": "Waldabfahrt | Descent",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Jakobshorn",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "3",
+   "name": "Trainer | Kids park",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "4",
+   "name": "Spina | Valley descent",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "5",
+   "name": "Juonli",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "6",
+   "name": "Wang",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "8",
+   "name": "Standard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "9",
+   "name": "Nülli",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "13",
+   "name": "Hubel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "18",
+   "name": "Race course - Standard",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "2",
+   "name": "Rieder | Valley descent",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "7",
+   "name": "Bodma",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "10",
+   "name": "Brand - Rinerhorn | Valley descent",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "11",
+   "name": "Rügg - Valley station Hubel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rinerhorn",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "1",
+   "name": "Standard",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "3",
+   "name": "Trainer",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "3a",
+   "name": "Glatteggen Connection",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "3b",
+   "name": "Hof Slope",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "4",
+   "name": "Bärnet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "5",
+   "name": "Glatteggen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "7",
+   "name": "Direttissima",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "9",
+   "name": "Schafcalanda",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "10",
+   "name": "Schlappin valley run",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "low",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "2",
+   "name": "Fis",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "5a",
+   "name": "Glatteggen Racecourse",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "6",
+   "name": "Ruchläger",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  },
+  {
+   "ref": "8",
+   "name": "Madrisa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madrisa",
+   "conf": "high",
+   "source": "https://www.davosklostersmountains.ch/en/mountains/winter/live-info/current-operating-infos?active=slopes"
+  }
+ ],
+ "notes": "Colours from the live list's state-circle class (is-easy=blue, is-mediate=red, is-difficult=black). Valley descents marked conf low: some are yellow downhill routes on the official map. Ref numbers restart per area (Parsenn Davos 1-30, Parsenn Klosters 40-49, Jakobshorn, Rinerhorn, Madrisa each from 1) - match on sector+ref. Jakobshorn 1 'Bräma (black/red)' is a mixed-grade run."
+}

@@ -1,0 +1,120 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Malghetto,blue,1383,,Malghetto,,blue,,name,high,match,10039585
+Pradalago diretta,red,1158,,Pradalago diretta,,red,,name,high,match,27109443
+Nube d'argento,blue,864,,Nube d'argento,,blue,,name,high,match,27175940
+Spinale Direttissima,black,1845,,Spinale direttissima,,black,,name,high,match,27242815
+Rododendro,red,2844,,Rododendro,,red,,name,high,match,27242909 462110482
+Competition,black,860,,Competition,,black,,name,high,match,27658699
+Mandrel,red,710,,Mandrel,,red,,name,high,match,27658700 462110496
+Pradalago facile,blue,3387,,Pradalago facile,,blue,,name,high,match,29356805 562245685
+Mastellina,blue,1165,,Mastellina,,blue,,name,high,match,42438172 336896238 908011729
+Corna Rossa,red,1283,,Corna rossa,,red,,name,high,match,42447772 573304986
+Belvedere,blue,1474,,Belvedere,,blue,,name,high,match,42689116
+Orso Bruno,blue,2230,,Orso Bruno,,blue,,name,high,match,42689120 1494325810
+Spolverino,red,532,,Spolverino,,red,,name,high,match,42689123
+Provetti,black,465,,Provetti,,black,,name,high,match,42689124
+Fiocco di neve,red,1145,,Fiocco di neve,,red,,name,high,match,42690042
+Delle Rocce,blue,713,,Delle Rocce,,blue,,name,high,match,42733862
+Amazzonia,black,1658,,Amazzonia,,black,,name,high,match,44151603 47404694 395885485
+Boch,blue,1067,,Boch,,blue,,name,high,match,45791958 47405288
+Malga Zeledria - Fortini,blue,1382,,Malga Zeledria -  Fortini,,blue,,name,high,match,47296787
+Zeledria,blue,1252,,Zeledria,,blue,,name,high,match,47296788
+Miramonti,black,583,,Miramonti,,black,,name,high,match,47403567 771914669
+5 Laghi,blue,3772,,5 Laghi,,blue,,name,high,match,47403735 47403565 203593416 662335517 662335518
+Spinale diretta,red,2763,,Spinale diretta,,red,,name,high,match,47405274 107042562 662349293
+Gendarme,blue,680,,Gendarme,,blue,,name,high,match,47405293
+Casina,blue,297,,,,,,,,not on official source,50841053
+Nera Folgarida,black,1735,,Nera Folgarida,,black,,name,high,match,50843266 908011721 908011734
+Malghet Aut 1,blue,330,,Malghet Aut 1-2,,blue,,fuzzy,high,match,50843268
+Malghet Aut 2,blue,298,,Malghet Aut 1-2,,blue,,fuzzy,high,match,50843269
+Mastellissima,red,1993,,Mastellissima,,red,,name,high,match,50844351 329656436 908011731
+Brenzi,red,950,,Brenzi,,red,,name,high,match,50844352
+Busa del Vigo,red,1209,,Busa del Vigo,,red,,name,high,match,50844773
+Panoramica,blue,1159,,Panoramica,,blue,,name,high,match,50844775
+Malghette,red,1612,,Malghette,,red,,name,high,match,50845485
+Azzurra,blue,3075,,Azzurra,,blue,,name,high,match,50847861 662741262 662741263
+Ometto 2,blue,948,,Ometto 2,,blue,,name,high,match,107041750
+Doss della Pesa,red,1240,,Doss della Pesa,,red,,name,high,match,107041751
+Doss della Pesa facile,blue,367,,Doss della Pesa facile,,blue,,name,high,match,107041754
+Ometto 1,blue,935,,Ometto 1,,blue,,name,high,match,107041755
+Skiweg Orti,blue,748,,Skiweg Orti,,black,,name,high,colour differs,107041757
+Panciana,red,2124,,Panciana,,red,,name,high,match,107041759
+Nera Marilleva,black,1274,,Nera Marilleva,,black,,name,high,match,107041760
+Genziana,red,1757,,Variante Genziana,,red,,name,high,match,107050432
+Skiweg Malghet Aut,blue,1734,,Skiweg Malghet Aut,,blue,,name,high,match,107057302
+Belvedere,blue,337,,Belvedere,,blue,,name,high,match,107343612
+Tulot,black,2320,,Variante Tulot,,black,,name,high,match,243640142 1353356436
+Clump,blue,704,,Clump,,blue,,name,high,match,243640143 662733530 662733531
+Fossadei,blue,1389,,Fossadei,,blue,,name,high,match,243640145
+Variante Tulot,black,972,,Variante Tulot,,black,,name,high,match,243640146
+Cioca 2,red,1385,,Cioca 2,,red,,name,high,match,243640147 1390568908
+Skiweg Fossadei - Cioca 2,blue,283,,Skiweg Fossadei - Cioca2,,blue,,fuzzy,high,match,243640148
+Brenta,red,1437,,Brenta,,red,,name,high,match,245637626
+Valagola,red,637,,Valagola,,red,,name,high,match,245637628
+Lame,red,887,,Lame,,red,,name,high,match,260621236
+Grual Rossa,red,1340,,Grual rossa,,red,,name,high,match,286101749
+Cioca 1,red,1633,,Cioca 1,,red,,name,high,match,286101785
+Sghirlat,blue,597,,Sghirlat,,blue,,name,high,match,307890418 907693541
+Orti,black,725,,Orti,,black,,name,high,match,319980590
+Doss della Pesa / Ometto,red,227,,,,,,,,not on official source,320339196
+junction,blue,33,,,,,,,,not on official source,320340256
+Skiweg Panciana,blue,577,,Skiweg Panciana,,blue,,name,high,match,320340816
+Biancaneve,blue,318,,Biancaneve,,blue,,name,high,match,320372929
+Skiweg Albarè,blue,547,,Skiweg Albare',,blue,,name,high,match,320373174 1510316976 1510316977
+Campo Primi Passi,blue,259,,Campo primi passi,,blue,,name,high,match,320373290
+Bamby,blue,395,,Bamby,,blue,,name,high,match,320770620
+Vagliana,red,950,,Vagliana,,red,,name,high,match,329122981
+Cima Grostè,red,1308,,Cima Groste',,red,,name,high,match,329126625
+Graffer,blue,4550,,Graffer,,blue,,name,high,match,329126626 395878128
+Pozza vecia,blue,2820,,Pozza vecia,,blue,,name,high,match,329650898
+Fortini,red,425,,Fortini,,red,,name,high,match,329650900
+Nube d'oro,black,1083,,Nube d'oro,,black,,name,high,match,329650902
+Variante marchi,black,439,,Variante Marchi,,black,,name,high,match,329650903
+Skiweg Mastellissima,red,1980,,Skiweg Mastellissima,,red,,name,high,match,329656434
+(70) Spinale Direttissima,black,110,,Spinale direttissima,,black,,fuzzy,high,match,395862325
+Variante Boch,red,545,,Variante Boch,,red,,name,high,match,395862326
+Skiweg Fortini,blue,810,,Skiweg Fortini,,blue,,name,high,match,395878129
+Larici,blue,378,,Larici,,blue,,name,high,match,395885470
+Pradalago provetti,red,1255,,Pradalago provetti,,red,,name,high,match,395885476
+Genziana bassa,red,1083,,Genziana bassa,,red,,name,high,match,395885488
+Variante Genziana,red,470,,Variante Genziana,,red,,name,high,match,395885496
+Variante Rododendro - Cioca 2,black,229,,Variante Rododendro - Cioca 2,,black,,name,high,match,462110484
+Variante Rododendro - Fossadei,blue,285,,Variante Rododendro - Fossadei,,blue,,name,high,match,462110489
+Grual Nera,black,425,,Grual nera,,black,,name,high,match,462110491
+Clump,blue,585,,Clump,,blue,,name,high,match,462110493
+Skiweg Fossadei - Rododendro,blue,240,,Skiweg Fossadei - Rododendro,,blue,,name,high,match,462152249
+Little Grizzly,black,967,,Little Grizzly,,black,,name,high,match,462302621
+Fis 3 TRE,red,1972,,Fis 3-TRE,,red,,name,high,match,462723807 462723809
+Centenario,red,545,,Centenario,,red,,name,high,match,462723810
+Pancugolo,black,475,,Pancugolo,,black,,name,high,match,462723811
+Nambino,red,1558,,Nambino,,red,,name,high,match,462723812 662335512 662335513
+5 Laghi Variante 1,black,654,,5 laghi - Variante 1,,black,,name,high,match,462723813
+Skiweg Patascoss,blue,278,,Skiweg Patascoss,,blue,,name,high,match,462723814
+Grotte,blue,1214,,Grotte,,blue,,name,high,match,562244357
+Belvedere,blue,449,,Belvedere,,blue,,name,high,match,562244358 662335525
+Belvedere,red,113,,Belvedere,,blue,,name,high,colour differs,662312868 908011722
+(56) Skiweg Campiglio,blue,15,,Skiweg Campiglio,,blue,,fuzzy,high,match,662335502
+Skiweg Campiglio,blue,147,,Skiweg Campiglio,,blue,,name,high,match,662335503 662335504 1495104115
+Skiweg Campiglio,blue,1298,,Skiweg Campiglio,,blue,,name,high,match,662335505
+Canalino 5 Laghi,black,148,,Canalino 5 Laghi,,black,,name,high,match,662335508
+(85) 5 Laghi,blue,30,,,,,,,,not on official source,662335514
+(55) Belvedere,blue,25,,,,,,,,not on official source,662335524
+Patascoss,red,705,,Patascoss,,red,,name,high,match,771913024
+Campo primi passi,blue,110,,Campo primi passi,,blue,,name,high,match,907693528 907693529
+Skiweg Brenzi,blue,160,,,,,,,,not on official source,908011718
+Skiweg Malghetto,blue,185,,Skiweg Malghetto,,red,,name,high,colour differs,908011732
+Montagnoli,blue,279,,Montagnoli,,blue,,name,high,match,1110545466
+Campo Primi Passi,blue,92,,Campo primi passi,,blue,,name,high,match,1131524051
+(50) Pradalago Facile,blue,10,,Pradalago facile,,blue,,fuzzy,high,match,1132768727
+Campo Scuola,blue,154,,Campo scuola,,blue,,name,high,match,1133477541
+Tulot,blue,178,,Variante Tulot,,black,,name,high,colour differs,1390568909
+Plaza,unknown,1375,,Plaza,,black,,name,high,colour differs,1561504846
+,,,,Genziana,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Tulot A,,black,,base name,high,"official part, covered by one OSM run",
+,,,,Tulot B,,black,,base name,high,"official part, covered by one OSM run",
+,,,,Campo Primi Passi,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Belvedere,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Doss della Pesa - Orti - M1400,,black,,,high,"official, missing in our data",
+,,,,M.Vigo - Marilleva 1400,,red,,,high,"official, missing in our data",
+,,,,M.Vigo - Mastellissima,,red,,,high,"official, missing in our data",
+,,,,M. Spolverino - Folgarida,,black,,,high,"official, missing in our data",

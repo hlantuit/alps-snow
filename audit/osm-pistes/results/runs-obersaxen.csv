@@ -1,0 +1,99 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Walistrasse,red,2684,,,,,,,,not on official source,30905461 52118467 87366001 903292329 1036348793 1036348794
+Chummenbühl Berg - Meierhof,blue,755,,Chummenbühl Berg - Meierhof,9,blue,,name,high,match,30946039 1036348809 1036348810
+Stein - Triel,red,1535,,Stein - Triel,41a,red,,name,high,match,30946042
+Hitzeggen - Triel,red,2553,,Hitzeggen - Triel,40a,red,,name,high,match,30946047 1036105132 1036348833
+Lavadinas - Triel,blue,1613,,Lavadinas - Triel,42,blue,,name,high,match,30946049 1036348831
+Triel - Treis Aclas - Vella,blue,1203,,Triel - Treis Aclas - Vella,45,blue,,name,high,match,30946051 1036348786
+Triel - Vella,blue,533,,Triel - Vella,40b,red,,name,high,colour differs,30946053 1036105103 1036348830
+Triel - Vella,red,1085,,Triel - Vella,40b,red,,name,high,match,30946054
+Hitzeggen - Cuolm Sura,red,895,,Hitzeggen - Cuolm Sura,43,red,,name,high,match,30975427 1036348813
+Piz Mundaun - Cuolm Sura,blue,1218,,Piz Mundaun - Cuolm Sura,20a,blue,,name,high,match,30975429 573296588 1036348815
+Sut Alp - Cuolm Sura,blue,687,,Sut Alp - Cuolm Sura,27,blue,,name,high,match,30975430 1036348820
+Piz Mundaun - Cuolm Sura,black,915,,Piz Mundaun - Cuolm Sura,21,black,,name,high,match,30975431 1036348792
+Piz Mundaun / Hitzeggen - Triel,red,1475,,,,,,,,not on official source,30975433
+Cuolm Sura - Valata,blue,2507,,Cuolm Sura - Valata,20b,blue,,name,high,match,30975440 684092788
+Stein - Untermatt,red,1925,,Stein - Untermatt,3a,red,,name,high,match,30975442 30975443 660892054 1036105139 1036348790 1036348837
+Verbindung Schweinestall - Cuolm Sura,blue,2040,,Verbindung Schweinestall - Cuolm Sura,25,blue,,name,high,match,30975444 572874184 1036348819
+Stein - Untermatt,red,124,,Stein - Untermatt,3a,red,,name,high,match,30975446
+Stein - Kartitscha,blue,1920,,Stein - Kartitscha,1a,blue,,name,high,match,30975447 30975453 30975454 683748069
+Kartitscha - Untermatt,blue,1610,,Kartitscha - Untermatt,1b,blue,,name,high,match,30975450 30975457 30975458
+Untermatt - Misanenga,red,983,,Untermatt - Misanenga,3b,red,,name,high,match,30975451
+Hitzeggen - Untermatt,red,330,,Hitzeggen - Untermatt,6a,red,,name,high,match,30975455
+Hitzeggen - Untermatt,red,495,,Hitzeggen - Untermatt,6a,red,,name,high,match,30975456
+Untermatt - Miraniga - Meierhof,blue,2135,,Untermatt - Miraniga - Meierhof,1c,blue,,name,high,match,30975459 1036348841 1036348842 1036348843
+Kartitscha - Waldweg,red,868,,Kartitscha - Waldweg,10,red,,name,high,match,30975460 1036105155 1036348795
+Stein - Mittler Hütte,red,2000,,Stein - Mittler Hütte,12a,red,,name,high,match,30975462 1036348808
+Stein - Wali,black,995,,Stein - Wali,11,black,,name,high,match,30975466
+Piz Sezner - Wali,red,1477,,Piz Sezner - Wali,16,red,,name,high,match,30975470 30975474 1036348798 1036348799
+Piz Sezner - Wali,blue,2360,,Piz Sezner - Wali,13,blue,,name,high,match,30975471 30975472 404045750 404045752 1036348801 1036348802 1036348803 1036348804 1036348805
+Piz Sezner - Marchbial,black,743,,Piz Sezner - Marchbial,15,black,,name,high,match,30975475
+Piz Sezner - Vella,blue,2540,,,,,,,,not on official source,30975476 125088522 1036105113 1036105115 1036348796
+Piz Sezner - Lombris - Wali,blue,369,,Piz Sezner - Lombris - Wali,18,blue,,name,high,match,33186358 1036348806 1036348807
+Piz Sezner - Lombris - Wali,blue,2253,,Piz Sezner - Lombris - Wali,18,blue,,name,high,match,33186359 1036348797
+Hitzeggen - Untermatt,red,480,,Hitzeggen - Untermatt,6a,red,,name,high,match,33186360
+Stein - Untermatt,red,1084,,Stein - Untermatt,3a,red,,name,high,match,33186363 1036348840
+Miraniga - Chummenbühl,blue,953,,Miraniga - Chummenbühl,7,blue,,name,high,match,33277905 904056381 1036348812
+Untermatt - Miraniga,red,358,,Untermatt - Miraniga,6b,red,,name,high,match,56355061
+Stein - Schweinestall,black,668,,Stein - Schweinestall,4,black,,name,high,match,56355063
+Tegia Dado - Valata,blue,1642,,,,,,,,not on official source,56355065
+Cuolm Sura - Vogeltobel - Misanenga,blue,1015,,Cuolm Sura - Vogeltobel - Misanenga,26,blue,,name,high,match,62012517 1036105144 1036348787 1036348788
+Cuolm Sura - Vogeltobel - Misanenga,blue,365,,Cuolm Sura - Vogeltobel - Misanenga,26,blue,,name,high,match,62126538 799396922 903721834
+Kartitschastrasse,blue,348,,,,,,,,not on official source,62127564
+Steistrasse,red,723,,,,,,,,not on official source,238798263
+Stein Übergang Triel,red,563,,Stein Übergang Triel,41b,red,,name,high,match,254231159
+Piz Mundaun - Cuolm Sura,blue,1545,,Piz Mundaun - Cuolm Sura,20a,blue,,name,high,match,404045749 625597409 1036105151 1036105152 1036348791 1036348816 1036348817 1036348818 1036348821 1037825854
+Piz Sezner - Lombris - Wali,blue,275,,Piz Sezner - Lombris - Wali,18,blue,,name,high,match,404045751
+Carlo Janka Piste,black,477,,Carlo Janka Piste,2,black,,name,high,match,474931076
+Stein - Untermatt,red,939,,Stein - Untermatt,3a,red,,name,high,match,484353992 1036348838
+Stein - Schweinestall,black,422,,Stein - Schweinestall,4,black,,name,high,match,484353994
+Schwarze Valata,black,320,,Schwarze Valata,35,black,,name,high,match,572870674
+Surcuolm - Valata,blue,510,,Surcuolm - Valata,34,blue,,name,high,match,572871674
+Waldegg - Flond,red,2020,,Waldegg - Flond,36,red,,name,high,match,573293149
+Tegia Dado - Valata,blue,1365,,,,,,,,not on official source,573296589 1036105148 1037825855
+Plitschès - Cuolm Sura,blue,1100,,Plitschès - Cuolm Sura,28,blue,,name,high,match,573296592 1036105094 1036105101 1036105150 1036348824 1036348825
+Plitschès,blue,58,,,,,,,,not on official source,625597410
+Piz Sezner - Lumbrein,red,3855,,Piz Sezner - Lumbrein,49,red,,name,high,match,644648982
+Piz Sezner - Vignogn,red,3264,,Piz Sezner - Vignogn,48,red,,name,high,match,644654908
+Plitschès,blue,469,,,,,,,,not on official source,684095580
+Kinderland,blue,145,,,,,,,,not on official source,684097855 684097856 684097857 684097858 684097860 684097867
+Chummenbühl,red,325,,Chummenbühl,8,red,,name,high,match,904056380
+Triel - Morissen,red,1625,,Triel - Morissen,50,red,,name,high,match,1036105104
+Stavonas Prada,blue,390,,,,,,,,not on official source,1036105107
+Piz Sezner-Vella,blue,1315,,,,,,,,not on official source,1036105114
+Piz Sezner - Vella,blue,265,,,,,,,,not on official source,1036105117
+Pastg la Platta,blue,50,,,,,,,,not on official source,1036105118
+Piz Sezner - Vella,blue,319,,,,,,,,not on official source,1036105119
+Piz Sezner-Vella,blue,1644,,,,,,,,not on official source,1036105122
+Piz Mundaun - Untermatt,red,1030,,Piz Mundaun - Untermatt,23,red,,name,high,match,1036105126 1036105136
+Via Piz Mundaun,blue,205,,,,,,,,not on official source,1036105134
+Purminigastrasse,blue,343,,,,,,,,not on official source,1036105145 1036105146 1036105147
+Skischulpiste,blue,375,,,,,,,,not on official source,1036348785
+Piz Sezner - Mirerberg - Wali,red,650,,Piz Sezner - Mirerberg - Wali,17,red,,name,high,match,1036348800
+Plitschès - Sasolas,blue,110,,,,,,,,not on official source,1036348826
+Triel - Vella,blue,373,,Triel - Vella,40b,red,,name,high,colour differs,1036348829
+Hitzeggen - Untermatt,red,1055,,Hitzeggen - Untermatt,6a,red,,name,high,match,1036348834 1036348836
+Piz Mundaun - Triel,red,223,,,,,,,,not on official source,1037825852
+Pastg la Platta,blue,304,,,,,,,,not on official source,1109545767
+Inder Miraniga,red,94,,,,,,,,not on official source,1230075149
+Plitschès - Sasolas,blue,75,,,,,,,,not on official source,1391533997
+(stillgelegt),blue,302,abandoned,,,,,,,not on official source (abandoned in OSM),1418375285
+(stillgelegt) 31,blue,1689,abandoned,,,,,,,not on official source (abandoned in OSM),1418376887
+(stillgelegt),blue,165,abandoned,,,,,,,not on official source (abandoned in OSM),1418376888
+(stillgelegt) 32,red,950,abandoned,,,,,,,not on official source (abandoned in OSM),1418376889
+(stillgelegt) 33,red,975,abandoned,,,,,,,not on official source (abandoned in OSM),1418376890
+(stillgelegt),red,148,abandoned,,,,,,,not on official source (abandoned in OSM),1418376893
+Snowly Piste,red,155,,Kartitscha - Waldweg,10,red,,ref,high,match,1457448615
+Rennpiste,black,177,,Stein - Schweinestall,4,black,,ref,high,match,1464330009
+Piste Leo,blue,499,,,,,,,,not on official source,1464330011
+Piste Pauli,blue,630,,,,,,,,not on official source,1464330013
+,,,,Triel - Vella,40b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Stein - Untermatt,5,red,,base name,high,"official part, covered by one OSM run",
+,,,,Untermatt - Miraniga,6b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Piz Sezner - Wali,14,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Wali - Miraniga (Waldweg),12b,red,,,high,"official, missing in our data",
+,,,,Wali - Miraniga (Waldweg),12b,red,,,high,"official, missing in our data",
+,,,,Tegia Dado - Kreuzung Vogeltobel,24a,blue,,,high,"official, missing in our data",
+,,,,Piz Sezner – Crusch,47,red,,,high,"official, missing in our data",
+,,,,Stein-Verbindung Stein-Kartitscha,4a,black,,,high,"official, missing in our data",
+,,,,Kreuzung Vogeltobel - Valata,24b,blue,,,high,"official, missing in our data",

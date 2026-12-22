@@ -1,0 +1,33 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+33•Pista dal Sömmi,red,6167,,Traumpiste Sent,33,red,,ref,high,match,49998281
+24•Costera FIS,black,1148,,Costera FIS,24,black,,name,high,match,50006030
+Natèas,blue,1752,,Natèas,11,blue,,name,high,match,50006032
+Prui,red,445,,Prui,12,red,,name,high,match,50006033
+Jonvrai,blue,850,,Jonvrai,13,blue,,name,high,match,50216652 107381389
+Piz Nair,blue,1769,,Piz Nair,28,blue,,name,high,match,50216653 104176785
+25•Mot da Ri,blue,2255,,Mot da Ri,25,blue,,name,high,match,50216655
+Era,blue,460,,Era,26,blue,,name,high,match,50216656
+Champatsch,red,1448,,Champatsch,29,red,,name,high,match,50216657 1025342828
+Era Champatsch,blue,517,,Era Champatsch,27,blue,,name,high,match,50216658
+Schlivera;Jonvrai,blue,458,,,,,,,,not on official source,50224401
+17•Mot,black,1110,,Mot,17,black,,name,high,match,50224402
+Muntanella;Via Champatsch,blue,1635,,,,,,,,not on official source,50224403
+Muntanella,blue,604,,Muntanella,19,blue,,name,high,match,50224404 107381381 1532673769
+Spi FIS,red,592,,Spi FIS,14,red,,name,high,match,50224405
+21-Val Ruschna,red,977,,Val Ruschna,21,red,,name,high,match,50224406
+Schlivera;Planta,blue,1055,,,,,,,,not on official source,50255200
+Naluns,red,1237,,Naluns,06,red,,name,high,match,96181554 1317396877
+Planta,blue,812,,Planta,08,blue,,name,high,match,96181559 659784809
+Crap alb FIS,black,755,,Crap alb FIS,23,black,,name,high,match,104408014
+Isla Persa,red,1263,,Isola Persa,31,red,,fuzzy,high,match,104408015 1025342827
+Clünas,red,1095,,Clünas,16,red,,name,high,match,107381375
+Siert,red,848,,Siert,18,red,,name,high,match,147372682 388051727 388051729 388051730
+1•Derby,red,3620,,,,,,,,not on official source,259406448
+Prasüras,blue,2225,,,,,,,,not on official source,259406449
+18•Siert,red,1345,skiroute,Siert,18,red,,name,high,match,388051728
+7•Nevin Galmarini,black,330,,Nevin Galmarini,07,black,,name,high,match,558873092
+Rachögna,blue,360,,Rachögna,04,blue,,name,high,match,920138825
+Via Champatsch,blue,520,,Via Champatsch,20,blue,,name,high,match,1025342829
+,,,,Prasüras/Talabfahrt Ftan,09,blue,,,high,"official, missing in our data",
+,,,,Schlivera,15,blue,,,high,"official, missing in our data",
+,,,,Derby/Talabfahrt Scuol,01,red,,,high,"official, missing in our data",

@@ -1,0 +1,383 @@
+{
+ "domain": "les-orres",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.lesorres.com/skier-aux-orres/le-domaine-skiable/les-pistes-de-ski",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.lesorres.com/sites/default/files/documents/plan-des-pistes-les-orres-2026-2702.pdf",
+   "kind": "pdf_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 100,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.lesorres.com/skier-aux-orres/le-domaine-skiable/les-pistes-de-ski",
+  "note": "\"100 km de pistes\""
+ },
+ "official_counts": {
+  "green": 9,
+  "blue": 5,
+  "red": 17,
+  "black": 5,
+  "skiroute": null,
+  "source": "https://www.lesorres.com/skier-aux-orres/le-domaine-skiable/les-pistes-de-ski",
+  "note_alt": "domain page says 37 runs: 10 green, 5 blue, 17 red, 5 black (https://www.lesorres.com/skier-aux-orres/le-domaine-skiable)"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Fontaines",
+   "colour": "green",
+   "length_m": 1800,
+   "sector": "Prelongis",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Riou Sec",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Prelongis",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Le détour",
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": "Prelongis",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Stade",
+   "colour": "red",
+   "length_m": 700,
+   "sector": "Prelongis",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Bois Méan",
+   "colour": "green",
+   "length_m": 300,
+   "sector": "Bois Mean",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Galopins",
+   "colour": "green",
+   "length_m": 270,
+   "sector": "Bois Mean",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes",
+   "colour": "green",
+   "length_m": 2100,
+   "sector": "Bois Mean",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Prébois",
+   "colour": "green",
+   "length_m": 830,
+   "sector": "Bois Mean",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Rolande",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bois Mean",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Edelweiss 1",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Pic Vert",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Edelweiss 2",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Pic Vert",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Silène",
+   "colour": "green",
+   "length_m": 640,
+   "sector": "Pic Vert",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Orivette",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pic Vert",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Clos de Guis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pic Vert",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Myrtilles",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Pic Vert",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Pralonguet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pic Vert",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Ecureuil",
+   "colour": "black",
+   "length_m": 700,
+   "sector": "Pic Vert",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Cairn",
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Coqs",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Crêtes",
+   "colour": "blue",
+   "length_m": 2200,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Bergerie",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Cembros",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Gentianes",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Le Guet",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Portette",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Soldanelle",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Blanchon",
+   "colour": "black",
+   "length_m": 500,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Horrible",
+   "colour": "black",
+   "length_m": 600,
+   "sector": "Cretes",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Poussins",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Pousterle",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Clos Sereis",
+   "colour": "red",
+   "length_m": 2100,
+   "sector": "Pousterle",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Faucon",
+   "colour": "red",
+   "length_m": 700,
+   "sector": "Pousterle",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
+   "note": "facts page spells it Faucons"
+  },
+  {
+   "ref": null,
+   "name": "Génépi",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Pousterle",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Grand Cabane",
+   "colour": "red",
+   "length_m": 3400,
+   "sector": "Pousterle",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Homme de Pierre",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Pousterle",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Vallon des Fontaines",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Pousterle",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Perdrix",
+   "colour": "black",
+   "length_m": 600,
+   "sector": "Pousterle",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  },
+  {
+   "ref": null,
+   "name": "Pousterle",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Pousterle",
+   "conf": "high",
+   "source": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes"
+  }
+ ],
+ "notes": "Run list and colours from the live opening page (37 runs, by sector). Lengths (Distance) from the resort run pages (Apidae); Edelweiss 1 & 2 share one 4.40 km entry so left null; Poussins, Riou Sec, Coqs, Orivette, Cembros, Rolande, Clos de Guis, Pralonguet have no published length. Counts differ between pages: 36 (9 green) vs 37 (10 green) — Edelweiss is 1 run on the facts page, 2 on the opening page."
+}

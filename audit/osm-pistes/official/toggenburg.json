@@ -1,0 +1,440 @@
+{
+ "domain": "toggenburg",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=map-wi",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 70.06,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Wildhaus, Unterwasser, Alt St. Johann)",
+  "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi",
+  "note": "infosnow report: \"30.43 from 70.06 km open\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1b",
+   "name": "Oberdorf-Wildhaus",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "3",
+   "name": "Alpenrose",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "4",
+   "name": "Oberdorf",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "5",
+   "name": "Familienpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "6",
+   "name": "Chessler",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "6a",
+   "name": "Chessler",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "6b",
+   "name": "Chessler",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "7",
+   "name": "Hägis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "8",
+   "name": "Gamsalp-Freienalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "8a",
+   "name": "Gamsalp-Freienalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "8b",
+   "name": "Gamsalp-Freienalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "9",
+   "name": "Munggepfiff",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "10",
+   "name": "Warmtobel",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "11",
+   "name": "Gamserrugg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "11a",
+   "name": "Gamserrugg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "11b",
+   "name": "Gamserrugg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "12",
+   "name": "Yeti",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "12a",
+   "name": "Yeti",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "13",
+   "name": "Gamserrugg Ostabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "14",
+   "name": "Galferroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Wildhaus",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "1",
+   "name": "Chäserrugg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "2",
+   "name": "Chäserrugg-Stöfeli",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "3",
+   "name": "Simon Ammann-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "4",
+   "name": "Surenboden",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "5",
+   "name": "Piste Iltios",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "8",
+   "name": "Espel Rennpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "9",
+   "name": "Horen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "10",
+   "name": "Chäserrugg Ostabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "11",
+   "name": "Iltios-Espel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "16",
+   "name": "Ruestelhang",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "17",
+   "name": "Ruestel Cross",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "18",
+   "name": "Zinggen-Sellamatt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "19",
+   "name": "Chuweid-Quell",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Unterwasser",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "6",
+   "name": "Skischulrun Iltios",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbindungspisten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "7",
+   "name": "Iltios Park",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbindungspisten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "14",
+   "name": "Stöfeli-Zinggen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbindungspisten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "15",
+   "name": "Ruestel-Iltios",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbindungspisten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "1",
+   "name": "Oberdorf-Wildhaus",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Talabfahrten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "2",
+   "name": "Schwendi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Talabfahrten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "12",
+   "name": "Schwendi-Unterwasser",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Talabfahrten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "13",
+   "name": "Holderen-Unterwasser",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Talabfahrten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "20",
+   "name": "Letzi-Chueweid-Alt. St.Johann",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Talabfahrten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "21",
+   "name": "Mittelschwendi",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Talabfahrten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "22",
+   "name": "Burenwald",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Talabfahrten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  },
+  {
+   "ref": "23",
+   "name": "Herrenwald-Alt. St.Johann",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Talabfahrten",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=154&tab=web-wi"
+  }
+ ],
+ "notes": "Infosnow list grouped Wildhaus / Unterwasser / Verbindungspisten / Talabfahrten (Alt St. Johann runs 20-23 are in Talabfahrten). Numbers restart per sector (e.g. 1 Chäserrugg in Unterwasser vs 1 Oberdorf-Wildhaus valley run). The infosnow map also shows \"45 Gamplüt\" (red), not in the list."
+}

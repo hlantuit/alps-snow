@@ -1,0 +1,171 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Die Rote,red,1235,,Die Rote,70,red,,name,high,match,23366862
+Stallpiste,blue,760,,Stallpiste,74a,blue,,name,high,match,23366864
+Täli,blue,1144,,Täli,70a,blue,,name,high,match,23366865 32045113 469987225
+Foppa,black,774,,Foppa,62,black,,name,high,match,23366869
+Chumascheals rot,red,792,,Chumascheals rot,68a,red,,name,high,match,23366871
+Verbindung: Valbella ↦ Stätz,blue,1095,,Verbindung: Valbella ↦ Stätz,75,blue,,name,high,match,23366872 41979517 47271141
+Danis,red,793,,Danis,51,red,,name,high,match,23366875
+Ravugn,red,1260,,Ravugn,42b,red,,name,high,match,23366878 23366879 469987391 469987392 469987395
+Black Viper,black,1583,,Black Viper,72,black,,name,high,match,23436604
+Zündhölzli,black,808,,Zündhölzli,71,black,,name,high,match,23436605
+Riedboden,blue,1223,,Riedboden,73a,blue,,name,high,match,23436607
+Stätzerhorn - Lavoz,blue,874,,Stätzerhorn ↦ Lavoz,60,blue,,name,high,match,23436608
+Lift Piste,blue,805,,,,,,,,not on official source,23436609
+Verbindung Danis Lavoz,blue,527,,Danis ↦ Lavoz,51a,blue,,ref,high,match,23436610
+Fadail,blue,464,,Fadail,49,blue,,name,high,match,23436930 50732962 469987393 1483738395 1483738396 1483738397
+Fadail,blue,305,,Fadail,49,blue,,name,high,match,23436931
+Schäfermulde,red,1974,,Schäfermulde,40,red,,name,high,match,23436935 32041182 32041184 469987372 469987373 469987375 469987376 469987377
+Sie & Er,blue,1559,,Sie & Er,40a,blue,,name,high,match,23437006
+Globi Piste,blue,1043,,Madlainas,45,blue,,ref,high,match,30420919
+Skischul-Piste,blue,1234,,Skischul-Piste,46,blue,,name,high,match,30420920
+Plam da Bots,blue,804,,Plam da Bots,42,blue,,name,high,match,30420921
+FIS,red,798,,FIS,42a,red,,name,high,match,30420922
+Nova,blue,1049,,Nova,50,blue,,name,high,match,30420923 469987369
+Crapera,blue,3275,,Crapera,21c,blue,,name,high,match,30421076
+Standard Crappa Grossa,blue,743,,,,,,,,not on official source,30421314 30421316 471235648
+Caracciola-Weg,red,1134,,Caracciola-Weg,21b,red,,name,high,match,30421317
+Hansruedisträumli,red,229,,Hansruedisträumli,22,black,,name,low,colour differs,30421543
+Lunar Lane,red,1509,,Lunar Lane,21a,red,,name,high,match,30421545
+Totälpli,red,1514,,Totälpli,21,red,,name,high,match,30421603 383066636 400848990 769732020 769732021 769732022 769732024
+Strada Unterer Teil,blue,1085,,Strada Unterer Teil,5c,blue,,name,high,match,31110455
+Hörnli Traverse,blue,1470,,Hörnli Traverse,5,blue,,name,high,match,31110456 31112769
+Kulmwiese,blue,489,,Kulmwiese,13b,blue,,name,high,match,31111507 32796527
+SBP Tal - Carmenna Tal,blue,884,,SBP Tal - Carmenna Tal,5d,blue,,name,high,match,31111508 923959133 1377422502
+SBP Berg-Oberer Carmennahang-Unterer Carmennahang-Zufahrt SBP Tal,red,1750,,SBP Berg-Oberer Carmennahang-Unterer Carmennahang-Zufahrt SBP Tal,6,red,,name,high,match,31111509
+Carmenna Tal - Hörnli-Express Tal,blue,610,,Carmenna Tal - Hörnli-Express Tal,13a,blue,,name,high,match,31111512 32796590
+Carmenna Berg-Carmenna Mitte,black,298,,Carmenna Berg-Carmenna Mitte,9,black,,name,low,match,31111515
+Carmenna Berg-Carmenna Mitte,red,1884,,Carmenna Berg-Carmenna Mitte,9,black,,name,low,colour differs,31111516 32819569 401267164
+Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal,blue,540,,Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal,14,blue,,name,high,match,31112358 1208626477 1208626478 1208626479 1487211566 1487211567
+LAW Mittelstation - Tomeli Tal - Vetter,blue,2033,,LAW Mittelstation - Tomeli Tal - Vetter,15a,blue,,name,high,match,31112364 921063651 921066255 1377476487 1487211565
+Tomelisteilhang,blue,83,,Tomelisteilhang,15,blue,,name,high,match,31112366
+Prätschli Pisten,blue,344,,Prätschli Pisten,16,blue,,name,high,match,31112371 104846767 104846769
+Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal,blue,375,,Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal,14,blue,,name,high,match,31112457 32820215 922286608
+Hintere Piste oberer Teil,red,1903,,Hintere Piste oberer Teil,1,red,,name,high,match,31112770
+Munggaegg,red,404,,Munggaegg,2a,red,,name,high,match,31112772
+Zufahrt SB Hörnli Talstation,blue,328,,Zufahrt SB Hörnli Talstation,5b,blue,,name,high,match,31112773
+Valetta,black,745,,Valetta,68,black,,name,high,match,32024408
+Bischofsboden,blue,1449,,Bischofsboden,20b,red,,name,high,colour differs,32029147 32043908 50732966 471235650 471235651
+Verbindung Heimberg/Speed,blue,414,,,,,,,,not on official source,32029148
+Heimberg,red,1989,,Heimberg,25,red,,name,high,match,32029164 32043886
+Schäfermulde,red,420,,Schäfermulde,40,red,,name,high,match,32041187 469987386
+Val Sporz,blue,1495,,Val Sporz,44,blue,,name,high,match,32041188 32041189
+Friedman,blue,674,,Friedmann,45a,blue,,ref,high,match,32043848 1487223527
+Obere See Abfahrt,blue,972,,Obere See Abfahrt,43a,blue,,name,high,match,32043851
+Netzpiste,blue,644,,Netzpiste,64,blue,,name,high,match,32043860
+Originale,blue,334,,Originale Lavoz Abschnitt 2,60b,blue,,ref,high,match,32043864 469987293
+Cumascheals blau,blue,674,,Cumascheals blau,67,blue,,name,high,match,32043867
+60b Originale Lavoz Abschnitt 2,blue,348,,Originale Lavoz Abschnitt 2,60b,blue,,name,high,match,32043872
+Proschieri Abschnitt 2,blue,838,,Proschieri Abschnitt 2,70c,blue,,name,high,match,32043877 469987255 469987267
+Speedstrecke,red,259,,,,,,,,not on official source,32043878
+Alte FIS,red,1090,,Alte FIS,43,red,,name,high,match,32043880
+Motta,blue,830,,Motta,20a,red,,name,high,colour differs,32043882
+Stierenstall,blue,863,,Stierenstall,25a,red,,name,high,colour differs,32043897 388035147 666514519
+Valbella,red,672,,Valbella,29,red,,name,high,match,32043907
+Farbela Churwalden,red,828,,Farbela ↦ Churwalden,78a,red,,name,high,match,32045111
+Wasserböden,blue,475,,Wasserböden,74,blue,,name,high,match,32045112
+Grünbühl,blue,2428,,Grünbühl,80,blue,,name,high,match,32045118 469987228 469987229 469987232
+Pradaschier,red,958,,Schrägrot,81,red,,ref,high,match,32045121 469987240
+Windegga,black,1125,,Schwarz,82,black,,ref,high,match,32045122 469987238
+Rot zur Alp,red,595,,Rot zur Alp,81a,red,,name,high,match,32045123
+Talabfahrt,red,45,,Talabfahrt,83,red,,ref,high,match,32045126
+Dieschen,blue,414,,Dieschen,,blue,,name,high,match,32449535
+Weisshorngipfel-Sattelhütte-LAW Mitte,red,3003,,Weisshorngipfel-Sattelhütte-LAW Mitte,10,red,,name,high,match,32792498 32819021
+Weisshorn-Carmennaberg,black,464,,Weisshorn-Carmennaberg,8,black,,name,high,match,32792764
+Carmennaberg-Carmennahütte,black,1650,,Carmennaberg-Carmennahütte,8a,black,,name,high,match,32795202
+Hintere Piste,red,187,,Hintere Piste oberer Teil,1,red,,ref,high,match,32796209
+Mittlere Piste,red,945,,Mittlere Piste,2,red,,name,high,match,32796475
+Herrenbächli - Hundschopf - Alpenblick,red,1194,,Herrenbächli - Hundschopf - Alpenblick,2b,red,,name,high,match,32796526 923959920
+PGS,red,530,,PGS,9c,red,,name,high,match,32796528
+Direttisima,black,1234,,Direttisima,3,black,,name,high,match,32796739
+Obersässpiste,red,772,,Obersässpiste,7,red,,name,high,match,32796741
+Leichte Maran Unterer Teil,blue,2738,,Leichte Maran Unterer Teil,11a,blue,,name,high,match,32819075 475874250 475874255 475874256 952900260
+Traxloch-Kreuzung Hintere Hütte,red,1234,,Traxloch-Kreuzung Hintere Hütte,10a,red,,name,high,match,32819535
+Carmenna Mitte-Briggerhang Traverse-Ried Berg,blue,1167,,Carmenna Mitte-Briggerhang Traverse-Ried Berg,9a,blue,,name,high,match,32819539 32821388
+Obertor,blue,873,,Obertor,77,blue,,name,high,match,47271140 388035153 469987269
+Curtschin,blue,1538,,Curtschin,30,blue,,name,high,match,47271143
+Cumascheals Alter Rennhang,blue,604,,Cumascheals Alter Rennhang,66,blue,,name,high,match,47271145 469987295
+Sartons Valbella,blue,509,,Sartons ↦ Valbella,76,blue,,name,high,match,47271149
+Sartons/Valbella,blue,22,,Sartons ↦ Valbella,76,blue,,name,high,match,47271151
+Sartons Valbella,blue,914,,Sartons ↦ Valbella,76,blue,,name,high,match,47271152 47309036
+Val Schameala,red,1212,,Val Schameala,68b,red,,name,high,match,47309035
+Nova-Lavoz,blue,980,,Nova ↦ Lavoz,52,blue,,name,high,match,47362068 469987323 469987367
+Proschieri/Churwalden,blue,784,,Proschieri ↦ Churwalden,79,blue,,name,high,match,50732969
+Damiez,blue,504,,Damiez,78,blue,,name,high,match,50732970 469987217 469987276
+Proschieri Churwalden,blue,1433,,Proschieri ↦ Churwalden,79,blue,,name,high,match,64868100
+FIS Traverse,blue,1710,,FIS Traverse,55a,blue,,name,high,match,69083883 469987379
+Lavoz ↦ Stätz,blue,670,,Lavoz ↦ Stätz,65a,blue,,name,high,match,69083885 360172312
+Bossi Hang,blue,693,,Bossi-Hang,31,blue,,name,high,match,178057244 1498943387
+Urdenfürggli,red,1098,,Urdenfürggli,20,red,,name,high,match,252177216 471235652 574377912
+Tschuggenweg,blue,1060,,Heimfahrtspiste Tschuggen,14h,blue,,ref,high,match,296980588 1239974914 1239974918 1487211564
+Sisseala,blue,1472,,Sisseala,55,blue,,name,high,match,360172308 421607388 469987297 469987302 469987303 469987305 469987306
+Untere Leons,blue,435,,Untere Leons,23a,red,,name,high,colour differs,388035146
+Proschieri,blue,964,,Proschieri,70b,blue,,name,high,match,388035149 469987214 469987223
+Trainingspiste,red,472,,,,,,,,not on official source,388035155
+Älpliweg / Schluocht,blue,1804,,Älpliweg / Schluocht,28a,red,,name,high,colour differs,388035156
+Alpenblick - Hörnli-Express Tal,red,1085,,Alpenblick - Hörnli-Express Tal,2c,red,,name,high,match,401267162 733757930
+Crestas,red,293,,Crestas,46,red,,name,high,match,442593271
+Verbindung Val Sporz - Crestas,blue,510,,Verbindung: Crestas ↦ Val Sporz,48,blue,,fuzzy,high,match,443152143
+Slalomhang Crappa Grossa,red,515,,Slalomhang Crappa Grossa,27,red,,name,high,match,444699679
+Black Diamond Slope,black,1357,,Diamond Slope,12,black,,ref,low,match,444705599
+Leichte Maran Oberer Teil,blue,2268,,Leichte Maran Oberer Teil,11,blue,,name,high,match,444705600 475874272 1047062847
+Voa Fops,red,463,,,,,,,,not on official source,469987197 469987388
+Pradafenz,blue,707,,Pradafenz,84,blue,,name,high,match,469987211 469987244
+Safari,blue,763,,Safari,73,blue,,name,high,match,469987257 469987258 966980405 469987259
+Verbindung Lavoz/Stätz,blue,172,,Lavoz ↦ Stätz,65a,blue,,ref,high,match,469987262
+Verbindung Lavoz/Stätz,blue,562,,Lavoz ↦ Stätz,65a,blue,,ref,high,match,469987265
+Milchstrasse/Hochstand,blue,1310,,Milchstrasse/Hochstand,52a,blue,,name,high,match,469987287 469987291 469987360 469987362
+Cresta,blue,527,,Cresta,65,blue,,name,high,match,469987288 469987294
+Originale Lavoz Abschnitt 1,blue,290,,Originale Lavoz Abschnitt 1,60a,blue,,name,high,match,469987296
+Originale,blue,374,,Originale Lavoz Abschnitt 1,60a,blue,,ref,high,match,469987298 469987299
+Livia Piste,blue,620,,Livia Piste,61,blue,,name,high,match,469987300 469987308 469987309
+Mulde,red,315,,Mulde,63,red,,name,high,match,469987307
+Sissi,blue,312,,Sissi,54,blue,,name,high,match,469987324 469987329
+Sissi,blue,1257,,Sissi,54,blue,,name,high,match,469987331 469987339 469987345 469987346
+Originale,blue,15,,Originale Lavoz Abschnitt 2,60b,blue,,ref,high,match,469987352
+Pedra Grossa Abfahrt,red,967,,Pedra Grossa Abfahrt,53,red,,name,high,match,469987382
+Jammeri,blue,527,,Jammeri,50a,blue,,name,high,match,469987383
+Dieschen,blue,418,,Dieschen,,blue,,name,high,match,471235655
+Scharmoin,blue,638,,Scharmoin,28,red,,name,high,colour differs,471235656
+Rennstrecke,red,260,,,,,,,,not on official source,471235662
+Fastatsch,blue,393,,Fastatsch,,blue,,name,high,match,471235664 471235665
+Verbindung Crestas - Tgantieni,blue,623,,Verbindung: Crestas ↦ Val Sporz,48,blue,,ref,high,match,569735873
+Verbindung Val Sporz-Crestas,blue,517,skiroute,Verbindung: Crestas ↦ Val Sporz,48,blue,,fuzzy,high,match,569735875
+Verbindung Lenzerheide - Crestas,blue,535,,,,,,,,not on official source,569735879
+Crestas,blue,815,,Crestas,47,blue,,name,high,match,570034367
+Verbindung Heimberg - Obertor,blue,620,,,,,,,,not on official source,572709559
+Weltcup-Strecke Silvano Beltrametti,black,1025,,,,,,,,not on official source,573061424
+Piste Silvano Beltrametti,black,603,,,,,,,,not on official source,574178904
+Plams,red,465,,Plams,22a,red,,name,high,match,574178909
+Ravugn,blue,417,,Ravugn,42b,red,,name,high,colour differs,574761204
+Permanente Rennstrecke Pedra Grossa,red,612,,,,,,,,not on official source,574761205
+Rennpiste Heimberg,red,494,,,,,,,,not on official source,574761206
+Hansruedisträumli,red,105,,Hansruedisträumli,22,black,,name,low,colour differs,574761845
+Hansruedisträumli,black,448,,Hansruedisträumli,22,black,,name,low,match,575091520
+Heimfahrtpiste Robinson,blue,1282,,Heimfahrtspiste Robinson,1h,blue,,ref,high,match,733757931
+Heimfahrtspiste Valsana,blue,1577,,Heimfahrtspiste Valsana,11h,blue,,name,high,match,768511055 211968544 768511052 768511053
+Kill Bill,black,490,,Kill Bill,82a,black,,name,high,match,906369744
+Rivella Speedcheck,blue,342,,Tomelisteilhang,15,blue,,ref,high,match,923957090
+Snowpark Tschuggen,blue,455,,,,,,,,not on official source,923957091
+Strada Oberer Teil,blue,304,,Strada Oberer Teil,5a,blue,,name,high,match,923959134
+Skiclub Piste,black,1119,,Skiclub,4,black,,name,high,match,923959921
+Windegga,red,308,,Rot zur Alp,81a,red,,ref,high,match,925200692
+Ried Berg-Gondelbahn Kulm Tal,blue,1325,,Ried Berg-Gondelbahn Kulm Tal,13,blue,,name,high,match,1208626476 1208626481 1484078771 1486075023 754884606
+Alp Stätz,blue,7,,,,,,,,not on official source,1215581427 1215581428
+Diamond Slope,blue,388,,Diamond Slope,12,black,,name,low,colour differs,1372036991
+Tomelisteilhang,blue,380,,Tomelisteilhang,15,blue,,name,high,match,1377476488
+Emsla,red,784,,Emsla,6a,red,,name,high,match,1377476489
+Carmenna Mitte-Emsla,red,359,,Carmenna Mitte-Emsla,9b,red,,name,high,match,1377476490
+Klempen - Alpentobel,blue,842,,Klempen - Alpentobel,5e,blue,,name,high,match,1377476491
+Gondelbahn Kulm Berg - Ried Berg,blue,235,,Gondelbahn Kulm Berg - Ried Berg,14a,blue,,name,high,match,1486075024
+Hintere Piste,red,117,,Hintere Piste oberer Teil,1,red,,ref,high,match,1486915744
+,,,,Fadail,40b,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Schäfermulde,40,red,,base name,high,"official part, covered by one OSM run",
+,,,,Fadail,49a,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Bananen Wald,73b,skiroute,,,high,"official, missing in our data",
+,,,,Verbindung Motta - Caracciolaweg,20c,skiroute,,,high,"official, missing in our data",
+,,,,Heimberg ↦ Speed,23b,red,,,high,"official, missing in our data",
+,,,,Älpliweg,25b,red,,,high,"official, missing in our data",
+,,,,Standard Scharmoin,26,red,,,high,"official, missing in our data",
+,,,,Hintere Piste unterer Teil,1a,red,,,high,"official, missing in our data",
+,,,,Piste 3,3a,skiroute,,,high,"official, missing in our data",

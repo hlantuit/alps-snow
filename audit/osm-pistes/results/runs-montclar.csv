@@ -1,0 +1,30 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Chemin des Marmottes,green,874,,chemin des Marmottes,,green,,name,high,match,154232180 1012155571
+Chemin de la Chau,blue,625,,chemin de la chau,,blue,,name,high,match,154233467
+Font Claire,red,789,,font claire,,red,,name,low,match,279667289 1012155568
+Font la Souche,red,920,,font la souche,,red,,name,high,match,279667290
+Belvédère,blue,3105,,belvédère,,blue,,name,high,match,279667291 279667299 279667301 279667316 279667321 547640251 1012155565
+Galisson,red,1075,,galisson,,red,,name,high,match,279667292
+Grave,green,180,,graves,,green,,fuzzy,high,match,279667293
+La Combe,blue,857,,la combe,,blue,,name,high,match,279667294
+Maisonettes,blue,200,,Maisonnette,,blue,,fuzzy,high,match,279667295
+Pré la Selle,blue,772,,pré la selle,,blue,,name,high,match,279667309
+Mur sud,red,1715,,mur sud,,red,,name,high,match,279667315
+Marmottes,green,664,,marmottes,,green,,name,low,match,279667325 1012155562 1012155563
+Brèche Express,green,825,,brèche Express,,green,,name,high,match,347680686
+Dalles,red,383,,dalles,,red,,name,high,match,522574227
+Sagnes,blue,558,,sagnes,,blue,,name,high,match,522574228
+Dôme,red,1670,,dôme,,red,,name,high,match,522574229 1012155559
+Vallon du Loup,blue,1809,,vallon du loup,,blue,,name,high,match,522574231
+Fort,black,1002,,fort,,black,,name,high,match,522574232
+Cabane,blue,760,,cabane,,blue,,name,high,match,522574234
+Ubac,black,270,,ubac,,black,,name,high,match,547640248
+Gabelle,blue,577,,Gabelle,,blue,,name,high,match,547665077
+Blanche Serre-Ponçon,black,403,,Blanche Serre Ponçon,,black,,name,high,match,547665078 547665079
+Rhododendrons,red,930,,rhododendrons,,red,,name,high,match,1012155557 1012155561
+Lac,red,494,,lac,,red,,name,high,match,1012155560
+Font Claire,blue,255,,font claire,,red,,name,low,colour differs,1012155567
+,,,,barrière,,blue,,,high,"official, missing in our data",
+,,,,la resquillade,,green,4500,,high,"official, missing in our data",
+,,,,vallons,,red,,,high,"official, missing in our data",
+,,,,la coulée,,black,,,high,"official, missing in our data",

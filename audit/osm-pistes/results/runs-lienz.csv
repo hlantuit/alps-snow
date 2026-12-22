@@ -1,0 +1,33 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Schoberköpflabfahrt,red,610,,Schoberköpfl (Lienz-Zettersfeld),5,red,630,ref,high,match,19803329
+Pflugabfahrt,red,1183,,Goldener Pflug (Lienz-Zettersfeld),4,red,1875,ref,high,match,19803330 19803331 1247007092
+Pflugumfahrung,red,1150,,Pflugumfahrung (Lienz-Zettersfeld),4a,red,1905,ref,high,match,19803332 366034125
+Mittelhang,black,1035,,Mittelhang (Lienz-Zettersfeld),3,black,1510,ref,high,match,19803334
+Panoramaabfahrt,red,1025,,Panorama (Lienz-Zettersfeld),9,red,825,ref,high,match,19803335 19803441 366034120
+Familienabfahrt,blue,1262,,Familie (Lienz-Zettersfeld),1,blue,2920,ref,high,match,19803336 206020745 206020748
+Bidneralm,blue,329,,Bidneralm (Lienz-Zettersfeld),18,blue,795,ref,high,match,19803339
+Faschingalm,blue,2875,,Faschingalm (Lienz-Zettersfeld),8,blue,2090,ref,high,match,19803440 19803445 19803449 206020746 366034121 366034123
+Osthang,black,330,,Osthang (Lienz-Zettersfeld),2,black,790,ref,high,match,19803443
+Osthang,red,597,,Osthangumfahrung (Lienz-Zettersfeld),2a,red,2020,ref,high,match,19803444 366034127
+Osthang Umfahrung,red,740,,Osthangumfahrung (Lienz-Zettersfeld),2a,red,2020,ref,high,match,19803446 366034124
+Idlboden,blue,820,,Idlboden (Lienz-Zettersfeld),7,blue,635,ref,high,match,19803451 19803452
+Skiroute,red,1950,skiroute-by-name,Skiroute (Lienz-Zettersfeld),13,skiroute,1935,ref,high,"official ski route, we count a piste",206020743
+Peheimabfahrt,red,1280,,Peheim (Lienz-Zettersfeld),8a,red,755,ref,high,match,206020744
+Märchenabfahrt,blue,990,,Märchenwiese (Lienz-Zettersfeld),6,blue,1130,ref,high,match,206020747 1247007089 1247007090 1247007091
+Familienabfahrt,blue,34,,,,,,,,not on official source,366034122
+Stieglerschuß,red,507,,Stieglerschuss (Lienz-Zettersfeld),4b,red,450,ref,high,match,366034126 1247007093
+6,blue,369,,,,,,,,not on official source,1584203673
+5a,red,244,,,,,,,,not on official source,1584203675
+4c Thurner Rennstrecke,red,1035,,,,,,,,not on official source,1584203676
+2,black,138,,Osthang (Lienz-Zettersfeld),2,black,790,ref,high,match,1584204297
+Mittelhang,red,270,,Osthangumfahrung (Lienz-Zettersfeld),2a,red,2020,ref,high,match,1584204298
+2a,red,210,,Osthangumfahrung (Lienz-Zettersfeld),2a,red,2020,ref,high,match,1584204299
+3,red,122,,,,,,,,not on official source,1584204300
+,,,,Familie,4,,,,low,"official, missing in our data",
+,,,,Gams,2,,,,low,"official, missing in our data",
+,,,,Hochalm,1,,,,low,"official, missing in our data",
+,,,,oberer Schiweg,8,,,,low,"official, missing in our data",
+,,,,Reiterfeichte,3,,,,low,"official, missing in our data",
+,,,,Taxermoos,6,,,,low,"official, missing in our data",
+,,,,unterer Schiweg,9,,,,low,"official, missing in our data",
+,,,,Weltcupstrecke,7,,,,low,"official, missing in our data",

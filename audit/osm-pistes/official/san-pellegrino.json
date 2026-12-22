@@ -1,0 +1,691 @@
+{
+ "domain": "san-pellegrino",
+ "checked": "partial",
+ "why_not_full": "run list = ODH Dolomiti Superski feed, not cross-checked run by run against the resort piste map (dolomitisuperski.com answers 403 to scripts)",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiareasanpellegrino.it/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.fassa.com/it/piste-e-impianti/skiarea",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 100,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "San Pellegrino-Falcade + Alpe Lusia",
+  "source": "https://www.skiareasanpellegrino.it/",
+  "note": "skiareasanpellegrino.it: 100 km, 23 lifts; fassa.com: San Pellegrino-Falcade 60 km / 43 runs, Moena-Alpe Lusia 25 km / 24 runs"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "2c",
+   "name": "Alfa Fischer",
+   "colour": "red",
+   "length_m": 700.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_613757",
+   "note": "GPS position invalid in ODH"
+  },
+  {
+   "ref": "2e",
+   "name": "Aquile Fun Slope",
+   "colour": null,
+   "length_m": 950.0,
+   "sector": "DSS skiresort 67",
+   "conf": "low",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_187547",
+   "note": "GPS position invalid in ODH"
+  },
+  {
+   "ref": "6b",
+   "name": "Baby Boardercross",
+   "colour": "blue",
+   "length_m": 300.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_613759"
+  },
+  {
+   "ref": "48b",
+   "name": "Blanco Funpark",
+   "colour": "blue",
+   "length_m": 230.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_1790590280"
+  },
+  {
+   "ref": "48a",
+   "name": "Blanco Funslope",
+   "colour": "blue",
+   "length_m": 300.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186591"
+  },
+  {
+   "ref": "6a",
+   "name": "Boardercross Lusia",
+   "colour": null,
+   "length_m": 800.0,
+   "sector": "DSS skiresort 67",
+   "conf": "low",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_187546"
+  },
+  {
+   "ref": "65",
+   "name": "Campagnola",
+   "colour": "blue",
+   "length_m": 740.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_1671870811"
+  },
+  {
+   "ref": "64",
+   "name": "Campigol",
+   "colour": "blue",
+   "length_m": 590.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86621"
+  },
+  {
+   "ref": "48",
+   "name": "Campo scuola Chiesetta",
+   "colour": "blue",
+   "length_m": 80.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186590"
+  },
+  {
+   "ref": "29",
+   "name": "Campo scuola Le Buse",
+   "colour": "blue",
+   "length_m": 271.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186579"
+  },
+  {
+   "ref": "4",
+   "name": "Campo Scuola Valbona",
+   "colour": "blue",
+   "length_m": 180.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86602"
+  },
+  {
+   "ref": "2a",
+   "name": "Canalone Tomba",
+   "colour": "black",
+   "length_m": 350.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_613755"
+  },
+  {
+   "ref": "66",
+   "name": "Capanna Margherita",
+   "colour": "blue",
+   "length_m": 450.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86628"
+  },
+  {
+   "ref": "48",
+   "name": "Castelir",
+   "colour": "blue",
+   "length_m": 1400.0,
+   "sector": "DSS skiresort 43",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184947"
+  },
+  {
+   "ref": "8",
+   "name": "Cervo Fun Slope",
+   "colour": null,
+   "length_m": null,
+   "sector": "DSS skiresort 43",
+   "conf": "low",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_1661503429"
+  },
+  {
+   "ref": "50",
+   "name": "Ciadin",
+   "colour": "red",
+   "length_m": 1900.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_88228964"
+  },
+  {
+   "ref": "47a",
+   "name": "Ciafuli",
+   "colour": "blue",
+   "length_m": 700.0,
+   "sector": "DSS skiresort 43",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184946"
+  },
+  {
+   "ref": "51",
+   "name": "Cima Uomo",
+   "colour": "red",
+   "length_m": 1050.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_187461"
+  },
+  {
+   "ref": "28",
+   "name": "Collegamento Laresei",
+   "colour": "blue",
+   "length_m": 2390.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186581",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "40",
+   "name": "Col Margherita",
+   "colour": "black",
+   "length_m": 2900.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86630",
+   "note": "GPS position invalid in ODH"
+  },
+  {
+   "ref": "33",
+   "name": "Col Margherita - Lago Cavia",
+   "colour": "red",
+   "length_m": 2390.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186580"
+  },
+  {
+   "ref": "59",
+   "name": "Costabella",
+   "colour": "red",
+   "length_m": 1380.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86627"
+  },
+  {
+   "ref": "44",
+   "name": "Del Passo",
+   "colour": "blue",
+   "length_m": 790.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86632"
+  },
+  {
+   "ref": "7",
+   "name": "Direttissima",
+   "colour": "black",
+   "length_m": 770.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86606"
+  },
+  {
+   "ref": "49a",
+   "name": "Dolomitica",
+   "colour": "blue",
+   "length_m": 800.0,
+   "sector": "DSS skiresort 43",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184949"
+  },
+  {
+   "ref": "29b",
+   "name": "Falcade Funpark",
+   "colour": "blue",
+   "length_m": 250.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186575"
+  },
+  {
+   "ref": "22",
+   "name": "Falcade X-Cross",
+   "colour": "red",
+   "length_m": 800.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_1790664911",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "22",
+   "name": "Falcade X-Cross",
+   "colour": "red",
+   "length_m": 800.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_1790601952"
+  },
+  {
+   "ref": "1",
+   "name": "Fiamme Oro 1",
+   "colour": "black",
+   "length_m": 1385.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86603"
+  },
+  {
+   "ref": "2",
+   "name": "Fiamme Oro 2",
+   "colour": "red",
+   "length_m": 2290.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86604",
+   "note": "GPS position invalid in ODH"
+  },
+  {
+   "ref": "49",
+   "name": "Fraine",
+   "colour": "blue",
+   "length_m": 850.0,
+   "sector": "DSS skiresort 43",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184948"
+  },
+  {
+   "ref": "58",
+   "name": "Fuchiade",
+   "colour": "blue",
+   "length_m": 1680.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86617"
+  },
+  {
+   "ref": "54",
+   "name": "Gigante Funpark",
+   "colour": "red",
+   "length_m": 1900.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86633"
+  },
+  {
+   "ref": "20",
+   "name": "Innamorati",
+   "colour": "blue",
+   "length_m": 11550.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186567"
+  },
+  {
+   "ref": "23",
+   "name": "Laresei",
+   "colour": "red",
+   "length_m": 1700.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186568"
+  },
+  {
+   "ref": "8",
+   "name": "Lastè",
+   "colour": "red",
+   "length_m": 1660.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86609"
+  },
+  {
+   "ref": "41",
+   "name": "La VolatA",
+   "colour": "black",
+   "length_m": 2400.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186619"
+  },
+  {
+   "ref": "30",
+   "name": "Le Buse - Molino (Rossignol)",
+   "colour": "red",
+   "length_m": 3925.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186577"
+  },
+  {
+   "ref": "42",
+   "name": "Le Caviette",
+   "colour": "red",
+   "length_m": 2450.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86631"
+  },
+  {
+   "ref": "49a",
+   "name": "Le Coste A",
+   "colour": "red",
+   "length_m": 1800.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86620"
+  },
+  {
+   "ref": "49b",
+   "name": "Le Coste B",
+   "colour": "red",
+   "length_m": 1800.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86623"
+  },
+  {
+   "ref": "6",
+   "name": "Le Cune",
+   "colour": "red",
+   "length_m": 2120.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86608"
+  },
+  {
+   "ref": "47",
+   "name": "Le Fassane",
+   "colour": "blue",
+   "length_m": 1600.0,
+   "sector": "DSS skiresort 43",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184945"
+  },
+  {
+   "ref": "3",
+   "name": "Mediolanum",
+   "colour": "red",
+   "length_m": 1430.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86605"
+  },
+  {
+   "ref": "60",
+   "name": "Monzoni",
+   "colour": "red",
+   "length_m": 1520.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86636"
+  },
+  {
+   "ref": "52",
+   "name": "Nuova Cima Uomo",
+   "colour": "black",
+   "length_m": 750.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_187456"
+  },
+  {
+   "ref": "55",
+   "name": "Panorama",
+   "colour": "blue",
+   "length_m": 1230.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86625"
+  },
+  {
+   "ref": "26",
+   "name": "Panoramica",
+   "colour": "red",
+   "length_m": 1769.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186573"
+  },
+  {
+   "ref": "57",
+   "name": "Paradiso",
+   "colour": "blue",
+   "length_m": 1180.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86624"
+  },
+  {
+   "ref": "5",
+   "name": "Piavac",
+   "colour": "black",
+   "length_m": 1300.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86611"
+  },
+  {
+   "ref": "27",
+   "name": "Plateau",
+   "colour": "red",
+   "length_m": 1700.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186574"
+  },
+  {
+   "ref": "29a",
+   "name": "Primi passi Le Buse",
+   "colour": "blue",
+   "length_m": 100.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_1770888112"
+  },
+  {
+   "ref": "63",
+   "name": "Rabbit Skicross",
+   "colour": "blue",
+   "length_m": 450.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86626"
+  },
+  {
+   "ref": "53",
+   "name": "Raccordo Ciadin - Costabella",
+   "colour": "blue",
+   "length_m": 355.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_187462"
+  },
+  {
+   "ref": "56",
+   "name": "Raccordo  Costabella - Ciadin",
+   "colour": "blue",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86618"
+  },
+  {
+   "ref": null,
+   "name": "Raccordo - Cune",
+   "colour": "blue",
+   "length_m": 3000.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86613",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "43",
+   "name": "Raccordo Del Passo",
+   "colour": "blue",
+   "length_m": 200.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86634"
+  },
+  {
+   "ref": null,
+   "name": "Raccordo Monzoni",
+   "colour": "blue",
+   "length_m": 590.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86622",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "31",
+   "name": "Raccordo Pradazzo - Zingari",
+   "colour": "blue",
+   "length_m": 480.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186578"
+  },
+  {
+   "ref": "31a",
+   "name": "Raccordo Zingari - Lago Cavia",
+   "colour": "red",
+   "length_m": 600.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_1768314216"
+  },
+  {
+   "ref": "24",
+   "name": "Saline",
+   "colour": "blue",
+   "length_m": 1004.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186570"
+  },
+  {
+   "ref": "25",
+   "name": "Saline - Lago Cavia",
+   "colour": "red",
+   "length_m": 794.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186571"
+  },
+  {
+   "ref": "61",
+   "name": "Ski Cross Monzoni",
+   "colour": "red",
+   "length_m": 900.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_613751",
+   "note": "GPS position invalid in ODH"
+  },
+  {
+   "ref": "50",
+   "name": "Skiweg Campo - Fassane",
+   "colour": "blue",
+   "length_m": 800.0,
+   "sector": "DSS skiresort 43",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184954"
+  },
+  {
+   "ref": "2b",
+   "name": "Skiweg Pozil",
+   "colour": "blue",
+   "length_m": 300.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_613754"
+  },
+  {
+   "ref": null,
+   "name": "Valbona - Piavac",
+   "colour": "red",
+   "length_m": 3000.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86612",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "51a",
+   "name": "Variante Cima Uomo",
+   "colour": "red",
+   "length_m": 350.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_187457"
+  },
+  {
+   "ref": "27a",
+   "name": "Variante del Gigio",
+   "colour": "red",
+   "length_m": 358.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_186615"
+  },
+  {
+   "ref": "2d",
+   "name": "Variante Viezzena",
+   "colour": "blue",
+   "length_m": 650.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_613756",
+   "note": "GPS position invalid in ODH"
+  },
+  {
+   "ref": "21",
+   "name": "Zingari",
+   "colour": "red",
+   "length_m": 1900.0,
+   "sector": "DSS skiresort 62",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_1701938452"
+  },
+  {
+   "ref": "9",
+   "name": "Zirmes",
+   "colour": "red",
+   "length_m": 3000.0,
+   "sector": "DSS skiresort 67",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:11_86610"
+  }
+ ],
+ "notes": "Runs from Open Data Hub South Tyrol, Dolomiti Superski feed (CC0, licence holder dolomitisuperski.com), records urn:odhactivitypoi:dss:slope:*. Difficulty 2/4/6 mapped to blue/red/black (checked on Gran Risa, Saslong, Vallon, Erta = 6 = black). DSS splits runs into segments and lists connections ('Collegamento', 'Raccordo', onlyForExport=true) as separate records; several runs share a number. Inactive records and snowparks excluded. length_m = DSS DistanceLength (null for some records). dolomitisuperski.com itself answers 403 to scripted requests, so the feed could not be compared with the DSS web map; DSS region 11 (San Pellegrino-Falcade skiresort 62, Alpe Lusia 67) plus region 8 skiresort 43 (Bellamonte side: Castelir, Le Fassane, Ciafuli, Dolomitica, Fraine, Skiweg Campo-Fassane). Several DSS GPS positions are placeholders (e.g. 46.574/11.674), so assignment is by DSS region, not by position. Excluded records: {\"rid 41 not in scope\": 17, \"rid 40 not in scope\": 25, \"rid 39 not in scope\": 22, \"rid 42 not in scope\": 5, \"rid 28624570 not in scope\": 7, \"rid 45 not in scope\": 2, \"inactive\": 2, \"rid 44 not in scope\": 1, \"snowpark\": 1}"
+}

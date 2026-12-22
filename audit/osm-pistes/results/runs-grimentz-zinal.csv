@@ -1,0 +1,60 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Panorama,blue,1634,,Panorama,08,blue,,name,high,match,33205090
+Lacs,red,450,,Lacs,07a,red,,name,high,match,33205092
+Tsarva,blue,2045,,Tsarva,07,blue,,name,high,match,33205093
+Becs,blue,850,,Becs,10,blue,,name,high,match,33205094
+Les Couloirs supérieure,black,880,,Les Couloirs supérieure,13a,black,,name,high,match,33205095
+Les Couloirs inférieure,black,1125,,Les Couloirs inférieure,13b,black,,name,high,match,33205099
+Tsayèt,red,1260,,Tsayèt,12,red,,name,high,match,33205101
+Forêt,red,2463,,Forêt,01,red,,name,high,match,33205104 672937274
+Crêts,black,350,,Les Crêts,15,black,,name,high,match,33205615
+Lona supérieure,black,1304,,LONA supérieure,16a,black,,name,high,match,33205620 911847160
+Lona,black,470,,Lona,05a,skiroute,,name,high,"official ski route, we count a piste",33205621
+Chaché,blue,902,,Chaché,05,blue,,name,high,match,33206799
+Marenda,blue,918,,Marenda,03,blue,,name,high,match,33206805 40007369 65774344 883405334
+Tsayèt,red,655,,Tsayèt,12,red,,name,high,match,33206810
+Le Pachio,red,429,,Pachio,04,red,,name,high,match,33206819
+Tsa supérieure,red,1385,,Tsa supérieure,14a,red,,name,high,match,33206823 772947541
+ABC,red,532,,ABC,14c,red,,name,high,match,33206825 65774341
+Tsa inférieure,red,1458,,Tsa inférieure,14b,red,,name,high,match,33206830 33206833
+Meyes,black,440,,Meyes,01a,black,,name,high,match,33206840
+Ecole,blue,340,,Ecole,36,blue,,name,high,match,33475821 33475826 33475840
+Tsarmettaz,red,730,,Tsarmettaz,40,red,,name,high,match,33475822
+Angle,red,935,,Angle,34,red,,name,high,match,33475824
+Les Gouilles,red,1104,,Gouilles,38,red,,name,high,match,33475825
+Combe,blue,1339,,Combe,37,blue,,name,high,match,33475829 33475835 33475836 33475838 33475841 1226736293
+Arête,red,645,,Arête,31,red,,name,high,match,33475830 65795027
+Le Col,black,894,,Col,33,black,,name,high,match,33475833
+Goulet,red,498,,Goulet,35,red,,name,high,match,33475839
+Itineraire Tsigere,black,920,skiroute-by-name,Tsigere,45,skiroute,,name,high,"official ski route, we count a piste",33475843 909450037 1551949710
+Chiesso,red,1152,,Chiesso,42,red,,name,high,match,33475844 33475847
+Coupe du Monde,red,1013,,Coupe du Monde,47,red,,name,high,match,33475848 65795046
+La Crête,red,1772,,Crete,44,red,,name,high,match,33475851
+Barthélémy,black,775,,Barthelemy,41,black,,name,high,match,33475852
+Durand,red,1417,,Durand,46,red,,name,high,match,33475853
+Route de Tsirouc,black,1967,,,,,,,,not on official source,46592843 1466778144 1466778145
+Bonvin,blue,1654,,Bonvin,17,blue,,name,high,match,65774330 1053332677
+Lona inférieure,black,3080,,LONA inférieure,16b,black,,name,high,match,65774348
+Couloirs supérieure,black,182,,Les Couloirs supérieure,13a,black,,name,high,match,65774355
+Visivi,blue,2860,,Visivi,06,blue,,name,high,match,65776845 808216558 33205087 65774359
+Piste de l'Aigle,red,1908,,Aigle.,48a,red,,name,high,match,65795038
+Chamois,black,2990,,Chamois,30,black,,name,high,match,65795039 381512774 1457842703
+Becs-de-Bosson,blue,225,,,,,,,,not on official source,306146382
+Meyes et Forêt,red,20,,,,,,,,not on official source,319851524
+Route du Biolec,black,2217,,,,,,,,not on official source,332443354 1466777057 1499119979 1499119980
+Chamois,black,420,,Chamois,30,black,,name,high,match,565564489
+Aigle,red,260,,Aigle.,48a,red,,name,high,match,565565349
+Piste de l'Aigle,red,785,,Aigle.,48a,red,,name,high,match,565565350
+Piste de l'Aigle,black,520,,Aigle,48b,black,,name,high,match,565565351
+Aigle,red,1933,,Aigle.,48a,red,,name,high,match,565565352
+Avoin,blue,4493,,Avoin,02,blue,,name,high,match,773068811 1187931242 1187931244 1369115415 1550415041 1550415043 1550415044 1550415045 1226736295
+Croix,blue,1650,,Croix,15a,blue,,name,high,match,773068813
+Itineraire St-Jean,black,2510,skiroute-by-name,St-Jean,26,skiroute,,name,high,"official ski route, we count a piste",808216562
+Becs-de-Bosson,blue,40,,,,,,,,not on official source,883749455
+Sorebois,blue,94,,,,,,,,not on official source,1053228711
+Face,black,350,,Face,32,black,,name,high,match,1053228712
+Ecole,blue,203,,Ecole,36,blue,,name,high,match,1053332678
+,,,,Abondance,25,skiroute,,,high,"official, missing in our data",
+,,,,Vallon d'Orzival,,skiroute,,,high,"official, missing in our data",
+,,,,Pylone 6,43,skiroute,,,high,"official, missing in our data",
+,,,,Skiathlon,39,red,,,high,"official, missing in our data",

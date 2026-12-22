@@ -1,0 +1,118 @@
+{
+ "domain": "graechen",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Seetalhorn-Stafel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "5",
+   "name": "Paradiesli-Bärgji",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "11",
+   "name": "Härdera",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "2",
+   "name": "Stafel-Hannigalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "6",
+   "name": "Paradiesli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "12",
+   "name": "Furggen-Stafel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "3",
+   "name": "Hannigalp-Grächen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "7",
+   "name": "kl. Furggen-Waldtola",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "17",
+   "name": "Seetalhorn-Durlochhorn-Plattja",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "4",
+   "name": "Hannigalp-Paradiesli",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  },
+  {
+   "ref": "9",
+   "name": "Furggen-Hannigalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grächen - Hannigalp",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=52&tab=web-wi"
+  }
+ ],
+ "notes": "Infosnow report list (11 runs). No official km figure found on graechen.ch home page."
+}

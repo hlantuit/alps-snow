@@ -1,0 +1,257 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Valfagehr,blue,3140,,Valfagehr,100,blue,3370,name,high,match,25649939 25649942 31777039 481818313 552249083 552249085 570559612 1385037716 1461952921
+Mohnenmähder,blue,2340,,Mohnenmähder,235,blue,2889,name,high,match,25661397 1460163807
+Kriegeralpe - Oberlech - Lech,blue,3617,,Kriegeralpe-Oberlech-Lech,200,blue,5160,name,high,match,25661399 29980090 29980095 46732273 166719639 208439208 1383848536 1460163810
+Ulmer Hütte,blue,1138,,Ulmerhütte,78,blue,1474,fuzzy,high,match,25661754 48199772 1447083918
+Fasch,blue,1965,,Fasch,43,blue,2209,name,high,match,25661758
+Wartherhorn,blue,885,,Wartherhorn,272,blue,1800,name,medium,match,26072432 253954848 1460163268
+Furka - Steinmähder,blue,1809,,Furka-Steinmähder,220,blue,1394,name,high,match,27332180 29980094
+Muggengrat - Täli,red,4050,,Muggengrat - Täli,144,red,4250,name,high,match,29494024 582619198
+Gstans,red,1237,,Gstans,44,red,3080,name,high,match,29709588 29709702 29709719 320232930 1381668268
+Stallmähder-Fang,blue,4410,,Stallmähder - Fang,31,blue,5329,name,high,match,29709865 92734999 1051578267 1383013835 1385720180 1385720181 51530392 569147708 1382727918 583814351 1382747453
+Fang,black,1230,,Fang,34,black,2355,name,high,match,29709866 100864552 1460164424 1460164425
+Arlensattel,black,465,,Arlensattel,58,black,966,name,high,match,29710599 713925915
+Skiweg Tanzböden,blue,1290,,Skiweg Tanzböden,60,blue,1409,name,high,match,29710732
+Rauztobel,blue,2174,,Rauztobel,102,blue,2530,name,high,match,29711336 29712499 92734984 481822285 1235825806
+Seelehang,red,2025,,Seelehang,105,red,2940,name,high,match,29711725 29712112 29712220
+Sonnleiten,red,1145,,Sonnleiten,107,red,2620,name,high,match,29711822 29711851 92734988 92735007 481615667 1385470253 1385470254
+Mittelstation - Rauz - Stuben,blue,1543,,Mittelstation–Rauz-Stuben,103,blue,,fuzzy,high,match,29712319 29712517 92734995 1385099880
+Stock,blue,840,,Stock,26,blue,2937,name,high,match,29712863
+Zammermoos - St. Anton,blue,2165,,Zammermoos - St. Anton,50,blue,3521,name,high,match,29712886 46732293 46732296 89666676 89863304 1381912470 1381929888 1382699944
+Mattunbahn zufahrt,blue,469,,Mattunbahn Zufahrt,28,blue,472,name,high,match,29713055 462439191 1382671036
+Hoppelweg,blue,3167,,Hopplweg,27,blue,3420,fuzzy,high,match,29713150 29713367 92503884 138319919 197101482 569147707 1383013834
+Kandahar-Galzig,black,960,,Kandahar Galzig,52,black,2146,name,high,match,29713287 29713332 46732285 713809264
+Seichböden,blue,830,,Seichböden,53,blue,978,name,high,match,29713307 1382636414
+Piste Muldenlift,blue,329,,Piste Muldenlift,,blue,578,name,medium,match,29713425
+Piste Nasserein - Kinderpark,blue,283,,Piste Nasserein-Kinderpark,,blue,,name,medium,match,29713436
+Kandahar-Kapall,black,1069,,Kandahar - Kapall,42,black,1002,name,high,match,29713524 46732304
+Gampberg,red,1335,,Gampberg,6,red,2651,name,high,match,29714091 1383054673 1383054674 1460165158
+Gampberg Direkte,black,680,,Gampberg Direkte,5,black,611,name,high,match,29714116
+Rendl Race,red,790,,,,,,,,not on official source,29714189
+Skiroute - Riffelscharte,black,604,skiroute,Riffelscharte,16,skiroute,648,name,high,"official ski route, we count a piste",29714207
+Riffel,blue,1270,,Riffel 1,14,blue,2432,fuzzy,high,match,29714438 1460165157
+Skiroute - Restauranthang,red,398,skiroute,Restauranthang,7,skiroute,502,name,high,"official ski route, we count a piste",29714753
+Langer Zug,black,3469,,Langerzug,215,black,4520,fuzzy,high,match,29979785
+Mohnenmähder,red,1219,,Mohnenmähder,240,red,1350,name,high,match,29980093
+Steinmähder,red,1520,,Steinmähder,223,red,1641,name,high,match,29980096 30071965
+Speed Sulzen,red,1052,,Speed Sulzen,227,red,954,name,high,match,29980097
+Furkamähder,red,744,,Furkamähder,228,red,759,name,high,match,29980098 1382551951
+Madlochalm,blue,2793,,Madlochalm,159,blue,2561,name,high,match,29980389 203985211 203985214 1051549042 1383944507 1384195716
+Jazzi,red,1610,,Jazzi,151,red,1829,name,high,match,29980391 1383944509
+Balmen,red,1374,,Balmen,134,red,3801,name,high,match,29980392
+Hexenboden Direkte,red,1575,,Hexenboden Direkte,125,red,1761,name,high,match,29980395 1384793079 1384793080 1384647069 1384793082
+Familienabfahrt,blue,3890,,Familienabfahrt,123,blue,3897,name,high,match,29980398 46732248 120712104 120712105 133849428 251692370 1249858293 1383788368 1384648719 1471910849 1471910850
+Hinterer Stock,red,442,,Hinterer Stock,25,red,825,name,high,match,30071808 92503881
+Arlenmähder,blue,1395,,Arlenmähder,76,blue,2141,name,high,match,31776221 31776648 1207008127
+Schwarze Wand,blue,985,,Schwarze Wand,59,blue,1124,name,high,match,31776647
+Skiroute - Schindlerkar,red,1934,skiroute-by-name,Schindlerkar,86,skiroute,2237,name,high,"official ski route, we count a piste",31776783 197101481
+Skiroute - Schindlerkar Steilhang,black,650,skiroute,Schindlerkar Steilhang,87,skiroute,779,name,high,"official ski route, we count a piste",31776784
+Bremstel,blue,1160,,Bremstel,291,blue,1200,name,medium,match,32566667 162826285
+Rennstrecke Wartherhorn,blue,579,,Rennstrecke Wartherhorn,274,red,600,name,medium,colour differs,32567824
+Karhorn,blue,874,,Karhorn,293,blue,900,name,medium,match,32567826 1383245400 1383245404
+Gamssprung,black,890,,Gamssprung,262,black,1150,name,medium,match,32567969
+Hochalpe,blue,1125,,Hochalpe,294,blue,1450,name,medium,match,32568004 135168132 255259656 1383245402 1383245407 1383245409
+Flühli,black,853,,Flühli,252,black,850,name,medium,match,32568881
+Sunnamahd,blue,2465,,Sunnamahd,259,blue,2300,name,medium,match,32570588 169234246 568804104 1249858291
+Kuchl + Körb/Jägeralpe,blue,173,,,,,,,,not on official source,32570619
+Graueggen,black,553,,Graueggen,268,black,500,name,medium,match,32570791
+Luchere,blue,1203,,Luchere,270,blue,1300,name,medium,match,32570985 1459926090
+Schöniplätz,blue,2615,,Schöniplätz,254,blue,3100,name,medium,match,32570987 1268459886 1383301336 1383301337 442270909 442270937 442270940 1383514971
+Rendl Talabfahrt,red,3488,,Rendl - Talabfahrt,1,red,4357,name,high,match,46732244 46732245 54255148 54255150 54255152 67924827 90169701 835485252 1460165155 1460165156
+Obere Familienabfahrt,blue,1087,,Obere Familienabfahrt,126,blue,1498,name,high,match,46732257 1384771273
+Schlegelkopf - Rudalpe - Lech,blue,2184,,Schlegelkopf-Rud Alpe-Lech,201,blue,3614,fuzzy,high,match,46732265 46732266 130309382 148855671 148855682 166719638 203268991 1164563735 1382287776 1382511391
+Skiroute - Nordhang,red,464,skiroute,Nordhang,204,skiroute,696,name,high,"official ski route, we count a piste",46732268
+Zur Hasensprungbahn,blue,274,,zur Hasensprungbahn,239,blue,250,name,high,match,46732282 127683355 1383848539
+Innere Schweinströge,blue,828,,Innere Schweinströge,80,blue,1181,name,high,match,46732287 100855757 110063203 760021921 1207008128
+Osthang Einfahrt,blue,1299,,Osthang Einfahrt,63,blue,2689,name,high,match,46732288
+Steißbachtal Arlenrain,red,570,,Steissbachtal Arlenrain,57,red,847,fuzzy,high,match,46732289 261058477
+Skiroute - Eisfall (nur während Rennen präpariert),black,300,skiroute,,,,,,,not on official source (skiroute in OSM),46732303
+Salzböden,blue,775,,Salzböden,11,blue,1952,name,high,match,48199767
+Skiroute - Mattunjoch,black,2214,skiroute,Mattunjoch,90,skiroute,1262,name,high,"official ski route, we count a piste",48199771
+Valfagehrjoch,red,1135,,Valfagehrjoch,85,red,1665,name,high,match,48199775 54255149
+Skiroute - Wannele,black,1273,skiroute,Wannele,3,skiroute,1758,name,high,"official ski route, we count a piste",54255147
+Langer Zug,black,1165,,Langerzug,215,black,4520,fuzzy,high,match,56222601
+Muggengrat - Zürsersee,blue,2245,,Muggengrat - Zürsersee,145,blue,2226,name,high,match,56222602 258497420 1383788362
+Skiroute - Liezen,black,828,skiroute,Liezen,221,skiroute,835,name,high,"official ski route, we count a piste",56222603
+Skiroute - Muttamahd (grooming occasionally),red,602,skiroute,,,,,,,not on official source (skiroute in OSM),56222604
+Grün,red,1389,,,,,,,,not on official source,89863296
+Skiroute 51 - Osthang,red,487,skiroute,,,,,,,not on official source (skiroute in OSM),89863319 100867107
+Mittelstation - Rauz - Stuben,red,663,,Mittelstation–Rauz-Stuben,103,red,2460,fuzzy,high,match,92113113 1385389978
+Platti Standard,black,1000,,Platti Standard,30,black,2298,name,high,match,92503875 92503895
+Pfannenbach,red,1197,,Pfannenbach,77,red,1848,name,high,match,92503889
+Skiroute - Osthang,red,829,skiroute,Osthang,51,skiroute,1652,name,high,"official ski route, we count a piste",92503900 197101480
+Tobel,red,837,,Tobel,2,red,1400,name,high,match,92519630 1383054670
+Übungswiese,blue,372,,Übungswiese,9,blue,360,name,high,match,92519652
+Skiroute - Maass,black,670,skiroute,Maass,10,skiroute,705,name,high,"official ski route, we count a piste",92519661
+Wasserloch,blue,317,,Wasserloch,13,blue,340,name,high,match,92519664
+Skiroute 101 - Pfannenköpfe,black,338,skiroute,,,,,,,not on official source (skiroute in OSM),92734979
+Mittelstation - Passage - Stuben,red,2104,,Mittelstation - Passage - Stuben,104,red,3830,name,high,match,92734986 92734994 1394494054
+Nasserein,red,244,,Nasserein,33,red,1178,name,high,match,92734997
+Albona-Direkte,red,1562,,,,,,,,not on official source,92735005 1385392055
+Skiroute - Schindlerhänge,red,612,skiroute,Schindlerhänge,79,skiroute,844,name,high,"official ski route, we count a piste",100855771
+Skiroute - Kapall,black,1373,skiroute,Kapall,41,skiroute,1532,name,high,"official ski route, we count a piste",100856570
+Tanzböden Direkte,red,417,,Tanzböden Direkte,62,red,379,name,high,match,100867089
+St. Christoph,blue,2558,,St. Christoph,64,blue,3516,name,high,match,100867096 110063201 580582714
+Steißbachtal,blue,2150,,Steissbachtal,55,blue,1174,fuzzy,high,match,101033564
+Steinmännle,red,1643,,Steinmännle,181,red,1660,name,high,match,105896651
+Maiensee,blue,670,,Maiensee,65,blue,2514,name,high,match,110063207 581000066 1381606586
+Piste Walchlift,blue,400,,Piste Walchlift,,blue,1480,name,medium,match,110299701 110299704
+Balmen unten,red,1935,,Balmen unten,140,red,,name,high,match,122998709
+Grubenalpe - Oberlech - Lech,blue,3634,,Grubenalpe-Oberlech-Lech,210,blue,2665,name,high,match,128238246 130882824 203268983 203268987 697612802 962687318 962687319 972063873 1382629531 1382694523 1460163811
+Kriegeralpe-Oberlech-Lech,blue,25,,Kriegeralpe-Oberlech-Lech,200,blue,5160,name,high,match,128571937
+Tonisböden,red,718,,Tonisböden,121,red,477,name,high,match,132547651
+Schüttboden - Zürs,blue,1512,,Schüttboden-Zürs,185,blue,1450,name,high,match,132550113
+Körbersee,blue,1042,,Körbersee,255,blue,1250,name,medium,match,135165998 1249858290 1383569131
+Schöniplatz,red,324,,Schöniplatz,264,red,300,name,medium,match,135165999
+Spielboden,blue,914,,Spielboden,257,blue,900,name,medium,match,135166000 1383569132 474015523
+Salober,black,1258,,Salober,251,black,1900,name,medium,match,135166951 1383316546 1383316548 1383316552
+Kuchl + Körb,blue,489,,Kuchl + Körb,261,blue,1300,name,medium,match,135166953 135166954 135167328 167957290 1383514969
+Kuchl,red,282,,Kuchl,260,red,750,name,medium,match,135166956
+Jägeralpe,blue,1514,,Jägeralpe,282,blue,3600,name,medium,match,135166958 399725308 1459926092
+Karhorn,red,520,,Karhorn,292,red,1100,name,medium,match,135168133 1558609499
+Stapf,blue,1395,,Stapf,284,blue,2100,name,medium,match,135168772 135169273 255259652 255259655
+Abfahrt Warth,blue,1137,,Abfahrt Warth,290,blue,3700,name,medium,match,135168775 1558609497
+Holzboden,red,137,,Holzboden,281,red,1300,name,medium,match,135168777
+Holzboden,black,230,,Holzboden,280,black,1000,name,medium,match,135168778
+Walserschuss,black,249,,Walserschuss,283,black,1800,name,medium,match,135169272
+Stapf,black,174,,Stapf,285,black,300,name,medium,match,135169274
+Wartherhorn,red,473,,Wartherhorn,267,red,2500,name,medium,match,135170246
+Kleinhörnle,red,960,,Kleinhörnle,275,red,1200,name,medium,match,135170247
+Wartherhorn,black,363,,Wartherhorn,273,black,1000,name,medium,match,135170248
+Wannenkopf,blue,545,,Wannenkopf,266,blue,1000,name,medium,match,135170428 334848522 1383004427
+Plattiwald,blue,280,,,,,,,,not on official source,138319908
+Linheraabfahrt,red,1249,,Linherabfahrt,156,red,1040,fuzzy,high,match,148855661
+Trittalp,blue,403,,Trittalp,127,blue,402,name,high,match,148855666
+Weibermahd,blue,1070,,Weibermahd,243,blue,1025,name,high,match,148855673 381293512 568520258 568520259 568520260 1249875234
+Skiroute - Tanzböden,red,605,skiroute,Tanzböden,61,blue,1434,name,high,colour differs,148855677
+Skiroute - Seekopf Run,black,1015,skiroute,Seekopf Run,155,skiroute,786,name,high,"official ski route, we count a piste",148855679 1551999949
+Skiroute - Bergeralpe (grooming occasionally),black,1033,skiroute,,,,,,,not on official source (skiroute in OSM),148855685
+Seekopf Standard,blue,2314,,Seekopf Standard,157,blue,2655,name,high,match,148994418 1383944506 1383944510
+Furka-Steinmähder,blue,287,,Furka-Steinmähder,220,blue,1394,name,high,match,149174679
+Skiroute - Skiweg Trittkopf,red,687,skiroute-by-name,Skiweg Trittkopf,136,skiroute,665,name,high,"official ski route, we count a piste",149174683
+Monzabonsee,blue,2638,,Monzabonsee,180,blue,2740,name,high,match,149174685 1382782705
+Skiroute - Tannegg,black,1377,skiroute,Tannegg,216,skiroute,1420,name,high,"official ski route, we count a piste",149488240
+Skiroute - Mattun,black,2104,skiroute,Mattun,40,skiroute,2547,name,high,"official ski route, we count a piste",156122722
+Vallugagrat,red,867,,Vallugagrat,92,red,924,name,high,match,156122803 216147027 433463381
+Madloch - Zug,red,1140,,Madloch - Zug,170,skiroute,4139,name,high,"official ski route, we count a piste",167168337
+Skiroute - Madloch - Zug,red,3719,skiroute-by-name,Madloch - Zug,170,skiroute,4139,name,high,"official ski route, we count a piste",167168339 203370169 208439205 1384291371
+Skiroute - Pfannenköpfe,black,2015,skiroute,Pfannenköpfe,101,skiroute,2460,name,high,"official ski route, we count a piste",182013016
+Skiroute - Zugertobel,red,3074,skiroute-by-name,Zugertobel,177,skiroute,3731,name,high,"official ski route, we count a piste",197645453 203370167 1384291369
+Skiroute - Furkawang,black,669,skiroute,Furkawang,222,skiroute,652,name,high,"official ski route, we count a piste",197645699
+Skiroute - Südhang,black,1605,skiroute,Südhang,124,red,307,name,high,colour differs,197646048
+Skiroute - Osthang,black,878,skiroute,Osthang,51,skiroute,1652,name,high,"official ski route, we count a piste",197646345
+Waldabfahrt-Oberlech,red,692,,Waldabfahrt-Oberlech,208,blue,1250,name,high,colour differs,197647385 1382287752
+Schüttboden,blue,582,,Schüttboden,184,blue,590,name,high,match,203268981
+Grubenalpe-Oberlech-Lech,blue,10,,Grubenalpe-Oberlech-Lech,210,blue,2665,name,high,match,203268982
+Skiroute - Zuppert,black,1740,skiroute,Zuppert,178,skiroute,1892,name,high,"official ski route, we count a piste",203370168
+Seeli,blue,783,,Seeli,237,blue,757,name,high,match,203618003 1460163808
+Michischuss,red,1300,,Michischuss,236,red,1434,name,high,match,203618004 251702652 1383849065 1460163809
+Skiroute 170 - Madloch - Zug,red,133,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),203763851
+Pazieltal,red,1260,,Pazieltal,122,red,1344,name,high,match,251692369
+Skiroute - Rossgraben (grooming occasionally),red,1217,skiroute,,,,,,,not on official source (skiroute in OSM),251692373
+Hohe Standard,red,1145,,Hohe Standard,158,red,1153,name,high,match,251699527 251699529
+Skiroute - Madloch - Zürsersee,red,1594,skiroute-by-name,Madloch - Zürsersee,165,red,1982,name,high,match,251699528 1384195717
+Madloch-Lech,red,2383,,Madloch - Lech,173,skiroute,2519,name,high,"official ski route, we count a piste",251699531
+Sonnenberg,black,855,,Sonnenberg,154,skiroute,892,name,high,"official ski route, we count a piste",251699532
+Skiroute 225 - Stockmahd,red,793,skiroute,,,,,,,not on official source (skiroute in OSM),251701334
+Skiroute - Gipsloch,red,318,skiroute,,,,,,,not on official source (skiroute in OSM),251701335
+Hasenspung,blue,1088,,Hasensprung,238,blue,950,fuzzy,high,match,251702651
+Auenfeld,red,1900,,,,,,,,not on official source,252261251 253937502 1383262447
+Skiroute - Arlbergpassroute,red,1173,skiroute,Arlbergpassroute,66,skiroute,1428,name,high,"official ski route, we count a piste",252508734
+Skiroute - Arlbergfilmrinne,red,860,skiroute,Arlbergfilmrinne,75,skiroute,970,name,high,"official ski route, we count a piste",252508736
+Geißrück,red,670,,Geißrück,226,red,710,name,high,match,253933667
+Skiroute - Geißrück (grooming occasionally),red,600,skiroute,,,,,,,not on official source (skiroute in OSM),253933668
+Skiroute - Falken,red,503,skiroute,Falken,308,skiroute,500,name,medium,"official ski route, we count a piste",253937508
+Holzboden,red,460,,Holzboden,281,red,1300,name,medium,match,255259654
+Wartherhorn,black,412,,Wartherhorn,273,black,1000,name,medium,match,255259657
+Stanton Speed,red,280,,Stanton Speed,12,red,333,name,high,match,259197277
+Steißbachtal Zufahrt,blue,385,,Steissbachtal Zufahrt,56,blue,1150,fuzzy,high,match,261058476
+Oberloch,red,629,skiroute,Oberloch,54,skiroute,823,name,high,"official ski route, we count a piste",320455409
+Slalomhang,red,699,,Slalomhang,209,red,700,name,high,match,321792906 1382766014
+Dorfabfahrt,blue,693,,Dorfabfahrt,269,blue,550,name,medium,match,334851237 1383334123
+Ochsakopf,black,1000,,Ochsakopf,253,black,1700,name,medium,match,399075684 1267747142
+Jägeralpe,blue,335,,Jägeralpe,282,blue,3600,name,medium,match,399076776
+Abfahrt Warth,blue,1545,,Abfahrt Warth,290,blue,3700,name,medium,match,399077933 1384152336 1460163211
+Steffisfall,black,294,,Steffisfall,276,black,300,name,medium,match,399732025
+Nasserein,black,373,,Nasserein,33,red,1178,name,high,colour differs,441154331
+Piste Kindlisfeldlift,blue,235,,Piste Kindlisfeldlift,,blue,578,name,medium,match,441155106
+Piste Übungslift Gampen I + II,blue,318,,Piste Übungslifte Gampen I + II,,blue,,fuzzy,medium,match,441160631 1077442090
+Skiroute - Skiweg Ochsenboden,red,735,skiroute-by-name,Skiweg Ochsenboden,138,red,740,name,high,match,462621916
+Hexenboden Standard,red,424,,Hexenboden Standard,120,red,675,name,high,match,466961569
+Südhang,red,299,,Südhang,124,red,307,name,high,match,466970568
+Tanzböden,blue,553,,Tanzböden,61,blue,1434,name,high,match,466995890 466995896
+Schöniplätz/Spielboden,blue,125,,,,,,,,not on official source,474015518
+Walserschuss,black,697,,Walserschuss,283,black,1800,name,medium,match,478609178
+Übungshang,blue,578,,Übungshang,128,blue,2484,name,high,match,482221371 1384467136 1384547342 1384547343
+Skiroute - Nesslegg - Schröcken,red,3809,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),527160812 663301169 663301170 1249870423 1249870424 1383600032
+Skiroute - Ochsenboden,black,2012,skiroute,Ochsenboden,139,skiroute,2170,name,high,"official ski route, we count a piste",549661077 567126722
+Skiroute - Walserschuss,black,220,skiroute,Walserschuss,283,black,1800,name,medium,match,550111964
+Schlosskopf-Lech,blue,855,,Schlosskopf-Lech,212,blue,1590,name,high,match,560008452 1382669652
+Flühen,blue,520,,Flühen,218,blue,810,name,high,match,567909870 567909872 1383854901
+Mähder,red,957,,Mähder,153,red,2364,name,high,match,567909879
+Skiroute - Tobelroute,red,472,skiroute,Tobelroute,4,skiroute,513,name,high,"official ski route, we count a piste",569406003
+Skiroute - Wiesele,red,2202,skiroute,Wiesele,160,skiroute,2089,name,high,"official ski route, we count a piste",580231918
+Skiroute - Untere Schweinströge,red,490,skiroute,Untere Schweinströge,88,skiroute,549,name,high,"official ski route, we count a piste",580582712
+Skiroute - Tobelmähder,red,815,skiroute,Tobelmähder,129,skiroute,674,name,high,"official ski route, we count a piste",580582715
+Skiroute - Rinderhütte,red,569,skiroute,Rinderhütte,171,skiroute,775,name,high,"official ski route, we count a piste",580671971
+Skiroute - Wolfegg,red,689,skiroute,Wolfegg,303,skiroute,1300,name,medium,"official ski route, we count a piste",580671980
+Skiroute Glattingrat,red,545,skiroute,,,,,,,not on official source (skiroute in OSM),580672007
+Stallmähder - Fang,blue,555,,Stallmähder - Fang,31,blue,5329,name,high,match,580672789
+Götzneralpe,black,1860,skiroute,,,,,,,not on official source (skiroute in OSM),582632354
+Skiroute - Knoppenkar,red,435,skiroute,Knoppenkar,91,skiroute,478,name,high,"official ski route, we count a piste",583657859
+Piste Nassereinlift,blue,508,,Piste Nassereinlift,,blue,580,name,medium,match,583814345 583814347
+Hinterwies - Rudalpe,blue,785,,Hinterwies-Rud Alpe,207,blue,1441,fuzzy,high,match,663317716 1382287759 1382287760 1382556838
+Skiroute - Älpele (Dorfabfahrt Schröcken),red,2675,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),697827548
+Abfahrt Schafalp,blue,735,,Schafalp,217,blue,,name,high,match,853516758
+Kurtschuss,red,338,,Kurtschuss,183,red,300,name,high,match,853516759
+Skiroute - Walserstutz,black,337,skiroute,Walserstutz,302,skiroute,300,name,medium,"official ski route, we count a piste",853522664
+Grubenalpe-Oberlech-Lech,blue,35,,Grubenalpe-Oberlech-Lech,210,blue,2665,name,high,match,1061453123
+Direktzufahrt Albona,red,539,,Direktzufahrt Albona,108,red,593,name,high,match,1124199663
+Skiroute - Schlosskopf,red,284,skiroute-by-name,Schlosskopf,211,skiroute,300,name,high,"official ski route, we count a piste",1230958849
+Speed slalom,blue,392,,,,,,,,not on official source,1249870422
+Skiroute - Kandahar-Kapall (nur während Rennen präpariert),black,228,skiroute,,,,,,,not on official source (skiroute in OSM),1324045963
+Skiroute - Adler,red,1745,skiroute-by-name,Adler,305,skiroute,1100,name,medium,"official ski route, we count a piste",1357051325
+Grubenalpe-Oberlech-Lech,blue,30,,Grubenalpe-Oberlech-Lech,210,blue,2665,name,high,match,1382629533
+Kandahar - Galzig,black,215,,Kandahar Galzig,52,black,2146,name,high,match,1382636415
+Wartherhorn,red,580,,Wartherhorn,267,red,2500,name,medium,match,1383004426
+Zur Hasensprungbahn,blue,139,,zur Hasensprungbahn,239,blue,250,name,high,match,1383017480
+Kriegeralpe - Oberlech - Lech,blue,120,,Kriegeralpe-Oberlech-Lech,200,blue,5160,name,high,match,1383017482
+Skiroute - Bildegg,red,517,skiroute-by-name,Bildegg,304,skiroute,1100,name,medium,"official ski route, we count a piste",1383333136
+Speed Check,blue,304,,,,,,,,not on official source,1383514968
+Kuchl,blue,70,,Kuchl,260,red,750,name,medium,colour differs,1383514970
+Kriegeralpe-Oberlech-Lech,blue,14,,Kriegeralpe-Oberlech-Lech,200,blue,5160,name,high,match,1383848535
+Jägeralpe/Abfahrt Warth,blue,1010,,,,,,,,not on official source,1383876640 1424810934
+Skiroute - Hübner Hang,red,770,skiroute,Hübner Hang,135,skiroute,785,name,high,"official ski route, we count a piste",1384435867 1551998081
+Zwischenabfahrt,red,729,,Zwischenabfahrt,137,red,724,name,high,match,1384435868
+Piste Angerlift,blue,108,,Piste Angerlift,,blue,,name,medium,match,1385515395
+Mittelstation - Passage - Stuben,red,230,,Mittelstation - Passage - Stuben,104,red,3830,name,high,match,1394494055
+Aufschließungsweg Hexenboden - Ochsenboden,red,112,,,,,,,,not on official source,1551998079
+Multifunktionsweg Ochsenboden,red,347,,,,,,,,not on official source,1551998082
+,,,,Madloch - Zug,172,skiroute,485,base name,high,"official part, covered by one OSM run",
+,,,,Osthang,203,skiroute,1257,base name,high,"official part, covered by one OSM run",
+,,,,Walserschuss,301,skiroute,500,base name,medium,"official part, covered by one OSM run",
+,,,,Tanzböden,152,skiroute,649,base name,high,"official part, covered by one OSM run",
+,,,,Südhang,202,skiroute,1524,base name,high,"official part, covered by one OSM run",
+,,,,Steinmähder,224,red,649,base name,high,"official part, covered by one OSM run",
+,,,,Geißrück,226,skiroute,680,base name,high,"official part, covered by one OSM run",
+,,,,Furkamähder,229,red,293,base name,high,"official part, covered by one OSM run",
+,,,,Wartherhorn,271,black,300,base name,medium,"official part, covered by one OSM run",
+,,,,Wartherhorn,274,red,,base name,medium,"official part, covered by one OSM run",
+,,,,Jägeralpe,286,blue,1500,base name,medium,"official part, covered by one OSM run",
+,,,,Gampbergloch,8,red,807,,high,"official, missing in our data",
+,,,,Riffelkar,15,blue,1071,,high,"official, missing in our data",
+,,,,Grün - St. Anton,29,red,1822,,high,"official, missing in our data",
+,,,,Albona,106,red,1920,,high,"official, missing in our data",
+,,,,Muggengrat,150,blue,621,,high,"official, missing in our data",
+,,,,Muttamahd,242,skiroute,449,,high,"official, missing in our data",
+,,,,Auenfeld (Anschluss Lech Zürs),258,red,3200,,medium,"official, missing in our data",
+,,,,Sichelmahd,307,skiroute,,,medium,"official, missing in our data",
+,,,,Älpele (Dorf Schröcken),309,skiroute,4000,,medium,"official, missing in our data",
+,,,,Piste Rauzlift,,blue,,,medium,"official, missing in our data",
+,,,,Piste Fun Slope,,blue,,,medium,"official, missing in our data",
+,,,,Bachseite,67,skiroute,,,high,"official, missing in our data",
+,,,,Eisfall,32,skiroute,326,,high,"official, missing in our data",
+,,,,Rossgraben,182,skiroute,1056,,high,"official, missing in our data",
+,,,,Bergeralpe,241,skiroute,1000,,high,"official, missing in our data",
+,,,,Skiroute,307,skiroute,,,medium,"official, missing in our data",
+,,,,Paulis Abenteuerland,,blue,,,medium,"official, missing in our data",

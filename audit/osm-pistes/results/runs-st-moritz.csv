@@ -1,0 +1,76 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Surlej,red,984,,Surlej,09,red,,name,high,match,29174927
+Arlas,red,1305,,Arlas,07,red,,name,high,match,29174930 1050853689 1051140077 1051140088
+Lejins,black,797,,Lejins,08,black,,name,high,match,29174931 29174932
+Chastelets,red,1094,,Chastelets,10a,red,,name,high,match,29174933
+Standard,red,1079,,Standard,01,red,,name,high,match,29183923
+Giand' Alva,red,1432,,Giand' Alva,04,red,,name,high,match,29183931
+Hahnensee,black,3285,,Hahnensee,05,black,,name,high,match,29183933 889318869 918370816
+Mandra,blue,807,,Mandra,06,blue,,name,high,match,29183937 1051140076
+Crap Nair,red,642,,Crap Nair,11,red,,name,high,match,29183943
+Talabfahrt,red,1217,,Talabfahrt,10c,red,,ref,high,match,29212016
+Curtinella Run,red,1932,,Curtinella Run,12,red,,name,high,match,29212020 1051140075
+Valtellina,red,675,,Valtellina,16,red,,name,high,match,29212029 29212030 29212036 1050853700
+Grialetsch,red,662,,Grialetsch,22,red,,name,high,match,29212032 55888123 889318864
+Prasüra,red,2492,,Prasüra,23,red,,name,high,match,29212041 773553285 889318866 1068735319
+Furtschellas,blue,1573,,Furtschellas,19,blue,,name,high,match,29212049 158379196 1051140069 1051140070
+Muntanella,red,1075,,Muntanella,20,red,,name,high,match,29212056 1051140068
+Rabgiusa,red,1970,,Rabgiusa,13,red,,name,high,match,29212057 29212065 158379727 1051140072
+Chüderun,red,798,,Chüderun,21,red,,name,high,match,29212058 158374686 158374688 158374689
+Furtschellas unten,blue,1325,,Furtschellas unten,19a,blue,,name,high,match,29212060 55888124 158374692 773553284 1051140071
+Ravulaunas,red,892,,Ravulaunas,15,red,,name,high,match,29212064
+Fuorcla,red,2034,,Fuorcla,02,red,,name,high,match,30215505
+Via dals Chöds,black,260,,,,,,,,not on official source,45779505
+Talabfahrt Celerina (Saluver),red,2898,,Saluver (Talabfahrt),25,red,,ref,high,match,52349401 55888118
+Standard,blue,3763,,Standard,06,blue,,name,high,match,55888119 55888132 158400102 158400125 158400144 159066191 889231747 889231748 889231749 889236383 889236384 889236385 889236921 1004342636 1004933330 1004933331 1004933334 1004933335
+Mezzauna,red,1189,,Mezzauna,22,red,,name,high,match,55888129
+Alpina,red,929,,Alpina,07,red,,name,high,match,55888130 158400152
+FIS,blue,1085,,FIS,05,blue,,name,high,match,55888134 158400115 158400138 158400146 514572068 514572069
+Alte Muntanella,black,270,,Alte Muntanella,20a,black,,name,high,match,158374683
+Curtinella unten,red,580,,Curtinella unten,18,red,,name,high,match,158379198
+Marmotta,red,365,,Marmotta,14,red,,name,high,match,158400112
+Marmotta,blue,1150,,Marmotta,14,red,,name,high,colour differs,158400126 158400159
+Runzöl,blue,665,,Runzöl,13b,blue,,name,high,match,158400135 514572067
+Muntanella,black,1217,,Muntanella,09,black,,name,high,match,158408886 158408887 158408891
+Corviglia Run,red,2465,,Corviglia Run,04,red,,name,high,match,158408892 158408896 889236386
+Standard,blue,717,,Standard,06,blue,,name,high,match,158408894 1004775978 1004775979
+Olympia,black,1478,,Olympia,12,black,,name,high,match,158408895
+Fuorcla Grischa,black,1235,,Fuorcla Grischa,18,black,,name,high,match,159066171 1366981516
+Grischa,red,1587,,Grischa,16,red,,name,high,match,159066174 514696565
+Schlattain,red,3370,,Schlattain,17,red,,name,high,match,159066176 159066199 889284678
+Pêsh Run,red,693,,Pêsch Run,35,red,,fuzzy,high,match,159066177
+Corviglia Run,red,312,,Corviglia Run,04,red,,name,high,match,159066178
+Swing,red,1913,,Swing,02,red,,name,high,match,159066179 160198018 1392128842
+Paradiso,red,1845,,Paradiso,01,red,,name,high,match,159066181 889215571
+Skilift Run,red,1014,,Skilift Run,34,red,,name,high,match,159066182
+Glüna,black,815,,Glüna,19,black,,name,high,match,159066183 159066201 159066219
+Pizzin,red,1235,,Pizzin,10,red,,name,high,match,159066186 159066193 159066220
+Glüna,red,490,,Glüna,19,black,,name,high,colour differs,159066187
+Princess,blue,2583,,Princess,21,blue,,name,high,match,159066189 159066196
+Glüna,black,305,,Glüna,19,black,,name,high,match,159066204
+Chüderas,blue,1337,,Chüderas,20,blue,,name,high,match,159066206
+Champion,red,1328,,Champion,15,red,,name,high,match,159066212
+Selin,black,1559,,Selin,24,black,,name,high,match,159066213
+Hahnensee,black,365,,Hahnensee,05,black,,name,high,match,223124837 889318867
+Mountys Abenteuerpiste,blue,955,,,,,,,,not on official source,464701919
+Corviglia/Free Fall DH Men,black,375,skiroute,,,,,,,not on official source (skiroute in OSM),469481005
+Talabfahrt St. Moritz Bad,blue,1265,,Talabfahrt St.Moritz Bad,28,blue,,name,high,match,513746510 513746511 513746512 513746513 513746514
+Talabfahrt St. Moritz,blue,1005,,,,,,,,not on official source,513746516
+Talabfahrt St. Moritz Dorf,blue,594,,Talabfahrt St.Moritz Dorf,27,blue,,name,high,match,513746517
+Talabfahrt Christolais-Samedan,blue,3127,,Cristolais-Samedan,26,blue,,ref,high,match,513760305 916832593 916832595
+Talabfahrt Suvretta,red,1113,,Talabfahrt Suvretta,29,red,,name,high,match,514187813
+Akademikar,red,1602,,Akademiker,08,red,,fuzzy,high,match,514572070 514696560 514696561
+Marmotta,red,54,,Marmotta,14,red,,name,high,match,514696562
+Foppas Run,red,570,,,,,,,,not on official source,514696566 514696567
+Engiadina/Muot Alpina DH Women,black,234,skiroute,,,,,,,not on official source (skiroute in OSM),698803262
+Dürrenast,red,1740,,Dürrenast,01a,red,,name,high,match,773553286 1051140078 1051140079 1051140080
+Roseg,red,965,,Roseg,03,red,,name,high,match,773553287
+Thomas Run,black,410,,Thomas Run,11,black,,name,high,match,776918446
+Chamanna,red,604,,Chamanna,31,red,,name,high,match,887351795
+Lanigiro,black,1290,,Lanigiro,03,black,,name,high,match,887351796 1349606435
+Via Mezdi,black,38,,,,,,,,not on official source,889318868
+Talabfahrt Celerina (Saluver),blue,25,,,,,,,,not on official source,1004506170
+Chastelets unten,red,1309,,Chastelets unten,10b,red,,name,high,match,1051140074
+Survih West,blue,663,,,,,,,,not on official source,1361269101
+,,,,Runzöl,13a,red,,base name,high,"official part, covered by one OSM run",
+,,,,Zöllner,23,skiroute,,,high,"official, missing in our data",

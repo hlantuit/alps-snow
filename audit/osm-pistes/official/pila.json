@@ -1,0 +1,365 @@
+{
+ "domain": "pila",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://pila.it/tempo-reale/apertura-piste-impianti/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://pila.it/comprensorio-sciistico/cartina-delle-piste/",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": {
+  "green": null,
+  "blue": 8,
+  "red": 23,
+  "black": 6,
+  "skiroute": 0,
+  "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Chamolé",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "2",
+   "name": "Du Bois (Renato Rosa)",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "2-3",
+   "name": "Raccordo n. 2-3",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "2-3",
+   "name": "Raccordo n. 2-3-4-5",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "3",
+   "name": "Gorraz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "4",
+   "name": "Plan Perdu",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "5",
+   "name": "La Chatelaine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "6",
+   "name": "La Nouva",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "6-2",
+   "name": "Raccordo n. 6-27-9-7",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "7",
+   "name": "Plan de L'Eve",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "8",
+   "name": "Tsa Creuisa",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "9",
+   "name": "Couis 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "10",
+   "name": "Bellevue",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "11",
+   "name": "Resselin",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "12",
+   "name": "Du Lac (Luciano Poli)",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "13",
+   "name": "Leissé",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "14",
+   "name": "Pré Noir",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "15",
+   "name": "Grimod",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "15-1",
+   "name": "Raccordo 15-14",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "16",
+   "name": "Couis 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "17",
+   "name": "Grimondet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "18",
+   "name": "Variante Grimondet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "19",
+   "name": "Lo Goil",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "19a",
+   "name": "Variante Lo Goil",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "20",
+   "name": "Baby Pila",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "22",
+   "name": "Alpage",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "23",
+   "name": "Pista gare basso",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "24",
+   "name": "Pista gare alto",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "25",
+   "name": "Snowpark",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "26",
+   "name": "Plan Praz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "27",
+   "name": "Platta de Grevon",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "28",
+   "name": "Fun Park Chacard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "29",
+   "name": "Rientro villaggio",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "30",
+   "name": "Fun Slope",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "9-10",
+   "name": "Skiweg 9-10-19",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "9a",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  },
+  {
+   "ref": "9b",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pila",
+   "conf": "high",
+   "source": "https://pila.it/tempo-reale/apertura-piste-impianti/"
+  }
+ ],
+ "notes": "Run table of the live status page (37 entries = the page's counters \"x / 8\" blue, \"x / 23\" red, \"x / 6\" black). The ref column is truncated by the site to 3-4 characters (e.g. \"Raccordo n. 2-3-4-5\" shows ref \"2-3\", \"Raccordo n. 6-27-9-7\" shows \"6-2\", \"Raccordo 15-14\" shows \"15-1\"): match on names. Includes Snowpark (25), Fun Park Chacard (28) and Fun Slope (30), which the resort counts as runs, and several connecting \"Raccordo\" pieces. No km figure found on pila.it."
+}

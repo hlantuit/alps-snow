@@ -1,0 +1,244 @@
+{
+ "domain": "unterbaech-eischoll",
+ "checked": "partial",
+ "why_not_full": "many objects on the infosnow map have no number; no sector given per run; Bürchen-Moosalp coverage on this map not certain",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "Seefeld-Unter Sänntum",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Unter Sänntum-Breite Stäg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Übungslift & Kinderparadies",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Rückfahrtstrasse Breite Stäg-Brandalp",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P1",
+   "name": "Piste Dorf",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Steinmanjni",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Skilifthang Ober Sänntum",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Brandalp-Unterbäch",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Brandalp-Unterbäch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Rückfahrtpiste Meiggerli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Eischoll-Unterbäch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Becki-Unterbäch",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": null,
+   "name": "Solihang",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "T3",
+   "name": "Traverse Bergstation",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P2",
+   "name": "Piste Biel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P3",
+   "name": "Piste Senggalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P4",
+   "name": "Piste Luchre",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P5",
+   "name": "Piste Seewen A",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P6",
+   "name": "Piste Seewen B",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P7",
+   "name": "Piste Brandegg",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P8",
+   "name": "Piste Schreghang",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P9",
+   "name": "Eischoll-Unterbäch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "T2",
+   "name": "Traverse obere Strasse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "T1",
+   "name": "Traverse untere Strasse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  },
+  {
+   "ref": "P1",
+   "name": "Piste Dorf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=223&tab=map-wi"
+  }
+ ],
+ "notes": "Infosnow map id 223 (Unterbäch). Refs P1-P9 / T1-T3 as on the source; P1 \"Piste Dorf\" appears as blue and as red object. Includes Moosalp-side names (Seefeld, Ober/Unter Sänntum, Breite Stäg, Steinmanjni)."
+}

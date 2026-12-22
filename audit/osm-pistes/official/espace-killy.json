@@ -1,0 +1,37 @@
+{
+ "domain": "espace-killy",
+ "checked": "full",
+ "why_not_full": "run list taken from the Lumiplan cache (lumiplan domain)",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.valdisere.com/val-disere-en-hiver/ski-et-glisse/plan-des-pistes/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 300,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Val d'Isère + Tignes)",
+  "source": "https://www.valdisere.com/val-disere-en-hiver/ski-et-glisse/plan-des-pistes/",
+  "note": "'plus de 300 km de pistes'"
+ },
+ "official_counts": {
+  "green": 22,
+  "blue": 67,
+  "red": 46,
+  "black": 27,
+  "skiroute": null,
+  "source": "https://www.valdisere.com/val-disere-en-hiver/ski-et-glisse/plan-des-pistes/",
+  "total": 165,
+  "note": "live board denominators 22 Dec 2026 (144/165 open), Val d'Isère + Tignes sectors"
+ },
+ "runs": [],
+ "notes": ""
+}

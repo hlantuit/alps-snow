@@ -1,0 +1,73 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Garnitzen-Alm-Abfahrt,red,1713,,Garnitzen-Alm-Abfahrt,7,red,,name,high,match,29429504 29429669 31111903 31111909
+Familien-Abfahrt,red,1935,,Familien-Abfahrt,4,red,,name,high,match,29430023 1584292048
+Millennium-Abfahrt,red,1598,,Millennium-Abfahrt,45,red,,name,high,match,29430687
+Kammabfahrt,red,1120,,Kammabfahrt,60,red,,name,high,match,29430688 29430697 31363344 31364573
+Blue Day-Park,blue,272,,Tressdorfer Alm Übungsgelände II,57,blue,,ref,high,match,29430690 29430691
+Scheibelbodenabfahrt,red,1270,,Scheibelbodenabfahrt,63,red,,name,high,match,29430692 31364571 31364572 477184307
+Leitern-Abfahrt,red,2092,,Leitern-Abfahrt,51,red,,name,high,match,29430695 1257456768
+Schnittlauchkofel-Abfahrt,red,2450,,Schnittlauchkofel-Abfahrt,70,red,,name,high,match,29431233 30108893 335584168
+Trogkofelabfahrt,black,1278,,Trogkofelabfahrt,75,black,,name,high,match,29431234 335584169
+Carnia - Talabfahrt,red,6610,,Carnia,80,red,,name,high,match,29431421 29431422 335584164 335584165
+Zweikofel-Abfahrt,red,44,,Zweikofel-Abfahrt,77,red,,name,high,match,29431423
+Zweikofel-Abfahrt,red,1474,,Zweikofel-Abfahrt,77,red,,name,high,match,29431424 1148157531
+Lärchenboden-Abfahrt,red,1852,,Lärchenboden-Abfahrt,23,red,,name,high,match,29462425 29462442 150081861
+Strohsack-Abfahrt,red,719,,Strohsack-Abfahrt,28,red,,name,high,match,29462426
+Kanonenrohr-Abfahrt,red,1232,,Kanonenrohr-Abfahrt,21,red,,name,high,match,29462429 31111927
+Lärchenboden-Abfahrt,blue,625,,Lärchenboden-Abfahrt,23,red,,name,high,colour differs,29462432 150005020 150005022 1537732847
+Übungswiese-Nassfeld,blue,190,,Übungswiese-Nassfeld,22,blue,,name,high,match,29462439 29462440
+Verbindungsabfahrt-Lärchenboden,red,175,,Verbindungsabfahrt-Lärchenboden,24,red,,name,high,match,29462443
+Bobo-Skiweg Rastl,blue,1820,,BOBO-Skiweg Rastl,71,blue,,name,high,match,30108892
+Bobo-Skiweg Lärchenboden,blue,299,,BOBO-Skiweg Lärchenboden,29,blue,,name,high,match,30108894
+Felsenköpfel-Abfahrt,red,312,,Felsenköpfel-Abfahrt,6,red,,name,high,match,30108895
+Tröglabfahrt,red,1982,,Tröglabfahrt,40,red,,name,high,match,30108897 31112862 31112863
+Watschiger-Alm-Abfahrt,red,1104,,Watschiger-Alm-Abfahrt,3,red,,name,high,match,30108899
+Garnitzen-Alm-Abfahrt,blue,549,,Garnitzen-Alm-Abfahrt,7,red,,name,high,colour differs,31111907
+Garnitzen-Alm-Abfahrt,blue,859,,Garnitzen-Alm-Abfahrt,7,red,,name,high,colour differs,31111908
+Krone-Abfahrt,red,1185,,Kronen-Abfahrt,9,red,,ref,high,match,31111910
+Pontebbana,red,628,,Pontebbana,8,red,,name,high,match,31111911
+Wulfenia-Abfahrt,blue,598,,Wulfenia-Abfahrt,2,blue,,name,high,match,31111915
+Märchenwiese-Abfahrt,blue,427,,Märchenwiese- Abfahrt,2a,blue,,name,high,match,31111920
+Dreierliftabfahrt,red,1688,,Dreierliftabfahrt,27,red,,name,high,match,31111928 31112859
+Bobo-Skiweg Lärchenboden,blue,402,,BOBO-Skiweg Lärchenboden,29,blue,,name,high,match,31111929
+Bobo-Skiweg Lärchenboden,red,277,,BOBO-Skiweg Lärchenboden,29,blue,,name,high,colour differs,31112858
+Verbindungsabfahrt-Lärchenboden,red,267,,Verbindungsabfahrt-Lärchenboden,24,red,,name,high,match,31112860
+Bobo-Skiweg Tressdorfer Alm,blue,1543,,BOBO-Skiweg-Tressdorfer Alm,46,blue,,name,high,match,31112864
+Tressdorfer Alm-Abfahrt,red,1484,,Tressdorfer-Alm-Abfahrt,50,red,,name,high,match,31118538
+Millennium-Abfahrt,blue,210,,Millennium-Abfahrt,45,red,,name,high,colour differs,31118540 1435896504 1537732848
+Tressdorfer-Alm-Übungswiese,blue,375,,Tressdorfer-Alm-Übungswiese,55,blue,,name,high,match,31118543
+Tressdorfer-Alm-Übungsgelände,blue,399,,Tressdorfer-Alm-Übungsgelände I,56,blue,,ref,high,match,31118547
+Bobo-Skiweg Lockstanalm,blue,1528,,BOBO-Skiweg Lockstanalm,64,blue,,name,high,match,31118548
+Bobo-Skiweg Rudnig,blue,355,,BOBO-Sattelabfahrt,66,blue,,ref,high,match,31118549
+Sattelabfahrt,red,1097,,Sattelabfahrt,65,red,,name,high,match,31118550 31364701 191946833 191946834 335584167 399081186 477184309
+Zweikofel-Abfahrt,black,413,,Zweikofel-Abfahrt,77,red,,name,high,colour differs,31118554
+Bobo-Skiweg Zweikofel,blue,1142,,BOBO-Skiweg Zweikofel,78,blue,,name,high,match,31118555
+Schwefelbodenabfahrt,red,329,,Schwefelbodenabfahrt,25,red,,name,high,match,31309358
+Speed-test,red,282,,,,,,,,not on official source,31363345
+Eggerboden-Übungsgelände,blue,200,,Eggerboden-Übungsgelände,53,blue,,name,high,match,31364585 1033795936 1361183412
+FIS-Abfahrt,red,2189,,FIS-Abfahrt,1,red,,name,high,match,335584166
+Bobo-Skiweg Rudnig,blue,302,,BOBO-Sattelabfahrt,66,blue,,ref,high,match,477184306
+The Snake,red,33,,,,,,,,not on official source,477184318
+Slalom 1,red,649,,,,,,,,not on official source,560738960
+Umfahrung Flachstück,blue,467,,,,,,,,not on official source,1343407093
+Umfahrung Flachstück Carnia,blue,725,,,,,,,,not on official source,1343407094
+70,red,164,,Schnittlauchkofel-Abfahrt,70,red,,ref,high,match,1584286343
+66,blue,223,,BOBO-Sattelabfahrt,66,blue,,ref,high,match,1584286344
+Skiroute 61,black,645,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1584286345
+Skiroute 62,red,619,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1584286346 1584286347
+26,blue,338,,,26,blue,,ref,high,match,1584289519
+29,blue,685,,BOBO-Skiweg Lärchenboden,29,blue,,ref,high,match,1584289520
+,,,,Hohe-Höhe-Buckelpiste,62,red,,,high,"official, missing in our data",
+,,,,Carnia-Abschnitt 2,80,red,,,high,"official, missing in our data",
+,,,,Trainingsstrecke,67,red,,,high,"official, missing in our data",
+,,,,Hohe- Höhe- Variante,61,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrtsroute 2,,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrtsroute 3,,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrtsroute 5,,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrtsroute 6,,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrtsroute 7,,skiroute,,,high,"official, missing in our data",
+,,,,Abfahrtsroute 8,,skiroute,,,high,"official, missing in our data",
+,,,,Freeride-Area,,skiroute,,,high,"official, missing in our data",
+,,,,Skitour,,skiroute,,,high,"official, missing in our data",
+,,,,Kuhalm-Abfahrt (52),,blue,,,high,"official, missing in our data",
+,,,,Übungsgelände Tröpolach (81),,blue,,,high,"official, missing in our data",

@@ -1,0 +1,66 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Ourson,red,750,,Ourson,,red,,name,high,match,50587114 210579467 629180412
+Olympique Hommes,black,1329,,Olympique Hommes,,black,,name,high,match,50845246
+Lacs Robert,red,1288,,Lacs Robert,,red,,name,high,match,50845247 479815589
+Couloir de Casserousse,black,1790,,Couloir de Casserousse,,black,,name,high,match,50845249 858854087 1089888418
+Liason Recoin - Roche,blue,882,,,,,,,,not on official source,50847245 210617651 629185856 629185889 629185892 1090594242 1303950494
+Liaison Roche - Recoin,blue,1008,,,,,,,,not on official source,152547770 629180405 629180406 629180409 629185868 629185873 629185877 1090594263 1090594271 1090594293 1090594294
+Niverolles,red,708,,Niverolles,,red,,name,high,match,153259937
+Bachat Bouloud,green,1245,,Bachat Bouloud,,green,,name,high,match,153259941 210579465 1089888451 1089888453
+Bérangère,blue,485,,Bérangère,,blue,,name,high,match,153259943 1133143646
+Perche,blue,1517,,Perche,,blue,,name,high,match,153259947
+Éterlou,blue,95,,Eterlou,,green,,name,high,colour differs,153259948
+Totem 1,green,185,,,,,,,,not on official source,153259953
+Fusée,blue,1385,,Fusée,,blue,,name,high,match,168956151
+Passage Krieg,red,172,,,,,,,,not on official source,203120999
+Retour P2,blue,999,,Retour P2,,blue,,name,high,match,203121000 629192757
+Stade de L'Aiguille,red,187,,Stade de l'Aiguille,,red,,name,high,match,210579466
+Liason Roche - Recoin,blue,270,,,,,,,,not on official source,210579470 210579471
+Schuss des Dames,red,1348,,Schuss des Dames,,red,,name,high,match,210579473 675156526 1303952593 1303952596
+Vallons,black,848,,Vallons,,black,,name,high,match,210579477
+Bascule,red,290,,Bascule,,black,,name,high,colour differs,210617631
+Chemin des Demoiselles,blue,829,,Chemin des Demoiselles,,blue,,name,high,match,210617635 319129117 1090594236 1374448113
+Gaboureaux,red,1775,,Gaboureaux,,red,,name,high,match,210617637 296191618 1450134108
+Olympique Dames,red,2570,,Olympique Dames,,red,,name,high,match,210617641 210617663 629185860 629185863 629192754 858854090
+Jallabres,black,460,,Jallabres,,black,,name,high,match,210617643
+Jardins,red,729,,,,,,,,not on official source,210617646 296191620 1089888429 1374698190 1374698192
+La Traversée du Rat,blue,590,,Traversée du Rat,,blue,,name,high,match,210617648 629194904 1089888430 1303952592 1374689386 1374689387 1374698194 1374698195
+Loups,red,220,,,,,,,,not on official source,210617656
+Loups et Jardins,red,633,,Loups et Jardins,,red,,name,high,match,210617657 210617659 629185883 1090594238
+Variante Loups et Jardins,red,275,,Loups et Jardins,,red,,name,high,match,210617661
+Arolles,red,495,,Arolles,,red,,name,high,match,210631965
+Grive,blue,980,,Grive,,blue,,name,high,match,210631966
+Perchette,blue,1073,,,,,,,,not on official source,210631968 296167146
+Simond,red,963,,Simond,,red,,name,high,match,210631970 858854089
+Lauze,green,178,,Lauze,,green,,name,high,match,210631978
+Liason Roche - Recoin,blue,23,,,,,,,,not on official source,296167144
+Ours,blue,1483,skiroute,Ours,,blue,,name,high,match,296167145 1473956391 1473956392
+Variante Gaboureaux,red,529,,Gaboureaux,,red,,name,high,match,296167151
+Éterlou,green,873,,Eterlou,,green,,name,high,match,296167153
+Aiguille,green,673,,Aiguille,,green,,name,high,match,296191612
+Balmette,red,110,,,,,,,,not on official source,296191614
+Col de Balme,blue,735,,Col de Balme,,blue,,name,high,match,296191617
+Stade F. Masnada,red,333,,,,,,,,not on official source,296191624
+Variante Jallabres,black,197,,Jallabres,,black,,name,high,match,296191625
+Marmottes,black,640,skiroute,Marmottes,,black,,name,high,match,474177295
+Casserousse,red,1784,,Casserousse,,red,,name,high,match,554956116 629086956
+Coqs,blue,883,,Coqs,,blue,,name,high,match,629180407
+Ourson,red,198,,Ourson,,red,,name,high,match,629180411
+Crêtes,blue,1514,,Crêtes,,blue,,name,high,match,629608110 1090328042 1090328043 1090594295
+Stade du Col de Balme,red,448,,Stade du Col de Balme,,red,,name,high,match,678020684
+Olympique Hommes,black,512,,Olympique Hommes,,black,,name,high,match,858854091
+Retour P2,blue,340,,Retour P2,,blue,,name,high,match,900880067
+Liaison Casserousse,blue,1185,,Liaison Casserousse,,blue,,name,high,match,900880068
+Soldanelles,black,120,skiroute,Soldanelles,,black,,name,high,match,1442204439
+Anthracite,black,174,skiroute,Anthracite,,black,,name,high,match,1442204440
+Variante Perche,blue,875,,Perche,,blue,,name,high,match,1450134109
+Boardercross,red,840,,,,,,,,not on official source,1450134111
+,,,,Variante des Gaboureaux,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Variante Jallabres,,black,,base name,high,"official part, covered by one OSM run",
+,,,,Variante Perche,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Liaison Bachat,,green,,,high,"official, missing in our data",
+,,,,Croisette,,green,,,high,"official, missing in our data",
+,,,,Montagne de Téo,,green,,,high,"official, missing in our data",
+,,,,Liaison Roche,,blue,,,high,"official, missing in our data",
+,,,,Liaison Recoin,,blue,,,high,"official, missing in our data",
+,,,,Piste du lac,,blue,,,high,"official, missing in our data",

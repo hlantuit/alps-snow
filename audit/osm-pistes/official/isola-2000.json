@@ -1,0 +1,453 @@
+{
+ "domain": "isola-2000",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://isola2000.com/domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://isola2000.com/wp-content/uploads/2025/12/domaine-skiable-en-bref.png",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": {
+  "green": 7,
+  "blue": 22,
+  "red": 13,
+  "black": 3,
+  "skiroute": null,
+  "source": "https://isola2000.com/wp-content/uploads/2025/12/domaine-skiable-en-bref.png",
+  "note": "45 runs; live bulletin summary says 9 green / 20 blue / 13 red / 3 black (45)"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "CHAPELLE",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "LEVANT",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "LOUVETEAU",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "ACCES CHALETS MERCANTOUR",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CHEVRETTE",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "COMBE",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "JO MARTIN",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "LE LAC",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "MARANO",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "PETIT PARC",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "SIERRA",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lombarde",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "BOULEVARD",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CHASTILLON",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "FRONT DE NEIGE",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "GRAND TOUR",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "PLATEAU",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "AVENUE",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "BAISSE CABANE",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CHAMOIS CHAPLAND",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "COLONEL CUGGIA",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "ECUREUIL",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "GRIZZLI",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "PANETTONE",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "TETRAS",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "BLANCHON",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "MELEZES",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "PISTE A GEANTS",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "PISTE DE COMPETITION",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "SAPINS",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "STADE SLALOM",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pelevos",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "ACCES GENISSERIE",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CLAIRIERE",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "SAINT SAUVEUR",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "VALLON",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "VERPS",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "BARTAVELLE",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CALADA",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CLOUTAS",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "GYPAETE",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "MERLIER",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "MYRTILLES",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "SISTRON",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "LOU MESCLUN",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "MORISSET",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "SUPER VALLON",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "ESPACE FREE RIDE MENE",
+   "colour": "freeride",
+   "length_m": null,
+   "sector": "Saint Sauveur",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false"
+  }
+ ],
+ "notes": "Run list = Lumiplan live bulletin embedded on isola2000.com (informations-meteo-et-etat-des-pistes), 22 Dec 2026, by sector (Lombarde, Pelevos, Saint Sauveur). Colours from the bulletin icons; they differ from the facts graphic (7 green / 22 blue) for a few runs. Resort site publishes no km total. Snowparks, boardercross, snowshoe and nordic items left out; \"Espace Free Ride Mene\" kept as freeride."
+}

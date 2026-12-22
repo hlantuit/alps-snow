@@ -1,0 +1,197 @@
+{
+ "domain": "heiligenblut",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/heiligenblut/data?lang=de",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://skisport.com/grossglockner/de/skigebiet",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 55,
+  "green": null,
+  "blue": 20,
+  "red": 34,
+  "black": 1,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://skisport.com/grossglockner/de/skigebiet",
+  "note": "\"55 Pistenkilometer - 20 km blau - 34 km rot - 1 km schwarz\"; 1500 ha freeride area not included"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Fallbichlabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "1",
+   "name": "Kasereck",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Fleisstal",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Tauernabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "2a",
+   "name": "Tauernabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Hochfleiss",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Schareck",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Seppenalmabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Schareckabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "5",
+   "name": "Kärntnerabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "5a",
+   "name": "Kärntnerabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "8",
+   "name": "Viehbühelabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "10",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "11",
+   "name": "Wiesenabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "11a",
+   "name": "Gratabfahrt",
+   "colour": "red",
+   "length_m": 0,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "12",
+   "name": "Muldenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "1",
+   "name": "Fallbichlabfahrt schwarz",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  },
+  {
+   "ref": "5",
+   "name": "Hochtor",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/heiligenblut/data?lang=de"
+  }
+ ],
+ "notes": "Run list from the resort's Intermaps live-status feed (embedded interactive map). Colours from the feed's difficulty (leicht=blue, mittel=red, schwer=black; Skirouten=skiroute). Lengths only where the feed gives one. The feed has no sector field (sector null). Snowparks/funparks, sledge runs, cross-country, winter walks left out. Exact duplicates (same name and colour, repeated map layers) merged. Feed lastUpdate 2026-12-22T12:04:29. Race course (\"Rennstrecke\") left out."
+}

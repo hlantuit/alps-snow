@@ -1,0 +1,35 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Ferner Ost,blue,564,,Ferner Ost,12,blue,,name,high,match,60925590
+Murmel,blue,1652,,Murml,1,blue,,ref,high,match,60925594
+Express,blue,303,,Express,7,blue,,name,high,match,60925595 202106027
+Karles-Expert,red,642,,Karles-Expert,16,red,,name,high,match,60925596
+Vronipiste,red,450,,Vronipiste,17,red,,name,high,match,60925601 1125721391
+Promenade,blue,1023,,Promenade,5,blue,,name,high,match,60925602
+Südtiroler Weg,blue,948,,Südtirolerweg,14,blue,,ref,high,match,60925603 60925605
+Weissseeclasic,blue,1003,,Weißseeclassic,10,blue,,ref,high,match,60925606 1125721389 1125721390
+Karles-Easy,blue,1057,,Karles-Easy,15,blue,,name,high,match,60925607
+Nörder Ost,red,697,,Nörder Ost,4,blue,,name,high,colour differs,60925608
+3,red,278,,,,,,,,not on official source,202093301
+Schmugglerin,red,2510,,Schmugglerin,22,red,,name,high,match,324583676
+Vronitunnel,black,2000,,Vronitunnel,19,black,,name,high,match,324583680
+Wiesejaggl,blue,630,,Wiesejaggl,18,red,,name,high,colour differs,324583682
+Karles-Expert,red,345,,Karles-Expert,16,red,,name,high,match,324586388
+16 Karles-Expert,red,715,,Karles-Expert,16,red,,name,high,match,324586389
+Weissseegenuss,red,1672,,Weißseegenuss,8,red,,ref,high,match,325260051 1387387839
+Ferner West,blue,685,,,,,,,,not on official source,432048567
+Nörder West,red,775,,Nörder West,3,blue,,name,high,colour differs,473585190
+Adlerpiste,black,678,,Adlerpiste,21,black,,name,high,match,554335850
+Eisschwung,red,375,,Eisschwung,9,red,,name,high,match,786994043
+Black Ibex,black,604,,Black Ibex,11,black,,name,high,match,786994044
+Wiesejaggl,black,20,,Wiesejaggl,18,red,,name,high,colour differs,989026057
+Parkplatz,blue,393,,,,,,,,not on official source,1125721382
+Freier Fall,black,189,,Freier Fall,20,black,,name,high,match,1125721386
+Wallfahrer,black,1110,,Wallfahrer,23,black,,name,high,match,1125721387
+Kaunipiste,blue,765,,,,,,,,not on official source,1125721388
+18 Wiesejaggl,red,470,,Wiesejaggl,18,red,,name,high,match,1387387840
+14,blue,395,,Südtirolerweg,14,blue,,ref,high,match,1435081415
+Kanonenrohr,red,2425,,Kanonenrohr,2,red,,name,high,match,1462054388
+Steinbockwand,black,655,,,,,,,,not on official source,1462054389
+Vronitunnel Tunnel,black,153,,Vronitunnel,19,black,,ref,high,match,1462056604
+15,blue,1418,,Karles-Easy,15,blue,,ref,high,match,1552084079
+7,blue,165,,Express,7,blue,,ref,high,match,1576708448

@@ -1,0 +1,49 @@
+{
+ "domain": "paradiski",
+ "checked": "full",
+ "why_not_full": "run list taken from the Lumiplan cache (lumiplan domain)",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.paradiski.com/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.la-plagne.com/decouvrir-la-plagne/domaine-skiable/plan-des-pistes",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.lesarcs.com/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 425,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Paradiski (La Plagne + Les Arcs/Peisey-Vallandry)",
+  "source": "https://www.paradiski.com/",
+  "note": "paradiski.com counters: 425 km, 260 pistes. La Plagne alone: 225 km, 139 pistes; Les Arcs alone '200 km'"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://www.paradiski.com/",
+  "total": 260,
+  "note": "Paradiski 260 pistes; colours only partly published (Paradiski: 128 blue, 111 red+black; La Plagne: 78 blue, 52 red+black)"
+ },
+ "runs": [],
+ "notes": ""
+}

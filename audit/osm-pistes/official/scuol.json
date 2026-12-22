@@ -1,0 +1,259 @@
+{
+ "domain": "scuol",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.bergbahnen-scuol.ch/de/informationen/offene-anlagen-pisten",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "07",
+   "name": "Nevin Galmarini",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "09",
+   "name": "Prasüras/Talabfahrt Ftan",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "08",
+   "name": "Planta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "12",
+   "name": "Prui",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "11",
+   "name": "Natèas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "13",
+   "name": "Jonvrai",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "16",
+   "name": "Clünas",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "14",
+   "name": "Spi FIS",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "15",
+   "name": "Schlivera",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "21",
+   "name": "Val Ruschna",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "26",
+   "name": "Era",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "25",
+   "name": "Mot da Ri",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "27",
+   "name": "Era Champatsch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "28",
+   "name": "Piz Nair",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "29",
+   "name": "Champatsch",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "31",
+   "name": "Isola Persa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "04",
+   "name": "Rachögna",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "01",
+   "name": "Derby/Talabfahrt Scuol",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "06",
+   "name": "Naluns",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "17",
+   "name": "Mot",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "18",
+   "name": "Siert",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "19",
+   "name": "Muntanella",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "20",
+   "name": "Via Champatsch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "23",
+   "name": "Crap alb FIS",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "24",
+   "name": "Costera FIS",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  },
+  {
+   "ref": "33",
+   "name": "Traumpiste Sent",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Motta Naluns",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=178&tab=map-wi"
+  }
+ ],
+ "notes": "Infosnow map objects of Bergbahnen Motta Naluns (Scuol-Ftan-Sent). No official km figure found on the operator home page."
+}

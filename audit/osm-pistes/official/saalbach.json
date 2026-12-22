@@ -1,0 +1,1473 @@
+{
+ "domain": "saalbach",
+ "checked": "partial",
+ "why_not_full": "Run list from the resort-embedded Intermaps live feed: refs, difficulty and most lengths, but no run names and no sector per run (names exist only on the panorama map).",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.saalbach.com/en/live-info/lifts-and-pistes",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.saalbach.com/en/winter/ski-resort",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 270,
+  "green": null,
+  "blue": 140,
+  "red": 112,
+  "black": 18,
+  "skiroute": null,
+  "scope": "whole domain (Saalbach, Hinterglemm, Leogang, Fieberbrunn)",
+  "source": "https://www.saalbach.com/en/winter/ski-resort",
+  "note": "skiroutes not given separately"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "30",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2210,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "38",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1280,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "37a",
+   "name": null,
+   "colour": "red",
+   "length_m": 515,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "35",
+   "name": null,
+   "colour": "red",
+   "length_m": 1180,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "40",
+   "name": null,
+   "colour": "red",
+   "length_m": 3040,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "36",
+   "name": null,
+   "colour": "black",
+   "length_m": 1110,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "33",
+   "name": null,
+   "colour": "red",
+   "length_m": 1790,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "31",
+   "name": null,
+   "colour": "blue",
+   "length_m": 700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "32",
+   "name": null,
+   "colour": "blue",
+   "length_m": 910,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "50",
+   "name": null,
+   "colour": "blue",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "51",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "52",
+   "name": null,
+   "colour": "red",
+   "length_m": 980,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "53",
+   "name": null,
+   "colour": "red",
+   "length_m": 1380,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "54",
+   "name": null,
+   "colour": "red",
+   "length_m": 1020,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "56",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "55",
+   "name": null,
+   "colour": "black",
+   "length_m": 1240,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "57",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1280,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "58",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1480,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "70",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1430,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "70a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1550,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "71",
+   "name": null,
+   "colour": "red",
+   "length_m": 870,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "72",
+   "name": null,
+   "colour": "red",
+   "length_m": 1010,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "8",
+   "name": null,
+   "colour": "red",
+   "length_m": 2030,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "8a",
+   "name": null,
+   "colour": "red",
+   "length_m": 1280,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "80",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1970,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "86",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1660,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "81",
+   "name": null,
+   "colour": "red",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "83",
+   "name": null,
+   "colour": "red",
+   "length_m": 1050,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "87",
+   "name": null,
+   "colour": "blue",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "76",
+   "name": null,
+   "colour": "blue",
+   "length_m": 850,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "77",
+   "name": null,
+   "colour": "red",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "1a",
+   "name": null,
+   "colour": "black",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "01",
+   "name": null,
+   "colour": "red",
+   "length_m": 2110,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "2",
+   "name": null,
+   "colour": "blue",
+   "length_m": 930,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "3",
+   "name": null,
+   "colour": "red",
+   "length_m": 780,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "4",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1750,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "5",
+   "name": null,
+   "colour": "red",
+   "length_m": 260,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "7",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "7a",
+   "name": null,
+   "colour": "black",
+   "length_m": 410,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "2a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "146",
+   "name": null,
+   "colour": "blue",
+   "length_m": 3340,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "148",
+   "name": null,
+   "colour": "red",
+   "length_m": 430,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "151",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1590,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "152",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2110,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "153",
+   "name": null,
+   "colour": "red",
+   "length_m": 1190,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "156",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "158",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "161a",
+   "name": null,
+   "colour": "red",
+   "length_m": 1740,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "162",
+   "name": null,
+   "colour": "blue",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "162b",
+   "name": null,
+   "colour": "blue",
+   "length_m": 610,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "164",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2180,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "165",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "166",
+   "name": null,
+   "colour": "blue",
+   "length_m": 3020,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "168",
+   "name": null,
+   "colour": "blue",
+   "length_m": 5230,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "222a",
+   "name": null,
+   "colour": "red",
+   "length_m": 260,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "220",
+   "name": null,
+   "colour": "red",
+   "length_m": 240,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "219a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "218",
+   "name": null,
+   "colour": "red",
+   "length_m": 550,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "217",
+   "name": null,
+   "colour": "blue",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "216",
+   "name": null,
+   "colour": "black",
+   "length_m": 245,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "215",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "206",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2170,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "201",
+   "name": null,
+   "colour": "red",
+   "length_m": 1970,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "202",
+   "name": null,
+   "colour": "black",
+   "length_m": 1050,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "205",
+   "name": null,
+   "colour": "red",
+   "length_m": 1020,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "50a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1150,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "36a",
+   "name": null,
+   "colour": "red",
+   "length_m": 1630,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "37",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "207",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 2360,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "85",
+   "name": null,
+   "colour": "red",
+   "length_m": 1350,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "147",
+   "name": null,
+   "colour": "blue",
+   "length_m": 730,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "161",
+   "name": null,
+   "colour": "red",
+   "length_m": 1590,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "162a",
+   "name": null,
+   "colour": "red",
+   "length_m": 520,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "157",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "159",
+   "name": null,
+   "colour": "red",
+   "length_m": 1350,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "155",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "160",
+   "name": null,
+   "colour": "red",
+   "length_m": 1350,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "212",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2340,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "211",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2910,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "163",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "212a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 125,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "78",
+   "name": null,
+   "colour": "red",
+   "length_m": 540,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "203",
+   "name": null,
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "110",
+   "name": null,
+   "colour": "red",
+   "length_m": 2100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "110a",
+   "name": null,
+   "colour": "red",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "102",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "103",
+   "name": null,
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "104",
+   "name": null,
+   "colour": "blue",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "101",
+   "name": null,
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "108a",
+   "name": null,
+   "colour": "red",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "108",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "107",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "105",
+   "name": null,
+   "colour": "red",
+   "length_m": 1700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "106",
+   "name": null,
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "109",
+   "name": null,
+   "colour": "red",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "121",
+   "name": null,
+   "colour": "red",
+   "length_m": 1800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "121a",
+   "name": null,
+   "colour": "black",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "122",
+   "name": null,
+   "colour": "red",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "123",
+   "name": null,
+   "colour": "red",
+   "length_m": 2200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "123a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 3600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "124",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "103d",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "121d",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "122d",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "124d",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "124e",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "125d",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "125",
+   "name": null,
+   "colour": "red",
+   "length_m": 3500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "75",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "110d",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "1b",
+   "name": null,
+   "colour": "black",
+   "length_m": 710,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "3a",
+   "name": null,
+   "colour": "red",
+   "length_m": 370,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "34",
+   "name": null,
+   "colour": "red",
+   "length_m": 1120,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "31a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 910,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "84",
+   "name": null,
+   "colour": "blue",
+   "length_m": 930,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "79",
+   "name": null,
+   "colour": "blue",
+   "length_m": 630,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "82",
+   "name": null,
+   "colour": "blue",
+   "length_m": 690,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Abzweigung der Piste 86",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "74",
+   "name": null,
+   "colour": "blue",
+   "length_m": 710,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "152a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1660,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "153a",
+   "name": null,
+   "colour": "red",
+   "length_m": 1250,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Skiroute von Piste 152a zum Spielberghaus",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "169",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1230,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "213",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 2210,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "107b",
+   "name": null,
+   "colour": "blue",
+   "length_m": 370,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "110b",
+   "name": null,
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "121b",
+   "name": null,
+   "colour": "red",
+   "length_m": 660,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "122a",
+   "name": null,
+   "colour": "red",
+   "length_m": 660,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "208",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 638,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "203a",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 230,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "200",
+   "name": null,
+   "colour": "blue",
+   "length_m": 530,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "222",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "219",
+   "name": null,
+   "colour": "blue",
+   "length_m": 650,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "204",
+   "name": null,
+   "colour": "blue",
+   "length_m": 950,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "212b",
+   "name": null,
+   "colour": "red",
+   "length_m": 200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "214",
+   "name": null,
+   "colour": "blue",
+   "length_m": 460,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "221",
+   "name": null,
+   "colour": "red",
+   "length_m": 393,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "208a",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 450,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "209",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 930,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "210",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 335,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "73",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1310,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "86a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 540,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "205a",
+   "name": null,
+   "colour": "black",
+   "length_m": 1050,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "9",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "10",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1110,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "11",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1540,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "12",
+   "name": null,
+   "colour": "blue",
+   "length_m": 580,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "1c",
+   "name": null,
+   "colour": "blue",
+   "length_m": 400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "40a",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": 360,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "14",
+   "name": null,
+   "colour": "blue",
+   "length_m": 530,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "15",
+   "name": null,
+   "colour": "blue",
+   "length_m": 680,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "13",
+   "name": null,
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "150",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "145",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "211a",
+   "name": null,
+   "colour": "red",
+   "length_m": 2910,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "Nebenabfahrt zur Seekar Talstation",
+   "name": null,
+   "colour": null,
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en",
+   "note": "feed gives no difficulty (subtitle 'Slopes')"
+  },
+  {
+   "ref": "21",
+   "name": "Skiroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "11a",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  },
+  {
+   "ref": "40b",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/saalbach_hinterglemm_leogang_fieberbrunn/data?lang=en"
+  }
+ ],
+ "notes": "Feed lastUpdate 2026-12-22T13:21:28. Colours from feed difficulty (easy=blue, medium=red, difficult=black); subtitle Ski routes -> skiroute. Refs like 103d/121d are ski routes. Duplicate feed segments with same ref+colour merged (lengths summed). A few entries are descriptive (e.g. Abzweigung der Piste 86, Nebenabfahrt zur Seekar Talstation; the latter has no difficulty)."
+}

@@ -1,0 +1,26 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Chapelle,blue,3022,,Chapelle,,blue,,name,high,match,23137947 837890331 1303856670 1429956460 1429956461
+Crêt Serru du Bas,blue,737,,Crêt Serru Du Bas,,blue,,name,high,match,23137956
+Liaison Plan des Veaux,red,770,,Liaison Plan des Veaux,,red,,name,high,match,23137972
+Combes des Veaux,red,412,,Combes des Veaux,,red,,name,high,match,23137974
+Natur Morion,black,840,skiroute,Natur Morion,,black,,name,high,match,23138146
+Natur’ Renard,blue,312,,Natur’ Renard,,blue,,name,high,match,124116473 1512019698
+Marmottes,green,94,,Marmottes,,green,,name,high,match,224982631 1429956450
+Galopins,green,93,,Galopins,,green,,name,high,match,224982638
+Retour Batailletaz,red,197,,Retour Batailletaz,,red,,name,high,match,224982640
+Plan-Bois,blue,2245,,Plan-bois,,blue,,name,high,match,224984290 1172594938 1172594939 1172594941 1172594942 1172594943 1172594945 1429956447 1512019697
+Savonettes,red,452,,Savonettes,,red,,name,high,match,224984292
+Charmettes,blue,1497,,Charmettes,,blue,,name,high,match,225131894
+Grand Solliet,blue,3214,,Grand Solliet,,blue,,name,high,match,225131907 1425289532 1429956459 1429956463
+Aiguille,red,1803,,Aiguille,,red,,name,high,match,225131908 1429956458
+Creux de Formeian,red,1500,,Creux de Formeian,,red,,name,high,match,225131912 370345623 1231955829 1429956456
+Plan des Veaux,red,452,,Plan des Veaux,,red,,name,high,match,225131913
+Natur Shappers Paradise,black,455,skiroute,Natur Shappers Paradise,,black,,name,high,match,225133134
+Natur Crystal Dark,black,1050,skiroute,Natur Crystal Dark,,black,,name,high,match,225133142
+Toboggan,red,1180,,Toboggan,,red,,name,high,match,225134458
+Foglietta,red,718,,Foglietta,,red,,name,high,match,225134459
+Crêt Serru du Haut,black,485,,Crêt Serru Du Haut,,black,,name,high,match,225146625
+Arpettaz,red,1290,,Arpettaz,,red,,name,high,match,227757711
+Combes,blue,1564,,Combes,,blue,,name,high,match,227757713 230767954 1429956457
+Bigbosses,red,310,,BigBosses,,red,,name,high,match,227757717
+,,,,Camp Filluel,,red,,,high,"official, missing in our data",

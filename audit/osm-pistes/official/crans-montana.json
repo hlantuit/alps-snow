@@ -1,0 +1,662 @@
+{
+ "domain": "crans-montana",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.crans-montana.ch/en/?idcmt=Factsheet_002b23a95835cf8087750641ac31d27d",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.mycma.ch/en-US/ski-area-in-brief/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 140,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Crans, Montana, Aminona, Plaine Morte)",
+  "source": "https://www.crans-montana.ch/en/?idcmt=Factsheet_002b23a95835cf8087750641ac31d27d",
+  "note": "'140 km of ski pistes (9% black, 75% red and 12% blue)'; shares only, so km by colour left null (would be ~12.6 black, 105 red, 16.8 blue). mycma.ch: 61 ski slopes."
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Boulevard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "2",
+   "name": "Chetseron",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "2a",
+   "name": "Chemin des Amoureux",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "2b",
+   "name": "Les Planches",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "3",
+   "name": "Merbé supérieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "3",
+   "name": "Merbé inférieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "2",
+   "name": "Chetseron",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "2",
+   "name": "Chetseron",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4",
+   "name": "Cry d'Er supérieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4",
+   "name": "Cry d'Er inférieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4a",
+   "name": "Chemin des Jeeps inférieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4a",
+   "name": "Chemin des Jeeps supérieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4b",
+   "name": "Chemin des dames",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4c",
+   "name": "Verdets",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4d",
+   "name": "Kodak",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "9",
+   "name": "Itinéraire Zabona",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4e",
+   "name": "Traverse de Corbyre",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "7",
+   "name": "Mérignou",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "8b",
+   "name": "T2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "8a",
+   "name": "Ski Club",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "5",
+   "name": "Pas du loup",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "6",
+   "name": "Etoile-Marolires",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "6a",
+   "name": "Mont-Lachaux Slalom",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "6",
+   "name": "Mont-Lachaux",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "10",
+   "name": "Zabona",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "8",
+   "name": "Bellalui",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "11",
+   "name": "Col du pochet",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "12",
+   "name": "Nationale supérieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "12",
+   "name": "Nationale inférieure (stade)",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "15",
+   "name": "Les Gouilles",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "12a",
+   "name": "Marmottes",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "13",
+   "name": "Charly",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "14",
+   "name": "Ancienne Nationale",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "14a",
+   "name": "Les Caves",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "15",
+   "name": "Brigitte inférieure",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "12b",
+   "name": "Nationale 2",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "18",
+   "name": "Tonossi",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "15",
+   "name": "Brigitte Mayen à Cina retour barzettes",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "17",
+   "name": "Barmaz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "16",
+   "name": "Gina",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "15c",
+   "name": "Le Geiger",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "15a",
+   "name": "Cabane de bois",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "21",
+   "name": "Le Lac",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "19",
+   "name": "Kandahar",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "24e",
+   "name": "Les Bosses",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "24d",
+   "name": "Dérupe",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "24c",
+   "name": "Toula Noire",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "24a",
+   "name": "Toula Rouge supérieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "24a",
+   "name": "Toula Rouge inférieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "24b",
+   "name": "Les Taules",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "24",
+   "name": "Dahu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "19",
+   "name": "Kandahar - Le Creux de la Boverèche",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "18a",
+   "name": "Le Plat",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "22",
+   "name": "La Tsa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "23a",
+   "name": "B2",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "25",
+   "name": "Prabaron",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "27",
+   "name": "Colombire",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "23",
+   "name": "Aminona",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "23c",
+   "name": "Tsampis",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "23b",
+   "name": "Arbiche",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "6",
+   "name": "Mont-Lachaux",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "12",
+   "name": "Nationale intermédiaire",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "22b",
+   "name": "Itinéraire de la Tièche",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "26",
+   "name": "Ploumachit",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4e",
+   "name": "Traverse de Corbyre",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "4f",
+   "name": "Chemin de Montana",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "22a",
+   "name": "Petit Bonvin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "15",
+   "name": "Brigitte supérieure",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  },
+  {
+   "ref": "15b",
+   "name": "Bovèrèche",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?id=141&tab=map-wi2&lng=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. Several numbers are split into segments (2 Chetseron in three colours: black/blue/red segments; 3, 4, 4a, 6, 12, 15, 24a upper/lower). Snowparks (icon 30) left out. Infosnow id 141 serves the map under tab map-wi2."
+}

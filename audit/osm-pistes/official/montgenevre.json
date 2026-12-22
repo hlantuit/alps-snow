@@ -1,0 +1,438 @@
+{
+ "domain": "montgenevre",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "pdf-text",
+ "sources": [
+  {
+   "url": "https://montgenevre.com/hiver/ski/plan-des-pistes",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf",
+   "kind": "pdf_map",
+   "season": "2025-26 (current on site)",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 95,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Montgenèvre (French side) only",
+  "source": "https://montgenevre.com/hiver/ski/plan-des-pistes",
+  "note": "\"environ 95 km\"; Montgenèvre + Monts de la Lune = 110 km / 87 runs; Voie Lactée 400 km"
+ },
+ "official_counts": {
+  "green": 9,
+  "blue": 22,
+  "red": 38,
+  "black": 9,
+  "skiroute": null,
+  "source": "https://montgenevre.com/hiver/ski/plan-des-pistes"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Souréou",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Aigle / Le Prarial",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Sources",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Près",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Doire",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Aigle / Le Prarial",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Chauvet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Tetras",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Chaberton",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Trois Scies",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Office",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Combe du Loup",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Chalvet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Pharo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Envers",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Barral",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Querelay",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Vallon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Col",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Baïsses",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Pharo",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Réservoir",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Alpet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Ch. du Rocher Rouge",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Chenaillet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Sentier",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Crête",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Lac",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Bois",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Sagnes",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Poussins",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Pré Charé",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Montquitaine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Clavière (IT side?)",
+   "conf": "low",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Chauvet",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Mandarine",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Rhodos",
+   "colour": "black",
+   "length_m": null,
+   "sector": "L'Aigle / Le Prarial",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Observatoire",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Mélèzes",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Suffin",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Le Chalvet",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Durance",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Réserve",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Jauffret",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Traversée",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Aigle / Le Prarial",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Citadelle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gondrans",
+   "conf": "high",
+   "source": "https://montgenevre.com/wp-content/uploads/2025/12/plan_mtg_compressed-2.pdf"
+  }
+ ],
+ "notes": "Run colour taken from label text colour in the PDF text layer (red f13833, blue 4896d1, green 5fbe4b, black 191f1f); one entry per distinct name+colour (Pharo exists as red and blue; Chauvet as red and black). Italian Clavière/Cesana runs (numbered 90-100, Croce Alta, La Gialla, Variante scoiattolo) left out. Montquitaine (blue) sits at TS Montquitaine on the Clavière side: kept with conf low. Official count 78 runs vs 44 named labels: the resort count likely counts run sections separately. Sector from label position (approximate). Map file is dated Dec 2025 but is the one linked on the site for 2026-27."
+}

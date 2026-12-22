@@ -1,0 +1,869 @@
+{
+ "domain": "4-vallees",
+ "checked": "partial",
+ "why_not_full": "Live list gives names and colours only (no numbers, no lengths); Nendaz/Veysonnaz/Thyon are lumped as '4 Vallées' and seem thinner than the Verbier/La Tzoumaz lists; piste map not read",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.verbier4vallees.ch/en/ski-resort/4-vallees",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.verbier4vallees.ch/en/ski-resort/la-tzoumaz",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 410,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole 4 Vallées (Verbier, Bruson, La Tzoumaz, Nendaz, Veysonnaz, Thyon)",
+  "source": "https://www.verbier4vallees.ch/en/ski-resort/4-vallees",
+  "note": "'410 km of ski runs and freeride routes' (includes ski routes, touring and fun zones, and Bruson). La Tzoumaz alone: 13 runs, 41 km."
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "Attelas",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Bleue à Fernand",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Chassoure-Tortin",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Chaux",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Chaux",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Clambin",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Col des Mines",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Combe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Esserts",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Etiértses",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "FIS - inférieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "FIS - intermédiaire",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "FIS - supérieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Fontanet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Grand Creux",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Hattey",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Lacs",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Lacs",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Lacs",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Lacs II",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Mont-Gelé-Chaux",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Mont-Gelé-Tortin (Grande Journée)",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Moulins",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Piste des Profs",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Rouge",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Route de Médran",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Tsarbonné",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Vallon d'Arbi",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Verbier",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Combe du Nord",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Croix de coeur - Planards",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Cœur inférieur",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Cœur supérieur",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Etablons",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Planards",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Planards-Carrefour",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Planards-Esserts",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Route du Marteau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Saxon",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Sud",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Taillay",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Tournelle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Tzoumaz – Savoleyres",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Baby-lift Siviez",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Bambino",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Cabane",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Cheminée",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Combatseline",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Ethérolla",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Fontaines - Prarion",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Gentianes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Gentianes téléski",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Gentianes-Tortin",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Greppon Blanc piste de liaison",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Greppon Blanc piste de téléskis, partie inférieure (III)",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Greppon Blanc, piste des téléskis, partie supérieure (I et II)",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Greppon Blanc, piste du télésiège (III)",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Inalpe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Jean-Pierre-rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "JOC",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "L'Alpage",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "L'Eteygeon",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "La Dent",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "La Jean-Pierre",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "La Meina",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "La Nationale",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "La petite Combe",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Les Chottes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Les Crêtes",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Les Drus",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Les Masses",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Les Mayens",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Matze",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Mont-Fort",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Muraz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Novelly",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Patiefray",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Petit Vallon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Piccolo",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Piste de l'Ours",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Plan du Fou - Les Fontaines",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Plan du Fou - Siviez",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Plan du Fou – Fontaines",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Siviez",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Tapis roulant Tracouet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Theytaz 1 ( Slow zone)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Theytaz 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Tortin-Siviez",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Trabanta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Tracouet - bas de piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Tracouet - Hte Nendaz par Alpage",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Tracouet - Prarion",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Tsa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  },
+  {
+   "ref": null,
+   "name": "Variante Pracondu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nendaz – Siviez / Veysonnaz – Thyon",
+   "conf": "high",
+   "source": "https://www.verbier4vallees.ch/en/useful-information/live-information-winter"
+  }
+ ],
+ "notes": "Yellow = ski route. Bruson runs left out (not in our sectors): Grand-Tsai (Bruson, red); La Côt-Bruson (Bruson, yellow); La Côt-Le Châble (Bruson, yellow); Les Otanes (Bruson, yellow); Moay (Bruson, red); Monneyeux (Bruson, blue); Pasay (Bruson, black); Pissevache (Bruson, red); Sur le Six (Bruson, red); Nendaz-Siviez (par bus navette) (4 Vallées, red-blue); Nendaz-Siviez par plan du fou (4 Vallées, red-blue); Siviez - Verbier (Via Chassoure) (4 Vallées, red-blue); Siviez - Verbier (via Mont-Fort) (4 Vallées, red-blue); Siviez-Veysonnaz/Thyon (via Greppon blanc) (4 Vallées, red-blue); Thyon 2000 - Siviez (4 Vallées, red-blue). The five 'connection slope'/'Blue/Red' entries are composite links made of other pistes (e.g. 'Siviez - Verbier (via Mont-Fort)') and are dropped. Some names repeat with different colours (Chaux blue/red, Lacs blue/red/black): separate pistes. 'Tapis roulant Tracouet' and 'Baby-lift Siviez' are beginner slopes listed as blue."
+}

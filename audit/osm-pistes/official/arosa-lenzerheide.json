@@ -1,0 +1,1205 @@
+{
+ "domain": "arosa-lenzerheide",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://arosalenzerheide.swiss/en/Ski-area",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 225,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Arosa + Lenzerheide)",
+  "source": "https://arosalenzerheide.swiss/en/Ski-area",
+  "note": "live status header '0/225 km slopes'; no split by colour found"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "46",
+   "name": "Crestas",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47",
+   "name": "Crestas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "48",
+   "name": "Verbindung: Crestas ↦ Val Sporz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "44",
+   "name": "Val Sporz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "45",
+   "name": "Madlainas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40a",
+   "name": "Sie & Er",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "46",
+   "name": "Skischul-Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "49",
+   "name": "Fadail",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40b",
+   "name": "Fadail",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40",
+   "name": "Schäfermulde",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40",
+   "name": "Schäfermulde",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42",
+   "name": "Plam da Bots",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42a",
+   "name": "FIS",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "55a",
+   "name": "FIS Traverse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42b",
+   "name": "Ravugn",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43",
+   "name": "Alte FIS",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "53",
+   "name": "Pedra Grossa Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50a",
+   "name": "Jammeri",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50",
+   "name": "Nova",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "51",
+   "name": "Danis",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "51a",
+   "name": "Danis ↦ Lavoz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52",
+   "name": "Nova ↦ Lavoz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "54",
+   "name": "Sissi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "62",
+   "name": "Foppa",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "61",
+   "name": "Livia Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "55",
+   "name": "Sisseala",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "63",
+   "name": "Mulde",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "64",
+   "name": "Netzpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "60a",
+   "name": "Originale Lavoz Abschnitt 1",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "66",
+   "name": "Cumascheals Alter Rennhang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "65",
+   "name": "Cresta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "65a",
+   "name": "Lavoz ↦ Stätz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "67",
+   "name": "Cumascheals blau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "68a",
+   "name": "Chumascheals rot",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "68",
+   "name": "Valetta",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52a",
+   "name": "Milchstrasse/Hochstand",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "68b",
+   "name": "Val Schameala",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "75",
+   "name": "Verbindung: Valbella ↦ Stätz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "76",
+   "name": "Sartons ↦ Valbella",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "70c",
+   "name": "Proschieri Abschnitt 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "77",
+   "name": "Obertor",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "60",
+   "name": "Stätzerhorn ↦ Lavoz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "72",
+   "name": "Black Viper",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "71",
+   "name": "Zündhölzli",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "70",
+   "name": "Die Rote",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "70a",
+   "name": "Täli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "73",
+   "name": "Safari",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "74",
+   "name": "Wasserböden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "70b",
+   "name": "Proschieri",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "78",
+   "name": "Damiez",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "74a",
+   "name": "Stallpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "73b",
+   "name": "Bananen Wald",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "73a",
+   "name": "Riedboden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "78a",
+   "name": "Farbela ↦ Churwalden",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "79",
+   "name": "Proschieri ↦ Churwalden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Totälpli",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21a",
+   "name": "Lunar Lane",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21b",
+   "name": "Caracciola-Weg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22",
+   "name": "Hansruedisträumli",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22a",
+   "name": "Plams",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20a",
+   "name": "Motta",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20b",
+   "name": "Bischofsboden",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20c",
+   "name": "Verbindung Motta - Caracciolaweg",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23a",
+   "name": "Untere Leons",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23b",
+   "name": "Heimberg ↦ Speed",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Heimberg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25b",
+   "name": "Älpliweg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25a",
+   "name": "Stierenstall",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "26",
+   "name": "Standard Scharmoin",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27",
+   "name": "Slalomhang Crappa Grossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "28",
+   "name": "Scharmoin",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "28a",
+   "name": "Älpliweg / Schluocht",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29",
+   "name": "Valbella",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21c",
+   "name": "Crapera",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30",
+   "name": "Curtschin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "31",
+   "name": "Bossi-Hang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Fastatsch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Dieschen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "80",
+   "name": "Grünbühl",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "81",
+   "name": "Schrägrot",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "82",
+   "name": "Schwarz",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "83",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "84",
+   "name": "Pradafenz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "45a",
+   "name": "Friedmann",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "3",
+   "name": "Direttisima",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4",
+   "name": "Skiclub",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1a",
+   "name": "Hintere Piste unterer Teil",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Hörnli Traverse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5a",
+   "name": "Strada Oberer Teil",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5b",
+   "name": "Zufahrt SB Hörnli Talstation",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1h",
+   "name": "Heimfahrtspiste Robinson",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11h",
+   "name": "Heimfahrtspiste Valsana",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11a",
+   "name": "Leichte Maran Unterer Teil",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Weisshorngipfel-Sattelhütte-LAW Mitte",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Diamond Slope",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Leichte Maran Oberer Teil",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Prätschli Pisten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15a",
+   "name": "LAW Mittelstation - Tomeli Tal - Vetter",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Tomelisteilhang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14a",
+   "name": "Gondelbahn Kulm Berg - Ried Berg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10a",
+   "name": "Traxloch-Kreuzung Hintere Hütte",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "9a",
+   "name": "Carmenna Mitte-Briggerhang Traverse-Ried Berg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Ried Berg-Gondelbahn Kulm Tal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14h",
+   "name": "Heimfahrtspiste Tschuggen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13b",
+   "name": "Kulmwiese",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13a",
+   "name": "Carmenna Tal - Hörnli-Express Tal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2c",
+   "name": "Alpenblick - Hörnli-Express Tal",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2b",
+   "name": "Herrenbächli - Hundschopf - Alpenblick",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2a",
+   "name": "Munggaegg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1",
+   "name": "Hintere Piste oberer Teil",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "Mittlere Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "3a",
+   "name": "Piste 3",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5c",
+   "name": "Strada Unterer Teil",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5e",
+   "name": "Klempen - Alpentobel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5d",
+   "name": "SBP Tal - Carmenna Tal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6",
+   "name": "SBP Berg-Oberer Carmennahang-Unterer Carmennahang-Zufahrt SBP Tal",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6a",
+   "name": "Emsla",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "9b",
+   "name": "Carmenna Mitte-Emsla",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "9c",
+   "name": "PGS",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "9",
+   "name": "Carmenna Berg-Carmenna Mitte",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "8",
+   "name": "Weisshorn-Carmennaberg",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "8a",
+   "name": "Carmennaberg-Carmennahütte",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "7",
+   "name": "Obersässpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43a",
+   "name": "Obere See Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "49a",
+   "name": "Fadail",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "60b",
+   "name": "Originale Lavoz Abschnitt 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "82a",
+   "name": "Kill Bill",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "81a",
+   "name": "Rot zur Alp",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20",
+   "name": "Urdenfürggli",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=245&tab=map-wi&lang=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. Sectors not tagged (one map for both sides); numbers overlap between Arosa and Lenzerheide, so match on name+ref. Ski routes appear few (3) on this map."
+}

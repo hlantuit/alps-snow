@@ -1,0 +1,419 @@
+{
+ "domain": "san-martino",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.sanmartino.com/it/cosa-fare/skiarea",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 60,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "San Martino di Castrozza - Passo Rolle",
+  "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte",
+  "note": "60 km di piste"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "12",
+   "name": "Bellaria",
+   "colour": "blue",
+   "length_m": 995,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "14",
+   "name": "Coston",
+   "colour": "red",
+   "length_m": 1050,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "17",
+   "name": "Sole",
+   "colour": "red",
+   "length_m": 935,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "18",
+   "name": "Ski Weg Coston",
+   "colour": "blue",
+   "length_m": 679,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "19",
+   "name": "Cristiania",
+   "colour": "red",
+   "length_m": 1980,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "20",
+   "name": "Valbonetta",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "21",
+   "name": "Malga Ces",
+   "colour": "blue",
+   "length_m": 1320,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "22",
+   "name": "Tognola 1",
+   "colour": "red",
+   "length_m": 1680,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "23",
+   "name": "Variante 1 - 3",
+   "colour": "blue",
+   "length_m": 2410,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "24",
+   "name": "Tognola 3",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "25",
+   "name": "Rododendro",
+   "colour": "blue",
+   "length_m": 1460,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "26",
+   "name": "Conca",
+   "colour": "blue",
+   "length_m": 1390,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "27",
+   "name": "Scandola",
+   "colour": "blue",
+   "length_m": 1350,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "29",
+   "name": "Cigolera",
+   "colour": "red",
+   "length_m": 778,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "30",
+   "name": "Baby Tognola",
+   "colour": "blue",
+   "length_m": 207,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "37",
+   "name": "Larici",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "38",
+   "name": "Dolomia Fun Slope",
+   "colour": null,
+   "length_m": 683,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "low",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": null,
+   "name": "Variante Rekord-Coston",
+   "colour": "red",
+   "length_m": 193,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "13",
+   "name": "Rekord",
+   "colour": "red",
+   "length_m": 1350,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "16",
+   "name": "Colbricon",
+   "colour": "red",
+   "length_m": 1460,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "22",
+   "name": "Tognola 1",
+   "colour": "black",
+   "length_m": 1040,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "28",
+   "name": "Cima Tognola",
+   "colour": "red",
+   "length_m": 1360,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "35",
+   "name": "Fantabosco",
+   "colour": null,
+   "length_m": 1400,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "low",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "36",
+   "name": "Fantasia2000",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": "Carosello delle Malghe (Tognola-Ces)",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "31",
+   "name": "Col Verde 2",
+   "colour": "blue",
+   "length_m": 2110,
+   "sector": "Colverde-Rosetta",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "31",
+   "name": "Col Verde 1",
+   "colour": "red",
+   "length_m": 676,
+   "sector": "Colverde-Rosetta",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "32",
+   "name": "Prà Nasse 1",
+   "colour": "blue",
+   "length_m": 244,
+   "sector": "Pra delle Nasse",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "32",
+   "name": "Prà Nasse 2",
+   "colour": "blue",
+   "length_m": 244,
+   "sector": "Pra delle Nasse",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "6",
+   "name": "Ferrari",
+   "colour": "blue",
+   "length_m": 880,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "7",
+   "name": "Ferrari II",
+   "colour": "blue",
+   "length_m": 473,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "11",
+   "name": "Campo Scuola Cimon",
+   "colour": "blue",
+   "length_m": 560,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": null,
+   "name": "collegamento Cimon-Ferrari",
+   "colour": "blue",
+   "length_m": 207,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": null,
+   "name": "Raccordo Ferrari",
+   "colour": "blue",
+   "length_m": 970,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "1",
+   "name": "Rolle I",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "2",
+   "name": "Rolle II",
+   "colour": "blue",
+   "length_m": 750,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "3",
+   "name": "Castellazzo 3",
+   "colour": "red",
+   "length_m": 1080,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "4",
+   "name": "Castellazzo 2",
+   "colour": "red",
+   "length_m": 995,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "5",
+   "name": "Castellazzo 1",
+   "colour": "red",
+   "length_m": 1250,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "8",
+   "name": "Fiamme Gialle",
+   "colour": "red",
+   "length_m": 724,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "9",
+   "name": "Paradiso I",
+   "colour": "black",
+   "length_m": 1030,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": "10",
+   "name": "Paradiso II",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  },
+  {
+   "ref": null,
+   "name": "Segantini",
+   "colour": "blue",
+   "length_m": 260,
+   "sector": "Passo Rolle",
+   "conf": "high",
+   "source": "https://www.sanmartino.com/it/piste-impianti-live-info/piste-aperte"
+  }
+ ],
+ "notes": "Run table of the resort live page (42 runs incl. segments; \"Percorso sci\" Dolomia Fun Slope and Fantabosco -> colour null). Matches the Open Data Hub DSS feed exactly in number (42 records). Sector by section order of the page; Ferrari/Cimon assigned to Passo Rolle (DSS skiresort 46)."
+}

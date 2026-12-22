@@ -1,0 +1,746 @@
+{
+ "domain": "aletsch-arena",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.aletscharena.ch/en/media/facts-figures",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 104,
+  "green": null,
+  "blue": 42,
+  "red": 50,
+  "black": 12,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.aletscharena.ch/en/media/facts-figures",
+  "note": "ski routes not counted in the 104 km"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "79",
+   "name": "Abfahrt Lax ab Galvera Tal",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "80",
+   "name": "Abfahrt Fiesch ab Heimatt Tal",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "81",
+   "name": "Blätz-Fieschertal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "83",
+   "name": "Abfahrt Brunni",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "86",
+   "name": "Brunnegga Grat",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "84",
+   "name": "Brunnegga",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "70",
+   "name": "Eggishorn",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "72",
+   "name": "Wilerriebi",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "85",
+   "name": "Stafel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "78",
+   "name": "Heimatt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "82",
+   "name": "Heimatt-Heidis Hütte",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "92",
+   "name": "Verbindung Laxeralp 1",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "76",
+   "name": "Laxeralp",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "77",
+   "name": "Galvera",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "93",
+   "name": "Verbindung Laxeralp 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "91",
+   "name": "Trainer",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "48",
+   "name": "NEU Salzgäb-Laxeralp",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "73",
+   "name": "Konkordia",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "90",
+   "name": "Verbindung Konkordia",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "71",
+   "name": "Panorama-Bärgeralpa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "76a",
+   "name": "Verbindung Laxeralp-Trainerlift",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "70a",
+   "name": "Flesch",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "84a",
+   "name": "Verbindung Brunnegga",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "74b",
+   "name": "Silberschuss",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "74a",
+   "name": "Verbindung Heimatt-Jungfrau",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "57b",
+   "name": "Verbindung Tunnelpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "57",
+   "name": "Skitunnel Abfahrtsrouten",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "57a",
+   "name": "Variante Tunnel Abfahrtsrouten",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "59",
+   "name": "Bärgeralpa",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "58",
+   "name": "Fiescheralptraverse",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "60",
+   "name": "Schlüchpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52",
+   "name": "Bettmerhorn",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "56",
+   "name": "Derby",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "55",
+   "name": "Hohbalm",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "53",
+   "name": "Aletsch 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "54",
+   "name": "Aletsch 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47a",
+   "name": "Bättmerhitta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "46a",
+   "name": "Lischa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "44",
+   "name": "Ins Mittel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50",
+   "name": "Fährich",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50",
+   "name": "Fährich",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "49",
+   "name": "Bletter",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "51",
+   "name": "Aletschhang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47",
+   "name": "Salzgäb-Schönbiel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "46",
+   "name": "Lischa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "45a",
+   "name": "Kanzel Rot",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43",
+   "name": "Bettmersee",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42b",
+   "name": "Läger 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42",
+   "name": "Läger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20",
+   "name": "Schweibe",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "19",
+   "name": "Schweibuflüe (Funpiste)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Salzgäb",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Chlännerbodu",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "9",
+   "name": "Schwärischbodu",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Biel-Aletsch 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Blauseehang",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22",
+   "name": "Aletsch-Blauseehang",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1a",
+   "name": "Riederhoru",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1b",
+   "name": "Riederhoru",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "Reitu",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4a",
+   "name": "Chiematte",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4b",
+   "name": "Chiematte",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6a",
+   "name": "Hohfluh",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6b",
+   "name": "Hohfluh",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "3a",
+   "name": "Riederfurka",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "3b",
+   "name": "Riederfurka",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "7",
+   "name": "Peterchumma",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "8a",
+   "name": "Alpmuseum",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "8b",
+   "name": "Alpmuseum",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Nagulschbalmu",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Panorama",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Scheene Bodu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "24",
+   "name": "Trainerlifte Alpenrose",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Moosfluh",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "18",
+   "name": "Giltsteina",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12a",
+   "name": "Blausee",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "74",
+   "name": "Jungfrau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "75",
+   "name": "Wartbiel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "61",
+   "name": "Demohang",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=51&tab=map-wi&lang=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. 83 Abfahrt Brunni has a red/yellow icon (red, conf low). Numbering: Riederalp 1-24, Bettmeralp 42-61, Fiesch-Eggishorn 70-93."
+}

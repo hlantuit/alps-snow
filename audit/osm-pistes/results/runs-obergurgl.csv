@@ -1,0 +1,61 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+42,red,659,,,42,red,1200,ref,high,match,30752540
+41,blue,1094,,,41,blue,2800,ref,high,match,30752542
+32,blue,1169,,,32,blue,2600,ref,high,match,30752546 95137671 148747883
+1,red,1460,,Hohe Mut,1,red,1600,ref,high,match,30752568 95137686
+Skiroute 2 Hohe Mut,red,865,skiroute,Hohe Mut,1,red,1600,fuzzy,high,match,30752569
+Plattach,red,817,,Plattach,7,red,6800,name,high,match,30752570
+Familienabfahrt,blue,2133,,Familienabfahrt Plattachbahn Gipfellift,6,blue,11000,ref,high,match,30752574 92022506 542783108
+12 Festkogl Talabfahrt,red,1477,,Festkogl,12,red,1000,name,high,match,30752577 871957815 871957817 1582513997
+Verwall,black,1034,,Ferwall,13,black,1600,ref,high,match,30753149 1582513998
+Skiweg Roßkar Mitte,blue,565,,Rosskar Mitte,12a,blue,1000,ref,high,match,30753150 1582513996
+11,black,230,,Rosskar Mitte,11,black,1800,ref,high,match,30753151
+5,red,750,,Steinmann,5,red,3200,ref,high,match,95137644
+Plattach,black,387,,Plattach,8,black,2200,name,high,match,95137649
+4,blue,1108,,Steinmann,4,blue,1800,ref,high,match,95137656 332813703 542783106 542783110
+34,black,795,,,34,black,1000,ref,high,match,95137674
+Skiroute 1a Skiweg Hohe Mut,red,618,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),95137705
+3,red,784,,Zirbenwald,3,red,1300,ref,high,match,95137711 566215532
+6,blue,1053,,Familienabfahrt Plattachbahn Gipfellift,6,blue,11000,ref,high,match,148758618 148758621 380356811 380356812 542783109 566215530
+38,blue,230,,,38,blue,1300,ref,high,match,400066573 1583684292
+Skiroute 9 Dorfmitte,red,1310,skiroute-by-name,Dorfmitte,9,skiroute,1400,fuzzy,high,"official ski route, we count a piste",445868191
+Mahdstuhl,blue,210,,Mahdstuhl,15,blue,500,name,high,match,445890629
+37,blue,25,,,37,blue,600,ref,high,match,508236925
+35,blue,170,,blau,35,blue,700,ref,high,match,508236926
+Familienabfahrt Plattchbahn,blue,450,,Familienabfahrt Plattachbahn Gipfellift,6,blue,11000,ref,high,match,508236937
+4a,blue,420,,Steinmann,4a,blue,600,ref,high,match,542783111
+12 Festkogl,red,689,,Festkogl,12,red,1000,name,high,match,566215466 1582513995
+43,blue,1859,,Kirchenkarbahn II blau,43,blue,1700,ref,high,match,638176461
+44,red,460,,Kirchenkarbahn II rot,44,red,500,ref,high,match,638176462
+Verbindung Mahdstudllift,blue,808,skiroute,,,,,,,not on official source (skiroute in OSM),777486423
+5,red,164,,Steinmann,5,red,3200,ref,high,match,871698072
+Verwall,red,1530,skiroute,Ferwall,14,skiroute,1300,ref,high,"official ski route, we count a piste",871957816 1552088360
+Familienabfahrt Plattchbahn,blue,610,,Familienabfahrt Plattachbahn Gipfellift,6,blue,11000,ref,high,match,871957819 872204836 872204837
+Weltcuphang,black,985,,,,,,,,not on official source,1434030877
+25,blue,645,,,25,blue,1000,ref,high,match,1578280274
+6,blue,128,,Familienabfahrt Plattachbahn Gipfellift,6,blue,11000,ref,high,match,1578282560
+,,,,Plattach,7a,red,600,base name,high,"official part, covered by one OSM run",
+,,,,Plattach,8a,black,400,base name,high,"official part, covered by one OSM run",
+,,,,Hohe Mut,2,skiroute,1000,base name,high,"official part, covered by one OSM run",
+,,,,,21,red,2800,,high,"official, missing in our data",
+,,,,,22,black,700,,high,"official, missing in our data",
+,,,,,22a,black,1400,,high,"official, missing in our data",
+,,,,,22b,blue,1100,,high,"official, missing in our data",
+,,,,,22c,black,2200,,high,"official, missing in our data",
+,,,,,23,blue,600,,high,"official, missing in our data",
+,,,,,24,blue,5000,,high,"official, missing in our data",
+,,,,,26,blue,12200,,high,"official, missing in our data",
+,,,,,27,blue,5400,,high,"official, missing in our data",
+,,,,,28,black,1600,,high,"official, missing in our data",
+,,,,,29,blue,1400,,high,"official, missing in our data",
+,,,,,30,red,6000,,high,"official, missing in our data",
+,,,,,31,blue,1200,,high,"official, missing in our data",
+,,,,,33,red,2700,,high,"official, missing in our data",
+,,,,,35,black,1500,,high,"official, missing in our data",
+,,,,,36,blue,4600,,high,"official, missing in our data",
+,,,,Festkogl,6a,blue,1200,,high,"official, missing in our data",
+,,,,Rosskar Mitte,10,blue,900,,high,"official, missing in our data",
+,,,,Rosskar Mitte,10a,blue,700,,high,"official, missing in our data",
+,,,,Festkogl Talabfahrt,12,red,5000,,high,"official, missing in our data",
+,,,,Hohe Mut Skiweg,1a,skiroute,800,,high,"official, missing in our data",
+,,,,Wiesenlift,6,blue,200,,high,"official, missing in our data",

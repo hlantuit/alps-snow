@@ -1,0 +1,321 @@
+{
+ "domain": "valfrejus",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.valfrejus.ski/meteo-etat-des-pistes/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.valfrejus.ski/plan-des-pistes/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 70,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Valfréjus only",
+  "source": "https://www.valfrejus.ski/plan-des-pistes/",
+  "note": "\"70 km de pistes\", \"23 pistes\"; the shared pass with La Norma is sold as 135 km"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": null
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Gentiane",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Chardon Bleu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Challe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Chôme",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Pigniers",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Plateau 1",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Plateau 2",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Chalets",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Arolles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Bovenières",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Charmasson",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Escargot",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Arrondaz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Souches",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Seuil",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Génépi",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Bettets",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Plateau d'Arrondaz",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Crête",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Col",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Lagopède",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Stade du Col",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Combe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Lac",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Pas du Roc",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Argentier",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Modanaise",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Dolce Vita",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Corniche",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Punta Bagna",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Jeu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Fontaine Froide",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Punta Bagna",
+   "conf": "high",
+   "source": "https://www.valfrejus.ski/meteo-etat-des-pistes/"
+  }
+ ],
+ "notes": "From the Digisnow live status widget (colour from the difficulty class). Left out: Woops Park (snowpark), Boarder Cross, two sledge runs, fun areas. The resort says 23 pistes; the widget lists 31 runs incl. short links (Plateau 1/2, Stade du Col for competition)."
+}

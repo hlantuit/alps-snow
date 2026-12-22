@@ -1,0 +1,36 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Les 3 Canards,blue,3040,,Les 3 Canards,,blue,,name,high,match,126784998 281204250 1486865501 1552112673 1552112674
+Les Fadas,green,680,,Les Fadas,,green,,name,high,match,229804782
+Accroland,black,1043,,Accroland,,black,,name,high,match,281204242
+Fontaine Ronde,red,1574,,Fontaine Ronde,,red,,name,high,match,281204244
+Grand Quartier,red,847,,Grand Quartier,,red,,name,high,match,281204246
+L'Alp,red,1214,,L'Alp,,red,,name,high,match,281204247
+La Rente,red,1295,,La Rente,,red,,name,high,match,281204248 535798053
+Ticky,red,1660,,Ticky,,red,,name,high,match,281204249
+Les Bois,red,1590,,Les Bois,,red,,name,high,match,281204251 1426472488
+Les Cabanes,red,1277,,Les Cabanes,,red,,name,high,match,281204252
+Les Grands Vallons,red,825,,Les Grands Vallons,,red,,name,high,match,281204253
+Les Marmottes,blue,825,,Les Marmottes,,blue,,name,high,match,281204254 1426292333
+C,green,2205,,C,,green,,name,high,match,281204255 531718374
+Les Amoureux,blue,538,,Les Amoureux,,blue,,name,high,match,281204256
+Pré l'Adroit,green,159,,Pré L'Adroit,,green,,name,high,match,281204257
+Soudane,blue,2275,,Soudane,,blue,,name,high,match,281204258
+Tête Dure,black,1025,,Tête dure,,black,,name,high,match,281204259
+La Rose,red,1035,,La Rose,,red,,name,high,match,281204261
+Liaison la Rente,red,312,,Liaison La Rente,,red,,name,high,match,281204262 550860168
+La Savonnette,green,245,,La Savonnette,,green,,name,high,match,281204264
+Petit Brec,green,178,,Petit Brec,,green,,name,high,match,281204265
+B,red,1042,,B,,red,,name,high,match,531718375 1426403897
+Col de Fours,red,1305,,Col de Fours,,red,,name,high,match,535279138 1426297414
+Carole Merle,red,1223,,Carole Merle,,red,,name,high,match,535281053
+Stade de Géant,red,849,,Stade de Géant,,red,,name,high,match,550853637
+Cote 2000,blue,710,,Cote 2000,,blue,,name,high,match,550853638
+Grande C,blue,1065,,Grande C,,blue,,name,high,match,550896043
+H,blue,1079,,H,,blue,,name,high,match,550903625 1426472490
+Le Goulet,black,405,,Le Goulet,,black,,name,high,match,1426297413
+Les Bergères,blue,145,,Les Bergères,,blue,,name,high,match,1426398432
+,,,,Haut de Rente,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Retour Rente,,red,,base name,high,"official part, covered by one OSM run",
+,,,,De Beaume,,blue,,,high,"official, missing in our data",
+,,,,La Ricco,,black,,,high,"official, missing in our data",
+,,,,Bas de B,,red,,,high,"official, missing in our data",

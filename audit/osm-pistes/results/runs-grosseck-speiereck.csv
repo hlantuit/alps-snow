@@ -1,0 +1,26 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+,red,1890,,Panorama Abfahrt,4a,red,3500,ref,high,match,30438790 1355441551
+,black,890,,Unterer Steilhang Speiereck,4b,black,1200,ref,high,match,30688822
+,blue,6973,,Stockerbodenabfahrt,7a,blue,3000,ref,high,match,30688824 30689630 30690454 30690527 100706381 150500143 150500148 150500208 150500211 150500212 205215649 206666059 399045282 497596671 552784896 552787578 1011505001 1011505002 1050336048 1050336049 1052436681 1052436684 1052436685 1052436687 1127524254 1127524255 1302952650 1302952651 1303415523 1303417962 1303417963 1303417965 1355253138 1355253139 1355253141 1355253142 1355258710 1355258713 1355258715 1355258716 1355441553 1355441560 1355441561 1377290400 1377290404
+Almabfahrt St. Michael,blue,2693,,Almabfahrt St. Michael,2a,blue,1200,name,high,match,30689624 30689625 151723447 367755038 1355441568
+S1 - Talabfahrt Stranach,red,4205,,,,,,,,not on official source,31800159
+,red,1788,,Direttissima Mauterndorf,1b,red,5700,ref,high,match,151278419 1303417966
+10 - Petersbründl-Trainingspiste,red,669,,Petersbruendl-Trainingspiste I,10a,red,500,fuzzy,high,match,205222004
+,red,913,,Sonnenhang mittel,5c,red,1900,ref,high,match,399045281 1052436680 1052436682
+Almabfahrt St. Michael,red,1660,,Almabfahrt St. Michael,2b,red,7200,name,high,match,399045283
+Kinderland,blue,80,,,,,,,,not on official source,1050336043 1050336044 1050336046 1052436688 1052436689
+,red,188,,Direttissima Mauterndorf,1b,red,5700,ref,high,match,1303417964
+,red,190,,Almabfahrt St. Michael,2b,red,7200,ref,high,match,1355441559 1377290398
+Almabfahrt St. Michael,red,95,,Almabfahrt St. Michael,2b,red,7200,name,high,match,1355441567
+Almabfahrt St. Michael,red,225,,Almabfahrt St. Michael,2b,red,7200,name,high,match,1355471822
+,,,,Waldabfahrt Mauterndorf,1a,blue,3000,,high,"official, missing in our data",
+,,,,Grosseck Abfahrt,3a,blue,3800,,high,"official, missing in our data",
+,,,,Steilhang Grosseck,3b,red,1700,,high,"official, missing in our data",
+,,,,Gipfelsteilhang,4c,black,1300,,high,"official, missing in our data",
+,,,,Speiereckmulde,4d,red,2500,,high,"official, missing in our data",
+,,,,Trogalmseen Abfahrt,5b,blue,3000,,high,"official, missing in our data",
+,,,,Trogautobahn,6a,blue,4000,,high,"official, missing in our data",
+,,,,Stockerboden-Trogalm Abfahrt,7b,blue,2200,,high,"official, missing in our data",
+,,,,Uebungshang Mauterndorf I,8a,blue,500,,high,"official, missing in our data",
+,,,,Uebungshang Mauterndorf II,8b,blue,700,,high,"official, missing in our data",
+,,,,Petersbruendl-Trainingspiste II,10b,red,500,,high,"official, missing in our data",

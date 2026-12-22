@@ -1,0 +1,340 @@
+{
+ "domain": "nauders",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/nauders/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.nauders.com/en/Your-Nauders/In-Winter/Nauders-Ski-Resort",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 75,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.nauders.com/en/Your-Nauders/In-Winter/Nauders-Ski-Resort",
+  "note": "\"75 relaxing kilometres of pistes\"; no split by colour."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 8,
+  "red": 14,
+  "black": 5,
+  "skiroute": 5,
+  "source": "https://winter.intermaps.com/nauders/data?lang=en (counted)"
+ },
+ "runs": [
+  {
+   "ref": "6",
+   "name": "Almabfahrt Steilhang",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "8",
+   "name": "Goldseepiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Gaislochabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Almabfahrt Alpboden",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "7",
+   "name": "Westabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "9",
+   "name": "Südhang",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Martannesabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Gampenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "18",
+   "name": "Die Schwarze",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "19",
+   "name": "Wiegenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "20",
+   "name": "Hilfsabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "23",
+   "name": "Skiweg nach Nauders",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "24",
+   "name": "Jagerhüttlabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Almtalabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "1",
+   "name": "Gueser Kopf",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "G 3000",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "3",
+   "name": "Down Under Route",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "4",
+   "name": "Südwest Route",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Grenz Route",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "26",
+   "name": "Stieralmabfahrt I",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "27",
+   "name": "Stieralmabfahrt II",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "28",
+   "name": "Bullenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en"
+  },
+  {
+   "ref": "1",
+   "name": "Talabfahrt Bergkastel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  },
+  {
+   "ref": "11",
+   "name": "Waldabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  },
+  {
+   "ref": "15",
+   "name": "Piengabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  },
+  {
+   "ref": "16",
+   "name": "Ganderbildabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  },
+  {
+   "ref": "17",
+   "name": "Tscheyeckabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  },
+  {
+   "ref": "2",
+   "name": "Zirmabfahrt West",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  },
+  {
+   "ref": "21",
+   "name": "Avagrassaabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  },
+  {
+   "ref": "22",
+   "name": "Übungspiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  },
+  {
+   "ref": "3",
+   "name": "Zirmabfahrt Ost",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  },
+  {
+   "ref": "4",
+   "name": "Goldseeabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Bergkastel – Nauders",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nauders/data?lang=en",
+   "starred": true
+  }
+ ],
+ "notes": "Intermaps feed (no lengths given). 11 slope names carry a trailing \"*\" on the official feed (kept as starred:true, meaning not stated; refs 1-4, 11, 15-17, 21, 22 with *, which repeat refs of the unstarred ski routes 1-5). Ski routes 1-5 are a separate numbering from slopes. Skipped: []"
+}

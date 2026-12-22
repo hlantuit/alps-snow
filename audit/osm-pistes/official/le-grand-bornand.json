@@ -1,0 +1,36 @@
+{
+ "domain": "le-grand-bornand",
+ "checked": "full",
+ "why_not_full": "run list taken from the Lumiplan cache (lumiplan domain)",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.legrandbornand.com/quoi-faire/sports-loisirs-bien-etre/sports-dhiver/ski-alpin/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 90,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.legrandbornand.com/quoi-faire/sports-loisirs-bien-etre/sports-dhiver/ski-alpin/",
+  "note": "'90 km de pistes'"
+ },
+ "official_counts": {
+  "green": 14,
+  "blue": 15,
+  "red": 14,
+  "black": 5,
+  "skiroute": null,
+  "source": "https://www.legrandbornand.com/quoi-faire/sports-loisirs-bien-etre/sports-dhiver/ski-alpin/",
+  "total": 48
+ },
+ "runs": [],
+ "notes": "14 vertes, 15 bleues, 14 rouges, 5 noires = 48 pistes."
+}

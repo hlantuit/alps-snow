@@ -1,0 +1,288 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Mossettes,red,703,,,,,,,,not on official source,8215850
+Mossettes,blue,90,,,,,,,,not on official source,8216509
+La Combe,red,795,,La Combe,,red,,name,high,match,24898724 49802643
+Folière,red,1269,,Folière,,red,,name,high,match,24898726
+Barbossine,black,1869,skiroute,Barbossine,,black,,name,high,match,24898728 765542250
+Le Corbeau,black,385,no-difficulty,Corbeau,,blue,,name,high,colour differs,24898741
+Bellevue,blue,1470,,Bellevue,,blue,,name,high,match,24899033
+Chalet Neuf,blue,1118,,Chalet Neuf,,blue,,name,high,match,24899034
+Le Lac,blue,230,no-difficulty,Le Lac,,blue,,name,high,match,24899036
+Bleue d'Arare,blue,2840,,Bleue D'Arare,,blue,,name,high,match,24916414 24916426 29286843 32383017 749926532 827668557 1214961755 1582501423
+Combe du Machon,black,695,skiroute,Combe Du Machon,,black,,name,high,match,24916427 699212621
+Jean Vuarnet,red,2362,,Jean Vuarnet,,red,,name,high,match,24916429 24916430 24916432 30170410 749926527 1153913040
+Bleue de Chavanette,blue,1870,,Bleue Chavanette,,blue,,name,high,match,29285751
+Zone Vidéo,blue,185,,,,,,,,not on official source,29286847
+Snowcross Pschott,red,1175,skiroute,,,,,,,not on official source (skiroute in OSM),29286942 30481930
+Les Renards,black,1230,,Renard,,blue,,fuzzy,high,colour differs,29288351
+La Perdrix Blanche,red,340,,La Perdrix Blanche Superieure,,red,,fuzzy,high,match,29288818 1554169336 1554169340
+La Belette,green,3885,,La Belette Superieure,,green,,fuzzy,high,match,29288820 1554727973 1554727976 1554727978
+Serraussaix,green,1830,,Seraussaix,,green,,fuzzy,high,match,30170415 30170416 325866087 499629428 503236769 705223853 1068029451 1069028869 1069028872 1069030037 1126340602
+Zore,blue,1455,,Zore,,blue,,name,high,match,30350623 32345314
+Les Gernes,blue,487,,Les Gernes,,blue,,name,high,match,30351812
+Alpages,red,509,,Alpages,,red,,name,high,match,30480941
+Snowcross Marmottes,blue,1524,skiroute,,,,,,,not on official source (skiroute in OSM),30481828
+Coupe du Monde,black,728,,Coupe Du Monde,,black,,name,high,match,30684523 749926525
+Stade d'Arare,blue,1129,,Stade D'Arare,,blue,,name,high,match,30684594
+Combette,black,989,no-difficulty,Combette,,black,,name,high,match,30684744 749926530
+Gentiane,blue,164,,Gentiane,,blue,,name,high,match,30686356
+Le Stade,red,535,,Le Stade,,red,,name,high,match,30750444
+Eglantine,red,1189,,Eglantine,,red,,name,high,match,30752502 1306337218 1306337221
+Stade Tête au Boeuf,red,500,,Stade Tete Aux Boeufs,,red,,fuzzy,high,match,30901501
+Blue Velvet,blue,1475,,Blue Velvet,,blue,,name,high,match,30902257
+Snowcross Crosats,black,1809,skiroute,,,,,,,not on official source (skiroute in OSM),30923388
+Fenerêts,red,1179,,Fenerets,,red,,name,high,match,30923985
+Snowcross La Frontalière,black,1098,skiroute,,,,,,,not on official source (skiroute in OSM),30958032
+La Perdrix Blanche,red,1523,,La Perdrix Blanche Superieure,,red,,fuzzy,high,match,30958384 1554169337 1554169339
+Granges,blue,1795,,Les Granges,,blue,,name,high,match,30962156 1136494484
+L'Itinéraire,blue,1877,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),30964122 377621684 377663882 378052273 378129994 378205424 378206938 378206939 378206941 429893979 1010059616 1553921422 1553921424 1553921425 1553921427 1553979405 1553979406
+Piste C/Corbeau,blue,1534,,Corbeau,,blue,,fuzzy,high,match,30983287
+Piste B,red,2423,,,,,,,,not on official source,30984624
+Jonction Aller Chavanette,blue,187,,,,,,,,not on official source,32233280
+Place Centrale,blue,67,,,,,,,,not on official source,32285823
+Tulipe,blue,1735,,Tulipe,,blue,,name,high,match,32310281
+Choucas,green,3560,,Les Choucas,,blue,,name,high,colour differs,32310289
+Les Raverettes,blue,880,,Les Raverettes,,blue,,name,high,match,32310354
+Piste F/Fouine,red,1713,,,,,,,,not on official source,32310369
+Retour des Nants,blue,1848,,Retour Des Nants,,blue,,name,high,match,32312978 693010439 715411631 715411632 951813993 951813994
+Renardière,blue,1260,,Renardiere,,blue,,name,high,match,32344720 1482245586
+Myrtilles,black,667,,Myrtilles,,black,,name,high,match,32344723
+Chevrelles,red,1649,,Les Chevrelles,,red,,name,high,match,32344724
+Ambresalle,red,1078,,Ambresalles,,red,,fuzzy,high,match,32344725 1306337219
+Rhodos,red,518,,Rhodos,,red,,name,high,match,32344726
+Violette,blue,1307,,Violette,,blue,,name,high,match,32344727 49511445
+Creux,black,1100,,Les Creux,,black,,name,high,match,32344734
+Arbis,red,1639,,Les Arbis,,red,,name,high,match,32345050
+Les freux,blue,1109,,Les Freux,,blue,,name,high,match,32345051
+Lievre,blue,2557,,Lievre,,red,,name,high,colour differs,32345053 627563844 627563845 693053154
+Crocus,blue,593,,Crocus,,blue,,name,high,match,32381936
+Le Chamois,red,867,,Le Chamois,,red,,name,high,match,32425247
+Tour de Don,blue,535,,Tour De Don,,red,,name,high,colour differs,45726069
+Onnaz-Chermeu,blue,1060,,,,,,,,not on official source,45726070
+Grand Plan,blue,2134,,Grand Plan,,blue,,name,high,match,49444492 329108560 750073704 750073705 1053578147 1053578148 1053578149
+Gazelle,black,1100,abandoned,,,,,,,not on official source (abandoned in OSM),49511431
+Marmotte,red,1888,,Marmotte,,red,,name,high,match,49511433 1473536542
+Mouflon,black,1322,,Mouflon,,black,,name,high,match,49511434
+Chevreuil,black,1024,,Chevreuil,,black,,name,high,match,49511435
+Epervier,red,1084,,L'Epervier,,red,,name,high,match,49511441
+Gentiane,blue,3078,,Gentiane,,blue,,name,high,match,49511446 49511447 96364682 96364683 303636674 1143789809 1489109364
+Rhodo,red,592,,Rhodos,,red,,fuzzy,high,match,49532856 1473301560
+La Combe,red,739,,La Combe,,red,,name,high,match,49802654
+Chermillon,red,707,,Chermillon Superieure,,red,,fuzzy,high,match,49802657
+Le Lac,red,990,,Le Lac,,blue,,name,high,colour differs,49802659
+"Ombriuex ""le lard""",black,830,,,,,,,,not on official source,49802660
+Panoramique,blue,1034,,Panoramique Inferieure,,blue,,fuzzy,high,match,49802661 157395579 157395581 157395582 157395584 157395586
+Panomarique,blue,13,,,,,,,,not on official source,49802662
+Bouquetin,black,955,,Bouquetin,,black,,name,high,match,53180784
+Lièvre,red,1599,skiroute,Lievre,,red,,name,high,match,53180785
+Ourson,blue,893,,Ourson,,blue,,name,high,match,53181064
+Mélèzes,red,1750,,Melezes,,red,,name,high,match,53183214 259080839
+Sautenailles,red,1009,,Sautenailles,,red,,name,high,match,53183255 626396637
+Yéti,black,875,,Yeti,,black,,name,high,match,53183263
+Renardière,blue,930,,Renardiere,,blue,,name,high,match,53183533 1306337212
+Le Stade,red,715,no-difficulty,Le Stade,,red,,name,high,match,96360481 286275366
+Olympique,black,1142,,,,,,,,not on official source,96360493
+Piste V,red,525,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),96360499
+Piste G/Grizzli,blue,1734,,Grizzli,,blue,,fuzzy,high,match,96360505
+Bruyère,blue,3025,,Bruyere,,blue,,name,high,match,96364602 693011919 1422365980 1422365981
+Paquérages,blue,720,,Les Paquerages,,blue,,name,high,match,96366485 96366488 1055325055
+Campanule,blue,1033,,Campanule,,blue,,name,high,match,100501829
+Reine des Pres,blue,1047,,Reine Des Pres,,blue,,name,high,match,100501849
+Le Chésery,blue,1697,,Le Chésery,,blue,,name,high,match,145471236 1010054063 1112133123 1547144321 1555037304
+Chaux Longe,blue,615,,,,,,,,not on official source,157395550
+Cabri,red,1474,,Cabri,,red,,name,high,match,258907441
+Stade Grande Ours,red,685,,,,,,,,not on official source,258907447
+Aigle noir,black,550,skiroute,L'Aigle Noir,,black,,name,high,match,280176509
+Chamois,red,935,,Le Chamois,,red,,name,high,match,280421812 290408499 1479236752
+Chardon Bleu,blue,1379,no-difficulty,Chardon Bleu,,blue,,name,high,match,286275365
+Piste A/Abeille,red,547,,Abeille,,red,,fuzzy,high,match,286275368
+Piste C/Hermine,blue,370,,Hermine,,red,,fuzzy,high,colour differs,286275369
+Golf Les Gets,blue,265,,,,,,,,not on official source,286275370
+Piste C,blue,59,,,,,,,,not on official source,286275371
+Piste D/Daguet,blue,207,,Daguet,,blue,,name,high,match,286275372
+Piste B,blue,2398,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),286275373 286275374 286275375 1449667741
+Piste N,blue,942,,,,,,,,not on official source,286275377
+Piste R/Renard,red,815,,,,,,,,not on official source,286275378
+Zone débutants,green,830,,,,,,,,not on official source,286275380
+Vorosses,blue,1270,,Vorosses,,blue,,name,high,match,291126367 1452304605
+Tetras,blue,880,,Tetras,,blue,,name,high,match,303774885
+La Combe,red,1385,,La Combe,,red,,name,high,match,303878906 1143796348
+Route de la Joux Verte,blue,223,,,,,,,,not on official source,316597908
+Montée du Sirius,blue,855,,,,,,,,not on official source,320695589 325494213
+Place du Snow,blue,150,,,,,,,,not on official source,320695591 704940742
+Route de l'Alpage,blue,110,,Alpages,,red,,fuzzy,high,colour differs,320695593
+Mélèzes,blue,439,,Melezes,,blue,,name,high,match,322645283 659765558 659765560 760269512 760269513 760269514 760269515
+Rue des Traineaux,blue,253,,,,,,,,not on official source,323640994 325516884 818829954
+Route des Crozats,blue,108,,,,,,,,not on official source,323640995
+Promenade du Festival,blue,197,,,,,,,,not on official source,325397238
+Place Jean Vuarnet,blue,110,,,,,,,,not on official source,325510958 420620984
+Boulevard des Skieurs,blue,529,,Boulevard Skieurs,,blue,,name,high,match,325510961 704966474
+Dromonts,green,245,,Dromonts,,green,,name,high,match,325512236 325512238 325512243 704966466 760269520
+Crête,blue,983,,La Crete,,blue,,name,high,match,325530797
+Mosettes,blue,398,,,,,,,,not on official source,325534150
+Prolays,blue,325,,,,,,,,not on official source,325549570
+Combe à Floret,blue,2528,,Combe A Floret,,blue,,name,high,match,325549571 328870498 328870501 1053580544 1053589806 1162857628 1162857629 1162857630 1162857631 1190828663
+L'Épervier,red,1100,,L'Epervier,,red,,name,high,match,327302810
+L'Écureuil,red,1364,,L'Ecureuil,,red,,name,high,match,327302811 327302812 382673081 382673083 382673338 382673340
+Route de la Joux Verte,blue,29,,,,,,,,not on official source,327863773
+Parchets,blue,1325,,Parchets,,blue,,name,high,match,327863774 327863775 327863777
+Route des Lindarets,blue,418,,,,,,,,not on official source,327863778 420518195
+Tannes,red,1187,,Tannes,,red,,name,high,match,328862164 328867692 328867693 328867695 328870500
+Prolays,blue,1485,,,,,,,,not on official source,328934896 446569621 750073703
+Abricotine,blue,2137,,Abricotine,,blue,,name,high,match,329029270 749945610
+La Lécherette,green,1679,,Lecherette,,green,,name,high,match,329029907 420887311 749945614
+Chaux Fleurie,red,920,,Chaux Fleurie,,red,,name,high,match,329109475 377530279
+La Belette,green,489,,La Belette Superieure,,green,,fuzzy,high,match,377215154 377216348 377219066 1554727969 1554727970 1554727971
+La Forgne,blue,1118,,La Forgne,,blue,,name,high,match,378041979 378041985 378042370 1553376437 1553376454
+La Leiche,blue,2068,,La Leiche,,blue,,name,high,match,378042368 1335924633 1553376439 1553376440 1553376442 1553376449 1553376452
+Les Combes,red,2210,,Les Combes,,red,,name,high,match,378051900 378129465 378129864 1010061257 1553221045 1553921426 1553988046 1553988047 1553988048 1553988049
+Col de Croix,red,529,,,,,,,,not on official source,382672289
+Barbossine,red,83,,Barbossine,,black,,name,high,colour differs,382673339
+Coquelets,green,177,,Coquelet,,green,,fuzzy,high,match,393362659
+Vaineuve,red,479,,Vaineuve,,red,,name,high,match,420620972
+Stade François Dides,blue,724,,Stade Francois Dides,,blue,,name,high,match,420620977
+Promenade du Pas du Lac,blue,138,,,,,,,,not on official source,420620995
+Crôt,blue,3205,no-difficulty,Le Crot,,blue,,name,high,match,420887319 420887321 749926518 749926520 752910790 760269508 827671415 1055330640
+Bleue d'Arare,unknown,200,,Bleue D'Arare,,blue,,name,high,colour differs,420887329
+Jonction Bleue d'Arare,blue,189,,,,,,,,not on official source,421476763
+L'Alpage,blue,584,,Alpages,,red,,fuzzy,high,colour differs,422737342 503236772 1067741854 1067741855
+Tétras,blue,1830,,Tetras,,blue,,name,high,match,422737345 503236757 503236758 545353050
+Jonction Blue Velvet,blue,130,,,,,,,,not on official source,422737350
+Jonction Mossettes,blue,120,,,,,,,,not on official source,422737351
+Proclou 1re Glisse,green,1978,,,,,,,,not on official source,545358494
+Les Lanches,red,299,,Lanches,,red,,name,high,match,626206811
+Coutalays,red,933,,,,,,,,not on official source,626206813
+L'Eterlou,red,960,,L'Eterlou,,red,,name,high,match,626376491 1081737250
+Mas Verjus,green,440,,Mas Verjus,,green,,name,high,match,693010440 693010442 693010443 693010444
+Bouchet,green,270,,Le Bouchet,,green,,name,high,match,693010445 693010446
+Orchis,red,990,,Orchis,,red,,name,high,match,693056538
+Bleuet,blue,2835,,Bleuet,,blue,,name,high,match,693056544 1469844241
+Cyclamen,blue,2020,,Cyclamen,,blue,,name,high,match,693056545 1482903274
+Piste des Indiens,green,787,,,,,,,,not on official source,693056546
+Perce-Neige,blue,319,,Perce-Neige,,blue,,name,high,match,693056547
+Belle Mouille,red,1192,,Bellemouille,,red,,fuzzy,high,match,699212622
+Prodains,green,163,,,,,,,,not on official source,749926519
+Crozats,black,229,,,,,,,,not on official source,749926521 787880622
+Arête des Intrets,black,40,,Arete Des Intrets,,black,,name,high,match,749926522
+Coupe du Monde,black,484,,Coupe Du Monde,,black,,name,high,match,749926523
+Arête des Intrets,black,695,,Arete Des Intrets,,black,,name,high,match,749926526
+Le Crôt Variante,blue,420,,Le Crot,,blue,,name,high,match,749926528
+Aller Chavanette,blue,765,,Aller Chavanette,,blue,,name,high,match,749926534 1215489356 1227051427
+Bleue Du Lac,blue,1558,,Bleue Du Lac,,blue,,name,high,match,749945594 1214962612
+Vautna,red,1164,,Vautna,,red,,name,high,match,749945612
+Proclou,green,895,,Proclou,,green,,name,high,match,749952005 827799986 841171401 841171402 1489577896
+Champ de ski Plateau 2,green,283,,Champ Ski Plateau,,green,,fuzzy,high,match,749952006
+Champ de ski Plateau 1,green,269,,Champ Ski Plateau,,green,,fuzzy,high,match,749952007
+Proclou,blue,1430,,Proclou,,green,,name,high,colour differs,749952011
+Lil'Stash,blue,1145,,,,,,,,not on official source,749952015
+Mossettes,green,685,,,,,,,,not on official source,750073702
+Espace Dromonts,green,265,,,,,,,,not on official source,750073711
+Trashers,green,215,,Trashers,,green,,name,high,match,750097925
+Les Lanches,red,435,,Lanches,,red,,name,high,match,750097928
+Retour Chavanette,green,1380,,Retour Chavanette,,blue,,name,high,colour differs,763210751
+Les Barmettes,green,275,,Barmettes,,green,,name,high,match,763533248
+Aller Chavanette,green,253,,Aller Chavanette,,blue,,name,high,colour differs,827705317
+Pointe,red,185,,,,,,,,not on official source,945022530 1143796350
+Retour des Nants,blue,132,,Retour Des Nants,,blue,,name,high,match,951813992
+Pré-la-Joux,red,1510,,Pré La Joux Superieure,,red,,fuzzy,high,match,1009745413 1554167590
+Les Blattins,blue,2615,,Les Blattins,,blue,,name,high,match,1009745414 1009745416 1009745417
+Pré-la-Joux,red,1383,,Pré La Joux Superieure,,red,,fuzzy,high,match,1009745415
+Les Rhododendrons,black,1370,,Les Rhododendrons Inferieure,,black,,fuzzy,high,match,1010056723 1555037314
+Les Rubis,green,254,,Les Rubis,,green,,name,high,match,1010062856
+L'Aity,red,920,,L'Aity,,red,,name,high,match,1010800523 1553376436
+Lac,green,215,,Le Lac,,blue,,name,high,colour differs,1019585581
+Piste Mauve,green,78,,,,,,,,not on official source,1055327428
+Mélèzes,blue,264,,Melezes,,blue,,name,high,match,1081722238
+Les Blanchots,red,607,,Les Blanchots,,red,,name,high,match,1081737249
+Aigle Rouge,red,340,,L'Aigle Rouge,,red,,name,high,match,1143797353
+Les Trembles,blue,855,,Les Trembles,,blue,,name,high,match,1159663179 1227036604 1227036605 1452199596 1452199597
+Aller Chavanette,blue,129,,Aller Chavanette,,blue,,name,high,match,1215489357 1215489358
+Creux de la neige,red,1192,,Creux De La Neige,,red,,name,high,match,1252373920
+Snowpark Arare,blue,900,,,,,,,,not on official source,1255615313
+snowpark,blue,555,,,,,,,,not on official source,1255619936
+Onnaz,red,455,,Onnaz,,red,,name,high,match,1300350404
+Q'mont,blue,422,,Le Q'Mont,,blue,,name,high,match,1347873308
+Françoise Macchi,black,985,,Francoise Macchi,,black,,name,high,match,1350416262
+Arête des Intrets,black,399,,Arete Des Intrets,,black,,name,high,match,1354751471
+Piste D/Daguet,blue,400,,Daguet,,blue,,name,high,match,1360634553
+Piste D',blue,20,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1360634554
+Piste V,blue,39,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1424422953
+La Chouette,green,80,,La Chouette,,green,,name,high,match,1450698474
+Piste des Cowboys,green,700,,,,,,,,not on official source,1470266923 1489099570
+Indiens,green,13,,,,,,,,not on official source,1489109363
+Le Linga,red,2075,,Le Linga Superieure,,red,,fuzzy,high,match,1553221046 1553224787 1553224789
+Piste entrainement ski club,red,660,,,,,,,,not on official source,1553904623
+Rochassons,red,1649,,Les Rochassons Superieure,,red,,fuzzy,high,match,1554727980
+Casse Noisettes,red,733,,,,,,,,not on official source,1555037311
+Casse Noisettes,red,180,,,,,,,,not on official source,1555037316
+La Casse Noisette,red,140,,La Casse-Noisette Superieure,,red,,fuzzy,high,match,1555037317
+Rochassons,red,865,,Les Rochassons Superieure,,red,,fuzzy,high,match,1555037318
+Parchets,blue,308,,Parchets,,blue,,name,high,match,1587786134
+,,,,Blanchots,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Les Lanches,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Le Tétras,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,La Combe Superieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Chermillon Inferieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,La Combe Inferieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,L'Aity Superieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,L'Aity Inferieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Le Linga Inferieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Panoramique Superieure,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,La Belette Inferieure,,green,,base name,high,"official part, covered by one OSM run",
+,,,,La Casse-Noisette Inferieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,La Perdrix Blanche Inferieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Les Rochassons Inferieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Pré La Joux Inferieure,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Les Renards Superieure,,black,,base name,high,"official part, covered by one OSM run",
+,,,,Les Renards Inferieure,,black,,base name,high,"official part, covered by one OSM run",
+,,,,Les Rhododendrons Superieure,,black,,base name,high,"official part, covered by one OSM run",
+,,,,Chamois,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Epervier,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Fornet,,blue,,,high,"official, missing in our data",
+,,,,Patenaille,,red,,,high,"official, missing in our data",
+,,,,Cascade,,blue,,,high,"official, missing in our data",
+,,,,Covagnes,,blue,,,high,"official, missing in our data",
+,,,,Sapinette,,blue,,,high,"official, missing in our data",
+,,,,Tornafou,,blue,,,high,"official, missing in our data",
+,,,,La Ferme,,blue,,,high,"official, missing in our data",
+,,,,Cubore Montriond,,red,,,high,"official, missing in our data",
+,,,,1 Glisse,,green,,,high,"official, missing in our data",
+,,,,Alpage De Seraussaix,,blue,,,high,"official, missing in our data",
+,,,,Plan Des Bolles,,blue,,,high,"official, missing in our data",
+,,,,Bleue Surf,,blue,,,high,"official, missing in our data",
+,,,,Le Lièvre Partie Haute,,blue,,,high,"official, missing in our data",
+,,,,Les Poireaux,,blue,,,high,"official, missing in our data",
+,,,,Le Lièvre Partie Basse,,blue,,,high,"official, missing in our data",
+,,,,Nabor,,blue,,,high,"official, missing in our data",
+,,,,Piste B Partie Haute,,blue,,,high,"official, missing in our data",
+,,,,Piste B Partie Basse,,blue,,,high,"official, missing in our data",
+,,,,Daim,,red,,,high,"official, missing in our data",
+,,,,Fouine,,red,,,high,"official, missing in our data",
+,,,,Olympique Partie Haute,,black,,,high,"official, missing in our data",
+,,,,Olympique Partie Basse,,black,,,high,"official, missing in our data",
+,,,,Débutant,,green,,,high,"official, missing in our data",
+,,,,Poussin,,green,,,high,"official, missing in our data",
+,,,,Chanterelle,,blue,,,high,"official, missing in our data",
+,,,,Chermeu,,blue,,,high,"official, missing in our data",
+,,,,Piste Green,,blue,,,high,"official, missing in our data",
+,,,,Le Boude Superieure,,blue,,,high,"official, missing in our data",
+,,,,Maxime,,blue,,,high,"official, missing in our data",
+,,,,Le Boude Inferieure,,blue,,,high,"official, missing in our data",
+,,,,Chermillon Bleu,,blue,,,high,"official, missing in our data",
+,,,,La Variante,,red,,,high,"official, missing in our data",
+,,,,Ombrieux,,black,,,high,"official, missing in our data",
+,,,,L'Itinéraire Superieure,,blue,,,high,"official, missing in our data",
+,,,,Le Linga Intermediaire,,red,,,high,"official, missing in our data",
+,,,,Le Stade Du Linga,,red,,,high,"official, missing in our data",
+,,,,Le Stade De La Forgne,,red,,,high,"official, missing in our data",
+,,,,Douanier,,green,,,high,"official, missing in our data",
+,,,,Douanier,,blue,,,high,"official, missing in our data",
+,,,,Contrebandiers,,red,,,high,"official, missing in our data",
+,,,,Les Covagnys,,green,,,high,"official, missing in our data",
+,,,,L'Itineraire Inferieure,,blue,,,high,"official, missing in our data",
+,,,,Les Rennes,,red,,,high,"official, missing in our data",
+,,,,Pré La Joux Intermediaire,,red,,,high,"official, missing in our data",
+,,,,Piste 64,,green,,,high,"official, missing in our data",
+,,,,Fougere,,blue,,,high,"official, missing in our data",
+,,,,Vieux Chene,,blue,,,high,"official, missing in our data",
+,,,,Arnica,,red,,,high,"official, missing in our data",

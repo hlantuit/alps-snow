@@ -1,0 +1,153 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Charlanon,red,1360,,Charlanon,,red,3000,name,high,match,22876848
+Combe Vioz,blue,1389,,Combe Vioz,,blue,1750,name,high,match,22876874 217804691 441750428 441750429 463223843
+Coqs,blue,1260,,Coqs,,blue,860,name,high,match,23186071 242984965 1465668299
+Marmottons,blue,1142,,Marmottons,,blue,1160,name,high,match,23186072 319927883 320180805
+Pierre à Ric,red,2840,,Pierre A Ric,,red,2900,name,high,match,23186073
+Arve,blue,1470,,Arve,,blue,1332,name,high,match,23186075 217801714 369385510
+Solonges Bas,red,774,,Solonges Bas,,red,715,name,high,match,23186407
+Belle Place Haut,red,2032,,Belle Place Haut,,red,1047,name,high,match,23186408
+Ecuries,red,1319,,Ecuries,,red,1343,name,high,match,23186411 217779740 217779744 217801722
+Plancerts,red,800,,Plancerts,,red,1380,name,high,match,23575300 363905489
+Chamois,blue,965,,Chamois,,blue,1300,name,high,match,23575924 250805979 1483341120
+Les Aillouds Retour Télécabine,blue,1238,,Les Aillouds Retour Telecabine,,blue,,name,high,match,23575929
+Aillouds,blue,1425,,,,,,,,not on official source,23575932 201253545 250805997
+Caisets,red,1520,,Caisets,,red,1578,name,high,match,49802960
+Crochues,red,1700,,Crochues,,red,4500,name,high,match,51752652
+Lachenal,red,1745,,Lachenal,,red,3500,name,high,match,51753036 357794099 369220792
+Les Posettes,blue,1213,,Posettes,,blue,1367,name,high,match,52124024 252657423
+Aiguillette,red,714,,Aiguillette,,red,750,name,high,match,52124025
+Alpages,blue,1280,,Alpages,,red,1281,name,high,colour differs,52124029 325489440
+Béchat,red,1380,,Bechat,,blue,1361,name,high,colour differs,52127550
+Grande Ourse,red,1972,,,,,,,,not on official source,123620945 364907688 1220285511
+La Louve,blue,1235,,,,,,,,not on official source,123620949 696377683 696377684 1220285513
+Bochard Bas,red,1428,,Bochard Bas,,red,1160,name,high,match,134163363
+Stade Grand Bois,red,488,,Stade Grand Bois,,red,500,name,high,match,201238939
+Grands Bois,red,590,,Grand Bois,,red,600,fuzzy,high,match,201238940 368488115
+Bellevue,red,834,,Bellevue,,red,800,name,high,match,201239926 1483341122
+Mur des Épines Supérieur,red,668,,Mur Epines Superieur,,red,,name,high,match,201245246 1483341125
+Abbaye,blue,2455,,Abbaye,,blue,2450,name,high,match,201270843 201273920 368583568
+Les Aillouds Supérieur Col de Voza,blue,1755,,Les Aillouds Superieur Col De Voza,,blue,,name,high,match,201272173 250805970 368583560 368583562 368583567 368583569 368583570 369706745 377286625
+Kandahar Intermédiaire,black,1650,,Kandahar Intermediaire,,black,,name,high,match,201273541 250800767 275728497
+Kandahar Supérieur La Cassure,black,572,,Kandahar Superieur La Cassure,,black,,name,high,match,201273542
+Col Cornu,red,1478,,Col Cornu,,red,2200,name,high,match,217314842
+Combes,red,2208,,Combes,,red,2150,name,high,match,217431072
+Blanchots,black,1427,,Blanchots,,black,1350,name,high,match,217431487 881059762
+Chamois,black,2187,,Chamois,,black,3200,name,high,match,217492888 231687462 231687463 500405390 1465668297
+Arolles,blue,2090,,Arolles,,blue,1200,name,high,match,217511715 319927884
+Liaison Balme,blue,2230,,Liaison Balme,,blue,1989,name,high,match,217511927
+Evettes,blue,762,,Evettes,,blue,1800,name,high,match,217673751 977832618 977832619 1482468877
+Grands Champs,green,728,,Grands Champs,,green,670,name,high,match,217779741
+Les Crys,green,759,,Les Crys,,green,730,name,high,match,217779742
+Col,blue,910,,Col,,blue,1217,name,high,match,217801715
+Stade Balme,blue,579,,,,,,,,not on official source,217801719
+Charles Bozon,black,2019,,Charles Bozon,,black,2500,name,high,match,217804671 1556405679 1556405680
+Retour Planpraz Verte,green,500,,Retour Plan Praz Verte,,green,500,fuzzy,high,match,217804702 368611366
+Chavanne,blue,979,,Chavanne,,blue,900,name,high,match,217807400
+Index,red,432,,Index,,red,3100,name,high,match,217807407
+Remuaz Bas,red,614,,Remuaz,,black,550,fuzzy,high,colour differs,217807412 369220791 741299333
+Trappe,green,1110,,Trappe,,green,1200,name,high,match,217807413
+Bochard,red,330,,Bochard Haut,,red,1890,fuzzy,high,match,217812976
+Tabe,blue,273,,Tabe,,blue,202,name,high,match,217812990
+Remuaz,black,687,,Remuaz,,black,550,name,high,match,217812992
+La Pierre à Ric,red,159,,Pierre A Ric,,red,2900,name,high,match,217812993 325709725 379123898
+Retour Brévent Bleue,blue,440,,Retour Brevent Bleue,,blue,500,name,high,match,217813980
+Remuaz Haut,red,627,,Remuaz Haut,,red,630,name,high,match,217813984
+Accès TK Floria,red,275,,Acces Tk Floria,,red,,name,high,match,217813985
+Point de vue,black,314,,,,,,,,not on official source,218454353
+Blanchots,blue,1403,,Blanchots,,blue,1500,name,high,match,240670200
+Bouquetins,black,445,,Bouquetins,,black,350,name,high,match,240670204
+Tétras,blue,398,,Tetras,,blue,1500,name,high,match,240670205
+Les Lycopodes,red,370,,Les Lycopodes,,red,850,name,high,match,240670206 1481134095
+Mont Blanc,green,33,,Mont Blanc,,green,370,name,high,match,243278878 1204040704
+Variante Hotel,black,748,,Variante Hotel,,black,900,name,high,match,244280613
+Pylônes Haut,black,930,skiroute,Pylones,,red,2500,fuzzy,high,colour differs,244280614
+Point de vue,black,380,,,,,,,,not on official source,244280952
+François Bonlieu,black,1240,,Francois Bonlieu,,black,2600,name,high,match,244552447
+Savoy,green,404,,Savoy,,green,500,name,high,match,249196930 320042784
+Le Tourchet,green,447,,,,,,,,not on official source,249342914 249342915 249342916
+Mur des Épines Intermédiaire,red,1185,,Mur Epines Intermediaire,,red,,name,high,match,250800768
+Kandahar Inférieur Schuss Battendier,black,1228,,Kandahar Inferieur Shuss Battendier,,black,,fuzzy,high,match,250800770
+Jorland retour Téléphérique,blue,820,,Jorland Retour Telepherique,,blue,380,name,high,match,250800771
+Stade FIS,red,1027,,Stade Fis,,red,600,name,high,match,250805968 250805972
+Col de Voza,red,1050,,Col De Voza,,red,940,name,high,match,250805974
+Friaz,blue,54,,,,,,,,not on official source,250805977
+École,green,320,,Ecole,,green,280,name,high,match,250805980 368583566
+Table d'Orientation,red,953,,Table D'Orientation,,red,960,name,high,match,250805984 368485197
+Maison Neuve,red,480,,Maisonneuve,,red,600,fuzzy,high,match,250805985
+Schuss des Dames,black,384,,Shuss Des Dames,,black,700,fuzzy,high,match,250805992 368488117
+Praz Dru,red,848,,Praz Dru,,red,,name,high,match,250805994 1483341123
+Planards,blue,890,,Planards,,blue,1200,name,high,match,251808666 325447239
+Stade de slalom,red,333,,Stade De Slalom,,red,300,name,high,match,251808667
+Grépon,green,322,,Grepon,,green,320,name,high,match,251808669 325447237
+Blatière,green,125,,Blaitiere,,green,129,fuzzy,high,match,251808670 325447238
+Esserts Haut,blue,1190,,Esserts Haut,,blue,600,name,high,match,252657418
+Variante Esserts,red,198,,Variante Esserts,,red,100,name,high,match,252657421
+Liaison Esserts,blue,1165,,Liaison Esserts,,blue,740,name,high,match,252657422
+Forêt aux Chosalets,green,97,,Foret Aux Chosalets,,green,,name,high,match,252860372
+Chosalets,green,180,,Chosalets,,blue,337,name,high,colour differs,252860375 252862482
+Baby aux Chosalets,green,69,,Baby Aux Chosalets,,green,205,name,high,match,252860376
+La Moraine,blue,863,,La Moraine,,blue,700,name,high,match,252865347
+Jorland retour Coupe du Monde,blue,90,,,,,,,,not on official source,252865551
+Pylônes Bas,black,477,skiroute,Pylones Bas,,black,3600,name,high,match,253799126
+Libellules,green,950,,Libellules,,green,1300,name,high,match,253809231
+Retour Flégère,blue,885,,Retour Flegere,,blue,1400,name,high,match,253809234 320253381
+Belle Place Bas,red,3770,,Belle Place Bas,,red,1047,name,high,match,258170324
+Mur des Épines Inférieur,black,323,,Mur Epines Inferieur,,red,,name,high,colour differs,275728494
+Les Aillouds Intermédiaire La Carbotte,blue,1548,,Les Aillouds Intermediaire La Carbotte,,blue,,name,high,match,275728495 275728496 368583561 368584677
+Point de vue (sometimes groomed),black,1080,skiroute,,,,,,,not on official source (skiroute in OSM),311743620 1434833522 1434833523
+Retour Planpraz,green,97,,,,,,,,not on official source,320042767
+Sources,blue,1035,,Sources,,blue,1175,name,high,match,320042774 1415966444 1415966445 1487592750
+Bochard,red,45,,Bochard Haut,,red,1890,fuzzy,high,match,320180806
+Samaran,green,139,,Samaran,,green,85,name,high,match,320385825
+Vormaine 3,blue,72,,,,,,,,not on official source,322900596
+Liaison,green,65,,,,,,,,not on official source,325447240
+Liaison,blue,15,,,,,,,,not on official source,325489432
+Le Col,blue,35,,Col,,blue,1217,name,high,match,325489439
+Pylônes,red,1768,,Pylones,,red,2500,name,high,match,357794100
+Chamois,blue,190,,Chamois,,blue,1300,name,high,match,363905491
+Fontaines,red,1345,,Fontaine,,red,1750,fuzzy,high,match,363905492 368583564
+Stade,red,158,,Stade,,red,420,name,high,match,368488116
+Verte 2000,green,258,,Verte 2000,,green,275,name,high,match,368611368 463223839 463223840 463223841
+Les Praz,black,2940,,Praz,,black,5000,name,high,match,369220785 434880889 434880923 434880930 585141023
+Évettes,blue,290,,Evettes,,blue,1800,name,high,match,369220789
+Pylones,red,133,,Pylones,,red,2500,name,high,match,369220793
+Stade Chamois,red,444,,Stade Chamois,,red,400,name,high,match,377286622
+Mélèzes,blue,1232,,Melezes,,blue,,name,high,match,377286626
+La Cha,blue,1450,,La Cha,,blue,1530,name,high,match,377286627
+Retour Charamillon,blue,945,,Retour Charamillon,,blue,1395,name,high,match,441792856 441792857
+Retour Planpraz,green,64,,,,,,,,not on official source,463223842
+Nants,black,2917,,Nants,,black,5000,name,high,match,531493702 1188780875
+Liaison Plan Joran,blue,580,,,,,,,,not on official source,629993050 875809024 1442625766
+Béchat Esserts,black,972,,,,,,,,not on official source,740929568
+Crochues,red,738,,Crochues,,red,4500,name,high,match,741299332
+Accès Flégère,blue,1045,,Acces Flegere,,blue,500,name,high,match,741299334
+Croix de Lognan,blue,229,,Croix De Lognan,,green,173,name,high,colour differs,946362118
+Petit Marmotton,green,110,,,,,,,,not on official source,946362119 1442625769
+Variante,red,750,,,,,,,,not on official source,1205221065
+La Louve,red,1464,,,,,,,,not on official source,1220285512
+Floria,black,902,,Floria,,black,4300,name,high,match,1328603458
+La Louve,blue,14,,,,,,,,not on official source,1441622374
+Chamois,black,47,,Chamois,,black,3200,name,high,match,1465668298
+Variante Vioz,red,207,,,,,,,,not on official source,1481136983
+Solonges Haut,red,580,,Solonges Haut,,red,715,name,high,match,1481150077
+Bochard Haut,red,1083,,Bochard Haut,,red,1890,name,high,match,1483322423
+Plancerts,blue,120,,Plancerts,,red,1380,name,high,colour differs,1483341119
+Plan du Cret Supérieur,red,949,,Plan Du Cret Superieur,,red,1100,name,high,match,1483341121
+Variante Hôtel,red,505,,Variante Hotel,,red,,name,high,match,1483341126
+Piste à Léon,blue,1042,,Piste A Leon,,blue,,name,high,match,1483341127
+Floria,black,565,,Floria,,black,4300,name,high,match,1484029629
+Bouquetins,black,280,,Bouquetins,,black,350,name,high,match,1556405971
+,,,,Esserts Bas,,blue,2000,base name,high,"official part, covered by one OSM run",
+,,,,Ecuries,,green,108,base name,high,"official part, covered by one OSM run",
+,,,,Stade Geant,,blue,820,,high,"official, missing in our data",
+,,,,Remuaz Bas - Stade,,red,477,,high,"official, missing in our data",
+,,,,Liaison Ecurie,,red,230,,high,"official, missing in our data",
+,,,,Les Creches,,blue,,,high,"official, missing in our data",
+,,,,Marmottes,,black,885,,high,"official, missing in our data",
+,,,,Foret Verte,,red,3233,,high,"official, missing in our data",
+,,,,Pradian,,blue,283,,high,"official, missing in our data",
+,,,,Le Pré,,green,108,,high,"official, missing in our data",
+,,,,Prarion,,green,,,high,"official, missing in our data",
+,,,,Plan Du Cret Inferieur,,red,,,high,"official, missing in our data",
+,,,,Mini Vormaine,,green,130,,high,"official, missing in our data",

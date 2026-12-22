@@ -1,0 +1,77 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Seenabfahrt,red,1685,,Seenabfahrt,20,red,1800,name,high,match,32142660 248905944 248905945 1041950611 1041950613
+Thermenabfahrt,red,650,,Thermenabfahrt,14T,red,1700,name,high,match,32142843
+Priedröfabfahrt,red,1953,,Priedröfabfahrt,17,skiroute,9000,name,high,"official ski route, we count a piste",49807002 144783341 248905941 390634402 1041940953
+Sonnwiesnabfahrt,red,1460,,Sonnwiesen II,13,red,3700,ref,high,match,49807004
+Talabfahrt Sonnwiesn,red,704,,Talabfahrt Sonnwiesen,13T,red,700,ref,high,match,49807005
+Höhenabfahrt,blue,1109,,Höhenabfahrt *,18,blue,1100,name,high,match,49807043 248905936 248905937 248905938 1041950612
+Rosennockabfahrt,red,693,,Rosennockabfahrt,22,red,3300,name,high,match,102685318
+Verbindungsabfahrt Sonnwiesen,blue,619,,Verbindung Sonnwiesen *,12,blue,1300,ref,high,match,102685319
+Spitzeggabfahrt,red,1104,,Spitzeckabfahrt,24,red,1300,ref,high,match,102685320
+Nock IN-abfahrt,red,733,,Nock IN-Abfahrt,26,red,2800,name,high,match,102685321
+Schartenabfahrt,red,467,,Schartenabfahrt,23,red,2100,name,high,match,102685322 248905942 1091342083
+Skiroute 17 Priedröfabfahrt,blue,4555,skiroute-by-name,Priedröfabfahrt,17,skiroute,9000,ref,high,"official ski route, we count a piste",141813047 141827196 1584234636 1584234637
+Priedröfabfahrt,blue,884,,Priedröfabfahrt,17,skiroute,9000,name,high,"official ski route, we count a piste",141827182 1091342073
+Panoramaabfahrt,blue,833,,Panoramaabfahrt *,15,blue,800,name,high,match,144783340 1041948774
+Schartenabfahrt,red,673,,Schartenabfahrt,23,red,2100,name,high,match,144784240 248905943
+Skiroute 17,blue,150,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),195719015 1584234638
+Talabfahrt Priedölf,red,518,,,,,,,,not on official source,248905952
+Wiesernockabfahrt,red,2535,,Wiesernockabfahrt,19,red,3900,name,high,match,248905953
+Priedröfabfahrt,red,102,,Priedröfabfahrt,17,skiroute,9000,name,high,"official ski route, we count a piste",248905956 1041940951
+Langalmabfahrt,red,740,,Langalmabfahrt,28,red,850,name,high,match,248905961 1041950610
+Radentheiner Steif,black,508,,Radentheiner Streif *,21,black,1600,ref,high,match,319321036
+Maibrunnabfahrt,red,3215,,Maibrunnabfahrt,11,red,3600,name,high,match,368370888
+Strohsackabfahrt,red,2170,,Strohsackabfahrt,7,red,4100,name,high,match,368370890 368370892 368370893 368370897 368370898
+Sonnenhang,red,662,,Sonnenhang,9,red,500,name,high,match,368370891 368370907 368370908 368370909
+Klammerstich,black,430,,,,,,,,not on official source,368370895
+Weltcupabfahrt Franz Klammer,black,1834,,Weltcupabfahrt *,8,black,3400,ref,high,match,368370896 368370905
+Maibrunn-Weltcupabfahrt,red,574,,Maibrunn-Weltcupabfahrt,10,red,3900,name,high,match,368370899
+Maibrunn-Weltcupabfahrt,blue,465,,Maibrunn-Weltcupabfahrt,10,red,3900,name,high,colour differs,368370910
+Kaiserburgabfahrt,blue,175,,Kaiserburgabfahrt *,1,red,5800,name,high,colour differs,368372555 368374368 1110812348
+Kaiserburgabfahrt,blue,1934,,Kaiserburgabfahrt *,1,red,5800,name,high,colour differs,368372556 368372557 1584234325 368370904
+Kaiserburgabfahrt,red,3144,,Kaiserburgabfahrt *,1,red,5800,name,high,match,368372908 368372909 368661579 674290446 674309978
+Skiweg zur Hirschsprungabfahrt,blue,289,,,,,,,,not on official source,368374370
+Hirschsprungabfahrt,red,865,,Hirschsprungabfahrt,5,red,1000,name,high,match,368374371 368375286
+Muldenabfahrt,red,594,,Muldenabfahrt,2,red,2300,name,high,match,368374372 368375287
+Buckelpiste Hirschsprung,black,355,,Buckelpiste Hirschsprung,4,black,1000,name,high,match,368374373
+Muldenabfahrt,black,270,,Muldenabfahrt,3,black,1600,name,high,match,368374374
+Muldenabfahrt,red,650,,Muldenabfahrt,2,red,2300,name,high,match,368375277
+Skiroute 2a Muldenabfahrt,blue,1219,skiroute-by-name,Verbindung Kaiserburgabfahrt,2a,skiroute,,ref,high,"official ski route, we count a piste",368375281
+Skiroute 6 FIS K70,red,5770,skiroute-by-name,FIS K70,6,skiroute,4800,fuzzy,high,"official ski route, we count a piste",368376350
+FIS K70,red,983,,FIS K70,6,skiroute,4800,name,high,"official ski route, we count a piste",368376351
+Brunnachabfahrt,red,2034,,Brunnachabfahrt,27,red,2800,name,high,match,394038796 478126763
+Nock IN-abfahrt,red,445,,Nock IN-Abfahrt,26,red,2800,name,high,match,394038797
+6,red,1247,,,,,,,,not on official source,417863413
+5,red,344,,Hirschsprungabfahrt,5,red,1000,ref,high,match,417863417
+7,red,1247,,Strohsackabfahrt,7,red,4100,ref,high,match,417863419
+8,red,1245,,,,,,,,not on official source,417863421
+9,blue,723,,,,,,,,not on official source,417863424
+10,blue,695,,,,,,,,not on official source,417863427
+11,blue,773,,,,,,,,not on official source,417863430
+2,red,577,,Muldenabfahrt,2,red,2300,ref,high,match,560707865
+Verbindung Bachlift - Maibrunnbahn,blue,402,,,,,,,,not on official source,674003767 674090349
+Lernhang Kaiserburg,blue,600,,Talabfahrt Kaiserburg *,1T,blue,2500,ref,high,match,674004154
+Piste zum Sonnleitenlift,blue,122,,,,,,,,not on official source,674091826
+Piste Sonnleitenlift,blue,363,,,,,,,,not on official source,674092804
+Untere Bunnachabfahrt über den Übungshang,blue,210,,,,,,,,not on official source,674093915
+Übungshang,blue,35,,,,,,,,not on official source,674094317
+Verbindungsweg Sonnenleitlift - Nationalparkbahn Brunnach,blue,60,,,,,,,,not on official source,674094524
+Verbindungsweg Sonnenleitlift - Nationalparkbahn Brunnach Teil2,blue,15,,,,,,,,not on official source,674094618
+Skiroute 22a Skiweg Nock-In - Rosennockabfahrt,blue,1360,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),674096023
+Skiroute 22a Skiweg Rosennockabfahrt - Schartenabfahrt,blue,418,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),674096476
+Ski- und Rodelweg Wöllaner Nock,blue,1125,,,,,,,,not on official source,674106174 1110812350
+Skiweg Strocksackabfahrt - Kaiserburgabfahrt,blue,670,,,,,,,,not on official source,674286979
+Verbindung untere Strosackabfahrt - Kaiserburgbahn Mittelstation,red,212,,,,,,,,not on official source,674289032
+Kaiserburgabfahrt,red,170,,Kaiserburgabfahrt *,1,red,5800,name,high,match,674293549
+Umgehung Maibrunnabfahrt - Startbereich,blue,505,,,,,,,,not on official source,674297498
+Brunnachabfahrt,blue,274,,Brunnachabfahrt,27,red,2800,name,high,colour differs,674298143
+Mallnockabfahrt,red,690,,Mallnockabfahrt,25,red,1400,name,high,match,754062571 754062572
+Priedröfabfahrt,black,243,,Priedröfabfahrt,17,skiroute,9000,name,high,"official ski route, we count a piste",1041940950
+Schartenabfahrt,blue,28,,Schartenabfahrt,23,red,2100,name,high,colour differs,1091342084
+Skiroute 29 Verbindung Langalmabfahrt,blue,970,skiroute-by-name,Verbindung Langalmabfahrt,29,skiroute,800,fuzzy,high,"official ski route, we count a piste",1337684289
+,,,,Übungshang Bach,,blue,1200,,high,"official, missing in our data",
+,,,,Übungshang Sonnleitn,,blue,800,,high,"official, missing in our data",
+,,,,Übungshang St. Oswald,,blue,800,,high,"official, missing in our data",
+,,,,16/a Priedröfabfahrt,16,red,3600,,high,"official, missing in our data",
+,,,,Verbindung Rosennockabfahrt,22a,skiroute,,,high,"official, missing in our data",
+,,,,Übungshang Star,,blue,,,high,"official, missing in our data",

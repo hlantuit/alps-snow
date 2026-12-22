@@ -1,0 +1,770 @@
+{
+ "domain": "andermatt-sedrun",
+ "checked": "partial",
+ "why_not_full": "The live dashboard lists every run (number + name) per area but shows no difficulty; the colour lives in the siscontrol sismap (a005/andermatt), whose data feed needs the map app's own session and the map did not render in the shared browser within the time budget. Colours are therefore null for all runs.",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.andermatt-sedrun-disentis.ch/en/stories/skifahren-in-andermatt-sedrun-und-disentis",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.siscontrol.ch/a005/sismap/andermatt/2?season=2",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 180,
+  "green": null,
+  "blue": 47.5,
+  "red": 84,
+  "black": 37,
+  "skiroute": 16.5,
+  "scope": "whole Andermatt+Sedrun+Disentis",
+  "source": "https://www.andermatt-sedrun-disentis.ch/en/stories/skifahren-in-andermatt-sedrun-und-disentis",
+  "note": "'Blue 47.5 km, Red 84 km, Black 37 km, Yellow 16.5 km' (yellow = unprepared deep-powder runs); sum 185 vs headline 180"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "70",
+   "name": "Sonnenpiste",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "70a",
+   "name": "Gurschengrätli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "74a",
+   "name": "Österreicherloch",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "75",
+   "name": "Lutersee",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "75a",
+   "name": "Lutersee Abfahrten",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "76",
+   "name": "Lutersee Traverse",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "76a",
+   "name": "Anschluss Lutersee",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "77",
+   "name": "Talabfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "77a",
+   "name": "Nutzenfluh",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "77b",
+   "name": "Mühle",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "71",
+   "name": "Gletscherabfahrt / Bernhard Russi Run",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "71a",
+   "name": "Gletscherchele",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "72",
+   "name": "Gurschenstock Abfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "73",
+   "name": "Gurschenalp Standard",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "73a",
+   "name": "Rennpiste Mändli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "73b",
+   "name": "Gurschenalp",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "74",
+   "name": "Lara Gut",
+   "colour": null,
+   "length_m": null,
+   "sector": "Gemsstock",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/gemsstock"
+  },
+  {
+   "ref": "1",
+   "name": "Passstrasse",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "1a",
+   "name": "Huhn",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "1c",
+   "name": "Grind Abfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "1d",
+   "name": "Rüti",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "2",
+   "name": "Lochbarake",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "2a",
+   "name": "Dürstelenhängli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "2b",
+   "name": "Stümpeli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "3",
+   "name": "Lochstafel",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "3a",
+   "name": "Stöckli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "4a",
+   "name": "Zielegg",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "4",
+   "name": "Gstriel",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "6",
+   "name": "Glatt Blätz",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "11",
+   "name": "Rennpiste Unterstafel",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "11a",
+   "name": "Zubringer Unterstafel",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "13",
+   "name": "Grossboden rechts",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "13a",
+   "name": "Hinter Bördli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "13b",
+   "name": "Grossboden links",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "14",
+   "name": "Bördli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "17",
+   "name": "Mosaik",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "17a",
+   "name": "Dunkel Rot",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "18",
+   "name": "Russengraben",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "20",
+   "name": "Lutersee - Vorder Felli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "24",
+   "name": "Platten",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "25",
+   "name": "Schijenstock Abfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "26",
+   "name": "Steilstufe",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "27",
+   "name": "Transit",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "27a",
+   "name": "Alte Stäfel",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "28",
+   "name": "Vorder Felli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "29",
+   "name": "Harte Plangge Abfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "30",
+   "name": "Hinter Felli",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/andermatt-oberalppass"
+  },
+  {
+   "ref": "35",
+   "name": "Ursera",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "36",
+   "name": "Alpsu",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "37",
+   "name": "Tiarms",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "38",
+   "name": "Calmut",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "39",
+   "name": "Stiarls",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "41",
+   "name": "Tegia Gronda",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "43",
+   "name": "Val da greps",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "44",
+   "name": "Milez",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "45",
+   "name": "Rennpiste Mulinatsch",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "46",
+   "name": "Planatsch",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "47",
+   "name": "Dieni",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "48",
+   "name": "Clavadi",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "48a",
+   "name": "Clavadi",
+   "colour": null,
+   "length_m": null,
+   "sector": "Nätschen – Oberalp (Oberalp – Dieni)",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/oberalppass-dieni"
+  },
+  {
+   "ref": "50",
+   "name": "Valtgeva",
+   "colour": null,
+   "length_m": null,
+   "sector": "Sedrun",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/sedrun"
+  },
+  {
+   "ref": "52",
+   "name": "Strem",
+   "colour": null,
+   "length_m": null,
+   "sector": "Sedrun",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/sedrun"
+  },
+  {
+   "ref": "110",
+   "name": "Gendusas",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "111",
+   "name": "La Paliu",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "130",
+   "name": "Péz Ault",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "131",
+   "name": "Péz Ault Variante",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "140",
+   "name": "Dadens",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "160",
+   "name": "Cuolm da Vi",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "150",
+   "name": "Parlets",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "152",
+   "name": "Coligiaziun vest",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "151",
+   "name": "Coligiaziun ost",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "100",
+   "name": "La Val - Talabfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "101",
+   "name": "La Val - Talabfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "104",
+   "name": "Pardi/Acletta - Talabfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "102",
+   "name": "Val Segnas - Talabfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "103",
+   "name": "Segnas - Talabfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "122",
+   "name": "Plaunca Lai Alv",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "123",
+   "name": "Plaunca Lai Alv Variante",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "125",
+   "name": "Plaunca Lai Alv La Nera",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "124",
+   "name": "Pista da cuorsa",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  },
+  {
+   "ref": "121",
+   "name": "Scursanida",
+   "colour": null,
+   "length_m": null,
+   "sector": "Disentis",
+   "conf": "low",
+   "source": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+  }
+ ],
+ "notes": "Numbering by area: Andermatt-Nätschen 1-30, Oberalp-Dieni 35-48, Sedrun 50-52, Gemsstock 70-77, Disentis 100-160. Names with 'Talabfahrt', 'Variante' or 'Abfahrt' (e.g. 77 Talabfahrt, 131 Péz Ault Variante, 25 Schijenstock Abfahrt) may be yellow routes on the map. Left out: 40 Funkpark Tegia Gronda."
+}

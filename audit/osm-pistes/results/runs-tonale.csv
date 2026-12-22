@@ -1,0 +1,58 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Alpino,red,3013,,Alpino,,red,4500,name,high,match,27329633 41135337 206976075 206976077 206976078
+Variante Presena Paradiso,red,1015,,Presena Paradiso,,red,1700,name,high,match,59204384
+Ghiacciaio Presena,black,1020,,Ghiacciaio Presena,,black,1150,name,high,match,59204387
+Paradiso,black,2583,,Paradiso,,black,3000,name,high,match,59204388 1085416743 1085416744
+Variante Presena Paradiso,blue,1365,,Variante Presena Paradiso,,blue,2000,name,high,match,160916072 206984693 225908937 1143699297 1143699299
+(17) Pegrà,red,115,,,,,,,,not on official source,166352059 206990317
+Bleis,red,1994,,Bleis,,red,3000,name,high,match,206978158
+Cadì Sit,red,875,,Cadì Sit,,red,810,name,high,match,206980290 1260642576
+Guiliana,red,1523,,Giuliana,,red,2500,fuzzy,high,match,206980295
+Serodine I,red,698,,Serodine I,,red,1800,name,high,match,206980296
+Sarodine II,red,1084,,Serodine II,,red,1800,fuzzy,high,match,206980300
+Tonalina,blue,2654,,Tonalina,,blue,2740,name,high,match,206982299
+Variante Paradiso,red,1298,,Variante Paradiso,,red,1500,name,high,match,206984692
+Cadì Carosello,black,743,,Cadì Carosello,,black,1300,name,high,match,206985805 767865147
+Valena,blue,1092,,Valena,,blue,950,name,high,match,206985806 206988310
+Scoiatollo,blue,505,,Scoiattolo,,blue,335,fuzzy,high,match,206985807
+Tonale Occidentale,red,1003,,Tonale Occidentale,,red,1500,name,high,match,206988313
+Valbiolo,blue,2250,,Valbiolo,,blue,2700,name,high,match,206988314
+Contrabbandieri,red,1575,,Contrabbandieri,,red,1800,name,high,match,206988315 1260642569 1260642571
+Pegrà,red,2460,,Pegrà,,red,2500,name,high,match,206989808 265409884 1359790203 1359790205
+Casola I,red,1408,,Casola I,,red,1700,name,high,match,207001574
+Doss delle Pertiche,red,978,,Doss delle Pertiche,,red,1150,name,high,match,207001577
+Casola II,black,1085,,Casola II,,black,1100,name,high,match,207001578
+Variante Corno d'Aola,black,915,,Variante Corno d'Aola,,black,880,name,high,match,207001579
+Valbione I,red,1013,,Valbione I,,red,1100,name,high,match,207001580
+Corno d'Aola,black,2007,,Variante Corno d'Aola,,black,880,name,high,match,207001581
+Angelo,red,790,,Angelo,,red,1000,name,high,match,207001583
+Roccolo Sartori,red,602,,Roccolo Sartori,,red,410,name,high,match,207002761
+La Croce,red,1545,,La Croce,,red,1235,name,high,match,207002763
+Santa Giulia,red,1079,,Santa Giulia,,red,1230,name,high,match,207002764
+Casola Skiweg,blue,535,,Casola Skiweg,,blue,960,name,high,match,207002765
+Temù,black,1198,,Temù,,black,1235,name,high,match,207002766
+(,red,404,,,,,,,,not on official source,320483518
+(36) Contrabbandieri,red,125,,Contrabbandieri,,red,1800,fuzzy,high,match,320483520
+Roccolo Ventura II,red,772,,Roccolo Ventura II,,red,880,name,high,match,473888285
+Roccolo Ventura I,red,412,,Roccolo Ventura I,,red,1050,name,high,match,473888287
+(16) Campo Scuola Cida,blue,139,,Campo Scuola Cida,,blue,250,fuzzy,high,match,473888289
+(23) Tre Larici,blue,405,,Tre Larici,,blue,320,fuzzy,high,match,473894031 473894034
+Vittoria,red,563,,Vittoria,,blue,821,name,high,colour differs,473894039
+(31) Alpe Alta,red,867,,,,,,,,not on official source,473894042
+Vittoria,blue,804,,Vittoria,,blue,821,name,high,match,473904706
+Cinque Dossi,red,709,,Cinque Dossi,,red,1900,name,high,match,473904707
+Valbione II,red,518,,Valbione II,,red,700,name,high,match,1132929248
+(40) Presena Paradiso,blue,34,,Variante Presena Paradiso,,blue,2000,fuzzy,high,match,1143699300
+Cadì Sit,blue,95,,Cadì Sit,,red,810,name,high,colour differs,1260631058 1260642578 1389964266
+Presanella,blue,212,,Presanella,,blue,668,name,high,match,1260632425
+Vittoria,red,154,,Vittoria,,blue,821,name,high,colour differs,1260632426
+Vittoria,blue,105,,Vittoria,,blue,821,name,high,match,1260632427
+Pegrà,black,85,,Pegrà,,red,2500,name,high,colour differs,1359790204
+,,,,Corno d'Aola,,blue,2700,base name,high,"official part, covered by one OSM run",
+,,,,Presanella I,,blue,668,base name,high,"official part, covered by one OSM run",
+,,,,Vittoria I,,red,821,base name,high,"official part, covered by one OSM run",
+,,,,Cadì Carosello I,,black,1300,base name,high,"official part, covered by one OSM run",
+,,,,Valena I,,blue,950,base name,high,"official part, covered by one OSM run",
+,,,,Serodine Gara,,red,1800,,high,"official, missing in our data",
+,,,,Alpe Alta,,red,1800,,high,"official, missing in our data",
+,,,,San Bartolomeo,,blue,950,,high,"official, missing in our data",

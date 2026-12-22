@@ -1,0 +1,118 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Dorfstrasse,red,30,,,,,,,,not on official source,9496344
+69,blue,1010,,Alp Trida Eck - Alp Trida,69,blue,2000,ref,high,match,30900852 32320214 32320216 482241722
+76,red,1735,,Grivaleabahn mountain - Gravaleabahn valley,76,red,3000,ref,high,match,30901358
+69b,red,1182,,Alp Trida Eck - Alp Trida,69b,red,2000,ref,high,match,30962130 32320212
+70,red,1824,,,,,,,,not on official source,30962210 31906573 31906583
+72a,red,635,,,,,,,,not on official source,30962244
+71,blue,997,,Viderjochbahn mountain - Alp Trida Eck,71,blue,1000,ref,high,match,30962295
+66,red,1605,,Visnitzbahn mountain - Mullerbahn mountain,66,red,2000,ref,high,match,30962338
+67,red,780,,Mullerbahn mountain - Alp Trida,67,red,3000,ref,high,match,30962381 30984338
+63,blue,2700,,Idjoch - Alp Trida,63,blue,2000,ref,high,match,30984207 682533609 1263516523
+68,red,777,,Muller mountain - Muller valley,68,red,1000,ref,high,match,30984348
+70,blue,237,,,,,,,,not on official source,30984505
+40,red,4342,,Palinkopf - Gampenalp,40,red,8000,ref,high,match,31904871
+41,black,948,,,,,,,,not on official source,31905225 1382956342
+40a,red,1298,,Palinkopf - Gampenalp,40a,red,3000,ref,high,match,31905228
+38,red,2488,,Höllspitzbahn mountain - Gampen,38,red,4000,ref,high,match,31906558
+30,red,1355,,Sassgalun - Paznauner Thaya,30,red,3000,ref,high,match,31906563 268040338
+23,blue,1650,,Palinkopf valley - Höllboden,23,blue,3000,ref,high,match,31906569 32347351
+15,red,2020,,,,,,,,not on official source,31906576 136937639
+14b,black,1302,,Greitspitze - Höllkar,14b,black,2000,ref,high,match,31906577 48049744
+24,red,1705,,Höllkarbahn mountain - Höllkarbahn valley,24,red,3000,ref,high,match,31906581
+6,blue,760,,Pardatschgrat - Idalp,6,blue,4000,ref,high,match,31909731 151876925 681566619
+64,blue,1473,,Idjoch - Alp Trida Eck,64,blue,4000,ref,high,match,31909735
+13,red,1165,,Greitspitze - Idalp,13,red,2000,ref,high,match,31909736 32345064
+11,blue,1812,,Idjoch - Idalp,11,blue,3000,ref,high,match,31909737 681566626 681566630
+8,blue,1385,,Velillbahn mountain - Idalp,8,blue,2000,ref,high,match,31909741 268045848 1453169990
+62,blue,2395,,Viderjoch - Alp Trida,62,blue,4000,ref,high,match,31909745 32320204 32320207 32347557 682146484 958602954 1584865261 1584865262
+62a,red,1678,,Viderjoch - Alp Trida,62a,red,3000,ref,high,match,31909746 682148031 682533611
+65a,red,514,,Visnitzbahn mountain - Alp Trida,65a,red,1000,ref,high,match,31909752
+12,red,2294,,Idjoch - Höllboden,12,red,8000,ref,high,match,31909755 32347436 51033731
+80,red,4160,,piste to samnaun village,80,red,10000,ref,high,match,32320125 32320181 1382956340
+Südstrasse,blue,235,,,,,,,,not on official source,32320126
+81,black,1632,,Zeblasbahn mountain - Samnaun,81,black,4000,ref,high,match,32320182
+33,black,1577,,Palinkopf - Paznauner Thaya,33,black,2000,ref,high,match,32320184 32346850 425005838 425005841
+40b,blue,1268,,Gampenbahn valley - Bodenalpe,40b,blue,1000,ref,high,match,32320186
+Palinkopf - Palinkopfbahn valley,blue,837,,Palinkopf - Palinkopfbahn valley,22,blue,3000,name,high,match,32320187 1444101142
+20,black,1549,,Palinkopf - Palinkopfbahn valley,20,black,4000,ref,high,match,32320189 32346849 32346889 1251787068
+37,red,2640,,Bodenalpbahn mountain - A3 middle station,37,red,9000,ref,high,match,32320193 51034222 151876922 1263516513
+3,red,3439,,Idalp - middle station Fimba,3,red,4000,ref,high,match,32320201 32346433 304252864 304252867 681555117 681651566 681651567 1162500294
+65,red,1725,,Visnitzbahn mountain - Alp Trida,65,red,1000,ref,high,match,32320208
+10,red,1397,,Flimjoch - Idalp,10,red,4000,ref,high,match,32320578 32346432
+14a,black,1595,,Greitspitz - Höllkar,14a,black,4000,ref,high,match,32344995 32344996 681895969
+72,black,523,,,,,,,,not on official source,32345210 1584865263
+4,black,1893,,F1 mountain - middle station A2,4,black,5000,ref,high,match,32345747 1250559979
+1 Idalp - Mittelstation Silvrettabahn A1,red,2554,,Idalp - middle station Silvrettabahn A1,1,red,17000,ref,high,match,32346256 680975996 681566624 1252993328 1263508977 1382969327 1461331136
+1a,black,239,,,,,,,,not on official source,32346257
+1 Idalp - Mittelstation Silvrettabahn A1,black,749,,Idalp - middle station Silvrettabahn A1,1,red,17000,fuzzy,high,colour differs,32346258 32346259
+7,red,2945,,Velilltal - Velilleckbahn valley,7,red,5000,ref,high,match,32346385 681572991 1263508981
+25,red,424,,Sassgalun - Höllboden,25,red,1000,ref,high,match,32346505 1453169987
+31,red,649,,Sassgalun - Paznauner Thaya,31,red,1000,ref,high,match,32346526
+36,red,828,,Paznauner Thaya - Bodenalp,36,red,1000,ref,high,match,32346610
+35,black,1678,,Höllspitz - Paznauner Thaya,35,black,3000,ref,high,match,32346673
+34,black,1789,,Höllspitz - Bodenalpbahn Bergstation,34,black,3000,ref,high,match,32346674 32346675
+32,red,1465,,Höllspitz - Restaurant Schwarzwand,32,red,4000,ref,high,match,32346720 268024823
+21,black,1443,,Zeblasbahn mountain- Zeblasbahn valley,21,black,1000,ref,high,match,32346888 32347789
+69a,blue,760,,Alp Trida Eck - Alp Trida,69a,blue,2000,ref,high,match,32347016 32347018 1251770754
+80c,red,985,,,,,,,,not on official source,32347121
+70a,red,870,,Greitspitze - Alp Trida Eck,70a,red,1000,ref,high,match,48049745
+7a,black,1440,,Velilleckbahn valley - Pardatschgrat valley,7a,black,2000,ref,high,match,53186179
+40c,red,590,,Gampenalp,40c,red,1000,ref,high,match,56001400
+1 Mittelstation Silvrettabahn A1 - Ischgl,red,2325,,Idalp - middle station Silvrettabahn A1,1,red,17000,ref,high,match,56001410 680973779 681236934 1157589879 1162500298 1162500300 1250058558 1250058559 1263508967 1263508971 1584727875
+22,blue,1232,,Palinkopf - Palinkopfbahn valley,22,blue,3000,ref,high,match,136937638
+4a,black,289,,Velilleckbahn mountain - Velilleckbahn valley,4a,black,1000,ref,high,match,142608373
+14,red,295,,Greitspitze - Idjoch,14,red,1000,ref,high,match,151882520 318738954 318738955
+2b,blue,848,,ideal for beginners,2b,blue,3000,ref,high,match,203304977
+14c,black,1263,,Greitspitze - Höllkar,14c,black,2000,ref,high,match,215083392 681895968
+Samnaun Dorf – Talstation Ravaisch,blue,1225,,Samnaun Dorf – Talstation Ravaisch,80b,blue,2000,name,high,match,231192077
+42,red,3124,,Piz Val Gronda Bergstation - Piz Val Gronda Talstation,42,red,4000,ref,high,match,259193846 681251367
+15,black,562,,Greitspitze - Höllkar,15,black,4000,ref,high,match,268024822
+13,black,747,,start piste eleven,13,black,2000,ref,high,match,275729068 275729069
+68a,red,653,,Muller mountain - Muller valley,68a,red,1000,ref,high,match,318738949
+Samnaun valley – valley station Ravaisch,blue,1213,,Samnaun valley – valley station Ravaisch,80a,blue,3000,name,high,match,371584556 371584559 1252016665 1384382342
+61,red,1263,,Grivaleabahn valley - Samnaun Compatsch,61,red,2000,ref,high,match,391945018
+5,red,843,,Pardatschgrat Westabf. - middlestation A2,5,red,5000,ref,high,match,424999285
+2,blue,979,,Idalp - Höllboden,2,blue,3000,ref,high,match,441113957 680758783 681566627
+14,black,278,,,,,,,,not on official source,475481897 1251683468
+Übungspisten Samnaun - Dorf,red,398,,,,,,,,not on official source,480236698
+Verbindung,blue,8,,,,,,,,not on official source,482241358
+Verbindung,blue,35,,,,,,,,not on official source,482241360
+Skiweg Laret-West,blue,330,,,,,,,,not on official source,645467070
+Skiweg Compatsch,blue,948,,,,,,,,not on official source,645467073
+1 Mittelstation Silvrettabahn A1 - Ischgl,unknown,270,no-difficulty,middle station Silvrettabahn A1 - Ischgl,1,red,1000,fuzzy,high,colour differs,680766685
+1a,red,2389,,valley run - Pardatschgrat,1a,red,5000,ref,high,match,680975997 681236933
+60 Alp Trida-Samnaun Laret,blue,3227,,Alp Trida - Samnaun Compatsch,60,blue,7000,ref,high,match,681240971
+2a Idalp - Nachtweide Tal,red,853,,Idalp - Nachtweide valley,2a,red,1000,ref,high,match,681555865
+5a,red,504,,Pardatschgrat,5a,red,,ref,high,match,681572990
+6,blue,1020,,Pardatschgrat - Idalp,6,blue,4000,ref,high,match,681572992 1263508980
+68b,red,767,,Muller mountain station - Alp Trida,68b,red,1000,ref,high,match,681576250
+14,red,30,,Greitspitze - Idjoch,14,red,1000,ref,high,match,682536421
+1 Mittelstation Silvrettabahn A1 - Ischgl,red,377,,Idalp - middle station Silvrettabahn A1,1,red,17000,ref,high,match,748645545
+6a,black,493,,Pardatschgrat - Velill,6a,black,,ref,high,match,980515526
+Samnaun valley – valley station Ravaisch,blue,232,,Samnaun valley – valley station Ravaisch,80a,blue,3000,name,high,match,1252016128
+80-41,red,359,,piste to samnaun village,80,red,10000,ref,high,match,1382956341
+64,black,175,,,,,,,,not on official source,1385893592
+66,black,222,,,,,,,,not on official source,1443051267
+Rennstrecke,red,385,,,,,,,,not on official source,1460267739
+1 Idalp - Mittelstation Silvrettabahn A1,red,445,,Idalp - middle station Silvrettabahn A1,1,red,17000,ref,high,match,1584727874
+63,unknown,49,,,,,,,,not on official source,1584865260
+,,,,Bodenalpbahn Bergstation - Paznauner Thaya,34,red,,,high,"official, missing in our data",
+,,,,,62b,blue,1000,,high,"official, missing in our data",
+,,,,Greitspitze - Salaas,70,red,4000,,high,"official, missing in our data",
+,,,,Greitspitze - 72a,72,black,1000,,high,"official, missing in our data",
+,,,,Idjoch - Alp Trida Eck,72a,red,1000,,high,"official, missing in our data",
+,,,,,80c,red,1000,,high,"official, missing in our data",
+,,,,Mathon,,blue,,,high,"official, missing in our data",
+,,,,Musella,,blue,,,high,"official, missing in our data",
+,,,,Idalp - middle station A3,3a,skiroute,2000,,high,"official, missing in our data",
+,,,,Velill valley,7a,skiroute,1000,,high,"official, missing in our data",
+,,,,Flimjoch Mountain - Idalp,9,skiroute,1000,,high,"official, missing in our data",
+,,,,Idjoch - Höllkar,12a,skiroute,,,high,"official, missing in our data",
+,,,,Höllkar,26,skiroute,3000,,high,"official, missing in our data",
+,,,,Höllkar,26a,skiroute,,,high,"official, missing in our data",
+,,,,Palinkopf - Gampenalp,39,skiroute,3000,,high,"official, missing in our data",
+,,,,Gampenalp,40a,skiroute,3000,,high,"official, missing in our data",
+,,,,Palinkopf - Piz Val Gronda Tal,41,black,4000,,high,"official, missing in our data",
+,,,,Palinkopf - Piz Val Gronda Tal,41,skiroute,1000,,high,"official, missing in our data",
+,,,,Val Gronda mountain- Val Gronda valley,42,skiroute,4000,,high,"official, missing in our data",

@@ -1,0 +1,43 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+,blue,3815,,,,,,,,unnamed in OSM,70562111 118695800 137366892 141616961 141616962 141623318 141623319 141779282 141951346 142152388 146848932 303923920 827049800 967022491 1054180977 1126487521 1126726620 1129826449 1129826451 1130573618 1130573619 1130573620 1130573622 1130573623 1130573626 1130857909 1130857911 1130857915 1130857917 1130857918 1130864578 1130864579 1130864580 1130864582 1130864584 1130864585 1130864589 1130864590 1130864591 1130864592 1130864594 1130868290 1130868291 1130868292 1202274736 1300558168 1459371543 1460340229 1580744918
+Oberhaus Hof,red,1742,skiroute,Oberhaus Hof,15,skiroute,,name,high,"official ski route, we count a piste",137366356 146480377
+,red,1530,,,,,,,,unnamed in OSM,141544818 141771652 1130857910 1130857912 1130857914
+,black,875,skiroute,,,,,,,unnamed in OSM (skiroute in OSM),141616951 303923917 1130940186
+,red,5205,skiroute,,,,,,,unnamed in OSM (skiroute in OSM),141616955 141771650 141779285 141779943 141792397 141794949 142151002 142152385 142772016 142772017 145615673 145615681 145615685 145615699 145618828 145618831 145618833 146220016 146515203 146696644 146848928 146848929 146848933 146848934 303923915 303923918 303923919 1126726622 1126897445 1126897447 1126897450 1126897451 1129826448 1130864586 1130864587 1130869235 1130903916 1130903917 1130903919 1130931337 1130931338 1130935991 1130935992 1130935993 1130935994 1130935995 1130935996 1130945057 1130945058 1130945059 1130945060 1130945061 1130945062 1131520857 1301776135 1459371546
+,black,1124,,,,,,,,unnamed in OSM,141691543 1130864581 1130864583 1130864593
+,black,710,,,,,,,,unnamed in OSM,141771654
+Kuhlöcherweg,red,74,,,,,,,,not on official source,142893254
+Höfen,red,693,,,,,,,,not on official source,142893257 142893262
+Skiroute 20,red,2125,skiroute,,,,,,,not on official source (skiroute in OSM),145615692 1580750434
+,blue,1245,,,,,,,,unnamed in OSM,145615696 145617666 1130882977 1130882978 1130882979 1130903918 1134636410
+,black,185,,,,,,,,unnamed in OSM,145617665 1135459535 1135459536
+,black,1138,,,,,,,,unnamed in OSM,145618835 1130936569 1130936570 1131520874
+,red,334,,,,,,,,unnamed in OSM,232577526 232577535
+Egg,red,150,,,,,,,,not on official source,699833406 1126897449
+,red,548,,,,,,,,unnamed in OSM,1125916354 1134830431 1134830432 1460340230
+,black,524,,,,,,,,unnamed in OSM,1130857913 1130857916 1130882973 1130882980 1580744919
+Skiroute 20a,red,632,skiroute,,,,,,,not on official source (skiroute in OSM),1580750435
+Skiroute 20b,red,637,skiroute,,,,,,,not on official source (skiroute in OSM),1580750436
+Skiroute 20c,red,809,skiroute,,,,,,,not on official source (skiroute in OSM),1580750437
+,,,,Mardinaabfahrt,1,red,,,high,"official, missing in our data",
+,,,,Gongallabfahrt,2,red,,,high,"official, missing in our data",
+,,,,Gongallwiesenabfahrt,2a,red,,,high,"official, missing in our data",
+,,,,Bergwiesenabfahrt,3,black,,,high,"official, missing in our data",
+,,,,Talabfahrt,4,red,,,high,"official, missing in our data",
+,,,,Almabfahrt,5,blue,,,high,"official, missing in our data",
+,,,,Alblitt Diasabfahrt,5a,red,,,high,"official, missing in our data",
+,,,,Alblittabfahrt,6,blue,,,high,"official, missing in our data",
+,,,,Alblittkopfabfahrt,7,red,,,high,"official, missing in our data",
+,,,,Panoramaabfahrt,7a,black,,,high,"official, missing in our data",
+,,,,Kanonenrohrabfahrt,8,black,,,high,"official, missing in our data",
+,,,,Lattenabfahrt,9,red,,,high,"official, missing in our data",
+,,,,Bergwiesen-Skiweg,9a,blue,,,high,"official, missing in our data",
+,,,,Almstüberlabfahrt,10,black,,,high,"official, missing in our data",
+,,,,Maridinaabfahrt Ost,11,blue,,,high,"official, missing in our data",
+,,,,Rennstrecke,12,red,,,high,"official, missing in our data",
+,,,,Sunny Waveline,13,blue,,,high,"official, missing in our data",
+,,,,Sunny Funline,14,blue,,,high,"official, missing in our data",
+,,,,Alblittkopf,17,skiroute,,,high,"official, missing in our data",
+,,,,Blanka,16,skiroute,,,high,"official, missing in our data",
+,,,,Gonda,18,skiroute,,,high,"official, missing in our data",
+,,,,Hartlas Extrem,19,skiroute,,,high,"official, missing in our data",

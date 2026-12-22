@@ -1,0 +1,49 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+,blue,7300,,,2a,blue,,ref,high,match,31184948 31184952 31184954 31184955 31184956 31184961 31184967 31184977 31185001 31185005 31185007 31185009 31185022 31185024 31185026 31191902 31191903 31192785 31192786 31192788 31192790 31192799 31192802 37711718 39706180 39706182 173176061 173176062 173176063 228306576 228308369 230513347 309650935 309650936 970574773 1103140901 1103140902 1103140903 1103140904 1103140905 1213926042 1241134232 1319606079 1412863783
+,red,867,,,3,red,,ref,high,match,31184969 31184974 31184999 31185003 31192789 31192797 228306575
+,red,1762,,,1,red,,ref,high,match,31184983 31184989
+,red,450,,,2,red,,ref,high,match,31184993
+,black,504,,,6,black,,ref,high,match,31184994
+,red,710,,,11,red,,ref,high,match,31185035 31185041 31192803
+,red,673,,,8,red,,ref,high,match,31185052
+,black,1690,,,12,black,,ref,high,match,31185054 31185055 31185494 31191904 39704910 39704911 1319602293 1319602294 1319602295 1319602296 1319602297
+,red,1315,,,14,red,,ref,high,match,31185500
+,red,795,,,1a,red,,ref,high,match,31192793
+,blue,5495,no-difficulty,,,,,,,unnamed in OSM (no-difficulty in OSM),48137447 48137622 258797090 258797092 258797093 258797094 1247381796
+,blue,765,no-difficulty,,,,,,,unnamed in OSM (no-difficulty in OSM),48137623 48165768 1247381795
+,red,1520,,,,,,,,unnamed in OSM,48165525 48165527 118388595
+,red,262,,,,,,,,unnamed in OSM,48165526
+,red,2444,,,,,,,,unnamed in OSM,48165857 234302951 234302955 568730127 728369875 769855179
+21,blue,1232,,,21,blue,,ref,high,match,48165858 769855180
+,black,518,,,,,,,,unnamed in OSM,118386500
+,black,697,,,,,,,,unnamed in OSM,118388592
+,black,947,,,,,,,,unnamed in OSM,568730125
+17,black,577,,,17,black,,ref,high,match,568730128
+17,red,654,,,17,red,,ref,high,match,661655021 773874302 1037350577
+,black,760,,,,,,,,unnamed in OSM,773874301
+,black,145,,,,,,,,unnamed in OSM,1037350576
+21 Abkürzung,red,50,,,,,,,,not on official source,1037357911
+,red,347,,,,,,,,unnamed in OSM,1037360881
+Talabfahrt Goldriedbahn,red,1799,,,1,red,,ref,high,match,1187190267 1246935809
+,,,,,4,red,,,high,"official, missing in our data",
+,,,,,5,red,,,high,"official, missing in our data",
+,,,,,6,blue,,,high,"official, missing in our data",
+,,,,,7,red,,,high,"official, missing in our data",
+,,,,,9,black,,,high,"official, missing in our data",
+,,,,,10,blue,,,high,"official, missing in our data",
+,,,,,10a,blue,,,high,"official, missing in our data",
+,,,,,13,black,,,high,"official, missing in our data",
+,,,,,15a,blue,,,high,"official, missing in our data",
+,,,,,18,black,,,high,"official, missing in our data",
+,,,,,20,black,,,high,"official, missing in our data",
+,,,,,20,blue,,,high,"official, missing in our data",
+,,,,,21a,blue,,,high,"official, missing in our data",
+,,,,,15,skiroute,,,high,"official, missing in our data",
+,,,,,16,skiroute,,,high,"official, missing in our data",
+,,,,,12a,red,,,high,"official, missing in our data",
+,,,,,17a,red,,,high,"official, missing in our data",
+,,,,,17a,black,,,high,"official, missing in our data",
+,,,,,17a,blue,,,high,"official, missing in our data",
+,,,,,17,red,,,high,"official, missing in our data",
+,,,,,19,red,,,high,"official, missing in our data",
+,,,,Kinderland,K,,,,low,"official, missing in our data",

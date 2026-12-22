@@ -1,0 +1,93 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Collegamento Falzarego - Col Gallina,blue,758,,,,,,,,not on official source,32126938
+Ovest,red,522,,Ovest,6,red,510.0,name,high,match,32127052
+Limedes,blue,1520,,Limedes,7,red,1798.0,name,high,colour differs,32127095 49436048 49436052 850618475
+Col Gallina,blue,782,,Col Gallina,5,blue,696.0,name,high,match,32127208 850636591
+Falzarego,blue,1189,,Falzarego,4,blue,2183.0,name,high,match,32127216 923006233 1222543628
+Cinque Torri,red,1580,,,,,,,,not on official source,32212848
+Potor,blue,1490,,Potor,10,red,1431.0,name,high,colour differs,32212849 320859753 850619615
+Raccordo Nuvolau,blue,297,,Raccordo Nuvolau,91,blue,264.0,name,high,match,32212854
+Skiweg Croda Negra,red,1759,,Skiweg Croda Negra,92,red,1740.0,name,high,match,32212857
+Pian Ra Valles,blue,1243,,Pian Ra Valles,49,blue,961.0,name,high,match,33208992 1151320643
+Forcella Rossa,black,1940,,Forcella Rossa,51,black,2102.0,name,high,match,33209790
+Canalone di Tofana,red,1515,,,,,,,,not on official source,33211202 1498981924
+Armentarola,red,7070,,Armentarola,1,red,7300.0,name,high,match,42690956 923054903
+Tondi Normale,red,1089,,Tondi Normale,61,red,1065.0,name,high,match,46895205
+Canalone Franchetti,black,975,,Canalone Franchetti,63,black,1055.0,name,high,match,46895208
+Pista di Collegamento,blue,230,,,,,,,,not on official source,49358888
+Coston del Falco,blue,1359,,Costón del Falco,19,blue,1109.0,name,high,match,49358892 856247723
+Cacciatori,blue,690,,Cacciatori,47,blue,680.0,name,high,match,49358896
+Averau,blue,1190,,Averau,9,blue,1235.0,name,high,match,49436047 50203476 850621641 850639597
+Lagazuoi,red,2218,,Lagazuoi,2,red,2388.0,name,high,match,49436054 923054902
+Collegamento Col Gallina - Bai de Dones,blue,1703,,,,,,,,not on official source,49436055
+Col Drusciè A,black,770,,Col Druscié A,41,black,907.0,name,high,match,99343070
+Taiarezze,blue,1500,,,,,,,,not on official source,99343073 767865776
+Canalini 1,red,1034,,Canalini 1,48,red,863.0,name,high,match,99343075
+Schuss (Olimpia delle Tofane),black,440,,,,,,,,not on official source,99343082
+Tofanina,blue,3620,,Tofanina,38,blue,3418.0,name,high,match,129302217 299013690 1153024829
+Stratondi,black,917,,Stratondi,64,black,846.0,name,high,match,144919091
+Faloria Normale,red,1709,,Faloria Normale,60,red,2843.0,name,high,match,144919093
+Vitelli Alta,black,1090,,Vitelli,62,black,1169.0,fuzzy,high,match,144919094 858820399
+Vitelli Bassa,red,1775,,Vitelli Bassa,62,red,1751.0,name,high,match,144919095
+Son Forca,blue,950,,Son Forca,72,blue,966.0,name,high,match,144922212
+Padeon,red,905,,Padeón,70,red,842.0,name,high,match,144922214
+Olympia Pocol,blue,1329,,Olimpia  Pocol,21,blue,1506.0,fuzzy,high,match,144929040
+Raccordo Piè Tofana,blue,943,,Raccordo Piè Tofana,42,blue,1047.0,name,high,match,144991038
+Tondi Normale,blue,90,,Tondi Normale,61,red,1065.0,name,high,colour differs,150557318 1498999098
+Canalini 2,red,595,,Canalini 2,48,red,680.0,name,high,match,211504801
+Creste Bianche,red,645,,Creste Bianche,71,red,150.0,name,high,match,211504804
+Labirinti,black,400,,Labirinti,37,black,871.0,name,high,match,211504807
+Rio Gere,red,2585,,Rio Gere,73,red,2556.0,name,high,match,211504811
+Baby Socrepes - Campo scuola,blue,335,,,,,,,,not on official source,242948010
+Redonce,blue,943,,Redoncè,26,blue,917.0,name,high,match,242948011 1151018991
+Socrepes,blue,440,,Socrepes,25,blue,332.0,name,high,match,242948012
+Pista di Collegamento,red,65,,,,,,,,not on official source,242955384
+Campo scuola,blue,4,,,,,,,,not on official source,243086800
+Stratofana (Olimpia delle Tofane),red,1642,,,,,,,,not on official source,243086802
+Roncato,blue,949,,Roncato,27,blue,1006.0,name,high,match,243086803
+San Zan,blue,1055,,San Zan,28,blue,1243.0,name,high,match,243086805
+Raccordo Pié Tofana,red,649,,Raccordo Piè Tofana,42,blue,1047.0,name,high,colour differs,243675196
+Rosà,blue,1450,,Rosà,23,blue,656.0,name,high,match,243675199
+Faloriai Normale,blue,104,,Faloria Normale,60,red,2843.0,fuzzy,high,colour differs,295883802
+Scoiattolo,black,894,,Scoiattolo,68,black,905.0,name,high,match,729936420
+Lino Lacedelli,red,1235,,Lino Lacedelli,14,red,1431.0,name,high,match,729936421
+Variante Pian Ra Valles,red,310,,Variante Pian Ra Valles,50,red,394.0,name,high,match,729940965
+Col Drusciè B,blue,1450,,Col Drusciè B,40,blue,1428.0,name,high,match,729940966 1476589955
+Slittone,red,538,,Slittone,65,red,636.0,name,high,match,772961306
+Monti/Zardini,red,574,,Monti/Zardini,67,red,550.0,name,high,match,772961315
+Valon,red,529,,Valón,31,red,927.0,name,high,match,773159871
+Vertigine Bianca,black,603,,Vertigine Bianca,33,black,871.0,name,high,match,773159872
+Muro de Ra Cioures,blue,2023,,Muro de Ra Cioures,43,blue,1437.0,name,high,match,773159880
+Valon - Duca d'Aosta,red,215,,,,,,,,not on official source,773159886
+Collegamento Lagazuoi - Col Gallina,blue,625,,Collegamento Col Gallina-Lagazuoi,,red,1528.0,fuzzy,high,colour differs,850618476
+Scoiattoli,red,462,,Scoiattoli,12,red,607.0,name,high,match,850639598
+Prati,blue,384,,Prati,22,blue,656.0,name,high,match,851560204
+Nuvolau,red,1630,,Nuvolau,90,red,1800.0,name,high,match,851560205 888611022
+Caprioli,red,1129,,Caprioli,36,red,832.0,name,high,match,851560206
+Bus Tofana,red,730,,Bus Tofana,46,red,1464.0,name,high,match,851571520 1321604403
+Raccordo Col Taron,blue,630,,,,,,,,not on official source,852283151
+Bigontina,black,750,,Bigontina,66,black,756.0,name,high,match,859567703
+Cinque,blue,820,abandoned,,,,,,,not on official source (abandoned in OSM),909088241
+Quattro,blue,1490,abandoned,,,,,,,not on official source (abandoned in OSM),909120044
+Uno,red,1105,abandoned,,,,,,,not on official source (abandoned in OSM),924137987
+Skiweg Rumerlo - Colfiere,blue,750,,,,,,,,not on official source,927077209 1476589952 1476589953
+Potor,red,292,,Potor,10,red,1431.0,name,high,match,1249130660
+Duca d'Aosta - Vertigine - Canalone,red,322,,,,,,,,not on official source,1498981923
+Cacciatori,red,634,,Cacciatori,34,red,545.0,name,high,match,1498994064
+Raccordo Pié Tofana,blue,518,,Raccordo Piè Tofana,42,blue,1047.0,name,high,match,1498999096
+Col Taron,blue,509,,Col Tarón,29,blue,863.0,name,high,match,1498999097
+,,,,Scoiattoli bassa,,red,1528.0,base name,high,"official part, covered by one OSM run",
+,,,,5 Torri,11,red,1528.0,,high,"official, missing in our data",
+,,,,5 Torri - Averau,,red,200.0,,high,"official, missing in our data",
+,,,,Campo Scuola Socrepes,,blue,413.0,,high,"official, missing in our data",
+,,,,Canalone,32,red,2040.0,,high,"official, missing in our data",
+,,,,Falzarego Bai de Dones,8,red,1579.0,,high,"official, missing in our data",
+,,,,Olympia - Stratofana Olimpica  (pista Schuss),35,black,689.0,,high,"official, missing in our data",
+,,,,raccordo tondi slittone,,red,,,high,"official, missing in our data",
+,,,,Ra Stradéla,52,blue,,,high,"official, missing in our data",
+,,,,Rio Gere - Pian de Ra Bigontina,,blue,,,high,"official, missing in our data",
+,,,,son forca - padeon,,red,200.0,,high,"official, missing in our data",
+,,,,Olympia - Stratofana Olimpica,35,red,2402.0,,high,"official, missing in our data",
+,,,,Skiweg Rumerlo,45,blue,,,high,"official, missing in our data",
+,,,,Stries,44,blue,1737.0,,high,"official, missing in our data",
+,,,,collegamento Pocol Socrepes,,blue,1396.0,,high,"official, missing in our data",

@@ -1,0 +1,205 @@
+{
+ "domain": "st-johann-in-tirol",
+ "checked": "full",
+ "why_not_full": "Official list gives run numbers only (no names).",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.bergbahnen-stjohann.at/de/lifte-und-pisten.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": null,
+   "colour": "red",
+   "length_m": 1554,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "1a",
+   "name": null,
+   "colour": "red",
+   "length_m": 1710,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "1b",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1715,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "2",
+   "name": null,
+   "colour": "red",
+   "length_m": 1948,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "3",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1554,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "4",
+   "name": null,
+   "colour": "red",
+   "length_m": 2099,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "4a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1823,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "4b",
+   "name": null,
+   "colour": "red",
+   "length_m": 558,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "4c",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2841,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "5",
+   "name": null,
+   "colour": "red",
+   "length_m": 4751,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "5a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 4435,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "6",
+   "name": null,
+   "colour": "blue",
+   "length_m": 5500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "6a",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2371,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "7",
+   "name": null,
+   "colour": "black",
+   "length_m": 502,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "7a",
+   "name": null,
+   "colour": "red",
+   "length_m": 2816,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "8",
+   "name": null,
+   "colour": "blue",
+   "length_m": 450,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "9",
+   "name": null,
+   "colour": "blue",
+   "length_m": 537,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "10",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "11",
+   "name": null,
+   "colour": "blue",
+   "length_m": 825,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  },
+  {
+   "ref": "12",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1011,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://sgm.bergbahnen-stjohann.at/&region=stjohann&location=stjohann&season=winter&type=piste"
+  }
+ ],
+ "notes": "Data feed behind the official Lifte & Pisten page (Micado SkigebieteManager, POST). 20 runs, numbered 1-12 with letters; colour from type easy-piste/medium-piste/difficult-piste2. The feed aggregate says length 40000 m over 20 runs (sum of per-run lengths, not a published km figure). No ski routes in the feed (type skiroute empty). No km by colour found on the resort site (homepage and ski-area page read)."
+}

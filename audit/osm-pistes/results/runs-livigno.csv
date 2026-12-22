@@ -1,0 +1,84 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Magu,red,795,,,,,,,,not on official source,49764824 1383354374
+Slalom,red,634,,,,,,,,not on official source,49764840
+Federia,red,1055,,,,,,,,not on official source,49764841
+KL,blue,292,,,,,,,,not on official source,49764847
+Lac Salin,red,890,,,,,,,,not on official source,49764848
+Gessi Bassi,red,599,,,,,,,,not on official source,49764849 1383354375
+Polvere,red,2254,,,,,,,,not on official source,49766505
+Diagonale,red,1805,,,,,,,,not on official source,49766596
+Diagonale Bellavista,blue,1205,,,,,,,,not on official source,49766632
+Blesaccia,red,2944,,,,,,,,not on official source,49766646 49766781
+Stambecco,red,590,,,,,,,,not on official source,49766658
+Lepre,red,343,,,,,,,,not on official source,49766719
+Crocifisso,red,409,,,,,,,,not on official source,49766727
+Zuelli,black,2572,,,,,,,,not on official source,49766735
+Doss,blue,435,,,,,,,,not on official source,49766841
+Cuna Bella,red,1730,,,,,,,,not on official source,49766880 204017642
+Larici,black,540,,,,,,,,not on official source,49766964
+Li Zeta,red,444,,,,,,,,not on official source,49766980
+Trepalle 2,red,968,,,,,,,,not on official source,49772427
+Delle Cime,blue,2525,,,,,,,,not on official source,49772684 761530486 761530487
+Paradisin,black,1248,,,,,,,,not on official source,49774167 761337661
+Autostrada,red,2192,,,,,,,,not on official source,49774169 53129038 761337643 761530489
+Scoiattolo,black,1554,,,,,,,,not on official source,49774170 761530479 761530482
+Nera,red,532,,,,,,,,not on official source,49774174
+Pernice,red,879,,,,,,,,not on official source,49774181
+Ski Wegg,blue,595,,,,,,,,not on official source,49774184
+Sponda,red,1203,,,,,,,,not on official source,49774187 761530484
+Marmotta,red,1214,,,,,,,,not on official source,49774188
+Sponda FIS,red,1538,,,,,,,,not on official source,49774189 761530483 761530485
+Mottolino,red,2007,,,,,,,,not on official source,49774199
+Degli Amanti,blue,1510,,,,,,,,not on official source,49774222
+Pemonte 2,red,795,,,,,,,,not on official source,49774700
+Passo d'Eira,blue,273,,,,,,,,not on official source,53129035
+Diagonale Rin,red,665,,,,,,,,not on official source,58413908
+Bella Vista,blue,1397,,,,,,,,not on official source,58413909 58413910 1041931041
+Rin,red,1272,,,,,,,,not on official source,61643349
+Valandrea,blue,735,,,,,,,,not on official source,204017635
+Mini Lift,blue,448,,,,,,,,not on official source,204017636 204017641
+San Rocco Nord,blue,430,,,,,,,,not on official source,204017637
+San Rocco,blue,405,,,,,,,,not on official source,204017639
+Campo Scuola,blue,463,,,,,,,,not on official source,204017640 1041931038 1041931040
+Cassana 2,blue,1030,,,,,,,,not on official source,464143283
+Palipert,blue,277,,,,,,,,not on official source,465927137
+Amerikan Sud,blue,358,,,,,,,,not on official source,465927139
+Amerikan Nord,blue,405,,,,,,,,not on official source,465927141
+Del Sole,blue,267,,,,,,,,not on official source,472364193
+Ski School Area 1,blue,260,,,,,,,,not on official source,472364196
+Pian Della Volpe 2,blue,329,,,,,,,,not on official source,472364198 1207280313
+Pian Della Vlope 1,blue,525,,,,,,,,not on official source,472364201
+Baby,blue,305,,,,,,,,not on official source,547391720
+Giorgio Rocca,black,1350,,,,,,,,not on official source,564076281 761530481
+Rondinella,red,410,,,,,,,,not on official source,761337649
+Freeride Cross,red,1370,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),761337655
+Nera,black,725,,,,,,,,not on official source,761337658 761337660
+Rondinella,red,335,,,,,,,,not on official source,761337664
+Degli Amant,blue,125,,,,,,,,not on official source,761337665
+Degli Amant,blue,28,,,,,,,,not on official source,761337667
+Paramountains,blue,85,,,,,,,,not on official source,761337674
+Degli Amant,blue,9,,,,,,,,not on official source,761337680
+Degli Amanti,blue,1284,,,,,,,,not on official source,761337681
+Planon,red,349,,,,,,,,not on official source,761530488
+Trepalle,red,215,,,,,,,,not on official source,761530515
+Ermellini,blue,989,,,,,,,,not on official source,761530516
+Valandrea 2,blue,545,,,,,,,,not on official source,761566107
+Cassana 1,blue,824,,,,,,,,not on official source,761566113
+Natale,red,290,,,,,,,,not on official source,761566120
+La Croce,red,983,,,,,,,,not on official source,761566123
+Canalino,red,433,,,,,,,,not on official source,761566130
+Doss Sud,blue,149,,,,,,,,not on official source,761566135
+Femminile,red,965,,,,,,,,not on official source,761566138
+Volpe,red,400,,,,,,,,not on official source,761566141
+Centrale,red,3063,,,,,,,,not on official source,761566142
+Cervo,red,553,,,,,,,,not on official source,761566146
+Aquila,red,535,,,,,,,,not on official source,761566148
+Bambi,red,389,,,,,,,,not on official source,761566149
+Gessi Alti,red,1267,,,,,,,,not on official source,761566151
+Ski Cross,red,1460,,,,,,,,not on official source,762432841
+Gipeto,red,548,,,,,,,,not on official source,917760040
+Genziana,red,770,,,,,,,,not on official source,917760041
+femminile alta,red,255,,,,,,,,not on official source,917760042
+Stambecco,unknown,410,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1040787480
+Mini Lift,blue,23,,,,,,,,not on official source,1041931039
+Ski School Area 2,blue,270,,,,,,,,not on official source,1207280314

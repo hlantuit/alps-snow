@@ -1,0 +1,27 @@
+{
+ "domain": "sainte-foy-tarentaise",
+ "checked": "partial",
+ "why_not_full": "run counts published, no km figure found",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.saintefoy-tarentaise.com/a-faire/activites-hiver/ski-et-snowboard/plan-des-pistes/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": {
+  "green": 2,
+  "blue": 7,
+  "red": 12,
+  "black": 4,
+  "skiroute": null,
+  "source": "https://www.saintefoy-tarentaise.com/a-faire/activites-hiver/ski-et-snowboard/plan-des-pistes/",
+  "total": 25,
+  "note": "plus 3 'Natur'' ungroomed marked runs (Natur'Crystal Dark, Natur'Morion, Natur'Shaper Paradise), not in the 25"
+ },
+ "runs": [],
+ "notes": "3 Natur' runs are freeride-type marked runs."
+}

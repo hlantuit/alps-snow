@@ -1,0 +1,123 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Cibouït,black,770,skiroute,,,,,,,not on official source (skiroute in OSM),22381786 1544573927 1544573928
+Cucumelle,red,2548,,Cucumelle,,red,,name,high,match,30755504 253972506
+Aiguillette,red,1595,,Aiguillette,,red,,name,high,match,30755591
+Éduits,red,2193,,Eduits,,red,,name,high,match,30755615
+Remparts,red,1405,,Remparts,,red,,name,high,match,33131081
+Traversée Bayrou,blue,284,,,,,,,,not on official source,34075017
+Clos Gaillard,red,2670,,Clot Gaillard,,red,,fuzzy,high,match,34075018
+Pas de l'Âne,blue,1605,,Pas De L Ane,,blue,,name,high,match,34075021 1238525500 1238525501
+Eychauda,blue,2402,,Eychauda,,blue,,name,high,match,34075023 1363339383
+Grande Gargouille,red,2415,,Grande Gargouille,,red,,name,high,match,34077162
+Bergers,green,870,,Bergers,,green,,name,high,match,34077164 1097688812
+Sellettes,blue,2010,,Sellettes,,blue,,name,high,match,34077999 34079958
+Barres,green,1420,,Barres,,green,,name,high,match,34078003 568771773
+Clot Gauthier,red,1864,,Clot Gauthier,,red,,name,high,match,34079959 253972504
+Stade,red,320,,,,,,,,not on official source,34079962
+Mélèzes,blue,500,,Melezes,,blue,,name,high,match,34079964
+Combes,blue,962,,Combes,,blue,,name,high,match,35273891
+Vallons,blue,2475,,Vallons,,blue,,name,high,match,35273892 35273893 327310399 508463581 923728497 1098902725 1238802934 1238802936 1238802937 1238802938 1238802939 1238802941 1238802942 1238802943
+Petit Alpe,red,1502,,Petit Alpe,,red,,name,high,match,35273896
+Forêt,blue,722,,Foret,,blue,,name,high,match,35273897 569941925 1099703286
+Grand Serre,green,690,,Grand Serre,,green,,name,high,match,35273899
+Fangeas,blue,1510,,Fangeas,,blue,,name,high,match,49302080 194536056
+Aya,red,1109,,Aya,,red,,name,high,match,49302088
+Route Fréjus,green,6405,,Route Frejus,,green,,name,high,match,49302091 569443051 803845563 803845564 804824945 1233772932 1233772933 1413564610
+Combe Râteau,blue,640,,Combe Rateau,,blue,,name,high,match,49302101
+Chemin,blue,4229,,Chemin,,blue,,name,high,match,52996070
+Saludes,red,1648,,Saludes,,red,,name,high,match,53003926
+Celvan,green,4544,,Celvan,,green,,name,high,match,83809807 304080250 362769056 586079572 586079573 1488798874
+Génépi,blue,468,,Genepi,,blue,,name,high,match,234079346 1475236532 1475236534
+Route des Espagnols,blue,1819,,Route Des Espagnols,,blue,,name,high,match,236559694 236981586
+Col du Vent,black,675,skiroute,Col Du Vent,,black,,name,high,match,236559695 1544573929
+Pré Chabert,green,328,,,,,,,,not on official source,236559697
+Cibouït,red,1204,,,,,,,,not on official source,236559701 1238525505 1238525506
+Jardin,red,477,,Jardin,,red,,name,high,match,236559702
+Chaume,red,1088,,Chaume,,red,,name,high,match,236559703 236859855
+Corvaria,red,1915,,Corvaria,,red,,name,high,match,236559704 1104013444
+Bretelle Corvaria,red,490,,Bretelle Corvaria,,red,,name,high,match,236559705
+Yret,red,1395,,,,,,,,not on official source,236559707 656220081
+Prarian,green,414,,,,,,,,not on official source,236559708
+École Chanteloube,green,214,,,,,,,,not on official source,236981587
+Retour Pré Chabert,blue,243,,,,,,,,not on official source,236981588
+École Fréjus,green,200,,,,,,,,not on official source,236982365
+Briance,green,5539,,Briance,,green,,name,high,match,253653221 660429270
+Grand Alpe,green,654,,Grand Alpe,,green,,name,high,match,253654833
+Ailefroide,black,578,skiroute,Ailefroide,,black,,name,high,match,253972499
+Bois des Coqs,red,1422,,Bois Des Coqs,,red,,name,high,match,253972502
+Ensa,black,537,,,,,,,,not on official source,253972505
+Échaillon,red,878,,Echaillon,,red,,name,high,match,253972507 1475045709
+Isolée,black,1630,skiroute,Isolee,,black,,name,high,match,253972511 1544573931
+Myrtilles,blue,1714,,Myrtilles,,blue,,name,high,match,253972513
+Prairies,red,259,,Prairies,,red,,name,high,match,253972516
+Chêne,green,504,,Chene,,green,,name,high,match,253972519
+Pelvoux,green,742,,Pelvoux,,green,,name,high,match,253975080 1097719938
+Couloirs,black,560,skiroute,Couloirs,,black,,name,high,match,253975081
+Chemin de Ronde,red,927,,Chemin De Ronde,,red,,name,high,match,253975082
+Moulière,red,304,,,,,,,,not on official source,253975086
+Escartons,green,149,,,,,,,,not on official source,253975088
+Grande Boucle,green,168,,,,,,,,not on official source,253975090
+Renard,green,188,,,,,,,,not on official source,253975091
+Exercice Ratier 2,green,120,,,,,,,,not on official source,253994507
+Exercice Ratier 1,green,127,,,,,,,,not on official source,253994508
+Luc Alphand,black,1865,,Luc Alphand,,black,,name,high,match,254508037
+Stade,red,668,,,,,,,,not on official source,254508045
+Pylônes,black,1295,,Pylones,,black,,name,high,match,254508049
+Mickey,green,335,,,,,,,,not on official source,254513180
+Aiche,green,190,,,,,,,,not on official source,254513184
+Chazelay,green,273,,,,,,,,not on official source,254513193
+Yéti,blue,1004,,Yeti,,blue,,name,high,match,254519091
+Ourson,green,55,,,,,,,,not on official source,256278425 256278432 256278433
+Cabane,blue,1224,,Cabane,,blue,,name,high,match,259101544 1238522572
+Liaison,green,49,,,,,,,,not on official source,327310397
+Casse du Boeuf,black,2885,,Casse Du Boeuf,,black,,name,high,match,568771402
+Chaméant,green,1110,,Chameant,,green,,name,high,match,568773959 656722713
+Pré Jeanne,blue,1043,,Pre De Jeanne,,blue,,name,high,match,568773961
+Lièvre Blanc,green,798,,Lievre Blanc,,green,,name,high,match,568775158
+Alpage,blue,314,,Alpage,,blue,,name,high,match,569407903
+Bez,red,1424,,Bez,,red,,name,high,match,569443053 569747993 1233772934 1233772935 1233772936
+Draye,red,2092,,Draye,,red,,name,high,match,569941926
+Eftanis,blue,1524,,Eftanis,,blue,,name,high,match,569941927
+Combe Râteau,blue,427,,Combe Rateau,,blue,,name,high,match,655690084 1238525502
+Tétras,blue,663,,Tetras,,blue,,name,high,match,655690085
+Stade,red,770,,,,,,,,not on official source,656001608
+Rochamout,blue,3227,,Rochamout,,blue,,name,high,match,656001611 1104026885
+Aravet,green,5805,,Route Aravet,,green,,name,high,match,656735415 660217830 1473363288
+Marteau,blue,4695,,Marteau,,blue,,name,high,match,660172943 660172944 1238535870 1238535871
+Lacets,blue,998,,Lacets,,blue,,name,high,match,660189390
+Traverse,blue,1045,,Traverse,,blue,,name,high,match,660189413 1238522570
+La Verte,green,342,,La Verte,,green,,name,high,match,660189418
+Verte,green,383,,La Verte,,green,,name,high,match,660189421 1103886438
+Croix Michel,red,349,,Croix Michel,,red,,name,high,match,660235679
+Condamines,red,309,,Condamine,,red,,fuzzy,high,match,660235694
+Arthur Bauchet,black,409,skiroute,Arthur BAUCHET,,black,,name,high,match,660235699
+Eduits,red,358,,Eduits,,red,,name,high,match,660441342
+Rocher de l'Enfer,red,1268,,Rocher De L Enfer,,red,,name,high,match,660464421
+Cordeliers,red,585,,,,,,,,not on official source,664182768
+Crocus,red,775,,Crocus,,red,,name,high,match,664353356
+Club,red,737,,,,,,,,not on official source,664357706
+Dame des Neiges,blue,705,,,,,,,,not on official source,664357712
+3 Croix,green,2530,,,,,,,,not on official source,664369236
+Tabuc,black,3297,,Tabuc,,black,,name,high,match,664385039
+Vauban,red,1870,,Vauban,,red,,name,high,match,791845918
+Pitchoune,green,235,,,,,,,,not on official source,1097719944
+Stade,red,489,,,,,,,,not on official source,1098902717
+Chêne,blue,40,,Chene,,green,,name,high,colour differs,1099846961
+Ratier,green,100,,,,,,,,not on official source,1100587552
+Super Draye,black,645,skiroute,Super Draye,,black,,name,high,match,1100587561
+Lac,blue,510,,Lac,,blue,,name,high,match,1100594018 1464874324
+Parc abri,blue,594,,,,,,,,not on official source,1238522575 1474493074 1474495744
+Bez,red,98,,Bez,,red,,name,high,match,1333165154
+Traflèche,red,153,,Trafleche,,red,,name,high,match,1363203242
+Creux du Loup,black,1055,,Creux Du Loup,,black,,name,high,match,1452950531 1452950532 1452950533
+Glaize,green,493,,Glaize,,green,,name,high,match,1464439702
+Goulet,blue,652,,Goulet,,blue,,name,high,match,1464874320
+Lacets,blue,310,,Lacets,,blue,,name,high,match,1473366991
+Mur Chevalier,black,375,skiroute,Mur Chevalier,,black,,name,high,match,1474529605
+Eftanis,blue,339,,Eftanis,,blue,,name,high,match,1475236536 1475236537 1475236538
+Chauvet,blue,880,,Chauvet,,blue,,name,high,match,1475568452
+Combe rateau,blue,88,,Combe Rateau,,blue,,name,high,match,1483909731
+,,,,Trois Croix,,green,,,high,"official, missing in our data",
+,,,,Rouge Cibouit,,red,,,high,"official, missing in our data",
+,,,,Rouge Yret,,red,,,high,"official, missing in our data",
+,,,,Noire Cibouit,,black,,,high,"official, missing in our data",

@@ -1,0 +1,397 @@
+{
+ "domain": "auron",
+ "checked": "partial",
+ "why_not_full": "raster map only (2048 px, labels small, read at 2-3x zoom); run counts by colour on the resort page are images not text; bulletin page is a Calameo embed",
+ "runs_source": "raster",
+ "sources": [
+  {
+   "url": "https://hiver.auron.com/domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 135,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain incl. Saint-Étienne-de-Tinée link",
+  "source": "https://hiver.auron.com/domaine-skiable/",
+  "note": "\"135 km de pistes\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "traversée colombier",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "traversée 2000",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "blainon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "traversée ubac",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "ubac",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "baudric",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "colombier",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "fausse olympique",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "olympique",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "câbles",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "sous les câbles",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "low",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "combe des abris",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "lucas",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "ciavalet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "mélèzes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "nabines",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "vallons",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "face",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "low",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "champ roulon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "riou",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Las Donnas",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "haute plane",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauma Longue",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "familiale",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauma Longue",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "bois gaston",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauma Longue",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "bouchiet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauma Longue",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "combe armand",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauma Longue",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "baisse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauma Longue",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "rionnet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauma Longue",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png",
+   "note": "spelled riounet on part of the map"
+  },
+  {
+   "ref": null,
+   "name": "mur du riounet",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sauma Longue",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "fournet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Demandols",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "chalvet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Demandols",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "alpages",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Demandols",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "courtils",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Demandols",
+   "conf": "low",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "gaudissart",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Demandols",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png",
+   "note": "label appears twice (Demandols and Lieuson/Pinatelle): likely one long run"
+  },
+  {
+   "ref": null,
+   "name": "coupe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Demandols",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "butières",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Demandols",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "roche iglière",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Demandols",
+   "conf": "low",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "croix",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lieuson",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "croix",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Lieuson",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "lieuson",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Lieuson",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  },
+  {
+   "ref": null,
+   "name": "puy",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lieuson",
+   "conf": "high",
+   "source": "https://hiver.auron.com/wp-content/uploads/2026/11/auron-plan-pistes-2026-2027-v10.png"
+  }
+ ],
+ "notes": "Map legend: green = très facile, light blue = facile, red = difficile, black = très difficile. Unnamed lines left out (green beginner strip at the Pinatelle télécorde, some black links). Left out: stade 2B and stade (race stadiums, pink), ski-touring itineraries (yellow), snowshoe areas, espace ludique/freeride zones. \"croix\" exists as a red and a black run. Labels are lower-case on the map; kept as printed."
+}

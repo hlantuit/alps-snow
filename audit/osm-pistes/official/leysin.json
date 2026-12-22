@@ -1,0 +1,223 @@
+{
+ "domain": "leysin",
+ "checked": "full",
+ "why_not_full": "numbers taken from the infosnow map where the name matches; unnumbered runs have ref null",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=map-wi",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Bleue Leysin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "2",
+   "name": "Noire Leysin",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "3",
+   "name": "Rouge Leysin",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": null,
+   "name": "Rouge LTA",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": null,
+   "name": "Rouge Berneuse",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": null,
+   "name": "Bleue Berneuse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": null,
+   "name": "Chaux de Mont supérieur",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": null,
+   "name": "Bleue Chaux-de-Mont",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "10",
+   "name": "Bleue Mayen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "11",
+   "name": "Poteaux",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "12",
+   "name": "Rte de Mayen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "13",
+   "name": "Brion",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "14",
+   "name": "Le Fer",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "15",
+   "name": "Choulet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "16",
+   "name": "Choulet-Solepraz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "17",
+   "name": "Solepraz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "18",
+   "name": "Solepraz Bouquetins",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "19",
+   "name": "Solepraz rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": "20",
+   "name": "Solepraz noire",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": null,
+   "name": "Baby-lift Berneuse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": null,
+   "name": "Télécorde Aï",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  },
+  {
+   "ref": null,
+   "name": "Vallée-Blanche",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Leysin - Berneuse",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=32&tab=web-wi"
+  }
+ ],
+ "notes": "Infosnow report of Leysin / Les Mosses: only the \"Leysin\" block is kept (Les Mosses - La Lécherette block excluded: Parchets, Crettex, Dorchaux, Arsat, Praz-Cornet, Mossette...). Beginner areas (Baby-lift Berneuse, Télécorde Aï, Vallée-Blanche) are listed as blue runs on the source. No official km figure found."
+}

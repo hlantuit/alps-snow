@@ -1,0 +1,53 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Combe,blue,877,,COMBE,,blue,,name,high,match,23100133
+Louveteau,green,1185,,LOUVETEAU,,green,,name,high,match,23100153
+Chapelle,blue,899,,CHAPELLE,,green,,name,high,colour differs,23100164
+Access Geniserie,green,1342,,ACCES GENISSERIE,,green,,fuzzy,high,match,23100201
+Chastillon,green,1564,,CHASTILLON,,green,,name,high,match,23100214 1288861169
+Clairière,blue,2567,,CLAIRIERE,,blue,,name,high,match,23100226 767398363 1201059882
+Merlier,red,1302,,MERLIER,,red,,name,high,match,23100231 23100236
+Sistron,red,750,,SISTRON,,red,,name,high,match,23100241
+Saint-Sauveur,blue,1360,,SAINT SAUVEUR,,blue,,name,high,match,23100257
+Cloutas,red,922,,CLOUTAS,,red,,name,high,match,23100262 1201059877
+Vallon,blue,2087,,VALLON,,blue,,name,high,match,23100272 1201059878
+Chamois Chapland,blue,2768,,CHAMOIS CHAPLAND,,blue,,name,high,match,23100298 1200809429
+Coq,red,1617,,,,,,,,not on official source,23100301 1200809430
+Avenue,blue,2179,,AVENUE,,blue,,name,high,match,23100316 229083596 229083597
+Sapins,red,855,,SAPINS,,red,,name,high,match,23100320
+Grand Tour,green,1720,,GRAND TOUR,,green,,name,high,match,23100338
+Boulevarde,green,1542,,BOULEVARD,,green,,fuzzy,high,match,23100346
+Grizli,blue,1008,,GRIZZLI,,blue,,fuzzy,high,match,23100355
+Cabane,blue,414,,,,,,,,not on official source,23100374
+Ecureuil,blue,720,,ECUREUIL,,blue,,name,high,match,23100383
+Sierra,blue,1830,,SIERRA,,blue,,name,high,match,31348620
+Jo Martin,blue,490,,JO MARTIN,,blue,,name,high,match,31348654
+Marano,blue,770,,MARANO,,blue,,name,high,match,31348719
+Tetras,blue,742,,TETRAS,,blue,,name,high,match,31348884
+Stade Slalom,red,855,,STADE SLALOM,,red,,name,high,match,31348936
+Mélèzes,red,728,,MELEZES,,red,,name,high,match,31349006
+Super Vallon,black,667,,SUPER VALLON,,black,,name,high,match,31398311
+Verps,blue,285,,VERPS,,blue,,name,high,match,31398729
+Calada,red,1485,,CALADA,,red,,name,high,match,31398847 1200809433 1200809434
+Access Mene,green,454,,,,,,,,not on official source,31398974
+Myrtilles,red,458,,MYRTILLES,,red,,name,high,match,31399152
+Chevrette,blue,2144,,CHEVRETTE,,blue,,name,high,match,31399624
+Gypaète,red,942,,GYPAETE,,red,,name,high,match,767397478 1201059879
+Bartavelle Haut,red,1045,,BARTAVELLE,,red,,fuzzy,high,match,767398360
+Bartavelle Bas,red,252,,BARTAVELLE,,red,,fuzzy,high,match,767398361
+Morisset,black,485,,MORISSET,,black,,name,high,match,767398362
+Lou Mesclun,black,1475,,LOU MESCLUN,,black,,name,high,match,767398364
+SuperVallon,black,990,,SUPER VALLON,,black,,fuzzy,high,match,767401019
+Blanchon,red,285,,BLANCHON,,red,,name,high,match,767401020
+Cuggia,blue,504,,,,,,,,not on official source,767402347
+Le Lac,green,962,,LE LAC,,blue,,name,high,colour differs,767402348
+Petit Parc,blue,380,,PETIT PARC,,blue,,name,high,match,767402349
+Plateau,green,463,,PLATEAU,,green,,name,high,match,767402350
+Panettone,blue,417,,PANETTONE,,blue,,name,high,match,767402351
+Géant,red,270,,,,,,,,not on official source,1201445262
+,,,,LEVANT,,green,,,high,"official, missing in our data",
+,,,,ACCES CHALETS MERCANTOUR,,blue,,,high,"official, missing in our data",
+,,,,FRONT DE NEIGE,,green,,,high,"official, missing in our data",
+,,,,BAISSE CABANE,,blue,,,high,"official, missing in our data",
+,,,,COLONEL CUGGIA,,blue,,,high,"official, missing in our data",
+,,,,PISTE A GEANTS,,red,,,high,"official, missing in our data",
+,,,,PISTE DE COMPETITION,,red,,,high,"official, missing in our data",

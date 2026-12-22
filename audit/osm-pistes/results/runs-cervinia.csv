@@ -1,0 +1,92 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Testa Grigia,red,1384,,,,,,,,not on official source,23398593 1386965073 1516161746
+Testa II,blue,759,,,,,,,,not on official source,23399484
+Ventina Ghiacciaio,red,3092,,Ventina-Cime Bianche Laghi,7,red,,ref,high,match,23399485
+Ventina-Cieloalto,red,2024,,Ventina Cielo Alto,13,red,,ref,high,match,23399488 23399491 29999209 50249648 1053282752 1100801638
+Plateau Rosa,red,928,,,,,,,,not on official source,28561377
+Pirovano-Cervinia,red,552,,Pirovano-Cervinia,3.00,red,,name,high,match,29912834
+Falliniere,red,1050,,,,,,,,not on official source,29913604
+Plan Maison-Cervinia,blue,223,,Plan Maison-Cervinia,5,blue,,name,high,match,29913676
+Theodulo - Plan Maison,red,2499,,Teodulo-Plan Maison,6Bis,red,,fuzzy,high,match,29917614
+Cretaz,blue,668,,Cretaz,2,blue,,name,high,match,29998134
+Alpe Giomein 2,blue,505,,Alpe Giomein 2,10,blue,,name,high,match,29998316
+Baby La Vieille 1,blue,545,,Baby La Vielle 1,8,blue,,ref,high,match,29999109
+Ventina Glacier,red,1409,,,,,,,,not on official source,30833441
+Gran Sometta 3 / Gran Sometta 3,red,215,,Gran Sometta,11,blue,,fuzzy,high,colour differs,30833743
+Du Col,blue,244,,Du Col,10,blue,,name,high,match,30833745
+Reine Bianche,red,1660,,,,,,,,not on official source,30833746 263293800
+E. Noussan,red,1713,,E Noussan,15,red,,name,high,match,30833747
+Plateau Rosa - Bontadini,red,200,,Teodulo-Bontadini,6,red,,ref,high,match,32119253
+Ventina - Colle Cime Bianche,red,750,,,,,,,,not on official source,32120120
+Gran Sometta,blue,1423,,Gran Sometta,11,blue,,name,high,match,32137057
+Gran Sometta 2,red,468,,Gran Sometta 2,38,red,,name,high,match,32137061
+Gran Sometta 3,red,1664,,Gran Sometta 3,37,red,,name,high,match,32137062 32206497
+Ventina Goillet,red,2574,,Ventina Goillet,7.0,red,,name,high,match,32137063 32201529 102661030
+Gran Pista di Valtournenche,red,5068,,Reine Blanche Alta,1,red,,ref,high,match,32151638 32151643 32151652 32151659 93486891 95750691 1590425068 1590425069
+Gran Sometta 1,red,352,,Gran Sometta 1,36,red,,name,high,match,32201527
+Plateau Rosa - Bontadini,red,889,,Teodulo-Bontadini,6,red,,ref,high,match,32202325 1127633371
+Muro Europa,black,327,,,,,,,,not on official source,32205512
+Gran Sometta 2,red,665,,Gran Sometta 2,38,red,,name,high,match,32206494
+Gran Sometta 3/Gran Sometta 2,red,115,,Gran Sometta,11,blue,,fuzzy,high,colour differs,32206496
+Ventina Bardoney 1,red,1858,,Ventina Bardoney,7.00,red,,ref,high,match,32207151
+Baby La Vieille 2,blue,498,,Baby La Vielle 2,8Bis,blue,,ref,high,match,44333271
+Verbindungspiste,blue,665,,,,,,,,not on official source,44334073
+Plateau Rosa,red,370,,,,,,,,not on official source,45840254
+Bardoney,red,1157,,,,,,,,not on official source,49884627 57372038 101518899
+Baby Cretaz,blue,114,,Baby Cretaz,14,blue,,name,high,match,49884629
+Gaspard,red,789,,Gaspard,39,red,,name,high,match,49884635
+Rientro 1,blue,1910,,100 Fontaine,7,blue,,ref,high,match,50243327 93487600
+Campetto,blue,140,,Campetto,2,blue,,name,high,match,50243329
+S. Canestrini,red,1850,,Canestrini,5,red,,fuzzy,high,match,50243336
+Cieloalto 1,black,908,,Cielo Alto 1,21,black,,ref,high,match,50249649 1551199291 1551199292
+Cieloalto-Cervinia,red,818,,Cielo Alto-Cervinia,16,red,,fuzzy,high,match,50249652 50249653 50249654 1100801641 1152790861
+Cieloalto 2,black,932,,Cielo Alto 1,21,black,,fuzzy,high,match,50249655 1100651987
+Pirovano - Cervinia,red,402,,Pirovano-Cervinia,3.00,red,,name,high,match,54372298 54372355
+Canalino,red,850,,Canalino,6,red,,name,high,match,54380603
+Baracon,blue,1002,,Baracon,9,blue,,name,high,match,93486892
+Tunnel,blue,1124,,Tunnel,14,blue,,name,high,match,93487603 1163396662 1163396663
+Gran Collet,blue,257,,,,,,,,not on official source,93487757
+Motta,blue,1304,,Motta,4,blue,,name,high,match,95750695 263293810
+Salette,red,383,,Salette,8Bis,red,,name,high,match,95750696
+Chateau,red,1452,,Chateau,1A,red,,name,high,match,95750699 263293794
+Campetto,blue,458,,Campetto,2,blue,,name,high,match,95750725
+Gran Collet,red,974,,Cielo Alto-Cervinia,16,red,,ref,high,match,95750739
+Crot,blue,528,,,,,,,,not on official source,95750743
+Roisette,blue,610,,,,,,,,not on official source,95750745
+Becca d'Aran,red,808,,,,,,,,not on official source,95750746
+Gran Lago,red,1057,,Gran Lago,12,red,,name,high,match,95751549
+E. Noussan,blue,88,,E Noussan,15,red,,name,high,colour differs,95751551
+Plan Torrette-Pre de Veau,red,1230,,Plan Torrette-Pre De Veau,3,red,,name,high,match,440720751 440720752 440720753
+Plateau Rosa - Bontadini,red,155,,,,,,,,not on official source,751001447 1034277842
+Gobba di Rollin,blue,579,,,,,,,,not on official source,803858804
+Trecar,black,830,,,,,,,,not on official source,835160072
+Variante Libera,red,265,,,,,,,,not on official source,916587186
+Raccordo Cieloalto-Bardoney,red,1235,,Raccordo Cielo Alto-Bardoney,34,red,,ref,high,match,1100651988
+Canestrini bis,red,647,,Canestrini,5,red,,fuzzy,high,match,1163384663
+Plan Torrette,blue,302,,Plan Torrette,4,blue,,name,high,match,1163432943
+Grenzpiste (stillgelegt),blue,1110,skiroute,,,,,,,not on official source (skiroute in OSM),1305881375
+Fiererpiste,red,1368,,,,,,,,not on official source,1385736101
+Plateau Rosa - Bontadini (currently both ways),red,150,,,,,,,,not on official source,1386965072
+Gran Sometta 3,red,75,,Gran Sometta 3,37,red,,name,high,match,1392866282
+15a Sigari,black,705,,,,,,,,not on official source,1461645522
+Matterhorn Glacier Paradise,red,1260,,,,,,,,not on official source,1461645523
+Kilometro Lanciato,black,715,,,,,,,,not on official source,1461646633
+,,,,Alpe Giomein 1 Alta,29Bis,red,,base name,high,"official part, covered by one OSM run",
+,,,,Alpe Giomein 1 Bassa,29Bis,red,,base name,high,"official part, covered by one OSM run",
+,,,,Parco Giochi,18,blue,,,high,"official, missing in our data",
+,,,,Reine Blanche Bassa,1,red,,,high,"official, missing in our data",
+,,,,Reine Blanche Media,1,red,,,high,"official, missing in our data",
+,,,,Rocce Nere 1,26,blue,,,high,"official, missing in our data",
+,,,,,5,blue,,,high,"official, missing in our data",
+,,,,,5A,blue,,,high,"official, missing in our data",
+,,,,Bassa,6,blue,,,high,"official, missing in our data",
+,,,,Plan Maison,6,blue,,,high,"official, missing in our data",
+,,,,Gran roc-Pre de veau,11,red,,,high,"official, missing in our data",
+,,,,Cielo Alto-Cervinia,16Bis,red,,,high,"official, missing in our data",
+,,,,Pancheron,24,red,,,high,"official, missing in our data",
+,,,,Rocce Bianche,29,red,,,high,"official, missing in our data",
+,,,,Pre de Veau-Pirovano,3.0,red,,,high,"official, missing in our data",
+,,,,Bontadini 2,46,red,,,high,"official, missing in our data",
+,,,,Fornet 2,47,red,,,high,"official, missing in our data",
+,,,,Fornet 1,6.0,red,,,high,"official, missing in our data",
+,,,,Plateau Rosà-Teodulo,6A,red,,,high,"official, missing in our data",

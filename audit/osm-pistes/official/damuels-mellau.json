@@ -1,0 +1,614 @@
+{
+ "domain": "damuels-mellau",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.damuels-mellau.at/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 109,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Damüls-Mellau (resort text; unclear whether Faschina is included)",
+  "source": "https://www.damuels-mellau.at/",
+  "note": "\"109 km schneesichere Pisten und 28 Lifte\"; no breakdown by colour"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Skiroute Hahnenkopf Süd",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Skiroute Hahnenkopf Ost",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Skiroute Hahnenkopf Nord",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Abfahrt Guggernülli 2",
+   "colour": "skiroute",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "5",
+   "name": "Abfahrt Guggernülli 1",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "5a",
+   "name": "Abfahrt Ischgafelsa - Verbindungsabfahrt",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "1",
+   "name": "Abfahrt Glatthorn",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "1a",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "2",
+   "name": "Abfahrt Glatthorn",
+   "colour": "red",
+   "length_m": 1100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "3",
+   "name": "Abfahrt Stafelalpe",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "3a",
+   "name": "Skiroute Stafelalpe - Weg",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "6",
+   "name": "Abfahrt Faschinajoch",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "7",
+   "name": "Skiroute Hochegg Mellau",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "35",
+   "name": "Dorfabfahrt Mellau",
+   "colour": "skiroute",
+   "length_m": 4800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": null,
+   "name": "Hasenlift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "21",
+   "name": "Abfahrt Roßstelle links",
+   "colour": "red",
+   "length_m": 700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "22",
+   "name": "Abfahrt Roßstelle rechts",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "23",
+   "name": "Abfahrt Wannen",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "24",
+   "name": "Abfahrt Ulfen",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "25",
+   "name": "Abfahrt Wildgunten",
+   "colour": "red",
+   "length_m": 2200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "26",
+   "name": "Abfahrt Achtergraben",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "27",
+   "name": "Abfahrt Nüggl",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "28",
+   "name": "Abfahrt Schnimösle",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "29",
+   "name": "Abfahrt FIS-Rennstrecke Ulfern",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "31",
+   "name": "Abfahrt Roterberg",
+   "colour": "blue",
+   "length_m": 1100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "32",
+   "name": "Abfahrt Steilhang Suttis",
+   "colour": "black",
+   "length_m": 250,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "33",
+   "name": "Abfahrt Steilhang Seele",
+   "colour": "black",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "34",
+   "name": "Abfahrt Vordersuttis",
+   "colour": "black",
+   "length_m": 250,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "23a",
+   "name": "Steilhang Wannen",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "23b",
+   "name": "Abfahrt Wannen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "23c",
+   "name": "Abfahrt Moos",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "17",
+   "name": "Abfahrt Wäldle",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Skiroute Sunnegg Steilhang",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Skiroute Sunnegg Nord",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Skiroute Hohes Licht",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "5",
+   "name": "Skiroute Hasenbühel",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "6",
+   "name": "Skiroute Wannenkopf",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Mühlewald",
+   "colour": "red",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "1",
+   "name": "Skiroute Hohe Kante",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Uga",
+   "colour": "blue",
+   "length_m": 5500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Sunnegg",
+   "colour": "blue",
+   "length_m": 3300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Bunny`s Übungsgelände",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "11",
+   "name": "Abfahrt Nordhang",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "14",
+   "name": "Abfahrt Hochalpe",
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Abfahrt Hohes Licht",
+   "colour": "blue",
+   "length_m": 2200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "5",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "7",
+   "name": "Abfahrt Halde",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "8",
+   "name": "Abfahrt Stofel",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "13",
+   "name": "Abfahrt Hohe Wacht",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Abfahrt Uga",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "2a",
+   "name": "Abfahrt Walisgaden",
+   "colour": "red",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "2b",
+   "name": "Rennstrecke",
+   "colour": "red",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Abfahrt Zilla",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "6",
+   "name": "Abfahrt Grüsch",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "9",
+   "name": "Abfahrt Furka",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "16",
+   "name": "Abfahrt Hochblanken",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "15",
+   "name": "Abfahrt Ragaz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "10",
+   "name": "Abfahrt Sonnenheim",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "1",
+   "name": "Abfahrt Herzegg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "12",
+   "name": "Abfahrt Glaubicht",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "3a",
+   "name": "Abfahrt Mittagspitze",
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "8",
+   "name": "Skiroute Sünserjoch",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  },
+  {
+   "ref": "18",
+   "name": "Rot Spitzgrätli",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de"
+  }
+ ],
+ "notes": "Run list from the resort's Intermaps live-status feed (embedded interactive map). Colours from the feed's difficulty (leicht=blue, mittel=red, schwer=black; Skirouten=skiroute). Lengths only where the feed gives one. The feed has no sector field (sector null). Snowparks/funparks, sledge runs, cross-country, winter walks left out. Exact duplicates (same name and colour, repeated map layers) merged. Feed lastUpdate 2026-12-22T10:32:03. Left out: 30 Abfahrt Funpark Nühof / Pisten, leicht. Feed covers Damüls, Mellau and Faschina; refs repeat across sectors (e.g. two \"1\"/\"2\" numbering systems). \"Nachtskilauf am Guggernülli-Lift\" is a night-skiing layer of an existing run and is left out."
+}

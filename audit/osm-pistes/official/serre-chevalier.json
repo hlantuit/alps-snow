@@ -1,0 +1,780 @@
+{
+ "domain": "serre-chevalier",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.serre-chevalier.com/fr/domaine-skiable",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 250,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.serre-chevalier.com/fr/domaine-skiable",
+  "note": "\"250 km de pistes, et 410 hectares\""
+ },
+ "official_counts": {
+  "green": 15,
+  "blue": 26,
+  "red": 28,
+  "black": 13,
+  "skiroute": null,
+  "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Bergers",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Pelvoux",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Chauvet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Chemin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Yeti",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Chemin De Ronde",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Condamine",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Crocus",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Croix Michel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Grande Gargouille",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Remparts",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Vauban",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Couloirs",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Briançon",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Briance",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Celvan",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Chene",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Grand Alpe",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Grand Serre",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Lievre Blanc",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Trois Croix",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Combes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Eftanis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Melezes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Myrtilles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Vallons",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Aiguillette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Bois Des Coqs",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Draye",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Eduits",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Petit Alpe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Saludes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Arthur BAUCHET",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Luc Alphand",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Mur Chevalier",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Pylones",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Chantemerle",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Combe Rateau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Eychauda",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Pas De L Ane",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Rochamout",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Route Des Espagnols",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Tetras",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Aya",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Bretelle Corvaria",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Chaume",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Clot Gaillard",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Corvaria",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Jardin",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Rouge Cibouit",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Rouge Yret",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Col Du Vent",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Noire Cibouit",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Tabuc",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Monêtier",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Barres",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Chameant",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Glaize",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "La Verte",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Route Aravet",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Route Frejus",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Alpage",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Cabane",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Fangeas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Foret",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Genepi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Goulet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Lac",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Lacets",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Marteau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Pre De Jeanne",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Sellettes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Traverse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Bez",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Clot Gauthier",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Cucumelle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Echaillon",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Prairies",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Rocher De L Enfer",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Trafleche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Ailefroide",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Casse Du Boeuf",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Creux Du Loup",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Isolee",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  },
+  {
+   "ref": null,
+   "name": "Super Draye",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Villeneuve",
+   "conf": "high",
+   "source": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+  }
+ ],
+ "notes": "Run list from the live opening list on the interactive-map page (82 runs, matches the 15/26/28/13 counters). Names were upper case on the source; title-cased here."
+}

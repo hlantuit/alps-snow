@@ -1,0 +1,134 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Sponata,red,1718,,Sponata,27,red,1810.0,name,high,match,20925989 25549528 25549537 42324841 331117758 919815036
+Campolongo,red,1285,,,,,,,,not on official source,24310357
+Boè,red,2874,,Boé,1,red,3300.0,name,high,match,24310390 42217193
+Collegamento Sodlisia - Frara,blue,310,,,,,,,,not on official source,24310434
+Vallon,black,1205,,Vallon,1,black,1317.0,name,high,match,30074420
+Boé,red,209,,Boé,1,red,3300.0,name,high,match,30074423 923006217
+Variante,blue,1167,,,,,,,,not on official source,30074424
+Forcelles,red,1203,,Forcelles,50,red,1305.0,name,high,match,30074427 569106404
+Sodlisia,blue,962,,Sodlisia,36,blue,925.0,name,high,match,30074429 327245145 444543395
+Stella Alpina,blue,715,,Stella Alpina,49,blue,608.0,name,high,match,30074432
+Colfosco 2,blue,1582,,Colfosco 2,46,blue,1300.0,name,high,match,30074434 30074445 30074446 145024396 569108642 799067932
+Roby,blue,670,,Roby,19,blue,600.0,name,high,match,30074436
+La Fraina,red,895,,La Fraina,23,red,950.0,name,high,match,30074437
+Bamby,blue,1908,,Bamby,16A,red,1393.0,name,high,colour differs,30074438
+Gran Risa,black,1995,,Gran Risa,17,black,2193.0,name,high,match,30074439
+Gardenaccia A,red,940,,Gardenaccia A,26,red,920.0,name,high,match,30074443
+Gardenaccia B,blue,2170,,Gardenaccia B,25,blue,2040.0,name,high,match,30074444
+Cherz II,red,1074,,,,,,,,not on official source,30074447
+Forcella Incisia,blue,1465,,,,,,,,not on official source,30074448
+Punta Trieste - La Baita,blue,754,,Punta Trieste - La Baita,8 A,blue,736.0,name,high,match,30074449 1504498354
+Pralongià II,blue,1220,,Pralongiá  II,8,blue,1288.0,name,high,match,30074451
+Seggiovia Pralongiá,blue,594,,Seggiovia Pralongiá,21 A,red,1290.0,name,high,colour differs,30074452
+Seggiovia Pralongiá - Pralongiá II,blue,300,,Seggiovia Pralongiá - Pralongiá II,8B,blue,261.0,name,high,match,30074453
+Biok - Pralongia II,blue,1295,,Biok - Pralongiá II,7,blue,1550.0,name,high,match,30074455
+Biok,blue,1103,,Biok,13,blue,1300.0,name,high,match,30074456
+La Brancia 14,blue,768,,La Brancia 14,14,blue,850.0,name,high,match,30074457 923054909
+Ciampai,blue,629,,Ciampai,28,blue,617.0,name,high,match,30074458 208446675 920996112 1505386325
+Roby - Bamby,blue,1279,,Roby - Bamby,15,blue,1214.0,name,high,match,30074459
+Braia Fraida - Roby,blue,720,,Braia Fraida - Roby,20,blue,739.0,name,high,match,30074461
+Altin,red,3045,,Altin,17,red,3200.0,name,high,match,30074464
+Col Alt 4,red,1854,,Col Alt 4,4,red,2300.0,name,high,match,30074469 923054913
+Braia Fraida - Arlara,blue,437,,Braia Fraida - Arlara,5,blue,361.0,name,high,match,30074474
+Bamby 2,red,917,,Bamby 2,16B,red,906.0,name,high,match,30074476
+Doninz - Colz,blue,278,,Doninz - Colz,25,blue,160.0,name,high,match,30075928
+Gardenaccia nera,black,215,,Gardenaccia nera,25,black,800.0,name,high,match,30075929
+Colz - Doninz,blue,177,,Colz - Doninz,,blue,70.0,name,high,match,30075930
+La Crusc,blue,2315,,La Crusc 1,52,blue,2450.0,fuzzy,high,match,30075934
+La Vizza,red,1995,,,,,,,,not on official source,30075936
+La Crusc 2,blue,1175,,La Crusc 2,53,blue,1300.0,name,high,match,30075938 32146115 402501558
+Biok - Saraghes,blue,1790,,Biok - Saraghes,10,blue,2600.0,name,high,match,30075940
+Savinè,red,1089,,,,,,,,not on official source,32123147 923006216
+Variante Bec,red,405,,,,,,,,not on official source,32126482
+Cherz I,blue,1193,,,,,,,,not on official source,32126593
+Col Pradat,black,565,,Col Pradat,45,black,1420.0,name,high,match,32126700
+Bamby 1,red,1018,,Bamby,16A,red,1393.0,fuzzy,high,match,32150676
+Piz Sorega A,red,1899,,Piz Sorega A,12,red,2109.0,name,high,match,32150677
+Piz Sorega B,blue,3314,,Piz Sorega B,11,blue,3300.0,name,high,match,32150678 262473688 923006229
+La Para,blue,428,,La Para,29,blue,550.0,name,high,match,32150679
+Incisa,blue,1230,,Incisa,21,blue,2000.0,name,high,match,32150681 1249133104 1249133106 1463978155
+Pista del sole,blue,2172,,,,,,,,not on official source,32150682
+Col d'Altin 1,blue,187,,Col d'Altin 1,,blue,250.0,name,high,match,32151003
+Col d'Altin 2,blue,148,,Col d'Altin 2,,blue,250.0,name,high,match,32151004
+La Brancia - Pralongiá II,blue,1584,,La Brancia - Pralongiá  II,6,blue,1594.0,name,high,match,32151005
+Seggiovia Pralongià,red,1319,,Seggiovia Pralongiá,21 A,red,1290.0,name,high,match,32151006
+La Baita - Pralongià valle,blue,680,,La Baita - Pralongiá valle,8,blue,1400.0,name,high,match,32151007
+Pralongià I - Arlara,red,310,,Pralongiá  I - Arlara,5A,red,308.0,name,high,match,32151008
+Costes da l'Ega,blue,660,,Costes da l'Ega,8,blue,604.0,name,high,match,32151010 32151011 32151012 32230518 208580620 923054914
+Frara Variante,blue,1094,,Frara,40,blue,3555.0,name,high,match,32200059
+Frara,blue,1279,,Frara,40,blue,3555.0,name,high,match,32200060 1109078263
+Boè - Crep de Mont,red,444,,Boé - Crep de Mont,2,red,462.0,name,high,match,32230287
+Crep de Mont,blue,1238,,Crep De Mont,2,blue,1400.0,name,high,match,32230293
+Piz Sorega B - Armentarola,blue,2924,,Piz Sorega B - Armentarola,9,blue,820.0,name,high,match,48800393
+Bec de Roces,red,1150,,,,,,,,not on official source,48800394
+Skilift Armentarola,blue,533,,Skilift Armentarola,,blue,500.0,name,high,match,48857429
+Ciampai - La Fraina,blue,273,,Ciampai - La Fraina,,blue,200.0,name,high,match,51996434
+Crep de Mont - Boè,blue,1813,,Crep de Munt - Boé,35,blue,294.0,fuzzy,high,match,51998108
+Capanna Nera,blue,1467,,Capanna Nera,8,blue,971.0,name,high,match,95453637 208580610 321150480 321150482 1125477310
+Pralongiá  - Punta Trieste,blue,784,,Pralongiá  - Punta Trieste,21B,blue,469.0,name,high,match,95453638
+Boè - Costoratta,red,195,,Boé - Costoratta,,red,404.0,name,high,match,105855720
+Gardena,red,1644,,Gardena,41,red,627.0,name,high,match,135176793
+Costoratta,red,800,,Costoratta,22 A,red,886.0,name,high,match,135176798 1149728052 1221501985
+Frara,red,1223,,Frara,40,blue,3555.0,name,high,colour differs,145024395
+Pre dai Corf,blue,1174,,Pre Dai Corf,18,blue,900.0,name,high,match,149396303
+Boe - Campolongo,red,953,,Boé - Campolongo,22,red,1023.0,name,high,match,208264695 1250013264 1250013266 1499453987
+Collegamento Piz Arlara - Costes da l'Ega,blue,632,,Collegamento Piz Arlara - Costes da l'Ega,,blue,294.0,name,high,match,208580616 209187048 402966408 919755857
+Pralongià I,blue,788,,Pralongiá  I,31,blue,811.0,name,high,match,262473677
+Col Alt - Braia Fraida,blue,323,,Col Alt - Braia Fraida,,blue,246.0,name,high,match,299682092
+Rutort,blue,1029,,,,,,,,not on official source,331286534
+Abrusé,blue,289,,Abrusé,35,blue,294.0,name,high,match,444527348 474419905
+Arlara - Pralongia II,blue,750,,Arlara - Pralongiá  II,6A,blue,1600.0,name,high,match,444527928
+Col Pradat,black,464,,Col Pradat,45,black,1420.0,name,high,match,568761479
+Colfosco 1,red,762,,Colfosco 1,46,red,1450.0,name,high,match,569106403 688741725
+Col Alt 4½,blue,635,,Col Alt 4 1/2,4 1/2,blue,900.0,fuzzy,high,match,570500540
+Ciampai - n.10,blue,352,,Ciampai - n. 10 A,10 A,blue,2200.0,fuzzy,high,match,570501501
+Armentarola,blue,1375,,,,,,,,not on official source,621259068 919676131
+La Crusc,red,660,,La Crusc 1 variante,52 A,red,200.0,fuzzy,high,match,673429277
+Doninz,blue,200,,Doninz,26,blue,290.0,name,high,match,673609557
+Braia Fraida,blue,819,,Braia Fraida,5 B,blue,839.0,name,high,match,688726812
+Arlara 1,blue,1842,,Arlara,5,blue,750.0,fuzzy,high,match,919755856 919755858 919755859 923006221
+Armentarola - Piz Sorega,blue,589,,Armentarola - Piz Sorega,,blue,540.0,name,high,match,923006230
+Armentarola,blue,35,,,,,,,,not on official source,923006231
+Piz Sorega B - Armentarola,blue,860,,Piz Sorega B - Armentarola,9,blue,820.0,name,high,match,923054907
+Col Alta - Braia Fraida,blue,284,,Col Alt - Braia Fraida,,blue,246.0,fuzzy,high,match,923054911
+Stella Alpina Variante,blue,404,,Stella Alpina,49,blue,608.0,name,high,match,1104926011
+Pezzei,blue,418,,Pezzei,37,blue,469.0,name,high,match,1107322381
+Frara Sodlisia,blue,868,,Frara - Sodlisia,40,blue,485.0,name,high,match,1107322387
+Variante Sole,blue,235,,,,,,,,not on official source,1221357378
+Collegamento Boè - Vallon,blue,57,,Collegamento Boé - Vallon,,blue,294.0,name,high,match,1250013265 1499453988
+La Brancia 15,blue,490,,La Brancia - n.15,15 A,blue,311.0,name,high,match,1453542304
+Collegamento Pralongià II - Pralongià I,blue,710,,Collegamento Pralongia 2 - Pralongia 1,,blue,294.0,fuzzy,high,match,1504498353
+Piz Sorega - Biok,blue,175,,Piz Sorega - Bioch,,blue,350.0,fuzzy,high,match,1505386326
+,,,,Boé variante,1 A,blue,1668.0,base name,high,"official part, covered by one OSM run",
+,,,,Frara II,,blue,458.0,base name,high,"official part, covered by one OSM run",
+,,,,La Crusc 2 variante,53 b,red,400.0,base name,high,"official part, covered by one OSM run",
+,,,,Stella Alpina variante,49 A,blue,458.0,base name,high,"official part, covered by one OSM run",
+,,,,Variante Col Pradat,45A,blue,650.0,base name,high,"official part, covered by one OSM run",
+,,,,Baby La Crusc,51,blue,450.0,,high,"official, missing in our data",
+,,,,Baby La Crusc - La Crusc 1,51,blue,450.0,,high,"official, missing in our data",
+,,,,Bordercross La Para,,blue,588.0,,high,"official, missing in our data",
+,,,,Braia Fraida intermedia - Roby,20,blue,319.0,,high,"official, missing in our data",
+,,,,Skiweg Codes - La Fraina,23 B,blue,350.0,,high,"official, missing in our data",
+,,,,Codes,30,blue,500.0,,high,"official, missing in our data",
+,,,,Col Alt 5,5,blue,2071.0,,high,"official, missing in our data",
+,,,,Boé - Costes da l'Ega,25,blue,160.0,,high,"official, missing in our data",
+,,,,Collegamento Capanna Nera,35,blue,294.0,,high,"official, missing in our data",
+,,,,Sodlisia - Frara,36 A,blue,215.0,,high,"official, missing in our data",
+,,,,Colz - la Rüa,20,blue,,,high,"official, missing in our data",
+,,,,Frara - Val Setus,41,red,408.0,,high,"official, missing in our data",
+,,,,Frara variante dx,40 A,blue,797.0,,high,"official, missing in our data",
+,,,,La Crusc 1 - Baby La Crusc,52,blue,100.0,,high,"official, missing in our data",
+,,,,Traino Cavalli,,blue,2000.0,,high,"official, missing in our data",
+,,,,Pista di collegamento Bamby - Altin,24,blue,1897.0,,high,"official, missing in our data",
+,,,,Pradüc - Sponata,53,blue,,,high,"official, missing in our data",
+,,,,Pralongiá - San Cassiano,9,blue,2829.0,,high,"official, missing in our data",
+,,,,Pre Dai Corf - Gran Risa,17A,red,900.0,,high,"official, missing in our data",
+,,,,P.ta Trieste - Rif. Marmotta,21 B,red,1290.0,,high,"official, missing in our data",
+,,,,Seggiovia Pralongiá (Rif. Marmotta - Planac),21 B,blue,651.0,,high,"official, missing in our data",
+,,,,Sponata - Gardenaccia variante,25,blue,400.0,,high,"official, missing in our data",
+,,,,Collegamento - Biok - La Brancia,,blue,150.0,,high,"official, missing in our data",
+,,,,Borest - Costes da l'Ega,35,blue,294.0,,high,"official, missing in our data",
+,,,,Collegamento Borest - Boé,,blue,294.0,,high,"official, missing in our data",
+,,,,Collegamento Costoratta - Campolongo,,blue,294.0,,high,"official, missing in our data",
+,,,,Collegamento Costoratta - Cherz,,blue,294.0,,high,"official, missing in our data",

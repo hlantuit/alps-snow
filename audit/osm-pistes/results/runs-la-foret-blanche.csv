@@ -1,0 +1,110 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Melezes,blue,1633,,MELEZES,,blue,,name,high,match,22729645
+Cembros,blue,1800,,CEMBROS,,blue,,name,high,match,22935297
+Peynier,blue,2532,,PEYNIER,,blue,,name,high,match,22935299
+Corniche Superieure,blue,1265,,CORNICHE SUPERIEURE,,blue,,name,high,match,22935301 22935302
+Corniche Inferieure,red,765,,CORNICHE INFERIEURE,,red,,name,high,match,22935303 1120298706 1120298707
+Crevoux,blue,1333,,CREVOUX,,blue,,name,high,match,22935304
+L'Eyssina,blue,1205,,L'EYSSINA,,blue,,name,high,match,22935306
+Clapier,blue,1604,,CLAPIER,,blue,,name,high,match,22935307 30099879 30099880 1167740215 1167740216
+Escondus,blue,1355,,ESCONDUS,,blue,,name,high,match,22935308
+Tetras,red,887,,TETRAS,,red,,name,high,match,22935309
+Chemin des Cassettes,blue,570,,CHEMIN DES CASSETTES,,blue,,name,high,match,22935310
+Les Ecureuils,black,725,,LES ECUREUILS,,black,,name,high,match,22935313
+Plate de la Nonne,red,1730,,Plate de la Nonne,,red,,name,high,match,22953955 1193907089
+Ecureuil,blue,1128,skiroute,Ecureuil,,blue,,name,high,match,22953962 30099867 30099903
+Cimbros,red,500,,Cimbros,,red,,name,high,match,22954069 30136478
+Chardons,green,3925,,Chardons,,green,,name,high,match,22954070
+Pre du Bois,blue,1952,,Pre du bois,,blue,,name,high,match,22954079
+Serpent,blue,834,,Serpent,,blue,,name,high,match,22954085 30168294
+Serre Banet,green,2895,,SERRE BANET,,green,,name,high,match,22955333
+Heureux,blue,1948,,HEUREUX,,blue,,name,high,match,22955381 1483951857
+Mouree,blue,944,,MOUREE,,blue,,name,high,match,22955394
+Vallon,blue,2263,,VALLON,,blue,,name,high,match,22955597 606265940 662864080
+Vallon Vert,green,1595,,Vallon vert,,green,,name,high,match,22955659 267571377 1310991353
+Stade Slalom Tetras,red,448,,STADE SLALOM TETRAS,,red,,name,high,match,28790927
+Plans,blue,805,,PLANS,,blue,,name,high,match,30099868 30099897 30099898
+Florins,blue,919,,Florins,,blue,,name,high,match,30099873
+Col Sans Nom,red,2150,,COL SANS NOM,,red,,name,high,match,30099875
+Combe,blue,755,,COMBE,,blue,,name,high,match,30099877 1193993329
+Ecrins,green,420,,ECRINS,,green,,name,high,match,30099882
+Sibieres,red,1290,,SIBIERES,,red,,name,high,match,30099884
+Zakopane,red,1123,,ZAKOPANE,,red,,name,high,match,30099886 1483951850
+Gentianes,green,935,,GENTIANES,,green,,name,high,match,30099887
+Cabris,blue,1213,,CABRIS,,blue,,name,high,match,30099892
+Sagnes,blue,1512,no-difficulty,SAGNES,,blue,,name,high,match,30099900
+Lievre,red,1618,,LIEVRE,,red,,name,high,match,30099901
+Chastardon,red,975,,CHASTARDON,,red,,name,high,match,30099902 30116486
+L'Eterlou,blue,793,,L'ETERLOU,,blue,,name,high,match,30099905
+Clos Chardon,red,1168,,Clos Chardon,,red,,name,high,match,30116475
+Saluces,blue,1494,,Saluces,,blue,,name,high,match,30116478 253711885 518759420 518759421 606146811 662864078 1310991341
+Marmottes,blue,1404,,MARMOTTES,,blue,,name,high,match,30116482 1167740206 1167740207
+Bouisset,blue,565,,BOUISSET,,blue,,name,high,match,30116493
+Alpet,red,723,skiroute,ALPET,,red,,name,high,match,30136466
+Coni,black,980,skiroute,CONI,,black,,name,high,match,30136468
+Cretes,red,1104,,CRETES,,red,,name,high,match,30136469
+Choucas,red,1255,,Choucas,,red,,name,high,match,30136470
+Cotes de Berge,blue,750,,Cotes de berge,,blue,,name,high,match,30136473
+Lac,red,1440,,Lac,,red,,name,high,match,30136476
+Clos des Alpes,blue,1574,,Clos des Alpes,,blue,,name,high,match,30136477
+Plane,blue,682,,Plane,,blue,,name,high,match,30136480
+Grand Vallon,blue,4000,,GRAND VALLON,,blue,,name,high,match,30168283 1021396624
+Coqs,red,1465,,Coqs,,red,,name,high,match,30168285
+Goupil,blue,592,,Goupil,,blue,,name,high,match,30168292 1193907091
+Aigles,red,1140,,Aigles,,red,,name,high,match,30168296
+Combe de la Mayt,blue,2465,,Combe de la Mayt,,blue,,name,high,match,30168297 30168298 606156799
+Cabrettes,red,2040,,CABRETTES,,red,,name,high,match,30293999
+Serre Meyrand,blue,812,,SERRE MEYRAND,,blue,,name,high,match,47699871 47699873 606148368 672450091
+Adroit,green,542,,ADROIT,,green,,name,high,match,48922505
+La Faisandiere,blue,1708,,LA FAISANDIERE,,blue,,name,high,match,100009979
+Pra Rond,blue,1575,,Pra Rond,,blue,,name,high,match,100151017
+Perdrix,red,1038,,Perdrix,,red,,name,high,match,100151022
+Cote Belle,blue,1592,,Cote belle,,blue,,name,high,match,339892744
+Pelinche,green,417,,Pelinche,,green,,name,high,match,339893029 588333167 588333168 1310991327
+Evasion,black,413,skiroute,EVASION,,black,,name,high,match,401229700
+Mur du Vallon,black,363,skiroute,MUR DU VALLON,,black,,name,high,match,401909158
+Pra Mouton,blue,264,,Pra Mouton,,blue,,name,high,match,588333170
+Lapins,green,270,,Lapins,,green,,name,high,match,588333171
+Sources,red,1310,,Sources,,red,,name,high,match,588333172
+Faucon,blue,717,,Faucon,,blue,,name,high,match,588333173
+Bergerie,red,600,,Bergerie,,red,,name,high,match,606146812
+Lievre,blue,915,,Lievre,,blue,,name,high,match,606156201
+Epervier,black,984,skiroute,Epervier,,black,,name,high,match,606262395
+Resiniere,red,568,,RESINIERE,,red,,name,high,match,672256648
+Casse,black,722,skiroute,CASSE,,black,,name,high,match,1021396625
+Chemin des Italiens,green,1468,,CHEMIN DES ITALIENS,,green,,name,high,match,1025189101 1310868751
+Edelweiss,blue,1395,,EDELWEISS,,blue,,name,high,match,1118383976
+Barres,red,390,skiroute,BARRES,,red,,name,high,match,1118387903
+Gentiane,black,357,skiroute,Gentiane,,black,,name,high,match,1118420919
+Vautours,black,719,skiroute,Vautours,,black,,name,high,match,1118421307 1118421308
+Hermine,blue,435,,HERMINE,,blue,,name,high,match,1167740217
+Grand Ubac,black,347,skiroute,GRAND UBAC,,black,,name,high,match,1193474045
+Baby Ecrins,green,147,,BABY ECRINS,,green,,name,high,match,1483951840
+Petit Ubac,blue,227,,PETIT UBAC,,blue,,name,high,match,1483951841
+Jas du Boeuf,blue,1400,,JAS DU BOEUF,,blue,,name,high,match,1483951854
+Caribou,blue,480,,CARIBOU,,blue,,name,high,match,1492819838
+,,,,Marmottes,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Edelweiss,,green,,base name,high,"official part, covered by one OSM run",
+,,,,Route des Florins,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Col Sans Nom,,red,,base name,high,"official part, covered by one OSM run",
+,,,,CHEMIN DES ECUREUILS,,green,,,high,"official, missing in our data",
+,,,,CLAUX,,green,,,high,"official, missing in our data",
+,,,,CROCUS,,green,,,high,"official, missing in our data",
+,,,,ACCES RISOUL,,blue,,,high,"official, missing in our data",
+,,,,ACCES VARS,,blue,,,high,"official, missing in our data",
+,,,,CRETES DE PATEGOUS,,blue,,,high,"official, missing in our data",
+,,,,BERARDIE,,red,,,high,"official, missing in our data",
+,,,,BLANCHONS,,red,,,high,"official, missing in our data",
+,,,,OLYMPIQUE INF,,red,,,high,"official, missing in our data",
+,,,,OLYMPIQUE SUP,,red,,,high,"official, missing in our data",
+,,,,PATEGOUS (stade),,red,,,high,"official, missing in our data",
+,,,,ROCHETTE (stade),,red,,,high,"official, missing in our data",
+,,,,STADE SLALOM UBAC,,red,,,high,"official, missing in our data",
+,,,,STADE DE VITESSE,,black,,,high,"official, missing in our data",
+,,,,Debutants,,green,,,high,"official, missing in our data",
+,,,,Hysope,,green,,,high,"official, missing in our data",
+,,,,Piou-Piou,,green,,,high,"official, missing in our data",
+,,,,Florins Superieur,,blue,,,high,"official, missing in our data",
+,,,,La Grande Bleue,,blue,,,high,"official, missing in our data",
+,,,,Route à Carlos,,blue,,,high,"official, missing in our data",
+,,,,Pinatiaux,,red,,,high,"official, missing in our data",

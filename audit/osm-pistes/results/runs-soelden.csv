@@ -1,0 +1,121 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Notwegabfahrt,red,6175,,,,,,,,not on official source,23510278
+13,blue,1832,,,,,,,,not on official source,29330763 52322218 372224888 441747780 441747783 520824061
+15,blue,1509,,,,,,,,not on official source,29330780 30247813 441747782 441747784 451876071 1323398846
+32,blue,275,,,32,blue,6300,ref,high,match,30247772
+38,blue,2502,,,38,blue,8400,ref,high,match,30247773 30247780 315884751 440604014 440604015 440604016
+33,blue,2580,,,33,blue,5600,ref,high,match,30247775 30247776 440323833
+36,red,1030,,,36,red,1600,ref,high,match,30247781 140592072 315934885 315934886 440323836
+38,blue,85,,,38,blue,8400,ref,high,match,30247782
+25,black,1190,,,,,,,,not on official source,30247789
+14,black,1793,,,,,,,,not on official source,30247798 316402929
+23,blue,1114,,,,,,,,not on official source,30247803 441747778
+5,red,1452,,,,,,,,not on official source,30247818 315892003 316668321 317826055
+Gletscher Skitunnel,blue,192,,,,,,,,not on official source,41749537
+32,blue,1423,,,32,blue,6300,ref,high,match,46613728 315883058 316792620
+2,blue,2149,,,,,,,,not on official source,46760226 49730417 432852844 432852850
+4,red,1650,,,,,,,,not on official source,46760230 46760231 1583678481
+Gaislachalm,red,1717,skiroute,Skirouten Gaislachalm,,skiroute,2700,name,high,"official ski route, we count a piste",49730416 317837036
+3,black,1700,,,,,,,,not on official source,51036274 315938927 316824135 432769134 1315020999 1578541481
+7,black,950,,,,,,,,not on official source,51043371
+11,red,2590,,,,,,,,not on official source,92968068 92968079 316401577 556506112 556506113 1207862658 1576732234
+30,blue,5180,,,,,,,,not on official source,92968071 150349637 150349638 277916102 316827314 440323826 518367951 556506121 698592887 698592888 698592889 698592890 1115783600 1115783601 1208989002
+21a,red,394,,,,,,,,not on official source,103342578
+39,blue,2540,,,39,blue,7000,ref,high,match,110448040 315934888 317701411 440604010 440604013
+7a,blue,3258,,,,,,,,not on official source,148203306 148261801 1179539284
+6,blue,1739,,,,,,,,not on official source,148203307 316400954 316400955 432769132
+12,red,1809,,,,,,,,not on official source,148203310 208631906 520824056 1576732233
+24,blue,1674,,,,,,,,not on official source,148203311 315884914 316783281 317370613 441211399 1241398903
+Mini,blue,185,,,,,,,,not on official source,197171969
+16,red,1122,,,,,,,,not on official source,208631909
+71,black,783,skiroute,,,,,,,not on official source (skiroute in OSM),208631911
+41,black,905,,,41,black,800,ref,high,match,310492310
+1,red,2550,,,,,,,,not on official source,315877910 315878276 316560713 1576735064
+1b,blue,1294,,,,,,,,not on official source,315880239
+50,blue,437,,,,,,,,not on official source,315888209 315888984 432769124
+40,blue,400,,,40,blue,300,ref,high,match,315934879
+8 / 10,blue,1115,,,,,,,,not on official source,316788724
+18,red,1440,,,,,,,,not on official source,317523713 441747777
+31,black,992,,,31,black,2400,ref,high,match,317701005 440323830
+19,red,1085,,,,,,,,not on official source,317769973 441777512 1323398847 1582515026
+6 / 3b,blue,420,,,,,,,,not on official source,317835911
+Gaislachalm,red,639,,Skirouten Gaislachalm,,skiroute,2700,name,high,"official ski route, we count a piste",317891880 317891881
+9,blue,944,,,,,,,,not on official source,432769125 432769127 556506117 556506118
+3a,blue,835,,,,,,,,not on official source,432852838 432852853
+2a,red,634,,,,,,,,not on official source,432852842
+Gaislachalm,red,1385,skiroute,Skirouten Gaislachalm,,skiroute,2700,name,high,"official ski route, we count a piste",432852849
+35,blue,1014,,,,,,,,not on official source,440323831
+34,blue,932,,,34,blue,1200,ref,high,match,440323832
+21,red,1770,,,,,,,,not on official source,441777515
+22a,black,453,,,,,,,,not on official source,441777518
+11,red,30,,,,,,,,not on official source,520824063
+43,blue,1859,,,,,,,,not on official source,638176461
+3b,blue,1715,,,,,,,,not on official source,879277527 1225950543
+9,black,94,,,,,,,,not on official source,1042031110
+Abfahrt zur Pension Waldesruh,unknown,135,abandoned,,,,,,,not on official source (abandoned in OSM),1090332420
+8,blue,685,,,,,,,,not on official source,1099407959
+7b,red,180,,,,,,,,not on official source,1179539285
+Funslope,blue,823,,,,,,,,not on official source,1179785872 1179785873 1179785874 1179785875 1179785876
+Rotes Kar,black,324,,,,,,,,not on official source,1179785877
+62,black,150,skiroute,,,,,,,not on official source (skiroute in OSM),1225950539
+22,red,3285,,,,,,,,not on official source,1241398890 1421304462 1421304463 1421304464 1576733791
+22,black,163,,,,,,,,not on official source,1241398891 1241398896
+21,red,112,,,,,,,,not on official source,1241398892 1241398895
+21,red,15,,,,,,,,not on official source,1241398894
+70,black,440,skiroute,,,,,,,not on official source (skiroute in OSM),1241398897
+72,red,468,skiroute,,,,,,,not on official source (skiroute in OSM),1315020997
+61,black,370,,,,,,,,not on official source,1315020998
+20,black,615,,,,,,,,not on official source,1323398845 1582515025
+10,blue,1232,,,,,,,,not on official source,1324327341
+Skiroute 81,black,1190,skiroute,,,,,,,not on official source (skiroute in OSM),1576731369
+Skiroute 73,black,654,skiroute,,,,,,,not on official source (skiroute in OSM),1576732232
+Skiroute 65,black,770,skiroute,,,,,,,not on official source (skiroute in OSM),1576733792
+Skiroute 64,black,920,skiroute,,,,,,,not on official source (skiroute in OSM),1576735065
+,,,,,80,skiroute,600,,high,"official, missing in our data",
+,,,,,81,skiroute,900,,high,"official, missing in our data",
+,,,,,11,red,9000,,high,"official, missing in our data",
+,,,,,12,red,4100,,high,"official, missing in our data",
+,,,,,13,blue,10800,,high,"official, missing in our data",
+,,,,,14,black,10700,,high,"official, missing in our data",
+,,,,,15,blue,9900,,high,"official, missing in our data",
+,,,,,16,red,100,,high,"official, missing in our data",
+,,,,,18,red,1500,,high,"official, missing in our data",
+,,,,,19,red,2600,,high,"official, missing in our data",
+,,,,,19,red,1100,,high,"official, missing in our data",
+,,,,,20,black,2100,,high,"official, missing in our data",
+,,,,,21,red,700,,high,"official, missing in our data",
+,,,,,21a,red,100,,high,"official, missing in our data",
+,,,,,22,red,3000,,high,"official, missing in our data",
+,,,,,22a,black,300,,high,"official, missing in our data",
+,,,,,23,blue,1300,,high,"official, missing in our data",
+,,,,,24,blue,2900,,high,"official, missing in our data",
+,,,,,25,black,1600,,high,"official, missing in our data",
+,,,,,30,blue,5900,,high,"official, missing in our data",
+,,,,,70,skiroute,300,,high,"official, missing in our data",
+,,,,,71,skiroute,500,,high,"official, missing in our data",
+,,,,,72,skiroute,600,,high,"official, missing in our data",
+,,,,,73,skiroute,300,,high,"official, missing in our data",
+,,,,,1,red,3000,,high,"official, missing in our data",
+,,,,,1a,black,400,,high,"official, missing in our data",
+,,,,,1b,blue,1800,,high,"official, missing in our data",
+,,,,,2,blue,6200,,high,"official, missing in our data",
+,,,,,2a,red,1900,,high,"official, missing in our data",
+,,,,,3,black,3900,,high,"official, missing in our data",
+,,,,,3a,blue,500,,high,"official, missing in our data",
+,,,,,3b,blue,1100,,high,"official, missing in our data",
+,,,,,4,red,5500,,high,"official, missing in our data",
+,,,,,5,red,1600,,high,"official, missing in our data",
+,,,,,5a,red,800,,high,"official, missing in our data",
+,,,,,6,blue,1100,,high,"official, missing in our data",
+,,,,,7,black,800,,high,"official, missing in our data",
+,,,,,7a,blue,1400,,high,"official, missing in our data",
+,,,,,8,blue,1400,,high,"official, missing in our data",
+,,,,,9,blue,900,,high,"official, missing in our data",
+,,,,,10,blue,1600,,high,"official, missing in our data",
+,,,,,50,blue,2200,,high,"official, missing in our data",
+,,,,,60,skiroute,200,,high,"official, missing in our data",
+,,,,,61,skiroute,300,,high,"official, missing in our data",
+,,,,,62,skiroute,200,,high,"official, missing in our data",
+,,,,,63,skiroute,200,,high,"official, missing in our data",
+,,,,,64,skiroute,500,,high,"official, missing in our data",
+,,,,,65,skiroute,800,,high,"official, missing in our data",

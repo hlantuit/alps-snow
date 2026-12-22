@@ -1,0 +1,56 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Canevet,blue,454,,Canevet,,blue,,name,high,match,318937172
+Brésy Rouge,red,885,,Brésy Rouge,,red,,name,high,match,318937535
+Jora,green,267,,Jora,,green,,name,high,match,318937891
+Chevaly,green,393,,Chevaly,,green,,name,high,match,318937914
+Roy,red,788,,Roy,,red,,name,high,match,318938060 1364348731
+La Face,black,447,,la Face,,black,,name,high,match,318938064
+Piste du Lac,blue,2544,,Piste du Lac,,blue,,name,high,match,318938121
+La Combe,red,1495,,La Combe,,red,,name,high,match,318938481
+Piste du Haut-Fleury,black,662,skiroute,Piste du Haut-Fleury,,black,,name,high,match,318938990
+Les Têtras,blue,2518,,Les Têtras,,blue,,name,high,match,318939130
+Les Chamois,red,532,,Les Chamois,,red,,name,high,match,318939162 1364365962
+Marmotte,blue,1400,,Marmotte,,blue,,name,high,match,318939298 762939598 943847732
+Les Mouflons,red,2070,,Les Mouflons,,red,,name,high,match,318947146
+Pierre Rouge,blue,1142,,Pierre Rouge,,blue,,name,high,match,318947683
+Les Mottes,blue,437,,Les Mottes,,blue,,name,high,match,318947767
+La Platière,red,1270,,La Platière,,red,,name,high,match,318947854
+Echerus,black,830,,Echerus,,black,,name,high,match,318948091
+Roche Pallud,red,960,,Roche Pallud,,red,,name,high,match,318948146
+Les Granges,blue,804,,Les Granges,,blue,,name,high,match,318948220
+Ima,blue,1597,,Ima,,blue,,name,high,match,318948654
+Mouille Noire,red,595,,Mouille Noire,,red,,name,high,match,318948709
+Les Sapins,blue,830,,Les Sapins,,blue,,name,high,match,318948821
+La Combe Perret,black,1290,,La Combe Perret,,black,,name,high,match,318948925
+Le Vélard,black,1630,,Le Vélard,,black,,name,high,match,318949179
+Liaison,blue,1302,,Liaison,,blue,,name,high,match,318949371
+Buchilles 2,red,265,,Buchilles 2,,red,,name,high,match,318949416
+Les Betex,blue,530,,Les Betex,,blue,,name,high,match,318949691
+Brésy Bleue,blue,1050,,Brésy Bleue,,blue,,name,high,match,318949790
+Accès Planey,blue,360,,Accès Planey,,blue,,name,high,match,318949921
+Retour Hôtel,blue,174,,Retour Hôtel,,blue,,name,high,match,318950409
+Les Prèses,blue,540,,Les Prèses,,blue,,name,high,match,705485110
+Col de Sommand,blue,1312,,Col de Sommand,,blue,,name,high,match,705511197
+Retour Station Buchilles,green,855,,Retour station Buchilles,,green,,name,high,match,705511200
+Véran,red,282,,Véran,,red,,name,high,match,705511201 705511203
+La Traverse,blue,968,,La Traverse,,blue,,name,high,match,705701220
+Hôtel,blue,549,,Hôtel,,blue,,name,high,match,705701221
+Beuloz,green,112,,Beuloz,,green,,name,high,match,705701222
+Farquet 2,blue,335,,Farquet 2,,blue,,name,high,match,705701223
+Farquet 1,green,319,,Farquet 1,,green,,name,high,match,705701225
+Les Fattes,blue,574,,Les Fattes,,blue,,name,high,match,705701229
+Les Terrasses,blue,885,,Les Terrasses,,blue,,name,high,match,762927908
+La Mary,green,80,,La Mary,,green,,name,high,match,1032742876
+Fleury,red,385,,Fleury,,red,,name,high,match,1364348733
+Planey,black,598,,Planey,,black,,name,high,match,1364365959
+Boarder Cross,red,678,,,,,,,,not on official source,1364365961
+,,,,Buchilles 1,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Fleury,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Accès Praz l'Evêque - La Zone,,blue,,,high,"official, missing in our data",
+,,,,Accès Véran,,blue,,,high,"official, missing in our data",
+,,,,Les Pavés,,blue,,,high,"official, missing in our data",
+,,,,Espace ludique de Jora,,green,,,high,"official, missing in our data",
+,,,,Retour station Mouille Noire,,green,,,high,"official, missing in our data",
+,,,,Accès Fleury,,blue,,,high,"official, missing in our data",
+,,,,Accès Praz l'Evêque - Buchilles,,blue,,,high,"official, missing in our data",
+,,,,Chemin des Moniteurs,,blue,,,high,"official, missing in our data",

@@ -1,0 +1,58 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Rennstrecke,red,887,,Panoramalift - Normal,10,red,,ref,high,match,30121291 30122848
+Schnee Express,black,829,,Schnee Express,8,black,,name,high,match,30123637 259221230
+Zentralstation,blue,2120,,Zentralstation,Z,blue,,name,high,match,30123681 30285057 30286469
+Topjet - Normal,blue,980,,Topjet - Normal,12,blue,,name,high,match,30123813
+6er Neuhütten,red,2225,,6er Neuhütten,3,red,,name,high,match,30123898 31269052 1481678521 1481678523
+Krössbichl,red,1350,,Krössbichl,6,red,,name,high,match,30284878 30285473 580569362
+Zirbenlift - leicht,blue,783,,Zirbenlift - leicht,5,blue,,name,high,match,30284981 30284994 31896252
+Sonnenjet zur Marendalm,red,2389,,Sonnenjet zur Marendalm,5,red,,name,high,match,30285674 30285827 1145433725
+Stephan Eberharter Olympiaabfahrt - 6er Neuhütten,black,410,,Stephan Eberharter Olympiaabfahrt - 6er Neuhütten,3,black,,name,high,match,30286278
+Neuhüttenbahn - leicht,blue,945,,Neuhüttenbahn - leicht,3,blue,,name,high,match,30286327
+Stephan Eberharter Goldpiste,black,2238,,Stephan Eberharter Goldpiste Mitte,1,black,,ref,high,match,30286460 327055983 563462047
+8er Jet Berg zu Tal,blue,1360,,8er Jet Berg zu Tal,13,blue,,name,high,match,30960124
+13,blue,2515,,8er Jet Berg zu Tal,13,blue,,ref,high,match,31893362 1466714710 1466714711 1466714719
+6 KSB Holzalm Berg zu Tal,red,2198,,6 KSB Holzalm Berg zu Tal,3,red,,name,high,match,48092353
+Wedelexpress - Schwarz,black,555,,Wedelexpress - Schwarz,13,black,,name,high,match,48093819
+Topjet - Schwarz,black,462,,Topjet - Schwarz,12,black,,name,high,match,48094327
+DSL Pfaffenbühel Berg zu Tal,red,302,,DSL Pfaffenbühel Berg zu Tal,10,red,,name,high,match,48096890 259355976
+DSL Pfaffenbühel Berg zu Tal,black,47,,DSL Pfaffenbühel Berg zu Tal,10,red,,name,high,colour differs,48096980 1145433624 1145433627
+Skiroute 17 - Talabfahrt Aschau,black,2809,skiroute-by-name,Skiroute Aschau,17,skiroute,,ref,high,"official ski route, we count a piste",48630394
+Sonnenjet über Neuhütten zur Zentralstation,red,1912,,Sonnenjet über Neuhütten zur Zentralstation,4,red,,name,high,match,52519672
+Stephan Eberharter Goldpiste,red,485,,Stephan Eberharter Goldpiste Tal,1,black,,fuzzy,high,colour differs,149583416
+6er Waidoffen Berg zu Tal,blue,620,,6er Waidoffen Berg zu Tal,11a,blue,,name,high,match,208310489 1466714715
+Obitraudi - Zillertal Shuttle Berg zu Tal,black,2290,,Obitraudi – Zillertal Shuttle Berg zu Tal,4,black,,name,high,match,212324833
+Mizunbahn leicht,blue,1813,,Mizunbahn leicht,6,blue,,name,high,match,259221229 1145433714 1145433715
+Krössbichl zur Talstation Schnee Express,black,1044,,Krössbichl zur Talstation Schnee Express,7,black,,name,high,match,327085511 327085512 327085513 1145433717 1145433718 1145433719
+15,blue,553,,Funnyslope,15,blue,,ref,high,match,381123925 381123926
+Fun Line Hochfügen,black,895,,,,,,,,not on official source,564077147 1466714714
+Skiroute Schneeexpress,red,1202,skiroute-by-name,Skiroute Schneeexpress,10,skiroute,,name,high,"official ski route, we count a piste",748405240
+Skiroute 17 blau,blue,3108,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),748405241
+Neuhütte,black,425,,Neuhütte,2,black,,name,high,match,749853106
+5,red,712,,Sonnenjet zur Marendalm,5,red,,ref,high,match,777324297 777324298
+Mizunbahn schwer,black,630,,Mizunbahn schwer,6,black,,name,high,match,1052013664
+Fun Line Hochfügen,red,718,,,,,,,,not on official source,1145433612
+DSL Pfaffenbühel Berg zu Tal,red,22,,DSL Pfaffenbühel Berg zu Tal,10,red,,name,high,match,1145433631
+Hochalmabfahrt,red,1505,,,,,,,,not on official source,1559835576
+,,,,6 KSB Holzalm Berg zu Tal,2,red,,base name,high,"official part, covered by one OSM run",
+,,,,SL Pfaffenbühel III Berg zu Tal (RacePoint),8,red,,,high,"official, missing in our data",
+,,,,Umfahrung Steilhang,5,blue,,,high,"official, missing in our data",
+,,,,SL Lamark I + II Berg zu Tal – Anschluss Piste 13,9,blue,,,high,"official, missing in our data",
+,,,,"6er Waidoffen Berg zu Tal, Anschluss an die Pisten 10, 13 und 14",11,blue,,,high,"official, missing in our data",
+,,,,SL Pfaffenbühel II Berg zu Tal,7,black,,,high,"official, missing in our data",
+,,,,Projekt,10a,red,,,high,"official, missing in our data",
+,,,,Zillertal Shuttle Berg zu Tal,1,red,,,high,"official, missing in our data",
+,,,,6er Waidoffen Tal zu SL Pfaffenbühel II Tal,14,red,,,high,"official, missing in our data",
+,,,,DSL Pfaffenbühel Berg zu 8er Jet Tal,6,black,,,high,"official, missing in our data",
+,,,,SL Lamark I + II Berg zu Tal,9a,blue,,,high,"official, missing in our data",
+,,,,DSB Pfaffenbühel Berg zu 6er Waidoffen Tal,12,blue,,,high,"official, missing in our data",
+,,,,K2 Mindbender Canyon,,skiroute,,,high,"official, missing in our data",
+,,,,Panoramalift - Rennstrecke,11,red,,,high,"official, missing in our data",
+,,,,,7,blue,,,high,"official, missing in our data",
+,,,,Öfelerbahn,9,blue,,,high,"official, missing in our data",
+,,,,Krössbichl mittel,7,red,,,high,"official, missing in our data",
+,,,,Wedelexpress - Normal,13,red,,,high,"official, missing in our data",
+,,,,Funpark,16,black,,,high,"official, missing in our data",
+,,,,Schnee Express über Öfeler,8,red,,,high,"official, missing in our data",
+,,,,Anfängerlifte bei Marendalm,14,blue,,,high,"official, missing in our data",
+,,,,Talabfahrt Aschau,17,black,,,high,"official, missing in our data",

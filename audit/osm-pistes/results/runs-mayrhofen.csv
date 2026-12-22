@@ -1,0 +1,120 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Penken Familienabfahrt,blue,2065,,,,,,,,not on official source,23309379 31776902 97609414 97725126 97725129 156215480 156215488 331868081 390227665 390227667 390227677 1577823351
+Verbindung Eggalm,red,2833,,,,,,,,not on official source,29165286 68252489 68252541
+Eggalm Nordabfahrt,red,1290,,,,,,,,not on official source,29165287
+Rastkogel Horberggrube,red,1875,,,,,,,,not on official source,29190904 32076301 331869373
+Rastkogel Panoramaabfahrt,red,3094,,,,,,,,not on official source,29190908 29191307 144008972 1135459800 1135459801
+Rastkogel Gspielkopfabfahrt,black,903,,,,,,,,not on official source,29190909
+Rastkogel Zeigerspitze,blue,2618,,,,,,,,not on official source,29190910 29190912 29190914 32076298 32549632 331869376 332025048 1257898098
+Rastkogel Weit offen,blue,1998,,,,,,,,not on official source,29190911 31892795 97609427 97609437 332025052 1201194957
+Rastkogel Niederleger,blue,948,,,,,,,,not on official source,29190913 97609419 124781430 124781439 1054061900 1054061902 1163856633 1257898103 1257898105 1257898114
+Penken Tappenalm,blue,895,,,,,,,,not on official source,29190916 31777086 32075980 48144045 139080666
+Gerent,red,1935,,Gerent,10,red,,name,high,match,29190917
+Penken Unterbergalm,red,1275,,,,,,,,not on official source,29190918 29190919
+Geschwindigkeits-Messstrecke,red,712,,,,,,,,not on official source,29190920
+Penken Gerent,blue,1449,,,,,,,,not on official source,29190921 130740610
+Devil's Run,black,1305,,,,,,,,not on official source,29190922
+Knorren,black,605,,Knorren,33,black,,name,high,match,29191124
+Penkenabfahrt,red,1062,,Penkenabfahrt,48,red,,name,high,match,29191127 208080254 208080255 777536487 1133481476
+Knorren,red,230,,Knorren,33,red,,name,high,match,29191128
+Harakiri,black,677,,Harakiri,34,black,,name,high,match,29191263
+Penken Nordhangabfahrt,red,1418,,,,,,,,not on official source,29191306
+Babytour,blue,2303,,Babytour,51,blue,,name,high,match,30291247 31837939 208080241 209254707
+Lanersteinabfahrt,red,843,,Lanersteinabfahrt,49,red,,name,high,match,30293123 208080242 1135955298
+Knorren,red,1700,,Knorren,33,red,,name,high,match,31839519 32076001 97609409 97609421 97609436 331853329 1135459798
+Penken Lärchwald,red,1180,,,,,,,,not on official source,31839907 139080665
+Ahorn Übungsgelände,blue,275,,Ahorn Übungsgelände,,blue,,name,high,match,31892243 1056721340 1056721341 1135475546
+Ahorn Süd,blue,805,,Ahorn Süd,1,blue,,name,high,match,31892244 31892245 31892246 1056721339 1135475545
+Ahorn Nord,blue,630,,Ahorn Nord,2,blue,,name,high,match,31892247 141323622 141323623
+Gerent,blue,2122,,Gerent,11,blue,,name,high,match,31892249 130740586
+Rastkogel Grauer Spitz,red,975,,,,,,,,not on official source,32549796
+Penken Gschößalm,blue,712,,Penken Gschößalm,25,blue,,name,high,match,32549962 1135421703
+Eggalm Waldabfahrt,red,1220,,,,,,,,not on official source,48144041 48144043 144009154 144009250
+Lattenalmabfahrt,blue,1960,,Lattenalmabfahrt,78,blue,,name,high,match,48144042 97474376
+Rastkogel Alter Hochleger,red,1162,,,,,,,,not on official source,48144044 257455451
+Ahorn Talabfahrt,black,3320,,Ahorn TalAbfahrt,5,black,,name,high,match,51519932
+Filzen,red,430,,,,,,,,not on official source,51781541
+Ahorn AlbertAdler Tour,blue,325,,,,,,,,not on official source,51781542 1135475547
+Skiweg Filzen,blue,287,,,,,,,,not on official source,51781544 141323624
+Talabfahrt,blue,2615,,,,,,,,not on official source,68248206 68280577 68280585 97474371 97474375 97474379 124775312 202867175 202867176 371238522 977977739 1163829757
+Zauberwald,blue,1710,,,,,,,,not on official source,68260292 402477682 402477684
+Eggalm Bärenroute,blue,1944,,Ahorn Süd,1,blue,,ref,high,match,68281650 68282091 97474367 97474370 97474390 124774015 202867172 208444875
+Eggalm Talabfahrt,red,705,,,,,,,,not on official source,93658771
+Talabfahrt Lanersbach,blue,984,,,,,,,,not on official source,93658773
+Talabfahrt Lanersbach,blue,219,,,,,,,,not on official source,97474361
+Eggalm Beilabfahrt,red,1090,,,,,,,,not on official source,97474362 97474377
+Eggalm Nordabfahrt-Pfanne,red,945,,,,,,,,not on official source,97474363 97474382
+Talabfahrt Lanersbach Zentrum,blue,10,,,,,,,,not on official source,97474368
+Verbindungspiste Lämmerbichl-Eggalm,red,277,,,,,,,,not on official source,97474372
+Talabfahr,blue,22,,,,,,,,not on official source,97474374
+Penken Mittlere,red,808,,Penken Mittlere,27,red,,name,high,match,97725122 141123072
+Horberg Baby Tour Penken,blue,1905,,Horberg Baby Tour,29,blue,,ref,high,match,97725123 139080640 139080641
+Hinteranger,blue,323,,,,,,,,not on official source,98034599
+Penken Gerent,red,1015,,,,,,,,not on official source,130740600
+3,black,647,,,,,,,,not on official source,138971761
+1a,red,1650,,,,,,,,not on official source,138971766
+4,blue,845,,,,,,,,not on official source,138971769
+2,red,1962,,,,,,,,not on official source,138971770
+1,red,1467,,,,,,,,not on official source,138971771 138971772
+Riesenslalom-Messstrecke,red,312,,,,,,,,not on official source,139080667
+Tappental,red,988,,Tappental,13,red,,name,high,match,139080688
+Penken Nordhang,red,44,,Unterbergalm,15,red,,ref,high,match,140152823 140152824
+Ahorn Ebenwald,red,1194,,Ahorn Ebenwald,4,red,,name,high,match,141323625 475498015
+Neurautabfahrt,black,2609,,Neurautabfahrt,45,black,,name,high,match,208080240 208080243 208080248 208080249 208080250 466626950 466626955 1133481474
+Katzenmoosabfahrt,red,1589,,Katzenmoosabfahrt,47,red,,name,high,match,208080253 265279752 265279758
+Hasenmuldenabfahrt,blue,387,,Hasenmuldenabfahrt,52,blue,,name,high,match,208081237 208081238 1136182511
+Wanglseite,red,798,,Wanglseite,68,red,,name,high,match,209254361
+Hasenmuldenabfahrt,blue,92,,Hasenmuldenabfahrt,52,blue,,name,high,match,209254708
+Penken Standard,red,332,,Penken Standard,26,red,,name,high,match,331853332
+Skiroute Weitental,red,1765,skiroute,Weitental,69,skiroute,,name,high,"official ski route, we count a piste",331870822 331870824
+Penken Familienabfahrt,blue,134,,Familienabfahrt,28,blue,,ref,high,match,390227676
+Penken Standard,red,260,,Penken Standard,26,red,,name,high,match,390227678 390227683
+Penken KarlKraxler Tour,red,1122,,,,,,,,not on official source,390227680 390227681 390227682 1134931279
+Skiroute Talabfahrt Schwendau,red,4275,skiroute,Skiroute Schwendau,30,skiroute,,name,high,"official ski route, we count a piste",390227704
+Ahorn Ebenwald,blue,543,,Ahorn Ebenwald,4,red,,name,high,colour differs,475122535
+Black Attack,black,1405,,BlackAttack,16,black,,ref,high,match,669486541 1152249348
+Vans Penken Park,blue,15,,,,,,,,not on official source,768662995 768662996
+53,blue,285,,,53,blue,,ref,high,match,775115845
+AlbertAdler Tour,blue,2918,,AlbertAdler Tour,4a,blue,,name,high,match,1025560447
+Penken KarlKraxler Tour,red,305,,,,,,,,not on official source,1134931280
+Penken Standard,red,113,,Penken Standard,26,red,,name,high,match,1135237442
+Penken Tappenalm,blue,13,,,,,,,,not on official source,1359313670
+Gerent,blue,100,,Gerent,11,blue,,name,high,match,1485336776
+Harakiri,red,425,,Harakiri,34,black,,name,high,colour differs,1577823350
+53,blue,133,,,53,blue,,ref,high,match,1577830665
+51,blue,109,,Babytour,51,blue,,ref,high,match,1577830666
+78,red,1635,,,,,,,,not on official source,1577845605
+,,,,Knorren,32,red,,base name,high,"official part, covered by one OSM run",
+,,,,Lattenalmabfahrt,78,red,,base name,high,"official part, covered by one OSM run",
+,,,,Tappenalm,14,blue,,,high,"official, missing in our data",
+,,,,Ahorn Skiweg,,blue,,,high,"official, missing in our data",
+,,,,Lärchwald,31,red,,,high,"official, missing in our data",
+,,,,DevilsRun,12,black,,,high,"official, missing in our data",
+,,,,Ahorn Filzen,3,red,,,high,"official, missing in our data",
+,,,,Rennstrecke Sun-Jet,,blue,,,high,"official, missing in our data",
+,,,,Albert's Penken Tour,25,red,,,high,"official, missing in our data",
+,,,,,50,blue,,,high,"official, missing in our data",
+,,,,Nordhangabfahrt,55,red,,,high,"official, missing in our data",
+,,,,,46,black,,,high,"official, missing in our data",
+,,,,Zeigerspitze,63,blue,,,high,"official, missing in our data",
+,,,,Grauer Spitz,61,red,,,high,"official, missing in our data",
+,,,,Verbindung Skigebiet Eggalm vom Rastkogel,75,skiroute,,,high,"official, missing in our data",
+,,,,,63,blue,,,high,"official, missing in our data",
+,,,,,67a,blue,,,high,"official, missing in our data",
+,,,,Hoarberggrube,60,red,,,high,"official, missing in our data",
+,,,,Alter Hochleger,64,red,,,high,"official, missing in our data",
+,,,,Gspielkopfabfahrt,56,black,,,high,"official, missing in our data",
+,,,,Panoramaabfahrt,66,red,,,high,"official, missing in our data",
+,,,,,65,black,,,high,"official, missing in our data",
+,,,,Niederleger,62,blue,,,high,"official, missing in our data",
+,,,,Weit offen,67,blue,,,high,"official, missing in our data",
+,,,,Waldabfahrt,77,red,,,high,"official, missing in our data",
+,,,,Talabfahrt,78,red,,,high,"official, missing in our data",
+,,,,Verbindung Finkenberg/Mayrhofen,,red,,,high,"official, missing in our data",
+,,,,Nordabfahrt Pfanne,77a,red,,,high,"official, missing in our data",
+,,,,Beilabfahrt,76,red,,,high,"official, missing in our data",
+,,,,Nordabfahrt,77,red,,,high,"official, missing in our data",
+,,,,Talabfahrt Vorderlanersbach/Rastkogel,77,blue,,,high,"official, missing in our data",
+,,,,Talabfahrt Lanersbach/Eggalmbahnen,77b,blue,,,high,"official, missing in our data",
+,,,,Abfahrt Rastkogel - Eggalm Nord,75,red,,,high,"official, missing in our data",
+,,,,Talabfahrt,77,blue,,,high,"official, missing in our data",

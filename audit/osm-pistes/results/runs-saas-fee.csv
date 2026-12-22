@@ -1,0 +1,53 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Allalin FIS,red,1078,,,,,,,,not on official source,26318032
+Oberer Spielboden,black,519,,Oberer Spielboden,11b,black,2500,name,low,match,26318035
+Längfluh,blue,238,,Längfluh,11,red,3500,name,low,colour differs,26318038
+Metro,red,2280,,Metro,18,red,4800,name,low,match,26318039 1001034024 1229042196
+SkiStar,red,719,,,,,,,,not on official source,26318041
+Egginer,blue,2295,,Egginer (2),04,blue,7000,fuzzy,low,match,26318044 30724101 50763451 52154856 149246347 779858384
+Eiskristall,red,999,,Eiskristall,05a,red,3000,name,low,match,26318046 31691085 779855680
+Morenia,red,878,,,,,,,,not on official source,26318048
+Gletschergrotte,blue,2199,,Gletschergrotte,04b,blue,6000,name,low,match,26318055 31727908 779855673 779855677 779855679
+Egginerjoch,red,979,,Egginerjoch,09,red,2000,name,low,match,26318056 78249117 779858385
+Derbyschuss,red,605,,Derbyschuss,19b,red,3000,name,low,match,30472666 779858380
+Längfluh,red,967,,Längfluh,11,red,3500,name,low,match,30472667 149427283
+Allalin (Sommer),blue,2205,,,,,,,,not on official source,30570790 868913199 1148782739
+Mittaghorn,blue,1029,,Mittaghorn,08,blue,1000,name,low,match,30724098
+Spielboden,red,1268,,Spielboden,11a,red,3500,name,low,match,30724103 50763450
+Ritzi,blue,773,,Ritzi,04a,blue,3500,name,low,match,30724106 31727906 779855681
+Galen,red,1013,,Galen,02b,skiroute,1000,name,high,"official ski route, we count a piste",30724110
+Galen,black,824,,Galen,02b,skiroute,1000,name,high,"official ski route, we count a piste",31353352 1148782744
+Plattjen,red,1237,,Plattjen,01,skiroute,2000,name,high,"official ski route, we count a piste",31353582 50563074
+Ritzi,red,1180,,Ritzi,04a,blue,3500,name,low,colour differs,31691083 1005865001 1476436476
+Feechatz,blue,2212,,Feechatz-Piste,10a,blue,5000,name,low,match,31693857
+Weisse Meile,red,980,,Weisse Meile,10,red,2000,name,low,match,31693858
+Gletscherpromenade,red,1322,,Gletscherpromenade,17a,red,4000,name,low,match,31726800
+Sperwerzucht,red,868,,Sperwerzucht,06b,red,2000,name,low,match,31727907 779855675 779855676
+Waldweg,blue,2625,,Waldweg,03,blue,4000,name,low,match,37273694
+Heitbodme - Furggstalden,red,132,,,,,,,,not on official source,127871366
+Furggstaldenstrasse,blue,1955,,,,,,,,not on official source,127879464 1432315717
+Felskinn,red,1003,,Felskinn,05,,4000,name,low,match,148840753
+Stafelwald,blue,1155,,Stafelwald,20,blue,3000,name,low,match,482088710 779851597 779851598 779851601
+Kalbermatten,blue,957,,Kalbermatten,21,,2000,name,low,match,779851605 1032513258 1148782743
+Spielboden,black,75,,Spielboden,11a,red,3500,name,low,colour differs,779855685
+Gletscherband,red,869,,Gletscherband,10b,red,5000,name,low,match,1148782738
+Skiweg Ritzi,blue,995,abandoned,,,,,,,not on official source (abandoned in OSM),1148782741
+Krono,black,302,,,,,,,,not on official source,1148782742
+Wang,blue,780,,Wang,02a,blue,2000,name,low,match,1148782745
+Egginerjoch,black,380,abandoned,Egginerjoch,09,red,2000,name,low,colour differs,1148782746
+Gletscherschuss,black,558,,,,,,,,not on official source,1271370025
+Trainingspiste (Sommer),red,672,,,,,,,,not on official source,1317588491
+Furggu,black,105,,,,,,,,not on official source,1473714883
+Panorama,red,925,abandoned,,,,,,,not on official source (abandoned in OSM),1508002335
+,,,,National,01a,skiroute,2000,,high,"official, missing in our data",
+,,,,Galen (rot),02,red,3500,,high,"official, missing in our data",
+,,,,Galen (schwarz),02,black,2000,,high,"official, missing in our data",
+,,,,Stollenausgang,04,,1000,,low,"official, missing in our data",
+,,,,Skiweg,04c,,200,,low,"official, missing in our data",
+,,,,Moräne,06,red,2500,,low,"official, missing in our data",
+,,,,Kanonenrohr,06a,skiroute,1000,,high,"official, missing in our data",
+,,,,Altes Kanonenrohr,07,skiroute,1000,,high,"official, missing in our data",
+,,,,,10c,skiroute,,,high,"official, missing in our data",
+,,,,Weisse Perle,13,skiroute,2000,,high,"official, missing in our data",
+,,,,Felsental,15a,skiroute,3000,,high,"official, missing in our data",
+,,,,Allalin,19,red,6000,,low,"official, missing in our data",

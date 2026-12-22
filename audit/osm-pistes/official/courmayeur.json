@@ -1,0 +1,390 @@
+{
+ "domain": "courmayeur",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.courmayeur-montblanc.com/app/uploads/2026/05/Scheda-tecnica-2026-2027.pdf",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.courmayeur-montblanc.com/app/uploads/2022/11/courmayeur-2026-2027-hd.jpg",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 42.4,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Courmayeur – Checrouit – Val Veny)",
+  "source": "https://www.courmayeur-montblanc.com/app/uploads/2026/05/Scheda-tecnica-2026-2027.pdf",
+  "note": "\"Lunghezza piste 42,4 km\"; the same sheet also says \"100 km tra pista e fuorispista\" (runs + off-piste)"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 11,
+  "red": 17,
+  "black": 5,
+  "skiroute": 0,
+  "source": "https://www.courmayeur-montblanc.com/app/uploads/2026/05/Scheda-tecnica-2026-2027.pdf"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Gigante",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "3",
+   "name": "Chetif",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "5",
+   "name": "Pista dell'Orso",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "7",
+   "name": "Dzeleuna",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "9",
+   "name": "Diagonale Peindeint",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "11",
+   "name": "Le Greye",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "13",
+   "name": "Checrouit",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "14A",
+   "name": "F. Brignone",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "16",
+   "name": "Stadio Slalom",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "17",
+   "name": "Chiecco",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "19",
+   "name": "Comba Moretta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "20",
+   "name": "Lazey",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "21",
+   "name": "Youla",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "22",
+   "name": "Courba",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "24",
+   "name": "Rocce Bianche",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "27A",
+   "name": "Lassy",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "29",
+   "name": "Pista del Cervo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "31",
+   "name": "Canalino",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "33",
+   "name": "Arp Nera",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "2",
+   "name": "Val Veny",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "4",
+   "name": "Campetto Prato",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "6",
+   "name": "Pra Neyron",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "8",
+   "name": "Diretta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "10",
+   "name": "Tzaly",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "12",
+   "name": "Lavechon",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "14",
+   "name": "F. Brignone",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "15",
+   "name": "Maison Vieille",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "16B",
+   "name": "Stadio Slalom",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "18",
+   "name": "Internazionale",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "19->20",
+   "name": "Raccordo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "21->20",
+   "name": "Raccordo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "21A",
+   "name": "Youla",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "23",
+   "name": "Des Eves",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "25",
+   "name": "Dolonne",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "27",
+   "name": "Lassy",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "28",
+   "name": "Variante Verde",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "30",
+   "name": "Racc. piste Plan Checrouit",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  },
+  {
+   "ref": "32",
+   "name": "Arp Rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Courmayeur – Checrouit",
+   "conf": "high",
+   "source": "https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT"
+  }
+ ],
+ "notes": "Run list from the resort's Lumiplan bulletin (\"Bollettino Piste\" link on the live page; read in a browser), colours from the badge colour (blue rgb(0,158,230), red rgb(232,0,0), black). The bulletin counts 38 alpine runs (11 blue / 22 red / 5 black) plus the Snow Park (26, left out); the technical sheet counts 33 runs (11/17/5): the bulletin lists sub-runs and links separately (14/14A, 16/16B, 21/21A, 27/27A, two \"Raccordo\" 19->20 and 21->20). Skyway Monte Bianco (freeride: Toula, Marbrées, Vallée Blanche) is a separate tab and left out."
+}

@@ -1,0 +1,56 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Belleville,red,1570,,Belleville,,red,,name,high,match,29179623
+Plans,red,1793,,Les Plans,,red,,name,high,match,29179626
+Besoens,red,350,,Les Besoens,,red,,name,high,match,29179628
+Choucas,blue,1620,,Les Choucas,,blue,,name,high,match,29180039 770905338
+Choton,red,969,,Choton,,red,,name,high,match,29181367
+Bouquetins,red,729,,Bouquetins,,red,,name,high,match,29181368
+Jonction,blue,1475,,Jonction,,blue,,name,high,match,29181371 29181374 228841846 229063075 770919163
+Gentianes,red,558,,Gentianes,,red,,name,high,match,29181377
+Coins,blue,3363,,Les Coins Bas,,blue,,fuzzy,high,match,29181379 29181381 29181382 229063077 263494935
+Variante Boulevard,blue,820,,Boulevard,,blue,,name,high,match,29181728
+Frédzé,red,1712,,Fredze,,red,,name,high,match,29181730 770905345
+Olympique,black,1433,,Olympique,,black,,name,high,match,29181731
+Bretelle,red,823,,La Bretelle,,red,,name,high,match,228841841
+Chamois,red,830,,Les Chamois,,red,,name,high,match,228841842
+Col,red,739,,Col,,red,,name,high,match,228841845 770919166 770919167
+Aiguille,red,659,,Aiguille,,red,,name,high,match,229063072
+Croche,black,594,skiroute,La Croche,,black,,name,high,match,229063078
+Rhodos,red,1174,,Les Rhodos,,red,,name,high,match,240801578 263494936
+Grevettaz,black,2255,,La Grevettaz,,black,,name,high,match,240801579 263494930
+Village,blue,689,,Village,,blue,,name,high,match,240801580
+Variante,blue,929,,,,,,,,not on official source,240801581 240801583
+Montjoie,blue,2409,,La Montjoie,,blue,,name,high,match,240801582 1304979811
+Retour Lay,red,2179,,,,,,,,not on official source,240801584 678512788
+Joux,black,913,,La Joux,,black,,name,high,match,240801586
+Foyères,green,203,,Les Foyeres,,green,,name,high,match,249203151
+Signal,green,469,,Signal,,green,,name,high,match,249203257
+Morgiers,green,362,,Les Morgiers,,green,,name,high,match,249203526
+Dahu,green,360,,Dahu,,green,,name,high,match,249203527
+Verdasses,green,365,,Verdasses,,green,,name,high,match,249203529
+Nant Rouge,red,2599,,Nant Rouge,,red,,name,high,match,263494931 770919165
+Tierces,red,2020,,Les Tierces,,red,,name,high,match,263494932 1362355670 1362355671 1486904362
+Rebans Haut,black,1347,,Rebans Haut,,black,,name,high,match,263494933 678514091
+Rebans Bas,black,1090,skiroute,Rebans Bas,,black,,name,high,match,263494934
+Retour Gorge,red,668,,,,,,,,not on official source,678512787
+Liaison,black,2068,,Liaison,,black,,name,high,match,678514087
+Liaison,black,989,,Liaison,,black,,name,high,match,678514093
+Route Col-Signal,green,2398,,Col Signal,,green,,name,high,match,678515062
+Marmottes,red,740,,Les Marmottes,,red,,name,high,match,770896929
+Prés,black,455,,Les Pres,,black,,name,high,match,770896930
+Col,blue,1205,,Le Col,,blue,,name,high,match,770896931
+Route Col - Ruelle,green,2955,,Route Col Ruelle,,green,,name,high,match,770905339
+Croix,blue,2618,,La Croix,,blue,,name,high,match,770905340 770905341 1462066791
+Tobogan,black,1323,,Tobogan,,black,,name,high,match,770905344
+Bartavelle,red,915,,Bartavelle,,red,,name,high,match,770919164
+Monument,blue,1190,,Monument,,blue,,name,high,match,770919168 1486904360 1486904361
+Boulevard,blue,1310,,Boulevard,,blue,,name,high,match,770920073 1486992778
+Combe,blue,1102,,La Combe,,blue,,name,high,match,813176059
+Combe,blue,233,,La Combe,,blue,,name,high,match,1486880914
+Bûche,red,1770,,La Buche,,red,,name,high,match,1486880915 1486880916
+,,,,Les Coins Haut,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Ecureuils,,green,,,high,"official, missing in our data",
+,,,,La Variante,,blue,,,high,"official, missing in our data",
+,,,,Chon Lay,,red,,,high,"official, missing in our data",
+,,,,Chon Gorge,,red,,,high,"official, missing in our data",
+,,,,La Ruelle,,green,,,high,"official, missing in our data",

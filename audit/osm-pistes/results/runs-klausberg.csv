@@ -1,0 +1,36 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Panorama 2,red,740,,Panorama 2,4,red,,name,high,match,29202171
+Panorama 1,black,600,,Panorama 1,4c,black,,name,high,match,29202172
+Klaussee I (K1),red,803,,Klaussee I | K1,2,red,,name,high,match,29202176
+Almboden,blue,714,,Almboden,5,blue,,name,high,match,29202177 774975414
+Dureck (K2),red,762,,Dureck | K2,8a,red,,name,high,match,29202302
+Brugger,blue,425,,Brugger,7,blue,,name,high,match,29204216 774983726 824900592
+Kernaweg (Panorama),blue,753,,Kernaweg | Panorama,4e,blue,,name,high,match,50648416
+Klaussee II (K2),red,2208,,Klaussee II | K2,8,red,,name,high,match,50649704
+Sattelhorn (K2),black,725,,Sattelhorn | K2,8d,black,,name,high,match,50649705
+Hexenschuss (K1),black,609,,Hexenschuss | K1,2a,black,,name,high,match,51048441
+Sonnen 2,black,660,,Sonnen 2,3f,black,,name,high,match,51048444 1239889983
+[5b] Abendleite (Almboden),blue,1259,,Dino Funline | Almboden,5a,blue,,ref,high,match,429608596 464323333 1239872916
+Sonnenlift,red,149,,,,,,,,not on official source,429611835 892762353
+Baurschaft (Sonnen),black,855,,Baurschaft | Sonnen,3b,black,,name,high,match,435428186 1319729696
+Family 3 (Panorama),blue,1522,,Family 3 | Panorama,4b,blue,,name,high,match,774975411
+Steinhaus,black,470,,Goasleitn | Steinhauslift,6,black,,ref,high,match,774983724 1312797190
+Klaussee II,red,318,,Klaussee II | K2,8,red,,ref,high,match,774983727
+Sonnen 1,red,1175,,Sonnen 1,3,red,,name,high,match,774983756
+[1b] Enzenberg (Talabfahrt),black,279,,,,,,,,not on official source,818902760
+Gamsboden (K2),black,343,,Gamsboden | K2,8e,black,,name,high,match,851859217
+Kristall (Sonnen),blue,359,,Kristall | Sonnen,3e,blue,,name,high,match,851859220
+Family 2 (Panorama),blue,850,,Family 2 | Panorama,4a,blue,,name,high,match,851996328
+Family 1 (Panorama),blue,475,,Family 1 | Panorama,4d,blue,,name,high,match,871136645
+[1c] Weissnbachl (Talabfahrt),red,440,,Weissnbachl | Talabfahrt,1c,red,,ref,high,match,878205421
+Kleinklausen,red,452,,,,,,,,not on official source,900742713 902972641
+Dino Funline (Almboden),blue,382,,Dino Funline | Almboden,5a,blue,,name,high,match,1239876617
+Talabfahrt,blue,4165,,Talabfahrt Klausberg,1,blue,,ref,high,match,1239885258 1239889982
+Skiweg Moaregg (Sonnen),red,824,,Skiweg Moaregg | Sonnen,3c,red,,name,high,match,1239889984
+Lärchen,red,774,,Lärchen | Sonnen,3a,red,,ref,high,match,1312797177
+S-Line (Sonnen),blue,360,,S-Line | Sonnen,3d,blue,,name,high,match,1312797191
+,,,,Abendleite | Almboden,5b,blue,,,high,"official, missing in our data",
+,,,,Hosenscheisserweg | K2,8f,red,,,high,"official, missing in our data",
+,,,,Latschenpiste | K2,8h,red,,,high,"official, missing in our data",
+,,,,Murmelweg | K2,8g,red,,,high,"official, missing in our data",
+,,,,Speedline | K2,8s,red,,,high,"official, missing in our data",

@@ -1,0 +1,335 @@
+{
+ "domain": "areches-beaufort",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "raster",
+ "sources": [
+  {
+   "url": "https://www.areches-beaufort.com/a-faire/toutes-les-glisses/ski-alpin/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://areches-beaufort.digisnow.app/map/6/fr",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://areches-beaufort.digisnow.app/v1/widget-map/6",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://areches-beaufort.digisnow.app/img/map/6/original.jpg",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 50,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.areches-beaufort.com/a-faire/toutes-les-glisses/ski-alpin/",
+  "note": "'50 kilomètres de pistes répartis sur 30 pistes de ski alpin'"
+ },
+ "official_counts": {
+  "total": 30,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://www.areches-beaufort.com/a-faire/toutes-les-glisses/ski-alpin/",
+  "note": "30 pistes; no colour split published"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Bonne Combe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Combe des Chasseurs",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Tétras",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Forclaz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Combe de Perche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Alpage",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Grangettes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Sarrazine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Perdrix",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Bonnets Rouges",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Solaret",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Marmottons",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Lutins",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Grand Mont",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Grand Rognoux",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Arêches – Grand Mont",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard de Liaison",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Piapolay",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "La Platte",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Roc Blanc",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Marie Bochet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Pas des Vaches",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Légette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Belle Étoile",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Écharté",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Papillon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Grande Combe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Pauses",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "medium",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Espace Fripons",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "medium",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Super Noire",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "La Noire",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  },
+  {
+   "ref": null,
+   "name": "Lac Rouge",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Planay – Les Combettes",
+   "conf": "high",
+   "source": "https://areches-beaufort.digisnow.app/v1/widget-map/6"
+  }
+ ],
+ "notes": "The lumiplay.link interactive map listed in domains.json is gone ('No data available'; public API 404). The resort site now embeds a Digisnow map: its JSON (widget-map/6) gives the status pictos with asset ids (run slugs) and pixel positions on the 2026 piste map (original.jpg, 3508x2480). Names = slugs restored to the labels printed on the map; colours read from the map line under each picto (crops checked visually). Medium confidence: 'Pauses' and 'Espace Fripons' (Planay front-de-neige inset, green lines numbered 7 / 11), 'Boulevard de Liaison' (blue valley link Arêches–Planay, no sector). Left out: Bovocross, Woodcross, Woodpark la Sapinière, Kidcross, Mini Snowpark, Les Amis de la Forêt (fun zones), Trace Bleue / Rouge / Pro and Boucle des Arolles (ski-touring tracks). 31 entries vs 30 official runs (Espace Fripons is a beginner area)."
+}

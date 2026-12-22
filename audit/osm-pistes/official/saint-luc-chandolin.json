@@ -1,0 +1,371 @@
+{
+ "domain": "saint-luc-chandolin",
+ "checked": "partial",
+ "why_not_full": "no run numbers, no lengths and no sector (St-Luc vs Chandolin) on the source",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.valdanniviers.ch/fr/Z15114/infolive",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.saint-luc-chandolin.ch/fr/Z15114/infolive",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "Observatoire",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Cabane Bella-Tola",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Route à Gozan",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Ecole",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Sources",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Panorama",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Tza",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Traverse de l'Illhorn",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Digue",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Cabane Illhorn",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Village Chandolin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Ombrintzes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Tignousa",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive",
+   "note": "source class \"Piste bleu / rouge\" (shown red)"
+  },
+  {
+   "ref": null,
+   "name": "Forêt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive",
+   "note": "source class \"Piste bleu / rouge\" (shown red)"
+  },
+  {
+   "ref": null,
+   "name": "Cohà",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive",
+   "note": "source class \"Piste bleu / rouge\" (shown red)"
+  },
+  {
+   "ref": null,
+   "name": "Crêt de la Motte",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive",
+   "note": "source class \"Piste bleu / rouge\" (shown red)"
+  },
+  {
+   "ref": null,
+   "name": "Explosive",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Championnats suisses",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Col",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Armina",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Prilet",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Bella-Tola",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Tsapé",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Chrono",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Combe des Arolles",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Illhorn",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Rothorn / Liaison du Col",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Rouge de l'Epaule",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Funiculaire",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "L'Epaule",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Bisse",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Itinéraire Bella-Tola",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Itinéraire Epaule",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Itinéraire Rothorn",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Itinéraire Tsapé",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Itinéraire Roua",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Itinéraire La Caille",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  },
+  {
+   "ref": null,
+   "name": "Itinéraire Le Poyo",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.valdanniviers.ch/fr/Z15114/infolive"
+  }
+ ],
+ "notes": "Val d'Anniviers live table, tab \"St-Luc / Chandolin\" (Grimentz-Zinal and Vercorin tabs excluded). \"Piste de luge\" (listed as blue) left out as a sledge run. Names as on source (\"Cabane lllhorn\" typo normalised to Illhorn, \"Traverse de l`Illhorn\"). Four runs are \"bleu / rouge\" (infosnow icon 17), recorded red with low confidence."
+}

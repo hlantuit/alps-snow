@@ -1,0 +1,339 @@
+{
+ "domain": "alpe-du-grand-serre",
+ "checked": "partial",
+ "why_not_full": "No live run list found (interactive map loads runs as tiles); read from the PDF map (raster painting). Thin lines, some colours uncertain.",
+ "runs_source": "pdf-image",
+ "sources": [
+  {
+   "url": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/infos-pistes-lalpe-du-grand-serre/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 55,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/infos-pistes-lalpe-du-grand-serre/",
+  "note": "\"plus de 55 km de pistes de ski alpin\""
+ },
+ "official_counts": {
+  "green": 3,
+  "blue": 15,
+  "red": 11,
+  "black": 2,
+  "skiroute": null,
+  "source": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/infos-pistes-lalpe-du-grand-serre/"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Grand Vent",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Jas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Laudent",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Garcine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Marais",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Puits",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Rhodos",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Roue",
+   "colour": "black",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Fontaine Froide",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Lava",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Combe Belle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Les Lacs",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Crêtes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "45ème Parallèle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Samby",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Cytrières",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "low",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Rifs",
+   "colour": "black",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "low",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Tétras",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Bergers",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Vallons",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Clots",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Serriou",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Auche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Blanche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Le Mur",
+   "colour": "black",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "low",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Mollaret",
+   "colour": "green",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "medium",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Fayards",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Gentianes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "medium",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "J. Morel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Grand Pré",
+   "colour": "red",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Bambins",
+   "colour": "green",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Baby",
+   "colour": "green",
+   "length_m": null,
+   "sector": "L'Alpe du Grand Serre",
+   "conf": "high",
+   "source": "https://media.matheysine-tourisme.com/filer_public/4a/da/4ada741c-3ff1-4a98-a58e-6b4c7c0ce1d2/plan_piste_ags_2026_web.pdf"
+  }
+ ],
+ "notes": "Legend: black very difficult, orange \"difficile\" (drawn red on the map), blue medium, green easy; dotted lines = \"parcours susceptibles d'être ouverts en piste\" (Cytrières red dotted, Rifs black dotted, Le Mur black dash-dot): conf low. Mollaret drawn green low down and blue higher up; Gentianes blue near Le Désert, also labelled along the orange \"espace Louis Desmoulins\" band (band left out). Lift names (OLLIERE, PÂTRES, PERCHE...) not runs."
+}

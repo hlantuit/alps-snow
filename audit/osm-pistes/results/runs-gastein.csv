@@ -1,0 +1,53 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Hamburger,blue,3972,,Hamburger,H3,blue,5500,name,high,match,22719629 1057953867 1106631358
+Verbindungsweg,blue,69,,,,,,,,not on official source,32014874
+Standard,red,2175,,Standard,B2,red,2400,name,high,match,34610498 34611565 448904604
+Schachenbauer,red,1410,,Schachenbauer,B5,red,2100,name,high,match,34610753
+Jungeralm,red,1680,,Jungeralm,B19,red,,name,high,match,53169862 173451186 238875162
+Skiweg,blue,7280,,Skiweg,B21,blue,3300,name,high,match,53170213 1246421857
+Zur Jungeralm,red,1403,,Zur Jungeralmbahn,B17,red,1900,fuzzy,high,match,53170573 173451181 173451184 238865031 1246421859
+Jungeralm,red,864,,Jungeralm,B19,red,,name,high,match,53172634 177366750 1346755054 1346755057
+Glackfeld,blue,1584,,Glackfeld,B15,blue,2600,name,high,match,53172635 1162628183
+Sender,red,910,,Sender,B18,red,3800,name,high,match,53174012 238865032
+Bürgerwald,blue,58,,Bürgerwald,B20,black,2200,name,high,colour differs,53353629 53353630 102139896 177383402 177383408
+Glackfeld,blue,760,,Glackfeld,B15,blue,2600,name,high,match,95506907 156098134 1290840469 1317593354 1317593355
+Angertalabfahrt,red,2398,,,,,,,,not on official source,133149635 133149637 156098124 156098128 258101042 1246421858
+Toni-Sailer-Strecke,black,123,,Toni-Sailer-Strecke,B3,black,2000,name,high,match,135161803
+Toni-Sailer-Strecke,black,1643,,Toni-Sailer-Strecke,B3,black,2000,name,high,match,135161804
+Familien,blue,2708,,Familien,B1,blue,3500,name,high,match,135162039 168656892
+Fleischleiten,red,1480,,Fleischleiten,B22,red,2300,name,high,match,142792499
+Möserabfahrt,blue,1680,,Möserabfahrt,B23,blue,1000,name,high,match,142796346 1246020675
+Bürgerwald,black,839,,Bürgerwald,B20,black,2200,name,high,match,142796347
+Zur Jungeralm,red,298,,Zur Jungeralmbahn,B17,red,1900,fuzzy,high,match,143208594 173451180 177366746 177367101
+Ahorn,red,1155,,Ahorn,B16,red,2000,name,high,match,156098129
+Burgstallabfahrt,red,857,,Burgstallabfahrt,B11a,red,1200,name,high,match,173451179
+Glackfeld,red,275,,Glackfeld,B15,blue,2600,name,high,colour differs,177366740
+Heimalm,red,1275,,Heimalm,B4,red,1900,name,high,match,177366763 177366767
+Almabfahrt,blue,42,,Almabfahrt,B14,blue,3200,name,high,match,194848497
+Bürgerwald,blue,164,,Bürgerwald,B20,black,2200,name,high,colour differs,227988007 1073992779
+Zur Mittelstation Stubnerkogel,blue,1220,,Zur Mittelstation Stubnerkogel,B15a,blue,2800,name,high,match,237304456
+Sender,black,395,,Sender,B18a,black,400,name,high,match,258101044
+Ahorn,blue,504,,Ahorn,B16,red,2000,name,high,colour differs,453763270
+Toni-Sailer-Strecke / Zirbenweg,black,142,,Toni-Sailer-Strecke,B3,black,2000,ref,high,match,605871518
+Talblick Abfahrt,black,1185,,Talblick-Abfahrt,B24,black,500,name,high,match,839958996
+Hamburger,red,330,,Hamburger,H3,blue,5500,name,high,colour differs,1057953868 1567686081
+Käferstall,red,537,,Käferstall,H32,red,7000,name,high,match,1057953878
+Schlosshochalm,red,598,,,,,,,,not on official source,1057953881 1057953882
+Kleine Scharte,red,2955,,Kleine Scharte,H2,red,4200,name,high,match,1057953887
+Sendleiten,red,2447,,Sendleiten,H4,red,3700,name,high,match,1057994334 1057994338 1057994340 1462303356
+Aeroplan,red,2125,,Aeroplan,H2a,red,2400,name,high,match,1108980388 1108980399
+Kitzstein,red,365,,Kitzstein,H6,red,,name,high,match,1246086618
+B24,black,242,,,,,,,,not on official source,1324990682
+,,,,Ahorn,B16a,red,1500,base name,high,"official part, covered by one OSM run",
+,,,,Skiroute Katstall,4,skiroute,1300,,high,"official, missing in our data",
+,,,,Hohe Scharte-Nord,H1,red,3800,,high,"official, missing in our data",
+,,,,Hohe Scharte Süd,H5,red,1000,,high,"official, missing in our data",
+,,,,Hochalm,H7,red,1300,,high,"official, missing in our data",
+,,,,Familienabfahrt,H9,blue,3600,,high,"official, missing in our data",
+,,,,Kasereben,H31,blue,6900,,high,"official, missing in our data",
+,,,,Angertal,B11,red,,,high,"official, missing in our data",
+,,,,Buchebenabfahrt,B13,blue,1000,,high,"official, missing in our data",
+,,,,Hamburger Graben,H3a,red,1200,,high,"official, missing in our data",
+,,,,Weitmoser,H5a,blue,700,,high,"official, missing in our data",
+,,,,Hartlgut,B12,red,,,high,"official, missing in our data",
+,,,,Steindobel,B6,black,2200,,high,"official, missing in our data",

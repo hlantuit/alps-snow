@@ -1,0 +1,52 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+La Piste du Lac,green,2958,,LA PISTE DU LAC,,green,,name,high,match,23265492 364905280 1133148097
+La Duche,blue,1000,,LA DUCHE,,blue,,name,high,match,23316120
+Les Myrtilles,green,2984,,LES MYRTILLES,,green,,name,high,match,23316121 108576425 1149884595 1149884596 1149884597 1149884601 1149884602 1149885785
+La Combe de la Tolar,red,1177,,LA COMBE DE LA TOLAR,,red,,name,high,match,23316122
+L Azalee,green,1947,,L AZALEE,,green,,name,high,match,23316124 1039351609 1137312155 1137312157
+Le Bois Joli,red,912,,LE BOIS JOLI,,red,,name,high,match,23316125
+Le Col des Annes,blue,2440,,LE COL DES ANNES,,blue,,name,high,match,38485026
+Les Tarines,blue,1725,,LES TARINES,,blue,,name,high,match,108576428
+Le Tetras,red,758,,LE TETRAS,,red,,name,high,match,108576429
+Les Chardons Blancs,red,1149,,LES CHARDONS BLANCS,,red,,name,high,match,108576430
+Piste 2000,red,2178,,,,,,,,not on official source,108576433 346383936 1149884603
+L Abondance,blue,1910,no-difficulty,L ABONDANCE Bas,,blue,,fuzzy,high,match,199915298 199915299 199915320 1152725743
+La Serpentine,green,2954,,LA SERPENTINE,,green,,name,high,match,199915300 199915301 199915302 1149757375 1149757376 1149757377 1152725744
+Les Airelles,blue,464,,LES AIRELLES,,blue,,name,high,match,199915304
+Les Ancelles,blue,765,,LES ANCELLES,,blue,,name,high,match,199915306 1152725735
+La Glisse En Coeur,blue,538,,LA GLISSE EN COEUR,,blue,,name,high,match,199915307
+Les Gentianes,red,1675,no-difficulty,LES GENTIANES,,red,,name,high,match,199915309 199915310 199915311 1358530369
+Les Lanches,red,2155,,LES LANCHES BAS,,red,,fuzzy,high,match,199915312 199915313 346383932 346383935
+Les Violettes,blue,195,no-difficulty,LES VIOLETTES,,blue,,name,high,match,199915316
+Stade Tessa Worley,red,423,,STADE TESSA WORLEY,,red,,name,high,match,199915329
+Les Primeveres,green,612,,LES PRIMEVERES,,green,,name,high,match,199915331 1149884594
+Les Envers,red,2235,,LES ENVERS,,red,,name,high,match,259069693 346383930 346383931 1137885715
+L'Aiglon,blue,2003,,L'AIGLON,,blue,,name,high,match,292325511 1136770565 1220952298 1349956546
+La Sapiniere,green,575,,LA SAPINIERE,,green,,name,high,match,346383918 1137885716 1358123456
+L Almet,blue,1222,,L ALMET,,blue,,name,high,match,346383921
+La Cote,green,415,,LA COTE,,green,,name,high,match,346383923
+La Noire des Pylones,black,924,skiroute,LA NOIRE DES PYLONES,,black,,name,high,match,346383924 934729258
+La Noire de Lachat,black,623,no-difficulty,LA NOIRE DE LACHAT,,black,,name,high,match,346383925 934729257
+Col de Chatillon,blue,1200,no-difficulty,COL DE CHATILLON,,blue,,name,high,match,346383927 1354187022
+Le Fenil,red,795,,LE FENIL,,red,,name,high,match,346383928
+Les Chanterelles,blue,745,,LES CHANTERELLES,,blue,,name,high,match,346383929
+Les Rhodos,blue,818,,LES RHODOS,,blue,,name,high,match,346383934
+Le Perce-Neige,blue,710,,LE PERCE-NEIGE,,blue,,name,high,match,762026534
+La Freeride,black,1309,skiroute,LA FREERIDE,,black,,name,high,match,934729259 1546810701
+Couloir de la Sonnerie,black,922,skiroute,COULOIR DE LA SONNERIE,,black,,name,high,match,934729260
+La Piste des Dames,black,1119,skiroute,LA PISTE DES DAMES,,black,,name,high,match,934729261
+Le Gypaete,red,602,,LE GYPAETE,,red,,name,high,match,1136961294
+Les Fougeres,green,928,no-difficulty,LES FOUGERES,,green,,name,high,match,1149956044 1152725741
+Les Eglantines,green,570,,LES EGLANTINES,,green,,name,high,match,1152725734 1354160039
+Les Myosotis,green,240,,LES MYOSOTIS,,green,,name,high,match,1349958427
+Les Paquerettes,green,225,,LES PAQUERETTES,,green,,name,high,match,1349958576
+Les Mousserons,green,317,,LES MOUSSERONS,,green,,name,high,match,1358123455
+Espace Debutants des Outalays,green,215,,ESPACE DEBUTANTS DES OUTALAYS,,green,,name,high,match,1358322064
+,,,,L ABONDANCE Haut,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,LES LANCHES HAUT,,red,,base name,high,"official part, covered by one OSM run",
+,,,,PISTE 2000,,red,,base name,high,"official part, covered by one OSM run",
+,,,,ESPACE DEBUTANTS LE CASTOR,,green,,,high,"official, missing in our data",
+,,,,LA PITCHOUNE,,blue,,,high,"official, missing in our data",
+,,,,STADE DE PRARIAN,,red,,,high,"official, missing in our data",
+,,,,ESPACE DEBUTANTS,,green,,,high,"official, missing in our data",
+,,,,LES LANGUIERES,,red,,,high,"official, missing in our data",

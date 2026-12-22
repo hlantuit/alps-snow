@@ -1,0 +1,1043 @@
+{
+ "domain": "jungfrau",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.jungfrau.ch/api/live-data/resort?locale=en",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 213,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Jungfrau Ski Region: Grindelwald-Wengen 103 km, Grindelwald-First 56 km, Mürren-Schilthorn 54 km",
+  "source": "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/",
+  "note": "live feed summary: 116 pistes, metersTotal 213600 (Grindelwald-Wengen 101660, First 58280, Mürren-Schilthorn 53660)"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "3",
+   "name": "Holenstein - Grindelwald Grund",
+   "colour": "red",
+   "length_m": 3070,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "3",
+   "name": "Männlichenlift Talst. - Holenstein",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "3",
+   "name": "Männlichen",
+   "colour": "red",
+   "length_m": 3070,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "21",
+   "name": "Kleine Scheidegg - Grindelwald Grund",
+   "colour": "red",
+   "length_m": 3410,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "21",
+   "name": "Skilift Tschuggen - Aspen",
+   "colour": "red",
+   "length_m": 3730,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "21",
+   "name": "Arven - Skilift Tschuggen",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "43",
+   "name": "Standard Innerwengen",
+   "colour": "red",
+   "length_m": 1380,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "18",
+   "name": "Männlichen -> Scheidegg",
+   "colour": "red",
+   "length_m": 450,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "21",
+   "name": "Scheidegg -> Männlichen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "21",
+   "name": "Kleine Scheidegg - Arven",
+   "colour": "red",
+   "length_m": 1710,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "4",
+   "name": "Eggboden",
+   "colour": "red",
+   "length_m": 3290,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "5",
+   "name": "Distelboden",
+   "colour": "red",
+   "length_m": 1040,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "7",
+   "name": "Sattelegg",
+   "colour": "red",
+   "length_m": 2510,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "8",
+   "name": "Gummi Süd",
+   "colour": "red",
+   "length_m": 2280,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "11",
+   "name": "Bärhaag",
+   "colour": "red",
+   "length_m": 4310,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "13",
+   "name": "Honegg - Seeli",
+   "colour": "red",
+   "length_m": 2280,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "15",
+   "name": "Inberg",
+   "colour": "red",
+   "length_m": 2160,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "23",
+   "name": "Brandegg - Aspen",
+   "colour": "red",
+   "length_m": 2390,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "26",
+   "name": "Punchball",
+   "colour": "red",
+   "length_m": 2050,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "34",
+   "name": "Mittelegg",
+   "colour": "red",
+   "length_m": 2050,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "35",
+   "name": "Moos",
+   "colour": "red",
+   "length_m": 1020,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "42",
+   "name": "Lauberhorn",
+   "colour": "red",
+   "length_m": 2040,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "44",
+   "name": "Engi",
+   "colour": "red",
+   "length_m": 2160,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "46",
+   "name": "Huussengg",
+   "colour": "red",
+   "length_m": 790,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "11",
+   "name": "Loogler",
+   "colour": "red",
+   "length_m": 1030,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "3",
+   "name": "Männlichen Holenstein (Eggboden)",
+   "colour": "red",
+   "length_m": 550,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "8b",
+   "name": "Gummi Süd",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "22",
+   "name": "Brandegg - Grindelwald Grund",
+   "colour": "blue",
+   "length_m": 2730,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "22",
+   "name": "Arven - Brandegg",
+   "colour": "blue",
+   "length_m": 5090,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "36",
+   "name": "Allmend - Wengen Dorf",
+   "colour": "blue",
+   "length_m": 2280,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "36",
+   "name": "Wengernalp - Allmend",
+   "colour": "blue",
+   "length_m": 3750,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "36",
+   "name": "Kleine Scheidegg - Wengernalp",
+   "colour": "blue",
+   "length_m": 2160,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "37",
+   "name": "Wengernalp - Wixi",
+   "colour": "blue",
+   "length_m": 1020,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "2",
+   "name": "Wasserwendi Slow-Slope",
+   "colour": "blue",
+   "length_m": 3190,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "6",
+   "name": "Läger",
+   "colour": "blue",
+   "length_m": 3050,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "12",
+   "name": "Rohr",
+   "colour": "blue",
+   "length_m": 1820,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "22",
+   "name": "Kleine Scheidegg - Arven",
+   "colour": "blue",
+   "length_m": 1710,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "24",
+   "name": "Schattwald",
+   "colour": "blue",
+   "length_m": 2160,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "25",
+   "name": "Phenix",
+   "colour": "blue",
+   "length_m": 1810,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "23",
+   "name": "Aspen - Grindelwald Grund",
+   "colour": "blue",
+   "length_m": 2260,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "36b",
+   "name": "Wengernalp - Allmend",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "36a",
+   "name": "Wengernalp - Allmend",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "31",
+   "name": "Schwarzen",
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "36",
+   "name": "Kleine Scheidegg - Wixi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "45",
+   "name": "Lauberhorn-Start - Hanneggbrücke",
+   "colour": "black",
+   "length_m": 3290,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "1",
+   "name": "Gratbort",
+   "colour": "black",
+   "length_m": 620,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "27",
+   "name": "Oh - God",
+   "colour": "black",
+   "length_m": 900,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "32",
+   "name": "Black - Rock",
+   "colour": "black",
+   "length_m": 2160,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "31",
+   "name": "Schwarzen",
+   "colour": "black",
+   "length_m": 1600,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "41",
+   "name": "Stöckipiste",
+   "colour": "black",
+   "length_m": 1700,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "45",
+   "name": "Lauberhorn Weltcupstrecke",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "47",
+   "name": "Lauberhorn Weltcup Slalom",
+   "colour": "black",
+   "length_m": 1020,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "45",
+   "name": "Hanneggbrücke - Innerwengen",
+   "colour": "black",
+   "length_m": 1370,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "41a",
+   "name": "Einfahrtspiste",
+   "colour": "black",
+   "length_m": 550,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "1",
+   "name": "Grathula",
+   "colour": "black",
+   "length_m": 650,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "16",
+   "name": "Gummi Nord",
+   "colour": "skiroute",
+   "length_m": 500,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "low",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "4b",
+   "name": "Eggboden",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Kleine Scheidegg – Männlichen",
+   "conf": "low",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "22",
+   "name": "Grindel",
+   "colour": "red",
+   "length_m": 4070,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "23",
+   "name": "Stepfi",
+   "colour": "red",
+   "length_m": 6070,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "1",
+   "name": "Oberjoch rot",
+   "colour": "red",
+   "length_m": 2110,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "4",
+   "name": "Tirrli",
+   "colour": "red",
+   "length_m": 350,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "7",
+   "name": "Faxhubel Ost",
+   "colour": "red",
+   "length_m": 1530,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "9",
+   "name": "Furggi",
+   "colour": "red",
+   "length_m": 2010,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "12",
+   "name": "Innerbärgel",
+   "colour": "red",
+   "length_m": 1150,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "2",
+   "name": "Oberjoch Steilhang",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "21",
+   "name": "Bort - Mühlebach",
+   "colour": "blue",
+   "length_m": 3520,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "1",
+   "name": "Oberjoch blau",
+   "colour": "blue",
+   "length_m": 2580,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "3",
+   "name": "Üsserbärgel",
+   "colour": "blue",
+   "length_m": 1050,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "3",
+   "name": "Berme",
+   "colour": "blue",
+   "length_m": 3280,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "10",
+   "name": "Gemsberg",
+   "colour": "blue",
+   "length_m": 2920,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "8",
+   "name": "Distelboden",
+   "colour": "blue",
+   "length_m": 1770,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "13",
+   "name": "Bärgelegg",
+   "colour": "blue",
+   "length_m": 3130,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "11",
+   "name": "Hambiel",
+   "colour": "blue",
+   "length_m": 1750,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "22",
+   "name": "Stählisboden - Mühlebach",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": null,
+   "name": "Bodmi",
+   "colour": "blue",
+   "length_m": 820,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "21",
+   "name": "Mühlebach - Kirche",
+   "colour": "blue",
+   "length_m": 1520,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "10",
+   "name": "Hohwald - Bärgelegg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "3a",
+   "name": "Berme",
+   "colour": "blue",
+   "length_m": 3280,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "5",
+   "name": "Bort direkt",
+   "colour": "black",
+   "length_m": 2580,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "16",
+   "name": "Faxhubel West",
+   "colour": "black",
+   "length_m": 1050,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "6",
+   "name": "Schreckfeld - Egg",
+   "colour": "black",
+   "length_m": 1070,
+   "sector": "Grindelwald – First",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "20",
+   "name": "Bort - Chapf",
+   "colour": "skiroute",
+   "length_m": 2920,
+   "sector": "Grindelwald – First",
+   "conf": "low",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "14",
+   "name": "Gemsberg West",
+   "colour": "skiroute",
+   "length_m": 1050,
+   "sector": "Grindelwald – First",
+   "conf": "low",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "5a",
+   "name": "Bort direkt",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Grindelwald – First",
+   "conf": "low",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "5",
+   "name": "Palace-Run",
+   "colour": "red",
+   "length_m": 2310,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "3",
+   "name": "Lauterbrunnen",
+   "colour": "red",
+   "length_m": 8990,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "1",
+   "name": "Winteregg - Oberberg",
+   "colour": "red",
+   "length_m": 1540,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "13",
+   "name": "Stellifluh",
+   "colour": "red",
+   "length_m": 260,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "15",
+   "name": "Bietenhorn",
+   "colour": "red",
+   "length_m": 1540,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "24",
+   "name": "Gimmeln",
+   "colour": "red",
+   "length_m": 2950,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "22",
+   "name": "Suppen / Rad",
+   "colour": "red",
+   "length_m": 1030,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "25",
+   "name": "Finel",
+   "colour": "red",
+   "length_m": 1860,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "11",
+   "name": "Engetal",
+   "colour": "blue",
+   "length_m": 3850,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "6",
+   "name": "Bob-Run",
+   "colour": "blue",
+   "length_m": 3210,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "20",
+   "name": "Hindenburg",
+   "colour": "blue",
+   "length_m": 3850,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "2",
+   "name": "Dreistern",
+   "colour": "blue",
+   "length_m": 2570,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "4",
+   "name": "Maulerhubel",
+   "colour": "blue",
+   "length_m": 1670,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "7",
+   "name": "Allmi",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "23",
+   "name": "Gimmeln",
+   "colour": "blue",
+   "length_m": 1670,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "26",
+   "name": "Wintertal",
+   "colour": "blue",
+   "length_m": 1280,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "8",
+   "name": "Riggli",
+   "colour": "blue",
+   "length_m": 1610,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "10",
+   "name": "Schilthorn Abfahrt",
+   "colour": "black",
+   "length_m": 1930,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "16",
+   "name": "Kanonenrohr - Mürren",
+   "colour": "black",
+   "length_m": 1670,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "12",
+   "name": "Bond",
+   "colour": "black",
+   "length_m": 510,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "9",
+   "name": "Buckelpiste",
+   "colour": "black",
+   "length_m": 1030,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "15b",
+   "name": "FIS",
+   "colour": "black",
+   "length_m": 1160,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "14",
+   "name": "Muttleren",
+   "colour": "black",
+   "length_m": 900,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "21",
+   "name": "Kandahar",
+   "colour": "black",
+   "length_m": 1160,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "9",
+   "name": "Direttissima",
+   "colour": "black",
+   "length_m": 940,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "17",
+   "name": "FIS",
+   "colour": "black",
+   "length_m": 1090,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": "27",
+   "name": "Abfahrtsroute Gimmelwald",
+   "colour": "skiroute",
+   "length_m": 1280,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  },
+  {
+   "ref": null,
+   "name": "Abfahrtsroute Finel",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Mürren – Schilthorn",
+   "conf": "high",
+   "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+  }
+ ],
+ "notes": "Run list from the jungfrau.ch live-data feed used by the site (trackType PISTE_EASY=blue, PISTE_MEDIUM=red, PISTE_HARD=black, PISTE_VARIANT=ski route/variant; variants not called 'Abfahrtsroute' are conf low). length_m from the feed (lengthInMeter). Runs are split into numbered segments (e.g. 21, 22, 36 several segments; 31 Schwarzen has a blue and a black segment). Dropped: composite valley-run itineraries and other: 3 Grindelwald Grund via Holenstein➔Aspen (VALLEY_RUN); 21 Grindelwald Grund via Tschuggen➔Aspen (VALLEY_RUN); 22 Grindelwald Grund via Mettlen➔Brandegg (VALLEY_RUN); 36 Wengen (VALLEY_RUN); 36 Bumps (PISTE_COMBINED); 20 Chapf (VALLEY_RUN); 21 Kirche (VALLEY_RUN); 21 Mühlebach (VALLEY_RUN); 22 Stählisboden (VALLEY_RUN); 23 Stepfi (VALLEY_RUN); Skitour Oberläger (ski tour); 3 Lauterbrunnen (VALLEY_RUN). Fun/park/training objects left out."
+}

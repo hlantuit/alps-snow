@@ -1,0 +1,2507 @@
+{
+ "domain": "via-lattea",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://bulletin.digisnow.app/vialattea/it",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.vialattea.it/piste-e-impianti/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.vialattea.it/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 400,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Vialattea incl. Montgenèvre (FR); no figure for the Italian side alone found",
+  "source": "https://www.vialattea.it/",
+  "note": "home page: \"400 chilometri di piste collegate\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "1",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "1",
+   "name": "tris",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "10",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "10",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "2",
+   "name": "§",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "2",
+   "name": "variante",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "3",
+   "name": "bis blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "3",
+   "name": "bis rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "3",
+   "name": "blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "3",
+   "name": "rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "3",
+   "name": "tris",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "3",
+   "name": "variante 4",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "31",
+   "name": "alta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "31",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "32",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "32",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "32",
+   "name": "blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "4",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "4",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "4",
+   "name": "blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "5",
+   "name": "alta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "5",
+   "name": "bassa",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "61",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "62",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "62",
+   "name": "alta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "63",
+   "name": "§",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "67",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "68",
+   "name": "alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "68",
+   "name": "bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "68",
+   "name": "bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "8",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "8",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "8",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "8",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "87",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "87",
+   "name": "bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "9",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "9",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "9",
+   "name": "bis",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Alpina",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Baby dx",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Baby sx",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Baby sx bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Bimbo alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Bimbo bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard Cit Roc",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard Cit Roc var.",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard Garnel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard Golf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard Golf var.",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard N. Nube",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard Principi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Diagonale del Cervo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Jolly",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "KA olimpica §",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "KN olimp. alta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "KN olimp. bassa",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "KN olimp. bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "La Blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "La ciclabile alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "La ciclabile bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Pattemouche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Principi dx",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Principi dx bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Principi sx",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Principi sx bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc 63-la blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. 10-la blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. 62-63",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. 68 alta - Aquila Nera",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. Cervo 3",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. Colonello-Mt. Nube",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. FV Pattemouche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. KN-Aquila Nera",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. Uovo d'Oro",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. Valle Nube Argento",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Standard §",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Standard Baby",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Strada del Cervo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Tappeti Anfiteatro",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Tunnel Garnel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. Baby SX",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. Colonnello",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. Edoardo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sestriere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SESTRIERE, tab Piste)"
+  },
+  {
+   "ref": "11",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "11",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "11",
+   "name": "bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "11",
+   "name": "media",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "11",
+   "name": "tris",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "11",
+   "name": "var Sportinia",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "12",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "12",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "12",
+   "name": "bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "12",
+   "name": "media",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "12",
+   "name": "media bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "12",
+   "name": "media var.",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "13",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "13",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "13",
+   "name": "tris",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "13",
+   "name": "variante",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "14",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "15",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "16",
+   "name": "alta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "16",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "16",
+   "name": "bis nera",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "16",
+   "name": "bis rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "2000",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "2001",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "2002",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "2002",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "25",
+   "name": "nera alta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "25",
+   "name": "nera bassa",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "25",
+   "name": "rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "26",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "27",
+   "name": "alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "27",
+   "name": "bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "29",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "29",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "29",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "29",
+   "name": "tris bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "30",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "3000",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "33",
+   "name": "alta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "33",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "34",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "35",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "35",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "36",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "41",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "42",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "42",
+   "name": "rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "42",
+   "name": "stadio §",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "46",
+   "name": "alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "47",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "48",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "48",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "50",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "50",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "51",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "52",
+   "name": "alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "52",
+   "name": "bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "52",
+   "name": "Stadio §",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "52",
+   "name": "var Baby Rock",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "54",
+   "name": "Cloriond",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard alto",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Broussailles alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Broussailles bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Campetto Clotes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Canale Colo",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Gran Pista alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Gran Pista bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Minisportinia dx",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Minisportinia sx",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Principianti",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Principianti Clotes alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Principianti Clotes bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. Blvd-SC Rio Nero",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. Sportinia alto",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. Sportinia basso",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. tappeto - 11 bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. Avventura",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. Capannina",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. Mollino",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. Olga",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sauze d’Oulx",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SAUZE-D'OULX, tab Piste)"
+  },
+  {
+   "ref": "19",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "19",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "21",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "21",
+   "name": "bassa blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "21",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "21",
+   "name": "media",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "21",
+   "name": "nera",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "21",
+   "name": "rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "70",
+   "name": "alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "70",
+   "name": "bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "70",
+   "name": "bassa bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "70",
+   "name": "media",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "71",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "71",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "71",
+   "name": "bassa blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "71",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "72",
+   "name": "§ stadio",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "72",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "72",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "72",
+   "name": "media",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "74",
+   "name": "§",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "76",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "76",
+   "name": "§",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "78",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "78",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "79",
+   "name": "§ stadio",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "79",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "79",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "79",
+   "name": "media",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "81",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "81",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "82",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "82",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "82",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Area Fun Park",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Baby",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Olimp. alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Olimp. bassa blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Olimp. bassa rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Olimp. media",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Olympic Centre alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Olympic Centre bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Puffi alta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Puffi bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. 21-olimpica",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. Club Med",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. 79 bassa 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. 79 bassa 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Var. Baby",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Sansicario – Cesana",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio SANSICARIO, tab Piste)"
+  },
+  {
+   "ref": "100",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "100",
+   "name": "alta bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "100",
+   "name": "alta tris",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "100",
+   "name": "alta variante",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "100",
+   "name": "bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "100",
+   "name": "bis blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "100",
+   "name": "media",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "100",
+   "name": "nera",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "22",
+   "name": "Debe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "23",
+   "name": "Centrale",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "90",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "90",
+   "name": "bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "90",
+   "name": "bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "90",
+   "name": "media",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "91",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "91",
+   "name": "baby",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "91",
+   "name": "bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "91",
+   "name": "tris",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "91",
+   "name": "var bicere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "92",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "93",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "93",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "93",
+   "name": "bis 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "93",
+   "name": "bis 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "93",
+   "name": "bis 3",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "93",
+   "name": "bis 4",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "93",
+   "name": "tris",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "94",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "95",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "95",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "95",
+   "name": "bassa bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "95",
+   "name": "bassa tris",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "95",
+   "name": "var. Gimont",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "97",
+   "name": "alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "97",
+   "name": "bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "97",
+   "name": "bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "97",
+   "name": "tris",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "98",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "98",
+   "name": "bis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "99",
+   "name": "bis alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "99",
+   "name": "bis bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "99",
+   "name": "blu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "99",
+   "name": "golf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "99",
+   "name": "pistone alta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "99",
+   "name": "pistone bassa",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "99",
+   "name": "tris",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": "99",
+   "name": "tris var.",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Croce Alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Croce Bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Gialla §",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Gialla bis §",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. 100 bis - Gimont",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. 95 bassa - 97",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. 97-95 bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. M. Sagnalonga",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Racc. Serra Granet - 90",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Rientro M. Sagnalonga",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Tappeto Claviere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  },
+  {
+   "ref": null,
+   "name": "Variante scoiattolo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Claviere",
+   "conf": "high",
+   "source": "https://bulletin.digisnow.app/vialattea/it (comprensorio CLAVIERE, tab Piste)"
+  }
+ ],
+ "notes": "Run list of the official live bulletin (Digisnow, embedded in vialattea.it/piste-e-impianti; vialattea.it itself answers 403 to scripted requests, read in a browser), four Italian comprensori: Sestriere (85), Sauze d'Oulx (81), Cesana-Sansicario (49), Cesana-Claviere (59); Montgenèvre left out. Pragelato has no own list (only the Pragelato-Sestriere link). Colour from the skier icon fill (#0000FF blue, #E30613 red, #000000 black). Entries are run pieces: numbers with alta/media/bassa/bis/tris/variante suffixes, plus named \"Racc.\" links, boulevards, school areas (Baby, Principianti, Tappeti) and \"Area Fun Park\" (blue). \"§\" after a name is the bulletin's own mark (meaning not explained; likely race/stadium runs). Ref = leading number, name = rest of the label (null if only a number). The bulletin header shows \"Piste 175\" (meaning unclear: open count or total)."
+}

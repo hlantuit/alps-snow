@@ -1,0 +1,47 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+,red,3565,,,15,red,930,ref,high,match,29430144 92730007 215644718 404789822 1473905641
+,black,2328,,,1,black,2350,ref,high,match,29430466 30099151 404696404 404696405 404696406 404696407 404696408 1236410859
+,red,1883,,,9,red,2290,ref,high,match,29430712 61732909 404709508 404770772 404770777 1152003666
+,red,2150,,,7,red,1440,ref,high,match,29460510 61732910 404709531 404709535
+,blue,4042,,,3,blue,1530,ref,high,match,29461207 29461212 30099044 33450182 215644721 404696403 404696409 404709495 404709530 404709534 404709536 404770774 404770787 404789825 576798596 576798597 808517397 808517398 1239397119 1245374250
+,black,970,,,11,black,2400,ref,high,match,30098796 404770779
+,black,703,,,8,black,790,ref,high,match,30099042
+Geisterbahn,red,392,,,,,,,,not on official source,61732907 764591703
+,blue,854,,,,,,,,unnamed in OSM,61732908
+,black,878,,,16,black,890,ref,high,match,92729995
+Dino Park,blue,445,,,,,,,,not on official source,293643430 1333557922
+,red,210,,,,,,,,unnamed in OSM,404696410 1236410860
+,red,128,,,,,,,,unnamed in OSM,404770770
+,red,227,,,,,,,,unnamed in OSM,404770781
+,red,140,,,,,,,,unnamed in OSM,404770785
+Safari,blue,1182,,,,,,,,not on official source,404770792 764593682 1239426013
+,black,187,,,,,,,,unnamed in OSM,404770795
+,red,454,,,,,,,,unnamed in OSM,404789823 404789824
+,black,703,,,,,,,,unnamed in OSM,481271665
+4c,blue,705,,,,,,,,not on official source,764595412
+4b,blue,689,,,,,,,,not on official source,764595413
+,,,,,2,blue,1830,,high,"official, missing in our data",
+,,,,,4,blue,1600,,high,"official, missing in our data",
+,,,,,5,blue,1330,,high,"official, missing in our data",
+,,,,,6,blue,1010,,high,"official, missing in our data",
+,,,,,10,red,2440,,high,"official, missing in our data",
+,,,,,12,blue,1250,,high,"official, missing in our data",
+,,,,,13,blue,1690,,high,"official, missing in our data",
+,,,,,14,blue,1020,,high,"official, missing in our data",
+,,,,,18,red,2210,,high,"official, missing in our data",
+,,,,,1,black,750,,high,"official, missing in our data",
+,,,,,4,blue,1510,,high,"official, missing in our data",
+,,,,,10,red,650,,high,"official, missing in our data",
+,,,,,11,skiroute,,,high,"official, missing in our data",
+,,,,,12,red,230,,high,"official, missing in our data",
+,,,,,17,red,2390,,high,"official, missing in our data",
+,,,,,17,red,1480,,high,"official, missing in our data",
+,,,,,19,blue,1200,,high,"official, missing in our data",
+,,,,,1,black,730,,high,"official, missing in our data",
+,,,,,1,black,750,,high,"official, missing in our data",
+,,,,,2,blue,1700,,high,"official, missing in our data",
+,,,,,4,blue,1510,,high,"official, missing in our data",
+,,,,,4,blue,750,,high,"official, missing in our data",
+,,,,,5,blue,770,,high,"official, missing in our data",
+,,,,,7,skiroute,,,high,"official, missing in our data",
+,,,,,7,black,920,,high,"official, missing in our data",

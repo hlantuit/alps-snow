@@ -1,0 +1,441 @@
+{
+ "domain": "chamrousse",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": null,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": null,
+  "note": "no km figure found on the resort pages fetched"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": null
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Aiguille",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Liaison Casserousse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Col de Balme",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Crêtes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Gaboureaux",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Variante des Gaboureaux",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Stade de l'Aiguille",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Stade du Col de Balme",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Olympique Dames",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Niverolles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Arolles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Loups et Jardins",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Simond",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Casserousse",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Lacs Robert",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Anthracite",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Soldanelles",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Bascule",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Jallabres",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Variante Jallabres",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Olympique Hommes",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Vallons",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Couloir de Casserousse",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Retour P2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Recoin",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Bachat Bouloud",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Liaison Bachat",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Eterlou",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Croisette",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Lauze",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Montagne de Téo",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Coqs",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Liaison Roche",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Liaison Recoin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Chemin des Demoiselles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Grive",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Traversée du Rat",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Fusée",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Perche",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Variante Perche",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Bérangère",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Piste du lac",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Ours",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Ourson",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  },
+  {
+   "ref": null,
+   "name": "Schuss des Dames",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Roche-Béranger",
+   "conf": "high",
+   "source": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+  }
+ ],
+ "notes": "From the Digisnow live status widget (Alpine Park). Left out: snowpark lines, boardercross, Snow Luge, Woops zone, nordic and ski-touring itineraries."
+}

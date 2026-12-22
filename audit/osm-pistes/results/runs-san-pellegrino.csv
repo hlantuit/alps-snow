@@ -1,0 +1,94 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Nuova Cima Uomo,black,712,,Nuova Cima Uomo,52,black,750.0,name,high,match,106304485 1486373603
+Skiweg Campo - Fassane,blue,680,,Skiweg Campo - Fassane,50,blue,800.0,name,high,match,116535416
+Innamorati,blue,6625,,Innamorati,20,blue,11550.0,name,high,match,129475927 129475935 263220238 440341294 467146769 506372234 553528387 931143943 931143944 931143947
+Lago Cavia,red,2267,,,,,,,,not on official source,145005767
+Del Passo,blue,259,,Del Passo,44,blue,790.0,name,high,match,145005788
+Raccordo Costabella,red,308,,,,,,,,not on official source,145007886
+Cune - Campo,red,1988,,,,,,,,not on official source,145007889
+Fiamme Oro I,black,1390,,Fiamme Oro 1,1,black,1385.0,fuzzy,high,match,145007893
+Gigante - Ciadin,red,20,,,,,,,,not on official source,145007895
+raccordo Cune,blue,515,abandoned,Raccordo - Cune,,blue,3000.0,name,high,match,145007896 199275486 933434536 933434537 933434539 1329143721 1419642839
+Plateau,red,1574,,Plateau,27,red,1700.0,name,high,match,145007897
+Le Fassane,blue,1163,,Le Fassane,47,blue,1600.0,name,high,match,145007898
+Direttissima Le Cune,black,975,,,,,,,,not on official source,145007902
+Saline - Lago Cavia,red,778,,Saline - Lago Cavia,25,red,794.0,name,high,match,145007904 913601363
+Raccordo Ciadin,blue,578,,,,,,,,not on official source,145007905
+Piavac,black,1328,,Piavac,5,black,1300.0,name,high,match,145007907
+Ciafuli,blue,659,,Ciafuli,47a,blue,700.0,name,high,match,145007908
+Fiamme Oro II,red,2029,,Fiamme Oro 1,1,black,1385.0,fuzzy,high,colour differs,145007909
+Zirmes,red,2537,,Zirmes,9,red,3000.0,name,high,match,145007910
+Capanna Margherita,blue,449,,Capanna Margherita,66,blue,450.0,name,high,match,160039477
+Campigol,blue,560,,Campigol,64,blue,590.0,name,high,match,160039478
+Campo Scuola Le Buse,blue,395,,Campo scuola Le Buse,29,blue,271.0,name,high,match,160042351 199118642
+Saline,blue,1069,,Saline,24,blue,1004.0,name,high,match,160043792
+Le Buse - Molino (Rossignol),black,1139,,Le Buse - Molino (Rossignol),30,red,3925.0,name,high,colour differs,198760127
+Variante del Gigio,red,338,,Variante del Gigio,27a,red,358.0,name,high,match,198760129
+Col Margherita - Lago Cavia,red,169,,Col Margherita - Lago Cavia,33,red,2390.0,name,high,match,198760140
+Le Caviette,red,3138,,Le Caviette,42,red,2450.0,name,high,match,198760143 199553743
+Skiweg Laresei,blue,1004,,,,,,,,not on official source,198760145 200908168
+Raccordo Pradazzo - Lago Cavia,blue,864,,,,,,,,not on official source,199070679
+Innamorati,red,2335,,Innamorati,20,blue,11550.0,name,high,colour differs,199070681
+Laresei,red,1675,,Laresei,23,red,1700.0,name,high,match,199070684
+Lasté,red,1677,,Lastè,8,red,1660.0,name,high,match,199275484
+Canalone Tomba,black,285,,Canalone Tomba,2a,black,350.0,name,high,match,199275487
+Monzoni,red,1564,,Monzoni,60,red,1520.0,name,high,match,199276086
+Le Coste A,red,965,,Le Coste A,49a,red,1800.0,name,high,match,199276088
+Zingari,red,1667,,Zingari,21,red,1900.0,name,high,match,199276091
+Del Passo,blue,430,,Del Passo,44,blue,790.0,name,high,match,201014165
+Paradiso,blue,1149,,Paradiso,57,blue,1180.0,name,high,match,393653039
+Campo Scuola Chiesetta,blue,883,,Campo scuola Chiesetta,48,blue,80.0,name,high,match,393653040 913618781
+Raccordo Valbona - Piavac,blue,217,abandoned,,,,,,,not on official source (abandoned in OSM),493450871
+Panoramica (Cyber),red,1450,,,,,,,,not on official source,607978827
+Raccordo Panoramica - Le Buse,blue,669,,,,,,,,not on official source,617939425
+Mediolanum,red,1039,,Mediolanum,3,red,1430.0,name,high,match,654260666
+Skiweg Pozil,blue,479,,Skiweg Pozil,2b,blue,300.0,name,high,match,654260779 933434542
+Aquile Funslope,blue,1050,,Aquile Fun Slope,2e,,950.0,fuzzy,low,match,654261088
+Variante Viezzena,blue,445,,Variante Viezzena,2d,blue,650.0,name,high,match,654261186
+Dolomitica,blue,983,,Dolomitica,49a,blue,800.0,name,high,match,654262613
+Castelir,blue,1602,,Castelir,48,blue,1400.0,name,high,match,654276409
+Fuchiade,blue,1150,,Fuchiade,58,blue,1680.0,name,high,match,664516006
+Panorama,blue,1028,,Panorama,55,blue,1230.0,name,high,match,664516007
+Ciadin,red,1850,,Ciadin,50,red,1900.0,name,high,match,664516008
+Variante Cima Uomo,red,382,,Cima Uomo,51,red,1050.0,name,high,match,664516009
+Costabella,red,968,,Costabella,59,red,1380.0,name,high,match,664516012
+Col Margherita,black,1725,,Col Margherita,40,black,2900.0,name,high,match,664528589
+La Volata,black,2065,,La VolatA,41,black,2400.0,name,high,match,665309523
+Alfa Fischer,red,807,,Alfa Fischer,2c,red,700.0,name,high,match,666499602
+Campo Scuola Valbona,blue,138,,Campo Scuola Valbona,4,blue,180.0,name,high,match,666499603
+Variante Fiamme Oro II,red,350,,Fiamme Oro 1,1,black,1385.0,fuzzy,high,colour differs,904546303
+Cima Uomo,red,1420,,Cima Uomo,51,red,1050.0,name,high,match,913615149
+Variante Ciadin,red,494,,Ciadin,50,red,1900.0,name,high,match,913615150
+Costabella,black,458,,Costabella,59,red,1380.0,name,high,colour differs,913615151
+Matinet,blue,440,,,,,,,,not on official source,913615878
+Campagnola,blue,489,,Campagnola,65,blue,740.0,name,high,match,913616178
+Le Coste A,blue,780,,Le Coste A,49a,red,1800.0,name,high,colour differs,913618783
+Raccordo Pradazzo - Zingari,blue,222,,Raccordo Pradazzo - Zingari,31,blue,480.0,name,high,match,1011504751
+Raccordo Del Passo,blue,275,,Raccordo Del Passo,43,blue,200.0,name,high,match,1050739364
+Malga Pozza,blue,249,,,,,,,,not on official source,1126244317
+Le Coste B,red,900,,Le Coste B,49b,red,1800.0,name,high,match,1153240896
+10,blue,2220,,,,,,,,not on official source,1473407863
+,,,,Fiamme Oro 2,2,red,2290.0,base name,high,"official part, covered by one OSM run",
+,,,,Variante Cima Uomo,51a,red,350.0,base name,high,"official part, covered by one OSM run",
+,,,,Baby Boardercross,6b,blue,300.0,,high,"official, missing in our data",
+,,,,Blanco Funpark,48b,blue,230.0,,high,"official, missing in our data",
+,,,,Blanco Funslope,48a,blue,300.0,,high,"official, missing in our data",
+,,,,Boardercross Lusia,6a,,800.0,,low,"official, missing in our data",
+,,,,Cervo Fun Slope,8,,,,low,"official, missing in our data",
+,,,,Collegamento Laresei,28,blue,2390.0,,high,"official, missing in our data",
+,,,,Direttissima,7,black,770.0,,high,"official, missing in our data",
+,,,,Falcade Funpark,29b,blue,250.0,,high,"official, missing in our data",
+,,,,Falcade X-Cross,22,red,800.0,,high,"official, missing in our data",
+,,,,Falcade X-Cross,22,red,800.0,,high,"official, missing in our data",
+,,,,Fraine,49,blue,850.0,,high,"official, missing in our data",
+,,,,Gigante Funpark,54,red,1900.0,,high,"official, missing in our data",
+,,,,Le Cune,6,red,2120.0,,high,"official, missing in our data",
+,,,,Panoramica,26,red,1769.0,,high,"official, missing in our data",
+,,,,Primi passi Le Buse,29a,blue,100.0,,high,"official, missing in our data",
+,,,,Rabbit Skicross,63,blue,450.0,,high,"official, missing in our data",
+,,,,Raccordo Ciadin - Costabella,53,blue,355.0,,high,"official, missing in our data",
+,,,,Raccordo  Costabella - Ciadin,56,blue,500.0,,high,"official, missing in our data",
+,,,,Raccordo Monzoni,,blue,590.0,,high,"official, missing in our data",
+,,,,Raccordo Zingari - Lago Cavia,31a,red,600.0,,high,"official, missing in our data",
+,,,,Ski Cross Monzoni,61,red,900.0,,high,"official, missing in our data",
+,,,,Valbona - Piavac,,red,3000.0,,high,"official, missing in our data",

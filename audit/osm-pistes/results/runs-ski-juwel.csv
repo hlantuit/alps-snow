@@ -1,0 +1,87 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Schatzberg,red,5300,,Schatzberg Abfahrt,2,red,,name,high,match,26704841 27694538 1185357080 1424461606 1424465523
+6a,blue,1097,,Zwergen Trail,6a,blue,,ref,high,match,38166173 1244509144
+2,red,2105,,Schatzberg Abfahrt,2,red,,ref,high,match,98422318
+1a,red,1052,,Talabfahrt Variante I,1a,red,,ref,high,match,98422321
+6,red,875,,Verbindung Hahnkopf Abfahrt,6,red,,ref,high,match,98422326 98422331
+8,red,785,,Hahnkopf Abfahrt,8,red,,ref,high,match,98422330 98422333
+3,red,689,,Thalerkogel Abfahrt,3,red,,ref,high,match,98422335
+2a,red,633,,Verbindung Thalerkogel,2a,red,,ref,high,match,98422337
+5,red,932,,Verbindung Talabfahrt,5,red,,ref,high,match,98422339 1462578530
+1,red,2267,,Talabfahrt,1,red,,ref,high,match,98422342
+10,red,610,,Gipfel Abfahrt I+II,10,red,,ref,high,match,99613776
+Gipfelabfahrt,red,602,,Gipfel Abfahrt I,9,red,,ref,high,match,99613777
+Gernalmabfahrt,red,1603,,Gernalm Abfahrt,12,red,,ref,high,match,99613778
+11,red,638,,Gipfel Abfahrt II,11,red,,ref,high,match,99613781
+52,blue,2598,,Zu- und Abfahrt Hornlift 2000,52,blue,,ref,high,match,322961662 1473729197
+61,blue,603,,Kohlgrubenlift,61,blue,,ref,high,match,335216714
+49,black,485,,Gmahkopf Abfahrt,49,black,,ref,high,match,419250653
+50,red,490,,Brandegg Abfahrt,50,red,,ref,high,match,419250654
+55a,black,140,,Wiedersberg Abfahrt,55a,black,,ref,high,match,419339250
+41,black,1215,,FIS Abfahrt,41,black,,ref,high,match,419339259
+43,red,1097,,Unterhausalm Abfahrt,43,red,,ref,high,match,419339260
+42,red,1918,,Schoberried Abfahrt,42,red,,ref,high,match,419618912
+13,red,1505,,Wurmegg Abfahrt,13,red,,ref,high,match,419784239
+7,black,355,,Hahnkopf Abfahrt,7,black,,ref,high,match,419784241
+17,red,1157,,Verbindung Markbachjoch,17,red,,ref,high,match,419790696
+18,black,1600,,Verbindung Lanerköpfl,18,black,,ref,high,match,419790697 1577208002
+15,black,2119,,Hochberg Abfahrt,15,black,,ref,high,match,419790698
+Baumgarten,red,4599,skiroute,Skiroute Baumgarten,66,skiroute,,name,high,"official ski route, we count a piste",672526672 980712695 980712696 980712698 1467058052
+Skiroute 68,black,509,skiroute,,,,,,,not on official source (skiroute in OSM),984871803
+1b,red,1065,,Talabfahrt Variante II,1b,red,,ref,high,match,1424461604
+5,red,110,,Verbindung Talabfahrt,5,red,,ref,high,match,1462578511
+Schatzberg,blue,224,,Schatzberg Abfahrt,2,red,,name,high,colour differs,1462578531
+43,blue,209,,,,,,,,not on official source,1473729180
+58,blue,1513,,Abfahrt 2000,58,blue,,ref,high,match,1473729195 1577211011 1577211013 1577211014
+Skiroute 27 Thierbach,red,438,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1552537531
+16,black,680,,Gipfel Abfahrt,16,black,,ref,high,match,1577208003
+53,red,458,,Horn Abfahrt,53,red,,ref,high,match,1577210350
+53a,red,605,,Horn Abfahrt,53a,red,,ref,high,match,1577210351
+,,,,Baumgarten Abfahrt II,57,red,,base name,high,"official part, covered by one OSM run",
+,,,,Baumgarten Abfahrt I,56,red,,base name,high,"official part, covered by one OSM run",
+,,,,Guggwiesenabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Koglmoosabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Riedmann I Abfahrt,,blue,,,high,"official, missing in our data",
+,,,,Riedmann II Abfahrt,,blue,,,high,"official, missing in our data",
+,,,,Schießhüttlabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Stenzerabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Übungslift Niederau,,blue,,,high,"official, missing in our data",
+,,,,Übungslift Tennladen,,blue,,,high,"official, missing in our data",
+,,,,Ungnadenabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Hohlriederalm Abfahrt,4,blue,,,high,"official, missing in our data",
+,,,,Panorama Piste,5a,blue,,,high,"official, missing in our data",
+,,,,Renn- und Trainingscenter,20,black,,,high,"official, missing in our data",
+,,,,Kropfrader Abfahrt I,21,blue,,,high,"official, missing in our data",
+,,,,Mittermoos Abfahrt,23,red,,,high,"official, missing in our data",
+,,,,Hochmuth Schneise,24b,black,,,high,"official, missing in our data",
+,,,,Talabfahrt Tennladen,24,red,,,high,"official, missing in our data",
+,,,,Skiroute Thierbach,27,skiroute,,,high,"official, missing in our data",
+,,,,Ast Abfahrt,44,red,,,high,"official, missing in our data",
+,,,,Familien Abfahrt,46,blue,,,high,"official, missing in our data",
+,,,,Familien Abfahrt,46a,blue,,,high,"official, missing in our data",
+,,,,Skiweg Familien Abfahrt,46b,blue,,,high,"official, missing in our data",
+,,,,Gmah Abfahrt,47a,red,,,high,"official, missing in our data",
+,,,,Inneralpbach Abfahrt,47,red,,,high,"official, missing in our data",
+,,,,Skiweg Kafnerhäuslberg,47b,blue,,,high,"official, missing in our data",
+,,,,Kohlgruben Abfahrt,60,red,,,high,"official, missing in our data",
+,,,,Mulden Abfahrt,62,blue,,,high,"official, missing in our data",
+,,,,Mulden Abfahrt,62b,red,,,high,"official, missing in our data",
+,,,,Skiweg Kohlgrube,62a,blue,,,high,"official, missing in our data",
+,,,,Hornboden Abfahrt,63,blue,,,high,"official, missing in our data",
+,,,,Galtenberg Abfahrt,67a,red,,,high,"official, missing in our data",
+,,,,Pögl Abfahrt,67,red,,,high,"official, missing in our data",
+,,,,Skiroute Steilhang,68,skiroute,,,high,"official, missing in our data",
+,,,,Familien Abfahrt Reitherkogel,71,red,,,high,"official, missing in our data",
+,,,,Brandach Abfahrt,74,blue,,,high,"official, missing in our data",
+,,,,Abfahrt Kramsach,,blue,,,high,"official, missing in our data",
+,,,,Pfarrerfeldabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Märchenwiesen Abfahrt,19,red,,,high,"official, missing in our data",
+,,,,Skiroute Stöck,25,skiroute,,,high,"official, missing in our data",
+,,,,Skiroute Sixtwiese,26,skiroute,,,high,"official, missing in our data",
+,,,,Skiroute Mühltal,28,skiroute,,,high,"official, missing in our data",
+,,,,FIS Abfahrt,41a,black,,,high,"official, missing in our data",
+,,,,Zufahrt Unterhausalm Abfahrt,44a,red,,,high,"official, missing in our data",
+,,,,Horn Abfahrt,54,black,,,high,"official, missing in our data",
+,,,,Wiedersberg Abfahrt,55,black,,,high,"official, missing in our data",
+,,,,Nord Abfahrt,72,red,,,high,"official, missing in our data",
+,,,,Nissel Abfahrt,73,blue,,,high,"official, missing in our data",

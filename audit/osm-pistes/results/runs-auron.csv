@@ -1,0 +1,46 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Colombier,red,1490,,colombier,,red,,name,high,match,30321545
+Colombier,green,568,,colombier,,red,,name,high,colour differs,30321551 1333164247 1333164248
+Baudric,blue,814,,baudric,,blue,,name,high,match,30321554
+Blainon,blue,3128,,blainon,,blue,,name,high,match,148762513 229053853 362101453 1556445613 1556445616
+Câbles,black,673,,câbles,,black,,name,high,match,148762514
+Mélèzes,red,1110,,mélèzes,,red,,name,high,match,148762519
+Olympique,black,1249,,olympique,,black,,name,high,match,148762520
+Stade 2B,red,930,,,,,,,,not on official source,148762522
+Traversée Ubac,blue,893,,traversée ubac,,blue,,name,high,match,148762523
+Traversée Colombier,blue,1244,,traversée colombier,,blue,,name,high,match,148762524
+Baisse,blue,1358,,baisse,,blue,,name,high,match,148810034 148810068
+Champ Roulon,blue,2217,,champ roulon,,blue,,name,high,match,148810043
+Courtils,blue,3178,,courtils,,blue,,name,low,match,148810048 272086483 272098634 272101867
+Familiale,blue,853,,familiale,,blue,,name,high,match,148810050
+Mur du Riounet,black,838,,mur du riounet,,black,,name,high,match,148810057
+Stade,red,360,,,,,,,,not on official source,148810062
+Face,black,1135,,face,,black,,name,low,match,148810064
+La Croix,black,1085,,croix,,black,,name,high,match,148817152
+La Croix,red,1240,,croix,,red,,name,high,match,148817153
+Le Puy,red,2018,,puy,,red,,name,high,match,148817159 330573033 806497896
+Roche Iglière,black,1230,,roche iglière,,black,,name,low,match,148817160
+Gaudissart,blue,4112,,gaudissart,,blue,,name,high,match,229048627 229048628 229048652 1278185601 1278185602
+Nabines,green,874,,nabines,,green,,name,high,match,253597739
+Butières,blue,1190,,butières,,blue,,name,high,match,272086475
+Chalvet,red,1229,,chalvet,,red,,name,high,match,272098629
+Fournet,red,1870,,fournet,,red,,name,high,match,272098630
+Bois Gaston,red,835,,bois gaston,,red,,name,high,match,272098631 1270832093
+Bouchiet,blue,2850,,bouchiet,,blue,,name,high,match,272098632 272101851 272259505 1270832092
+Combe Armand,red,995,,combe armand,,red,,name,high,match,272101858
+La Coupe,red,1043,,coupe,,red,,name,high,match,272101876
+Prés,blue,755,,,,,,,,not on official source,272103783
+Vallons,blue,1667,,vallons,,blue,,name,high,match,272103786 1333164250
+Ciavalet,red,717,,ciavalet,,red,,name,high,match,272105679
+Combe des Abris,black,649,,combe des abris,,black,,name,high,match,272105680
+Lucas,black,587,,lucas,,black,,name,high,match,272105882
+Alpages,blue,1322,,alpages,,blue,,name,high,match,272259504 1278185600
+Fausse Olympique,red,750,,fausse olympique,,red,,name,high,match,272259569
+Riou,blue,799,,riou,,blue,,name,high,match,272268816 357530862 1333164251
+Ubac,blue,483,,ubac,,blue,,name,high,match,272268818
+Riounet,red,2652,,,,,,,,not on official source,334138603 1270832091
+Traversée 2000,blue,1774,,traversée 2000,,blue,,name,high,match,362101454 362108141 1270832094
+Haute Plane,red,1017,,haute plane,,red,,name,high,match,1015028044
+Lieuson,black,338,skiroute,lieuson,,black,,name,high,match,1479290787
+,,,,sous les câbles,,black,,,low,"official, missing in our data",
+,,,,rionnet,,red,,,high,"official, missing in our data",

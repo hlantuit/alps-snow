@@ -1,0 +1,51 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Zufahrt Fernau,blue,1730,,Zufahrt Fernau,17,blue,,name,high,match,28620875 476063680 851944044
+Daunferner,blue,2969,,Daunferner,7,blue,,name,high,match,28620943 28621729 476080415 1316998105 1490177482 1490177483
+Fernauferner,blue,1765,,Fernauferner,14,blue,,name,high,match,28621001
+Falwesuna,blue,1320,,Falwesuna,21,blue,,name,high,match,28871848
+Obere Silberschneid,red,1150,,Obere Silberschneid,19,red,,name,high,match,28872248 566773864
+Eisjoch,blue,1025,,Eisjoch,5,blue,,name,high,match,28872250 476080423 1173386654 1285776195 1582623695
+Schaufelschuss,blue,1104,,Schaufelschuss,4,blue,,name,high,match,28872252 42734204
+Daunfernerschuss,blue,895,,Daunfernerschuss,26,blue,,name,high,match,28872254
+Gamsgarten,red,1439,,Gamsgarten,22,red,,name,high,match,29184414
+Big Family Schuss,blue,600,,Big Family Schuss,23,blue,,name,high,match,29184445 29978146
+Skiroute Wilde Grub'n,red,5610,skiroute-by-name,Wilde Grube,35,skiroute,,ref,high,"official ski route, we count a piste",29184483 29208625 29208711 29380332 200813091 408700703 904819831
+Seeblick,red,165,,Seeblick,1,blue,,name,high,colour differs,29188443
+Untere Silberschneid,red,1305,,Untere Silberschneid,20,red,,name,high,match,29208953 476080425 1490170364 1490170365
+Pfaffenschneid,red,2177,,Pfaffenschneid,16,red,,name,high,match,29235960
+Schartenschuss,red,940,skiroute,Schartenschuss,36,skiroute,,name,high,"official ski route, we count a piste",29236047
+Skiroute Fernau-Mauer,red,2353,skiroute,Fernau Mauer,40,skiroute,,name,high,"official ski route, we count a piste",29380425
+Gaches Eck,red,1080,skiroute,,,,,,,not on official source (skiroute in OSM),29380522
+Skiweg Eisgrat,blue,599,,Skiweg Eisgrat,6,blue,,name,high,match,29380690
+Eisnase,red,350,,,,,,,,not on official source,29422684
+Skiroute Kanonenrohr,red,735,skiroute,Kanonenrohr,39,skiroute,,name,high,"official ski route, we count a piste",29422802
+Skiroute Steile Zunge,red,707,skiroute,Steile Zunge,37,skiroute,,name,high,"official ski route, we count a piste",41756859
+Daunenhang,blue,1183,,Daunenhang,8,blue,,name,high,match,150276157
+Kogelferner,red,1004,,Kogelferner,9,red,,name,high,match,150276158 476080411 1037396960
+Daunhill,black,1442,,Daunhill,27,black,,name,high,match,200813088
+Gaißkarferner Süd,red,38,,Gaiskarferner,12,red,,ref,high,match,200813089
+Skiroute Fernau,black,480,skiroute-by-name,Fernau,34,skiroute,,name,high,"official ski route, we count a piste",237438618 1041796047 1363955136
+Windachferner Süd,red,424,,Windachferner Süd,11,red,,name,high,match,407240426
+Windachferner Nord,red,320,,Windachferner Nord,10,red,,name,high,match,407248382
+Sonnenhang,red,630,,Sonnenhang,13,red,,name,high,match,407273251 476063675
+Grubenschuss,blue,215,,,,,,,,not on official source,407293018
+Skiweg Mutterberg,blue,558,,Skiweg Mutterberg,28,blue,,name,high,match,408695289 408695290 462751119 462751120 904819833 904819834 1576685537
+Skiweg Murmele,blue,613,,Skiweg Murmele,24,blue,,name,high,match,431834923
+Skiweg Daunferner,red,315,,,,,,,,not on official source,431836697
+Skiroute Fernau,black,2329,skiroute-by-name,Fernau,34,skiroute,,name,high,"official ski route, we count a piste",448339717 448339720 448339722
+Tunnel Schiweg/Zufahrt Fernau,black,80,,,,,,,,not on official source,466354531
+Bödele Schuss,blue,770,,Bödele Schuss,18,blue,,name,high,match,476063673
+Sonnenhang,blue,65,,Sonnenhang,13,red,,name,high,colour differs,476063679
+Eisjochferner,blue,23,,Seeblick,1,blue,,ref,high,match,476080429
+Gaiskarferner,red,1284,,Gaiskarferner,12,red,,name,high,match,572154993 1173386655 1335037975
+Kitz,blue,223,,,,,,,,not on official source,759976749
+Big Family Slopestyle,blue,164,,,,,,,,not on official source,759976754
+Skiroute Bildstöckljoch,red,560,skiroute-by-name,Bildstöckljoch,38,skiroute,,name,high,"official ski route, we count a piste",771082304
+Skiroute Wilde Grub'n,red,285,skiroute-by-name,Wilde Grube,35,skiroute,,ref,high,"official ski route, we count a piste",792183363
+14 Wilde Grub'n,red,240,,,,,,,,not on official source,792183364
+Fernauschuss,blue,940,,Fernauschuss,15,blue,,name,high,match,861301329
+Seeblick,blue,1357,,Seeblick,1,blue,,name,high,match,862760019 1285776189 1285776190 1285776191
+Eisjochzunge,red,313,,Steilhang,2,red,,ref,high,match,1206007031
+Rotadl,red,120,,Rotadl,29,red,,name,high,match,1285776188
+Süd-Ost-Tangente,blue,408,,Süd-Ost Tangente,25,blue,,name,high,match,1576684257
+Seeschuss,blue,788,,Seeschuss,3,blue,,name,high,match,1576684994

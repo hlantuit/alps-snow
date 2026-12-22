@@ -1,0 +1,22 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+La Charrière,green,329,,La Charrière,,green,,name,high,match,47121232
+La Mulinière,green,293,,La Mulinière,,green,,name,high,match,47121233
+L'Ortet,blue,845,,L'Ortet,,blue,,name,high,match,47121287 47121625 93244765 891682697 1366026617 1488699805
+L'Eterlou,green,569,,L'Eterlou,,green,,name,high,match,47121630 1366026598 1366026599 1367884251
+Léon,blue,968,,Léon,,blue,,name,high,match,93257612 1488699790
+La Fournache,red,1280,,La Fournache,,red,,name,high,match,93257614 93257616 93257625 1488699796 1488699797
+L'Armoise,blue,2222,,L'Armoise,,blue,,name,high,match,93257615 93257624 1367884258 1488699799 1488699800 1488699801
+La Stella,red,1494,,La Stella,,red,,name,high,match,93257617
+Les Cotes,green,1272,,Les Cotes,,green,,name,high,match,93257619 93257623 93257752 93258761 462312730 1366026666 1366026667 1367884257
+La Roche,black,1153,,La Roche,,black,,name,high,match,93257621
+Plan Sec,red,634,,Plan Sec,,red,,name,high,match,93257622
+La Choulliére,red,1400,,La Choulliére,,red,,name,high,match,93258760 253047017
+Les Sétives,red,850,,Les Sétives,,red,,name,high,match,93258762 93258763 1366026647 1366026648
+Le Paerot,blue,1135,,Le Paerot,,blue,,name,high,match,93259756 112052072
+Les Balmes,black,3350,,Les Balmes,,black,,name,high,match,93260811 112056099 151875465
+La Toutoune,blue,515,,La Toutoune,,blue,,name,high,match,151877100 151877104 151877111 151877112
+Le Col,black,604,,Le Col,,black,,name,high,match,162945877 1551198310
+Chamois,blue,950,,Chamois,,blue,,name,high,match,332371823 332371827 1488699791 1488699792 1551198309
+,,,,Le Jeu,,green,,,high,"official, missing in our data",
+,,,,Bellecote,,red,,,high,"official, missing in our data",
+,,,,La Cochette,,red,,,high,"official, missing in our data",

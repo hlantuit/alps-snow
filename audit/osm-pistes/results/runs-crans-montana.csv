@@ -1,0 +1,84 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Merignou,blue,649,,Mérignou,7,blue,,name,high,match,29906609
+Kandahar,black,3913,,Kandahar,19,black,,name,high,match,29920240
+Verdets,blue,744,,Verdets,4c,blue,,name,high,match,29984993
+Cabane de Bois,blue,1810,,Cabane de bois,15a,blue,,name,high,match,31956456
+Barmaz,red,675,,Barmaz,17,blue,,name,high,colour differs,39320749 473310434
+25 Ploumachit superieure,red,990,,,,,,,,not on official source,52469382
+25 Prabaron superiereure,red,658,,,,,,,,not on official source,52469385
+23 Aminona superieure,red,154,,Aminona,23,red,,ref,high,match,52469391
+Petit Mont Bonvin,blue,718,,,,,,,,not on official source,52469393 263982626 263982627
+Route de Plumachit,red,350,,Ploumachit,26,red,,fuzzy,high,match,81021099
+Route des Mayens,red,3250,,,,,,,,not on official source,82461712 480724019 480724020
+T2,red,358,,T2,8b,red,,name,high,match,105070938 394930679 470386062 977870200
+Chetseron,black,907,,Chetseron,2,black,,name,high,match,144276101
+Zabona,red,468,,Zabona,10,red,,name,high,match,144276840
+Tonossi,red,1229,,Tonossi,18,red,,name,high,match,152002997
+Ancienne Nationale,red,1023,,Ancienne Nationale,14,red,,name,high,match,152005056
+Col du Pochet,black,1747,,Col du pochet,11,black,,name,high,match,198176940 263070225
+Dérupe,black,719,,Dérupe,24d,black,,name,high,match,198176942
+Chetseron,red,799,,Chetseron,2,red,,name,high,match,198735181
+Colorado,red,335,,,,,,,,not on official source,198735183
+23 Aminona intermediare,red,1817,,Aminona,23,red,,ref,high,match,201900440
+Brigitte,red,1412,,Brigitte inférieure,15,blue,,fuzzy,high,colour differs,205760112
+La Noire,black,592,,,,,,,,not on official source,206829483
+Piste Nationale,red,3005,,Nationale supérieure,12,red,,fuzzy,high,match,208126913
+Les Planches,blue,1212,,Les Planches,2b,blue,,name,high,match,209836586 446536932
+Merbé,red,2352,,Merbé supérieure,3,red,,fuzzy,high,match,214297633
+Marmottes,red,1377,,Marmottes,12a,red,,name,high,match,214359870
+Chemin de Probon,black,207,,,,,,,,not on official source,234351432
+Dahu,blue,2174,,Dahu,24,blue,,name,high,match,263072066
+Taules,red,222,,Les Taules,24b,red,,name,high,match,263072076
+Chetseron,blue,790,,Chetseron,2,blue,,name,high,match,265252541
+Ski Club,red,322,,Ski Club,8a,red,,name,high,match,394930678 470386061
+Route de la Combe de Duez,blue,575,,,,,,,,not on official source,395871131
+Charly,red,488,,Charly,13,red,,name,high,match,403286555
+Les Caves,red,838,,Les Caves,14a,black,,name,high,colour differs,403291852
+Chemin de Montana,red,1399,,Chemin de Montana,4f,red,,name,high,match,446536933 977843490
+Boulevard,blue,1275,,Boulevard,1,blue,,name,high,match,462136141
+Chemin des Jeep,red,615,,,,,,,,not on official source,464508341
+Chemin des Amoureux,red,630,,Chemin des Amoureux,2a,red,,name,high,match,470278460
+Chemin des Dames,blue,932,,Chemin des dames,4b,blue,,name,high,match,470376136
+Cry d'Er,red,962,,Cry d'Er supérieure,4,red,,fuzzy,high,match,470376137
+Skivideo,red,165,,,,,,,,not on official source,470377955
+Bellalui,red,1525,,Bellalui,8,red,,name,high,match,470386064
+Zabona,red,210,,Zabona,10,red,,name,high,match,471953158
+Mont Lachaux,black,424,,Mont-Lachaux,6,black,,name,high,match,471962113
+Mont Lachaux,red,575,,Mont-Lachaux,6,red,,name,high,match,471962116
+Mont Lachaux,black,750,,Mont-Lachaux,6,black,,name,high,match,471962120
+Pas du Loup,red,987,,Pas du loup,5,red,,name,high,match,471962121
+Gina,black,598,,Gina,16,black,,name,high,match,473309162
+Le Geiger,red,234,,Le Geiger,15c,red,,name,high,match,473309163
+Le Plat,blue,1570,,Le Plat,18a,blue,,name,high,match,480017320
+La Tsa,blue,1444,,La Tsa,22,blue,,name,high,match,480019069
+La Rouge,red,1185,,,,,,,,not on official source,480709970
+21,red,430,,Le Lac,21,red,,ref,high,match,823271048
+,,,,Merbé inférieure,3,red,,base name,high,"official part, covered by one OSM run",
+,,,,Cry d'Er inférieure,4,red,,base name,high,"official part, covered by one OSM run",
+,,,,Itinéraire Zabona,9,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Nationale 2,12b,black,,base name,high,"official part, covered by one OSM run",
+,,,,Brigitte supérieure,15,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Chemin des Jeeps inférieure,4a,red,,,high,"official, missing in our data",
+,,,,Chemin des Jeeps supérieure,4a,red,,,high,"official, missing in our data",
+,,,,Kodak,4d,red,,,high,"official, missing in our data",
+,,,,Traverse de Corbyre,4e,red,,,high,"official, missing in our data",
+,,,,Etoile-Marolires,6,red,,,high,"official, missing in our data",
+,,,,Mont-Lachaux Slalom,6a,black,,,high,"official, missing in our data",
+,,,,Nationale inférieure (stade),12,red,,,high,"official, missing in our data",
+,,,,Les Gouilles,15,red,,,high,"official, missing in our data",
+,,,,Brigitte Mayen à Cina retour barzettes,15,red,,,high,"official, missing in our data",
+,,,,Les Bosses,24e,skiroute,,,high,"official, missing in our data",
+,,,,Toula Noire,24c,black,,,high,"official, missing in our data",
+,,,,Toula Rouge supérieure,24a,red,,,high,"official, missing in our data",
+,,,,Toula Rouge inférieure,24a,red,,,high,"official, missing in our data",
+,,,,Kandahar - Le Creux de la Boverèche,19,blue,,,high,"official, missing in our data",
+,,,,B2,23a,skiroute,,,high,"official, missing in our data",
+,,,,Prabaron,25,skiroute,,,high,"official, missing in our data",
+,,,,Colombire,27,red,,,high,"official, missing in our data",
+,,,,Tsampis,23c,skiroute,,,high,"official, missing in our data",
+,,,,Arbiche,23b,skiroute,,,high,"official, missing in our data",
+,,,,Nationale intermédiaire,12,red,,,high,"official, missing in our data",
+,,,,Itinéraire de la Tièche,22b,skiroute,,,high,"official, missing in our data",
+,,,,Traverse de Corbyre,4e,red,,,high,"official, missing in our data",
+,,,,Petit Bonvin,22a,blue,,,high,"official, missing in our data",
+,,,,Bovèrèche,15b,red,,,high,"official, missing in our data",

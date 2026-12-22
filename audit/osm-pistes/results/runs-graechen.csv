@@ -1,0 +1,18 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+,red,3194,,,,,,,,unnamed in OSM,116235270 302965151 482094350 482094351 1019954135 1019954136 1019954137 1019954138 1019954141 1019954142 1448241004 1448241005
+,red,2527,,,,,,,,unnamed in OSM,255403576
+,blue,2323,,,,,,,,unnamed in OSM,302965134 302965163 482094347 482094354 482094357 482094362 482094363 751003268 1019792775 1019957789 1019957792 1019957794 1019957795 1019957796 1448233471
+,red,1653,,,,,,,,unnamed in OSM,482094353 482094355 482094359 791858677 791858681 1019792777 1019792778 1127487814 1127487815
+,black,962,,,,,,,,unnamed in OSM,482094358
+Family Funslope,blue,479,,,,,,,,not on official source,1019792779 1019792780
+,,,,Seetalhorn-Stafel,1,red,,,high,"official, missing in our data",
+,,,,Paradiesli-Bärgji,5,skiroute,,,high,"official, missing in our data",
+,,,,Härdera,11,blue,,,high,"official, missing in our data",
+,,,,Stafel-Hannigalp,2,red,,,high,"official, missing in our data",
+,,,,Paradiesli,6,blue,,,high,"official, missing in our data",
+,,,,Furggen-Stafel,12,red,,,high,"official, missing in our data",
+,,,,Hannigalp-Grächen,3,red,,,high,"official, missing in our data",
+,,,,kl. Furggen-Waldtola,7,red,,,high,"official, missing in our data",
+,,,,Seetalhorn-Durlochhorn-Plattja,17,red,,,high,"official, missing in our data",
+,,,,Hannigalp-Paradiesli,4,red,,,high,"official, missing in our data",
+,,,,Furggen-Hannigalp,9,red,,,high,"official, missing in our data",

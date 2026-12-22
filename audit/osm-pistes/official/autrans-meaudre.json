@@ -1,0 +1,375 @@
+{
+ "domain": "autrans-meaudre",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.vercors-experience.com/ski-autrans-meaudre-alpin-la-sure-le-chatelard.html",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": null,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": null,
+  "note": "no km figure found"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": null
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Espace Débutant - Alisier",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Espace Débutant - Baby",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Espace Débutant - Fardolat",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Espace Débutant - Jardin enfants ESF",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Espace Débutant - Route Molière depuis GB 2",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Espace Débutant - Tunnel",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Route de la Molière",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Marmottons",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Morticot depuis TK Crêtes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Morticot depuis TK Mortier",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Stade",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Anémone depuis TK Crêtes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Anémone depuis TS La Quoi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Chatelans depuis la Quoi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "La Quoi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Scialet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Chevreuil",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Chevreuil accès intermédiaire",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Autrans – La Sure",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Ecole écureuil",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Ecole petit chatelard",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Espace Débutant - Crocus",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Espace Débutant - Gentiane",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Espace Débutant - Narcisses",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Jardin enfants ESF",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Les petits Loups Bas",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Les petits Loups Haut",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Chevreuil",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Ecureuil",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Gélinotte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Blanchot",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Chamois bas",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Chamois haut",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Gélinotte",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Ours",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Itinéraire du Cerf",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Méaudre – Le Chatelard",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  }
+ ],
+ "notes": "From the Lumiplan bulletin (alpine blocks only). Several entries are sections of one run (\"Anémone depuis TK Crêtes\" / \"depuis TS La Quoi\", \"Morticot depuis ...\", \"Chamois bas/haut\", \"Les petits Loups Bas/Haut\") and many are beginner zones (\"Espace Débutant - ...\"). \"Itinéraire du Cerf\" is yellow in the bulletin: recorded as skiroute."
+}

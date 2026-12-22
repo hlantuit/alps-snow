@@ -1,0 +1,90 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Guy Perillat,blue,3228,,Guy Perillat,,blue,,name,high,match,30239948 1131183005
+La Noire,black,1634,,La Noire,,black,,name,high,match,30239949
+Coeur du Village,blue,865,,Coeur du Village,,blue,,name,high,match,30240766 30240772 30242761
+Champ Bleu,green,242,,Champ Bleu,,green,,name,high,match,30240771
+Le Merle,blue,1277,,Le Merle,,blue,,name,high,match,30242905 30242906
+Le Loup,red,885,,Le Loup,,red,,name,high,match,30243724
+Le Dahu,blue,2137,,Le Dahu,,blue,,name,high,match,30243726 258666845 495924775 495924776
+Le Mur Edgar,black,430,,Le Mur Edgar,,black,,name,high,match,30243729
+Stade,red,777,,Stade,,red,,name,high,match,30243737 460403015
+Combe des Juments,red,1718,,Combe des Juments,,red,,name,high,match,30244327 30244330
+L'Aiguille,red,1715,,L'Aiguille,,red,,name,high,match,30244338 30244347 30246223
+Les Mélèzes,red,1152,,Les Mélèzes,,red,,name,high,match,30245440
+Les Joux,blue,1075,,Les Joux,,blue,,name,high,match,30245447 30821413 32013932 32013933
+Fernuy,red,2000,,Fernuy,,red,,name,high,match,30246225
+Lapiaz,black,1512,,Lapiaz,,black,,name,high,match,30246227 30246549 1546814337 1556363386
+Blanchot,red,1498,,Blanchot,,red,,name,high,match,30247603 30247607 568730720
+Bergerie,blue,1449,,Bergerie,,blue,,name,high,match,30247604 568730722
+Crintiaux,red,1280,,Crintiaux,,red,,name,high,match,30247606
+Choucas,black,498,,Choucas,,black,,name,high,match,30247609
+Balme,blue,2709,,Balme,,blue,,name,high,match,30247617 568731616
+Torchere,red,1034,,Torchere,,red,,name,high,match,30247623
+Vraille,black,1920,,Vraille,,black,,name,high,match,30247627
+Régine Cavagnoud,red,2413,,Régine Cavagnoud,,red,,name,high,match,30249569
+Le Tétras,black,1148,,Le Tétras,,black,,name,high,match,30249669
+L'Envers,blue,2664,,L'Envers,,blue,,name,high,match,30821517 32013930 32013931
+Le Neve,red,905,,Le Neve,,red,,name,high,match,30821522
+Myrtilles,red,717,,Myrtilles,,red,,name,high,match,30821788
+La Motte,blue,2873,,La Motte,,blue,,name,high,match,30821887
+Bois,red,805,,Bois,,red,,name,high,match,30909790
+Myosotis,blue,698,,Myosotis,,blue,,name,high,match,30909791
+Marmotte,blue,663,,Marmotte,,blue,,name,high,match,30910289 1080470949
+Grand Montagne,blue,1899,,Grand Montagne,,blue,,name,high,match,30910295
+Edelweiss,red,885,,Edelweiss,,red,,name,high,match,30910296
+Coverie,blue,2810,,Coverie,,blue,,name,high,match,30910644
+Vrailles,red,638,,Vrailles,,red,,name,high,match,30910645
+Polailles,blue,398,,Polailles,,blue,,name,high,match,30910648
+Girolles,blue,878,,Girolles,,blue,,name,high,match,30910651
+Armoises,blue,1033,,Armoises,,blue,,name,high,match,30910652
+Fouine,blue,955,,Fouine,,blue,,name,high,match,30910656
+Sorbiers Rouge,red,654,,Sorbiers Rouge,,red,,name,high,match,30910658
+Ancolie,red,433,,Ancolie,,red,,name,high,match,30910659
+Les Prises,blue,3869,,Les Prises,,blue,,name,high,match,30910720
+Plan,blue,1118,,Plan,,blue,,name,high,match,30953198 460418597 1450078426 1450078427
+Juments 2000,blue,809,,Juments 2000,,blue,,name,high,match,30959198
+Le Mur Jaune,red,430,,Le Mur Jaune,,red,,name,high,match,258666843
+Le Plateau,green,975,,Le Plateau,,green,,name,high,match,258666847
+Les Aiglons,blue,564,,Les Aiglons,,blue,,name,high,match,258666848
+Les Laquais,blue,575,,Les Laquais,,blue,,name,high,match,258666850
+Gentianes,blue,1563,,Gentianes,,blue,,name,high,match,258666855
+Jeannot,red,520,,Jeannot,,red,,name,high,match,258666866
+Framboises,blue,365,,Framboises,,blue,,name,high,match,258666875
+Genets,green,270,,Genets,,green,,name,high,match,258666878
+Veratres,red,349,,Veratres,,red,,name,high,match,258666884
+Mur du Bossonnet,red,390,,Mur du Bossonnet,,red,,name,high,match,460418592
+Le Bossonnet,blue,357,,Le Bossonnet,,blue,,name,high,match,460418593
+Le Nant,green,234,,Le Nant,,green,,name,high,match,460418596
+Etrivaz,green,519,,Etrivaz,,green,,name,high,match,551080075
+Var,blue,2759,,Var,,blue,,name,high,match,551081026
+Boarder Cross,red,388,,,,,,,,not on official source,551643221
+Joubarbes,black,384,,Joubarbes,,black,,name,high,match,551645772
+Eterlou,black,375,,Eterlou,,black,,name,high,match,551645773
+Bolets,blue,599,,Bolets,,blue,,name,high,match,568728397
+Lachat,red,1569,,Lachat,,red,,name,high,match,568731620
+Botion,red,1045,,Botion,,red,,name,high,match,568731622
+Roualle,red,1114,,Roualle,,red,,name,high,match,568731850 1494098273
+,,,,Le Merle variante,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Bergerie Variante,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Gentianes,,green,,base name,high,"official part, covered by one OSM run",
+,,,,Dahu,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Louveteau,,green,,,high,"official, missing in our data",
+,,,,P'tit Bossonnet,,green,,,high,"official, missing in our data",
+,,,,Candide Thovex,,black,,,high,"official, missing in our data",
+,,,,Baby Flocon,,green,,,high,"official, missing in our data",
+,,,,Etoile des Neiges,,green,,,high,"official, missing in our data",
+,,,,La Source,,green,,,high,"official, missing in our data",
+,,,,Riffroids,,green,,,high,"official, missing in our data",
+,,,,Mur à Jules,,black,,,high,"official, missing in our data",
+,,,,U'Fredy,,green,,,high,"official, missing in our data",
+,,,,Perce-Neige,,green,,,high,"official, missing in our data",
+,,,,Crocus,,blue,,,high,"official, missing in our data",
+,,,,Croix-Fry,,blue,,,high,"official, missing in our data",
+,,,,Andran,,red,,,high,"official, missing in our data",
+,,,,Papillons,,green,,,high,"official, missing in our data",
+,,,,Liaison Grand Chamois,,blue,,,high,"official, missing in our data",
+,,,,Sorbiers Bleu,,blue,,,high,"official, missing in our data",
+,,,,Airelles,,red,,,high,"official, missing in our data",
+,,,,Ephemere,,red,,,high,"official, missing in our data",
+,,,,Ephémère,,red,,,high,"official, missing in our data",
+,,,,Genepi,,red,,,high,"official, missing in our data",

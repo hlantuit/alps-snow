@@ -1,0 +1,236 @@
+{
+ "domain": "steinplatte",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 42,
+  "green": null,
+  "blue": 20,
+  "red": 20,
+  "black": 2,
+  "skiroute": 3,
+  "scope": "whole domain (Steinplatte + Winklmoosalm)",
+  "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html",
+  "note": "42 km of pistes plus 3 km marked ski routes (skiroutes not in the 42)"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Parkplatz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "2",
+   "name": "Stallenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "3",
+   "name": "Kammerkör",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "4",
+   "name": "Kammerkör",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "5",
+   "name": "Kammerkör",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "6",
+   "name": "Lärchenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "7",
+   "name": "Südhang",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "8",
+   "name": "Nordhang",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "9",
+   "name": "Steinberg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "9A",
+   "name": "Steinberg Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "11",
+   "name": "Alte Rennstrecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "12",
+   "name": "Möseralm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "13",
+   "name": "Rennstrecke",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "14",
+   "name": "Schwarzlofer",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "15",
+   "name": "Jägerhäusl",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "16",
+   "name": "Hausergraben",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "17",
+   "name": "Roßalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "19",
+   "name": "Scheibelberg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "20",
+   "name": "Kurvenlift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "8",
+   "name": "Skiroute Nordhang",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "10",
+   "name": "Grünboden",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "18",
+   "name": "Skiweg Schwarzlofer",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  },
+  {
+   "ref": "21",
+   "name": "Skiroute Seegatterl",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.steinplatte.tirol/de/pistenstatus-highlights.html"
+  }
+ ],
+ "notes": "Text list on the official piste status page (names, numbers, difficulty; no lengths). Ref 8 appears twice: Nordhang (black piste) and Skiroute Nordhang (ski route). Winklmoosalm/Seegatterl runs (14-19, 21) included in the same list."
+}

@@ -1,0 +1,572 @@
+{
+ "domain": "st-moritz",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.mountains.ch/en/winter/skiing",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": null,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Corviglia only: 155 km (42 blue, 79 red, 34 black), 35 runs; no Corvatsch figure found on an official page",
+  "source": "https://www.mountains.ch/en/winter/skiing",
+  "note": "total left null because Corvatsch-Furtschellas km not found on mountains.ch / corvatsch-diavolezza.ch"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "16",
+   "name": "Grischa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "34",
+   "name": "Skilift Run",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "18",
+   "name": "Fuorcla Grischa",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "19",
+   "name": "Glüna",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20",
+   "name": "Chüderas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "31",
+   "name": "Chamanna",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Pizzin",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Princess",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "24",
+   "name": "Selin",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29",
+   "name": "Talabfahrt Suvretta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "03",
+   "name": "Lanigiro",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Olympia",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "08",
+   "name": "Akademiker",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "26",
+   "name": "Cristolais-Samedan",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "09",
+   "name": "Muntanella",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "07",
+   "name": "Alpina",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Marmotta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "04",
+   "name": "Corviglia Run",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "02",
+   "name": "Swing",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "01",
+   "name": "Paradiso",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13a",
+   "name": "Runzöl",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "35",
+   "name": "Pêsch Run",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Schlattain",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23",
+   "name": "Zöllner",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22",
+   "name": "Mezzauna",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Saluver (Talabfahrt)",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Champion",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27",
+   "name": "Talabfahrt St.Moritz Dorf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "28",
+   "name": "Talabfahrt St.Moritz Bad",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "05",
+   "name": "FIS",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "06",
+   "name": "Standard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Thomas Run",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13b",
+   "name": "Runzöl",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corviglia",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=41&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "05",
+   "name": "Hahnensee",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "04",
+   "name": "Giand' Alva",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "03",
+   "name": "Roseg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "01",
+   "name": "Standard",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "06",
+   "name": "Mandra",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "07",
+   "name": "Arlas",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "02",
+   "name": "Fuorcla",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "01a",
+   "name": "Dürrenast",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "08",
+   "name": "Lejins",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "09",
+   "name": "Surlej",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10a",
+   "name": "Chastelets",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10b",
+   "name": "Chastelets unten",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10c",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Crap Nair",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Curtinella Run",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20a",
+   "name": "Alte Muntanella",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20",
+   "name": "Muntanella",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Ravulaunas",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "19",
+   "name": "Furtschellas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "19a",
+   "name": "Furtschellas unten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "18",
+   "name": "Curtinella unten",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Rabgiusa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Valtellina",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Chüderun",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23",
+   "name": "Prasüra",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22",
+   "name": "Grialetsch",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Corvatsch – Furtschellas",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=42&tab=map-wi&lang=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. Two infosnow maps: Corviglia (id 41) and Corvatsch (id 42). Corviglia official: 35 runs, 155 km = 42 blue / 79 red / 34 black."
+}

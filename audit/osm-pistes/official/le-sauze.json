@@ -1,0 +1,41 @@
+{
+ "domain": "le-sauze",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.sauze.com/decouvrez/domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sauze&lang=fr&isSoir=false",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 65,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.sauze.com/decouvrez/domaine-skiable/",
+  "note": null
+ },
+ "official_counts": {
+  "green": 6,
+  "blue": 9,
+  "red": 17,
+  "black": 4,
+  "skiroute": null,
+  "source": "https://www.sauze.com/decouvrez/domaine-skiable/"
+ },
+ "runs": [],
+ "notes": "36 runs, 18 lifts (resort page). Lumiplan bulletin summary lists 35 runs (5 green / 9 / 17 / 4)."
+}

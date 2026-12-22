@@ -1,0 +1,307 @@
+{
+ "domain": "montclar",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "pdf-text",
+ "sources": [
+  {
+   "url": "https://www.montclar.com/ski/plan-des-pistes/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf",
+   "kind": "pdf_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://app.infonet-online.fr/pdf/montclar.pdf",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 55,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Montclar + Ubaye sides)",
+  "source": "https://www.montclar.com/ski/plan-des-pistes/",
+  "note": "\"55 km de pistes\""
+ },
+ "official_counts": {
+  "green": 4,
+  "blue": 13,
+  "red": 11,
+  "black": 5,
+  "skiroute": null,
+  "source": "https://www.montclar.com/ski/plan-des-pistes/"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "vallon du loup",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Ubaye",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "sagnes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Ubaye",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "cabane",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Ubaye",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "lac",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Versant Ubaye",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "dôme",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Versant Ubaye",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "rhododendrons",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Versant Ubaye",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "dalles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Versant Ubaye",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf",
+   "note": "listed as \"non damée\" in the freeride sector of the daily bulletin"
+  },
+  {
+   "ref": null,
+   "name": "mur sud",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Versant Ubaye",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "fort",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Versant Ubaye",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf",
+   "note": "listed as \"non damée\" in the freeride sector of the daily bulletin"
+  },
+  {
+   "ref": null,
+   "name": "barrière",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "la combe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "chemin de la chau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Gabelle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "belvédère",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "pré la selle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Maisonnette",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "chemin des Marmottes",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "brèche Express",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "marmottes",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "low",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf",
+   "note": "lower part of chemin des Marmottes? separate label lower down"
+  },
+  {
+   "ref": null,
+   "name": "la resquillade",
+   "colour": "green",
+   "length_m": 4500,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf",
+   "note": "new 4.5 km green; map says works end December 2027"
+  },
+  {
+   "ref": null,
+   "name": "graves",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "vallons",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "font claire",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "low",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf",
+   "note": "label split in two words (\"font\" / \"claire\") along one red line"
+  },
+  {
+   "ref": null,
+   "name": "font la souche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "galisson",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  },
+  {
+   "ref": null,
+   "name": "ubac",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf",
+   "note": "listed as \"non damée\" in the freeride sector of the daily bulletin"
+  },
+  {
+   "ref": null,
+   "name": "Blanche Serre Ponçon",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf",
+   "note": "listed as \"non damée\" in the freeride sector of the daily bulletin"
+  },
+  {
+   "ref": null,
+   "name": "la coulée",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Versant Montclar",
+   "conf": "high",
+   "source": "https://www.montclar.com/wp-content/uploads/2026/12/plan_ski_2026.pdf"
+  }
+ ],
+ "notes": "Names and colours from the 2026-27 map PDF text layer (label colour: green 008d36, blue 00a9e8, red be1622, black 1d1d1b), checked on a render. The daily bulletin (infonet PDF) lists some names the map lacks or spells differently: \"Itinéraire débutant\", \"Mur sud bis\" (non damée), \"Jardin d'enfant\". Mur sud, dôme, sagnes, belvédère, rhododendrons are labelled more than once on the map (one run each here). Fun Zone, luge and snowshoe items left out."
+}

@@ -1,0 +1,665 @@
+{
+ "domain": "gstaad",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.gstaad.ch/en/winter/experience-enjoy/skiing-snowboarding",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 200,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Gstaad holiday region incl. Glacier 3000, Wasserngrat, Videmanette, Lauenen, Gsteig",
+  "source": "https://www.gstaad.ch/en/winter/experience-enjoy/skiing-snowboarding",
+  "note": "'over 200 kilometres of slopes'"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "04",
+   "name": "Chalberweid",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "02",
+   "name": "Parwengesattel-Lengebrand",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "03",
+   "name": "Parwengesattel-Lengebrand",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "05",
+   "name": "Parwengesattel-Chalberweid",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "08",
+   "name": "Ostgrat-Lengebrand {Rinderberg Ronda}",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Ostgrat West",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "06",
+   "name": "Chälen",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Rinderberg-Eggweid",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "07",
+   "name": "Ostgrat",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Birrmoos",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "09",
+   "name": "Talabfahrt Zweisimmen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rinderberg – Zweisimmen",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Büelti-Oeschseite",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Chübeli-Oeschseite",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20",
+   "name": "Parwengesattel-Chaltebrunne",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Parwengesattel-Chaltebrunne (Verbindungspiste)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22",
+   "name": "Saanerslochgrat-Chaltebrunne (Verbindungspiste)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Chübeli",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Saanerslochgrat-Chübeli-Saanenwald",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "24",
+   "name": "Saanerslochgrat-Saanenwald",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "26",
+   "name": "Hornberg-Lochstafel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27",
+   "name": "Hühnerspiel-Lochstafel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "28",
+   "name": "Hühnerspiel-Hornberg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29",
+   "name": "Hornfluh-Hornberg-Saanenwald",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "31",
+   "name": "Horneggli-Saanenwald",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "32",
+   "name": "Talabfahrt Schönried",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "33",
+   "name": "Horevorschess-Schönried",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "34",
+   "name": "Horneggli-Schönried",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "35",
+   "name": "Horevorschess",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "36",
+   "name": "Hornfluh-Gfell-Läger",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "37",
+   "name": "Horneggli-Läger",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38",
+   "name": "Horneggli-Schönried",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "39",
+   "name": "Läger",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47",
+   "name": "Horneggli Verbingungspiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "55",
+   "name": "Talabfahrt Wasserngrat-Bissen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wasserngrat",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "56",
+   "name": "Tiger Run",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Wasserngrat",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "57",
+   "name": "Talabfahrt Wasserngrat-Bissen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wasserngrat",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "58",
+   "name": "Trainingspiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wasserngrat",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "68",
+   "name": "Neue Matte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Wispile",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "67",
+   "name": "Zückerli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Wispile",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "62",
+   "name": "Rütti-Gstaad",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Wispile",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "61",
+   "name": "Bodme-Rütti Bergstation",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wispile",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "63",
+   "name": "Wispile-Bodme",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wispile",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "64",
+   "name": "Wispile-Bodme",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Wispile",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "65",
+   "name": "Stand-Wispile",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Wispile",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "70",
+   "name": "Talabfahrt Eggli-Gstaad",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "73",
+   "name": "Eggli-Schopfen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "76",
+   "name": "Eggli-Saanen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "46",
+   "name": "Stand-Eggli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "74",
+   "name": "Lätzi Rossfälli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "75",
+   "name": "Stand-Fang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "77",
+   "name": "Schopfen-Fäng (Verbindungspiste)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "80",
+   "name": "Skiweg Chalberhöni",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "79",
+   "name": "Stand-Chalberhöni",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "81",
+   "name": "Stand-Chalberhöni",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "82",
+   "name": "Les Gouilles-Chalberhöni",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "83",
+   "name": "Les Gouilles-Chalberhöni",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "89",
+   "name": "La Verra",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rougemont – La Videmanette",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "86",
+   "name": "Les Romonts",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rougemont – La Videmanette",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "85",
+   "name": "Charles-Louis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rougemont – La Videmanette",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "87",
+   "name": "Les Gouilles-Rougemont",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rougemont – La Videmanette",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "84",
+   "name": "Videmanette-Les Gouilles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rougemont – La Videmanette",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "88",
+   "name": "Videmanette-Les Gouilles",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rougemont – La Videmanette",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23",
+   "name": "Talabfahrt Saanenmöser",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30",
+   "name": "Hornberg-Lochstafel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Lochstafel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Saanerslochgrat – Hornberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "90",
+   "name": "Lauenen Blau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lauenen / Gsteig",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "92",
+   "name": "Lauenen Rot",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lauenen / Gsteig",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "91",
+   "name": "Gsteig Blau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lauenen / Gsteig",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "93",
+   "name": "Gsteig Rot",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lauenen / Gsteig",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "01",
+   "name": "Piste 1",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=39&tab=map-wi&lang=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. One infosnow map (id 39) for the whole region. Glacier 3000 (refs 100-115) dropped: 100 Reusch; 102 Olden Slope; 101 Martisberg; 112 Red Run; 110 Scex Rouge; 109 Retour Scex Rouge; 108 Dôme; 103 Croisée - Dôme; 104 Dôme - Tsanfleuron; 105 Tsanfleuron; 106 Quille; 107 Yeti; 113 Martisberg part.1; 114a Black Wall; 114b Black Wall part.2; 115 Pierres-Pointes Itinerary; 111 Scex Rouge - Croisée. Kept but tagged by sector (inferred from the numbering) so the comparison can filter: Wasserngrat 55-58, Rougemont-Videmanette 84-89, Lauenen/Gsteig 90-93 may lie outside our three sectors. '01 Piste 1' could not be placed. No Rellerli runs on the map."
+}

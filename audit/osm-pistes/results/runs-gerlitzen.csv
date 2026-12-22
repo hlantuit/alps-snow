@@ -1,0 +1,55 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+1762,blue,358,,,,,,,,not on official source,30361081 1587206560
+Neugarten Hobbyrennstrecke 12,red,1404,,Neugarten Speed Abfahrt,12,red,2100,ref,high,match,31915561
+Gipfelabfahrt 1,red,1155,,Gipfelabfahrt,1,red,3100,ref,high,match,31915565
+Pacheiner Familienabfahrt 8,red,958,,Pacheiner Familienabfahrt,8,red,1600,ref,high,match,31915575
+Gegentalerabfahrt 9,black,380,,Gegendtalerabfahrt,9,black,1600,ref,high,match,31915577
+Kanonenrohrabfahrt 14,red,1142,,Kanonenrohrabfahrt,14,red,3100,ref,high,match,31915579
+Klösterleabfahrt I,red,2080,,Klösterleabfahrt I,16,red,3200,name,high,match,31915583 215099878 1169100351
+Klösterleabfahrt II,red,1868,,Klösterleabfahrt II,13,red,3000,name,high,match,31915588
+Wörthersee Familienabfahrt 17,blue,1144,,Wörthersee Familienabfahrt,17,blue,1700,ref,high,match,31915590
+Feuerbergabfahrt 20,red,612,,Feuerbergabfahrt,20,red,1300,ref,high,match,31915594
+Lodron Beginners Area 26,blue,230,,Lodron Beginners Area,26,blue,300,ref,high,match,31915595
+Finsterbach Naturschneeabfahrt 21,red,790,,Finsterbach- Naturschneeabfahrt,21,red,1200,ref,high,match,31915597
+27a,blue,180,,Sonnenlift Übungsabfahrten,27a,blue,300,ref,high,match,31915603
+Sonnearenaabfahrt 4,red,704,,Sonnenarenaabfahrt,4,red,1200,ref,high,match,31915608
+Neugarten Speed Abfahrt 11,red,1317,,Neugarten Hobbyrennstrecke,11,red,2100,ref,high,match,32006661
+5,blue,429,,,,,,,,not on official source,69132082
+6 Walderlebnis Umfahrung Kanzelhöhe,blue,947,,Walderlebnis Umfahrung Kanzelhöhe,6,blue,1800,name,high,match,238160602
+15a,blue,547,,Umfahrung Steilhang Klösterle West A,15a,blue,550,ref,high,match,333033394
+25b,blue,150,,Klösterle Übungsabfahrten,25b,blue,250,ref,high,match,333058415
+Moserabfahrt 5a,blue,320,,Moserabfahrt,5a,blue,600,ref,high,match,333063461
+Birkenhofabfahrt 24,red,1123,,Birkenhofabfahrt,24,red,1900,ref,high,match,627608022
+Alpenroseabfahrt 28b,blue,835,,Alpenroseabfahrt,28,blue,1200,fuzzy,high,match,674550227
+19 Ossiacher See Abfahrt,red,794,,Ossiacher See Abfahrt,19,red,1400,name,high,match,674550228
+Panoramaabfahrt 2,black,1064,,Panoramaabfahrt,2,black,3000,ref,high,match,674749893
+Talabfahrt Bodensdorf Skiroute 29,black,2175,skiroute,Talabfahrt Bodensdorf,29,skiroute,9000,ref,high,"official ski route, we count a piste",713709629
+15b,blue,455,,Umfahrung Steilhang Klösterle West B,15b,blue,450,ref,high,match,759805545
+25a,blue,65,,Klösterle Übungsabfahrten,25a,blue,250,ref,high,match,759838157
+22a Finsterbach Direttissima,red,360,,Finsterbach Direttissima,22a,red,900,name,high,match,1011882299
+Wörtherseeabfahrt 18,red,164,,Wörtherseeabfahrt,18,red,1600,ref,high,match,1011882300
+Pacheinerabfahrt 7,black,719,,Pacheinerabfahrt,7,black,1500,ref,high,match,1011882304
+Neugartenabfahrt 10,red,1364,,Neugartenabfahrt,10,red,2000,ref,high,match,1011882305
+Pöllingerabfahrt 3,red,542,,Pöllingerabfahrt,3,red,650,ref,high,match,1347925061
+22b Turmabfahrt,black,738,,Turmabfahrt,22b,black,900,name,high,match,1426374369
+23 Schönfeldabfahrt,red,1132,,Schönfeldabfahrt,23,red,3300,name,high,match,1426374370
+Skiroute 33 Verbindungsweg,blue,3225,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1426374371 1426374372
+Skiroute,blue,79,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1426375596
+27b,blue,217,,Kanzelhöheabfahrt,27b,blue,650,ref,high,match,1426375597
+6 Walderlebnis Umfahrung Kanzelhöhe,unknown,54,no-difficulty,Walderlebnis Umfahrung Kanzelhöhe,6,blue,1800,name,high,colour differs,1426375599
+6 Walderlebnis Umfahrung Kanzelhöhe,blue,125,,Walderlebnis Umfahrung Kanzelhöhe,6,blue,1800,name,high,match,1426375600
+5b Rennstrecke,blue,319,,Rennstrecke,5b,blue,600,name,high,match,1426376128
+Skiroute Verbindungsweg,blue,335,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1426390165
+Skiroute 32 Skiweg Pöllingerbahn-Pacheinerlift,blue,545,skiroute-by-name,Skiweg Pöllingerbahn - Pacheinerlift,32,skiroute,500,fuzzy,high,"official ski route, we count a piste",1426390166
+31 Skiroute Stifterboden,black,1283,skiroute-by-name,Stifterboden Skiroute,31,skiroute,1200,name,high,"official ski route, we count a piste",1426390168
+Skiroute 30 Rock'n'Roll,black,1249,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1426390169
+28a,blue,620,,,,,,,,not on official source,1587205536
+Gegentalerabfahrt 9;Skiroute 32 Skiweg Pöllingerbahn-Pacheinerlift,blue,134,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1587205537
+Skiroute 32 zur Kammerhütte,blue,40,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1587206561
+Pacheiner Familienabfahrt 8;Skiroute 32 zur Kammerhütte,blue,144,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1587206562
+Skiweg,blue,233,,,,,,,,not on official source,1587206563
+Skiweg,blue,30,,,,,,,,not on official source,1587207239
+25,blue,74,,,,,,,,not on official source,1587207250
+,,,,Klösterle West Abfahrt,15,red,3600,,high,"official, missing in our data",
+,,,,Rock`n`Roll,30,skiroute,1400,,high,"official, missing in our data",
+,,,,Verbindungsweg Wörthersee 6er-Family-Jet - Pöllingersiedlung - Mittelstation,33,skiroute,2400,,high,"official, missing in our data",

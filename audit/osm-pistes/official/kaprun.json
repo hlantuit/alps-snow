@@ -1,0 +1,338 @@
+{
+ "domain": "kaprun",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.kitzsteinhorn.at/de/winter/informationen/pistenplan-oeffnungszeiten",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.kitzsteinhorn.at/de/winter/maiskogel-ski-board",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Alpincenterpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "1a",
+   "name": "Magnetköpflpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "Gletscherseepiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "3a",
+   "name": "Schmiedingerpiste 1",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "3b",
+   "name": "Schmiedingerpiste 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "4a",
+   "name": "Gletscherpiste 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "4b",
+   "name": "Gletscherpiste 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "4c",
+   "name": "Gletscherpiste 3",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "5a",
+   "name": "Maurerpiste 1",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "low",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "not on the official status page today (only in Intermaps feed)"
+  },
+  {
+   "ref": "5b",
+   "name": "Maurerpiste 2",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "low",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "not on the official status page today (only in Intermaps feed)"
+  },
+  {
+   "ref": "7",
+   "name": "Schmiedingerschwung",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "8a",
+   "name": "Sonnenkarpiste 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "low",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "not on the official status page today (only in Intermaps feed)"
+  },
+  {
+   "ref": "8b",
+   "name": "Sonnenkarpiste 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "9",
+   "name": "Nordkarpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "low",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "not on the official status page today (only in Intermaps feed)"
+  },
+  {
+   "ref": "10",
+   "name": "Rettenwandpiste 1",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Langwiedpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Kristallpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Krefelderpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "X1",
+   "name": "ICE AGE",
+   "colour": "freeride",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "listed as Freeride Route on the official status page (Intermaps: Ski routes)"
+  },
+  {
+   "ref": "X2",
+   "name": "WEST SIDE STORY",
+   "colour": "freeride",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "listed as Freeride Route on the official status page (Intermaps: Ski routes)"
+  },
+  {
+   "ref": "X3",
+   "name": "LEFT WING",
+   "colour": "freeride",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "listed as Freeride Route on the official status page (Intermaps: Ski routes)"
+  },
+  {
+   "ref": "X4",
+   "name": "JUMP RUN",
+   "colour": "freeride",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "listed as Freeride Route on the official status page (Intermaps: Ski routes)"
+  },
+  {
+   "ref": "X5",
+   "name": "PIPE LINE",
+   "colour": "freeride",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "listed as Freeride Route on the official status page (Intermaps: Ski routes)"
+  },
+  {
+   "ref": "6",
+   "name": "Easy Run",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Black Mamba",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "30",
+   "name": "Schermer Steilhang",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Maiskogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "31",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Maiskogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "32",
+   "name": "Sauloch - Trainingspiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Maiskogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "33",
+   "name": "Schaufelberg Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Maiskogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "34",
+   "name": "Übungspiste Maisi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Maiskogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Schneehasenpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  },
+  {
+   "ref": "40",
+   "name": "Lechnerbergpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kaprun village",
+   "conf": "low",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en",
+   "note": "not on the official status page today (only in Intermaps feed)"
+  },
+  {
+   "ref": "10a",
+   "name": "Rettenwandpiste 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kitzsteinhorn",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/kitzsteinhorn/data?lang=en"
+  }
+ ],
+ "notes": "Names/refs on the official status page (Kitzsteinhorn + Maiskogel sections); difficulty taken from the Kitzsteinhorn Intermaps feed (status page shows it only as icons). Feed has no lengths. X1-X5 are freeride routes (Ice Age, Westside Story, Left Wing, Jump Run, Pipe Line) -> freeride. Ski-touring routes left out. 5a/5b Maurerpiste, 8a Sonnenkarpiste 1, 9 Nordkarpiste, 40 Lechnerbergpiste are in the feed but not on the status page (possibly not operated now) -> conf low. Only published km found: Maiskogel 20 Pistenkilometer; no Kitzsteinhorn total found on pages read, so official_km left null."
+}

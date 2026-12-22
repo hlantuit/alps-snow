@@ -1,0 +1,143 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Vallons,blue,3055,,VALLONS,,blue,,name,high,match,18139632 1347125077 1347125078 1347125079
+Balme,red,1043,,BALME,,red,,name,high,match,19735035
+Col des Lacs,blue,2708,,COL DES LACS,,blue,,name,high,match,31743734 32147654 1222840639 1353403872
+Blanchons,blue,1712,,BLANCHONS,,blue,,name,high,match,31743735 1443781236
+Lievre,blue,1364,,LIEVRE,,blue,,name,high,match,32147627 1484290484
+Chalets,blue,913,,CHALETS,,blue,,name,high,match,32147639 1257910603
+Escargot,green,1157,,ESCARGOT,,green,,name,high,match,32147642 723505217
+Plan de la Combe,blue,602,,PLAN DE LA COMBE,,blue,,name,high,match,32147656 247867987
+Marmotte Bas,blue,2948,,MARMOTTE BAS,,blue,,name,high,match,32147658 723390744
+Bellard,blue,1288,no-difficulty,BELLARD,,blue,,name,high,match,32147659 250725381 1353403888
+Les Cretes du Foehn,blue,1140,,LES CRETES DU FOEHN,,blue,,name,high,match,32147667 760122505 1228056981
+Le Soleil,blue,2549,,LE SOLEIL,,blue,,name,high,match,32147668 250558740 250559025 1029890524 1029890525
+Marmottes,blue,1514,,LES MARMOTTES,,blue,,name,high,match,32147671 247813323 1356845104
+Combe Balme,blue,1754,,COMBE BALME,,blue,,name,high,match,32147687
+Claforay,green,1300,,CLAFORAY,,green,,name,high,match,32147689
+Pierre Aigue,green,1510,,PIERRE AIGUE,,green,,name,high,match,32147690
+Vachers,green,1240,,VACHERS,,green,,name,high,match,32147694 1346419926
+Bobby,green,195,no-difficulty,BOBBY,,green,,name,high,match,32147697 1220327855 1227328182
+Plan de la Guerre,green,609,,PLAN DE LA GUERRE,,green,,name,high,match,32147698 247985800 789296703
+Mollard,green,85,no-difficulty,MOLLARD,,green,,name,high,match,105067779 105067795 1260607659 1260607660 1260607661
+Choucas,green,398,,CHOUCAS,,green,,name,high,match,105067787 1220327859
+Granges,red,654,,GRANGES,,red,,name,high,match,105067792 1491282353
+Beurre,green,1247,,BEURRE,,green,,name,high,match,105067811 1485109533
+Les Ravieres,blue,1012,,LES RAVIERES,,blue,,name,high,match,105223241 251410744 325712362 753137928 1222840641 1483847981
+Le Marolay,blue,1327,,LE MAROLAY,,blue,,name,high,match,105223247 1491282347
+Stephane Laurence,red,1145,,STEPHANE LAURENCE,,red,,name,high,match,105223257
+La Petite Verdette,green,473,,LA PETITE VERDETTE,,green,,name,high,match,105367542 723505213 1222840640 1227736743 1491282349
+Rocher,black,972,,ROCHER,,black,,name,high,match,105367545 723512389
+Myrtilles,blue,1555,,MYRTILLES,,blue,,name,high,match,105367551 760238309
+Tufs,red,849,,TUFS,,red,,name,high,match,105367558
+Perrons Haut,black,1200,,PERRONS HAUT,,black,,name,high,match,247805713 660956202
+Bartavelle,black,1068,,BARTAVELLE,,black,,name,high,match,247811404 1353403890
+Renard,green,1219,,RENARD,,green,,name,high,match,247851807 313840551
+Chamois,blue,855,,CHAMOIS,,blue,,name,high,match,247867988 1220485509 1353403877
+Comborciere,blue,1265,,COMBORCIERE,,blue,,name,high,match,248005054 1228053949
+La Cote du Bois,red,895,,LA COTE DU BOIS,,red,,name,high,match,248014426 723390745
+Le Chaput,red,1020,,LE CHAPUT,,red,,name,high,match,248018246 248095775
+Lac,blue,1714,,LAC,,blue,,name,high,match,248091595 248095774 719000670
+Villarine,red,1805,,VILLARINE,,red,,name,high,match,248093757 762964739
+Les Retenues,blue,355,,LES RETENUES,,blue,,name,high,match,248105690
+Cabris,green,237,,CABRIS,,green,,name,high,match,248115837 659557901
+Sapins,red,510,skiroute,SAPINS,,red,,name,high,match,249419337
+Escargot,blue,365,,ESCARGOT,,blue,,name,high,match,249419338
+La Chavonnerie,red,1999,,LA CHAVONNERIE,,red,,name,high,match,249419339 249419341
+Lauze,red,969,,LAUZE,,red,,name,high,match,249419340 723507751 723688196 1220246490 1220246491
+Stade J-P Augert,red,960,,STADE J-P AUGERT,,red,,name,high,match,249419942
+Combe Abbesse,blue,1404,,COMBE ABBESSE,,blue,,name,high,match,429921752
+Lait,blue,2125,,LAIT,,blue,,name,high,match,531660017
+Edelweiss,red,1102,,EDELWEISS,,red,,name,high,match,531660019
+Grande Vadrouille,blue,3087,,GRANDE VADROUILLE BAS,,blue,,fuzzy,high,match,554515215 1220485506 1483857542 1491337450
+Chardon Haut,black,995,,CHARDON HAUT,,black,,name,high,match,554515216
+Grands Lutins,green,188,,GRANDS LUTINS,,green,,name,high,match,560775068 723777298
+Petits Lutins,green,72,,PETITS LUTINS,,green,,name,high,match,560775069
+Envers,red,685,,ENVERS,,red,,name,high,match,576691804 1353403874 1491337449
+Panoramique,blue,4640,,PANORAMIQUE BAS,,blue,,fuzzy,high,match,718496735
+La Grande Verdette,red,1299,,LA GRANDE VERDETTE,,red,,name,high,match,723390743 723505214
+La Musique,green,440,no-difficulty,LA MUSIQUE,,green,,name,high,match,723505215 1219816771 1491282350
+Louis Buisson,red,1685,,LOUIS BUISSON,,red,,name,high,match,723507748 1550992754
+Grand Truc,red,1845,,GRAND TRUC,,red,,name,high,match,723507749 723507750
+Les Deux Croix,blue,800,,LES DEUX CROIX,,blue,,name,high,match,723508666
+Ouillon 2,blue,1509,,OUILLON 2,,blue,,name,high,match,723511883 1219816765
+Longe Combe,blue,2490,abandoned,LONGE COMBE,,blue,,name,high,match,723511884 1016973284 1219816767 1237898876 1353403873 1353403889
+Aiguille,red,872,,AIGUILLE,,red,,name,high,match,723511886
+Baiko,green,292,,BAIKO,,green,,name,high,match,723688187
+J-N Augert Bas,black,625,,J-N AUGERT BAS,,black,,name,high,match,723688188
+Frite,red,1338,,FRITE BAS,,red,,fuzzy,high,match,723688191 1491337448
+Familles,blue,505,,FAMILLES,,blue,,name,high,match,723688192
+Jardins,green,575,,JARDINS,,green,,name,high,match,723688194 723730143 723730144 1353403887 1482181808 1482181809 1482181810 1483764761 1483764762
+Tortue,blue,1233,,TORTUE,,blue,,name,high,match,723719821
+Combe,red,1300,,COMBE BAS,,red,,fuzzy,high,match,723730146 1483847980
+Stade Slalom,red,849,,STADE DE SLALOM,,red,,name,high,match,723777299
+Va Doucement,red,734,,VA DOUCEMENT,,red,,name,high,match,723777301
+Culbute,red,708,,CULBUTE,,red,,name,high,match,723777302
+Saut,blue,715,,SAUT,,blue,,name,high,match,723777305
+Jonquilles,black,734,skiroute,JONQUILLES,,black,,name,high,match,723777307
+Petite Vadrouille,blue,919,,PETITE VADROUILLE,,blue,,name,high,match,723777309
+Marguerites,blue,580,,MARGUERITES,,blue,,name,high,match,723777310
+Col de Bellard,red,1003,,COL DE BELLARD,,red,,name,high,match,723789588
+Liaison Bellard,blue,622,,LIAISON BELLARD,,blue,,name,high,match,723789589
+Liaison Techette,blue,1034,,LIAISON TECHETTE,,blue,,name,high,match,723789590
+Techette,blue,1475,,TECHETTE,,blue,,name,high,match,723789591 723789592
+Grand Creux,blue,1093,,GRAND CREUX,,blue,,name,high,match,723789593
+Bouyans,blue,2883,,BOUYANS,,blue,,name,high,match,723789594
+Plan Fin,blue,505,,PLAN FIN,,blue,,name,high,match,723789596 723789601
+Les Conches,red,434,,LES CONCHES,,red,,name,high,match,723789598
+Liaison Coin,blue,390,abandoned,Liaison Coin,,blue,,name,high,match,723789600
+Ormet Inferieur B,blue,958,,ORMET INFERIEUR B,,blue,,name,high,match,723789602 1444002070
+Tarchan,black,320,,TARCHAN,,black,,name,high,match,723789603
+L'Ormet Rouge,red,1120,,L'ormet rouge,,red,,name,high,match,723789604 1133915937
+La Pierre,blue,509,,LA PIERRE,,blue,,name,high,match,723789605
+Epinette,green,645,,EPINETTE,,green,,name,high,match,723789606
+Ourson,green,95,,OURSON,,green,,name,high,match,723789608
+Mur du Foehn,red,379,,MUR DU FOEHN,,red,,name,high,match,760122506
+Etendard,black,795,,ETENDARD,,black,,name,high,match,1016197435
+Couloir,black,553,skiroute,COULOIR,,black,,name,high,match,1026093871 1547331547
+Chardon Bas,red,690,,CHARDON BAS,,red,,name,high,match,1026093877
+Apollon,red,535,,APOLLON,,red,,name,high,match,1026093879 1026093880
+La Culaz,red,559,,LA CULAZ,,red,,name,high,match,1026093885
+Super G,red,829,,SUPER G,,red,,name,high,match,1026161918
+Bleuets,blue,725,,BLEUETS,,blue,,name,high,match,1220327860 1260607656
+Boulevards,green,3880,,BOULEVARDS BAS,,green,,fuzzy,high,match,1220327870 1346417555 1485109535
+Le Coq,red,1095,,LE COQ,,red,,name,high,match,1228042490
+Mur,black,567,,MUR,,black,,name,high,match,1228042492 1260607653
+Stade du Coq,red,329,,STADE DU COQ,,red,,name,high,match,1228053950
+Petit Pre,blue,373,,PETIT PRE,,blue,,name,high,match,1237282407
+Snowpark,red,395,,,,,,,,not on official source,1237288093
+Kl,blue,328,,KL,,blue,,name,high,match,1237288095
+Perdrix,black,980,,PERDRIX,,black,,name,high,match,1239046607
+Coq,blue,488,,COQ,,blue,,name,high,match,1267724216
+La Fleche,red,415,,LA FLECHE,,red,,name,high,match,1267726908
+P'tit Loup,green,894,,P'TIT LOUP,,green,,name,high,match,1353403875 1491337451
+Bleue,blue,920,,BLEUE,,blue,,name,high,match,1353403878
+J-N Augert Haut,black,595,,J-N AUGERT HAUT,,black,,name,high,match,1353403881 1353403882
+Vallee Perdue,black,1764,,VALLEE PERDUE,,black,,name,high,match,1356844357
+Racourts,blue,3343,,RACOURTS,,blue,,name,high,match,1420736222
+Les 3 Louveteaux,blue,1659,,LES 3 LOUVETEAUX,,blue,,name,high,match,1483855735
+Pirouette,blue,1038,,PIROUETTE,,blue,,name,high,match,1483857543 1483857545 1484286563 1484290488
+Milouch',green,334,,MILOUCH',,green,,name,high,match,1484290483
+Les Gorges,red,555,,LES GORGES,,red,,name,high,match,1491282346
+Le Petit Coin,blue,327,,LE PETIT COIN,,blue,,name,high,match,1491282348
+Piste a Pat,red,160,,PISTE A PAT,,red,,name,high,match,1491282351
+Les Trios,black,662,skiroute,LES TRIOS,,black,,name,high,match,1491282352
+Ouillon 1,red,600,,OUILLON 1,,red,,name,high,match,1532022300
+Bellard,red,528,,BELLARD,,red,,name,high,match,1532022301
+Piste Verte,blue,594,,PISTE VERTE,,blue,,name,high,match,
+,,,,GRANDE VADROUILLE HAUT,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,CHAMOIS,,red,,base name,high,"official part, covered by one OSM run",
+,,,,COMBE HAUT,,red,,base name,high,"official part, covered by one OSM run",
+,,,,FRITE HAUT,,red,,base name,high,"official part, covered by one OSM run",
+,,,,CHALETS,,red,,base name,high,"official part, covered by one OSM run",
+,,,,MARMOTTE,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,RENARD,,red,,base name,high,"official part, covered by one OSM run",
+,,,,BOULEVARDS HAUT,,green,,base name,high,"official part, covered by one OSM run",
+,,,,MARMOTTES,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,PANORAMIQUE HAUT,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,STADE SLALOM,,red,,base name,high,"official part, covered by one OSM run",
+,,,,ESPACE DEBUTANT DES ETOILES,,green,,,high,"official, missing in our data",
+,,,,JARDINS D'ENFANTS ESF,,green,,,high,"official, missing in our data",
+,,,,ESPACE DEBUTANT SJA,,green,,,high,"official, missing in our data",
+,,,,BOARDERCROSS LA TOUSSUIRE,,blue,,,high,"official, missing in our data",
+,,,,PERRONS FREERIDE,,black,,,high,"official, missing in our data",
+,,,,COMBE DU COIN,,blue,,,high,"official, missing in our data",

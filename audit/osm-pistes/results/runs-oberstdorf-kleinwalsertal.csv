@@ -1,0 +1,126 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Olympia-Abfahrt,black,2085,,,,,,,,not on official source,23332471 33398573
+Hahnenköpfle-Abfahrt (untere Sektion),red,667,,Hahnenköpfle-Abfahrt (untere Sektion),IF2b,red,1200,name,high,match,23332472 183161250
+Stieralp-Piste,red,619,,Stieralp-Piste,5,red,,name,high,match,23538189
+Schlappold-Abfahrt,red,1695,,Schlappold-Abfahrt,2,,,name,low,match,29289032 550057682
+Faistenoy-Abfahrt,red,1655,,Faistenoy-Abfahrt,1,red,,name,high,match,29289033 30423506 550057685 550057688 550057692
+Fellhorn-Steilhang,black,569,,Fellhorn-Steilhang,2a,,,name,low,match,29289035
+2-Länder-Piste,red,615,,2-Länder-Piste,12,red,,name,high,match,29289041 30423505 148095863
+Walsergund-Piste,blue,690,,Walsergund-Piste,11,blue,,name,high,match,29289042
+Möser-Piste,red,885,,Möser-Piste,8,red,,name,high,match,29289044
+Standard-Piste,red,755,,Standard-Piste,13,red,,name,high,match,29289045
+Zwerenalp-Piste,blue,1067,,Zwerenalp-Piste,14,blue,,name,high,match,29289046
+Talabfahrt Kanzelwand,red,3628,,Kanzelwand Talabfahrt,15,red,,name,high,match,29289047
+Lifttrasse,red,369,,Lifttrasse,6a,red,,name,high,match,29289051
+Heubichl-Piste,red,1167,,Heubichl-Piste,7,red,,name,high,match,29289053 476941836
+Kessler-Hang,blue,435,,Kessler-Hang,16,blue,,name,high,match,29881368 1578522811
+Walsergund-Piste,blue,1104,,Walsergund-Piste,11,blue,,name,high,match,29881373
+Schäfalp-Abfahrt (oben),blue,79,,,,,,,,not on official source,30101452
+Ski-Gleitweg Küren,blue,2455,,Ski-Gleitweg Küren,IF6,blue,2700,name,high,match,30101513
+Route Buckelpiste Zweiländer,black,470,,Buckelpiste Zweiländerbahn,e,black,,ref,high,match,30423503
+Katzenkopf-Piste,red,445,,Katzenkopf-Piste,9,red,,name,high,match,30423504
+Branntwein-Piste,black,712,,Branntwein-Piste,6,black,,name,high,match,30423507
+Gipfelmulde,blue,960,,Gipfelmulde,2,blue,,name,high,match,30928397
+Lifttrasse,red,670,,Lifttrasse,6a,red,,name,high,match,30928415
+Nebelhorn-Gipfelskiweg,red,598,,Nebelhorn-Gipfelskiweg,1a,red,,name,high,match,30928503
+Sonnengehren,black,685,,Sonngehren,5,black,,ref,high,match,30928591 33404075 33404719
+Skiweg Zaferna Heuberg,blue,539,,,,,,,,not on official source,33240199
+Walmendingerhorn Abfahrt,red,1408,,Walmendingerhorn-Abfahrt,W1a,red,1700,name,high,match,33240827 118924827 118924828 305154519 305154520
+Route Lüchlemulde,red,1194,,Route Lüchlemulde,W3c,skiroute,2200,name,high,"official ski route, we count a piste",33241023
+Route Steilhang,black,235,,Route Steilhang,W3b,skiroute,350,name,high,"official ski route, we count a piste",33241135
+Muttelberg Abfahrt,red,1090,,Muttelberg-Abfahrt,W3,red,1200,name,high,match,33241519 128595458
+Route Muttelberg,black,493,,Muttelberg-Abfahrt,W3,red,1200,name,high,colour differs,33241589
+Doppelsessellift Abfahrt,red,769,,Doppelsessellift-Abfahrt,W2,red,940,name,high,match,33241746
+Talabfahrt Walmendingerhorn,red,2780,,Walmendingerhorn-Abfahrt,W1a,red,1700,name,high,match,33242096 324538599
+Parsenn-Abfahrt,blue,1490,,Parsenn-Abfahrt,H1,blue,3600,name,high,match,33242978
+Sonnenhang Piste,blue,480,,Sonnenhang-Piste,H2,blue,600,name,high,match,33243002
+Schöntal Piste,red,194,,Schöntal-Piste,H6,blue,900,name,high,colour differs,33243195
+Söllis Hoem-Run,blue,602,,Söllis Home-Run,7b,blue,,ref,high,match,33243709
+Schrattenwang,blue,743,,Schrattenwang,3a,blue,,name,high,match,33243914 327987427
+Drückeberger,blue,450,,Drückeberger,2a,blue,,name,high,match,33244008
+Söllereck,blue,2177,,Familienabfahrt,1,blue,,ref,high,match,33244201 33244295 33244322 33244380 328466619 1462589771 1585940010 1585940012
+Ochsenhöfle,blue,325,,Ochsenhöfle,4a,blue,,name,high,match,33244242
+Slalomhang,red,350,,Slalomhang,4b,red,,name,high,match,33244276
+Panoramahang,red,644,,Panoramahang,2b,red,,name,high,match,33244352 144546154
+Höllwies,red,1250,,Höllenritt,6,red,,ref,high,match,33244506 52102841 52102844 1462589772
+Ideallift-Abfahrt,blue,552,,Ideallift-Abfahrt,18,blue,,name,high,match,33400105 33400143 33400175
+Funpark Crystal Ground,red,277,,,,,,,,not on official source,33400358
+Schwandlift-Piste,blue,1094,,Schwandlift-Piste,17,red,,name,high,colour differs,33400847 33400855 33400865 1578355127
+Schwandlift-Piste,red,187,,Schwandlift-Piste,17,red,,name,high,match,33400912
+Schwandlift-Piste,red,330,,Schwandlift-Piste,17,red,,name,high,match,33400915
+Damen-Abfahrt,red,819,,Damenabfahrt,8a,red,,ref,high,match,33401579
+Schlappold-Abfahrt,blue,298,,Schlappold-Abfahrt,2,,,name,low,match,33402823
+Seealplift,blue,394,,Seealp-Wintersportgelände,8,blue,,ref,high,match,33403898 33404000
+Pfannenhölzle,red,845,,Pfannenhölzle,4,red,,name,high,match,33405342
+Zauberwald,blue,1183,,Zauberwald,8,blue,,name,high,match,52006017
+Nebelhorn-Gipfelhang,black,240,,Nebelhorn-Gipfelhang,1,black,,name,high,match,60474620
+Talabfahrt,red,2694,,Heubichl-Piste,7,red,,ref,high,match,102542592
+Schäfalp-Abfahrt,red,630,,,,,,,,not on official source,102868571
+Ski-Gleitweg Gottesacke,blue,3357,,Ski-Gleitweg Gottesacker,IF5,blue,4250,fuzzy,high,match,102868572
+Heubergmulde Piste,red,490,,Heubergmulde-Piste,H5,red,1000,name,high,match,103053620
+Heuberg-Parsenn Piste,blue,295,,Heuberg-Parsenn-Piste,H7,blue,1650,name,high,match,103058155
+Skiweg Parsenn Heuberg,blue,724,,,,,,,,not on official source,103058160 1346180710
+Skiweg Zaferna Heuberg,blue,1302,,,,,,,,not on official source,103059738 1346180195
+Hahnenköpfle-Abfahrt (obere Sektion),red,2030,,Hahnenköpfle-Abfahrt (obere Sektion),IF2a,red,2600,name,high,match,126081370 151881544 183161248 183161249
+Hexenschuss,black,615,,Hexenschuss,3b,black,,name,high,match,144546155
+Waldpiste,blue,597,,,,,,,,not on official source,149901333
+Wildentalpiste,red,558,,,,,,,,not on official source,149901340
+Panoramapiste,blue,700,,,,,,,,not on official source,149901346
+Skiweg Heuberg Zaferna,blue,2647,,,,,,,,not on official source,151883486 1481398949
+Luggi-Leitner-Piste,black,528,,Luggi-Leitner-Abfahrt,H12,black,800,name,high,match,151883487 151883488
+Skiweg Mittelberg Zaferna,blue,262,,,,,,,,not on official source,151883490
+Skiweg Mittelberg Zaferna,blue,262,,,,,,,,not on official source,151883491
+Bierenwangpiste,blue,100,,Bierenwangpiste,7a,blue,,name,high,match,158795531
+Olympiahang,black,250,,,,,,,,not on official source,182729386
+Ifen-Abfahrt,red,1920,,Ifen-Abfahrt,IF1,red,,name,high,match,183161252 183161253 464118373
+Kellerloch-Abfahrt,black,1585,,Kellerloch-Abfahrt,IF3,black,1600,name,high,match,183161255
+Schäfalp-Abfahrt,blue,1632,,,,,,,,not on official source,183161256
+Heuberg-Abfahrt,red,465,,Heuberg-Abfahrt,H4,red,2200,name,high,match,193757574
+Route Bühlalpe - Heudohle,black,1064,,Route Bühlalpe - Heudohle,W4,skiroute,1100,name,high,"official ski route, we count a piste",194111191
+Obere Geren-Piste,blue,1448,,Obere Geren-Piste,10,blue,,name,high,match,305259727
+Söllis Winterwelt,blue,350,,Söllis Winterwelt,9,blue,,name,high,match,327987426
+Wannebene,blue,335,,Wannebe,7a,blue,,ref,high,match,327989130
+Schwandalp-Piste,blue,1157,,Familienabfahrt,4,blue,,ref,high,match,464204754 1061453131
+Buckelpiste Heubichl,black,113,,,,,,,,not on official source,476546900
+Route Katzenkopf,black,359,,Katzenkopf-Piste,9,red,,name,high,colour differs,476546901
+Möserroute,black,280,abandoned,Möserroute,c,black,,name,high,match,476546902
+Bierenwangpiste,blue,422,,Bierenwangpiste,7a,blue,,name,high,match,549522668
+Famielienabfahrt,blue,1435,,Familienabfahrt,3,blue,,ref,high,match,561465954
+Bierenwangpiste,blue,230,,Bierenwangpiste,7a,blue,,name,high,match,564225700
+Heuberg-Abfahrt,blue,369,,Heuberg-Abfahrt,H4,red,2200,name,high,colour differs,1336951850 1346180194
+Hubertus-Piste,red,668,,Hubertus-Piste,H3,red,1200,name,high,match,1346180708
+Nebelhornclassic,black,675,skiroute,Nebelhornclassic Skiroute,10,skiroute,,name,high,"official ski route, we count a piste",1360726592
+,,,,Route Stieralp,b,skiroute,,base name,low,"official part, covered by one OSM run",
+,,,,Route Katzenkopf,d,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Lifttrasse,3,red,,base name,high,"official part, covered by one OSM run",
+,,,,Pfannenhölzle Skiroute,4,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Route Kellerloch,IF3a,skiroute,1200,base name,high,"official part, covered by one OSM run",
+,,,,Talabfahrt Walmendingerhorn,W1b,red,3300,base name,high,"official part, covered by one OSM run",
+,,,,Route Muttelberg,W3a,skiroute,900,base name,high,"official part, covered by one OSM run",
+,,,,Buckelpiste Haushang,a,black,,,high,"official, missing in our data",
+,,,,Skiweg Schwand-Kessler,,,,,low,"official, missing in our data",
+,,,,Talabfahrt-Seealpe,6,black,,,high,"official, missing in our data",
+,,,,Talabfahrt Oberstdorf Skiroute,7,skiroute,,,high,"official, missing in our data",
+,,,,Talabfahrt Oberstdorf,7,red,,,high,"official, missing in our data",
+,,,,Himmelfahrt,5,red,,,high,"official, missing in our data",
+,,,,Parsenn-Heuberg-Piste,H8,blue,900,,high,"official, missing in our data",
+,,,,Skikulipiste,,blue,100,,high,"official, missing in our data",
+,,,,Zaferna Waldabfahrt,,,1830,,low,"official, missing in our data",
+,,,,Burmi-Abfahrt,H9,blue,1650,,high,"official, missing in our data",
+,,,,Hirschegg-Mittelberg-Gleitweg,H10,blue,2600,,high,"official, missing in our data",
+,,,,Mittelberg-Hirschegg Gleitweg,H11,blue,1900,,high,"official, missing in our data",
+,,,,Schlössle Abfahrt,H13,blue,1700,,high,"official, missing in our data",
+,,,,Schäfalp-Abfahrt (blau),IF4,blue,3180,,high,"official, missing in our data",
+,,,,Gaisbühl-Pisten,,blue,1200,,high,"official, missing in our data",
+,,,,Olympiaabfahrt & Olympiahang,IF1a,black,2130,,high,"official, missing in our data",
+,,,,Schäfalp-Abfahrt (rot),IF4,skiroute,650,,high,"official, missing in our data",
+,,,,Ifenhütte-Abfahrt,IF2c,skiroute,,,high,"official, missing in our data",
+,,,,Moosliftpiste,,blue,350,,high,"official, missing in our data",
+,,,,Wildental-Piste,,red,900,,high,"official, missing in our data",
+,,,,Wildental Panoramaabfahrt,,,,,low,"official, missing in our data",
+,,,,Jedermannpiste,W6,blue,1350,,high,"official, missing in our data",
+,,,,Skiweg Maisäss-Moos,,blue,400,,high,"official, missing in our data",
+,,,,Skiweg Moos-Jedermann,,blue,400,,high,"official, missing in our data",
+,,,,Spur Moos-Zaferna,,blue,500,,high,"official, missing in our data",
+,,,,Skiweg Zaferna-Moos,,blue,500,,high,"official, missing in our data",
+,,,,Wildental Waldabfahrt,,blue,910,,high,"official, missing in our data",

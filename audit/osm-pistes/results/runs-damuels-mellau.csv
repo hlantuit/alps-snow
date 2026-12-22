@@ -1,0 +1,97 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Rossstelle Links,red,715,,Abfahrt Roßstelle links,21,red,700,fuzzy,high,match,49224217
+Wannen,red,148,,Abfahrt Wannen,23,red,3000,name,high,match,49272443
+Giebler Eck,red,1112,,,,,,,,not on official source,49272449 334095516 1582688055
+FIS Rennstrecke Ulfern,red,1457,,Abfahrt FIS-Rennstrecke Ulfern,29,red,,name,high,match,49272451 1379168392
+Wildgunten,red,1365,,Abfahrt Wildgunten,25,red,2200,name,high,match,49272452
+Abfahrt Nühof,blue,219,,,,,,,,not on official source,49272456
+Schnimösle,blue,540,,Abfahrt Schnimösle,28,blue,1200,name,high,match,49272459
+Nüggl,blue,1109,,Abfahrt Nüggl,27,blue,1200,name,high,match,49272461
+Rotenberg,blue,1699,,Abfahrt Roterberg,31,blue,1100,fuzzy,high,match,49272462 1447558840
+Seele,black,995,,,,,,,,not on official source,49272466
+Talabfahrt Zufahrt,black,4378,,,,,,,,not on official source,49272469 1575161481
+Uga,red,1670,,Abfahrt Uga,2,red,5000,name,high,match,49286949 1348198089 1447735722
+Walisgaden,red,634,,Abfahrt Walisgaden,2a,red,800,name,high,match,49286958 49286962
+Hohes Licht,blue,1725,,Abfahrt Hohes Licht,3,blue,2200,name,high,match,49287737 1378677729 1378677730 1442022288 1447174371
+Herzegg,blue,2013,,Abfahrt Herzegg,1,blue,,name,high,match,49287739 75653094 1422283958 1443786935 1558604374
+Mittagsspitze,blue,1483,,Abfahrt Mittagspitze,3a,blue,2500,fuzzy,high,match,49287741 1468764094 1491910689
+Skiroute Hohes Licht,red,223,skiroute-by-name,Skiroute Hohes Licht,4,skiroute,,name,high,"official ski route, we count a piste",49289156
+Skiroute Hasenbühel,black,2189,skiroute-by-name,Skiroute Hasenbühel,5,skiroute,,name,high,"official ski route, we count a piste",49289158 1525515414
+Sonnenheim,blue,1579,,Abfahrt Sonnenheim,10,blue,2000,name,high,match,49293727 1377833713 1378911259 1445849069 1457141310 1457141311 1561133479 1561133480
+Grüsch,red,2399,,Abfahrt Grüsch,6,red,2000,name,high,match,49293733 49293741 49293774 1442208080 1526733327
+Stofel,blue,697,,Abfahrt Stofel,8,blue,1000,name,high,match,49293748 688495021
+Halde,blue,1588,,Abfahrt Halde,7,blue,2000,name,high,match,49293757 1378748413 1446893654 1447735725
+1800,blue,1413,,,,,,,,not on official source,49293764
+Skiroute Sunnegg Steilhang,black,838,skiroute-by-name,Skiroute Sunnegg Steilhang,2,skiroute,,name,high,"official ski route, we count a piste",49293788
+Abfahrt Grüsch,red,628,,Abfahrt Grüsch,6,red,2000,name,high,match,49293791 81933916 470590029 470590030 1349102243
+Skiroute Sünserjoch,black,3899,skiroute-by-name,Skiroute Sünserjoch,8,skiroute,,name,high,"official ski route, we count a piste",75650694
+Furka,red,714,,Abfahrt Furka,9,red,1200,name,high,match,75651077 1459674497
+Wäldle,red,1219,,Abfahrt Wäldle,17,red,,name,high,match,75651223 1448724038 1459674499
+Rennstrecke,red,603,,Rennstrecke,2b,red,900,name,high,match,75652545
+Spitzgrätli,red,2709,,,,,,,,not on official source,75652624 200950832
+Rossstelle Rechts,blue,750,,Abfahrt Roßstelle rechts,22,blue,700,fuzzy,high,match,75653692 1330246223
+Hochblanken,blue,1813,,Abfahrt Hochblanken,16,red,2000,name,high,colour differs,200950833
+Hochblanken,red,1552,,Abfahrt Hochblanken,16,red,2000,name,high,match,200950834 564459721 1476526134 1525515413
+Steilhang Suttis,black,379,,Abfahrt Steilhang Suttis,32,black,250,name,high,match,327488173
+28 - Schnimösle,blue,25,,Abfahrt Schnimösle,28,blue,1200,name,high,match,327488175
+Achtergraben,blue,455,,Abfahrt Achtergraben,26,blue,700,name,high,match,327488178
+Moos,red,488,,Abfahrt Moos,23c,red,,name,high,match,327488180
+Glaubicht,red,820,,Abfahrt Glaubicht,12,red,1500,name,high,match,328672194 1427170288 1590516568
+Skiweg,red,598,,,,,,,,not on official source,334095525
+Vordersuttis,black,537,,Abfahrt Vordersuttis,34,black,250,name,high,match,334095542
+Speed-Strecke (Geschwindigkeitsmessung),unknown,268,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),488859970
+Wäldeletunnel,red,60,,,,,,,,not on official source,501240723
+Skiroute Hohe Kante,black,347,skiroute,Skiroute Hohe Kante,1,skiroute,,name,high,"official ski route, we count a piste",724002964
+Skiroute Hochegg Mellau,black,1438,skiroute-by-name,Skiroute Hochegg Mellau,7,skiroute,,name,high,"official ski route, we count a piste",724006618 1447735729
+Wäldle,red,548,,Abfahrt Wäldle,17,red,,name,high,match,1222073468 1228714055
+Parallelslalom,unknown,498,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1222289028 1458266872
+Ulfen,blue,488,,Abfahrt Ulfen,24,blue,900,name,high,match,1330246218
+Ischgavelsa,blue,360,,,,,,,,not on official source,1348500454 1431383732
+Skiroute Sunnegg Nord,black,1889,skiroute,Skiroute Sunnegg Nord,3,skiroute,,name,high,"official ski route, we count a piste",1378688825 1492228443
+Bunny Line,blue,2852,,,,,,,,not on official source,1416372512
+Skiweg,blue,457,,,,,,,,not on official source,1430373761
+Skiroute Hahnenkopf Ost,black,775,skiroute-by-name,Skiroute Hahnenkopf Ost,2,skiroute,,name,high,"official ski route, we count a piste",1430710648 1430710649 1430710651
+Skiroute Hahnenkopf Nord,black,1148,skiroute-by-name,Skiroute Hahnenkopf Nord,3,skiroute,,name,high,"official ski route, we count a piste",1430710650 1525502298
+Glatthorn Familienabfahrt,blue,1235,,,,,,,,not on official source,1431383697 1431383700 1444329357
+Skiroute,black,130,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1431383699
+Glatthorn 1,blue,1159,,Abfahrt Glatthorn,1,blue,,fuzzy,high,match,1431383701 1431383703 1431383704 1431383705 1462377612 1471812622
+Glatthorn 2,red,699,,Abfahrt Glatthorn,2,red,1100,fuzzy,high,match,1431383706 1431383710 1476513727
+Skiweg,blue,274,,,,,,,,not on official source,1431383711
+Stafelalpe,blue,1454,,Abfahrt Stafelalpe,3,blue,1500,name,high,match,1431383712 1431383714 1431383716 1460607049 1460607050 1460607051 1460607052 1460607053
+Skiroute Stafelalpe - Weg,black,739,skiroute-by-name,Skiroute Stafelalpe - Weg,3a,skiroute,,name,high,"official ski route, we count a piste",1431383717 1431383718 1431383719 1494370130 1508373690 1508373691
+Skiroute Guggernülli,black,435,skiroute-by-name,Abfahrt Guggernülli 2,4,skiroute,500,fuzzy,high,"official ski route, we count a piste",1431383720 1431383721
+Guggernülli,blue,410,,Abfahrt Guggernülli 2,4,skiroute,500,fuzzy,high,"official ski route, we count a piste",1431383722
+Faschinajoch,blue,202,,Abfahrt Faschinajoch,6,blue,300,name,high,match,1431383727
+Skiroute Hahnenkopf Süd,black,840,skiroute-by-name,Skiroute Hahnenkopf Süd,1,skiroute,,name,high,"official ski route, we count a piste",1431383730
+Talabfahrt,black,144,,,,,,,,not on official source,1432279961
+Zilla,red,1515,,Abfahrt Zilla,4,red,5000,name,high,match,1442828931
+Funsloipe Rossstelle,blue,284,,,,,,,,not on official source,1449435995
+2b - Rennstrecke,red,60,,Rennstrecke,2b,red,900,name,high,match,1453592611
+Skiweg,red,217,,,,,,,,not on official source,1454772745
+Rossstelle Links,blue,7,,Abfahrt Roßstelle links,21,red,700,fuzzy,high,colour differs,1457901614
+Skiroute Hohe Kante,black,315,skiroute-by-name,Skiroute Hohe Kante,1,skiroute,,name,high,"official ski route, we count a piste",1459674498
+Glatthorn 1,blue,19,,Abfahrt Glatthorn,1,blue,,fuzzy,high,match,1471812623
+Funsloipe,unknown,452,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1558553794
+Speed-Strecke (Geschwindigkeitsmessung),unknown,345,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1575153022
+Hohe Wacht,red,623,,Abfahrt Hohe Wacht,13,red,4000,name,high,match,1582509426 1582509428
+Hochalpe,blue,1980,,Abfahrt Hochalpe,14,blue,3500,name,high,match,1582509434
+Steilhang Wannen,black,613,,Steilhang Wannen,23a,black,,name,high,match,1582509436 1582509437 1582688053
+Wannen,red,754,,Abfahrt Wannen,23,red,3000,name,high,match,1582509440
+Hohe Wacht,red,352,,Abfahrt Hohe Wacht,13,red,4000,name,high,match,1582688054 1587038298 1587038299
+Nordhang,blue,930,,Abfahrt Nordhang,11,blue,1500,name,high,match,1590516562 1590516565
+Skiroute Züdmaje,black,663,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1590516564
+,,,,Abfahrt Guggernülli 1,5,blue,500,base name,high,"official part, covered by one OSM run",
+,,,,Abfahrt Wannen,23b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Abfahrt Ischgafelsa - Verbindungsabfahrt,5a,blue,700,,high,"official, missing in our data",
+,,,,Familienabfahrt,1a,blue,1300,,high,"official, missing in our data",
+,,,,Dorfabfahrt Mellau,35,skiroute,4800,,high,"official, missing in our data",
+,,,,Hasenlift,,blue,,,high,"official, missing in our data",
+,,,,Abfahrt Steilhang Seele,33,black,1200,,high,"official, missing in our data",
+,,,,Skiroute Wannenkopf,6,skiroute,,,high,"official, missing in our data",
+,,,,Skiweg Mühlewald,,red,800,,high,"official, missing in our data",
+,,,,Skiweg Uga,,blue,5500,,high,"official, missing in our data",
+,,,,Skiweg Sunnegg,,blue,3300,,high,"official, missing in our data",
+,,,,Bunny`s Übungsgelände,,blue,,,high,"official, missing in our data",
+,,,,,5,blue,2500,,high,"official, missing in our data",
+,,,,Abfahrt Ragaz,15,blue,,,high,"official, missing in our data",
+,,,,Rot Spitzgrätli,18,red,,,high,"official, missing in our data",

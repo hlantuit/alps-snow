@@ -1,0 +1,91 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Caudano,blue,122,,Caudano,3,red,,name,high,colour differs,44364343
+5 Azzurra,blue,458,,Azzurra,5,blue,,name,high,match,44364344 44364346
+Gorghi,blue,184,,,,,,,,not on official source,44364345
+9 Variante Sape,blue,715,,,,,,,,not on official source,44364347 44365943
+3b Tre bis,black,640,,Tre bis,3b,black,,name,high,match,44364386
+7 Seirasso,black,628,,Seirasso,7,black,,name,high,match,44364932 44364938
+6bis Balma,blue,1275,,Balma,6b,blue,,ref,high,match,44364934 1234241197
+6ter Ontano,blue,653,,,,,,,,not on official source,44364936
+7bis,black,454,,,,,,,,not on official source,44364937
+10 Alpet,red,330,,,,,,,,not on official source,44365176 44365177
+11 Alpet bis,blue,397,,Alpet bis,11,red,,name,high,colour differs,44365178
+13 Costa Losera,red,463,,,,,,,,not on official source,44365941
+2 Arfel,red,1072,,Arfel,2,red,,name,high,match,44366290
+1bis Plateau,blue,1059,,Plateau,1b,blue,,ref,high,match,44366291 44366674 697274756 1234240361 1551195869
+1 Prel,blue,1325,,Prel,1,blue,,name,high,match,44366673 1551195868
+1bis Plateau,blue,425,,Plateau,1b,blue,,ref,high,match,44366675
+Lanza Villa,red,440,,Lusera,f9,red,,ref,high,match,44374291
+Pian Brun,red,1470,,Pian Brun,f13,red,,name,high,match,44374292
+28 Turra Standard,blue,1919,,,,,,,,not on official source,44376907
+30 Selletta,red,2033,,Selletta,A21,red,,name,high,match,44376909
+29 Turra Ellero,red,1857,,Turra Ellero,A17,red,,name,high,match,44376913
+Turra Panoramica,red,20,,Turra Panoramica,A14,blue,,name,high,colour differs,44376915
+25 Cima Durand Nord,red,638,,,,,,,,not on official source,44376917
+26 Cima Durand Sud,red,560,,,,,,,,not on official source,44376918
+23 Canalone,red,1269,,Canalone,A9,red,,name,high,match,44376922
+20 Poglolia,red,379,,,,,,,,not on official source,44376923
+24 Maudagna,red,2257,,Maudagna,A10,red,,name,high,match,44376924 697273021
+Colletto,blue,603,,Colletto,A3,blue,,name,high,match,44376926
+16 Colletto,blue,1064,,Colletto,A3,blue,,name,high,match,44376927
+17 Primavera,blue,588,,Primavera,A2,red,,name,high,colour differs,44376928
+Primavera,blue,173,,Primavera,A2,red,,name,high,colour differs,44376929
+15 Rocche Giardina,red,1290,,,,,,,,not on official source,44376930
+21 Poglolia Fis,blue,300,,,,,,,,not on official source,44376934
+31 Borrello,red,760,,Borrello,A20,red,,name,high,match,44376935
+27 Turra Panoramica,blue,1450,,Turra Panoramica,A14,blue,,name,high,match,44377623
+Turra Panoramica,blue,75,,Turra Panoramica,A14,blue,,name,high,match,44377624
+21 Poglolia Fis,red,1220,,,,,,,,not on official source,44377626
+Ciandre' - Frabosa,blue,217,,,,,,,,not on official source,143298563 143298564
+A23 Rastello,red,2968,,,,,,,,not on official source,697271961
+31 Borrello,black,682,,Borrello,A20,red,,name,high,colour differs,697273020
+22 Libera Fis,black,2377,,,,,,,,not on official source,697273022
+19 Mirafiori,red,605,,Mirafiori,A7,black,,name,high,colour differs,697273025
+17bis Colletto delle Fate,blue,1105,,,,,,,,not on official source,697273026
+A25,red,1410,,,,,,,,not on official source,697274751 936510627
+6 Artesinera,red,663,,Easy,6,red,,ref,high,match,697274753
+6b,blue,963,,Balma,6b,blue,,ref,high,match,697274754 1234240364
+3ter Training,red,1002,,,,,,,,not on official source,697274755
+3 Caudano,red,999,,Caudano,3,red,,name,high,match,711064484
+4 Genzianella,blue,812,,Genzianella,4,blue,,name,high,match,711064485
+13 Costa Losera,red,1063,,,,,,,,not on official source,711399628
+14 Gavo,red,2240,,,,,,,,not on official source,812597390
+18 Gaviot,blue,1150,,Gaviot,A4,blue,,name,high,match,812621534
+Collegamento Moro-Malanotte,red,1189,,,,,,,,not on official source,837603562
+f7,red,355,,,,,,,,not on official source,1234239795
+2 Arfel,blue,45,,Arfel,2,red,,name,high,colour differs,1234240362
+3bis,black,398,,,,,,,,not on official source,1234240363
+6,red,170,,Easy,6,red,,ref,high,match,1234241198
+A15,blue,565,,,,,,,,not on official source,1234241785
+A19,red,565,,,,,,,,not on official source,1234241786
+A21bis,blue,450,,,,,,,,not on official source,1234241788
+,,,,Training,3t,red,,,high,"official, missing in our data",
+,,,,Ontano,6t,blue,,,high,"official, missing in our data",
+,,,,Variante Seirasso,7bis,black,,,high,"official, missing in our data",
+,,,,Baby Frabolandia,f1,blue,,,high,"official, missing in our data",
+,,,,Malanotte Bassa,f2,red,,,high,"official, missing in our data",
+,,,,Malanotte Alta,f3,red,,,high,"official, missing in our data",
+,,,,Muro Malanotte,f4,black,,,high,"official, missing in our data",
+,,,,Pian del Prè,f5,red,,,high,"official, missing in our data",
+,,,,Muro Bauzano,f6,black,,,high,"official, missing in our data",
+,,,,Chiotti,f7,red,,,high,"official, missing in our data",
+,,,,Monte Moro Plateau,f8,red,,,high,"official, missing in our data",
+,,,,Passao,f10,blue,,,high,"official, missing in our data",
+,,,,Paskireaux,f11,blue,,,high,"official, missing in our data",
+,,,,Campetto,f12,blue,,,high,"official, missing in our data",
+,,,,Bosco delle Fate,A1,blue,,,high,"official, missing in our data",
+,,,,Costabella CS,A5,blue,,,high,"official, missing in our data",
+,,,,Quarti Bassa,A6,blue,,,high,"official, missing in our data",
+,,,,Libera,A8,red,,,high,"official, missing in our data",
+,,,,Canalone Muro,A9bis,black,,,high,"official, missing in our data",
+,,,,Cima Durand,A11,red,,,high,"official, missing in our data",
+,,,,Cima Durand Raccordo,A12,blue,,,high,"official, missing in our data",
+,,,,Belvedere,A13,blue,,,high,"official, missing in our data",
+,,,,Turra Diretta,A15,red,,,high,"official, missing in our data",
+,,,,Turra Centrale,A16,blue,,,high,"official, missing in our data",
+,,,,Race,A18,red,,,high,"official, missing in our data",
+,,,,Turra Campo Scuola,A19,blue,,,high,"official, missing in our data",
+,,,,Percorso misto,A22,black,,,high,"official, missing in our data",
+,,,,Rocca Giardina,A23,red,,,high,"official, missing in our data",
+,,,,Collegamento,A24,red,,,high,"official, missing in our data",
+,,,,Rientro Mirafiori,A25,blue,,,high,"official, missing in our data",

@@ -1,0 +1,57 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Le Bois,green,1015,,Bois,,green,,name,high,match,31276990
+100 alta bis,red,518,,,,,,,,not on official source,31277280 665685407
+Pharo,blue,4582,,Pharo,,blue,,name,high,match,31277386 368484970 606941048
+La Vallon,blue,1964,,Vallon,,blue,,name,high,match,31277387
+La Crête,green,1050,,Crête,,green,,name,high,match,39268350
+Tetras,black,1010,,Tetras,,black,,name,high,match,44398076
+Montquitaine,black,135,skiroute,Montquitaine,,blue,,name,low,colour differs,44398080
+Suffin,green,2174,,Suffin,,green,,name,high,match,44398081 44398082 606941047
+Les Rhodos,blue,9,,Rhodos,,black,,name,high,colour differs,44398083
+100,black,213,,,,,,,,not on official source,44398086
+La Treversée,blue,570,,Traversée,,blue,,fuzzy,high,match,44398738
+Mandarine,red,792,,Mandarine,,red,,name,high,match,44398741
+Envers,red,420,,Envers,,red,,name,high,match,44398742
+Prarial,red,674,,,,,,,,not on official source,44398743
+Col,blue,210,,Col,,blue,,name,high,match,44398744
+Chauvet,black,200,,Chauvet,,black,,name,high,match,44398748
+Les Rhodos,black,1125,,Rhodos,,black,,name,high,match,44400601
+99 tris,red,447,,,,,,,,not on official source,49419283 606107951
+Les Poussins,blue,2402,,Poussins,,blue,,name,high,match,100627230
+Sagnes,green,2205,,Sagnes,,green,,name,high,match,100627238
+La Jauffret,red,245,,Jauffret,,red,,name,high,match,100627241
+Barral,red,1125,,Barral,,red,,name,high,match,100627243
+Les Prés,red,1113,,Près,,red,,name,high,match,100627259
+Pré Charé,blue,1393,,Pré Charé,,blue,,name,high,match,100627264
+Le Querelay,red,739,,Querelay,,red,,name,high,match,100627268
+Le Lac,green,2320,,Lac,,green,,name,high,match,100627271
+Les Sources,red,709,,Sources,,red,,name,high,match,100627278
+L’Observatoire,black,263,,Observatoire,,black,,fuzzy,high,match,100627284
+Souréous,red,2310,,Souréou,,red,,fuzzy,high,match,155527571 720944698
+3 Fournéous,black,750,,,,,,,,not on official source,277228069
+Chalvet,red,1498,,Chalvet,,red,,name,high,match,329359173
+Combe du Loup,red,1645,,Combe du Loup,,red,,name,high,match,329359174
+La Doire,red,695,,Doire,,red,,name,high,match,332149743
+Tremplin,black,504,,,,,,,,not on official source,332149745
+Marmottes,red,202,,Marmottes,,red,,name,high,match,392788405
+Baïsses,blue,2839,,Baïsses,,blue,,name,high,match,392788406 606605454
+Ch. du Rocher Rouge,blue,1887,,Ch. du Rocher Rouge,,blue,,name,high,match,392788407
+Chaberton,black,872,skiroute,Chaberton,,black,,name,high,match,392788408 1033917563 1544574995
+La Reserve,black,629,skiroute,Réserve,,black,,name,high,match,392788409
+Le Sentier,blue,1012,,Sentier,,blue,,name,high,match,392788410
+Les Chamois,red,299,,Chamois,,red,,name,high,match,392788411
+Trois Scies,black,412,,Trois Scies,,black,,name,high,match,392788412
+Chenaillet,blue,742,,Chenaillet,,blue,,name,high,match,396378566
+99 Golf,green,1099,,,,,,,,not on official source,396378586 608964163 608964167
+Alpet,blue,524,,Alpet,,blue,,name,high,match,396378587
+99,blue,353,,,,,,,,not on official source,535060350
+99 bis bassa,red,745,,,,,,,,not on official source,535060351 1122462880 1122462881
+Office,red,515,,Office,,red,,name,high,match,606135122
+La Durance,green,357,,Durance,,green,,name,high,match,606135123
+Montquitaine,blue,598,,Montquitaine,,blue,,name,low,match,606605448 606605451
+Reservoir,blue,480,,Réservoir,,blue,,name,high,match,606838762 1122955701 1122955702
+3 Fourneous,black,84,,,,,,,,not on official source,606838764
+Chauvet,red,125,,Chauvet,,red,,name,high,match,652720904
+,,,,Pharo,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Mélèzes,,green,,,high,"official, missing in our data",
+,,,,Citadelle,,blue,,,high,"official, missing in our data",

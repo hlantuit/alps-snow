@@ -1,0 +1,737 @@
+{
+ "domain": "adelboden-lenk",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.adelboden-lenk.ch/en/Experience/Skiregion/Adelboden-Lenk",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 85,
+  "green": null,
+  "blue": 46,
+  "red": 32,
+  "black": 6,
+  "skiroute": 1.5,
+  "scope": "'main Adelboden-Lenk resort' as stated by the resort; unclear whether Betelberg and Tschentenalp are included",
+  "source": "https://www.adelboden-lenk.ch/en/Experience/Skiregion/Adelboden-Lenk",
+  "note": "'85 kilometres in total: 46 km blue, 32 km red, 6 km black and 1.5 km yellow'"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "75",
+   "name": "Weltcup (Trainingspiste)",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden – Tschentenalp",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "74",
+   "name": "Skilift rot",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden – Tschentenalp",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "72",
+   "name": "Piste blau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden – Tschentenalp",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Mülkerblatten - Hasler",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Hasler Racetrack",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Hasler",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Mauren",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Hasler - Wallegg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Wallegg - Lenk",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "8",
+   "name": "Mulkerblatten - Wallegg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4",
+   "name": "Badweide",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "3",
+   "name": "Kehrweide",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1",
+   "name": "Leiterli - Stoss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2a",
+   "name": "Gondola access",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Balmen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "Stoss - Lenk",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6",
+   "name": "Tschuggen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lenk – Betelberg",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20",
+   "name": "Guetfläck",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "24",
+   "name": "Sumpfbach",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Metschberg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Sonnenhang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "39",
+   "name": "Juskila",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "26",
+   "name": "FIS",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30",
+   "name": "Holzegg",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38",
+   "name": "Sonnenmeder",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "36",
+   "name": "Bühlberg Nord",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "35",
+   "name": "Bühlberg Süd",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27",
+   "name": "Metschmaad - Metsch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "33",
+   "name": "Metsch - Bühlberg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "37",
+   "name": "Laveygrat-Bühlberg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "28",
+   "name": "Metschstand - Brenggen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29",
+   "name": "Schattwy",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "34",
+   "name": "Bühlberg - Metschmaad",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "32",
+   "name": "Brenggen - Bühlbergpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "31",
+   "name": "Brenggen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47",
+   "name": "Brenggen - Hahnenmoosläger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40",
+   "name": "Klusi",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42",
+   "name": "Chummi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "44",
+   "name": "Chummi - Geils",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50",
+   "name": "Lägerpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "57",
+   "name": "Augstchummi",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "84",
+   "name": "Höchst-Chuenis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden – Chuenisbärgli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "80",
+   "name": "Weltcup",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Adelboden – Chuenisbärgli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "81",
+   "name": "Chuenis-Chäle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden – Chuenisbärgli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "86",
+   "name": "Chuenis-Bergläger",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden – Chuenisbärgli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "85",
+   "name": "Chuenis - Bergläger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden – Chuenisbärgli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "82",
+   "name": "Chuenis-Bode",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden – Chuenisbärgli",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "49",
+   "name": "Lavey - Hahnenmoos",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "60a",
+   "name": "Sillerenbühl - Bergläger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "60",
+   "name": "Sillerenbühl - Geils",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "48",
+   "name": "Hahnenmoos - Geils",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "61",
+   "name": "Bergläger - Rehärti",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "46",
+   "name": "Geils - Bergläger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "67",
+   "name": "Sillerenbühl - Aebi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "65",
+   "name": "Seelipiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "65a",
+   "name": "Rehbockpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "59",
+   "name": "Täli",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "63",
+   "name": "Sillerenbühl - Rosshubel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "55b",
+   "name": "Rosshubel - Aebi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "63a",
+   "name": "Rosshubel - sandige Boden",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "58",
+   "name": "Stand - sandige Boden",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "56",
+   "name": "Murbipiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52",
+   "name": "Stand - Hahnenmoosgraben",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "55",
+   "name": "Lavey - Stand",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "55a",
+   "name": "Stand - Rosshubel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "53",
+   "name": "Tanzboden",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "69",
+   "name": "Talpiste Aebi - Oey",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "73",
+   "name": "Freeride Gsür",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Adelboden – Tschentenalp",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "56a",
+   "name": "Sillerenbühl -Bergläger",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "63b",
+   "name": "Sandige Boden - Aebi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "64",
+   "name": "Waxhüsi",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "3",
+   "name": "Wittenen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "Bire",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Läger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "41",
+   "name": "Metschstand -Blatti",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "51",
+   "name": "Lavey Schwarz",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "54",
+   "name": "Wolfspiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Adelboden-Lenk (Silleren – Hahnenmoos – Metsch)",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=62&tab=map-wi&lang=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. One infosnow map (id 62, 'Adelboden Bergbahnen') covers Adelboden, Lenk Betelberg, Elsigen-Metsch and Engstligenalp. Dropped as outside our sectors: Engstligenalp (refs 100-107) and Elsigen-Metsch (109-127). Sector tags are inferred from the numbering; four runs (1 Talabfahrt, 2 Bire, 3 Wittenen, 5 Läger; later object ids) duplicate Betelberg numbers and could not be placed (sector null, conf low)."
+}

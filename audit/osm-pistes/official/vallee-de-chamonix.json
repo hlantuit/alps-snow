@@ -1,0 +1,1077 @@
+{
+ "domain": "vallee-de-chamonix",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.montblancnaturalresort.com/fr/info-live",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.montblancnaturalresort.com/fr",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://www.montblancnaturalresort.com/fr/info-live",
+  "note": "Live board totals per zone 22 Dec 2026 (include fun/snowpark items): Brévent 21, Flégère 24, Balme 27, Grands Montets 21, Les Houches 44, La Vormaine 6, Les Planards 6. The only km/colour figures on the operator site (723 km; 63 green, 122 blue, 170 red, 67 black) are for the Mont-Blanc Unlimited pass (incl. Megève, Courmayeur, Verbier etc.), not this domain: not used."
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Combe Vioz",
+   "colour": "blue",
+   "length_m": 1750,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Blanchots",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Stade Geant",
+   "colour": "blue",
+   "length_m": 820,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Retour Plan Praz Verte",
+   "colour": "green",
+   "length_m": 500,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Verte 2000",
+   "colour": "green",
+   "length_m": 275,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Col Cornu",
+   "colour": "red",
+   "length_m": 2200,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Charles Bozon",
+   "colour": "black",
+   "length_m": 2500,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Charlanon",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Bouquetins",
+   "colour": "black",
+   "length_m": 350,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Les Lycopodes",
+   "colour": "red",
+   "length_m": 850,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Sources",
+   "colour": "blue",
+   "length_m": 1175,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Tetras",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Acces Flegere",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Retour Brevent Bleue",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Nants",
+   "colour": "black",
+   "length_m": 5000,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Samaran",
+   "colour": "green",
+   "length_m": 85,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Savoy",
+   "colour": "green",
+   "length_m": 500,
+   "sector": "Brévent",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Chavanne",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Index",
+   "colour": "red",
+   "length_m": 3100,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Trappe",
+   "colour": "green",
+   "length_m": 1200,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Libellules",
+   "colour": "green",
+   "length_m": 1300,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Remuaz Bas - Stade",
+   "colour": "red",
+   "length_m": 477,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Francois Bonlieu",
+   "colour": "black",
+   "length_m": 2600,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Pylones",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Retour Flegere",
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Evettes",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Lachenal",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Crochues",
+   "colour": "red",
+   "length_m": 4500,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Floria",
+   "colour": "black",
+   "length_m": 4300,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Remuaz Haut",
+   "colour": "red",
+   "length_m": 630,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Acces Tk Floria",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Praz",
+   "colour": "black",
+   "length_m": 5000,
+   "sector": "Flégère",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Caisets",
+   "colour": "red",
+   "length_m": 1578,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Ecuries",
+   "colour": "red",
+   "length_m": 1343,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Liaison Ecurie",
+   "colour": "red",
+   "length_m": 230,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Col",
+   "colour": "blue",
+   "length_m": 1217,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Stade",
+   "colour": "red",
+   "length_m": 420,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Arve",
+   "colour": "blue",
+   "length_m": 1332,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Liaison Balme",
+   "colour": "blue",
+   "length_m": 1989,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Solonges Bas",
+   "colour": "red",
+   "length_m": 715,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Retour Charamillon",
+   "colour": "blue",
+   "length_m": 1395,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Solonges Haut",
+   "colour": "red",
+   "length_m": 715,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Alpages",
+   "colour": "red",
+   "length_m": 1281,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Bechat",
+   "colour": "blue",
+   "length_m": 1361,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Aiguillette",
+   "colour": "red",
+   "length_m": 750,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Posettes",
+   "colour": "blue",
+   "length_m": 1367,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Les Creches",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Esserts Haut",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Esserts Bas",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Liaison Esserts",
+   "colour": "blue",
+   "length_m": 740,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Variante Esserts",
+   "colour": "red",
+   "length_m": 100,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Belle Place Haut",
+   "colour": "red",
+   "length_m": 1047,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Belle Place Bas",
+   "colour": "red",
+   "length_m": 1047,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes",
+   "colour": "black",
+   "length_m": 885,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Foret Verte",
+   "colour": "red",
+   "length_m": 3233,
+   "sector": "Balme (Le Tour – Vallorcine)",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Pylones Bas",
+   "colour": "black",
+   "length_m": 3600,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Blanchots",
+   "colour": "black",
+   "length_m": 1350,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Variante Hotel",
+   "colour": "black",
+   "length_m": 900,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "black",
+   "length_m": 3200,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Remuaz",
+   "colour": "black",
+   "length_m": 550,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Bochard Haut",
+   "colour": "red",
+   "length_m": 1890,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Bochard Bas",
+   "colour": "red",
+   "length_m": 1160,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Combes",
+   "colour": "red",
+   "length_m": 2150,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Pierre A Ric",
+   "colour": "red",
+   "length_m": 2900,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Arolles",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Coqs",
+   "colour": "blue",
+   "length_m": 860,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Tabe",
+   "colour": "blue",
+   "length_m": 202,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Pradian",
+   "colour": "blue",
+   "length_m": 283,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Marmottons",
+   "colour": "blue",
+   "length_m": 1160,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Croix De Lognan",
+   "colour": "green",
+   "length_m": 173,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Le Pré",
+   "colour": "green",
+   "length_m": 108,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Ecuries",
+   "colour": "green",
+   "length_m": 108,
+   "sector": "Grands Montets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Ecole",
+   "colour": "green",
+   "length_m": 280,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Mont Blanc",
+   "colour": "green",
+   "length_m": 370,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Prarion",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Abbaye",
+   "colour": "blue",
+   "length_m": 2450,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Jorland Retour Telepherique",
+   "colour": "blue",
+   "length_m": 380,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "La Cha",
+   "colour": "blue",
+   "length_m": 1530,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Les Aillouds Intermediaire La Carbotte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Les Aillouds Retour Telecabine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Les Aillouds Superieur Col De Voza",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Melezes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Piste A Leon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Bellevue",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Col De Voza",
+   "colour": "red",
+   "length_m": 940,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Fontaine",
+   "colour": "red",
+   "length_m": 1750,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Grand Bois",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Maisonneuve",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Mur Epines Inferieur",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Mur Epines Intermediaire",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Mur Epines Superieur",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Plan Du Cret Inferieur",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Plan Du Cret Superieur",
+   "colour": "red",
+   "length_m": 1100,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Plancerts",
+   "colour": "red",
+   "length_m": 1380,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Praz Dru",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Stade Chamois",
+   "colour": "red",
+   "length_m": 400,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Stade Fis",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Stade Grand Bois",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Table D'Orientation",
+   "colour": "red",
+   "length_m": 960,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Variante Hotel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Kandahar Inferieur Shuss Battendier",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Kandahar Intermediaire",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Kandahar Superieur La Cassure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Shuss Des Dames",
+   "colour": "black",
+   "length_m": 700,
+   "sector": "Les Houches – Prarion",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Grands Champs",
+   "colour": "green",
+   "length_m": 670,
+   "sector": "La Vormaine",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Les Crys",
+   "colour": "green",
+   "length_m": 730,
+   "sector": "La Vormaine",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Mini Vormaine",
+   "colour": "green",
+   "length_m": 130,
+   "sector": "La Vormaine",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "La Moraine",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "La Vormaine",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Blaitiere",
+   "colour": "green",
+   "length_m": 129,
+   "sector": "Les Planards",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Grepon",
+   "colour": "green",
+   "length_m": 320,
+   "sector": "Les Planards",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Planards",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Les Planards",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Stade De Slalom",
+   "colour": "red",
+   "length_m": 300,
+   "sector": "Les Planards",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Baby Aux Chosalets",
+   "colour": "green",
+   "length_m": 205,
+   "sector": "Les Chosalets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Foret Aux Chosalets",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Chosalets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  },
+  {
+   "ref": null,
+   "name": "Chosalets",
+   "colour": "blue",
+   "length_m": 337,
+   "sector": "Les Chosalets",
+   "conf": "high",
+   "source": "https://www.montblancnaturalresort.com/fr/info-live"
+  }
+ ],
+ "notes": "Run list = trails with trailType DOWNHILL_SKIING in the Next.js data embedded in the operator's live page (Compagnie du Mont-Blanc, Mont-Blanc Natural Resort), zone from the enclosing sector block. length_m as given by the operator (0 = not given -> null). Megève zones on the same page (Rochebrune, Mont d'Arbois: Évasion Mont-Blanc) left out; fun zones, boardercross, snowparks, sledges, snowshoe and ski-touring itineraries left out. Grands Montets shows no black run (upper Grands Montets / Point de Vue not listed this season). Les Houches includes Prarion/Col de Voza runs (Les Houches – Saint-Gervais area). Names are upper-case in the feed (title-cased here, accents lost)."
+}

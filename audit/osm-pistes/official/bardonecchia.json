@@ -1,0 +1,545 @@
+{
+ "domain": "bardonecchia",
+ "checked": "partial",
+ "why_not_full": "Only source is the raster PDF map 2025-26 (no text layer, no run list on the site; the live page lists lifts only). Names read from 4x renders; small labels where lines cross may be missed, and number-to-name pairing is uncertain where several runs share one number (1, 2, 6, 23, 25, 27, 31, 34, 35).",
+ "runs_source": "pdf-image",
+ "sources": [
+  {
+   "url": "https://www.bardonecchiaski.com/files/getbyid/2418",
+   "kind": "pdf_map",
+   "season": "2025-26",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.bardonecchiaski.com/it/skiarea/skimap",
+   "kind": "raster_map",
+   "season": "2025-26",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.bardonecchiaski.com/it/live-info/impianti-invernali-aperti",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 100,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Colomion, Melezet, Jafferau)",
+  "source": "https://www.bardonecchiaski.com/it/skiarea/skimap",
+  "note": "\"100 km di piste\" (rounded marketing figure)"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Smith bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "1",
+   "name": "Sole alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "1",
+   "name": "Variante sole alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "50",
+   "name": "Fisi 50",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": null,
+   "name": "Giro Colomion",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "2",
+   "name": "Bucaneve",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "2",
+   "name": "Bucaneve variante",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "5",
+   "name": "Dahu",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "9",
+   "name": "Larici",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "2",
+   "name": "Chapelle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": null,
+   "name": "Variante Coignet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Les Arnauds",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "3",
+   "name": "Les Arnauds",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "3",
+   "name": "Rapillion alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "low",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "4",
+   "name": "Roccette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "6",
+   "name": "Aquila nera",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "6",
+   "name": "Genzianella bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "6",
+   "name": "Margherita",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "low",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "6",
+   "name": "alta",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "low",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "20",
+   "name": "Clos Melezet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "21",
+   "name": "Granges Clos",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "21",
+   "name": "Plana bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Campo Smith – Colomion",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": null,
+   "name": "Bretella",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "22",
+   "name": "Fortini alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "23",
+   "name": "Olimpica alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "23",
+   "name": "Olimpica bassa tratto alto",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "23",
+   "name": "Olimpica bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento 21-23",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "25",
+   "name": "Guglia rossa tratto alto",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "25",
+   "name": "Guglia rossa tratto basso",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "25",
+   "name": "Sellette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "25tris",
+   "name": "Sellette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "25bis",
+   "name": "Mezzodi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "26",
+   "name": "Seba",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Seba Bosco",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "27",
+   "name": "Variante bosco",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "27",
+   "name": "Vallon Cros",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "27bis",
+   "name": "Variante Vallon Cros alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "28",
+   "name": "Thabor",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Melezet",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": null,
+   "name": "Rock glacier",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "31",
+   "name": "Roccia nera",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "31",
+   "name": "Ripert",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "31",
+   "name": "Beauvoir",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "32",
+   "name": "Rissard",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "low",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "33",
+   "name": "Belcotte",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "34",
+   "name": "Grand Combe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "34",
+   "name": "Belvedere",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "34",
+   "name": "Challier - Horres",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "34bis",
+   "name": "Challier",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "35",
+   "name": "Gialla",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "35",
+   "name": "Gran pista",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "low",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "35",
+   "name": "Horres",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "36",
+   "name": "Plateau",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "low",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": null,
+   "name": "Bretella Ban Plateau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "37",
+   "name": "Primavera",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  },
+  {
+   "ref": "38",
+   "name": "Panoramica",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Jafferau",
+   "conf": "high",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418"
+  }
+ ],
+ "notes": "Read from the official map PDF (files/getbyid/2418, \"skimap 25-26\"; no 2026-27 map found). Colour = line/label colour (blue, red, black; Italy has no green). Several numbers cover a run and its variants; entries are run pieces as labelled. Low-confidence readings: \"Rapillion alta\" (3), \"Margherita\" (6, number near label), black \"6 alta\" near Pra Magnan (only \"alta\" printed), \"Rissard\" (32, first letter hidden), \"Gran pista\" and \"Plateau\" (number pairing unsure). Left out: Baby 1-4 school slopes (numbered 1-3, blue, unnamed), \"24 snowpark\" (red), the orange line by Sellette (freestyle/snowpark), the Bardo Race Stadium label, and the black dashed line along the Bardonecchia-Frejusia gondola on Jafferau (unprepared track, not a run)."
+}

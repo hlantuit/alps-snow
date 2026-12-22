@@ -1,0 +1,366 @@
+{
+ "domain": "stubai",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.stubaier-gletscher.com/skigebiet/skigebiet-in-zahlen/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 108,
+  "green": null,
+  "blue": 39,
+  "red": 23,
+  "black": 3,
+  "skiroute": 31,
+  "scope": "whole domain",
+  "source": "https://www.stubaier-gletscher.com/skigebiet/skigebiet-in-zahlen/",
+  "note": "\"Effektive Fahrstrecke\" (distance skied) values; fall-line values are 65 km total, blue 23, red 14, black 2, ski routes 18. Total 108 also includes 13 km (fall line 8) of infrastructure runs (snowpark, kids land). Official counts: 17 blue, 11 red, 1 black, 7 ski routes = 36."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 17,
+  "red": 11,
+  "black": 1,
+  "skiroute": 7,
+  "source": "https://www.stubaier-gletscher.com/skigebiet/skigebiet-in-zahlen/"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Seeblick",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "2",
+   "name": "Steilhang",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "3",
+   "name": "Seeschuss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "4",
+   "name": "Schaufelschuss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "5",
+   "name": "Eisjoch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "6",
+   "name": "Skiweg Eisgrat",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "7",
+   "name": "Daunferner",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "8",
+   "name": "Daunenhang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "9",
+   "name": "Kogelferner",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "10",
+   "name": "Windachferner Nord",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "11",
+   "name": "Windachferner Süd",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "12",
+   "name": "Gaiskarferner",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "13",
+   "name": "Sonnenhang",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "14",
+   "name": "Fernauferner",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "15",
+   "name": "Fernauschuss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "16",
+   "name": "Pfaffenschneid",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "17",
+   "name": "Zufahrt Fernau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "18",
+   "name": "Bödele Schuss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "19",
+   "name": "Obere Silberschneid",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "20",
+   "name": "Untere Silberschneid",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "21",
+   "name": "Falwesuna",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "22",
+   "name": "Gamsgarten",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "23",
+   "name": "Big Family Schuss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "24",
+   "name": "Skiweg Murmele",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "25",
+   "name": "Süd-Ost Tangente",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "26",
+   "name": "Daunfernerschuss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "27",
+   "name": "Daunhill",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "28",
+   "name": "Skiweg Mutterberg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "29",
+   "name": "Rotadl",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "34",
+   "name": "Fernau",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "35",
+   "name": "Wilde Grube",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "36",
+   "name": "Schartenschuss",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "37",
+   "name": "Steile Zunge",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "38",
+   "name": "Bildstöckljoch",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "39",
+   "name": "Kanonenrohr",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  },
+  {
+   "ref": "40",
+   "name": "Fernau Mauer",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Stubaier Gletscher",
+   "conf": "high",
+   "source": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/"
+  }
+ ],
+ "notes": "Run list from the \"Geöffnete Anlagen\" page (Pisten tab: colour from the dot icon; Skirouten tab 34-40). The live list holds {'blue': 17, 'red': 11, 'black': 1, 'skiroute': 7} vs 17/11/1/7 on the facts page. No lengths. Snowpark lines and the fun slope left out."
+}

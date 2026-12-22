@@ -1,0 +1,1304 @@
+{
+ "domain": "grand-massif",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://m.itinemap.com/fr/grand-massif",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://api.itinemap.com/app/48/48/get-tracks",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.grand-massif.com/content/uploads/2026/12/Grand_Massif_Plan_2.pdf",
+   "kind": "pdf_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.grand-massif.com/5-raisons-de-venir-skier-au-grand-massif/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.grand-massif.com/domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 265,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain incl. Sixt-Fer-à-Cheval (Sixt is not in our sectors)",
+  "source": "https://www.grand-massif.com/5-raisons-de-venir-skier-au-grand-massif/",
+  "note": "'265 km de pistes'; no split by colour published. Cascades run alone is 14 km (map)."
+ },
+ "official_counts": {
+  "total": 138,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://www.grand-massif.com/5-raisons-de-venir-skier-au-grand-massif/",
+  "note": "138 pistes (same page; domaine-skiable page says 139; Flaine pass 64 runs, Villages pass 75 runs)."
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Arolle",
+   "colour": "green",
+   "length_m": 1332,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Babuches",
+   "colour": "green",
+   "length_m": 156,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Bissac",
+   "colour": "green",
+   "length_m": 332,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Cascades",
+   "colour": "green",
+   "length_m": 116,
+   "sector": "Sixt",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Château",
+   "colour": "green",
+   "length_m": 375,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Coin Coin",
+   "colour": "green",
+   "length_m": 1409,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Demoiselles",
+   "colour": "green",
+   "length_m": 1274,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Débutant",
+   "colour": "green",
+   "length_m": 283,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Essertoux",
+   "colour": "green",
+   "length_m": 376,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Figaro",
+   "colour": "green",
+   "length_m": 199,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Fontaine",
+   "colour": "green",
+   "length_m": 753,
+   "sector": "Sixt",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "La Combe",
+   "colour": "green",
+   "length_m": 848,
+   "sector": "Sixt",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Lesière",
+   "colour": "green",
+   "length_m": 329,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Louveteau",
+   "colour": "green",
+   "length_m": 177,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Malachite",
+   "colour": "green",
+   "length_m": 324,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Marvel",
+   "colour": "green",
+   "length_m": 4794,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Marveline",
+   "colour": "green",
+   "length_m": 616,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Molliachets",
+   "colour": "green",
+   "length_m": 777,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Mélèze",
+   "colour": "green",
+   "length_m": 1248,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Opale",
+   "colour": "green",
+   "length_m": 1065,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Pendants",
+   "colour": "green",
+   "length_m": 358,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Pin",
+   "colour": "green",
+   "length_m": 325,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Stade",
+   "colour": "green",
+   "length_m": 88,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Épicéa",
+   "colour": "green",
+   "length_m": 1576,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Érable",
+   "colour": "green",
+   "length_m": 981,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Accès Lindars",
+   "colour": "blue",
+   "length_m": 294,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Aigue Marine",
+   "colour": "blue",
+   "length_m": 726,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Aouïa",
+   "colour": "blue",
+   "length_m": 1750,
+   "sector": "Samoëns / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Aujon",
+   "colour": "blue",
+   "length_m": 780,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Balme",
+   "colour": "blue",
+   "length_m": 445,
+   "sector": "Sixt",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Baudroie",
+   "colour": "blue",
+   "length_m": 627,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Biollaire",
+   "colour": "blue",
+   "length_m": 1892,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Blanchot",
+   "colour": "blue",
+   "length_m": 1851,
+   "sector": "Samoëns / Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Calcédoine",
+   "colour": "blue",
+   "length_m": 998,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Charnia",
+   "colour": "blue",
+   "length_m": 1111,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Châlet",
+   "colour": "blue",
+   "length_m": 802,
+   "sector": "Les Carroz / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Combe",
+   "colour": "blue",
+   "length_m": 3649,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Cornaline",
+   "colour": "blue",
+   "length_m": 791,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Cristal",
+   "colour": "blue",
+   "length_m": 2006,
+   "sector": "Samoëns / Flaine / Sixt",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Célestine",
+   "colour": "blue",
+   "length_m": 1010,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "DARBON",
+   "colour": "blue",
+   "length_m": 213,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Dahu",
+   "colour": "blue",
+   "length_m": 3534,
+   "sector": "Samoëns / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Doina",
+   "colour": "blue",
+   "length_m": 1879,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Dolomie",
+   "colour": "blue",
+   "length_m": 1499,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Feulatiere",
+   "colour": "blue",
+   "length_m": 663,
+   "sector": "Sixt",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Gouilles",
+   "colour": "blue",
+   "length_m": 234,
+   "sector": "Samoëns / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Grenat",
+   "colour": "blue",
+   "length_m": 2332,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Iolite",
+   "colour": "blue",
+   "length_m": 380,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "L'Arête",
+   "colour": "blue",
+   "length_m": 1293,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "La Forestière",
+   "colour": "blue",
+   "length_m": 1073,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Labérieu",
+   "colour": "blue",
+   "length_m": 422,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Les 7 Frères",
+   "colour": "blue",
+   "length_m": 540,
+   "sector": "Les Carroz / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Les Chars",
+   "colour": "blue",
+   "length_m": 3065,
+   "sector": "Samoëns / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Lou Darbes",
+   "colour": "blue",
+   "length_m": 836,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Malice",
+   "colour": "blue",
+   "length_m": 999,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Marmottes",
+   "colour": "blue",
+   "length_m": 2553,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Moccand",
+   "colour": "blue",
+   "length_m": 619,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Méphisto",
+   "colour": "blue",
+   "length_m": 2448,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Oratoire",
+   "colour": "blue",
+   "length_m": 673,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Perce-neige",
+   "colour": "blue",
+   "length_m": 1752,
+   "sector": "Flaine / Morillon / Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Plein Soleil",
+   "colour": "blue",
+   "length_m": 1696,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Portet",
+   "colour": "blue",
+   "length_m": 2405,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Pré Carré",
+   "colour": "blue",
+   "length_m": 677,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Raccord Gron",
+   "colour": "blue",
+   "length_m": 1430,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Rubis",
+   "colour": "blue",
+   "length_m": 1166,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Sairon",
+   "colour": "blue",
+   "length_m": 3350,
+   "sector": "Les Carroz / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Salvagny",
+   "colour": "blue",
+   "length_m": 704,
+   "sector": "Sixt",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Serpentine",
+   "colour": "blue",
+   "length_m": 5325,
+   "sector": "Flaine / Samoëns / Sixt",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Silice",
+   "colour": "blue",
+   "length_m": 1033,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Soleil",
+   "colour": "blue",
+   "length_m": 679,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Tanzanite",
+   "colour": "blue",
+   "length_m": 360,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Tourmaline",
+   "colour": "blue",
+   "length_m": 2376,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Traversée Diamant Noir",
+   "colour": "blue",
+   "length_m": 1304,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Traversée Lapiaz",
+   "colour": "blue",
+   "length_m": 1013,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Turquoise",
+   "colour": "blue",
+   "length_m": 747,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Verosse",
+   "colour": "blue",
+   "length_m": 1765,
+   "sector": "Samoëns / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Vieille",
+   "colour": "blue",
+   "length_m": 699,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Zéolite",
+   "colour": "blue",
+   "length_m": 1016,
+   "sector": "Samoëns / Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Écureuil",
+   "colour": "blue",
+   "length_m": 575,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Émeraude",
+   "colour": "blue",
+   "length_m": 795,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Almandine",
+   "colour": "red",
+   "length_m": 2271,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Amethyste",
+   "colour": "red",
+   "length_m": 944,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Aventurine",
+   "colour": "red",
+   "length_m": 523,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Azurite",
+   "colour": "red",
+   "length_m": 509,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Belzébuth",
+   "colour": "red",
+   "length_m": 1050,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Bergin",
+   "colour": "red",
+   "length_m": 1358,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Bouquetin",
+   "colour": "red",
+   "length_m": 489,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Bélial",
+   "colour": "red",
+   "length_m": 959,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Calcite",
+   "colour": "red",
+   "length_m": 886,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Cascades",
+   "colour": "red",
+   "length_m": 10755,
+   "sector": "Samoëns / Sixt / Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "red",
+   "length_m": 1140,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Crête",
+   "colour": "red",
+   "length_m": 859,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Cupoire",
+   "colour": "red",
+   "length_m": 1633,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Diable",
+   "colour": "red",
+   "length_m": 472,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Diablotin",
+   "colour": "red",
+   "length_m": 1136,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Démon",
+   "colour": "red",
+   "length_m": 1176,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Faust",
+   "colour": "red",
+   "length_m": 3289,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Fred",
+   "colour": "red",
+   "length_m": 1501,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Grand Chaudron",
+   "colour": "red",
+   "length_m": 913,
+   "sector": "Samoëns / Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Grand Crêt",
+   "colour": "red",
+   "length_m": 2183,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Jade",
+   "colour": "red",
+   "length_m": 501,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Jaspe",
+   "colour": "red",
+   "length_m": 434,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "La Peuf",
+   "colour": "red",
+   "length_m": 945,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Labérieu",
+   "colour": "red",
+   "length_m": 3051,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Lac",
+   "colour": "red",
+   "length_m": 244,
+   "sector": "Samoëns / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Lapiaz",
+   "colour": "red",
+   "length_m": 1684,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Lucifer",
+   "colour": "red",
+   "length_m": 1724,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Lutin",
+   "colour": "red",
+   "length_m": 641,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Marmotte",
+   "colour": "red",
+   "length_m": 2609,
+   "sector": "Samoëns / Flaine / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Minos",
+   "colour": "red",
+   "length_m": 2137,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Méphisto supérieure",
+   "colour": "red",
+   "length_m": 1984,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Parements",
+   "colour": "red",
+   "length_m": 957,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Plateau",
+   "colour": "red",
+   "length_m": 427,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Rhodos",
+   "colour": "red",
+   "length_m": 212,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Saphir",
+   "colour": "red",
+   "length_m": 301,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Satan",
+   "colour": "red",
+   "length_m": 196,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Stade",
+   "colour": "red",
+   "length_m": 1497,
+   "sector": "Flaine / Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Stade Plateau",
+   "colour": "red",
+   "length_m": 250,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Stade Soleil",
+   "colour": "red",
+   "length_m": 338,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Stade de pimprenelle",
+   "colour": "red",
+   "length_m": 767,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Timalets",
+   "colour": "red",
+   "length_m": 1594,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Topaze",
+   "colour": "red",
+   "length_m": 682,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Truffe",
+   "colour": "red",
+   "length_m": 547,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Zorta",
+   "colour": "red",
+   "length_m": 571,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "la Pépinière",
+   "colour": "red",
+   "length_m": 2170,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Aigle noir",
+   "colour": "black",
+   "length_m": 682,
+   "sector": "Samoëns / Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "black",
+   "length_m": 418,
+   "sector": "Samoëns / Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Coccinelle",
+   "colour": "black",
+   "length_m": 477,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Corne",
+   "colour": "black",
+   "length_m": 1913,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Diamant noir",
+   "colour": "black",
+   "length_m": 1378,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Félire",
+   "colour": "black",
+   "length_m": 747,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Jais",
+   "colour": "black",
+   "length_m": 870,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Paccoty",
+   "colour": "black",
+   "length_m": 3212,
+   "sector": "Morillon",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Véroce",
+   "colour": "black",
+   "length_m": 452,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Agate",
+   "colour": "freeride",
+   "length_m": 1122,
+   "sector": "Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Combe de Véret",
+   "colour": "freeride",
+   "length_m": 1121,
+   "sector": "Samoëns / Flaine",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Corbalanche",
+   "colour": "freeride",
+   "length_m": 1572,
+   "sector": "Les Carroz",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  },
+  {
+   "ref": null,
+   "name": "Onyx",
+   "colour": "freeride",
+   "length_m": 1923,
+   "sector": "Samoëns",
+   "conf": "high",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks"
+  }
+ ],
+ "notes": "Run list from the resort's own interactive map (itinemap, operator Grand Massif Domaines Skiables): track segments aggregated by name + level; colour = itinemap trackLevels (Facile green, Difficulté moyenne blue, Difficile red, Très difficile black), cross-checked against the text layer of the official PDF map (label colours agree). length_m = sum of itinemap path lengths (map geometry, not an official signed length). Sector = itinemap 'areas' (a run may touch several). Sixt runs (Salvagny, Balme, Feulatière, Fontaine, La Combe) are included with sector Sixt although Sixt is not among our sectors. Agate, Onyx, Combe de Véret, Corbalanche are listed as 'Freeride zones' (secured ungroomed) on the PDF legend -> colour freeride. Left out: fun zones / boardercross / Septisnake / Petits Loups / Cool zones, unnamed connector segments ('PAS DE NOM'), 'liaison', 'Jonction', and the 13.8 km 'Retour de la piste Cascades' (valley return with no difficulty level). Same name with two colours = two runs (e.g. Stade green Samoëns vs Stade red, Labérieu blue vs red, Chamois black Flaine vs red Les Carroz)."
+}

@@ -1,0 +1,43 @@
+{
+ "domain": "les-3-vallees",
+ "checked": "full",
+ "why_not_full": "run list taken from the Lumiplan cache (lumiplan domain)",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.les3vallees.com/fr/guide/le-plus-grand-domaine-skiable-du-monde",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 600,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (incl. Orelle, Brides-les-Bains)",
+  "source": "https://www.les3vallees.com/fr/guide/le-plus-grand-domaine-skiable-du-monde",
+  "note": "'600 kilomètres reliant 337 pistes'"
+ },
+ "official_counts": {
+  "green": 58,
+  "blue": 142,
+  "red": 123,
+  "black": 38,
+  "skiroute": null,
+  "source": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees",
+  "total": 361,
+  "note": "live board totals 22 Dec 2026 (Pistes 305/361: vertes 58, bleues 142, rouges 123, noires 38); the guide page says 337 pistes"
+ },
+ "runs": [],
+ "notes": "Two official counts: 337 (marketing) vs 361 (live board denominators)."
+}

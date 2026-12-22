@@ -1,0 +1,60 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Talabfahrt Gosau,red,72,,Talabfahrt Hornspitz II,2,red,,ref,high,match,29228735
+Talabfahrt Rußbach,red,2920,,Talabfahrt Russbach,1,red,,ref,high,match,29255419 29255599
+Familienabfahrt Hornspitz,red,620,,Familienabfahrt Hornspitz,2a,red,,name,high,match,29255457
+Triebenegg,red,1210,,Triebenegg,1b,red,,name,high,match,29255881
+Hochköglabfahrt,red,950,,Hohköglabfahrt,9c,red,,ref,high,match,29256112 47912634
+Falmbergabfahrt,red,568,,Falmbergabfahrt,3,red,,name,high,match,35441781 1145448032 1145448034 1363847395
+Edtalm,red,813,,Edtalm,4,red,,name,high,match,35441782 1145357323
+Ochsenkopf,blue,630,,Ochsenkopf,3a,blue,,name,high,match,35441783 47919002
+Skiroute Edtalm,red,475,skiroute,Edtalm,4,red,,name,high,match,35441784 35441785
+Familienabfahrt Zwieselalm,blue,2578,,Familienabfahrt Zwieselalm,9,blue,,name,high,match,44286399 53127280 1361190819
+Hängleiten,red,1315,,Hängleiten,9d,red,,name,high,match,44286400 1361194797 1452651402
+Talabfahrt Astauwinkel,red,3529,,Talabfahrt Astauwinkel,17,red,,name,high,match,47912571 47912582 154578970 1489068478
+Angerabfahrt,red,798,,Angerabfahrt,16,red,,name,high,match,47912601 47912615 47915122 1489068476
+Rottenhofpiste,blue,955,,Rottenhofpiste,14a,blue,,name,high,match,47912624 1489068477 1489121583 1489121586
+Aussichtsabfahrt,red,385,,Aussichtsabfahrt,12,red,,name,high,match,47912649
+Törleckabfahrt,red,497,,Törleckabfahrt,10,red,,name,high,match,47912663 548835228
+Riedlkarabfahrt II,red,1163,,Riedlkarabfahrt II,11a,red,,name,high,match,47915127 53127278 1145427741
+Kanonenrohr,black,605,,Kanonenrohr,9b,black,,name,high,match,48125919
+Riedlkarabfahrt I,red,762,,Riedlkarabfahrt I,11,red,,name,high,match,48125920
+Schwarzreiter,red,535,skiroute,Schwarzreiter,10a,skiroute,,name,high,"official ski route, we count a piste",48125921
+Donnergroll,black,520,,Donnergroll,10b,black,,name,high,match,48125922 48125923
+Bockleit'n,black,285,,Bockleit n,5c,black,,name,high,match,52563196
+Skiweg Gletscherblick,red,1522,,Skiweg Gletscherblick,5b,red,,name,high,match,53087868 53087869 165380341 337135355 368578102 452123810 1145439190 1408218885
+Talabfahrt Hornspitz II,red,1485,,Talabfahrt Hornspitz II,2,red,,name,high,match,53127284
+Höhbühel,red,1097,,Höhbühel,5,red,,name,high,match,53127288 154563781 1145441702 1145441704 1408218884
+Gipfellift,blue,250,,Gipfellift,3b,blue,,name,high,match,53127297
+Ötscher Abfahrt,blue,348,,Ötscher Abfahrt,2c,blue,,name,high,match,81692582
+Edtalm,red,379,,Edtalm,4,red,,name,high,match,142772847 154579328
+Talabfahrt Hornspitz I,red,1842,,Talabfahrt Hornspitz I / Weltcupstrecke,2e,red,,ref,high,match,154563774 1489121211
+Talabfahrt Rußbach,blue,533,,Talabfahrt Russbach,1g,blue,,ref,high,match,154563963
+Talabfahrt Zwieselalm,blue,1743,,Talabfahrt Zwieselalm,9a,blue,,name,high,match,154566721 201279537 201279539 1145435300
+Rock'n Roll,red,535,skiroute,Skiroute Rock`n Roll,5d,skiroute,,name,high,"official ski route, we count a piste",154579326
+Hornbaby,blue,225,,Hornbaby,1d,blue,,name,high,match,184121402 1362013061
+Rennstrecke Hornspitz,red,685,,,,,,,,not on official source,377114419
+Übungswiese,blue,545,,Übungswiese,17a,blue,,name,high,match,545441802
+Riedlkarabfahrt I & II,red,230,,Riedlkarabfahrt II,11a,red,,fuzzy,high,match,1413532450 1452651404 1489121585
+Buckelpiste Rodeo,red,297,skiroute,Buckelpiste Rodeo,16a,skiroute,,name,high,"official ski route, we count a piste",1452651405
+Freier Fall,red,269,skiroute,Freier Fall,16b,skiroute,,name,high,"official ski route, we count a piste",1452651406
+Wilde Hilde,red,375,skiroute,Wilde Hilde,4c,skiroute,,name,high,"official ski route, we count a piste",1452653979
+Aussichtsabfahrt,red,14,,Aussichtsabfahrt,12,red,,name,high,match,1489121210
+,,,,Hornbaby,1e,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Höhbühel,5a,red,,base name,high,"official part, covered by one OSM run",
+,,,,Skiroute Edtalm,4a,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Talabfahrt Russbach,1a,red,,,high,"official, missing in our data",
+,,,,Bärencamp,1c,blue,,,high,"official, missing in our data",
+,,,,Hausleit n,1f,red,,,high,"official, missing in our data",
+,,,,Fredy-Land,2b,blue,,,high,"official, missing in our data",
+,,,,Skiweg Edtalmbahn,7a,blue,,,high,"official, missing in our data",
+,,,,Skiweg Breining,8,red,,,high,"official, missing in our data",
+,,,,Astauwinkelabfahrt,18,red,,,high,"official, missing in our data",
+,,,,Kopfbergabfahrt,19,red,,,high,"official, missing in our data",
+,,,,Harreit leicht,19a,blue,,,high,"official, missing in our data",
+,,,,Ötscher Rennstrecke,,red,,,high,"official, missing in our data",
+,,,,Ötscher Kids Run,,blue,,,high,"official, missing in our data",
+,,,,Ötscher Kidscross,,blue,,,high,"official, missing in our data",
+,,,,Jagaschuss Speed Check,19b,red,,,high,"official, missing in our data",
+,,,,Marcel Hirscher Rennstrecke,18b,red,,,high,"official, missing in our data",
+,,,,Family Park Dachstein West,,red,,,high,"official, missing in our data",
+,,,,Riedlgratabfahrt,15,,,,low,"official, missing in our data",

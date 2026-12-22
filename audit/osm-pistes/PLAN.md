@@ -26,12 +26,16 @@ we can compare run counts by colour, names and colours, and the total km.
 
 ## Already found (from OSM tags, all 160 domains, 23,707 ways)
 
+> **Superseded by [REPORT.md](REPORT.md)** (22 Dec 2026, evening). In France `piste:grooming=backcountry` mostly marks official
+> ungroomed pistes, so the 388 km below overstates it. Once checked against the official lists, it is 412 km of ski routes,
+> mostly Austrian ways named "Skiroute", plus 51 km of abandoned runs. The per-domain CSVs of this section were removed.
+
 Out of the 10,495 km of runs the site counts:
 - **388 km of ski routes or ungroomed runs** (`piste:grooming=backcountry|no`, 84 domains; Ski Arlberg 42 km, Paradiski 41 km, KitzSki 22 km, Kappl 12 km of 24 km);
 - **68 km of abandoned or closed runs** (`abandoned=yes` etc., 24 domains; Gstaad 14.5 km, Villars 12.2 km);
 - 75 km with no difficulty tag (counted in the total, as colour "unknown").
 
-The pipeline drops only `piste:difficulty=freeride|extreme`. Per domain: `osm-tag-causes-by-domain.csv`. Per run (525 runs): `osm-tag-causes-runs.csv`.
+The pipeline drops only `piste:difficulty=freeride|extreme`. 
 
 Reviewer flags:
 - **Wetterkreuz Couloir** (Hochoetz-Kühtai): both OSM ways are `piste:grooming=backcountry` (refs 1 and 2). No run of that name is on the official Ötztal list; the official runs are Wetterkreuz 12 (black, 1.7 km) and Wetterkreuz Familie 13 (red), plus unnamed Skiroutes 1–6. The book's "steepest 100 m in the Alps, 40.3°" is on a ski route that OSM users named.

@@ -1,0 +1,278 @@
+{
+ "domain": "kappl",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/kappl_see/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.kappl-see.com/en/winter/ski-area",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 44.5,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Kappl only",
+  "source": "https://www.kappl-see.com/en/winter/ski-area",
+  "note": "\"In Kappl, there are 44.5 kilometres of slopes and 22 runs ... 5 black, 12 red and 5 blue slopes\"; FAQ on the same page says 45 km, \"19 runs ... as well as 6 ski routes\". Kappl & See together 88.5 km. No km by colour."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 6,
+  "red": 8,
+  "black": 4,
+  "skiroute": 5,
+  "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope (counted, Village = Kappl)"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Mardinaabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "2",
+   "name": "Gongallabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "2a",
+   "name": "Gongallwiesenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "3",
+   "name": "Bergwiesenabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "4",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "5",
+   "name": "Almabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "5a",
+   "name": "Alblitt Diasabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "6",
+   "name": "Alblittabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "7",
+   "name": "Alblittkopfabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "7a",
+   "name": "Panoramaabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "8",
+   "name": "Kanonenrohrabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "9",
+   "name": "Lattenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "9a",
+   "name": "Bergwiesen-Skiweg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "10",
+   "name": "Almstüberlabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Difficult"
+  },
+  {
+   "ref": "11",
+   "name": "Maridinaabfahrt Ost",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "12",
+   "name": "Rennstrecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Medium"
+  },
+  {
+   "ref": "13",
+   "name": "Sunny Waveline",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "14",
+   "name": "Sunny Funline",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "Easy"
+  },
+  {
+   "ref": "15",
+   "name": "Oberhaus Hof",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "17",
+   "name": "Alblittkopf",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "16",
+   "name": "Blanka",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "18",
+   "name": "Gonda",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  },
+  {
+   "ref": "19",
+   "name": "Hartlas Extrem",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Dias – Alblittkopf",
+   "conf": "high",
+   "source": "https://www.kappl-see.com/en/winter/ski-area/open-facilities?type=slope",
+   "type_label": "E. route"
+  }
+ ],
+ "notes": "Run list from the TVB Paznaun-Ischgl open-facilities page for Kappl & See, filtered on its Village column. Letters E/M/S = easy/medium/difficult; \"E. route\" = ski route (type_label). Lengths from the Intermaps feed kappl_see (joined by id) where given. Counts on the facts page disagree with each other (22 runs 5/12/5 vs 19 runs + 6 ski routes) and with the live list."
+}

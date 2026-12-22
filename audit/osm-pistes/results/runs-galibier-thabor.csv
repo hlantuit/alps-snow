@@ -1,0 +1,108 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Grapil,blue,2454,,Grapil,,blue,,name,medium,match,48520817 49117591 1058972029 1058972032 1427045275
+Épilobes,blue,1534,,Epilobes,,blue,,name,medium,match,48520818 48524536 48524538 632179457 722930387 828776245 833488551 911397118 911397122 911578287
+Perce Neige,red,1014,,Perce Neige,,red,,name,medium,match,48520819
+Petites Anglaises,green,973,,Petites Anglaises,,green,,name,medium,match,48520820 911393147
+Violettes,blue,2202,,Violettes,,blue,,name,medium,match,48520821 1466470255
+Selles,blue,6547,,Selles,,blue,,name,high,match,48520824 666534823 902333914 1009581587 1010174040 1010174041 1174097147 1174097148
+Primevère,blue,1763,,Primevere,,green,,name,high,colour differs,48520830 666534829
+Jourbarbe,green,690,,Joubarbe,,green,,fuzzy,high,match,48520846
+Mulot,red,1890,,Mulots,,red,,fuzzy,high,match,48520847
+Goulet,blue,1520,,Goulet,,blue,,name,medium,match,48520867 152031337 1006118217 1010278309 1427045269
+Stade de Plan Palais,red,994,,,,,,,,not on official source,48520869
+Praz Conduite,red,884,,Praz Conduite,,red,,name,medium,match,48520871
+Genévrier,blue,705,,Genevriers,,blue,,fuzzy,medium,match,48520873
+Belette,red,1315,,Belette,,red,,name,high,match,48520875 718486845 1058984654 1466716765
+Chaudanne,red,875,,Chaudannes,,red,,fuzzy,medium,match,48520876 888353617 888353620 911393162
+Carline,red,1478,,Carline,,red,,name,medium,match,48520879 1006108169
+Génépi,red,1290,,Genepi,,red,,name,medium,match,48520880
+Bleuets,blue,620,,Bleuets,,blue,,name,medium,match,48520883 722930390
+Églantiers,red,2235,,Eglantiers,,red,,name,medium,match,48520888 448553696 828829384 828829389 828829390 911397127 911397128 911397132 911397133 911578288 911578289 911578291 1000918792 1194244532 1410326764 1410326765
+Molodules,green,695,,Molodules,,green,,name,medium,match,48520891
+Cyclamen,red,430,,Cyclamens,,red,,fuzzy,medium,match,48520894
+Lacs,blue,544,,Lacs,,blue,,name,medium,match,48520895
+Blanchon,red,868,,Blanchon,,red,,name,high,match,48937259
+Combe Orsière,blue,4750,,Combe Orsiere,,blue,,name,medium,match,48937262
+Escargot,green,3352,,Escargot,,green,,name,high,match,48937270 718492125
+Arméra,blue,4508,,Armera,,blue,,name,medium,match,49041600 122064577 1058972022 1427045268
+Praz Violette,red,1370,,Praz Violette,,red,,name,medium,match,49041603 1010278304
+Combe,blue,1543,,Combe,,blue,,name,medium,match,49041604 244594224
+Crocus,blue,868,,Crocus,,blue,,name,high,match,49041607
+Neuvache,blue,1795,,Neuvache Bas,,blue,,fuzzy,medium,match,49041611 49041613 228981083 228981084 448461483 704197812 722930388 911383235 911383245 911393155 911393157 911393158 1010214715 1010214717 1108130305 1108130306 1427101569 1427101570
+Stade,red,577,,Stade,,red,,name,high,match,49041614
+Myrtilles,blue,1255,,Myrtilles,,blue,,name,medium,match,49049629 910273811 910273815 910273817
+Lys,red,1373,,Lys,,red,,name,medium,match,49050511
+Lauzes,green,3169,,Lauzes,,green,,name,medium,match,49050512 1466445452
+Reine des Prés,blue,2032,,Reine Des Pres,,blue,,name,medium,match,49050514 1006108170 1006118211
+Pervenche,red,815,,Pervenche,,red,,name,high,match,49054130
+Myosotis,green,4452,,Myosotis,,green,,name,high,match,49054139 244589223 244589225 244594221 1005298522 1009604221 1010174038 1136302058
+Chevreuil,red,384,,Chevreuil,,red,,name,high,match,49054142
+Sétaz Bleue,blue,2360,,Setaz Bleue,,blue,,name,high,match,49054146 497407649
+Rose,red,1119,,Rose,,red,,name,high,match,49054153 170298557
+Primevère,blue,1079,,Primevere,,green,,name,high,colour differs,49117588 1009581591
+Aigle,red,1680,,Aigle,,red,,name,high,match,82642077 82651578
+Blaireau,red,890,,Blaireau,,red,,name,high,match,82647144
+Campanule,red,949,,Campanule,,red,,name,high,match,82655280
+Mélèzes,black,529,,Melezes,,black,,name,high,match,114077209
+Moulin,blue,609,,Moulin,,blue,,name,high,match,122223447 229061931 1005298521 1113170041
+Grandes Drozes,black,1059,,Grandes Drozes,,black,,name,medium,match,152031303 718492127 1427045274
+Edelweiss,red,1880,,,,,,,,not on official source,186899446
+Cotérieux,black,1245,skiroute,Coterieux,,black,,name,medium,match,186899447
+Séa,green,313,,Séa,,green,,name,high,match,186899450
+Cascade,black,1482,,Cascade,,black,,name,high,match,186899454
+Choucas,red,1302,,Choucas,,red,,name,high,match,186899455
+Lutins,blue,4759,,Lutins,,blue,,name,high,match,228969163 255453214 255453215 904510808 1010174039 1550997547 1550997549
+Iris,blue,290,,Iris,,blue,,name,medium,match,228980297
+Gerboise,red,1495,,Gerboise,,red,,name,high,match,228981088 666534827
+Bambins,green,105,,,,,,,,not on official source,229061919
+Verneys,green,959,,Verneys,,green,,name,high,match,229061924
+Moulin,blue,590,,Moulin,,blue,,name,high,match,229061930
+JB Grange,red,1312,,Jb Grange,,red,,name,high,match,229061933 1005323730
+Viclouse,green,745,,Viclouse,,green,,name,high,match,229061937
+Pierre du Midi,blue,1403,,Pierre Du Midi,,blue,,name,medium,match,242815170
+Éterlou,red,604,,Eterlou,,red,,name,high,match,242815776
+Bouquetin,red,1164,,Bouquetin,,red,,name,high,match,244589218 497408164 1041205861
+Silène,red,389,,Silene,,red,,name,high,match,244594220
+Stade,red,710,,Stade,,red,,name,high,match,244594223
+Arcosses,blue,574,,Les Arcosses,,blue,,name,medium,match,244594234
+Mine,blue,1374,,La Mine,,blue,,name,medium,match,244594235
+Riouberoux,green,568,,Riouberoux,,green,,name,medium,match,244594237
+Mérégers,black,2415,,Meregers,,black,,name,high,match,253157123 1009581586
+Muguet,green,155,,Muguet,,green,,name,high,match,255046353
+Saucette,green,120,,,,,,,,not on official source,385181433
+Gélinotte,green,645,,,,,,,,not on official source,385181434
+Gentiane,red,1459,,Gentianes,,red,,fuzzy,high,match,385181435 718492129
+Chardons,green,2025,,Chardons,,green,,name,medium,match,448461484 828776242 1001617680 1006213425 1010184154
+Petit Déjeuner,blue,1053,,Petit Dejeuner,,blue,,name,medium,match,448552369 1466470257
+Grand Choulet,black,560,,,,,,,,not on official source,448567816
+Roches,green,348,,Roches,,green,,name,medium,match,474610534 474610535
+Olympique,black,795,,Olympique,,black,,name,high,match,497403168
+Dahu,black,1402,,Dahu,,black,,name,high,match,497405304
+Tétras,red,442,,Tetras,,red,,name,high,match,497407650
+Belette bis,red,230,,Belette,,red,,fuzzy,high,match,718486846 1009585477
+Stade,red,695,,Stade,,red,,name,high,match,718492123 718492126
+Soldanelle,blue,950,,Soldanelle,,blue,,name,high,match,718492124 718492128
+Moraine,red,2158,,Moraine,,red,,name,medium,match,722928824
+Rhodos,blue,965,,Rhodos,,blue,,name,high,match,722928825 1466445451
+Moulin Benjamin,blue,15,,,,,,,,not on official source,897682844
+Moulin Benjamin,blue,34,,,,,,,,not on official source,898445878
+Chamois,red,533,,,,,,,,not on official source,904509105
+Les Airelles,blue,1584,,Airelles,,red,,name,high,colour differs,904581567
+Snow bolide,red,558,,,,,,,,not on official source,904590534
+Boardercross Thimel,red,640,,,,,,,,not on official source,904590535 1136302059
+Moraine,black,329,,Moraine,,red,,name,medium,colour differs,1006108168
+Perce-Neige,red,130,,Perce Neige,,red,,name,medium,match,1006108171
+MINI KL,blue,149,,,,,,,,not on official source,1350006533
+Val KID,unknown,62,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1466470258 1466470259 1466470260 1466470261 1466470262
+Chamois,red,369,,,,,,,,not on official source,1550997546 1550997548
+,,,,Stade,,red,,base name,medium,"official part, covered by one OSM run",
+,,,,Neuvache Haut,,blue,,base name,medium,"official part, covered by one OSM run",
+,,,,Rhodos,,blue,,base name,medium,"official part, covered by one OSM run",
+,,,,Ancolie,,green,,,high,"official, missing in our data",
+,,,,Combe Thimel,,blue,,,high,"official, missing in our data",
+,,,,Stade Thimel,,blue,,,high,"official, missing in our data",
+,,,,Plan Palais,,red,,,medium,"official, missing in our data",
+,,,,Casses,,green,,,medium,"official, missing in our data",
+,,,,Saussette,,green,,,medium,"official, missing in our data",
+,,,,Stade Slalom 1800,,red,,,medium,"official, missing in our data",
+,,,,Choulet,,black,,,medium,"official, missing in our data",

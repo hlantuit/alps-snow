@@ -1,0 +1,510 @@
+{
+ "domain": "dachstein-west",
+ "checked": "partial",
+ "why_not_full": "1 run(s) without difficulty in the feed (colour null)",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.dachstein.at/de/winter/skifahren",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Talabfahrt Russbach",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "1a",
+   "name": "Talabfahrt Russbach",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "1b",
+   "name": "Triebenegg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "1c",
+   "name": "Bärencamp",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "1d",
+   "name": "Hornbaby",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "1e",
+   "name": "Hornbaby",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "1f",
+   "name": "Hausleit n",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "1g",
+   "name": "Talabfahrt Russbach",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Talabfahrt Hornspitz II",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "2a",
+   "name": "Familienabfahrt Hornspitz",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "2b",
+   "name": "Fredy-Land",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "2c",
+   "name": "Ötscher Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "2e",
+   "name": "Talabfahrt Hornspitz I / Weltcupstrecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "3",
+   "name": "Falmbergabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "3a",
+   "name": "Ochsenkopf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "3b",
+   "name": "Gipfellift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Edtalm",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "5",
+   "name": "Höhbühel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "5a",
+   "name": "Höhbühel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "5b",
+   "name": "Skiweg Gletscherblick",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "5c",
+   "name": "Bockleit n",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "5d",
+   "name": "Skiroute Rock`n Roll",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "7a",
+   "name": "Skiweg Edtalmbahn",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "8",
+   "name": "Skiweg Breining",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "9",
+   "name": "Familienabfahrt Zwieselalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "9a",
+   "name": "Talabfahrt Zwieselalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "9b",
+   "name": "Kanonenrohr",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "9c",
+   "name": "Hohköglabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "9d",
+   "name": "Hängleiten",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "10",
+   "name": "Törleckabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "10b",
+   "name": "Donnergroll",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "11",
+   "name": "Riedlkarabfahrt I",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "11a",
+   "name": "Riedlkarabfahrt II",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "12",
+   "name": "Aussichtsabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "14a",
+   "name": "Rottenhofpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "16",
+   "name": "Angerabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "17",
+   "name": "Talabfahrt Astauwinkel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "17a",
+   "name": "Übungswiese",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "18",
+   "name": "Astauwinkelabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "19",
+   "name": "Kopfbergabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "19a",
+   "name": "Harreit leicht",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Ötscher Rennstrecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Ötscher Kids Run",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Ötscher Kidscross",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "19b",
+   "name": "Jagaschuss Speed Check",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "18b",
+   "name": "Marcel Hirscher Rennstrecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Family Park Dachstein West",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "4c",
+   "name": "Wilde Hilde",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "16a",
+   "name": "Buckelpiste Rodeo",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "16b",
+   "name": "Freier Fall",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "10a",
+   "name": "Schwarzreiter",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "4a",
+   "name": "Skiroute Edtalm",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de"
+  },
+  {
+   "ref": "15",
+   "name": "Riedlgratabfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+   "note": "no difficulty in feed: Pisten"
+  }
+ ],
+ "notes": "Run list from the resort's Intermaps live-status feed (embedded interactive map). Colours from the feed's difficulty (leicht=blue, mittel=red, schwer=black; Skirouten=skiroute). Lengths only where the feed gives one. The feed has no sector field (sector null). Snowparks/funparks, sledge runs, cross-country, winter walks left out. Exact duplicates (same name and colour, repeated map layers) merged. Feed lastUpdate 2026-12-21T07:17:13. No total km on the resort site (only the 44 km \"Dachstein Tour\" circuit). \"15/15a Riedlgratabfahrt\" are in the feed's undifferentiated layer (colour null)."
+}

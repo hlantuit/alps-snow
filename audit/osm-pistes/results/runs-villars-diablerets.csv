@@ -1,0 +1,79 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+(abandonné) piste,blue,1172,abandoned,,,,,,,not on official source (abandoned in OSM),29279571 29279573 29279578 29279580 29279581 29279582 29279584 29279587 29279588 29279597 29279603 29279604 29279606 1551978647 1551978648 1551979611
+(abandonné) piste,red,405,abandoned,,,,,,,not on official source (abandoned in OSM),29279579 29279586
+(abandonné) piste,black,399,abandoned,,,,,,,not on official source (abandoned in OSM),29279583
+(abandonné) piste,red,533,abandoned,,,,,,,not on official source (abandoned in OSM),29279589
+(abandonné) piste,blue,317,abandoned,,,,,,,not on official source (abandoned in OSM),29279593
+(abandonné) piste,red,1537,abandoned,,,,,,,not on official source (abandoned in OSM),29279596 1551979612
+(abandonné) piste,red,915,abandoned,,,,,,,not on official source (abandoned in OSM),29279599
+(abandonné) piste,blue,95,abandoned,,,,,,,not on official source (abandoned in OSM),29279609
+(abandonné) piste,red,125,abandoned,,,,,,,not on official source (abandoned in OSM),32609509
+Chemin de la Ruvine,blue,18,,,,,,,,not on official source,38416595
+Chemin de la Ruvine,blue,60,,,,,,,,not on official source,50760436
+04 Montjoie (Eurotel),blue,2287,,,,,,,,not on official source,94583311 690946218 1454294254 1454294255
+(abandonné) piste,blue,407,abandoned,,,,,,,not on official source (abandoned in OSM),124801139
+(abandonné) piste,blue,382,abandoned,,,,,,,not on official source (abandoned in OSM),124801140
+(abandonné) piste,blue,2517,abandoned,,,,,,,not on official source (abandoned in OSM),125752357
+Chemin des Grandes Isles,blue,140,,,,,,,,not on official source,263625198
+15 Lac de Bretaye,blue,247,,Lac de Bretaye,15,blue,,name,high,match,671071430
+(abandonné) piste,red,840,abandoned,,,,,,,not on official source (abandoned in OSM),688249121
+(abandonné) piste Isenau-Col du Pillon,red,2510,abandoned,,,,,,,not on official source (abandoned in OSM),688249122 1191707088 1551978646
+40 Populaire Gryon,blue,2450,,Populaire Gryon,40,blue,,name,high,match,690946189
+Route de Telecabine,blue,284,,,,,,,,not on official source,690946190
+47 Sodoleuvre bleue,blue,2395,,Sodoleuvre bleue,47,blue,,name,high,match,690946191
+50 Gryonne,blue,844,,Gryonne,50,blue,,name,high,match,690946192
+43 La Croix Noire,black,777,,La Croix Noir,43,black,,ref,high,match,690946193
+44 Leurins Rouge (Fracherets),red,1303,skiroute,,,,,,,not on official source (skiroute in OSM),690946194 690946195
+46 Cuelle,red,980,no-difficulty,Fracherets Rouge,46,red,,ref,high,match,690946196 690946197 690946198 690946199 690946200
+41 Fracherets,blue,1118,no-difficulty,Fracherets,41,blue,,name,high,match,690946201 690946202 690946203 690946204
+47 Sodoleuvre Bleue,blue,95,no-difficulty,Sodoleuvre bleue,47,blue,,name,high,match,690946205
+42 La Croix Rouge,red,525,,La Croix Rouge,42,red,,name,high,match,690946208
+42 La Croix Rouge,red,1284,no-difficulty,La Croix Rouge,42,red,,name,high,match,690946209 690946211
+48 Sodoleuvre Rouge,red,958,,Sodoleuvre rouge,48,red,,name,high,match,690946212
+26 Sionnaire,blue,1682,,,,,,,,not on official source,690946215
+24 La Rasse,blue,1650,,La Rasse,24,blue,,name,high,match,690946216
+03 Golette,red,443,,Golette,03,red,,name,high,match,690946219
+04 Montjoie (Eurotel),blue,800,,,,,,,,not on official source,690946220
+03 Montjoie (Eurotel),blue,1037,,,,,,,,not on official source,690949551
+06 Loveresse (Col de Soud-Gare),blue,2539,,,,,,,,not on official source,690949552 690949553 690949554
+05 Parc,blue,1430,,Parc,05,skiroute,,name,high,"official ski route, we count a piste",690949555 690949556 690949557 690949558
+08 Bretaye-Orsay,blue,735,,Bretaye-Orsay,08,blue,,name,high,match,690949564
+09 Combe d'Orsay,red,1014,,Combe d'Orsay,09,red,,name,high,match,690949565 690949566 690949567
+11 Chamossaire Sud,red,1119,,Chamossaire-Sud,11,red,,name,high,match,690949568
+10 Chamossaire Nord,red,779,,Chamossaire-Nord,10,red,,name,high,match,690949569
+17 Chaux Ronde Bleue,blue,1300,,Chaux Ronde Bleu,17,blue,,ref,high,match,690950766 690950767 690950768 690950769
+Slalom Piste,red,737,,,,,,,,not on official source,690950770
+20 Les Rochers,red,733,,Les Rochers,20,black,,name,high,colour differs,690950771 690950772
+21 Les Vernes,red,623,,Les Vernes,21,red,,name,high,match,690950773
+19 La Traverse,blue,2180,,La Traverse,19,red,,name,high,colour differs,690950774 690950775 690950781
+16 Lac Noir,blue,828,,Lac Noir Bleu,16,blue,,ref,high,match,690950776 690950777 690950779 690950780
+Chavonnes,blue,468,,Chavonnes,14a,skiroute,,name,high,"official ski route, we count a piste",690950782 690950783 690950784
+14 Chamois,red,859,,Chamois,14,black,,name,high,colour differs,690950785 690950786
+13 Aigle,red,1442,,Aigle,13,red,,name,high,match,690950787 690950788
+Chamois,black,239,,Chamois,14,black,,name,high,match,1156557907
+Palace,blue,178,,Palace,25,blue,,name,high,match,1462648169
+,,,,Ruvine,P26,blue,,,high,"official, missing in our data",
+,,,,Vers l'Eglise,P31,blue,,,high,"official, missing in our data",
+,,,,Le Crot,22,skiroute,,,high,"official, missing in our data",
+,,,,Couelle,44,red,,,high,"official, missing in our data",
+,,,,Laouissalet,P29,red,,,high,"official, missing in our data",
+,,,,Willy Favre,P24,red,,,high,"official, missing in our data",
+,,,,Meilleret Noir,P28,black,,,high,"official, missing in our data",
+,,,,Meilleret bleu,P27,blue,,,high,"official, missing in our data",
+,,,,Loveresse,06,skiroute,,,high,"official, missing in our data",
+,,,,Nationale,P21,blue,,,high,"official, missing in our data",
+,,,,Piste à Bruno,P25,blue,,,high,"official, missing in our data",
+,,,,Vers l'Eglise,P31,blue,,,high,"official, missing in our data",
+,,,,Jorasse - Ruvine,P23,blue,,,high,"official, missing in our data",
+,,,,Bouquetins,07,skiroute,,,high,"official, missing in our data",
+,,,,Egg,17,blue,,,high,"official, missing in our data",
+,,,,Chaux Ronde Rouge,18,red,,,high,"official, missing in our data",
+,,,,Leurins jaune (Frience),45,skiroute,,,high,"official, missing in our data",
+,,,,Lac Noir Rouge,16b,red,,,high,"official, missing in our data",
+,,,,Montjoie,,skiroute,,,low,"official, missing in our data",
+,,,,Populaire Bretaye-Col de Soud,01,blue,,,high,"official, missing in our data",
+,,,,Lapins,02,blue,,,high,"official, missing in our data",
+,,,,Meilleret Rouge,P27a,red,,,high,"official, missing in our data",
+,,,,Sodoleuvre noir,49,black,,,high,"official, missing in our data",
+,,,,Ecureil,,skiroute,,,low,"official, missing in our data",
+,,,,La Croix bleu,41a,blue,,,high,"official, missing in our data",

@@ -1,0 +1,42 @@
+{
+ "domain": "puy-saint-vincent",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.puysaintvincent.com/ski-alpin/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=puy-saint-vincent&lang=fr&isSoir=false",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 75,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.puysaintvincent.com/ski-alpin/",
+  "note": "\"75 km de pistes\""
+ },
+ "official_counts": {
+  "green": 5,
+  "blue": 17,
+  "red": 11,
+  "black": 3,
+  "skiroute": null,
+  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=puy-saint-vincent&lang=fr&isSoir=false",
+  "note": "Lumiplan live bulletin summary (36 runs), 22 Dec 2026; resort site gives no count by colour"
+ },
+ "runs": [],
+ "notes": "Resort site gives 75 km and 11 lifts. Counts from the Lumiplan bulletin summary, not a resort facts page."
+}

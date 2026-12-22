@@ -1,0 +1,62 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Ruestel Ost,red,1504,,,,,,,,not on official source,22722501
+Ruestelhang,red,1162,,Ruestelhang,16,red,,name,high,match,22722503
+Chäserrugg,red,2215,,Chäserrugg,1,red,,name,high,match,22722505 29236915 31139658
+Iltios,blue,870,,Piste Iltios,5,blue,,name,high,match,22722506 22722509 23551052 23551054
+Surenboden,black,1075,,Surenboden,4,black,,name,high,match,22722507 22722510
+Stöfeli,red,910,,,,,,,,not on official source,22722511
+Stöfeli Zingen,red,663,,Stöfeli-Zinggen,14,red,,fuzzy,high,match,22722516
+Ruestel Iltios,red,1765,,Ruestel-Iltios,15,red,,name,high,match,23325939
+Gamserrugg,red,1660,,Gamserrugg,11,red,,name,high,match,23551015 23551016 23551017 29352242
+Gamserrugg Ostabfahrt,black,1433,,Gamserrugg Ostabfahrt,13,black,,name,high,match,23551018
+Warmtobel,black,1543,,Warmtobel,10,black,,name,high,match,23551020
+Gamsalp-Freienalp,red,1653,,Gamsalp-Freienalp,8,red,,name,high,match,23551021 395431420
+Yeti,red,1044,,Yeti,12,red,,name,high,match,23551022 23551023 23551049 23551050
+Chäserrugg Ostabfahrt,red,2175,,Chäserrugg Ostabfahrt,10,red,,name,high,match,23551025
+Munggepfiff,red,1020,,Munggepfiff,9,red,,name,high,match,23551026
+Freienalp-Oberdorf,blue,1554,,Familienpiste,5,blue,,ref,high,match,23551031 23551036 884870438 884870439
+Zufahrt Gamsalpbahn,red,470,,Oberdorf,4,red,,ref,high,match,23551032 23551035
+Chessler,red,940,,Chessler,6,red,,name,high,match,23551033 23551034 884870425
+Oberdorf-Wildhaus,red,1125,,Oberdorf-Wildhaus,1b,red,,name,high,match,23551037 29398652 29398654
+Freienalp,red,208,,Gamsalp-Freienalp,8a,red,,ref,high,match,23551040 884870434
+Hägis,red,1240,,Hägis,7,red,,name,high,match,23551041 29398567
+Freienalp-Unterwasser;Schwendi,blue,1778,,,,,,,,not on official source,23551044
+Schwendi,blue,130,,Schwendi,2,blue,,name,high,match,23551046
+Gamserrugg-Iltios;Chäserrugg Ostabfahrt,red,1988,,,,,,,,not on official source,23551060
+39 Letzi-Chueweid,red,2212,,,,,,,,not on official source,29284827
+Holdern,red,1460,,,,,,,,not on official source,29285101
+Schwendi,blue,1682,,Schwendi,2,blue,,name,high,match,29319603 884870429 884870430
+Chäserrugg-Gamsalp;Chäserrugg Ostabfahrt,red,697,,,,,,,,not on official source,31139659
+Chäserrugg-Stöfeli,red,410,,Chäserrugg-Stöfeli,2,red,,name,high,match,31139689
+Espel Ost,red,768,,,,,,,,not on official source,148273761
+Espel West,red,734,,,,,,,,not on official source,148273764
+Saurer,red,720,,,,,,,,not on official source,148273788
+Schwendi;Iltios-Wildhaus,blue,1257,,,,,,,,not on official source,148273793
+Saurer,blue,167,,,,,,,,not on official source,390223470
+39,red,398,,,,,,,,not on official source,725055638
+40,red,2248,,,,,,,,not on official source,725055639
+38,red,769,,,,,,,,not on official source,725055640
+,,,,Chessler,6a,red,,base name,high,"official part, covered by one OSM run",
+,,,,Chessler,6b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Gamsalp-Freienalp,8b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Gamserrugg,11a,red,,base name,high,"official part, covered by one OSM run",
+,,,,Gamserrugg,11b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Yeti,12a,red,,base name,high,"official part, covered by one OSM run",
+,,,,Oberdorf-Wildhaus,1,red,,base name,high,"official part, covered by one OSM run",
+,,,,Alpenrose,3,skiroute,,,high,"official, missing in our data",
+,,,,Galferroute,14,skiroute,,,high,"official, missing in our data",
+,,,,Simon Ammann-Piste,3,red,,,high,"official, missing in our data",
+,,,,Espel Rennpiste,8,red,,,high,"official, missing in our data",
+,,,,Horen,9,blue,,,high,"official, missing in our data",
+,,,,Iltios-Espel,11,blue,,,high,"official, missing in our data",
+,,,,Ruestel Cross,17,red,,,high,"official, missing in our data",
+,,,,Zinggen-Sellamatt,18,blue,,,high,"official, missing in our data",
+,,,,Chuweid-Quell,19,skiroute,,,high,"official, missing in our data",
+,,,,Skischulrun Iltios,6,blue,,,high,"official, missing in our data",
+,,,,Iltios Park,7,blue,,,high,"official, missing in our data",
+,,,,Schwendi-Unterwasser,12,blue,,,high,"official, missing in our data",
+,,,,Holderen-Unterwasser,13,red,,,high,"official, missing in our data",
+,,,,Letzi-Chueweid-Alt. St.Johann,20,red,,,high,"official, missing in our data",
+,,,,Mittelschwendi,21,skiroute,,,high,"official, missing in our data",
+,,,,Burenwald,22,skiroute,,,high,"official, missing in our data",
+,,,,Herrenwald-Alt. St.Johann,23,skiroute,,,high,"official, missing in our data",

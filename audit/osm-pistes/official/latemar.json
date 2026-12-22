@@ -1,0 +1,446 @@
+{
+ "domain": "latemar",
+ "checked": "partial",
+ "why_not_full": "run list = ODH Dolomiti Superski feed, not cross-checked run by run against the resort piste map (dolomitisuperski.com answers 403 to scripts)",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.latemar.it/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 50,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Latemar (Obereggen-Pampeago-Predazzo)",
+  "source": "https://www.latemar.it/",
+  "note": "latemar.it: 50 km di tracciati"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "6",
+   "name": "Absam",
+   "colour": "red",
+   "length_m": 2750.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182262"
+  },
+  {
+   "ref": "28",
+   "name": "Agnello",
+   "colour": "red",
+   "length_m": 2550.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184930"
+  },
+  {
+   "ref": "23",
+   "name": "Campanil",
+   "colour": "blue",
+   "length_m": 850.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184925"
+  },
+  {
+   "ref": "23a",
+   "name": "Campanil 2",
+   "colour": "blue",
+   "length_m": 850.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_1849210",
+   "name_de": "Campanil"
+  },
+  {
+   "ref": "1",
+   "name": "Campo Scuola Eben",
+   "colour": "blue",
+   "length_m": 750.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182255"
+  },
+  {
+   "ref": "37",
+   "name": "Campo Scuola Gardoné",
+   "colour": "blue",
+   "length_m": 520.0,
+   "sector": "DSS skiresort 42",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184943"
+  },
+  {
+   "ref": "24",
+   "name": "Campo Scuola Latemar",
+   "colour": "blue",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184926"
+  },
+  {
+   "ref": "35",
+   "name": "Cinque Nazioni",
+   "colour": "red",
+   "length_m": 2650.0,
+   "sector": "DSS skiresort 42",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184940"
+  },
+  {
+   "ref": "8a",
+   "name": "Collegamento Reiteralpe",
+   "colour": "blue",
+   "length_m": 950.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182267"
+  },
+  {
+   "ref": "20b",
+   "name": "Collegamento Zanggen",
+   "colour": "red",
+   "length_m": 285.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184922"
+  },
+  {
+   "ref": "4",
+   "name": "Laner",
+   "colour": "blue",
+   "length_m": 750.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182260"
+  },
+  {
+   "ref": "5",
+   "name": "Maierl",
+   "colour": "red",
+   "length_m": 1640.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182261"
+  },
+  {
+   "ref": "29",
+   "name": "Naturale Agnello",
+   "colour": "red",
+   "length_m": 750.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184933"
+  },
+  {
+   "ref": "2a",
+   "name": "Obereggen",
+   "colour": "red",
+   "length_m": 1780.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182257"
+  },
+  {
+   "ref": "2",
+   "name": "Oberholz",
+   "colour": "red",
+   "length_m": 2750.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182256"
+  },
+  {
+   "ref": "3",
+   "name": "Ochsenweide",
+   "colour": "red",
+   "length_m": 1700.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182259"
+  },
+  {
+   "ref": "20",
+   "name": "Pala di Santa",
+   "colour": "red",
+   "length_m": 2300.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184920"
+  },
+  {
+   "ref": "10",
+   "name": "Pampeago",
+   "colour": "blue",
+   "length_m": 850.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182299"
+  },
+  {
+   "ref": "27",
+   "name": "Panoramica",
+   "colour": "blue",
+   "length_m": 1400.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184929"
+  },
+  {
+   "ref": "26",
+   "name": "Prà  Erto",
+   "colour": "black",
+   "length_m": 1400.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184928"
+  },
+  {
+   "ref": "28b",
+   "name": "Raccordo Agnello-Tresca",
+   "colour": "red",
+   "length_m": 1100.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184932"
+  },
+  {
+   "ref": "31",
+   "name": "Residenza",
+   "colour": "red",
+   "length_m": 1960.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184939"
+  },
+  {
+   "ref": "22",
+   "name": "Selftime Campanil",
+   "colour": "red",
+   "length_m": 350.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184924"
+  },
+  {
+   "ref": "30d",
+   "name": "Selftime Tresca",
+   "colour": "red",
+   "length_m": 300.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_30206982"
+  },
+  {
+   "ref": "34",
+   "name": "Skiweg Scoiattolo",
+   "colour": "red",
+   "length_m": 300.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_30206983",
+   "name_de": "Skiweg Parcheggi"
+  },
+  {
+   "ref": "7",
+   "name": "Skiweg Reiterjoch",
+   "colour": "blue",
+   "length_m": 1150.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182264"
+  },
+  {
+   "ref": "8",
+   "name": "Toler",
+   "colour": "blue",
+   "length_m": 1400.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182266"
+  },
+  {
+   "ref": "38",
+   "name": "Torre di Pisa",
+   "colour": "black",
+   "length_m": 1550.0,
+   "sector": "DSS skiresort 42",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184944"
+  },
+  {
+   "ref": "30",
+   "name": "Tresca",
+   "colour": "red",
+   "length_m": 3100.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184935"
+  },
+  {
+   "ref": "25",
+   "name": "Val Todesca",
+   "colour": "red",
+   "length_m": 1850.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184927"
+  },
+  {
+   "ref": "6a",
+   "name": "Variante Absam",
+   "colour": "red",
+   "length_m": 450.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182263"
+  },
+  {
+   "ref": "21",
+   "name": "Variante Bosco",
+   "colour": "red",
+   "length_m": 800.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184923"
+  },
+  {
+   "ref": "36",
+   "name": "Variante Cinque Nazioni",
+   "colour": "red",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 42",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184942"
+  },
+  {
+   "ref": "30a",
+   "name": "Variante Dossi",
+   "colour": "black",
+   "length_m": 230.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184936"
+  },
+  {
+   "ref": "28a",
+   "name": "Variante Muro Agnello",
+   "colour": "black",
+   "length_m": 350.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184931"
+  },
+  {
+   "ref": "20a",
+   "name": "Variante Muro Pala Santa",
+   "colour": "black",
+   "length_m": 480.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184921"
+  },
+  {
+   "ref": "30b",
+   "name": "Variante Muro Tresca",
+   "colour": "black",
+   "length_m": 230.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184937"
+  },
+  {
+   "ref": "29a",
+   "name": "Variante Naturale Allenamento",
+   "colour": "black",
+   "length_m": 540.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184934"
+  },
+  {
+   "ref": "2b",
+   "name": "Variante Oberholz",
+   "colour": "red",
+   "length_m": 450.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_182258"
+  },
+  {
+   "ref": "35a",
+   "name": "Variante Slalom",
+   "colour": "black",
+   "length_m": 460.0,
+   "sector": "DSS skiresort 42",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_18494"
+  },
+  {
+   "ref": "30c",
+   "name": "Variante Val della Pigna",
+   "colour": "red",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 40",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184938"
+  },
+  {
+   "ref": null,
+   "name": "Pista collegamento",
+   "colour": "red",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_1666943233",
+   "name_de": "Verbindungspiste",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Pista collegamento",
+   "colour": "red",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_1666943232",
+   "name_de": "Verbindungspiste",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "9",
+   "name": "Zanggen",
+   "colour": "red",
+   "length_m": 850.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_184919"
+  },
+  {
+   "ref": "9a",
+   "name": "Zanggen 2",
+   "colour": "red",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 41",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:8_1666943231"
+  }
+ ],
+ "notes": "Runs from Open Data Hub South Tyrol, Dolomiti Superski feed (CC0, licence holder dolomitisuperski.com), records urn:odhactivitypoi:dss:slope:*. Difficulty 2/4/6 mapped to blue/red/black (checked on Gran Risa, Saslong, Vallon, Erta = 6 = black). DSS splits runs into segments and lists connections ('Collegamento', 'Raccordo', onlyForExport=true) as separate records; several runs share a number. Inactive records and snowparks excluded. length_m = DSS DistanceLength (null for some records). dolomitisuperski.com itself answers 403 to scripted requests, so the feed could not be compared with the DSS web map; DSS region 8 (Val di Fiemme-Obereggen) skiresorts 40 (Pampeago), 41 (Obereggen), 42 (Predazzo-Gardoné) only; Cermis, Bellamonte, Oclini/Jochgrimm, Lavazè, Deutschnofen excluded. Excluded records: {\"rid 39 not in scope\": 22, \"inactive\": 2, \"rid 43 not in scope\": 8, \"rid 28624570 not in scope\": 7, \"rid 45 not in scope\": 2, \"rid 44 not in scope\": 1}"
+}

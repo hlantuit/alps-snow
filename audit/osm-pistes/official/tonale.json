@@ -1,0 +1,449 @@
+{
+ "domain": "tonale",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.pontedilegnotonale.com/it/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 100,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Pontedilegno-Tonale skiarea (Temù, Ponte di Legno, Passo Tonale, Presena glacier)",
+  "source": "https://www.pontedilegnotonale.com/it/",
+  "note": "\"oltre 100 km di piste, 46 piste e 29 impianti\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "Temù",
+   "colour": "black",
+   "length_m": 1235,
+   "sector": "Temù",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "La Croce",
+   "colour": "red",
+   "length_m": 1235,
+   "sector": "Temù",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Roccolo Ventura I",
+   "colour": "red",
+   "length_m": 1050,
+   "sector": "Temù",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Roccolo Ventura II",
+   "colour": "red",
+   "length_m": 880,
+   "sector": "Temù",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Roccolo Sartori",
+   "colour": "red",
+   "length_m": 410,
+   "sector": "Temù",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Santa Giulia",
+   "colour": "red",
+   "length_m": 1230,
+   "sector": "Temù",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Doss delle Pertiche",
+   "colour": "red",
+   "length_m": 1150,
+   "sector": "Temù",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Casola Skiweg",
+   "colour": "blue",
+   "length_m": 960,
+   "sector": "Temù",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Casola I",
+   "colour": "red",
+   "length_m": 1700,
+   "sector": "Ponte di Legno",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Casola II",
+   "colour": "black",
+   "length_m": 1100,
+   "sector": "Ponte di Legno",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Valbione I",
+   "colour": "red",
+   "length_m": 1100,
+   "sector": "Ponte di Legno",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Valbione II",
+   "colour": "red",
+   "length_m": 700,
+   "sector": "Ponte di Legno",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Variante Corno d'Aola",
+   "colour": "black",
+   "length_m": 880,
+   "sector": "Ponte di Legno",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Corno d'Aola",
+   "colour": "blue",
+   "length_m": 2700,
+   "sector": "Ponte di Legno",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Angelo",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Ponte di Legno",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Campo Scuola Cida",
+   "colour": "blue",
+   "length_m": 250,
+   "sector": "Ponte di Legno",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Pegrà",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Ponte di Legno",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Tonalina",
+   "colour": "blue",
+   "length_m": 2740,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Alpino",
+   "colour": "red",
+   "length_m": 4500,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Giuliana",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Bleis",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Tre Larici",
+   "colour": "blue",
+   "length_m": 320,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Serodine I",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Serodine II",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Serodine Gara",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Cadì Sit",
+   "colour": "red",
+   "length_m": 810,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Scoiattolo",
+   "colour": "blue",
+   "length_m": 335,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Presanella",
+   "colour": "blue",
+   "length_m": 668,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Presanella I",
+   "colour": "blue",
+   "length_m": 668,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Vittoria",
+   "colour": "blue",
+   "length_m": 821,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Vittoria I",
+   "colour": "red",
+   "length_m": 821,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Cinque Dossi",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Alpe Alta",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Cadì Carosello",
+   "colour": "black",
+   "length_m": 1300,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Cadì Carosello I",
+   "colour": "black",
+   "length_m": 1300,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Valena",
+   "colour": "blue",
+   "length_m": 950,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Valena I",
+   "colour": "blue",
+   "length_m": 950,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Valbiolo",
+   "colour": "blue",
+   "length_m": 2700,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "San Bartolomeo",
+   "colour": "blue",
+   "length_m": 950,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Tonale Occidentale",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Contrabbandieri",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Paradiso",
+   "colour": "black",
+   "length_m": 3000,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Variante Paradiso",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Passo Tonale",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Presena Paradiso",
+   "colour": "red",
+   "length_m": 1700,
+   "sector": "Ghiacciaio Presena",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Variante Presena Paradiso",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Ghiacciaio Presena",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  },
+  {
+   "ref": null,
+   "name": "Ghiacciaio Presena",
+   "colour": "black",
+   "length_m": 1150,
+   "sector": "Ghiacciaio Presena",
+   "conf": "high",
+   "source": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/"
+  }
+ ],
+ "notes": "Resort live run table: 46 runs (= the 46 advertised), no numbers. Colour from the difficulty dot fill (#4899D5 blue, #F94868 red, #0B2341 dark navy = black; Paradiso = black confirms). The ~100 km claim is well above the sum of listed lengths; it may count the Adamello Ski / Pejo link - not stated. Run lengths of variants equal their parent run (copied by the resort)."
+}

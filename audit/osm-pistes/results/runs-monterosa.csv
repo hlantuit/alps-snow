@@ -1,0 +1,72 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Sarezza-Contenéry,black,2300,,Sarezza-Contenery,C6,black,,name,high,match,33053526
+Bodwitch,blue,1479,,Bodwitch,V4A,blue,,name,high,match,33053536 33120101 87656318
+Dei Larici,red,2292,,Dei Larici,C15,red,,name,high,match,33053702
+Del Lago,blue,2748,,Del Lago,C10,blue,,name,high,match,33053727 33200331 915000961
+Del Monte,red,1577,,Del Monte,C11,red,,name,high,match,33119997
+Alagna,red,579,,Alagna,V1,black,,name,high,colour differs,33120604
+Mullero,red,1599,,Mullero,V2,red,,name,high,match,33120644 914671411
+Salati,red,3365,,Salati,G7,red,,name,high,match,33121007 913828377
+Del Bosco,black,1715,,Del Bosco,C1,black,,name,high,match,33198934
+Belvedere,blue,1962,,Belvedere,C7,blue,,name,high,match,33198972
+Sarezza Variante,red,655,,Sarezza,C5,red,,name,high,match,33199307 915442389
+Ostafa 2,red,1403,,Ostafa 2,C3,red,,name,high,match,33199329 44683383
+Contenéry,red,609,,Contenery,C9,red,,name,high,match,33199788
+Pian de la Sal,red,1224,,Pian De La Sal,C16,red,,name,high,match,33200378 87656313 87656317
+Pistone Betta,red,2530,,Pistone Betta,B1,red,,name,high,match,33201139 33201287 87656333 914671432 914671435 1053277857
+Betta 1,red,670,,Betta 1,B2,red,,name,high,match,33201175 914671437
+Delle Marmotte,red,1840,,Delle Marmotte,B6,red,,name,high,match,33201205 914671425
+Castore,blue,614,,Snow Park Castore,G9,blue,,ref,high,match,33201497 914671409 914671410
+Castore-Ricka,red,589,,Alpe Ricka,G5,red,,ref,high,match,33201532
+Collegamento Gabiet,red,775,,Collegamento Gabiet,G11,red,,name,high,match,33201549
+Collegamento Ricka,red,504,,Collegamento Ricka,G12,red,,name,high,match,33201561
+Moos,black,2564,,Moos,G6,black,,name,high,match,33201608
+Jolanda,red,3078,,JOLANDA parte alta,G3,red,,ref,high,match,33202040 33202120 33202159
+Jolanda 1,black,697,,Jolanda 1,G4,black,,name,high,match,33202080
+Chamois,red,1285,,Chamois,G10,red,,name,high,match,33202483
+Diretta Staffal,red,865,,Diretta Stafal,B5,red,,ref,high,match,33227169
+Sarezza,red,1220,,Sarezza,C5,red,,name,high,match,33778216
+Alpe Ricka,red,2327,,Alpe Ricka,G5,red,,name,high,match,44680817
+Ostafa 1,red,1644,,Ostafa 1,C4,red,,name,high,match,44683382 915442383
+Variante Salati,red,435,,Salati,G7,red,,name,high,match,59409346 913828379
+Olen,black,2803,,Olen,V3,black,,name,high,match,87656316 560997470
+Cimalegna,blue,1673,,Cimalegna,V4,blue,,name,high,match,87656320 708274429 913828372
+Liason,red,713,,Liaison,C13,red,,ref,high,match,87656321
+Sant Anna,red,767,,,,,,,,not on official source,87656329 914671429 914671430 914671431
+Seehorn,red,1235,,Seehorn,G13,red,,name,high,match,303995875
+Mullero Competition,black,1035,,Mullero Competition,V6,black,,name,high,match,700882963
+Mullero Competition Raccordo,black,424,,Raccordo Competition,V7,black,,ref,high,match,700882964
+Alagna,black,3155,,Alagna,V1,black,,name,high,match,700882965
+Cimalegna,red,263,,Cimalegna,V4,blue,,name,high,colour differs,700886572
+Baby Pianalunga,blue,145,,Campo Scuola Pianalunga,V15,blue,,ref,high,match,913828375
+Salati 2,red,300,,Salati 2,G14,red,,name,high,match,913828381
+Salati 1,red,1405,,Salati 1,G8,red,,name,high,match,914671407 914671408
+Wold 1,blue,389,,Campo Scuola Wold,V13,blue,,ref,high,match,914671412
+Wold 2,blue,384,,Campo Scuola Wold,V13,blue,,ref,high,match,914671413 914671416
+Baby Wold,blue,69,,Campo Scuola Wold,V13,blue,,ref,high,match,914671415
+Collegamento Gabiet,red,107,,Collegamento Gabiet,G11,red,,name,high,match,914671417
+Orsia,red,580,,,,,,,,not on official source,914671419
+Nera,black,600,,Nera,B3,black,,name,high,match,914671424 914671433
+Fun Slope,red,763,,,,,,,,not on official source,914671436
+Del colle,red,1783,,Del Colle,C14,red,,name,high,match,914671443
+Baby Ciarcerio,blue,59,,Baby Ciarcerio,C18,blue,,name,high,match,914671445
+Ciosal,red,1118,,Ciosal,C8,red,,name,high,match,915000962
+Fontaney 2,blue,137,,Campo Scuola Crest,C2,blue,,ref,high,match,915442385
+Fontaney 1,blue,142,,Campo Scuola Crest,C2,blue,,ref,high,match,915442386
+,,,,Sarezza Variante,C5V,red,,base name,high,"official part, covered by one OSM run",
+,,,,Salati Variante,G7A,red,,base name,high,"official part, covered by one OSM run",
+,,,,Variante Bodwitch,V4B,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Mullero Variante,V9,red,,base name,high,"official part, covered by one OSM run",
+,,,,Sw Crest,C19,red,,,high,"official, missing in our data",
+,,,,Sant'Anna Village,B10,blue,,,high,"official, missing in our data",
+,,,,Diretta Staffal Allenamento,B11,red,,,high,"official, missing in our data",
+,,,,FUN SLOPE Parte Alta,B8,red,,,high,"official, missing in our data",
+,,,,FUN SLOPE Parte Bassa,B9,red,,,high,"official, missing in our data",
+,,,,JOLANDA parte bassa,G3,red,,,high,"official, missing in our data",
+,,,,Baite,V11,red,,,high,"official, missing in our data",
+,,,,Baite Variante 1,V11A,red,,,high,"official, missing in our data",
+,,,,Baite Variante 2,V11B,red,,,high,"official, missing in our data",
+,,,,Canalone,V12,blue,,,high,"official, missing in our data",
+,,,,Canalone Variante,V12A,blue,,,high,"official, missing in our data",
+,,,,Raccordo Cimalegna,V14,red,,,high,"official, missing in our data",
+,,,,Variante Laghetti,V4C,blue,,,high,"official, missing in our data",

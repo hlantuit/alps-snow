@@ -1,0 +1,187 @@
+{
+ "domain": "le-seignus",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.seignus-allos.fr/media/v/e098723410/image/leseignusb2c/cms/media/documents/plan-pistes-seignus-2026.jpg",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "ADRET",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CHAMPONS",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CHAMPONS BAS",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CRETES",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "DAHUT",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "FONT FREDE",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "GRANGES",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "LYS",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "MELEZES",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "LIAISON",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "PERCE-NEIGE",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "PRE LONG",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "SERRE",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "VALLONS",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "ABREUVOIR",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "CLAPPE",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "GOULET",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  },
+  {
+   "ref": null,
+   "name": "THUNE",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Le Seignus",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=seignus&lang=fr&isSoir=false"
+  }
+ ],
+ "notes": "18 runs from the Lumiplan live bulletin linked on seignus-allos.fr; the 2026 raster map lists the same 18 names. Colours from the bulletin (1 green Adret, 8 blue, 5 red, 4 black). The map uses an unusual legend: cyan = \"piste très facile\", green = \"piste facile\", so on the map Adret is the only green line and the 8 bulletin-blue runs are drawn cyan. Ski-touring itineraries (Cassiopée, Pégase, Étoile du Berger, Voie Lactée, Orion) are an \"espace ski de randonnée\", left out. No km or counts published on the resort sites."
+}

@@ -1,0 +1,79 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Longet,red,1484,,Longet,22,red,1600,name,high,match,23855640 918626864
+San Bernardo,red,5127,,San Bernardo Alta,7,red,11000,fuzzy,high,match,23856480 918215946 1234964963
+Liaison,blue,2119,,Liaison Alta,26,blue,6200,fuzzy,high,match,23856485 343482620 1234973415
+San Bernardo,red,1239,,San Bernardo Alta,7,red,11000,fuzzy,high,match,23856486 242846671 1234973414
+Accès Argilien,red,995,,,,,,,,not on official source,23856488 1234810317
+Muret,black,1223,,Muret,5,black,5100,name,high,match,23856489
+Terre Noire,blue,1468,,Terres Noires,14,blue,2000,fuzzy,high,match,23857990 918215951 918215952 918626853 1221828660
+Piloni,blue,710,,Piloni,12,blue,1000,name,high,match,23857991 918626842
+Fourdaz,blue,550,,,,,,,,not on official source,23859232 918626857
+Promenade,blue,1675,,Promenade Alta,20,blue,3000,fuzzy,high,match,23859234 241933440 257135638
+Torrent,red,1069,,Torrent,31,red,1400,name,high,match,23859239 918626860
+Arnouvaz,red,865,,,,,,,,not on official source,23859242
+Corellaz,red,1920,,Cerellaz,17,red,2000,fuzzy,high,match,23859243
+Primavera,red,1345,,Primavera,8,red,7000,name,high,match,47795990
+Fourclaz,red,1092,,Fourclaz,19,blue,990,name,high,colour differs,47796078
+Nouva,red,4225,,La Nouva,6,red,6400,name,high,match,47796288
+Variante San Bernardo 2,red,1410,,,,,,,,not on official source,151713753
+Variante San Bernardo,red,540,,San Bernardo Alta,7,red,11000,fuzzy,high,match,151714085
+Promenade,blue,179,,Promenade Alta,20,blue,3000,fuzzy,high,match,241812184
+Canalino,blue,473,,Canalino,24,blue,1800,name,high,match,241922131 918626844 918626845 918626859
+Leyse,blue,617,,Leysé,30,red,800,name,high,colour differs,241922132
+Argillien,red,894,,Argillien,34,red,250,name,high,match,241922136 343477943
+Chaz Dura Alta,black,300,,Chaz Dura Alta,9a,black,250,name,high,match,242703413
+Chaz Dura,red,1225,,Chaz Dura,9,red,1900,name,high,match,242703417 242703420 1234130332 1234130334 1239133674
+Gran Testa,red,964,,Gran Testa,10,red,1200,name,high,match,242703418
+San Bernardo,blue,610,,San Bernardo Alta,7,red,11000,fuzzy,high,colour differs,242703419
+Le Teste,black,319,,Le Teste,35,black,380,name,high,match,242846662
+Tour,red,2159,,La Tour,4,red,6000,name,high,match,242846668
+Belvedere Alta,black,573,,Belvedere Alta,25,black,2400,name,high,match,242846669
+Raccordo Ponteilles,red,780,,,,,,,,not on official source,242846674
+Tre Bassa,black,720,,Tre Bassa,3,black,,name,high,match,243925401
+Tre Alta,black,510,,,,,,,,not on official source,243925402
+Combemar,red,507,,Combemar,4a,red,650,name,high,match,256304295
+Golette,blue,1198,,Golette,36,blue,860,name,high,match,257129518 918215940 918215941 1234973432
+Edelweiss,blue,240,,Edelweiss,13,blue,300,name,high,match,257129519
+Chalets,blue,115,,Chalet,15,blue,1500,fuzzy,high,match,257132904
+Boulevard,blue,1245,,Boulevard,11,blue,1300,name,high,match,257132907 257132913
+Standard,blue,874,,Standard,16,blue,1800,name,high,match,257132915 257132917
+Standard,blue,610,,Standard,16,blue,1800,name,high,match,257132919
+Franco Berthod,black,1030,,Franco Berthod,3,black,3800,name,high,match,257132926 918215947
+Diretta,black,1853,,Diretta,2,black,2900,name,high,match,257132927 918215948 918215953 918215954 918215955
+Variante San Carlo,red,208,,Variante San Carlo,36a,red,170,name,high,match,262734344
+Maison Blanche,black,423,,Maison Blanche,37,black,430,name,high,match,262734346
+Tre Media,black,380,,Tre Media,3,black,,name,high,match,262734348
+Franco Berthod-Diretta,black,334,,,,,,,,not on official source,262734351
+Belvedere Bassa,black,1390,,Belvedere Bassa,25,black,,name,high,match,262734355
+Maisonettes,black,577,,Maisonnettes,33,black,850,fuzzy,high,match,262734357
+Ponteilles,red,3952,,Ponteilles Alta,18,red,4500,fuzzy,high,match,263220528
+Strada statale 26 della Valle d'Aosta,red,1599,,,,,,,,not on official source,267776864 267776865 322511162 322511163 955695678 1234964964
+Touriasse,black,877,,Touriasse Alta,23,black,1300,fuzzy,high,match,343477942
+Raccordo Diretta-San Bernardo,red,930,,,,,,,,not on official source,918215945
+Variante Diretta,red,175,,Diretta,2,black,2900,name,high,colour differs,918215949
+Tre alta ( World Cup start),black,238,,,,,,,,not on official source,918626854
+Belvedere-Fourdaz,blue,715,,,,,,,,not on official source,918626855 918626856
+Collet,red,253,,Collet,24a,red,1430,name,high,match,918626861
+19,blue,500,,,,,,,,not on official source,1135188962
+San Bernardo,black,145,,San Bernardo Alta,7,red,11000,fuzzy,high,colour differs,1153070541
+34,red,292,,,,,,,,not on official source,1154641349
+Torrent,red,1200,,Torrent,31,red,1400,name,high,match,1234810315
+Leyse,red,400,,Leysé,30,red,800,name,high,match,1234810316
+San Bernardo,blue,162,,San Bernardo Alta,7,red,11000,fuzzy,high,colour differs,1234973416
+Liaison,blue,260,,Liaison Alta,26,blue,6200,fuzzy,high,match,1234973418
+Canalino,blue,350,,Canalino,24,blue,1800,name,high,match,1236586507
+Canalino,red,258,,Canalino,24,blue,1800,name,high,colour differs,1236586508
+Nouva,blue,665,,La Nouva,6,red,6400,name,high,colour differs,1236586509
+Argillien,black,179,,Argillien,34,red,250,name,high,colour differs,1458293895
+,,,,La Nouva Bassa,6,red,,base name,high,"official part, covered by one OSM run",
+,,,,Promenade Bassa,20,blue,3000,base name,high,"official part, covered by one OSM run",
+,,,,Variante Belvedere,19b,blue,680,base name,high,"official part, covered by one OSM run",
+,,,,San Bernardo Bassa,7,red,,base name,high,"official part, covered by one OSM run",
+,,,,Fourclaz Bassa,19a,red,100,base name,high,"official part, covered by one OSM run",
+,,,,Touriasse Bassa,23,black,,base name,high,"official part, covered by one OSM run",
+,,,,Ponteilles Bassa,18,red,,base name,high,"official part, covered by one OSM run",
+,,,,Liaison Bassa,26,blue,,,high,"official, missing in our data",
+,,,,Pont Serrand,7a,red,585,,high,"official, missing in our data",
+,,,,Eaux Rousses,7b,red,1450,,high,"official, missing in our data",
+,,,,Raccordo,28,red,900,,high,"official, missing in our data",
+,,,,Pousaz,32,red,800,,high,"official, missing in our data",

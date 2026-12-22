@@ -1,0 +1,922 @@
+{
+ "domain": "zillertal-arena",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.zillertal.at/lifte",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.zillertalarena.com/gerlos/winter/skigebiet-zillertal-arena/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 150,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Zillertal Arena (Zell am Ziller, Gerlos, Königsleiten, Hochkrimml)",
+  "source": "https://www.zillertalarena.com/gerlos/winter/skigebiet-zillertal-arena/",
+  "note": "\"150 Pistenkilometern\"; homepage live counter \"125 / 150 Km\". No split by colour."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 26,
+  "red": 48,
+  "black": 12,
+  "skiroute": 2,
+  "source": "https://www.zillertal.at/lifte (counted)"
+ },
+ "runs": [
+  {
+   "ref": "80",
+   "name": "Hochkrimml Duxer 4er",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "80 Hochkrimml Duxer 4er"
+  },
+  {
+   "ref": "38",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "38 Gerlos"
+  },
+  {
+   "ref": "83",
+   "name": "Hochkrimml Speedy Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "83 Hochkrimml Speedy Abfahrt"
+  },
+  {
+   "ref": "11",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "11 Zell am Ziller"
+  },
+  {
+   "ref": "17",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "17 Zell am Ziller"
+  },
+  {
+   "ref": null,
+   "name": "Skiroute Kreuzwiese",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Skiroute Kreuzwiese"
+  },
+  {
+   "ref": "52",
+   "name": "Königsleiten Larmach",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "52 Königsleiten Larmach"
+  },
+  {
+   "ref": "37",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "37 Gerlos"
+  },
+  {
+   "ref": "74",
+   "name": "Hochkrimml Platten Schlepper",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "74 Hochkrimml Platten Schlepper"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg / Funty Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Skiweg / Funty Piste"
+  },
+  {
+   "ref": "31a",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "31a Gerlos"
+  },
+  {
+   "ref": "77",
+   "name": "Hochkrimml Duxer 6-er Bubble",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "77 Hochkrimml Duxer 6-er Bubble"
+  },
+  {
+   "ref": "86",
+   "name": "Hochkrimml Handlalm",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "86 Hochkrimml Handlalm"
+  },
+  {
+   "ref": "36",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "36 Gerlos"
+  },
+  {
+   "ref": "78",
+   "name": "Hochkrimml 6-Bubble",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "78 Hochkrimml 6-Bubble"
+  },
+  {
+   "ref": "54",
+   "name": "Königsleiten Mitterleger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "54 Königsleiten Mitterleger"
+  },
+  {
+   "ref": "19b",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "19b Zell am Ziller"
+  },
+  {
+   "ref": "42",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "42 Gerlos"
+  },
+  {
+   "ref": "14",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "14 Zell am Ziller"
+  },
+  {
+   "ref": "85",
+   "name": "Hochkrimml Handlalm",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "85 Hochkrimml Handlalm"
+  },
+  {
+   "ref": "70",
+   "name": "Hochkrimml X-Press I",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "70 Hochkrimml X-Press I"
+  },
+  {
+   "ref": "72",
+   "name": "Hochkrimml X-Press II Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "72 Hochkrimml X-Press II Abfahrt"
+  },
+  {
+   "ref": "81",
+   "name": "Hochkrimml Duxer 4er",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "81 Hochkrimml Duxer 4er"
+  },
+  {
+   "ref": "33a",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "33a Gerlos"
+  },
+  {
+   "ref": "51",
+   "name": "Königsleiten - Abfahrt Dorfbahn",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "51 Königsleiten - Abfahrt Dorfbahn"
+  },
+  {
+   "ref": "40",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "40 Gerlos"
+  },
+  {
+   "ref": null,
+   "name": "Skiroute Isskogel Talstation",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Skiroute Isskogel Talstation"
+  },
+  {
+   "ref": "55a",
+   "name": "Königsleiten - Abfahrt Sonnwendkopf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "55a Königsleiten - Abfahrt Sonnwendkopf"
+  },
+  {
+   "ref": "1a",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "1a Gerlosstein"
+  },
+  {
+   "ref": "52c",
+   "name": "Königsleiten Larmach",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "52c Königsleiten Larmach"
+  },
+  {
+   "ref": "53a",
+   "name": "Königsleiten - Abfahrt Gipfelbahn",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "53a Königsleiten - Abfahrt Gipfelbahn"
+  },
+  {
+   "ref": "19c",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "19c Zell am Ziller"
+  },
+  {
+   "ref": "39",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "39 Gerlos"
+  },
+  {
+   "ref": "12",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "12 Zell am Ziller"
+  },
+  {
+   "ref": "53a",
+   "name": "Königsleiten Hochalmkar",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "53a Königsleiten Hochalmkar"
+  },
+  {
+   "ref": "41",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "41 Gerlos"
+  },
+  {
+   "ref": "84",
+   "name": "Hochkrimml Filzstein Tellerlifte Übungspiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "84 Hochkrimml Filzstein Tellerlifte Übungspiste"
+  },
+  {
+   "ref": "15",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "15 Zell am Ziller"
+  },
+  {
+   "ref": "31b",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "31b Gerlos"
+  },
+  {
+   "ref": "54",
+   "name": "Königsleiten Mitterleger",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "54 Königsleiten Mitterleger"
+  },
+  {
+   "ref": null,
+   "name": "Gerlos Kinderland (Arena Center)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Gerlos Kinderland (Arena Center)"
+  },
+  {
+   "ref": "36a",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "36a Gerlos"
+  },
+  {
+   "ref": "21",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "21 Zell am Ziller"
+  },
+  {
+   "ref": "38a",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "38a Gerlos"
+  },
+  {
+   "ref": "18",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "18 Zell am Ziller"
+  },
+  {
+   "ref": "19a",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "19a Zell am Ziller"
+  },
+  {
+   "ref": "75",
+   "name": "Hochkrimml 6-er Bubble Waldabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "75 Hochkrimml 6-er Bubble Waldabfahrt"
+  },
+  {
+   "ref": "33",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "33 Gerlos"
+  },
+  {
+   "ref": "22",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "22 Zell am Ziller"
+  },
+  {
+   "ref": "19",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "19 Zell am Ziller"
+  },
+  {
+   "ref": "51",
+   "name": "Königsleiten - Abfahrt Dorfbahn",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "51 Königsleiten - Abfahrt Dorfbahn"
+  },
+  {
+   "ref": "2",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "2 Gerlosstein"
+  },
+  {
+   "ref": "51a",
+   "name": "Königsleiten Abfahrt Dorfbahn",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "51a Königsleiten Abfahrt Dorfbahn"
+  },
+  {
+   "ref": "35",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "35 Gerlos"
+  },
+  {
+   "ref": "53",
+   "name": "Königsleiten - Abfahrt Gipfelbahn",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "53 Königsleiten - Abfahrt Gipfelbahn"
+  },
+  {
+   "ref": "1",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "1 Gerlosstein"
+  },
+  {
+   "ref": "52b",
+   "name": "Königsleiten Larmach",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "52b Königsleiten Larmach"
+  },
+  {
+   "ref": "20",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "20 Zell am Ziller"
+  },
+  {
+   "ref": "71",
+   "name": "Hochkrimml X-Press II - Die Panorama",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "71 Hochkrimml X-Press II - Die Panorama"
+  },
+  {
+   "ref": "20a",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "20a Zell am Ziller"
+  },
+  {
+   "ref": "60",
+   "name": "Königsleiten Müllach",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "60 Königsleiten Müllach"
+  },
+  {
+   "ref": null,
+   "name": "Gerlos Übungswiese (Haberl)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Gerlos Übungswiese (Haberl)"
+  },
+  {
+   "ref": "4",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "4 Gerlosstein"
+  },
+  {
+   "ref": null,
+   "name": "Skiwege gesamt Gerlosplatte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Skiwege gesamt Gerlosplatte"
+  },
+  {
+   "ref": "52a",
+   "name": "Königsleiten Larmach",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "52a Königsleiten Larmach"
+  },
+  {
+   "ref": "76",
+   "name": "Hochkrimml 6-Bubble",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "76 Hochkrimml 6-Bubble"
+  },
+  {
+   "ref": "14a",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "14a Zell am Ziller"
+  },
+  {
+   "ref": "16",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "16 Zell am Ziller"
+  },
+  {
+   "ref": "40a",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "40a Gerlos"
+  },
+  {
+   "ref": "40b",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "40b Gerlos"
+  },
+  {
+   "ref": "19d",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "19d Zell am Ziller"
+  },
+  {
+   "ref": "55",
+   "name": "Königsleiten - Abfahrt Sonnwendkopf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "55 Königsleiten - Abfahrt Sonnwendkopf"
+  },
+  {
+   "ref": "52",
+   "name": "Königsleiten Larmach",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "52 Königsleiten Larmach"
+  },
+  {
+   "ref": "82",
+   "name": "Hochkrimml Filzstein Speedy Waldabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "82 Hochkrimml Filzstein Speedy Waldabfahrt"
+  },
+  {
+   "ref": "32",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "32 Gerlos"
+  },
+  {
+   "ref": "10",
+   "name": "Zell am Ziller - Talabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "10 Zell am Ziller - Talabfahrt"
+  },
+  {
+   "ref": null,
+   "name": "Umfahrung Karspitzbahn",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Umfahrung Karspitzbahn"
+  },
+  {
+   "ref": "13",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "13 Zell am Ziller"
+  },
+  {
+   "ref": "55b",
+   "name": "Königsleiten - Abfahrt Sonnwendkopf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "55b Königsleiten - Abfahrt Sonnwendkopf"
+  },
+  {
+   "ref": "18",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "18 Zell am Ziller"
+  },
+  {
+   "ref": "73",
+   "name": "Hochkrimml Platten Schlepper",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "73 Hochkrimml Platten Schlepper"
+  },
+  {
+   "ref": "31",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "31 Gerlos"
+  },
+  {
+   "ref": "34",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Gerlos",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "34 Gerlos"
+  },
+  {
+   "ref": "53",
+   "name": "Königsleiten Hochalmkar",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "53 Königsleiten Hochalmkar"
+  },
+  {
+   "ref": "3",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "3 Gerlosstein"
+  },
+  {
+   "ref": "55",
+   "name": "Königsleiten - Abfahrt Sonnwendkopf",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Königsleiten",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "55 Königsleiten - Abfahrt Sonnwendkopf"
+  },
+  {
+   "ref": "79",
+   "name": "Hochkrimml Duxer Waldabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochkrimml",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "79 Hochkrimml Duxer Waldabfahrt"
+  },
+  {
+   "ref": "21a",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Zell am Ziller",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "21a Zell am Ziller"
+  }
+ ],
+ "notes": "Run list from Zillertal Tourismus live status (zillertal.at/lifte; Nuxt page data, mountain areas identified by their lifts; last update 21-22.12.2026). Difficulty easy/intermediate/difficult/skiRoute -> blue/red/black/skiroute. No lengths. Entries are status segments: the same ref may appear several times (variants or sections, sometimes with different colours); unnamed segments keep only the ref. Most entries carry only a place label, not a run name (e.g. \"12 Zell am Ziller\"): name set to null, label kept in official_title. Sector from the label; Gerlosstein (refs 1-4) put under Zell am Ziller. Refs are unique per place range: Zell 10-22, Gerlos 31-42, Königsleiten 51-60, Hochkrimml 70-86."
+}

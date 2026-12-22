@@ -1,0 +1,27 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Talabfahrt,blue,432,,,,,,,,not on official source,28734176
+Piste Finale,red,448,,Piste Finale,1a,red,600,name,high,match,28734198 1182112314
+Weltcupabfahrt Hannes Trinkl,black,1637,,Weltcupabfahrt Hannes Trinkl oben,2a,black,1200,ref,high,match,28734201 28734202
+Hösskogelabfahrt,black,722,,Hösskogelabfahrt,11,black,1400,name,high,match,28734207
+Hösskogelabfahrt,red,642,,Hösskogelabfahrt,11,black,1400,name,high,colour differs,28734210
+Lärchenhangpiste,blue,1163,,Lärchenhangpiste,9,blue,2000,name,high,match,28734213
+Talabfahrt,red,2779,,Talabfahrt,2,red,4000,ref,high,match,28734214
+Inferno Piste,black,845,,Inferno Piste,10,black,1500,name,high,match,28734215
+Ahornabfahrt,red,745,,Ahornpiste,15,red,1000,ref,high,match,28734218 28735032 97415774
+Schulliftabfahrt,blue,515,,Schulliftpisten,14,blue,2000,ref,high,match,28734227
+Hirschkogelabfahrt,red,898,,Hirschkogelabfahrt,4,red,1000,name,high,match,28735025
+Familienabfahrt,blue,2830,,Familienabfahrt,3,blue,3500,name,high,match,28735026 466976348 571637046
+Wertungsabfahrt,black,987,,Wertungsabfahrt,8,black,1500,name,high,match,28735034
+Almabfahrt,red,1110,,Almabfahrt,7,red,1500,name,high,match,28735040
+Sonnkogelabfahrt,red,284,,Sonnkogelabfahrt,5,red,1500,name,high,match,28735045
+Standardabfahrt,red,1880,,Standardabfahrt,6,red,3000,name,high,match,28735341
+Farnau,red,400,,,,,,,,not on official source,38423767 1366278382 1366278383
+Panoramapiste,blue,1292,,Panoramapisten,13,blue,3500,ref,high,match,47087932 47088397 47088399 47088400 49029532
+Skiweg zur Weltcupabfahrt,blue,165,,Skiweg zur Weltcupabfahrt,5a,blue,500,name,high,match,466976342
+Carvingpiste,blue,710,,Carvingpiste,6a,red,2000,name,high,colour differs,466976347
+Sonnkogelabfahrt,red,278,,Sonnkogelabfahrt,5,red,1500,name,high,match,466976349
+Talabfahrt,red,3280,,Talabfahrt,1,red,4100,ref,high,match,1182112307 1182112308 1182112309 1182112310 1182112318
+"Talabfahrt, Familienabfahrt",blue,460,,Familienabfahrt,3,blue,3500,name,high,match,1182112311
+Weltcupabfahrt Hannes Trinkl,red,952,,Weltcupabfahrt Hannes Trinkl unten,2a,red,1200,ref,high,match,1182112315 1182112317
+,,,,Route Riesenschneise,12,skiroute,1800,,high,"official, missing in our data",
+,,,,Weltcupabfahrt Hannes Trinkl mitte,2a,black,1100,,high,"official, missing in our data",

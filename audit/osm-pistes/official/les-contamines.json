@@ -1,0 +1,474 @@
+{
+ "domain": "les-contamines",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.lescontamines.net/ouverture.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.lescontamines.net/ouverture_presentation.html",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://www.lescontamines.net/ouverture_presentation.html",
+  "note": "'près de 50 pistes'; no km or colour split published on the pages read."
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Dahu",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Village",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Morgiers",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Village",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Verdasses",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Village",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Foyeres",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Montjoie",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Ecureuils",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Montjoie",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Montjoie",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Montjoie",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Variante",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Montjoie",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Village",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Montjoie",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Jonction",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Montjoie",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Chon Lay",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Montjoie",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Chon Gorge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Montjoie",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Joux",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Montjoie",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Signal",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Combe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Col Signal",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Chamois",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Fredze",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Gentianes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Bretelle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Col",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Buche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Olympique",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Tobogan",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Roselette",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Coins Bas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Coins Haut",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Monument",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Tierces",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Nant Rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Besoens",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Bartavelle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Rhodos",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Aiguille",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Grevettaz",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Croche",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Liaison",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Rebans Bas",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Rebans Haut",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Tierces",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Route Col Ruelle",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Ruelle",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "La Croix",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Le Col",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Choucas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Belleville",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Bouquetins",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Marmottes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Plans",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Choton",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  },
+  {
+   "ref": null,
+   "name": "Les Pres",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hauteluce",
+   "conf": "high",
+   "source": "https://www.lescontamines.net/ouverture.html"
+  }
+ ],
+ "notes": "Lift company status page (sectors Village, Montjoie, Roselette, Tierces, Hauteluce = Col du Joly / La Ruelle side). Colours from the list icons (A Verte/Bleue/Rouge/Noire). 'Ludopark' (type S, fun zone) left out. No lengths on the page. 'Route Col Ruelle' is a green road-run. Upper-case names title-cased (accents not given in the feed)."
+}

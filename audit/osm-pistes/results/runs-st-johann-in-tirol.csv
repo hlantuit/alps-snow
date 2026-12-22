@@ -1,0 +1,33 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+7a Saureggabfahrt,red,2355,,,7a,red,2816,ref,high,match,31670890
+6 Penzing,blue,2524,,,6,blue,5500,ref,high,match,377252905
+6a Penzing-Griesbach,blue,1677,,,6a,blue,2371,ref,high,match,377718756
+8 Tauwiese,blue,454,,,8,blue,450,ref,high,match,377718853 1133487891
+5 Harschbichlabfahrt,red,1329,,,5,red,4751,ref,high,match,377720472 1469865333
+4 Harschbichl-Variante,red,648,,,4,red,2099,ref,high,match,377720473 1471599160
+5a Harschbichlabfahrt,blue,2627,,,5a,blue,4435,ref,high,match,377781232 377781234 1471129805 1472004845 1472031906
+11 Müllneralm,blue,894,,,11,blue,825,ref,high,match,377781235
+4a Schlosserbergsee,blue,1380,,,4a,blue,1823,ref,high,match,377781236 1471919338
+4c Pointen,blue,2083,,,4c,blue,2841,ref,high,match,377781238
+4b Schneiderberg,red,824,,,4b,red,558,ref,high,match,377785757
+4 Schlosserbergsee,red,273,,,4,red,2099,ref,high,match,377785759
+3 Lacknerabfahrt,blue,1342,skiroute,,,,,,,not on official source (skiroute in OSM),377785760 1564814936
+2 Sportiv,red,1874,,,2,red,1948,ref,high,match,377785761 548020745
+1a Eichenhofabfahrt II,red,1739,,,1a,red,1710,ref,high,match,377785762
+1b Eichenhofabfahrt I,blue,992,,,1b,blue,1715,ref,high,match,377785763 377785764 1133508993
+7 Saureggabfahrt,black,435,,,7,black,502,ref,high,match,445685866
+Rueppen,blue,130,,,,,,,,not on official source,445690108
+1b Tannlift,blue,264,,,1b,blue,1715,ref,high,match,1066221222
+9 Bauernalm-Verbindung,blue,353,,,9,blue,537,ref,high,match,1071907896
+10 Stanglalm Umfahrung,blue,550,,,10,blue,1000,ref,high,match,1133493823
+5 Stanglalm,red,585,,,5,red,4751,ref,high,match,1133493824
+12 Penzing-Hochfeld,blue,1060,,,12,blue,1011,ref,high,match,1133493826
+Skiweg ehemalige rote Piste 1e,red,830,,,,,,,,not on official source,1424454675
+Skiweg ehemalige blaue Piste 2d,blue,642,,,,,,,,not on official source,1424454676
+5a Hirschberg,blue,704,,,5a,blue,4435,ref,high,match,1469864957 1469864958
+1 Harschbichlabfahrt,red,692,,,1,red,1554,ref,high,match,1469875668 1469875669 1564814934 1564905177
+1 Lacknerabfahrt,red,953,,,1,red,1554,ref,high,match,1564814935
+ÜL Oberndorf,blue,169,,,8,blue,450,ref,high,match,1564897556 1564897557 1564897559
+5a,blue,690,,,5a,blue,4435,ref,high,match,1577201087
+Skiweg,blue,377,,,,,,,,not on official source,1577201088
+,,,,,3,blue,1554,,high,"official, missing in our data",

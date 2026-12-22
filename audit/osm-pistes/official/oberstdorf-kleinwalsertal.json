@@ -1,0 +1,1017 @@
+{
+ "domain": "oberstdorf-kleinwalsertal",
+ "checked": "partial",
+ "why_not_full": "5 runs without colour (status page has no colours; Intermaps feed has none or two for them)",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/oberstdorf_kleinwalsertal/data?lang=de",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.ok-bergbahnen.com/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.ok-bergbahnen.com/berge/fellhorn/skigebiet-fellhorn-kanzelwand/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 130,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole OK Bergbahnen area, DE (Oberstdorf: Nebelhorn, Söllereck, Fellhorn) + AT (Kleinwalsertal: Kanzelwand, Heuberg, Ifen, Walmendingerhorn)",
+  "source": "https://www.ok-bergbahnen.com/",
+  "note": "\"130 Pistenkilometer, 7 Berge und 2 Länder\". Per mountain on the resort pages: Fellhorn/Kanzelwand 36 km (blue 14, red 20, black 2), Nebelhorn 13, Ifen ~25, Söllereck 16 (another line says 12), Heuberg 20+, Walmendingerhorn 15 (Heuberg+Walmendingerhorn 65 km in the Kleinwalsertal pass). No whole-area colour breakdown."
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "3",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "4",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "5",
+   "name": "Stieralp-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "7",
+   "name": "Heubichl-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "8",
+   "name": "Möser-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "8a",
+   "name": "Damenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "10",
+   "name": "Obere Geren-Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "11",
+   "name": "Walsergund-Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "13",
+   "name": "Standard-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "7a",
+   "name": "Bierenwangpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "1",
+   "name": "Faistenoy-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "2",
+   "name": "Schlappold-Abfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "low",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "no colour: run only in the feed's undifferentiated layer, or ambiguous/absent"
+  },
+  {
+   "ref": "6",
+   "name": "Branntwein-Piste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "9",
+   "name": "Katzenkopf-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "feed: \"9 Katzenkopf-Abfahrt\" red"
+  },
+  {
+   "ref": "a",
+   "name": "Buckelpiste Haushang",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "b",
+   "name": "Route Stieralp",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "low",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "feed lists \"b\" as skiroute \"Buckelpiste Heubichl\"; name differs"
+  },
+  {
+   "ref": "c",
+   "name": "Möserroute",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "d",
+   "name": "Route Katzenkopf",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "2a",
+   "name": "Fellhorn-Steilhang",
+   "colour": null,
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "low",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "no colour: run only in the feed's undifferentiated layer, or ambiguous/absent"
+  },
+  {
+   "ref": "6a",
+   "name": "Lifttrasse",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Fellhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "12",
+   "name": "2-Länder-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kanzelwand",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "feed: \"12 Zweiländer-Piste\" red"
+  },
+  {
+   "ref": "14",
+   "name": "Zwerenalp-Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kanzelwand",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "15",
+   "name": "Kanzelwand Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kanzelwand",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "16",
+   "name": "Kessler-Hang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kanzelwand",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "18",
+   "name": "Ideallift-Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Kanzelwand",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "e",
+   "name": "Buckelpiste Zweiländerbahn",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Kanzelwand",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Schwand-Kessler",
+   "colour": null,
+   "length_m": null,
+   "sector": "Kanzelwand",
+   "conf": "low",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "no colour: run only in the feed's undifferentiated layer, or ambiguous/absent"
+  },
+  {
+   "ref": "17",
+   "name": "Schwandlift-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Kanzelwand",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "1a",
+   "name": "Nebelhorn-Gipfelskiweg",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "2",
+   "name": "Gipfelmulde",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "5",
+   "name": "Sonngehren",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "6",
+   "name": "Talabfahrt-Seealpe",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "8",
+   "name": "Seealp-Wintersportgelände",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "7",
+   "name": "Talabfahrt Oberstdorf Skiroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "1",
+   "name": "Nebelhorn-Gipfelhang",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "3",
+   "name": "Lifttrasse",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "4",
+   "name": "Pfannenhölzle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "feed: \"4 Pfannenhölzle (präpariert)\" red"
+  },
+  {
+   "ref": "7",
+   "name": "Talabfahrt Oberstdorf",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "4",
+   "name": "Pfannenhölzle Skiroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "10",
+   "name": "Nebelhornclassic Skiroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Nebelhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "1",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "3a",
+   "name": "Schrattenwang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "6",
+   "name": "Höllenritt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "2b",
+   "name": "Panoramahang",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "3b",
+   "name": "Hexenschuss",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "4b",
+   "name": "Slalomhang",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "9",
+   "name": "Söllis Winterwelt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "8",
+   "name": "Zauberwald",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "2a",
+   "name": "Drückeberger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "4a",
+   "name": "Ochsenhöfle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "5",
+   "name": "Himmelfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "7a",
+   "name": "Wannebe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "7b",
+   "name": "Söllis Home-Run",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Söllereck",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H1",
+   "name": "Parsenn-Abfahrt",
+   "colour": "blue",
+   "length_m": 3600,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H5",
+   "name": "Heubergmulde-Piste",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H6",
+   "name": "Schöntal-Piste",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H7",
+   "name": "Heuberg-Parsenn-Piste",
+   "colour": "blue",
+   "length_m": 1650,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H8",
+   "name": "Parsenn-Heuberg-Piste",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Skikulipiste",
+   "colour": "blue",
+   "length_m": 100,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Zaferna Waldabfahrt",
+   "colour": null,
+   "length_m": 1830,
+   "sector": "Heuberg",
+   "conf": "low",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "no colour: run only in the feed's undifferentiated layer, or ambiguous/absent"
+  },
+  {
+   "ref": "H2",
+   "name": "Sonnenhang-Piste",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H3",
+   "name": "Hubertus-Piste",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H4",
+   "name": "Heuberg-Abfahrt",
+   "colour": "red",
+   "length_m": 2200,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H9",
+   "name": "Burmi-Abfahrt",
+   "colour": "blue",
+   "length_m": 1650,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H10",
+   "name": "Hirschegg-Mittelberg-Gleitweg",
+   "colour": "blue",
+   "length_m": 2600,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H11",
+   "name": "Mittelberg-Hirschegg Gleitweg",
+   "colour": "blue",
+   "length_m": 1900,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H12",
+   "name": "Luggi-Leitner-Abfahrt",
+   "colour": "black",
+   "length_m": 800,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "H13",
+   "name": "Schlössle Abfahrt",
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": "Heuberg",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF2a",
+   "name": "Hahnenköpfle-Abfahrt (obere Sektion)",
+   "colour": "red",
+   "length_m": 2600,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF2b",
+   "name": "Hahnenköpfle-Abfahrt (untere Sektion)",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF4",
+   "name": "Schäfalp-Abfahrt (blau)",
+   "colour": "blue",
+   "length_m": 3180,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF6",
+   "name": "Ski-Gleitweg Küren",
+   "colour": "blue",
+   "length_m": 2700,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Gaisbühl-Pisten",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF1",
+   "name": "Ifen-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF1a",
+   "name": "Olympiaabfahrt & Olympiahang",
+   "colour": "black",
+   "length_m": 2130,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF3",
+   "name": "Kellerloch-Abfahrt",
+   "colour": "black",
+   "length_m": 1600,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF5",
+   "name": "Ski-Gleitweg Gottesacker",
+   "colour": "blue",
+   "length_m": 4250,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF3a",
+   "name": "Route Kellerloch",
+   "colour": "skiroute",
+   "length_m": 1200,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF4",
+   "name": "Schäfalp-Abfahrt (rot)",
+   "colour": "skiroute",
+   "length_m": 650,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "IF2c",
+   "name": "Ifenhütte-Abfahrt",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Ifen",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Moosliftpiste",
+   "colour": "blue",
+   "length_m": 350,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Wildental-Piste",
+   "colour": "red",
+   "length_m": 900,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Wildental Panoramaabfahrt",
+   "colour": null,
+   "length_m": null,
+   "sector": "Walmendingerhorn",
+   "conf": "low",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "no colour: run only in the feed's undifferentiated layer, or ambiguous/absent"
+  },
+  {
+   "ref": "W6",
+   "name": "Jedermannpiste",
+   "colour": "blue",
+   "length_m": 1350,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "W1a",
+   "name": "Walmendingerhorn-Abfahrt",
+   "colour": "red",
+   "length_m": 1700,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "W1b",
+   "name": "Talabfahrt Walmendingerhorn",
+   "colour": "red",
+   "length_m": 3300,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "W2",
+   "name": "Doppelsessellift-Abfahrt",
+   "colour": "red",
+   "length_m": 940,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "W3",
+   "name": "Muttelberg-Abfahrt",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "W3a",
+   "name": "Route Muttelberg",
+   "colour": "skiroute",
+   "length_m": 900,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "W3b",
+   "name": "Route Steilhang",
+   "colour": "skiroute",
+   "length_m": 350,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "W3c",
+   "name": "Route Lüchlemulde",
+   "colour": "skiroute",
+   "length_m": 2200,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Maisäss-Moos",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": "W4",
+   "name": "Route Bühlalpe - Heudohle",
+   "colour": "skiroute",
+   "length_m": 1100,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Moos-Jedermann",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Spur Moos-Zaferna",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Zaferna-Moos",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  },
+  {
+   "ref": null,
+   "name": "Wildental Waldabfahrt",
+   "colour": "blue",
+   "length_m": 910,
+   "sector": "Walmendingerhorn",
+   "conf": "high",
+   "source": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+   "note": "colour/length from Intermaps feed"
+  }
+ ],
+ "notes": "Run names, refs and sectors from the OK Bergbahnen live status page (sector = the mountain block it is listed under; Fellhorn and Kanzelwand are one connected area); colours and lengths matched by name from the Intermaps feed of the same resort. The Intermaps feed repeats many runs in several layers (W1a/IF1 prefixes, night/undifferentiated layer) - not used as the list. Söllereck ref letters a-e on Fellhorn are moguls/routes. Sectors Fellhorn, Nebelhorn, Söllereck are in Germany; Kanzelwand, Heuberg, Ifen, Walmendingerhorn in Austria."
+}

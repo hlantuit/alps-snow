@@ -1,0 +1,37 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Clot  D Aval,red,1565,,CLOT  D AVAL,,red,,name,high,match,23437942 101265813
+4 Fontaines,blue,780,,4 FONTAINES,,blue,,name,high,match,23437952
+Rocher Noir,black,370,skiroute,ROCHER NOIR,,black,,name,high,match,23437953
+Draille,red,1788,,DRAILLE,,red,,name,high,match,23437956 1342618275
+Vallon Auffes,red,460,,VALLON AUFFES,,red,,name,high,match,23437957
+Preysabeyran,red,1050,,PREYSABEYRAN,,red,,name,high,match,23438153
+Bergerie,red,1004,,BERGERIE,,red,,name,high,match,29225690
+Bartavelles,red,630,,BARTAVELLES,,red,,name,high,match,29225691
+Ecureuils,blue,474,,ECUREUILS,,blue,,name,high,match,29225694
+Balme,blue,1352,,BALME,,blue,,name,high,match,30651545 30651549 195658690 330040465
+Bois des Coqs,red,1890,,BOIS DES COQS,,red,,name,high,match,199719268
+Burle,blue,974,,BURLE,,blue,,name,high,match,237950995
+Carmen,black,888,skiroute,CARMEN,,black,,name,high,match,237950996
+Combes,blue,1200,,COMBES,,blue,,name,high,match,237950999 237951043
+Coqs,red,1065,,COQS,,red,,name,high,match,237951000
+Les Cretes,blue,1702,,LES CRETES,,blue,,name,high,match,237951002 1413837966
+Dahu,blue,849,,DAHU,,blue,,name,high,match,237951005
+Pendine,black,834,skiroute,PENDINE,,black,,name,high,match,237951017
+Grand Combe,red,1470,,GRAND COMBE,,red,,name,high,match,237951018 237984595
+Granges,blue,717,,GRANGES,,blue,,name,high,match,237951019
+Landes,green,1290,,LANDES,,green,,name,high,match,237951020
+Mesanges,blue,772,,MESANGES,,blue,,name,high,match,237951047
+Ourson,green,365,,OURSON,,green,,name,high,match,237951048
+Sorbiers,blue,575,,SORBIERS,,blue,,name,high,match,237951050
+Vergnes,red,795,,VERGNES,,red,,name,high,match,237951064
+Vallouise,blue,2300,,VALLOUISE,,blue,,name,high,match,401692567 1423540533
+Marmottes,red,450,,MARMOTTES,,red,,name,high,match,1343086125
+,,,,LIAISON BALME,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,LIAISON CLOT D'AVAL,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,LES LUTINS,,green,,,high,"official, missing in our data",
+,,,,CHEMIN,,green,,,high,"official, missing in our data",
+,,,,TRAVERSEE DES ECOLES,,green,,,high,"official, missing in our data",
+,,,,CITELLE,,blue,,,high,"official, missing in our data",
+,,,,CRT ROCHER NOIR,,blue,,,high,"official, missing in our data",
+,,,,RHODOS,,blue,,,high,"official, missing in our data",
+,,,,TRAVERSEE,,blue,,,high,"official, missing in our data",

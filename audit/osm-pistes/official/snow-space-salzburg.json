@@ -1,0 +1,647 @@
+{
+ "domain": "snow-space-salzburg",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.snow-space.com/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 120,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Snow Space Salzburg (Flachau, Wagrain, St. Johann/Alpendorf)",
+  "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann",
+  "note": "120 Pistenkilometer per Ski amade; snow-space.com headlines 210 km, which is the whole 12 Peaks connection incl. Zauchensee/Flachauwinkl/Kleinarl. No split by colour found."
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Hermann Maier Weltcupstrecke (Abfahrt Starjet 1)",
+   "colour": "red",
+   "length_m": 2914,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "2",
+   "name": "Abfahrt Skiweg (Starjet 2 Bergstation bis Spacejet 2 Talstation)",
+   "colour": "blue",
+   "length_m": 8412,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "3",
+   "name": "Abfahrt Starjet 3",
+   "colour": "red",
+   "length_m": 6356,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "4",
+   "name": "Abfahrt Achterjet",
+   "colour": "red",
+   "length_m": 10440,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "5",
+   "name": "Abfahrt Spacejet 1",
+   "colour": "red",
+   "length_m": 3112,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "6",
+   "name": "Abfahrt Spacejet 2",
+   "colour": "red",
+   "length_m": 9922,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "6a",
+   "name": "Abfahrt Spacejet 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "7a",
+   "name": "Abfahrt Spacejet 3 (links)",
+   "colour": "red",
+   "length_m": 4826,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": null,
+   "name": "L Abfahrt Starjet 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "4a",
+   "name": "Verbindungsabfahrt (Waldgasthof - Abfahrt Achterjet)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "5a",
+   "name": "Zeitmessstrecke",
+   "colour": "red",
+   "length_m": 1834,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "7",
+   "name": "Abfahrt Spacejet 3 (rechts)",
+   "colour": "red",
+   "length_m": 5398,
+   "sector": "Flachau",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&area=806"
+  },
+  {
+   "ref": "18a",
+   "name": "Übungshang Flying Mozart",
+   "colour": "blue",
+   "length_m": 200,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "23a",
+   "name": "Piste Grafenberg Schlepplift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "11",
+   "name": "Rote 8er Talabfahrt",
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "17",
+   "name": "Abfahrt Flying Mozart",
+   "colour": "red",
+   "length_m": 4300,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "11",
+   "name": "Skiweg Rote 8er",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "12",
+   "name": "Abfahrt Rote 8er",
+   "colour": "red",
+   "length_m": 3700,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "10",
+   "name": "Verbindung Panorama Link – Achterjet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "12",
+   "name": "Skiweg Rote 8er",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "13a",
+   "name": "Wagrainis Übungshang",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "13c",
+   "name": "Übungshang Edelweiss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "14",
+   "name": "Kammabfahrt",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "14",
+   "name": "Steilhang Mulde",
+   "colour": "black",
+   "length_m": 800,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "15",
+   "name": "Kogelalmabfahrt",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "16",
+   "name": "Flying Mozart Talabfahrt",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "18b",
+   "name": "Bergschleppliftabfahrt",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "18c",
+   "name": "Eggliftabfahrt",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "21",
+   "name": "Kühberg Talabfahrt",
+   "colour": "red",
+   "length_m": 2400,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "22",
+   "name": "Grafenberg Abfahrt 1",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "23b",
+   "name": "Übungshang Grafenberg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "24",
+   "name": "Hachau Abfahrt",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "24",
+   "name": "Skiroute Hachau",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "25",
+   "name": "Sonntagskogel 1",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "25",
+   "name": "Spathkogel",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "25a",
+   "name": "Skiweg Sonntagskogel",
+   "colour": "blue",
+   "length_m": 467,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "26",
+   "name": "Sonntagskogel 2",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "14",
+   "name": "Skiweg Topliner",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "15",
+   "name": "Giftabfahrt",
+   "colour": "black",
+   "length_m": 600,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "16a",
+   "name": "Hintere Widmoos",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "16b",
+   "name": "Vordere Widmoos - FIS Strecke",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "16c",
+   "name": "Skiroute Standard",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "21a",
+   "name": "22 Vierer Abfahrt",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "21",
+   "name": "Skiroute Froadl",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "25",
+   "name": "Spathkogel Steilhang",
+   "colour": "black",
+   "length_m": 500,
+   "sector": "Wagrain",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&area=791"
+  },
+  {
+   "ref": "30",
+   "name": "Sonntagskogel",
+   "colour": "red",
+   "length_m": 1240,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "30",
+   "name": "Habergeiss-Ritt",
+   "colour": "black",
+   "length_m": 535,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "31",
+   "name": "Hirschkogel",
+   "colour": "blue",
+   "length_m": 1240,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "33",
+   "name": "Einfahrt Kessel",
+   "colour": "blue",
+   "length_m": 1390,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "34",
+   "name": "Buchau Skiweg",
+   "colour": "blue",
+   "length_m": 2190,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "35",
+   "name": "Obergass",
+   "colour": "blue",
+   "length_m": 1600,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "35a",
+   "name": "Übungshang Obergass",
+   "colour": "blue",
+   "length_m": 660,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "35b",
+   "name": "Übungshang Obergass",
+   "colour": "blue",
+   "length_m": 340,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "36",
+   "name": "Talabfahrt Alpendorf",
+   "colour": "blue",
+   "length_m": 4290,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "37a",
+   "name": "Übungshang Kreisten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "31",
+   "name": "Hirschkogel",
+   "colour": "red",
+   "length_m": 690,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "32",
+   "name": "Stegbach Abfahrt",
+   "colour": "black",
+   "length_m": 1610,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "32a",
+   "name": "Schlangengrube",
+   "colour": "black",
+   "length_m": 1775,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "33",
+   "name": "Hexenschuss",
+   "colour": "black",
+   "length_m": 272,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "34",
+   "name": "Buchau Abfahrt",
+   "colour": "red",
+   "length_m": 3220,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "35",
+   "name": "Obergass",
+   "colour": "red",
+   "length_m": 1100,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "36",
+   "name": "Talabfahrt Alpendorf",
+   "colour": "red",
+   "length_m": 1190,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": "32",
+   "name": "Skiroute Alpendorf | Stegbach",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": null,
+   "name": "Großunterberg (Hahnbaum)",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": null,
+   "name": "Übungshang Hubangerl (Hahnbaum)",
+   "colour": "blue",
+   "length_m": 200,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  },
+  {
+   "ref": null,
+   "name": "Umfahrung Hahnbaumalm (Hahnbaum)",
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": "St. Johann - Alpendorf",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&area=808"
+  }
+ ],
+ "notes": "Run tables (all states, open and closed) from the Ski amade live facilities pages, area ids 806/791/808 (ajax HTML), with type icon easy/medium/hard/route-easy, number, name, length. Left out: Alpine Coaster Lucky Flitzer; Aufstiegsroute Rote 8er; Skimovie Wagrain; Wagrainis Winterwelt; SOKO Funslope Wagrain; Skimovie Alpendorf; Speedstrecke Alpendorf; Aufstiegsroute Alpendorf; Loipe Alpendorf; Snowpark Alpendorf. Same ref can recur with different names/colours (e.g. 14, 25, 30). The salzburger_sportwelt Intermaps feed covers the same runs plus Zauchensee/Kleinarl/Radstadt and was not used."
+}

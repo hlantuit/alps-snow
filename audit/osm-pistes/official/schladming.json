@@ -1,0 +1,926 @@
+{
+ "domain": "schladming",
+ "checked": "partial",
+ "why_not_full": "Feed covers the whole Schladming-Dachstein region without a sector field; 4-Berge runs selected by their position on the Intermaps panorama SVG (Ramsau, Galsterberg, Fageralm, Stoderzinken etc. dropped); ~10 ambiguous kids/practice areas dropped. Sector borders approximate.",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/image/schladming_dachstein/srm/svg/R.svg",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.planai.at/de/aktivitaeten/skifahren/4-berge-skischaukel-schladming",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.planai.at/de/info-service/bergbericht",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 123,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "4-Berge-Skischaukel (Planai, Hochwurzen, Hauser Kaibling, Reiteralm)",
+  "source": "https://www.planai.at/de/aktivitaeten/skifahren/4-berge-skischaukel-schladming",
+  "note": "\"123 Pistenkilometer, 50 Seilbahnen und Lifte\"; no colour breakdown"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://www.planai.at/de/info-service/bergbericht",
+  "total": 91,
+  "note": "live report counts per mountain: Planai 24, Hochwurzen 18, Hauser Kaibling 24, Reiteralm 25 pistes"
+ },
+ "runs": [
+  {
+   "ref": "3",
+   "name": "Höfi-Abfahrt",
+   "colour": "blue",
+   "length_m": 3200,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "3A",
+   "name": "Skiweg Höfi-Express",
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "3B",
+   "name": "Skiweg Seilbahn",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "1A",
+   "name": "FIS-Talabfahrt",
+   "colour": "black",
+   "length_m": 2700,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "1B",
+   "name": "Skiweg Markt Haus",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "1",
+   "name": "FIS-Abfahrt",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2",
+   "name": "Ennslingalm-Abfahrt",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2A",
+   "name": "Prenner-Talabfahrt",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "4",
+   "name": "Weltcup-Abfahrt",
+   "colour": "blue",
+   "length_m": 4000,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "3C",
+   "name": "Skiweg Prenner-Talabfahrt",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "6",
+   "name": "Die Schönste",
+   "colour": "blue",
+   "length_m": 4200,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "6A",
+   "name": "Skiweg Kaiblingalm",
+   "colour": "blue",
+   "length_m": 2700,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "7",
+   "name": "Panorama-Abfahrt",
+   "colour": "black",
+   "length_m": 550,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "8",
+   "name": "Kaiblingalm-Abfahrt",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "9A",
+   "name": "Osthang",
+   "colour": "black",
+   "length_m": 700,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": null,
+   "name": "Skischaukel Hauser Kaibling - Planai",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hauser Kaibling/Planai link",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "3",
+   "name": "Höfi-Abfahrt",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "4",
+   "name": "Weltcup-Abfahrt",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2C",
+   "name": "Wollis Piste",
+   "colour": "blue",
+   "length_m": 320,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2D",
+   "name": "Blöckis Piste",
+   "colour": "blue",
+   "length_m": 280,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2B",
+   "name": "Skiweg Ennsling",
+   "colour": "red",
+   "length_m": 450,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2",
+   "name": "WM Damenstrecke oben",
+   "colour": "red",
+   "length_m": 1633,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2",
+   "name": "WM Damenstrecke mitte",
+   "colour": "red",
+   "length_m": 1633,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2",
+   "name": "WM Damenstrecke unten",
+   "colour": "red",
+   "length_m": 1633,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "3",
+   "name": "Streicherabfahrt",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "3a",
+   "name": "Wieslechnerwiese",
+   "colour": "blue",
+   "length_m": 910,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "4",
+   "name": "Kraiterabfahrt",
+   "colour": "red",
+   "length_m": 1540,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "5",
+   "name": "Lärchkogelabfahrt",
+   "colour": "red",
+   "length_m": 2033,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "6",
+   "name": "Jagerabfahrt",
+   "colour": "black",
+   "length_m": 1192,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "6a",
+   "name": "Skiweg zur Jagerabfahrt",
+   "colour": "black",
+   "length_m": 707,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "7",
+   "name": "Märchenwieseabfahrt",
+   "colour": "red",
+   "length_m": 1090,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "7a",
+   "name": "Rittiserhang",
+   "colour": "red",
+   "length_m": 275,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "8",
+   "name": "Weitmoosabfahrt",
+   "colour": "blue",
+   "length_m": 1850,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "8a",
+   "name": "Weitmoosmittelabfahrt",
+   "colour": "blue",
+   "length_m": 520,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "8b",
+   "name": "Lärchkogel Südabfahrt",
+   "colour": "blue",
+   "length_m": 302,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "9",
+   "name": "Burgstallalmabfahrt",
+   "colour": "red",
+   "length_m": 1203,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "9a",
+   "name": "Burgstallalm Ostabfahrt",
+   "colour": "red",
+   "length_m": 510,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "10",
+   "name": "Mitterhausabfahrt",
+   "colour": "red",
+   "length_m": 2720,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "11",
+   "name": "Sonneckabfahrt",
+   "colour": "red",
+   "length_m": 2150,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "12",
+   "name": "Skiroute Burgstallalm",
+   "colour": "skiroute",
+   "length_m": 1550,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "13",
+   "name": "Skiroute Mitterhaus",
+   "colour": "skiroute",
+   "length_m": 740,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "1",
+   "name": "WM Herrenstrecke oben",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "1",
+   "name": "WM Herrenstrecke unten",
+   "colour": "black",
+   "length_m": 1300,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "1a",
+   "name": "WM Startstrecke",
+   "colour": "red",
+   "length_m": 510,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "1",
+   "name": "Gasselhöhe Abfahrt, Weltcupstrecke",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "1a",
+   "name": "Gleiming-Talabfahrt",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2",
+   "name": "Hahn'l Steilhang",
+   "colour": "skiroute",
+   "length_m": 700,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2",
+   "name": "Reiteralm-Abfahrt",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2a",
+   "name": "Pichl Talabfahrt",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "4",
+   "name": "Finale Grande über Schnepfen",
+   "colour": "red",
+   "length_m": 700,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "3",
+   "name": "Muldenlift-Abfahrt",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "3a",
+   "name": "Gasselhöhe Steilhang",
+   "colour": "black",
+   "length_m": 1000,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "4",
+   "name": "Finale Grande - Talabfahrt",
+   "colour": "red",
+   "length_m": 925,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "4",
+   "name": "Skiweg Finale Grande",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "4",
+   "name": "Finale Grande Steilhang",
+   "colour": "black",
+   "length_m": 400,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "5",
+   "name": "Holzer Abfahrt",
+   "colour": "red",
+   "length_m": 2700,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "6",
+   "name": "Schober Abfahrt",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "8",
+   "name": "Übungsgelände - Bereich Haseck Abfahrt",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "8",
+   "name": "Übungsgelände",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "9",
+   "name": "Kinderland",
+   "colour": "blue",
+   "length_m": 120,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "7",
+   "name": "Haseckpiste",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "25",
+   "name": "Preunegg Abfahrt",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": null,
+   "name": "S Skiweg Reiteralmabfahrt zur Weltcupstrecke Gasselhöhe",
+   "colour": "blue",
+   "length_m": 470,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": null,
+   "name": "S Skiweg zum Preunegg Jet ab Pichl Talabfahrt",
+   "colour": "blue",
+   "length_m": 650,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "12",
+   "name": "Almweg",
+   "colour": "red",
+   "length_m": 480,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": null,
+   "name": "S Skiweg Holzerabfahrt zu Seppn Jet",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "24a",
+   "name": "Rauner Skiweg",
+   "colour": "blue",
+   "length_m": 520,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "25a",
+   "name": "Skiweg Bänklinger zu Preunegg Jet Talstation",
+   "colour": "blue",
+   "length_m": 860,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "31",
+   "name": "FIS-Abfahrt",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "32",
+   "name": "Sepp Walcher-Abfahrt",
+   "colour": "red",
+   "length_m": 1170,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "33",
+   "name": "Ostabfahrt",
+   "colour": "red",
+   "length_m": 2345,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "34",
+   "name": "Verbindungsabfahrt",
+   "colour": "blue",
+   "length_m": 1290,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "35",
+   "name": "Mittelabfahrt",
+   "colour": "red",
+   "length_m": 1784,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "36",
+   "name": "Primpsabfahrt",
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "37",
+   "name": "Rohrmooser-Plateau",
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "37",
+   "name": "Abfahrt bis Schladming",
+   "colour": "red",
+   "length_m": 730,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "38",
+   "name": "Golden Line",
+   "colour": "blue",
+   "length_m": 1630,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "40",
+   "name": "Abfahrt Pichl",
+   "colour": "red",
+   "length_m": 3450,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "41",
+   "name": "Obertalabfahrt",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "42",
+   "name": "Rohrmooser Weide",
+   "colour": "blue",
+   "length_m": 850,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "43",
+   "name": "Skiroute Untertal",
+   "colour": "skiroute",
+   "length_m": 1100,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "Talabfahrt sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "37a",
+   "name": "Rohrmooser-Plateau",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Hochwurzen",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Hauser Kaibling -> Planai",
+   "colour": null,
+   "length_m": null,
+   "sector": "Hauser Kaibling/Planai link",
+   "conf": "low",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "no difficulty in feed: Pisten sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "6",
+   "name": "Die Schönste",
+   "colour": "black",
+   "length_m": 1100,
+   "sector": "Planai",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "3D",
+   "name": "Skiweg Prenner-FIS",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "2a",
+   "name": "Pichl Talabfahrt - Mitte",
+   "colour": "red",
+   "length_m": 640,
+   "sector": "Reiteralm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  },
+  {
+   "ref": "6B",
+   "name": "Wollis Waldweg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hauser Kaibling",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/schladming_dachstein/data?lang=de",
+   "note": "sector inferred from position on the Intermaps panorama"
+  }
+ ],
+ "notes": "Run list from the resort's Intermaps live-status feed (embedded interactive map). Colours from the feed's difficulty (leicht=blue, mittel=red, schwer=black; Skirouten=skiroute). Lengths only where the feed gives one. The feed has no sector field (sector null). Snowparks/funparks, sledge runs, cross-country, winter walks left out. Exact duplicates (same name and colour, repeated map layers) merged. Feed lastUpdate 2026-12-22T09:01:48. Planai/Hochwurzen/Hauser Kaibling/Reiteralm use separate numbering (refs repeat across sectors)."
+}

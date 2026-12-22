@@ -1,0 +1,23 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Mélèzes,blue,835,,MELEZES,,blue,,name,high,match,206875101 738513216 1426649532
+Champons,blue,1459,,CHAMPONS,,blue,,name,high,match,206875103 243795851 422962731
+Goulet,black,564,,GOULET,,black,,name,high,match,277427520
+Granges,blue,699,,GRANGES,,blue,,name,high,match,277427521
+Gros Tapy,red,1890,,,,,,,,not on official source,277427522
+La Serre,red,1118,,SERRE,,red,,name,high,match,277427523 508263226
+Les Crêtes,blue,1660,,CRETES,,blue,,name,high,match,277427524
+Stade,red,540,,,,,,,,not on official source,277427525
+Thune,black,703,,THUNE,,black,,name,high,match,277427526
+Dahut,blue,362,,DAHUT,,blue,,name,high,match,277427531
+Font Frede,blue,510,,FONT FREDE,,blue,,name,high,match,508263225
+Lys,blue,387,,LYS,,blue,,name,high,match,508263227
+Valcibière,red,3055,,,,,,,,not on official source,508263228 657850371 657850372
+Les Vallons,red,1215,,VALLONS,,red,,name,high,match,1137209744 1426649527
+Combe Leo Lacroix,black,988,,,,,,,,not on official source,1137209745
+Prélong,red,1373,,PRE LONG,,red,,fuzzy,high,match,1137209746
+La Clappe,black,744,,CLAPPE,,black,,name,high,match,1137209747
+L'abreuvoir,black,1134,,ABREUVOIR,,black,,name,high,match,1137209748
+L'Adret,green,2425,,ADRET,,green,,name,high,match,1420828286
+,,,,CHAMPONS BAS,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,LIAISON,,red,,,high,"official, missing in our data",
+,,,,PERCE-NEIGE,,red,,,high,"official, missing in our data",

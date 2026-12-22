@@ -1,0 +1,381 @@
+{
+ "domain": "villard-de-lans-correncon",
+ "checked": "partial",
+ "why_not_full": "Official piste map is a painted raster with tiny labels (not read). Run list taken from the run-status map the tourist office links to (withog.com), which is built on OSM geometry, so it may not be independent of OSM.",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://villard-correncon.withog.com/plan/",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.villarddelans-correnconenvercors.com/app/uploads/villarddelanscorrencon/2025/12/SEVLC-plan-seul-1-1.jpg",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 125,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.villarddelans-correnconenvercors.com/activites/ski-et-activites-de-neige/ski-alpin/",
+  "note": "\"125 km de pistes\""
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": null
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Cerf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Clots",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Violette",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Edelweiss 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Narcisse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Daim",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Perdrix Blanche",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Salamandre",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Loup",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Bouquetin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Retour Villard Village",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Chevreuil",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Coq",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Edelweiss",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Grand Couloir",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Lièvre Blanc",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Marguerite",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Rhodo",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Épervier",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "La Traverse",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Canyon",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Forêt",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Bourgon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Choucas",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Marmotte",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Marmotton",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Prairie",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Éterlou",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Perce-Neige",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Lilas",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Piste aux Etoiles",
+   "colour": "green",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Petite Moucherolle",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Escalier",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Tétras",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Émile Allais",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  },
+  {
+   "ref": null,
+   "name": "Mouflon",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "medium",
+   "source": "https://villard-correncon.withog.com/plan/"
+  }
+ ],
+ "notes": "Tourist office live page says 23/40 pistes open (40 runs); the withog list has 37 (11 green, 10 blue, 8 red, 8 black). Lengths in that list are left out: they look computed from the OSM geometry (\"osm.js\"). Treat with caution: possible circularity with OSM."
+}

@@ -1,0 +1,47 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Ganderbildabfahrt,blue,614,,Ganderbildabfahrt,16,blue,,name,high,match,50999749
+Wiegenabfahrt,red,2424,,Wiegenabfahrt,19,red,,name,high,match,50999751
+Tscheyeckabfahrt,red,2298,,Tscheyeckabfahrt,17,red,,name,high,match,50999752
+Gampenabfahrt,red,1370,,Gampenabfahrt,12,red,,name,high,match,50999973
+Gaislochabfahrt,red,844,,Gaislochabfahrt,14,red,,name,high,match,50999974
+Piengabfahrt,red,1595,,Piengabfahrt,15,red,,name,high,match,51000037 771724371 771724374 771724375 1130713546 1131198507 1486361131
+Waldabfahrt,blue,2370,,Waldabfahrt,11,blue,,name,high,match,51001302 1130713556 1131198502 1131198503 1131198504
+Avagrassabfahrt,red,62,,Avagrassaabfahrt,21,blue,,fuzzy,high,colour differs,51002554
+Talabfahrt Bergkastel,red,3450,,Talabfahrt Bergkastel,1,red,,name,high,match,51002606 1054180959 1054180961 1131198493 1131198496 1131198498 1235252330
+Zirmabfahrt Ost,red,1270,,Zirmabfahrt Ost,3,red,,name,high,match,51002618
+Almabfahrt Steilhang,black,977,,Almabfahrt Steilhang,6,black,,name,high,match,51002783 771719591
+4 Goldseeabfahrt,blue,460,,Goldseeabfahrt,4,blue,,name,high,match,136491883
+Avagrassabfahrt,blue,3429,,Avagrassaabfahrt,21,blue,,ref,high,match,136520574
+21 Avagrassabfahrt,blue,13,,Avagrassaabfahrt,21,blue,,ref,high,match,136520585 301095843
+Stieramlabfahrt II,red,754,,Stieralmabfahrt II,27,red,,fuzzy,high,match,136631856
+19,red,315,,Wiegenabfahrt,19,red,,ref,high,match,156255223
+Skiweg nach Nauders,blue,2042,,Skiweg nach Nauders,23,blue,,name,high,match,156255224
+Almtäler Abfahrt,black,607,,Almtalabfahrt,25,black,,ref,high,match,156255226
+Almabfahrt Almboden,red,303,skiroute,Grenz Route,5,skiroute,,ref,high,"official ski route, we count a piste",156255227
+Almabfahrt Alpboden,red,1044,,Almabfahrt Alpboden,5,red,,name,high,match,156255232 1130713568
+Die Schwarze,black,2365,,Die Schwarze,18,black,,name,high,match,251852053 477923710 1486334408
+Südhang,black,567,skiroute,Südhang,9,black,,name,high,match,251853108
+Martannesabfahrt,red,959,,Martannesabfahrt,10,red,,name,high,match,251853109
+Westabfahrt,red,1929,,Westabfahrt,7,red,,name,high,match,251858394 1130713573 1235252329
+Almabfahrt Almboden,red,175,,Almabfahrt Alpboden,5,red,,ref,high,match,251858395
+Zirmabfahrt West,blue,1340,,Zirmabfahrt West,2,blue,,name,high,match,251858396 1054180967 1054180970 1235289061
+Bullenabfahrt,red,508,,Bullenabfahrt,28,red,,name,high,match,477919891
+Stieralmabfahrt I,red,985,,Stieralmabfahrt I,26,red,,name,high,match,564068348 1235252322
+26 Stieralmabfahrt I,red,53,,Stieralmabfahrt I,26,red,,name,high,match,771721534
+Piengabfahrt,blue,148,,Piengabfahrt,15,red,,name,high,colour differs,771724372 771724373
+Jagerhüttlabfahrt,red,542,,Jagerhüttlabfahrt,24,red,,name,high,match,771724839
+Goldseeabfahrt,blue,538,,Goldseeabfahrt,4,blue,,name,high,match,771725408
+Übungspiste,blue,395,,Übungspiste,22,blue,,name,high,match,771728024
+6 Almabfahrt Steilhang,black,52,,Almabfahrt Steilhang,6,black,,name,high,match,1054180958
+2 Zirmabfahrt West,blue,14,,Zirmabfahrt West,2,blue,,name,high,match,1054180966 1235289060
+Stieralmabfahrt II,red,833,,Stieralmabfahrt II,27,red,,name,high,match,1130713542
+17 Tscheyeckabfahrt,red,39,,Tscheyeckabfahrt,17,red,,name,high,match,1130713545
+1 Talabfahrt Bergkastel,red,210,,Talabfahrt Bergkastel,1,red,,name,high,match,1130713549
+Nauderixbahn,red,920,,,,,,,,not on official source,1130713552
+Talabfahrt Bergkastel,blue,140,,Talabfahrt Bergkastel,1,red,,name,high,colour differs,1131198494 1131198495
+,,,,Goldseepiste,8,blue,,,high,"official, missing in our data",
+,,,,Hilfsabfahrt,20,black,,,high,"official, missing in our data",
+,,,,Gueser Kopf,1,skiroute,,,high,"official, missing in our data",
+,,,,G 3000,2,skiroute,,,high,"official, missing in our data",
+,,,,Down Under Route,3,skiroute,,,high,"official, missing in our data",
+,,,,Südwest Route,4,skiroute,,,high,"official, missing in our data",

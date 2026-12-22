@@ -1,0 +1,825 @@
+{
+ "domain": "tre-cime",
+ "checked": "partial",
+ "why_not_full": "run list = ODH Dolomiti Superski feed, not cross-checked run by run against the resort piste map (dolomitisuperski.com answers 403 to scripts)",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.dreizinnen.com/en/skiing",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 115,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "3 Zinnen Dolomites (5 ski mountains)",
+  "source": "https://www.dreizinnen.com/en/skiing",
+  "note": "resort: 1 ski resort, 5 ski mountains, 115 km of slopes"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "3",
+   "name": "Bad Moos - Rotwand",
+   "colour": "blue",
+   "length_m": 4232.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183125"
+  },
+  {
+   "ref": "7",
+   "name": "Brugger",
+   "colour": "blue",
+   "length_m": 330.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183116"
+  },
+  {
+   "ref": "50",
+   "name": "Campo",
+   "colour": "blue",
+   "length_m": 3097.0,
+   "sector": "DSS skiresort 77",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_1669967957"
+  },
+  {
+   "ref": "51",
+   "name": "Campo Scuola",
+   "colour": "blue",
+   "length_m": 386.0,
+   "sector": "DSS skiresort 77",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183140"
+  },
+  {
+   "ref": "7b",
+   "name": "Connection Helmjet",
+   "colour": "blue",
+   "length_m": 660.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301102"
+  },
+  {
+   "ref": "39a",
+   "name": "Crosspiste Kameriot",
+   "colour": "blue",
+   "length_m": 640.0,
+   "sector": "DSS skiresort 38",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_32060083"
+  },
+  {
+   "ref": "38b",
+   "name": "Crosspiste Sonnleiten",
+   "colour": "red",
+   "length_m": 380.0,
+   "sector": "DSS skiresort 38",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_6839580"
+  },
+  {
+   "ref": "16e",
+   "name": "Direttissima",
+   "colour": "red",
+   "length_m": 463.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301099"
+  },
+  {
+   "ref": "20",
+   "name": "Doris",
+   "colour": "blue",
+   "length_m": 1508.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183121"
+  },
+  {
+   "ref": "20a",
+   "name": "Doris II",
+   "colour": "blue",
+   "length_m": 1346.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_71823329"
+  },
+  {
+   "ref": "41",
+   "name": "Tre Cime",
+   "colour": "red",
+   "length_m": 2415.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_212527",
+   "name_de": "Drei Zinnen"
+  },
+  {
+   "ref": "23",
+   "name": "Erschbaum",
+   "colour": "blue",
+   "length_m": 230.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183124"
+  },
+  {
+   "ref": "50b",
+   "name": "Europa Unita",
+   "colour": "black",
+   "length_m": 1128.0,
+   "sector": "DSS skiresort 77",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183139"
+  },
+  {
+   "ref": "13c",
+   "name": "Familienvariante Vierschach",
+   "colour": "blue",
+   "length_m": 300.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_1696423705"
+  },
+  {
+   "ref": "12",
+   "name": "Hahnspiel",
+   "colour": "red",
+   "length_m": 777.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_182961"
+  },
+  {
+   "ref": "11b",
+   "name": "Hahnspieleck - Sesto",
+   "colour": "black",
+   "length_m": 580.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_216632",
+   "name_de": "Hahnspieleck - Sexten"
+  },
+  {
+   "ref": "11c",
+   "name": "Hahnspiel-Eck Variante",
+   "colour": "red",
+   "length_m": 277.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_182962"
+  },
+  {
+   "ref": "12b",
+   "name": "Hahnspielhuette",
+   "colour": "red",
+   "length_m": 1423.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_71823328"
+  },
+  {
+   "ref": "16",
+   "name": "Hasenkoepfl",
+   "colour": "blue",
+   "length_m": 2956.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183112"
+  },
+  {
+   "ref": "19",
+   "name": "Haunold",
+   "colour": "red",
+   "length_m": 3400.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183119"
+  },
+  {
+   "ref": "19a",
+   "name": "Haunold West",
+   "colour": "blue",
+   "length_m": 3394.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183120"
+  },
+  {
+   "ref": "6a",
+   "name": "Heinrich Harrer",
+   "colour": "blue",
+   "length_m": 531.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301110"
+  },
+  {
+   "ref": "16a",
+   "name": "Helm",
+   "colour": "blue",
+   "length_m": 2221.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183113"
+  },
+  {
+   "ref": "16b",
+   "name": "Helm II",
+   "colour": "red",
+   "length_m": 956.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301096"
+  },
+  {
+   "ref": "11",
+   "name": "M.Elmo - Stiergarten",
+   "colour": "red",
+   "length_m": 3842.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_182959",
+   "name_de": "Helm - Stiergarten"
+  },
+  {
+   "ref": "13",
+   "name": "M. Elmo - Versciaco",
+   "colour": "red",
+   "length_m": 5786.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_182963",
+   "name_de": "Helm - Vierschach"
+  },
+  {
+   "ref": "3a",
+   "name": "Holzriese I",
+   "colour": "black",
+   "length_m": 667.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183126"
+  },
+  {
+   "ref": "3b",
+   "name": "Holzriese II",
+   "colour": "black",
+   "length_m": 790.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183127"
+  },
+  {
+   "ref": "39",
+   "name": "Kameriot",
+   "colour": "blue",
+   "length_m": 640.0,
+   "sector": "DSS skiresort 38",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183152"
+  },
+  {
+   "ref": "4a",
+   "name": "Kids Race",
+   "colour": "red",
+   "length_m": 762.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301106"
+  },
+  {
+   "ref": "21b",
+   "name": "Kids Ski Cross",
+   "colour": "red",
+   "length_m": 195.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301113"
+  },
+  {
+   "ref": "1",
+   "name": "Kreuzberg",
+   "colour": "red",
+   "length_m": 575.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183148"
+  },
+  {
+   "ref": "11a",
+   "name": "Kristlerhang - Sesto",
+   "colour": "black",
+   "length_m": 2785.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_216631",
+   "name_de": "Kristlerhang - Sexten"
+  },
+  {
+   "ref": "22",
+   "name": "Laerchen",
+   "colour": "blue",
+   "length_m": 670.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183123"
+  },
+  {
+   "ref": "19b",
+   "name": "Mandoriese",
+   "colour": "black",
+   "length_m": 314.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_1191383"
+  },
+  {
+   "ref": "2",
+   "name": "Marc Girardelli",
+   "colour": "red",
+   "length_m": 565.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183149"
+  },
+  {
+   "ref": "14",
+   "name": "Mittelstation",
+   "colour": "red",
+   "length_m": 1420.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301093"
+  },
+  {
+   "ref": "6",
+   "name": "Moos",
+   "colour": "blue",
+   "length_m": 442.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183130"
+  },
+  {
+   "ref": "6b",
+   "name": "Moos- Rotwand",
+   "colour": "blue",
+   "length_m": 344.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301111"
+  },
+  {
+   "ref": "41c",
+   "name": "Moso-Sesto",
+   "colour": "blue",
+   "length_m": 3670.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_64736672",
+   "name_de": "Moos-Sexten"
+  },
+  {
+   "ref": "16g",
+   "name": "Olperls Funslope",
+   "colour": "blue",
+   "length_m": 300.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301092"
+  },
+  {
+   "ref": "16f",
+   "name": "Olperl Weg",
+   "colour": "blue",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301100"
+  },
+  {
+   "ref": "10c",
+   "name": "Parfal",
+   "colour": "blue",
+   "length_m": 700.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_1664181681"
+  },
+  {
+   "ref": "II",
+   "name": "Popera",
+   "colour": "skiroute",
+   "length_m": 5180.0,
+   "sector": "DSS skiresort 32",
+   "conf": "low",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183134"
+  },
+  {
+   "ref": "5",
+   "name": "Porzen",
+   "colour": "red",
+   "length_m": 1475.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183129"
+  },
+  {
+   "ref": "5b",
+   "name": "Porzen Variante",
+   "colour": "red",
+   "length_m": 227.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_127218009"
+  },
+  {
+   "ref": "50d",
+   "name": "Pra dei Guardiani",
+   "colour": "black",
+   "length_m": 585.0,
+   "sector": "DSS skiresort 77",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301115"
+  },
+  {
+   "ref": "13b",
+   "name": "Raut Versciaco",
+   "colour": "black",
+   "length_m": 3310.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_182967",
+   "name_de": "Raut Vierschach"
+  },
+  {
+   "ref": "27",
+   "name": "Rienz",
+   "colour": "blue",
+   "length_m": 1000.0,
+   "sector": "DSS skiresort 35",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183145"
+  },
+  {
+   "ref": "25",
+   "name": "Rienz Ski School",
+   "colour": "blue",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 35",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183142"
+  },
+  {
+   "ref": "R2",
+   "name": "Pista da slittino M. Baranci",
+   "colour": "black",
+   "length_m": 0.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_30818780",
+   "name_de": "Rodelbahn Haunold"
+  },
+  {
+   "ref": "R1",
+   "name": "Pista da slittino Croda Rossa",
+   "colour": "black",
+   "length_m": 0.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_30818779",
+   "name_de": "Rodelbahn Rotwand"
+  },
+  {
+   "ref": "4",
+   "name": "Rotwandwiesen",
+   "colour": "blue",
+   "length_m": 909.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183128"
+  },
+  {
+   "ref": "10a",
+   "name": "Rudi Rentier Weg",
+   "colour": "blue",
+   "length_m": 587.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183135"
+  },
+  {
+   "ref": "16d",
+   "name": "Schuss",
+   "colour": "black",
+   "length_m": 365.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301098"
+  },
+  {
+   "ref": "10",
+   "name": "Signaue",
+   "colour": "red",
+   "length_m": 2095.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183131"
+  },
+  {
+   "ref": "10b",
+   "name": "Signaue II",
+   "colour": "blue",
+   "length_m": 2765.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183133"
+  },
+  {
+   "ref": "18a",
+   "name": "Skiweg Raut",
+   "colour": "blue",
+   "length_m": 318.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183110"
+  },
+  {
+   "ref": "III",
+   "name": "Skiweg Signaue-Kreuzberg",
+   "colour": "skiroute",
+   "length_m": 4720.0,
+   "sector": "DSS skiresort 32",
+   "conf": "low",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_1764755370"
+  },
+  {
+   "ref": "I",
+   "name": "Skiweg UNESCO",
+   "colour": "skiroute",
+   "length_m": 4720.0,
+   "sector": "DSS skiresort 32",
+   "conf": "low",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183132"
+  },
+  {
+   "ref": "38",
+   "name": "Sonnleiten",
+   "colour": "red",
+   "length_m": 1400.0,
+   "sector": "DSS skiresort 38",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183150"
+  },
+  {
+   "ref": "38a",
+   "name": "Sonnleiten",
+   "colour": "red",
+   "length_m": 1100.0,
+   "sector": "DSS skiresort 38",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183151"
+  },
+  {
+   "ref": "16c",
+   "name": "Steilhang",
+   "colour": "black",
+   "length_m": 365.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301097"
+  },
+  {
+   "ref": "40",
+   "name": "Stiergarten",
+   "colour": "black",
+   "length_m": 2415.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_212528"
+  },
+  {
+   "ref": "11",
+   "name": "Stiergarten - Sesto",
+   "colour": "red",
+   "length_m": 2053.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_84479488",
+   "name_de": "Stiergarten - Sexten"
+  },
+  {
+   "ref": "50e",
+   "name": "Tabiadel",
+   "colour": "black",
+   "length_m": 1032.0,
+   "sector": "DSS skiresort 77",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183138"
+  },
+  {
+   "ref": "12a",
+   "name": "Trainingspiste Hahnspiel",
+   "colour": "red",
+   "length_m": 618.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_182960"
+  },
+  {
+   "ref": "5a",
+   "name": "Trainingspiste Porzen",
+   "colour": "red",
+   "length_m": 1433.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301108"
+  },
+  {
+   "ref": "26a",
+   "name": "Trainingspiste Trenker",
+   "colour": "red",
+   "length_m": 1000.0,
+   "sector": "DSS skiresort 35",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183144"
+  },
+  {
+   "ref": "21a",
+   "name": "Trainingspiste - Untertal",
+   "colour": "red",
+   "length_m": 770.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301112"
+  },
+  {
+   "ref": "26",
+   "name": "Trenker",
+   "colour": "red",
+   "length_m": 1500.0,
+   "sector": "DSS skiresort 35",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183143"
+  },
+  {
+   "ref": "50a",
+   "name": "Tre Picchi - Talstation",
+   "colour": "red",
+   "length_m": 2035.0,
+   "sector": "DSS skiresort 77",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183137"
+  },
+  {
+   "ref": "18",
+   "name": "Uebungshang Raut",
+   "colour": "blue",
+   "length_m": 456.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183115"
+  },
+  {
+   "ref": "15",
+   "name": "Uebungslift",
+   "colour": "blue",
+   "length_m": 1324.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183111"
+  },
+  {
+   "ref": "15a",
+   "name": "Uebungslift",
+   "colour": "blue",
+   "length_m": 1324.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301095"
+  },
+  {
+   "ref": "15b",
+   "name": "Uebungslift II",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_84479489"
+  },
+  {
+   "ref": "21",
+   "name": "Untertal",
+   "colour": "red",
+   "length_m": 770.0,
+   "sector": "DSS skiresort 33",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183122"
+  },
+  {
+   "ref": "41a",
+   "name": "Variante Family Tre Cime",
+   "colour": "blue",
+   "length_m": 600.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_301103",
+   "name_de": "Variante Family Drei Zinnen"
+  },
+  {
+   "ref": "41b",
+   "name": "Variante Family Drei Zinnen",
+   "colour": "blue",
+   "length_m": 630.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_28554915"
+  },
+  {
+   "ref": "13a",
+   "name": "Variante \"S\" Versciaco",
+   "colour": "black",
+   "length_m": 304.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_182964",
+   "name_de": "Variante \"S\" Vierschach"
+  },
+  {
+   "ref": "4b",
+   "name": "Verbindung Rotwandwiesen",
+   "colour": "blue",
+   "length_m": 227.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_127218010"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Versciaco",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_1696423706",
+   "name_de": "Verbindung Vierschach",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Versciaco - Treno",
+   "colour": "blue",
+   "length_m": 100.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_1696423707",
+   "name_de": "Verbindung Vierschach - Zug",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "8",
+   "name": "Waldheim I",
+   "colour": "blue",
+   "length_m": 700.0,
+   "sector": "DSS skiresort 36",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183146"
+  },
+  {
+   "ref": "9",
+   "name": "Waldheim I/bis",
+   "colour": "blue",
+   "length_m": 700.0,
+   "sector": "DSS skiresort 36",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183147"
+  },
+  {
+   "ref": "17",
+   "name": "Wiese",
+   "colour": "blue",
+   "length_m": 150.0,
+   "sector": "DSS skiresort 32",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:7_183114"
+  }
+ ],
+ "notes": "Runs from Open Data Hub South Tyrol, Dolomiti Superski feed (CC0, licence holder dolomitisuperski.com), records urn:odhactivitypoi:dss:slope:*. Difficulty 2/4/6 mapped to blue/red/black (checked on Gran Risa, Saslong, Vallon, Erta = 6 = black). DSS splits runs into segments and lists connections ('Collegamento', 'Raccordo', onlyForExport=true) as separate records; several runs share a number. Inactive records and snowparks excluded. length_m = DSS DistanceLength (null for some records). dolomitisuperski.com itself answers 403 to scripted requests, so the feed could not be compared with the DSS web map; Includes DSS skiresort 77 (Padola / Comelico, Val Comelico side, connected by Skiweg/Popera route) and small Toblach areas (Rienz, Trenker, Kameriot, Sonnleiten). Skiweg UNESCO, Skiweg Signaue-Kreuzberg, Popera have no difficulty in DSS -> skiroute, conf low."
+}

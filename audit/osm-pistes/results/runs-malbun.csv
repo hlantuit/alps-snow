@@ -1,0 +1,16 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Rennpiste,red,322,,Rennpiste,,black,1500,name,high,colour differs,147716225
+Haita,blue,2230,,Haita,,blue,4300,name,high,match,147716227 147716233 156832713 156832720 156832723 298855533 298855535 298855536 298855656 299070255 781378622 781378624 781378625 781378626 781378627 781378638
+Hochegg,red,460,,Hochegg,,black,,name,high,colour differs,147716228 156830524
+Täli,blue,1823,,Täli,,blue,3700,name,high,match,147716229 156832711 156832715 781378581
+Rennpiste,black,495,,Rennpiste,,black,1500,name,high,match,147716230
+Mulde,red,875,,Mulde,,red,650,name,high,match,147716231 156832710
+Hochegg,black,183,,Hochegg,,black,,name,high,match,147716232
+Mulde 2,red,350,,Mulde 2,,red,650,name,high,match,147716234
+Turna,red,2747,,Turna,,red,3300,name,high,match,156832709 156832718 299038890 300665243 300665254 781378640 1569641594
+Schneeflucht,blue,668,,Schneeflucht,,blue,800,name,high,match,156832714 156832716
+Windegga,red,509,,Windegga,,red,1100,name,high,match,156832721
+Stafel,red,353,,Stafel,,red,1400,name,high,match,156832722
+Mittleres Egg,red,885,,Mittleres Egg,,red,900,name,high,match,156832724 781378639
+Trainingspiste,red,298,,Trainingspiste,,red,1700,name,high,match,781378614
+Büela,red,287,,Büela,,red,800,name,high,match,781378623

@@ -1,0 +1,381 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Strada militare del Colle dell'Assietta,blue,4034,,,,,,,,not on official source,24987685 233543585 233543586 668954367 668954368 1021446558 1021446559 1021447617
+46 alta,blue,108,,alta,68,blue,,name,high,match,27124557 663578509
+79 alta,red,588,,alta,10,red,,name,high,match,44400604
+48 bassa,red,819,,bassa,10,red,,name,high,match,44400612
+11 alta,red,1545,,alta,10,red,,name,high,match,44400613 49292928 663278476
+52 bassa,blue,517,,bassa,68,blue,,name,high,match,44400616 670406719
+41,red,1493,,,41,red,,ref,high,match,44402412 331303778
+2002,red,697,,,2002,red,,ref,high,match,44402413 54611776
+33 bassa,red,755,,bassa,10,red,,name,high,match,44402414 667709210
+32,blue,1345,,blu,32,blue,,ref,high,match,44402416
+Kandahar Nasi bassa,black,950,,,,,,,,not on official source,44402417
+62 alta,black,353,,alta,31,black,,name,high,match,49300164
+99 alta,black,798,,alta,31,black,,name,high,match,49369248
+100 media,red,1165,,media,11,red,,name,high,match,49369250 332026196 665685406
+91,blue,1598,,,91,blue,,ref,high,match,49369252 49393408 535060354
+22,red,425,,Debe,22,red,,ref,high,match,49369260
+90 alta,blue,1557,,alta,68,blue,,name,high,match,49369264 534740520
+93 bis,red,2095,,bis,1,red,,name,high,match,49393403 49393410
+93,red,2153,,,93,red,,ref,high,match,49393404
+95 alta,red,895,,alta,10,red,,name,high,match,49393405
+97,red,1100,,alta,97,red,,ref,high,match,49393406
+97 tris,red,593,,tris,1,red,,name,high,match,49393407
+94,red,324,,,94,red,,ref,high,match,49393412
+Gialla,red,924,,Gialla §,,red,,name,high,match,49419284
+98 bis,blue,1115,,bis,68,blue,,name,high,match,49419285
+98,red,609,,,98,red,,ref,high,match,49419286
+Gialla bis,black,249,,Gialla bis §,,black,,name,high,match,49419287
+99,blue,270,,blu,99,blue,,ref,high,match,49419289 535060349 841402860
+Croce alta,red,619,,Croce Alta,,red,,name,high,match,49419290
+82 bis,red,482,,bis,1,red,,name,high,match,54611717
+25,black,445,,,,,,,,not on official source,54611718
+82 alta,red,539,,alta,10,red,,name,high,match,54611719
+4,black,319,,,4,black,,ref,high,match,54611721
+Kandahar Nasi alta,black,1780,,,,,,,,not on official source,54611724
+Baby dx,red,464,,Baby dx,,red,,name,high,match,54611730
+Principi DX,blue,502,,Principi dx,,blue,,name,high,match,54611733
+Boulevard Golf,blue,683,,Boulevard Golf,,blue,,name,high,match,54611734
+1,red,1620,,,1,red,,ref,high,match,54611741
+31 alta,black,505,,alta,31,black,,name,high,match,54611750
+27 alta,blue,612,,alta,68,blue,,name,high,match,54611753 420516837 668436345
+82 bassa,red,630,,bassa,10,red,,name,high,match,54611754 404270788
+47,red,1275,,,47,red,,ref,high,match,54611755
+Boulevard,blue,1700,,Boulevard,,blue,,name,high,match,54611761 100887636 668436339
+13,blue,1159,,,13,blue,,ref,high,match,54611762 701232612
+35,red,1185,,alta,35,red,,ref,high,match,54611767 606078975 667702766
+36,red,1067,,,,,,,,not on official source,54611768
+35 bassa,red,1014,skiroute,bassa,10,red,,name,high,match,54611769 764632525 1356281918
+Minisportinia sx,blue,110,,Minisportinia sx,,blue,,name,high,match,54611771
+2001,red,404,,,2001,red,,ref,high,match,54611777
+63,red,115,,§,63,red,,ref,high,match,54621609 535134303
+La Blu,blue,1245,,blu,3,blue,,name,high,match,54621610 760701252 1123982396 1123982397
+33 alta,black,1049,,alta,31,black,,name,high,match,54621611
+Baby,blue,620,,Baby,,blue,,name,high,match,100875575 770921551
+Puffi alta,blue,117,,Puffi alta,,blue,,name,high,match,100875580
+79 bassa,red,2995,,bassa,10,red,,name,high,match,100875589 330892680
+76,red,638,,,76,red,,ref,high,match,100879163
+Olimpica media,red,1460,,Olimp. media,,red,,fuzzy,high,match,100887613
+21,black,957,,nera,21,black,,ref,high,match,100887615
+21 media,red,960,,media,11,red,,name,high,match,100887633
+21,red,595,,alta,21,red,,ref,high,match,100887648
+Olimpica bassa,red,1327,,,,,,,,not on official source,155527570
+Standard,red,393,,Standard §,,black,,name,high,colour differs,155527589
+Kandahar Agnelli,black,828,,,,,,,,not on official source,155527606
+Canale Colò,black,473,,Canale Colo,,black,,name,high,match,155527607
+91 tris,blue,223,,tris,3,blue,,name,high,match,173434199 673542303 673542306 673542308
+27 bassa,blue,712,,bassa,68,blue,,name,high,match,306138440 668436342
+104 (fermé),red,1250,skiroute,,,,,,,not on official source (skiroute in OSM),329352334
+99 bis alta,red,629,,bis alta,99,red,,name,high,match,329352335
+29 bassa,red,1553,,bassa,10,red,,name,high,match,331303771 668436347
+2000,red,1544,,,2000,red,,ref,high,match,331303773
+Broussailles,blue,245,,Broussailles alta,,blue,,fuzzy,high,match,331303780
+Strada comunale di Sagna Longa,blue,5923,,,,,,,,not on official source,331545652 770922043
+100 bis,blue,539,,bis,68,blue,,name,high,match,332026195
+23,red,669,,Centrale,23,red,,ref,high,match,332026198
+15,black,469,,,15,black,,ref,high,match,332156423
+Beginner,blue,305,,,,,,,,not on official source,332156425
+Gran Pista alta,red,1478,,Gran Pista alta,,red,,name,high,match,332156427
+12 bassa,red,2648,,bassa,10,red,,name,high,match,332156948
+68 bassa,blue,965,,bassa,68,blue,,name,high,match,332196572 760695307 760695308
+Boulevard Nuova Nube,red,409,,,,,,,,not on official source,332196573
+92 alta,red,643,,alta,10,red,,name,high,match,362712803
+Bimbo alta,blue,428,,Bimbo alta,,blue,,name,high,match,395161114
+4 bis,red,308,,bis,1,red,,name,high,match,395164444 396378585
+3,blue,1819,,bis blu,3,blue,,ref,high,match,395164447
+91 bis,blue,438,,bis,68,blue,,name,high,match,396378577 535060353
+42,red,553,,alta,42,red,,ref,high,match,396378583
+Cresta,red,377,abandoned,,,,,,,not on official source (abandoned in OSM),396378589
+Gran Pista bassa,red,1099,,Gran Pista bassa,,red,,name,high,match,396378590 1123147325 1123147326
+29 bis,red,245,,bis,1,red,,name,high,match,403672935
+47 bis,red,137,,bis,1,red,,name,high,match,403896767
+50,red,1104,,alta,50,red,,ref,high,match,403896768
+71 alta,red,983,,alta,10,red,,name,high,match,403896770
+71 bassa,red,1460,,bassa,10,red,,name,high,match,403896771
+71 bis,red,534,,bis,1,red,,name,high,match,403896772
+16 bassa,red,595,,bassa,10,red,,name,high,match,404143037
+12 media,red,210,,media,11,red,,name,high,match,404143038
+16 bis,red,810,,bis,1,red,,name,high,match,404143040
+42 Stadio,red,1005,,stadio §,42,red,,name,high,match,404143043
+29 alta,red,809,,alta,10,red,,name,high,match,405006152 606078977 665380049 676636731 676636732
+La Ciclabile bassa,blue,1510,,La ciclabile bassa,,blue,,name,high,match,405006163 519084042 668954366
+68 bis,blue,730,,bis,68,blue,,name,high,match,405027165
+90 bis,blue,520,,bis,68,blue,,name,high,match,534740260
+90 alta,red,460,,alta,10,red,,name,high,match,534740261 534740519
+24,black,563,,,,,,,,not on official source,534740262
+Pattemouche,red,3144,,Pattemouche,,red,,name,high,match,534743708
+98 tris,red,278,,tris,1,red,,name,high,match,535060355
+100 bassa,blue,1845,,bassa,68,blue,,name,high,match,535060356 1122480893
+100 alta,red,1280,,alta,10,red,,name,high,match,535060358
+100 alta tris,red,260,,alta tris,100,red,,name,high,match,535060359
+100 alta variante,red,308,,alta,10,red,,name,high,match,535060360
+95 bassa,red,365,,bassa,10,red,,name,high,match,535060361
+93 tris,red,270,,tris,1,red,,name,high,match,535060362
+68 alta,blue,2129,,alta,68,blue,,name,high,match,535134302 535134307
+62,red,859,,,62,red,,ref,high,match,535134304
+63,red,510,,§,63,red,,ref,high,match,535134306
+90 bassa,blue,125,,bassa,68,blue,,name,high,match,559113521 1322682221 1322682459
+90 bassa,blue,128,,bassa,68,blue,,name,high,match,559113524
+Baby sx,blue,750,,Baby sx,,blue,,name,high,match,560549289 774715425
+Olimpica alta,red,449,,Olimp. alta,,red,,fuzzy,high,match,560549292
+Kandahar Nasi bis,black,395,,,,,,,,not on official source,561073273
+42 alta,red,1115,,alta,10,red,,name,high,match,606069684 666886214 666886219
+97 bis,red,224,,bis,1,red,,name,high,match,606106561
+Variante Scoiattolo,red,460,,Variante scoiattolo,,red,,name,high,match,606106565
+Variante Olga,red,409,,,,,,,,not on official source,624401289 663603226
+54 Cloriond,red,745,,Cloriond,54,red,,name,high,match,663246871 670399463 670399464
+52 Stadio,red,420,,stadio §,42,red,,name,high,match,663246872 670406717
+16 alta,black,615,,alta,31,black,,name,high,match,663278471 665157232
+Beginner,blue,218,,,,,,,,not on official source,663278473
+11 bassa,red,1775,,bassa,10,red,,name,high,match,663278478
+27bis,blue,652,abandoned,,,,,,,not on official source (abandoned in OSM),663578510
+27 bis,blue,78,,bis,68,blue,,name,high,match,663578512
+14,red,768,,,14,red,,ref,high,match,663587166
+Minisportinia dx,blue,110,,Minisportinia dx,,blue,,name,high,match,663603224
+13,blue,188,,,13,blue,,ref,high,match,665157231
+13,blue,214,,,13,blue,,ref,high,match,665157233 665157234
+12 bis,red,190,,bis,1,red,,name,high,match,665157239
+34,red,1330,,,34,red,,ref,high,match,667702764 759785958
+3000,red,1025,,,3000,red,,ref,high,match,667702765
+35 bis,red,252,,bis,1,red,,name,high,match,667702767
+2002 bis,red,263,,bis,1,red,,name,high,match,667709209 759516335 762717209
+30,red,264,,,30,red,,ref,high,match,667709211
+Boulevard alto,blue,234,,Boulevard alto,,blue,,name,high,match,668436337
+La Ciclabile alta,blue,2234,,La ciclabile alta,,blue,,name,high,match,668954369 668954371 668954372
+52 alta,blue,405,,alta,68,blue,,name,high,match,669770626 670406722
+Funny,blue,40,,,,,,,,not on official source,671227935
+91 bis,blue,23,,bis,68,blue,,name,high,match,673541835
+11 alta,blue,27,,alta,68,blue,,name,high,match,673556368 701232613
+29 tris,red,340,,tris,1,red,,name,high,match,675154720
+Kandahar Agnelli,red,180,,,,,,,,not on official source,679171796
+40,red,1760,skiroute,,,,,,,not on official source (skiroute in OSM),721759795
+Rossella,black,1517,skiroute,,,,,,,not on official source (skiroute in OSM),721759798
+32 alta,black,390,skiroute,alta,31,black,,name,high,match,721760500
+32 alta,red,477,,alta,10,red,,name,high,match,721760501 770919960 770919961
+30,red,254,,,30,red,,ref,high,match,759516334
+12 alta,red,179,,alta,10,red,,name,high,match,760032332
+Area Tappeto Anfiteatro,blue,128,,,,,,,,not on official source,760701249
+48 alta,red,220,,alta,10,red,,name,high,match,761235207
+53,blue,177,skiroute,,,,,,,not on official source (skiroute in OSM),764632524
+35bis,red,199,,,,,,,,not on official source,770919151
+64,black,959,skiroute,,,,,,,not on official source (skiroute in OSM),770919958
+32 bassa,red,1858,,bassa,10,red,,name,high,match,770919959
+71 bassa,blue,1000,,bassa,68,blue,,name,high,match,770920382
+Olympic Centre alta,blue,935,,Olympic Centre alta,,blue,,name,high,match,770920383
+Olympic Centre bassa,blue,840,no-difficulty,Olympic Centre bassa,,blue,,name,high,match,770920384
+Olimpica bassa,blue,253,,,,,,,,not on official source,770921545
+Puffi bassa,blue,270,,Puffi bassa,,blue,,name,high,match,770921546
+70 alta,blue,328,,alta,68,blue,,name,high,match,770921547
+Variante Baby,blue,274,,Baby,,blue,,name,high,match,770921548
+21 bassa,blue,592,,bassa,68,blue,,name,high,match,770921549 770921550
+21 alta,red,717,,alta,10,red,,name,high,match,770921552
+21bis,red,645,,,,,,,,not on official source,770921554 770921555 770921556
+92 bassa variante,red,305,,bassa,10,red,,name,high,match,770922044
+3 bis,blue,235,,bis,68,blue,,name,high,match,774715421
+87 bis,blue,224,,bis,68,blue,,name,high,match,774716116
+87,blue,1112,,,87,blue,,ref,high,match,774716117
+Standard,black,382,,Standard §,,black,,name,high,match,775046748
+Jolly,blue,212,,Jolly,,blue,,name,high,match,775046749
+4,blue,169,,blu,4,blue,,ref,high,match,775046751
+Strada dell'Assietta,blue,3,,,,,,,,not on official source,1021765318
+Caro Sello,red,685,skiroute,,,,,,,not on official source (skiroute in OSM),1022967149
+Easy Clotes,blue,138,,,,,,,,not on official source,1081824757
+Boulevard Garnel,blue,437,,Boulevard Garnel,,blue,,name,high,match,1123180136
+Principi SX,blue,327,,Principi sx,,blue,,name,high,match,1123180137
+100 alta,blue,75,,alta,68,blue,,name,high,match,1124591998
+croce bassa,blue,970,,Croce Bassa,,blue,,name,high,match,1322447156 1322682218
+Beginner,blue,990,,,,,,,,not on official source,1361450382
+Brousailles Basa,blue,1809,,Broussailles bassa,,blue,,fuzzy,high,match,1496942756
+,,,,variante 4,3,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Baby sx bis,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Bimbo bassa,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,La Blu,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Principi dx bis,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Principi sx bis,,red,,base name,high,"official part, covered by one OSM run",
+,,,,bassa blu,21,blue,,base name,high,"official part, covered by one OSM run",
+,,,,bassa blu,71,blue,,base name,high,"official part, covered by one OSM run",
+,,,,bis blu,100,blue,,base name,high,"official part, covered by one OSM run",
+,,,,baby,91,blue,,base name,high,"official part, covered by one OSM run",
+,,,,bis 4,93,red,,base name,high,"official part, covered by one OSM run",
+,,,,§,2,black,,,high,"official, missing in our data",
+,,,,variante,2,black,,,high,"official, missing in our data",
+,,,,bis rossa,3,red,,,high,"official, missing in our data",
+,,,,rossa,3,red,,,high,"official, missing in our data",
+,,,,bassa,31,red,,,high,"official, missing in our data",
+,,,,alta,32,red,,,high,"official, missing in our data",
+,,,,bassa,32,red,,,high,"official, missing in our data",
+,,,,bis,4,red,,,high,"official, missing in our data",
+,,,,alta,5,black,,,high,"official, missing in our data",
+,,,,bassa,5,black,,,high,"official, missing in our data",
+,,,,,61,red,,,high,"official, missing in our data",
+,,,,alta,62,black,,,high,"official, missing in our data",
+,,,,,67,red,,,high,"official, missing in our data",
+,,,,,8,black,,,high,"official, missing in our data",
+,,,,alta,8,red,,,high,"official, missing in our data",
+,,,,bassa,8,red,,,high,"official, missing in our data",
+,,,,bis,8,red,,,high,"official, missing in our data",
+,,,,bis,87,blue,,,high,"official, missing in our data",
+,,,,alta,9,red,,,high,"official, missing in our data",
+,,,,bassa,9,red,,,high,"official, missing in our data",
+,,,,bis,9,black,,,high,"official, missing in our data",
+,,,,Alpina,,red,,,high,"official, missing in our data",
+,,,,Boulevard Cit Roc,,red,,,high,"official, missing in our data",
+,,,,Boulevard Cit Roc var.,,red,,,high,"official, missing in our data",
+,,,,Boulevard Golf var.,,blue,,,high,"official, missing in our data",
+,,,,Boulevard N. Nube,,red,,,high,"official, missing in our data",
+,,,,Boulevard Principi,,blue,,,high,"official, missing in our data",
+,,,,Diagonale del Cervo,,red,,,high,"official, missing in our data",
+,,,,KA olimpica §,,black,,,high,"official, missing in our data",
+,,,,KN olimp. alta,,black,,,high,"official, missing in our data",
+,,,,KN olimp. bassa,,black,,,high,"official, missing in our data",
+,,,,KN olimp. bis,,red,,,high,"official, missing in our data",
+,,,,Racc 63-la blu,,blue,,,high,"official, missing in our data",
+,,,,Racc. 10-la blu,,blue,,,high,"official, missing in our data",
+,,,,Racc. 62-63,,red,,,high,"official, missing in our data",
+,,,,Racc. 68 alta - Aquila Nera,,blue,,,high,"official, missing in our data",
+,,,,Racc. Cervo 3,,red,,,high,"official, missing in our data",
+,,,,Racc. Colonello-Mt. Nube,,red,,,high,"official, missing in our data",
+,,,,Racc. FV Pattemouche,,red,,,high,"official, missing in our data",
+,,,,Racc. KN-Aquila Nera,,blue,,,high,"official, missing in our data",
+,,,,Racc. Uovo d'Oro,,black,,,high,"official, missing in our data",
+,,,,Racc. Valle Nube Argento,,blue,,,high,"official, missing in our data",
+,,,,Standard Baby,,red,,,high,"official, missing in our data",
+,,,,Strada del Cervo,,red,,,high,"official, missing in our data",
+,,,,Tappeti Anfiteatro,,blue,,,high,"official, missing in our data",
+,,,,Tunnel Garnel,,red,,,high,"official, missing in our data",
+,,,,Var. Baby SX,,blue,,,high,"official, missing in our data",
+,,,,Var. Colonnello,,black,,,high,"official, missing in our data",
+,,,,Var. Edoardo,,red,,,high,"official, missing in our data",
+,,,,alta,11,red,,,high,"official, missing in our data",
+,,,,bassa,11,red,,,high,"official, missing in our data",
+,,,,bis,11,blue,,,high,"official, missing in our data",
+,,,,tris,11,red,,,high,"official, missing in our data",
+,,,,var Sportinia,11,red,,,high,"official, missing in our data",
+,,,,alta,12,red,,,high,"official, missing in our data",
+,,,,bassa,12,red,,,high,"official, missing in our data",
+,,,,bis,12,blue,,,high,"official, missing in our data",
+,,,,media,12,red,,,high,"official, missing in our data",
+,,,,media bis,12,red,,,high,"official, missing in our data",
+,,,,media var.,12,red,,,high,"official, missing in our data",
+,,,,bis,13,red,,,high,"official, missing in our data",
+,,,,tris,13,red,,,high,"official, missing in our data",
+,,,,variante,13,red,,,high,"official, missing in our data",
+,,,,alta,16,black,,,high,"official, missing in our data",
+,,,,bassa,16,red,,,high,"official, missing in our data",
+,,,,bis nera,16,black,,,high,"official, missing in our data",
+,,,,bis rossa,16,red,,,high,"official, missing in our data",
+,,,,bis,2002,red,,,high,"official, missing in our data",
+,,,,nera alta,25,black,,,high,"official, missing in our data",
+,,,,nera bassa,25,black,,,high,"official, missing in our data",
+,,,,rossa,25,red,,,high,"official, missing in our data",
+,,,,alta,26,red,,,high,"official, missing in our data",
+,,,,alta,27,blue,,,high,"official, missing in our data",
+,,,,bis,27,blue,,,high,"official, missing in our data",
+,,,,alta,29,red,,,high,"official, missing in our data",
+,,,,bassa,29,red,,,high,"official, missing in our data",
+,,,,bis,29,red,,,high,"official, missing in our data",
+,,,,tris bassa,29,red,,,high,"official, missing in our data",
+,,,,alta,33,black,,,high,"official, missing in our data",
+,,,,bassa,33,red,,,high,"official, missing in our data",
+,,,,bis,35,red,,,high,"official, missing in our data",
+,,,,,36,black,,,high,"official, missing in our data",
+,,,,rossa,42,red,,,high,"official, missing in our data",
+,,,,alta,46,blue,,,high,"official, missing in our data",
+,,,,alta,48,red,,,high,"official, missing in our data",
+,,,,bassa,48,red,,,high,"official, missing in our data",
+,,,,bassa,50,red,,,high,"official, missing in our data",
+,,,,,51,red,,,high,"official, missing in our data",
+,,,,alta,52,blue,,,high,"official, missing in our data",
+,,,,bassa,52,blue,,,high,"official, missing in our data",
+,,,,Stadio §,52,red,,,high,"official, missing in our data",
+,,,,var Baby Rock,52,blue,,,high,"official, missing in our data",
+,,,,Campetto Clotes,,blue,,,high,"official, missing in our data",
+,,,,Principianti,,blue,,,high,"official, missing in our data",
+,,,,Principianti Clotes alta,,blue,,,high,"official, missing in our data",
+,,,,Principianti Clotes bassa,,blue,,,high,"official, missing in our data",
+,,,,Racc. Blvd-SC Rio Nero,,blue,,,high,"official, missing in our data",
+,,,,Racc. Sportinia alto,,blue,,,high,"official, missing in our data",
+,,,,Racc. Sportinia basso,,blue,,,high,"official, missing in our data",
+,,,,Racc. tappeto - 11 bassa,,red,,,high,"official, missing in our data",
+,,,,Var. Avventura,,red,,,high,"official, missing in our data",
+,,,,Var. Capannina,,red,,,high,"official, missing in our data",
+,,,,Var. Mollino,,blue,,,high,"official, missing in our data",
+,,,,Var. Olga,,red,,,high,"official, missing in our data",
+,,,,alta,19,red,,,high,"official, missing in our data",
+,,,,bassa,19,red,,,high,"official, missing in our data",
+,,,,bis,21,red,,,high,"official, missing in our data",
+,,,,media,21,red,,,high,"official, missing in our data",
+,,,,rossa,21,red,,,high,"official, missing in our data",
+,,,,alta,70,blue,,,high,"official, missing in our data",
+,,,,bassa,70,blue,,,high,"official, missing in our data",
+,,,,bassa bis,70,blue,,,high,"official, missing in our data",
+,,,,media,70,blue,,,high,"official, missing in our data",
+,,,,alta,71,red,,,high,"official, missing in our data",
+,,,,bassa,71,red,,,high,"official, missing in our data",
+,,,,bis,71,red,,,high,"official, missing in our data",
+,,,,§ stadio,72,red,,,high,"official, missing in our data",
+,,,,alta,72,red,,,high,"official, missing in our data",
+,,,,bassa,72,red,,,high,"official, missing in our data",
+,,,,media,72,red,,,high,"official, missing in our data",
+,,,,§,74,black,,,high,"official, missing in our data",
+,,,,§,76,black,,,high,"official, missing in our data",
+,,,,,78,black,,,high,"official, missing in our data",
+,,,,bis,78,red,,,high,"official, missing in our data",
+,,,,§ stadio,79,red,,,high,"official, missing in our data",
+,,,,alta,79,red,,,high,"official, missing in our data",
+,,,,bassa,79,red,,,high,"official, missing in our data",
+,,,,media,79,red,,,high,"official, missing in our data",
+,,,,alta,81,red,,,high,"official, missing in our data",
+,,,,bassa,81,red,,,high,"official, missing in our data",
+,,,,alta,82,red,,,high,"official, missing in our data",
+,,,,bassa,82,red,,,high,"official, missing in our data",
+,,,,bis,82,red,,,high,"official, missing in our data",
+,,,,Area Fun Park,,blue,,,high,"official, missing in our data",
+,,,,Olimp. bassa blu,,blue,,,high,"official, missing in our data",
+,,,,Olimp. bassa rossa,,red,,,high,"official, missing in our data",
+,,,,Racc. 21-olimpica,,red,,,high,"official, missing in our data",
+,,,,Racc. Club Med,,red,,,high,"official, missing in our data",
+,,,,Var. 79 bassa 1,,red,,,high,"official, missing in our data",
+,,,,Var. 79 bassa 2,,red,,,high,"official, missing in our data",
+,,,,Var. Baby,,blue,,,high,"official, missing in our data",
+,,,,alta,100,red,,,high,"official, missing in our data",
+,,,,alta bis,100,red,,,high,"official, missing in our data",
+,,,,alta variante,100,red,,,high,"official, missing in our data",
+,,,,bassa,100,blue,,,high,"official, missing in our data",
+,,,,media,100,red,,,high,"official, missing in our data",
+,,,,nera,100,black,,,high,"official, missing in our data",
+,,,,alta,90,red,,,high,"official, missing in our data",
+,,,,bassa,90,blue,,,high,"official, missing in our data",
+,,,,bis,90,blue,,,high,"official, missing in our data",
+,,,,media,90,blue,,,high,"official, missing in our data",
+,,,,bis,91,blue,,,high,"official, missing in our data",
+,,,,tris,91,blue,,,high,"official, missing in our data",
+,,,,var bicere,91,blue,,,high,"official, missing in our data",
+,,,,alta,92,red,,,high,"official, missing in our data",
+,,,,bis,93,red,,,high,"official, missing in our data",
+,,,,bis 1,93,red,,,high,"official, missing in our data",
+,,,,bis 2,93,red,,,high,"official, missing in our data",
+,,,,bis 3,93,red,,,high,"official, missing in our data",
+,,,,tris,93,red,,,high,"official, missing in our data",
+,,,,alta,95,red,,,high,"official, missing in our data",
+,,,,bassa,95,red,,,high,"official, missing in our data",
+,,,,bassa bis,95,red,,,high,"official, missing in our data",
+,,,,bassa tris,95,red,,,high,"official, missing in our data",
+,,,,var. Gimont,95,red,,,high,"official, missing in our data",
+,,,,bassa,97,red,,,high,"official, missing in our data",
+,,,,bis,97,red,,,high,"official, missing in our data",
+,,,,tris,97,red,,,high,"official, missing in our data",
+,,,,bis,98,blue,,,high,"official, missing in our data",
+,,,,bis bassa,99,red,,,high,"official, missing in our data",
+,,,,golf,99,blue,,,high,"official, missing in our data",
+,,,,pistone alta,99,black,,,high,"official, missing in our data",
+,,,,pistone bassa,99,black,,,high,"official, missing in our data",
+,,,,tris,99,red,,,high,"official, missing in our data",
+,,,,tris var.,99,red,,,high,"official, missing in our data",
+,,,,Racc. 100 bis - Gimont,,blue,,,high,"official, missing in our data",
+,,,,Racc. 95 bassa - 97,,red,,,high,"official, missing in our data",
+,,,,Racc. 97-95 bassa,,red,,,high,"official, missing in our data",
+,,,,Racc. M. Sagnalonga,,blue,,,high,"official, missing in our data",
+,,,,Racc. Serra Granet - 90,,red,,,high,"official, missing in our data",
+,,,,Rientro M. Sagnalonga,,blue,,,high,"official, missing in our data",
+,,,,Tappeto Claviere,,blue,,,high,"official, missing in our data",

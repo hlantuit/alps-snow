@@ -1,0 +1,57 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Route à Gozan,blue,2205,,Route à Gozan,,blue,,name,high,match,28090795 1148152175 1148152178 1148206503 1148206504 1148313887 1446777041
+Prilett,red,870,,Prilet,,red,,fuzzy,high,match,28092561
+La Luge,blue,614,,,,,,,,not on official source,50171954 1019461366
+La Tza,blue,350,,Tza,,blue,,name,high,match,50171955 50171957 397745491
+Le Tsapé,red,2435,,Tsapé,,red,,name,high,match,50171958 50538670 50538675
+Col,red,1907,,Col,,red,,name,high,match,50538653 1019461382 1019461383
+Bella-Tola,red,1950,,Bella-Tola,,red,,name,high,match,50538656 1019461386 1019461387
+Sources,blue,2330,,Sources,,blue,,name,high,match,50538658 50538659
+Illhorn,red,1353,,Illhorn,,red,,name,high,match,50538664
+Grande Remointze,blue,845,,,,,,,,not on official source,50538669
+Chrono,red,560,,Chrono,,red,,name,high,match,50538671
+Combe des Arolles,red,580,,Combe des Arolles,,red,,name,high,match,50538672
+Grande Remointze,red,648,,,,,,,,not on official source,50538676
+Rothorn,red,3155,,Itinéraire Rothorn,,skiroute,,name,high,"official ski route, we count a piste",50538678
+Panorama,blue,1185,,Panorama,,blue,,name,high,match,51107019 51107022
+Championnats Suisse,red,790,,Championnats suisses,,red,,fuzzy,high,match,51107307
+Tignousa,red,1109,,Tignousa,,red,,name,low,match,51107314 51107324
+L'Armina,red,2283,,Armina,,red,,name,high,match,51190793
+Explosive,red,855,,Explosive,,red,,name,high,match,51445644
+Cohà,red,615,,Cohà,,red,,name,low,match,51572135
+Itineraire Le Poyo,black,218,skiroute-by-name,Itinéraire Le Poyo,,skiroute,,name,high,"official ski route, we count a piste",51572136
+Funiculaire,black,1478,,Funiculaire,,black,,name,high,match,65785299 81630995 81631001 81631002 81631004 593529473
+L'Epaule,red,952,,L'Epaule,,black,,name,high,colour differs,65785315
+Prilet,red,3609,,Prilet,,red,,name,high,match,65785323 65785356 70684354 81631187
+Rotsé,black,658,,,,,,,,not on official source,65785348 1149923936
+Route du Toûno,black,2444,,,,,,,,not on official source,70684355 89429368 89429385 134039824 1259042364 1259042365 1469818322 1469818323 1551951724
+Route de Gozan,blue,393,,Route à Gozan,,blue,,fuzzy,high,match,82939190
+Le Poyo,black,25,,Itinéraire Le Poyo,,skiroute,,name,high,"official ski route, we count a piste",109341750
+La Forêt,blue,1220,,Forêt,,red,,name,low,colour differs,116611352 1148313889 1148313890
+Chemin du Grand Bisse,red,7,skiroute,,,,,,,not on official source (skiroute in OSM),626268411
+Itineraire St-Jean,black,2510,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),808216562
+Tignousa Ecole,blue,185,,,,,,,,not on official source,939263722
+Traverse de l'Illhorn,blue,863,,Traverse de l'Illhorn,,blue,,name,high,match,1019461365
+L'Illhorn,blue,805,,Illhorn,,red,,name,high,colour differs,1019461367
+La Digue,blue,1187,,Digue,,blue,,name,high,match,1019461368
+Village Chandolin,blue,560,,Village Chandolin,,blue,,name,high,match,1019461369
+Cabane Bella-Tola,blue,613,,Cabane Bella-Tola,,blue,,name,high,match,1019461373
+Tignousa,blue,880,,Tignousa,,red,,name,low,colour differs,1019461374
+Cohà,blue,760,,Cohà,,red,,name,low,colour differs,1019461378
+Observatoire,blue,1310,,Observatoire,,blue,,name,high,match,1019461379
+Ombrintzes,blue,1074,,Ombrintzes,,blue,,name,high,match,1019461381
+Itinéraire Roua,black,1860,skiroute-by-name,Itinéraire Roua,,skiroute,,name,high,"official ski route, we count a piste",1019461385
+La Forêt,red,942,,Forêt,,red,,name,low,match,1149941984
+Itineraire,black,262,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1368417733
+Itineraire Le Poyo,black,133,skiroute-by-name,Itinéraire Le Poyo,,skiroute,,name,high,"official ski route, we count a piste",1551951725
+Itineraire,black,184,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1551951726
+,,,,Itinéraire Bella-Tola,,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Itinéraire Epaule,,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Itinéraire Tsapé,,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Ecole,,blue,,,high,"official, missing in our data",
+,,,,Cabane Illhorn,,blue,,,high,"official, missing in our data",
+,,,,Crêt de la Motte,,red,,,low,"official, missing in our data",
+,,,,Rothorn / Liaison du Col,,red,,,high,"official, missing in our data",
+,,,,Rouge de l'Epaule,,red,,,high,"official, missing in our data",
+,,,,Bisse,,skiroute,,,high,"official, missing in our data",
+,,,,Itinéraire La Caille,,skiroute,,,high,"official, missing in our data",

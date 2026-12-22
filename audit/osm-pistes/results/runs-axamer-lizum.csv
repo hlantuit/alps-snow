@@ -1,0 +1,49 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+1 Talabfahrt,red,2023,,,,,,,,not on official source,29284551
+6 Kinderland,blue,238,,,,,,,,not on official source,29284871 1060271268 1060271269
+Axamer Abfahrt,red,4108,,Axamer Abfahrt,19,skiroute,5900,name,high,"official ski route, we count a piste",30926699 1552518899
+Olympiaabfahrt Damen,blue,2148,,Olympia Abfahrt Damen,1,blue,3200,ref,high,match,30926975
+Skiweg Axamer Lizum,blue,542,,,,,,,,not on official source,60201295 411501499
+Start Abfahrt Herren,black,1004,skiroute,Start Abfahrt Herren,15,skiroute,750,name,high,"official ski route, we count a piste",93697061
+Skiweg Riesenslalom Herren,blue,255,,Skiweg Riesenslalom Herren,5a,blue,280,name,high,match,93697062
+Schönbodenabfahrt,red,642,,Schönbodenabfahrt,6,red,1250,name,high,match,93697063
+Start Damenabfahrt,black,359,,Start Damenabfahrt,14,black,750,name,high,match,93697064
+Skiweg Abfahrt 2a,blue,365,,Skiweg Abfahrt 2,2a,red,260,fuzzy,high,colour differs,93697066
+Kasererwald I,blue,258,,Kaserwald I,9,blue,550,ref,high,match,93697067
+Karleitenabfahrt,red,1404,,Karleitenabfahrt,5,red,2450,name,high,match,93697068
+Karleitenabfahrt,red,50,,Karleitenabfahrt,5,red,2450,name,high,match,93697069
+Skiweg Olympiabahn,blue,510,,Skiweg Olympiabahn,3a,blue,640,name,high,match,93697070
+Pleisen Steilhang,black,523,skiroute,Pleisen Steilhang,17,red,580,name,high,colour differs,93697072
+Pleisenabfahrt,red,1700,,Pleisenabfahrt,7,red,1750,name,high,match,93697074 1467556345
+Skiweg Karleiten,blue,265,,Skiweg Karleiten,4b,blue,320,name,high,match,93697076
+Hoadl II,red,1432,,Hoadl I,2,red,2050,ref,high,match,93697078
+Olympia Riesenslalom Birgitzköpfl,black,1050,,Olympia Riesenslalom Birgitzköpfl,10,skiroute,1230,name,high,"official ski route, we count a piste",93697079
+Olympiaslalom Birgitzköpfl,black,677,,Olympiaslalom Birgitzköpfl,18,skiroute,650,name,high,"official ski route, we count a piste",93697080
+Skiweg Damenabfahrt,blue,522,,Skiweg Damenabfahrt,1a,blue,620,name,high,match,93697081
+Olympia Riesenslalom Damen,red,1167,,Olympia Riesenslalom Damen,4,red,2150,name,high,match,93697083 93697093
+Mittelstation Steilhang,red,865,skiroute,Mittelstation Steilhang,16,skiroute,1600,name,high,"official ski route, we count a piste",93697085
+Kasererwald II,blue,289,,Kaserwald II,9a,blue,550,ref,high,match,93697088
+Olympia Riesenslalom Herren,red,2560,,Olympia Riesenslalom Herren,3,red,3150,name,high,match,93697092
+Familienabfahrt,blue,2905,,,,,,,,not on official source,324564232
+Familienabfahrt Götzens,red,3045,,Karleitenabfahrt,5,red,2450,ref,high,match,411501498 1396186725
+Priemesköpfl Abfahrt,red,814,,,,,,,,not on official source,411501501 1396186727
+Priemesköpfl Umfahrung,blue,765,,,,,,,,not on official source,411501502
+FIS-Abfahrt,red,1418,,,,,,,,not on official source,411501503 1042907856
+Übungshang Almboden,blue,280,,,,,,,,not on official source,657212838
+Rennstrecke,black,782,,,,,,,,not on official source,657212840
+Kartleitenabfahrt,red,634,,Karleitenabfahrt,5,red,2450,ref,high,match,895948216
+Damen Olympiaabfahrt,blue,38,,,,,,,,not on official source,1060271265
+Golden Roof Funpark,unknown,375,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1149365174
+Götzner Abfahrt,red,74,,Götzner Abfahrt,11,red,6400,name,medium,match,1312412009
+Familienabfahrt Götzens,red,18,,,,,,,,not on official source,1396186726
+Skiweg Abfahrt 4,blue,170,,Skiweg Abfahrt 4,4a,blue,100,name,high,match,1584875634
+Skiweg Abfahrt 5,blue,229,,Skiweg Abfahrt 5,4c,blue,320,name,high,match,1584875635
+Olympiaabfahrt Damen,blue,642,,Olympia Abfahrt Damen,1,blue,3200,ref,high,match,1586575548
+Damen Zielschuss,blue,335,,Damen Zielschuss,1b,red,380,name,high,colour differs,1586575549
+,,,,Karleiten Talabfahrt,5c,red,1400,,high,"official, missing in our data",
+,,,,Skiweg Abfahrt 3,2b,blue,380,,high,"official, missing in our data",
+,,,,Talbodenabfahrt,12,blue,400,,high,"official, missing in our data",
+,,,,Schrägfahrt I,3b,red,500,,high,"official, missing in our data",
+,,,,Schrägfahrt II,3c,red,140,,high,"official, missing in our data",
+,,,,Götzner Grube,11a,skiroute,400,,medium,"official, missing in our data",
+,,,,Axamer Kögele - Skiroute,,skiroute,5760,,high,"official, missing in our data",

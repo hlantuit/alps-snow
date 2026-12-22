@@ -1,0 +1,43 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Zwölferkopf II,black,1317,,,,,,,,not on official source,34714189
+Hütteltal,black,1357,,,,,,,,not on official source,34714191 1130752056 1130752057
+Rojenabfahrt,black,828,,,,,,,,not on official source,34714192
+Zehnerabfahrt,red,1045,,,,,,,,not on official source,34714193 34714200
+Aussichtsabfahrt,blue,1054,,,,,,,,not on official source,34714194 1130752095
+Jochabfahrt,blue,1634,,,,,,,,not on official source,34714195 34714198 34714199
+2: Jochabfahrt;Abzweig 1:Talabfahrt Schöneben,blue,130,,,,,,,,not on official source,34714196
+Talabfahrt Schöneben,red,3230,,,,,,,,not on official source,34714202
+Schönebenabfahrt,blue,1315,,Schönebenabfahrt,,blue,,name,high,match,34749190 659916231
+Talabfahrt Haideralm,red,3052,,Haideralm Talabfahrt,,red,,name,high,match,244840614
+Valatschabfahrt,blue,272,,,,,,,,not on official source,584687463 1130752067 1130752068 1130752070 1149681902 1352576440 1352576441
+Höllental,red,1710,,,,,,,,not on official source,641547334 1130752074
+Pofel,blue,587,,,,,,,,not on official source,644949721
+Erlebnisabfahrt Haideralm,blue,2512,,,,,,,,not on official source,659916230
+12: Erlebnisabfahrt Haideralm,blue,149,,,,,,,,not on official source,659916232
+2: Jochabfahrt,blue,140,,,,,,,,not on official source,669540179 1130752079
+13,blue,9,,,,,,,,not on official source,1050331511
+10:Talabfahrt Haideralm,red,70,,Haideralm Talabfahrt,,red,,name,high,match,1054180971
+Hütteltal,red,312,,,,,,,,not on official source,1130752058
+Hütteltal,blue,75,,,,,,,,not on official source,1130752061
+Hölltentl,red,203,,,,,,,,not on official source,1130752071 1130752072
+2: Jochabfahrt,blue,144,,,,,,,,not on official source,1130752081
+2: Jochabfahrt;Abzweig 1: Talabfahrt Schöneben,blue,128,,,,,,,,not on official source,1130752083
+Talabfahrt Schöneben,blue,148,,,,,,,,not on official source,1130752084
+Snowpark,unknown,545,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1130752096
+Verbindung Bergbahn Schöneben Lift Fraiten,blue,175,,,,,,,,not on official source,1130752098
+4: Aussichtsabfahrt,blue,90,,,,,,,,not on official source,1130752100 1130752101
+10:Talabfahrt Haideralm,blue,68,,Haideralm Talabfahrt,,red,,name,high,colour differs,1363135194
+,,,,Erlebnisabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Funline Schöneben,,blue,,,high,"official, missing in our data",
+,,,,Haideralm Valatschabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Höllentalabfahrt,,red,,,high,"official, missing in our data",
+,,,,Pofel Reschen,,blue,,,high,"official, missing in our data",
+,,,,Schöneben Fraitenabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Schöneben Jochabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Schöneben Panoramaabfahrt,,blue,,,high,"official, missing in our data",
+,,,,Schöneben Rojenabfahrt,,black,,,high,"official, missing in our data",
+,,,,Schöneben-Rojen Hütteltal,,black,,,high,"official, missing in our data",
+,,,,Schöneben Zehnerabfahrt,,red,,,high,"official, missing in our data",
+,,,,Schöneben Zwölferkopf I,,black,,,high,"official, missing in our data",
+,,,,Schöneben Zwölferkopf II,,black,,,high,"official, missing in our data",
+,,,,Talabfahrt Piz,,red,,,high,"official, missing in our data",

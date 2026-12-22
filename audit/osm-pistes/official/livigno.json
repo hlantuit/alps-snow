@@ -1,0 +1,43 @@
+{
+ "domain": "livigno",
+ "checked": "partial",
+ "why_not_full": "No run list published: the official PDF map (2026-27) draws runs only as coloured lines with no names or numbers (its text layer holds lift names/numbers and legend only), and the site lists lifts, not runs. Per-run data cannot be extracted without guessing.",
+ "runs_source": "none",
+ "sources": [
+  {
+   "url": "https://www.skipasslivigno.com/it/impianti-e-piste/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skipasslivigno.com/app/uploads/2026/11/Mappa-50x70-2026_2027.pdf",
+   "kind": "pdf_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 115,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Mottolino + Carosello 3000)",
+  "source": "https://www.skipasslivigno.com/app/uploads/2026/11/Mappa-50x70-2026_2027.pdf",
+  "note": "Map: \"115 km lunghezza totale piste\"; difficulty shares 28 % easy / 55 % medium / 17 % advanced (share basis not stated: km or runs). Site text: \"oltre 115 km\"."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "total": 74,
+  "source": "https://www.skipasslivigno.com/it/impianti-e-piste/",
+  "note": "\"74 piste da sci\" (site also says \"più di 70 piste nere, rosse e blu\"); no split by colour"
+ },
+ "runs": [],
+ "notes": "Runs on the Livigno map are unnamed/unnumbered lines, so a name-based comparison is not possible; only total km (115) and total count (74) are available. Legend includes slope links (\"collegamenti\", dashed) and freeride approaching areas."
+}

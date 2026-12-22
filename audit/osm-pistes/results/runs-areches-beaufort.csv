@@ -1,0 +1,39 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Légette,red,925,,Légette,,red,,name,high,match,23556029
+Belle étoile,red,670,,Belle Étoile,,red,,name,high,match,23556030
+Pas des vaches,red,1472,,Pas des Vaches,,red,,name,high,match,23556032
+Lac rouge,black,688,skiroute,Lac Rouge,,black,,name,high,match,23556033
+Super Noire,black,493,skiroute,Super Noire,,black,,name,high,match,23556034
+L'écharté,blue,1708,,Écharté,,blue,,name,high,match,23556141
+Les Pauses,green,515,,Pauses,,green,,name,medium,match,23556144
+Grande Combe,blue,1350,,Grande Combe,,blue,,name,high,match,23556148 48495141
+Piapolay,red,1355,,Piapolay,,red,,name,high,match,23556150
+La Platte,red,457,,La Platte,,red,,name,high,match,23556151
+La noire,black,245,,La Noire,,black,,name,high,match,23556152
+Sarrazine,blue,4265,,Sarrazine,,blue,,name,high,match,48440639
+Le Grand Rognoux,red,1154,skiroute,Grand Rognoux,,black,,name,high,colour differs,48440644
+Perdrix,blue,1868,,Perdrix,,blue,,name,high,match,48440645
+L'Alpage,blue,1033,,Alpage,,blue,,name,high,match,48440793
+Bonnets Rouges,blue,2019,,Bonnets Rouges,,blue,,name,high,match,48442228
+Grand Mont,black,2087,,Grand Mont,,black,,name,high,match,48442233
+Roc Blanc,red,484,,Roc Blanc,,red,,name,high,match,48495142
+Papillon,blue,1079,,Papillon,,blue,,name,high,match,48495201
+Variante Grande Combe,blue,365,,Grande Combe,,blue,,name,high,match,48496233
+Boulevard de Liaison,blue,2315,,Boulevard de Liaison,,blue,,name,medium,match,48737493 244400107 244400108 244400110 244400111 425942302 425942303 551244540
+Combe des Chasseurs,red,972,,Combe des Chasseurs,,red,,name,high,match,275467850
+La Forclaz,red,400,,Forclaz,,red,,name,high,match,275467858
+Les Perches,red,1297,,,,,,,,not on official source,275467861 964220548 964220552 964352312 1251797511
+Lutins,green,222,,Lutins,,green,,name,high,match,275467864
+Marmottes,blue,293,,,,,,,,not on official source,275467867
+Solaret,blue,377,,Solaret,,blue,,name,high,match,275467872 275467873
+Tétras,red,295,,Tétras,,red,,name,high,match,275467874
+Combe de Perche,red,2108,,Combe de Perche,,red,,name,high,match,439749117
+Grangette,blue,1235,,Grangettes,,blue,,fuzzy,high,match,814532259
+Bonne Combe,red,895,,Bonne Combe,,red,,name,high,match,814532262
+Liaison Perches,red,289,,,,,,,,not on official source,1513933486
+Stade de slalom,blue,275,,,,,,,,not on official source,1513934120
+Marie Bochet,red,354,,Marie Bochet,,red,,name,high,match,1514047287
+Variante Roc Blanc,red,218,,Roc Blanc,,red,,name,high,match,1514047292
+Variante Piapolay,blue,650,,Piapolay,,red,,name,high,colour differs,1514047297
+,,,,Marmottons,,blue,,,high,"official, missing in our data",
+,,,,Espace Fripons,,green,,,medium,"official, missing in our data",

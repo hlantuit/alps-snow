@@ -1,0 +1,520 @@
+{
+ "domain": "cervinia",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.cervinia.it/en/impianti",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.cervinia.it/en/skirama",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "10",
+   "name": "Du Col",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "11",
+   "name": "Gran Sometta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "14",
+   "name": "Tunnel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "18",
+   "name": "Parco Giochi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "2",
+   "name": "Campetto",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "4",
+   "name": "Motta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "7",
+   "name": "100 Fontaine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "9",
+   "name": "Baracon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "1",
+   "name": "Reine Blanche Alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "1",
+   "name": "Reine Blanche Bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "1",
+   "name": "Reine Blanche Media",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "12",
+   "name": "Gran Lago",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "15",
+   "name": "E Noussan",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "1A",
+   "name": "Chateau",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "5",
+   "name": "Canestrini",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "6",
+   "name": "Canalino",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "8Bis",
+   "name": "Salette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valtournenche – Salette",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "10",
+   "name": "Alpe Giomein 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "14",
+   "name": "Baby Cretaz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "2",
+   "name": "Cretaz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "26",
+   "name": "Rocce Nere 1",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "4",
+   "name": "Plan Torrette",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "5",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "5",
+   "name": "Plan Maison-Cervinia",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "5A",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "6",
+   "name": "Bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "6",
+   "name": "Plan Maison",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "8",
+   "name": "Baby La Vielle 1",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "8Bis",
+   "name": "Baby La Vielle 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "11",
+   "name": "Gran roc-Pre de veau",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "13",
+   "name": "Ventina Cielo Alto",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "16",
+   "name": "Cielo Alto-Cervinia",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "16Bis",
+   "name": "Cielo Alto-Cervinia",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "24",
+   "name": "Pancheron",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "29",
+   "name": "Rocce Bianche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "29Bis",
+   "name": "Alpe Giomein 1 Alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "29Bis",
+   "name": "Alpe Giomein 1 Bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "3",
+   "name": "Plan Torrette-Pre De Veau",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "3.0",
+   "name": "Pre de Veau-Pirovano",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "3.00",
+   "name": "Pirovano-Cervinia",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "34",
+   "name": "Raccordo Cielo Alto-Bardoney",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "36",
+   "name": "Gran Sometta 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "37",
+   "name": "Gran Sometta 3",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "38",
+   "name": "Gran Sometta 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "39",
+   "name": "Gaspard",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "46",
+   "name": "Bontadini 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "47",
+   "name": "Fornet 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "6",
+   "name": "Teodulo-Bontadini",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "6.0",
+   "name": "Fornet 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "6A",
+   "name": "Plateau Rosà-Teodulo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "6Bis",
+   "name": "Teodulo-Plan Maison",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "7",
+   "name": "Ventina-Cime Bianche Laghi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "7.0",
+   "name": "Ventina Goillet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "7.00",
+   "name": "Ventina Bardoney",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  },
+  {
+   "ref": "21",
+   "name": "Cielo Alto 1",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Breuil-Cervinia – Plateau Rosa",
+   "conf": "high",
+   "source": "https://www.cervinia.it/en/impianti"
+  }
+ ],
+ "notes": "Run list from the live lift/slope status feed embedded in cervinia.it/en/impianti (window.__NUXT__ data, sectors CERVINIA PISTE and VALTOURNENCHE; Zermatt, Torgnon and Chamois sectors left out). Colour codes B/R/N = blue/red/black. Run names carry the piste number; segments of the same piste are given as separate entries (e.g. 3, 3.0, 3.00; 29Bis Alta/Bassa). Snowpark and two \"Percorso Battuto\" (groomed walking/sledging paths) left out. No lengths and no km totals published on cervinia.it. The page warns the displayed status data may be out of date (technical issues); the run list itself still looks complete for the Italian side."
+}

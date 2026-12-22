@@ -1,0 +1,36 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Brunner,blue,423,,Brunner,28,blue,2200.0,name,high,match,101713915
+Family Slope,blue,2230,,Family Slope,29,blue,2200.0,name,high,match,101713918
+Kanonenrohr,red,485,,Kanonenrohr,26,red,900.0,name,high,match,101713924
+Pobist,blue,428,,Pobist,27,blue,1900.0,name,high,match,101713926
+Gitsch,red,842,,Gitsch,20,red,1800.0,name,high,match,101713927
+Nesselwiese,red,1875,,Nesselwiese,24,red,2900.0,name,high,match,101713947 101713959
+Jochtal Talabfahrt,red,2730,,,,,,,,not on official source,101787475
+Hinterberg,red,1399,,Hinterberg,8,red,4300.0,name,high,match,101787477
+Schwandt,red,1225,,Schwandt,3,red,2200.0,name,high,match,101787479 245206102 865987301
+Tasa,blue,1240,,Tasa,1,blue,1400.0,name,high,match,101787481
+Sonnenhang,red,950,,Sonnenhang,9,red,3200.0,name,high,match,101787484
+Seepiste,blue,1635,,Seepiste,10,blue,3100.0,name,high,match,101787485
+Mitterling,black,490,,Mitterling,5,black,1300.0,name,high,match,101787486
+Schilling,blue,1203,,Schilling,2,blue,1700.0,name,high,match,142074618
+Breiteben,blue,755,,Breiteben,22,blue,1500.0,name,high,match,152034006
+Connection Slope Brunner Huber,blue,915,,Connection Slope Brunner Huber,,blue,,name,high,match,152034007 152034008 152034014 152034016
+Steinermandl,black,440,,Steinermandl,12,black,3200.0,name,high,match,152034009
+Restaurant,blue,182,,Restaurant,14,blue,400.0,name,high,match,152034010
+Segerwiese,red,1190,,Sergerwiese,23b,red,1900.0,fuzzy,high,match,152034012
+Wastl Huber,red,882,,Wastl Huber,23A,red,2100.0,name,high,match,152034015
+1,blue,40,,,,,,,,not on official source,567920635
+Mitterwiese,blue,605,,Mitterwiese,21,blue,2200.0,name,high,match,642554159
+Mitterwiese,blue,595,skiroute,Mitterwiese,21,blue,2200.0,name,high,match,642554161
+Jöchl,black,867,,Joechl,6,black,2900.0,fuzzy,high,match,674403594
+Gaisraste,red,1798,,Gaisraste,25,red,4100.0,name,high,match,849532245
+Trainingspiste,red,750,,Trainingspiste,8b,red,650.0,name,high,match,874580167
+Panorama,blue,1090,,Panorama,11,blue,2900.0,name,high,match,874580171
+Gimmy Fun Ride,blue,433,,Gimmy Fun Ride,13,blue,1200.0,name,high,match,874580172
+21,blue,432,skiroute,,,,,,,not on official source (skiroute in OSM),1549568823 1549568824
+,,,,Steinermandl II,15,red,500.0,base name,high,"official part, covered by one OSM run",
+,,,,Wastl Huber II,30,red,500.0,base name,high,"official part, covered by one OSM run",
+,,,,Connection Slope Brunner,,blue,,,high,"official, missing in our data",
+,,,,Kids Cross Jochtal,16,blue,800.0,,high,"official, missing in our data",
+,,,,Skimovie,10,blue,200.0,,high,"official, missing in our data",
+,,,,Talabfahrt,4,red,3900.0,,high,"official, missing in our data",

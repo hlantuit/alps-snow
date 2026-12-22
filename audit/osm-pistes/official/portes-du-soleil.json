@@ -1,0 +1,1770 @@
+{
+ "domain": "portes-du-soleil",
+ "checked": "partial",
+ "why_not_full": "Run lists are the operators' live status pages (names + colours, no lengths). French resorts with a status page: Avoriaz (incl. Lindarets/Mossette, Super Morzine), Morzine (Pléney, Nyon, Chamossière), Châtel (Super-Châtel, Linga, Barbossine, Pré-la-Joux), Les Gets (lesgets.com/live). Abondance and Saint-Jean-d'Aulps pages exist but are outside our sectors and were not used. No per-run lengths; names in the feed are upper-case-normalised (accents partly lost, e.g. 'Foliere').",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.lesgets.com/live/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.lesgets.com/ski/domaine-skiable-les-gets/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "live status pages (denominators 22 Dec 2026)",
+  "note": "Slopes totals on the live boards: Avoriaz 67, Morzine 45, Châtel 76 (incl. 5 'activités annexes': sledge areas, snow park, boarder ludique), Les Gets: no total shown (sector counts 11+4+7+9 incl. fun areas). No colour split published."
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Aller Chavanette",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Chavanette/Cubore",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Blanchots",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Chavanette/Cubore",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Bleue Chavanette",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Chavanette/Cubore",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Fornet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Chavanette/Cubore",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Retour Chavanette",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Chavanette/Cubore",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Alpages",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Chavanette/Cubore",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Lanches",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Chavanette/Cubore",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Patenaille",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Chavanette/Cubore",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Barmettes",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Lecherette",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Abricotine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Blue Velvet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Cascade",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Combe A Floret",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Covagnes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Grand Plan",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Crete",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Parchets",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Sapinette",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Stade Francois Dides",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Tornafou",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Ferme",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Chaux Fleurie",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Cubore Montriond",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Tannes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Vautna",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Lindarets/Mossette",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "1 Glisse",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Avoriaz – Super Morzine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Seraussaix",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Avoriaz – Super Morzine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Proclou",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Avoriaz – Super Morzine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Alpage De Seraussaix",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Super Morzine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Q'Mont",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Super Morzine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Gernes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Super Morzine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Tetras",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Super Morzine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Zore",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Super Morzine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Plan Des Bolles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Super Morzine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Champ Ski Plateau",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Avoriaz – Plateau/Station",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Dromonts",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Avoriaz – Plateau/Station",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Trashers",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Avoriaz – Plateau/Station",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Boulevard Skieurs",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Plateau/Station",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Melezes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Plateau/Station",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Bleue D'Arare",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Bleue Du Lac",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Crot",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Stade D'Arare",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Bleue Surf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Jean Vuarnet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Stade Tete Aux Boeufs",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Vaineuve",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Creux De La Neige",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Arete Des Intrets",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Combe Du Machon",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Combette",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Coupe Du Monde",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Avoriaz – Arare/Hauts-Forts",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/avoriaz-1800-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Chouette",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Lièvre Partie Haute",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Freux",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Granges",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Paquerages",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Poireaux",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Raverettes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Lièvre Partie Basse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Aigle Rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Combe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Chamois",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Lanches",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Aigle Noir",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Morzine – Nyon",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Bouchet",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Mas Verjus",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Corbeau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Daguet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Grizzli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Nabor",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Retour Des Nants",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Piste B Partie Haute",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Piste B Partie Basse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Renard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Daim",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Abeille",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Fouine",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Hermine",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Stade",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Olympique Partie Haute",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Olympique Partie Basse",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Morzine – Pleney",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Tétras",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Chamossiere",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Choucas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Morzine – Chamossiere",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Bellemouille",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Chamossiere",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Eterlou",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Chamossiere",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Arbis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Chamossiere",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Blanchots",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Chamossiere",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Chevrelles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Morzine – Chamossiere",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Creux",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Morzine – Chamossiere",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/morzine-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Coquelet",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Débutant",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Poussin",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Bellevue",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Chalet Neuf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Chanterelle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Chermeu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Piste Green",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Boude Superieure",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Lac",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Maxime",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Boude Inferieure",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Panoramique Inferieure",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Chermillon Bleu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Chermillon Superieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Folière",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Combe Superieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Chermillon Inferieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Combe Inferieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Variante",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Barbossine",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Ombrieux",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Châtel – Super Chatel",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Itinéraire Superieure",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Forgne",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Leiche",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Aity Superieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Linga Superieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Combes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Aity Inferieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Linga Inferieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Linga Intermediaire",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Stade Du Linga",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Stade De La Forgne",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Aity",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Francoise Macchi",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Châtel – Linga",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Douanier",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Châtel – Barbossine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Panoramique Superieure",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Barbossine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Douanier",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Barbossine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Tour De Don",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Barbossine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Onnaz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Barbossine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Contrebandiers",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Barbossine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Epervier",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Barbossine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Ecureuil",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Barbossine",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Belette Superieure",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Covagnys",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Rubis",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Belette Inferieure",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Le Chésery",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Blattins",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "L'Itineraire Inferieure",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Casse-Noisette Superieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Perdrix Blanche Superieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Rennes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Rochassons Superieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Pré La Joux Superieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Casse-Noisette Inferieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "La Perdrix Blanche Inferieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Rochassons Inferieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Pré La Joux Inferieure",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Pré La Joux Intermediaire",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Renards Superieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Rhododendrons Inferieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Renards Inferieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Les Rhododendrons Superieure",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Châtel – Pré La Joux",
+   "conf": "high",
+   "source": "https://en.portesdusoleil.com/in-winter/openings-slopes-and-lifts/chatel-ski-lifts/"
+  },
+  {
+   "ref": null,
+   "name": "Piste 64",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Bleuet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Bruyere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Chardon Bleu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Crocus",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Fougere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Gentiane",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Vieux Chene",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Perce-Neige",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Orchis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Chavannes",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Campanule",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Rosta-Perrières",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Les Trembles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Rosta-Perrières",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Reine Des Pres",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Rosta-Perrières",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Renardiere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Rosta-Perrières",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Vorosses",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Rosta-Perrières",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Eglantine",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Rosta-Perrières",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Melezes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Rosta-Perrières",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Myrtilles",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Gets – Rosta-Perrières",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Yeti",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Gets – Rosta-Perrières",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Cyclamen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Ranfoilly-Nauchets",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Tulipe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Ranfoilly-Nauchets",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Violette",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Ranfoilly-Nauchets",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Ambresalles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Ranfoilly-Nauchets",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Arnica",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Ranfoilly-Nauchets",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Fenerets",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Ranfoilly-Nauchets",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Rhodos",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Ranfoilly-Nauchets",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Sautenailles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Ranfoilly-Nauchets",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Ourson",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Gets – Mont-Chéry",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Mont-Chéry",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Epervier",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Mont-Chéry",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Lievre",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Mont-Chéry",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Marmotte",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Mont-Chéry",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Cabri",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Gets – Mont-Chéry",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Bouquetin",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Gets – Mont-Chéry",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Chevreuil",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Gets – Mont-Chéry",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  },
+  {
+   "ref": null,
+   "name": "Mouflon",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Gets – Mont-Chéry",
+   "conf": "high",
+   "source": "https://www.lesgets.com/live/"
+  }
+ ],
+ "notes": "French side only (Avoriaz, Les Lindarets/Montriond, Morzine, Les Gets, Châtel). No official km found for the French resorts on the pages read (portesdusoleil.com page text gave no km figure). Excluded from runs: snowcross / boardercross / snow parks / sledge areas / beginner zones / magic carpets: Marmotte snowcross, Pschott snowcross, Frontaliere snowcross, Bleue snowpark, Crozats snowcross, Soba run boardercross, Zone débutants, Boardercross des freux, Boardercross de nyon, Snow park de nyon, Espace luge plateau de nyon, Zone débutants, Espace luge les marmottes, Tapis super, Tapis, Snow park, Boarder ludique, Aire de luges de sous-vonnes, Aire de luges prÉ la joux, Aire de luges super chatel. Châtel lists runs split into 'supérieure / intermédiaire / inférieure' parts: kept as listed (one entry per part). Les Gets list has a single green ('Piste 64') plus kids' fun areas ('Grand-Cry piste des indiens/cowboys/trappeurs', 'Zone des Mappys') that the feed shows without a colour (left out)."
+}

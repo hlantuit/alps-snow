@@ -1,0 +1,47 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Youla,red,1467,,Youla,21,red,,name,high,match,23269379 96646465
+Internazionale,red,1489,,Internazionale,18,red,,name,high,match,23269383
+Pra Neyron,blue,2064,,Pra Neyron,6,blue,,name,high,match,23269385 1577977308
+Val Veny,blue,3753,,Val Veny,2,blue,,name,high,match,71127448 93377475 96468242 96468263 96468307 96468345 288171015 1095217676
+Dolonne,red,2607,,Dolonne,25,red,,name,high,match,95723991 96646402 96646430 96646544 97469710
+Lazey,red,1332,,Lazey,20,red,,name,high,match,95749073
+Lavechon,red,490,,Lavechon,12,red,,name,high,match,96468227
+Raccordo,red,340,,Raccordo,19->20,red,,name,high,match,96468233
+Raccordo Piste Plan Checrouit,blue,260,,Racc. piste Plan Checrouit,30,blue,,ref,high,match,96468254 96468299 96468352 96646463 1577977309 1577977310
+Rocce Bianche,black,938,,Rocce Bianche,24,black,,name,high,match,96468275 305392180
+Maison Vieille,blue,617,,Maison Vieille,15,blue,,name,high,match,96468282 371180212
+Courba,blue,377,,Courba,22,blue,,name,high,match,96468284
+Comba Moretta,red,1240,,Comba Moretta,19,red,,name,high,match,96468286 97469751
+Pista dell'orso,black,705,,Pista dell'Orso,5,black,,name,high,match,96468290
+Diretta,black,510,,Diretta,8,black,,name,high,match,96468296 580977561 1234537989
+Dzeleuna,red,369,,Dzeleuna,7,red,,name,high,match,96468304
+Chetif,blue,545,,Chetif,3,blue,,name,high,match,96468313
+Gigante,red,740,,Gigante,1,red,,name,high,match,96468334
+Stadio Slalom,red,910,,Stadio Slalom,16,red,,name,high,match,96646416 96646521 97469715
+Pista del Cervo,red,417,,Pista del Cervo,29,red,,name,high,match,96646420
+Des Eves,black,738,,Des Eves,23,black,,name,high,match,96646442
+Le Greye,red,985,,Le Greye,11,red,,name,high,match,96646448
+Lavechon,red,153,,Lavechon,12,red,,name,high,match,96646496
+Canalino,red,590,,Canalino,31,red,,name,high,match,96646505
+Diagonale Peindent,blue,1048,,Diagonale Peindeint,9,blue,,fuzzy,high,match,96646515
+Checrouit,red,1779,,Checrouit,13,red,,name,high,match,96646530
+Chiecco,blue,429,,Chiecco,17,blue,,name,high,match,96646540 96646552
+Tzaly,blue,257,,Tzaly,10,blue,,name,high,match,97469718 97469759
+Lassy,red,210,,Lassy,27A,red,,name,high,match,97469743
+Federica Brignone (ex Aretù),red,1758,,,,,,,,not on official source,97469748 323978919
+Diagonale Peindent,blue,1235,,Diagonale Peindeint,9,blue,,fuzzy,high,match,510812180
+Diretta,black,79,,Diretta,8,black,,name,high,match,510812185
+Diretta,black,315,,Diretta,8,black,,name,high,match,510812188
+Diretta,blue,817,,Diretta,8,black,,name,high,colour differs,510812191
+33,black,588,,Arp Nera,33,black,,ref,high,match,639307227
+32,red,330,,Arp Rossa,32,red,,ref,high,match,639307230
+Lassy,red,168,,Lassy,27A,red,,name,high,match,1238223959
+Variante Verde,blue,440,,Variante Verde,28,blue,,name,high,match,1238223960
+Diretta,blue,67,,Diretta,8,black,,name,high,colour differs,1248030559
+,,,,Stadio Slalom,16B,red,,base name,high,"official part, covered by one OSM run",
+,,,,Raccordo,21->20,red,,base name,high,"official part, covered by one OSM run",
+,,,,Youla,21A,red,,base name,high,"official part, covered by one OSM run",
+,,,,Lassy,27,red,,base name,high,"official part, covered by one OSM run",
+,,,,F. Brignone,14A,red,,,high,"official, missing in our data",
+,,,,Campetto Prato,4,blue,,,high,"official, missing in our data",
+,,,,F. Brignone,14,red,,,high,"official, missing in our data",

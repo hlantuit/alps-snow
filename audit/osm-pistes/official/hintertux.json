@@ -1,0 +1,368 @@
+{
+ "domain": "hintertux",
+ "checked": "partial",
+ "why_not_full": "Resort site behind a cookie wall (not accepted); run list taken from the Zillertal tourism board status feed instead; no official km.",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.zillertal.at/lifte",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.hintertuxergletscher.at/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.zillertal.at/dein-winter/ab-auf-die-piste/skigebiete/ski-gletscherwelt-3000",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": null,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Hintertuxer Gletscher",
+  "source": null,
+  "note": "Not obtained: hintertuxergletscher.at serves only a cookie-consent page to non-consenting clients. Zillertal Tourismus mentions only the \"Gletscherrunde\" of over 60 km (a tour, not the network)."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 11,
+  "red": 12,
+  "black": 5,
+  "skiroute": 4,
+  "source": "https://www.zillertal.at/lifte (counted)"
+ },
+ "runs": [
+  {
+   "ref": "3",
+   "name": "Tuxerfernerhaus",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "3 Tuxerfernerhaus"
+  },
+  {
+   "ref": "11a",
+   "name": "Kaserereck",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "11a Kaserereck"
+  },
+  {
+   "ref": "13a",
+   "name": "Gletscherzunge",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "13a Gletscherzunge"
+  },
+  {
+   "ref": "11",
+   "name": "Kaserer",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "11 Kaserer"
+  },
+  {
+   "ref": "8",
+   "name": "Slalomhang",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "8 Slalomhang"
+  },
+  {
+   "ref": "14",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "14"
+  },
+  {
+   "ref": "8a",
+   "name": "Bugglpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "8a Bugglpiste"
+  },
+  {
+   "ref": "3",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "3"
+  },
+  {
+   "ref": "11b",
+   "name": "Skiroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "11b Skiroute"
+  },
+  {
+   "ref": "13",
+   "name": "Lärmstange",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "13 Lärmstange"
+  },
+  {
+   "ref": "17a",
+   "name": "Tuxerjoch beschneit",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "17a Tuxerjoch beschneit"
+  },
+  {
+   "ref": "6",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "6"
+  },
+  {
+   "ref": "2b",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "2b"
+  },
+  {
+   "ref": "2",
+   "name": "Unterm Eisbruch",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "2 Unterm Eisbruch"
+  },
+  {
+   "ref": "17",
+   "name": "Tuxerjoch beschneit",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "17 Tuxerjoch beschneit"
+  },
+  {
+   "ref": "12",
+   "name": "Höllscharte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "12 Höllscharte"
+  },
+  {
+   "ref": "4",
+   "name": "Gefrorene Wand",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "4 Gefrorene Wand"
+  },
+  {
+   "ref": "17b",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "17b"
+  },
+  {
+   "ref": "2a",
+   "name": "Moräne beschneit",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "2a Moräne beschneit"
+  },
+  {
+   "ref": "3a",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "3a"
+  },
+  {
+   "ref": "1a",
+   "name": "Waldabfahrt",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "1a Waldabfahrt"
+  },
+  {
+   "ref": "15",
+   "name": "Ramsmoos - beschneit",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "15 Ramsmoos - beschneit"
+  },
+  {
+   "ref": "5",
+   "name": "Riepensattel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "5 Riepensattel"
+  },
+  {
+   "ref": "9a",
+   "name": "Olperer II",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "9a Olperer II"
+  },
+  {
+   "ref": "10",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "10"
+  },
+  {
+   "ref": "1",
+   "name": "schwarze Pfanne - beschneit",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "1 schwarze Pfanne - beschneit"
+  },
+  {
+   "ref": "6",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "6"
+  },
+  {
+   "ref": "13",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "13"
+  },
+  {
+   "ref": "9",
+   "name": null,
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "9"
+  },
+  {
+   "ref": "2",
+   "name": "Spannagelabfahrt beschneit",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "2 Spannagelabfahrt beschneit"
+  },
+  {
+   "ref": "9",
+   "name": "Olperer I",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "9 Olperer I"
+  },
+  {
+   "ref": "16",
+   "name": "Mahlgrube beschneit",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hintertuxer Gletscher",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "16 Mahlgrube beschneit"
+  }
+ ],
+ "notes": "Run list from Zillertal Tourismus live status (zillertal.at/lifte; Nuxt page data, mountain areas identified by their lifts; last update 21-22.12.2026). Difficulty easy/intermediate/difficult/skiRoute -> blue/red/black/skiroute. No lengths. Entries are status segments: the same ref may appear several times (variants or sections, sometimes with different colours); unnamed segments keep only the ref. Area = mountain area with Gletscherbus/Kaserer/Olperer lifts. Some colours look odd (\"1 schwarze Pfanne\" listed as intermediate). \"beschneit\" in names = snowmaking note, kept in official_title."
+}

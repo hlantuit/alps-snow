@@ -1,0 +1,37 @@
+{
+ "domain": "espace-diamant",
+ "checked": "full",
+ "why_not_full": "run list taken from the Lumiplan cache (lumiplan domain)",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.espacediamant.com/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 200,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (5 villages)",
+  "source": "https://www.espacediamant.com/",
+  "note": "'200km de pistes de ski alpin'"
+ },
+ "official_counts": {
+  "green": 40,
+  "blue": 68,
+  "red": 33,
+  "black": 12,
+  "skiroute": null,
+  "source": "https://www.espacediamant.com/",
+  "total": 170,
+  "note": "live block 22 Dec 2026: 170 pistes; colour denominators 40/68/33/12 sum to 153 (the rest presumably fun/other runs)"
+ },
+ "runs": [],
+ "notes": ""
+}

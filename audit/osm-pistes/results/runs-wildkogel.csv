@@ -1,0 +1,57 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+"Skiweg und Rodelbahn ""Neuhaus""",blue,3425,,Skiweg Neuhaus,15,blue,,ref,high,match,39217935 39218191 1446725540 1446725546 1446725548
+Anfänger Tellerlift,blue,284,,,,,,,,not on official source,46267551
+Braunkogel,black,745,,Braunkogel,16,black,,name,high,match,46578570
+Braunkogel,red,974,,Braunkogel,9,red,,name,high,match,48051109
+Wilkogelbahn Berg - Mitte,red,1623,,Wildkogelbahn Berg - Mitte,1,red,,ref,high,match,48135117 48646420 94596121
+"Pfeifferköpfl (""Autobahn"")",blue,2423,,Pfeifferköpfl (Autobahn),5a,blue,,name,high,match,48214568 1446772817 1479807782
+Smaragdbahn Berg - Mitte,red,1489,,Smaragdbahn Berg - Mitte,14a,red,,name,high,match,48215511 1446725553 1446725554
+Wildkogelscharte,red,318,,Smaragdbahn Berg - Mitte,14a,red,,ref,high,match,48215512
+Wildkogelbahn Berg - Ganzeralm,blue,1480,,Wildkogelbahn Berg - Ganzeralm,4a,blue,,name,high,match,48348680 1473393038
+Ganzeralm,blue,1048,,Ganzeralm,3,red,,name,high,colour differs,48348681 1023634267 1471773155
+Ganzeralm,red,1132,,Ganzeralm,3,red,,name,high,match,48348682 1471773158
+Frühmesser,blue,1402,,Frühmesser,13,blue,,name,high,match,48348684
+Frühmesser - Ganzeralm,red,1262,,Frühmesser - Ganzeralm,12,red,,name,high,match,48348685 1472052961 1479807776
+Braunkogel / Frühmesser Süd - Ganzeralm,red,1199,,Braunkogel / Frühmesser Süd - Ganzeralm,11,red,,name,high,match,48348686 1471773146
+Gensbichlalm - Braunkogel,blue,755,,Gensbichlalm - Braunkogel,8,blue,,name,high,match,48348688 1479807779
+Peifferköpfl,black,605,,Pfeifferköpfl,2,black,,ref,high,match,48356189
+Smaragdbahn Berg - Ganzer X-Press,blue,2720,,Smaragdbahn Berg - Braunkogel / Ganzeralm,4b,blue,,ref,high,match,48356190 1479807780 1479807781
+Pfeifferköpfl (Route),black,690,,Pfeifferköpfl,2,black,,name,high,match,48356197
+Wildkogelbahn Berg - Pfeifferköpfl,blue,409,,Wildkogelbahn Berg - Pfeifferköpfl,2,red,,name,high,colour differs,48356209 1446772805 1446772806
+Neukichen Talabfahrt - Umfahrung Steilhang,blue,1270,,Neukirchen Talabfahrt,6b,blue,,ref,high,match,48646419
+Wildkogelscharte,red,275,skiroute,,,,,,,not on official source (skiroute in OSM),48646421
+Wildkogelscharte,red,525,,Smaragdbahn Berg - Mitte,14a,red,,ref,high,match,48646422
+Wildkogelscharte,blue,235,,Skiweg Bramberg,14a,blue,,ref,high,match,48646423
+Wildkogelbahn Mitte - Neukichen Talabfahrt,blue,5160,,Wildkogelbahn Mitte - Neukirchen Talabfahrt,1a,blue,,ref,high,match,48646425 1447546276
+Gensbichlalm,blue,618,,Gensbichlalm,7,red,,name,high,colour differs,48646515
+Wilkogelbahn Berg - Gensbichlalm,blue,1095,,Wildkogelbahn Berg - Gensbichlalm,6a,blue,,ref,high,match,49607527
+14b-Talabfahrt Bramberg,red,289,,Smaragdbahn Mitte - Bramberg Talabfahrt,14b,red,,ref,high,match,49801627
+Gensbichlalm,red,970,,Gensbichlalm,7,red,,name,high,match,94586134
+Neukichen Talabfahrt,blue,153,,Neukirchen Talabfahrt,6b,blue,,ref,high,match,127683536
+Neukichen Talabfahrt,blue,357,,Neukirchen Talabfahrt,6b,blue,,ref,high,match,127683539
+Neukichen Talabfahrt,black,515,,Neukirchen Talabfahrt,6,black,,ref,high,match,127683540
+14b-Talabfahrt Bramberg,blue,1410,,Skiweg Smaragdbahn Mitte - Bramberg,14b,blue,,ref,high,match,206873916 206873924 299803496 507963317 1472058496
+"Skiweg und Rodelbahn ""Stockenbaum""",blue,3625,,Skiweg Stockenbaum,1b,blue,,ref,high,match,209825228
+Ganzeralm - Pfeifferköpfle,blue,539,,,,,,,,not on official source,474012914
+Pfeifferköpfl Berg - Smaragdbahn Berg,blue,269,,Pfeifferköpfl Berg - Smaragdbahn Berg,2,blue,,name,high,match,474012916
+1A / 6B,blue,1033,,Wildkogelbahn Mitte - Neukirchen Talabfahrt,1a,blue,,ref,high,match,801292834
+Umfahrung,blue,815,,Wildkogelbahn Berg - Gensbichlalm,6a,blue,,ref,high,match,1023623641
+Geisl Hochalm - Ganzer X-Press,blue,1079,,Geisl Hochalm - Ganzer X-press,5b,blue,,name,high,match,1023623642
+Peifferköpfl,blue,118,,Pfeifferköpfl Berg - Smaragdbahn Berg,2,blue,,ref,high,match,1023634269
+Ganzer X-Press,black,292,,Ganzer X-press,19,black,,name,high,match,1023634270
+"""Skimovie"" Rennstrecke",blue,350,,"""Skimovie"" Rennstrecke",17a,blue,,name,high,match,1023643066
+Smaragdbahn Berg - Mitte,blue,1475,,Smaragdbahn Berg - Mitte,14a,red,,name,high,colour differs,1023657460 1446725550 1472058493
+14b-Talabfahrt Bramberg,red,380,,Smaragdbahn Mitte - Bramberg Talabfahrt,14b,red,,ref,high,match,1348957610
+14b-Talabfahrt Bramberg,red,249,,Smaragdbahn Mitte - Bramberg Talabfahrt,14b,red,,ref,high,match,1348957611
+14b-Talabfahrt Bramberg,blue,5334,,Skiweg Smaragdbahn Mitte - Bramberg,14b,blue,,ref,high,match,1348957612 1348957613
+Wilkogelbahn Berg - Mitte,blue,65,,Wildkogelbahn Berg - Mitte,1,red,,fuzzy,high,colour differs,1446735715
+Speedcheck,red,172,,Speedcheck,17b,red,,name,high,match,1446735728
+Peifferköpfl,red,502,,Wildkogelbahn Berg - Pfeifferköpfl,2,red,,ref,high,match,1446772802 1446772803
+Wildkogelbahn Berg - Pfeifferköpfl,red,230,,Wildkogelbahn Berg - Pfeifferköpfl,2,red,,name,high,match,1446772804
+14b-Talabfahrt Bramberg,red,104,,Smaragdbahn Mitte - Bramberg Talabfahrt,14b,red,,ref,high,match,1447546279
+14b-Talabfahrt Bramberg,red,354,,Smaragdbahn Mitte - Bramberg Talabfahrt,14b,red,,ref,high,match,1447546280
+Funslope / Familypark,blue,440,,Funslope / Familypark,18,blue,,name,high,match,1472052954 1472052955 1472052956
+,,,,Braunkogel - Ganzeralm,10,black,,,high,"official, missing in our data",
+,,,,Ganzeralm - Braunkogel,3,blue,,,high,"official, missing in our data",
+,,,,Pfeiferköpfl,32,skiroute,,,high,"official, missing in our data",
+,,,,Braunkogel - Gensbichlalm,7,blue,,,high,"official, missing in our data",

@@ -1,0 +1,382 @@
+{
+ "domain": "bad-kleinkirchheim",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.badkleinkirchheim.com/skigebiet/skigebiet-bad-kleinkirchheim/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 103,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.badkleinkirchheim.com/skigebiet/skigebiet-bad-kleinkirchheim/",
+  "note": "\"103 km Pisten, 35 breite Abfahrten, 23 Bahnen & Lifte\"; no colour breakdown"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://www.badkleinkirchheim.com/skigebiet/skigebiet-bad-kleinkirchheim/",
+  "total": 35,
+  "note": "\"35 breite Abfahrten\""
+ },
+ "runs": [
+  {
+   "ref": "6",
+   "name": "FIS K70",
+   "colour": "skiroute",
+   "length_m": 4800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Übungshang Bach",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Übungshang Sonnleitn",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Übungshang St. Oswald",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "17",
+   "name": "Priedröfabfahrt",
+   "colour": "skiroute",
+   "length_m": 9000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "1",
+   "name": "Kaiserburgabfahrt *",
+   "colour": "red",
+   "length_m": 5800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "10",
+   "name": "Maibrunn-Weltcupabfahrt",
+   "colour": "red",
+   "length_m": 3900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "11",
+   "name": "Maibrunnabfahrt",
+   "colour": "red",
+   "length_m": 3600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "12",
+   "name": "Verbindung Sonnwiesen *",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "13",
+   "name": "Sonnwiesen II",
+   "colour": "red",
+   "length_m": 3700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "13T",
+   "name": "Talabfahrt Sonnwiesen",
+   "colour": "red",
+   "length_m": 700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "14T",
+   "name": "Thermenabfahrt",
+   "colour": "red",
+   "length_m": 1700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "15",
+   "name": "Panoramaabfahrt *",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "16",
+   "name": "16/a Priedröfabfahrt",
+   "colour": "red",
+   "length_m": 3600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "18",
+   "name": "Höhenabfahrt *",
+   "colour": "blue",
+   "length_m": 1100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "19",
+   "name": "Wiesernockabfahrt",
+   "colour": "red",
+   "length_m": 3900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "1T",
+   "name": "Talabfahrt Kaiserburg *",
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "2",
+   "name": "Muldenabfahrt",
+   "colour": "red",
+   "length_m": 2300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "20",
+   "name": "Seenabfahrt",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "21",
+   "name": "Radentheiner Streif *",
+   "colour": "black",
+   "length_m": 1600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "22",
+   "name": "Rosennockabfahrt",
+   "colour": "red",
+   "length_m": 3300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "22a",
+   "name": "Verbindung Rosennockabfahrt",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "23",
+   "name": "Schartenabfahrt",
+   "colour": "red",
+   "length_m": 2100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "24",
+   "name": "Spitzeckabfahrt",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "25",
+   "name": "Mallnockabfahrt",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "26",
+   "name": "Nock IN-Abfahrt",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "27",
+   "name": "Brunnachabfahrt",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "28",
+   "name": "Langalmabfahrt",
+   "colour": "red",
+   "length_m": 850,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "29",
+   "name": "Verbindung Langalmabfahrt",
+   "colour": "skiroute",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "2a",
+   "name": "Verbindung Kaiserburgabfahrt",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Muldenabfahrt",
+   "colour": "black",
+   "length_m": 1600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Buckelpiste Hirschsprung",
+   "colour": "black",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "5",
+   "name": "Hirschsprungabfahrt",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "7",
+   "name": "Strohsackabfahrt",
+   "colour": "red",
+   "length_m": 4100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "8",
+   "name": "Weltcupabfahrt *",
+   "colour": "black",
+   "length_m": 3400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": "9",
+   "name": "Sonnenhang",
+   "colour": "red",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Übungshang Star",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/bad_kleinkirchheim/data?lang=de"
+  }
+ ],
+ "notes": "Run list from the resort's Intermaps live-status feed (embedded interactive map). Colours from the feed's difficulty (leicht=blue, mittel=red, schwer=black; Skirouten=skiroute). Lengths only where the feed gives one. The feed has no sector field (sector null). Snowparks/funparks, sledge runs, cross-country, winter walks left out. Exact duplicates (same name and colour, repeated map layers) merged. Feed lastUpdate 2026-12-21T14:33:02. Feed covers Bad Kleinkirchheim and St. Oswald."
+}

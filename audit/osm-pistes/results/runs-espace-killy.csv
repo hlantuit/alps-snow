@@ -1,0 +1,164 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Chardons,red,1095,,CHARDONS,,red,,name,high,match,23139336 686242352 1417231634
+Poney,blue,858,,PONEY,,blue,,name,high,match,23139341 339795003
+Sache,black,2822,,SACHE,,black,,name,high,match,23139342
+Moutons,blue,445,,MOUTONS,,blue,,name,high,match,23139444
+Borsat,green,1972,,BORSAT,,green,,name,high,match,23139471 330481997
+Carline,blue,1610,,CARLINE,,blue,,name,high,match,23139637 210270363 247653901
+Lys,blue,1532,,LYS,,blue,,name,high,match,23139771 686311056 1155416296 1418630143
+Genepy.,blue,4460,,GENEPY.,,blue,,name,high,match,23139905
+Pont Abatte,blue,1240,,PONT ABATTE,,blue,,name,high,match,30676447 47494170 47494171 1109647410
+Montet,blue,767,,MONTET,,blue,,name,high,match,30676453 30686937
+Col,blue,1569,,COL,,blue,,name,high,match,30686926
+Pre Chemin,blue,692,,PRE CHEMIN,,blue,,name,high,match,30686929
+Moraine,red,1793,,MORAINE,,red,,name,high,match,30686935
+Mangard,red,2325,,MANGARD,,red,,name,high,match,30686939 822316123 1097457697
+Aiguille Pers,blue,1105,,AIGUILLE PERS,,blue,,name,high,match,30699666
+Glacier,red,1609,,GLACIER,,red,,name,high,match,30700554 210067162 1589619167 1589619168
+Plan Millet,blue,1292,,PLAN MILLET,,blue,,name,high,match,30700556 47491919
+Leissieres,blue,1395,,LEISSIERES,,blue,,name,high,match,30700560 47492467
+Cugnai,red,982,,CUGNAI,,red,,name,high,match,30708204 30708420
+St Jacques,blue,37,,ST JACQUES,,blue,,name,high,match,30708417
+Col Madeleine,blue,999,,COL MADELEINE,,blue,,name,high,match,30708419
+Pavots,red,1214,,PAVOTS,,red,,name,high,match,30708757
+Bruyeres,blue,673,,BRUYERES,,blue,,name,high,match,30721437
+Dahu,red,1030,,DAHU,,red,,name,high,match,30721458 1390574731
+Perce Neige,blue,993,,PERCE NEIGE,,blue,,name,high,match,30721460 686311055 1155900536 1155900538 1155900539
+Les Tines,blue,829,,LES TINES,,blue,,name,high,match,30721468 211989420
+Edelweiss,blue,1822,,EDELWEISS,,blue,,name,high,match,30721478 47374117
+Diebold,blue,3033,,DIEBOLD Bas,,blue,,fuzzy,high,match,30721487 30721495 94376882 212028503 212028506 330486925 1057189565 1589638826 1589638827 1589638828 1589638829
+Face,black,2870,,FACE,,black,,name,high,match,30721500 52876769 228825845 342118175
+M,red,1080,,M,,red,,name,high,match,30730408 32359666 822312420 822312423 822312425
+Madeleine,green,994,,MADELEINE,,green,,name,high,match,30736396 30736397
+Arcelle,red,2090,,ARCELLE,,red,,name,high,match,30736403
+Marais,blue,629,,MARAIS,,blue,,name,high,match,30769979 52876762
+Lavachet,green,480,,LAVACHET,,green,,name,high,match,32062371 90410069 226698299 226698303 1154843723 1154843725
+Verte,green,1819,,VERTE,,green,,name,high,match,32359615 32359617 342118612 751028415 751028420 1057189870
+Raye,red,729,,RAYE,,red,,name,high,match,32359618
+3000,black,445,skiroute,,,,,,,not on official source (skiroute in OSM),32362840
+Foret,black,980,,FORET,,black,,name,high,match,32362852
+Epaule Charvet,black,1863,,EPAULE CHARVET,,black,,name,high,match,32362859
+Santons,red,2032,,SANTONS,,red,,name,high,match,32362863 209245175 209245176 209372386 209372387 209613098 1081328887
+Marmottons,black,1999,skiroute,MARMOTTONS,,black,,name,high,match,32362872 94376881
+Table Orientation,red,775,,TABLE ORIENTATION,,red,,name,high,match,32362875
+Combe Folle,black,669,,COMBE FOLLE,,black,,name,high,match,46658406
+Melezes,red,2525,,MELEZES,,red,,name,high,match,46771222 248017546 686242349 686242350 686242351 686242354 1417231632 1417231633 1418514381
+Anemone,blue,2165,,ANEMONE,,blue,,name,high,match,47374115 245657827
+Combe,blue,740,,COMBE,,blue,,name,high,match,47374116 1154342601
+Les Almes,blue,530,,LES ALMES,,blue,,name,high,match,47374118
+Ok,red,110,,,,,,,,not on official source,47374125
+Face.,red,640,,FACE.,,red,,name,high,match,47377040
+Merles,red,1084,,MERLES,,red,,name,high,match,47377047
+Epilobe,black,468,skiroute,EPILOBE,,black,,name,high,match,47377057
+Ancolie,red,605,,ANCOLIE,,red,,name,high,match,47377207
+Beauplan,blue,374,,BEAUPLAN,,blue,,name,high,match,47377208
+Double M,red,2749,,DOUBLE M,,red,,name,high,match,47378133 94376859
+Campanules,black,885,,CAMPANULES,,black,,name,high,match,47378415
+Golf,black,1293,skiroute,GOLF,,black,,name,high,match,47419359
+Joseray,red,1643,,JOSERAY,,red,,name,high,match,47419367 47419368
+Criterium,blue,828,,CRITERIUM,,blue,,name,high,match,47420194 1589638831
+Airelles,blue,458,,AIRELLES,,blue,,name,high,match,47478366
+Signal,blue,1565,,SIGNAL,,blue,,name,high,match,47478625
+Savonnette,green,249,,SAVONNETTE,,green,,name,high,match,47481154 47481175
+Signal,black,608,,SIGNAL,,black,,name,high,match,47493504
+Lac Parc a Moutons,blue,794,,LAC PARC A MOUTONS,,blue,,name,high,match,52876764
+Envers Campanules,black,1144,skiroute,ENVERS CAMPANULES,,black,,name,high,match,52876767
+Combe Martin,black,297,,COMBE MARTIN,,black,,name,high,match,52876771
+Pays Desert,blue,604,,PAYS DESERT,,blue,,name,high,match,53221379 751028408
+3j,blue,715,,3J,,blue,,name,high,match,56681447
+Violettes,blue,460,,VIOLETTES,,blue,,name,high,match,56681448
+Club des Sports,blue,795,,CLUB DES SPORTS,,blue,,name,high,match,56681453
+La Fourche,blue,604,,LA FOURCHE,,blue,,name,high,match,56681462
+Petit Bois,red,625,,PETIT BOIS,,red,,name,high,match,56681474
+Cascade,red,1110,,CASCADE,,red,,name,high,match,56681478
+Rocs,red,355,,ROCS,,red,,name,high,match,56681479
+G,red,665,,G,,red,,name,high,match,56681500
+Pisaillas,blue,844,,PISAILLAS,,blue,,name,high,match,56681509
+Joubarbe,blue,573,,JOUBARBE,,blue,,name,high,match,56681511 894504235 1154342605
+Grand Pre,green,1343,,GRAND PRE,,green,,name,high,match,56681513
+Tunnel,black,819,skiroute,TUNNEL,,black,,name,high,match,56681516 56681530
+Cairn,blue,1459,,CAIRN,,blue,,name,high,match,56681520
+Combe du Geant,red,828,,COMBE DU GEANT,,red,,name,high,match,56681524
+Le Mur,red,419,,LE MUR,,red,,name,high,match,56681526
+Paquerettes,black,353,skiroute,PAQUERETTES,,black,,name,high,match,56681531
+Fontaine Froide,red,1230,,FONTAINE FROIDE,,red,,name,high,match,56681533 211927508
+Piste Aiguille Percee,black,920,skiroute,PISTE AIGUILLE PERCEE,,black,,name,high,match,56681536
+Cyclamen,red,1169,,CYCLAMEN,,red,,name,high,match,89475180
+Grattalu,blue,1472,,GRATTALU,,blue,,name,high,match,89475234 247506390
+Piste Henri,blue,2838,,PISTE HENRI,,blue,,name,high,match,89746230 330486920 751028423 822317309 822317310 1154843735 1416847932 1416847933
+Rimaye,red,1745,,RIMAYE,,red,,name,high,match,89751996
+Digues,green,535,,DIGUES,,green,,name,high,match,90421613 1103904262 1154843720 1154843724 1154843726
+Fresse,green,2184,,FRESSE,,green,,name,high,match,90427321 330283967 330481983
+Premou,blue,400,,PREMOU,,blue,,name,high,match,90440220
+Orange,red,1600,,ORANGE bas,,red,,fuzzy,high,match,94376929
+Colchique,blue,514,,COLCHIQUE,,blue,,name,high,match,148902804
+Iserane,blue,802,,ISERANE,,blue,,name,high,match,148902807
+Traversee du Rogoney,blue,1235,,TRAVERSEE DU ROGONEY,,blue,,name,high,match,209387939 450069768 450069769 822312421 1081328884
+Cretes,black,335,,CRETES,,black,,name,high,match,210266228
+Creux,blue,2094,,CREUX,,blue,,name,high,match,210266230 330486926 720140924
+Myosotis,red,887,,MYOSOTIS,,red,,name,high,match,211972399
+Rosset,blue,329,,ROSSET,,blue,,name,high,match,211984753
+Les Gamelles,red,614,,LES GAMELLES,,red,,name,high,match,212028494
+Bollin,blue,609,,BOLLIN,,blue,,name,high,match,220115651
+Lac,blue,1525,,LAC,,blue,,name,high,match,221981323 221981324
+S,black,1125,skiroute,S,,black,,name,high,match,224967768
+Crocus,black,835,,CROCUS,,black,,name,high,match,226698296 1154843728 1154843733
+Petit Col,blue,2805,,PETIT COL,,blue,,name,high,match,226698304 226698306 226698309 392527956 392527965 450066147 508690356 686244261 1154364278 1154364280 1154843713 1154843714 1154843715 1154843717 1154843719 1155611051 1416956630 1416956631
+Rabotch,red,1115,,RABOTCH,,red,,name,high,match,236562460
+Pitots,green,343,,PITOTS,,green,,name,high,match,236569509
+Johan Clarey,black,1497,,JOHAN CLAREY,,black,,name,high,match,245614126 1154843730 1154843731
+Gentiane,blue,213,,GENTIANE,,blue,,name,high,match,245658732
+Cafo,green,158,,CAFO,,green,,name,high,match,245659065
+Cirse,red,353,,CIRSE,,red,,name,high,match,247506391
+Pramecou,black,2933,,PRAMECOU,,black,,name,high,match,247846545
+Bleuets,red,855,,BLEUETS,,red,,name,high,match,247848809
+Rhododendron,blue,752,,RHODODENDRON,,blue,,name,high,match,247848810 1580218801
+Aiglon,red,1060,,AIGLON,,red,,name,high,match,247881258
+Piste du Centre,green,533,,PISTE DU CENTRE,,green,,name,high,match,252917307 906642345 1154843727 1155416298
+Epena,red,355,,EPENA,,red,,name,high,match,252920908
+Aster,black,662,,ASTER,,black,,name,high,match,252924292
+Genepy,green,2185,,GENEPY,,green,,name,high,match,330283963 330481998
+Collet,blue,1367,,COLLET,,blue,,name,high,match,330486919
+Isolee,blue,1045,,ISOLEE,,blue,,name,high,match,330765567
+Prariond,blue,1810,,PRARIOND,,blue,,name,high,match,330765569
+Boiu /animaux Super Heros,green,714,,BOIU /ANIMAUX SUPER HEROS,,green,,name,high,match,330765573
+Silene,black,1208,,SILENE,,black,,name,high,match,339795006
+Pyramides,blue,1878,,PYRAMIDES,,blue,,name,high,match,343230507 751028405
+Vallon,blue,1658,,VALLON,,blue,,name,high,match,343259893
+L,red,2428,,,,,,,,not on official source,392092978
+Primeveres,black,290,,PRIMEVERES,,black,,name,high,match,450066148
+Rhone Alpes,black,918,,RHONE ALPES,,black,,name,high,match,450069767
+Arcosses,red,463,,ARCOSSES,,red,,name,high,match,628969887 686242357 1418514379
+Lac Cema,green,512,,LAC CEMA,,green,,name,high,match,751028407
+Plan,red,853,,PLAN,,red,,name,high,match,1081328881 1081328882
+Corniche,blue,570,,CORNICHE,,blue,,name,high,match,1081391322
+Germain Mattis,red,2060,,GERMAIN MATTIS,,red,,name,high,match,1097457693
+Route du Col,red,2118,,ROUTE DU COL,,red,,name,high,match,1097457696
+Lanches,green,265,,LANCHES,,green,,name,high,match,1108001493
+Bec Rouge,blue,610,,BEC ROUGE,,blue,,name,high,match,1154342600
+Arollay,blue,1000,,AROLLAY,,blue,,name,high,match,1421556957 1421556958 1421556959 1421556960
+Aigle,red,798,,AIGLE,,red,,name,high,match,1489984675
+Les Champions,blue,849,,LES CHAMPIONS,,blue,,name,high,match,1585564107
+,,,,DIEBOLD Haut,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,OK bas,,red,,base name,high,"official part, covered by one OSM run",
+,,,,OK haut,,red,,base name,high,"official part, covered by one OSM run",
+,,,,ORANGE haut,,red,,base name,high,"official part, covered by one OSM run",
+,,,,3000,,black,,base name,high,"official part, covered by one OSM run",
+,,,,3500,,red,,,high,"official, missing in our data",
+,,,,DESCENTE,,black,,,high,"official, missing in our data",
+,,,,DEPOT,,green,,,high,"official, missing in our data",
+,,,,CHARTREUX,,blue,,,high,"official, missing in our data",
+,,,,BALMES,,blue,,,high,"official, missing in our data",
+,,,,G.CHICHERIT,,black,,,high,"official, missing in our data",
+,,,,BUIS,,green,,,high,"official, missing in our data",
+,,,,MYRTILLES,,green,,,high,"official, missing in our data",
+,,,,BERGERIE,,blue,,,high,"official, missing in our data",
+,,,,OEILLET,,black,,,high,"official, missing in our data",
+,,,,STADE OLYMPIQUE,,black,,,high,"official, missing in our data",
+,,,,TRAV.DES ARSES,,blue,,,high,"official, missing in our data",
+,,,,LAC OUILLETTE,,green,,,high,"official, missing in our data",
+,,,,VILLAGE,,green,,,high,"official, missing in our data",
+,,,,ZONE TRANQUILLE DE MADELEINE,,green,,,high,"official, missing in our data",
+,,,,GLACIERS,,blue,,,high,"official, missing in our data",
+,,,,TR DU LAISINANT,,blue,,,high,"official, missing in our data",
+,,,,L,,red,,,high,"official, missing in our data",

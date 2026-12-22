@@ -1,0 +1,502 @@
+{
+ "domain": "zauchensee",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": null,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "two Ski amade areas: Zauchensee-Flachauwinkl (45 km) and Flachauwinkl-Kleinarl (40 km)",
+  "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl",
+  "note": "Published separately: Zauchensee-Flachauwinkl rund 45 Pistenkilometer; Flachauwinkl-Kleinarl 40 Pistenkilometer (incl. 19 km Family Run). Total left null (not published as one figure; possible overlap at Flachauwinkl)."
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "9",
+   "name": "Gamskogel Ostabfahrt",
+   "colour": "blue",
+   "length_m": 4500,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "10",
+   "name": "Tauernkar Familienabfahrt",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "4",
+   "name": "Unterberg Steilhang",
+   "colour": "black",
+   "length_m": 600,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "5",
+   "name": "Gamskogel Weltcupstrecke Oberer Teil",
+   "colour": "red",
+   "length_m": 2200,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "5a",
+   "name": "Gamskogel Weltcupstrecke Kälberloch",
+   "colour": "red",
+   "length_m": 1250,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "6",
+   "name": "Gamskogel II Standard",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "7",
+   "name": "Gamskogel Standard",
+   "colour": "red",
+   "length_m": 1250,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "10",
+   "name": "Tauernkar Zwölferhang",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "11",
+   "name": "Tauernkar Abfahrt",
+   "colour": "black",
+   "length_m": 1450,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "11",
+   "name": "Tauernkarlift Abfahrt",
+   "colour": "blue",
+   "length_m": 1100,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "14",
+   "name": "Flachauwinkl Highliner II Blau",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "14",
+   "name": "Flachauwinkl Highliner II Rot",
+   "colour": "red",
+   "length_m": 150,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "15",
+   "name": "Highliner I Piste",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "1",
+   "name": "Höchalmrinne",
+   "colour": "blue",
+   "length_m": 4500,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "2",
+   "name": "Rosskopfabfahrt",
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "2",
+   "name": "Rosskopfabfahrt Mitte",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "3",
+   "name": "Kuchlberg Rinne",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "3",
+   "name": "Kuchlberg Leit'n",
+   "colour": "black",
+   "length_m": 600,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "12",
+   "name": "Kogelalm",
+   "colour": "red",
+   "length_m": 550,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "13",
+   "name": "Kogelalm Leicht",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "13",
+   "name": "Kogelalm Mittel",
+   "colour": "red",
+   "length_m": 650,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "8",
+   "name": "Highliner I Skiweg",
+   "colour": "blue",
+   "length_m": 5300,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "1",
+   "name": "Skiroute Flachauwinkl",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "2",
+   "name": "Skiroute Rosskopf",
+   "colour": "skiroute",
+   "length_m": 650,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "3",
+   "name": "Skiroute Gamskogel Ost",
+   "colour": "skiroute",
+   "length_m": 1500,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": "4",
+   "name": "Skiroute Panoramahang",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Zauchensee - Flachauwinkl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&area=809"
+  },
+  {
+   "ref": null,
+   "name": "Fürstwand Trail",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807",
+   "note": "listed as route (route-easy icon); a Trail in the Absolut Park area"
+  },
+  {
+   "ref": null,
+   "name": "Lumberjack",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Beginners Area Kleinarl",
+   "colour": "blue",
+   "length_m": 220,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Champion Piste",
+   "colour": "black",
+   "length_m": 1300,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Family Run Champion",
+   "colour": "blue",
+   "length_m": 3200,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Bubble Piste",
+   "colour": "red",
+   "length_m": 2200,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Family Run Bubble",
+   "colour": "blue",
+   "length_m": 3300,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Schüttalm Piste",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Powder Piste",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Powder Trail",
+   "colour": "skiroute",
+   "length_m": 1200,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807",
+   "note": "listed as route (route-easy icon); a Trail in the Absolut Park area"
+  },
+  {
+   "ref": null,
+   "name": "Family Run Powder",
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Absolut Piste",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Panorama Piste",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Absolut Trail",
+   "colour": "skiroute",
+   "length_m": 1100,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807",
+   "note": "listed as route (route-easy icon); a Trail in the Absolut Park area"
+  },
+  {
+   "ref": null,
+   "name": "Family Run Absolut - Family",
+   "colour": "blue",
+   "length_m": 4900,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Family Piste blau",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Family Piste rot",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Family Trail",
+   "colour": "skiroute",
+   "length_m": 1300,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807",
+   "note": "listed as route (route-easy icon); a Trail in the Absolut Park area"
+  },
+  {
+   "ref": null,
+   "name": "Sunshine Piste",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Beginners Area Flachauwinkl",
+   "colour": "blue",
+   "length_m": 230,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Black Trail",
+   "colour": "skiroute",
+   "length_m": 700,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807",
+   "note": "listed as route (route-easy icon); a Trail in the Absolut Park area"
+  },
+  {
+   "ref": null,
+   "name": "Lumberjack Piste",
+   "colour": "red",
+   "length_m": 2050,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Fun Run",
+   "colour": "red",
+   "length_m": 100,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  },
+  {
+   "ref": null,
+   "name": "Family Run Sunshine",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Flachauwinkl - Kleinarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&area=807"
+  }
+ ],
+ "notes": "Run tables from Ski amade live facilities pages (area ids 809, 807). Flachauwinkl-Kleinarl (Shuttleberg) uses named runs without numbers (Absolut Piste, Family Run ..., Lumberjack ...). Trails (Absolut/Powder/Family/Black/Foerstwand Trail) carry the route icon -> skiroute. Left out: SchüttAlm - Hütte/Bergrestaurant; Pistentour Flachauwinkl; Pistentour Kleinarl; Kicker Line - Absolut Park; Jib Park - Absolut Park; Burton Lil Stash Flachauwinkl; Cross Run - Absolut Park; Panorama Point; Panorama Point - Winterwanderweg; Speed Course; Rail-Halfpipe Line."
+}

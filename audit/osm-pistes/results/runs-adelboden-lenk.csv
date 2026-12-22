@@ -1,0 +1,158 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+13 - Hasler-Wallegg,blue,625,,Hasler - Wallegg,13,blue,,name,high,match,4380581
+10,red,1888,,Wallegg - Lenk,10,red,,ref,high,match,4380587 148806223
+Leiterli-Stoss,blue,779,,Leiterli - Stoss,1,blue,,name,high,match,4380589
+1 - Leiterli Stoss,blue,2298,,Leiterli - Stoss,1,blue,,name,high,match,4380593
+Hasler,blue,855,,Hasler,12,blue,,name,high,match,4380595
+17,blue,762,,Hasler Racetrack,17,blue,,ref,high,match,4380598
+Sonnenhang,blue,1400,,Sonnenhang,25,blue,,name,high,match,4388751 1159715198 1159715199
+Guetfläck - Metschberg,blue,1430,,,,,,,,not on official source,4388754 29569988
+Metschberg - Guetfläck,blue,694,,,,,,,,not on official source,4388755
+Route 1,blue,1155,,,,,,,,not on official source,4388832
+Juskila,red,770,,Juskila,39,red,,name,high,match,4388834
+Metschmaad - Metsch,blue,723,,Metschmaad - Metsch,27,blue,,name,high,match,4388836 319934807 320272650
+Klusi,black,1874,,Klusi,40,black,,name,high,match,4389267
+Brenggen - Hahnenmoosläger,blue,343,,Brenggen - Hahnenmoosläger,47,blue,,name,high,match,4389276
+Route 4,blue,535,,,,,,,,not on official source,4389279
+snow_park,red,487,,,,,,,,not on official source,4389280
+Lavey - Hahnenmoos,red,900,,Lavey - Hahnenmoos,49,red,,name,high,match,4389281
+Lavey - Aebi - Rehärti,red,3567,,,,,,,,not on official source,4389282 128629932 237303385 475945478 475945613
+Rehärti - Oey,blue,848,,,,,,,,not on official source,4816707 147422272 147422282 147422285 147422305 475945560 475945561
+117 Verbindungspiste Elsigen-Metsch,red,1704,,,,,,,,not on official source,20016062
+111 Mittelpiste,red,973,,,,,,,,not on official source,20016063
+114 Panoramapiste,red,950,,,,,,,,not on official source,20016066
+116 Verbindungspiste Metsch-Elsigen,red,855,,,,,,,,not on official source,20016068
+Senggi,red,1400,,,,,,,,not on official source,20016069 783704057
+Tschuggen,red,3437,,Tschuggen,6,red,,name,high,match,29376880
+Sillerenbühl - Bergläger,blue,993,,Sillerenbühl - Bergläger,60a,blue,,name,high,match,29569934 475945487 475945489
+Stand - Bergläger,red,504,,,,,,,,not on official source,29569950
+Route 3,blue,2100,,,,,,,,not on official source,29569963
+Route 7,blue,1754,,,,,,,,not on official source,29569968
+Guetfläck,blue,1055,,Guetfläck,20,red,,name,high,colour differs,29569970
+Bühlberg Nord,blue,1320,,Bühlberg Nord,36,blue,,name,high,match,29569977 148806200 148806210 148806220 1471740252
+Route 9,blue,963,,,,,,,,not on official source,29569980
+FIS,red,1590,,FIS,26,red,,name,high,match,29569987 475945502 475945525 475945526 475945527
+Bockmatti,blue,638,,,,,,,,not on official source,33127858
+Globis Rennpiste,red,392,,,,,,,,not on official source,33127859
+Gollet,red,1972,,,,,,,,not on official source,33127863 33127872
+Strubel,blue,2530,,,,,,,,not on official source,33127864 1514626681
+Rennpiste,black,645,,,,,,,,not on official source,33127867
+Carving,red,893,,,,,,,,not on official source,33127870 1514626683
+Sillerenbühl - Geils,blue,2500,,Sillerenbühl - Geils,60,blue,,name,high,match,138292329 138292372 236313488 242532967 475316033 475316035 475320058 608016420 1485491232 1485491233
+Kuonisbergliweg,blue,1214,,,,,,,,not on official source,148806188 1485484362 1485484363
+Route 8,blue,480,,,,,,,,not on official source,148806195
+2,blue,1498,,Stoss - Lenk,2,blue,,ref,high,match,148806196
+Schalmi,red,1234,,,,,,,,not on official source,148806198 475945495
+Sillerenbühl - Aebi,red,940,,Sillerenbühl - Aebi,67,red,,name,high,match,148806203
+Metschstand - Geils,red,897,,,,,,,,not on official source,148806204
+Rehbockpiste,red,1740,,Rehbockpiste,65a,red,,name,high,match,148806205 148806217
+Chummi,red,710,,Chummi,42,red,,name,high,match,148806212
+Lägerpiste,black,602,,Lägerpiste,50,black,,name,high,match,148806213
+2,blue,744,,Stoss - Lenk,2,blue,,ref,high,match,148806225
+Route 2,black,540,,,,,,,,not on official source,148806227
+Route 10,blue,950,,,,,,,,not on official source,148806229
+Route 5,red,359,,,,,,,,not on official source,148806231
+4,black,428,,Badweide,4,black,,ref,high,match,148806234
+Stand - Hahnenmoosgraben,red,1218,,Stand - Hahnenmoosgraben,52,red,,name,high,match,148806239
+Speedstrecke,black,405,,,,,,,,not on official source,148806240
+Augstchummi,black,655,,Augstchummi,57,skiroute,,name,high,"official ski route, we count a piste",148806242
+Höchst - Chuenis,red,494,,Höchst-Chuenis,84,red,,name,high,match,148806245
+Oeystrasse,blue,54,,,,,,,,not on official source,151201393
+Rehärti - Oey,blue,604,,,,,,,,not on official source,151201399 475945557 475945558 475945559
+Chuenis - Bode,blue,533,,Chuenis-Bode,82,blue,,name,high,match,151201407 475945585 475945592
+Chatzenhubel - Bergläger,blue,3425,,,,,,,,not on official source,170270262 170270277 475945484 475945485 475945488 475945545 1485490783
+Metschegge,blue,525,,,,,,,,not on official source,212003405
+120 Weisse Perle,blue,2173,,,,,,,,not on official source,212003411
+Sillerenbühl - Sandige Boden - Aebi,red,2308,,,,,,,,not on official source,237303383 475945473 475945475 475945482 475945491
+Bergläger - Rehärti,blue,1903,,Bergläger - Rehärti,61,blue,,name,high,match,238133073 475945556
+Stiereberg,blue,2265,,,,,,,,not on official source,242995862 475945480 475945481 1485472196
+Guetfläck - Sonnenhang,blue,1035,,,,,,,,not on official source,244091770 475945499 560496663
+Hohmatti,red,1394,,,,,,,,not on official source,262108888
+Dossen,black,1309,,,,,,,,not on official source,332349756 1514626682
+Chuenisbärgli - Bergläger,blue,145,,,,,,,,not on official source,388634773 388634776 475945596
+14,blue,567,,,,,,,,not on official source,446057478
+Hahnenmoos - Geils,blue,1690,,Hahnenmoos - Geils,48,blue,,name,high,match,446099026 463223410
+Aebi,red,280,,,,,,,,not on official source,446255766
+Wachshüsi,red,75,,,,,,,,not on official source,475945471
+Stand - Bergläger,red,855,,,,,,,,not on official source,475945486 475945554
+55,red,30,,Lavey - Stand,55,red,,ref,high,match,475945490
+Wachshüsi,red,405,,,,,,,,not on official source,475945492
+42,red,760,,Chummi,42,red,,ref,high,match,475945497
+21,blue,75,,,,,,,,not on official source,475945501
+Metsch - Bühlberg,blue,25,,Metsch - Bühlberg,33,blue,,name,high,match,475945503
+Route 12,blue,115,,Metsch - Bühlberg,33,blue,,ref,high,match,475945504
+Route 11,blue,132,,Metsch - Bühlberg,33,blue,,ref,high,match,475945507
+Guetfläck - Geils,red,743,,,,,,,,not on official source,475945531
+Schalmi,red,302,,,,,,,,not on official source,475945534
+Chummi,red,1063,,Chummi,42,red,,name,high,match,475945536
+Lavey - Hahnenmoos,red,355,,Lavey - Hahnenmoos,49,red,,name,high,match,475945541
+Hahnenmoosweg,blue,128,,,,,,,,not on official source,475945542
+Brenggen - Bühlbergpiste,blue,70,,Brenggen - Bühlbergpiste,32,blue,,name,high,match,475945544
+Lavey Schwarz,black,502,,Lavey Schwarz,51,black,,name,high,match,475945546
+Stand - Sandige Boden,red,520,,Stand - sandige Boden,58,red,,name,high,match,475945551
+Täli,red,545,,Täli,59,red,,name,high,match,475945552
+Chuenis - Bergläger,red,424,,Chuenis-Bergläger,86,red,,name,high,match,475945564
+Chuenis - Bergläger,red,364,,Chuenis-Bergläger,86,red,,name,high,match,475945565
+Chuenisbärgli - Bergläger,blue,945,,,,,,,,not on official source,475945566 475945594 1485484355
+Weltcup,black,1335,,Weltcup,80,black,,name,high,match,475945568 1485484361
+Chuenis - Chäle,red,1080,,Chuenis-Chäle,81,red,,name,high,match,475945571 475945572
+Chuenis - Bode,blue,1314,,Chuenis-Bode,82,blue,,name,high,match,475945573 475945574 475945576
+Geils - Bergläger,blue,1403,,Geils - Bergläger,46,blue,,name,high,match,475945598
+Stand - Bergläger,red,364,,,,,,,,not on official source,475945600
+Stand - Hahnenmoosgraben,red,20,,Stand - Hahnenmoosgraben,52,red,,name,high,match,551341463
+Laveygrat Bühlberg,blue,325,,Laveygrat-Bühlberg,37,blue,,name,high,match,551341474
+Brenggen - Bühlbergpiste,blue,110,,Brenggen - Bühlbergpiste,32,blue,,name,high,match,660493866
+Route 6,blue,262,,,,,,,,not on official source,660493867
+Route 8,blue,564,,,,,,,,not on official source,660493869 660493870 1468016485
+116 Verbindungspiste Metsch-Elsigen,blue,193,,,,,,,,not on official source,783704052
+110 Carvingpiste,red,688,,,,,,,,not on official source,783704053
+112 Parsennpiste,blue,1600,,,,,,,,not on official source,783704054 783704056
+Skiroute 97 Talabfahrt Tschentenalp,red,1568,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),949439185
+126 Talabfahrt Elsigbach,blue,3360,,,,,,,,not on official source,949455813
+109 Trainingspiste,red,800,,,,,,,,not on official source,949455817
+114 Panoramapiste,red,455,,,,,,,,not on official source,949455819
+113 Steilhangpiste,black,555,,,,,,,,not on official source,949455820
+115 Rennpiste Parsenn,red,865,,,,,,,,not on official source,949455822
+Stäghorn,blue,1020,,,,,,,,not on official source,1256793961
+Vogellisi Piste,blue,907,,,,,,,,not on official source,1471763254
+Kinderpiste,blue,345,,,,,,,,not on official source,1514626686 1514626689
+Ponypiste,blue,114,,,,,,,,not on official source,1514626688
+Zurbringerpiste,blue,485,,,,,,,,not on official source,1514626690
+,,,,Bühlberg Süd,35,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Chuenis - Bergläger,85,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Sillerenbühl -Bergläger,56a,red,,base name,high,"official part, covered by one OSM run",
+,,,,Weltcup (Trainingspiste),75,red,,,high,"official, missing in our data",
+,,,,Skilift rot,74,red,,,high,"official, missing in our data",
+,,,,Piste blau,72,blue,,,high,"official, missing in our data",
+,,,,Mülkerblatten - Hasler,11,blue,,,high,"official, missing in our data",
+,,,,Mauren,16,blue,,,high,"official, missing in our data",
+,,,,Mulkerblatten - Wallegg,8,red,,,high,"official, missing in our data",
+,,,,Kehrweide,3,red,,,high,"official, missing in our data",
+,,,,Gondola access,2a,blue,,,high,"official, missing in our data",
+,,,,Balmen,5,blue,,,high,"official, missing in our data",
+,,,,Sumpfbach,24,red,,,high,"official, missing in our data",
+,,,,Metschberg,21,red,,,high,"official, missing in our data",
+,,,,Holzegg,30,black,,,high,"official, missing in our data",
+,,,,Sonnenmeder,38,red,,,high,"official, missing in our data",
+,,,,Metschstand - Brenggen,28,red,,,high,"official, missing in our data",
+,,,,Schattwy,29,blue,,,high,"official, missing in our data",
+,,,,Bühlberg - Metschmaad,34,blue,,,high,"official, missing in our data",
+,,,,Brenggen,31,blue,,,high,"official, missing in our data",
+,,,,Chummi - Geils,44,red,,,high,"official, missing in our data",
+,,,,Seelipiste,65,red,,,high,"official, missing in our data",
+,,,,Sillerenbühl - Rosshubel,63,red,,,high,"official, missing in our data",
+,,,,Rosshubel - Aebi,55b,red,,,high,"official, missing in our data",
+,,,,Rosshubel - sandige Boden,63a,red,,,high,"official, missing in our data",
+,,,,Murbipiste,56,red,,,high,"official, missing in our data",
+,,,,Stand - Rosshubel,55a,red,,,high,"official, missing in our data",
+,,,,Tanzboden,53,red,,,high,"official, missing in our data",
+,,,,Talpiste Aebi - Oey,69,blue,,,high,"official, missing in our data",
+,,,,Freeride Gsür,73,skiroute,,,high,"official, missing in our data",
+,,,,Sandige Boden - Aebi,63b,red,,,high,"official, missing in our data",
+,,,,Waxhüsi,64,skiroute,,,high,"official, missing in our data",
+,,,,Wittenen,3,red,,,low,"official, missing in our data",
+,,,,Bire,2,blue,,,low,"official, missing in our data",
+,,,,Läger,5,blue,,,low,"official, missing in our data",
+,,,,Talabfahrt,1,red,,,low,"official, missing in our data",
+,,,,Metschstand -Blatti,41,black,,,high,"official, missing in our data",
+,,,,Wolfspiste,54,black,,,high,"official, missing in our data",

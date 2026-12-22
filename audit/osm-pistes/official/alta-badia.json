@@ -1,0 +1,1052 @@
+{
+ "domain": "alta-badia",
+ "checked": "partial",
+ "why_not_full": "ODH lengths sum to 103 km vs 130 km published by the resort; not reconciled with a map",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.altabadia.org/it/sci/piste-dolomitiche",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 130,
+  "green": null,
+  "blue": 74,
+  "red": 47,
+  "black": 9,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.altabadia.org/it/sci/piste-dolomitiche",
+  "note": "resort: 130 km = 74 blue + 47 red + 9 black"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "35",
+   "name": "Abrusé",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215667"
+  },
+  {
+   "ref": "17",
+   "name": "Altin",
+   "colour": "red",
+   "length_m": 3200.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215668"
+  },
+  {
+   "ref": "5",
+   "name": "Arlara",
+   "colour": "blue",
+   "length_m": 750.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215669"
+  },
+  {
+   "ref": "6A",
+   "name": "Arlara - Pralongiá  II",
+   "colour": "blue",
+   "length_m": 1600.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215670"
+  },
+  {
+   "ref": "51",
+   "name": "Baby La Crusc",
+   "colour": "blue",
+   "length_m": 450.0,
+   "sector": "DSS skiresort 14",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215673"
+  },
+  {
+   "ref": "51",
+   "name": "Baby La Crusc - La Crusc 1",
+   "colour": "blue",
+   "length_m": 450.0,
+   "sector": "DSS skiresort 14",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215674"
+  },
+  {
+   "ref": "16A",
+   "name": "Bamby",
+   "colour": "red",
+   "length_m": 1393.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215675"
+  },
+  {
+   "ref": "16B",
+   "name": "Bamby 2",
+   "colour": "red",
+   "length_m": 906.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215676"
+  },
+  {
+   "ref": "13",
+   "name": "Biok",
+   "colour": "blue",
+   "length_m": 1300.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215677"
+  },
+  {
+   "ref": "7",
+   "name": "Biok - Pralongiá II",
+   "colour": "blue",
+   "length_m": 1550.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215678"
+  },
+  {
+   "ref": "10",
+   "name": "Biok - Saraghes",
+   "colour": "blue",
+   "length_m": 2600.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215679"
+  },
+  {
+   "ref": "1",
+   "name": "Boé",
+   "colour": "red",
+   "length_m": 3300.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215680"
+  },
+  {
+   "ref": "22",
+   "name": "Boé - Campolongo",
+   "colour": "red",
+   "length_m": 1023.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215765"
+  },
+  {
+   "ref": "1 A",
+   "name": "Boé variante",
+   "colour": "blue",
+   "length_m": 1668.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_64162268"
+  },
+  {
+   "ref": null,
+   "name": "Bordercross La Para",
+   "colour": "blue",
+   "length_m": 588.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215734"
+  },
+  {
+   "ref": "5 B",
+   "name": "Braia Fraida",
+   "colour": "blue",
+   "length_m": 839.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215684"
+  },
+  {
+   "ref": "20",
+   "name": "Braia Fraida intermedia - Roby",
+   "colour": "blue",
+   "length_m": 319.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_64163218"
+  },
+  {
+   "ref": "20",
+   "name": "Braia Fraida - Roby",
+   "colour": "blue",
+   "length_m": 739.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215687"
+  },
+  {
+   "ref": "5",
+   "name": "Braia Fraida - Arlara",
+   "colour": "blue",
+   "length_m": 361.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215688",
+   "name_de": "Braida Fraida - Arlara"
+  },
+  {
+   "ref": "8",
+   "name": "Capanna Nera",
+   "colour": "blue",
+   "length_m": 971.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215692"
+  },
+  {
+   "ref": "28",
+   "name": "Ciampai",
+   "colour": "blue",
+   "length_m": 617.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215694"
+  },
+  {
+   "ref": "23 B",
+   "name": "Skiweg Codes - La Fraina",
+   "colour": "blue",
+   "length_m": 350.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1764579529",
+   "name_de": "Codes"
+  },
+  {
+   "ref": "30",
+   "name": "Codes",
+   "colour": "blue",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215697"
+  },
+  {
+   "ref": "4",
+   "name": "Col Alt 4",
+   "colour": "red",
+   "length_m": 2300.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215700"
+  },
+  {
+   "ref": "4 1/2",
+   "name": "Col Alt 4 1/2",
+   "colour": "blue",
+   "length_m": 900.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215698"
+  },
+  {
+   "ref": "5",
+   "name": "Col Alt 5",
+   "colour": "blue",
+   "length_m": 2071.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_64165076"
+  },
+  {
+   "ref": null,
+   "name": "Col d'Altin 1",
+   "colour": "blue",
+   "length_m": 250.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215701"
+  },
+  {
+   "ref": null,
+   "name": "Col d'Altin 2",
+   "colour": "blue",
+   "length_m": 250.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215702"
+  },
+  {
+   "ref": "46",
+   "name": "Colfosco 1",
+   "colour": "red",
+   "length_m": 1450.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215704"
+  },
+  {
+   "ref": "46",
+   "name": "Colfosco 2",
+   "colour": "blue",
+   "length_m": 1300.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215705"
+  },
+  {
+   "ref": null,
+   "name": "Armentarola - Piz Sorega",
+   "colour": "blue",
+   "length_m": 540.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215738",
+   "name_de": "Collegamento Armentarola - Piz Sorega"
+  },
+  {
+   "ref": "25",
+   "name": "Boé - Costes da l'Ega",
+   "colour": "blue",
+   "length_m": 160.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_76362204",
+   "name_de": "Collegamento Boé - Costes da l'Ega"
+  },
+  {
+   "ref": "35",
+   "name": "Collegamento Capanna Nera",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_79387077"
+  },
+  {
+   "ref": "35",
+   "name": "Crep de Munt - Boé",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_80533626",
+   "name_de": "Collegamento Crep de Munt - Boé"
+  },
+  {
+   "ref": "36 A",
+   "name": "Sodlisia - Frara",
+   "colour": "blue",
+   "length_m": 215.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215708",
+   "name_de": "Collegamento Sodlisia - Frara"
+  },
+  {
+   "ref": "45",
+   "name": "Col Pradat",
+   "colour": "black",
+   "length_m": 1420.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215703"
+  },
+  {
+   "ref": null,
+   "name": "Colz - Doninz",
+   "colour": "blue",
+   "length_m": 70.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215710"
+  },
+  {
+   "ref": "20",
+   "name": "Colz - la Rüa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_64163219",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "8",
+   "name": "Costes da l'Ega",
+   "colour": "blue",
+   "length_m": 604.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215693"
+  },
+  {
+   "ref": "22 A",
+   "name": "Costoratta",
+   "colour": "red",
+   "length_m": 886.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215713"
+  },
+  {
+   "ref": "2",
+   "name": "Crep De Mont",
+   "colour": "blue",
+   "length_m": 1400.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215714"
+  },
+  {
+   "ref": "26",
+   "name": "Doninz",
+   "colour": "blue",
+   "length_m": 290.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215717"
+  },
+  {
+   "ref": "25",
+   "name": "Doninz - Colz",
+   "colour": "blue",
+   "length_m": 160.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215709"
+  },
+  {
+   "ref": "50",
+   "name": "Forcelles",
+   "colour": "red",
+   "length_m": 1305.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215719"
+  },
+  {
+   "ref": "40",
+   "name": "Frara",
+   "colour": "blue",
+   "length_m": 3555.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215720"
+  },
+  {
+   "ref": null,
+   "name": "Frara II",
+   "colour": "blue",
+   "length_m": 458.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1760446385"
+  },
+  {
+   "ref": "40",
+   "name": "Frara - Sodlisia",
+   "colour": "blue",
+   "length_m": 485.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215722"
+  },
+  {
+   "ref": "41",
+   "name": "Frara - Val Setus",
+   "colour": "red",
+   "length_m": 408.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215723"
+  },
+  {
+   "ref": "40 A",
+   "name": "Frara variante dx",
+   "colour": "blue",
+   "length_m": 797.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215741",
+   "name_de": "Frara - variante"
+  },
+  {
+   "ref": "41",
+   "name": "Gardena",
+   "colour": "red",
+   "length_m": 627.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215763"
+  },
+  {
+   "ref": "26",
+   "name": "Gardenaccia A",
+   "colour": "red",
+   "length_m": 920.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215725"
+  },
+  {
+   "ref": "25",
+   "name": "Gardenaccia B",
+   "colour": "blue",
+   "length_m": 2040.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215724"
+  },
+  {
+   "ref": "25",
+   "name": "Gardenaccia nera",
+   "colour": "black",
+   "length_m": 800.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1764579366"
+  },
+  {
+   "ref": "17",
+   "name": "Gran Risa",
+   "colour": "black",
+   "length_m": 2193.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215726"
+  },
+  {
+   "ref": "21",
+   "name": "Incisa",
+   "colour": "blue",
+   "length_m": 2000.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_805336213"
+  },
+  {
+   "ref": "8",
+   "name": "La Baita - Pralongiá valle",
+   "colour": "blue",
+   "length_m": 1400.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215728"
+  },
+  {
+   "ref": "14",
+   "name": "La Brancia 14",
+   "colour": "blue",
+   "length_m": 850.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_609791"
+  },
+  {
+   "ref": "6",
+   "name": "La Brancia - Pralongiá  II",
+   "colour": "blue",
+   "length_m": 1594.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215730"
+  },
+  {
+   "ref": "52",
+   "name": "La Crusc 1",
+   "colour": "blue",
+   "length_m": 2450.0,
+   "sector": "DSS skiresort 14",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215752"
+  },
+  {
+   "ref": "52",
+   "name": "La Crusc 1 - Baby La Crusc",
+   "colour": "blue",
+   "length_m": 100.0,
+   "sector": "DSS skiresort 14",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215753"
+  },
+  {
+   "ref": "52 A",
+   "name": "La Crusc 1 variante",
+   "colour": "red",
+   "length_m": 200.0,
+   "sector": "DSS skiresort 14",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_82840062"
+  },
+  {
+   "ref": "53",
+   "name": "La Crusc 2",
+   "colour": "blue",
+   "length_m": 1300.0,
+   "sector": "DSS skiresort 14",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215731"
+  },
+  {
+   "ref": "53 b",
+   "name": "La Crusc 2 variante",
+   "colour": "red",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 14",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1764579050"
+  },
+  {
+   "ref": "23",
+   "name": "La Fraina",
+   "colour": "red",
+   "length_m": 950.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215732"
+  },
+  {
+   "ref": "29",
+   "name": "La Para",
+   "colour": "blue",
+   "length_m": 550.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215733"
+  },
+  {
+   "ref": "37",
+   "name": "Pezzei",
+   "colour": "blue",
+   "length_m": 469.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215737"
+  },
+  {
+   "ref": null,
+   "name": "Traino Cavalli",
+   "colour": "blue",
+   "length_m": 2000.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_609793",
+   "name_de": "Pferde",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "24",
+   "name": "Pista di collegamento Bamby - Altin",
+   "colour": "blue",
+   "length_m": 1897.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215755",
+   "name_de": "Pista di collegamento Bamby"
+  },
+  {
+   "ref": null,
+   "name": "Boé - Costoratta",
+   "colour": "red",
+   "length_m": 404.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215681",
+   "name_de": "Pista di collegamento Boé - Costoratta"
+  },
+  {
+   "ref": "12",
+   "name": "Piz Sorega A",
+   "colour": "red",
+   "length_m": 2109.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215739"
+  },
+  {
+   "ref": "11",
+   "name": "Piz Sorega B",
+   "colour": "blue",
+   "length_m": 3300.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215740"
+  },
+  {
+   "ref": null,
+   "name": "Piz Sorega - Bioch",
+   "colour": "blue",
+   "length_m": 350.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_609794",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "53",
+   "name": "Pradüc - Sponata",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 14",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1708700355",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "9",
+   "name": "Pralongiá - San Cassiano",
+   "colour": "blue",
+   "length_m": 2829.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215736"
+  },
+  {
+   "ref": "31",
+   "name": "Pralongiá  I",
+   "colour": "blue",
+   "length_m": 811.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215742"
+  },
+  {
+   "ref": "5A",
+   "name": "Pralongiá  I - Arlara",
+   "colour": "red",
+   "length_m": 308.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215743"
+  },
+  {
+   "ref": "8",
+   "name": "Pralongiá  II",
+   "colour": "blue",
+   "length_m": 1288.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215745"
+  },
+  {
+   "ref": "21B",
+   "name": "Pralongiá  - Punta Trieste",
+   "colour": "blue",
+   "length_m": 469.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215746"
+  },
+  {
+   "ref": "18",
+   "name": "Pre Dai Corf",
+   "colour": "blue",
+   "length_m": 900.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215749"
+  },
+  {
+   "ref": "17A",
+   "name": "Pre Dai Corf - Gran Risa",
+   "colour": "red",
+   "length_m": 900.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1764579938"
+  },
+  {
+   "ref": "8 A",
+   "name": "Punta Trieste - La Baita",
+   "colour": "blue",
+   "length_m": 736.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1225713"
+  },
+  {
+   "ref": "2",
+   "name": "Boé - Crep de Mont",
+   "colour": "red",
+   "length_m": 462.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215682",
+   "name_de": "Raccordo Boé - Crep de Mont"
+  },
+  {
+   "ref": null,
+   "name": "Ciampai - La Fraina",
+   "colour": "blue",
+   "length_m": 200.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215695",
+   "name_de": "Raccordo Ciampai - La Fraina"
+  },
+  {
+   "ref": "10 A",
+   "name": "Ciampai - n. 10 A",
+   "colour": "blue",
+   "length_m": 2200.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215696",
+   "name_de": "Raccordo Ciampai - n. 10"
+  },
+  {
+   "ref": null,
+   "name": "Col Alt - Braia Fraida",
+   "colour": "blue",
+   "length_m": 246.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215699",
+   "name_de": "Raccordo Col Alt - Braia Fraida"
+  },
+  {
+   "ref": "15 A",
+   "name": "La Brancia - n.15",
+   "colour": "blue",
+   "length_m": 311.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215729",
+   "name_de": "Raccordo La Brancia - n.15"
+  },
+  {
+   "ref": "9",
+   "name": "Piz Sorega B - Armentarola",
+   "colour": "blue",
+   "length_m": 820.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_609792",
+   "name_de": "Raccordo Piz Sorega B - Armentarola"
+  },
+  {
+   "ref": "19",
+   "name": "Roby",
+   "colour": "blue",
+   "length_m": 600.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215750"
+  },
+  {
+   "ref": "15",
+   "name": "Roby - Bamby",
+   "colour": "blue",
+   "length_m": 1214.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215751"
+  },
+  {
+   "ref": "21 B",
+   "name": "P.ta Trieste - Rif. Marmotta",
+   "colour": "red",
+   "length_m": 1290.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_64461768",
+   "name_de": "Seggiovia Pralongiá"
+  },
+  {
+   "ref": "21 B",
+   "name": "Seggiovia Pralongiá (Rif. Marmotta - Planac)",
+   "colour": "blue",
+   "length_m": 651.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215747",
+   "name_de": "Seggiovia Pralongiá"
+  },
+  {
+   "ref": "21 A",
+   "name": "Seggiovia Pralongiá",
+   "colour": "red",
+   "length_m": 1290.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_64461767"
+  },
+  {
+   "ref": "8B",
+   "name": "Seggiovia Pralongiá - Pralongiá II",
+   "colour": "blue",
+   "length_m": 261.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215748"
+  },
+  {
+   "ref": null,
+   "name": "Skilift Armentarola",
+   "colour": "blue",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1774621196"
+  },
+  {
+   "ref": "36",
+   "name": "Sodlisia",
+   "colour": "blue",
+   "length_m": 925.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215756"
+  },
+  {
+   "ref": "27",
+   "name": "Sponata",
+   "colour": "red",
+   "length_m": 1810.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215759"
+  },
+  {
+   "ref": "25",
+   "name": "Sponata - Gardenaccia variante",
+   "colour": "blue",
+   "length_m": 400.0,
+   "sector": "DSS skiresort 12",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1764579240"
+  },
+  {
+   "ref": "49",
+   "name": "Stella Alpina",
+   "colour": "blue",
+   "length_m": 608.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215760"
+  },
+  {
+   "ref": "49 A",
+   "name": "Stella Alpina variante",
+   "colour": "blue",
+   "length_m": 458.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_82840061"
+  },
+  {
+   "ref": "1",
+   "name": "Vallon",
+   "colour": "black",
+   "length_m": 1317.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215764"
+  },
+  {
+   "ref": "45A",
+   "name": "Variante Col Pradat",
+   "colour": "blue",
+   "length_m": 650.0,
+   "sector": "DSS skiresort 11",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_215766"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento - Biok - La Brancia",
+   "colour": "blue",
+   "length_m": 150.0,
+   "sector": "DSS skiresort 13",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_1734098043",
+   "name_de": "Verbindung - Biok - La Brancia",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "35",
+   "name": "Borest - Costes da l'Ega",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_76384898",
+   "name_de": "Verbindung Borest - Costes da l'Ega"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Piz Arlara - Costes da l'Ega",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_80533627",
+   "name_de": "Verbindung Piz Arlara - Costes da l'Ega"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Pralongia 2 - Pralongia 1",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_80533628",
+   "name_de": "Verbindung Pralongia 2 - Pralongia 1",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Boé - Vallon",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_805336210",
+   "name_de": "Verbindungspiste Boé - Vallon",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Borest - Boé",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_80533629",
+   "name_de": "Verbindungspiste Borest - Boé",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Costoratta - Campolongo",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_805336211",
+   "name_de": "Verbindungspiste Costoratta - Campolongo",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Costoratta - Cherz",
+   "colour": "blue",
+   "length_m": 294.0,
+   "sector": "DSS skiresort 10",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:3_805336212",
+   "name_de": "Verbindungspiste Costoratta - Cherz",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  }
+ ],
+ "notes": "Runs from Open Data Hub South Tyrol, Dolomiti Superski feed (CC0, licence holder dolomitisuperski.com), records urn:odhactivitypoi:dss:slope:*. Difficulty 2/4/6 mapped to blue/red/black (checked on Gran Risa, Saslong, Vallon, Erta = 6 = black). DSS splits runs into segments and lists connections ('Collegamento', 'Raccordo', onlyForExport=true) as separate records; several runs share a number. Inactive records and snowparks excluded. length_m = DSS DistanceLength (null for some records). dolomitisuperski.com itself answers 403 to scripted requests, so the feed could not be compared with the DSS web map; Resort page says 130 km; DSS per-record lengths sum to ~103 km (DSS segments, some lengths null) - lengths disagree, counts not published. Lagazuoi-Armentarola run sits in the Cortina DSS region (see cortina.json). Excluded records: {\"inactive\": 1}"
+}

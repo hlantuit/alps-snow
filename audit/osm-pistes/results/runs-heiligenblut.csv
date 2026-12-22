@@ -1,0 +1,35 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Talabfahrt (10),blue,457,,,,,,,,not on official source,52302262
+Talabfahrt (10),red,1565,,Talabfahrt,10,red,,ref,high,match,52302331
+Wiesenabfahrt,blue,1920,,Wiesenabfahrt,11,blue,,name,high,match,52312891
+Muldenabfahrt,red,1977,,Muldenabfahrt,12,red,,name,high,match,52312892 1223222908 1223222909
+Schareck,blue,2757,,Schareck,4,skiroute,,name,high,"official ski route, we count a piste",52313316 404141214 1126070759
+Tauernabfahrt,red,755,,Tauernabfahrt,2a,red,,name,high,match,52313317
+Viehbühel,blue,1260,,Viehbühelabfahrt,8,blue,,ref,high,match,52314932
+Fallbichlabfahrt,black,267,,Fallbichlabfahrt,1,red,,name,high,colour differs,52314933
+Seppenbaur,blue,639,,Tauernabfahrt,2,blue,,ref,high,match,52314935
+Kärntnerabfahrt,red,845,,Kärntnerabfahrt,5a,red,,name,high,match,52314936
+Tauernabfahrt,blue,1895,,Tauernabfahrt,2,blue,,name,high,match,52316228
+2,red,245,,,,,,,,not on official source,53060066
+Gratabfahrt,red,1705,,Gratabfahrt,11a,red,,name,high,match,54609768
+Skiroute Hochfleiß,red,1190,skiroute,Hochfleiss,3,skiroute,,ref,high,"official ski route, we count a piste",54609769
+Schulwiese,blue,255,,,,,,,,not on official source,54609811
+Skiroute Schareck,red,1170,skiroute,Schareck,4,skiroute,,name,high,"official ski route, we count a piste",54610113
+2,red,157,,,,,,,,not on official source,227492336 1065847777
+Fallbichlabfahrt,red,689,,Fallbichlabfahrt,1,red,,name,high,match,227495664
+Fallbichlabfahrt,red,104,,Fallbichlabfahrt,1,red,,name,high,match,227495665
+1,red,1069,,Fallbichlabfahrt,1,red,,ref,high,match,227495669 1126074863
+10,blue,10,,,,,,,,not on official source,240526880
+11,blue,553,,Wiesenabfahrt,11,blue,,ref,high,match,404139062 1223222907
+Seppenbaur,red,1030,,,,,,,,not on official source,404141212
+Schareck,red,423,,Schareck,4,skiroute,,name,high,"official ski route, we count a piste",404141213
+Schareck,red,785,,Schareck,4,skiroute,,name,high,"official ski route, we count a piste",404141215
+Seppenalmabfahrt,red,820,,Seppenalmabfahrt,3,red,,name,high,match,404141216
+Skiroute Kasereck,red,3523,skiroute,Kasereck,1,skiroute,,name,high,"official ski route, we count a piste",446074392
+Skiroute Fleißtal,black,2513,skiroute,Fleisstal,2,skiroute,,ref,high,"official ski route, we count a piste",736541580
+2 Seppenbaur,red,160,,,,,,,,not on official source,1125998401
+Skiroute Hochtor,red,1155,skiroute,Hochtor,5,skiroute,,name,high,"official ski route, we count a piste",1126074860
+1,red,160,,Fallbichlabfahrt,1,red,,ref,high,match,1126074861
+,,,,Kärntnerabfahrt,5,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Schareckabfahrt,4,red,,,high,"official, missing in our data",
+,,,,Fallbichlabfahrt schwarz,1,black,,,high,"official, missing in our data",

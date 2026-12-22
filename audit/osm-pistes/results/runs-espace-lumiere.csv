@@ -1,0 +1,100 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Sources du Verdon,red,3362,,SOURCES DU VERDON,,red,,name,high,match,243899477 330679042 351913447
+Chemin de l'Abrau,blue,825,,CHEMIN DE L'ABRAU,,blue,,name,high,match,254044711
+Escargot,green,345,,ESCARGOT,,green,,name,high,match,254048340
+Bergerie,blue,1693,,BERGERIE BAS,,blue,,fuzzy,high,match,276718493
+Chemin du Bull,blue,1970,,CHEMIN DU BULL,,blue,,name,high,match,276718496
+Colinot,red,570,,COLINOT,,red,,name,high,match,276718501
+Espace Debutants Sorbiers,green,140,,ESPACE DEBUTANTS SORBIERS,,green,,name,high,match,276718503
+Gimette,red,1150,,GIMETTE,,red,,name,high,match,276718505
+Langail,red,277,,LANGAIL,,red,,name,high,match,276718510
+Surf,black,990,,SURF,,black,,name,high,match,276718517
+Clappe,blue,1709,,CLAPPE,,blue,,name,high,match,276781303
+Combe d'Air France,red,725,,COMBE D'AIR FRANCE,,red,,name,high,match,276781304
+Costebelle,red,680,,COSTEBELLE,,red,,name,high,match,276781305
+La Dalle,red,308,,LA DALLE,,red,,name,high,match,276781308
+Fraises,red,863,skiroute,FRAISES,,red,,name,high,match,276781309 1410912963
+Sestriere,green,1277,,SESTRIERE,,green,,name,high,match,276781335 1411015732 1411015733
+Honore Bonnet,red,3015,,HONORE BONNET BAS,,red,,fuzzy,high,match,276781336
+3 Eveches,black,1319,skiroute,3 EVECHES,,black,,name,high,match,330679008
+Agneaux,red,1944,,AGNEAUX,,red,,name,high,match,330679009 330679011
+Alpages,blue,1269,,ALPAGES,,blue,,name,high,match,330679014
+Arnica,red,1100,,ARNICA,,red,,name,high,match,330679015 1422746076
+Bleuets,blue,755,,BLEUETS,,blue,,name,high,match,330679016
+Chamois,red,1327,,CHAMOIS,,red,,name,high,match,330679017
+Chardons,blue,504,,CHARDONS,,blue,,name,high,match,330679018
+Chemin Agneliers,red,1772,,CHEMIN AGNELIERS,,red,,name,high,match,330679019 551044549 1418762389 1418768981
+Chemin des Plaines,blue,452,,CHEMIN DES PLAINES,,blue,,name,high,match,330679023
+Coucous,blue,675,,COUCOUS,,blue,,name,high,match,330679024
+Fouines,red,555,skiroute,FOUINES,,red,,name,high,match,330679026 1414997149
+Gentianes,green,382,,GENTIANES,,green,,name,high,match,330679027 330679028 1315072070
+Genepy,black,1434,skiroute,GENEPY,,black,,name,high,match,330679030
+Jonquilles,red,350,,JONQUILLES,,red,,name,high,match,330679031
+Lievre Blanc,blue,347,,LIEVRE BLANC,,blue,,name,high,match,330679032
+Myrtilles,blue,653,,MYRTILLES,,blue,,name,high,match,330679033
+Perdrix,red,1614,,PERDRIX,,red,,name,high,match,330679034
+Quartiers,red,2585,,QUARTIERS,,red,,name,high,match,330679035
+Renard,blue,1725,,RENARD,,blue,,name,high,match,330679036
+Roche Aux Fees,blue,1478,,ROCHE AUX FEES,,blue,,name,high,match,330679037
+Serge Gousseault,red,1355,,SERGE GOUSSEAULT,,red,,name,high,match,330679039
+Seolane,green,765,,SEOLANE,,green,,name,high,match,330679044
+Trans Amazonienne,blue,502,,TRANS AMAZONIENNE,,blue,,name,high,match,330679045
+Tetras,red,680,,TETRAS,,red,,name,high,match,330679046
+Digitale,blue,1072,skiroute,DIGITALE,,blue,,name,high,match,330679804 1423108615
+Lagopedes,red,462,,LAGOPEDES,,red,,name,high,match,330679805
+Serre de l'Homme,red,1403,,SERRE DE L'HOMME bas,,red,,fuzzy,high,match,377903221
+Marmottes Bas.,blue,1708,,MARMOTTES BAS.,,blue,,name,high,match,377903222 547677188
+Crocus,green,359,,CROCUS,,green,,name,high,match,508244716
+Edelweiss,red,318,,EDELWEISS,,red,,name,high,match,547677183
+Ecureuils,red,742,,ECUREUILS,,red,,name,high,match,547677184
+Quartz,blue,1623,,QUARTZ,,blue,,name,high,match,547677191
+Loups Bas,red,467,,LOUPS Bas,,red,,name,high,match,547693909
+Lac,red,1427,,LAC,,red,,name,high,match,547693911 1491106113
+Bretelle,red,1113,,BRETELLE,,red,,name,high,match,547693912
+Liaison Costebelle,blue,358,,LIAISON COSTEBELLE,,blue,,name,high,match,547693916
+Fau,red,1223,,FAU,,red,,name,high,match,547693920
+Garcine,blue,1163,,GARCINE,,blue,,name,high,match,547693921
+Clots,blue,870,,CLOTS,,blue,,name,high,match,547693922
+Peguieou,blue,1988,,PEGUIEOU,,blue,,name,high,match,547693923
+Espace Debutants Clos du Serre,green,89,,ESPACE DEBUTANTS CLOS DU SERRE,,green,,name,high,match,547693924 547693925 1410910545
+Grande Rouge,red,1565,,GRANDE ROUGE,,red,,name,high,match,551033655
+Cabane du Berger,blue,1724,,CABANE DU BERGER bas,,blue,,fuzzy,high,match,551034476 1411018067
+Seolane,black,1915,skiroute,SEOLANE,,black,,name,high,match,551043365 1446398804 1551009704
+La Directe,red,430,,LA DIRECTE,,red,,name,high,match,551043366
+Eterlou,blue,650,,ETERLOU,,blue,,name,high,match,551048838 1497171521
+Buse,black,1180,skiroute,BUSE,,black,,name,high,match,593148435
+Le Col,blue,797,,LE COL,,blue,,name,high,match,1136003690
+Coqs,blue,499,skiroute,COQS,,blue,,name,high,match,1136003691 1423108895
+Foret,blue,1468,,FORET,,blue,,name,high,match,1219750982
+Bosse a Jugy,red,444,,BOSSE A JUGY,,red,,name,high,match,1360977312
+Le Captage,blue,248,,LE CAPTAGE,,blue,,name,high,match,1410898796
+Le Y Espace Debutant,green,303,,LE Y ESPACE DEBUTANT,,green,,name,high,match,1410900579
+Liaison Peguieou,blue,970,,LIAISON PEGUIEOU,,blue,,name,high,match,1410908863
+Chemin Inferieur,blue,220,,CHEMIN INFERIEUR,,blue,,name,high,match,1411009359
+Chemin Superieur,blue,440,,CHEMIN SUPERIEUR,,blue,,name,high,match,1411011284
+Bergers,blue,272,,BERGERS,,blue,,name,high,match,1411011285
+Paravalanche,black,609,,PARAVALANCHE,,black,,name,high,match,1411011685
+Loups,red,553,,LOUPS,,red,,name,high,match,1411015738
+La Noire,black,844,,LA NOIRE,,black,,name,high,match,1411015740 1551009703
+Bleue Sestriere-Skiline,blue,150,,BLEUE SESTRIERE-SKILINE,,blue,,name,high,match,1411015741
+Bois,red,1092,,BOIS,,red,,name,high,match,1411018069
+Roller Coaster,blue,1592,,ROLLER COASTER,,blue,,name,high,match,1411978866
+L'Astuce,blue,830,,L'ASTUCE,,blue,,name,high,match,1411979137
+Choucas,blue,200,,CHOUCAS,,blue,,name,high,match,1418096958
+Seregnier,red,2545,,SEREGNIER,,red,,name,high,match,1482586678
+,,,,CABANE DU BERGER haut,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,MARMOTTES HAUT,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,SERRE DE L'HOMME haut,,red,,base name,high,"official part, covered by one OSM run",
+,,,,HONORE BONNET HAUT,,red,,base name,high,"official part, covered by one OSM run",
+,,,,MARMOTTES MILIEU,,blue,,,high,"official, missing in our data",
+,,,,DOME-COMBE,,red,,,high,"official, missing in our data",
+,,,,BELIERE A Gauche,,green,,,high,"official, missing in our data",
+,,,,BELIERE B Droite,,green,,,high,"official, missing in our data",
+,,,,ESPACE DEBUTANT BABY COSTEBELLE,,green,,,high,"official, missing in our data",
+,,,,ESPACE DEBUTANTS DES PETITS LOUPS,,green,,,high,"official, missing in our data",
+,,,,BERGERIES HAUT,,blue,,,high,"official, missing in our data",
+,,,,CHEMIN SESTRIERE P TITS LOUPS,,blue,,,high,"official, missing in our data",
+,,,,HONORE BONNET MILIEU,,red,,,high,"official, missing in our data",
+,,,,STADE C.PASCAL,,red,,,high,"official, missing in our data",
+,,,,VERDON,,green,,,high,"official, missing in our data",
+,,,,BIDIBULLE,,red,,,high,"official, missing in our data",

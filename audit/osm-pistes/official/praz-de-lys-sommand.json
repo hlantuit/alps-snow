@@ -1,0 +1,34 @@
+{
+ "domain": "praz-de-lys-sommand",
+ "checked": "partial",
+ "why_not_full": "km published, no run count or colour split found",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://espacedeslys.com/fr",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://espacedeslys.com/fr/plan-des-pistes",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 72,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Praz de Lys + Sommand)",
+  "source": "https://espacedeslys.com/fr",
+  "note": "'72 Km de pistes de ski alpin'"
+ },
+ "official_counts": null,
+ "runs": [],
+ "notes": ""
+}

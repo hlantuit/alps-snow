@@ -1,0 +1,494 @@
+{
+ "domain": "la-thuile",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.lathuile.it/it/piste-impianti",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.lathuile.it/get-impianti?locale=it&sector=1&page=1&seasons=WINTER",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 156,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Espace San Bernardo (La Thuile + La Rosière, cross-border)",
+  "source": "https://www.lathuile.it/it/piste-impianti",
+  "note": "\"156 km di piste, un unico skipass internazionale\"; no figure for the Italian side alone"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "13",
+   "name": "Edelweiss",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "36",
+   "name": "Golette",
+   "colour": "blue",
+   "length_m": 860,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "4",
+   "name": "La Tour",
+   "colour": "red",
+   "length_m": 6000,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "4a",
+   "name": "Combemar",
+   "colour": "red",
+   "length_m": 650,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "6",
+   "name": "La Nouva",
+   "colour": "red",
+   "length_m": 6400,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "6",
+   "name": "La Nouva Bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "36a",
+   "name": "Variante San Carlo",
+   "colour": "red",
+   "length_m": 170,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "2",
+   "name": "Diretta",
+   "colour": "black",
+   "length_m": 2900,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "3",
+   "name": "Franco Berthod",
+   "colour": "black",
+   "length_m": 3800,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "3",
+   "name": "Tre Media",
+   "colour": "black",
+   "length_m": null,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "3",
+   "name": "Tre Bassa",
+   "colour": "black",
+   "length_m": null,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "5",
+   "name": "Muret",
+   "colour": "black",
+   "length_m": 5100,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "35",
+   "name": "Le Teste",
+   "colour": "black",
+   "length_m": 380,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "37",
+   "name": "Maison Blanche",
+   "colour": "black",
+   "length_m": 430,
+   "sector": "La Thuile - Les Suches",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "11",
+   "name": "Boulevard",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "12",
+   "name": "Piloni",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "14",
+   "name": "Terres Noires",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "15",
+   "name": "Chalet",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "16",
+   "name": "Standard",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "20",
+   "name": "Promenade Alta",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "20",
+   "name": "Promenade Bassa",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "9",
+   "name": "Chaz Dura",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "10",
+   "name": "Gran Testa",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "9a",
+   "name": "Chaz Dura Alta",
+   "colour": "black",
+   "length_m": 250,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "9b",
+   "name": "Petit Lac",
+   "colour": "freeride",
+   "length_m": 350,
+   "sector": "Les Suches - Chaz Dura",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "19",
+   "name": "Fourclaz",
+   "colour": "blue",
+   "length_m": 990,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "19b",
+   "name": "Variante Belvedere",
+   "colour": "blue",
+   "length_m": 680,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "26",
+   "name": "Liaison Alta",
+   "colour": "blue",
+   "length_m": 6200,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "26",
+   "name": "Liaison Bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "7",
+   "name": "San Bernardo Alta",
+   "colour": "red",
+   "length_m": 11000,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "7",
+   "name": "San Bernardo Bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "7a",
+   "name": "Pont Serrand",
+   "colour": "red",
+   "length_m": 585,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "7b",
+   "name": "Eaux Rousses",
+   "colour": "red",
+   "length_m": 1450,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "8",
+   "name": "Primavera",
+   "colour": "red",
+   "length_m": 7000,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "18",
+   "name": "Ponteilles Alta",
+   "colour": "red",
+   "length_m": 4500,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "19a",
+   "name": "Fourclaz Bassa",
+   "colour": "red",
+   "length_m": 100,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "22",
+   "name": "Longet",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "23",
+   "name": "Touriasse Alta",
+   "colour": "black",
+   "length_m": 1300,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "23",
+   "name": "Touriasse Bassa",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "25",
+   "name": "Belvedere Alta",
+   "colour": "black",
+   "length_m": 2400,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "25",
+   "name": "Belvedere Bassa",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Belvedere - Piccolo San Bernardo",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "24",
+   "name": "Canalino",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "17",
+   "name": "Cerellaz",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "18",
+   "name": "Ponteilles Bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "24a",
+   "name": "Collet",
+   "colour": "red",
+   "length_m": 1430,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "28",
+   "name": "Raccordo",
+   "colour": "red",
+   "length_m": 900,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "30",
+   "name": "Leysé",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "31",
+   "name": "Torrent",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "32",
+   "name": "Pousaz",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "34",
+   "name": "Argillien",
+   "colour": "red",
+   "length_m": 250,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  },
+  {
+   "ref": "33",
+   "name": "Maisonnettes",
+   "colour": "black",
+   "length_m": 850,
+   "sector": "Argillien - Arnouvaz",
+   "conf": "high",
+   "source": "https://www.lathuile.it/get-impianti?locale=it&seasons=WINTER&page=1&sector=1|2|3|4"
+  }
+ ],
+ "notes": "Run tables loaded by the page from /get-impianti for the four La Thuile sectors (La Rosière sectors 19-21 and ski-touring sectors 16/29 left out). Colour from the site's own colour code (Facile #0000ff, Media #ff0000, Difficile #000000). Runs split into Alta/Bassa or Media/Bassa parts are listed separately; the length given on the first part (\"Alta\", or the unsuffixed name) is for the whole run and the other parts have none (e.g. 7 San Bernardo Alta 11000 m covers Alta + Bassa; 3 Franco Berthod 3800 m with Tre Media / Tre Bassa). 9b Petit Lac is \"Area sci fuori pista\" -> freeride. Left out: Super Slope (fun area), Beginner Park (snowpark), Parcours Frontalier (ski touring)."
+}

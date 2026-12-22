@@ -1,0 +1,312 @@
+{
+ "domain": "la-norma",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.la-norma.ski/meteo-et-etat-des-pistes/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.la-norma.ski/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 65,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "La Norma only",
+  "source": "https://www.la-norma.ski/",
+  "note": "\"65 km de pistes\", \"27 pistes\", \"8 pistes vertes\""
+ },
+ "official_counts": {
+  "green": 8,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://www.la-norma.ski/plan-des-pistes/"
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Grange 1",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Blanchons",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Retour des Granges",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Ste Anne",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Grange 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Myrtilles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Mélèzes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Piniers",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "L'Arlette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Le Clot",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Cerfs",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Chalets",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Arcosses",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Repose",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "La Combe",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Route de la Repose",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Gentianes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Marmottes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Adrénaline",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Carrelet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "La Forêt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Le Pracara",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Le Stade",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Le Tétras",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Crêtes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Les Perdrix",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Norma 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Norma 2",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Mélezet",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Avenières",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Pra Pied de pistes",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Fontaine aux oiseaux",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pra Pied de pistes",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  },
+  {
+   "ref": null,
+   "name": "Stade Fontaine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pra Pied de pistes",
+   "conf": "high",
+   "source": "https://www.la-norma.ski/meteo-et-etat-des-pistes/"
+  }
+ ],
+ "notes": "From the Digisnow live status widget. Left out: Fun Zone and Snowpark, Espace Luge. Widget lists 30 runs vs 27 stated."
+}

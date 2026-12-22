@@ -1,0 +1,53 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Alisier,green,478,,,,,,,,not on official source,31053927
+Fardolat,green,345,,,,,,,,not on official source,31053928
+Morticot,blue,1334,,,,,,,,not on official source,31054701 331209856 331209857
+Marmottes,blue,815,,Marmottes,,blue,,name,high,match,31054704 92217870
+Quoi,red,1405,,La Quoi,,red,,name,high,match,31056598
+Scialet,red,985,,Scialet,,red,,name,high,match,92217865 331209858
+Piste des anémones,red,197,,,,,,,,not on official source,92217868
+Scialet,red,278,,Scialet,,red,,name,high,match,92217869
+Anémones,red,1090,,,,,,,,not on official source,92217871 92217876
+Route de la Molière,green,40,,Route de la Molière,,green,,name,high,match,92217872
+Route de la Molière,green,175,,Route de la Molière,,green,,name,high,match,92217874
+Blanchot,red,558,,Blanchot,,red,,name,high,match,211245823
+Chamois,red,1648,,Chamois bas,,red,,fuzzy,high,match,211245824
+Chevreuil,blue,875,,Chevreuil,,blue,,name,high,match,211245825
+Crocus,green,199,,,,,,,,not on official source,211245827
+Gélinote,red,793,,Gélinotte,,red,,fuzzy,high,match,211245829
+Gélinote,blue,1054,,Gélinotte,,blue,,fuzzy,high,match,211245830
+L'Écureuil,blue,542,,Ecureuil,,blue,,name,high,match,211245831
+Marmottes,blue,870,,Marmottes,,blue,,name,high,match,211245834
+Narcisse,green,194,,,,,,,,not on official source,211245835
+Petits Loups,green,1730,,Les petits Loups Bas,,green,,fuzzy,high,match,211245837 1310922424 1310922425
+Anémones,red,152,,,,,,,,not on official source,331209849
+Anémones,red,120,,,,,,,,not on official source,331209850
+Bordercross,black,720,,,,,,,,not on official source,331209854
+Chevreuils,black,1284,,Chevreuil,,black,,fuzzy,high,match,331209855 1214817641
+Tunnel,green,479,,,,,,,,not on official source,331209859
+Chatelans,red,422,,,,,,,,not on official source,1484403249
+,,,,Les petits Loups Haut,,green,,base name,high,"official part, covered by one OSM run",
+,,,,Marmottes,,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Chamois haut,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Espace Débutant - Alisier,,green,,,high,"official, missing in our data",
+,,,,Espace Débutant - Baby,,green,,,high,"official, missing in our data",
+,,,,Espace Débutant - Fardolat,,green,,,high,"official, missing in our data",
+,,,,Espace Débutant - Jardin enfants ESF,,green,,,high,"official, missing in our data",
+,,,,Espace Débutant - Route Molière depuis GB 2,,green,,,high,"official, missing in our data",
+,,,,Espace Débutant - Tunnel,,green,,,high,"official, missing in our data",
+,,,,Marmottons,,blue,,,high,"official, missing in our data",
+,,,,Morticot depuis TK Crêtes,,blue,,,high,"official, missing in our data",
+,,,,Morticot depuis TK Mortier,,blue,,,high,"official, missing in our data",
+,,,,Stade,,blue,,,high,"official, missing in our data",
+,,,,Anémone depuis TK Crêtes,,red,,,high,"official, missing in our data",
+,,,,Anémone depuis TS La Quoi,,red,,,high,"official, missing in our data",
+,,,,Chatelans depuis la Quoi,,red,,,high,"official, missing in our data",
+,,,,Chevreuil accès intermédiaire,,black,,,high,"official, missing in our data",
+,,,,Ecole écureuil,,green,,,high,"official, missing in our data",
+,,,,Ecole petit chatelard,,green,,,high,"official, missing in our data",
+,,,,Espace Débutant - Crocus,,green,,,high,"official, missing in our data",
+,,,,Espace Débutant - Gentiane,,green,,,high,"official, missing in our data",
+,,,,Espace Débutant - Narcisses,,green,,,high,"official, missing in our data",
+,,,,Jardin enfants ESF,,green,,,high,"official, missing in our data",
+,,,,Ours,,red,,,high,"official, missing in our data",
+,,,,Itinéraire du Cerf,,skiroute,,,high,"official, missing in our data",

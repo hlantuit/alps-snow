@@ -1,0 +1,529 @@
+{
+ "domain": "flumserberg",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=web-wi",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.flumserberg.ch/en/Experience-winter/Flumserberg-ski-resort/Skiing-snowboarding",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 65,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.flumserberg.ch/en/Experience-winter/Flumserberg-ski-resort/Skiing-snowboarding",
+  "note": "\"65 km of slopes\"; infosnow report also says \"58 from 65 km open\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "61",
+   "name": "Übungsland Prodalp",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "42",
+   "name": "Breitmantelpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "43",
+   "name": "Zigerfurgglenpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "40",
+   "name": "Sächserpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "41",
+   "name": "Vorderleistpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "21",
+   "name": "Grueb-Seebenpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "09",
+   "name": "Chuewegpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "25",
+   "name": "Stellitälipiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "23a",
+   "name": "Geissrückenpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "20",
+   "name": "Talabfahrt Tannenboden-Chrüzpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "26",
+   "name": "Waldpiste-Chrüz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "22",
+   "name": "Seebenpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "23",
+   "name": "Stellipiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "13",
+   "name": "Tannenbodenpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "12",
+   "name": "Sennenstubepiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "15",
+   "name": "Madilspiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "03",
+   "name": "Talabfahrt Tannenheim-Rennpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "01a",
+   "name": "Talabfahrt Tannenheim-Cafrida",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "06",
+   "name": "Twärchammgratpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "38",
+   "name": "Fuchsnipiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "39",
+   "name": "Plattispiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "32",
+   "name": "Cuncelspiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "30",
+   "name": "Panüölpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "20",
+   "name": "Obersässpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "04a",
+   "name": "Twärchamm Verbindungspiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "05",
+   "name": "C-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "04",
+   "name": "Edypiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "08",
+   "name": "Untere Nordabfahrtpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "07",
+   "name": "Twärchammpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "14",
+   "name": "Schwammkopfpisten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "01",
+   "name": "Spigapiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "02",
+   "name": "Prodkamm-Prodalppiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "62",
+   "name": "Übungsland Tannenboden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "51",
+   "name": "HäxäWäldli",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi",
+   "note": "adventure/fun slope for children (yellow icon)"
+  },
+  {
+   "ref": "07a",
+   "name": "Verbindungspiste Twärchamm-Stelli",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "01b",
+   "name": "Prodalp-Schnabel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "24a",
+   "name": "Galgnipiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "21a",
+   "name": "Umfahrung Grueb",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "04b",
+   "name": "Verbindung Chrüzböden",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "20c",
+   "name": "Arvetal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "20a",
+   "name": "Kanonenleitung",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "40a",
+   "name": "Sächserpiste-Grueb",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "02a",
+   "name": "Verbindung",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "27",
+   "name": "Chalchofenpiste",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "50",
+   "name": "Talabfahrt Oberterzen-Terzaabfahrt",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "10",
+   "name": "Mittenwaldpisten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "11",
+   "name": "Haldenpiste",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "low",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi",
+   "note": "icon = yellow route, drawn line mostly blue"
+  },
+  {
+   "ref": "03a",
+   "name": "Tannenheimhangpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "03b",
+   "name": "Verbindungspiste Mittenwald",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "20b",
+   "name": "Arvetal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "24",
+   "name": "Luggäpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "07b",
+   "name": "Bösplangpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "43a",
+   "name": "Verbindungspiste Zigerfurgglen-Panüöl",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  },
+  {
+   "ref": "22a",
+   "name": "Rennpiste Seeben",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Flumserberg",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=37&tab=map-wi"
+  }
+ ],
+ "notes": "Infosnow (APG) interactive map: each piste object has a number, name and difficulty icon (13 blue, 14 red, 15 black, 16 yellow route). No per-run lengths. Ref 20 used twice (Obersässpiste and Talabfahrt Tannenboden - Chrüzpiste) as on the source."
+}

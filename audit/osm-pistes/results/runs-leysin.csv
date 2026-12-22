@@ -1,0 +1,37 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+,blue,715,,,,,,,,unnamed in OSM,30281860 404548825 404548827
+,blue,3642,abandoned,,,,,,,unnamed in OSM (abandoned in OSM),30286609 30286617 30286619 30324177 47092196 48740061 48740062 48740064 48740066 48740069 48740074 48740079 48740093 48740095 48740097 48740098 48740100 48740101 63407947 63407951 63407958 63407960 63407962 63407965 63407967 63407968 71433102 98297860 98297884 98328693 124785295 331897570 331897572 399935286 783115036 783115037 810605373 912969675 912969677 1457073588 1468514594
+,red,675,,,,,,,,unnamed in OSM,47092472
+,red,645,,,,,,,,unnamed in OSM,48740065
+,red,463,,,,,,,,unnamed in OSM,48740067 55797000
+,red,473,,,,,,,,unnamed in OSM,48740082
+,black,445,,,,,,,,unnamed in OSM,48740086
+,red,539,,,,,,,,unnamed in OSM,48740089 1080790165 1080790166 1080790167
+,red,1284,,,,,,,,unnamed in OSM,48740102 912969678 912969679
+,black,460,,,,,,,,unnamed in OSM,98297871
+,red,170,,,,,,,,unnamed in OSM,98297878
+,red,415,,,,,,,,unnamed in OSM,98297905
+,black,630,,,,,,,,unnamed in OSM,399935285
+,blue,188,,,,,,,,unnamed in OSM,404548826
+Route du Fer,blue,675,,Le Fer,14,blue,,name,high,match,1468514596 1516891431
+,,,,Bleue Leysin,1,blue,,,high,"official, missing in our data",
+,,,,Noire Leysin,2,black,,,high,"official, missing in our data",
+,,,,Rouge Leysin,3,red,,,high,"official, missing in our data",
+,,,,Rouge LTA,,red,,,high,"official, missing in our data",
+,,,,Rouge Berneuse,,red,,,high,"official, missing in our data",
+,,,,Bleue Berneuse,,blue,,,high,"official, missing in our data",
+,,,,Chaux de Mont supérieur,,black,,,high,"official, missing in our data",
+,,,,Bleue Chaux-de-Mont,,blue,,,high,"official, missing in our data",
+,,,,Bleue Mayen,10,blue,,,high,"official, missing in our data",
+,,,,Poteaux,11,blue,,,high,"official, missing in our data",
+,,,,Rte de Mayen,12,blue,,,high,"official, missing in our data",
+,,,,Brion,13,blue,,,high,"official, missing in our data",
+,,,,Choulet,15,blue,,,high,"official, missing in our data",
+,,,,Choulet-Solepraz,16,blue,,,high,"official, missing in our data",
+,,,,Solepraz,17,blue,,,high,"official, missing in our data",
+,,,,Solepraz Bouquetins,18,blue,,,high,"official, missing in our data",
+,,,,Solepraz rouge,19,red,,,high,"official, missing in our data",
+,,,,Solepraz noire,20,black,,,high,"official, missing in our data",
+,,,,Baby-lift Berneuse,,blue,,,high,"official, missing in our data",
+,,,,Télécorde Aï,,blue,,,high,"official, missing in our data",
+,,,,Vallée-Blanche,,blue,,,high,"official, missing in our data",

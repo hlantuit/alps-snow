@@ -1,0 +1,64 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Pian dei Sec,blue,2553,,Pian dei Sec,8,blue,3000.0,name,high,match,38378150 43117267 88741169 117071047 447102258 923054897 931374522 931374525 1027464979 1486859904 1540210802
+Collegamento Cb. Alleghe -Piani Pezzè,blue,280,,Collegamento cab. Alleghe - Piani Pezzè,,blue,350.0,fuzzy,high,match,43117218
+Duel,red,1324,,Duel,33,red,1638.0,name,high,match,43117227
+Coldai,red,1074,,Coldai,1,red,3600.0,name,high,match,43117237
+Le Ciaune,blue,1245,,Le Ciaune,22,blue,1500.0,name,high,match,43117268
+Fernazza,blue,1472,,Fernazza,12,blue,1700.0,name,high,match,43117270 923006235 923006236
+23 Fertazza,blue,260,,Fertazza,23,red,1040.0,name,high,colour differs,43117271
+Baldi,blue,677,,Baldi,9,blue,1000.0,name,high,match,43117282
+Rientro,red,3020,,Rientro,2,red,3510.0,name,high,match,43117418 844777429 931366793
+Foppe,black,1252,,Foppe,38,black,1487.0,name,high,match,49248618
+Raccordo Casot,red,730,,Raccordo Casot,47,red,511.0,name,high,match,49248797
+Palma,red,1883,,,,,,,,not on official source,49248801
+Laghetto,black,990,,Laghetto,37,black,1192.0,name,high,match,49248809
+Grava 2,red,1785,,Grava 2,46,red,1516.0,name,high,match,49248825
+Belamont 1,blue,803,,Belamont 1,10,blue,980.0,name,high,match,49249081
+Forcella Pecol 2,blue,460,,Forcella Pecol 2,26,blue,985.0,name,high,match,49249086
+21: Salere,red,2420,,Salere,21,red,3700.0,name,high,match,49249101
+Cristelin,red,1620,,Cristelin 1,39,red,900.0,fuzzy,high,match,52491235 76449322
+Forcella Alleghe,blue,744,,Forcella Alleghe,,blue,560.0,name,high,match,88741184
+Fontana Fredda,blue,935,,Fontana Fredda,27,blue,936.0,name,high,match,117078704
+Valgranda,red,1112,,Valgranda,36,red,1105.0,name,high,match,119301363
+Campo Scuola Baby,blue,188,,Campo Scuola Baby,5,blue,300.0,name,high,match,321290539 923006239 923006240
+Civetta,red,1115,,Civetta,13,red,1150.0,name,high,match,321290542
+Azzurra,blue,690,,Azzurra,14,blue,800.0,name,high,match,321290546
+Campo Scuola Mariaz,blue,350,,Campo Scuola Mariaz,18,blue,260.0,name,high,match,321290547
+Fertazza,red,755,,Fertazza,23,red,1040.0,name,high,match,321290549 677243160
+Coldai,blue,1345,,Coldai,1,red,3600.0,name,high,colour differs,321290563 923054898
+Baby - Cabinovia,blue,194,,Baby Cabinovia,,blue,250.0,name,high,match,321290565
+Nera,black,880,,Nera,6,black,1060.0,name,high,match,321290568
+Lavadoi,red,1029,,Lavadoi,7,red,1200.0,name,high,match,321290570
+Casot,blue,809,,Casot,41,blue,1177.0,name,high,match,386421383 921519302
+Campo Scuola,blue,204,,,,,,,,not on official source,474485949
+Ru de Porta,red,1448,,Ru de Porta,3,red,1745.0,name,high,match,474490558
+Belamont 2,red,819,,Belamont 2,11,red,1250.0,name,high,match,666433737
+2000,black,709,,,,,,,,not on official source,666433740
+Le Coste,red,1268,,Le Coste,42,red,1915.0,name,high,match,666433741
+Campo Scuola Campetto,blue,155,,Campo Scuola Campetto,45,blue,138.0,name,high,match,666433743
+Della Grava,blue,880,,Della Grava,43,blue,1841.0,name,high,match,666433744
+Raccordo Salere - Bait,red,463,,,,,,,,not on official source,666433745
+Cima Fertazza sx,black,347,,Cima Fertazza sx,30,black,390.0,name,high,match,666433746
+Bait,red,1923,,Bait,29,red,2457.0,name,high,match,666433747
+Valgranda,red,153,,Valgranda,36,red,1105.0,name,high,match,677243155
+Crep,red,828,,Crep,44,red,1006.0,name,high,match,677243156
+2000,blue,793,,,,,,,,not on official source,677243158
+Forcella Pecol,blue,680,,Forcella Pecol,25,blue,519.0,name,high,match,677243159
+Santa Fosca,blue,288,,,,,,,,not on official source,701710317
+23 Fertazza,red,207,,Fertazza,23,red,1040.0,name,high,match,923054901 1394499090
+Rientro,black,175,,Rientro,2,red,3510.0,name,high,colour differs,931366792
+Roa Bianca,blue,1455,,Roa Bianca,15,blue,3000.0,name,high,match,931374517 931374519 931374520 931374521
+Cornia,blue,20,,Cornia,32,blue,1287.0,name,high,match,1004690461
+Salere,red,60,,Salere,21,red,3700.0,name,high,match,1021644747
+Pelmo,blue,534,,Pelmo,16,blue,800.0,name,high,match,1037196657
+Pelmetto,blue,225,,Pelmetto,48,blue,500.0,name,high,match,1086800838
+Col Fioret,blue,430,,,,,,,,not on official source,1272730281
+40,blue,540,,,,,,,,not on official source,1441697389
+Lendina,blue,1867,,Lendina,40,blue,3744.0,name,high,match,1441697391 1441697392
+Cornia,blue,688,,Cornia,32,blue,1287.0,name,high,match,1483774499
+,,,,2000,31,red,1989.0,base name,high,"official part, covered by one OSM run",
+,,,,Cristelin 2,39,red,1400.0,base name,high,"official part, covered by one OSM run",
+,,,,Fernazza,,blue,150.0,base name,high,"official part, covered by one OSM run",
+,,,,Campo Scuola S. Fosca,28,blue,400.0,,high,"official, missing in our data",
+,,,,Raccordo Casot di Pecol-Lendina,47,red,1300.0,,high,"official, missing in our data",
+,,,,Sotto Col Fioret,24,blue,697.0,,high,"official, missing in our data",

@@ -1,0 +1,158 @@
+{
+ "domain": "malbun",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/malbun",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/malbun/data?lang=de",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.bergbahnen.li/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 23,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.bergbahnen.li/",
+  "note": "\"23 km bestens präparierte Pisten\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "Haita",
+   "colour": "blue",
+   "length_m": 4300,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Schneeflucht",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Täli",
+   "colour": "blue",
+   "length_m": 3700,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Trainingspiste",
+   "colour": "red",
+   "length_m": 1700,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Mulde",
+   "colour": "red",
+   "length_m": 650,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Büela",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Stafel",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Mulde 2",
+   "colour": "red",
+   "length_m": 650,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Turna",
+   "colour": "red",
+   "length_m": 3300,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Mittleres Egg",
+   "colour": "red",
+   "length_m": 900,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Windegga",
+   "colour": "red",
+   "length_m": 1100,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Rennpiste",
+   "colour": "black",
+   "length_m": 1500,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Hochegg",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Malbun",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/malbun/data?lang=de"
+  }
+ ],
+ "notes": "Intermaps feed of Bergbahnen Malbun; runs are unnumbered. Hochegg has no length in the feed."
+}

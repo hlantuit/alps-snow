@@ -1,0 +1,116 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Zehnerkar,blue,1878,,Zehnerkar,1a,blue,,name,high,match,23040143 31092862 997999318 1000284132
+Seekareck,red,844,,Seekareck,9a,red,,name,high,match,23040326 31243566 1000284138
+Schaidberg,blue,2030,,Schaidberg,2b,blue,,name,high,match,23055173 31422825 1355471825 1355492032
+Achenrain,blue,313,,Achenrain,13a,blue,,name,high,match,23112688 47664912 997999313 1355492034 1377889210
+Plattenkar,red,1165,,Plattenkar,3a,red,,name,high,match,23112690 23112693 31812014 473001228 997999305 997999306 998025585 1356173709 1378099017
+Plattenkar,red,615,,Plattenkar,3a,red,,name,high,match,23112691 1355471839
+Panorama,red,685,,Panorama,10a,red,,name,high,match,23112695 31279466 997999297
+Gamsleiten 2,black,495,,Gamsleiten 2,26a,black,,name,high,match,30978614 724271287
+Kehrkopf,blue,570,,Kehrkopf,7a,blue,,name,high,match,30978735 31422800
+Übungslift,blue,278,,Übungslift,19a,blue,,name,high,match,31015475
+Zehnerkar,red,1698,,Zehnerkar,1b,red,,name,high,match,31092891 31092892 31422804 31422805 31422806 47667399 1378099023 1378099024
+Kringsalm,blue,1332,,Kringsalm,21a,blue,,name,high,match,31243120 31279303 256324864 257351707 998025601 1000284140 1158007773
+Hundskogel,red,1910,,Hundskogel,4a,red,,name,high,match,31243122 31279329 31812015 47515498 431162559 997999303 998025586
+Seekarspitz,red,1880,,Seekarspitz,5a,red,,name,high,match,31243125 47514979 427775159 997999302 998025591
+Zentralbahn,red,1099,,Zentralbahn,16a,red,,name,high,match,31243557 47661490 761082811 998025599 998025600 998025603 998025604
+Zentralbahn,blue,1029,,Zentralbahn,16c,blue,,name,high,match,31243560 35082994 47693397 473001236 998025602 1355787354
+Plattenkar,black,177,,Plattenkar,3d,black,,name,high,match,31243562
+Plattenkar,blue,949,,Plattenkar,3b,blue,,name,high,match,31243563 47664915 997999311
+Panorama,black,665,,Panorama,10b,black,,name,high,match,31243564 47514982
+Seekareck,blue,865,,Seekareck,9c,blue,,name,high,match,31243565 47513652 998025594 998025595
+Schönalmbahn,red,899,,Schönalmbahn,11a,red,,name,high,match,31279463 31422811 47515497 47515499 443372687 473001238 998025587 998025588 998025589
+Kringsalm,red,563,,Kringsalm,21b,red,,name,high,match,31279465 47514980 257351708
+Grünwaldkopf,blue,1309,,Grünwaldkopf,8a,blue,,name,high,match,31279784 31279786 31279787 31422795 761082809 997999289 997999293 997999294 998025596 1000284137 1348045314 1378109273
+Sonnenlift 1,blue,1255,,Sonnenlift 1,15a,blue,,name,high,match,31279882 31422792 31422794 47661494 47693401 201578751 201578754 473001230 998025581 998025597 998025598 1018734171 1018734177 1018734178 1378109275
+Monte Flu,blue,883,,Monte Flu,6a,blue,,name,high,match,31422803 1000284133 1000284134 1000284135 1355802470 1378133843
+Sonnenlift 1,red,639,,Sonnenlift 1,15b,red,,name,high,match,31422807
+Zentralbahn,blue,590,,Zentralbahn,16c,blue,,name,high,match,31422809 47693396
+Gamsleiten 1,blue,504,,Gamsleiten 1,14a,blue,,name,high,match,31422812
+Gamsleiten 1,blue,1240,,Gamsleiten 1,14a,blue,,name,high,match,31422813 31422817 998025583
+Gamsleiten 1,red,143,,Gamsleiten 1,14b,red,,name,high,match,31422816
+Edelweissbahn,blue,1540,,Edelweissbahn,18a,blue,,name,high,match,31422818 31422819 31422820 31422823 997999314 997999315 997999316 998025584 1018734180 1378099019
+Plattenkar,black,502,,Plattenkar,3d,black,,name,high,match,31422821
+Edelweissbahn,red,645,,Edelweissbahn,18b,red,,name,high,match,31422826 47701850 1377889214
+Gamskar,blue,405,,Gamskar,20a,blue,,name,high,match,31812013
+Kehrkopf,blue,1193,,Kehrkopf,7a,blue,,name,high,match,31812038 256349210 1000284136 1355809065 1355809066 1584487425
+Schrotteralmlift,blue,359,,Schrotteralmlift,24a,blue,,name,high,match,32207327 761082805 997999290 997999291
+Panorama,blue,673,,Panorama,10c,blue,,name,high,match,47513649 47513650 47513651 47513653 47514976 47710027 997999295 997999296 998025593 1484651861 1584484295
+Hochalmbahn,red,493,,Hochalmbahn,22a,red,,name,high,match,47514978
+Sonnenlift 3,blue,372,,Sonnenlift 3,23a,blue,,name,high,match,47661492 47661493
+Schaidberg,black,639,,Schaidberg,2a,black,,name,high,match,47664910 47682164 1355471831
+Angerabfahrt,blue,957,,,,,,,,not on official source,47664925 997999304 1377889215
+Zehnerkar,blue,214,,Zehnerkar,1a,blue,,name,high,match,47667400 1356042165
+Seekareck,unknown,250,skiroute,Seekareck,9a,red,,name,high,colour differs,47693394
+Grünwaldkopf,red,1093,,Grünwaldkopf,8b,red,,name,high,match,47693402 47701060 427775653
+Geisterwald,blue,235,,,,,,,,not on official source,57739049
+Schaidberg,unknown,484,skiroute,Schaidberg,2a,black,,name,high,colour differs,57739057
+Pernerlift,blue,162,,Pernerlift,17a,blue,,name,high,match,252523885
+Monte Flu,blue,575,,Monte Flu,6a,blue,,name,high,match,256351607 1355802478
+Kehrkopf,unknown,93,no-difficulty,Kehrkopf,7a,blue,,name,high,colour differs,256351608
+Grünwaldkopf Osthang,unknown,510,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),427775654
+Sonnenlift 1,red,169,,Sonnenlift 1,15b,red,,name,high,match,443525499
+Zentralbahn,unknown,88,skiroute,Zentralbahn,16a,red,,name,high,colour differs,473001237
+Gamsleiten 2,red,480,,Gamsleiten 2,26b,red,,name,high,match,477759251
+Gamsleiten 2,black,275,,Gamsleiten 2,26a,black,,name,high,match,724271285
+Gamsleiten 2,black,224,,Gamsleiten 2,26a,black,,name,high,match,724271286
+Sonnenlift 1,unknown,233,no-difficulty,Sonnenlift 1,15a,blue,,name,high,colour differs,750429553
+Hundskogel,blue,24,,Hundskogel,4a,red,,name,high,colour differs,761082806
+Plattenkar,blue,185,,Plattenkar,3b,blue,,name,high,match,997999307
+Plattenkar,red,60,,Plattenkar,3a,red,,name,high,match,997999309
+Übungsland,blue,228,,,,,,,,not on official source,1019706619
+Zentralbahn,blue,90,,Zentralbahn,16c,blue,,name,high,match,1355787361
+Gamsleiten 1,red,220,,Gamsleiten 1,14b,red,,name,high,match,1355943064
+Panorma,blue,69,,Panorama,10c,blue,,ref,high,match,1356182029
+Gamsleiten 1,red,60,,Gamsleiten 1,14b,red,,name,high,match,1378099020
+Gamsleiten 1,red,128,,Gamsleiten 1,14b,red,,name,high,match,1378099021
+Schönalmbahn,blue,143,,Schönalmbahn,11a,red,,name,high,colour differs,1378109277
+Übungsland,blue,15,,,,,,,,not on official source,1453291488
+,,,,Zehnerkar,1c,red,,base name,high,"official part, covered by one OSM run",
+,,,,Zehnerkar,1d,red,,base name,high,"official part, covered by one OSM run",
+,,,,Zehnerkar,1e,red,,base name,high,"official part, covered by one OSM run",
+,,,,Schaidberg,2c,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Schaidberg,2d,black,,base name,high,"official part, covered by one OSM run",
+,,,,Schaidberg,2e,black,,base name,high,"official part, covered by one OSM run",
+,,,,Plattenkar,3c,red,,base name,high,"official part, covered by one OSM run",
+,,,,Plattenkar,3e,black,,base name,high,"official part, covered by one OSM run",
+,,,,Plattenkar,3f,black,,base name,high,"official part, covered by one OSM run",
+,,,,Plattenkar,3g,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Hundskogel,4b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Hundskogel,4c,black,,base name,high,"official part, covered by one OSM run",
+,,,,Hundskogel,4d,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Hundskogel,4e,red,,base name,high,"official part, covered by one OSM run",
+,,,,Seekarspitz,5b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Seekarspitz,5c,red,,base name,high,"official part, covered by one OSM run",
+,,,,Monte Flu,6b,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Kehrkopf,7b,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Kehrkopf,7c,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Kehrkopf,7d,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Grünwaldkopf,8c,red,,base name,high,"official part, covered by one OSM run",
+,,,,Grünwaldkopf,8d,red,,base name,high,"official part, covered by one OSM run",
+,,,,Grünwaldkopf,8e,red,,base name,high,"official part, covered by one OSM run",
+,,,,Seekareck,9b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Seekareck,9d,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Panorama,10d,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Schönalmbahn,11b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Schönalmbahn,11c,red,,base name,high,"official part, covered by one OSM run",
+,,,,Achenrain,13b,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Achenrain,13c,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Gamsleiten 1,14c,red,,base name,high,"official part, covered by one OSM run",
+,,,,Gamsleiten 1,14d,red,,base name,high,"official part, covered by one OSM run",
+,,,,Sonnenlift 1,15c,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Sonnenlift 1,15d,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Sonnenlift 1,15e,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Sonnenlift 1,15f,red,,base name,high,"official part, covered by one OSM run",
+,,,,Zentralbahn,16b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Zentralbahn,16d,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Zentralbahn,16e,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Zentralbahn,16f,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Edelweissbahn,18c,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Edelweissbahn,18d,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Kringsalm,21c,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Sonnenlift 3,23b,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Plattenkar,3e,red,,base name,high,"official part, covered by one OSM run",
+,,,,Angerbahn,12a,blue,,,high,"official, missing in our data",
+,,,,Kirchbühellift,25a,blue,,,high,"official, missing in our data",
+,,,,Nachtskibetrieb Donnerstag,,,,,low,"official, missing in our data",

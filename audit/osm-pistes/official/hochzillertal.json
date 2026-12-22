@@ -1,0 +1,532 @@
+{
+ "domain": "hochzillertal",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.zillertal.at/lifte",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.hochzillertal.com/skiregion/lifte-und-pisten",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 90.7,
+  "green": null,
+  "blue": 29.7,
+  "red": 41.3,
+  "black": 14.6,
+  "skiroute": 3.6,
+  "scope": "Hochzillertal-Kaltenbach only (Hochfügen not included)",
+  "source": "https://www.hochzillertal.com/skiregion/lifte-und-pisten",
+  "note": "90.7 km = 29.7 blue + 41.3 red + 14.6 black + 3.6 ski routes + 1.5 park. No official Hochfügen figure found (its domain names lead to a hotel portal); Zillertal Tourismus gives 116 km for Hochzillertal + Hochfügen + Spieljoch together."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 16,
+  "red": 16,
+  "black": 14,
+  "skiroute": 3,
+  "source": "https://www.zillertal.at/lifte (counted)"
+ },
+ "runs": [
+  {
+   "ref": "8",
+   "name": "SL Pfaffenbühel III Berg zu Tal (RacePoint)",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "8 SL Pfaffenbühel III Berg zu Tal (RacePoint)"
+  },
+  {
+   "ref": "5",
+   "name": "Umfahrung Steilhang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "5 Umfahrung Steilhang"
+  },
+  {
+   "ref": "10",
+   "name": "DSL Pfaffenbühel Berg zu Tal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "10 DSL Pfaffenbühel Berg zu Tal"
+  },
+  {
+   "ref": "9",
+   "name": "SL Lamark I + II Berg zu Tal – Anschluss Piste 13",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "9 SL Lamark I + II Berg zu Tal – Anschluss Piste 13"
+  },
+  {
+   "ref": "3",
+   "name": "6 KSB Holzalm Berg zu Tal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "3 6 KSB Holzalm Berg zu Tal"
+  },
+  {
+   "ref": "11",
+   "name": "6er Waidoffen Berg zu Tal, Anschluss an die Pisten 10, 13 und 14",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "11 6er Waidoffen Berg zu Tal, Anschluss an die Pisten 10, 13 und 14"
+  },
+  {
+   "ref": "13",
+   "name": "8er Jet Berg zu Tal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "13 8er Jet Berg zu Tal"
+  },
+  {
+   "ref": "7",
+   "name": "SL Pfaffenbühel II Berg zu Tal",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "7 SL Pfaffenbühel II Berg zu Tal"
+  },
+  {
+   "ref": "10a",
+   "name": "Projekt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "10a Projekt"
+  },
+  {
+   "ref": "1",
+   "name": "Zillertal Shuttle Berg zu Tal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "1 Zillertal Shuttle Berg zu Tal"
+  },
+  {
+   "ref": "14",
+   "name": "6er Waidoffen Tal zu SL Pfaffenbühel II Tal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "14 6er Waidoffen Tal zu SL Pfaffenbühel II Tal"
+  },
+  {
+   "ref": "11a",
+   "name": "6er Waidoffen Berg zu Tal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "11a 6er Waidoffen Berg zu Tal"
+  },
+  {
+   "ref": "6",
+   "name": "DSL Pfaffenbühel Berg zu 8er Jet Tal",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "6 DSL Pfaffenbühel Berg zu 8er Jet Tal"
+  },
+  {
+   "ref": "9a",
+   "name": "SL Lamark I + II Berg zu Tal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "9a SL Lamark I + II Berg zu Tal"
+  },
+  {
+   "ref": "2",
+   "name": "6 KSB Holzalm Berg zu Tal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "2 6 KSB Holzalm Berg zu Tal"
+  },
+  {
+   "ref": "12",
+   "name": "DSB Pfaffenbühel Berg zu 6er Waidoffen Tal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "12 DSB Pfaffenbühel Berg zu 6er Waidoffen Tal"
+  },
+  {
+   "ref": null,
+   "name": "K2 Mindbender Canyon",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "K2 Mindbender Canyon"
+  },
+  {
+   "ref": "4",
+   "name": "Obitraudi – Zillertal Shuttle Berg zu Tal",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochfügen",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "4 Obitraudi – Zillertal Shuttle Berg zu Tal"
+  },
+  {
+   "ref": "7",
+   "name": "Krössbichl zur Talstation Schnee Express",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "7 Krössbichl zur Talstation Schnee Express"
+  },
+  {
+   "ref": "3",
+   "name": "6er Neuhütten",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "3 6er Neuhütten"
+  },
+  {
+   "ref": "8",
+   "name": "Schnee Express",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "8 Schnee Express"
+  },
+  {
+   "ref": "11",
+   "name": "Panoramalift - Rennstrecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "11 Panoramalift - Rennstrecke"
+  },
+  {
+   "ref": "17",
+   "name": "Skiroute Aschau",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "17 Skiroute Aschau"
+  },
+  {
+   "ref": "2",
+   "name": "Neuhütte",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "2 Neuhütte"
+  },
+  {
+   "ref": "7",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "7"
+  },
+  {
+   "ref": "15",
+   "name": "Funnyslope",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "15 Funnyslope"
+  },
+  {
+   "ref": "9",
+   "name": "Öfelerbahn",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "9 Öfelerbahn"
+  },
+  {
+   "ref": "6",
+   "name": "Krössbichl",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "6 Krössbichl"
+  },
+  {
+   "ref": "Z",
+   "name": "Zentralstation",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Z Zentralstation"
+  },
+  {
+   "ref": "6",
+   "name": "Mizunbahn leicht",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "6 Mizunbahn leicht"
+  },
+  {
+   "ref": "6",
+   "name": "Mizunbahn schwer",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "6 Mizunbahn schwer"
+  },
+  {
+   "ref": "3",
+   "name": "Neuhüttenbahn - leicht",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "3 Neuhüttenbahn - leicht"
+  },
+  {
+   "ref": "5",
+   "name": "Zirbenlift - leicht",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "5 Zirbenlift - leicht"
+  },
+  {
+   "ref": "7",
+   "name": "Krössbichl mittel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "7 Krössbichl mittel"
+  },
+  {
+   "ref": "13",
+   "name": "Wedelexpress - Schwarz",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "13 Wedelexpress - Schwarz"
+  },
+  {
+   "ref": "13",
+   "name": "Wedelexpress - Normal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "13 Wedelexpress - Normal"
+  },
+  {
+   "ref": "4",
+   "name": "Sonnenjet über Neuhütten zur Zentralstation",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "4 Sonnenjet über Neuhütten zur Zentralstation"
+  },
+  {
+   "ref": "5",
+   "name": "Sonnenjet zur Marendalm",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "5 Sonnenjet zur Marendalm"
+  },
+  {
+   "ref": "3",
+   "name": "Stephan Eberharter Olympiaabfahrt - 6er Neuhütten",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "3 Stephan Eberharter Olympiaabfahrt - 6er Neuhütten"
+  },
+  {
+   "ref": "16",
+   "name": "Funpark",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "16 Funpark"
+  },
+  {
+   "ref": "8",
+   "name": "Schnee Express über Öfeler",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "8 Schnee Express über Öfeler"
+  },
+  {
+   "ref": "12",
+   "name": "Topjet - Schwarz",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "12 Topjet - Schwarz"
+  },
+  {
+   "ref": "14",
+   "name": "Anfängerlifte bei Marendalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "14 Anfängerlifte bei Marendalm"
+  },
+  {
+   "ref": "1",
+   "name": "Stephan Eberharter Goldpiste Mitte",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "1 Stephan Eberharter Goldpiste Mitte"
+  },
+  {
+   "ref": "10",
+   "name": "Panoramalift - Normal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "10 Panoramalift - Normal"
+  },
+  {
+   "ref": "17",
+   "name": "Talabfahrt Aschau",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "17 Talabfahrt Aschau"
+  },
+  {
+   "ref": "12",
+   "name": "Topjet - Normal",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "12 Topjet - Normal"
+  },
+  {
+   "ref": "1",
+   "name": "Stephan Eberharter Goldpiste Tal",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "1 Stephan Eberharter Goldpiste Tal"
+  },
+  {
+   "ref": "10",
+   "name": "Skiroute Schneeexpress",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Hochzillertal – Kaltenbach",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "10 Skiroute Schneeexpress"
+  }
+ ],
+ "notes": "Run list from Zillertal Tourismus live status (zillertal.at/lifte; Nuxt page data, mountain areas identified by their lifts; last update 21-22.12.2026). Difficulty easy/intermediate/difficult/skiRoute -> blue/red/black/skiroute. No lengths. Entries are status segments: the same ref may appear several times (variants or sections, sometimes with different colours); unnamed segments keep only the ref. Hochzillertal-Kaltenbach (refs 1-17, Z) and Hochfügen (refs 1-14, K2) number separately; use sector. Hochzillertal entries are lift-based segments (\"Topjet - Normal\" / \"Topjet - Schwarz\"); \"16 Funpark\" and \"15 Funnyslope\" kept as listed. \"10a Projekt\" (Hochfügen, closed) kept. Spieljoch (Fügen) excluded."
+}

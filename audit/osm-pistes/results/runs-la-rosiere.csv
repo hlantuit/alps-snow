@@ -1,0 +1,56 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Blaireau,red,1409,,Blaireau,,red,,name,high,match,23819465
+Faisan,blue,1623,,Faisan,,blue,,name,high,match,23819469
+Forêt,green,938,,Foret,,green,,name,high,match,23819638
+Libellule,green,499,,Libellule,,green,,name,high,match,23819639 1221816688 1221816689 1225520680
+Chevreuil,black,903,,Chevreuil,,black,,name,high,match,23860463
+Gelinotte,blue,2049,,Gelinotte,,blue,,name,high,match,23860467 23860667 1251060833 1430197471
+Stade de Slalom Joël Chenal,red,875,,,,,,,,not on official source,23860468
+Papillon,blue,1219,,Papillon,,blue,,name,high,match,23860666 343482621 1242489524
+Marmottons,blue,850,,Marmottons,,blue,,name,high,match,23860668
+Marmottes,red,3295,,Marmottes,,red,,name,high,match,23861039 1223734603 1235009607
+Roc Noir,red,1025,,Roc Noir,,red,,name,high,match,23862043
+Lauzes,blue,2372,,Lauzes,,blue,,name,high,match,23862263
+Chamois,red,1812,,Chamois,,red,,name,high,match,23862265
+Rouvinettes,blue,719,,Rouvinettes,,blue,,name,high,match,23862380
+Bouquetin,red,727,,Bouquetin,,red,,name,high,match,101939418 1303850981
+Fontaine Froide,red,44,,Fontaine Froide,,red,,name,high,match,151217766
+Traversette,red,1370,,Traversette,,red,,name,high,match,151615671
+Perdrix,blue,785,,Perdrix,,blue,,name,high,match,151868985 1221813386
+Ecudets,black,912,,Ecudets,,black,,name,high,match,164185191 1550310034
+Ecudets,blue,139,,Ecudets,,black,,name,high,colour differs,164185193
+Carabiniers,blue,1239,,Carabiniers,,blue,,name,high,match,242703426
+Retour Seez et Villard-Dessus,blue,2290,,,,,,,,not on official source,242705461
+Tétras,blue,2290,,Tetras,,blue,,name,high,match,243075865 257128543
+Belette,blue,1638,,Belette,,blue,,name,high,match,243075866 1250538006
+Écureuil,black,439,,Ecureuil,,black,,name,high,match,243411076 243411078
+Manessier,green,223,,Manessier,,green,,name,high,match,243533599
+Mouflon,blue,2330,,Mouflon,,blue,,name,high,match,256293617 1239776107
+Blanchot,red,1170,,Blanchot,,red,,name,high,match,256293618
+Escargot,green,1139,,Escargot,,green,,name,high,match,256303417 1225520679
+Lutins,green,205,,Lutins,,green,,name,high,match,256303419 257128548
+Fontaine Froide,red,2720,,Fontaine Froide,,red,,name,high,match,257128541 257128554
+Choucas,blue,1832,,,,,,,,not on official source,257128542 1235009606
+Gelinotte,green,32,,Gelinotte,,blue,,name,high,colour differs,257128545
+Marcassin,black,1120,skiroute,Marcassin,,black,,name,high,match,257128546
+Dahu,green,309,,Dahu,,green,,name,high,match,257128547
+Fontaine Froide bis,red,688,,Fontaine Froide,,red,,fuzzy,high,match,257128549
+Liaison,blue,1618,,,,,,,,not on official source,257135174
+Myrtilles,blue,427,,Myrtilles,,blue,,name,high,match,257244198
+Renard,blue,425,,Renard,,blue,,name,high,match,262846650
+Bouquetin,blue,370,,Bouquetin,,red,,name,high,colour differs,641952518
+La 2800,red,1428,,,,,,,,not on official source,656357041
+Galinette,red,1040,,Galinette,,red,,name,high,match,656357042
+Bouleaux,red,475,,Bouleaux,,red,,name,high,match,656357043
+Lac,red,1165,,Lac,,red,,name,high,match,656357044
+Combe,red,1945,,Combe,,red,,name,high,match,672265491
+Elan,red,845,,Elan,,red,,name,high,match,1154644015
+Freeride du Mont-Valaisan,black,1055,skiroute,,,,,,,not on official source (skiroute in OSM),1242490168
+Lauzes,blue,194,,Lauzes,,blue,,name,high,match,1250589739
+Fontaine Froide,green,12,,Fontaine Froide,,red,,name,high,colour differs,1250928663
+Fontaine Froide bis,red,300,,Fontaine Froide,,red,,fuzzy,high,match,1291534702
+Fontaine Froide,blue,204,,Fontaine Froide,,red,,name,high,colour differs,1550310033
+,,,,2800,,red,,base name,high,"official part, covered by one OSM run",
+,,,,Clarines,,green,,,high,"official, missing in our data",
+,,,,Cabri,,green,,,high,"official, missing in our data",
+,,,,Marmottes Petit-Bois,,red,,,high,"official, missing in our data",

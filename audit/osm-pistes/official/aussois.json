@@ -1,0 +1,41 @@
+{
+ "domain": "aussois",
+ "checked": "partial",
+ "why_not_full": "aussois.com is behind a bot check for scripts and its domain page would not load in the browser; no km figure found",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=aussois&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.aussois.com/info-neige-et-pistes/",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": null,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": null,
+  "note": "not found (site blocked)"
+ },
+ "official_counts": {
+  "green": 5,
+  "blue": 6,
+  "red": 7,
+  "black": 3,
+  "skiroute": null,
+  "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=aussois&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+ },
+ "runs": [],
+ "notes": "Counts are from the Lumiplan bulletin run list (21 alpine runs); boardercross left out."
+}

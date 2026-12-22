@@ -1,0 +1,36 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+12 (stillgelegt),red,2209,skiroute,,,,,,,not on official source (skiroute in OSM),48768737
+8b,blue,607,,AG 2 - Dorf,8b,blue,1000,ref,high,match,49023747
+11,red,860,,Schönisei,11,red,,ref,high,match,462788335
+11c,blue,998,,Schönisei,11c,blue,1000,ref,high,match,462788336
+10,blue,2880,,Grossmutter,10,blue,3700,ref,high,match,462788337 1546489549
+3,black,3228,,Talabfahrt Rothorn,3,black,4000,ref,high,match,524992755 784508729
+7,red,529,,,,,,,,not on official source,784508743
+6,red,1389,,Talabfahrt Rossweid,6,red,2000,ref,high,match,784508749
+6c,red,670,,,,,,,,not on official source,1202973478
+6b,red,639,,,,,,,,not on official source,1202973479
+21,red,330,,Steinetli - Rossweid,21,red,500,ref,high,match,1202973480
+11b,red,823,,,,,,,,not on official source,1546489550
+12b (stillgelegt),red,1222,skiroute,,,,,,,not on official source (skiroute in OSM),1546489551
+(stillgelegt),red,220,skiroute,,,,,,,not on official source (skiroute in OSM),1546489552
+(stillgelegt),blue,113,skiroute,,,,,,,not on official source (skiroute in OSM),1546491282
+(stillgelegt),red,505,skiroute,,,,,,,not on official source (skiroute in OSM),1546491283
+(stillgelegt),blue,1967,skiroute,,,,,,,not on official source (skiroute in OSM),1546491284 1546491285
+,,,,Steinetli - Platz (Schwandhoger),19,blue,1500,,high,"official, missing in our data",
+,,,,Verbindung Sörenberg Platz,,red,1500,,high,"official, missing in our data",
+,,,,Dorfpiste,9,red,2000,,high,"official, missing in our data",
+,,,,Verbindung Rothorn,,blue,3000,,high,"official, missing in our data",
+,,,,Hinterschwarzenegg - Steinetli (altes Trassee),4,blue,2000,,high,"official, missing in our data",
+,,,,Sonnenpiste Eisee,1,red,3000,,high,"official, missing in our data",
+,,,,Hinterschwarzenegg - Steinetli,4b,blue,2000,,high,"official, missing in our data",
+,,,,Hinterschwarzenegg - Steinetli (Fluepiste),5,red,1500,,high,"official, missing in our data",
+,,,,Steinetli - Schwarzenegg,20,blue,1400,,high,"official, missing in our data",
+,,,,Hundsknubel - Schwarzenegg,,red,1300,,high,"official, missing in our data",
+,,,,Eisee,2,red,3000,,high,"official, missing in our data",
+,,,,Rossweid - Steinetli,22,blue,500,,high,"official, missing in our data",
+,,,,Schwarzenegg - AG 2,8,blue,2500,,high,"official, missing in our data",
+,,,,Schwand - Platz,18,red,1200,,high,"official, missing in our data",
+,,,,Hundsknubel,,black,1200,,high,"official, missing in our data",
+,,,,Variante Wald,3,,1200,,low,"official, missing in our data",
+,,,,Schwand - Dorf,6c,,1000,,low,"official, missing in our data",
+,,,,Hüsili,7,,500,,low,"official, missing in our data",

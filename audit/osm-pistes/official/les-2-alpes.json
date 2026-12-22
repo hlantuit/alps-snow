@@ -1,0 +1,41 @@
+{
+ "domain": "les-2-alpes",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.les2alpes.com/hiver/skier-aux-2-alpes/domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.les2alpes.com/hiver/skier-aux-2-alpes/domaine-skiable/secteurs-et-pistes/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 220,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.les2alpes.com/hiver/skier-aux-2-alpes/domaine-skiable/",
+  "note": "\"220 Km de pistes, soit 420 Ha\""
+ },
+ "official_counts": {
+  "green": 16,
+  "blue": 45,
+  "red": 20,
+  "black": 10,
+  "skiroute": null,
+  "source": "https://www.les2alpes.com/hiver/skier-aux-2-alpes/domaine-skiable/"
+ },
+ "runs": [],
+ "notes": "Domaine-skiable page: 91 pistes (10 black, 20 red, 45 blue, 16 green). The secteurs-et-pistes page says 96 pistes (18 green, 47 blue, 17 red, 14 black): the resort is inconsistent."
+}

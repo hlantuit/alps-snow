@@ -1,0 +1,39 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Route du Seuil,blue,1508,,Seuil,,red,,name,high,colour differs,102851334 907704350 1016572245 1419476940
+Challe,blue,1185,,Challe,,blue,,name,high,match,102959579
+Seuil,red,575,,Seuil,,red,,name,high,match,102959583
+Jeu,blue,4250,,Jeu,,blue,,name,high,match,121082405 226711588 243628381 346467028 889060121 891203953 979834772 979834773 1001325797 1016394424 1016520679 1016520681
+Souches,black,1059,,Souches,,black,,name,high,match,222122519 979834794 979834795 1343420574
+Charmasson,blue,898,,Charmasson,,blue,,name,high,match,222122520 1419476945
+Gentiane,blue,455,,Gentiane,,blue,,name,high,match,222175552 252887808
+Chardon Bleu,blue,399,,Chardon Bleu,,blue,,name,high,match,222175554
+Pigniers,green,320,,Pigniers,,green,,name,high,match,222175558
+Col,blue,1345,,Col,,blue,,name,high,match,222183695
+Crête,red,904,,Crête,,red,,name,high,match,222183698
+Corniche,black,1104,skiroute,Corniche,,black,,name,high,match,222284986 1551197894
+Combe,blue,2595,,Combe,,blue,,name,high,match,222284987
+Pas du Roc,red,880,,Pas du Roc,,red,,name,high,match,222284989
+Punta Bagna,black,1673,skiroute,Punta Bagna,,black,,name,high,match,222284991 1551197893
+Piste du Lavoir,blue,1792,,,,,,,,not on official source,243630325 519625091 519625092 979834793 1016403979 1016403980
+Piste du Lavoir,blue,627,,,,,,,,not on official source,243630328 313571774 781289543 841502643 891203950 1016539235
+Argentier,red,569,,Argentier,,red,,name,high,match,252887783
+Dolce Vita,blue,874,,Dolce Vita,,blue,,name,high,match,252887784
+Modanaise,red,815,,Modanaise,,red,,name,high,match,252887785 252887786
+Lac,red,1564,,Lac,,red,,name,high,match,252887788
+Arrondaz,red,520,,Arrondaz,,red,,name,high,match,252887791 252887811
+Stade de slalom,red,1025,,,,,,,,not on official source,252887824
+Chalets,green,319,,Chalets,,green,,name,high,match,253458861
+Rue du Cheval Blanc,blue,378,,,,,,,,not on official source,313571776 891203949
+Bovenières,red,2093,,Bovenières,,red,,name,high,match,907725891 907725895 907725896 979834779 1016591655
+Jeu,blue,185,,Jeu,,blue,,name,high,match,1016539233 1016539234
+Escargot,blue,25,,Escargot,,blue,,name,high,match,1016542433
+Jeu,blue,313,,Jeu,,blue,,name,high,match,1016542435
+Arolles,blue,1614,,Arolles,,blue,,name,high,match,1016591654
+Fontaine Froide,red,838,,Fontaine Froide,,red,,name,high,match,1343101069
+Génépi,black,364,,Génépi,,black,,name,high,match,1343101071
+Chôme,blue,310,,Chôme,,blue,,name,high,match,1343101072
+Plateau,green,70,,Plateau 1,,green,,fuzzy,high,match,1343101075 1485739197
+,,,,Plateau 2,,green,,base name,high,"official part, covered by one OSM run",
+,,,,Bettets,,blue,,,high,"official, missing in our data",
+,,,,Lagopède,,red,,,high,"official, missing in our data",
+,,,,Stade du Col,,red,,,high,"official, missing in our data",

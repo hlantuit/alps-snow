@@ -1,0 +1,377 @@
+{
+ "domain": "grossarl-dorfgastein",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/grossarltal",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 70,
+  "green": null,
+  "blue": 29,
+  "red": 37,
+  "black": 2,
+  "skiroute": null,
+  "scope": "whole Grossarltal-Dorfgastein ski link",
+  "source": "https://www.skiamade.com/de/skigebiete/grossarltal",
+  "note": "rund 70 Pistenkilometer: 29 km leicht, 37 km mittel, 2 km schwer (remainder presumably ski routes, not stated)"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Skiweg",
+   "colour": "blue",
+   "length_m": 4200,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": null,
+   "name": "Fischbacherwiese",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D1",
+   "name": "Fulseck - Gipfelexpress",
+   "colour": "red",
+   "length_m": 2700,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D1c",
+   "name": "Mittelstation-Wengerhochalmbahn",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "1a",
+   "name": "Skiweg",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D1d",
+   "name": "Wengerhochalmbahn - Talstation",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "3",
+   "name": "Familien",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D2",
+   "name": "Grabnerabfahrt",
+   "colour": "blue",
+   "length_m": 2600,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "3a",
+   "name": "Familien",
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D2a",
+   "name": "Schuhflickerpiste",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D3a",
+   "name": "Fulseck",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "3b",
+   "name": "Familien",
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "4",
+   "name": "Finstergrube",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D4",
+   "name": "Gletscherabfahrt",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "5",
+   "name": "RSL Hochbrand",
+   "colour": "red",
+   "length_m": 2100,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D5",
+   "name": "Gruberwald",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "6",
+   "name": "RSL Harbach",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D7a",
+   "name": "Familienabfahrt Kristall",
+   "colour": "blue",
+   "length_m": 2450,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "6a",
+   "name": "Hedegg",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D7b",
+   "name": "Familienabfahrt Brandalm",
+   "colour": "blue",
+   "length_m": 2600,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D7c",
+   "name": "Familienabfahrt Mühlwinkel",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "8",
+   "name": "Sennleiten 1+2",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D11",
+   "name": "Gratabfahrt",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D12",
+   "name": "Gastis Schneepark",
+   "colour": "blue",
+   "length_m": 450,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "2",
+   "name": "Standard",
+   "colour": "red",
+   "length_m": 900,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D3d",
+   "name": "Kühhageralm",
+   "colour": "red",
+   "length_m": 2300,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "4a",
+   "name": "Ortsabfahrt und Panoramabahn",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "5a",
+   "name": "RSL Rodelberg",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D6",
+   "name": "FIS Wengeralm",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "7",
+   "name": "Lärchenhang",
+   "colour": "black",
+   "length_m": 800,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D8",
+   "name": "Familienabfahrt Gruberwaldweg",
+   "colour": "blue",
+   "length_m": 2700,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "9",
+   "name": "RSL Kreuzkogel",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D9",
+   "name": "Buckelpiste",
+   "colour": "black",
+   "length_m": 600,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D10",
+   "name": "Heumoospiste",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "10",
+   "name": "Himmelreich",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "11",
+   "name": "Roslehenalm",
+   "colour": "red",
+   "length_m": 3600,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "12",
+   "name": "Skiroute Kreuzkogel",
+   "colour": "skiroute",
+   "length_m": 900,
+   "sector": "Großarl",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  },
+  {
+   "ref": "D13",
+   "name": "Adrenalien",
+   "colour": "black",
+   "length_m": 300,
+   "sector": "Dorfgastein",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/grossarltal/grossarl/anlagen?facility-switch=slopes&area=803"
+  }
+ ],
+ "notes": "Run table from Ski amade live facilities page (area 803 Grossarltal-Dorfgastein; area 798 seen from the Gastein side lists the same 40 runs). No sector per run given (Grossarl and Dorfgastein share numbering 1-13 in places: refs can repeat). Left out: Kinderareal Funslope; WISBI; Snowpark Großarltal. Sector inferred from ref prefix: D* = Dorfgastein, plain numbers = Grossarl (unnumbered Fischbacherwiese left null)."
+}

@@ -1,0 +1,76 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Route des Grillesses,blue,1525,,La Route des Grillesses,10,blue,,name,high,match,27671322 71847055 559890548
+La Combe,red,1115,,La Combe,24,red,,name,high,match,28830097 1026604147 1027653154 1027653162 1235839792 1235839794 1235839795
+Les Pâtres,blue,1200,,Les Pâtres,7,blue,,name,high,match,28830541 49324012 1027487686
+Les Grillesses bleu,red,145,,Les Grillesses bleu,8,blue,,name,high,colour differs,28830801
+Les Masques supérieur,black,953,,Les Masques supérieur,41,black,,name,high,match,29434969 1235839790
+La Chaux,red,1463,,,,,,,,not on official source,49324001 821901117 1028107898
+Bochonesses,blue,744,,,,,,,,not on official source,49324005 395866359 1028107935
+Gouelet des Pâtres,red,453,,Le goulet des Pâtres,25,red,,fuzzy,high,match,49324007 1027700511
+Goulet des Pâtres,red,525,,Le goulet des Pâtres,25,red,,name,high,match,49324008 1026770842 1235839799
+Grillesses bleu,blue,160,,Les Grillesses bleu,8,blue,,name,high,match,49324013
+Les Rousses,red,2423,,Les Rousses,32,red,,name,high,match,49324016 51191980 126724587 1026823031 1026823033 1026823034 1027700551 1027700552 1027700555 1027700557 1027700558 1027700561 1459517532
+Combe d'Hérémence,red,945,,La combe d'Hérémence,31,red,,name,high,match,49324018 1028107921 1136435783
+Liaison télécabine,blue,485,,La Liaison télécabine,11,blue,,name,high,match,49363516
+Les Luys,red,1075,,Les Luys,22,red,,name,high,match,51066548 1026770844 1130916198 1235839798
+Les Rousses,red,49,,Les Rousses,32,red,,name,high,match,51066553
+Route des Génisses,red,545,,La route des Génisses,28,red,,name,high,match,51191961
+Les Grillesses rouge,red,755,,Les Grillesse rouge,26,red,,fuzzy,high,match,51191964
+La Cuvette,blue,163,,La Forestière,3,blue,,ref,high,match,51191971 51191973 559895233 559895239 1027640254 1027640255
+Le Luché,red,668,,Le Luché,27,red,,name,high,match,51191979 1027700559
+Chemin de Probon,black,207,,,,,,,,not on official source,234351432
+Route de la Combe de Duez,blue,1033,,La Route des Grillesses,10,blue,,ref,high,match,395871131 1027700526
+Village,blue,278,,,,,,,,not on official source,554077358 559891144 1028107925 1028107926 1028107934
+Tapis Magic Village,blue,80,,,,,,,,not on official source,559891143
+La Cuvette,blue,155,,La Forestière,3,blue,,ref,high,match,559892464
+Turin Noire,black,270,,,,,,,,not on official source,559892465
+Cuvette,blue,125,,La Forestière,3,blue,,ref,high,match,559895235
+Les Grillesses rouge,red,353,,Les Grillesse rouge,26,red,,fuzzy,high,match,559895967
+Les Grillesses bleu,blue,669,,Les Grillesses bleu,8,blue,,name,high,match,559899131 1027653156 1027700537 1027700539 1235839796
+Grillesses bleu,blue,242,,Les Grillesses bleu,8,blue,,name,high,match,596632467 1027700517
+Les Grillesses rouge,red,258,,Les Grillesse rouge,26,red,,fuzzy,high,match,821901114
+Les Grillesse rouge,red,350,,Les Grillesse rouge,26,red,,name,high,match,821901116
+Audey,black,660,,La Audey,44,black,,name,high,match,821901118 1027700522
+Les Masques inférieur,black,1700,,Les Masques inférieur,42,black,,name,high,match,821901119
+Route des Grillesses,blue,208,,La Route des Grillesses,10,blue,,name,high,match,931311042
+Route des Grillesses,red,9,,La Route des Grillesses,10,blue,,name,high,colour differs,931311043 1027700515
+Route des Foués,blue,254,,,,,,,,not on official source,1026770843
+Col de la Chaux rouge,red,485,,,,,,,,not on official source,1026770853
+Les Chardons,black,680,,Les Chardons,45,black,,name,high,match,1026823036
+Grillesses bleu,blue,192,,Les Grillesses bleu,8,blue,,name,high,match,1026837189
+Route des Foués,blue,83,,,,,,,,not on official source,1026837191 1393583505
+La Cuvette Blue,blue,34,,La Forestière,3,blue,,ref,high,match,1027640257
+Les Luys,blue,100,,Les Luys,22,red,,name,high,colour differs,1027700514
+Les Grillesses bleu,blue,90,,Les Grillesses bleu,8,blue,,name,high,match,1027700521
+Les Grillesses bleu,blue,285,,Les Grillesses bleu,8,blue,,name,high,match,1027700523
+Route de la Combe de Duez,blue,233,,,,,,,,not on official source,1027700529
+Chemin Bisse de Sion,blue,77,,,,,,,,not on official source,1027700531
+Les Rousses,red,88,,Les Rousses,32,red,,name,high,match,1027700543
+La Chaux,black,540,,,,,,,,not on official source,1028107899
+Les Grillesses bleu,blue,520,,Les Grillesses bleu,8,blue,,name,high,match,1028107905 1028107912 1028107914
+Les Grillesses bleu,blue,154,,Les Grillesses bleu,8,blue,,name,high,match,1028107908
+Les Grillesses belu,blue,104,,La Route des Grillesses,10,blue,,ref,high,match,1028107913
+Chemin d'Audey d'en Haut,blue,123,,,,,,,,not on official source,1028107915
+Col de la Chaux noire,black,283,,,,,,,,not on official source,1028107920
+Les Masques,red,104,,,,,,,,not on official source,1028107933
+Les Masques supérieur,unknown,133,no-difficulty,Les Masques supérieur,41,black,,name,high,colour differs,1130588557
+La Chaux,red,264,,,,,,,,not on official source,1136432700
+La Cuvette,blue,244,,La Forestière,3,blue,,ref,high,match,1235839791
+Turin Rouge,red,432,,,,,,,,not on official source,1235839793
+,,,,La Turin,21,red,,,low,"official, missing in our data",
+,,,,Le Tapis du Village,1,blue,,,high,"official, missing in our data",
+,,,,La route du Col,29,red,,,high,"official, missing in our data",
+,,,,La Plaque à Willy,43,black,,,high,"official, missing in our data",
+,,,,Les Ecuries de Tsalan,6,blue,,,high,"official, missing in our data",
+,,,,La Kunz,9,blue,,,high,"official, missing in our data",
+,,,,La Raphy,51,skiroute,,,high,"official, missing in our data",
+,,,,La Kunz,54,skiroute,,,high,"official, missing in our data",
+,,,,La Chaux Noire,46,black,,,high,"official, missing in our data",
+,,,,La Chaux Rouge,30,red,,,high,"official, missing in our data",
+,,,,Le Tsalan,52,skiroute,,,high,"official, missing in our data",
+,,,,Les Pralans / Les Reines,55,skiroute,,,high,"official, missing in our data",
+,,,,Les Ecluses,53,skiroute,,,high,"official, missing in our data",
+,,,,Les Marmottes,23,red,,,high,"official, missing in our data",
+,,,,La route à Pinpin,33,red,,,high,"official, missing in our data",
+,,,,La route à Firmin,34,red,,,high,"official, missing in our data",
+,,,,Le Téléski du Village,2,blue,,,high,"official, missing in our data",

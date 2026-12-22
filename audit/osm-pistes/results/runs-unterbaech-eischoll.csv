@@ -1,0 +1,75 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Brandstrasse,blue,4727,,,,,,,,not on official source,114106251 544159255 909763510 1350933165 1388553351 1453719936 1453954008
+Ginalsstrasse,blue,3683,,,,,,,,not on official source,114108690 114108701 239243484 1347564677 1347564678 1347564686 1347564687 1443903790 1443903791
+Verbindung Eischoll-Unterbäch,blue,742,,Verbindung Eischoll-Unterbäch,,blue,,name,high,match,114841624
+Verbindung Eischoll-Unterbäch,blue,534,,Verbindung Eischoll-Unterbäch,,blue,,name,high,match,114841645 1093779167
+Traverse Bergstation,blue,773,,Traverse Bergstation,T3,blue,,name,high,match,115086554 1452099474 1455214914
+Verbindung Unterbäch-Eischoll,blue,709,,Verbindung Eischoll-Unterbäch,,blue,,fuzzy,high,match,239243524
+Brandalpstrasse,blue,63,,,,,,,,not on official source,239243529
+Steinmanjni,black,575,,Steinmanjni,,black,,name,high,match,482109250 1460831942
+Seefeld-Unter Sänntum,red,2127,,Seefeld-Unter Sänntum,,red,,name,high,match,482109255 913594937 913594941 913594943
+Seewen B,blue,658,,Piste Seewen B,P6,red,,name,high,colour differs,482109256
+Unter Sänntum-Breit Stäg,blue,260,,Unter Sänntum-Breite Stäg,,blue,,fuzzy,high,match,482109259
+Senggalp,red,1714,,Piste Senggalp,P3,red,,name,high,match,482109261 913594933 1235220569 1235220570 1235220571
+Schreghang,red,665,,Piste Schreghang,P8,red,,name,high,match,482109263
+Traverse obere Strasse,blue,745,,Traverse obere Strasse,T2,blue,,name,high,match,482109265
+Dorf,red,1044,,Piste Dorf,P1,red,,name,high,match,482109266
+Ried,blue,565,,,,,,,,not on official source,576185140
+Verbindung Blatt-Ried,red,585,abandoned,,,,,,,not on official source (abandoned in OSM),576185142
+Brandegga,red,992,,Piste Brandegg,P7,black,,fuzzy,high,colour differs,586804288
+Kriz,black,408,,,,,,,,not on official source,586871648 1484489544
+Zäppfuböimji,red,599,,,,,,,,not on official source,586871652
+Grosse Stei,blue,310,,,,,,,,not on official source,586871655
+Unterrat,blue,152,,,,,,,,not on official source,586871658
+Moospletsche,blue,613,,,,,,,,not on official source,586871661
+Panorama Pischta,red,1740,,,,,,,,not on official source,586880123
+Danihang Traverse,red,444,,,,,,,,not on official source,586880127
+Bachpiste,black,1023,,,,,,,,not on official source,586897160
+Schwenni,black,565,,,,,,,,not on official source,586897161
+Danihang,black,178,,,,,,,,not on official source,586897162
+Verbindung Unterrat-Moosalp,red,608,,,,,,,,not on official source,586897163 1150148258
+Z'Niiwu,red,669,,,,,,,,not on official source,586897164
+Trainingspiste SCBB,red,669,,,,,,,,not on official source,586897165 586897166 1349525820
+Meiggerli,blue,507,,,,,,,,not on official source,586926511
+Becki-Unterbäch,red,1844,,Becki-Unterbäch,,red,,name,high,match,586930394 1015895816
+Brandalp-Unterbäch,black,834,,Brandalp-Unterbäch,,black,,name,high,match,909763509 913594946
+Brandalp-Unterbäch,blue,238,,Brandalp-Unterbäch,,blue,,name,high,match,909763511 1015895815
+Übungslift,blue,168,,,,,,,,not on official source,909763512
+Brandegg,black,1325,,Piste Brandegg,P7,black,,name,high,match,913594932
+Luchre,red,659,,Piste Luchre,P4,blue,,name,high,colour differs,913594935
+Meiggerli,blue,200,,,,,,,,not on official source,913594936
+Solihang,black,380,,Solihang,,skiroute,,name,high,"official ski route, we count a piste",913594940
+Skilifthang,black,480,,,,,,,,not on official source,913594942
+Blatt Blattmatte,red,444,abandoned,,,,,,,not on official source (abandoned in OSM),946751090
+Blatt Eitresch,blue,804,abandoned,,,,,,,not on official source (abandoned in OSM),946751091
+Kinderparadies Bodmen,blue,270,,,,,,,,not on official source,946751093
+Üssichts Pista,blue,452,,,,,,,,not on official source,946751094
+Verbindung Gross Lager-Moosbodo,blue,413,,,,,,,,not on official source,946751095
+Schwinggistall,blue,494,,,,,,,,not on official source,946751097
+Kinderparadies,blue,55,,,,,,,,not on official source,958208570 958208571
+Holzstrasse,blue,45,,,,,,,,not on official source,1015895817
+Ried,red,65,,,,,,,,not on official source,1149526827
+MoosAlbis's Kinderparadies Bodmen,blue,117,,,,,,,,not on official source,1149526829
+Arb-Chalte Bodo,black,879,,,,,,,,not on official source,1149733205
+Ober Niw Güät,blue,585,,,,,,,,not on official source,1149733206 1349525818
+Verbindung Ronalp-Moosalp,blue,663,,,,,,,,not on official source,1150148260 1150148261
+Seewen A,black,735,,Piste Seewen A,P5,red,,name,high,colour differs,1235220572
+Ronalpa,blue,1585,,,,,,,,not on official source,1349525816
+Unter Niw Güät,red,442,,,,,,,,not on official source,1349525817
+Riegetschgrabo,blue,363,,,,,,,,not on official source,1349525819
+Lüsegga,black,684,,,,,,,,not on official source,1349525821
+Unterrat schwarz,black,562,,,,,,,,not on official source,1349525822
+Tola,blue,410,,,,,,,,not on official source,1349525823
+Unterrat blau,blue,375,,,,,,,,not on official source,1349525824
+Unterrat blau,blue,137,,,,,,,,not on official source,1349525825
+Piste Ramon Zernhäusern,black,265,,,,,,,,not on official source,1349525826
+Biel,blue,1393,,Piste Biel,P2,red,,name,high,colour differs,1349529918 1461293310 1461293311 1489152790
+Brandalp-Unterbäch,blue,238,,Brandalp-Unterbäch,,blue,,name,high,match,1353503685
+Brandalp-Unterbäch,blue,748,,Brandalp-Unterbäch,,blue,,name,high,match,1353503686
+,,,,Traverse untere Strasse,T1,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Piste Dorf,P1,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Übungslift & Kinderparadies,,blue,,,high,"official, missing in our data",
+,,,,Rückfahrtstrasse Breite Stäg-Brandalp,,blue,,,high,"official, missing in our data",
+,,,,Skilifthang Ober Sänntum,,black,,,high,"official, missing in our data",
+,,,,Rückfahrtpiste Meiggerli,,blue,,,high,"official, missing in our data",
+,,,,Eischoll-Unterbäch,P9,blue,,,high,"official, missing in our data",

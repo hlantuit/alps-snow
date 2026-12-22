@@ -1,0 +1,30 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+,red,2818,,Kammerkör,3,red,,ref,high,match,30730279 30730695 30730698 30730699 30730701 47330723 51739245 51739246 51739247 54568305 54568306 559425391 1354281103 1354281108 1354281966 1359076494
+,blue,4334,,Kammerkör,5,blue,,ref,high,match,30730288 30730291 47330720 47330721 47330722 47330725 47330726 51739242 51739248 54568301 54568307 54568308 54568309 73902073 424811629 499407362 554844628 559425394 559425396 759899174 759899175 759899177 759899178 832022451 832022453 832022454 1066221221 1354281105 1354281106 1354281109 1359076495
+,red,308,,,,,,,,unnamed in OSM,30730688 559425442
+Scheiblberg,blue,988,,Scheibelberg,19,blue,,ref,high,match,47330724
+Zigeunerberg,blue,857,,Kurvenlift,20,blue,,ref,high,match,47330728
+Skiweg,blue,1495,,Skiweg Schwarzlofer,18,blue,,ref,high,match,51739243 832022456 832022457 832022458 1389082287
+Scheiblberg,red,380,,Scheibelberg,19,blue,,fuzzy,high,colour differs,51739244
+Roßalmabfahrt,blue,1555,,Roßalm,17,blue,,ref,high,match,51739251 1066221218 1066221219 1066221220 1139533724
+,red,894,,Stallenabfahrt,2,red,,ref,high,match,54568303
+Talabfahrt,blue,30,,,,,,,,not on official source,204798505
+Nordhang-Abfahrt,black,745,,Nordhang,8,black,,name,high,match,444711819 1354283537
+,red,819,,,,,,,,unnamed in OSM,554844627 1354281104
+,black,537,,Rennstrecke,13,black,,ref,high,match,554844629 1354281102
+Skiabfahrt nach Seegatterl Parkplatz,red,78,skiroute,,,,,,,not on official source (skiroute in OSM),671103354
+,red,929,,Grünboden,10,red,,ref,high,match,1354281107 1354284074
+,blue,378,,Roßalm,17,blue,,ref,high,match,1354281110
+,,,,Skiroute Nordhang,8,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Parkplatz,1,blue,,,high,"official, missing in our data",
+,,,,Kammerkör,4,blue,,,high,"official, missing in our data",
+,,,,Lärchenabfahrt,6,red,,,high,"official, missing in our data",
+,,,,Südhang,7,red,,,high,"official, missing in our data",
+,,,,Steinberg,9,red,,,high,"official, missing in our data",
+,,,,Steinberg Abfahrt,9A,red,,,high,"official, missing in our data",
+,,,,Alte Rennstrecke,11,red,,,high,"official, missing in our data",
+,,,,Möseralm,12,blue,,,high,"official, missing in our data",
+,,,,Schwarzlofer,14,blue,,,high,"official, missing in our data",
+,,,,Jägerhäusl,15,blue,,,high,"official, missing in our data",
+,,,,Hausergraben,16,blue,,,high,"official, missing in our data",
+,,,,Skiroute Seegatterl,21,skiroute,,,high,"official, missing in our data",

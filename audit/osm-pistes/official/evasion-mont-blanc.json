@@ -1,0 +1,28 @@
+{
+ "domain": "evasion-mont-blanc",
+ "checked": "partial",
+ "why_not_full": "only the domain km found on the official site; no run count or colour split published there",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.evasionmontblanc.com/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 400,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.evasionmontblanc.com/",
+  "note": "'400KM de pistes face au Mont Blanc'"
+ },
+ "official_counts": null,
+ "runs": [],
+ "notes": ""
+}

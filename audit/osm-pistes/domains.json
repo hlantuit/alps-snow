@@ -1,0 +1,3114 @@
+[
+ {
+  "id": "la-clusaz",
+  "name": "La Clusaz",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Beauregard",
+   "Crêt du Loup – L'Aiguille",
+   "Balme",
+   "L'Étale",
+   "Manigod – Croix-Fry",
+   "Manigod – Merdassier"
+  ],
+  "site": "https://www.laclusaz.com/ski/plan-des-pistes",
+  "bbox": {
+   "s": 45.84,
+   "w": 6.35,
+   "n": 45.99,
+   "e": 6.54
+  },
+  "ourKm": 75.6,
+  "ourRuns": 65
+ },
+ {
+  "id": "les-sybelles",
+  "name": "Les Sybelles",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Le Corbier",
+   "La Toussuire",
+   "Les Bottières",
+   "Saint-Jean-d'Arves",
+   "Saint-Sorlin-d'Arves",
+   "Saint-Colomban-des-Villards"
+  ],
+  "site": "https://www.sybelles.ski/skier-aux-sybelles/plan-des-pistes/",
+  "bbox": {
+   "s": 45.15,
+   "w": 6.12,
+   "n": 45.33,
+   "e": 6.36
+  },
+  "ourKm": 132.1,
+  "ourRuns": 125
+ },
+ {
+  "id": "les-3-vallees",
+  "name": "Les 3 Vallées",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Courchevel",
+   "La Tania",
+   "Méribel",
+   "Méribel-Mottaret",
+   "Saint-Martin-de-Belleville",
+   "Les Menuires",
+   "Val Thorens",
+   "Orelle"
+  ],
+  "site": "https://www.les3vallees.com/",
+  "bbox": {
+   "s": 45.2,
+   "w": 6.47,
+   "n": 45.46,
+   "e": 6.7
+  },
+  "ourKm": 391.3,
+  "ourRuns": 283
+ },
+ {
+  "id": "portes-du-soleil",
+  "name": "Les Portes du Soleil",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Avoriaz",
+   "Les Lindarets",
+   "Morzine – Le Pléney",
+   "Morzine – Nyon",
+   "Les Gets",
+   "Châtel – Super-Châtel",
+   "Châtel – Linga"
+  ],
+  "site": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/",
+  "bbox": {
+   "s": 46.13,
+   "w": 6.62,
+   "n": 46.29,
+   "e": 6.88
+  },
+  "ourKm": 209.1,
+  "ourRuns": 219
+ },
+ {
+  "id": "grand-massif",
+  "name": "Le Grand Massif",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Flaine",
+   "Les Carroz",
+   "Morillon",
+   "Samoëns"
+  ],
+  "site": "https://www.grand-massif.com/plan-des-pistes/",
+  "bbox": {
+   "s": 45.97,
+   "w": 6.6,
+   "n": 46.1,
+   "e": 6.76
+  },
+  "ourKm": 157.7,
+  "ourRuns": 145
+ },
+ {
+  "id": "evasion-mont-blanc",
+  "name": "Évasion Mont-Blanc",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Megève – Rochebrune",
+   "Megève – Côte 2000",
+   "Megève – Mont d'Arbois",
+   "Saint-Gervais – Le Bettex",
+   "Saint-Nicolas-de-Véroce",
+   "Combloux",
+   "Megève – Le Jaillet",
+   "La Giettaz"
+  ],
+  "site": "https://www.evasionmontblanc.com/",
+  "bbox": {
+   "s": 45.8,
+   "w": 6.51,
+   "n": 45.93,
+   "e": 6.75
+  },
+  "ourKm": 165.6,
+  "ourRuns": 136
+ },
+ {
+  "id": "vallee-de-chamonix",
+  "name": "Vallée de Chamonix",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Brévent",
+   "La Flégère",
+   "Chamonix (Planards, Savoy)",
+   "Grands Montets",
+   "Le Tour – Balme",
+   "Vallorcine",
+   "Les Houches"
+  ],
+  "site": "https://www.montblancnaturalresort.com/fr",
+  "bbox": {
+   "s": 45.86,
+   "w": 6.72,
+   "n": 46.05,
+   "e": 6.99
+  },
+  "ourKm": 122.9,
+  "ourRuns": 139
+ },
+ {
+  "id": "le-grand-bornand",
+  "name": "Le Grand-Bornand",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Village – Le Rosay",
+   "Le Chinaillon – Mont Lachat",
+   "Le Maroly – Les Annes"
+  ],
+  "site": "https://lumiplay.link/interactive-map/le-grand-bornand/fr",
+  "bbox": {
+   "s": 45.935,
+   "w": 6.41,
+   "n": 45.995,
+   "e": 6.56
+  },
+  "ourKm": 49.6,
+  "ourRuns": 43
+ },
+ {
+  "id": "les-contamines",
+  "name": "Les Contamines-Montjoie",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Le Lay – La Gorge – L’Étape",
+   "Le Signal – Les Tierces",
+   "Col du Joly – La Ruelle"
+  ],
+  "site": "https://www.lescontamines.net/ouverture.html",
+  "bbox": {
+   "s": 45.765,
+   "w": 6.635,
+   "n": 45.825,
+   "e": 6.745
+  },
+  "ourKm": 61.3,
+  "ourRuns": 49
+ },
+ {
+  "id": "praz-de-lys-sommand",
+  "name": "Praz de Lys – Sommand",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Praz de Lys",
+   "Sommand"
+  ],
+  "site": "https://espacedeslys.com/fr/plan-des-pistes",
+  "bbox": {
+   "s": 46.12,
+   "w": 6.52,
+   "n": 46.175,
+   "e": 6.615
+  },
+  "ourKm": 38,
+  "ourRuns": 45
+ },
+ {
+  "id": "paradiski",
+  "name": "Paradiski",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Montalbert",
+   "Plagne Centre",
+   "Plagne Bellecôte",
+   "Champagny-en-Vanoise",
+   "Montchavin-Les Coches",
+   "Peisey-Vallandry",
+   "Arc 1600",
+   "Arc 1800",
+   "Arc 1950 – Arc 2000",
+   "Villaroger"
+  ],
+  "site": "https://www.la-plagne.com/decouvrir-la-plagne/domaine-skiable/plan-des-pistes",
+  "bbox": {
+   "s": 45.45,
+   "w": 6.62,
+   "n": 45.625,
+   "e": 6.89
+  },
+  "ourKm": 266,
+  "ourRuns": 193
+ },
+ {
+  "id": "espace-killy",
+  "name": "Tignes – Val d'Isère",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Tignes les Brévières",
+   "Tignes le Lac",
+   "Val Claret – Grande Motte",
+   "La Daille",
+   "Bellevarde",
+   "Solaise",
+   "Le Fornet – Pisaillas"
+  ],
+  "site": "https://www.valdisere.com/val-disere-en-hiver/ski-et-glisse/plan-des-pistes/",
+  "bbox": {
+   "s": 45.4,
+   "w": 6.86,
+   "n": 45.525,
+   "e": 7.08
+  },
+  "ourKm": 158.2,
+  "ourRuns": 140
+ },
+ {
+  "id": "la-rosiere",
+  "name": "La Rosière",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "La Rosière",
+   "Les Eucherts",
+   "Le Fort – Traversette"
+  ],
+  "site": "https://www.larosiere.net/plan-des-pistes/",
+  "bbox": {
+   "s": 45.6,
+   "w": 6.81,
+   "n": 45.675,
+   "e": 6.91
+  },
+  "ourKm": 54.7,
+  "ourRuns": 51
+ },
+ {
+  "id": "sainte-foy-tarentaise",
+  "name": "Sainte-Foy Tarentaise",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Sainte-Foy"
+  ],
+  "site": "https://www.saintefoy-tarentaise.com/a-faire/activites-hiver/ski-et-snowboard/plan-des-pistes/",
+  "bbox": {
+   "s": 45.55,
+   "w": 6.87,
+   "n": 45.61,
+   "e": 6.96
+  },
+  "ourKm": 24.7,
+  "ourRuns": 24
+ },
+ {
+  "id": "espace-diamant",
+  "name": "Espace Diamant",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Les Saisies",
+   "Hauteluce",
+   "Crest-Voland",
+   "Notre-Dame-de-Bellecombe",
+   "Praz-sur-Arly"
+  ],
+  "site": "https://www.espacediamant.com/#pistes",
+  "bbox": {
+   "s": 45.72,
+   "w": 6.46,
+   "n": 45.84,
+   "e": 6.65
+  },
+  "ourKm": 137.8,
+  "ourRuns": 129
+ },
+ {
+  "id": "areches-beaufort",
+  "name": "Arêches-Beaufort",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Arêches – Grand Mont",
+   "Le Planay – Les Combettes"
+  ],
+  "site": "https://lumiplay.link/interactive-map/Areches-Beaufort/fr",
+  "bbox": {
+   "s": 45.63,
+   "w": 6.51,
+   "n": 45.695,
+   "e": 6.59
+  },
+  "ourKm": 36.4,
+  "ourRuns": 36
+ },
+ {
+  "id": "grand-domaine",
+  "name": "Le Grand Domaine",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Valmorel",
+   "Doucy-Combelouvière",
+   "Saint-François-Longchamp"
+  ],
+  "site": "https://skipass.valmorel.com/fr/plan-des-pistes",
+  "bbox": {
+   "s": 45.37,
+   "w": 6.3,
+   "n": 45.52,
+   "e": 6.47
+  },
+  "ourKm": 93.4,
+  "ourRuns": 78
+ },
+ {
+  "id": "val-cenis",
+  "name": "Val Cenis",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Lanslebourg",
+   "Lanslevillard",
+   "Termignon"
+  ],
+  "site": "https://www.valcenis.com/info-neige-et-pistes-alpin/",
+  "bbox": {
+   "s": 45.22,
+   "w": 6.78,
+   "n": 45.32,
+   "e": 6.98
+  },
+  "ourKm": 79.9,
+  "ourRuns": 72
+ },
+ {
+  "id": "galibier-thabor",
+  "name": "Galibier-Thabor",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Valloire – La Sétaz",
+   "Valloire – Crey du Quart",
+   "Valmeinier 1800",
+   "Valmeinier 1500"
+  ],
+  "site": "https://www.valmeinier.com/brochure/plan-des-pistes/",
+  "bbox": {
+   "s": 45.12,
+   "w": 6.39,
+   "n": 45.2,
+   "e": 6.55
+  },
+  "ourKm": 120.1,
+  "ourRuns": 96
+ },
+ {
+  "id": "valfrejus",
+  "name": "Valfréjus",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Valfréjus"
+  ],
+  "site": "https://www.valfrejus.ski/meteo-etat-des-pistes/",
+  "bbox": {
+   "s": 45.13,
+   "w": 6.62,
+   "n": 45.19,
+   "e": 6.7
+  },
+  "ourKm": 33.4,
+  "ourRuns": 34
+ },
+ {
+  "id": "la-norma",
+  "name": "La Norma",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "La Norma"
+  ],
+  "site": "https://www.la-norma.ski/meteo-et-etat-des-pistes/",
+  "bbox": {
+   "s": 45.17,
+   "w": 6.685,
+   "n": 45.21,
+   "e": 6.745
+  },
+  "ourKm": 28.3,
+  "ourRuns": 33
+ },
+ {
+  "id": "aussois",
+  "name": "Aussois",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Aussois"
+  ],
+  "site": "https://www.aussois.com/info-neige-et-pistes/",
+  "bbox": {
+   "s": 45.22,
+   "w": 6.71,
+   "n": 45.28,
+   "e": 6.775
+  },
+  "ourKm": 19.9,
+  "ourRuns": 18
+ },
+ {
+  "id": "les-karellis",
+  "name": "Les Karellis",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Les Karellis",
+   "Albanne"
+  ],
+  "site": "https://www.karellis.com/plan-des-pistes/",
+  "bbox": {
+   "s": 45.19,
+   "w": 6.37,
+   "n": 45.24,
+   "e": 6.43
+  },
+  "ourKm": 38,
+  "ourRuns": 28
+ },
+ {
+  "id": "grand-domaine-alpe-d-huez",
+  "name": "Alpe d'Huez Grand Domaine",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "L'Alpe d'Huez",
+   "Vaujany",
+   "Oz-en-Oisans",
+   "Auris-en-Oisans",
+   "Villard-Reculas"
+  ],
+  "site": "https://www.alpedhuez.com/fr/plan-des-pistes",
+  "bbox": {
+   "s": 45.03,
+   "w": 6.01,
+   "n": 45.175,
+   "e": 6.15
+  },
+  "ourKm": 130,
+  "ourRuns": 99
+ },
+ {
+  "id": "les-2-alpes",
+  "name": "Les 2 Alpes",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Pied Moutet",
+   "Vallée Blanche – Mont-de-Lans",
+   "Le Diable – La Toura",
+   "Glacier",
+   "Venosc"
+  ],
+  "site": "https://www.les2alpes.com/hiver/skier-aux-2-alpes/domaine-skiable/secteurs-et-pistes/",
+  "bbox": {
+   "s": 44.955,
+   "w": 6.08,
+   "n": 45.045,
+   "e": 6.26
+  },
+  "ourKm": 88.1,
+  "ourRuns": 83
+ },
+ {
+  "id": "les-7-laux",
+  "name": "Les 7 Laux",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Prapoutel",
+   "Pipay",
+   "Le Pleynet"
+  ],
+  "site": "https://www.les7laux.com/hiver/ski-alpin-nordique-autres-glisses/ski/plan-des-pistes/",
+  "bbox": {
+   "s": 45.215,
+   "w": 5.96,
+   "n": 45.3,
+   "e": 6.11
+  },
+  "ourKm": 28.4,
+  "ourRuns": 27
+ },
+ {
+  "id": "chamrousse",
+  "name": "Chamrousse",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Chamrousse 1650 – Recoin",
+   "Chamrousse 1750 – Roche Béranger"
+  ],
+  "site": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html",
+  "bbox": {
+   "s": 45.09,
+   "w": 5.85,
+   "n": 45.15,
+   "e": 5.94
+  },
+  "ourKm": 43,
+  "ourRuns": 56
+ },
+ {
+  "id": "villard-de-lans-correncon",
+  "name": "Villard-de-Lans – Corrençon",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Villard-de-Lans",
+   "Corrençon-en-Vercors"
+  ],
+  "site": "https://www.villarddelans-correnconenvercors.com/activites/ski-et-activites-de-neige/ski-alpin/",
+  "bbox": {
+   "s": 44.985,
+   "w": 5.49,
+   "n": 45.085,
+   "e": 5.62
+  },
+  "ourKm": 56.7,
+  "ourRuns": 49
+ },
+ {
+  "id": "autrans-meaudre",
+  "name": "Autrans-Méaudre",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Autrans – La Sure",
+   "Méaudre – Le Chatelard"
+  ],
+  "site": "https://www.vercors-experience.com/ski-autrans-meaudre-alpin-la-sure-le-chatelard.html",
+  "bbox": {
+   "s": 45.1,
+   "w": 5.46,
+   "n": 45.25,
+   "e": 5.615
+  },
+  "ourKm": 18.8,
+  "ourRuns": 27
+ },
+ {
+  "id": "alpe-du-grand-serre",
+  "name": "L’Alpe du Grand Serre",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "L’Alpe du Grand Serre"
+  ],
+  "site": "https://www.alpedugrandserre.info/",
+  "bbox": {
+   "s": 44.981,
+   "w": 5.818,
+   "n": 45.037,
+   "e": 5.874
+  },
+  "ourKm": 33.4,
+  "ourRuns": 34
+ },
+ {
+  "id": "serre-chevalier",
+  "name": "Serre Chevalier",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Briançon",
+   "Chantemerle",
+   "Villeneuve",
+   "Le Monêtier-les-Bains"
+  ],
+  "site": "https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif",
+  "bbox": {
+   "s": 44.87,
+   "w": 6.46,
+   "n": 45,
+   "e": 6.66
+  },
+  "ourKm": 136,
+  "ourRuns": 118
+ },
+ {
+  "id": "montgenevre",
+  "name": "Montgenèvre",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Le Chalvet",
+   "Les Gondrans"
+  ],
+  "site": "https://montgenevre.com/hiver/ski/plan-des-pistes",
+  "bbox": {
+   "s": 44.88,
+   "w": 6.68,
+   "n": 44.975,
+   "e": 6.76
+  },
+  "ourKm": 50.8,
+  "ourRuns": 53
+ },
+ {
+  "id": "puy-saint-vincent",
+  "name": "Puy-Saint-Vincent",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Puy-Saint-Vincent 1600",
+   "Puy-Saint-Vincent 1400"
+  ],
+  "site": "https://lumiplay.link/interactive-map/Puy-Saint-Vincent/fr",
+  "bbox": {
+   "s": 44.79,
+   "w": 6.43,
+   "n": 44.84,
+   "e": 6.52
+  },
+  "ourKm": 27.6,
+  "ourRuns": 27
+ },
+ {
+  "id": "la-foret-blanche",
+  "name": "La Forêt Blanche",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Vars",
+   "Vars Sainte-Marie",
+   "Risoul"
+  ],
+  "site": "https://risoul.labellemontagne.com/fr/ouverture-des-pistes/",
+  "bbox": {
+   "s": 44.55,
+   "w": 6.59,
+   "n": 44.64,
+   "e": 6.72
+  },
+  "ourKm": 97.4,
+  "ourRuns": 84
+ },
+ {
+  "id": "les-orres",
+  "name": "Les Orres",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Les Orres 1650",
+   "Les Orres 1800"
+  ],
+  "site": "https://www.lesorres.com/infos-pratiques/plans-des-pistes-et-de-la-station",
+  "bbox": {
+   "s": 44.455,
+   "w": 6.52,
+   "n": 44.515,
+   "e": 6.6
+  },
+  "ourKm": 48.4,
+  "ourRuns": 50
+ },
+ {
+  "id": "orcieres-merlette",
+  "name": "Orcières Merlette",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Merlette",
+   "Le Drouvet",
+   "Rocherousse – Estaris"
+  ],
+  "site": "https://www.orcieres.com/activites/hiver/ski/domaine-skiable/plan-des-pistes/",
+  "bbox": {
+   "s": 44.685,
+   "w": 6.28,
+   "n": 44.75,
+   "e": 6.37
+  },
+  "ourKm": 45.7,
+  "ourRuns": 48
+ },
+ {
+  "id": "superdevoluy",
+  "name": "SuperDévoluy",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "SuperDévoluy",
+   "La Joue du Loup"
+  ],
+  "site": "https://www.ledevoluy.com/hiver/ski-et-glisse/le-plan-des-pistes/",
+  "bbox": {
+   "s": 44.625,
+   "w": 5.86,
+   "n": 44.7,
+   "e": 5.96
+  },
+  "ourKm": 57.6,
+  "ourRuns": 50
+ },
+ {
+  "id": "espace-lumiere",
+  "name": "Espace Lumière",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Pra Loup",
+   "Val d’Allos La Foux"
+  ],
+  "site": "https://www.praloup.com/carte-interactive/",
+  "bbox": {
+   "s": 44.27,
+   "w": 6.51,
+   "n": 44.385,
+   "e": 6.63
+  },
+  "ourKm": 83.4,
+  "ourRuns": 83
+ },
+ {
+  "id": "le-sauze",
+  "name": "Le Sauze",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Le Sauze 1400",
+   "Super Sauze"
+  ],
+  "site": "https://www.sauze.com/decouvrez/domaine-skiable/",
+  "bbox": {
+   "s": 44.325,
+   "w": 6.665,
+   "n": 44.385,
+   "e": 6.745
+  },
+  "ourKm": 31.7,
+  "ourRuns": 30
+ },
+ {
+  "id": "isola-2000",
+  "name": "Isola 2000",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Lombarde",
+   "Pélevos",
+   "Saint-Sauveur"
+  ],
+  "site": "https://isola2000.com/domaine-skiable/",
+  "bbox": {
+   "s": 44.15,
+   "w": 7.1,
+   "n": 44.215,
+   "e": 7.2
+  },
+  "ourKm": 47.1,
+  "ourRuns": 45
+ },
+ {
+  "id": "auron",
+  "name": "Auron",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Las Donnas",
+   "Sauma Longue",
+   "Demandols",
+   "Lieuson"
+  ],
+  "site": "https://hiver.auron.com/domaine-skiable/",
+  "bbox": {
+   "s": 44.18,
+   "w": 6.84,
+   "n": 44.27,
+   "e": 6.97
+  },
+  "ourKm": 56.1,
+  "ourRuns": 43
+ },
+ {
+  "id": "valberg",
+  "name": "Valberg",
+  "country": "FR",
+  "lumiplan": true,
+  "sectors": [
+   "Valberg",
+   "Beuil-Les Launes"
+  ],
+  "site": "https://lumiplay.link/interactive-map/valberg/fr",
+  "bbox": {
+   "s": 44.04,
+   "w": 6.9,
+   "n": 44.11,
+   "e": 7
+  },
+  "ourKm": 44.9,
+  "ourRuns": 51
+ },
+ {
+  "id": "montclar",
+  "name": "Saint-Jean-Montclar",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Saint-Jean-Montclar"
+  ],
+  "site": "https://www.montclar.com/",
+  "bbox": {
+   "s": 44.383,
+   "w": 6.336,
+   "n": 44.419,
+   "e": 6.418
+  },
+  "ourKm": 21.7,
+  "ourRuns": 25
+ },
+ {
+  "id": "le-seignus",
+  "name": "Le Seignus",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Le Seignus"
+  ],
+  "site": "https://www.valdallos.com/",
+  "bbox": {
+   "s": 44.208,
+   "w": 6.581,
+   "n": 44.25,
+   "e": 6.637
+  },
+  "ourKm": 21.7,
+  "ourRuns": 19
+ },
+ {
+  "id": "hirmentaz",
+  "name": "Hirmentaz – Les Habères",
+  "country": "FR",
+  "lumiplan": false,
+  "sectors": [
+   "Bellevaux-Hirmentaz",
+   "Les Habères"
+  ],
+  "site": "https://hirmentaz-bellevaux.com/",
+  "bbox": {
+   "s": 46.219,
+   "w": 6.456,
+   "n": 46.258,
+   "e": 6.526
+  },
+  "ourKm": 14.9,
+  "ourRuns": 29
+ },
+ {
+  "id": "zermatt",
+  "name": "Zermatt",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Sunnegga – Rothorn",
+   "Gornergrat – Stockhorn",
+   "Matterhorn Glacier Paradise"
+  ],
+  "site": "https://www.matterhornparadise.ch/",
+  "bbox": {
+   "s": 45.932,
+   "w": 7.68,
+   "n": 46.035,
+   "e": 7.815
+  },
+  "ourKm": 98,
+  "ourRuns": 67
+ },
+ {
+  "id": "4-vallees",
+  "name": "4 Vallées",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Verbier",
+   "La Tzoumaz – Savoleyres",
+   "Nendaz – Siviez",
+   "Veysonnaz – Thyon"
+  ],
+  "site": "https://www.verbier4vallees.ch/",
+  "bbox": {
+   "s": 46.04,
+   "w": 7.15,
+   "n": 46.212,
+   "e": 7.4
+  },
+  "ourKm": 112.3,
+  "ourRuns": 109
+ },
+ {
+  "id": "davos-klosters",
+  "name": "Davos Klosters",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Parsenn",
+   "Jakobshorn",
+   "Rinerhorn",
+   "Madrisa"
+  ],
+  "site": "https://www.davos.ch/",
+  "bbox": {
+   "s": 46.722,
+   "w": 9.752,
+   "n": 46.93,
+   "e": 9.906
+  },
+  "ourKm": 120.1,
+  "ourRuns": 84
+ },
+ {
+  "id": "arosa-lenzerheide",
+  "name": "Arosa Lenzerheide",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Arosa",
+   "Lenzerheide"
+  ],
+  "site": "https://arosalenzerheide.swiss/",
+  "bbox": {
+   "s": 46.708,
+   "w": 9.493,
+   "n": 46.82,
+   "e": 9.688
+  },
+  "ourKm": 136.7,
+  "ourRuns": 160
+ },
+ {
+  "id": "flims-laax",
+  "name": "Flims Laax Falera",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Laax – Crap Sogn Gion",
+   "Flims – Foppa"
+  ],
+  "site": "https://www.flimslaax.com/",
+  "bbox": {
+   "s": 46.77,
+   "w": 9.1,
+   "n": 46.91,
+   "e": 9.289
+  },
+  "ourKm": 114,
+  "ourRuns": 75
+ },
+ {
+  "id": "st-moritz",
+  "name": "St. Moritz – Corviglia & Corvatsch",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Corviglia",
+   "Corvatsch – Furtschellas"
+  ],
+  "site": "https://www.mountains.ch/",
+  "bbox": {
+   "s": 46.39,
+   "w": 9.7,
+   "n": 46.545,
+   "e": 9.872
+  },
+  "ourKm": 87,
+  "ourRuns": 73
+ },
+ {
+  "id": "jungfrau",
+  "name": "Jungfrau Ski Region",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Kleine Scheidegg – Männlichen",
+   "Grindelwald – First",
+   "Mürren – Schilthorn"
+  ],
+  "site": "https://www.jungfrau.ch/",
+  "bbox": {
+   "s": 46.54,
+   "w": 7.833,
+   "n": 46.682,
+   "e": 8.091
+  },
+  "ourKm": 121.1,
+  "ourRuns": 96
+ },
+ {
+  "id": "adelboden-lenk",
+  "name": "Adelboden-Lenk",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Adelboden",
+   "Lenk"
+  ],
+  "site": "https://www.adelboden-lenk.ch/",
+  "bbox": {
+   "s": 46.419,
+   "w": 7.401,
+   "n": 46.53,
+   "e": 7.63
+  },
+  "ourKm": 114.6,
+  "ourRuns": 119
+ },
+ {
+  "id": "crans-montana",
+  "name": "Crans-Montana",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Crans – Cry d’Err",
+   "Montana – Aminona"
+  ],
+  "site": "https://www.crans-montana.ch/",
+  "bbox": {
+   "s": 46.288,
+   "w": 7.38,
+   "n": 46.379,
+   "e": 7.548
+  },
+  "ourKm": 54.8,
+  "ourRuns": 54
+ },
+ {
+  "id": "saas-fee",
+  "name": "Saas-Fee",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Saas-Fee"
+  ],
+  "site": "https://www.saas-fee.ch/",
+  "bbox": {
+   "s": 46.044,
+   "w": 7.883,
+   "n": 46.13,
+   "e": 7.98
+  },
+  "ourKm": 42.2,
+  "ourRuns": 40
+ },
+ {
+  "id": "aletsch-arena",
+  "name": "Aletsch Arena",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Riederalp",
+   "Bettmeralp",
+   "Fiescheralp – Eggishorn"
+  ],
+  "site": "https://www.aletscharena.ch/",
+  "bbox": {
+   "s": 46.36,
+   "w": 7.97,
+   "n": 46.436,
+   "e": 8.139
+  },
+  "ourKm": 57,
+  "ourRuns": 75
+ },
+ {
+  "id": "engelberg-titlis",
+  "name": "Engelberg-Titlis",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Titlis – Jochpass",
+   "Brunni"
+  ],
+  "site": "https://www.titlis.ch/",
+  "bbox": {
+   "s": 46.74,
+   "w": 8.341,
+   "n": 46.87,
+   "e": 8.473
+  },
+  "ourKm": 31.5,
+  "ourRuns": 38
+ },
+ {
+  "id": "andermatt-sedrun",
+  "name": "Andermatt Sedrun Disentis",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Gemsstock",
+   "Nätschen – Oberalp",
+   "Sedrun",
+   "Disentis"
+  ],
+  "site": "https://www.andermatt-sedrun-disentis.ch/",
+  "bbox": {
+   "s": 46.591,
+   "w": 8.586,
+   "n": 46.729,
+   "e": 8.847
+  },
+  "ourKm": 83.8,
+  "ourRuns": 106
+ },
+ {
+  "id": "villars-diablerets",
+  "name": "Villars-Gryon-Les Diablerets",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Villars – Gryon",
+   "Les Diablerets – Isenau"
+  ],
+  "site": "https://www.villars-diablerets.ch/",
+  "bbox": {
+   "s": 46.276,
+   "w": 6.993,
+   "n": 46.38,
+   "e": 7.2
+  },
+  "ourKm": 50.7,
+  "ourRuns": 53
+ },
+ {
+  "id": "grimentz-zinal",
+  "name": "Grimentz-Zinal",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Grimentz",
+   "Zinal – Sorebois"
+  ],
+  "site": "https://www.grimentz-zinal.ch/",
+  "bbox": {
+   "s": 46.12,
+   "w": 7.52,
+   "n": 46.21,
+   "e": 7.633
+  },
+  "ourKm": 63.4,
+  "ourRuns": 55
+ },
+ {
+  "id": "obersaxen",
+  "name": "Obersaxen Mundaun Val Lumnezia",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Obersaxen",
+   "Mundaun – Val Lumnezia"
+  ],
+  "site": "https://www.obersaxen-mundaun.swiss/",
+  "bbox": {
+   "s": 46.692,
+   "w": 9.057,
+   "n": 46.79,
+   "e": 9.186
+  },
+  "ourKm": 86.2,
+  "ourRuns": 88
+ },
+ {
+  "id": "gstaad",
+  "name": "Gstaad",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Saanerslochgrat – Hornberg",
+   "Rinderberg – Zweisimmen",
+   "Eggli – Wispile – Rellerli"
+  ],
+  "site": "https://www.gstaad.ch/",
+  "bbox": {
+   "s": 46.421,
+   "w": 7.196,
+   "n": 46.557,
+   "e": 7.44
+  },
+  "ourKm": 65.5,
+  "ourRuns": 43
+ },
+ {
+  "id": "flumserberg",
+  "name": "Flumserberg",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Flumserberg"
+  ],
+  "site": "https://www.flumserberg.ch/",
+  "bbox": {
+   "s": 47.051,
+   "w": 9.225,
+   "n": 47.108,
+   "e": 9.312
+  },
+  "ourKm": 41.7,
+  "ourRuns": 50
+ },
+ {
+  "id": "savognin",
+  "name": "Savognin",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Savognin"
+  ],
+  "site": "https://www.savognin.ch/",
+  "bbox": {
+   "s": 46.55,
+   "w": 9.506,
+   "n": 46.614,
+   "e": 9.607
+  },
+  "ourKm": 43.1,
+  "ourRuns": 27
+ },
+ {
+  "id": "meiringen-hasliberg",
+  "name": "Meiringen-Hasliberg",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Hasliberg"
+  ],
+  "site": "https://www.meiringen-hasliberg.ch/",
+  "bbox": {
+   "s": 46.727,
+   "w": 8.17,
+   "n": 46.81,
+   "e": 8.303
+  },
+  "ourKm": 32.9,
+  "ourRuns": 23
+ },
+ {
+  "id": "scuol",
+  "name": "Scuol – Motta Naluns",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Motta Naluns"
+  ],
+  "site": "https://www.scuol.ch/",
+  "bbox": {
+   "s": 46.787,
+   "w": 10.233,
+   "n": 46.852,
+   "e": 10.345
+  },
+  "ourKm": 37.7,
+  "ourRuns": 29
+ },
+ {
+  "id": "toggenburg",
+  "name": "Toggenburg – Chäserrugg",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Wildhaus – Gamserrugg",
+   "Unterwasser – Chäserrugg",
+   "Alt St. Johann – Sellamatt"
+  ],
+  "site": "https://www.chaeserrugg.ch/",
+  "bbox": {
+   "s": 47.148,
+   "w": 9.278,
+   "n": 47.213,
+   "e": 9.39
+  },
+  "ourKm": 43.6,
+  "ourRuns": 37
+ },
+ {
+  "id": "saint-luc-chandolin",
+  "name": "Saint-Luc – Chandolin",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Saint-Luc – Tignousa",
+   "Chandolin"
+  ],
+  "site": "https://www.saint-luc-chandolin.ch/",
+  "bbox": {
+   "s": 46.18,
+   "w": 7.55,
+   "n": 46.267,
+   "e": 7.663
+  },
+  "ourKm": 51.8,
+  "ourRuns": 46
+ },
+ {
+  "id": "pizol",
+  "name": "Pizol",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Wangs – Pizol",
+   "Bad Ragaz – Pardiel"
+  ],
+  "site": "https://www.pizol.com/",
+  "bbox": {
+   "s": 46.97,
+   "w": 9.403,
+   "n": 47.04,
+   "e": 9.51
+  },
+  "ourKm": 29.4,
+  "ourRuns": 39
+ },
+ {
+  "id": "soerenberg",
+  "name": "Sörenberg",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Sörenberg – Brienzer Rothorn"
+  ],
+  "site": "https://www.soerenberg.ch/",
+  "bbox": {
+   "s": 46.78,
+   "w": 7.999,
+   "n": 46.838,
+   "e": 8.08
+  },
+  "ourKm": 19.2,
+  "ourRuns": 17
+ },
+ {
+  "id": "unterbaech-eischoll",
+  "name": "Unterbäch – Eischoll – Bürchen",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Unterbäch – Brandalp",
+   "Eischoll",
+   "Bürchen – Moosalp"
+  ],
+  "site": "https://www.unterbaech.ch/",
+  "bbox": {
+   "s": 46.24,
+   "w": 7.75,
+   "n": 46.3,
+   "e": 7.84
+  },
+  "ourKm": 49,
+  "ourRuns": 67
+ },
+ {
+  "id": "belalp",
+  "name": "Belalp",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Belalp – Hohstock"
+  ],
+  "site": "https://www.belalp.ch/",
+  "bbox": {
+   "s": 46.351,
+   "w": 7.952,
+   "n": 46.414,
+   "e": 8.03
+  },
+  "ourKm": 35.8,
+  "ourRuns": 57
+ },
+ {
+  "id": "leysin",
+  "name": "Leysin",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Leysin – Berneuse"
+  ],
+  "site": "https://www.aigle-leysin-lesmosses.ch/",
+  "bbox": {
+   "s": 46.334,
+   "w": 6.991,
+   "n": 46.386,
+   "e": 7.057
+  },
+  "ourKm": 11.4,
+  "ourRuns": 15
+ },
+ {
+  "id": "anzere",
+  "name": "Anzère",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Anzère – Pas de Maimbré"
+  ],
+  "site": "https://www.anzere.ch/",
+  "bbox": {
+   "s": 46.287,
+   "w": 7.375,
+   "n": 46.341,
+   "e": 7.44
+  },
+  "ourKm": 27.5,
+  "ourRuns": 58
+ },
+ {
+  "id": "hoch-ybrig",
+  "name": "Hoch-Ybrig",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Hoch-Ybrig"
+  ],
+  "site": "https://www.hoch-ybrig.ch/",
+  "bbox": {
+   "s": 46.986,
+   "w": 8.757,
+   "n": 47.046,
+   "e": 8.817
+  },
+  "ourKm": 24.6,
+  "ourRuns": 20
+ },
+ {
+  "id": "mythenregion",
+  "name": "Mythenregion",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Rotenflue – Ibergeregg – Handgruobi",
+   "Brunni – Haggenegg"
+  ],
+  "site": "https://www.mythenregion.ch/",
+  "bbox": {
+   "s": 46.997,
+   "w": 8.664,
+   "n": 47.059,
+   "e": 8.757
+  },
+  "ourKm": 30.9,
+  "ourRuns": 25
+ },
+ {
+  "id": "leukerbad",
+  "name": "Leukerbad – Torrent",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Torrent – Rinderhütte"
+  ],
+  "site": "https://www.leukerbad.ch/",
+  "bbox": {
+   "s": 46.349,
+   "w": 7.608,
+   "n": 46.406,
+   "e": 7.671
+  },
+  "ourKm": 21.4,
+  "ourRuns": 22
+ },
+ {
+  "id": "graechen",
+  "name": "Grächen",
+  "country": "CH",
+  "lumiplan": false,
+  "sectors": [
+   "Grächen – Hannigalp"
+  ],
+  "site": "https://www.graechen.ch/",
+  "bbox": {
+   "s": 46.165,
+   "w": 7.829,
+   "n": 46.222,
+   "e": 7.879
+  },
+  "ourKm": 11.1,
+  "ourRuns": 6
+ },
+ {
+  "id": "ski-arlberg",
+  "name": "Ski Arlberg",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "St. Anton – St. Christoph – Stuben",
+   "Lech – Zürs",
+   "Warth – Schröcken"
+  ],
+  "site": "https://www.skiarlberg.at/",
+  "bbox": {
+   "s": 47.092,
+   "w": 10.073,
+   "n": 47.276,
+   "e": 10.3
+  },
+  "ourKm": 241.8,
+  "ourRuns": 228
+ },
+ {
+  "id": "saalbach",
+  "name": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Saalbach – Hinterglemm",
+   "Leogang",
+   "Fieberbrunn"
+  ],
+  "site": "https://www.saalbach.com/",
+  "bbox": {
+   "s": 47.349,
+   "w": 12.528,
+   "n": 47.491,
+   "e": 12.768
+  },
+  "ourKm": 126.7,
+  "ourRuns": 112
+ },
+ {
+  "id": "skiwelt",
+  "name": "SkiWelt Wilder Kaiser – Brixental",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Söll – Scheffau – Ellmau – Going",
+   "Hopfgarten – Itter",
+   "Brixen – Westendorf"
+  ],
+  "site": "https://www.skiwelt.at/",
+  "bbox": {
+   "s": 47.389,
+   "w": 12.07,
+   "n": 47.532,
+   "e": 12.325
+  },
+  "ourKm": 170.3,
+  "ourRuns": 184
+ },
+ {
+  "id": "kitzski",
+  "name": "KitzSki",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Hahnenkamm – Pengelstein – Kirchberg",
+   "Jochberg – Pass Thurn – Resterhöhe",
+   "Kitzbüheler Horn"
+  ],
+  "site": "https://www.kitzski.at/",
+  "bbox": {
+   "s": 47.295,
+   "w": 12.27,
+   "n": 47.481,
+   "e": 12.47
+  },
+  "ourKm": 178.1,
+  "ourRuns": 127
+ },
+ {
+  "id": "serfaus-fiss-ladis",
+  "name": "Serfaus-Fiss-Ladis",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Serfaus",
+   "Fiss – Ladis"
+  ],
+  "site": "https://www.serfaus-fiss-ladis.at/",
+  "bbox": {
+   "s": 47.013,
+   "w": 10.496,
+   "n": 47.095,
+   "e": 10.68
+  },
+  "ourKm": 115.5,
+  "ourRuns": 106
+ },
+ {
+  "id": "ischgl",
+  "name": "Silvretta Arena Ischgl – Samnaun",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Ischgl – Idalp",
+   "Samnaun"
+  ],
+  "site": "https://www.ischgl.com/",
+  "bbox": {
+   "s": 46.917,
+   "w": 10.274,
+   "n": 47.02,
+   "e": 10.41
+  },
+  "ourKm": 118.6,
+  "ourRuns": 98
+ },
+ {
+  "id": "schladming",
+  "name": "Schladming 4-Berge",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Planai",
+   "Hochwurzen",
+   "Hauser Kaibling",
+   "Reiteralm"
+  ],
+  "site": "https://www.schladming-dachstein.at/",
+  "bbox": {
+   "s": 47.35,
+   "w": 13.58,
+   "n": 47.415,
+   "e": 13.796
+  },
+  "ourKm": 110.7,
+  "ourRuns": 115
+ },
+ {
+  "id": "zillertal-arena",
+  "name": "Zillertal Arena",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Zell am Ziller",
+   "Gerlos",
+   "Königsleiten",
+   "Hochkrimml"
+  ],
+  "site": "https://www.zillertalarena.com/",
+  "bbox": {
+   "s": 47.191,
+   "w": 11.86,
+   "n": 47.306,
+   "e": 12.166
+  },
+  "ourKm": 88.8,
+  "ourRuns": 100
+ },
+ {
+  "id": "mayrhofen",
+  "name": "Mayrhofen",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Penken – Rastkogel – Eggalm",
+   "Ahorn"
+  ],
+  "site": "https://www.mayrhofner-bergbahnen.com/",
+  "bbox": {
+   "s": 47.126,
+   "w": 11.694,
+   "n": 47.223,
+   "e": 11.928
+  },
+  "ourKm": 94.5,
+  "ourRuns": 85
+ },
+ {
+  "id": "soelden",
+  "name": "Sölden",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Giggijoch – Gaislachkogl",
+   "Rettenbach – Tiefenbach (glacier)"
+  ],
+  "site": "https://www.soelden.com/",
+  "bbox": {
+   "s": 46.88,
+   "w": 10.871,
+   "n": 46.987,
+   "e": 11.083
+  },
+  "ourKm": 88.1,
+  "ourRuns": 72
+ },
+ {
+  "id": "silvretta-montafon",
+  "name": "Silvretta Montafon",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Hochjoch – Schruns",
+   "Nova – St. Gallenkirch – Gaschurn"
+  ],
+  "site": "https://www.silvretta-montafon.at/",
+  "bbox": {
+   "s": 46.968,
+   "w": 9.87,
+   "n": 47.1,
+   "e": 10.032
+  },
+  "ourKm": 84,
+  "ourRuns": 86
+ },
+ {
+  "id": "damuels-mellau",
+  "name": "Damüls Mellau Faschina",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Damüls",
+   "Mellau",
+   "Faschina"
+  ],
+  "site": "https://www.damuels-mellau.at/",
+  "bbox": {
+   "s": 47.243,
+   "w": 9.846,
+   "n": 47.37,
+   "e": 9.955
+  },
+  "ourKm": 77.4,
+  "ourRuns": 81
+ },
+ {
+  "id": "obertauern",
+  "name": "Obertauern",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Obertauern"
+  ],
+  "site": "https://www.obertauern.com/",
+  "bbox": {
+   "s": 47.23,
+   "w": 13.516,
+   "n": 47.28,
+   "e": 13.59
+  },
+  "ourKm": 42.6,
+  "ourRuns": 67
+ },
+ {
+  "id": "snow-space-salzburg",
+  "name": "Snow Space Salzburg",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Flachau",
+   "Wagrain",
+   "St. Johann – Alpendorf"
+  ],
+  "site": "https://www.snow-space.com/",
+  "bbox": {
+   "s": 47.288,
+   "w": 13.187,
+   "n": 47.367,
+   "e": 13.422
+  },
+  "ourKm": 76.6,
+  "ourRuns": 87
+ },
+ {
+  "id": "hochkoenig",
+  "name": "Hochkönig",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Maria Alm – Hintermoos",
+   "Dienten",
+   "Mühlbach"
+  ],
+  "site": "https://www.hochkoenig.at/",
+  "bbox": {
+   "s": 47.35,
+   "w": 12.88,
+   "n": 47.423,
+   "e": 13.22
+  },
+  "ourKm": 86.7,
+  "ourRuns": 69
+ },
+ {
+  "id": "hochzillertal",
+  "name": "Hochzillertal – Hochfügen",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Hochzillertal – Kaltenbach",
+   "Hochfügen"
+  ],
+  "site": "https://www.hochzillertal.com/",
+  "bbox": {
+   "s": 47.237,
+   "w": 11.745,
+   "n": 47.299,
+   "e": 11.89
+  },
+  "ourKm": 43.3,
+  "ourRuns": 35
+ },
+ {
+  "id": "nassfeld",
+  "name": "Nassfeld",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Nassfeld – Pramollo"
+  ],
+  "site": "https://www.nassfeld.at/",
+  "bbox": {
+   "s": 46.549,
+   "w": 13.217,
+   "n": 46.621,
+   "e": 13.324
+  },
+  "ourKm": 55.4,
+  "ourRuns": 58
+ },
+ {
+  "id": "gastein",
+  "name": "Ski Gastein – Schlossalm, Stubnerkogel, Graukogel",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Stubnerkogel – Angertal",
+   "Schlossalm",
+   "Graukogel"
+  ],
+  "site": "https://www.skigastein.com/",
+  "bbox": {
+   "s": 47.098,
+   "w": 13.036,
+   "n": 47.178,
+   "e": 13.17
+  },
+  "ourKm": 50.1,
+  "ourRuns": 39
+ },
+ {
+  "id": "bad-kleinkirchheim",
+  "name": "Bad Kleinkirchheim",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Bad Kleinkirchheim",
+   "St. Oswald"
+  ],
+  "site": "https://www.badkleinkirchheim.com/",
+  "bbox": {
+   "s": 46.768,
+   "w": 13.722,
+   "n": 46.878,
+   "e": 13.841
+  },
+  "ourKm": 66.1,
+  "ourRuns": 70
+ },
+ {
+  "id": "ski-juwel",
+  "name": "Ski Juwel Alpbachtal Wildschönau",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Alpbach – Inneralpbach",
+   "Wildschönau – Auffach – Niederau"
+  ],
+  "site": "https://skijuwel.com/",
+  "bbox": {
+   "s": 47.347,
+   "w": 11.914,
+   "n": 47.455,
+   "e": 12.116
+  },
+  "ourKm": 44.9,
+  "ourRuns": 38
+ },
+ {
+  "id": "wildkogel",
+  "name": "Wildkogel-Arena Neukirchen & Bramberg",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Neukirchen",
+   "Bramberg"
+  ],
+  "site": "https://www.wildkogel-arena.at/",
+  "bbox": {
+   "s": 47.239,
+   "w": 12.255,
+   "n": 47.31,
+   "e": 12.38
+  },
+  "ourKm": 54.3,
+  "ourRuns": 52
+ },
+ {
+  "id": "obergurgl",
+  "name": "Obergurgl-Hochgurgl",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Obergurgl",
+   "Hochgurgl"
+  ],
+  "site": "https://www.obergurgl.com/",
+  "bbox": {
+   "s": 46.841,
+   "w": 11.009,
+   "n": 46.91,
+   "e": 11.092
+  },
+  "ourKm": 27.7,
+  "ourRuns": 35
+ },
+ {
+  "id": "schmitten",
+  "name": "Schmittenhöhe Zell am See",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Schmittenhöhe – Areit"
+  ],
+  "site": "https://www.schmitten.at/",
+  "bbox": {
+   "s": 47.26,
+   "w": 12.706,
+   "n": 47.36,
+   "e": 12.804
+  },
+  "ourKm": 43.1,
+  "ourRuns": 46
+ },
+ {
+  "id": "hochoetz-kuehtai",
+  "name": "Hochoetz – Kühtai",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Hochoetz",
+   "Kühtai"
+  ],
+  "site": "https://www.hochoetz.at/",
+  "bbox": {
+   "s": 47.171,
+   "w": 10.889,
+   "n": 47.238,
+   "e": 11.063
+  },
+  "ourKm": 39.5,
+  "ourRuns": 51
+ },
+ {
+  "id": "katschberg",
+  "name": "Katschberg",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Katschberg",
+   "Aineck"
+  ],
+  "site": "https://www.katschberg.at/",
+  "bbox": {
+   "s": 47.039,
+   "w": 13.587,
+   "n": 47.11,
+   "e": 13.68
+  },
+  "ourKm": 46.3,
+  "ourRuns": 35
+ },
+ {
+  "id": "grossarl-dorfgastein",
+  "name": "Großarltal – Dorfgastein",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Großarl",
+   "Dorfgastein"
+  ],
+  "site": "https://www.skiamade.com/grossarltal-dorfgastein",
+  "bbox": {
+   "s": 47.17,
+   "w": 13.08,
+   "n": 47.258,
+   "e": 13.209
+  },
+  "ourKm": 45.4,
+  "ourRuns": 51
+ },
+ {
+  "id": "kals-matrei",
+  "name": "Großglockner Resort Kals-Matrei",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Matrei",
+   "Kals"
+  ],
+  "site": "https://www.gg-resort.at/",
+  "bbox": {
+   "s": 46.978,
+   "w": 12.531,
+   "n": 47.026,
+   "e": 12.654
+  },
+  "ourKm": 34.3,
+  "ourRuns": 26
+ },
+ {
+  "id": "hintertux",
+  "name": "Hintertuxer Gletscher",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Hintertuxer Gletscher"
+  ],
+  "site": "https://www.hintertuxergletscher.at/",
+  "bbox": {
+   "s": 47.042,
+   "w": 11.639,
+   "n": 47.12,
+   "e": 11.69
+  },
+  "ourKm": 41,
+  "ourRuns": 37
+ },
+ {
+  "id": "nauders",
+  "name": "Nauders",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Bergkastel – Nauders"
+  ],
+  "site": "https://www.nauders.com/",
+  "bbox": {
+   "s": 46.81,
+   "w": 10.485,
+   "n": 46.9,
+   "e": 10.57
+  },
+  "ourKm": 39,
+  "ourRuns": 40
+ },
+ {
+  "id": "stubai",
+  "name": "Stubaier Gletscher",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Stubaier Gletscher"
+  ],
+  "site": "https://www.stubaier-gletscher.com/",
+  "bbox": {
+   "s": 46.95,
+   "w": 11.05,
+   "n": 47.021,
+   "e": 11.17
+  },
+  "ourKm": 47.2,
+  "ourRuns": 50
+ },
+ {
+  "id": "brandnertal",
+  "name": "Brandnertal",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Brand",
+   "Bürserberg"
+  ],
+  "site": "https://www.brandnertal.at/",
+  "bbox": {
+   "s": 47.087,
+   "w": 9.686,
+   "n": 47.156,
+   "e": 9.783
+  },
+  "ourKm": 37.5,
+  "ourRuns": 28
+ },
+ {
+  "id": "kaprun",
+  "name": "Kitzsteinhorn Kaprun",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Kitzsteinhorn",
+   "Maiskogel"
+  ],
+  "site": "https://www.kitzsteinhorn.at/",
+  "bbox": {
+   "s": 47.181,
+   "w": 12.664,
+   "n": 47.299,
+   "e": 12.773
+  },
+  "ourKm": 18.9,
+  "ourRuns": 23
+ },
+ {
+  "id": "kreischberg",
+  "name": "Kreischberg",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Kreischberg"
+  ],
+  "site": "https://www.kreischberg.at/",
+  "bbox": {
+   "s": 47.048,
+   "w": 14.017,
+   "n": 47.107,
+   "e": 14.093
+  },
+  "ourKm": 22.8,
+  "ourRuns": 21
+ },
+ {
+  "id": "gerlitzen",
+  "name": "Gerlitzen Alpe",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Gerlitzen Alpe"
+  ],
+  "site": "https://www.gerlitzen.com/",
+  "bbox": {
+   "s": 46.652,
+   "w": 13.889,
+   "n": 46.73,
+   "e": 13.959
+  },
+  "ourKm": 37,
+  "ourRuns": 51
+ },
+ {
+  "id": "dachstein-west",
+  "name": "Dachstein West",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Gosau",
+   "Russbach",
+   "Annaberg"
+  ],
+  "site": "https://www.dachstein.at/",
+  "bbox": {
+   "s": 47.52,
+   "w": 13.36,
+   "n": 47.598,
+   "e": 13.544
+  },
+  "ourKm": 34.6,
+  "ourRuns": 40
+ },
+ {
+  "id": "axamer-lizum",
+  "name": "Axamer Lizum – Muttereralm",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Axamer Lizum",
+   "Muttereralm"
+  ],
+  "site": "https://www.axamer-lizum.at/",
+  "bbox": {
+   "s": 47.16,
+   "w": 11.241,
+   "n": 47.24,
+   "e": 11.4
+  },
+  "ourKm": 37.5,
+  "ourRuns": 41
+ },
+ {
+  "id": "zauchensee",
+  "name": "Zauchensee – Flachauwinkl – Kleinarl",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Zauchensee",
+   "Flachauwinkl",
+   "Kleinarl"
+  ],
+  "site": "https://www.skiamade.com/",
+  "bbox": {
+   "s": 47.266,
+   "w": 13.29,
+   "n": 47.37,
+   "e": 13.486
+  },
+  "ourKm": 59.8,
+  "ourRuns": 55
+ },
+ {
+  "id": "oberstdorf-kleinwalsertal",
+  "name": "Oberstdorf – Kleinwalsertal",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Kanzelwand – Fellhorn",
+   "Ifen",
+   "Walmendingerhorn – Heuberg",
+   "Söllereck",
+   "Nebelhorn"
+  ],
+  "site": "https://www.ok-bergbahnen.com/",
+  "bbox": {
+   "s": 47.31,
+   "w": 10.098,
+   "n": 47.429,
+   "e": 10.356
+  },
+  "ourKm": 81.1,
+  "ourRuns": 91
+ },
+ {
+  "id": "hochzeiger",
+  "name": "Hochzeiger",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Hochzeiger"
+  ],
+  "site": "https://www.hochzeiger.com/",
+  "bbox": {
+   "s": 47.136,
+   "w": 10.739,
+   "n": 47.2,
+   "e": 10.803
+  },
+  "ourKm": 26,
+  "ourRuns": 23
+ },
+ {
+  "id": "steinplatte",
+  "name": "Steinplatte Winklmoosalm",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Steinplatte",
+   "Winklmoosalm"
+  ],
+  "site": "https://www.steinplatte.tirol/",
+  "bbox": {
+   "s": 47.59,
+   "w": 12.535,
+   "n": 47.67,
+   "e": 12.62
+  },
+  "ourKm": 17.1,
+  "ourRuns": 16
+ },
+ {
+  "id": "hinterstoder",
+  "name": "Hinterstoder",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Höss – Bärenalm"
+  ],
+  "site": "https://www.hiwu.at/",
+  "bbox": {
+   "s": 47.65,
+   "w": 14.147,
+   "n": 47.709,
+   "e": 14.192
+  },
+  "ourKm": 25.5,
+  "ourRuns": 24
+ },
+ {
+  "id": "lienz",
+  "name": "Lienz – Zettersfeld & Hochstein",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Zettersfeld",
+   "Hochstein"
+  ],
+  "site": "https://www.lienzer-bergbahnen.at/",
+  "bbox": {
+   "s": 46.79,
+   "w": 12.698,
+   "n": 46.88,
+   "e": 12.81
+  },
+  "ourKm": 19.1,
+  "ourRuns": 24
+ },
+ {
+  "id": "st-johann-in-tirol",
+  "name": "St. Johann in Tirol – Oberndorf",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "St. Johann",
+   "Oberndorf"
+  ],
+  "site": "https://www.bergbahnen-stjohann.at/",
+  "bbox": {
+   "s": 47.47,
+   "w": 12.375,
+   "n": 47.53,
+   "e": 12.458
+  },
+  "ourKm": 31.4,
+  "ourRuns": 31
+ },
+ {
+  "id": "see-paznaun",
+  "name": "See im Paznaun",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "See – Medrigjoch"
+  ],
+  "site": "https://www.see.at/",
+  "bbox": {
+   "s": 47.04,
+   "w": 10.442,
+   "n": 47.091,
+   "e": 10.53
+  },
+  "ourKm": 32.1,
+  "ourRuns": 38
+ },
+ {
+  "id": "tauplitz",
+  "name": "Tauplitz – Bad Mitterndorf",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Tauplitzalm",
+   "Bad Mitterndorf"
+  ],
+  "site": "https://www.dietauplitz.com/",
+  "bbox": {
+   "s": 47.55,
+   "w": 13.924,
+   "n": 47.609,
+   "e": 14.02
+  },
+  "ourKm": 20.9,
+  "ourRuns": 32
+ },
+ {
+  "id": "kaunertal",
+  "name": "Kaunertaler Gletscher",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Kaunertaler Gletscher"
+  ],
+  "site": "https://www.kaunertaler-gletscher.at/",
+  "bbox": {
+   "s": 46.841,
+   "w": 10.683,
+   "n": 46.895,
+   "e": 10.73
+  },
+  "ourKm": 27.8,
+  "ourRuns": 34
+ },
+ {
+  "id": "heiligenblut",
+  "name": "Heiligenblut – Grossglockner",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Schareck – Rossbach"
+  ],
+  "site": "https://skisport.com/grossglockner/de",
+  "bbox": {
+   "s": 47.031,
+   "w": 12.819,
+   "n": 47.084,
+   "e": 12.91
+  },
+  "ourKm": 32.1,
+  "ourRuns": 31
+ },
+ {
+  "id": "grosseck-speiereck",
+  "name": "Grosseck-Speiereck",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Grosseck – Speiereck"
+  ],
+  "site": "https://speiereck.at/",
+  "bbox": {
+   "s": 47.083,
+   "w": 13.609,
+   "n": 47.149,
+   "e": 13.688
+  },
+  "ourKm": 22.5,
+  "ourRuns": 14
+ },
+ {
+  "id": "lofer",
+  "name": "Almenwelt Lofer",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Almenwelt Lofer"
+  ],
+  "site": "https://www.skialm-lofer.com/",
+  "bbox": {
+   "s": 47.579,
+   "w": 12.628,
+   "n": 47.622,
+   "e": 12.701
+  },
+  "ourKm": 20.7,
+  "ourRuns": 23
+ },
+ {
+  "id": "kappl",
+  "name": "Kappl",
+  "country": "AT",
+  "lumiplan": false,
+  "sectors": [
+   "Dias – Alblittkopf"
+  ],
+  "site": "https://www.kappl-see.com/",
+  "bbox": {
+   "s": 47.052,
+   "w": 10.327,
+   "n": 47.096,
+   "e": 10.391
+  },
+  "ourKm": 24.1,
+  "ourRuns": 20
+ },
+ {
+  "id": "via-lattea",
+  "name": "Via Lattea",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Sestriere",
+   "Sauze d’Oulx",
+   "Sansicario – Cesana",
+   "Claviere"
+  ],
+  "site": "https://www.vialattea.it/",
+  "bbox": {
+   "s": 44.9,
+   "w": 6.735,
+   "n": 45.035,
+   "e": 6.95
+  },
+  "ourKm": 146.8,
+  "ourRuns": 187
+ },
+ {
+  "id": "cervinia",
+  "name": "Breuil-Cervinia – Valtournenche",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Breuil-Cervinia – Plateau Rosa",
+   "Valtournenche – Salette"
+  ],
+  "site": "https://www.cervinia.it/",
+  "bbox": {
+   "s": 45.84,
+   "w": 7.612,
+   "n": 45.96,
+   "e": 7.73
+  },
+  "ourKm": 67.9,
+  "ourRuns": 72
+ },
+ {
+  "id": "alta-badia",
+  "name": "Alta Badia",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Corvara – Colfosco",
+   "La Villa – Piz La Ila",
+   "San Cassiano – Armentarola"
+  ],
+  "site": "https://www.altabadia.org/",
+  "bbox": {
+   "s": 46.501,
+   "w": 11.803,
+   "n": 46.622,
+   "e": 11.99
+  },
+  "ourKm": 100.4,
+  "ourRuns": 101
+ },
+ {
+  "id": "val-gardena",
+  "name": "Val Gardena – Alpe di Siusi",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Selva – Dantercepies – Ciampinoi",
+   "Santa Cristina – Monte Pana",
+   "Ortisei – Seceda – Resciesa",
+   "Alpe di Siusi"
+  ],
+  "site": "https://www.valgardena.it/",
+  "bbox": {
+   "s": 46.474,
+   "w": 11.558,
+   "n": 46.607,
+   "e": 11.832
+  },
+  "ourKm": 165.4,
+  "ourRuns": 202
+ },
+ {
+  "id": "cortina",
+  "name": "Cortina d’Ampezzo",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Tofana – Socrepes",
+   "Faloria – Cristallo",
+   "Cinque Torri – Lagazuoi"
+  ],
+  "site": "https://www.dolomitisuperski.com/cortina",
+  "bbox": {
+   "s": 46.47,
+   "w": 11.964,
+   "n": 46.601,
+   "e": 12.26
+  },
+  "ourKm": 81.2,
+  "ourRuns": 77
+ },
+ {
+  "id": "kronplatz",
+  "name": "Kronplatz – Plan de Corones",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Riscone – Brunico",
+   "Valdaora",
+   "San Vigilio di Marebbe"
+  ],
+  "site": "https://www.kronplatz.com/",
+  "bbox": {
+   "s": 46.683,
+   "w": 11.887,
+   "n": 46.804,
+   "e": 12.016
+  },
+  "ourKm": 70.7,
+  "ourRuns": 61
+ },
+ {
+  "id": "tre-cime",
+  "name": "3 Zinnen Dolomites",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Monte Elmo – Sillian",
+   "Croda Rossa",
+   "Baranci – San Candido"
+  ],
+  "site": "https://www.dreizinnen.com/",
+  "bbox": {
+   "s": 46.6,
+   "w": 12.156,
+   "n": 46.77,
+   "e": 12.48
+  },
+  "ourKm": 73.6,
+  "ourRuns": 78
+ },
+ {
+  "id": "livigno",
+  "name": "Livigno",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Carosello 3000",
+   "Mottolino"
+  ],
+  "site": "https://www.skipasslivigno.com/",
+  "bbox": {
+   "s": 46.501,
+   "w": 10.067,
+   "n": 46.556,
+   "e": 10.181
+  },
+  "ourKm": 69.5,
+  "ourRuns": 83
+ },
+ {
+  "id": "la-thuile",
+  "name": "La Thuile",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "La Thuile – Chaz Dura"
+  ],
+  "site": "https://www.lathuile.it/",
+  "bbox": {
+   "s": 45.65,
+   "w": 6.866,
+   "n": 45.724,
+   "e": 6.961
+  },
+  "ourKm": 63.5,
+  "ourRuns": 66
+ },
+ {
+  "id": "val-di-fassa",
+  "name": "Val di Fassa",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Belvedere – Col Rodella",
+   "Ciampac – Buffaure",
+   "Catinaccio – Ciampedie"
+  ],
+  "site": "https://www.fassa.com/",
+  "bbox": {
+   "s": 46.411,
+   "w": 11.63,
+   "n": 46.528,
+   "e": 11.849
+  },
+  "ourKm": 70.5,
+  "ourRuns": 69
+ },
+ {
+  "id": "monterosa",
+  "name": "Monterosa Ski",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Champoluc – Frachey",
+   "Gressoney – Stafal",
+   "Alagna Valsesia"
+  ],
+  "site": "https://monterosaski.eu/",
+  "bbox": {
+   "s": 45.808,
+   "w": 7.69,
+   "n": 45.93,
+   "e": 7.948
+  },
+  "ourKm": 65.2,
+  "ourRuns": 54
+ },
+ {
+  "id": "campiglio",
+  "name": "Skiarea Campiglio Dolomiti di Brenta",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Madonna di Campiglio",
+   "Pinzolo",
+   "Folgarida – Marilleva"
+  ],
+  "site": "https://www.campigliodolomiti.it/",
+  "bbox": {
+   "s": 46.154,
+   "w": 10.757,
+   "n": 46.316,
+   "e": 10.91
+  },
+  "ourKm": 109.1,
+  "ourRuns": 110
+ },
+ {
+  "id": "tonale",
+  "name": "Pontedilegno-Tonale",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Passo del Tonale – Presena",
+   "Ponte di Legno – Temù"
+  ],
+  "site": "https://www.pontedilegnotonale.com/",
+  "bbox": {
+   "s": 46.203,
+   "w": 10.465,
+   "n": 46.299,
+   "e": 10.598
+  },
+  "ourKm": 48.4,
+  "ourRuns": 49
+ },
+ {
+  "id": "pila",
+  "name": "Pila",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Pila"
+  ],
+  "site": "https://www.pila.it/",
+  "bbox": {
+   "s": 45.646,
+   "w": 7.279,
+   "n": 45.72,
+   "e": 7.334
+  },
+  "ourKm": 48.6,
+  "ourRuns": 54
+ },
+ {
+  "id": "civetta",
+  "name": "Ski Civetta",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Alleghe – Col dei Baldi",
+   "Palafavera – Pescul",
+   "Pecol – Zoldo"
+  ],
+  "site": "https://www.skicivetta.com/",
+  "bbox": {
+   "s": 46.36,
+   "w": 12.014,
+   "n": 46.451,
+   "e": 12.123
+  },
+  "ourKm": 51.2,
+  "ourRuns": 57
+ },
+ {
+  "id": "san-pellegrino",
+  "name": "San Pellegrino – Falcade – Alpe Lusia",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Passo San Pellegrino",
+   "Falcade – Le Buse",
+   "Alpe Lusia – Bellamonte"
+  ],
+  "site": "https://www.skiareasanpellegrino.it/",
+  "bbox": {
+   "s": 46.308,
+   "w": 11.656,
+   "n": 46.406,
+   "e": 11.866
+  },
+  "ourKm": 74.5,
+  "ourRuns": 69
+ },
+ {
+  "id": "klausberg",
+  "name": "Klausberg",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Klausberg"
+  ],
+  "site": "https://www.klausberg.it/",
+  "bbox": {
+   "s": 46.943,
+   "w": 11.92,
+   "n": 47.004,
+   "e": 12.015
+  },
+  "ourKm": 24.5,
+  "ourRuns": 30
+ },
+ {
+  "id": "arabba",
+  "name": "Arabba – Marmolada",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Arabba – Porta Vescovo",
+   "Marmolada – Malga Ciapela"
+  ],
+  "site": "https://www.arabba.it/",
+  "bbox": {
+   "s": 46.417,
+   "w": 11.818,
+   "n": 46.552,
+   "e": 11.941
+  },
+  "ourKm": 54,
+  "ourRuns": 45
+ },
+ {
+  "id": "courmayeur",
+  "name": "Courmayeur",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Courmayeur – Checrouit"
+  ],
+  "site": "https://www.courmayeur-montblanc.com/",
+  "bbox": {
+   "s": 45.76,
+   "w": 6.89,
+   "n": 45.859,
+   "e": 6.981
+  },
+  "ourKm": 33.2,
+  "ourRuns": 39
+ },
+ {
+  "id": "latemar",
+  "name": "Latemar – Obereggen – Pampeago – Predazzo",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Obereggen",
+   "Pampeago",
+   "Predazzo – Passo Feudo"
+  ],
+  "site": "https://www.latemar.it/",
+  "bbox": {
+   "s": 46.304,
+   "w": 11.516,
+   "n": 46.4,
+   "e": 11.615
+  },
+  "ourKm": 39.4,
+  "ourRuns": 56
+ },
+ {
+  "id": "malbun",
+  "name": "Malbun",
+  "country": "LI",
+  "lumiplan": false,
+  "sectors": [
+   "Malbun"
+  ],
+  "site": "https://www.bergbahnen.li/",
+  "bbox": {
+   "s": 47.083,
+   "w": 9.591,
+   "n": 47.117,
+   "e": 9.631
+  },
+  "ourKm": 12.5,
+  "ourRuns": 15
+ },
+ {
+  "id": "folgaria",
+  "name": "Folgaria – Lavarone (Alpe Cimbra)",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Folgaria – Fondo Grande – Costa",
+   "Lavarone"
+  ],
+  "site": "https://www.alpecimbra.it/",
+  "bbox": {
+   "s": 45.866,
+   "w": 11.15,
+   "n": 45.96,
+   "e": 11.32
+  },
+  "ourKm": 50.6,
+  "ourRuns": 61
+ },
+ {
+  "id": "san-martino",
+  "name": "San Martino di Castrozza – Passo Rolle",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "San Martino – Tognola – Ces",
+   "Passo Rolle"
+  ],
+  "site": "https://www.sanmartino.com/",
+  "bbox": {
+   "s": 46.228,
+   "w": 11.744,
+   "n": 46.312,
+   "e": 11.829
+  },
+  "ourKm": 38.6,
+  "ourRuns": 40
+ },
+ {
+  "id": "riserva-bianca",
+  "name": "Riserva Bianca – Limone Piemonte",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Limone Piemonte",
+   "Limonetto"
+  ],
+  "site": "https://www.riservabianca.it/",
+  "bbox": {
+   "s": 44.144,
+   "w": 7.542,
+   "n": 44.211,
+   "e": 7.612
+  },
+  "ourKm": 34.7,
+  "ourRuns": 35
+ },
+ {
+  "id": "mondole",
+  "name": "Mondolè Ski – Artesina, Prato Nevoso, Frabosa",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Artesina",
+   "Prato Nevoso",
+   "Frabosa Soprana"
+  ],
+  "site": "https://www.mondoleski.it/",
+  "bbox": {
+   "s": 44.22,
+   "w": 7.687,
+   "n": 44.3,
+   "e": 7.822
+  },
+  "ourKm": 52.6,
+  "ourRuns": 60
+ },
+ {
+  "id": "aprica",
+  "name": "Aprica",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Aprica – Baradello – Palabione"
+  ],
+  "site": "https://www.apricaonline.com/",
+  "bbox": {
+   "s": 46.116,
+   "w": 10.131,
+   "n": 46.163,
+   "e": 10.187
+  },
+  "ourKm": 34.5,
+  "ourRuns": 38
+ },
+ {
+  "id": "bardonecchia",
+  "name": "Bardonecchia",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Campo Smith – Colomion",
+   "Jafferau",
+   "Melezet"
+  ],
+  "site": "https://www.bardonecchiaski.com/",
+  "bbox": {
+   "s": 45.02,
+   "w": 6.62,
+   "n": 45.1,
+   "e": 6.77
+  },
+  "ourKm": 46.2,
+  "ourRuns": 51
+ },
+ {
+  "id": "paganella",
+  "name": "Paganella",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Andalo",
+   "Fai della Paganella"
+  ],
+  "site": "https://www.paganella.net/",
+  "bbox": {
+   "s": 46.13,
+   "w": 10.988,
+   "n": 46.187,
+   "e": 11.077
+  },
+  "ourKm": 29.8,
+  "ourRuns": 29
+ },
+ {
+  "id": "schoeneben",
+  "name": "Schöneben – Haideralm",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Belpiano – Schöneben",
+   "San Valentino – Haideralm"
+  ],
+  "site": "https://www.schoeneben.it/",
+  "bbox": {
+   "s": 46.752,
+   "w": 10.468,
+   "n": 46.841,
+   "e": 10.54
+  },
+  "ourKm": 22.3,
+  "ourRuns": 28
+ },
+ {
+  "id": "gitschberg-jochtal",
+  "name": "Gitschberg Jochtal",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Gitschberg – Maranza",
+   "Jochtal – Valles"
+  ],
+  "site": "https://www.gitschberg-jochtal.com/",
+  "bbox": {
+   "s": 46.804,
+   "w": 11.583,
+   "n": 46.867,
+   "e": 11.697
+  },
+  "ourKm": 28.1,
+  "ourRuns": 29
+ },
+ {
+  "id": "bormio",
+  "name": "Bormio",
+  "country": "IT",
+  "lumiplan": false,
+  "sectors": [
+   "Bormio 2000 – Cima Bianca"
+  ],
+  "site": "https://www.bormioski.eu/",
+  "bbox": {
+   "s": 46.413,
+   "w": 10.365,
+   "n": 46.476,
+   "e": 10.421
+  },
+  "ourKm": 27,
+  "ourRuns": 44
+ },
+ {
+  "id": "garmisch-classic",
+  "name": "Garmisch-Classic",
+  "country": "DE",
+  "lumiplan": false,
+  "sectors": [
+   "Hausberg",
+   "Kreuzeck – Osterfelderkopf"
+  ],
+  "site": "https://zugspitze.de/",
+  "bbox": {
+   "s": 47.428,
+   "w": 11.04,
+   "n": 47.495,
+   "e": 11.105
+  },
+  "ourKm": 26.9,
+  "ourRuns": 21
+ }
+]

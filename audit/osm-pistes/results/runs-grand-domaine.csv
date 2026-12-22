@@ -1,0 +1,95 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+La Combe du Morel,blue,1018,,LA COMBE DU MOREL,,blue,,name,high,match,47481850
+Combe de Beaudin,blue,1714,,COMBE DE BEAUDIN,,blue,,name,high,match,47481852 1469900275 1469900278
+Les Traverses,blue,2513,,LES TRAVERSES,,blue,,name,high,match,47484059 47513338
+Retour Valmorel,blue,242,,RETOUR VALMOREL,,blue,,name,high,match,47484390
+Biollene,blue,1007,,BIOLLENE,,blue,,name,high,match,47484391
+Arenouillaz,blue,1870,,ARENOUILLAZ,,blue,,name,high,match,47484393 1469900277
+Le Plan du Favre,blue,1194,,LE PLAN DU FAVRE,,blue,,name,high,match,47486079
+Les Lanches,blue,2092,,LES LANCHES,,blue,,name,high,match,47486753
+L Oratoire,blue,1288,,L ORATOIRE,,blue,,name,high,match,47494920 47494931
+L Oratoire  Morel,blue,467,,L ORATOIRE  MOREL,,blue,,name,high,match,47494938
+Chemin des Pirates,blue,2743,,CHEMIN DES PIRATES,,blue,,name,high,match,47496086 1467352168
+Combe du Mottet,red,2097,,COMBE DU MOTTET,,red,,name,high,match,47496996 1431644231
+Freeride du Mottet,black,665,skiroute,FREERIDE DU MOTTET,,black,,name,high,match,47496997
+La Madeleine,blue,3098,,LA MADELEINE,,blue,,name,high,match,47509395 1222077840
+Canyon,red,837,,CANYON,,red,,name,high,match,47509397
+La Grande Combe,blue,2157,,LA GRANDE COMBE,,blue,,name,high,match,47509399
+La Valette,blue,1503,,LA VALETTE,,blue,,name,high,match,47510655 1469900276
+Le Mucillon,blue,794,,LE MUCILLON,,blue,,name,high,match,47510685
+Le Col,blue,1745,,Le Col,,blue,,name,high,match,47511571
+Colombe,red,2090,,Colombe,,red,,name,high,match,47511573
+La Platiere,blue,2634,,La Platiere,,blue,,name,high,match,47511754 147063028 240681887 1223295881 1420049547
+Le Loup,black,585,skiroute,Le Loup,,black,,name,high,match,47512144 1027316256
+Rimollard,blue,2384,,Rimollard,,blue,,name,high,match,47512145 106767527 1219876212
+Les Creches,red,1287,,Les Creches,,red,,name,high,match,47512146 1027316254
+Le Mollaret,blue,1573,,Le Mollaret,,blue,,name,high,match,47512339 106767521 147069079 1050333391 1050333392
+Planchamp,red,1055,,PLANCHAMP,,red,,name,high,match,47513339 1463218360
+Gelaz,blue,655,,GELAZ,,blue,,name,high,match,95506345
+Col du Mottet,red,1799,,COL DU MOTTET,,red,,name,high,match,105703767 245607836 1126731316 1126731321 1126731326
+Tete Montolivet,blue,1128,,TETE MONTOLIVET,,blue,,name,high,match,106767507
+La Bartavelle,blue,912,,La Bartavelle,,blue,,name,high,match,106767508
+Le Gollet,red,935,,LE GOLLET,,red,,name,high,match,106767512 1464153023
+Le Mur,red,335,,Le Mur,,red,,name,high,match,106767513
+Gelaz Traverses,blue,385,,GELAZ TRAVERSES,,blue,,name,high,match,106767514
+Planco,red,1615,,PLANCO,,red,,name,high,match,106767516
+Creve Tete,black,1242,,CREVE TETE,,black,,name,high,match,106767522 202619391
+Chemin des Cascades,blue,2062,,CHEMIN DES CASCADES,,blue,,name,high,match,106767523
+Les Guillots,blue,500,,LES GUILLOTS,,blue,,name,high,match,106767524
+Le Sapin,blue,420,,Le Sapin,,blue,,name,high,match,106767529
+Freeride de la Procureuse,black,1019,skiroute,FREERIDE DE LA PROCUREUSE,,black,,name,high,match,107318990
+Le Lac Blanc,blue,885,,Le Lac Blanc,,blue,,name,high,match,107321046 1420049546
+La Tortue,green,405,,La Tortue,,green,,name,high,match,136524085 785154732
+Les Lanchettes,red,1215,,LES LANCHETTES,,red,,name,high,match,137050375
+Reverdy,red,1095,,Reverdy,,red,,name,high,match,137053243
+Perelle,blue,732,,Perelle,,blue,,name,high,match,137053244 1031967381 1420034676
+Route du Tour,green,199,,Route du Tour,,green,,name,high,match,141121076 261075598
+Le Marquis,blue,2105,,Le Marquis,,blue,,name,high,match,141125089 1223295872
+L'Aigle,black,1033,,L'Aigle,,black,,name,high,match,147063030
+Les Coqs,red,1227,,Les Coqs,,red,,name,high,match,147063033
+La Cornue,blue,1347,,La Cornue,,blue,,name,high,match,147063035 1223295875
+Le Frene,blue,2044,,Le Frene,,blue,,name,high,match,147069069 1420034685
+Combe de Bal,blue,1362,,Combe de Bal,,blue,,name,high,match,147069071
+Le Soleil,green,1687,,Le Soleil,,green,,name,high,match,147069074 1223288518
+Le Praz du Pre,green,720,,LE PRAZ DU PRE,,green,,name,high,match,202619398
+Le Lievre,green,270,,Le Lievre,,green,,name,high,match,209307679
+Chantemerle,green,3365,,CHANTEMERLE,,green,,name,high,match,244968654 245208923 245208930
+Montolivet,blue,1577,,MONTOLIVET,,blue,,name,high,match,245208936 245607381
+Le Cheval Blanc,green,139,,LE CHEVAL BLANC,,green,,name,high,match,245606864
+Les Charmettes,green,733,,LES CHARMETTES,,green,,name,high,match,245607385
+Riondet,black,450,,RIONDET,,black,,name,high,match,245607834
+Freeride du Riondet,black,1699,skiroute,FREERIDE DU RIONDET,,black,,name,high,match,245607835
+Le Samourai,red,1005,,Le Samourai,,red,,name,high,match,249245741
+Shogun,blue,1650,,Shogun,,blue,,name,high,match,249245742 261075595 665299506 665299508
+Retour du Col,blue,810,,RETOUR DU COL,,blue,,name,high,match,330425373
+L'Emeraude,green,1102,,L'Emeraude,,green,,name,high,match,330425375
+La Lauziere,black,1290,skiroute,La Lauziere,,black,,name,high,match,332065524
+Le Renard,red,1243,,Le Renard,,red,,name,high,match,332065525 665301189
+Le Blanchot,green,185,,LE BLANCHOT,,green,,name,high,match,404260506
+Cote Soleil,blue,1169,,COTE SOLEIL,,blue,,name,high,match,404260950 1024929104
+Combe du Sechat,blue,622,,COMBE DU SECHAT,,blue,,name,high,match,642924140 642924141
+La Fully,blue,585,,LA FULLY,,blue,,name,high,match,642924145
+Passage Cascade,blue,628,,PASSAGE CASCADE,,blue,,name,high,match,662888687 1472814473
+L Eau Rousse,red,1039,,L EAU ROUSSE,,red,,name,high,match,662961525
+Route des Fermes,green,1105,,Route des fermes,,green,,name,high,match,1013743828 1420034684
+Le Dome,red,1229,,Le Dome,,red,,name,high,match,1017810296
+Roches Blanches,green,105,,ROCHES BLANCHES,,green,,name,high,match,1030236385
+Stade de Slalom,red,650,,Stade de Slalom,,red,,name,high,match,1223406512
+Freeride du Gollet,red,665,skiroute,FREERIDE DU GOLLET,,red,,name,high,match,1434316385
+Les Tuffs,blue,383,,LES TUFFS,,blue,,name,high,match,1464153756
+,,,,Variante Soleil,,green,,base name,high,"official part, covered by one OSM run",
+,,,,ESPACE DEBUTANT BEAUDIN,,green,,,high,"official, missing in our data",
+,,,,LA FROIDE,,blue,,,high,"official, missing in our data",
+,,,,ECHAPPEAUX,,green,,,high,"official, missing in our data",
+,,,,ECOLE,,green,,,high,"official, missing in our data",
+,,,,RETOUR DOUCY DEBUTANT,,green,,,high,"official, missing in our data",
+,,,,BOIS DE LA CROIX,,green,,,high,"official, missing in our data",
+,,,,LE ROCHER,,green,,,high,"official, missing in our data",
+,,,,MALATRAI 1,,green,,,high,"official, missing in our data",
+,,,,MALATRAI 2,,green,,,high,"official, missing in our data",
+,,,,COTE SOLEIL-SECHAT,,blue,,,high,"official, missing in our data",
+,,,,La Longchamp,,blue,,,high,"official, missing in our data",
+,,,,La Tanière de Boris,,green,,,high,"official, missing in our data",
+,,,,Le Jardin de Boris,,green,,,high,"official, missing in our data",
+,,,,Opoualand,,blue,,,high,"official, missing in our data",
+,,,,Chemin des Inversaires,,green,,,high,"official, missing in our data",

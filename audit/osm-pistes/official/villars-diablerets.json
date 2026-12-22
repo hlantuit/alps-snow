@@ -1,0 +1,485 @@
+{
+ "domain": "villars-diablerets",
+ "checked": "partial",
+ "why_not_full": "Infosnow map (id 60) covers Villars-Gryon and the Diablerets Meilleret side (refs P21-P31) but shows no Isenau runs; the separate Les Diablerets map (id 50) did not load (empty response, 3 tries)",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.tvgd.ch/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 130,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Villars + Gryon + Les Diablerets, probably incl. Glacier 3000 ('more than 130 km between 1200 and 3000 m')",
+  "source": "https://www.tvgd.ch/",
+  "note": "'plus de 130 km' - a lower bound"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "P26",
+   "name": "Ruvine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P31",
+   "name": "Vers l'Eglise",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22",
+   "name": "Le Crot",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "41",
+   "name": "Fracherets",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "48",
+   "name": "Sodoleuvre rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42",
+   "name": "La Croix Rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "44",
+   "name": "Couelle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "46",
+   "name": "Fracherets Rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43",
+   "name": "La Croix Noir",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P29",
+   "name": "Laouissalet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P24",
+   "name": "Willy Favre",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P28",
+   "name": "Meilleret Noir",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P27",
+   "name": "Meilleret bleu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "08",
+   "name": "Bretaye-Orsay",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Lac Noir Bleu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Lac de Bretaye",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "06",
+   "name": "Loveresse",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "05",
+   "name": "Parc",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "03",
+   "name": "Golette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P21",
+   "name": "Nationale",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Palace",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Chamossaire-Nord",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Chamossaire-Sud",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Chamois",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Aigle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "19",
+   "name": "La Traverse",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Les Vernes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20",
+   "name": "Les Rochers",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P25",
+   "name": "Piste à Bruno",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P31",
+   "name": "Vers l'Eglise",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Chaux Ronde Bleu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47",
+   "name": "Sodoleuvre bleue",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40",
+   "name": "Populaire Gryon",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P23",
+   "name": "Jorasse - Ruvine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "07",
+   "name": "Bouquetins",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "09",
+   "name": "Combe d'Orsay",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50",
+   "name": "Gryonne",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "24",
+   "name": "La Rasse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Egg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "18",
+   "name": "Chaux Ronde Rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "45",
+   "name": "Leurins jaune (Frience)",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14a",
+   "name": "Chavonnes",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16b",
+   "name": "Lac Noir Rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Montjoie",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "01",
+   "name": "Populaire Bretaye-Col de Soud",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "02",
+   "name": "Lapins",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "P27a",
+   "name": "Meilleret Rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Les Diablerets",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "49",
+   "name": "Sodoleuvre noir",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": null,
+   "name": "Ecureil",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "low",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "41a",
+   "name": "La Croix bleu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Villars – Gryon",
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=60&tab=map-wi&lang=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. Glacier 3000 runs (refs 100-115) dropped as outside our sectors: 102 Olden Slope; 100 Reusch; 106 Quille; 104 Dôme - Tsanfleuron; 103 Croisée - Dôme; 108 Dôme; 109 Retour Scex Rouge; 105 Tsanfleuron; 112 Red Run; 101 Martisberg; 113 Martisberg part.1; 114a Black Wall; 115 Pierres-Pointes Itinerary; 114b Black Wall part.2; 110 Scex Rouge. Three yellow routes without a number (Montjoie, Ecureil) have sector null. 'Vers l'Eglise' P31 appears twice (two segments)."
+}

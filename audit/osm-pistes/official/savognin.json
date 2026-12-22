@@ -1,0 +1,250 @@
+{
+ "domain": "savognin",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/savognin_bivio_albula?show=all",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Leo Jeker Piste",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Fops",
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Parsonz-Riom",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "5",
+   "name": "FIS-Piste Fugna",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "6a",
+   "name": "Monas (Somtgant-Monas)",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "6b",
+   "name": "Monas (Somtgant-Tigignas)",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "7",
+   "name": "Martegnas",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "8",
+   "name": "Colms",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "9",
+   "name": "Laritg",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "10a",
+   "name": "Lai Lung (bis Laritg)",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "10b",
+   "name": "Lai Lung (bis Piste 6)",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "11a",
+   "name": "Somtgant",
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "11b",
+   "name": "Somtgant",
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "12",
+   "name": "Naladas",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "13a",
+   "name": "Tigia (bis Naladas)",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "13b",
+   "name": "Tigia (bis Tigignas)",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "15",
+   "name": "Traumpiste",
+   "colour": "blue",
+   "length_m": 4500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "16",
+   "name": "Traumpiste",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "17",
+   "name": "Scargneras",
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "18",
+   "name": "Cartas",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "19",
+   "name": "Tiem",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "20",
+   "name": "Heidipiste",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "21",
+   "name": "Heidipiste",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "22",
+   "name": "Crest`Ota",
+   "colour": "black",
+   "length_m": 7000,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  },
+  {
+   "ref": "6c",
+   "name": "Monas (Kinderpiste Flurin)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Savognin",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de"
+  }
+ ],
+ "notes": "Intermaps feed covers Savognin, Bivio and Albula; Bivio runs (Standard, Valetta, Crap-Fess, Tua, Pustiva, Columban, Tgavretga, Giarding, Rennpiste) excluded. Lengths are the resort-rounded values of the feed (500 m steps). Difficulty easy/medium/difficult mapped to blue/red/black. No official km total found on savognin.ch."
+}

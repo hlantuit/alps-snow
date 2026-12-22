@@ -1,0 +1,822 @@
+{
+ "domain": "galibier-thabor",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.valloire.net/profiter-de-valloire/le-ski/sur-les-pistes/ouverture-des-pistes/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://lumiplay.link/interactive-map/valmeinier-valloire/fr?uuid=0",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 160,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Galibier-Thabor (Valloire + Valmeinier)",
+  "source": "https://www.valloire.net/profiter-de-valloire/le-ski/sur-les-pistes/ouverture-des-pistes/",
+  "note": "Valloire alone: 80 km"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": null
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Ancolie",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Escargot",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Primevere",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Séa",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Crocus",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Lutins",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Selles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Soldanelle",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Aigle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Belette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Blanchon",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Eterlou",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Gentianes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Gerboise",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Mulots",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Pervenche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Rose",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Stade",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Meregers",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Valloire – Crey du Quart",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Joubarbe",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Muguet",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Myosotis",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Verneys",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Viclouse",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Combe Thimel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Moulin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Rhodos",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Setaz Bleue",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Stade Thimel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Airelles",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Blaireau",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Bouquetin",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Campanule",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Chevreuil",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Choucas",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Jb Grange",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Silene",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Tetras",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Cascade",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Dahu",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Melezes",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Olympique",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Valloire – La Sétaz",
+   "conf": "high",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Molodules",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Riouberoux",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Roches",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Armera",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Combe",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Combe Orsiere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Genevriers",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Goulet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Grapil",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "La Mine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Les Arcosses",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Pierre Du Midi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Plan Palais",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Praz Conduite",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Praz Violette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Stade",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Coterieux",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Grandes Drozes",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Valmeinier 1500",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Casses",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Chardons",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Lauzes",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Petites Anglaises",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Saussette",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Bleuets",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Epilobes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Iris",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Lacs",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Myrtilles",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Neuvache Bas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Neuvache Haut",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Petit Dejeuner",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Reine Des Pres",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Rhodos",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Violettes",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Carline",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Chaudannes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Cyclamens",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Eglantiers",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Genepi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Lys",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Moraine",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Perce Neige",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Stade Slalom 1800",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  },
+  {
+   "ref": null,
+   "name": "Choulet",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Valmeinier 1800",
+   "conf": "medium",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false&displayBloc=0-1-2-3-4-5-6"
+  }
+ ],
+ "notes": "Run list from the Lumiplan bulletin embedded on valloire.net (the domain does have a Lumiplan map: lumiplay.link valmeinier-valloire). Bulletin blocks: Sétaz-Valloire, Crey du Quart-Valloire, Crey du Quart-Valmeinier, Gros Crey-Valmeinier; the mapping of the two Valmeinier blocks to the 1500/1800 sectors is my guess (conf medium). Left out: fun zones (Boardercross Thimel, Snow Bolide, Snow Rocket), boardercross, snowparks, nordic, ski touring. Names title-cased."
+}

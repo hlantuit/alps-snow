@@ -1,0 +1,926 @@
+{
+ "domain": "campiglio",
+ "checked": "partial",
+ "why_not_full": "live list gives names and colours but no lengths or numbers",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.campigliodolomiti.it/it/skiarea",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 156,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Madonna di Campiglio + Pinzolo + Folgarida-Marilleva",
+  "source": "https://www.campigliodolomiti.it/it/skiarea",
+  "note": "\"156 chilometri di piste\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "Skiweg Campiglio",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Larici",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Zeledria",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Fiocco di neve",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Variante Genziana",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Genziana",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Genziana bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Graffer",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Corna rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "5 Laghi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Fis 3-TRE",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Miramonti",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Centenario",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Patascoss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Amazzonia",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Pradalago facile",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Pradalago diretta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Pradalago provetti",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Cima Groste'",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Lame",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Vagliana",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Pozza vecia",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Spinale direttissima",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Boch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Spinale diretta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Nube d'argento",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Fortini",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Fortini",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Grotte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Belvedere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Malga Zeledria -  Fortini",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "5 laghi - Variante 1",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Variante Boch",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Canalino 5 Laghi",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Nambino",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Pancugolo",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Patascoss",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Montagnoli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Gendarme",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Nube d'oro",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Variante Marchi",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Madonna di Campiglio",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Rododendro",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Competition",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Grual nera",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Grual rossa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Valagola",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Mandrel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Cioca 1",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Cioca 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Fossadei",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Campo scuola",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Clump",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Brenta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Variante Rododendro - Cioca 2",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Fossadei - Rododendro",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Variante Rododendro - Fossadei",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Tulot A",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Variante Tulot",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Fossadei - Cioca2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Campo primi passi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Tulot B",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Plaza",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Pinzolo",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Panciana",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Orti",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Nera Marilleva",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Biancaneve",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Albare'",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Ometto 1",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Ometto 2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Campo Primi Passi",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Mastellissima",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Bamby",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Mastellissima",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Nera Folgarida",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Panciana",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Little Grizzly",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Malghetto",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Azzurra",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Belvedere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Spolverino",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Provetti",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Malghetto",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Panoramica",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Brenzi",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Delle Rocce",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Malghette",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Orso Bruno",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Busa del Vigo",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Orti",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Doss della Pesa - Orti - M1400",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "M.Vigo - Marilleva 1400",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "M.Vigo - Mastellissima",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "M. Spolverino - Folgarida",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Malghet Aut 1-2",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Mastellina",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Malghet Aut",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Doss della Pesa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Doss della Pesa facile",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  },
+  {
+   "ref": null,
+   "name": "Sghirlat",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Folgarida Marilleva",
+   "conf": "high",
+   "source": "https://www.campigliodolomiti.it/it/live-info/piste-e-impianti"
+  }
+ ],
+ "notes": "Resort live status list. Excluded: snowparks, sledge run (Fevri), \"percorso\" tours (DoloMitica Tour, Dolomitica Star), and Bolbeno (separate small area listed on the same page: Varisela, Pian de Scale, Coste)."
+}

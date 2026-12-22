@@ -1,0 +1,48 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Le Darandet,blue,1074,,Le Darandet,6,blue,,name,high,match,315497121
+Les Feulattes,red,329,,Les Feulattes,23,red,,name,high,match,315497123 315497128
+Les Aralles,red,1125,,Les Aralles,7,red,,name,high,match,315497125
+Le Bois Noir,blue,148,,Le Bois Noir,4,blue,,name,high,match,315497126
+Les Droits,red,255,,Les Droits,24,red,,name,high,match,315497127
+L'Étang,green,217,,L'Etang,3,green,,name,high,match,315497130
+Le Pély,blue,262,,,,,,,,not on official source,315497132
+Hirmentaz,red,565,,Hirmentaz,20,red,,name,high,match,315497138 1557586386
+Les Airelles,red,689,,Les Airelles,18,red,,name,high,match,315497142
+Les Mouilles,blue,785,,Les Mouilles,1,blue,,name,high,match,315497143
+Les Ouergnes,blue,970,,Les Ouergnes,21,blue,,name,high,match,315497144
+Les Rhodos,black,309,,Les Rhodos,19,black,,name,high,match,315497145
+Pin Sylvestre,red,363,,Pin Sylvestre,22,red,,name,high,match,315497149
+Les Brettaz,red,523,,Les Brettaz,12,red,,name,high,match,522861213
+Les Mottaz,blue,953,,Les Mottaz,6,blue,,name,high,match,522861216
+Les Grands Prés,blue,1140,,Les Grands Prés,25,blue,,name,high,match,522861219 1557302782 1557586387 1557595595
+Le Palet Roulant,green,130,,Le Palet Roulant,3,green,,name,high,match,745617603
+La Plagne,red,325,,La Plagne,13,red,,name,high,match,745620447
+Les Clus,green,405,,Les Clus,14,green,,name,high,match,761058543
+Liaison Les Crêtes,green,858,,Les Crêtes,15,blue,,fuzzy,high,colour differs,903187850
+Les Aralles,red,405,,Les Aralles,7,red,,name,high,match,903187851
+Liaison La Frastaz,green,250,,La Frastaz,10,blue,,fuzzy,high,colour differs,903187853
+Liaison Frastaz,blue,515,,La Frastaz,10,blue,,fuzzy,high,match,903187854
+Les Incarnes,blue,668,,Les Incarnes,15,blue,,name,high,match,903361786
+Les Tetraz,blue,294,,,,,,,,not on official source,1557586382
+Les Sources,green,265,,,,,,,,not on official source,1557956867 1557956868
+Le Perry,green,20,,Le Perry,7,green,,name,high,match,1557956869
+Le Perry,green,345,,Le Perry,7,green,,name,high,match,1557956871
+Les Corbeaux,red,743,,Les Corbeaux,11,red,,name,high,match,1557959462 1557959464
+,,,,La Fougère,2,green,,,high,"official, missing in our data",
+,,,,Les Fourmis,8,green,,,high,"official, missing in our data",
+,,,,Les Marmottes,9,green,,,high,"official, missing in our data",
+,,,,L'Écureuil,10,green,,,high,"official, missing in our data",
+,,,,Les Myrtilles,16,blue,,,high,"official, missing in our data",
+,,,,Les Tétras,17,blue,,,high,"official, missing in our data",
+,,,,Piou Piou ESF,1,green,,,high,"official, missing in our data",
+,,,,Le Perce Neige,2,green,,,high,"official, missing in our data",
+,,,,La 1964,5,red,,,high,"official, missing in our data",
+,,,,Les Routes,8,blue,,,high,"official, missing in our data",
+,,,,La Forêt,9,blue,,,high,"official, missing in our data",
+,,,,Le Replan,11,red,,,high,"official, missing in our data",
+,,,,La Grolle,12,blue,,,high,"official, missing in our data",
+,,,,La Combe,13,red,,,high,"official, missing in our data",
+,,,,Les Marmottes,14,blue,,,high,"official, missing in our data",
+,,,,Les Gentianes,16,red,,,high,"official, missing in our data",
+,,,,Les Alpages,17,red,,,high,"official, missing in our data",
+,,,,Les Fontaines,18,black,,,high,"official, missing in our data",

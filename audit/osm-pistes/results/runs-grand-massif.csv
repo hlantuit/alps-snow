@@ -1,0 +1,161 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Pendants,green,268,,Pendants,,green,358,name,high,match,23455368
+Gouilles,blue,614,,Gouilles,,blue,234,name,high,match,23455376 1356165526
+Vieille,blue,620,,Vieille,,blue,699,name,high,match,26570489 1223483518 1223712346
+Chamois,red,1114,,Chamois,,red,1140,name,high,match,29357319 264210408
+Perce-neige,blue,1699,,Perce-neige,,blue,1752,name,high,match,29357506 264202357
+Corbalanche,black,1493,skiroute,,,,,,,not on official source (skiroute in OSM),29357783
+Cupoire,red,1523,,Cupoire,,red,1633,name,high,match,29357785 1232698208
+L'Arête,blue,919,,L'Arête,,blue,1293,name,high,match,30160801
+Serpentine,blue,4742,,Serpentine,,blue,5325,name,high,match,30160803 30791531 718343867 828925195 1223500519 1257254973 1257254974
+Stade,red,320,,Stade,,red,1497,name,high,match,30160804
+Biollaire,blue,1718,,Biollaire,,blue,1892,name,high,match,30160810 1232698209
+Timalets,red,1133,,Timalets,,red,1594,name,high,match,30160811 30160813 1223416358
+Grenat,blue,2267,,Grenat,,blue,2332,name,high,match,30160815 193785815 362601362 1442191818
+Oratoire,blue,612,,Oratoire,,blue,673,name,high,match,30160816
+Blanchot,blue,930,,Blanchot,,blue,1851,name,high,match,30160817
+Sairon,blue,3185,,Sairon,,blue,3350,name,high,match,30160820 1223712345
+Labérieu,red,2490,,Labérieu,,red,3051,name,high,match,30160821 1027213758 1027213759
+Cascades,red,10538,,Cascades,,red,10755,name,high,match,30160824 718343858
+Verosse,blue,1847,,Verosse,,blue,1765,name,high,match,30160825 1220026585
+Plein Soleil,blue,1625,,Plein Soleil,,blue,1696,name,high,match,30160827 39765422
+Dahu,blue,3300,,Dahu,,blue,3534,name,high,match,30161206 1485709703
+Bergin,red,1148,,Bergin,,red,1358,name,high,match,30161210 679136507
+Arolle,green,1165,,Arolle,,green,1332,name,high,match,30700952 32858499 1031030891 1220025953
+Diamant noir,black,1245,,Diamant noir,,black,1378,name,high,match,30700957 1149539381 1257254975
+Belzébuth,red,1074,,Belzébuth,,red,1050,name,high,match,30700961
+Faust,red,3155,,Faust,,red,3289,name,high,match,30700965 1583211349
+Tanzanite,blue,354,,Tanzanite,,blue,360,name,high,match,30700968
+Almandine,red,2190,,Almandine,,red,2271,name,high,match,30700970 214838306
+Bélial,red,849,,Bélial,,red,959,name,high,match,30791205
+Cornaline,blue,800,,Cornaline,,blue,791,name,high,match,30791206
+Aujon,blue,729,,Aujon,,blue,780,name,high,match,30791207
+Célestine,blue,955,,Célestine,,blue,1010,name,high,match,30791209
+Épicéa,green,863,,Épicéa,,green,1576,name,high,match,30791210 712612917 947838918 1434913669
+Bissac,green,250,,Bissac,,green,332,name,high,match,30791212 1021089959
+Baudroie,blue,495,,Baudroie,,blue,627,name,high,match,30791213
+Traversée Diamant Noir,blue,1023,,Traversée Diamant Noir,,blue,1304,name,high,match,30791521 32860937 32860939 55792196
+Diablotin,red,1775,,Diablotin,,red,1136,name,high,match,30791523
+Pin,green,652,,Pin,,green,325,name,high,match,30791525
+Érable,green,420,,Érable,,green,981,name,high,match,30791526
+Émeraude,blue,790,,Émeraude,,blue,795,name,high,match,30791527
+Iolite,blue,344,,Iolite,,blue,380,name,high,match,30791528
+Cristal,blue,1965,,Cristal,,blue,2006,name,high,match,30791529
+Azurite,red,500,,Azurite,,red,509,name,high,match,30791535 712612919
+Château,green,265,,Château,,green,375,name,high,match,31103093 264202348
+Silice,blue,965,,Silice,,blue,1033,name,high,match,31103100 1257186313
+Portet,blue,2294,,Portet,,blue,2405,name,high,match,31104629 715306857 715306858
+Rhodos,red,203,,Rhodos,,red,212,name,high,match,31104630
+Zorta,red,535,,Zorta,,red,571,name,high,match,31104631
+La Forestière,blue,1398,,La Forestière,,blue,1073,name,high,match,31105058 712075149 1024821161
+Minos,red,1950,,Minos,,red,2137,name,high,match,31106217 214838308
+Darbon,blue,210,,DARBON,,blue,213,name,high,match,31116676
+Grand Chaudron,red,875,,Grand Chaudron,,red,913,name,high,match,31117148
+Aigle noir,black,614,,Aigle noir,,black,682,name,high,match,31145519
+Malachite,green,292,,Malachite,,green,324,name,high,match,32450479
+Aigue Marine,blue,720,,Aigue Marine,,blue,726,name,high,match,32450481
+Lucifer,red,1740,,Lucifer,,red,1724,name,high,match,32451299 142516207
+Topaze,red,725,,Topaze,,red,682,name,high,match,32451303
+Turquoise,blue,735,,Turquoise,,blue,747,name,high,match,32451311 1232688369
+Zéolite,blue,1000,,Zéolite,,blue,1016,name,high,match,32451313
+La Peuf,blue,1008,,La Peuf,,red,945,name,high,colour differs,32451314
+Onyx,black,1765,skiroute,,,,,,,not on official source (skiroute in OSM),32451315
+Jais,black,840,skiroute,Jais,,black,870,name,high,match,32451316 1544618247
+Agate,black,1090,,,,,,,,not on official source,32860927
+Méphisto,blue,2269,,Méphisto,,blue,2448,name,high,match,32860930 1485676177
+Lapiaz,red,1237,,Lapiaz,,red,1684,name,high,match,32860932 198738239 1057670725
+Fred,red,1617,,Fred,,red,1501,name,high,match,32860941
+Traversée Lapiaz,blue,435,,Traversée Lapiaz,,blue,1013,name,high,match,32861955
+Lutin,red,590,,Lutin,,red,641,name,high,match,32861956
+Jade,red,470,,Jade,,red,501,name,high,match,32861957
+Combe,blue,3195,,Combe,,blue,3649,name,high,match,39765421 1223430138
+raccord TC,green,15,,,,,,,,not on official source,48743666
+Timalets,red,273,,Timalets,,red,1594,name,high,match,48743667
+Combe de Véret,black,1025,,,,,,,,not on official source,55792194
+Traversée Lapiaz,blue,368,,Traversée Lapiaz,,blue,1013,name,high,match,55792201
+Mélèze,green,520,,Mélèze,,green,1248,name,high,match,55792202
+Saphir,blue,303,,Saphir,,red,301,name,high,colour differs,55792206
+Urban'Z,green,380,,,,,,,,not on official source,55792208
+Figaro,green,175,,Figaro,,green,199,name,high,match,142964924
+Sarbotte,blue,2635,,,,,,,,not on official source,142964928 242533440
+Lou Darbes,blue,1392,,Lou Darbes,,blue,836,name,high,match,142973827 676325910
+Raccord Gron,blue,335,,Raccord Gron,,blue,1430,name,high,match,142973828
+Félire,black,698,skiroute,Félire,,black,747,name,high,match,142976299
+Véroce,black,398,,Véroce,,black,452,name,high,match,142976300
+Coin Coin,green,1104,,Coin Coin,,green,1409,name,high,match,142977654
+Paccoty,black,2645,,Paccoty,,black,3212,name,high,match,142977659
+Coccinelle,black,440,,Coccinelle,,black,477,name,high,match,142977661
+Les Chars,blue,2995,,Les Chars,,blue,3065,name,high,match,142977662 1220026983 1232698210
+Marvel,green,4654,,Marvel,,green,4794,name,high,match,173951847 243034941
+rubis,blue,1090,,Rubis,,blue,1166,name,high,match,193548605 198738241 198738242 844412152 844412153
+Calcédoine,blue,969,,Calcédoine,,blue,998,name,high,match,198738240
+Jaspe,red,304,,Jaspe,,red,434,name,high,match,198740206
+Doina,blue,1865,,Doina,,blue,1879,name,high,match,198765183
+Parements,red,922,,Parements,,red,957,name,high,match,198765184
+Aventurine,red,348,,Aventurine,,red,523,name,high,match,201281722
+Dolomie,blue,1454,,Dolomie,,blue,1499,name,high,match,201286382 1031030890 1442191817
+Marmottes,blue,2357,,Marmottes,,blue,2553,name,high,match,201286384 206021756 713036660 715311708 1220025948 1484533496
+Tourmaline,blue,2240,,Tourmaline,,blue,2376,name,high,match,201293117 1223497758 1223497762
+Chamois,black,380,,Chamois,,black,418,name,high,match,206021496
+Molliachets,green,745,,Molliachets,,green,777,name,high,match,206021757
+Truffe,red,460,,Truffe,,red,547,name,high,match,206021758 1544621013
+accès Lindars,blue,283,,Accès Lindars,,blue,294,name,high,match,214838310
+Sarbotte,red,429,,,,,,,,not on official source,242533437
+Pépinière,red,2078,,la Pépinière,,red,2170,name,high,match,242599445
+Demoiselles,green,1038,,Demoiselles,,green,1274,name,high,match,242610211 1485621025
+Plateau,red,364,,Plateau,,red,427,name,high,match,242610213 1232693479
+Grand Crêt,red,2082,,Grand Crêt,,red,2183,name,high,match,242610216
+Soleil,blue,378,,Soleil,,blue,679,name,high,match,242610233 264202383
+Les 7 Frères,blue,533,,Les 7 Frères,,blue,540,name,high,match,243034935
+Charnia,blue,927,,Charnia,,blue,1111,name,high,match,243034949
+Marmotte,red,2400,,Marmotte,,red,2609,name,high,match,264202350 264202354
+Zizi Panpan,blue,887,,,,,,,,not on official source,264202360
+Stade,green,60,,Stade,,green,88,name,high,match,264202382
+Opale,green,1069,,Opale,,green,1065,name,high,match,398368105
+Aouïa,blue,1689,,Aouïa,,blue,1750,name,high,match,520750438 1434424740
+Stade,red,980,,Stade,,red,1497,name,high,match,675061153
+Marveline,green,617,,Marveline,,green,616,name,high,match,675199498 1223483515
+Crête,red,833,,Crête,,red,859,name,high,match,675216948
+Châlet,blue,765,,Châlet,,blue,802,name,high,match,675489222
+Babuches,green,360,,Babuches,,green,156,name,high,match,775794578
+Lesière,green,325,,Lesière,,green,329,name,high,match,775794580
+Méphisto supérieure,red,1880,,Méphisto supérieure,,red,1984,name,high,match,828925194
+Malice,blue,643,,Malice,,blue,999,name,high,match,917821225
+Corne,black,1730,,Corne,,black,1913,name,high,match,936911637
+Labérieu,green,42,,Labérieu,,blue,422,name,high,colour differs,1017623725
+Route de Desserte de Flaine Forum,green,5,,,,,,,,not on official source,1021089965
+Biollaire,green,20,,Biollaire,,blue,1892,name,high,colour differs,1021597557
+Labérieu,blue,367,,Labérieu,,blue,422,name,high,match,1024798733 1024798734 1220026984
+Ze SeptiSnake,green,212,,,,,,,,not on official source,1028669858
+Écureuil,blue,554,,Écureuil,,blue,575,name,high,match,1031353256
+Amethyste,red,875,,Amethyste,,red,944,name,high,match,1149539382
+Satan,red,188,,Satan,,red,196,name,high,match,1149541098
+Stade de pimprenelle,red,670,,Stade de pimprenelle,,red,767,name,high,match,1223430141 1353036263
+Bergin,green,38,,Bergin,,red,1358,name,high,colour differs,1223483514
+Combe de Véret,blue,54,,,,,,,,not on official source,1223497760
+Stade,red,469,,Stade,,red,1497,name,high,match,1223500515
+Jonction,blue,108,,,,,,,,not on official source,1232688371
+Soleil,blue,278,,Soleil,,blue,679,name,high,match,1257244761
+Démon,red,890,,Démon,,red,1176,name,high,match,1353036262
+Sairon,green,35,,Sairon,,blue,3350,name,high,colour differs,1429041522
+Charnia,green,180,,Charnia,,blue,1111,name,high,colour differs,1429041524
+Sairon,green,20,,Sairon,,blue,3350,name,high,colour differs,1429041525
+Bouquetin,red,474,,Bouquetin,,red,489,name,high,match,1434424739
+Louveteau,green,127,,Louveteau,,green,177,name,high,match,1434424742
+Inter,black,702,abandoned,,,,,,,not on official source (abandoned in OSM),1531523819
+Forry,red,802,abandoned,,,,,,,not on official source (abandoned in OSM),1531523820
+,,,,Cascades,,green,116,base name,high,"official part, covered by one OSM run",
+,,,,La Combe,,green,848,base name,high,"official part, covered by one OSM run",
+,,,,Débutant,,green,283,,high,"official, missing in our data",
+,,,,Essertoux,,green,376,,high,"official, missing in our data",
+,,,,Fontaine,,green,753,,high,"official, missing in our data",
+,,,,Balme,,blue,445,,high,"official, missing in our data",
+,,,,Feulatiere,,blue,663,,high,"official, missing in our data",
+,,,,Moccand,,blue,619,,high,"official, missing in our data",
+,,,,Pré Carré,,blue,677,,high,"official, missing in our data",
+,,,,Salvagny,,blue,704,,high,"official, missing in our data",
+,,,,Calcite,,red,886,,high,"official, missing in our data",
+,,,,Diable,,red,472,,high,"official, missing in our data",
+,,,,Lac,,red,244,,high,"official, missing in our data",
+,,,,Stade Plateau,,red,250,,high,"official, missing in our data",
+,,,,Stade Soleil,,red,338,,high,"official, missing in our data",

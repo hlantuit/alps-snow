@@ -1,0 +1,87 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Les Cupules,blue,1630,,Cupules,,red,,name,high,colour differs,48199274 232578181 232578182
+Les Terres Grasses,green,1004,,Terres Grasses,,green,,name,low,match,48199276 93625200 93625207 256197705 256197706
+Rhodos,blue,795,,Rhodos,,blue,,name,high,match,48199278 1419286196
+La Moraine,black,558,,Moraine,,black,,name,high,match,48199281
+L'Écureuil,red,790,,Écureuil,,red,,name,high,match,48199419
+Familiale,blue,3045,,Familiale,,blue,,name,high,match,48444883 49914560 143753844 200800168 332694222 332694223 1419286195
+Michèle Jacot de la Met,black,1062,,Michèle Jacot,,black,,fuzzy,medium,match,49914554
+Nunda,blue,1702,,Nunda,,blue,,name,high,match,49914555 332554967 332562371 332695925 756073776
+Tetras,blue,2315,,Tétras,,blue,,name,high,match,49914556 91748300
+MJ St.Genix,red,1079,,,,,,,,not on official source,49914558
+L'Arcelle,red,2520,,Arcelle,,red,,name,high,match,49914559
+Féma,red,193,,Fema,,red,,name,high,match,49914561
+M. Jacot Solert,red,820,,,,,,,,not on official source,49914564
+Tomba,red,855,,Tomba,,red,,name,high,match,49914566
+vers la berche,red,999,,Vers la Berche,,red,,name,high,match,49914567 332689532
+Québecoise,blue,698,,Quebecoise,,blue,,name,high,match,49914568 463334089
+Arcelle,red,1135,,Arcelle,,red,,name,high,match,49914569
+Solert,red,530,,Solert,,red,,name,high,match,49914570
+Mont Cenis,blue,1308,,Mont Cenis,,blue,,name,high,match,49916340
+Sablons,red,655,,Sablons,,red,,name,high,match,49916344 332563676 332563677
+Sentier de la Ramasse,blue,277,,,,,,,,not on official source,49916345 1419350951
+Chamois,blue,1913,,Chamois,,blue,,name,high,match,49916346 332832697
+Fort,red,814,,Fort,,red,,name,high,match,49916347
+Québecoise,blue,800,,Quebecoise,,blue,,name,high,match,49916348
+Vers le Mont Cenis,black,824,,Vers le Mont Cenis,,black,,name,high,match,49916349
+Essarts,red,522,,Essarts,,red,,name,high,match,49916352
+M.J. Berche,red,212,,,,,,,,not on official source,49916353
+Ramasse,red,1314,,Ramasse,,red,,name,high,match,91460979 332596747
+M.J. Berche,black,478,,,,,,,,not on official source,91748225
+Arcellins,red,544,,Arcellins,,red,,name,high,match,91748293
+Escargot,green,8855,,Escargot,,green,,name,high,match,91748312
+Petite combe,red,1184,,Petite Combe,,red,,name,high,match,93625187
+Grande Combe,red,890,,Grande Combe,,red,,name,high,match,93625190
+Bois des coqs,red,2045,,Bois des Coqs,,red,,name,high,match,93625208 93625214 200800167 1419354993 1419355003
+Traverse,blue,4119,,Traverse,,blue,,name,high,match,122585376 332564921 1419355939 1420397688 1420397689
+Clot,green,635,,Clot,,green,,name,high,match,143753843
+La Forestière,blue,4495,,Forestière,,blue,,name,high,match,200800169 911359083 911359085 911359087 1419354996 1419355000 1419355002
+Liaison Michèle Jacot,black,278,skiroute,Michèle Jacot,,black,,fuzzy,medium,match,234433985
+Termignon,green,1223,,Termignon,,green,,name,high,match,234434571
+Petits Loups,green,864,,Petits Loups,,green,,name,high,match,234434572
+Aiglon,green,767,,,,,,,,not on official source,234434573
+Girarde,blue,1155,,Girarde,,blue,,name,high,match,234434575
+Miaille,blue,1087,,Miaille,,blue,,name,low,match,234434576
+Forestière,blue,115,,Forestière,,blue,,name,high,match,234434661
+Grand Coin,red,1160,,Grand Coin,,blue,,name,high,colour differs,243513851
+Sangliers,red,860,,Sanglier,,blue,,fuzzy,high,colour differs,243513853
+Relais,red,490,,Relais,,red,,name,high,match,243513854
+Bleue du Lac,blue,2595,,,,,,,,not on official source,243513856 1376304705
+Le Petit Bonheur,blue,1525,,,,,,,,not on official source,256541692 893427389
+Flambeau,blue,2559,,Flambeau,,blue,,name,high,match,257415636 1420397684 1420397685
+Traverse,blue,187,,Traverse,,blue,,name,high,match,258133411 1516249975
+Le Mollard,green,1335,,Mollard,,green,,name,high,match,332562360 332562361 332562362 332562369 332563675 333879550 333879551
+Villeneuve,green,303,,Villeneuve,,green,,name,low,match,332562363 756077754
+Pré Novel,green,398,,,,,,,,not on official source,332562364
+Madeleine,blue,653,,Madeleine,,blue,,name,high,match,332562367 893450785
+Alpages,blue,317,,Alpages,,blue,,name,high,match,332562368
+Bec rouge,red,874,,Bec rouge,,red,,name,high,match,332562370 332694219
+Côte Essasarts,blue,425,,Côte Essarts,,blue,,fuzzy,low,match,332562372
+Rhodos,blue,394,,Rhodos,,blue,,name,high,match,332563673
+Le Goulet,red,795,,Goulet,,red,,name,high,match,332592793
+Madeleine,blue,555,,Madeleine,,blue,,name,high,match,332596261 332596262 448948865 893450789
+Madeleine,blue,465,,Madeleine,,blue,,name,high,match,332597544
+Ouillon,red,305,,Ouillon,,red,,name,high,match,332605537
+Col de La Met,blue,650,,,,,,,,not on official source,332689533 1419286197
+Met,red,858,,Met,,red,,name,high,match,332693285
+M.J. Solert,red,427,,,,,,,,not on official source,332694220
+Féma,black,495,,Fema,,red,,name,high,colour differs,332699199
+Le Petit Bonheur,blue,202,,,,,,,,not on official source,893450786
+Ancolie,green,484,,Ancolie,,green,,name,low,match,1335074343
+Napoleon,red,899,,Napoléon,,red,,name,high,match,1457528863
+Quebecoise,blue,437,,Quebecoise,,blue,,name,high,match,1457528864
+Espace débutant,green,163,,,,,,,,not on official source,1516249972 1516249973
+,,,,Lagopède,,red,,,low,"official, missing in our data",
+,,,,Stade,,black,,,low,"official, missing in our data",
+,,,,Berche,,red,,,high,"official, missing in our data",
+,,,,St Genix,,red,,,high,"official, missing in our data",
+,,,,Aigle,,black,,,high,"official, missing in our data",
+,,,,Marmotte,,blue,,,high,"official, missing in our data",
+,,,,Pont Noir,,green,,,low,"official, missing in our data",
+,,,,Val Cenis Turbo,,green,,,low,"official, missing in our data",
+,,,,Hermine,,green,,,low,"official, missing in our data",
+,,,,Blanchot,,green,,,low,"official, missing in our data",
+,,,,Aumone,,green,,,high,"official, missing in our data",
+,,,,Cugne,,blue,,,high,"official, missing in our data",
+,,,,Cembros,,blue,,,high,"official, missing in our data",
+,,,,Lac,,blue,,,high,"official, missing in our data",

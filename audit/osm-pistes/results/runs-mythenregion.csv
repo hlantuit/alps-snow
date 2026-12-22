@@ -1,0 +1,51 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Zwäckenstrasse,blue,2193,,,,,,,,not on official source,45673298 366656857 540162974 540167437 1390235774 1390235775
+Brüschrainpiste,red,2264,,Brüschrainpiste,55,red,2500,name,high,match,198419775 723894020
+Breitpiste,blue,445,,,,,,,,not on official source,198420117
+Mythenpiste,blue,475,,,,,,,,not on official source,198420118
+Skisafari Laucherenstöckli-Illgau,red,3132,,Laucherenstöckli - Illgau (Skisafari),,skiroute,4000,fuzzy,high,"official ski route, we count a piste",198421051
+Skisafari Oberiberg-Laucheren,red,3660,,,,,,,,not on official source,198423085
+Skiroute 22 Zwäcken-Brunni,blue,288,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),328471741
+Skiroute 22 Zwäcken-Brunni,blue,792,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),328471742
+36,red,274,,,,,,,,not on official source,328471748
+Holzegg-Rätigs,red,1625,,Holzegg - Rätigs,40,red,3000,name,high,match,328471750
+Brünnelistock-Grossenboden,red,1084,,Brünnelistock-Kempf-Grossenboden,16,red,1200,fuzzy,high,match,458961372
+Brünnelistock-Kempf-Grossenboden,red,879,,Brünnelistock-Kempf-Grossenboden,16,red,1200,name,high,match,458961987
+Zwäckenhöhe-Grossenboden,blue,944,,Zwäckenhöhe - Grossenboden,19,blue,1200,name,high,match,458962025
+Ibergeregg-Grossenboden,blue,1010,,Ibergeregg - Grossenboden,10,blue,800,name,high,match,458962403
+Grossenboden-Handgruobi,blue,1392,,Grossenboden - Handgruobi,12,blue,1400,name,high,match,458962455
+11,blue,1567,,Grossenboden - Parkplatz Altberg - Handgruobi,11,blue,2500,ref,high,match,467615984
+Skisafari Laucherenstöckli-Ibergeregg,blue,2855,,Grossenboden - Handgruobi,12,blue,1400,ref,high,match,558320217 773597472 773597473 773597477
+MR-Verbindungspiste,blue,885,,,,,,,,not on official source,723894019
+Gummenpiste,blue,492,,Gummenpiste,57,blue,2200,name,high,match,723894022
+Talabfahrt Rickenbach,black,1680,skiroute,,,,,,,not on official source (skiroute in OSM),723894023
+20,red,722,,Corinne Suter-Piste,20,red,850,ref,high,match,919406697
+43,blue,240,,Alp Rotenfluh Heublätz,43,blue,300,ref,high,match,919409928 919409929
+36,black,205,,Stägleren FIS,36,black,500,ref,high,match,919409930
+45,blue,660,,Panoramapiste,45,blue,300,ref,high,match,919417398
+Skisafari Illgau-St. Karl-Handgruobi,red,1119,,,,,,,,not on official source,1549782042
+,,,,Trümpispiste,58,blue,900,,high,"official, missing in our data",
+,,,,Laucherenstöckli - Ibergeregg,7,skiroute,4000,,high,"official, missing in our data",
+,,,,Holzegg West-Brunni,30,red,1500,,high,"official, missing in our data",
+,,,,St. Karl - Handgruobi,11,skiroute,2500,,high,"official, missing in our data",
+,,,,Ibergeregg Eggbrunnen,2,red,1300,,high,"official, missing in our data",
+,,,,Brünnelistock - Oberiberg HY,1,skiroute,5100,,high,"official, missing in our data",
+,,,,Mythenregion-Verbindungspiste,59,blue,1100,,high,"official, missing in our data",
+,,,,Talabfahrt Rätigs - Rickenbach,41,skiroute,3000,,high,"official, missing in our data",
+,,,,Brunniweidpiste,60,blue,,,high,"official, missing in our data",
+,,,,Alp Rotenfluh,44,blue,260,,high,"official, missing in our data",
+,,,,Piste Mitte,56,red,1300,,high,"official, missing in our data",
+,,,,Ibergeregg FIS,6,red,900,,high,"official, missing in our data",
+,,,,Stägleren Berg - Alp Rotenfluh,42,blue,350,,high,"official, missing in our data",
+,,,,Zwäckenhöhe - Stägleren,21,blue,500,,high,"official, missing in our data",
+,,,,Verbindungspiste Stägleren Tal,37,red,300,,high,"official, missing in our data",
+,,,,Holzegg - Stägleren,35,blue,300,,high,"official, missing in our data",
+,,,,Bergstation Rotenflue - Holzegg West,34,red,900,,high,"official, missing in our data",
+,,,,Ibergeregg Loseggen,3,red,1150,,high,"official, missing in our data",
+,,,,Holzeggpiste West,32,blue,450,,high,"official, missing in our data",
+,,,,Ibergeregg Kulm,5,red,1000,,high,"official, missing in our data",
+,,,,Ibergeregg Standard,4,blue,1100,,high,"official, missing in our data",
+,,,,Zwäcken Restaurant - Talstation,18,red,250,,high,"official, missing in our data",
+,,,,Holzegg West Verbindungspiste,31,blue,250,,high,"official, missing in our data",
+,,,,Stägleren - Müsliegg,38,blue,600,,high,"official, missing in our data",
+,,,,Brünnelistock-Zwäcken,17,red,850,,high,"official, missing in our data",

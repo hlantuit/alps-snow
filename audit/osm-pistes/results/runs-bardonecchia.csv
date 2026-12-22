@@ -1,0 +1,73 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Chapelle,blue,1703,,Chapelle,2,blue,,name,high,match,44410232
+Rapillion,red,1520,,Rapillion alta,3,red,,fuzzy,low,match,44410234
+Planà,blue,1025,,Plana bassa,21,blue,,fuzzy,high,match,44410235 520798116
+Olimpica,blue,968,,Olimpica alta,23,red,,fuzzy,high,colour differs,44410236
+Granges Clos,blue,1102,,Granges Clos,21,blue,,name,high,match,44410237
+Bretella,blue,1015,,Bretella,,red,,name,high,colour differs,44410238
+Olimpica,red,580,,Olimpica alta,23,red,,fuzzy,high,match,44410239
+Guglia Rossa,red,807,,,,,,,,not on official source,44410240
+Guglia Rossa,blue,764,,,,,,,,not on official source,44410241
+Snow Park,blue,165,,,,,,,,not on official source,44410242
+Fisi 50,red,1412,,Fisi 50,50,red,,name,high,match,44410244 520798123
+Sole,red,1438,,Sole alta,1,red,,fuzzy,high,match,44410245
+Bucaneve,red,740,,Bucaneve,2,red,,name,high,match,44410246
+Olimpica,red,1283,,Olimpica alta,23,red,,fuzzy,high,match,44410249
+Selletta,blue,1500,,Sellette,25,red,,fuzzy,high,colour differs,44410251
+Seba,blue,1343,,Seba,26,red,,name,high,colour differs,44410252
+Smith,red,900,,Smith bassa,1,red,,fuzzy,high,match,44410254
+Les Arnauds,red,950,,Les Arnauds,3,red,,name,high,match,44410559
+Grand combe,red,1040,,Grand Combe,34,red,,name,high,match,54202862 54202864 54202883
+Ripert,red,1832,,Ripert,31,red,,name,high,match,54202866
+Roccia nera,red,1580,,Roccia nera,31,red,,name,high,match,54202867
+Biowej,red,1655,skiroute,,,,,,,not on official source (skiroute in OSM),54202868 520802215 520802216
+Gran pista,red,1195,,Gran pista,35,red,,name,low,match,54202871 732357828
+Belvedere,red,1003,,Belvedere,34,red,,name,high,match,54202872
+Challier,red,925,,Challier,34bis,red,,name,high,match,54202874 520802217
+Horres,red,1295,,Horres,35,red,,name,high,match,54202878
+Plateau,red,415,,Plateau,36,red,,name,low,match,54202880
+Gialla,red,1564,,Gialla,35,red,,name,high,match,54202885
+Issard,red,530,,Rissard,32,red,,ref,low,match,54202890
+Belcotte,red,1290,,Belcotte,33,red,,name,high,match,54202891 54203016
+Primavera,red,1434,,Primavera,37,red,,name,high,match,55757883
+Snow Park,blue,220,,,,,,,,not on official source,66404751
+Champ Bellet,blue,365,,,,,,,,not on official source,251374514
+Vallon Cros,black,920,,Vallon Cros,27,black,,name,high,match,520798113
+Bosco,blue,459,,Variante bosco,27,red,,name,high,colour differs,520798114
+Thabor,red,1194,,Thabor,28,red,,name,high,match,520798115
+Bucaneve,blue,792,,Bucaneve,2,red,,name,high,colour differs,520798119 520798969
+Fisi 50,red,24,,Fisi 50,50,red,,name,high,match,520798121
+Strada del Colomion,red,754,,,,,,,,not on official source,520798122
+Mezzo Di,red,835,,,,,,,,not on official source,520798127
+Fortini,red,653,,Fortini alta,22,red,,fuzzy,high,match,520798128
+Aquila Nera,red,763,,Aquila nera,6,red,,name,high,match,520798129
+Roccette,black,665,,Roccette,4,red,,name,high,colour differs,520798131
+Larici,blue,650,,Larici,9,blue,,name,high,match,520798970
+Dahu,red,425,,Dahu,5,red,,name,high,match,520798972
+Genzianella,blue,1078,,Genzianella bassa,6,red,,fuzzy,high,colour differs,520798974
+Vallon Cros alta,red,930,,Variante Vallon Cros alta,27bis,red,,name,high,match,1303912309 1303912310
+1,blue,167,,,,,,,,not on official source,1389524549
+2,blue,212,,Chapelle,2,blue,,ref,high,match,1389524550
+3,blue,83,,,,,,,,not on official source,1389524551
+Baby,blue,55,,,,,,,,not on official source,1389524552
+,,,,Variante sole alta,1,red,,base name,high,"official part, covered by one OSM run",
+,,,,Bucaneve variante,2,red,,base name,high,"official part, covered by one OSM run",
+,,,,Olimpica bassa,23,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Giro Colomion,,red,,,high,"official, missing in our data",
+,,,,Variante Coignet,,red,,,high,"official, missing in our data",
+,,,,Collegamento Les Arnauds,,blue,,,high,"official, missing in our data",
+,,,,Margherita,6,red,,,low,"official, missing in our data",
+,,,,alta,6,black,,,low,"official, missing in our data",
+,,,,Clos Melezet,20,blue,,,high,"official, missing in our data",
+,,,,Olimpica bassa tratto alto,23,red,,,high,"official, missing in our data",
+,,,,Collegamento 21-23,,red,,,high,"official, missing in our data",
+,,,,Guglia rossa tratto alto,25,red,,,high,"official, missing in our data",
+,,,,Guglia rossa tratto basso,25,blue,,,high,"official, missing in our data",
+,,,,Sellette,25tris,red,,,high,"official, missing in our data",
+,,,,Mezzodi,25bis,red,,,high,"official, missing in our data",
+,,,,Collegamento Seba Bosco,,red,,,high,"official, missing in our data",
+,,,,Rock glacier,,red,,,high,"official, missing in our data",
+,,,,Beauvoir,31,black,,,high,"official, missing in our data",
+,,,,Challier - Horres,34,red,,,high,"official, missing in our data",
+,,,,Bretella Ban Plateau,,blue,,,high,"official, missing in our data",
+,,,,Panoramica,38,red,,,high,"official, missing in our data",

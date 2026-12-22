@@ -1,0 +1,609 @@
+{
+ "domain": "val-cenis",
+ "checked": "partial",
+ "why_not_full": "Live status list (skionlive.com iframe) does not load outside the page/consent; read from the raster PDF map (3150x1772 px). Small labels near the villages are uncertain; sectors assigned by position.",
+ "runs_source": "pdf-image",
+ "sources": [
+  {
+   "url": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.valcenis.com/info-neige-et-pistes-alpin/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 125,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.valcenis.com/info-neige-et-pistes-alpin/",
+  "note": "\"Explorez les 125 km de pistes\""
+ },
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": null
+ },
+ "runs": [
+  {
+   "ref": null,
+   "name": "Nunda",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Met",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Michèle Jacot",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "medium",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Familiale",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Tomba",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Solert",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Lagopède",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Bec rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Vers le Mont Cenis",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Moraine",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Arcelle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Rhodos",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Cupules",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Vers la Berche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Ouillon",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Tétras",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Fema",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Stade",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Berche",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Écureuil",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Chamois",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "St Genix",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Aigle",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Essarts",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Côte Essarts",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Marmotte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Clot",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Mollard",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Villeneuve",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Pont Noir",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Val Cenis Turbo",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Terres Grasses",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Hermine",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Blanchot",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Aumone",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Ancolie",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Escargot",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Quebecoise",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Arcellins",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslevillard",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Napoléon",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Mont Cenis",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Fort",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Goulet",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Ramasse",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Madeleine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Sablons",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Alpages",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Traverse",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Lanslebourg",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Flambeau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Cugne",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Grande Combe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Cembros",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Petite Combe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Grand Coin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Relais",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Lac",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Sanglier",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Bois des Coqs",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Forestière",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Termignon",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Girarde",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Miaille",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "low",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  },
+  {
+   "ref": null,
+   "name": "Petits Loups",
+   "colour": "green",
+   "length_m": null,
+   "sector": "Termignon",
+   "conf": "high",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf"
+  }
+ ],
+ "notes": "Colours by line colour beside the label (legend: green very easy, blue easy, red difficult, black very difficult). Michèle Jacot, Stade, Aigle drawn as black. Escargot is one long green run labelled several times. Itineraries (yellow dashed: Arcelle, Mont Cenis, Gypaète ski-touring) left out. Lanslebourg/Lanslevillard sector split is approximate."
+}

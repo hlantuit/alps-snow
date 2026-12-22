@@ -1,0 +1,45 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Versingabfahrt,red,800,,Versingabfahrt,30,red,,name,high,match,51844511 1016649552
+Almwiese,blue,335,,Almwiese,14,blue,,name,high,match,51844515 254661888
+Gratabfahrt,blue,695,,Gratabfahrt,24,blue,,name,high,match,51844702 1103860710
+Panoramaabfahrt,black,717,,,,,,,,not on official source,51849349
+Medrigalmabfahrt,red,537,,Medrigalmabfahrt,20,red,,name,high,match,51849791
+Kanonenrohr,red,560,,Kanonenrohr,23,red,,name,high,match,51849974 1103860706
+Zeiniswaldabfahrt,red,140,,Zeiniswaldabfahrt,11,blue,,name,high,colour differs,51850503
+Übungswiese,blue,239,,,,,,,,not on official source,51851363
+Skiroute 26 Buckelpiste,red,1030,skiroute,Buckelpiste,26,skiroute,,fuzzy,high,"official ski route, we count a piste",51852520
+Adrenalin,black,258,skiroute,Adrenalin (Skiroute),33,skiroute,,name,high,"official ski route, we count a piste",51852521
+Familien-Talabfahrt,red,3872,,,,,,,,not on official source,137166099 1202274732
+Talabfahrt,red,3233,,,,,,,,not on official source,137171224 137171228 137171229 137171230 137171233 254661882 254661889 254661893 1075286175
+Rossmooswaldabfahrt,red,887,,Rossmooswaldabfahrt,25,black,,name,high,colour differs,254661883 254661896 1016649555 1016649557
+Brückenschuss,black,80,,Brückenschuss,3,black,,name,high,match,254661885
+Rossmooswaldabfahrt,blue,42,,Rossmooswaldabfahrt,25,black,,name,high,colour differs,254661887
+Versingabfahrt,red,172,,Versingabfahrt,30,red,,name,high,match,254661890
+Jägerabfahrt,red,679,,,,,,,,not on official source,254661892
+Zeiniswaldabfahrt,blue,953,,Zeiniswaldabfahrt,11,blue,,name,high,match,254661894 254661895 1025564868 1025564876
+Rossmoosabfahrt,red,1085,,Rossmoosabfahrt,22,red,,name,high,match,254661897
+Ascherhütteabfahrt,red,2450,,Ascherhüttenabfahrt,31,red,,ref,high,match,378888575 391941281
+Familienabfahrt,blue,508,,Familienabfahrt,15,blue,,name,high,match,1016649547
+Bodenroute,red,2039,skiroute,Bodenroute,36,skiroute,,name,high,"official ski route, we count a piste",1016649551
+Hinterkopfroute,red,1284,skiroute,Hinterkopfroute,35,skiroute,,name,high,"official ski route, we count a piste",1016649553
+Medrigalmabfahrt,red,95,,Medrigalmabfahrt,20,red,,name,high,match,1016649554
+Pfaffenhofenabfahrt,red,585,,,,,,,,not on official source,1025564865
+Zeiniseck,red,640,,Zeiniseck,13,red,,name,high,match,1025564866
+Zeinisabfahrt,red,418,,Zeinisabfahrt,12,red,,name,high,match,1025564867 1025564878
+Zeinisabfahrt,blue,398,,Zeinisabfahrt,12,red,,name,high,colour differs,1025564869
+Furglerblick,blue,1265,,Furglerblickabfahrt,40,blue,,ref,high,match,1066914739
+Gratabfahrt Umfahrung Bergstation Rossmoos,blue,80,,,,,,,,not on official source,1102844547
+Skiweg Ascherhütte,blue,670,,Pfaffenhofenroute,32,blue,,ref,high,match,1125721392
+Skiroute 41 Steinbockroute,black,977,skiroute,Steinbockroute,41,skiroute,,fuzzy,high,"official ski route, we count a piste",1365819697
+Skiroute 41,black,518,skiroute,,,,,,,not on official source (skiroute in OSM),1580734676
+Skiroute 34,red,610,skiroute,,,,,,,not on official source (skiroute in OSM),1580734677 1580734678
+20,red,735,,Medrigalmabfahrt,20,red,,ref,high,match,1580734679
+14,blue,245,,Almwiese,14,blue,,ref,high,match,1580734681
+25,black,1638,,Rossmooswaldabfahrt,25,black,,ref,high,match,1580736792
+12,red,654,,Zeinisabfahrt,12,red,,ref,high,match,1580736793
+,,,,,21,red,,,high,"official, missing in our data",
+,,,,Night Skiing,10,black,,,high,"official, missing in our data",
+,,,,Übungsgelände,16,blue,,,high,"official, missing in our data",
+,,,,valley run,1,red,,,high,"official, missing in our data",
+,,,,valley run,2,red,,,high,"official, missing in our data",
+,,,,Zwischenbachroute,34,skiroute,,,high,"official, missing in our data",

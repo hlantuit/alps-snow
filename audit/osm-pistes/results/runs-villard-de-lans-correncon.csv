@@ -1,0 +1,51 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Cerf,blue,630,,Cerf,,blue,,name,medium,match,48865703
+Clots,green,1793,,Clots,,green,,name,medium,match,48865704 131607013 131607019 171542719 1209078884 1280951028 1473902260 1473902262
+Violette,green,2615,,Violette,,green,,name,medium,match,48865705 48865707 321657798 1255682906 1255682908 1473902233 1473902234 1473902242
+Edelweiss 2,red,727,,Edelweiss 2,,red,,name,medium,match,48865706
+Narcisse,blue,2180,,Narcisse,,blue,,name,medium,match,48865714 174348740 211279153 223025138 223114693 900389076 1144195234 1280813706 1281175687 1323015891 1323291063 1323291064 1323291065
+Marmotte,green,1300,,Marmotte,,green,,name,medium,match,48865719 1144195223 1347942144
+Perdrix Blanche,blue,2769,,Perdrix Blanche,,blue,,name,medium,match,165419871 211279154 961335654 1144199428 1244522104 1323291051 1323291053 1323291058 1323291060 1323291061 1323291062 1323291067 1347938740 1473902246
+Salamandre,green,2903,,Salamandre,,green,,name,medium,match,165419875 223024262 223111212 1280967430 1473902267
+Loup,black,1100,skiroute,Loup,,black,,name,medium,match,165420835 211279150 1551196102
+Bouquetin,blue,1054,,Bouquetin,,blue,,name,medium,match,174348736 211279132 211279199 1473902244
+Retour Villard Village,green,3390,,Retour Villard Village,,green,,name,medium,match,181305357 370971782 1346166879
+Carole Montillet,black,1054,,,,,,,,not on official source,211279135
+Chevreuil,blue,2830,,Chevreuil,,blue,,name,medium,match,211279137 223119806 828885968 828885970 899512940 900389074 1280005095 1280005098 1281175678 1346168550 1346168552 1347941286 1347943984 1473902232 1473902252
+Coq,red,2249,,Coq,,red,,name,medium,match,211279139 211279140 1323291054
+Edelweiss,red,975,,Edelweiss,,red,,name,medium,match,211279143 223025903 1144195232 1323015892
+Grand Couloir,black,727,,Grand Couloir,,black,,name,medium,match,211279146
+Lièvre Blanc,red,1717,,Lièvre Blanc,,red,,name,medium,match,211279149
+Marguerite,blue,728,,Marguerite,,blue,,name,medium,match,211279152
+Rhodo,black,2094,,Rhodo,,black,,name,medium,match,211279156 211279157 211279159
+Marguerite,blue,715,,Marguerite,,blue,,name,medium,match,211279182 223025136
+Épervier,red,730,skiroute,Épervier,,red,,name,medium,match,211279186
+Chamois,black,872,,Chamois,,black,,name,medium,match,211279195
+Daim,blue,1013,,Daim,,blue,,name,medium,match,223025905 223119803 900389073 1280005092 1347941287 1347941288 1473902257
+La Traverse,green,628,,La Traverse,,green,,name,medium,match,223034524 1323291056 1323291057
+Canyon,red,1585,,Canyon,,red,,name,medium,match,223111210 223120165 1473902249 1473902250 1473902251
+Stade ESF,red,464,,,,,,,,not on official source,321657797
+Forêt,green,509,,Forêt,,green,,name,medium,match,449106832 1255945761
+Loup,red,525,,Loup,,black,,name,medium,colour differs,828885962 1346168557
+Bourgon,blue,650,,Bourgon,,blue,,name,medium,match,828885971 1209078886 1473902258 1473902259
+Narcisse,red,655,,Narcisse,,blue,,name,medium,colour differs,877319533 900389078
+Choucas,red,1749,,Choucas,,red,,name,medium,match,900389081 1145152288 1280813707 1473902235 1473902236 1473902238
+E. Allais,black,675,,,,,,,,not on official source,1144195224 1144195227
+Marmotton,green,1544,,Marmotton,,green,,name,medium,match,1144195225 1280951026 1280951037 1323291046
+Cerf,red,642,,Cerf,,blue,,name,medium,colour differs,1144195229
+Escalier,black,355,skiroute,Escalier,,black,,name,medium,match,1144195233 1473902231
+Prairie,green,1177,,Prairie,,green,,name,medium,match,1190599728 1255945760 1255945762 1346169116
+Éterlou,blue,1292,,Éterlou,,blue,,name,medium,match,1244522105 1244522106 1323291059
+Perce-Neige,blue,1268,,Perce-Neige,,blue,,name,medium,match,1255682905
+Lilas,green,1545,,Lilas,,green,,name,medium,match,1274424343 1274424344 1473902241
+Daim,blue,285,,Daim,,blue,,name,medium,match,1280005091 1473902253 1473902254
+Edelweiss,red,159,,Edelweiss,,red,,name,medium,match,1323015893
+Cerf,green,124,,Cerf,,blue,,name,medium,colour differs,1346166880
+Piste aux Etoiles,green,1245,,Piste aux Etoiles,,green,,name,medium,match,1346166881 1346166882 1346166883 1346166884 1346166885
+Piste aux Etoiles,green,337,,Piste aux Etoiles,,green,,name,medium,match,1346168554
+Mouflon,black,682,skiroute,Mouflon,,black,,name,medium,match,1346168555
+Petite Moucherolle,black,740,skiroute,Petite Moucherolle,,black,,name,medium,match,1346169115
+Loup,black,257,skiroute,Loup,,black,,name,medium,match,1419692266
+Tétras,red,693,,Tétras,,red,,name,medium,match,1473902248
+Bourgon,blue,764,,Bourgon,,blue,,name,medium,match,1473902264
+,,,,Émile Allais,,black,,,medium,"official, missing in our data",

@@ -1,0 +1,57 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Liaison Dreccia-Tête,green,1205,,Liaison Dreccia-Tête,,green,,name,high,match,40519912 279003850 807205113 807205114 807205115
+Chemin des Fouines,green,2983,,Chemin des Fouines,,green,,name,high,match,126506004 229923755 278725704 369087960 511312908 511312911
+Aigles,red,2083,,Aigles,,red,,name,high,match,278725673 363619136 363619144 474413244
+Anémones,red,420,,Anémones,,red,,name,high,match,278725675
+Chardons,red,990,,Chardons,,red,,name,high,match,278725676 279003851
+Crêtes,green,1499,,Crêtes,,green,,name,high,match,278725680 381013321 401090987
+Cytises,red,318,,Cytises,,red,,name,high,match,278725681
+Joubarbes,blue,1555,,Joubarbes,,blue,,name,high,match,278725684
+La Noire,black,837,,La Noire,,black,,name,high,match,278725685
+Tony,red,1459,,Tony,,red,,name,high,match,278725687 401250579
+Renards,blue,1510,,Renards,,blue,,name,high,match,278725691 363619130 363619135 399021538
+Soldanelles,red,372,,Soldanelles,,red,,name,high,match,278725692
+Vallée Blanche,red,300,,Vallée Blanche,,red,,name,high,match,278725702
+Alouettes,green,1384,,Alouettes,,green,,name,high,match,279003804 279003805 279003853
+Biches,red,589,,Biches,,red,,name,high,match,279003806
+Bouquetins,black,620,,Bouquetins,,black,,name,high,match,279003807
+Cailles,red,417,,Cailles,,red,,name,high,match,279003808
+Centaurées,green,870,,Centaurées,,green,,name,high,match,279003809 279003810 363619122 510967484
+Chamois,black,770,,Chamois,,black,,name,high,match,279003811
+Chevreuils,red,418,,Chevreuils,,red,,name,high,match,279003812
+Coqs de Bruyère,black,900,,Coqs de Bruyère,,black,,name,high,match,279003813
+Face de Dreccia,red,687,,Face de Dreccia,,red,,name,high,match,279003814 363619132
+Faucons,red,1463,,Faucons,,red,,name,high,match,279003815
+Framboises,red,555,,Framboises,,red,,name,high,match,279003816
+Genêts,red,1010,,Genêts,,red,,name,high,match,279003817
+Lagopèdes,red,590,,Lagopèdes,,red,,name,high,match,279003818
+Lupins,blue,1405,,Lupins,,blue,,name,high,match,279003820
+Mouflons,red,1232,,Mouflons,,red,,name,high,match,279003821 887067390
+Mésanges,blue,640,,Mésanges,,blue,,name,high,match,279003822
+Perdrix,red,464,,Perdrix,,red,,name,high,match,279003824
+Pigeons,blue,1408,,Pigeons,,blue,,name,high,match,279003825
+Myosotis,blue,248,,Myosotis,,blue,,name,high,match,363610814
+Gentianes,green,489,,Gentianes,,green,,name,high,match,363610815
+Liaison Vasson,green,283,,Liaison Vasson,,green,,name,high,match,363610817
+Violettes,red,387,,Violettes,,red,,name,high,match,363610818 363610819 461684125
+Clot de Maty,blue,628,,Clot de Maty,,blue,,name,high,match,363610821 363610822
+Lys Martagon,red,457,,Lys Martagon,,red,,name,high,match,363610823
+Campanules,red,639,,Campanules,,red,,name,high,match,363610824
+X-Campanules,red,299,,X-Campanules,,red,,name,high,match,363619114
+Liaison Eguilles-Dreccia,green,679,,Liaison Eguilles-Dreccia,,green,,name,high,match,363619128
+Bartavelles,red,725,,Bartavelles,,red,,name,high,match,363619138 363619139
+Blanchons,red,628,,Blanchons,,red,,name,high,match,363619140 887067389
+Grives,red,872,,Grives,,red,,name,high,match,363619141
+Gros Vallon,blue,1080,,Gros Vallon,,blue,,name,high,match,368790885
+Géants Noire,black,675,,Géants Noire,,black,,name,high,match,368790886
+Géants Rouge,red,307,,Géants Rouge,,red,,name,high,match,368790887
+Serres,red,1030,,Serres,,red,,name,high,match,368790888
+Liaison Launes-Beuil,blue,1124,,Liaison Launes-Beuil,,blue,,name,high,match,368790892
+Jean Pazzi,black,382,,Jean Pazzi,,black,,name,high,match,369360860
+X-Tony,red,673,,X-Tony,,red,,name,high,match,398118426
+Combe Sainte Marie,blue,2315,,Combe Sainte Marie,,blue,,name,high,match,401090991 401090994 510967482
+,,,,Débutants Beuil,,green,,,high,"official, missing in our data",
+,,,,Pinsons Beuil,,green,,,high,"official, missing in our data",
+,,,,KL,,red,,,high,"official, missing in our data",
+,,,,Débutants Launes,,green,,,high,"official, missing in our data",
+,,,,Pinsons Launes,,green,,,high,"official, missing in our data",

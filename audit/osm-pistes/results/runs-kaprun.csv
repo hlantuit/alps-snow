@@ -1,0 +1,37 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Langwiedpiste,blue,775,,Langwiedpiste,11,red,,name,high,colour differs,14802974
+Krefelderpiste,blue,463,,Krefelderpiste,13,blue,,name,high,match,14803192
+Schaufelberg Abfahrt,blue,2124,,Schaufelberg Abfahrt,33,blue,,name,high,match,14804753
+Langwiedpiste,red,1343,,Langwiedpiste,11,red,,name,high,match,22761610 784745925
+Easy Run,blue,1500,,Easy Run,6,blue,,name,high,match,28670496 1583746980 1583746981
+10a Rettenwandpiste 2,red,1079,,Rettenwandpiste 2,10a,red,,name,high,match,53621625
+Black Mamba,black,810,,Black Mamba,14,black,,name,high,match,53621947
+Alpincenterpiste,blue,1043,,Alpincenterpiste,1,blue,,name,high,match,104518653
+8b,blue,39,,Sonnenkarpiste 2,8b,blue,,ref,high,match,104907168
+32,red,988,,Sauloch - Trainingspiste,32,red,,ref,high,match,104914015 1354862208
+30,black,950,,Schermer Steilhang,30,black,,ref,high,match,104920220
+31,blue,684,,Familienabfahrt,31,blue,,ref,high,match,104920223
+1a Magnetköpflpiste,blue,392,,Magnetköpflpiste,1a,blue,,name,high,match,447345386
+Gletscherpiste,red,1034,,Gletscherpiste 1,4a,red,,ref,high,match,447345641
+Schneehasenpiste,blue,272,,Schneehasenpiste,15,blue,,name,high,match,483770250
+Übungspiste Maisi,blue,539,,Übungspiste Maisi,34,blue,,name,high,match,739749488 739749489 739749491
+32,red,1489,,Sauloch - Trainingspiste,32,red,,ref,high,match,739749492 1354862226
+Abfahrt Gipfel,black,320,skiroute,,,,,,,not on official source (skiroute in OSM),953542405
+Black Mamba,black,139,,Black Mamba,14,black,,name,high,match,1159051697
+31,blue,1455,,Familienabfahrt,31,blue,,ref,high,match,1207858314 1354862218
+30,black,670,,Schermer Steilhang,30,black,,ref,high,match,1354862219
+30,blue,338,,,,,,,,not on official source,1354862220
+31,blue,430,,Familienabfahrt,31,blue,,ref,high,match,1354862225
+,,,,Gletscherpiste 2,4b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Gletscherpiste 3,4c,red,,base name,high,"official part, covered by one OSM run",
+,,,,Gletscherseepiste,2,black,,,high,"official, missing in our data",
+,,,,Schmiedingerpiste 1,3a,black,,,high,"official, missing in our data",
+,,,,Schmiedingerpiste 2,3b,red,,,high,"official, missing in our data",
+,,,,Maurerpiste 1,5a,black,,,low,"official, missing in our data",
+,,,,Maurerpiste 2,5b,black,,,low,"official, missing in our data",
+,,,,Schmiedingerschwung,7,blue,,,high,"official, missing in our data",
+,,,,Sonnenkarpiste 1,8a,red,,,low,"official, missing in our data",
+,,,,Nordkarpiste,9,red,,,low,"official, missing in our data",
+,,,,Rettenwandpiste 1,10,blue,,,high,"official, missing in our data",
+,,,,Kristallpiste,12,red,,,high,"official, missing in our data",
+,,,,Lechnerbergpiste,40,blue,,,low,"official, missing in our data",

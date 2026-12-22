@@ -1,0 +1,35 @@
+{
+ "domain": "superdevoluy",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.ledevoluy.com/hiver/ski-et-glisse/le-domaine-alpin/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 100,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (SuperDévoluy + La Joue du Loup)",
+  "source": "https://www.ledevoluy.com/hiver/ski-et-glisse/le-domaine-alpin/",
+  "note": "\"100 km de pistes\"; plus 2 itineraries of 1000 m drop"
+ },
+ "official_counts": {
+  "green": 4,
+  "blue": 27,
+  "red": 13,
+  "black": 6,
+  "skiroute": null,
+  "source": "https://www.ledevoluy.com/hiver/ski-et-glisse/le-domaine-alpin/"
+ },
+ "runs": [],
+ "notes": "50 runs; 2 itinéraires (not counted in the 50) not further described."
+}

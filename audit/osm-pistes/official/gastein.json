@@ -1,0 +1,389 @@
+{
+ "domain": "gastein",
+ "checked": "partial",
+ "why_not_full": "Run list from the Ski Gastein Intermaps feed (names, refs, difficulty, no lengths); sector split by ref prefix (H = Schlossalm, B1-B6 = Graukogel, B11+ = Stubnerkogel/Angertal) is inferred, not stated. Ski amade facilities lists show Graukogel with no slopes this season.",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/ski_gastein/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://reports.intermaps.com/gastein_winter",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/gastein/dorfgastein/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/gastein",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 180,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Gastein region incl. Sportgastein and Dorfgastein-Grossarltal (wider than our sectors)",
+  "source": "https://www.skiamade.com/de/skigebiete/gastein",
+  "note": "ueber 180 Pistenkilometer for the whole valley; no figure for Schlossalm+Stubnerkogel+Graukogel alone found"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "4",
+   "name": "Skiroute Katstall",
+   "colour": "skiroute",
+   "length_m": 1300,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H1",
+   "name": "Hohe Scharte-Nord",
+   "colour": "red",
+   "length_m": 3800,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H2a",
+   "name": "Aeroplan",
+   "colour": "red",
+   "length_m": 2400,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H3",
+   "name": "Hamburger",
+   "colour": "blue",
+   "length_m": 5500,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H5",
+   "name": "Hohe Scharte Süd",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H7",
+   "name": "Hochalm",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H9",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": 3600,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H31",
+   "name": "Kasereben",
+   "colour": "blue",
+   "length_m": 6900,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H32",
+   "name": "Käferstall",
+   "colour": "red",
+   "length_m": 7000,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B11",
+   "name": "Angertal",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B11a",
+   "name": "Burgstallabfahrt",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B15a",
+   "name": "Zur Mittelstation Stubnerkogel",
+   "colour": "blue",
+   "length_m": 2800,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B17",
+   "name": "Zur Jungeralmbahn",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B18",
+   "name": "Sender",
+   "colour": "red",
+   "length_m": 3800,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B19",
+   "name": "Jungeralm",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B20",
+   "name": "Bürgerwald",
+   "colour": "black",
+   "length_m": 2200,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B21",
+   "name": "Skiweg",
+   "colour": "blue",
+   "length_m": 3300,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B22",
+   "name": "Fleischleiten",
+   "colour": "red",
+   "length_m": 2300,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B23",
+   "name": "Möserabfahrt",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B13",
+   "name": "Buchebenabfahrt",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B14",
+   "name": "Almabfahrt",
+   "colour": "blue",
+   "length_m": 3200,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B15",
+   "name": "Glackfeld",
+   "colour": "blue",
+   "length_m": 2600,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B16",
+   "name": "Ahorn",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B16a",
+   "name": "Ahorn",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H3a",
+   "name": "Hamburger Graben",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H5a",
+   "name": "Weitmoser",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B12",
+   "name": "Hartlgut",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B18a",
+   "name": "Sender",
+   "colour": "black",
+   "length_m": 400,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H6",
+   "name": "Kitzstein",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B24",
+   "name": "Talblick-Abfahrt",
+   "colour": "black",
+   "length_m": 500,
+   "sector": "Stubnerkogel - Angertal",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B1",
+   "name": "Familien",
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": "Graukogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B2",
+   "name": "Standard",
+   "colour": "red",
+   "length_m": 2400,
+   "sector": "Graukogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B3",
+   "name": "Toni-Sailer-Strecke",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Graukogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B5",
+   "name": "Schachenbauer",
+   "colour": "red",
+   "length_m": 2100,
+   "sector": "Graukogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B4",
+   "name": "Heimalm",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Graukogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "B6",
+   "name": "Steindobel",
+   "colour": "black",
+   "length_m": 2200,
+   "sector": "Graukogel",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H2",
+   "name": "Kleine Scharte",
+   "colour": "red",
+   "length_m": 4200,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  },
+  {
+   "ref": "H4",
+   "name": "Sendleiten",
+   "colour": "red",
+   "length_m": 3700,
+   "sector": "Schlossalm",
+   "conf": "high",
+   "source": "https://winter.intermaps.com/ski_gastein/data?lang=en"
+  }
+ ],
+ "notes": "Feed lastUpdate 2026-12-22T09:53:07. The ski_gastein feed (linked from skigastein.com via reports.intermaps.com/gastein_winter) also holds Sportgastein (S*, Golden Power/Rush/Ride routes) and Dorfgastein/Grossarl (D*, unprefixed) - excluded here. Ski amade area lists (800 Schlossalm, 802 Stubnerkogel) give the same names; 797 Angertal lists no slopes (Angertal runs are numbered B11-B13 under Stubnerkogel); 799 Graukogel lists only touring routes (Graukogel possibly not operating this season - B1-B6 kept, check)."
+}

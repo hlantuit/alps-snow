@@ -1,0 +1,606 @@
+{
+ "domain": "hochkoenig",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiamade.com/de/skigebiete/hochkoenig",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 120,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Hochkoenig (Maria Alm, Dienten, Muehlbach)",
+  "source": "https://www.skiamade.com/de/skigebiete/hochkoenig",
+  "note": "rund 120 Pistenkilometer; no colour split found"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "25",
+   "name": "Simmerllift Familienabfahrt",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "26a",
+   "name": "Skiweg Natrun",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "5",
+   "name": "Steilhangabfahrt",
+   "colour": "red",
+   "length_m": 2200,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "6",
+   "name": "Natrunschleppliftabfahrt",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "9",
+   "name": "Sonnbergabfahrt",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "10",
+   "name": "Familienabfahrt Aberg",
+   "colour": "blue",
+   "length_m": 5850,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "15",
+   "name": "Steile Viererabfahrt",
+   "colour": "black",
+   "length_m": 2300,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "16",
+   "name": "Schreinerlochabfahrt",
+   "colour": "black",
+   "length_m": 2300,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "22",
+   "name": "Schönanger",
+   "colour": "blue",
+   "length_m": 1350,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "23",
+   "name": "Karlift Nr. 23 Oberer Teil",
+   "colour": "red",
+   "length_m": 850,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "23",
+   "name": "Karliftabfahrt b",
+   "colour": "red",
+   "length_m": 2100,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "24",
+   "name": "Karliftabfahrt a",
+   "colour": "red",
+   "length_m": 850,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "19",
+   "name": "Schwarzeckalmabfahrt",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "30",
+   "name": "Hintermoosabfahrt",
+   "colour": "red",
+   "length_m": 4250,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": null,
+   "name": "Übungslift Hintermoos",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "29",
+   "name": "Familienabfahrt Hinterthal",
+   "colour": "red",
+   "length_m": 3150,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "31",
+   "name": "Hochmaisabfahrt",
+   "colour": "black",
+   "length_m": 2900,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "35",
+   "name": "Faschingabfahrt",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": null,
+   "name": "Hinterreit I Linke Abfahrt",
+   "colour": "blue",
+   "length_m": 1450,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": null,
+   "name": "Hinterreit I Rechte Abfahrt",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": null,
+   "name": "Hinterreit II Linke Abfahrt",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": null,
+   "name": "Hinterreit II Rechte Abfahrt",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": null,
+   "name": "Skiroute Fasching-Hochmais",
+   "colour": "skiroute",
+   "length_m": 500,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": null,
+   "name": "Nachtpiste beim Simmerllift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "26",
+   "name": "Nordabfahrt",
+   "colour": "black",
+   "length_m": 250,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "18",
+   "name": "Schreinerabfahrt",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "10a",
+   "name": "Ahornabfahrt",
+   "colour": "red",
+   "length_m": 3950,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "33",
+   "name": "Sonnleitenabfahrt",
+   "colour": "blue",
+   "length_m": 1150,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "32",
+   "name": "Sonnleitenabfahrt",
+   "colour": "red",
+   "length_m": 950,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "12",
+   "name": "Skiroute Perme",
+   "colour": "skiroute",
+   "length_m": 1250,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "17",
+   "name": "Skiroute Grießbachhütte",
+   "colour": "skiroute",
+   "length_m": 4000,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": "20",
+   "name": "Skiroute Schreinerloch",
+   "colour": "skiroute",
+   "length_m": 700,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": null,
+   "name": "Skiroute Sonnleiten-Hochmais",
+   "colour": "skiroute",
+   "length_m": 850,
+   "sector": "Maria Alm - Hintermoos",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/maria-alm/anlagen?facility-switch=slopes&area=758"
+  },
+  {
+   "ref": null,
+   "name": "Umfahrung Zachhofalm Steilhang (Dienten)",
+   "colour": "red",
+   "length_m": 1060,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Wastlhöhe (Dienten)",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": null,
+   "name": "Buckelpiste Zachhofalm (Dienten)",
+   "colour": null,
+   "length_m": null,
+   "sector": "Dienten",
+   "conf": "low",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759",
+   "note": "listed under type others (mogul piste), no difficulty given"
+  },
+  {
+   "ref": "13",
+   "name": "Familienabfahrt Zachhofalm (Dienten)",
+   "colour": "red",
+   "length_m": 2245,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": "13a",
+   "name": "Trassenabfahrt Zachhofalm (Dienten)",
+   "colour": "black",
+   "length_m": 2200,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": "14",
+   "name": "Bürglalmabfahrt (Wastlhöhe,Dienten)",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": "14a",
+   "name": "Skiweg Bürglalm (Dienten)",
+   "colour": "blue",
+   "length_m": 4900,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": "14b",
+   "name": "Skiweg Bürglalm-Zachhofalm",
+   "colour": "blue",
+   "length_m": 1213,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": "21",
+   "name": "Gabühelabfahrt",
+   "colour": "red",
+   "length_m": 2200,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Zachhof-Babylift-Dorf (Dienten)",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": null,
+   "name": "Abfahrt Zachhof-Babylift (Dienten)",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": null,
+   "name": "Liebenauabfahrten (Kollmannsegg,Dienten)",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Zachhof-Babylift-Zufahrt 2 (Dienten)",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": "14",
+   "name": "Abfahrt Wastlhöhe (Dienten)",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Dienten",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/dienten/anlagen?facility-switch=slopes&area=759"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg zum Ortszemtrum",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": "1",
+   "name": "Karbachalmabfahrt (Mühlbach, Schneeberg)",
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": "1",
+   "name": "Schneebergabfahrt (Mühlbach, Schneeberg)",
+   "colour": "blue",
+   "length_m": 1500,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": "1a",
+   "name": "Easy Route (Schneeberg,Mühlbach)",
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": "2",
+   "name": "Schneebergabfahrt (Mühlbach, Schneeberg)",
+   "colour": "red",
+   "length_m": 1521,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": "3",
+   "name": "Fellersbachabfahrt (Mühlbach, Schneeberg)",
+   "colour": "red",
+   "length_m": 2200,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": "4",
+   "name": "Kings Corner (Mühlbach)",
+   "colour": "blue",
+   "length_m": 2300,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": "11",
+   "name": "Dacheggabfahrten (Kollmannsegg,Dienten)",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": null,
+   "name": "Übungswiese Arturhaus (Mitterberg-Hochkeil,Mühlbach)",
+   "colour": "blue",
+   "length_m": 200,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": null,
+   "name": "Hochkeilpiste (Mitterberg-Hochkeil,Mühlbach)",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": null,
+   "name": "Rosswiesabfahrt (Mitterberg-Hochkeil,Mühlbach)",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": null,
+   "name": "Saukarabfahrt (Mitterberg-Hochkeil,Mühlbach)",
+   "colour": "red",
+   "length_m": 2114,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": null,
+   "name": "Grießfeld (Mitterberg-Hochkeil,Mühlbach)",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": null,
+   "name": "Knappensteig (Mitterberg-Hochkeil,Mühlbach)",
+   "colour": "skiroute",
+   "length_m": 6500,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  },
+  {
+   "ref": "1",
+   "name": "Ostabfahrt (Mühlbach, Schneeberg)",
+   "colour": "black",
+   "length_m": 2500,
+   "sector": "Mühlbach",
+   "conf": "high",
+   "source": "https://www.skiamade.com/de/skigebiete/hochkoenig/muehlbach/anlagen?facility-switch=slopes&area=761"
+  }
+ ],
+ "notes": "Run tables from Ski amade live facilities pages (area ids 758/759/761). Several routes unnumbered (Skiroute Fasching-Hochmais, Sonnleiten-Hochmais, Skiweg zum Ortszentrum, Knappensteig 6.5 km). Left out: Funslope Schönanger; Skimovie-Strecke; Jufen; Aufstiegsspur Dienten - Bürglalm; Hochkönigloipe; Rodelbahn Grünegg; Aufstiegsspur Zapferl Alm - Kings Cab; Aufstiegsspur Dienter Sattel - Kings Cab; Hochkönigloipe; Aufstiegsspur Scheppal Alm - Zapferlalm; Kings Park (Mühlbach); Rodelbahn Kophütte."
+}

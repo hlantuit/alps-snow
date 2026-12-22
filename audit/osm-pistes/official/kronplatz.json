@@ -1,0 +1,516 @@
+{
+ "domain": "kronplatz",
+ "checked": "partial",
+ "why_not_full": "published 125 km vs 74 km summed from ODH records; not reconciled with a map",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.kronplatz.com/en/the-kronplatz",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 125,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Kronplatz resort as advertised (may include small satellite areas)",
+  "source": "https://www.kronplatz.com/en/the-kronplatz",
+  "note": "resort: 125 kilometres of slopes, 32 lifts"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "18",
+   "name": "Alpen",
+   "colour": "blue",
+   "length_m": 1756.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3301"
+  },
+  {
+   "ref": "59",
+   "name": "Antermoia",
+   "colour": "blue",
+   "length_m": 800.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3354"
+  },
+  {
+   "ref": "22",
+   "name": "Arndt",
+   "colour": "red",
+   "length_m": 2028.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3318"
+  },
+  {
+   "ref": "7",
+   "name": "Belvedere 7",
+   "colour": "blue",
+   "length_m": 1200.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3283"
+  },
+  {
+   "ref": "8",
+   "name": "Belvedere 8",
+   "colour": "blue",
+   "length_m": 1400.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3284"
+  },
+  {
+   "ref": null,
+   "name": "Kronplatz 2000 - Kronplatz 1",
+   "colour": "blue",
+   "length_m": 35.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_404586811",
+   "name_de": "Bronta - Pedaga",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Bus - Piculin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_40458687",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "37",
+   "name": "Cianross",
+   "colour": "red",
+   "length_m": 465.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3342"
+  },
+  {
+   "ref": "34",
+   "name": "Col Toron",
+   "colour": "red",
+   "length_m": 1782.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3340"
+  },
+  {
+   "ref": "38",
+   "name": "Corn",
+   "colour": "blue",
+   "length_m": 765.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3343"
+  },
+  {
+   "ref": "29",
+   "name": "Costa 29",
+   "colour": "blue",
+   "length_m": 923.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3333"
+  },
+  {
+   "ref": "30",
+   "name": "Costa 30",
+   "colour": "blue",
+   "length_m": 790.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3401"
+  },
+  {
+   "ref": "25",
+   "name": "Dolomiti",
+   "colour": "blue",
+   "length_m": 1500.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_1778654284"
+  },
+  {
+   "ref": "40",
+   "name": "Erta",
+   "colour": "black",
+   "length_m": 1610.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3346"
+  },
+  {
+   "ref": "12",
+   "name": "Furcia 12",
+   "colour": "red",
+   "length_m": 2427.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3288"
+  },
+  {
+   "ref": "9",
+   "name": "Furcia 9",
+   "colour": "blue",
+   "length_m": 2702.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3285"
+  },
+  {
+   "ref": "21",
+   "name": "Gassl",
+   "colour": "red",
+   "length_m": 3320.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3314"
+  },
+  {
+   "ref": "4",
+   "name": "Herrnegg",
+   "colour": "black",
+   "length_m": 5100.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3273"
+  },
+  {
+   "ref": "27",
+   "name": "Hinterberg",
+   "colour": "blue",
+   "length_m": 2900.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_7365549"
+  },
+  {
+   "ref": "14",
+   "name": "Korer 1",
+   "colour": "blue",
+   "length_m": 1100.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3289"
+  },
+  {
+   "ref": "15",
+   "name": "Korer 2",
+   "colour": "blue",
+   "length_m": 1100.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3292"
+  },
+  {
+   "ref": null,
+   "name": "Kronplatz 2000 - Kronplatz 1",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_404586810",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "24",
+   "name": "Lorenzi",
+   "colour": "blue",
+   "length_m": 1334.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_216236"
+  },
+  {
+   "ref": "0",
+   "name": "Lumen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_1700488091"
+  },
+  {
+   "ref": "28",
+   "name": "Marchner",
+   "colour": "blue",
+   "length_m": 2280.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3330"
+  },
+  {
+   "ref": "36",
+   "name": "Miara",
+   "colour": "blue",
+   "length_m": 1976.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3341"
+  },
+  {
+   "ref": null,
+   "name": "Miara - Trans Bronta",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_40458688",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "32R",
+   "name": "Nordica Ski Arena Pre da Peres",
+   "colour": "black",
+   "length_m": 866.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3338"
+  },
+  {
+   "ref": "5",
+   "name": "Olang 2",
+   "colour": "blue",
+   "length_m": 1200.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3281"
+  },
+  {
+   "ref": "39",
+   "name": "Pedagà",
+   "colour": "blue",
+   "length_m": 720.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3344"
+  },
+  {
+   "ref": "45",
+   "name": "Piculin",
+   "colour": "black",
+   "length_m": 2000.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3348"
+  },
+  {
+   "ref": "41",
+   "name": "Piz de Plaies",
+   "colour": "red",
+   "length_m": 2310.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3347"
+  },
+  {
+   "ref": "6",
+   "name": "Plateau",
+   "colour": "blue",
+   "length_m": 1114.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3282"
+  },
+  {
+   "ref": "19",
+   "name": "Pracken",
+   "colour": "blue",
+   "length_m": 892.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3304"
+  },
+  {
+   "ref": "3",
+   "name": "Pramstall",
+   "colour": "red",
+   "length_m": 2000.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3280"
+  },
+  {
+   "ref": "32",
+   "name": "Pre da Peres",
+   "colour": "black",
+   "length_m": 1067.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3337"
+  },
+  {
+   "ref": "31",
+   "name": "Rara 31",
+   "colour": "blue",
+   "length_m": 911.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3336"
+  },
+  {
+   "ref": "33",
+   "name": "Rara 33",
+   "colour": "red",
+   "length_m": 818.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3339"
+  },
+  {
+   "ref": "16a",
+   "name": "Ried",
+   "colour": "red",
+   "length_m": 300.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_11016427"
+  },
+  {
+   "ref": "16",
+   "name": "Ried",
+   "colour": "red",
+   "length_m": 7000.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3297"
+  },
+  {
+   "ref": "20",
+   "name": "Ruipa",
+   "colour": "blue",
+   "length_m": 890.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3306"
+  },
+  {
+   "ref": "2",
+   "name": "Seewiese",
+   "colour": "red",
+   "length_m": 2550.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3277"
+  },
+  {
+   "ref": "10",
+   "name": "Sonne",
+   "colour": "blue",
+   "length_m": 900.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3286"
+  },
+  {
+   "ref": "11",
+   "name": "Sonne 11",
+   "colour": "red",
+   "length_m": 1000.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3287"
+  },
+  {
+   "ref": "17",
+   "name": "Spitzhorn",
+   "colour": "blue",
+   "length_m": 1730.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3300"
+  },
+  {
+   "ref": "1",
+   "name": "Sylvester",
+   "colour": "black",
+   "length_m": 4950.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3202"
+  },
+  {
+   "ref": "2A",
+   "name": "Trasse",
+   "colour": "black",
+   "length_m": 1300.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_3279"
+  },
+  {
+   "ref": "2B",
+   "name": "Trasse",
+   "colour": "black",
+   "length_m": 600.0,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_1778593535"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Connection Furcia",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_404586812",
+   "name_de": "Verbindung Connection Furcia",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Plan de Corones monte",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_40458689",
+   "name_de": "Verbindung Kronplatz oben",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento San Vigilio",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_1763650880",
+   "name_de": "Verbindung St. Vigil",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento San Vigilio",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 9",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:2_404586813",
+   "name_de": "Verbindung St. Vigil",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  }
+ ],
+ "notes": "Runs from Open Data Hub South Tyrol, Dolomiti Superski feed (CC0, licence holder dolomitisuperski.com), records urn:odhactivitypoi:dss:slope:*. Difficulty 2/4/6 mapped to blue/red/black (checked on Gran Risa, Saslong, Vallon, Erta = 6 = black). DSS splits runs into segments and lists connections ('Collegamento', 'Raccordo', onlyForExport=true) as separate records; several runs share a number. Inactive records and snowparks excluded. length_m = DSS DistanceLength (null for some records). dolomitisuperski.com itself answers 403 to scripted requests, so the feed could not be compared with the DSS web map; DSS record lengths sum to ~74 km vs 125 km advertised - large gap. Excluded 7 records outside our bbox (satellites Riepen, Guggenberg, Berglift, Puregg/Hintna Riese, Terenten, plus \"Sorega\" 40B whose position lies in Alta Badia). Excluded records: {\"outside bbox: rid 9\": 7, \"inactive\": 3}"
+}

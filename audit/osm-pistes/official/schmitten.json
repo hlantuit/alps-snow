@@ -1,0 +1,500 @@
+{
+ "domain": "schmitten",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/zell_am_see/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 77,
+  "green": null,
+  "blue": 30,
+  "red": 28,
+  "black": 19,
+  "skiroute": null,
+  "scope": "whole domain (Schmittenhoehe)",
+  "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren",
+  "note": "77 km: 30 blue, 28 red, 19 black; ski routes not stated separately"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Breiteckpiste",
+   "colour": "blue",
+   "length_m": 2246,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "1",
+   "name": "Breiteckpiste",
+   "colour": "red",
+   "length_m": 574,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "2",
+   "name": "Hirschkogelpiste",
+   "colour": "blue",
+   "length_m": 3200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "2",
+   "name": "Hirschkogelpiste",
+   "colour": "red",
+   "length_m": 1778,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "3",
+   "name": "Glocknerwiese",
+   "colour": "blue",
+   "length_m": 2617,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "3a",
+   "name": "Skiweg Glocknerwiese",
+   "colour": "blue",
+   "length_m": 1263,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "4",
+   "name": "Schüttabfahrt",
+   "colour": "red",
+   "length_m": 2535,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "4a",
+   "name": "Skiweg Schüttabfahrt",
+   "colour": "red",
+   "length_m": 899,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "4b",
+   "name": "Skiweg Schüttabfahrt",
+   "colour": "red",
+   "length_m": 805,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "4c",
+   "name": "Skiweg Schüttabfahrt",
+   "colour": "red",
+   "length_m": 1209,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "5a",
+   "name": "Skiweg Nord",
+   "colour": "blue",
+   "length_m": 950,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "5",
+   "name": "Nordabfahrt",
+   "colour": "blue",
+   "length_m": 2657,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "5",
+   "name": "Nordabfahrt",
+   "colour": "black",
+   "length_m": 2328,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "6",
+   "name": "Rennstrecke",
+   "colour": "red",
+   "length_m": 957,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "8",
+   "name": "Kapellenpiste",
+   "colour": "blue",
+   "length_m": 1887,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "8",
+   "name": "Kapellenpiste",
+   "colour": "red",
+   "length_m": 1818,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": null,
+   "name": "Hahnkopf-Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "9",
+   "name": "Kettingpiste",
+   "colour": "blue",
+   "length_m": 1151,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "9a",
+   "name": "Skiweg Kapellen",
+   "colour": "blue",
+   "length_m": 1252,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "9b",
+   "name": "Skiweg Ketting",
+   "colour": "blue",
+   "length_m": 2193,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "9",
+   "name": "Kettingpiste",
+   "colour": "black",
+   "length_m": 2208,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "10",
+   "name": "Hochzellerpiste",
+   "colour": "blue",
+   "length_m": 883,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "11",
+   "name": "Skiweg Sonnengrat",
+   "colour": "red",
+   "length_m": 1226,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "12",
+   "name": "Sonnengratpiste",
+   "colour": "red",
+   "length_m": 1174,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "13",
+   "name": "Standard Abfahrt",
+   "colour": "black",
+   "length_m": 2346,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "14",
+   "name": "Trass Abfahrt",
+   "colour": "black",
+   "length_m": 2507,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "15",
+   "name": "Sonnkogelpiste",
+   "colour": "red",
+   "length_m": 2134,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "15",
+   "name": "Sonnkogelpiste",
+   "colour": "black",
+   "length_m": 1635,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "16",
+   "name": "Alte Hochmaispiste",
+   "colour": "red",
+   "length_m": 1306,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "17",
+   "name": "Osthangpiste",
+   "colour": "red",
+   "length_m": 969,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "18",
+   "name": "Schmiedhofpiste",
+   "colour": "red",
+   "length_m": 626,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "19",
+   "name": "Neue Hochmaispiste",
+   "colour": "red",
+   "length_m": 949,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "20",
+   "name": "Südabfahrt",
+   "colour": "red",
+   "length_m": 2235,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "21",
+   "name": "Tannwaldabfahrt",
+   "colour": "red",
+   "length_m": 4120,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "X1",
+   "name": "Breiteck Route",
+   "colour": "skiroute",
+   "length_m": 1049,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "X7",
+   "name": "Eiskanal Route",
+   "colour": "skiroute",
+   "length_m": 1273,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": null,
+   "name": "Piste Fallegglift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": null,
+   "name": "Piste Enzianlift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": null,
+   "name": "Piste Drachentunnel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": null,
+   "name": "Piste Zauberteppich",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": null,
+   "name": "Piste Bambilift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "5b",
+   "name": "Skiweg Nord",
+   "colour": "blue",
+   "length_m": 2430,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "6",
+   "name": "Slalomhang",
+   "colour": "black",
+   "length_m": 826,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "7",
+   "name": "Zeller Skiweg",
+   "colour": "blue",
+   "length_m": 1793,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "X2",
+   "name": "Ketting Route",
+   "colour": "skiroute",
+   "length_m": 960,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "X3",
+   "name": "Sonnengrat Route",
+   "colour": "skiroute",
+   "length_m": 458,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "X4",
+   "name": "Viehhofen-Abfahrt",
+   "colour": "skiroute",
+   "length_m": 2296,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "X5",
+   "name": "Sonnkogel Route",
+   "colour": "skiroute",
+   "length_m": 1053,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "X6",
+   "name": "Rodeo - Buckelpiste",
+   "colour": "skiroute",
+   "length_m": 920,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": "X8",
+   "name": "Kanonenrohr Route",
+   "colour": "skiroute",
+   "length_m": 509,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Pinzgauer Hütte",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten"
+  }
+ ],
+ "notes": "Run list and colours from the official open-runs table (colour = aria-label leicht/mittel/schwer/skiroute). Same ref can appear twice with different colours (e.g. 1 Breiteckpiste blue and red). Left out: Ronachkopf - Skitouren & Schneeschuhwandern. length_m joined from the Intermaps zell_am_see feed (after removing the Saalbach items it also contains) only where ref+colour matched one item; others null."
+}

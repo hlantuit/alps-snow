@@ -1,0 +1,96 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Rotweng,red,2264,,Rotweng oben,11,red,,ref,high,match,22462841
+Standard,blue,1550,,Standard,7,blue,,name,high,match,22462843 22467272 22467274 22467275 53576839 905048253
+Kumme,red,2750,,Kumme,14,red,,name,high,match,22467261 905018121
+Tuftern,red,3620,,Tuftern,9,red,,name,high,match,22467263 30833424 42756944 53576840 180243320 180243321 296326625 905048248 905048250
+Untere National,red,1314,,Untere National,1,red,,name,high,match,22467267 991906979 1044431724 1044431726 1044568266
+Brunnjeschbord,red,1274,,Brunnjeschbord,4,red,,name,high,match,22467270 217319360 905730814 1428939561 1459564619
+Fluhalp,red,3194,,Fluhalp,19,red,,name,high,match,22941632 1469498142
+Gornergrat,blue,2742,,Gornergrat,36,blue,,name,high,match,22941635 30833429 332911416 332911417
+Kelle,red,2865,,Kelle,29,red,,name,high,match,22941637 436291242
+Balmbrunnen,red,1455,,Balmbrunnen,27,red,,name,high,match,22941639 207858210 207858212 207858213 296199301 905056541 905056543
+Gifthittli,red,1888,,Gifthittli,35,red,,name,high,match,22941641 30833432
+Riffelhorn,blue,1752,,Riffelhorn,37,blue,,name,high,match,22941642
+Hohtälli,red,2608,,Hohtälli,44,red,,name,high,match,22941645 30833430 1433977108
+Riffelalp,red,1952,,Riffelalp,39,red,,name,high,match,22941836 263293821 905024744
+Zen Steckenstrasse,red,235,,Blatten,50,red,,ref,high,match,23398084 23398085 109770282 1468744873
+Furgg - Furi,black,2790,,Furgg - Furi,62,black,,name,high,match,23398342 311774720
+Skiweg,red,1277,,Skiweg,61,red,,name,high,match,23398344
+Garten,red,875,,Garten,64,red,,name,high,match,23398588
+Schusspiste,red,810,,Schusspiste,70,red,,name,high,match,23398589
+Theodulgletscher,red,2804,,Theodulgletscher,71,red,,name,high,match,23398590 30833433 155880347 1574217736
+Testa Grigia,red,1384,,Testa Grigia,80,red,,name,high,match,23398593 1386965073 1516161746
+Testa II,blue,759,,Testa II,88,blue,,name,high,match,23399484
+Theodulsee,red,952,,Theodulsee,66,red,,name,high,match,23400215
+Rennstrecke,red,449,,Rennstrecke/Skimovie,65,red,,ref,high,match,23400216
+Sandiger Boden,red,830,,Sandiger Boden,63,red,,name,high,match,23400217
+Eisfluh,blue,793,,Eisfluh,5,blue,,name,high,match,28541223 1047690132 1421556618
+Easy Run,blue,1727,,Easy run,6,blue,,name,high,match,28541393 53576835 905048254 905067859 905067860
+Landtunnel,red,1145,,Landtunnel,41,red,,name,high,match,28542019 1132496344 1390418642
+Iglupiste,blue,900,,Iglupiste,45,blue,,name,high,match,28542021
+Rotenboden,blue,1719,,Rotenboden,38,blue,,name,high,match,28542022 905070723
+Stafelalp,blue,705,,Stafelalp,52,red,,name,high,colour differs,28561183
+Weisse Perle,red,1080,,Weisse Perle,51,red,,name,high,match,28561486
+Hörnli,red,645,,Hörnli,54,black,,name,high,colour differs,28561487
+Stafelalp,red,3145,,Stafelalp,52,red,,name,high,match,28561488 237290006 237290009
+Obere National,black,1383,,Obere National,8,black,,name,high,match,30833002
+Downhill,black,862,,Downhill,13,black,,name,high,match,30833425
+Schneehuhn,red,1140,,Schneehuhn,12,red,,name,high,match,30833426
+Ried,red,1585,,Ried,2,red,,name,high,match,40091613 399077978 868337632 1044431735
+Verbindungspiste,blue,665,,Verbindungspiste,87,blue,,name,high,match,44334073
+Easy Run via Paradies,red,872,,,,,,,,not on official source,53762668
+Kelle,black,572,,Kelle,29,red,,name,high,colour differs,53764523
+Kuhbodmen,blue,1398,,Kuhbodmen,56,blue,,name,high,match,54070470
+Stafelalp,red,2913,,Stafelalp,52,red,,name,high,match,54070484 101836840 101836846 311774719 972314302 972314303 1037782178 1194638820 1537164779
+Matterhorn,red,4844,,Matterhorn,69,red,,name,high,match,57372031
+Gandegg,red,1964,,Gandegg,73,red,,name,high,match,57372032
+Furggsattel,red,1693,,Furggsattel,72,red,,name,high,match,58069456
+Grünsee,red,1940,,Grünsee,26,red,,name,high,match,59147348 174141123 229166834 229166837 905056545
+Blatten,red,1725,,Blatten,50,red,,name,high,match,109770283 132624421 132624492 1047690111 1047690112
+Berter,black,857,,Berter,25,black,,name,high,match,148113001
+Hirli,red,575,,Hirli,55,red,,name,high,match,148114155
+Riffelboden,red,824,,Riffelboden,40,red,,name,high,match,155880352
+Aroleid,red,1002,,Aroleid,57,red,,name,high,match,155880358
+Riedweg,red,833,,Riedweg,2a,red,,name,high,match,180243322 1044431731 1044431732 1459564618
+White Hare,red,2347,,White Hare,28,red,,name,high,match,296199299
+Oberer Tiefbach,red,1173,,Oberer Tiefbach,53,red,,name,high,match,399076186
+Hörnli,black,850,,Hörnli,54,black,,name,high,match,399076190
+Tufternkumme,red,1960,,Tufternkumme,15,red,,name,high,match,905018124 905018125
+Grünsee,red,95,,Grünsee,26,red,,name,high,match,905056539
+Theodulsee,red,95,,Theodulsee,66,red,,name,high,match,1047690120
+Theodulgletscher,red,1223,,Theodulgletscher,71,red,,name,high,match,1047690125 1386959390 1386959392
+Skiroute Moos,red,1229,skiroute-by-name,Moos,43,skiroute,,name,high,"official ski route, we count a piste",1132496345
+Weisse Perle Traverse,red,335,,Weisse Perle,51,red,,ref,high,match,1194648013
+Fiererpiste,red,1368,,Fiererpiste,81,red,,name,high,match,1385736101
+Moosstrasse,blue,649,,,,,,,,not on official source,1390349115
+Schweigmatten,red,1187,,Schweigmatten,42,red,,name,high,match,1390418643
+Matterhorn Glacier Paradise,red,1260,,Matterhorn Glacier Paradise,85.1,red,,name,high,match,1461645523
+Tufternkumme,black,350,,Tufternkumme,15b,black,,name,high,match,1461647517
+,,,,Rotweng unten,11,red,,base name,high,"official part, covered by one OSM run",
+,,,,Easy run,6,red,,base name,high,"official part, covered by one OSM run",
+,,,,Matterhorn Glacier Paradise,85.2,red,,base name,high,"official part, covered by one OSM run",
+,,,,Testa Grigia,80.1,red,,base name,high,"official part, covered by one OSM run",
+,,,,Matterhorn Glacier Paradise,85A,black,,base name,high,"official part, covered by one OSM run",
+,,,,Adlerpiste,6a,blue,,,high,"official, missing in our data",
+,,,,Kelle Schwarz,29,black,,,high,"official, missing in our data",
+,,,,Triftji,33,skiroute,,,high,"official, missing in our data",
+,,,,Grieschumme,32,skiroute,,,high,"official, missing in our data",
+,,,,Platte,31,skiroute,,,high,"official, missing in our data",
+,,,,Mittelritz,30,skiroute,,,high,"official, missing in our data",
+,,,,Plateau Rosa,83,red,,,high,"official, missing in our data",
+,,,,Ventina Glacier,84,red,,,high,"official, missing in our data",
+,,,,Hermetje,58,skiroute,,,high,"official, missing in our data",
+,,,,Tiefbach,59,skiroute,,,high,"official, missing in our data",
+,,,,Momatt,60,skiroute,,,high,"official, missing in our data",
+,,,,Bielti,49,skiroute,,,high,"official, missing in our data",
+,,,,Garten Buckelpiste,67,skiroute,,,high,"official, missing in our data",
+,,,,Tumigu,68,skiroute,,,high,"official, missing in our data",
+,,,,Howette,3,red,,,high,"official, missing in our data",
+,,,,Paradise,10,skiroute,,,high,"official, missing in our data",
+,,,,Chamois,16,skiroute,,,high,"official, missing in our data",
+,,,,Arbzug,18,skiroute,,,high,"official, missing in our data",
+,,,,Marmotte,17,skiroute,,,high,"official, missing in our data",
+,,,,Weisse Perle Zufahrt Hirli,51,red,,,high,"official, missing in our data",
+,,,,Moräne Umfahrung,19a,blue,,,high,"official, missing in our data",
+,,,,Tufternkumme Umfahrung,15c,red,,,high,"official, missing in our data",
+,,,,Lingeriehang,39a,red,,,high,"official, missing in our data",

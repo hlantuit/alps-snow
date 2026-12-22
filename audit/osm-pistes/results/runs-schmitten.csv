@@ -1,0 +1,62 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Trassabfahrt,black,2192,,Trass Abfahrt,14,black,2507,ref,high,match,30472868
+Hirschkogelpiste,red,303,,Hirschkogelpiste,2,red,1778,name,high,match,30473146
+Hahnkopf,blue,650,,Hahnkopf-Piste,,blue,,name,high,match,30473155
+Kettingpiste,black,654,,Kettingpiste,9,black,2208,name,high,match,30473233
+Sonnengalerie,red,463,,Südabfahrt,20,red,2235,ref,high,match,30473238
+Südabfahrt,red,2089,,Südabfahrt,20,red,2235,name,high,match,51815987 1428933180 1428933181
+Sonnkogelpiste,red,1200,,Sonnkogelpiste,15,red,2134,name,high,match,51816205 104515858
+Osthangpiste,red,540,,Osthangpiste,17,red,969,name,high,match,51816670
+Skiweg Sonnengrat,red,1030,,Skiweg Sonnengrat,11,red,1226,name,high,match,51817392
+Glocknerwiese,blue,990,,Glocknerwiese,3,blue,2617,name,high,match,102411580
+Hirschkogelpiste,blue,2437,,Hirschkogelpiste,2,blue,3200,name,high,match,102413628 104403096 712730697 759916632
+Slalomhang,black,555,,Slalomhang,6,black,826,name,high,match,102413838
+Käferpark,blue,164,,,,,,,,not on official source,102414340 102414341 102414342 115328462
+Skiweg Nord a,blue,1239,,Skiweg Nord,5b,blue,2430,ref,high,match,103443594 1280177239
+Nordabfahrt,blue,980,,Nordabfahrt,5,blue,2657,name,high,match,103443599
+Wilder Kaiser,black,1193,,Kettingpiste,9,black,2208,ref,high,match,104403119 319889215 319889216 739671049
+Kapellenpiste,blue,610,,Kapellenpiste,8,blue,1887,name,high,match,104403121
+Sonnengratpiste,red,1020,,Sonnengratpiste,12,red,1174,name,high,match,104403129 1232440610
+Hirschkogelpiste,red,639,,Hirschkogelpiste,2,red,1778,name,high,match,104508076
+Skiweg Nord b,blue,798,,Nordabfahrt,5,blue,2657,ref,high,match,104515850
+Rodeo Buckelpiste,black,569,,Rodeo - Buckelpiste,X6,skiroute,920,name,high,"official ski route, we count a piste",104516943 1551921487
+Standardabfahrt,black,1420,,Standard Abfahrt,13,black,2346,ref,high,match,104868819 285709462
+Sisi Hang,red,654,,Kapellenpiste,8,red,1818,ref,high,match,104876238
+Kanonenrohr Route,black,395,skiroute,Kanonenrohr Route,X8,skiroute,509,name,high,"official ski route, we count a piste",104878007
+Sonnengrat Route,black,420,skiroute,Sonnengrat Route,X3,skiroute,458,name,high,"official ski route, we count a piste",104878012
+Sonnkogelpiste,black,875,,Sonnkogelpiste,15,black,1635,name,high,match,115245713
+Eiskanal Route,black,1129,skiroute,Eiskanal Route,X7,skiroute,1273,name,high,"official ski route, we count a piste",115245717
+Schüttabfahrt,red,1925,,Schüttabfahrt,4,red,2535,name,high,match,135537677 1358008576 1358008578
+Nordabfahrt,black,624,,Nordabfahrt,5,black,2328,name,high,match,147127142 1015934459
+Rennstrecke,red,725,,Rennstrecke,6,red,957,name,high,match,319880256
+Schmiedhofpiste,red,413,,Schmiedhofpiste,18,red,626,name,high,match,319891890
+Nordabfahrt,blue,440,,Nordabfahrt,5,blue,2657,name,high,match,320087134
+Tannwaldabfahrt,red,3424,,Tannwaldabfahrt,21,red,4120,name,high,match,478512401 1357221171 1359529208
+Verbindung Pinzgauer Hütte,black,970,skiroute,Verbindung Pinzgauer Hütte,,skiroute,,name,high,"official ski route, we count a piste",542465919
+Neue Hochmaispiste,red,1312,,Neue Hochmaispiste,19,red,949,name,high,match,712730687
+Skimovie Strecke,red,317,,,,,,,,not on official source,712730688
+Alte Hochmaispiste,red,609,,Alte Hochmaispiste,16,red,1306,name,high,match,712730693
+Sonnenkogel Route,black,529,skiroute,Sonnkogel Route,X5,skiroute,1053,ref,high,"official ski route, we count a piste",712730694
+Skiweg Ketting,blue,1100,,Skiweg Ketting,9b,blue,2193,name,high,match,712730696
+Skiweg Nord,blue,1524,,Skiweg Nord,5a,blue,950,name,high,match,712730699
+Ketting Route,black,845,skiroute,Ketting Route,X2,skiroute,960,name,high,"official ski route, we count a piste",739671048
+Trassabfahrt,blue,1307,,Breiteckpiste,1,blue,2246,ref,high,match,750898785
+Drachenpiste,blue,338,,,,,,,,not on official source,963661741
+Tannwaldabfahrt,black,175,,Tannwaldabfahrt,21,red,4120,name,high,colour differs,1359529209
+7,blue,25,,Zeller Skiweg,7,blue,1793,ref,high,match,1433334703
+X4 Skiroute Viehhofen neu,red,1308,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),1456228266
+,,,,Kettingpiste,9,blue,1151,base name,high,"official part, covered by one OSM run",
+,,,,Breiteckpiste,1,red,574,,high,"official, missing in our data",
+,,,,Skiweg Glocknerwiese,3a,blue,1263,,high,"official, missing in our data",
+,,,,Skiweg Schüttabfahrt,4a,red,899,,high,"official, missing in our data",
+,,,,Skiweg Schüttabfahrt,4b,red,805,,high,"official, missing in our data",
+,,,,Skiweg Schüttabfahrt,4c,red,1209,,high,"official, missing in our data",
+,,,,Skiweg Kapellen,9a,blue,1252,,high,"official, missing in our data",
+,,,,Hochzellerpiste,10,blue,883,,high,"official, missing in our data",
+,,,,Breiteck Route,X1,skiroute,1049,,high,"official, missing in our data",
+,,,,Piste Fallegglift,,blue,,,high,"official, missing in our data",
+,,,,Piste Enzianlift,,blue,,,high,"official, missing in our data",
+,,,,Piste Drachentunnel,,blue,,,high,"official, missing in our data",
+,,,,Piste Zauberteppich,,blue,,,high,"official, missing in our data",
+,,,,Piste Bambilift,,blue,,,high,"official, missing in our data",
+,,,,Viehhofen-Abfahrt,X4,skiroute,2296,,high,"official, missing in our data",

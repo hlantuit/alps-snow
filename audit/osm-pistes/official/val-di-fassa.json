@@ -1,0 +1,631 @@
+{
+ "domain": "val-di-fassa",
+ "checked": "partial",
+ "why_not_full": "run list = ODH Dolomiti Superski feed, not cross-checked run by run against the resort piste map (dolomitisuperski.com answers 403 to scripts)",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.fassa.com/it/piste-e-impianti/skiarea",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 70,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Belvedere-Col Rodella 33 km + Buffaure-Ciampac 23 km + Catinaccio 14 km (fassa.com per-skiarea totals)",
+  "source": "https://www.fassa.com/it/piste-e-impianti/skiarea",
+  "note": "fassa.com lists 33/18/9 runs for these three skiareas (60 runs); Carezza (40 km), San Pellegrino-Falcade, Moena-Alpe Lusia excluded"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "11",
+   "name": "3-Tre",
+   "colour": "red",
+   "length_m": 3303.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216052"
+  },
+  {
+   "ref": "11bis",
+   "name": "3-Tre - Mortic",
+   "colour": "red",
+   "length_m": 978.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216053"
+  },
+  {
+   "ref": "11",
+   "name": "3-Tre var. agonistica",
+   "colour": "red",
+   "length_m": 680.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216051"
+  },
+  {
+   "ref": "2",
+   "name": "Alberto Tomba",
+   "colour": "black",
+   "length_m": 900.0,
+   "sector": "DSS skiresort 29",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74109"
+  },
+  {
+   "ref": "7",
+   "name": "Aloch",
+   "colour": "black",
+   "length_m": 1000.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_215996"
+  },
+  {
+   "ref": "8",
+   "name": "Aloch Variante Checene",
+   "colour": "red",
+   "length_m": 630.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_215995"
+  },
+  {
+   "ref": null,
+   "name": "Avisio Fraina",
+   "colour": "blue",
+   "length_m": 220.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_72931"
+  },
+  {
+   "ref": "4",
+   "name": "Baby Buffaure",
+   "colour": "blue",
+   "length_m": 180.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_215998"
+  },
+  {
+   "ref": "3",
+   "name": "Belvedere",
+   "colour": "blue",
+   "length_m": 792.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216062"
+  },
+  {
+   "ref": "3b",
+   "name": "Buffaure di sotto",
+   "colour": "red",
+   "length_m": 730.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216004"
+  },
+  {
+   "ref": "1a",
+   "name": "Buffaure Panorama",
+   "colour": "red",
+   "length_m": 5100.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216000"
+  },
+  {
+   "ref": "3",
+   "name": "Campo scuola Ciampedie",
+   "colour": "blue",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 29",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74107"
+  },
+  {
+   "ref": null,
+   "name": "Campo scuola Col da Faè",
+   "colour": "blue",
+   "length_m": 130.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74091",
+   "name_de": "Campo scuola Col da Fae'"
+  },
+  {
+   "ref": "6bis",
+   "name": "Canazei",
+   "colour": "red",
+   "length_m": 1595.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_30122635"
+  },
+  {
+   "ref": "10",
+   "name": "Ciampac - Alba",
+   "colour": "black",
+   "length_m": 2200.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_215994"
+  },
+  {
+   "ref": "4",
+   "name": "Ciampedie - Pian Pecei",
+   "colour": "blue",
+   "length_m": 900.0,
+   "sector": "DSS skiresort 29",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74108"
+  },
+  {
+   "ref": "6",
+   "name": "Cigolade",
+   "colour": "blue",
+   "length_m": 1500.0,
+   "sector": "DSS skiresort 29",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74105"
+  },
+  {
+   "ref": "13",
+   "name": "Cinque Dita",
+   "colour": "red",
+   "length_m": 1166.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216033"
+  },
+  {
+   "ref": "5",
+   "name": "Col dei Rossi",
+   "colour": "red",
+   "length_m": 1673.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216021"
+  },
+  {
+   "ref": null,
+   "name": "Col de Lin",
+   "colour": "blue",
+   "length_m": 300.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74092"
+  },
+  {
+   "ref": "9",
+   "name": "Collegamento Ciampedie - Thoeni",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 29",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74103"
+  },
+  {
+   "ref": "15",
+   "name": "Delle Baite - Campo scuola",
+   "colour": "blue",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216005"
+  },
+  {
+   "ref": "9",
+   "name": "Diego",
+   "colour": "black",
+   "length_m": 1359.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216046"
+  },
+  {
+   "ref": null,
+   "name": "SkiFunArena Canazei",
+   "colour": null,
+   "length_m": 400.0,
+   "sector": "DSS skiresort 26",
+   "conf": "low",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_612217",
+   "name_de": "Family Park Canazei"
+  },
+  {
+   "ref": null,
+   "name": "Gabia",
+   "colour": "blue",
+   "length_m": 250.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216010"
+  },
+  {
+   "ref": "4",
+   "name": "Gherdecia",
+   "colour": "red",
+   "length_m": 2292.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216019"
+  },
+  {
+   "ref": "8",
+   "name": "Gonzaga",
+   "colour": "red",
+   "length_m": 507.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216013"
+  },
+  {
+   "ref": "15",
+   "name": "Grohmann",
+   "colour": "red",
+   "length_m": 607.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216014"
+  },
+  {
+   "ref": "12",
+   "name": "Orsa Maggiore",
+   "colour": "red",
+   "length_m": 2100.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216035"
+  },
+  {
+   "ref": "5",
+   "name": "Pala del Geiger",
+   "colour": "red",
+   "length_m": 698.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216036"
+  },
+  {
+   "ref": "6",
+   "name": "Pian Frataces",
+   "colour": "red",
+   "length_m": 2265.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216044"
+  },
+  {
+   "ref": null,
+   "name": "Pian Frataces - Gherdecia - Sass Becè",
+   "colour": "red",
+   "length_m": 200.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_72932",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "7",
+   "name": "Pordoi",
+   "colour": "red",
+   "length_m": 948.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216048"
+  },
+  {
+   "ref": "5",
+   "name": "Pra Martin",
+   "colour": "red",
+   "length_m": 1200.0,
+   "sector": "DSS skiresort 29",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74110"
+  },
+  {
+   "ref": null,
+   "name": "Raccordo",
+   "colour": null,
+   "length_m": null,
+   "sector": "DSS skiresort 27",
+   "conf": "low",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216054",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "12",
+   "name": "Rodella",
+   "colour": "red",
+   "length_m": 915.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216055"
+  },
+  {
+   "ref": "14",
+   "name": "Roseal",
+   "colour": "red",
+   "length_m": 1000.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216057"
+  },
+  {
+   "ref": "14",
+   "name": "Salei",
+   "colour": "red",
+   "length_m": 737.0,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216060"
+  },
+  {
+   "ref": "3a",
+   "name": "Salvan",
+   "colour": "blue",
+   "length_m": 1000.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_1662365309"
+  },
+  {
+   "ref": "1",
+   "name": "Sass Becé",
+   "colour": "red",
+   "length_m": 1657.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216061"
+  },
+  {
+   "ref": "13a",
+   "name": "Sasso di Rocca 1",
+   "colour": "red",
+   "length_m": 650.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216063"
+  },
+  {
+   "ref": "13b",
+   "name": "Sasso di Rocca 2",
+   "colour": "red",
+   "length_m": 650.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216064"
+  },
+  {
+   "ref": "11",
+   "name": "Sella Brunech",
+   "colour": "red",
+   "length_m": 1650.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216066"
+  },
+  {
+   "ref": "1",
+   "name": "Thoeni",
+   "colour": "red",
+   "length_m": 4500.0,
+   "sector": "DSS skiresort 29",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74102"
+  },
+  {
+   "ref": "8",
+   "name": "Vajolet 1",
+   "colour": "blue",
+   "length_m": 1500.0,
+   "sector": "DSS skiresort 29",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74106"
+  },
+  {
+   "ref": "7",
+   "name": "Vajolet 2",
+   "colour": "blue",
+   "length_m": 2000.0,
+   "sector": "DSS skiresort 29",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_74104"
+  },
+  {
+   "ref": "2a",
+   "name": "Valvacin",
+   "colour": "red",
+   "length_m": 1640.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_215991"
+  },
+  {
+   "ref": "2b",
+   "name": "Valvacin B",
+   "colour": "red",
+   "length_m": 747.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216072"
+  },
+  {
+   "ref": "5 b",
+   "name": "Variante Gare",
+   "colour": "red",
+   "length_m": 257.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216020"
+  },
+  {
+   "ref": "2 b",
+   "name": "Variante Il Muro",
+   "colour": "black",
+   "length_m": 292.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216045"
+  },
+  {
+   "ref": "1 b",
+   "name": "Variante Marmotte",
+   "colour": "red",
+   "length_m": 353.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_609795"
+  },
+  {
+   "ref": null,
+   "name": "Variante Sella Brunech",
+   "colour": "black",
+   "length_m": 248.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216065"
+  },
+  {
+   "ref": "4b",
+   "name": "Variante Super Red",
+   "colour": "red",
+   "length_m": 327.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_30122634"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Col dei Rossi",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_1666183936",
+   "note": "DSS onlyForExport=true (connection / segment); GPS position invalid in ODH"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Col Rodella",
+   "colour": "red",
+   "length_m": null,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_1739463706",
+   "name_de": "Verbindung Col Rodella",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Col Rodella - Gabia",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_1738593156",
+   "name_de": "Verbindung Col Rodella - Gabia",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Collegamento Gabia",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "DSS skiresort 27",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_1738593157",
+   "name_de": "Verbindung Gabia",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Pecol",
+   "colour": "red",
+   "length_m": 200.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_1666183937",
+   "note": "DSS onlyForExport=true (connection / segment); GPS position invalid in ODH"
+  },
+  {
+   "ref": null,
+   "name": "Pista di collegamento - Roseal",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_2160010",
+   "name_de": "Verbindungspiste  - Roseal",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Pista di collegamento - Roseal - Sella Brunech",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216009",
+   "name_de": "Verbindungspiste  - Roseal - Sella Brunech",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Pista di collegamento - Sella Brunech",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216008",
+   "name_de": "Verbindungspiste - Sella Brunech",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": null,
+   "name": "Pista di collegamento - Sella Brunech - Orsa Maggiore",
+   "colour": "red",
+   "length_m": 500.0,
+   "sector": "DSS skiresort 25",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_216007",
+   "name_de": "Verbindungspiste - Sella Brunech - Orsa Maggiore",
+   "note": "DSS onlyForExport=true (connection / segment)"
+  },
+  {
+   "ref": "2",
+   "name": "Vernel",
+   "colour": "red",
+   "length_m": 727.0,
+   "sector": "DSS skiresort 26",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_215999"
+  },
+  {
+   "ref": "1b",
+   "name": "Vulcano",
+   "colour": "black",
+   "length_m": 2000.0,
+   "sector": "DSS skiresort 28",
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/urn:odhactivitypoi:dss:slope:5_612164"
+  }
+ ],
+ "notes": "Runs from Open Data Hub South Tyrol, Dolomiti Superski feed (CC0, licence holder dolomitisuperski.com), records urn:odhactivitypoi:dss:slope:*. Difficulty 2/4/6 mapped to blue/red/black (checked on Gran Risa, Saslong, Vallon, Erta = 6 = black). DSS splits runs into segments and lists connections ('Collegamento', 'Raccordo', onlyForExport=true) as separate records; several runs share a number. Inactive records and snowparks excluded. length_m = DSS DistanceLength (null for some records). dolomitisuperski.com itself answers 403 to scripted requests, so the feed could not be compared with the DSS web map; DSS skiresorts 25-29 kept (Ciampac-Alba, Belvedere, Col Rodella, Buffaure, Catinaccio-Ciampedie); skiresort 30 = Carezza excluded (not in our sectors). DSS 64 records / ~64 km vs fassa.com 60 runs / 70 km. SkiFunArena Canazei and \"Raccordo\" have no difficulty (colour null). Excluded records: {\"rid 30 not in scope\": 30}"
+}

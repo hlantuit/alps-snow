@@ -1,0 +1,378 @@
+{
+ "domain": "mythenregion",
+ "checked": "partial",
+ "why_not_full": "sector of each run not given; refs 55-60 (Brüschrain, Piste Mitte, Gummen, Trümpi, Verbindungspiste, Brunniweid) not placed with certainty",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.siscontrol.ch/s082/sismap/mythenregion/2",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.mythenregion.ch/winter/info/interaktive-panoramakarte/",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=75&tab=mob-wi2",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "58",
+   "name": "Trümpispiste",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "7",
+   "name": "Laucherenstöckli - Ibergeregg",
+   "colour": "skiroute",
+   "length_m": 4000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2",
+   "note": "drawn orange-yellow (Verbindungspiste / Talabfahrt route, \"keine Schlusskontrolle, nur teilweise präpariert\")"
+  },
+  {
+   "ref": "16",
+   "name": "Brünnelistock-Kempf-Grossenboden",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "30",
+   "name": "Holzegg West-Brunni",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "40",
+   "name": "Holzegg - Rätigs",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "11",
+   "name": "St. Karl - Handgruobi",
+   "colour": "skiroute",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2",
+   "note": "drawn orange-yellow (Verbindungspiste / Talabfahrt route, \"keine Schlusskontrolle, nur teilweise präpariert\")"
+  },
+  {
+   "ref": null,
+   "name": "Laucherenstöckli - Illgau (Skisafari)",
+   "colour": "skiroute",
+   "length_m": 4000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2",
+   "note": "drawn orange-yellow (Verbindungspiste / Talabfahrt route, \"keine Schlusskontrolle, nur teilweise präpariert\")"
+  },
+  {
+   "ref": "55",
+   "name": "Brüschrainpiste",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "2",
+   "name": "Ibergeregg Eggbrunnen",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "11",
+   "name": "Grossenboden - Parkplatz Altberg - Handgruobi",
+   "colour": "blue",
+   "length_m": 2500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "1",
+   "name": "Brünnelistock - Oberiberg HY",
+   "colour": "skiroute",
+   "length_m": 5100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2",
+   "note": "drawn orange-yellow (Verbindungspiste / Talabfahrt route, \"keine Schlusskontrolle, nur teilweise präpariert\")"
+  },
+  {
+   "ref": "59",
+   "name": "Mythenregion-Verbindungspiste",
+   "colour": "blue",
+   "length_m": 1100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "36",
+   "name": "Stägleren FIS",
+   "colour": "black",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "41",
+   "name": "Talabfahrt Rätigs - Rickenbach",
+   "colour": "skiroute",
+   "length_m": 3000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2",
+   "note": "drawn orange-yellow (Verbindungspiste / Talabfahrt route, \"keine Schlusskontrolle, nur teilweise präpariert\")"
+  },
+  {
+   "ref": "60",
+   "name": "Brunniweidpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "19",
+   "name": "Zwäckenhöhe - Grossenboden",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "20",
+   "name": "Corinne Suter-Piste",
+   "colour": "red",
+   "length_m": 850,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "44",
+   "name": "Alp Rotenfluh",
+   "colour": "blue",
+   "length_m": 260,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "56",
+   "name": "Piste Mitte",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "6",
+   "name": "Ibergeregg FIS",
+   "colour": "red",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "12",
+   "name": "Grossenboden - Handgruobi",
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "10",
+   "name": "Ibergeregg - Grossenboden",
+   "colour": "blue",
+   "length_m": 800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "42",
+   "name": "Stägleren Berg - Alp Rotenfluh",
+   "colour": "blue",
+   "length_m": 350,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "21",
+   "name": "Zwäckenhöhe - Stägleren",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "43",
+   "name": "Alp Rotenfluh Heublätz",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "57",
+   "name": "Gummenpiste",
+   "colour": "blue",
+   "length_m": 2200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "37",
+   "name": "Verbindungspiste Stägleren Tal",
+   "colour": "red",
+   "length_m": 300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "35",
+   "name": "Holzegg - Stägleren",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "34",
+   "name": "Bergstation Rotenflue - Holzegg West",
+   "colour": "red",
+   "length_m": 900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "3",
+   "name": "Ibergeregg Loseggen",
+   "colour": "red",
+   "length_m": 1150,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "32",
+   "name": "Holzeggpiste West",
+   "colour": "blue",
+   "length_m": 450,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "5",
+   "name": "Ibergeregg Kulm",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "45",
+   "name": "Panoramapiste",
+   "colour": "blue",
+   "length_m": 300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "4",
+   "name": "Ibergeregg Standard",
+   "colour": "blue",
+   "length_m": 1100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "18",
+   "name": "Zwäcken Restaurant - Talstation",
+   "colour": "red",
+   "length_m": 250,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "31",
+   "name": "Holzegg West Verbindungspiste",
+   "colour": "blue",
+   "length_m": 250,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "38",
+   "name": "Stägleren - Müsliegg",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  },
+  {
+   "ref": "17",
+   "name": "Brünnelistock-Zwäcken",
+   "colour": "red",
+   "length_m": 850,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+  }
+ ],
+ "notes": "SISmap (siscontrol) of Mythenregion: name + length from each run's info panel, colour from the drawn line when selected (orange-yellow = route/skiroute). Sledge runs (purple) and Loipe Oberberg excluded. Ref 11 used twice. Routes 1 and 7 and the Illgau Skisafari lead to/from Hoch-Ybrig. Hoch-Ybrig's infosnow report lists Ibergeregg as: Standard/Kulm blue, Hinteregg/Loseggen blue (differs from the SISmap red for Kulm/Loseggen)."
+}

@@ -1,0 +1,2042 @@
+{
+ "domain": "skiwelt",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://skimap.skiwelt.at/",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.skiwelt.at/de/skigebiet-skiwelt-wilder-kaiser-brixental.html",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 275,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole SkiWelt (9 villages incl. Kelchsau, Westendorf)",
+  "source": "https://www.skiwelt.at/de/skigebiet-skiwelt-wilder-kaiser-brixental.html",
+  "note": "no split by colour published on the pages read"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Kaslach Abfahrt",
+   "colour": "black",
+   "length_m": 2793,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "7",
+   "name": "Umfahrung",
+   "colour": "red",
+   "length_m": 530,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "1a",
+   "name": "Streif",
+   "colour": "skiroute",
+   "length_m": 1853,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "1b",
+   "name": "Brixen Abfahrt",
+   "colour": "red",
+   "length_m": 2604,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "1c",
+   "name": "Tanzer Abfahrt",
+   "colour": "blue",
+   "length_m": 3493,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "2",
+   "name": "Kälberalm Abfahrt",
+   "colour": "red",
+   "length_m": 3257,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "2a",
+   "name": "Hochbrixen Abfahrt",
+   "colour": "blue",
+   "length_m": 2805,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "2b",
+   "name": "Kälberalm Südabfahrt",
+   "colour": "red",
+   "length_m": 1469,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "2",
+   "name": "Rennstrecke Brixen",
+   "colour": "red",
+   "length_m": 624,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "2c",
+   "name": "Südabfahrt-Hohe Salve",
+   "colour": "black",
+   "length_m": 491,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "3",
+   "name": "Zinsbergabfahrt",
+   "colour": "blue",
+   "length_m": 3479,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "4",
+   "name": "Poldanger Abfahrt",
+   "colour": "blue",
+   "length_m": 703,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "6a",
+   "name": "Holzalm Abfahrt",
+   "colour": "blue",
+   "length_m": 3805,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "6",
+   "name": "Joch Abfahrt",
+   "colour": "red",
+   "length_m": 2165,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "6b",
+   "name": "Joch Abfahrt",
+   "colour": "skiroute",
+   "length_m": 1513,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "7a",
+   "name": "Filzboden Abfahrt",
+   "colour": "red",
+   "length_m": 1665,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "7",
+   "name": "Filzboden Abfahrt",
+   "colour": "red",
+   "length_m": 3764,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "7",
+   "name": "Geschwindigkeitsmessstrecke Brixen",
+   "colour": "blue",
+   "length_m": 227,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "7a",
+   "name": "Filzboden Abfahrt",
+   "colour": "blue",
+   "length_m": 232,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "9",
+   "name": "Übungslift Hochbrixen Abfahrt",
+   "colour": "blue",
+   "length_m": 167,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "10",
+   "name": "Skischullift Abfahrt",
+   "colour": "blue",
+   "length_m": 160,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "11",
+   "name": "Kandleralm Abfahrt",
+   "colour": "red",
+   "length_m": 5237,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "11",
+   "name": "Umfahrung Marast",
+   "colour": "red",
+   "length_m": 1054,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "16a",
+   "name": "Götschen Abfahrt",
+   "colour": "red",
+   "length_m": 2323,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "17",
+   "name": "Schusterbühel Abfahrt",
+   "colour": "blue",
+   "length_m": 913,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "18",
+   "name": "Direttissima - Jochbahn",
+   "colour": "skiroute",
+   "length_m": 882,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "6a",
+   "name": "Umfahrung Otten",
+   "colour": "blue",
+   "length_m": 560,
+   "sector": "Brixen im Thale",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "20a",
+   "name": "Talabfahrt Hopfgarten",
+   "colour": "red",
+   "length_m": 3293,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "20b",
+   "name": "Talabfahrt Hopfgarten Umfahrung Skiroute",
+   "colour": "skiroute",
+   "length_m": 1245,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "21c",
+   "name": "Rigi-Mittelstation Hopfgarten",
+   "colour": "red",
+   "length_m": 1235,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "21a",
+   "name": "Rigi-Mittelstation Hopfgarten",
+   "colour": "red",
+   "length_m": 2579,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "21b",
+   "name": "Rigi-Mittelstation Hopfgarten",
+   "colour": "red",
+   "length_m": 1775,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "22",
+   "name": "Hohe Salve - Rigi",
+   "colour": "red",
+   "length_m": 1043,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "24a",
+   "name": "Schernthannabfahrt",
+   "colour": "red",
+   "length_m": 2282,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "24b",
+   "name": "Schernthannabfahrt",
+   "colour": "red",
+   "length_m": 727,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "24,25",
+   "name": "Skiweg Schernthann Wildbichl - Foisching",
+   "colour": "blue",
+   "length_m": 750,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "25a",
+   "name": "Foischingabfahrt",
+   "colour": "blue",
+   "length_m": 2472,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "25b",
+   "name": "Foischingabfahrt",
+   "colour": "blue",
+   "length_m": 1040,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "25c",
+   "name": "Foischingabfahrt",
+   "colour": "blue",
+   "length_m": 857,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "26",
+   "name": "Skiroute Klaus",
+   "colour": "skiroute",
+   "length_m": 638,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "27b",
+   "name": "Zauberteppich Bodenschmied",
+   "colour": "blue",
+   "length_m": 156,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "27a",
+   "name": "Zauberteppich Högerfeld",
+   "colour": "blue",
+   "length_m": 184,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "30,31",
+   "name": "Rigi-Kraftalm",
+   "colour": "blue",
+   "length_m": 1550,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "30",
+   "name": "Talabfahrt Itter",
+   "colour": "red",
+   "length_m": 3443,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "31a",
+   "name": "Kraftalm - Kasbichl",
+   "colour": "blue",
+   "length_m": 1688,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "31b",
+   "name": "Kraftalm - Kasbichl",
+   "colour": "red",
+   "length_m": 532,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "30,31",
+   "name": "Rigi - Kraftalm Skiweg",
+   "colour": "blue",
+   "length_m": 830,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "33",
+   "name": "Tellerschlepplift-Salvista Abfahrt",
+   "colour": "blue",
+   "length_m": 437,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "30a",
+   "name": "Piste Kleine Salve",
+   "colour": "blue",
+   "length_m": 620,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "31c",
+   "name": "Skiroute Hexen6er-Kasbichl",
+   "colour": "skiroute",
+   "length_m": 320,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "31a",
+   "name": "Kraftalm - Kasbichl",
+   "colour": "red",
+   "length_m": 267,
+   "sector": "Hopfgarten - Itter",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "40",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": 3830,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "40",
+   "name": "Hohe Salve - Kraftalmabfahrt",
+   "colour": "red",
+   "length_m": 1391,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "40a",
+   "name": "Talabfahrt Söll",
+   "colour": "red",
+   "length_m": 2436,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "42",
+   "name": "Black Eagle (Gipfelabfahrt)",
+   "colour": "black",
+   "length_m": 936,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "42a",
+   "name": "Gipfel - Hangbrücke",
+   "colour": "black",
+   "length_m": 780,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "42b",
+   "name": "Black Pipe",
+   "colour": "skiroute",
+   "length_m": 510,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "43",
+   "name": "Keatabfahrt",
+   "colour": "red",
+   "length_m": 2882,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "43",
+   "name": "Trainingsstrecke Keat",
+   "colour": "red",
+   "length_m": 651,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "43a",
+   "name": "Skiweg Keat Siller - Hochsöll",
+   "colour": "blue",
+   "length_m": 3290,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "44",
+   "name": "Stöcklabfahrt",
+   "colour": "blue",
+   "length_m": 782,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "45",
+   "name": "Hexen6er-Abfahrt",
+   "colour": "red",
+   "length_m": 1880,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "46",
+   "name": "Rinnerabfahrt",
+   "colour": "blue",
+   "length_m": 2030,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Hexenwelle",
+   "colour": "red",
+   "length_m": 333,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Boardercross - Red Viper",
+   "colour": "red",
+   "length_m": 320,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "47",
+   "name": "Hans im Glück Abfahrt",
+   "colour": "blue",
+   "length_m": 1484,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Hans im Glück Skiparcours",
+   "colour": "red",
+   "length_m": 854,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "51",
+   "name": "Siller-Keat",
+   "colour": "red",
+   "length_m": 1841,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "51a",
+   "name": "Siller-Keat",
+   "colour": "red",
+   "length_m": 2747,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "51b",
+   "name": "Skiweg (Silleralmschiweg)",
+   "colour": "skiroute",
+   "length_m": 1188,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "57",
+   "name": "Knollnabfahrt",
+   "colour": "blue",
+   "length_m": 455,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "58",
+   "name": "Hexenteppich Abfahrt",
+   "colour": "blue",
+   "length_m": 120,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Trainingsstrecke Stöckl",
+   "colour": "blue",
+   "length_m": 219,
+   "sector": "Söll",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80",
+   "name": "Talabfahrt bis Mittelstation",
+   "colour": "red",
+   "length_m": 0,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80c",
+   "name": "80c nach Ellmau",
+   "colour": "skiroute",
+   "length_m": 0,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "89c",
+   "name": "Ellmi´s Zauberteppich Abfahrt III",
+   "colour": "blue",
+   "length_m": 18,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80",
+   "name": "Talabfahrt Hartkaiserbahn",
+   "colour": "blue",
+   "length_m": 3623,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80a",
+   "name": "Harmstätt",
+   "colour": "red",
+   "length_m": 449,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80b",
+   "name": "Hartkaiserbahn Talabfahrt",
+   "colour": "black",
+   "length_m": 548,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80c",
+   "name": "Talabfahrt Fraunwalden",
+   "colour": "skiroute",
+   "length_m": 3070,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80e",
+   "name": "Schmiedalm zur Rübezahlalm",
+   "colour": "skiroute",
+   "length_m": 2026,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "87",
+   "name": "Ranhart",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "88",
+   "name": "Schmiedalm",
+   "colour": "red",
+   "length_m": 1704,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "91",
+   "name": "Ellmis 6er",
+   "colour": "blue",
+   "length_m": 1789,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "91a",
+   "name": "Ellmis 6er",
+   "colour": "red",
+   "length_m": 654,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "96",
+   "name": "Kaiserexpress",
+   "colour": "blue",
+   "length_m": 625,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "97-99",
+   "name": "Verbindung Eiberg - Ellmau/Going",
+   "colour": "blue",
+   "length_m": 851,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "96a",
+   "name": "Kaiserexpress",
+   "colour": "red",
+   "length_m": 854,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "96b",
+   "name": "Kaiserexpress",
+   "colour": "blue",
+   "length_m": 1786,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "78",
+   "name": "Verbindung Übungslift Berg - Ellmau/Going",
+   "colour": "blue",
+   "length_m": 232,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "99c",
+   "name": "Verbinung Ostlift - Tanzboden",
+   "colour": "blue",
+   "length_m": 512,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "97",
+   "name": "Köglbahn",
+   "colour": "red",
+   "length_m": 1023,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "97b",
+   "name": "Köglbahn",
+   "colour": "blue",
+   "length_m": 2127,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "97c",
+   "name": "Köglbahn",
+   "colour": "blue",
+   "length_m": 1053,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "97d",
+   "name": "Köglbahn",
+   "colour": "blue",
+   "length_m": 309,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "98",
+   "name": "Almbahn",
+   "colour": "blue",
+   "length_m": 2687,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "98a",
+   "name": "Almbahn",
+   "colour": "red",
+   "length_m": 1846,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "98b",
+   "name": "zur Almbahn",
+   "colour": "blue",
+   "length_m": 882,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "99",
+   "name": "Tanzbodenbahn",
+   "colour": "blue",
+   "length_m": 608,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "99a",
+   "name": "Tanzboden Abfahrt",
+   "colour": "blue",
+   "length_m": 245,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "99b",
+   "name": "Tanzbodenbahn",
+   "colour": "red",
+   "length_m": 879,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "97e",
+   "name": "Freeride Strecke",
+   "colour": "skiroute",
+   "length_m": 471,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Trainingsstrecke Ellmau",
+   "colour": "red",
+   "length_m": 462,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80f",
+   "name": "Jägerhütte Umfahrung",
+   "colour": "blue",
+   "length_m": 608,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "97a",
+   "name": "Asten",
+   "colour": "red",
+   "length_m": 292,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "81",
+   "name": "Marcherlift",
+   "colour": "blue",
+   "length_m": 881,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "82",
+   "name": "Zauberteppich Vetterstätt",
+   "colour": "blue",
+   "length_m": 130,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "84",
+   "name": "Vetterstättlift",
+   "colour": "red",
+   "length_m": 1606,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "84",
+   "name": "Vetterstättlift",
+   "colour": "blue",
+   "length_m": 2093,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "84a",
+   "name": "nach Ellmau Zentrum",
+   "colour": "red",
+   "length_m": 1116,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "85",
+   "name": "Bärenlift / Metzger Abfahrt",
+   "colour": "blue",
+   "length_m": 355,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "86",
+   "name": "Kirchbichllift",
+   "colour": "blue",
+   "length_m": 496,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "90",
+   "name": "Hausberg",
+   "colour": "red",
+   "length_m": 2998,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "89a",
+   "name": "Ellmi's Zauberteppich Abfahrt I",
+   "colour": "blue",
+   "length_m": 150,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "89b",
+   "name": "Ellmi's Zauberteppich Abfahrt II",
+   "colour": "blue",
+   "length_m": 65,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "100",
+   "name": "Astbergbahn Talabfahrt Viehap",
+   "colour": "red",
+   "length_m": 770,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "100a",
+   "name": "Astbergbahn Talabfahrt",
+   "colour": "red",
+   "length_m": 520,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "100b",
+   "name": "Astbergbahn Talabfahrt Hollenau",
+   "colour": "blue",
+   "length_m": 2591,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "100c",
+   "name": "Umfahrung Steilhang",
+   "colour": "blue",
+   "length_m": 231,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "100d",
+   "name": "Verbindung Ellmau - Going",
+   "colour": "red",
+   "length_m": 2193,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "102a",
+   "name": "Sonnenlift",
+   "colour": "blue",
+   "length_m": 1651,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "102",
+   "name": "Sonnenlift",
+   "colour": "red",
+   "length_m": 985,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "102b",
+   "name": "Sonnenliftpiste",
+   "colour": "blue",
+   "length_m": 604,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "107",
+   "name": "Maxilift",
+   "colour": "blue",
+   "length_m": 180,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "108",
+   "name": "Zauberteppich Astberg",
+   "colour": "blue",
+   "length_m": 693,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Köglbahn-Almbahn",
+   "colour": "blue",
+   "length_m": 318,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "64a",
+   "name": "Verbindung Tanzboden - Osthang",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Wellenbahn",
+   "colour": "blue",
+   "length_m": 358,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "99",
+   "name": "Abfahrt Funpark Kaiserpark",
+   "colour": "red",
+   "length_m": 449,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80d",
+   "name": "80d Skiroute Jägerhütte bis Einmündung 80c",
+   "colour": "skiroute",
+   "length_m": 900,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80a",
+   "name": "Steilhang",
+   "colour": "red",
+   "length_m": 1170,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "80a",
+   "name": "Speicherteich Hartkaiser rot",
+   "colour": "red",
+   "length_m": 630,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Funslope",
+   "colour": "blue",
+   "length_m": 630,
+   "sector": "Ellmau - Going",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "62",
+   "name": "nach Scheffau",
+   "colour": "red",
+   "length_m": 200,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Dorf",
+   "colour": "blue",
+   "length_m": 844,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "60",
+   "name": "Abfahrt Hochlechen",
+   "colour": "red",
+   "length_m": 1597,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "60",
+   "name": "Brandstadl Talabfahrt",
+   "colour": "black",
+   "length_m": 1637,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "60",
+   "name": "Brandstadl Talabfahrt Abfahrt S",
+   "colour": "black",
+   "length_m": 792,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "60",
+   "name": "Brandstadl Skiroute",
+   "colour": "skiroute",
+   "length_m": 450,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "61",
+   "name": "Brandstadl Talabfahrt",
+   "colour": "blue",
+   "length_m": 1890,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "78",
+   "name": "Verbindung Ostlift - Übungslift Berg",
+   "colour": "blue",
+   "length_m": 385,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "62",
+   "name": "Verbindung Tanzboden - Scheffau",
+   "colour": "skiroute",
+   "length_m": 388,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "63",
+   "name": "Moderer Skiroute",
+   "colour": "skiroute",
+   "length_m": 3535,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "64",
+   "name": "Osthang Abfahrten",
+   "colour": "blue",
+   "length_m": 1709,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "65",
+   "name": "Ostlift - Abfahrt",
+   "colour": "blue",
+   "length_m": 1513,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "65a",
+   "name": "Verbindung Aualm - Osthang",
+   "colour": "blue",
+   "length_m": 581,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "66",
+   "name": "Skimovie Strecke",
+   "colour": "red",
+   "length_m": 350,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "66",
+   "name": "Südhang Abfahrten",
+   "colour": "red",
+   "length_m": 2436,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "66a",
+   "name": "Verbindung Osthang-Südhang",
+   "colour": "blue",
+   "length_m": 958,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Osthang Berg - Südhang",
+   "colour": "blue",
+   "length_m": 350,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "67",
+   "name": "Eiberg I Abfahrt",
+   "colour": "red",
+   "length_m": 2327,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "67",
+   "name": "Eiberg II - Abfahrt",
+   "colour": "red",
+   "length_m": 1788,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "67a",
+   "name": "Verbindung Südhang Osthang",
+   "colour": "blue",
+   "length_m": 756,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "69",
+   "name": "Kummereralmbahn Abfahrt",
+   "colour": "red",
+   "length_m": 1130,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "69",
+   "name": "Verbindung Muldenlift-Kummereralmbahn",
+   "colour": "red",
+   "length_m": 1343,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "69a",
+   "name": "Kummereralmbahn Abfahrt II",
+   "colour": "red",
+   "length_m": 1418,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "70",
+   "name": "Mulden - Abfahrten",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "70a",
+   "name": "Verbindung Eiberg Mulden",
+   "colour": "red",
+   "length_m": 298,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "71",
+   "name": "Aualm - Abfahrten",
+   "colour": "red",
+   "length_m": 2652,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "71a",
+   "name": "Verbindung Eiberg - Aualm",
+   "colour": "blue",
+   "length_m": 728,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "72",
+   "name": "Skiroute Hochalm",
+   "colour": "skiroute",
+   "length_m": 519,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "72",
+   "name": "Verbindung Filzboden - Aualm",
+   "colour": "red",
+   "length_m": 291,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "77",
+   "name": "Babylift - Abfahrt",
+   "colour": "blue",
+   "length_m": 234,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "78",
+   "name": "Übungslift Berg Abfahrt",
+   "colour": "blue",
+   "length_m": 566,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "79",
+   "name": "Übungslift Dorf - Abfahrt",
+   "colour": "blue",
+   "length_m": 245,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Kinderkaiserland",
+   "colour": "blue",
+   "length_m": 136,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Skiweg Kummereralm",
+   "colour": "blue",
+   "length_m": 437,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Überfahrt Südhang",
+   "colour": "blue",
+   "length_m": 186,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Parkplatz 4 - 4 EUB",
+   "colour": "blue",
+   "length_m": 126,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "99",
+   "name": "Verbindung Brandstadl Tanzboden",
+   "colour": "blue",
+   "length_m": 388,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Südhang Aualm",
+   "colour": "blue",
+   "length_m": 531,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "73",
+   "name": "Hochfeld I-Schwoich",
+   "colour": "blue",
+   "length_m": 679,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "73",
+   "name": "Hochfeld II-Schwoich",
+   "colour": "red",
+   "length_m": 431,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "74",
+   "name": "Übungspiste Hochfeld-Schwoich",
+   "colour": "blue",
+   "length_m": 129,
+   "sector": "Scheffau",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "110",
+   "name": "Alpenrosenabfahrt",
+   "colour": "red",
+   "length_m": 2166,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "110",
+   "name": "Umfahrung Alpe Seite",
+   "colour": "red",
+   "length_m": 854,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "110a",
+   "name": "Hollernabfahrt",
+   "colour": "blue",
+   "length_m": 2841,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "110b",
+   "name": "Ellmererabfahrt",
+   "colour": "red",
+   "length_m": 2325,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "111",
+   "name": "Skiabfahrt Windau",
+   "colour": "blue",
+   "length_m": 5034,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "112",
+   "name": "Alpe Seite",
+   "colour": "black",
+   "length_m": 1273,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "113",
+   "name": "Steindlabfahrt",
+   "colour": "blue",
+   "length_m": 918,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "114",
+   "name": "Talkaserabfahrt I",
+   "colour": "red",
+   "length_m": 843,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "119d",
+   "name": "Fun Park - Big Playground ©",
+   "colour": "red",
+   "length_m": 3219,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "114",
+   "name": "Trainingsstrecke Talkaser",
+   "colour": "red",
+   "length_m": 716,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "115",
+   "name": "Laubkogel Abfahrt",
+   "colour": "blue",
+   "length_m": 1330,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "117",
+   "name": "Neuhögen Abfahrt",
+   "colour": "blue",
+   "length_m": 1363,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "117a",
+   "name": "Fleidingabfahrt",
+   "colour": "red",
+   "length_m": 1959,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "117b",
+   "name": "Höhninger Abfahrt",
+   "colour": "blue",
+   "length_m": 786,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "117b",
+   "name": "Skiweg Fleiding Nord",
+   "colour": "blue",
+   "length_m": 796,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "118a",
+   "name": "Windaubergabfahrt I",
+   "colour": "red",
+   "length_m": 1647,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "118",
+   "name": "Windaubergabfahrt II",
+   "colour": "red",
+   "length_m": 1629,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "119",
+   "name": "Gampenkogelabfahrt I",
+   "colour": "red",
+   "length_m": 1001,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "119a",
+   "name": "Gampenkogelabfahrt II",
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "120",
+   "name": "Ki-West Abfahrt",
+   "colour": "red",
+   "length_m": 4693,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "125",
+   "name": "Übungswiese Samerfeld",
+   "colour": "blue",
+   "length_m": 457,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "126",
+   "name": "Schneeberg",
+   "colour": "blue",
+   "length_m": 455,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "126",
+   "name": "Übungswiese Schneeberg",
+   "colour": "blue",
+   "length_m": 1235,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Alte Mittelstation bis Kälberpoint",
+   "colour": "blue",
+   "length_m": 482,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Bichling Abfahrt",
+   "colour": "blue",
+   "length_m": 777,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "110c",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": 1556,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "119a",
+   "name": "Gampenkogel Abfahrt II Umfahrung",
+   "colour": "blue",
+   "length_m": 759,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Kasbühelweg",
+   "colour": "red",
+   "length_m": 1066,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Skiweg Fleiding",
+   "colour": "blue",
+   "length_m": 905,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Neuhögen - Fleiding",
+   "colour": "blue",
+   "length_m": 649,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Skiweg Mayerhof",
+   "colour": "blue",
+   "length_m": 224,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Skiroute Schrandl",
+   "colour": "skiroute",
+   "length_m": 4683,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Skiroute Hampfer",
+   "colour": "skiroute",
+   "length_m": 1781,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Skiweg Chor - Talkaser",
+   "colour": "blue",
+   "length_m": 825,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Fleidingabfahrt zur 111er Abfahrt",
+   "colour": "blue",
+   "length_m": 540,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Trapberg Abfahrt",
+   "colour": "red",
+   "length_m": 1003,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Chor Mittel/Hollernabfahrt",
+   "colour": "blue",
+   "length_m": 299,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Samerfeld",
+   "colour": "blue",
+   "length_m": 290,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Verbindung Übungswiese zur Alpenrosenbahn",
+   "colour": "blue",
+   "length_m": 440,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Zufahrt Funpark",
+   "colour": "blue",
+   "length_m": 164,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "Mini Playground ©",
+   "colour": "blue",
+   "length_m": 303,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "119b",
+   "name": "Fun Park - Jump-Line",
+   "colour": "red",
+   "length_m": 3219,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "119c",
+   "name": "Fun Park - Jib-Line",
+   "colour": "red",
+   "length_m": 0,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "117a",
+   "name": "Neuhögen Steilhang",
+   "colour": "red",
+   "length_m": 152,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "0",
+   "name": "110 d Verbindung Familienabfahrt - 110a Hollernabfahrt",
+   "colour": "blue",
+   "length_m": 97,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "120",
+   "name": "Ki-West Abfahrt Steilhang Haas Höhe",
+   "colour": "black",
+   "length_m": 301,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "114",
+   "name": "Talkaserabfahrt II",
+   "colour": "red",
+   "length_m": 535,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "110",
+   "name": "Umfahrung Dorferwald",
+   "colour": "blue",
+   "length_m": 103,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  },
+  {
+   "ref": "126",
+   "name": "Skiweg Schneeberg Berg",
+   "colour": "blue",
+   "length_m": 86,
+   "sector": "Westendorf",
+   "conf": "high",
+   "source": "https://skimap.skiwelt.at/"
+  }
+ ],
+ "notes": "SkiWelt own skimap list (data-type easy-piste/medium-piste/difficult-piste2/skiroute; region and length per item). Items typed speedtrack/highlight/nightskiing/funpark/toboggan were left out (night-ski and speed tracks are overlays of listed runs). Hopfgarten region includes Kelchsau runs. The Intermaps feed id \"skiwelt\" is a stale (11 Dec) combined SkiWelt+KitzSki map and was not used."
+}

@@ -1,0 +1,48 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+,blue,2695,,,,,,,,unnamed in OSM,30584477 30584615 30584693 30584893 30584937 31693058 31693102 31693829 47460764 47628017 47628053 47628056 47628066 142190194 1038054342 1170506107 1584204155 1584204156
+,red,1960,,Gulmabahn Berg - Eggen*,2,red,2500,ref,high,match,31693250 48557079 1128075578 1128075579 1446368982 1446368983 1584204153
+Lorenzital,red,3594,,,,,,,,not on official source,31693513
+,red,2555,,Palüdbahn Berg-Palüdbahn Tal*,11,red,3000,ref,high,match,31694181 93026281
+Einhornbahn I Berg - Tal,red,2412,,Loischkopfbahn Mittelstation – Loischkopfbahn Tal,22,red,2500,ref,high,match,47460752 47460754 48868624
+,blue,520,,,,,,,,unnamed in OSM,47460753 1128075576 1446368976 1584204149
+Loischbahn Berg - Panoramabahn Berg,blue,1103,,,,,,,,not on official source,47460762
+,blue,1268,,Familienabfahrt Niggenkopfbahn II-Tannleger-Eggen*,1,blue,2800,ref,high,match,47460766 478297507 478297508 478297509 478297510 1446368984
+,blue,930,,Familienabfahrt Niggenkopfbahn II-Tannleger-Eggen*,1,blue,2800,ref,high,match,47627997 1446368985 1446368986 1446368989
+Tannlegerlift Berg - Tannlegerlift Tal,blue,452,,Tannlegerlift Berg - Tannlegerlift Tal*,3,blue,600,name,high,match,47628008 47628039
+,red,1245,,Eggen - Brand Tal*,4,red,1500,ref,high,match,48557078
+,red,208,,,,,,,,unnamed in OSM,48868125
+Loischbahn Berg - Tal,blue,2005,,Loischkopfbahn Berg – Loischkopfbahn Mittelstation,23b,blue,2500,ref,high,match,48868127 49926656 122579309 122579311 1584204147 1584204148 1591259556 1591259557
+Einhornbahn II Berg - Tal,black,905,,Loischkopfbahn Berg – Loischkopfbahn Mittelstation,18,black,1300,ref,high,match,48868129
+,red,2005,,Loischkopfbahn Berg – Loischkopfbahn Tal,21,red,2500,ref,high,match,48868131
+,red,5384,,Loischkopfbahn Berg – Faregglift Tal – Loischkopfbahn Tal,19,red,2600,ref,high,match,49861981 123383299 1446368980 1584204151 1584204152
+Loischbahn Berg - Tal,blue,1588,,,,,,,,not on official source,49942240
+Natursprünge-Weg,blue,2129,,,,,,,,not on official source,49942241 1301834488 1301834489 1591333154
+,blue,264,,Loischkopfbahn Mittelstation – Loischkopfbahn Tal,23,blue,5000,ref,high,match,96586076
+,black,620,,Loischkopfbahn Berg – Loischkopfbahn Mittelstation,18,black,1300,ref,high,match,96586450
+Schedlerhoflift Berg - Schedlerhoflift Tal,blue,365,,Schedlerhoflift Berg-Schedlerhoflift Tal*,13,blue,350,name,high,match,155436936
+,blue,685,,Faregglift Berg-Faregglift Tal,28,blue,600,ref,high,match,1038054340 1301834486 1301834487
+,blue,222,,Loischkopfbahn Berg –Panoramabahn Berg – Loischkopfbahn Mittelstation,26,blue,3400,ref,high,match,1128075577
+,red,1613,,,,,,,,unnamed in OSM,1128075580 1128075581
+,blue,205,,Faregglift Berg-Tannlegerlift Tal,25,blue,3000,ref,high,match,1301834485
+,blue,218,,,,,,,,unnamed in OSM,1446368979
+,red,124,,,,,,,,unnamed in OSM,1584204146
+,black,224,skiroute,,27,skiroute,600,ref,high,"official ski route, we count a piste",1584204150
+,,,,Melkbodenlift Berg-Melkbodenlift Tal*,10,blue,500,,high,"official, missing in our data",
+,,,,Loischkopfbahn Berg – Loischkopfbahn Mittelstation,23a,blue,2500,,high,"official, missing in our data",
+,,,,Loischkopfbahn Mittelstation – Loischkopfbahn Tal,24,blue,1000,,high,"official, missing in our data",
+,,,,Glattjochbahn Berg-Glattjochbahn Tal*,7,blue,2700,,high,"official, missing in our data",
+,,,,Glattjochbahn Berg - Niggenkopfbahn II Berg*,8,blue,3000,,high,"official, missing in our data",
+,,,,Einhornbahn I Berg-Einhornbahn I Tal*,20,red,2300,,high,"official, missing in our data",
+,,,,Gulmabahn Tal - Glattjoch Tal*,5,red,1000,,high,"official, missing in our data",
+,,,,a/b Glattjochbahn Berg - Glattjochbahn Tal*,6,red,5400,,high,"official, missing in our data",
+,,,,,14,skiroute,2300,,high,"official, missing in our data",
+,,,,,15,skiroute,1850,,high,"official, missing in our data",
+,,,,,16,skiroute,1200,,high,"official, missing in our data",
+,,,,,17,skiroute,3500,,high,"official, missing in our data",
+,,,,,11,skiroute,300,,high,"official, missing in our data",
+,,,,Glattjochbahn Berg - Lorenzital-Tannlegerlift Tal,9,skiroute,4100,,high,"official, missing in our data",
+,,,,Palüdalpe,15b,skiroute,1850,,high,"official, missing in our data",
+,,,,Einhornbahn II Berg – Einhornbahn II Tal,18,skiroute,,,high,"official, missing in our data",
+,,,,Loischkopfbahn Mittelstation – Loischkopfbahn Tal,18,skiroute,,,high,"official, missing in our data",
+,,,,Loischkopfbahn Berg,21a,red,,,high,"official, missing in our data",
+,,,,Loischkopfbahn Tal,21b,red,,,high,"official, missing in our data",

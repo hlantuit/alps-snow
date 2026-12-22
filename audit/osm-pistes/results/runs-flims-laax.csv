@@ -1,0 +1,163 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Muletg Grond - Laax Murschetg (FIS),black,2577,,65 FIS,65,black,,ref,high,match,29992711
+Snowpark Curnius,red,1778,,,,,,,,not on official source,29992713
+Crap Masegn - Plaun,red,4383,,40.2 Crap Masegn - Plaun,40.2,red,,ref,high,match,29993405 30037612 471970856 764544337 1137307739
+Crap Sogn Gion - Plaun,red,2260,,66.2 Crap Sogn Gion - Plaun,66.2,red,,ref,high,match,29993408 1032545639
+Crest la Siala - Alp Dado,blue,1314,,50.2 Crest La Siala - Alp Dado,50.2,blue,,fuzzy,high,match,29993410 29993412
+Crap Sogn Gion - Crap Lift,blue,660,,52.1 Crap Sogn Gion - Ils Plauns,52.1,blue,,ref,high,match,29993414
+Alp Dado - Curnius,blue,2060,,52.5 Alp Dado - Curnius,52.5,blue,,ref,high,match,29993416
+Crest la Siala - Crap Sogn Gion,blue,955,,49.1 Crest la Siala - Crap Sogn Gion,49.1,blue,,ref,high,match,29993420
+Talabfahrt Stretg,red,3469,,18 Talabfahrt Stretg,18,red,,name,high,match,29993421
+Punt Gronda - Flims,blue,744,,10.7 Startgels - Flims,10.7,blue,,ref,high,match,29993423
+Punt Desch - Punt Gronda,blue,2594,,10.6 Startgels - Flims,10.6,blue,,ref,high,match,29993424 1418380467 1446303621 1446552977 1491827460
+Nagens - Gallerie,red,1750,,25.1 Nagens - Sogn Martin/Plaun,25.1,red,,ref,high,match,29993430 471630126
+Crap Masegn - Treis Palas,red,1445,,45.1 Crap Masegn - Treis Palas,45.1,red,,ref,high,match,29996783
+Crap Masegn - Lavadinas,red,2538,,44 Crap Masegn - Lavadinas,44,red,,name,high,match,29996784
+Mutta Rodunda - Traverse Grauberg,blue,900,,12.2 Mutta Rodunda - Nagens Sura,12.2,blue,,ref,high,match,29996786
+Mutta Rodunda - Grauberg,black,463,,14.1 Mutta Rodunda - Nagenssura,14.1,black,,ref,high,match,29996787
+Verbindung La Siala Ost - Grauberg,red,1160,,10.3 La Siala - Segnes,10.3,red,,ref,high,match,29996789
+Vorab Glacier Left,black,779,,33.1 Vorab Glacier Left,33.1,black,,ref,high,match,29996794
+Vorab Glacier,red,1280,,33.2 Vorab Glacier,33.2,red,,ref,high,match,29996799 29997686 1488016928
+Verbindung Vorab - Scansinas,blue,3872,,29.5 Connection Vorab - Scansinas,29.5,blue,,ref,high,match,29996802 29996804 29997620 29997623
+Mutta Rodunda - Sogn Martin,blue,2650,,23.1 Mutta Rodunda - Sogn Martin,23.1,blue,,ref,high,match,29996803 30069236 1103434513
+Foppa - Flims,blue,1263,,4.6 Foppa - Flims,4.6,blue,,ref,high,match,29997608 29997610
+Ami Sabi,blue,1154,,4.1 Spalegna,4.1,blue,,ref,high,match,29997609 29997615 1036661042
+Siala West,black,1094,,26.1 La Siala West,26.1,black,,ref,high,match,29997621
+Vorab - Sogn Martin,blue,3225,,30.4 Vorab - Sogn Martin,30.4,blue,,ref,high,match,29997624 29997625 471630128 764544336 1488016927
+Nagens - Scansinas,blue,420,,12.8 Nagens - Scansinas,12.8,blue,,ref,high,match,29997626 29999708 30069237 30084478
+Crap Masegn - Fuorcla,black,890,,41 Crap Masegn - Fuorcla,41,black,,name,high,match,29997627
+Nagens - Alp Nagens,blue,892,,12.7 Nagens - Alp Nagens,12.7,blue,,fuzzy,high,match,29997630
+Vorab - Fuorcla,blue,2744,,31.1 Vorab - Fuorcla,31.1,blue,,ref,high,match,29997631 29997687 614231362 1488016926
+La Siala - Vorab,blue,2168,,28.1 La Siala - Vorab,28.1,blue,,ref,high,match,29997634 404477789
+La Siala - Mutta Rodunda,red,855,,12.1 La Siala - Mutta Rodunda,12.1,red,,ref,high,match,29997635
+Verbindung Traverse Grauberg - Nagens,blue,438,,12.8 Nagens - Scansinas,12.8,blue,,ref,high,match,29999696 471630118 471630119 471630121
+Crap Sogn Gion - Ils Plauns,blue,764,,52.1 Crap Sogn Gion - Ils Plauns,52.1,blue,,ref,high,match,30037611 1032545641 1488586869
+Ils Plauns - Alp Dado,blue,1110,,51.2 Ils Plauns - Alp Dado,51.2,blue,,ref,high,match,30069596
+Vorab Sattel - Lavandinas,black,4710,,35 Vorab Sattel - Lavadinas,35,black,,ref,high,match,30070377 30070378 30070383
+Laax 46,unknown,1110,skiroute,,,,,,,not on official source (skiroute in OSM),30071023
+Mutta Rodunda - Scansinas,black,683,,16.1 Mutta Rodunda - Scansinas,16.1,black,,ref,high,match,30071024
+Mutta Rodunda - Scansinas,red,1264,,16.2 Mutta Rodunda - Scansinas,16.2,red,,ref,high,match,30071025 404477783 471630117
+Traverse Grauberg - Nagens,blue,899,,12.3 Mutta Rodunda - Nagens Sura,12.3,blue,,ref,high,match,30071248 404477778
+Flims Oberdorf,blue,1648,,5 Flims Oberdorf,5,blue,,name,high,match,30071795
+Via Planezzas,red,1255,,,,,,,,not on official source,122184128
+Siala West - Fuorcla,blue,3140,,27.1 Siala West - Fuorcla,27.1,blue,,ref,high,match,130281814 404477791
+Fuorcla da Sagogn - Fuorcla,red,1362,,36 Fuorcla da Sagogn - Fuorcla,36,red,,name,high,match,209859044
+Treis Palas - Alp Dado,red,1527,,45.2 Treis Palas - Alp Dado,45.2,red,,ref,high,match,334856455
+Punt Gronda - Flims Waldhaus (Variante Flims Waldhaus),blue,2485,,6. Punt Gronda - Flims Waldhaus,6,blue,,ref,high,match,400598980
+Mutta Rodunda - Scansinas,black,512,,13.1 Mutta Rodunda - Scansinas,13.1,black,,ref,high,match,404477781
+Nagens - Sogn Martin/Plaun,red,145,,25.4 Nagens - Sogn Martin/Plaun,25.4,red,,ref,high,match,404477785
+Nagens - Sogn Martin/Plaun,blue,463,,25.5 Nagens - Sogn Martin/Plaun,25.5,blue,,ref,high,match,404477786
+Fuorcla da Sagogn - Sogn Martin,blue,4192,,38.2 Fuorcla da Sagogn - Sogn Martin,38.2,blue,,ref,high,match,404477788 471970858
+Mutta Rodunda - Nagens Sura,blue,225,,12.4 Mutta Rodunda - Nagens Sura,12.4,blue,,ref,high,match,471630120
+Traverse Grauberg - Nagens,red,468,,15 Mutta Rodunda - Nagens,15,red,,ref,high,match,471630122
+Sogn Martin - Plaun,blue,1172,,38.7 Sogn Martin - Plaun,38.7,red,,fuzzy,high,colour differs,471630124 471630125
+Verbindung Vorab - Nagens,blue,1903,,,,,,,,not on official source,471630127
+Steilhang - Alp Dado,red,294,,55 Steep slope Alp Dado,55,red,,ref,high,match,471970853
+Crest la Siala - Treis Palas,red,660,,47.2 Crest la Siala - Treis Palas,47.2,red,,ref,high,match,471970854
+Vorab Glacier Right,red,820,,32.2 Vorab Glacier Right,32.2,red,,ref,high,match,471970860 1474859559
+Crest la Siala - Plaun,red,1035,,42 Crest la Siala - Plaun,42,red,,name,high,match,472167140
+Laax 62 (inoffiziell),red,1173,skiroute,,,,,,,not on official source (skiroute in OSM),472412518
+Crap Sogn Gion- Muletg Grond,red,1254,,64.1 Crap Sogn Gion - Curnius,64.1,red,,ref,high,match,472412519 1032545640
+Via Alp Muletg,red,2818,,,,,,,,not on official source,529011024 529011027 644464210 1447245696
+Curnius - Laax,red,2703,,64.4 Curnius - LAAX,64.4,red,,ref,high,match,613538101
+Curnius - Falera,blue,102,,53 Curnius - Falera,53,blue,,name,high,match,613941213 1103458653
+Curnius - Falera,blue,2668,,53 Curnius - Falera,53,blue,,name,high,match,613941215 1448219414
+Crest la Siala - Fuorcla,blue,1865,,43.1 Crest la Siala - Fuorcla,43.1,blue,,ref,high,match,618085473 1102729084
+Ladir Slope,red,3975,,90 Ladir slope,90,red,,name,high,match,644464205 644464208 1491784620
+Vein Flims Talstation,blue,943,,10.8 Startgels - Flims,10.8,blue,,ref,high,match,921462502 1487316334
+Spalegna Lift - Foppa,blue,478,,4.4 Foppa - Spalegna,4.4,blue,,ref,high,match,1036661041 1036661043 1036661046
+Spalegna,blue,165,,4.1 Spalegna,4.1,blue,,ref,high,match,1036661045
+Piste KL (Kinderland),blue,145,,,,,,,,not on official source,1102944602
+Grauberg - Punt Desch,red,2114,,10.4 Segnes - Startgels,10.4,red,,ref,high,match,1228589115 1487316331
+La Siala Ost - Grauberg,red,2379,,10.1 La Siala - Nagens/Segnes,10.1,red,,ref,high,match,1487316330 1487316332
+Siala West,blue,344,,26.2 La Siala West,26.2,blue,,ref,high,match,1487724772
+Muletg Grond - Curnius,red,1165,,64.2 Crap Sogn Gion - Curnius,64.2,red,,ref,high,match,1488016925
+Vorab Sattel - Lavandinas,unknown,905,skiroute,35 Vorab Sattel - Lavadinas,35,black,,fuzzy,high,colour differs,1491784617
+Sogn Martin - Plaun,black,170,,38.7 Sogn Martin - Plaun,38.7,red,,fuzzy,high,colour differs,1491828412
+,,,,2 Grad abe,2,red,,,high,"official, missing in our data",
+,,,,4.2 Spalegnalift Berg - Foppa,4.2,blue,,,high,"official, missing in our data",
+,,,,4.3 Foppa - Spalegna,4.3,blue,,,high,"official, missing in our data",
+,,,,4.5 Foppa - Spalegna,4.5,blue,,,high,"official, missing in our data",
+,,,,8 Innerberg,8,red,,,high,"official, missing in our data",
+,,,,10.2 La Siala - Nagens/Segnes,10.2,red,,,high,"official, missing in our data",
+,,,,10 Tarschlims,10.6,blue,,,high,"official, missing in our data",
+,,,,12.5 Nagens Sura - Nagens,12.5,blue,,,high,"official, missing in our data",
+,,,,12.9 Nagens - Scansinas,12.9,blue,,,high,"official, missing in our data",
+,,,,13.2 Mutta Rodunda - Scansinas,13.2,red,,,high,"official, missing in our data",
+,,,,16.3 Mutta Rodunda - Scansinas,16.3,red,,,high,"official, missing in our data",
+,,,,19 Grauberg - Nagens,19,blue,,,high,"official, missing in our data",
+,,,,22.1 Connection Vorab - Nagens,22.1,blue,,,high,"official, missing in our data",
+,,,,22.2 Connection Vorab - Nagens,22.2,blue,,,high,"official, missing in our data",
+,,,,22.3 Connection Vorab - Nagens,22.3,blue,,,high,"official, missing in our data",
+,,,,22.4 Connection Vorab - Nagens,22.4,blue,,,high,"official, missing in our data",
+,,,,23.2 Mutta Rodunda - Sogn Martin,23.2,blue,,,high,"official, missing in our data",
+,,,,23.3 Mutta Rodunda - Sogn Martin,23.3,blue,,,high,"official, missing in our data",
+,,,,23.4 Mutta Rodunda - Sogn Martin,23.4,blue,,,high,"official, missing in our data",
+,,,,23.5 Mutta Rodunda - Sogn Martin,23.5,blue,,,high,"official, missing in our data",
+,,,,25.2 Nagens - Sogn Martin/Plaun,25.2,red,,,high,"official, missing in our data",
+,,,,25.3 Nagens - Sogn Martin/Plaun,25.3,red,,,high,"official, missing in our data",
+,,,,25.6 Nagens - Plaun,25.6,red,,,high,"official, missing in our data",
+,,,,27.2 Siala West - Fuorcla,27.2,blue,,,high,"official, missing in our data",
+,,,,27.3 Siala West - Fuorcla,27.3,blue,,,high,"official, missing in our data",
+,,,,27.4 Siala West - Fuorcla,27.4,blue,,,high,"official, missing in our data",
+,,,,29.1 Connection Vorab - Scansinas,29.1,blue,,,high,"official, missing in our data",
+,,,,29.2 Connection Vorab - Scansinas,29.2,blue,,,high,"official, missing in our data",
+,,,,29.3 Connection Vorab - Scansinas,29.3,blue,,,high,"official, missing in our data",
+,,,,29.4 Connection Vorab - Scansinas,29.4,blue,,,high,"official, missing in our data",
+,,,,30.1 Vorab - Sogn Martin,30.1,blue,,,high,"official, missing in our data",
+,,,,30.2 Vorab - Sogn Martin,30.2,blue,,,high,"official, missing in our data",
+,,,,30.3 Vorab - Sogn Martin,30.3,blue,,,high,"official, missing in our data",
+,,,,31.2 Vorab - Fuorcla,31.2,blue,,,high,"official, missing in our data",
+,,,,32.1 Vorab Glacier Right,32.1,red,,,high,"official, missing in our data",
+,,,,32.3 Vorab Glacier Right,32.3,red,,,high,"official, missing in our data",
+,,,,34.1 Vorab - Sogn Martin,34.1,blue,,,high,"official, missing in our data",
+,,,,34.2 Vorab - Sogn Martin,34.2,blue,,,high,"official, missing in our data",
+,,,,38.1 Fuorcla da Sagogn - Sogn Martin,38.1,blue,,,high,"official, missing in our data",
+,,,,38.3 Fuorcla da Sagogn - Sogn Martin,38.3,blue,,,high,"official, missing in our data",
+,,,,38.4 Fuorcla da Sagogn - Sogn Martin,38.4,blue,,,high,"official, missing in our data",
+,,,,38.5 Fuorcla da Sagogn - Sogn Martin,38.5,blue,,,high,"official, missing in our data",
+,,,,38.6 Sogn Martin - Plaun,38.6,blue,,,high,"official, missing in our data",
+,,,,38.9 Sogn Martin - Plaun,38.9,blue,,,high,"official, missing in our data",
+,,,,40.1 Crap Masegn - Plaun,40.1,red,,,high,"official, missing in our data",
+,,,,40.3 Crap Masegn - Plaun,40.3,red,,,high,"official, missing in our data",
+,,,,40.4 Crap Masegn - Plaun,40.4,red,,,high,"official, missing in our data",
+,,,,43.3 Crest la Siala - Fuorcla,43.3,blue,,,high,"official, missing in our data",
+,,,,49.2 Crest la Siala - Crap Son Gion,49.2,blue,,,high,"official, missing in our data",
+,,,,51.3 Ils Plauns - Alp Dado,51.3,blue,,,high,"official, missing in our data",
+,,,,52.2 Crap Sogn Gion - Crap Lift,52.2,blue,,,high,"official, missing in our data",
+,,,,52.4 Crap Sogn Gion - Alp Dado,52.4,blue,,,high,"official, missing in our data",
+,,,,64.3 Crap Sogn Gion - Curnius,64.3,red,,,high,"official, missing in our data",
+,,,,64.5 Curnius - LAAX,64.5,red,,,high,"official, missing in our data",
+,,,,66.1 Crap Sogn Gion - Plaun,66.1,red,,,high,"official, missing in our data",
+,,,,71 Flida,71,skiroute,,,high,"official, missing in our data",
+,,,,72 Heini,72,skiroute,,,high,"official, missing in our data",
+,,,,73 Old route,73,skiroute,,,high,"official, missing in our data",
+,,,,76 Uno,76,skiroute,,,high,"official, missing in our data",
+,,,,77 Vorab Pign,77,skiroute,,,high,"official, missing in our data",
+,,,,80 Bottleneck,80,skiroute,,,high,"official, missing in our data",
+,,,,81 Oven,81,skiroute,,,high,"official, missing in our data",
+,,,,82 Japanese,82,skiroute,,,high,"official, missing in our data",
+,,,,83 Muladera,83,skiroute,,,high,"official, missing in our data",
+,,,,84 René's long way,84,skiroute,,,high,"official, missing in our data",
+,,,,85 Nature Pipe,85,skiroute,,,high,"official, missing in our data",
+,,,,86 Baywatch,86,skiroute,,,high,"official, missing in our data",
+,,,,1 Traverse Naraus,1,blue,,,high,"official, missing in our data",
+,,,,12.6 Nagens Sura - Nagens,12.6,blue,,,high,"official, missing in our data",
+,,,,12 Mutta East,12.10,blue,,,high,"official, missing in our data",
+,,,,16.4 Mutta Rodunda - Scansinas,16.4,red,,,high,"official, missing in our data",
+,,,,30 Bunker,30.5,blue,,,high,"official, missing in our data",
+,,,,33.3 Vorab Glacier,33.3,red,,,high,"official, missing in our data",
+,,,,43.1 Crest la Siala - Fuorcla,43.1,blue,,,high,"official, missing in our data",
+,,,,43.2 Crest la Siala - Fuorcla,43.2,blue,,,high,"official, missing in our data",
+,,,,47.1 Ils Plauns - Treis Palas,47.1,blue,,,high,"official, missing in our data",
+,,,,66.3 Crap Sogn Gion - Plaun,66.3,red,,,high,"official, missing in our data",
+,,,,52.5 Alp Dado - Curnius,52.5,blue,,,high,"official, missing in our data",
+,,,,40.4 Crap Masegn - Plaun,40.4,red,,,high,"official, missing in our data",
+,,,,47.1 Ils Plauns - Treis Palas,47.1,blue,,,high,"official, missing in our data",
+,,,,52.3 Crap Sogn Gion - Alp Dado,52.3,blue,,,high,"official, missing in our data",
+,,,,38.10 Sogn Martin - Plaun,38.10,blue,,,high,"official, missing in our data",
+,,,,38.8 Sogn Martin - Plaun,38.8,blue,,,high,"official, missing in our data",
+,,,,28.2 La Siala - Vorab,28.2,blue,,,high,"official, missing in our data",
+,,,,71 Vivorak,71,skiroute,,,high,"official, missing in our data",
+,,,,70 Viwalti,70,skiroute,,,high,"official, missing in our data",
+,,,,50.1 Crest la Siala - Alp Dado,50.1,blue,,,high,"official, missing in our data",

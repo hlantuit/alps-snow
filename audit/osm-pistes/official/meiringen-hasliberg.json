@@ -1,0 +1,240 @@
+{
+ "domain": "meiringen-hasliberg",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.siscontrol.ch/m007/sismap/meiringen/2",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://meiringen-hasliberg.ch/Infos/heute-offen",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://meiringen-hasliberg.ch/winter/skifahren",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 60,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://meiringen-hasliberg.ch/winter/skifahren",
+  "note": "\"60 Pistenkilometer\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "2",
+   "name": "Balisalp",
+   "colour": "blue",
+   "length_m": 2600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "3",
+   "name": "Feldmoos",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "4",
+   "name": "Älpeli",
+   "colour": "red",
+   "length_m": 2250,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "5",
+   "name": "Bidmi",
+   "colour": "red",
+   "length_m": 2800,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "6",
+   "name": "Leiti",
+   "colour": "blue",
+   "length_m": 1750,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "7",
+   "name": "Wurf",
+   "colour": "red",
+   "length_m": 850,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "8",
+   "name": "Hochsträss",
+   "colour": "red",
+   "length_m": 3200,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "9",
+   "name": "Fulenberg",
+   "colour": "red",
+   "length_m": 2100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "10",
+   "name": "Ringture",
+   "colour": "black",
+   "length_m": 3500,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "11",
+   "name": "Glogghüs",
+   "colour": "black",
+   "length_m": 4100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "12",
+   "name": "Lubrizen",
+   "colour": "red",
+   "length_m": 1700,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "13",
+   "name": "Fleschbielen",
+   "colour": "blue",
+   "length_m": 1900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "14",
+   "name": "Neuenhag",
+   "colour": "blue",
+   "length_m": 2400,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "15",
+   "name": "Tschuggi",
+   "colour": "red",
+   "length_m": 2900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "16",
+   "name": "Skirennzentrum",
+   "colour": "red",
+   "length_m": 2900,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "17",
+   "name": "Nordpol",
+   "colour": "black",
+   "length_m": 2850,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "18",
+   "name": "FIS",
+   "colour": "red",
+   "length_m": 3600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "19",
+   "name": "Sunshine",
+   "colour": "red",
+   "length_m": 3950,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "20",
+   "name": "Hohfluh",
+   "colour": "red",
+   "length_m": 4100,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "22",
+   "name": "Wasserwendi",
+   "colour": "blue",
+   "length_m": 1600,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "23",
+   "name": "Reuti",
+   "colour": "blue",
+   "length_m": 2300,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2"
+  },
+  {
+   "ref": "21",
+   "name": "Twing",
+   "colour": "blue",
+   "length_m": 2300,
+   "sector": null,
+   "conf": "low",
+   "source": "https://www.siscontrol.ch/m007/sismap/meiringen/2",
+   "note": "colour read with a one-step lag on a first pass only"
+  }
+ ],
+ "notes": "SISmap (siscontrol): name + length from each run's info panel, colour from the drawn line when selected. No run 1 on the map. Purple lines (Winterlücke - Reuti, Mägisalp - Bidmi) are sledge runs and teal dashed = cross-country: excluded. Lengths are the operator's rounded values."
+}

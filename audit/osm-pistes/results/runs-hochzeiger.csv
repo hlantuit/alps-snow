@@ -1,0 +1,37 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Panorama-Abfahrt,red,4042,,Panorama-Abfahrt,10,red,4000,name,high,match,47994458 47994463 47994466
+Zirben-Abfahrt,red,1920,,Zirben-Abfahrt,11,red,3900,name,high,match,47994460 214442904
+Zirbenfall-Abfahrt,black,1115,,Zirbenfall-Abfahrt,12,black,1500,name,high,match,47994462 214442905 214442906 214442907
+Kalbenalm-Abfahrt,red,545,,Kalbenalm-Abfahrt,8,red,2500,name,high,match,47994468
+Talabfahrt,blue,2239,,,,,,,,not on official source,47994470 47994515 47994516 789625729
+Sechszeiger-Abfahrt,red,1818,,Sechszeiger-Abfahrt,7,red,2500,name,high,match,47994472 47994488 1270983931 1270983935
+zur Stalderhütte,red,295,,,,,,,,not on official source,47994481
+zur Talabfahrt,red,265,,,,,,,,not on official source,47994483
+zur Panoramabahn,red,247,,,,,,,,not on official source,47994485
+Niederjöchl Abfahrt,red,1175,,Niederjöchl-Abfahrt,9,red,1800,name,high,match,47994486 47994514
+Familienabfahrt,blue,3087,,,,,,,,not on official source,47994491 47994494 47994499 47994500 47994503 47994504 1351824570
+Talabfahrt,red,1473,,,,,,,,not on official source,47994492 1504427516
+"""Hexenweg""",blue,399,,,,,,,,not on official source,47994496
+Benni Raich Abfahrt,black,1302,,Benni Raich-Abfahrt,3,black,4600,name,high,match,47994497 47994502 47994507 47994508
+FIS Abfahrt,red,565,,FIS-Abfahrt,2,red,1800,name,high,match,47994506
+Rotmoos Abfahrt,black,975,,Rotmoos-Abfahrt,4,black,2200,name,high,match,47994509
+Kanonenrohr,black,1040,,Kanonenrohr-Abfahrt,5,black,2200,name,high,match,47994510 1013375735
+Zollberg Abfahrt,red,1303,,Zollberg-Abfahrt,6,red,1700,name,high,match,47994511 47994513 1504424553 1504424554
+Zirben-Abfahrt,red,180,,Zirben-Abfahrt,11,red,3900,name,high,match,47994517
+Skiroute B,black,413,skiroute,,,,,,,not on official source (skiroute in OSM),1576930825
+Skiroute B,black,323,skiroute,,,,,,,not on official source (skiroute in OSM),1576930826
+Skiroute C,black,630,skiroute,,,,,,,not on official source (skiroute in OSM),1576930828
+Rennpiste,black,690,,,,,,,,not on official source,1576930829
+,,,,Panorama-Abfahrt,10a,red,3000,base name,high,"official part, covered by one OSM run",
+,,,,Zollberg-Abfahrt,6a,red,2500,base name,high,"official part, covered by one OSM run",
+,,,,Niederjöchl-Abfahrt,9a,red,1600,base name,high,"official part, covered by one OSM run",
+,,,,Zirbenfall-Abfahrt,12a,black,500,base name,high,"official part, covered by one OSM run",
+,,,,Familien-Abfahrt,1,blue,4000,,high,"official, missing in our data",
+,,,,Familien-Abfahrt,1a,blue,1800,,high,"official, missing in our data",
+,,,,Tal-Abfahrt,2a,red,1100,,high,"official, missing in our data",
+,,,,Buckelpiste,A,skiroute,,,high,"official, missing in our data",
+,,,,Hochzeigerloch,B,skiroute,,,high,"official, missing in our data",
+,,,,Narrenkopf,C,skiroute,,,high,"official, missing in our data",
+,,,,Familien-Abfahrt,1b,blue,4500,,high,"official, missing in our data",
+,,,,Tal-Abfahrt,1c,blue,4900,,high,"official, missing in our data",
+,,,,Tal-Abfahrt,2b,red,1400,,high,"official, missing in our data",

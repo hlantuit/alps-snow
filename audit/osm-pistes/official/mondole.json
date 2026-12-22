@@ -1,0 +1,512 @@
+{
+ "domain": "mondole",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "pdf-image",
+ "sources": [
+  {
+   "url": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf",
+   "kind": "pdf_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://mondole.it/il-comprensorio/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 130,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Mondolè Ski (Artesina, Frabosa Soprana, Prato Nevoso)",
+  "source": "https://mondole.it/il-comprensorio/",
+  "note": "\"Oltre 130 km di piste da discesa\"; map cover \"+130 KM DI PISTE\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Prel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "1b",
+   "name": "Plateau",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "2",
+   "name": "Arfel",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "3",
+   "name": "Caudano",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "3b",
+   "name": "Tre bis",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "3t",
+   "name": "Training",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "4",
+   "name": "Genzianella",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "5",
+   "name": "Azzurra",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "6",
+   "name": "Easy",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "6b",
+   "name": "Balma",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "6t",
+   "name": "Ontano",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "7",
+   "name": "Seirasso",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "7bis",
+   "name": "Variante Seirasso",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "11",
+   "name": "Alpet bis",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Prato Nevoso",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f1",
+   "name": "Baby Frabolandia",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f2",
+   "name": "Malanotte Bassa",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f3",
+   "name": "Malanotte Alta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f4",
+   "name": "Muro Malanotte",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f5",
+   "name": "Pian del Prè",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f6",
+   "name": "Muro Bauzano",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f7",
+   "name": "Chiotti",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f8",
+   "name": "Monte Moro Plateau",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f9",
+   "name": "Lusera",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f10",
+   "name": "Passao",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f11",
+   "name": "Paskireaux",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f12",
+   "name": "Campetto",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "f13",
+   "name": "Pian Brun",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Frabosa Soprana",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A1",
+   "name": "Bosco delle Fate",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A2",
+   "name": "Primavera",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A3",
+   "name": "Colletto",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A4",
+   "name": "Gaviot",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A5",
+   "name": "Costabella CS",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A6",
+   "name": "Quarti Bassa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A7",
+   "name": "Mirafiori",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A8",
+   "name": "Libera",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A9",
+   "name": "Canalone",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A9bis",
+   "name": "Canalone Muro",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A10",
+   "name": "Maudagna",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A11",
+   "name": "Cima Durand",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A12",
+   "name": "Cima Durand Raccordo",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A13",
+   "name": "Belvedere",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A14",
+   "name": "Turra Panoramica",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A15",
+   "name": "Turra Diretta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A16",
+   "name": "Turra Centrale",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A17",
+   "name": "Turra Ellero",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A18",
+   "name": "Race",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A19",
+   "name": "Turra Campo Scuola",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A20",
+   "name": "Borrello",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A21",
+   "name": "Selletta",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A22",
+   "name": "Percorso misto",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A23",
+   "name": "Rocca Giardina",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A24",
+   "name": "Collegamento",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  },
+  {
+   "ref": "A25",
+   "name": "Rientro Mirafiori",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Artesina",
+   "conf": "high",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf"
+  }
+ ],
+ "notes": "Run legend of the official 2026-27 map (raster image inside the PDF; legend read at full resolution, dot colours clear). Numbering: Prato Nevoso plain numbers (1-11 with b/t/bis variants), Frabosa Soprana f1-f13, Artesina A1-A25. Left out: A30 Funslope Altavia (purple, fun slope) and A31 Itinerario SkiAlp (yellow, ski touring). Caudano (3), Tre bis (3b), Muro Bauzano (f6), Colletto (A3), Mirafiori (A7), Race (A18) carry a FISI race-slope icon. mondoleski.it now redirects to a third-party webcam site; the consortium site is mondole.it. The live status page sends users to the three resorts' own channels (no run list)."
+}

@@ -1,0 +1,342 @@
+{
+ "domain": "wildkogel",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://winter.intermaps.com/wildkogel_arena/data?lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 75,
+  "green": null,
+  "blue": 35,
+  "red": 30,
+  "black": 10,
+  "skiroute": null,
+  "scope": "whole domain (Neukirchen + Bramberg)",
+  "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html",
+  "note": "75 km pistes: 35 blue, 30 red, 10 black"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Wildkogelbahn Berg - Mitte",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "10",
+   "name": "Braunkogel - Ganzeralm",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "11",
+   "name": "Braunkogel / Frühmesser Süd - Ganzeralm",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "12",
+   "name": "Frühmesser - Ganzeralm",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "13",
+   "name": "Frühmesser",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "14a",
+   "name": "Skiweg Bramberg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "14a",
+   "name": "Smaragdbahn Berg - Mitte",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "14b",
+   "name": "Skiweg Smaragdbahn Mitte - Bramberg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "14b",
+   "name": "Smaragdbahn Mitte - Bramberg Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "15",
+   "name": "Skiweg Neuhaus",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "16",
+   "name": "Braunkogel",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "17a",
+   "name": "\"Skimovie\" Rennstrecke",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "17b",
+   "name": "Speedcheck",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "18",
+   "name": "Funslope / Familypark",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html",
+   "note": "fun slope / family park listed as a piste"
+  },
+  {
+   "ref": "19",
+   "name": "Ganzer X-press",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "1a",
+   "name": "Wildkogelbahn Mitte - Neukirchen Talabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "1b",
+   "name": "Skiweg Stockenbaum",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "2",
+   "name": "Pfeifferköpfl",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "2",
+   "name": "Pfeifferköpfl Berg - Smaragdbahn Berg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "2",
+   "name": "Wildkogelbahn Berg - Pfeifferköpfl",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "3",
+   "name": "Ganzeralm",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "3",
+   "name": "Ganzeralm - Braunkogel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "32",
+   "name": "Pfeiferköpfl",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "4a",
+   "name": "Wildkogelbahn Berg - Ganzeralm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "4b",
+   "name": "Smaragdbahn Berg - Braunkogel / Ganzeralm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "5a",
+   "name": "Pfeifferköpfl (Autobahn)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "5b",
+   "name": "Geisl Hochalm - Ganzer X-press",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "6",
+   "name": "Neukirchen Talabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "6a",
+   "name": "Wildkogelbahn Berg - Gensbichlalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "6b",
+   "name": "Neukirchen Talabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "7",
+   "name": "Braunkogel - Gensbichlalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "7",
+   "name": "Gensbichlalm",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "8",
+   "name": "Gensbichlalm - Braunkogel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  },
+  {
+   "ref": "9",
+   "name": "Braunkogel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html"
+  }
+ ],
+ "notes": "Text Pistenstatus table on the official Anlagen & Pisten page (Nr, name, difficulty; no lengths, no sector). Several refs are shared by segments with different colours (2, 3, 7, 14a, 14b), kept as separate entries. The page also embeds the Intermaps map wildkogel_arena (34 slopes, with some lengths) - not used for the run list."
+}

@@ -1,0 +1,56 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Rododendro,blue,1467,,Rododendro,25,blue,1460,name,high,match,58178085
+Cristiania,red,1855,,Cristiania,19,red,1980,name,high,match,58178089
+Cima Tognola,red,1568,,Cima Tognola,28,red,1360,name,high,match,58178094 1004687897
+Tognola Uno,black,972,,,,,,,,not on official source,58178098
+Strada forestale Fratazza,blue,515,,,,,,,,not on official source,58178101
+Colbricon,red,1395,,Colbricon,16,red,1460,name,high,match,58178102 58178124
+Malga Ces,blue,1433,,Malga Ces,21,blue,1320,name,high,match,58178105
+Tognola Tre,red,1174,,,,,,,,not on official source,58178113 58178125
+Tognola Uno,red,1614,,,,,,,,not on official source,58178116
+Tognola 1-3,blue,1515,,Tognola 1,22,red,1680,fuzzy,high,colour differs,58178126
+Ski Weg Coston,blue,525,,Ski Weg Coston,18,blue,679,name,high,match,58230676 672409388 905526242
+Coston,red,810,,Coston,14,red,1050,name,high,match,58230678
+Sole,red,1085,,Sole,17,red,935,name,high,match,58230681
+Cigolera,red,805,,Cigolera,29,red,778,name,high,match,58230682
+Col Verde,red,495,,Col Verde 2,31,blue,2110,fuzzy,high,colour differs,60638438
+Valbonetta,blue,789,,Valbonetta,20,blue,1000,name,high,match,69363638
+Rolle 2,blue,759,,Rolle II,2,blue,750,ref,high,match,202673285
+Castellazzo 2,red,1362,,Castellazzo 2,4,red,995,name,high,match,202673286
+Raccordo Paradiso,blue,550,,Campo Scuola Cimon,11,blue,560,ref,high,match,202673287
+Castellazzo 3,red,1072,,Castellazzo 3,3,red,1080,name,high,match,202673288
+Ferrari I,blue,859,,Ferrari II,7,blue,473,ref,high,match,202673289
+Rolle 1,blue,690,,Rolle I,1,blue,700,ref,high,match,202673290
+Fiamme Gialle,red,830,,Fiamme Gialle,8,red,724,name,high,match,202673292
+Paradiso 1,black,925,,Paradiso I,9,black,1030,ref,high,match,202673298 1189087340
+Rekord,red,1282,,Rekord,13,red,1350,name,high,match,526856708
+Col Verde,blue,1553,,Col Verde 2,31,blue,2110,fuzzy,high,match,645631216
+Baby Tognola,blue,270,,Baby Tognola,30,blue,207,name,high,match,664684256
+Fantabosco,blue,1475,,Fantabosco,35,,1400,name,low,match,664684257
+Conca,blue,775,,Conca,26,blue,1390,name,high,match,664684258
+Scandola,blue,848,,Scandola,27,blue,1350,name,high,match,664684259
+Scandola,blue,943,,Scandola,27,blue,1350,name,high,match,664684260
+Direttissima di Ces,black,553,,,,,,,,not on official source,664691523
+Castellazzo 1,red,1063,,Castellazzo 1,5,red,1250,name,high,match,664691524
+Castellazzo 1,black,225,,Castellazzo 1,5,red,1250,name,high,colour differs,664691525
+Bellaria,blue,1005,,Bellaria,12,blue,995,name,high,match,665319649
+Raccordo Direttissima,red,424,,,,,,,,not on official source,672409386
+Cimon,blue,554,,Campo Scuola Cimon,11,blue,560,ref,high,match,905526233
+Ferrari II,red,568,,Ferrari II,7,blue,473,name,high,colour differs,1024634309
+Tiri Skiweg,blue,885,,,,,,,,not on official source,1189087341
+Paradiso 2,black,1105,skiroute,Paradiso I,9,black,1030,fuzzy,high,match,1189087931 1189087932
+,,,,Tognola 3,24,red,1300,base name,high,"official part, covered by one OSM run",
+,,,,Tognola 1,22,black,1040,base name,high,"official part, covered by one OSM run",
+,,,,Col Verde 1,31,red,676,base name,high,"official part, covered by one OSM run",
+,,,,Ferrari,6,blue,880,base name,high,"official part, covered by one OSM run",
+,,,,Paradiso II,10,red,2500,base name,high,"official part, covered by one OSM run",
+,,,,Variante 1 - 3,23,blue,2410,,high,"official, missing in our data",
+,,,,Larici,37,blue,800,,high,"official, missing in our data",
+,,,,Dolomia Fun Slope,38,,683,,low,"official, missing in our data",
+,,,,Variante Rekord-Coston,,red,193,,high,"official, missing in our data",
+,,,,Fantasia2000,36,red,5000,,high,"official, missing in our data",
+,,,,Prà Nasse 1,32,blue,244,,high,"official, missing in our data",
+,,,,Prà Nasse 2,32,blue,244,,high,"official, missing in our data",
+,,,,collegamento Cimon-Ferrari,,blue,207,,high,"official, missing in our data",
+,,,,Raccordo Ferrari,,blue,970,,high,"official, missing in our data",
+,,,,Segantini,,blue,260,,high,"official, missing in our data",

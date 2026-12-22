@@ -1,0 +1,54 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Montagnou,blue,130,,,,,,,,not on official source,128351227
+Les Pépés,blue,1600,,Les Pépés,,blue,,name,high,match,128351232 1157451310 1471711205 1471711206
+Sirènes,blue,2403,,Sirènes,,blue,,name,high,match,129260662 1099894032 1157443177 1157451315
+Les Vallons,blue,3107,,Les Vallons,,blue,,name,high,match,167635998 245513783 245513798 1157443153 1157443154 1157443155 1157443162 1421316408 1454908423 1458968585 1471727163
+Chardonnets,blue,2290,,Chardonnets,,blue,,name,high,match,167692967 245518787 245518789 987727689
+Le Méollion,red,1550,,Méollion,,red,,name,high,match,178541266 1157443171 1157443172 1157443173
+Les Crêtes,red,785,,Les Crêtes,,red,,name,high,match,245412254
+Le Goulet,blue,884,,Le Goulet,,blue,,name,high,match,245412255 245417776
+Les Bouquetins,blue,1440,,Les Bouquetins,,blue,,name,high,match,245412257 1471727166 1471727167
+Les Clots,red,990,,Les Clots,,red,,name,high,match,245412258
+Mézelle,blue,1762,,Mézelle,,blue,,name,high,match,245412259 1157451307 1157451309
+Sirac,black,372,,Sirac,,black,,name,high,match,245412262
+Les Portettes,black,845,,Les Portettes,,black,,name,high,match,245412264
+Les Provençaux,red,498,,Les Provençaux,,red,,name,high,match,245417774
+Les gendarmes,red,1187,,Les Gendarmes,,red,,name,high,match,245417787
+Rocher blanc,black,640,,Rocher blanc,,black,,name,high,match,245417788 1041263678
+Camille Ricou,red,1795,,Camile Ricou,,red,,fuzzy,high,match,245417789
+Les Lauzières,red,1613,,Les Lauzières,,red,,name,high,match,245417790 1157443166
+Botte Croze,blue,1484,,Botte Croze,,blue,,name,high,match,245417791 987727675 1157451303 1157451308
+Les Provençaux,red,304,,Les Provençaux,,red,,name,high,match,245417793
+Manrousse,red,660,,Manrouse,,red,,fuzzy,high,match,245421648 1157451311
+Bêche,black,563,,Bêche,,black,,name,high,match,245421651
+Les Hommes,black,1143,,Les Hommes,,black,,name,high,match,245421653
+Les Vallons Jartoux,red,825,,,,,,,,not on official source,245513803
+Freissinières,blue,1829,,Freissinières,,blue,,name,high,match,245518801
+Les Jalabres,red,1769,,Les Jalabres,,red,,name,high,match,245518803 802117941
+Piste du Gnourou,blue,1030,,Gnourou,,blue,,name,high,match,245518812
+Piste de La Marmotte (Milka),green,1090,,,,,,,,not on official source,251650836
+La Marmotte,green,620,,Marmotte,,green,,name,high,match,251650897
+Lutins,green,159,,Lutins,,green,,name,high,match,251651125
+Rocher,green,285,,Rocher,,green,,name,high,match,251651146
+Torrent,green,212,,,,,,,,not on official source,321117440
+Charpenet,blue,1208,,Charpenet,,blue,,name,high,match,321126403
+Le Gourou,red,1288,,Le Gourou,,red,,name,high,match,987727677 987727682 1307033964 1576681129 1576681130 1576681131
+Le Gourou,red,308,,Le Gourou,,red,,name,high,match,987727684 1307033959
+Favue,red,433,,Favue,,red,,name,high,match,1000263981
+Pierre noire,black,297,,Pierre Noire,,black,,name,high,match,1041263679
+Le Gourou,red,1305,,Le Gourou,,red,,name,high,match,1063262032 1157443176 1307033958
+Py-Marty,blue,100,,Py-Marty,,blue,,name,high,match,1157443148
+Les Marches,red,337,,Les Marches,,red,,name,high,match,1157443158
+Montagnou,blue,188,,,,,,,,not on official source,1157443161
+Les Vallons,blue,20,,Les Vallons,,blue,,name,high,match,1157443163
+Rochasson,red,1644,,Rochasson,,blue,,name,high,colour differs,1157443175
+Baniols,blue,525,,Baniols,,blue,,name,high,match,1157451306
+Chamois,black,785,,Chamois,,black,,name,high,match,1157451312 1551194905
+Bartavelle,red,1050,,Bartavelle,,red,,name,high,match,1157451313 1174593505
+Jujal,red,115,,,,,,,,not on official source,1158606774
+Jujal,red,208,,,,,,,,not on official source,1307033963
+,,,,Blanchon,,blue,,,high,"official, missing in our data",
+,,,,Prelles,,blue,,,high,"official, missing in our data",
+,,,,Jartoux,,red,,,high,"official, missing in our data",
+,,,,Galleron,,red,,,low,"official, missing in our data",
+,,,,Stade Rochasson,,red,,,low,"official, missing in our data",

@@ -1,0 +1,29 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+10,black,708,,Postalm Standard,10,black,,ref,high,match,419886549
+11a,blue,1110,,,,,,,,not on official source,419886550 1066221214 1066221215 1066221217
+11,red,289,,Lärchgraben,11,red,,ref,low,match,419886551
+13,red,740,,Talabfahrt Mittelstation bis Lofer,13,red,,ref,low,match,419886552
+13,blue,1469,,,,,,,,not on official source,419886553
+12,black,1367,skiroute,,,,,,,not on official source (skiroute in OSM),419944460 1066221212
+4c,blue,959,,,,,,,,not on official source,419944462
+3,blue,2240,,Grubhörndl Familie,3,blue,,ref,high,match,419944463 852428766
+9,blue,954,,Märchenwald,9,blue,,ref,high,match,419944464
+2,red,267,,Grubhörndl Standard,2,red,,ref,high,match,419944465
+4,blue,1167,,,,,,,,not on official source,419944466
+4a,red,325,,,,,,,,not on official source,419944467
+4b,red,527,,,,,,,,not on official source,419944468
+7,blue,1075,,Schönbühel Familie,7,blue,,ref,high,match,419944469
+7a,blue,747,,,,,,,,not on official source,419944470
+5,blue,1497,,,,,,,,not on official source,419944472
+5a,red,610,,,,,,,,not on official source,419944474
+8,red,557,,,,,,,,not on official source,419944476
+6,red,225,,Schönbühel Steilhang,6,red,,ref,high,match,419944479
+8a,black,485,,,,,,,,not on official source,419944481
+15a,blue,1118,,,,,,,,not on official source,419944484
+15,red,619,,Schwarzeck,15,red,,ref,low,match,419944489
+1,red,1620,,Abfahrt bis Mittelstation,1,red,,ref,high,match,419944490 1066221213
+,,,,Schönblick,"4, 4a, 4c",red,,,low,"official, missing in our data",
+,,,,Autobahn,5,red,,,low,"official, missing in our data",
+,,,,Schönbühel Clubhang,8,,,,low,"official, missing in our data",
+,,,,Hochwena,12,black,,,high,"official, missing in our data",
+,,,,Loderbichl Übungshang,14,blue,,,high,"official, missing in our data",

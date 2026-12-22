@@ -1,0 +1,107 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Steilhang Mulde - Top Liner,black,864,,,,,,,,not on official source,23659563 199093084
+Kammabfahrt,red,1117,,Kammabfahrt,14,red,1200,name,high,match,23659564
+Kogelalmabfahrt,red,652,,Kogelalmabfahrt,15,red,500,name,high,match,23659567 1587703107
+Abfahrt Flying Mozart,red,2655,,Abfahrt Flying Mozart,17,red,4300,name,high,match,23659568 23659569 23659570 30754022 49152305 1349525643 1587703106 1587703108
+Vordere Widmoos - FIS Strecke,red,1534,,Vordere Widmoos - FIS Strecke,16b,red,1300,name,high,match,23659572 253232936
+starjet 3,red,1552,,Abfahrt Starjet 3,3,red,6356,name,high,match,23660079 23660087 23660099 23660104 199093064
+"12 Abfahrt ""Rote 8er""",red,2899,,Abfahrt Rote 8er,12,red,3700,name,high,match,23660081 199093072
+"11 ""Rote 8er"" Talabfahrt",blue,1930,,Rote 8er Talabfahrt,11,blue,1700,name,high,match,23660082 675267279 729220626 729220627
+spacejet 3,red,2722,,Abfahrt Spacejet 3 (links),7a,red,4826,ref,high,match,23660083 199093075 449700655 449710951
+"Abfahrt ""Rote 8er""",red,335,,Abfahrt Rote 8er,12,red,3700,name,high,match,23660085 675267281
+starjet 2,blue,1548,,L Abfahrt Starjet 2,,blue,,name,high,match,23660089 23660094 199093035 449713484 449723268 456994231 729217790 729217791
+spacejet 1,red,1449,,Abfahrt Spacejet 1,5,red,3112,name,high,match,23660092 151643490
+Zeitmessstrecke,red,923,,Zeitmessstrecke,5a,red,1834,name,high,match,23660102
+achterjet,red,3270,,Abfahrt Achterjet,4,red,10440,name,high,match,23660103 199103993 449713485 449721275
+"11 ""Rote 8er"" Talabfahrt",red,399,,Abfahrt Rote 8er,12,red,3700,name,high,match,28848602
+Hermann Maier Weltcupstrecke,red,1732,,Hermann Maier Weltcupstrecke (Abfahrt Starjet 1),1,red,2914,ref,high,match,30754014
+zur Weltcupstrecke,blue,295,,,,,,,,not on official source,30754016 199093049
+Skiweg Top Liner,blue,850,,Skiweg Topliner,14,blue,600,fuzzy,high,match,30754021
+Hachauabfahrt,blue,562,,Hachau Abfahrt,24,blue,400,ref,high,match,49225038 49245666 1558760771
+Gernkogel - rote Abfahrt,red,902,,Obergass,35,red,1100,ref,high,match,49225046 547259385
+Sonntagskogel I,blue,1425,,Sonntagskogel 1,25,blue,1500,ref,high,match,49225048 253232930 1157486115 1157486116
+Gernkogel - blaue Abfahrt,blue,1199,,Obergass,35,blue,1600,ref,high,match,49225049 49225053 253232939 449864908 547259386
+Sonntagskogel,red,1177,,Sonntagskogel,30,red,1240,name,high,match,49225054 49225058 125069844 125073192
+Hirschkogel - blaue Abfahrt,blue,1155,,,,,,,,not on official source,49225056 49225064 99673098 120191910 125069821 125069847 125069853 125069857 125069858 125073196 1189233052
+Sonntagskogel,red,290,,Sonntagskogel,30,red,1240,name,high,match,49225060 392943121 1073992769
+Spathkogelabfahrt,red,528,,Spathkogel,25,red,500,ref,high,match,49225061 253232938
+Skiweg Sonntagskogel,blue,740,,Skiweg Sonntagskogel,25a,blue,467,name,high,match,49225062 1157486126
+Abfahrt Grafenberg,red,1123,,Grafenberg Abfahrt 1,22,red,2800,ref,high,match,49225070 1558760770 1558760778
+Kühberg,red,2020,,Kühberg Talabfahrt,21,red,2400,name,high,match,49225071 127222713 449689070 449689071 1558760773 1558760776 1558760779
+Hirschkogel-Zufahrt,blue,1240,,,,,,,,not on official source,49225321 258442174 299863172 449539706 547259392 547259393 1157486079 1157486080 1157486081 1157486082 1157486083 1289820084
+Talabfahrt,blue,4025,,Talabfahrt Alpendorf,36,blue,4290,ref,high,match,49245641 119058890 125064125 159474512 159474515 159474519 449852810 547259384 547259407 547259408 1157411670 1157411675 1157411676 1157411686
+"Sonntagskogel ""Habergeiss-Ritt""",black,388,,Habergeiss-Ritt,30,black,535,ref,high,match,49245642
+Schiweg 8-er Highliner I,blue,3385,,,,,,,,not on official source,70081893
+Hirschkogelzufahrt,blue,25,,,,,,,,not on official source,118142500
+Sonntagskogel,blue,920,,Sonntagskogel,30,red,1240,name,high,colour differs,120191905 1157486106
+Skiroute Hachau,blue,1820,skiroute-by-name,Hachau Abfahrt,24,blue,400,name,high,match,120196136 1558802661 1558802662
+Familienabfahrt,blue,324,,,,,,,,not on official source,120952383 1527793056 1527793057
+Talabfahrt - Abschnitt Kirchwald,blue,138,,Talabfahrt Alpendorf,36,blue,4290,ref,high,match,125064122 1157411636 1157411637 1157411654
+Buchauabfahrt,red,2455,,,,,,,,not on official source,125064142 125064144 143370559
+Buchauabfahrt,blue,579,,Buchau Skiweg,34,blue,2190,ref,high,match,125064145 1157486072
+Kreisten Übungshang,blue,160,,Übungshang Kreisten,37a,blue,,ref,high,match,125064160 125064165 1053039617 1053039618
+Übungshang Obergassalm,blue,315,,Übungshang Obergass,35a,blue,660,ref,high,match,125064176 1157486077
+Sonntagskogel,blue,530,,Sonntagskogel,30,red,1240,name,high,colour differs,125069813 125069815 173781915 1157486103
+"Stegbach ""Schlangengrube""",black,1052,,Schlangengrube,32a,black,1775,ref,high,match,125069828 1157486089
+Stegbach,black,1153,,Stegbach Abfahrt,32,black,1610,name,high,match,125069842 125073203
+Hirschkogel - rote Abfahrt,red,533,,Hirschkogel,31,red,690,ref,high,match,125069855
+Sonntagskogel II,red,648,,Sonntagskogel 2,26,red,800,ref,high,match,125079863 392943122
+Hahnbaum,red,1107,,,,,,,,not on official source,144329702
+Übungshang Hahnbaum,blue,325,,,,,,,,not on official source,144329705
+"Skiweg ""Rote 8er""",blue,407,,Skiweg Rote 8er,11,red,,name,high,colour differs,151643563
+Hintere Widmoos,red,913,,Hintere Widmoos,16a,red,1200,name,high,match,151643578
+ÜL bingojet,blue,214,,,,,,,,not on official source,151643606 445856987
+Talabfahrt Alpendorf,blue,49,,Talabfahrt Alpendorf,36,blue,4290,name,high,match,159474516
+Skiweg Buchau,blue,1595,abandoned,Buchau Skiweg,34,blue,2190,ref,high,match,159474520 547259409 1157411692
+Talabfahrt - Abschnitt Kirchwald,red,413,,Talabfahrt Alpendorf,36,red,1190,ref,high,match,159474521 547259397
+starjet 2,blue,240,,L Abfahrt Starjet 2,,blue,,name,high,match,170002016
+ÜL dinojet,blue,337,,,,,,,,not on official source,199079433 452448959
+Eggliftabfahrt,blue,282,,Eggliftabfahrt,18c,blue,800,name,high,match,199093042 223613070
+Bergschleppliftabfahrt,blue,403,,Bergschleppliftabfahrt,18b,blue,400,name,high,match,199093043
+Übungshang Edelweiss,blue,194,,Übungshang Edelweiss,13c,blue,,name,high,match,199093044 199093079 325933627
+Giftabfahrt,black,433,,Giftabfahrt,15,black,600,name,high,match,199093045
+WAGRAINI's Winterwelt,blue,207,,,,,,,,not on official source,199093046 325933628 325933629 449539133 449693188
+Flying Mozart Talabfahrt,red,1239,,Abfahrt Flying Mozart,17,red,4300,name,high,match,199093063
+Verbindungs starjet - spacejet,blue,445,,,,,,,,not on official source,199093083
+Hexenschuss,black,143,,Hexenschuss,33,black,272,name,high,match,253232942
+Sonntagskogelbahn 1 Steilhang,black,474,,Spathkogel Steilhang,25,black,500,ref,high,match,253232943
+Skiweg Sonntagskogel,blue,520,,Skiweg Sonntagskogel,25a,blue,467,name,high,match,392943115 1157486098 1157486099 1157486100
+ÜL Hofleiten,blue,175,,,,,,,,not on official source,445858216
+Verbindung Übungslift Flying Mozart,blue,99,,,,,,,,not on official source,449536779 1576708213
+Übungshang Flying Mozart,blue,95,,Übungshang Flying Mozart,18a,blue,200,name,high,match,449536780
+Übungshang Grafenberg,blue,69,,Übungshang Grafenberg,23b,blue,,name,high,match,449539135
+Vierer Abfahrt,red,1382,,22 Vierer Abfahrt,21a,red,1600,name,high,match,449688232 1558760777
+spacejet 2,red,2448,,Abfahrt Spacejet 2,6,red,9922,name,high,match,449713483
+Zum StarJet 2,blue,105,,,,,,,,not on official source,449718423
+Talabfahrt,red,294,,Talabfahrt Alpendorf,36,red,1190,ref,high,match,449852812
+Verbindung Gernkogel - blaue Abfahrt,blue,107,,,,,,,,not on official source,449867119
+Übergang G-Link - Mittelstation Flying Mozart,blue,62,,,,,,,,not on official source,454869309
+Großunterbergabfahrt,blue,80,,,,,,,,not on official source,550664427
+"""Rote 8er"" Talabfahrt",blue,47,,Rote 8er Talabfahrt,11,blue,1700,name,high,match,675267280
+Skiweg Wagrainer Höhe - Wagrain Dorf,red,1784,skiroute,,,,,,,not on official source (skiroute in OSM),725214654
+ul piggyjet,blue,105,,,,,,,,not on official source,1067628039
+Talabfahrt,red,167,,Talabfahrt Alpendorf,36,red,1190,ref,high,match,1157411674
+Funpark,blue,738,,Hirschkogel,31,blue,1240,ref,high,match,1157486092 1157486093
+Speed Check,red,169,,,,,,,,not on official source,1396209171
+"Abfahrt Grafenberg,",blue,80,,Grafenberg Abfahrt 1,22,red,2800,fuzzy,high,colour differs,1558572107
+Piste Grafenberg Schlepplift,blue,50,,Piste Grafenberg Schlepplift,23a,blue,,name,high,match,1558802659
+"Abfahrt Grafenberg, Piste Grafenberg Schlepplift",blue,1060,,Piste Grafenberg Schlepplift,23a,blue,,fuzzy,high,match,1579210114
+,,,,Abfahrt Spacejet 2,6a,red,,base name,high,"official part, covered by one OSM run",
+,,,,Skiweg Rote 8er,12,red,,base name,high,"official part, covered by one OSM run",
+,,,,Flying Mozart Talabfahrt,16,red,1300,base name,high,"official part, covered by one OSM run",
+,,,,Skiroute Hachau,24,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Abfahrt Skiweg (Starjet 2 Bergstation bis Spacejet 2 Talstation),2,blue,8412,,high,"official, missing in our data",
+,,,,Verbindungsabfahrt (Waldgasthof - Abfahrt Achterjet),4a,blue,,,high,"official, missing in our data",
+,,,,Abfahrt Spacejet 3 (rechts),7,red,5398,,high,"official, missing in our data",
+,,,,Verbindung Panorama Link – Achterjet,10,blue,,,high,"official, missing in our data",
+,,,,Wagrainis Übungshang,13a,blue,400,,high,"official, missing in our data",
+,,,,Steilhang Mulde,14,black,800,,high,"official, missing in our data",
+,,,,Skiroute Standard,16c,skiroute,1000,,high,"official, missing in our data",
+,,,,Skiroute Froadl,21,skiroute,,,high,"official, missing in our data",
+,,,,Einfahrt Kessel,33,blue,1390,,high,"official, missing in our data",
+,,,,Übungshang Obergass,35b,blue,340,,high,"official, missing in our data",
+,,,,Buchau Abfahrt,34,red,3220,,high,"official, missing in our data",
+,,,,Skiroute Alpendorf | Stegbach,32,skiroute,,,high,"official, missing in our data",
+,,,,Großunterberg (Hahnbaum),,blue,1000,,high,"official, missing in our data",
+,,,,Übungshang Hubangerl (Hahnbaum),,blue,200,,high,"official, missing in our data",
+,,,,Umfahrung Hahnbaumalm (Hahnbaum),,blue,1400,,high,"official, missing in our data",

@@ -1,0 +1,48 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+6 Talabfahrt Kanonenrohr Trübsee - Engelberg,blue,1565,,Kanonenrohr Trübsee - Engelberg,6,skiroute,,name,low,"official ski route, we count a piste",29384762
+1 Gletscher,red,1338,,Gletscher,1b,red,5000,name,high,match,29384765 93359368 106059229 106059239 867753837
+9a Graustock Jochpass - Trübsee,black,900,,Graustock Jochpass - Trübsee,9a,black,2000,name,high,match,29385232
+10 Jochstock - Jochpass,red,1069,,Jochstock - Jochpass,10,red,3000,name,high,match,29385234
+1 Marco-Odermatt-Piste Rotegg,black,935,,Marco Odermatt-Piste Rotegg,1,black,1500,name,high,match,31107873 461067814
+11 Jochstock - Jochpass,black,718,,Jochstock - Jochpass,11,black,2000,name,high,match,31869549
+12 Jochpass - Engstlenalp,blue,1077,,Jochpass - Engstlenalp,13,blue,5000,name,high,match,31869585
+8 Jochpass - Trübsee,red,1432,,Jochpass - Trübsee,8,red,5000,name,high,match,31889227
+9b Graustock Jochpass - Trübsee,red,830,,Graustock Jochpass - Trübsee,9b,red,3000,name,high,match,31889228
+2 Laubersgrat - Stand,red,490,,Laubersgrat - Stand,2c,red,,name,high,match,31889233
+4a Erika Laubersgrat - Rindertitlis,black,610,,Erika: Laubersgrat - Rindertitlis,4a,black,2000,name,high,match,31889234
+24 Untertrübse,blue,648,,,,,,,,not on official source,31910247
+13 Jochpass - Engstlenalp,blue,1082,,Jochpass - Engstlenalp,13,blue,5000,name,high,match,49998523
+3b Laubersgrat - Rindertitlis,red,705,,Laubersgrat - Rindertitlis,3b,red,2000,name,high,match,49998525
+5 Talabfahrt Standard Trübsee - Engelberg,blue,2028,,Talabfahrt Standard Trübsee - Engelberg,5,skiroute,4000,name,low,"official ski route, we count a piste",51885975
+6 Talabfahrt Kanonenrohr Trübsee - Engelberg,blue,1530,,Kanonenrohr Trübsee - Engelberg,6,skiroute,,name,low,"official ski route, we count a piste",51885978
+speedstrecke,red,165,,,,,,,,not on official source,52315349
+Ziehweg,blue,193,,,,,,,,not on official source,105203807
+7 Jochpass - Trübsee,red,459,,Jochpass - Trübsee,8,red,5000,name,high,match,105203811
+2 Stand - Rindertitlis,red,2508,,Stand - Rindertitlis,2a,red,4000,name,high,match,106059224 106059236
+Klostermatte,blue,268,,,,,,,,not on official source,106059225
+1 Gletscher,red,287,,Gletscher,1b,red,5000,name,high,match,106059228 106059240 343230438
+1a Ice Flyer,red,1100,,Ice Flyer,1a,red,1500,name,high,match,106059232 106059234 152013968 867753835
+Skipiste Klostermatte,blue,698,,,,,,,,not on official source,106059238
+4b Erika Laubersgrat - Rindertitlis,red,694,,Erika: Laubersgrat - Rindertitlis,4b,red,2000,name,high,match,106059242
+10b Jochstock - Jochpass,red,789,,Jochstock - Jochpass,10,red,3000,name,high,match,106096686
+Skipiste Brunnihütte-Ristis,blue,1044,,,,,,,,not on official source,152013879 152013885 152013888
+Skipiste Brunnihütte-Ristis,red,830,,,,,,,,not on official source,152013880
+Skipiste Brunnihütte-Ristis,blue,73,,,,,,,,not on official source,152013884
+Brunnihütte-Ristis,blue,99,,,,,,,,not on official source,152013891
+Skipiste Schonegg-Ristis,black,790,,,,,,,,not on official source,152013907
+Skipiste Schonegg-Brunnihütte,red,805,,,,,,,,not on official source,152013908
+Kanonenrohr,red,1614,,,,,,,,not on official source,333329134
+3a Laubersgrat - Rindertitlis,black,322,,Laubersgrat - Rindertitlis,3a,black,2000,name,high,match,495219650
+Verbindungspiste (Ziehweg),blue,1140,,,,,,,,not on official source,899511609
+Brunnihütte-Ristis,blue,204,,,,,,,,not on official source,1047316653
+Ristis-Fellenrüti (Talabfahrt),unknown,122,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1047323582
+Gadmen Skilift,blue,370,,,,,,,,not on official source,1128274176
+,,,,Rindertitlis - Trübsee,2b,red,3000,,high,"official, missing in our data",
+,,,,Jochpass - Engstlenalp,12,blue,4000,,high,"official, missing in our data",
+,,,,Untertrübsee,24,blue,1000,,high,"official, missing in our data",
+,,,,Gerschnialp,20-23,blue,4000,,high,"official, missing in our data",
+,,,,Jochpass - Trübsee,7,red,3500,,high,"official, missing in our data",
+,,,,Talabfahrt Kanonenrohr Trübsee - Engelberg,6,skiroute,6500,,low,"official, missing in our data",
+,,,,Galti,1c,red,,,high,"official, missing in our data",
+,,,,Stand - Rindertitlis (Zubringer),2,red,,,high,"official, missing in our data",
+,,,,Stand – Rindertitlis (Skiweg),2d,red,,,high,"official, missing in our data",

@@ -1,0 +1,333 @@
+{
+ "domain": "paganella",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.paganella.net/it/live/piste-da-sci",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 50,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Ski area Paganella (Andalo / Fai)",
+  "source": "https://www.paganella.net/it/live/piste-da-sci",
+  "note": "50km di piste"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 11,
+  "red": 19,
+  "black": 1,
+  "skiroute": null,
+  "source": "https://www.paganella.net/it/live/piste-da-sci"
+ },
+ "runs": [
+  {
+   "ref": "A",
+   "name": "La Rocca",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "A1",
+   "name": "Skiweg La Rocca",
+   "colour": "red",
+   "length_m": 300,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "B",
+   "name": "Meriz",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "C",
+   "name": "Dosso Larici",
+   "colour": "red",
+   "length_m": 2700,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "C1",
+   "name": "Skiweg Dosso Larici",
+   "colour": "red",
+   "length_m": 300,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "D",
+   "name": "Panoramica",
+   "colour": "red",
+   "length_m": 900,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "E",
+   "name": "Tre-tre (Selletta)",
+   "colour": "red",
+   "length_m": 1100,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "F",
+   "name": "Malga Zambana (Traliccio)",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "G",
+   "name": "Olimpionica 3",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "H",
+   "name": "Olimpionica 2",
+   "colour": "black",
+   "length_m": 1200,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "I",
+   "name": "Olimpionica 1",
+   "colour": "red",
+   "length_m": 2300,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "J",
+   "name": "San Antonio 2",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "L",
+   "name": "Cacciatori 1",
+   "colour": "blue",
+   "length_m": 2900,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "M",
+   "name": "Cacciatori 2",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "N",
+   "name": "Jana Granda",
+   "colour": "red",
+   "length_m": 1900,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "N1",
+   "name": "Raccordo Gallo Cedrone",
+   "colour": "red",
+   "length_m": 400,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "O",
+   "name": "Skiweg Conca d'Argento",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "O1",
+   "name": "Raccordo Conca d'Argento",
+   "colour": "red",
+   "length_m": 200,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "P",
+   "name": "San Antonio 1",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "Q",
+   "name": "Paganella 2",
+   "colour": "red",
+   "length_m": 2900,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "R",
+   "name": "Teresat",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "S",
+   "name": "Gaggia",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "T",
+   "name": "Rindole",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "T1",
+   "name": "Rindole Variante",
+   "colour": "blue",
+   "length_m": 200,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "U",
+   "name": "Laghet",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "V",
+   "name": "Nuvola Rossa",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "V1",
+   "name": "Skiweg Nuvola Rossa",
+   "colour": "red",
+   "length_m": 400,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "W",
+   "name": "Salare",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "X",
+   "name": "Skiweg Lo Scoiattolo",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "Y",
+   "name": "Orsetto Bianco",
+   "colour": "blue",
+   "length_m": 200,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": "Z",
+   "name": "Lupetto",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Andalo / Fai",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": null,
+   "name": "Pista Cerbiatto (Molveno)",
+   "colour": "blue",
+   "length_m": 100,
+   "sector": "Molveno (Pradel)",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  },
+  {
+   "ref": null,
+   "name": "Pista Pradel (Molveno)",
+   "colour": "red",
+   "length_m": 800,
+   "sector": "Molveno (Pradel)",
+   "conf": "high",
+   "source": "https://www.paganella.net/it/live/piste-da-sci"
+  }
+ ],
+ "notes": "Resort run table (letters as refs, lengths rounded to 0.1 km). Published counts 11 blue / 19 red / 1 black count main runs only; the table has more rows (skiweg, raccordi, variants). Molveno-Pradel (2 runs) is a separate small area on the same page, outside our sectors. Snowpark and campi scuola rows excluded."
+}

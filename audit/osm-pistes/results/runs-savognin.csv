@@ -1,0 +1,37 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Martegnas,red,2407,,Martegnas,7,red,3500,name,high,match,31096644 558620166 558620167 558620168 558620169 558620171 558620174
+Traumpiste,red,1458,,Traumpiste,16,red,5000,name,high,match,31114633
+Traumpiste,blue,2492,,Traumpiste,15,blue,4500,name,high,match,31114634 558620156 558620157 558620158 558620159 558620160 558620161
+Heidipiste,red,1790,,Heidipiste,20,red,3500,name,high,match,31114636 558620149 558620152 558620153
+Heidipiste,blue,2132,,Heidipiste,21,blue,3000,name,high,match,31114637 558620148 558620150 558620151
+Monas,blue,2217,,,,,,,,not on official source,31976982 37994264 54517048 326805363 558620175 558620176 558620177 558620178 1312050437
+Lai Lung,blue,2453,,,,,,,,not on official source,31977042 558620164
+Tiem,red,1505,,Tiem,19,red,2500,name,high,match,31981611
+Crest'Ota,black,1880,,Crest`Ota,22,black,7000,name,high,match,31981635
+Cartas,red,687,,Cartas,18,red,2500,name,high,match,31981639
+Traumpiste,red,844,,Traumpiste,16,red,5000,name,high,match,31981645 326805358
+Colms,red,1572,,Colms,8,red,3000,name,high,match,32009830 326805362 558730582 558730585 558730588
+FIS-Piste Fugna,red,1722,,FIS-Piste Fugna,5,red,2000,name,high,match,54255111 558620179 558620180 558620181
+Laritg,red,1600,,Laritg,9,red,3000,name,high,match,54517047 454328977
+Somtgant,blue,3140,,Somtgant,11a,blue,2500,name,high,match,94231410 326805355
+Scargneras,blue,1320,,Scargneras,17,blue,2500,name,high,match,94231412
+Lai Lung,red,2032,,,,,,,,not on official source,100534409 558620162 558620163 558620165
+Naladas,red,1285,,Naladas,12,red,3500,name,high,match,326805350
+Fops,blue,1294,,Fops,2,blue,3500,name,high,match,326805352
+Traumpiste;Scargneras,blue,812,,,,,,,,not on official source,326805353
+Tigia,blue,1375,,,,,,,,not on official source,326805354 326805360 326805364 558620182 818440208 818453113 984373163
+Veia Val Nandro,blue,1639,,,,,,,,not on official source,326805356
+Lass,red,2024,,,,,,,,not on official source,326805361
+Somtgant;Naladas,blue,109,,,,,,,,not on official source,558620147
+16 Traumpiste,red,50,,Traumpiste,16,red,5000,name,high,match,558620183
+Tigia,blue,1187,,,,,,,,not on official source,818453116
+3 Parsonz-Riom,blue,2097,,Parsonz-Riom,3,blue,3000,name,high,match,902107486 1040574151
+,,,,Somtgant,11b,blue,2500,base name,high,"official part, covered by one OSM run",
+,,,,Leo Jeker Piste,1,red,2500,,high,"official, missing in our data",
+,,,,Monas (Somtgant-Monas),6a,blue,2000,,high,"official, missing in our data",
+,,,,Monas (Somtgant-Tigignas),6b,blue,1500,,high,"official, missing in our data",
+,,,,Lai Lung (bis Laritg),10a,red,3000,,high,"official, missing in our data",
+,,,,Lai Lung (bis Piste 6),10b,blue,3000,,high,"official, missing in our data",
+,,,,Tigia (bis Naladas),13a,blue,1500,,high,"official, missing in our data",
+,,,,Tigia (bis Tigignas),13b,blue,3000,,high,"official, missing in our data",
+,,,,Monas (Kinderpiste Flurin),6c,blue,,,high,"official, missing in our data",

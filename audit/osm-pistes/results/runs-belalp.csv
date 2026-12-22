@@ -1,0 +1,66 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Nord,blue,428,,Piste Nord,17,blue,,name,high,match,23578516
+Loch,blue,1139,,Loch,19,blue,,name,high,match,23578518 23578520
+Ober Erich,blue,609,,,,,,,,not on official source,23594272
+10 Aletsch,blue,335,,Aletsch,10,blue,,name,high,match,23602502
+Aletsch,blue,2687,,Aletsch,10,blue,,name,high,match,23602588 23602632 1231171770 1231171773 1231171774
+19 Loch,red,83,,Loch,19,blue,,name,high,colour differs,23602667
+Rennpiste,red,1079,,Rennpiste,15,red,,name,high,match,23602701
+Häx unten,blue,628,,Häx unten,4,red,,name,low,colour differs,23602735
+Tälli,red,1145,,Tälli,21,red,,name,high,match,23602778
+JO-Piste,red,692,,JO-Piste,6,red,,name,high,match,23602862
+Gletscher,black,1288,,Gletscher,9,black,,name,high,match,23602916
+Tola unten,black,1319,,Tola unten,8,black,,name,high,match,23602932
+Tunnel,black,168,,Tunnel Westseite,1,black,,ref,high,match,23602947
+Tunnel Westseite,black,2965,,Tunnel Westseite,1,black,,name,high,match,23602963
+Tyndall,red,1773,,Tyndall,13,red,,name,high,match,23603040 23603053
+Aletschbord,red,1040,,Aletschbord,14,red,,name,high,match,23603047
+Färichpista,blue,510,,Färrichpista,11,blue,,ref,high,match,23603066
+Hülsen,black,1763,,Hülsen,2,black,,name,high,match,23603096
+Sattlen,blue,540,,Sattlen,20,red,,name,high,colour differs,23603114
+Aussichtspunkt,black,418,skiroute,Aussichtspunkt,9a,skiroute,,name,low,"official ski route, we count a piste",23603119
+Aletschbord,black,192,abandoned,Aletschbord,14,red,,name,high,colour differs,25952224
+Bruchegg,blue,9,,,,,,,,not on official source,26975456 226437826
+Sattle,blue,495,,Sattlen,20,red,,fuzzy,high,colour differs,38681210 61518584 332014494
+Bäll,blue,780,,,,,,,,not on official source,61518586 182587626 1233070038 1233070039 1445220420 1445640458
+Hexenland,blue,177,,,,,,,,not on official source,61518592 154193974
+Bruchji,red,549,,Bruchji,18,red,,name,high,match,154193972
+Häx oben,black,660,,Häx oben,3,black,,name,high,match,154193977
+Längi,blue,805,,Lägni,16,blue,,ref,high,match,154193978
+Grat,red,730,,Grat,5,red,,name,high,match,154193979
+Bruchegg,blue,503,,,,,,,,not on official source,226437825 1323244548
+Heeji,blue,229,,,,,,,,not on official source,305255217
+Tschugen - Blatten,blue,155,,Tschuggen-Blatten,24,blue,,fuzzy,high,match,464312224
+Guferli,blue,494,,,,,,,,not on official source,753324141 1445640446
+Häx unten,blue,895,,Häx unten,4,red,,name,low,colour differs,778842964
+Stafel,blue,534,,Stafel,23,blue,,name,high,match,778842966
+Belalp - Tschuggen,blue,185,,Belalp-Tschuggen,25,blue,,name,high,match,897715922
+Täätschestrasse,blue,455,,,,,,,,not on official source,902352663 1322495998
+Müelera,blue,784,,,,,,,,not on official source,902355251 902355252 1322496000
+Bliischmelzi,blue,40,,,,,,,,not on official source,907875434 1448179404
+Tschuggen - Blatten,blue,110,,Tschuggen-Blatten,24,blue,,name,high,match,907875435
+Belalp - Tschuggen,blue,349,,Belalp-Tschuggen,25,blue,,name,high,match,907875976
+Chiematta,blue,79,,,,,,,,not on official source,1015831172
+Unneri Täätsche,blue,449,,,,,,,,not on official source,1049988900 1445640457
+Hasul,blue,178,,,,,,,,not on official source,1049988902 1049988903 1322495999
+9 Gletscher,blue,194,,Gletscher,9,black,,name,high,colour differs,1230179013
+12 Kanonenrohr,black,95,,Kanonenrohr,12,black,,name,high,match,1230179014
+Kanonenrohr,black,247,,Kanonenrohr,12,black,,name,high,match,1231171769
+Tola oben,black,690,,Tola oben,7,black,,name,high,match,1231171771
+Häx unten,red,824,,Häx unten,4,red,,name,low,match,1231171772
+25 Belalp - Tschuggen,blue,48,,Belalp-Tschuggen,25,blue,,name,high,match,1233641417 1233641419
+Hexenland,blue,107,,,,,,,,not on official source,1233641420 1233641421 1233641422 1233641424
+Wellenmulde,blue,592,,,,,,,,not on official source,1248913412
+Schneekringel,red,1029,,,,,,,,not on official source,1249659705
+Unner Erich,blue,324,,,,,,,,not on official source,1322496001 1445640451
+Oberi Täätsche,blue,915,,,,,,,,not on official source,1322496002 1322496004
+Wolftole,blue,129,,,,,,,,not on official source,1323244550
+Lüsga,black,115,abandoned,,,,,,,not on official source (abandoned in OSM),1323244551
+,,,,Fülmoos,53,skiroute,,,high,"official, missing in our data",
+,,,,Mausefalle,22,red,,,high,"official, missing in our data",
+,,,,Ofubiel,54,skiroute,,,high,"official, missing in our data",
+,,,,Tunnel Westseite Roti Blatte,50,skiroute,,,high,"official, missing in our data",
+,,,,Rämiflüo,51,skiroute,,,high,"official, missing in our data",
+,,,,Bromat,52,skiroute,,,high,"official, missing in our data",
+,,,,Schwiibiel,55,skiroute,,,high,"official, missing in our data",
+,,,,Strasse Bruchegg-Bergstation,28,blue,,,high,"official, missing in our data",

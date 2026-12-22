@@ -1,0 +1,24 @@
+{
+ "domain": "les-sybelles",
+ "checked": "partial",
+ "why_not_full": "sybelles.ski static pages (home, decouvrir, skier-aux-sybelles, plan-des-pistes, faq, presse, forfaits) publish no km or run count in their HTML text",
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.sybelles.ski/skier-aux-sybelles/plan-des-pistes/",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.sybelles.ski/skier-aux-sybelles/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [],
+ "notes": "Official km / counts not found on the resort site; run list = Lumiplan cache."
+}

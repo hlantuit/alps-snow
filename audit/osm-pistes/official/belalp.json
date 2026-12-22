@@ -1,0 +1,334 @@
+{
+ "domain": "belalp",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.belalp.ch/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 56,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.belalp.ch/",
+  "note": "\"Über 56 km Pistenvergnügen\" (over 56 km)"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "4",
+   "name": "Häx unten",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "low",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi",
+   "note": "infosnow icon 17 = blue/red (shown red by the resort-region site valdanniviers.ch)"
+  },
+  {
+   "ref": "10",
+   "name": "Aletsch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "11",
+   "name": "Färrichpista",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "16",
+   "name": "Lägni",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "17",
+   "name": "Piste Nord",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "19",
+   "name": "Loch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "23",
+   "name": "Stafel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "5",
+   "name": "Grat",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "18",
+   "name": "Bruchji",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "21",
+   "name": "Tälli",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "12",
+   "name": "Kanonenrohr",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "53",
+   "name": "Fülmoos",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "24",
+   "name": "Tschuggen-Blatten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "25",
+   "name": "Belalp-Tschuggen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "22",
+   "name": "Mausefalle",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "6",
+   "name": "JO-Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "13",
+   "name": "Tyndall",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "15",
+   "name": "Rennpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "20",
+   "name": "Sattlen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "1",
+   "name": "Tunnel Westseite",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "2",
+   "name": "Hülsen",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "3",
+   "name": "Häx oben",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "7",
+   "name": "Tola oben",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "8",
+   "name": "Tola unten",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "9",
+   "name": "Gletscher",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "14",
+   "name": "Aletschbord",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "54",
+   "name": "Ofubiel",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "50",
+   "name": "Tunnel Westseite Roti Blatte",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "51",
+   "name": "Rämiflüo",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "52",
+   "name": "Bromat",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "55",
+   "name": "Schwiibiel",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  },
+  {
+   "ref": "9a",
+   "name": "Aussichtspunkt",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "low",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi",
+   "note": "yellow icon \"Aussichtspunkt\" (route to viewpoint)"
+  },
+  {
+   "ref": "28",
+   "name": "Strasse Bruchegg-Bergstation",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Belalp - Hohstock",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi"
+  }
+ ],
+ "notes": "Infosnow map objects. \"4 Häx unten\" has icon 17 (blue/red), recorded red with low confidence."
+}

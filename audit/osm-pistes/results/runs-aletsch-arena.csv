@@ -1,0 +1,111 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Ober Erich,blue,609,,,,,,,,not on official source,23594272
+Bettmerstafelstrasse,blue,224,,,,,,,,not on official source,27835349
+Verbindung Heimatt-Jungfrau,blue,365,,Verbindung Heimatt-Jungfrau,74a,red,,name,high,colour differs,29330583
+Heimatt-Heidis Hütte,red,609,,Heimatt-Heidis Hütte,82,red,,name,high,match,30766654
+57,red,955,,,,,,,,not on official source,30767364 1150137556
+Tunnelpiste,black,238,,,,,,,,not on official source,30767367
+90,blue,898,,Verbindung Konkordia,90,blue,,ref,high,match,30774749
+Wartbiel,blue,960,,Wartbiel,75,blue,,name,high,match,30774771
+Fiescheralp,red,560,,Fiescheralptraverse,58,red,,ref,high,match,30774823
+Hohbalm,red,1215,,Hohbalm,55,red,,name,high,match,30774824
+Scheene Bodu,red,620,,Scheene Bodu,17,blue,,name,high,colour differs,30774836
+Peterchumma,red,844,,Peterchumma,7,red,,name,high,match,30774841
+Bärgeralpa,red,1802,,Bärgeralpa,59,red,,name,high,match,30774892 1252913099
+Blausee,blue,999,,Blausee,12a,blue,,name,high,match,30777479 1029990360
+71,blue,1273,,,,,,,,not on official source,30840882
+Panorama Bärgeralpa,blue,1212,,Panorama-Bärgeralpa,71,blue,,name,high,match,30841559
+Konkordia,red,1185,,Konkordia,73,red,,name,high,match,31264682
+72,black,889,,Wilerriebi,72,black,,ref,high,match,31264740
+92 Zufahrt Laxeralp/Talabfahrt,blue,644,,Verbindung Laxeralp 1,92,blue,,ref,high,match,31264755 1448176907 1448176909 1462729498
+Heimatt,red,555,,Heimatt,78,red,,name,high,match,31892553
+Chlännerbodu,red,1733,,Chlännerbodu,14,red,,name,high,match,38753740 102454587 1149900109 1361099004
+Panoramaweg,blue,1162,,Panorama,11,blue,,ref,high,match,38781039 38781041 757043310
+Briggerstrasse,blue,187,,,,,,,,not on official source,38936781 1253731761
+Bättmerhitta,blue,1800,,Bättmerhitta,47a,blue,,name,high,match,53180705
+53,red,1852,,Aletsch 1,53,red,,ref,high,match,88205777
+Riederfurka,blue,920,,Riederfurka,3a,blue,,name,high,match,102219831 102219837 1149900113
+Hohfluh,blue,922,,Hohfluh,6a,blue,,name,high,match,102219832
+Alpmuseum,red,380,,Alpmuseum,8a,red,,name,high,match,102219836 1149900111
+Schwärischbodu,red,865,,Schwärischbodu,9,red,,name,high,match,102219838
+Reitu,red,869,,Reitu,2,red,,name,high,match,102219839 1149900112
+Chiematte,red,325,,Chiematte,4a,red,,name,high,match,102219841
+Bettmersee,blue,472,,Bettmersee,43,blue,,name,high,match,102454601
+Aletsch-Blauseehang,red,1413,,Aletsch-Blauseehang,22,red,,name,high,match,102454613
+Hauptstrasse,blue,82,,,,,,,,not on official source,271200204 965832070
+Blausee,blue,1269,,Blausee,12a,blue,,name,high,match,272181405 473997350 1252982560
+Aletsch 2,red,1959,,Aletsch 2,54,red,,name,high,match,332047391
+Derby,red,959,,Derby,56,red,,name,high,match,332051549
+Eggishorn,black,1384,,Eggishorn,70,black,,name,high,match,436192367
+Tunnel Piste,unknown,50,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),467634262
+76a,blue,570,,,,,,,,not on official source,467634273
+77,blue,419,,Galvera,77,blue,,ref,high,match,467634275
+Jungfrau,blue,1254,,Jungfrau,74,blue,,name,high,match,467634276 1035931510
+Moosfluh,red,598,,Moosfluh,13,red,,name,high,match,467634279
+Riederhoru,black,270,,Riederhoru,1a,skiroute,,name,high,"official ski route, we count a piste",473997348
+Schweibuflüe,blue,523,,Schweibuflüe (Funpiste),19,blue,,ref,high,match,473997351
+Abfahrtsroute nach Fiesch,black,3300,skiroute,Abfahrt Fiesch ab Heimatt Tal,80,skiroute,,ref,high,"official ski route, we count a piste",642621605
+79 Abfahrtsroute Lax ab Galvera Tal,red,727,,,,,,,,not on official source,908204591
+57b alt,black,405,,,,,,,,not on official source,916942012
+Bachtlaweg,blue,165,,,,,,,,not on official source,966227682
+Funcross Aletsch Fiescheralp,red,780,,,,,,,,not on official source,1035931511
+Brunnegga Grat,red,418,,Brunnegga Grat,86,red,,name,high,match,1035931512
+57,black,120,skiroute,Skitunnel Abfahrtsrouten,57,skiroute,,ref,high,"official ski route, we count a piste",1117250899 1117250901
+Gletschi Family Funslope,blue,447,,,,,,,,not on official source,1147444459
+Speedcheck (Skiline),black,210,,,,,,,,not on official source,1149900106
+Riesenslalom (Skiline),red,440,,,,,,,,not on official source,1149900107
+Fotostart (Skiline),red,200,,,,,,,,not on official source,1149900108
+Demohang,black,457,,Demohang,61,black,,name,high,match,1150137557
+31,red,260,,,,,,,,not on official source,1157639423
+Biel,red,194,,Aletsch 2,54,red,,ref,high,match,1157639424
+Liftweg,blue,12,,,,,,,,not on official source,1253731760
+Hasul,blue,35,,,,,,,,not on official source,1322495999
+57b,red,195,,,,,,,,not on official source,1354589377
+Chlännerbodu,blue,108,,Chlännerbodu,14,red,,name,high,colour differs,1361099005
+Brunnegga,blue,292,,Brunnegga,84,blue,,name,high,match,1362568137
+Stafel,blue,605,,Stafel,85,blue,,name,high,match,1376722453 1376722454
+Silberschuss,red,370,,Silberschuss,74b,red,,name,high,match,1376722455
+85,blue,1790,,Stafel,85,blue,,ref,high,match,1433330218 1433330219 1462725544
+Guferli,blue,200,,,,,,,,not on official source,1445640446
+48,blue,935,,NEU Salzgäb-Laxeralp,48,blue,,ref,high,match,1462723816
+48a,blue,1145,,,,,,,,not on official source,1462723817
+Stafel,red,10,,Stafel,85,blue,,name,high,colour differs,1462725543
+92,blue,75,,Verbindung Laxeralp 1,92,blue,,ref,high,match,1462729499
+93,blue,473,,Verbindung Laxeralp 2,93,blue,,ref,high,match,1462729500
+Brunnega,blue,209,,Brunnegga,84,blue,,ref,high,match,1466819387
+Blausee Trail,unknown,3557,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1516905515 1540983875 1516905516 1516905517
+,,,,Riederhoru,1b,skiroute,,base name,high,"official part, covered by one OSM run",
+,,,,Chiematte,4b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Hohfluh,6b,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Riederfurka,3b,blue,,base name,high,"official part, covered by one OSM run",
+,,,,Alpmuseum,8b,red,,base name,high,"official part, covered by one OSM run",
+,,,,Abfahrt Lax ab Galvera Tal,79,skiroute,,,high,"official, missing in our data",
+,,,,Blätz-Fieschertal,81,blue,,,high,"official, missing in our data",
+,,,,Abfahrt Brunni,83,red,,,low,"official, missing in our data",
+,,,,Laxeralp,76,red,,,high,"official, missing in our data",
+,,,,Trainer,91,blue,,,high,"official, missing in our data",
+,,,,Verbindung Laxeralp-Trainerlift,76a,red,,,high,"official, missing in our data",
+,,,,Flesch,70a,black,,,high,"official, missing in our data",
+,,,,Verbindung Brunnegga,84a,red,,,high,"official, missing in our data",
+,,,,Verbindung Tunnelpiste,57b,red,,,high,"official, missing in our data",
+,,,,Variante Tunnel Abfahrtsrouten,57a,skiroute,,,high,"official, missing in our data",
+,,,,Schlüchpiste,60,red,,,high,"official, missing in our data",
+,,,,Bettmerhorn,52,red,,,high,"official, missing in our data",
+,,,,Lischa,46a,blue,,,high,"official, missing in our data",
+,,,,Ins Mittel,44,red,,,high,"official, missing in our data",
+,,,,Fährich,50,blue,,,high,"official, missing in our data",
+,,,,Fährich,50,red,,,high,"official, missing in our data",
+,,,,Bletter,49,blue,,,high,"official, missing in our data",
+,,,,Aletschhang,51,blue,,,high,"official, missing in our data",
+,,,,Salzgäb-Schönbiel,47,blue,,,high,"official, missing in our data",
+,,,,Lischa,46,blue,,,high,"official, missing in our data",
+,,,,Kanzel Rot,45a,red,,,high,"official, missing in our data",
+,,,,Läger 2,42b,blue,,,high,"official, missing in our data",
+,,,,Läger,42,blue,,,high,"official, missing in our data",
+,,,,Schweibe,20,red,,,high,"official, missing in our data",
+,,,,Salzgäb,16,skiroute,,,high,"official, missing in our data",
+,,,,Biel-Aletsch 2,21,red,,,high,"official, missing in our data",
+,,,,Blauseehang,15,red,,,high,"official, missing in our data",
+,,,,Nagulschbalmu,10,red,,,high,"official, missing in our data",
+,,,,Trainerlifte Alpenrose,24,blue,,,high,"official, missing in our data",
+,,,,Giltsteina,18,blue,,,high,"official, missing in our data",

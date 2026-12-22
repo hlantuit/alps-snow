@@ -1,0 +1,39 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Übungshang Königswiese,blue,805,,Übungshang Königwiese,2,blue,850,ref,high,match,29188400 29188401
+Tschaneckpiste,black,1173,,Tschaneckpiste,3,black,1850,name,high,match,29188404 29188405
+Abfahrt Tschaneck-Königswiese,red,2045,,Abfahrt Tschaneck über Königswiese,8,red,4150,ref,high,match,29188406 57739060 209633829
+Sonnleiten Nord,red,1395,,Sonnleiten Nord,12,red,3050,name,high,match,29188407 198265927
+S1 - Talabfahrt Stranach,red,4205,,Piste,S1,red,,ref,high,match,31800159
+Hochfeldabfahrt,red,950,,Hochfeldabfahrt,27,red,1400,name,high,match,35082989
+Familienabfahrt,blue,2565,,Familienabfahrt,20,blue,4700,name,high,match,35082993 177818532 177818537 206679931 206679935
+Bärenwiesenpiste,red,1165,,Bärenwiesenpiste,3a,red,1450,name,high,match,57739052 198967612
+Sonnalmpiste Nord,red,734,,Sonnalmpiste Nord,4,red,1450,name,high,match,57739061
+Wildparkabfahrt,black,675,,Wildparkabfahrt,23,black,1350,name,high,match,143835094
+Schwaigabfahrt,red,2033,,Schwaigabfahrt,22,red,2700,name,high,match,143835095
+Branntweinerabfahrt,blue,1920,,Branntweinerabfahrt,24,blue,2050,name,high,match,143835096 199390420 199390423
+Sandrieserabfahrt,red,1042,,Sandrieserabfahrt,26,red,3550,name,high,match,143835097
+Verbindungsbrücke Katschberg,blue,594,,Verbindungsbrücke Katschberg,B,blue,400,name,high,match,155641150 155641158 209631388 209650084 209650085 367612330
+Übungshang Tellerlift,blue,283,,Übungshang Tellerlift,1,blue,450,name,high,match,198199536
+Sonnleiten Süd,red,1064,,Sonnleiten Süd,1950,red,1950,name,high,match,198219770
+Katschis Kinderwelt,blue,327,,Katschis Kinderwelt,2a,blue,500,name,high,match,198219772
+Gamskogelpiste Süd,red,1125,,Gamskogelpiste Süd,7,red,2050,name,high,match,198265926
+Freibergpiste Nord,red,1057,,Freibergpiste Nord,9,red,1800,name,high,match,198265929
+Nordabfahrt,black,1443,,Nordabfahrt,21,black,2300,name,high,match,199389891
+Almenabfahrt,red,1077,,Almenabfahrt,25,red,1750,name,high,match,199391252
+Sonnalmpiste Süd,red,810,,Sonnalmpiste Süd,5,red,1450,name,high,match,200154954
+Kalkmulde,red,384,,Kalkmulde,4a,red,750,name,high,match,200154955
+Snowbowle,red,2264,,Snowbowle,29,red,1000,name,high,match,201737210 201738812
+Abfahrt vom Aineck,red,2677,,Abfahrt vom Aineck,11,red,4800,name,high,match,201738801 209629492 209630043 209630044 1557983751
+Direttissima,black,1500,,Direttissima,11a,black,3200,name,high,match,201738803
+Karsteilhang,black,472,,Kar-Steilhang,28,black,1000,fuzzy,high,match,201738806
+10 - Petersbründl-Trainingspiste,red,669,,Freibergpiste Süd,10,red,1400,ref,high,match,205222004
+A1,red,4329,,A1 Piste,A1,red,,name,high,match,209249072
+Gamskogelpiste Nord,red,1249,,Gamskogelpiste Nord,6,red,2150,name,high,match,209633821
+Trainingspiste Katschberg,red,505,,Trainingspiste Katschberg,7a,red,1250,name,high,match,209633826
+Freibergpiste Süd,red,1034,,Freibergpiste Süd,10,red,1400,name,high,match,209648121
+20 Familienabfahrt,blue,1350,,Familienabfahrt,20,blue,4700,name,high,match,367995450
+T Trainingspiste Aineck,black,503,,Trainingspiste Aineck,T,black,1450,fuzzy,high,match,1453286552
+Karabfahrt,red,914,,Karabfahrt,28a,red,3100,name,high,match,1577282335
+,,,,Snowbowle,30,red,2100,base name,high,"official part, covered by one OSM run",
+,,,,Übungshang Aineck,19,blue,600,,high,"official, missing in our data",
+,,,,Branntweiner Übungshang,24a,blue,,,high,"official, missing in our data",

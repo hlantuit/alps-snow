@@ -1,0 +1,137 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Schoberbahn (Almanger),blue,1200,,Schober Abfahrt,6,blue,1000,ref,high,match,24271038
+FIS-Talabfahrt,red,1448,,FIS-Abfahrt,1,red,3500,name,high,match,32654782
+Prenner-Talabfahrt,red,2805,,Prenner-Talabfahrt,2A,red,3000,name,high,match,32654784 449607530 1355829640
+Skiweg Höfi-Express,blue,1328,,Skiweg Höfi-Express,3A,blue,1700,name,high,match,32654788
+FIS-Abfahrt,red,963,,FIS-Abfahrt,1,red,3500,name,high,match,32654790
+Skiweg Kaiblingalm,blue,1695,,Skiweg Kaiblingalm,6A,blue,2700,name,high,match,32654796 1591332778
+Panorama-Abfahrt,black,560,,Panorama-Abfahrt,7,black,550,name,high,match,32654797
+Höfi-Abfahrt,blue,3068,,Höfi-Abfahrt,3,blue,3200,name,high,match,32654800
+Höfi-Abfahrt,red,250,,Höfi-Abfahrt,3,red,500,name,high,match,32654801
+Zustieg Höfi Express II,blue,47,,,,,,,,not on official source,32654804
+Ennslingalm-Abfahrt,red,1443,,Ennslingalm-Abfahrt,2,red,3000,name,high,match,32654807
+Weltcup-Abfahrt,blue,2589,,Weltcup-Abfahrt,4,blue,4000,name,high,match,32654808 147993067
+Kaiblingalm-Abfahrt,blue,1094,,Kaiblingalm-Abfahrt,8,blue,1500,name,high,match,32654814 1126524409
+Weitmoosabfahrt,blue,1958,,Weitmoosabfahrt,8,blue,1850,name,high,match,32679038 32679104 50344586 386959078
+Weitmoosmittelabfahrt,blue,880,,Weitmoosmittelabfahrt,8a,blue,520,name,high,match,32679042 32679043 32679045 1006302004 1584467983
+Lärchkogelweg,blue,348,,,,,,,,not on official source,32679048
+Startstrecke WM-Abfahrt,red,432,,WM Startstrecke,1a,red,510,fuzzy,high,match,32679052
+WM Herrenstrecke oben,red,2717,,WM Herrenstrecke oben,1,red,2800,name,high,match,32679053 32679054 32679079 1006302007 1469740350 1586879898
+WM Herrenstrecke unten,black,1264,,WM Herrenstrecke unten,1,black,1300,name,high,match,32679057
+Burgstallalmabfahrt,red,972,,Burgstallalmabfahrt,9,red,1203,name,high,match,32679063 32679066 450504637 1005181220
+Verbindungsweg Märchenwiese,blue,570,,,,,,,,not on official source,32679069
+Verbindungsweg WM Herrenstrecke,blue,192,,,,,,,,not on official source,32679072
+Verbindungsweg Burgstallalm,blue,1243,,,,,,,,not on official source,32679080 1006302026 1583795213
+Lärchkogelabfahrt,red,1680,,Lärchkogelabfahrt,5,red,2033,name,high,match,32679088 663945279 1586879897
+Kraiterabfahrt,red,1525,,Kraiterabfahrt,4,red,1540,name,high,match,32679092
+Über die freien Wiesen,black,1830,,Jagerabfahrt,6,black,1192,ref,high,match,32679096 450680031 577593459 577593462
+Muldenliftabfahrt,red,1167,,Muldenlift-Abfahrt,3,red,1200,ref,high,match,48000172 198963076
+Gasselhöhe-Abfahrt 3a - Black Power,black,745,,Gasselhöhe Steilhang,3a,black,1000,ref,high,match,48003081
+Hahnl Piste - Black Rose,black,397,,,,,,,,not on official source,48003103
+Gleiming Talabfahrt,blue,48,,Gleiming-Talabfahrt,1a,red,2800,name,high,colour differs,48041405
+Rauner - Black Horse,black,195,,,,,,,,not on official source,48041426
+Schnepfn-Abfahrt,red,702,,,,,,,,not on official source,48041431
+Finale Grande - Talabfahrt,red,1062,,Finale Grande - Talabfahrt,4,red,925,name,high,match,48041441
+FIS Abfahrt,red,2400,,FIS-Abfahrt,1,red,3500,name,high,match,82261474 91414568
+Skiweg Almboden,blue,510,,,,,,,,not on official source,91236007
+Verbindungspisten,blue,335,,Übungsgelände - Bereich Haseck Abfahrt,8,blue,600,ref,high,match,91254457 91254459
+Ostabfahrt,red,2565,,Ostabfahrt,33,red,2345,name,high,match,91414482
+Verbindungsabfahrt,blue,1350,,Verbindungsabfahrt,34,blue,1290,name,high,match,91414498 147250728 1330124353
+Primpsabfahrt,blue,1505,,Primpsabfahrt,36,blue,1400,name,high,match,91414545
+Rohrmooser Plateau,blue,2260,,Rohrmooser-Plateau,37,blue,3500,name,high,match,91486803 91486808 91486809 323759070 1442980230 1442980231
+Golden Line,red,182,,Golden Line,38,blue,1630,name,high,colour differs,91486806
+Finale Grande - Black Queen,black,135,,Finale Grande Steilhang,4,black,400,ref,high,match,91605282
+Rohrmooser Weide,blue,927,,Rohrmooser Weide,42,blue,850,name,high,match,92335801
+Preunegg Abfahrt,red,885,,Preunegg Abfahrt,25,red,1000,name,high,match,94172472
+WM Damenstrecke unten,red,1539,,WM Damenstrecke unten,2,red,1633,name,high,match,134583833 680880337
+Lärchkogel Südabfahrt,blue,428,,Lärchkogel Südabfahrt,8b,blue,302,name,high,match,142430639 1583795208
+Abfahrt Pichl,red,3475,,Pichl Talabfahrt,2a,red,2500,name,high,match,144844041 569745429 569745430 577860771 577860772 1111089140 1111089141
+Die Schönste,black,625,,Die Schönste,6,black,1100,name,high,match,147948709 1591321116
+Kaiblingalm-Abfahrt,blue,50,,Kaiblingalm-Abfahrt,8,blue,1500,name,high,match,147948712
+Skiweg Seilbahn,blue,1124,,Skiweg Seilbahn,3B,blue,1200,name,high,match,147993039
+Weltcup-Abfahrt,red,249,,Weltcup-Abfahrt,4,red,1000,name,high,match,147993043
+Rittiserhang,red,600,,Rittiserhang,7a,red,275,name,high,match,152131431 1583795209
+Skiweg Fritz-Blitz,blue,738,,,,,,,,not on official source,152131432
+Verbindungsweg,blue,97,,,,,,,,not on official source,169248919
+Märchenpiste,blue,412,,Haseckpiste,7,blue,300,ref,high,match,196755662
+Almanger,blue,485,,Schober Abfahrt,6,blue,1000,ref,high,match,196755672
+Kinderland-Piste - Übungswiese,blue,62,,,,,,,,not on official source,196987620
+Gleiming - Talabfahrt,red,2569,,Gleiming-Talabfahrt,1a,red,2800,name,high,match,197541351
+Haseckpiste,blue,265,,Haseckpiste,7,blue,300,name,high,match,197541352
+Holzerabfahrt,red,2500,,Holzer Abfahrt,5,red,2700,ref,high,match,197541355 206998797 206998798
+Reiteralm Talabfahrt (Pichl),red,1185,,Pichl Talabfahrt,2a,red,2500,ref,high,match,197541389
+Reiteralm-Abfahrt,red,1873,,Reiteralm-Abfahrt,2,red,2000,name,high,match,197541390
+Skiweg Finale Grande,blue,870,,Skiweg Finale Grande,4,red,1200,name,high,colour differs,197541394
+Skiweg Holzerabfahrt zu Seppn Jet Tal,blue,980,,S Skiweg Holzerabfahrt zu Seppn Jet,,blue,700,fuzzy,high,match,197541395
+Skiweg Rauner,blue,549,,Rauner Skiweg,24a,blue,520,fuzzy,high,match,197541396
+"Gasselhöhe-Piste, Weltcupstrecke",red,1965,,"Gasselhöhe Abfahrt, Weltcupstrecke",1,red,2500,name,high,match,197541414
+Die Schönste,blue,55,,Die Schönste,6,blue,4200,name,high,match,198963056 389288018
+Mitterhausabfahrt,red,1445,,Mitterhausabfahrt,10,red,2720,name,high,match,198963074 450504638 450504639 674133293
+9a Osthang,black,650,,Osthang,9A,black,700,name,high,match,198970296
+Verbindungsweg,blue,453,,,,,,,,not on official source,198970307 577593452 1005087135
+Wieslechnerwiese,blue,1775,,Wieslechnerwiese,3a,blue,910,name,high,match,198970311 198970313 198970324
+Skiweg Prenner-Talabfahrt,red,895,,Skiweg Prenner-Talabfahrt,3C,red,1200,name,high,match,198970322 1023628373 1043464590
+Verbindungsweg WM Herrenstrecke,blue,773,,,,,,,,not on official source,198970323
+Skiweg Markt Haus,blue,1473,,Skiweg Markt Haus,1B,blue,1000,name,high,match,198970325 198970326 1350751251
+WM Damenstrecke mitte,red,1903,,WM Damenstrecke mitte,2,red,1633,name,high,match,198970327 450680027 450680028 1586879899
+Skiweg zur Jagerabfahrt,black,895,,Skiweg zur Jagerabfahrt,6a,black,707,name,high,match,198970328 198970329 1583795215
+Golden Line,blue,1698,,Golden Line,38,blue,1630,name,high,match,204981038 386960939
+Gasselhöhe,red,123,,"Gasselhöhe Abfahrt, Weltcupstrecke",1,red,2500,ref,high,match,266850748
+Verbindungsweg,blue,159,,,,,,,,not on official source,287235191 396278119 1009649557
+Sepp-Walcher-Abfahrt,red,140,,Sepp Walcher-Abfahrt,32,red,1170,name,high,match,385256121
+Sepp Walcher Abfahrt,red,1109,,Sepp Walcher-Abfahrt,32,red,1170,name,high,match,385256122
+Obertalabfahrt,red,1497,,Obertalabfahrt,41,red,1600,name,high,match,385256123
+WM Herrenstrecke,red,165,,WM Herrenstrecke oben,1,red,2800,ref,high,match,386942983
+Märchenwiesenabfahrt,red,810,,Märchenwieseabfahrt,7,red,1090,ref,high,match,386942984 450504640 1583795210 1583795211
+Ausstieg Höfi-Express I,blue,38,,,,,,,,not on official source,389288011
+Skiroute 3,black,1500,skiroute,,,,,,,not on official source (skiroute in OSM),449605634
+FIS-Talabfahrt,black,339,,FIS-Talabfahrt,1A,black,2700,name,high,match,449605637 1474119121
+Mittelabfahrt,red,1290,,Mittelabfahrt,35,red,1784,name,high,match,450680024 450680025
+Streicherabfahrt,red,1955,,Streicherabfahrt,3,red,1900,name,high,match,450680026 996236730
+Zustieg Planai 6er,blue,45,,,,,,,,not on official source,450680030
+"Gasselhöhe, Weltcupstrecke",red,65,,"Gasselhöhe Abfahrt, Weltcupstrecke",1,red,2500,name,high,match,450683811
+Reiteralm Talabfahrt (Mitte),red,1060,,Pichl Talabfahrt,2a,red,2500,ref,high,match,455044788 456994205
+Skiweg Bänklinger zu Preunegg Jet Tal,blue,887,,Skiweg Bänklinger zu Preunegg Jet Talstation,25a,blue,860,fuzzy,high,match,456994214
+Skiweg Reiteralmabfahrt zu Weltcuppiste Gasselhöhe,blue,548,,S Skiweg Reiteralmabfahrt zur Weltcupstrecke Gasselhöhe,,blue,470,fuzzy,high,match,456994229
+Skiweg zum Preunegg Jet ab Reiteralm Talabfahrt,blue,675,,,,,,,,not on official source,456994230
+Verbindungsweg,blue,327,,,,,,,,not on official source,458815917
+SG Start,red,44,,,,,,,,not on official source,524749464
+Boardstars Übungsgelände,blue,50,,,,,,,,not on official source,577593463
+Sonneckabfahrt,red,2063,,Sonneckabfahrt,11,red,2150,name,high,match,577598210
+Abfahrt bis Schladming,red,680,,Abfahrt bis Schladming,37,red,730,name,high,match,847406905
+WM Damenstrecke oben,red,1110,,WM Damenstrecke oben,2,red,1633,name,high,match,996236731
+Spreizenbergweg,blue,222,,,,,,,,not on official source,1005087142 1005087214 1103546556
+Verbindungsweg,blue,40,,,,,,,,not on official source,1005087163
+Rookie Downhill,blue,100,,,,,,,,not on official source,1005087164
+Anbindung WM Damenstrecke,red,33,,WM Damenstrecke oben,2,red,1633,ref,high,match,1005087215
+Rittiserhang,blue,67,,Rittiserhang,7a,red,275,name,high,colour differs,1006302005
+Verbindungsweg Märchenwiese,blue,77,,,,,,,,not on official source,1006302008
+6 - Die Schönste,blue,2678,,Die Schönste,6,blue,4200,name,high,match,1126490391 1126524403
+Rohrmooser Plateau,blue,438,,Rohrmooser-Plateau,37,blue,3500,name,high,match,1330124352
+Skiroute 9,black,693,skiroute,,,,,,,not on official source (skiroute in OSM),1483885716
+Skiroute 43,black,1315,skiroute,,,,,,,not on official source (skiroute in OSM),1483892240
+Skiroute,black,1205,skiroute,,,,,,,not on official source (skiroute in OSM),1483892241
+Verbindungsweg Fastenberg,blue,958,,,,,,,,not on official source,1583795214
+Hopsi Winterkinderland,blue,25,,,,,,,,not on official source,1584467982
+Weitmoomittelsabfahrt,blue,50,,Weitmoosmittelabfahrt,8a,blue,520,ref,high,match,1584467984
+,,,,FIS-Abfahrt,31,red,2500,base name,high,"official part, covered by one OSM run",
+,,,,Abfahrt Pichl,40,red,3450,base name,high,"official part, covered by one OSM run",
+,,,,Rohrmooser-Plateau,37a,blue,2000,base name,high,"official part, covered by one OSM run",
+,,,,Skischaukel Hauser Kaibling - Planai,,skiroute,,,high,"official, missing in our data",
+,,,,Wollis Piste,2C,blue,320,,high,"official, missing in our data",
+,,,,Blöckis Piste,2D,blue,280,,high,"official, missing in our data",
+,,,,Skiweg Ennsling,2B,red,450,,high,"official, missing in our data",
+,,,,Burgstallalm Ostabfahrt,9a,red,510,,high,"official, missing in our data",
+,,,,Skiroute Burgstallalm,12,skiroute,1550,,high,"official, missing in our data",
+,,,,Skiroute Mitterhaus,13,skiroute,740,,high,"official, missing in our data",
+,,,,Hahn'l Steilhang,2,skiroute,700,,high,"official, missing in our data",
+,,,,Finale Grande über Schnepfen,4,red,700,,high,"official, missing in our data",
+,,,,Übungsgelände,8,blue,300,,high,"official, missing in our data",
+,,,,Kinderland,9,blue,120,,high,"official, missing in our data",
+,,,,S Skiweg zum Preunegg Jet ab Pichl Talabfahrt,,blue,650,,high,"official, missing in our data",
+,,,,Almweg,12,red,480,,high,"official, missing in our data",
+,,,,Skiroute Untertal,43,skiroute,1100,,high,"official, missing in our data",
+,,,,Verbindung Hauser Kaibling -> Planai,,,,,low,"official, missing in our data",
+,,,,Skiweg Prenner-FIS,3D,red,,,high,"official, missing in our data",
+,,,,Pichl Talabfahrt - Mitte,2a,red,640,,high,"official, missing in our data",
+,,,,Wollis Waldweg,6B,blue,,,high,"official, missing in our data",

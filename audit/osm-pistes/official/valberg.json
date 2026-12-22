@@ -1,0 +1,30 @@
+{
+ "domain": "valberg",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.valberg.com/les-activites/sports-dhiver/ski-alpin-snowboard/plan-des-pistes/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.valberg.com/app/uploads/2024/03/valberg-plan-des-istes-hiver26-27.pdf",
+   "kind": "pdf_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valberg&lang=fr&isSoir=false",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [],
+ "notes": "No km total or run counts found on valberg.com pages or in the 2026-27 map PDF text. The Lumiplan bulletin (22 Dec 2026) lists 56 downhill runs (12 green / 10 blue / 28 red / 6 black, incl. Beuil-Les Launes) but its summary counts only 18 (4/3/10/1), apparently runs scheduled for the period."
+}

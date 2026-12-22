@@ -1,0 +1,797 @@
+{
+ "domain": "zermatt",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.matterhornparadise.ch/en/experience/skiing",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 360,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Matterhorn Ski Paradise incl. Breuil-Cervinia and Valtournenche (IT); no Swiss-side figure published",
+  "source": "https://www.matterhornparadise.ch/en/experience/skiing",
+  "note": "'360 km pistes' at a glance"
+ },
+ "official_counts": null,
+ "notes": "Run list read from the infosnow (APG) interactive piste map embedded on matterhornparadise.ch: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route, legend of the map). Italian-side (Cervinia/Valtournenche) objects dropped by object-id block; Theodul/Testa Grigia runs 80-88 kept as they are in the Zermatt numbering (83 Plateau Rosa, 84 Ventina Glacier sit on the border: check). Snowparks left out. Some numbers have several segments (6 Easy run blue+red, 11 Rotweng oben/unten, 80/80.1, 85.1/85.2/85A, 15/15b/15c). No per-run lengths published.",
+ "runs": [
+  {
+   "ref": "36",
+   "name": "Gornergrat",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "45",
+   "name": "Iglupiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "28",
+   "name": "White Hare",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29",
+   "name": "Kelle",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "26",
+   "name": "Grünsee",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "35",
+   "name": "Gifthittli",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "39",
+   "name": "Riffelalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "41",
+   "name": "Landtunnel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42",
+   "name": "Schweigmatten",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "44",
+   "name": "Hohtälli",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "88",
+   "name": "Testa II",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "73",
+   "name": "Gandegg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "57",
+   "name": "Aroleid",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "51",
+   "name": "Weisse Perle",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52",
+   "name": "Stafelalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50",
+   "name": "Blatten",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "64",
+   "name": "Garten",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "63",
+   "name": "Sandiger Boden",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "53",
+   "name": "Oberer Tiefbach",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "72",
+   "name": "Furggsattel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "71",
+   "name": "Theodulgletscher",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "70",
+   "name": "Schusspiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "85.1",
+   "name": "Matterhorn Glacier Paradise",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "80",
+   "name": "Testa Grigia",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "61",
+   "name": "Skiweg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "66",
+   "name": "Theodulsee",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "65",
+   "name": "Rennstrecke/Skimovie",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "54",
+   "name": "Hörnli",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "7",
+   "name": "Standard",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6",
+   "name": "Easy run",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Eisfluh",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Kumme",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4",
+   "name": "Brunnjeschbord",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "9",
+   "name": "Tuftern",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "19",
+   "name": "Fluhalp",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Rotweng oben",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Rotweng unten",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6",
+   "name": "Easy run",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "85.2",
+   "name": "Matterhorn Glacier Paradise",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "80.1",
+   "name": "Testa Grigia",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6a",
+   "name": "Adlerpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "81",
+   "name": "Fiererpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "37",
+   "name": "Riffelhorn",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38",
+   "name": "Rotenboden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27",
+   "name": "Balmbrunnen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40",
+   "name": "Riffelboden",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Berter",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29",
+   "name": "Kelle Schwarz",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "33",
+   "name": "Triftji",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "32",
+   "name": "Grieschumme",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "31",
+   "name": "Platte",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30",
+   "name": "Mittelritz",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43",
+   "name": "Moos",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "87",
+   "name": "Verbindungspiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "56",
+   "name": "Kuhbodmen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "55",
+   "name": "Hirli",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "69",
+   "name": "Matterhorn",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "83",
+   "name": "Plateau Rosa",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "84",
+   "name": "Ventina Glacier",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "62",
+   "name": "Furgg - Furi",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "58",
+   "name": "Hermetje",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "59",
+   "name": "Tiefbach",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "60",
+   "name": "Momatt",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "49",
+   "name": "Bielti",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "67",
+   "name": "Garten Buckelpiste",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "68",
+   "name": "Tumigu",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1",
+   "name": "Untere National",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Tufternkumme",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12",
+   "name": "Schneehuhn",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "Ried",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "3",
+   "name": "Howette",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2a",
+   "name": "Riedweg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "8",
+   "name": "Obere National",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Downhill",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Paradise",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Chamois",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "18",
+   "name": "Arbzug",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Marmotte",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "51",
+   "name": "Weisse Perle Zufahrt Hirli",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15b",
+   "name": "Tufternkumme",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "85A",
+   "name": "Matterhorn Glacier Paradise",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "19a",
+   "name": "Moräne Umfahrung",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15c",
+   "name": "Tufternkumme Umfahrung",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "39a",
+   "name": "Lingeriehang",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=174&tab=map-wi&lang=en"
+  }
+ ]
+}

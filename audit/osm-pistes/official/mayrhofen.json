@@ -1,0 +1,682 @@
+{
+ "domain": "mayrhofen",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.zillertal.at/lifte",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.mayrhofen.at/de/mountopolis/winter",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 142,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Mayrhofner Bergbahnen: Ahorn, Penken, Horberg, Finkenberg, Rastkogel, Eggalm",
+  "source": "https://www.mayrhofen.at/de/mountopolis/winter",
+  "note": "\"142 km Pisten, 61 Lifte\"; no split by colour."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 24,
+  "red": 28,
+  "black": 9,
+  "skiroute": 3,
+  "source": "https://www.zillertal.at/lifte (counted)"
+ },
+ "runs": [
+  {
+   "ref": "10",
+   "name": "Gerent",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "10 Gerent"
+  },
+  {
+   "ref": "29",
+   "name": "Horberg Baby Tour",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "29 Horberg Baby Tour"
+  },
+  {
+   "ref": "16",
+   "name": "BlackAttack",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "16 BlackAttack"
+  },
+  {
+   "ref": "14",
+   "name": "Tappenalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "14 Tappenalm"
+  },
+  {
+   "ref": "33",
+   "name": "Knorren",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "33 Knorren"
+  },
+  {
+   "ref": "27",
+   "name": "Penken Mittlere",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "27 Penken Mittlere"
+  },
+  {
+   "ref": "5",
+   "name": "Ahorn TalAbfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "5 Ahorn TalAbfahrt"
+  },
+  {
+   "ref": "34",
+   "name": "Harakiri",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "34 Harakiri"
+  },
+  {
+   "ref": null,
+   "name": "Ahorn Übungsgelände",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Ahorn Übungsgelände"
+  },
+  {
+   "ref": "13",
+   "name": "Tappental",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "13 Tappental"
+  },
+  {
+   "ref": "1",
+   "name": "Ahorn Süd",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "1 Ahorn Süd"
+  },
+  {
+   "ref": null,
+   "name": "Ahorn Skiweg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Ahorn Skiweg"
+  },
+  {
+   "ref": "25",
+   "name": "Penken Gschößalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "25 Penken Gschößalm"
+  },
+  {
+   "ref": "30",
+   "name": "Skiroute Schwendau",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "30 Skiroute Schwendau"
+  },
+  {
+   "ref": "4",
+   "name": "Ahorn Ebenwald",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "4 Ahorn Ebenwald"
+  },
+  {
+   "ref": "33",
+   "name": "Knorren",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "33 Knorren"
+  },
+  {
+   "ref": "2",
+   "name": "Ahorn Nord",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "2 Ahorn Nord"
+  },
+  {
+   "ref": "31",
+   "name": "Lärchwald",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "31 Lärchwald"
+  },
+  {
+   "ref": "15",
+   "name": "Unterbergalm",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "15 Unterbergalm"
+  },
+  {
+   "ref": "12",
+   "name": "DevilsRun",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "12 DevilsRun"
+  },
+  {
+   "ref": "11",
+   "name": "Gerent",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "11 Gerent"
+  },
+  {
+   "ref": "26",
+   "name": "Penken Standard",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "26 Penken Standard"
+  },
+  {
+   "ref": "32",
+   "name": "Knorren",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "32 Knorren"
+  },
+  {
+   "ref": "3",
+   "name": "Ahorn Filzen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "3 Ahorn Filzen"
+  },
+  {
+   "ref": "28",
+   "name": "Familienabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "28 Familienabfahrt"
+  },
+  {
+   "ref": null,
+   "name": "Rennstrecke Sun-Jet",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Rennstrecke Sun-Jet"
+  },
+  {
+   "ref": "4a",
+   "name": "AlbertAdler Tour",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "4a AlbertAdler Tour"
+  },
+  {
+   "ref": "25",
+   "name": "Albert's Penken Tour",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Penken – Ahorn (Mayrhofen, Horberg)",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "25 Albert's Penken Tour"
+  },
+  {
+   "ref": "50",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "50"
+  },
+  {
+   "ref": "48",
+   "name": "Penkenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "48 Penkenabfahrt"
+  },
+  {
+   "ref": "49",
+   "name": "Lanersteinabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "49 Lanersteinabfahrt"
+  },
+  {
+   "ref": "53",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "53"
+  },
+  {
+   "ref": "51",
+   "name": "Babytour",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "51 Babytour"
+  },
+  {
+   "ref": "55",
+   "name": "Nordhangabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "55 Nordhangabfahrt"
+  },
+  {
+   "ref": "47",
+   "name": "Katzenmoosabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "47 Katzenmoosabfahrt"
+  },
+  {
+   "ref": "45",
+   "name": "Neurautabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "45 Neurautabfahrt"
+  },
+  {
+   "ref": "52",
+   "name": "Hasenmuldenabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "52 Hasenmuldenabfahrt"
+  },
+  {
+   "ref": "46",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Finkenberg – Penkenjoch",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "46"
+  },
+  {
+   "ref": "63",
+   "name": "Zeigerspitze",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "63 Zeigerspitze"
+  },
+  {
+   "ref": "61",
+   "name": "Grauer Spitz",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "61 Grauer Spitz"
+  },
+  {
+   "ref": "75",
+   "name": "Verbindung Skigebiet Eggalm vom Rastkogel",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "75 Verbindung Skigebiet Eggalm vom Rastkogel"
+  },
+  {
+   "ref": "63",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "63"
+  },
+  {
+   "ref": "67a",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "67a"
+  },
+  {
+   "ref": "60",
+   "name": "Hoarberggrube",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "60 Hoarberggrube"
+  },
+  {
+   "ref": "69",
+   "name": "Weitental",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "69 Weitental"
+  },
+  {
+   "ref": "64",
+   "name": "Alter Hochleger",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "64 Alter Hochleger"
+  },
+  {
+   "ref": "68",
+   "name": "Wanglseite",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "68 Wanglseite"
+  },
+  {
+   "ref": "56",
+   "name": "Gspielkopfabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "56 Gspielkopfabfahrt"
+  },
+  {
+   "ref": "66",
+   "name": "Panoramaabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "66 Panoramaabfahrt"
+  },
+  {
+   "ref": "65",
+   "name": null,
+   "colour": "black",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "65"
+  },
+  {
+   "ref": "62",
+   "name": "Niederleger",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "62 Niederleger"
+  },
+  {
+   "ref": "67",
+   "name": "Weit offen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Rastkogel",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "67 Weit offen"
+  },
+  {
+   "ref": "77",
+   "name": "Waldabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "77 Waldabfahrt"
+  },
+  {
+   "ref": "78",
+   "name": "Lattenalmabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "78 Lattenalmabfahrt"
+  },
+  {
+   "ref": "78",
+   "name": "Talabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "78 Talabfahrt"
+  },
+  {
+   "ref": null,
+   "name": "Verbindung Finkenberg/Mayrhofen",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "Verbindung Finkenberg/Mayrhofen"
+  },
+  {
+   "ref": "77a",
+   "name": "Nordabfahrt Pfanne",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "77a Nordabfahrt Pfanne"
+  },
+  {
+   "ref": "76",
+   "name": "Beilabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "76 Beilabfahrt"
+  },
+  {
+   "ref": "77",
+   "name": "Nordabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "77 Nordabfahrt"
+  },
+  {
+   "ref": "77",
+   "name": "Talabfahrt Vorderlanersbach/Rastkogel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "77 Talabfahrt Vorderlanersbach/Rastkogel"
+  },
+  {
+   "ref": "77b",
+   "name": "Talabfahrt Lanersbach/Eggalmbahnen",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "77b Talabfahrt Lanersbach/Eggalmbahnen"
+  },
+  {
+   "ref": "78",
+   "name": "Lattenalmabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "78 Lattenalmabfahrt"
+  },
+  {
+   "ref": "75",
+   "name": "Abfahrt Rastkogel - Eggalm Nord",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "75 Abfahrt Rastkogel - Eggalm Nord"
+  },
+  {
+   "ref": "77",
+   "name": "Talabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Eggalm",
+   "conf": "high",
+   "source": "https://www.zillertal.at/lifte",
+   "official_title": "77 Talabfahrt"
+  }
+ ],
+ "notes": "Run list from Zillertal Tourismus live status (zillertal.at/lifte; Nuxt page data, mountain areas identified by their lifts; last update 21-22.12.2026). Difficulty easy/intermediate/difficult/skiRoute -> blue/red/black/skiroute. No lengths. Entries are status segments: the same ref may appear several times (variants or sections, sometimes with different colours); unnamed segments keep only the ref. Four mountain areas merged: Penken–Ahorn–Horberg (1-34), Finkenberg (45-55), Rastkogel (56-69), Eggalm (75-78); sector gives which. \"75 Verbindung Skigebiet Eggalm vom Rastkogel\" (skiRoute) belongs to both Rastkogel and Eggalm. Connections listed separately as \"Verbindung ...\" without difficulty were left out; \"Verbindung Finkenberg/Mayrhofen\" (intermediate, Eggalm) kept."
+}

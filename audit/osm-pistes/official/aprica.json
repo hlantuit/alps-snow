@@ -1,0 +1,286 @@
+{
+ "domain": "aprica",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.apricaonline.com/it/situazione-neve-e-piste",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.apricaonline.com/files/01-Aprica_WEB.jpg",
+   "kind": "raster_map",
+   "season": "unknown",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "A",
+   "name": "Piana dei Galli",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "A1",
+   "name": "Collegamento \"Granvia del Gallo\" Magnolta-Palabione",
+   "colour": "blue",
+   "length_m": 2600,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "B",
+   "name": "Puncera",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "J",
+   "name": "Roccolo",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "E1",
+   "name": "Collegamento \"Granvia del Gallo\" Palabione-Magnolta",
+   "colour": "blue",
+   "length_m": 2300,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "G",
+   "name": "Benedetti Superiore",
+   "colour": "black",
+   "length_m": 1500,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "H",
+   "name": "Lago Palabione",
+   "colour": "red",
+   "length_m": 2200,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "I",
+   "name": "Salina",
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "M",
+   "name": "\"B\" del Palabione - parte bassa",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "D",
+   "name": "Collegamento \"B\"-Magnolta",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "N",
+   "name": "\"C\" del Palabione - parte alta",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "N1",
+   "name": "Variante dell'Orso",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "R",
+   "name": "Collegamento alto Palabione - Baradello - Palabione",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "T",
+   "name": "\"A\" collegamento Palabione-Baradello",
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "S",
+   "name": "Superpanoramica",
+   "colour": "blue",
+   "length_m": 6500,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "V",
+   "name": "Valscesa Est",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "P",
+   "name": "Campetti",
+   "colour": "blue",
+   "length_m": 6000,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "X",
+   "name": "Collegamento Campetti-Baradello",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "Z",
+   "name": "Collegamento Baradello - Campetti",
+   "colour": "blue",
+   "length_m": 400,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "C",
+   "name": "Magnolta Inferiore (Pistone)",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "D1",
+   "name": "Collegamento Magnolta-\"B\"",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "EF",
+   "name": "Dosso Pasò (Valletta)",
+   "colour": "red",
+   "length_m": 1800,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "G1",
+   "name": "Benedetti Inferiore",
+   "colour": "black",
+   "length_m": 600,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "L",
+   "name": "Medici",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "O",
+   "name": "\"K\"",
+   "colour": "red",
+   "length_m": 1400,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "U",
+   "name": "Direttissima superiore",
+   "colour": "black",
+   "length_m": 1000,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "U1",
+   "name": "Direttissima inferiore",
+   "colour": "black",
+   "length_m": 1400,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "W",
+   "name": "Valscesa Ovest",
+   "colour": "black",
+   "length_m": 1200,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  },
+  {
+   "ref": "Q",
+   "name": "Collegamento Campetti-Palabione",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Aprica – Baradello – Palabione",
+   "conf": "high",
+   "source": "https://www.apricaonline.com/it/situazione-neve-e-piste"
+  }
+ ],
+ "notes": "Run table \"Piste di discesa\" on the live snow page of apricaonline.com (Pro Loco Aprica, the tourist office; the lift company has no separate list found). Colour from the class point-Blu/Rossa/Nera, length from the Km column (km -> m). Many entries are \"Collegamento\" links (A1, E1, D, D1, R, T, X, Z, Q). The page shows only open-km totals per colour (blue 21.2, black 1.5, red 10.2 km open on 22 Dec), not a published total, so official_km = null."
+}

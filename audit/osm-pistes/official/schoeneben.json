@@ -1,0 +1,185 @@
+{
+ "domain": "schoeneben",
+ "checked": "partial",
+ "why_not_full": "resort site schoeneben.it shows only a cookie wall (not accepted); runs from ODH LTS only, no numbers, no lengths",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=lts&odhtagfilter=piste&pagesize=3000",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.schoeneben.it/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": null,
+   "name": "Erlebnisabfahrt",
+   "name_it": "discesa \"Erlebnis\"",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi68bdbb8c9da217fead685bc468deb994"
+  },
+  {
+   "ref": null,
+   "name": "Funline Schöneben",
+   "name_it": "Funline Belpiano ",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi172329f4834073c07200b734bf3e6f98"
+  },
+  {
+   "ref": null,
+   "name": "Haideralm Talabfahrt",
+   "name_it": "Malga San Valentino discesa a valle",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi4de0d4f0c61ce214d948d881cfd907b8"
+  },
+  {
+   "ref": null,
+   "name": "Haideralm Valatschabfahrt",
+   "name_it": "Malga San Valentino Discesa Valatsch",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi4d90b781cad4a3450b71a1e7ac8f9303"
+  },
+  {
+   "ref": null,
+   "name": "Höllentalabfahrt",
+   "name_it": "Discesa \"Höllental\"",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi1f91d8b9e9725720973582fd0f341c7e"
+  },
+  {
+   "ref": null,
+   "name": "Pofel Reschen",
+   "name_it": "Pofel Resia",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoifbbbdd4efaba71f255441d3730b76d03"
+  },
+  {
+   "ref": null,
+   "name": "Schönebenabfahrt",
+   "name_it": "discesa Belpiano",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoic11d1107c3a3702516d7f87d6fd43907"
+  },
+  {
+   "ref": null,
+   "name": "Schöneben Fraitenabfahrt",
+   "name_it": "Belpiano discesa Fraiten",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoif8b5cfca67d2e6e13cc6715c7fa85636"
+  },
+  {
+   "ref": null,
+   "name": "Schöneben Jochabfahrt",
+   "name_it": "Belpiano discesa Jochbahn",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoib8a402c9ee80f1ba2464327e7b934ef1"
+  },
+  {
+   "ref": null,
+   "name": "Schöneben Panoramaabfahrt",
+   "name_it": "Belpiano discesa Panorama",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi830429b771175107dc2618723f1b7828"
+  },
+  {
+   "ref": null,
+   "name": "Schöneben Rojenabfahrt",
+   "name_it": "Belpiano discesa Rojen",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi3d1f49bb9e408ecfd09faf153fe1ef87"
+  },
+  {
+   "ref": null,
+   "name": "Schöneben-Rojen Hütteltal",
+   "name_it": "Belpiano discesa Huetteltal",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi50089f99bc0f46956816892cdcde80c3"
+  },
+  {
+   "ref": null,
+   "name": "Schöneben Zehnerabfahrt",
+   "name_it": "Belpiano discesa Zehner",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi97317e47fbd05424d7ef3030ea54d106"
+  },
+  {
+   "ref": null,
+   "name": "Schöneben Zwölferkopf I",
+   "name_it": "Belpiano discesa Zwoelferkopf I",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi19df705d3b4c6e517301f56a5fb49345"
+  },
+  {
+   "ref": null,
+   "name": "Schöneben Zwölferkopf II",
+   "name_it": "Belpiano discesa Zwoelferkopf II",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi35e49430687a7949707811b36b3ffc64"
+  },
+  {
+   "ref": null,
+   "name": "Talabfahrt Piz",
+   "name_it": "discesa valle a Piz",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/smgpoi6c3855b7ac455b736a5b2f5df36b3032"
+  }
+ ],
+ "notes": "Open Data Hub, LTS/IDM South Tyrol records (CC0) with start/arrival point in our bbox (Graun im Vinschgau); colour from SmgTags. Not checked against the resort map (site behind cookie consent). Funline kept. Pofel Reschen is a small village slope at Reschen."
+}

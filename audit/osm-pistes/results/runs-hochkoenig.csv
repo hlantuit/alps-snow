@@ -1,0 +1,94 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+ÜL Hintermoos,blue,362,,,,,,,,not on official source,30802288 30802294
+Schwarzeckalmabfahrt,red,2107,,Schwarzeckalmabfahrt,19,red,2800,name,high,match,30802292 144083334
+Ahornabfahrt,red,2805,,Ahornabfahrt,10a,red,3950,name,high,match,30802293 144083288 144083311 144083322 831215022 831215023 831216258 831216259
+Steile Viererabfahrt,black,1023,,Steile Viererabfahrt,15,black,2300,name,high,match,30804001 449328003
+Karliftabfahrt a,red,804,,Karliftabfahrt a,24,red,850,name,high,match,30804306 706161047 706161048
+Schönanger,blue,818,,Schönanger,22,blue,1350,name,high,match,30804307 30833196
+Familienabfahrt Aberg,blue,5793,,Familienabfahrt Aberg,10,blue,5850,name,high,match,30833083 30833288 449362412 455036722 549232335 634231825 706161050 706161051 706161053 726782236 833354423 833356242
+Schreinerlochabfahrt,black,770,,Schreinerlochabfahrt,16,black,2300,name,high,match,30833366
+Karlift Nr.23 Oberer Teil,red,838,,Karlift Nr. 23 Oberer Teil,23,red,850,name,high,match,30833421
+Sonnleitenabfahrt,blue,1130,,Sonnleitenabfahrt,33,blue,1150,name,high,match,30953922
+Sonnleitenabfahrt,red,830,,Sonnleitenabfahrt,32,red,950,name,high,match,30954147
+Faschingabfahrt,blue,405,,Faschingabfahrt,35,blue,800,name,high,match,31061146 31061148
+Familienabfahrt Zachhofalm,red,2069,,Familienabfahrt Zachhofalm (Dienten),13,red,2245,ref,high,match,32003140 144071225
+Zachhof Babylift,blue,275,,,,,,,,not on official source,32003256 449528447
+Kings Corner,blue,2465,,Kings Corner (Mühlbach),4,blue,2300,ref,high,match,32015826 32015851 100703769 144068771 144068772 144068773 144068785 706439920 706439923 706439924 774530695 774530708 774530709 774530710 774530713 774530714 774530715 774530719 774530742 984807915
+Schneebergabfahrt,red,497,,"Schneebergabfahrt (Mühlbach, Schneeberg)",2,red,1521,ref,high,match,32015974 100703765
+Familienabfahrt Hinterthal,red,2707,,Familienabfahrt Hinterthal,29,red,3150,name,high,match,32016313 100703766 199398082
+Familienabfahrt Hinterthal/Hintermoosabfahrt,red,315,,,,,,,,not on official source,32019053
+Grießfeld,blue,498,,,,,,,,not on official source,47897335
+Abahrt Arthurhaus,blue,349,,,,,,,,not on official source,47897453
+Skiweg Richtung Roßwieslift,blue,224,,,,,,,,not on official source,47898866
+Hochkeilpiste,red,1049,,,,,,,,not on official source,47899049 552087334 552087342 552087343 552087371
+Ostabfahrt,black,2598,,"Ostabfahrt (Mühlbach, Schneeberg)",1,black,2500,ref,high,match,69063404 100703762 100703768 144068779
+Schneebergabfahrt,blue,3113,,"Karbachalmabfahrt (Mühlbach, Schneeberg)",1,blue,1700,ref,high,match,72921928 72921930 100703763 133534781 133534798 144068762 144068765 144068776 144068778 144068780 144068781 1283858390
+Fellersbachabfahrt,red,1350,,"Fellersbachabfahrt (Mühlbach, Schneeberg)",3,red,2200,ref,high,match,72921935
+Schneebergabfahrt,red,395,,"Schneebergabfahrt (Mühlbach, Schneeberg)",2,red,1521,ref,high,match,72921949 133534794
+Hochmaisabfahrt,black,877,,Hochmaisabfahrt,31,black,2900,name,high,match,100703760
+Dacheggabfahrten,red,1820,,,,,,,,not on official source,100703761 144068770 144071220 144071223 449364676 452692729 455034161
+Hintermoosabfahrt,red,4015,,Hintermoosabfahrt,30,red,4250,name,high,match,100703771
+Abfahrt Wastlhöhe,blue,1343,,Abfahrt Wastlhöhe (Dienten),14,blue,1300,ref,high,match,124425941 124908343 449526201 501645897 706439917 706439918 1205416415 1205421070
+Roßwies Alternative,black,974,,,,,,,,not on official source,143583244 552087333
+Saukarabfahrt,red,1515,,"Fellersbachabfahrt (Mühlbach, Schneeberg)",3,red,2200,ref,high,match,143583246 143583251
+Kings Corner,blue,30,,Kings Corner (Mühlbach),4,blue,2300,ref,high,match,144068775
+Familienabfahrt,blue,3465,,"Easy Route (Schneeberg,Mühlbach)",1a,blue,3500,ref,high,match,144068783 553577797 774530716 1283281946 1283281947
+Skibrücke Gabühel - Bürglalm,blue,50,,,,,,,,not on official source,144071224
+Trassenabfahrt Zachhofalm,black,1069,,Trassenabfahrt Zachhofalm (Dienten),13a,black,2200,ref,high,match,144071229 452696660
+Skiweg Wastlhöhe,blue,4143,,Skiweg Bürglalm (Dienten),14a,blue,4900,ref,high,match,144071230 706439913 909409864 1205421071 1207724889 1283288642 1283288643 1283293337 1283293338 1283535844
+Abfahrt Wastlhöhe,blue,1758,,Abfahrt Wastlhöhe (Dienten),14,blue,1300,ref,high,match,144071233 1205416417 1205416418 1205421082 1206791635 1207428662
+Gabühel,red,2112,,Gabühelabfahrt,21,red,2200,ref,high,match,144077783 144077785 144077787 456994203 1205405494 1418304381 1418304382
+Karliftabfahrt b,red,1165,,Karliftabfahrt b,23,red,2100,name,high,match,144083276 144083284 144083286 449244219
+Schwarzeckabfahrt,red,35,,Schwarzeckalmabfahrt,19,red,2800,ref,high,match,144083336
+Skiweg Bürglalm,blue,490,,Skiweg Bürglalm (Dienten),14a,blue,4900,ref,high,match,194107975 449339324
+Bürglalmabfahrt,blue,155,,Abfahrt Wastlhöhe (Dienten),14,blue,1300,ref,high,match,198950324 663122734 663122737 1205431470 1205431477 1287086049
+Skiweg Zachhof Babylift,blue,493,,,,,,,,not on official source,199398073
+ÜL Liebenau,blue,453,,,,,,,,not on official source,199398077 199398079 199398084
+Simmerllift Familienabfahrt,blue,963,,Simmerllift Familienabfahrt,25,blue,900,name,high,match,313603198 401693267 449356368
+Nordabfahrt,blue,1497,,Nordabfahrt,26,black,250,name,high,colour differs,328749303 401107084 671104654 671104657 671104658
+Knappensteig,blue,740,,,,,,,,not on official source,397708000
+Steilhangabfahrt,red,1140,,Steilhangabfahrt,5,red,2200,name,high,match,400648424
+Simmerlift Familienabfahrt,blue,223,,Simmerllift Familienabfahrt,25,blue,900,ref,high,match,401693266
+Skiweg Richtung Griesfeldlift,blue,765,,,,,,,,not on official source,430635913 552087335
+Bürglalmabfahrt,red,1745,,"Bürglalmabfahrt (Wastlhöhe,Dienten)",14,red,1900,ref,high,match,441832138 501645898
+Schreinerabfahrt,red,717,,Schreinerabfahrt,18,red,800,name,high,match,445007680
+Natrunschleppliftabfahrt,red,583,,Natrunschleppliftabfahrt,6,red,600,name,high,match,445012879 449331273 449331274
+Steilhangabfahrt,red,660,,Steilhangabfahrt,5,red,2200,name,high,match,445013331
+Hinterreit II rechte Abfahrt,red,1037,,Hinterreit II Rechte Abfahrt,,red,1000,name,high,match,445015358 445015359
+Hinterreit I linke Abfahrt,blue,1398,,Hinterreit I Linke Abfahrt,,blue,1450,name,high,match,445015362
+Hinterreit II linke Abfahrt,red,413,,Hinterreit II Linke Abfahrt,,red,1000,name,high,match,445015363
+Skiweg Natrun,blue,467,,Skiweg Natrun,26a,blue,1800,name,high,match,449356370
+Übungswiese Mahdlift,blue,179,,,,,,,,not on official source,449366961
+Roßwiesabfahrt,red,582,,"Schneebergabfahrt (Mühlbach, Schneeberg)",2,red,1521,ref,high,match,453784368
+Hinterreit I rechte Abfahrt,blue,1168,,Hinterreit I Rechte Abfahrt,,blue,1200,name,high,match,456994204
+Skiweg ins Zentrum,blue,1777,,,,,,,,not on official source,642546121
+Sonnbergabfahrt,blue,1217,,Sonnbergabfahrt,9,blue,1500,name,high,match,671093342
+Sonnbergabfahrt,blue,40,,Sonnbergabfahrt,9,blue,1500,name,high,match,671093343
+Skibrücke Sonnberg - Aberg,blue,57,,Sonnbergabfahrt,9,blue,1500,ref,high,match,671093345
+Nordabfahrt,black,155,,Nordabfahrt,26,black,250,name,high,match,671104655
+Gabühel,unknown,30,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),698596832 1287086047
+Skiroute Knappensteig,red,7578,skiroute-by-name,,,,,,,not on official source (skiroute-by-name in OSM),737467013
+,,,,Übungslift Hintermoos,,blue,400,,high,"official, missing in our data",
+,,,,Skiroute Fasching-Hochmais,,skiroute,500,,high,"official, missing in our data",
+,,,,Nachtpiste beim Simmerllift,,blue,,,high,"official, missing in our data",
+,,,,Skiroute Perme,12,skiroute,1250,,high,"official, missing in our data",
+,,,,Skiroute Grießbachhütte,17,skiroute,4000,,high,"official, missing in our data",
+,,,,Skiroute Schreinerloch,20,skiroute,700,,high,"official, missing in our data",
+,,,,Skiroute Sonnleiten-Hochmais,,skiroute,850,,high,"official, missing in our data",
+,,,,Umfahrung Zachhofalm Steilhang (Dienten),,red,1060,,high,"official, missing in our data",
+,,,,Skiweg Wastlhöhe (Dienten),,blue,900,,high,"official, missing in our data",
+,,,,Buckelpiste Zachhofalm (Dienten),,,,,low,"official, missing in our data",
+,,,,Skiweg Bürglalm-Zachhofalm,14b,blue,1213,,high,"official, missing in our data",
+,,,,Skiweg Zachhof-Babylift-Dorf (Dienten),,blue,1500,,high,"official, missing in our data",
+,,,,Abfahrt Zachhof-Babylift (Dienten),,blue,600,,high,"official, missing in our data",
+,,,,"Liebenauabfahrten (Kollmannsegg,Dienten)",,blue,900,,high,"official, missing in our data",
+,,,,Skiweg Zachhof-Babylift-Zufahrt 2 (Dienten),,blue,400,,high,"official, missing in our data",
+,,,,Skiweg zum Ortszemtrum,,skiroute,,,high,"official, missing in our data",
+,,,,"Schneebergabfahrt (Mühlbach, Schneeberg)",1,blue,1500,,high,"official, missing in our data",
+,,,,"Dacheggabfahrten (Kollmannsegg,Dienten)",11,red,3500,,high,"official, missing in our data",
+,,,,"Übungswiese Arturhaus (Mitterberg-Hochkeil,Mühlbach)",,blue,200,,high,"official, missing in our data",
+,,,,"Hochkeilpiste (Mitterberg-Hochkeil,Mühlbach)",,red,1400,,high,"official, missing in our data",
+,,,,"Rosswiesabfahrt (Mitterberg-Hochkeil,Mühlbach)",,red,1500,,high,"official, missing in our data",
+,,,,"Saukarabfahrt (Mitterberg-Hochkeil,Mühlbach)",,red,2114,,high,"official, missing in our data",
+,,,,"Grießfeld (Mitterberg-Hochkeil,Mühlbach)",,blue,500,,high,"official, missing in our data",
+,,,,"Knappensteig (Mitterberg-Hochkeil,Mühlbach)",,skiroute,6500,,high,"official, missing in our data",

@@ -1,0 +1,267 @@
+{
+ "domain": "engelberg-titlis",
+ "checked": "partial",
+ "why_not_full": "Titlis side complete from the operator's live feed; Brunni (separate operator) not covered: its infosnow page has no map and brunni.ch was not reached in time. titlis.ch blocks scripted fetches (Vercel bot check) and its live page hung in the browser, so the feed URL was taken from the page's own network requests.",
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.titlis.ch/en/live",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": {
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7",
+  "note": "feed summary: 27 slopes (Titlis tenant, incl. tobogganing/other types)"
+ },
+ "runs": [
+  {
+   "ref": "1b",
+   "name": "Gletscher",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "1a",
+   "name": "Ice Flyer",
+   "colour": "red",
+   "length_m": 1500,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "1",
+   "name": "Marco Odermatt-Piste Rotegg",
+   "colour": "black",
+   "length_m": 1500,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "2a",
+   "name": "Stand - Rindertitlis",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "2b",
+   "name": "Rindertitlis - Trübsee",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "5",
+   "name": "Talabfahrt Standard Trübsee - Engelberg",
+   "colour": "skiroute",
+   "length_m": 4000,
+   "sector": "Titlis – Jochpass",
+   "conf": "low",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "6",
+   "name": "Kanonenrohr Trübsee - Engelberg",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Titlis – Jochpass",
+   "conf": "low",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "13",
+   "name": "Jochpass - Engstlenalp",
+   "colour": "blue",
+   "length_m": 5000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "8",
+   "name": "Jochpass - Trübsee",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "10",
+   "name": "Jochstock - Jochpass",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "12",
+   "name": "Jochpass - Engstlenalp",
+   "colour": "blue",
+   "length_m": 4000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "11",
+   "name": "Jochstock - Jochpass",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "24",
+   "name": "Untertrübsee",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Gerschnialp / Untertrübsee",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "20-23",
+   "name": "Gerschnialp",
+   "colour": "blue",
+   "length_m": 4000,
+   "sector": "Gerschnialp / Untertrübsee",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "3a",
+   "name": "Laubersgrat - Rindertitlis",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "3b",
+   "name": "Laubersgrat - Rindertitlis",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "4a",
+   "name": "Erika: Laubersgrat - Rindertitlis",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "4b",
+   "name": "Erika: Laubersgrat - Rindertitlis",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "9a",
+   "name": "Graustock Jochpass - Trübsee",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "9b",
+   "name": "Graustock Jochpass - Trübsee",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "7",
+   "name": "Jochpass - Trübsee",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "6",
+   "name": "Talabfahrt Kanonenrohr Trübsee - Engelberg",
+   "colour": "skiroute",
+   "length_m": 6500,
+   "sector": "Titlis – Jochpass",
+   "conf": "low",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "2c",
+   "name": "Laubersgrat - Stand",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "1c",
+   "name": "Galti",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "2",
+   "name": "Stand - Rindertitlis (Zubringer)",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  },
+  {
+   "ref": "2d",
+   "name": "Stand – Rindertitlis (Skiweg)",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Titlis – Jochpass",
+   "conf": "high",
+   "source": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7"
+  }
+ ],
+ "notes": "siscontrol sismedia slope types: 1 easy=blue, 2 medium=red, 3 difficult=black, 8 = valley descent / Talabfahrt (5 Standard, 6 Kanonenrohr) mapped to skiroute with conf low. '20-23 Gerschnialp' is one entry for four beginner runs. 6 appears twice (two objects, one with length 0). length_m from the feed (0 → null)."
+}

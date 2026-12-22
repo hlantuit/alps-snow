@@ -1,0 +1,34 @@
+{
+ "domain": "espace-lumiere",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "lumiplan-cache",
+ "sources": [
+  {
+   "url": "https://www.praloup.com/100-neige/domaine-skiable/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=val-d-allos&lang=fr&isSoir=false",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 180,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole Espace Lumière (Pra Loup + Val d'Allos La Foux)",
+  "source": "https://www.praloup.com/100-neige/domaine-skiable/",
+  "note": "Pra Loup alone: 100 km, 49 runs"
+ },
+ "official_counts": null,
+ "runs": [],
+ "notes": "praloup.com: Espace Lumière 180 km, 91 runs, 37 lifts; Pra Loup 100 km, 49 runs. No counts by colour. La Foux Lumiplan bulletin summary (22 Dec 2026): 28 runs (5 green / 16 blue / 7 red, black not shown)."
+}

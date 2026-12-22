@@ -1,0 +1,1376 @@
+{
+ "domain": "flims-laax",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.laax.com/en/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 216,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Laax, Flims, Falera)",
+  "source": "https://www.laax.com/en/",
+  "note": "'216 kilometers of slopes, 29 lifts'"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "2",
+   "name": "2 Grad abe",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4.1",
+   "name": "4.1 Spalegna",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4.2",
+   "name": "4.2 Spalegnalift Berg - Foppa",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4.3",
+   "name": "4.3 Foppa - Spalegna",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4.4",
+   "name": "4.4 Foppa - Spalegna",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4.5",
+   "name": "4.5 Foppa - Spalegna",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4.6",
+   "name": "4.6 Foppa - Flims",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "5 Flims Oberdorf",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6",
+   "name": "6. Punt Gronda - Flims Waldhaus",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "8",
+   "name": "8 Innerberg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10.1",
+   "name": "10.1 La Siala - Nagens/Segnes",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10.2",
+   "name": "10.2 La Siala - Nagens/Segnes",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10.3",
+   "name": "10.3 La Siala - Segnes",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10.4",
+   "name": "10.4 Segnes - Startgels",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10.6",
+   "name": "10.6 Startgels - Flims",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10.6",
+   "name": "10 Tarschlims",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10.7",
+   "name": "10.7 Startgels - Flims",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10.8",
+   "name": "10.8 Startgels - Flims",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.1",
+   "name": "12.1 La Siala - Mutta Rodunda",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.2",
+   "name": "12.2 Mutta Rodunda - Nagens Sura",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.3",
+   "name": "12.3 Mutta Rodunda - Nagens Sura",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.4",
+   "name": "12.4 Mutta Rodunda - Nagens Sura",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.5",
+   "name": "12.5 Nagens Sura - Nagens",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.7",
+   "name": "12.7 Nagens - Alp Nagens",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.8",
+   "name": "12.8 Nagens - Scansinas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.9",
+   "name": "12.9 Nagens - Scansinas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13.1",
+   "name": "13.1 Mutta Rodunda - Scansinas",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13.2",
+   "name": "13.2 Mutta Rodunda - Scansinas",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14.1",
+   "name": "14.1 Mutta Rodunda - Nagenssura",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "15 Mutta Rodunda - Nagens",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16.1",
+   "name": "16.1 Mutta Rodunda - Scansinas",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16.2",
+   "name": "16.2 Mutta Rodunda - Scansinas",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16.3",
+   "name": "16.3 Mutta Rodunda - Scansinas",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "19",
+   "name": "19 Grauberg - Nagens",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22.1",
+   "name": "22.1 Connection Vorab - Nagens",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22.2",
+   "name": "22.2 Connection Vorab - Nagens",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22.3",
+   "name": "22.3 Connection Vorab - Nagens",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "22.4",
+   "name": "22.4 Connection Vorab - Nagens",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23.1",
+   "name": "23.1 Mutta Rodunda - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23.2",
+   "name": "23.2 Mutta Rodunda - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23.3",
+   "name": "23.3 Mutta Rodunda - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23.4",
+   "name": "23.4 Mutta Rodunda - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23.5",
+   "name": "23.5 Mutta Rodunda - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25.1",
+   "name": "25.1 Nagens - Sogn Martin/Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25.2",
+   "name": "25.2 Nagens - Sogn Martin/Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25.3",
+   "name": "25.3 Nagens - Sogn Martin/Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25.4",
+   "name": "25.4 Nagens - Sogn Martin/Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25.5",
+   "name": "25.5 Nagens - Sogn Martin/Plaun",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25.6",
+   "name": "25.6 Nagens - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "26.1",
+   "name": "26.1 La Siala West",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "26.2",
+   "name": "26.2 La Siala West",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27.1",
+   "name": "27.1 Siala West - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27.2",
+   "name": "27.2 Siala West - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27.3",
+   "name": "27.3 Siala West - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27.4",
+   "name": "27.4 Siala West - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29.1",
+   "name": "29.1 Connection Vorab - Scansinas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29.2",
+   "name": "29.2 Connection Vorab - Scansinas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29.3",
+   "name": "29.3 Connection Vorab - Scansinas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29.4",
+   "name": "29.4 Connection Vorab - Scansinas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "29.5",
+   "name": "29.5 Connection Vorab - Scansinas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30.1",
+   "name": "30.1 Vorab - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30.2",
+   "name": "30.2 Vorab - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30.3",
+   "name": "30.3 Vorab - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30.4",
+   "name": "30.4 Vorab - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "31.1",
+   "name": "31.1 Vorab - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "31.2",
+   "name": "31.2 Vorab - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "32.1",
+   "name": "32.1 Vorab Glacier Right",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "32.2",
+   "name": "32.2 Vorab Glacier Right",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "32.3",
+   "name": "32.3 Vorab Glacier Right",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "33.1",
+   "name": "33.1 Vorab Glacier Left",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "33.2",
+   "name": "33.2 Vorab Glacier",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "34.1",
+   "name": "34.1 Vorab - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "34.2",
+   "name": "34.2 Vorab - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "36",
+   "name": "36 Fuorcla da Sagogn - Fuorcla",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.1",
+   "name": "38.1 Fuorcla da Sagogn - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.2",
+   "name": "38.2 Fuorcla da Sagogn - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.3",
+   "name": "38.3 Fuorcla da Sagogn - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.4",
+   "name": "38.4 Fuorcla da Sagogn - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.5",
+   "name": "38.5 Fuorcla da Sagogn - Sogn Martin",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.7",
+   "name": "38.7 Sogn Martin - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.6",
+   "name": "38.6 Sogn Martin - Plaun",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.9",
+   "name": "38.9 Sogn Martin - Plaun",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40.1",
+   "name": "40.1 Crap Masegn - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40.3",
+   "name": "40.3 Crap Masegn - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40.4",
+   "name": "40.4 Crap Masegn - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "41",
+   "name": "41 Crap Masegn - Fuorcla",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42",
+   "name": "42 Crest la Siala - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43.1",
+   "name": "43.1 Crest la Siala - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43.3",
+   "name": "43.3 Crest la Siala - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "49.1",
+   "name": "49.1 Crest la Siala - Crap Sogn Gion",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "49.2",
+   "name": "49.2 Crest la Siala - Crap Son Gion",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50.2",
+   "name": "50.2 Crest La Siala - Alp Dado",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "51.2",
+   "name": "51.2 Ils Plauns - Alp Dado",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "51.3",
+   "name": "51.3 Ils Plauns - Alp Dado",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52.1",
+   "name": "52.1 Crap Sogn Gion - Ils Plauns",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52.2",
+   "name": "52.2 Crap Sogn Gion - Crap Lift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52.4",
+   "name": "52.4 Crap Sogn Gion - Alp Dado",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52.5",
+   "name": "52.5 Alp Dado - Curnius",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "53",
+   "name": "53 Curnius - Falera",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "55",
+   "name": "55 Steep slope Alp Dado",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "64.1",
+   "name": "64.1 Crap Sogn Gion - Curnius",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "64.2",
+   "name": "64.2 Crap Sogn Gion - Curnius",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "64.3",
+   "name": "64.3 Crap Sogn Gion - Curnius",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "64.4",
+   "name": "64.4 Curnius - LAAX",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "64.5",
+   "name": "64.5 Curnius - LAAX",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "65",
+   "name": "65 FIS",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "66.1",
+   "name": "66.1 Crap Sogn Gion - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "66.2",
+   "name": "66.2 Crap Sogn Gion - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "71",
+   "name": "71 Flida",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "72",
+   "name": "72 Heini",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "73",
+   "name": "73 Old route",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "76",
+   "name": "76 Uno",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "77",
+   "name": "77 Vorab Pign",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "80",
+   "name": "80 Bottleneck",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "81",
+   "name": "81 Oven",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "82",
+   "name": "82 Japanese",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "83",
+   "name": "83 Muladera",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "84",
+   "name": "84 René's long way",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "85",
+   "name": "85 Nature Pipe",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "86",
+   "name": "86 Baywatch",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1",
+   "name": "1 Traverse Naraus",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.6",
+   "name": "12.6 Nagens Sura - Nagens",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12.10",
+   "name": "12 Mutta East",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16.4",
+   "name": "16.4 Mutta Rodunda - Scansinas",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "18",
+   "name": "18 Talabfahrt Stretg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "28.1",
+   "name": "28.1 La Siala - Vorab",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "30.5",
+   "name": "30 Bunker",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "33.3",
+   "name": "33.3 Vorab Glacier",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "35",
+   "name": "35 Vorab Sattel - Lavadinas",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40.2",
+   "name": "40.2 Crap Masegn - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43.1",
+   "name": "43.1 Crest la Siala - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43.2",
+   "name": "43.2 Crest la Siala - Fuorcla",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "44",
+   "name": "44 Crap Masegn - Lavadinas",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "45.1",
+   "name": "45.1 Crap Masegn - Treis Palas",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47.1",
+   "name": "47.1 Ils Plauns - Treis Palas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47.2",
+   "name": "47.2 Crest la Siala - Treis Palas",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "66.3",
+   "name": "66.3 Crap Sogn Gion - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "90",
+   "name": "90 Ladir slope",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "45.2",
+   "name": "45.2 Treis Palas - Alp Dado",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52.5",
+   "name": "52.5 Alp Dado - Curnius",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40.4",
+   "name": "40.4 Crap Masegn - Plaun",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47.1",
+   "name": "47.1 Ils Plauns - Treis Palas",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "52.3",
+   "name": "52.3 Crap Sogn Gion - Alp Dado",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.10",
+   "name": "38.10 Sogn Martin - Plaun",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "38.8",
+   "name": "38.8 Sogn Martin - Plaun",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "28.2",
+   "name": "28.2 La Siala - Vorab",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "71",
+   "name": "71 Vivorak",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "70",
+   "name": "70 Viwalti",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50.1",
+   "name": "50.1 Crest la Siala - Alp Dado",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=200&tab=map-wi&lang=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. laax.com/map was not needed: Flims Laax Falera publishes the same infosnow map (id 200). Snowparks (P60, Ils Plauns, etc.) left out."
+}

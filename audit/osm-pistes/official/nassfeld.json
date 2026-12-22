@@ -1,0 +1,494 @@
+{
+ "domain": "nassfeld",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://winter.intermaps.com/nassfeld/data?lang=de",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.nassfeld.at/de/Winterwelt/Sonnen-Skiwelt/Skigebiet-Nassfeld",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "FIS-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "2",
+   "name": "Wulfenia-Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "3",
+   "name": "Watschiger-Alm-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "4",
+   "name": "Familien-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "6",
+   "name": "Felsenköpfel-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "7",
+   "name": "Garnitzen-Alm-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "8",
+   "name": "Pontebbana",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "9",
+   "name": "Kronen-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "21",
+   "name": "Kanonenrohr-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "23",
+   "name": "Lärchenboden-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "24",
+   "name": "Verbindungsabfahrt-Lärchenboden",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "25",
+   "name": "Schwefelbodenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "27",
+   "name": "Dreierliftabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "28",
+   "name": "Strohsack-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "40",
+   "name": "Tröglabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "45",
+   "name": "Millennium-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "50",
+   "name": "Tressdorfer-Alm-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "51",
+   "name": "Leitern-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "60",
+   "name": "Kammabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "62",
+   "name": "Hohe-Höhe-Buckelpiste",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "63",
+   "name": "Scheibelbodenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "65",
+   "name": "Sattelabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "70",
+   "name": "Schnittlauchkofel-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "75",
+   "name": "Trogkofelabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "77",
+   "name": "Zweikofel-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "22",
+   "name": "Übungswiese-Nassfeld",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "53",
+   "name": "Eggerboden-Übungsgelände",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "55",
+   "name": "Tressdorfer-Alm-Übungswiese",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "56",
+   "name": "Tressdorfer-Alm-Übungsgelände I",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "57",
+   "name": "Tressdorfer Alm Übungsgelände II",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "46",
+   "name": "BOBO-Skiweg-Tressdorfer Alm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "64",
+   "name": "BOBO-Skiweg Lockstanalm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "66",
+   "name": "BOBO-Sattelabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "71",
+   "name": "BOBO-Skiweg Rastl",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "78",
+   "name": "BOBO-Skiweg Zweikofel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "80",
+   "name": "Carnia",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "2a",
+   "name": "Märchenwiese- Abfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "29",
+   "name": "BOBO-Skiweg Lärchenboden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "80",
+   "name": "Carnia-Abschnitt 2",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de",
+   "note": "Talabfahrt"
+  },
+  {
+   "ref": "67",
+   "name": "Trainingsstrecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "61",
+   "name": "Hohe- Höhe- Variante",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Abfahrtsroute 2",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Abfahrtsroute 3",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Abfahrtsroute 5",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Abfahrtsroute 6",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Abfahrtsroute 7",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Abfahrtsroute 8",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Freeride-Area",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Skitour",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Kuhalm-Abfahrt (52)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": null,
+   "name": "Übungsgelände Tröpolach (81)",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  },
+  {
+   "ref": "26",
+   "name": null,
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://winter.intermaps.com/nassfeld/data?lang=de"
+  }
+ ],
+ "notes": "Run list from the resort's Intermaps live-status feed (embedded interactive map). Colours from the feed's difficulty (leicht=blue, mittel=red, schwer=black; Skirouten=skiroute). Lengths only where the feed gives one. The feed has no sector field (sector null). Snowparks/funparks, sledge runs, cross-country, winter walks left out. Exact duplicates (same name and colour, repeated map layers) merged. Feed lastUpdate 2026-12-22T09:42:34. Resort pages are rendered by JavaScript; no total km found in the static pages (official_km null). Feed covers the whole Nassfeld - Pramollo area (AT + IT side)."
+}

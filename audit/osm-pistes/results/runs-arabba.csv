@@ -1,0 +1,60 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Mesola,blue,1137,,Mesola,8,blue,1203.0,name,high,match,24310338
+Padon,red,1475,,Padon,50,red,1895.0,name,high,match,24310340 1021622336
+Antercrëp,red,1225,,Antercrëp,7,red,1004.0,name,high,match,24310342
+Sass de la Vegla,blue,890,,Sass De La Vegla,9,blue,952.0,name,high,match,24310344
+Avoie,blue,675,,Avoie,22,blue,671.0,name,high,match,24310346 32123132
+Campolongo,red,1285,,Campolongo,29,red,1245.0,name,high,match,24310357
+Boè,red,2874,,,,,,,,not on official source,24310390 42217193
+Cherz II,red,1100,,,,,,,,not on official source,30074447
+Burz,black,998,,Burz,21,black,1052.0,name,high,match,32123128
+Savinè,red,1205,,Savinè,24,red,1021.0,name,high,match,32123147 923006216 1132741908 1132741909
+Rientro,blue,1085,,Rientro,38,blue,5218.0,name,high,match,32123154
+Val d'Arei,blue,2807,,Val d'Arei,53,blue,888.0,name,high,match,32126293 331255735 570345968
+Salere,red,2738,,Salere,1,red,1973.0,name,high,match,32126456 48798843 1011005830 1021622340 1021622343 1021643975
+Variante Bec,red,405,,,,,,,,not on official source,32126482
+Cherz I,blue,1193,,,,,,,,not on official source,32126593
+Incisa,blue,1247,,Incisa,33,blue,2100.0,name,high,match,32150681
+Ornella,red,3805,,Ornella,6,red,3637.0,name,high,match,32200366 261752046 923006210 1021622332 1021622335
+Fodoma,black,1999,,Fodoma,3,black,2740.0,name,high,match,32200368
+Boè - Crep de Mont,red,444,,,,,,,,not on official source,32230287
+Arabba,blue,1845,,Arabba,45,blue,1764.0,name,high,match,32547909 476057392
+Alpenrose,blue,1160,,Alpenrose,46,red,1324.0,name,high,colour differs,32547910 32547911 135176815 331117757 476057389
+50 Padon A,red,35,,,,,,,,not on official source,48796151
+Variante Ornella,black,610,,Variante Ornella,13,black,190.0,name,high,match,48798845
+Bec de Roces,red,1150,,,,,,,,not on official source,48800394
+Padon,red,1538,,Padon,50,red,1895.0,name,high,match,48832840 1017396499 1021643973 1252917458
+Portados,red,869,,Portados,11,red,791.0,name,high,match,51997426
+Due Baite I,blue,368,,,,,,,,not on official source,51997472
+Crep de Mont - Boè,blue,1813,,,,,,,,not on official source,51998108
+Variante Avoie,blue,420,,Avoie,22,blue,671.0,name,high,match,52460059
+Bellunese,red,4240,no-difficulty,Bellunese,60,red,12000.0,name,high,match,102260532 568751042 568751049 1495928351
+Boè - Costoratta,red,195,,,,,,,,not on official source,105855720
+Costoratta,red,800,,,,,,,,not on official source,135176798 1149728052 1221501985
+Boe - Campolongo,red,953,,,,,,,,not on official source,208264695 1250013264 1250013266 1499453987
+Pordoi,blue,2554,,Pordoi,4,blue,2491.0,name,high,match,255213784 402214946 402214948 1021622347
+Sourasass,black,1465,,Sourasass,5,black,2984.0,name,high,match,261752048 1017392296
+Rutort,blue,1029,,Rutort,39,blue,955.0,name,high,match,331286534
+Sourasas,black,675,,Sourasass,5,black,2984.0,fuzzy,high,match,402214944 1021622348
+Collegamento Carpazza,red,264,,,,,,,,not on official source,476055691 1021622341
+Due Baite,blue,430,,,,,,,,not on official source,476057387 1122492145
+Sass del Mul,black,1304,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),568751054 696532896 696532897
+Plan Boè,blue,170,,Plan Boè,25,blue,163.0,name,high,match,570340101
+Raccordo Salere - Alpenrose,red,734,,Raccordo Salere - Alpenrose,14,red,500.0,name,high,match,1021622339
+Arei II 2,blue,33,,,,,,,,not on official source,1021643971
+Campo Scuola,blue,683,,Campo Scuola,52,blue,2389.0,name,high,match,1021643972
+Collegamento Boè - Vallon,blue,57,,,,,,,,not on official source,1250013265 1499453988
+,,,,Cherz 1,30,blue,1350.0,base name,high,"official part, covered by one OSM run",
+,,,,Cherz 2,31,red,1300.0,base name,high,"official part, covered by one OSM run",
+,,,,Rientro,26,blue,1294.0,base name,high,"official part, covered by one OSM run",
+,,,,Variante Avoie,23,blue,390.0,base name,high,"official part, covered by one OSM run",
+,,,,Belvedere 1,40,red,1536.0,,high,"official, missing in our data",
+,,,,Belvedere 2,41,red,1130.0,,high,"official, missing in our data",
+,,,,Finau,65,black,1200.0,,high,"official, missing in our data",
+,,,,La Vizza,32,red,2300.0,,high,"official, missing in our data",
+,,,,Le Pale,27,red,1265.0,,high,"official, missing in our data",
+,,,,Maria,42,blue,706.0,,high,"official, missing in our data",
+,,,,Pista del Sole,34,blue,2950.0,,high,"official, missing in our data",
+,,,,Variante Le Pale,28,red,383.0,,high,"official, missing in our data",
+,,,,Variante Sole,35,blue,310.0,,high,"official, missing in our data",
+,,,,Collegamento Arabba,23,blue,390.0,,high,"official, missing in our data",

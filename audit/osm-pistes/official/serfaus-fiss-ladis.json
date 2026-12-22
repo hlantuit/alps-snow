@@ -1,0 +1,1088 @@
+{
+ "domain": "serfaus-fiss-ladis",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.serfaus-fiss-ladis.at/en/winter-holiday/ski-area-and-winter-activities",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://maps.serfaus-fiss-ladis.at/panorama/en/gdi_winter/2d/59/default/-1/-1/-1/19408,19407",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 214,
+  "green": null,
+  "blue": 47,
+  "red": 112,
+  "black": 27,
+  "skiroute": 28,
+  "scope": "whole domain (Serfaus, Fiss, Ladis)",
+  "source": "https://www.serfaus-fiss-ladis.at/en/winter-holiday/ski-area-and-winter-activities",
+  "note": "\"214 perfectly groomed kilometres of slopes ... 47 km blue, 112 km red, 27 km black, 28 km routes\" (total includes routes)."
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 20,
+  "red": 53,
+  "black": 19,
+  "skiroute": 12,
+  "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus (counted)"
+ },
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Ladisabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "3",
+   "name": "Übungsland",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "5",
+   "name": "Poschiabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "6",
+   "name": "Winklabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "7",
+   "name": "Frommesabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "8",
+   "name": "Lange Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "18",
+   "name": "Schöngampabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "19",
+   "name": "Westhang",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "20",
+   "name": "Jöchlpiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "21",
+   "name": "Plazörabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "22",
+   "name": "Almabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "23",
+   "name": "Zirbenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "26",
+   "name": "12er Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "27",
+   "name": "12er Sportiv",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "28",
+   "name": "Urgabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "30",
+   "name": "Adlerroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium difficulty ski route"
+  },
+  {
+   "ref": "31",
+   "name": "Gratabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "47",
+   "name": "Kuhalmroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium difficulty ski route"
+  },
+  {
+   "ref": "49",
+   "name": "Langwieseabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "50",
+   "name": "Zwischenholzabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "51",
+   "name": "Wonneabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "52",
+   "name": "Schönjochabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "60",
+   "name": "Kerbbodenabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "62",
+   "name": "Steinegg-Möseralm",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "64",
+   "name": "Möseralmabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "65",
+   "name": "Rastabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "70",
+   "name": "Waldabfahrt Waldbahn",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "72",
+   "name": "Fissabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "73",
+   "name": "Sattelabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "74",
+   "name": "Sattel-Süd Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "80",
+   "name": "Jochabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "85",
+   "name": "Sattel-Süd-Serfaus",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "89",
+   "name": "Südabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "90",
+   "name": "Mittelabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "92",
+   "name": "Waldabfahrt Serfaus",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "96",
+   "name": "Alpkopfabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "98",
+   "name": "Stierlehütteabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "99",
+   "name": "Gampenabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "105",
+   "name": "Zanbodenabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "106",
+   "name": "Plansegg-Direkt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "108",
+   "name": "Planseggabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "109",
+   "name": "Malfristabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "110",
+   "name": "Kerbabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "115",
+   "name": "Skiweg Scheid-Laustal",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "116",
+   "name": "Obere Scheidabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "121",
+   "name": "Scheidabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "122",
+   "name": "Böderkopfabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "123",
+   "name": "Arzköpflabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "130",
+   "name": "Gampleabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "131",
+   "name": "Lawensabfahrt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "132",
+   "name": "Lawens-Direkt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "138",
+   "name": "Moosabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "143",
+   "name": "Pezid-Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "144",
+   "name": "Pezidroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Difficult ski route"
+  },
+  {
+   "ref": "148",
+   "name": "Arrez-Non-Stop",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "152",
+   "name": "Arrezjochabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "153",
+   "name": "Masner-Alm-Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "154",
+   "name": "Masnerjochabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "155",
+   "name": "Masnerabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "158",
+   "name": "Hexenseeabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "160",
+   "name": "Masnerkopfabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "162",
+   "name": "Mindersabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "163",
+   "name": "Mindersjochabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": null,
+   "name": "Skiweg Scheid-Lazid",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": null,
+   "name": "Speedstrecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": null,
+   "name": "Verbindungstrecke Plazör",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "9",
+   "name": "Frommes Extrem",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "10",
+   "name": "Skyline",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium difficulty ski route"
+  },
+  {
+   "ref": "15",
+   "name": "Naggalunabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "16",
+   "name": "Genussabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "17",
+   "name": "Sportabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "29",
+   "name": "Adlerpiste",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "53",
+   "name": "Schiltiroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium difficulty ski route"
+  },
+  {
+   "ref": "55",
+   "name": "Schönjochabfahrt West",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "56",
+   "name": "Direttissima",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "57",
+   "name": "Kamikaze",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Difficult ski route"
+  },
+  {
+   "ref": "61",
+   "name": "Kerbboden Süd",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "63",
+   "name": "Möser-Wonnelift",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Easy"
+  },
+  {
+   "ref": "66",
+   "name": "Powder Nose",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium difficulty ski route"
+  },
+  {
+   "ref": "67",
+   "name": "Gfallabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "68",
+   "name": "Gondeabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "69",
+   "name": "Old Sattel",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium difficulty ski route"
+  },
+  {
+   "ref": "75",
+   "name": "Puinzabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "81",
+   "name": "Harbalobabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "82",
+   "name": "Edelbachroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium difficulty ski route"
+  },
+  {
+   "ref": "83",
+   "name": "Gristabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "84",
+   "name": "Königsleithe-Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "104",
+   "name": "Seablesabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "107",
+   "name": "Planseggroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium difficulty ski route"
+  },
+  {
+   "ref": "117",
+   "name": "Schleifplattenroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Difficult ski route"
+  },
+  {
+   "ref": "118",
+   "name": "Mittlere Scheidabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "124",
+   "name": "Lazidabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "125",
+   "name": "Lazid-Nord-Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "126",
+   "name": "Tscheinabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "127",
+   "name": "Lazid x-dream",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "128",
+   "name": "Hohe-Pleis-Abfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": "129",
+   "name": "Trujeabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "133",
+   "name": "Peischlkopfabfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "137",
+   "name": "Plötza Abfahrt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": "139",
+   "name": "Moosroute",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Difficult ski route"
+  },
+  {
+   "ref": "145",
+   "name": "Pezid-Vertikal",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Expert"
+  },
+  {
+   "ref": null,
+   "name": "FIS-Strecke",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": null,
+   "name": "Kids Train",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  },
+  {
+   "ref": null,
+   "name": "Trailpark Waldbahn",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+   "difficulty_label": "Medium"
+  }
+ ],
+ "notes": "Run list from the ski-area status table (slope tab, 104 entries). Difficulty: Easy=blue, Medium=red, Expert=black, \"Medium difficulty ski route\"/\"Difficult ski route\"=skiroute. No lengths or sectors on the list (sector left null). Includes special entries kept as listed: Speedstrecke, FIS-Strecke, Kids Train, Trailpark Waldbahn (red), Skiweg Scheid-Lazid, Verbindungstrecke Plazör; these may be fun/race areas rather than runs."
+}

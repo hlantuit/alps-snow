@@ -1,0 +1,76 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Piste 8-er Highliner I,red,2157,,Highliner I Piste,15,red,1800,ref,high,match,30754006
+Höchalmrinne,blue,2968,,Höchalmrinne,1,blue,4500,name,high,match,30754007 254152167 254342383 449492461 449506163
+Gamskogel II Standard,red,1130,,Gamskogel II Standard,6,red,600,name,high,match,30754010 32653528 46928971
+Tauernkar,black,1527,,Tauernkar Abfahrt,11,black,1450,name,high,match,30754013
+Bubble Piste,red,2148,,Bubble Piste,,red,2200,name,high,match,30765847 449517692 1362618534 1362618535
+Flachauwinkl 6er-Highliner II,blue,1670,,Flachauwinkl Highliner II Blau,14,blue,1500,ref,high,match,32653503 32653508 32653514 452468050
+Flachauwinkl 6er-Highliner II,red,205,,Flachauwinkl Highliner II Rot,14,red,150,ref,high,match,32653505 49063161
+Kogelalm,red,598,,Kogelalm,12,red,550,name,high,match,32653511 32653513 49063162
+Rosskopfabfahrt,blue,2854,,Rosskopfabfahrt,2,blue,2500,name,high,match,32653515 46914872 46914873 49063369 49063370 53812440 254342388 254342389 254342391 326009758 405739195 449503413 449503414 449504522 449506162
+Rosskopfabfahrt Mitte,red,920,,Rosskopfabfahrt Mitte,2,red,800,name,high,match,32653516
+Gamskogel Ostabfahrt,blue,3418,,Gamskogel Ostabfahrt,9,blue,4500,name,high,match,32653517 32653518 46928492 49063157 254152630 320164801 320164827 1083215417 1317348317
+Tauernkarlift Abfahrt,blue,1084,,Tauernkarlift Abfahrt,11,blue,1100,name,high,match,32653523 405739200
+Gamskogel Standard,red,1739,,Gamskogel Standard,7,red,1250,name,high,match,32653530
+Family Run Sunshine,blue,1720,,Family Run Sunshine,,blue,1800,name,high,match,32654054 449513591
+Family Run Absolut - Family,blue,4880,,Family Run Absolut - Family,,blue,4900,name,high,match,32654056 32654057 32654058 32654059 32654065 449513590
+Powder Piste,blue,123,,Powder Piste,,red,1300,name,high,colour differs,32654061
+Family Piste Steilhang,red,1975,,,,,,,,not on official source,32654063 32654067
+Absolut Piste am Park,red,745,,,,,,,,not on official source,32654066
+Absolut Piste,blue,448,,Absolut Piste,,red,1400,name,high,colour differs,32654069
+Family Run Powder,blue,1433,,Family Run Powder,,blue,1700,name,high,match,32654070 32654071 32654072 32654084
+Powder Piste,red,654,,Powder Piste,,red,1300,name,high,match,32654073
+Fürstwand Piste,red,1362,,,,,,,,not on official source,32654086
+Family Run Kleinarl,blue,5519,,,,,,,,not on official source,32654088 449516523 449516524 464896075 1191715530 1362618533
+Champion Piste,black,1407,,Champion Piste,,black,1300,name,high,match,32654093 1362618532
+Übungslift Kinderland,blue,197,,,,,,,,not on official source,46913830 1466440343
+Verbindung zum Seekarlift Bergstation,blue,645,,Gamskogel Ostabfahrt,9,blue,4500,ref,high,match,46914071 405739198
+Gamskogel Weltcup-Abfahrt oberer Teil,red,795,,Gamskogel Weltcupstrecke Oberer Teil,5,red,2200,ref,high,match,46914538 46914782 449506969
+Tauernkar Zwölferhang,red,370,,Tauernkar Zwölferhang,10,red,500,name,high,match,46914583
+Unterberg Steilhang,black,465,,Unterberg Steilhang,4,black,600,name,high,match,46915217
+Gamskogel Ostabfahrt,red,119,,Gamskogel Ostabfahrt,9,blue,4500,name,high,colour differs,46915465
+Gamskogel Weltcup-Abfhart oberer Teil,red,139,,Gamskogel Weltcupstrecke Oberer Teil,5,red,2200,ref,high,match,46928973
+Schiweg 8-er Highliner I,blue,3385,,,,,,,,not on official source,70081893
+Tauernkar Familienabfahrt,blue,2960,,Tauernkar Familienabfahrt,10,blue,3000,name,high,match,224460963 254154564 254154566 320164836 449507941
+Gamskogel Ostabfahrt,red,244,,Gamskogel Ostabfahrt,9,blue,4500,name,high,colour differs,254152168
+Gamskogel Weltcup-Abfahrt (Kälberloch),red,1368,,Gamskogel Weltcupstrecke Kälberloch,5a,red,1250,ref,high,match,254153544
+Übungslift See,blue,194,,,,,,,,not on official source,254342382
+Kuchlberg-Rinne,red,412,,Kuchlberg Rinne,3,red,500,name,high,match,254342390
+Kuchlberg-Leit'n,black,420,,Kuchlberg Leit'n,3,black,600,name,high,match,254342392
+Schiweg 8-er Highliner I,blue,273,,,,,,,,not on official source,326009760
+Kogelalm,blue,470,,Kogelalm,12,red,550,name,high,colour differs,399946596
+Rosskopf-Abfahrt,blue,34,,Skiroute Rosskopf,2,skiroute,650,name,high,"official ski route, we count a piste",405739194
+zur Unterbergbahn,blue,65,,,,,,,,not on official source,405739201
+Beginner Area Kleinarl,blue,425,,Beginners Area Kleinarl,,blue,220,fuzzy,high,match,449399878
+Beginner Area Flachauwinkl,blue,235,,Beginners Area Flachauwinkl,,blue,230,fuzzy,high,match,449400838
+Skiweg Übungslift See,blue,80,,,,,,,,not on official source,449491418
+Gamskogel Standard,red,20,,Gamskogel Standard,7,red,1250,name,high,match,449492460
+Rosskopfabfahrt,red,248,,Rosskopfabfahrt,2,blue,2500,name,high,colour differs,449492463
+Höchalmrinne,blue,210,,Höchalmrinne,1,blue,4500,name,high,match,449495404
+Sunshine Piste,red,1249,,Sunshine Piste,,red,1500,name,high,match,449510923
+Family Piste,blue,590,,,,,,,,not on official source,449513593
+Übungshang Flying Mozart,blue,95,,,,,,,,not on official source,449536780
+Champions Piste,red,35,,Champion Piste,,black,1300,fuzzy,high,colour differs,452476376
+Absolut Panoramapiste,blue,820,,,,,,,,not on official source,454835832
+Fürstwand Piste,blue,150,,,,,,,,not on official source,553083877
+Verbindung Weltcup-Arena - Rosskopfbahn,blue,439,,,,,,,,not on official source,1160677895
+,,,,Family Run Champion,,blue,3200,base name,high,"official part, covered by one OSM run",
+,,,,Family Run Bubble,,blue,3300,base name,high,"official part, covered by one OSM run",
+,,,,Kogelalm Leicht,13,blue,500,,high,"official, missing in our data",
+,,,,Kogelalm Mittel,13,red,650,,high,"official, missing in our data",
+,,,,Highliner I Skiweg,8,blue,5300,,high,"official, missing in our data",
+,,,,Skiroute Flachauwinkl,1,skiroute,1000,,high,"official, missing in our data",
+,,,,Skiroute Gamskogel Ost,3,skiroute,1500,,high,"official, missing in our data",
+,,,,Skiroute Panoramahang,4,skiroute,1000,,high,"official, missing in our data",
+,,,,Fürstwand Trail,,skiroute,,,high,"official, missing in our data",
+,,,,Lumberjack,,red,1200,,high,"official, missing in our data",
+,,,,Schüttalm Piste,,red,1300,,high,"official, missing in our data",
+,,,,Powder Trail,,skiroute,1200,,high,"official, missing in our data",
+,,,,Panorama Piste,,blue,800,,high,"official, missing in our data",
+,,,,Absolut Trail,,skiroute,1100,,high,"official, missing in our data",
+,,,,Family Piste blau,,blue,1200,,high,"official, missing in our data",
+,,,,Family Piste rot,,red,1800,,high,"official, missing in our data",
+,,,,Family Trail,,skiroute,1300,,high,"official, missing in our data",
+,,,,Black Trail,,skiroute,700,,high,"official, missing in our data",
+,,,,Lumberjack Piste,,red,2050,,high,"official, missing in our data",
+,,,,Fun Run,,red,100,,high,"official, missing in our data",

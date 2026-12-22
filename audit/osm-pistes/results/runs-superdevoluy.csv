@@ -1,0 +1,57 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Ourson,green,202,,Ourson,,green,,name,high,match,251697833
+Cabri,green,294,,Cabri,,green,,name,high,match,251698239
+Louveteaux,green,215,,Louveteaux,,green,,name,high,match,251698741
+Lutins,green,239,,Lutins,,green,,name,high,match,251699161
+Jas,blue,2033,,Jas,,blue,,name,high,match,251699162
+Sommarel,blue,2518,,Sommarel,,blue,,name,high,match,253195707 253195712
+Blanchon,red,1957,,Blanchon,,red,,name,high,match,253195718
+Myrtilles,black,1358,,Myrtilles,,black,,name,high,match,253195721
+Chaumettes,blue,1218,,Chaumettes,,blue,,name,high,match,253195722 253195723 761268366
+Chevreuils,blue,2065,no-difficulty,Chevreuils,,blue,,name,high,match,253195725
+Chamois,red,1185,,Chamois,,red,,name,high,match,253195726
+Aigle,red,1133,,Aigle,,red,,name,high,match,253195729
+Draille,red,2725,,Draille,,red,,name,high,match,253195730 253195731 253195735 253195742
+Mur,black,990,,Mur,,black,,name,high,match,253195732
+Dalles,black,430,,Dalles,,black,,name,high,match,253195733
+Seille,blue,2405,,Seille,,blue,,name,high,match,253195734
+Bartavelle,blue,847,,Bartavelle,,blue,,name,high,match,253619713
+Envers,red,585,,Envers,,red,,name,high,match,253619716
+Galaxie,black,233,,Galaxie,,black,,name,high,match,253619717
+Sarrazins,red,1149,,Sarrazins,,red,,name,high,match,253619718 272286636
+Plattes du Pin,blue,2463,,Plattes du Pin,,blue,,name,high,match,253619720
+Vallon la Truie,red,1983,,Vallon la truie,,red,,name,high,match,253619722
+Fontaine,red,575,,Fontaine,,red,,name,high,match,272286627
+Jonction Joue,blue,1759,,Jonction Joue,,blue,,name,high,match,272286628 272286630
+Lagopedes,red,555,,Lagopedes,,red,,name,high,match,272286631
+Loy,red,1178,,Loy,,red,,name,high,match,272286633
+Mirages,blue,1380,,Mirages,,blue,,name,high,match,272286634
+Serre d'Aurouze,blue,1082,,Serre d'Aurouze,,blue,,name,high,match,272286637
+Vallon la Fille,red,985,,Vallon la fille,,red,,name,high,match,272286639
+Brocard,blue,695,,Brocard,,blue,,name,high,match,272290762
+Chaumattes,green,280,,Chaumattes,,green,,name,high,match,272290764
+Casses,blue,439,,Casses,,blue,,name,high,match,272290771
+Mélèze,red,565,,Mélèze,,red,,name,high,match,272290774
+Traverse,blue,1068,,Traverse,,blue,,name,high,match,272290781
+Lievre,blue,1800,,Lievre,,blue,,name,high,match,549125828
+Berger,blue,1645,,Berger,,blue,,name,high,match,549125831
+Etroits,red,883,,Etroits,,red,,name,high,match,567821213
+Riondels,green,1275,,Riondels,,green,,name,high,match,567856853
+Choucas,blue,660,,Choucas,,blue,,name,high,match,567860907
+Marmottes,blue,887,,Marmottes,,blue,,name,high,match,567883808
+Aurouze,blue,2245,,Aurouze,,blue,,name,high,match,567883813
+Jonction Super,blue,1909,,Jonction Super,,blue,,name,high,match,567887635
+Meules,red,2253,,Meules,,red,,name,high,match,567887638
+Festoure,blue,637,,Festoure,,blue,,name,high,match,567887641
+Lacs,blue,552,,Lacs,,blue,,name,high,match,568209143
+Croisee,blue,865,,Croisee,,blue,,name,high,match,568220812
+Arnica,blue,409,,Arnica,,blue,,name,high,match,568220816
+Veaux,blue,450,,Veaux,,blue,,name,high,match,568220820
+Sapins,blue,1944,,Sapins,,blue,,name,high,match,568233400
+Banked Slalom,red,435,,,,,,,,not on official source,1149436539
+,,,,D-Izzy Land,,green,,,high,"official, missing in our data",
+,,,,Fontettes,,blue,,,high,"official, missing in our data",
+,,,,Epervier,,blue,,,high,"official, missing in our data",
+,,,,Avalanche,,black,,,high,"official, missing in our data",
+,,,,Etoiles,,black,,,high,"official, missing in our data",
+,,,,D-Izzy Land,,green,,,high,"official, missing in our data",

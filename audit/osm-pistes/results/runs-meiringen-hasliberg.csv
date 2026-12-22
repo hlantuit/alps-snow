@@ -1,0 +1,33 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+,red,3567,,Sunshine,19,red,3950,ref,high,match,31971892 31971905 31971906 32653269 32653271 103965393 103965395 103965397 103965400 103965402 104016235 184139718 1487231191 1487231192 1487231193
+,blue,5065,,,,,,,,unnamed in OSM,31971894 31971903 31971907 49861746 49861748 393875598 394115154 660974752 1202971559 1487237618
+,blue,3557,,Neuenhag,14,blue,2400,ref,high,match,31971895 31971897 32653267 393875594 393875599 393875601
+8,red,1675,,Hochsträss,8,red,3200,ref,high,match,31971898 31971899 31971901
+,red,2728,,Älpeli,4,red,2250,ref,high,match,31971902 32653266 32653268
+11,black,1748,,Glogghüs,11,black,4100,ref,high,match,31971904 1487228528
+,red,3250,,Hohfluh,20,red,4100,ref,high,match,49861747
+10,black,1069,,Ringture,10,black,3500,ref,high,match,49861751
+,red,993,,,,,,,,unnamed in OSM,49861752 1487228529
+,blue,1318,,Fleschbielen,13,blue,1900,ref,high,match,49861753 184138359
+16,red,65,,Skirennzentrum,16,red,2900,ref,high,match,103965392
+16,red,112,,Skirennzentrum,16,red,2900,ref,high,match,103965396
+,black,440,,,,,,,,unnamed in OSM,103965398
+,black,1829,,Nordpol,17,black,2850,ref,high,match,103965399
+,blue,680,,,,,,,,unnamed in OSM,104008653
+,red,1193,,Feldmoos,3,red,1500,ref,high,match,104016227 104016230 393875602 1110602304
+,blue,389,,,,,,,,unnamed in OSM,104016231
+,blue,173,,,,,,,,unnamed in OSM,104016240 393875596
+,black,280,,,,,,,,unnamed in OSM,184139716
+,red,742,,Fulenberg,9,red,2100,ref,high,match,296358197
+9,red,190,,Fulenberg,9,red,2100,ref,high,match,997724795
+22,blue,1718,,Wasserwendi,22,blue,1600,ref,high,match,1202971558
+9,red,145,,Fulenberg,9,red,2100,ref,high,match,1202971560
+,,,,Balisalp,2,blue,2600,,high,"official, missing in our data",
+,,,,Bidmi,5,red,2800,,high,"official, missing in our data",
+,,,,Leiti,6,blue,1750,,high,"official, missing in our data",
+,,,,Wurf,7,red,850,,high,"official, missing in our data",
+,,,,Lubrizen,12,red,1700,,high,"official, missing in our data",
+,,,,Tschuggi,15,red,2900,,high,"official, missing in our data",
+,,,,FIS,18,red,3600,,high,"official, missing in our data",
+,,,,Reuti,23,blue,2300,,high,"official, missing in our data",
+,,,,Twing,21,blue,2300,,low,"official, missing in our data",

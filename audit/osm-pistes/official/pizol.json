@@ -1,0 +1,401 @@
+{
+ "domain": "pizol",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=map-wi",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.pizol.com/",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 54,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain (Wangs and Bad Ragaz sides)",
+  "source": "https://www.pizol.com/",
+  "note": "live widget \"37 / 54 km\" open/total; text elsewhere says \"über 53 Kilometer Skipisten\""
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "1",
+   "name": "Prodboden",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "12b",
+   "name": "Tritt-Zanuz",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "2",
+   "name": "See-Egg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "3",
+   "name": "Täli",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "4",
+   "name": "Verbindungspiste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "5",
+   "name": "SAC-Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "6",
+   "name": "Gaffia-Furt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "12",
+   "name": "Zanuz",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "13b",
+   "name": "See Egg-Tritt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "7",
+   "name": "Übungslift Furt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "8",
+   "name": "Suntigweid",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "9",
+   "name": "Waldweg",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "10",
+   "name": "Twärchamm-Piste",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "11",
+   "name": "Schwamm",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "11b",
+   "name": "Trainingspiste Schwamm",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "13",
+   "name": "Tritt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "14",
+   "name": "Chli Täli",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "15",
+   "name": "Valeis",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "16",
+   "name": "Wissi Stei",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "17",
+   "name": "Adler Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "17b",
+   "name": "untere Adler Piste",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "18",
+   "name": "Dreieck",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "18b",
+   "name": "Schneise",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "19",
+   "name": "Soldanella",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "1b",
+   "name": "Kinderhang",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "20",
+   "name": "FIS Piste",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "21",
+   "name": "Arvenegg",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "22",
+   "name": "Gartinis",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "23",
+   "name": "Talabfahrt",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "24",
+   "name": "Schwiffiggler",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "25",
+   "name": "Alpina Couloir",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "31",
+   "name": "Abfahrt Jona",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "32",
+   "name": "Abfahrt Zanuz",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "34",
+   "name": "Couloir",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "36",
+   "name": "Abfahrt Grosses Täli",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "37",
+   "name": "Abfahrt Wangs",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "38",
+   "name": "Schwarzwald",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "6b",
+   "name": "Kappeler",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "8b",
+   "name": "Obersäss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  },
+  {
+   "ref": "9b",
+   "name": "Mittelsäss",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=web-wi"
+  }
+ ],
+ "notes": "Infosnow list with run number, name and difficulty icon; refs 31-38 are yellow (Abfahrt/route). No sector split on source."
+}

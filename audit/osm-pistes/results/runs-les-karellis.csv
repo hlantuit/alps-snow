@@ -1,0 +1,32 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Pramol,red,700,,Pramol,,blue,,name,high,colour differs,95263038
+Vé,red,2260,,Le Vé,,red,,name,high,match,95263041 1080457094 1081152557
+Somma,blue,1582,,La Somma,,blue,,name,high,match,95263042
+Embrunes,red,1260,,Les Embrunes,,red,,name,high,match,136122781
+Stade Slalom,red,864,,,,,,,,not on official source,136122784
+Guetton,blue,1400,,Le Guetton,,blue,,name,high,match,136122785
+Enfers,black,1050,skiroute,Les Enfers,,black,,name,high,match,136122787 1550994310
+Vordaches,red,1769,,Les Vordaches,,red,,name,high,match,136122788
+Fontagnoux,red,1149,,Les Fontagnoux,,red,,name,high,match,136122789
+Crêtes,black,1017,,Les Crêtes,,black,,name,high,match,136123330
+Arpons,blue,1683,,Les Arpons,,blue,,name,high,match,136124201
+Rama,red,355,,La Rama,,red,,name,high,match,136124205
+Combe des Chamois,red,1565,,La Combe des Chamois,,black,,name,low,colour differs,136124207
+Vinouve,blue,3462,,Le Vinouve,,blue,,name,high,match,136124209
+Route du Lac,green,1642,,Le Lac,,green,,name,high,match,242820838 1080394939 1080394952 1080457089 1080457104 1080729165 1080901352 1081067304
+Ponsonnière,green,4088,,La Ponsonnière,,green,,name,high,match,242820847 259378570 1017346938 1080457102 1080940517 1080940518
+Copies,green,2910,,Les Copies,,green,,name,high,match,242820864 259378562 1080910642 1081152559
+Combe de la Rama,red,1205,,La Combe de la Rama,,red,,name,high,match,259378561
+Mottes,red,680,skiroute,Les Mottes,,blue,,name,high,colour differs,259378563 1025959755
+lac,green,74,,Le Lac,,green,,name,high,match,259378569
+Mottes,blue,1180,,Les Mottes,,blue,,name,high,match,259378571
+Achères,red,387,,Les Achères,,red,,name,high,match,332058261
+Bachaches,black,1175,,Les Bachaches,,black,,name,low,match,332058262
+Côte des Agneaux,black,705,,La Côte des Agneaux,,black,,name,high,match,332058263
+Gentianes,red,225,,Les Gentianes,,green,,name,high,colour differs,332058264
+Lac,green,835,,Le Lac,,green,,name,high,match,332058266 1081067309
+Piste des Buissonets,green,1642,,,,,,,,not on official source,332058267 1080565113 1080712168 1080712170 1080729172 1081067308
+Vordaches Bis,red,1128,,Les Vordaches bis,,red,,name,high,match,332058268
+,,,,Les Mottes Rouges,,red,,,medium,"official, missing in our data",
+,,,,Talière,,blue,,,high,"official, missing in our data",
+,,,,Le Stade,,red,,,medium,"official, missing in our data",

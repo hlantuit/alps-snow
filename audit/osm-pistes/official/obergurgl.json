@@ -1,0 +1,536 @@
+{
+ "domain": "obergurgl",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 111.9,
+  "green": null,
+  "blue": 60.2,
+  "red": 32.9,
+  "black": 14.3,
+  "skiroute": 4.5,
+  "scope": "Gurgl region: Obergurgl + Hochgurgl",
+  "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+  "note": "Ötztal Tourismus live status (slopes card), totals by difficulty as published; total includes ski routes"
+ },
+ "official_counts": {
+  "green": null,
+  "blue": 24,
+  "red": 12,
+  "black": 10,
+  "skiroute": 4,
+  "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes (counted from the status list)"
+ },
+ "runs": [
+  {
+   "ref": "21",
+   "name": null,
+   "colour": "red",
+   "length_m": 2800,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 21"
+  },
+  {
+   "ref": "22",
+   "name": null,
+   "colour": "black",
+   "length_m": 700,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 22"
+  },
+  {
+   "ref": "22a",
+   "name": null,
+   "colour": "black",
+   "length_m": 1400,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 22a"
+  },
+  {
+   "ref": "22b",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1100,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 22b"
+  },
+  {
+   "ref": "22c",
+   "name": null,
+   "colour": "black",
+   "length_m": 2200,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 22c"
+  },
+  {
+   "ref": "23",
+   "name": null,
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 23"
+  },
+  {
+   "ref": "24",
+   "name": null,
+   "colour": "blue",
+   "length_m": 5000,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 24"
+  },
+  {
+   "ref": "25",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 25"
+  },
+  {
+   "ref": "26",
+   "name": null,
+   "colour": "blue",
+   "length_m": 12200,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 26"
+  },
+  {
+   "ref": "27",
+   "name": null,
+   "colour": "blue",
+   "length_m": 5400,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 27"
+  },
+  {
+   "ref": "28",
+   "name": null,
+   "colour": "black",
+   "length_m": 1600,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 28"
+  },
+  {
+   "ref": "29",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1400,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 29"
+  },
+  {
+   "ref": "30",
+   "name": null,
+   "colour": "red",
+   "length_m": 6000,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 30"
+  },
+  {
+   "ref": "31",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 31"
+  },
+  {
+   "ref": "32",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2600,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 32"
+  },
+  {
+   "ref": "33",
+   "name": null,
+   "colour": "red",
+   "length_m": 2700,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 33"
+  },
+  {
+   "ref": "34",
+   "name": null,
+   "colour": "black",
+   "length_m": 1000,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 34"
+  },
+  {
+   "ref": "35",
+   "name": null,
+   "colour": "black",
+   "length_m": 1500,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 35"
+  },
+  {
+   "ref": "35",
+   "name": "blau",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 35 blau"
+  },
+  {
+   "ref": "36",
+   "name": null,
+   "colour": "blue",
+   "length_m": 4600,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 36"
+  },
+  {
+   "ref": "37",
+   "name": null,
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 37"
+  },
+  {
+   "ref": "38",
+   "name": null,
+   "colour": "blue",
+   "length_m": 1300,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 38"
+  },
+  {
+   "ref": "41",
+   "name": null,
+   "colour": "blue",
+   "length_m": 2800,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 41"
+  },
+  {
+   "ref": "43",
+   "name": "Kirchenkarbahn II blau",
+   "colour": "blue",
+   "length_m": 1700,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 43 Kirchenkarbahn II blau"
+  },
+  {
+   "ref": "42",
+   "name": null,
+   "colour": "red",
+   "length_m": 1200,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 42"
+  },
+  {
+   "ref": "44",
+   "name": "Kirchenkarbahn II rot",
+   "colour": "red",
+   "length_m": 500,
+   "sector": "Hochgurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 44 Kirchenkarbahn II rot"
+  },
+  {
+   "ref": "4",
+   "name": "Steinmann",
+   "colour": "blue",
+   "length_m": 1800,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 4 Steinmann"
+  },
+  {
+   "ref": "4a",
+   "name": "Steinmann",
+   "colour": "blue",
+   "length_m": 600,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 4a Steinmann"
+  },
+  {
+   "ref": "6",
+   "name": "Familienabfahrt Plattachbahn Gipfellift",
+   "colour": "blue",
+   "length_m": 11000,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 6 Familienabfahrt Plattachbahn Gipfellift"
+  },
+  {
+   "ref": "6a",
+   "name": "Festkogl",
+   "colour": "blue",
+   "length_m": 1200,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 6a Festkogl"
+  },
+  {
+   "ref": "10",
+   "name": "Rosskar Mitte",
+   "colour": "blue",
+   "length_m": 900,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 10 Rosskar Mitte"
+  },
+  {
+   "ref": "10a",
+   "name": "Rosskar Mitte",
+   "colour": "blue",
+   "length_m": 700,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 10a Rosskar Mitte"
+  },
+  {
+   "ref": "12a",
+   "name": "Rosskar Mitte",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 12a Rosskar Mitte"
+  },
+  {
+   "ref": "15",
+   "name": "Mahdstuhl",
+   "colour": "blue",
+   "length_m": 500,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 15 Mahdstuhl"
+  },
+  {
+   "ref": "1",
+   "name": "Hohe Mut",
+   "colour": "red",
+   "length_m": 1600,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 1 Hohe Mut"
+  },
+  {
+   "ref": "3",
+   "name": "Zirbenwald",
+   "colour": "red",
+   "length_m": 1300,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 3 Zirbenwald"
+  },
+  {
+   "ref": "5",
+   "name": "Steinmann",
+   "colour": "red",
+   "length_m": 3200,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 5 Steinmann"
+  },
+  {
+   "ref": "7",
+   "name": "Plattach",
+   "colour": "red",
+   "length_m": 6800,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 7 Plattach"
+  },
+  {
+   "ref": "7a",
+   "name": "Plattach",
+   "colour": "red",
+   "length_m": 600,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 7a Plattach"
+  },
+  {
+   "ref": "12",
+   "name": "Festkogl",
+   "colour": "red",
+   "length_m": 1000,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 12 Festkogl"
+  },
+  {
+   "ref": "12",
+   "name": "Festkogl Talabfahrt",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 12 Festkogl Talabfahrt"
+  },
+  {
+   "ref": "8",
+   "name": "Plattach",
+   "colour": "black",
+   "length_m": 2200,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 8 Plattach"
+  },
+  {
+   "ref": "8a",
+   "name": "Plattach",
+   "colour": "black",
+   "length_m": 400,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 8a Plattach"
+  },
+  {
+   "ref": "11",
+   "name": "Rosskar Mitte",
+   "colour": "black",
+   "length_m": 1800,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 11 Rosskar Mitte"
+  },
+  {
+   "ref": "13",
+   "name": "Ferwall",
+   "colour": "black",
+   "length_m": 1600,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 13 Ferwall"
+  },
+  {
+   "ref": "1a",
+   "name": "Hohe Mut Skiweg",
+   "colour": "skiroute",
+   "length_m": 800,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 1a Hohe Mut Skiweg"
+  },
+  {
+   "ref": "2",
+   "name": "Hohe Mut",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 2 Hohe Mut"
+  },
+  {
+   "ref": "9",
+   "name": "Dorfmitte",
+   "colour": "skiroute",
+   "length_m": 1400,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 9 Dorfmitte"
+  },
+  {
+   "ref": "14",
+   "name": "Ferwall",
+   "colour": "skiroute",
+   "length_m": 1300,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 14 Ferwall"
+  },
+  {
+   "ref": "6",
+   "name": "Wiesenlift",
+   "colour": "blue",
+   "length_m": 200,
+   "sector": "Obergurgl",
+   "conf": "high",
+   "source": "https://www.oetztal.com/en/live-information/status?region=130504&card=slopes",
+   "official_title": "Piste 6 Wiesenlift"
+  }
+ ],
+ "notes": "Status list gives a ref, sometimes a name, colour and length per run. Refs restart per sector (Obergurgl 1-15, Hochgurgl 21-44): refs collide only in name, e.g. Obergurgl has no 21+. \"Piste 12 Festkogl\" and \"Piste 12 Festkogl Talabfahrt\" are separate entries; \"Piste 6 Wiesenlift\" shares ref 6 with the Familienabfahrt."
+}

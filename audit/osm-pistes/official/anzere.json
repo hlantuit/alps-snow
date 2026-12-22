@@ -1,0 +1,326 @@
+{
+ "domain": "anzere",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": null,
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "32",
+   "name": "Les Rousses",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "27",
+   "name": "Le Luché",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "28",
+   "name": "La route des Génisses",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "31",
+   "name": "La combe d'Hérémence",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "8",
+   "name": "Les Grillesses bleu",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "26",
+   "name": "Les Grillesse rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "22",
+   "name": "Les Luys",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "41",
+   "name": "Les Masques supérieur",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "25",
+   "name": "Le goulet des Pâtres",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "21",
+   "name": "La Turin",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "low",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi",
+   "note": "infosnow icon 17 = blue/red (shown red by the resort-region site valdanniviers.ch)"
+  },
+  {
+   "ref": "7",
+   "name": "Les Pâtres",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "1",
+   "name": "Le Tapis du Village",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "24",
+   "name": "La Combe",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "29",
+   "name": "La route du Col",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "43",
+   "name": "La Plaque à Willy",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "6",
+   "name": "Les Ecuries de Tsalan",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "9",
+   "name": "La Kunz",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "51",
+   "name": "La Raphy",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "54",
+   "name": "La Kunz",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "46",
+   "name": "La Chaux Noire",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "30",
+   "name": "La Chaux Rouge",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "52",
+   "name": "Le Tsalan",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "3",
+   "name": "La Forestière",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "10",
+   "name": "La Route des Grillesses",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "11",
+   "name": "La Liaison télécabine",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "44",
+   "name": "La Audey",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "42",
+   "name": "Les Masques inférieur",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "55",
+   "name": "Les Pralans / Les Reines",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "45",
+   "name": "Les Chardons",
+   "colour": "black",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "53",
+   "name": "Les Ecluses",
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "23",
+   "name": "Les Marmottes",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "33",
+   "name": "La route à Pinpin",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "34",
+   "name": "La route à Firmin",
+   "colour": "red",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  },
+  {
+   "ref": "2",
+   "name": "Le Téléski du Village",
+   "colour": "blue",
+   "length_m": null,
+   "sector": "Anzère",
+   "conf": "high",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=212&tab=map-wi"
+  }
+ ],
+ "notes": "Infosnow map objects (number, name, difficulty icon). \"La Turin\" has icon 17 (blue/red), recorded red with low confidence. Le Tapis / Téléski du Village are beginner areas listed as blue runs. No official km figure found on anzere.ch home page."
+}

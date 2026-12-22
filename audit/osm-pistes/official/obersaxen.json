@@ -1,0 +1,494 @@
+{
+ "domain": "obersaxen",
+ "checked": "full",
+ "why_not_full": null,
+ "runs_source": "interactive-json",
+ "sources": [
+  {
+   "url": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en",
+   "kind": "interactive_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.lumnezia.ch/de/tourismus/bergbahnen-obersaxen-mundaun",
+   "kind": "facts",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 120,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "whole domain",
+  "source": "https://www.lumnezia.ch/de/tourismus/bergbahnen-obersaxen-mundaun",
+  "note": "regional tourism page: '120 km Skipisten'; lift company's own site did not answer"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "18",
+   "name": "Piz Sezner - Lombris - Wali",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "15",
+   "name": "Piz Sezner - Marchbial",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "16",
+   "name": "Piz Sezner - Wali",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "11",
+   "name": "Stein - Wali",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12a",
+   "name": "Stein - Mittler Hütte",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12b",
+   "name": "Wali - Miraniga (Waldweg)",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "12b",
+   "name": "Wali - Miraniga (Waldweg)",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1b",
+   "name": "Kartitscha - Untermatt",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "8",
+   "name": "Chummenbühl",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "49",
+   "name": "Piz Sezner - Lumbrein",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "48",
+   "name": "Piz Sezner - Vignogn",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "50",
+   "name": "Triel - Morissen",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "35",
+   "name": "Schwarze Valata",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "34",
+   "name": "Surcuolm - Valata",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "36",
+   "name": "Waldegg - Flond",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "21",
+   "name": "Piz Mundaun - Cuolm Sura",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40b",
+   "name": "Triel - Vella",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40b",
+   "name": "Triel - Vella",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "42",
+   "name": "Lavadinas - Triel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "25",
+   "name": "Verbindung Schweinestall - Cuolm Sura",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "27",
+   "name": "Sut Alp - Cuolm Sura",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "2",
+   "name": "Carlo Janka Piste",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4",
+   "name": "Stein - Schweinestall",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "3b",
+   "name": "Untermatt - Misanenga",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6b",
+   "name": "Untermatt - Miraniga",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "10",
+   "name": "Kartitscha - Waldweg",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "24a",
+   "name": "Tegia Dado - Kreuzung Vogeltobel",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "3a",
+   "name": "Stein - Untermatt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "7",
+   "name": "Miraniga - Chummenbühl",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "9",
+   "name": "Chummenbühl Berg - Meierhof",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1c",
+   "name": "Untermatt - Miraniga - Meierhof",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "45",
+   "name": "Triel - Treis Aclas - Vella",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "47",
+   "name": "Piz Sezner – Crusch",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "1a",
+   "name": "Stein - Kartitscha",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "40a",
+   "name": "Hitzeggen - Triel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "41a",
+   "name": "Stein - Triel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "41b",
+   "name": "Stein Übergang Triel",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "23",
+   "name": "Piz Mundaun - Untermatt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "5",
+   "name": "Stein - Untermatt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20b",
+   "name": "Cuolm Sura - Valata",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "28",
+   "name": "Plitschès - Cuolm Sura",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "20a",
+   "name": "Piz Mundaun - Cuolm Sura",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6b",
+   "name": "Untermatt - Miraniga",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "17",
+   "name": "Piz Sezner - Mirerberg - Wali",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "13",
+   "name": "Piz Sezner - Wali",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "14",
+   "name": "Piz Sezner - Wali",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "26",
+   "name": "Cuolm Sura - Vogeltobel - Misanenga",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "43",
+   "name": "Hitzeggen - Cuolm Sura",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "6a",
+   "name": "Hitzeggen - Untermatt",
+   "colour": "red",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "4a",
+   "name": "Stein-Verbindung Stein-Kartitscha",
+   "colour": "black",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  },
+  {
+   "ref": "24b",
+   "name": "Kreuzung Vogeltobel - Valata",
+   "colour": "blue",
+   "length_m": null,
+   "sector": null,
+   "conf": "high",
+   "source": "https://infosnow.ch/~apgmontagne/?id=53&tab=map-wi&lang=en"
+  }
+ ],
+ "notes": "Run list read from the infosnow (APG|SGA) interactive piste map: each piste object carries name, number and a difficulty icon (13 blue, 14 red, 15 black, 16 yellow ski route; mixed icons 17 blue/red, 18 red/black, 76 blue/black, 330 red/yellow are given the harder colour with conf low). Snowparks, lifts and other grey objects left out. No per-run lengths on this source. 12b and 40b appear twice (two segments). No ski routes on the map."
+}

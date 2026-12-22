@@ -1,0 +1,73 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Hoch Alter,red,2470,,HochAlter,3,red,3500,ref,high,match,23399175 23399176 23399177 23399178 23399179 53108720 53108721 53108726 53108727 105335493 159102862 159102863 1173394393 1382318018
+Schwarzmoos,red,2208,,Schwarzmoos,17,red,800,name,high,match,23399181 23399190 53048443 53108724 53108725 53116728 105331473 1057671074 1057671076 1577881080 1586542462 1586542463
+Schwarzmoos,blue,1113,,Schwarzmoos,18,blue,1200,name,high,match,23399187
+Alpenrosen,red,1330,,Alpenrosen,11,red,1000,name,high,match,23399192 53049108 53246417 105335495 1382318021
+DreiSeen,red,2409,,DreiSeen,10,red,5700,name,high,match,23399193 23548161 23548162 23548163 53116733 53116734 159101109 1149651437 1173394398
+Wiesberg,black,620,,Wiesberg,7,black,700,name,high,match,23399195
+Hohe Mut - Alpenrosen,red,1215,,HoheMut-Alpenrosen,13,red,2600,ref,high,match,23548164 53049109 53049112 53116730 1039369966 1382318019
+Hohe Mut,black,1309,,Hohe Mut,2,skiroute,300,name,high,"official ski route, we count a piste",23548166 1382318020
+Gaiskogel,red,807,,Gaiskogel,4,red,2000,name,high,match,23548169 1057671070 1586542464
+Gaiskogel,black,1139,,Gaiskogel,4a,black,200,name,high,match,23548171 53181943 1057671071 1173394401
+Gaiskogel,red,990,,Gaiskogel,4,red,2000,name,high,match,23548174
+StartBahn-Übungshang West,blue,225,,StartBahn-Übungshang West,,blue,400,name,high,match,23548261
+StartBahn-Übungshang Ost,blue,164,,StartBahn-Übungshang Ost,,blue,400,name,high,match,23548262
+Brunnenkopf Süd,red,775,,Brunnenkopf Sued,1,red,1800,ref,high,match,49244722 201629816
+Brunnenkopf,red,722,,Brunnenkopf,2,red,3600,name,high,match,49244724 49244725 50555609 764208085 778508308
+Brunnenkopf,blue,332,,Brunnenkopf,2,red,3600,name,high,colour differs,49244727 1578274754
+Skiweg Mohrenkopf,blue,505,,Skiweg Mohrenkopf,3,blue,1600,name,high,match,50555611
+Sonnenlift Skiweg,blue,687,,Sonnenlift-Skiweg,,blue,1000,name,high,match,53048444 53048446 53048447 53048451 1039369962 1577880887 1577881079
+Sonnenlift Übungshang,blue,412,,Sonnenlift-Übungshang,,blue,400,name,high,match,53048445 1380173565
+Hohe Mut - Alpenrosen,blue,158,,HoheMut-Alpenrosen,13,red,2600,fuzzy,high,colour differs,53049111
+Wiesberg,red,755,,Wiesberg,8,red,800,name,high,match,53116727 53116731 1039369963 1057671069
+Mittelstationsabfhart,blue,764,,Mittelstationsabfahrt,5,red,3000,fuzzy,high,colour differs,93714378
+Ochsengarten,blue,2227,,Talabfahrt Ochsengarten,9,red,4900,name,high,colour differs,93716245 201629814 704826460 704826461 704826462 764208091 1578277673
+Tiroler Abfahrt,red,1820,,KaiserBahn,15,red,2000,ref,high,match,105331478
+StartBahn Skiweg,blue,400,,StartBahn-Skiweg,,blue,1300,name,high,match,105335496
+Wetterkreuzbahn,red,599,,Wetterkreuz Familie,13,red,1800,ref,high,match,150275371
+Wetterkreuzbahn,black,478,,Wetterkreuz,12,black,1700,ref,high,match,150275373
+Mittelstationsabfhart,red,2050,,Mittelstationsabfahrt,5,red,3000,fuzzy,high,match,201629818 258599443 764208092
+Übungshang,blue,69,,,,,,,,not on official source,446066801
+Wetterkreuz Couloir,red,894,skiroute,,1,skiroute,800,ref,high,"official ski route, we count a piste",675118341
+Skiweg Morhenkopf,blue,155,,Skiweg Mohrenkopf,3,blue,1600,ref,high,match,704826455 704826456
+Skiroute,blue,398,skiroute,,5,skiroute,400,ref,high,"official ski route, we count a piste",704826457
+Skiroute,blue,850,skiroute,,6,skiroute,800,ref,high,"official ski route, we count a piste",704826458
+Wetterkreuz Couloir,black,583,skiroute,,2,skiroute,400,ref,high,"official ski route, we count a piste",704826459
+Skiroute 6 Ochsengarten,red,467,skiroute-by-name,Talabfahrt Ochsengarten,9,red,4900,fuzzy,high,match,764208090
+Skiroute,red,405,skiroute,,5,skiroute,400,ref,high,"official ski route, we count a piste",764208093
+Übungshang,blue,80,,,,,,,,not on official source,778508307
+Übungshang,blue,49,,,,,,,,not on official source,778508309
+Ziehweg schmal,blue,233,,,,,,,,not on official source,778508312
+Ziehweg,blue,730,,,,,,,,not on official source,778508313 1578275962
+Widi,blue,130,,,,,,,,not on official source,858282924
+Balbach-Ochsengarten,black,797,,Balbach-Ochsengarten,14,black,1000,name,high,match,1025474898
+Abfahrtsvariante,red,1775,skiroute,,,,,,,not on official source (skiroute in OSM),1028649774 1028649790 1468706921
+Gaiskogel,black,532,,Gaiskogel,4a,black,200,name,high,match,1038305793
+KühTeppich-Übungshang,blue,290,,KühTeppich-Übungshang,,blue,800,name,high,match,1149651441 1240497010 1240497011
+Skiweg Loisl's Schirm,blue,190,,Skiweg Loisl´s Schirm,,blue,400,name,high,match,1173394395
+Gaiskogel,black,594,skiroute,Gaiskogel,4a,black,200,name,high,match,1577878807
+Skiroute 2,unknown,293,no-difficulty,,,,,,,not on official source (no-difficulty in OSM),1577879382
+Skiroute 5,black,255,skiroute,,,,,,,not on official source (skiroute in OSM),1578274755
+Skiroute 3,black,260,skiroute,,,,,,,not on official source (skiroute in OSM),1578277671
+Skiroute 4,black,767,skiroute,,,,,,,not on official source (skiroute in OSM),1578277672
+,,,,Gaiskogel,5,black,1500,base name,high,"official part, covered by one OSM run",
+,,,,Gaiskogel,6,black,1500,base name,high,"official part, covered by one OSM run",
+,,,,Gaiskogel,9,red,300,base name,high,"official part, covered by one OSM run",
+,,,,Wiesberg,10,red,800,base name,high,"official part, covered by one OSM run",
+,,,,Alpenrosen,12,red,4300,base name,high,"official part, covered by one OSM run",
+,,,,Gaiskogel,1,skiroute,1100,base name,high,"official part, covered by one OSM run",
+,,,,Kuehtaile,4,red,3600,,high,"official, missing in our data",
+,,,,Zirbenlift Sued,6,blue,900,,high,"official, missing in our data",
+,,,,Skiweg Balbach Kuehtaile,7,blue,4300,,high,"official, missing in our data",
+,,,,Mohrenkopf,8,black,1300,,high,"official, missing in our data",
+,,,,Balbach,10,red,2800,,high,"official, missing in our data",
+,,,,Balbach Sued,11,blue,5200,,high,"official, missing in our data",
+,,,,,3,skiroute,200,,high,"official, missing in our data",
+,,,,,4,skiroute,700,,high,"official, missing in our data",
+,,,,HochAlter,1,red,3200,,high,"official, missing in our data",
+,,,,HochAlter,2,red,2300,,high,"official, missing in our data",
+,,,,HoheMut,14,black,1700,,high,"official, missing in our data",
+,,,,KaiserBahn,16,red,3400,,high,"official, missing in our data",
+,,,,Kpark,,red,3200,,high,"official, missing in our data",
+,,,,WiesBerg-FreeStyle,,black,1800,,high,"official, missing in our data",
+,,,,Wunderteppich-Übungshang,,blue,100,,high,"official, missing in our data",

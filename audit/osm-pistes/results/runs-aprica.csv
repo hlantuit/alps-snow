@@ -1,0 +1,44 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Salina,red,1139,,Salina,I,red,1200,name,high,match,27676996
+Collegamento Magnolta - B,blue,433,,"Collegamento Magnolta-""B""",D1,blue,700,name,high,match,76605550 319691946 412400180 1104508538
+Superpanoramica,blue,5014,,Superpanoramica,S,blue,6500,name,high,match,151166347
+Direttissima,black,1222,,Direttissima superiore,U,black,1000,fuzzy,high,match,151169505
+Valscesa Ovest,black,574,,Valscesa Ovest,W,black,1200,name,high,match,151169510
+Valscesa Est,black,725,,Valscesa Est,V,red,1500,name,high,colour differs,151169524
+Collegamento alto Palabione - Baradello - Palabione,red,180,,Collegamento alto Palabione - Baradello - Palabione,R,red,600,name,high,match,151171198
+Medici,blue,1048,,Medici,L,blue,1000,name,high,match,151171202 151176903 468792780 1125791923 1125791926
+Collegamento A Palabione - Baradello,blue,1325,,"""A"" collegamento Palabione-Baradello",T,blue,1300,fuzzy,high,match,151171203 403452819 512903477 1105620744 1125844277 1415182018 1415182019
+Dosso Pasò (Valletta),red,1010,,Dosso Pasò (Valletta),EF,red,1800,name,high,match,151172440 151172441 151172447 1104507858 1125733144
+Collegamento Granvia del Gallo Palabione - Magnolta,blue,218,,"Collegamento ""Granvia del Gallo"" Palabione-Magnolta",E1,blue,2300,name,high,match,151172442
+Lago Palabione,red,1383,,Lago Palabione,H,red,2200,name,high,match,151172444 1125727478 1125789335 1125789337 1125795070
+Magnolta Inferiore,black,1310,,,,,,,,not on official source,151174010
+Roccolo,red,917,,Roccolo,J,red,1200,name,high,match,151174011
+Puncera,red,775,,Puncera,B,red,1000,name,high,match,151174012
+Piana dei Galli,blue,1253,,Piana dei Galli,A,blue,1000,name,high,match,151174016
+B del Palabione,red,2128,,,,,,,,not on official source,151176900 474031795 696101037 1104508535 1125793619 1125793621 1125793624 1125793625 1464579325
+Benedetti,black,2672,,Benedetti Superiore,G,black,1500,fuzzy,high,match,151176901 417706754 1104507850 1125734503 1125734504 1125734505 1125791924
+Collegamento B - Magnolta,blue,242,,"Collegamento ""B""-Magnolta",D,blue,700,name,high,match,151176904 487099854 487099855 1104508537 1127345441 1127345442
+C del Palabione,red,2088,,,,,,,,not on official source,151177647 151177649 1125795069 1125795072 1125795073 1125795074
+K,red,977,,"""K""",O,red,1400,name,high,match,151177648 1125831331
+Campetti,blue,430,,Campetti,P,blue,6000,name,high,match,151177655 1126021463 1126021464
+"Coll. ""B""-Magnolta",blue,15,,,,,,,,not on official source,151177817
+Collegamento Magnolta - B,blue,110,,"Collegamento Magnolta-""B""",D1,blue,700,name,high,match,319691947 911279342 1125730337 1125730338
+Collegamento Granvia del Gallo Magnolta - Palabione,blue,2137,,"Collegamento ""Granvia del Gallo"" Magnolta-Palabione",A1,blue,2600,name,high,match,377171080 474030199 485679432 1104507866 1105629949 1105629950 1125727474 1125727475 1125727476 1125727479
+Collegamento Granvia del Gallo Palabione - Magnolta,blue,1863,,"Collegamento ""Granvia del Gallo"" Palabione-Magnolta",E1,blue,2300,name,high,match,377171081 1105629946 1105629947 1125731650 1125731651 1125731652
+Variante dell'Orso,red,434,,Variante dell'Orso,N1,red,500,name,high,match,434738238 1125830284
+Collegamento Campetti - Baradello,blue,353,,Collegamento Campetti-Baradello,X,blue,400,name,high,match,700787451 700787452 1126012973 1126012974 1127337621
+Collegamento B - Magnolta,blue,273,,"Collegamento ""B""-Magnolta",D,blue,700,name,high,match,711579784 1125730333 1125730334 1125730335
+Collegamento Baradello - Campetti,blue,410,,Collegamento Baradello - Campetti,Z,blue,400,name,high,match,761418158 1105620748 1126012975 1126012977 1126012978
+Coll. Gran Via del Gallo M P,blue,32,,,,,,,,not on official source,1104507860
+C del Palabione,black,212,abandoned,,,,,,,not on official source (abandoned in OSM),1125830283 1553523994
+K,blue,309,,"""K""",O,red,1400,name,high,colour differs,1125831330
+Collegamento Campetti - Palabione,blue,600,,Collegamento Campetti-Palabione,Q,blue,500,name,high,match,1125836710
+Collegamento alto Palabione - Baradello - Palabione,red,234,,Collegamento alto Palabione - Baradello - Palabione,R,red,600,name,high,match,1125841849 1125841850
+Campetti,blue,375,,Campetti,P,blue,6000,name,high,match,1126021465 1126021466
+Campetti,blue,59,,Campetti,P,blue,6000,name,high,match,1126021467
+Campetti,blue,69,,Campetti,P,blue,6000,name,high,match,1126021468
+,,,,Benedetti Inferiore,G1,black,600,base name,high,"official part, covered by one OSM run",
+,,,,Direttissima inferiore,U1,black,1400,base name,high,"official part, covered by one OSM run",
+,,,,"""B"" del Palabione - parte bassa",M,red,1000,,high,"official, missing in our data",
+,,,,"""C"" del Palabione - parte alta",N,red,1000,,high,"official, missing in our data",
+,,,,Magnolta Inferiore (Pistone),C,black,2000,,high,"official, missing in our data",

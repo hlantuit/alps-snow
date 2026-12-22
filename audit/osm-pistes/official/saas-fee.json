@@ -1,0 +1,350 @@
+{
+ "domain": "saas-fee",
+ "checked": "partial",
+ "why_not_full": "Live list (all 36 runs with number, name, length and piste/ski-route type) gives no difficulty colour; colours of pistes read from the only map on the site, a small 2023-24 raster (1328x797 px), so all piste colours are conf low and a few (05 Felskinn, 04 Stollenausgang, 04c Skiweg, 21 Kalbermatten) could not be read (colour null)",
+ "runs_source": "text-list",
+ "sources": [
+  {
+   "url": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee",
+   "kind": "run_list",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg",
+   "kind": "raster_map",
+   "season": "2026-27",
+   "seen": "2026-12-22"
+  }
+ ],
+ "official_km": {
+  "total": 101,
+  "green": null,
+  "blue": null,
+  "red": null,
+  "black": null,
+  "skiroute": null,
+  "scope": "Saas-Fee/Saastal (whole valley: Saas-Fee, Saas-Grund, Saas-Almagell)",
+  "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee",
+  "note": "'0 km von 101 km Pisten' on the Saas-Fee live page header (valley figure)"
+ },
+ "official_counts": null,
+ "runs": [
+  {
+   "ref": "01",
+   "name": "Plattjen",
+   "colour": "skiroute",
+   "length_m": 2000,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "01a",
+   "name": "National",
+   "colour": "skiroute",
+   "length_m": 2000,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "02",
+   "name": "Galen (rot)",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "02",
+   "name": "Galen (schwarz)",
+   "colour": "black",
+   "length_m": 2000,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "02a",
+   "name": "Wang",
+   "colour": "blue",
+   "length_m": 2000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "02b",
+   "name": "Galen",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "03",
+   "name": "Waldweg",
+   "colour": "blue",
+   "length_m": 4000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "04",
+   "name": "Egginer (2)",
+   "colour": "blue",
+   "length_m": 7000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "04",
+   "name": "Stollenausgang",
+   "colour": null,
+   "length_m": 1000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "04a",
+   "name": "Ritzi",
+   "colour": "blue",
+   "length_m": 3500,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "04b",
+   "name": "Gletschergrotte",
+   "colour": "blue",
+   "length_m": 6000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "04c",
+   "name": "Skiweg",
+   "colour": null,
+   "length_m": 200,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "05",
+   "name": "Felskinn",
+   "colour": null,
+   "length_m": 4000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "05a",
+   "name": "Eiskristall",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "06",
+   "name": "Moräne",
+   "colour": "red",
+   "length_m": 2500,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "06a",
+   "name": "Kanonenrohr",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "06b",
+   "name": "Sperwerzucht",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "07",
+   "name": "Altes Kanonenrohr",
+   "colour": "skiroute",
+   "length_m": 1000,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "08",
+   "name": "Mittaghorn",
+   "colour": "blue",
+   "length_m": 1000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "09",
+   "name": "Egginerjoch",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "10",
+   "name": "Weisse Meile",
+   "colour": "red",
+   "length_m": 2000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "10a",
+   "name": "Feechatz-Piste",
+   "colour": "blue",
+   "length_m": 5000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "10b",
+   "name": "Gletscherband",
+   "colour": "red",
+   "length_m": 5000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "10c",
+   "name": null,
+   "colour": "skiroute",
+   "length_m": null,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "11",
+   "name": "Längfluh",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "11a",
+   "name": "Spielboden",
+   "colour": "red",
+   "length_m": 3500,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "11b",
+   "name": "Oberer Spielboden",
+   "colour": "black",
+   "length_m": 2500,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "13",
+   "name": "Weisse Perle",
+   "colour": "skiroute",
+   "length_m": 2000,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "15a",
+   "name": "Felsental",
+   "colour": "skiroute",
+   "length_m": 3000,
+   "sector": "Saas-Fee",
+   "conf": "high",
+   "source": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee"
+  },
+  {
+   "ref": "17a",
+   "name": "Gletscherpromenade",
+   "colour": "red",
+   "length_m": 4000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "18",
+   "name": "Metro",
+   "colour": "red",
+   "length_m": 4800,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "19",
+   "name": "Allalin",
+   "colour": "red",
+   "length_m": 6000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "19b",
+   "name": "Derbyschuss",
+   "colour": "red",
+   "length_m": 3000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "20",
+   "name": "Stafelwald",
+   "colour": "blue",
+   "length_m": 3000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  },
+  {
+   "ref": "21",
+   "name": "Kalbermatten",
+   "colour": null,
+   "length_m": 2000,
+   "sector": "Saas-Fee",
+   "conf": "low",
+   "source": "https://www.saas-fee.ch/fileadmin/user_upload/documents/Fahrplaene/Pistenplan-23-24.jpg"
+  }
+ ],
+ "notes": "Ski routes as typed by the live list ('Skiroute / ski route'): 01, 01a, 02b, 06a, 07, 10c, 13, 15a. 02 Galen has a red and a black part (two entries). 04 Egginer listed as 'Egginer (2)', 7 km. Race track 18a Ski Star left out. Lengths are the rounded km values of the live list."
+}

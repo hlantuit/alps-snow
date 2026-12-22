@@ -1,0 +1,65 @@
+our_name,our_colour,our_len_m,osm_tag_issue,official_name,official_ref,official_colour,official_len_m,matched_by,official_conf,status,osm_ways
+Oberholz,red,915,,Oberholz,2,red,2750.0,name,high,match,29494716 904508871
+Variante Absam,red,778,,Absam,6,red,2750.0,name,high,match,29494926
+Collegamento Reiteralpe,blue,583,,Collegamento Reiteralpe,8a,blue,950.0,name,high,match,29495050
+Pampeago,blue,685,,Pampeago,10,blue,850.0,name,high,match,29495226
+Val Todesca,red,1260,,Val Todesca,25,red,1850.0,name,high,match,29496004
+Residenza,red,1597,,Residenza,31,red,1960.0,name,high,match,34634971 297443148 741736204 1424925849
+Pala di Santa,red,2467,,Pala di Santa,20,red,2300.0,name,high,match,41141088 51646823 746140004 829737426 904504645 929279897 1011004349
+Ochsenweide,red,1205,,Ochsenweide,3,red,1700.0,name,high,match,51182019 51553597
+Laner,blue,632,,Laner,4,blue,750.0,name,high,match,51553591
+Obereggen,red,1567,,Obereggen,2a,red,1780.0,name,high,match,51553592
+Maierl,red,1129,,Maierl,5,red,1640.0,name,high,match,51558959
+7 Skiweg Reiterjoch,blue,897,,Skiweg Reiterjoch,7,blue,1150.0,name,high,match,51646818
+Absam,red,2285,,Absam,6,red,2750.0,name,high,match,51646819
+Toler,blue,1150,,Toler,8,blue,1400.0,name,high,match,51646821
+10 Pampeago,blue,20,,Pampeago,10,blue,850.0,name,high,match,51646824
+Campo Scuola Latemar,blue,413,,Campo Scuola Latemar,24,blue,500.0,name,high,match,51646827
+Agnello Cengia,red,625,,,,,,,,not on official source,52026492
+Variante Cinque Nazioni,red,342,,Cinque Nazioni,35,red,2650.0,name,high,match,52026494
+Panoramica,blue,429,abandoned,Panoramica,27,blue,1400.0,name,high,match,122901428
+Tresca,red,1693,,Tresca,30,red,3100.0,name,high,match,145010633
+Cinque Nazioni,red,2230,,Cinque Nazioni,35,red,2650.0,name,high,match,145010635 1025482123
+Agnello Muro,black,353,,Variante Muro Agnello,28a,black,350.0,fuzzy,high,match,145010639
+Torre di Pisa,black,1474,,Torre di Pisa,38,black,1550.0,name,high,match,145010640
+Naturale Agnello,red,642,,Naturale Agnello,29,red,750.0,name,high,match,145010642
+Variante Oberholz,red,757,,Oberholz,2,red,2750.0,name,high,match,145010643
+Variante Slalom,black,250,,Variante Slalom,35a,black,460.0,name,high,match,145214664
+Prà Erto,black,650,,Prà  Erto,26,black,1400.0,name,high,match,203462697
+Zanggen 1,red,810,,Zanggen,9,red,850.0,fuzzy,high,match,203462699
+Variante Dossi,black,254,,Variante Dossi,30a,black,230.0,name,high,match,203462713
+Variante Bosco,black,389,,Variante Bosco,21,red,800.0,name,high,colour differs,203462715
+Muro Pala di Santa,black,434,,Variante Muro Pala Santa,20a,black,480.0,name,high,match,203462716
+Panoramica,blue,807,abandoned,Panoramica,27,blue,1400.0,name,high,match,229699929
+Eben,blue,603,,,,,,,,not on official source,675499411
+Verbindung Eben - Obereggen Talstation Sessellift,blue,159,,,,,,,,not on official source,675500248
+Kinderpiste-Eben,blue,152,,,,,,,,not on official source,675500976 1105211686
+Campanil 1,blue,540,,Campanil,23,blue,850.0,fuzzy,high,match,675509460
+Campanil,blue,270,,Campanil,23,blue,850.0,name,high,match,675509461
+27 Panoramica,blue,140,,Panoramica,27,blue,1400.0,name,high,match,675509462
+Selftime Campanil,red,244,,Selftime Campanil,22,red,350.0,name,high,match,675515252
+Collegamento Zanggen,red,240,,Collegamento Zanggen,20b,red,285.0,name,high,match,746140005
+Variante Val della Pigna,red,439,,Variante Val della Pigna,30c,red,400.0,name,high,match,746140007
+Agnello Malga,red,458,,,,,,,,not on official source,746140009
+Skiweg Parcheggi,red,390,,,,,,,,not on official source,746140010
+Campo Scuola Gardonè,blue,379,,Campo Scuola Gardoné,37,blue,520.0,name,high,match,746140011
+Variante Muro Tresca,black,238,,Variante Muro Tresca,30b,black,230.0,name,high,match,904499521
+Agnello Alta,red,915,,Agnello,28,red,2550.0,fuzzy,high,match,904499522
+Selftime Tresca,red,382,,Selftime Tresca,30d,red,300.0,name,high,match,913605781
+9 Zanggen,red,35,,Zanggen,9,red,850.0,name,high,match,933363891
+Agnello Canalone,red,459,,,,,,,,not on official source,1004689024
+21 Variante Bosco,red,34,,Variante Bosco,21,red,800.0,name,high,match,1037326184
+Campanil 2,blue,739,,Campanil 2,23a,blue,850.0,name,high,match,1117632994 1586452267
+Zanggen 2,red,674,,Zanggen 2,9a,red,400.0,name,high,match,1117632995
+Naturale Allenamento,red,337,,Variante Naturale Allenamento,29a,black,540.0,name,high,colour differs,1147090374
+Skiweg Reiterjoch,blue,895,,Skiweg Reiterjoch,7,blue,1150.0,name,high,match,1155903390
+Naturale Allenamento,black,238,,Variante Naturale Allenamento,29a,black,540.0,name,high,match,1337095006
+Panoranica,blue,699,,Panoramica,27,blue,1400.0,fuzzy,high,match,1586452265
+,,,,Variante Absam,6a,red,450.0,base name,high,"official part, covered by one OSM run",
+,,,,Variante Cinque Nazioni,36,red,400.0,base name,high,"official part, covered by one OSM run",
+,,,,Variante Oberholz,2b,red,450.0,base name,high,"official part, covered by one OSM run",
+,,,,Campo Scuola Eben,1,blue,750.0,,high,"official, missing in our data",
+,,,,Raccordo Agnello-Tresca,28b,red,1100.0,,high,"official, missing in our data",
+,,,,Skiweg Scoiattolo,34,red,300.0,,high,"official, missing in our data",
+,,,,Pista collegamento,,red,400.0,,high,"official, missing in our data",
+,,,,Pista collegamento,,red,400.0,,high,"official, missing in our data",
