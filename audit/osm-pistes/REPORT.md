@@ -133,96 +133,87 @@ How to re-run, from the repo root:
 2. `python audit/osm-pistes/compare.py audit/osm-pistes/osm-way-tags.json`
 3. `python audit/osm-pistes/report.py`
 
-## Applied (22 Dec 2026, owner's go-ahead)
+## Applied (22 Dec 2026, owner's go-ahead; rule aligned with the ski-atlas book the same day)
 
-Fix 1 is in the runs pipeline. `scripts/pistes/not-pistes.json` lists, per domain, the OSM ways left out (587 ways, 91 domains). It is made by
-`make-not-pistes.py` from this audit, and `config.mjs` (`NOT_PISTES`) and `build.mjs` drop them. `quality.json` counts them (`notPistes`). A way is left out when:
-- it matches an official ski route (304 ways);
-- it is tagged abandoned / disused / `access=no` (77);
-- outside France, its name says ski route (52);
-- outside France, it is tagged `piste:grooming=backcountry|no` and the resort's official list was read in full and does not have it (78);
-- no official source has it and its own name marks a road (19), a race / slalom / cross course (45) or a snowpark (12).
+`scripts/pistes/not-pistes.json` lists, per domain, the OSM ways the runs pipeline leaves out. It is made by `make-not-pistes.py` from the
+audit, and `NOT_PISTES` in `config.mjs` / `build.mjs` drops them (counted as `notPistes` in quality.json). The rule is the book's
+(`ski-atlas-book/scripts/osm_audit_filter.py`). A run goes when:
+- its name says ski route ("Skiroute", "itinéraire"), even with a race word in it;
+- or its name does not mark a race course (Rennstrecke, Weltcup, World Cup, DH, FIS always stay: the Streif) and all its ways are abandoned,
+  or, outside France, tagged backcountry and not matched to an official piste;
+- site only: its name starts with "Strada" / "Strasse" (a road) and no official source lists it.
 
-A way matched to an official piste is never left out. In France, backcountry ways stay (Paradiski, Cibouït, Onyx, Corbalanche, the 3000…), and so does
-"L'Itinéraire" at Linga.
+A first version (also dropping race courses, snowparks and official ski routes tagged as pistes) was live for about an hour and is replaced.
 
-18 domains were rebuilt here from their own OSM extract. Without the list, each build gave exactly the committed runs. The others change at the next
-"Update runs" (Actions). Before / after km (rebuilt = actual, the rest = expected: runs whose ways are all left out):
+Compared with the book, from the same pre-filter data: book 329 runs / 360.6 km, site 349 runs / 393.2 km. The book drops nothing the site keeps.
+The difference is the road rule (Italy, 5 runs, 12.8 km: Via Lattea, La Thuile, Bardonecchia, San Martino) and four domains the book does not have
+(Heiligenblut, Kappl, Lofer, Mythenregion: 15 runs, 20.3 km). Per country, book vs site: AT 276.3 / 293.2 (Heiligenblut, Kappl, Lofer),
+CH 66.1 / 68.9 (Mythenregion), IT 13.4 / 26.2 (roads), FR 4.9 / 4.9.
+
+Before / after km (live = rebuilt here and online; the rest change at the next "Update runs"):
 
 | Country | domains changed | km before | km after | change |
 |---|---|---|---|---|
-| AT | 37 | 3,006.1 | 2,699.2 | -306.8 (-10.2 %) |
-| CH | 23 | 1,950.1 | 1,859.4 | -90.7 (-4.6 %) |
-| IT | 10 | 1,822.0 | 1,785.3 | -36.7 (-2.0 %) |
-| FR | 16 | 3,677.4 | 3,659.7 | -17.7 (-0.5 %) |
-| DE | 1 | 26.9 | 24.5 | -2.4 (-8.9 %) |
+| AT | 37 | 3,006.1 | 2,713.9 | -292.2 (-9.7 %) |
+| CH | 16 | 1,950.1 | 1,881.2 | -68.9 (-3.5 %) |
+| IT | 8 | 1,822.0 | 1,795.8 | -26.2 (-1.4 %) |
+| FR | 3 | 3,677.4 | 3,672.5 | -4.9 (-0.1 %) |
+| DE | 0 | 26.9 | 26.9 | +0.0 (+0.0 %) |
 | LI | 0 | 12.5 | 12.5 | +0.0 (+0.0 %) |
-| All | 87 | 10,494.9 | 10,040.5 | -454.3 (-4.3 %) |
+| All | 64 | 10,494.9 | 10,102.8 | -392.1 (-3.7 %) |
 
-| Domain | C | km before | km after | change | |
+| Domain | C | km before | km after | change | when |
 |---|---|---|---|---|---|
-| ski-arlberg | AT | 241.8 | 178.1 | -63.7 | rebuilt |
-| kitzski | AT | 178.1 | 149.1 | -29.0 | rebuilt |
-| bad-kleinkirchheim | AT | 66.1 | 47.5 | -18.6 | expected |
-| via-lattea | IT | 146.8 | 129.5 | -17.3 | expected |
-| damuels-mellau | AT | 77.4 | 61.1 | -16.3 | expected |
-| gstaad | CH | 65.5 | 49.9 | -15.6 | expected |
-| stubai | AT | 47.2 | 32.1 | -15.1 | expected |
-| villars-diablerets | CH | 50.7 | 35.9 | -14.8 | expected |
-| heiligenblut | AT | 32.1 | 18.5 | -13.5 | expected |
-| skiwelt | AT | 170.3 | 158.6 | -11.7 | expected |
-| silvretta-montafon | AT | 84.0 | 72.4 | -11.5 | expected |
-| serfaus-fiss-ladis | AT | 115.5 | 105.1 | -10.4 | rebuilt |
-| soelden | AT | 88.1 | 78.8 | -9.2 | rebuilt |
-| gerlitzen | AT | 37.0 | 27.7 | -9.2 | expected |
-| axamer-lizum | AT | 37.5 | 28.6 | -8.9 | rebuilt |
-| tre-cime | IT | 73.6 | 64.8 | -8.8 | expected |
-| saalbach | AT | 126.7 | 118.2 | -8.4 | expected |
-| saint-luc-chandolin | CH | 51.8 | 43.4 | -8.3 | expected |
-| hochkoenig | AT | 86.7 | 79.1 | -7.6 | expected |
-| hochoetz-kuehtai | AT | 39.5 | 32.0 | -7.5 | expected |
-| hochzillertal | AT | 43.3 | 36.2 | -7.1 | rebuilt |
-| see-paznaun | AT | 32.1 | 25.4 | -6.7 | rebuilt |
-| schmitten | AT | 43.1 | 37.0 | -6.2 | expected |
-| mayrhofen | AT | 94.5 | 88.4 | -6.0 | rebuilt |
-| kappl | AT | 24.1 | 18.1 | -5.9 | expected |
-| jungfrau | CH | 121.1 | 115.4 | -5.7 | expected |
-| ski-juwel | AT | 44.9 | 39.3 | -5.5 | expected |
-| engelberg-titlis | CH | 31.5 | 26.2 | -5.3 | expected |
-| saas-fee | CH | 42.2 | 37.2 | -5.0 | expected |
-| obergurgl | AT | 27.7 | 23.4 | -4.3 | rebuilt |
-| obersaxen | CH | 86.2 | 82.0 | -4.2 | expected |
-| mythenregion | CH | 30.9 | 26.7 | -4.2 | expected |
-| flims-laax | CH | 114.0 | 109.9 | -4.1 | expected |
-| grimentz-zinal | CH | 63.4 | 59.5 | -3.9 | expected |
-| hintertux | AT | 41.0 | 37.3 | -3.7 | expected |
-| aletsch-arena | CH | 57.0 | 53.3 | -3.7 | expected |
-| oberstdorf-kleinwalsertal | AT | 81.1 | 77.6 | -3.4 | rebuilt |
-| cortina | IT | 81.2 | 77.8 | -3.4 | expected |
-| zillertal-arena | AT | 88.8 | 85.4 | -3.4 | expected |
-| lienz | AT | 19.1 | 16.1 | -3.0 | expected |
-| dachstein-west | AT | 34.6 | 31.9 | -2.7 | expected |
-| portes-du-soleil | FR | 209.1 | 206.4 | -2.7 | rebuilt |
-| adelboden-lenk | CH | 114.6 | 112.0 | -2.6 | expected |
-| garmisch-classic | DE | 26.9 | 24.5 | -2.4 | expected |
-| serre-chevalier | FR | 136.0 | 133.7 | -2.2 | rebuilt |
-| unterbaech-eischoll | CH | 49.0 | 46.8 | -2.2 | expected |
-| livigno | IT | 69.5 | 67.5 | -2.0 | expected |
-| 4-vallees | CH | 112.3 | 110.4 | -1.9 | expected |
-| nassfeld | AT | 55.4 | 53.5 | -1.9 | expected |
-| flumserberg | CH | 41.7 | 39.8 | -1.9 | expected |
-| snow-space-salzburg | AT | 76.6 | 74.8 | -1.8 | expected |
-| galibier-thabor | FR | 120.1 | 118.5 | -1.6 | expected |
-| les-3-vallees | FR | 391.3 | 389.7 | -1.6 | expected |
-| la-thuile | IT | 63.5 | 61.9 | -1.6 | expected |
-| davos-klosters | CH | 120.1 | 118.5 | -1.6 | expected |
-| arosa-lenzerheide | CH | 136.7 | 135.2 | -1.6 | expected |
-| grossarl-dorfgastein | AT | 45.4 | 43.9 | -1.5 | expected |
-| grand-massif | FR | 157.7 | 156.2 | -1.5 | rebuilt |
-| hochzeiger | AT | 26.0 | 24.7 | -1.4 | expected |
-| auron | FR | 56.1 | 54.8 | -1.3 | expected |
-| zermatt | CH | 98.0 | 96.8 | -1.2 | expected |
-| chamrousse | FR | 43.0 | 41.8 | -1.2 | expected |
-| bardonecchia | IT | 46.2 | 45.1 | -1.1 | expected |
-| cervinia | IT | 67.9 | 66.8 | -1.1 | expected |
-| valfrejus | FR | 33.4 | 32.4 | -1.0 | expected |
+| ski-arlberg | AT | 241.8 | 178.6 | -63.2 | live |
+| kitzski | AT | 178.1 | 147.9 | -30.2 | live |
+| via-lattea | IT | 146.8 | 129.5 | -17.3 | next runs update |
+| damuels-mellau | AT | 77.4 | 61.5 | -15.9 | next runs update |
+| gstaad | CH | 65.5 | 49.9 | -15.6 | next runs update |
+| stubai | AT | 47.2 | 32.1 | -15.1 | next runs update |
+| bad-kleinkirchheim | AT | 66.1 | 51.6 | -14.4 | next runs update |
+| villars-diablerets | CH | 50.7 | 37.3 | -13.5 | next runs update |
+| saalbach | AT | 126.7 | 115.0 | -11.7 | next runs update |
+| silvretta-montafon | AT | 84.0 | 72.4 | -11.5 | next runs update |
+| serfaus-fiss-ladis | AT | 115.5 | 105.1 | -10.4 | live |
+| skiwelt | AT | 170.3 | 160.4 | -9.8 | next runs update |
+| heiligenblut | AT | 32.1 | 22.5 | -9.6 | next runs update |
+| gerlitzen | AT | 37.0 | 27.7 | -9.2 | next runs update |
+| soelden | AT | 88.1 | 79.5 | -8.6 | live |
+| hochkoenig | AT | 86.7 | 79.1 | -7.6 | next runs update |
+| hochzillertal | AT | 43.3 | 36.2 | -7.1 | live |
+| hochoetz-kuehtai | AT | 39.5 | 32.5 | -6.9 | next runs update |
+| see-paznaun | AT | 32.1 | 25.4 | -6.7 | live |
+| soerenberg | CH | 19.2 | 13.0 | -6.2 | next runs update |
+| mayrhofen | AT | 94.5 | 88.4 | -6.0 | live |
+| kappl | AT | 24.1 | 18.1 | -5.9 | next runs update |
+| schmitten | AT | 43.1 | 37.5 | -5.6 | next runs update |
+| hintertux | AT | 41.0 | 35.6 | -5.4 | next runs update |
+| saint-luc-chandolin | CH | 51.8 | 46.6 | -5.2 | next runs update |
+| obergurgl | AT | 27.7 | 22.6 | -5.1 | live |
+| schladming | AT | 110.7 | 106.0 | -4.7 | next runs update |
+| obersaxen | CH | 86.2 | 82.0 | -4.2 | next runs update |
+| snow-space-salzburg | AT | 76.6 | 73.0 | -3.6 | next runs update |
+| 4-vallees | CH | 112.3 | 108.8 | -3.5 | next runs update |
+| grimentz-zinal | CH | 63.4 | 60.0 | -3.4 | next runs update |
+| cortina | IT | 81.2 | 77.8 | -3.4 | next runs update |
+| aletsch-arena | CH | 57.0 | 53.7 | -3.3 | next runs update |
+| zillertal-arena | AT | 88.8 | 85.8 | -3.0 | next runs update |
+| portes-du-soleil | FR | 209.1 | 206.1 | -3.0 | live |
+| mythenregion | CH | 30.9 | 28.1 | -2.8 | next runs update |
+| dachstein-west | AT | 34.6 | 32.1 | -2.5 | next runs update |
+| saas-fee | CH | 42.2 | 39.9 | -2.3 | next runs update |
+| flims-laax | CH | 114.0 | 111.7 | -2.3 | next runs update |
+| lienz | AT | 19.1 | 17.2 | -1.9 | next runs update |
+| axamer-lizum | AT | 37.5 | 35.6 | -1.9 | live |
+| unterbaech-eischoll | CH | 49.0 | 47.2 | -1.8 | next runs update |
+| la-thuile | IT | 63.5 | 61.9 | -1.6 | next runs update |
+| adelboden-lenk | CH | 114.6 | 113.0 | -1.6 | next runs update |
+| grossarl-dorfgastein | AT | 45.4 | 43.9 | -1.5 | next runs update |
+| grand-massif | FR | 157.7 | 156.2 | -1.5 | live |
+| lofer | AT | 20.7 | 19.3 | -1.4 | next runs update |
+| hochzeiger | AT | 26.0 | 24.7 | -1.4 | next runs update |
+| nassfeld | AT | 55.4 | 54.2 | -1.3 | next runs update |
+| jungfrau | CH | 121.1 | 119.8 | -1.3 | next runs update |
+| latemar | IT | 39.4 | 38.1 | -1.2 | next runs update |
+| zermatt | CH | 98.0 | 96.8 | -1.2 | next runs update |
+| cervinia | IT | 67.9 | 66.8 | -1.1 | next runs update |
