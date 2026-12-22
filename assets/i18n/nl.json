@@ -4065,5 +4065,13 @@
  "Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.": "Deze hoogtes worden elke dag getest tegen {0} meetstations: typische afwijking {1} cm.",
  "Dernières 24 h à {0} ({1}), prévu la veille : {2} à {3} °C ; mesuré : {4} à {5} °C.": "Laatste 24 u in {0} ({1}), de dag ervoor voorspeld: {2} tot {3} °C; gemeten: {4} tot {5} °C.",
  "Neige fraîche prévue {0} cm ; mesurée {1} cm ({2}).": "Verse sneeuw voorspeld {0} cm; gemeten {1} cm ({2}).",
- "Précipitations prévues {0} mm ; mesurées {1} mm.": "Neerslag voorspeld {0} mm; gemeten {1} mm."
+ "Précipitations prévues {0} mm ; mesurées {1} mm.": "Neerslag voorspeld {0} mm; gemeten {1} mm.",
+ "Radar": "Radar",
+ "Pluie et neige de la dernière heure, au radar": "Regen en sneeuw van het afgelopen uur, volgens de radar",
+ "Précipitations au radar": "Neerslagradar",
+ "chargement…": "laden…",
+ "pas d’image radar récente": "geen recent radarbeeld",
+ "D’où vient cette image ?": "Waar komt dit beeld vandaan?",
+ "Carte européenne des radars météo EUMETNET OPERA (pluie ou neige en mm/h d’eau, maille de 2 km, toutes les 15 minutes), la dernière heure en boucle, sur la même zone que la carte de neige. Aucun radar autrichien ni italien n’y contribue : le Tyrol et une partie des Dolomites sont vus de loin, et plus pâles sur la carte. Les petites chutes de neige échappent souvent au radar.": "Europese weerradarkaart EUMETNET OPERA (regen of sneeuw in mm/u water, raster van 2 km, elke 15 minuten), het afgelopen uur als lus, over hetzelfde gebied als de sneeuwkaart. Geen Oostenrijkse of Italiaanse radar levert eraan: Tirol en een deel van de Dolomieten worden van ver gezien en zijn bleker op de kaart. Lichte sneeuwval ontsnapt vaak aan de radar.",
+ "Radar : <a href=\"https://www.eumetnet.eu/observations/opera-radar-animation/\" target=\"_blank\" rel=\"noopener\">EUMETNET OPERA</a> (CC BY 4.0)": "Radar: <a href=\"https://www.eumetnet.eu/observations/opera-radar-animation/\" target=\"_blank\" rel=\"noopener\">EUMETNET OPERA</a> (CC BY 4.0)"
 }

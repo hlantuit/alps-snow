@@ -138,6 +138,12 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 }
 .btn-3d { font: 700 13px var(--font) !important; color: var(--ink) !important; }
 .btn-3d[aria-pressed="true"] { background: var(--accent) !important; color: #11181f !important; }
+.btn-radar { width: auto !important; padding: 0 7px !important; }
+.radar-legend { margin-top: 6px; }
+.radar-legend .rt { color: var(--ink); font-variant-numeric: tabular-nums; }
+.radar-legend .rt.old { color: var(--ink-3); }
+.radar-legend .cr { margin-top: 3px; font-size: 11px; color: var(--ink-3); }
+.radar-legend .cr a { color: inherit; }
 
 /* snow on the ground legend (home.js SnowLegend), top left of the map */
 .snow-legend { max-width: 290px; padding: 8px 11px 7px; background: rgba(17, 24, 31, 0.85); border: 1px solid var(--line); border-radius: 4px; color: var(--ink-2); font: 13px/1.4 var(--font); }

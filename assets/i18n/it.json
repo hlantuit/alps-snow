@@ -4065,5 +4065,13 @@
  "Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.": "Queste altezze sono verificate ogni giorno su {0} stazioni di misura: scarto tipico {1} cm.",
  "Dernières 24 h à {0} ({1}), prévu la veille : {2} à {3} °C ; mesuré : {4} à {5} °C.": "Ultime 24 h a {0} ({1}), previste il giorno prima: da {2} a {3} °C; misurate: da {4} a {5} °C.",
  "Neige fraîche prévue {0} cm ; mesurée {1} cm ({2}).": "Neve fresca prevista {0} cm; misurata {1} cm ({2}).",
- "Précipitations prévues {0} mm ; mesurées {1} mm.": "Precipitazioni previste {0} mm; misurate {1} mm."
+ "Précipitations prévues {0} mm ; mesurées {1} mm.": "Precipitazioni previste {0} mm; misurate {1} mm.",
+ "Radar": "Radar",
+ "Pluie et neige de la dernière heure, au radar": "Pioggia e neve dell’ultima ora, dal radar",
+ "Précipitations au radar": "Precipitazioni al radar",
+ "chargement…": "caricamento…",
+ "pas d’image radar récente": "nessuna immagine radar recente",
+ "D’où vient cette image ?": "Da dove viene questa immagine?",
+ "Carte européenne des radars météo EUMETNET OPERA (pluie ou neige en mm/h d’eau, maille de 2 km, toutes les 15 minutes), la dernière heure en boucle, sur la même zone que la carte de neige. Aucun radar autrichien ni italien n’y contribue : le Tyrol et une partie des Dolomites sont vus de loin, et plus pâles sur la carte. Les petites chutes de neige échappent souvent au radar.": "Mappa europea dei radar meteo EUMETNET OPERA (pioggia o neve in mm/h d’acqua, griglia di 2 km, ogni 15 minuti), l’ultima ora in sequenza, sulla stessa zona della mappa della neve. Nessun radar austriaco o italiano vi contribuisce: il Tirolo e parte delle Dolomiti sono visti da lontano e appaiono più chiari sulla mappa. Le nevicate deboli sfuggono spesso al radar.",
+ "Radar : <a href=\"https://www.eumetnet.eu/observations/opera-radar-animation/\" target=\"_blank\" rel=\"noopener\">EUMETNET OPERA</a> (CC BY 4.0)": "Radar: <a href=\"https://www.eumetnet.eu/observations/opera-radar-animation/\" target=\"_blank\" rel=\"noopener\">EUMETNET OPERA</a> (CC BY 4.0)"
 }

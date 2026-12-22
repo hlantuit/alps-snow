@@ -178,8 +178,68 @@ map.on('load', async () => {
       map.addLayer({ id: 'snow-nodata', type: 'fill', source: 'snow-nodata', paint: { 'fill-pattern': HATCH, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.8, 10, 0.5], 'fill-antialias': false } }, 'lakes');
     }
     legend.show(s);
+    if (s.cover && DATA.radar) map.addControl(new RadarControl(s), 'bottom-right');
   } catch (e) { console.warn('snow map:', e.message); }
 });
+
+// precipitation radar (assets/js/radar.js: EUMETNET OPERA, last hour every 15 min), on the snow map's area only; loaded
+// when the button is pressed, then played as a loop that rests on the newest picture
+class RadarLegend {
+  onAdd() { const c = this.el = document.createElement('div'); c.className = 'maplibregl-ctrl snow-legend radar-legend'; c.hidden = true; return c; }
+  onRemove() {}
+}
+class RadarControl {
+  constructor(s) { this.s = s; this.frames = []; this.k = 0; this.timer = 0; }
+  onAdd(m) {
+    this.m = m; const R = DATA.radar;
+    const c = document.createElement('div'); c.className = 'maplibregl-ctrl maplibregl-ctrl-group';
+    const b = this.b = document.createElement('button'); b.type = 'button'; b.className = 'btn-3d btn-radar'; b.textContent = R.btn;
+    b.title = R.tip; b.setAttribute('aria-label', R.tip); b.setAttribute('aria-pressed', 'false');
+    b.addEventListener('click', () => this.toggle());
+    this.legend = new RadarLegend(); m.addControl(this.legend, 'top-left');
+    c.appendChild(b); return c;
+  }
+  onRemove() {}
+  esc(t) { return String(t).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch])); }
+  hhmm(d) { return new Intl.DateTimeFormat(document.documentElement.lang || 'fr', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(d); }
+  say(html) { this.legend.el.innerHTML = html; this.legend.el.hidden = false; }
+  async toggle() {
+    const on = this.b.getAttribute('aria-pressed') !== 'true', R = DATA.radar;
+    this.b.setAttribute('aria-pressed', String(on));
+    if (!on) { clearTimeout(this.timer); if (this.m.getLayer('radar')) this.m.setLayoutProperty('radar', 'visibility', 'none'); this.legend.el.hidden = true; return; }
+    if (this.m.getLayer('radar')) { this.m.setLayoutProperty('radar', 'visibility', 'visible'); this.legend.el.hidden = false; this.play(); return; }
+    this.say(`<b>${this.esc(R.title)}</b> · ${this.esc(R.loading)}`);
+    try {
+      const { loadGrid, loadFrames, CLASSES } = await import('./radar.js');
+      this.classes = CLASSES;
+      const base = DATA.snow.json.replace(/[^/]*$/, '');
+      const grid = await loadGrid(this.s.cover, `${base}${this.s.cover.png}?d=${encodeURIComponent(this.s.generated)}`);
+      this.frames = await loadFrames(grid, fr => { if (!this.m.getSource('radar') && fr.length) this.add(grid, fr[0]); });
+      if (!this.frames.length) { this.say(`<b>${this.esc(R.title)}</b> · ${this.esc(R.none)}`); return; }
+      this.k = this.frames.length - 1; this.show(); this.play();
+    } catch (e) { console.warn('radar:', e.message); this.say(`<b>${this.esc(R.title)}</b> · ${this.esc(R.none)}`); }
+  }
+  add(grid, f) {
+    this.m.addSource('radar', { type: 'image', url: f.url, coordinates: grid.corners });
+    this.m.addLayer({ id: 'radar', type: 'raster', source: 'radar', paint: { 'raster-opacity': 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } }, 'lakes');
+  }
+  show() {
+    const f = this.frames[this.k], R = DATA.radar, last = this.k === this.frames.length - 1;
+    if (this.m.getSource('radar')) this.m.getSource('radar').updateImage({ url: f.url });
+    const sw = this.classes.map(([v, c]) => `<span><i style="background:${c}"></i>${v.toLocaleString(document.documentElement.lang || 'fr')}</span>`).join('');
+    this.say(`<b>${this.esc(R.title)}</b> · <span class="rt${last ? '' : ' old'}">${this.esc(this.hhmm(f.time))}</span>`
+      + `<div class="ramp">${sw}<em>mm/h</em></div>`
+      + `<div class="cr">${R.credit}</div>`
+      + `<details><summary>${this.esc(R.how)}</summary><p>${this.esc(R.note)}</p></details>`);
+  }
+  play() {
+    clearTimeout(this.timer);
+    const step = () => { if (this.b.getAttribute('aria-pressed') !== 'true') return;
+      this.k = (this.k + 1) % this.frames.length; this.show();
+      this.timer = setTimeout(step, this.k === this.frames.length - 1 ? 2600 : 650); };
+    if (this.frames.length > 1) this.timer = setTimeout(step, 2600);
+  }
+}
 
 for (const [name, lon, lat] of CITIES) {
   const el = document.createElement('div'); el.className = 'city'; el.textContent = name;

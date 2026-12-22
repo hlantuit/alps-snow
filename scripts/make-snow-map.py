@@ -114,6 +114,10 @@ img[(alpha < 1) & (rng.random(alpha.shape) > alpha)] = 0
 im = Image.fromarray(img, 'P'); im.putpalette(pal + [0] * (768 - len(pal)))
 os.makedirs(a.out, exist_ok=True)
 im.save(f'{a.out}/snow-map.png', optimize=True, transparency=0)
+# the same coverage (1 within 40 km of a village, 0 beyond 65 km) on the coarse grid, as a grey PNG: home.js clips the
+# precipitation radar to it, so the radar covers exactly the snow map's area. Node (i, j) is the zoom-Z Web Mercator pixel
+# (x0·256 + j·STEP, y0·256 + i·STEP); snow-map.json 'cover' holds these numbers.
+Image.fromarray(np.round(cover * 255).astype(np.uint8), 'L').save(f'{a.out}/cover.png', optimize=True)
 nw = lonlat(x0, y0); se = lonlat(x1 + 1, y1 + 1)
 # no data: mountain cells (a quarter of the ground above 1000 m) where the map fades out (coverage under one half),
 # on the coarse grid (≈ 3.4 km), merged into one rectangle per run along each row; home.js hatches them so that a
@@ -142,6 +146,7 @@ meta = {
     'median': {'z0': z0, 'dz': dz, 'cm': [round(v, 1) for v in H]},
     'km2': {'1': round(area(1)), '30': round(area(30)), '100': round(area(100))},
     'nodata': nodata,
+    'cover': {'png': 'cover.png', 'z': Z, 'x0': x0 * 256, 'y0': y0 * 256, 'step': STEP, 'w': int(cover.shape[1]), 'h': int(cover.shape[0])},
 }
 json.dump(meta, open(OUTJ, 'w', encoding='utf-8'), separators=(',', ':'))
 print('snow map:', len(profs), 'villages,', Wpx, 'x', Hpx, 'px,', os.path.getsize(f'{a.out}/snow-map.png') // 1024, 'KB; area >1 cm', meta['km2']['1'], 'km2')

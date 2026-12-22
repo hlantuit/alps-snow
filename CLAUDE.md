@@ -118,6 +118,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   labels; other charts are magnified as they are.
 - **Home map**: 3D toggle (button by the zoom control) sets Mapterhorn terrain (own `dem3d` source), tilt and rotation.
   Lakes: OSM outlines via Nominatim (`scripts/make-alps-lakes.mjs`, 59 lakes, replaces the Natural Earth ones).
+  **Radar button** (22 Dec 2026, home map only, owner): `assets/js/radar.js` reads the EUMETNET OPERA rain-rate composite (CC BY 4.0, 2 km, 15 min,
+  cloud-optimised GeoTIFF, anonymous S3 with open CORS) in the browser, last hour as a loop, clipped to the snow map's coverage (`snowmap/cover.png` +
+  `cover` in snow-map.json, written by make-snow-map.py). No Austrian or Italian radar is in the composite: its quality index (band 2) pales those areas.
 - **Snow on the ground needs the season history** (Open-Meteo historical-forecast, quota per IP): `update-bulletin.mjs`
   bakes `data/<dataDir>history.json` once a day; `fetchHistory` falls back to it, and the toggle greys out if both fail
   (test: `HIST_FAIL=1` in the weather render test).
