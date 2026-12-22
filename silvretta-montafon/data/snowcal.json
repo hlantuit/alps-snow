@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-14T01:49:31.000Z",
+ "generated": "2026-12-22T19:35:29.613Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.15,
-  "dT": 0,
+  "k": 1.137,
+  "dT": -0.063,
   "grad": 0,
-  "ddfW": 1.688,
+  "ddfW": 1.75,
   "ddfS": 4.75,
-  "twMid": 0.406,
+  "twMid": 0.438,
   "tauCold": 146.25,
   "rhoCold": 342.5
  },
@@ -86,19 +86,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 252,
+   "observations": 288,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 6.8,
-    "calibrated": 6.5
+    "default": 6.9,
+    "calibrated": 6.8
    },
    "live": {
     "default": 5.2,
-    "calibrated": 5.1
+    "calibrated": 5.2
    }
   },
   "heldOut": [
@@ -111,15 +111,15 @@
     },
     "live": {
      "default": 4.2,
-     "calibrated": 4
+     "calibrated": 4.1
     },
     "params": {
      "k": 1.15,
      "dT": 0,
      "grad": 0,
      "ddfW": 1.688,
-     "ddfS": 4.625,
-     "twMid": 0.406,
+     "ddfS": 4.75,
+     "twMid": 0.438,
      "tauCold": 153.75,
      "rhoCold": 340
     }
@@ -129,21 +129,21 @@
     "n": 806,
     "free": {
      "default": 7.5,
-     "calibrated": 8.2
+     "calibrated": 8.9
     },
     "live": {
      "default": 6.4,
-     "calibrated": 6.5
+     "calibrated": 6.4
     },
     "params": {
-     "k": 1.2,
+     "k": 1.188,
      "dT": -0.188,
      "grad": 0,
-     "ddfW": 2.063,
+     "ddfW": 1.938,
      "ddfS": 4.625,
-     "twMid": 0.656,
-     "tauCold": 131.25,
-     "rhoCold": 350
+     "twMid": 0.719,
+     "tauCold": 127.5,
+     "rhoCold": 352.5
     }
    },
    {
@@ -161,11 +161,11 @@
      "k": 1.15,
      "dT": 0,
      "grad": 0,
-     "ddfW": 1.688,
-     "ddfS": 4.625,
-     "twMid": 0.375,
+     "ddfW": 1.625,
+     "ddfS": 4.75,
+     "twMid": 0.406,
      "tauCold": 146.25,
-     "rhoCold": 340
+     "rhoCold": 342.5
     }
    },
    {
@@ -184,22 +184,22 @@
      "dT": 0,
      "grad": 0,
      "ddfW": 1.563,
-     "ddfS": 4.875,
-     "twMid": 0.469,
+     "ddfS": 5,
+     "twMid": 0.531,
      "tauCold": 142.5,
      "rhoCold": 342.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 252,
+    "n": 288,
     "free": {
-     "default": 3.9,
-     "calibrated": 3.3
+     "default": 6,
+     "calibrated": 5.1
     },
     "live": {
-     "default": 2.6,
-     "calibrated": 2.5
+     "default": 3.7,
+     "calibrated": 3.6
     },
     "params": {
      "k": 1.163,
@@ -248,8 +248,8 @@
      "name": "Brand",
      "z": 1029,
      "n": 181,
-     "rmse": 5.4,
-     "bias": 0.2
+     "rmse": 5.5,
+     "bias": 0.3
     }
    ]
   },
@@ -261,32 +261,32 @@
      "name": "Gaschurn",
      "z": 985,
      "n": 195,
-     "rmse": 6.5,
-     "bias": 0.5
+     "rmse": 6.6,
+     "bias": 0.7
     },
     {
      "id": "16906",
      "name": "Gaschurn",
      "z": 985,
      "n": 195,
-     "rmse": 6.5,
-     "bias": 0.5
+     "rmse": 6.6,
+     "bias": 0.7
     },
     {
      "id": "14311",
      "name": "Langen am Arlberg",
      "z": 1221,
      "n": 214,
-     "rmse": 5.3,
-     "bias": 0.6
+     "rmse": 5.6,
+     "bias": 0.9
     },
     {
      "id": "14115",
      "name": "Brand",
      "z": 1029,
      "n": 202,
-     "rmse": 5.5,
-     "bias": 2.5
+     "rmse": 5.7,
+     "bias": 2.7
     }
    ]
   },
@@ -315,7 +315,7 @@
      "z": 1221,
      "n": 223,
      "rmse": 3,
-     "bias": -0.3
+     "bias": -0.4
     },
     {
      "id": "14115",
@@ -323,7 +323,7 @@
      "z": 1029,
      "n": 209,
      "rmse": 4,
-     "bias": 0
+     "bias": 0.1
     }
    ]
   },
@@ -336,7 +336,7 @@
      "z": 985,
      "n": 219,
      "rmse": 8.2,
-     "bias": -2.9
+     "bias": -2.8
     },
     {
      "id": "16906",
@@ -344,15 +344,15 @@
      "z": 985,
      "n": 219,
      "rmse": 8.2,
-     "bias": -2.9
+     "bias": -2.8
     },
     {
      "id": "14311",
      "name": "Langen am Arlberg",
      "z": 1221,
      "n": 231,
-     "rmse": 12.8,
-     "bias": -6.4
+     "rmse": 12.9,
+     "bias": -6.5
     },
     {
      "id": "14115",
@@ -360,7 +360,7 @@
      "z": 1029,
      "n": 219,
      "rmse": 5,
-     "bias": -1.7
+     "bias": -1.6
     }
    ]
   },
@@ -371,33 +371,33 @@
      "id": "220",
      "name": "Gaschurn",
      "z": 985,
-     "n": 58,
-     "rmse": 3.4,
-     "bias": -0.9
+     "n": 67,
+     "rmse": 5.2,
+     "bias": -2.3
     },
     {
      "id": "16906",
      "name": "Gaschurn",
      "z": 985,
-     "n": 58,
-     "rmse": 3.4,
-     "bias": -0.9
+     "n": 67,
+     "rmse": 5.2,
+     "bias": -2.3
     },
     {
      "id": "14311",
      "name": "Langen am Arlberg",
      "z": 1221,
-     "n": 68,
-     "rmse": 1.6,
-     "bias": -0.5
+     "n": 77,
+     "rmse": 4.5,
+     "bias": -1.8
     },
     {
      "id": "14115",
      "name": "Brand",
      "z": 1029,
-     "n": 68,
-     "rmse": 3.8,
-     "bias": -1.3
+     "n": 77,
+     "rmse": 4,
+     "bias": -0.6
     }
    ]
   }
