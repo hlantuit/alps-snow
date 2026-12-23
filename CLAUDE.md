@@ -169,7 +169,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Partial test: k and dT are still fitted with all stations (said on the page). Local test: `ACC_MIN_TESTS=5`.
 - **Snowfall forecast test** (23 Dec 2026, `scripts/forecast/`): every change to the forecast is judged on fresh snow measured **by hand** (`fresh-snow.mjs`:
   Météo-France HNEIGEF, SLF study plots, GeoSphere shneu_manu, DWD NSH_TAG; 130 stations in `stations.json`), never on rises of the snow depth.
-  `update-bulletin.mjs` keeps the last forecast issued before 06 UTC (`rec` in snowprofile.json: ours and raw ECMWF, 7 days, 06-06 UTC); `snow-map.yml` files it
+  `update-bulletin.mjs` keeps the last forecast issued before 06 UTC (`rec` in snowprofile.json: ours, raw ECMWF and the plain mean, 7 days, 06-06 UTC); `snow-map.yml` files it
   every morning in `snowmap/forecasts/YYYY-MM.json` (never rewritten) and scores all of them again in `scores.json` (`record.mjs save | grade`, branch live).
   Past winters: `backtest.mjs` replays the page's own blend on archived runs.
 - **Sharing and reach** (20 Dec 2026): per-area preview picture `assets/img/share/<domain>.jpg` (`python scripts/make-share-cards.py [ids]`,
