@@ -54,6 +54,13 @@ jobs:
         if: steps.due.outputs.run == '1'
         # each station left out of the snow model in turn; one line a day in snowmap/accuracy.json (page /precision/)
         run: node scripts/accuracy.mjs || echo "accuracy test failed"
+      - name: Snowfall forecast test of the day
+        if: steps.due.outputs.run == '1'
+        # keeps this morning's published forecast at each measuring station, then scores the earlier ones against the
+        # fresh snow measured by hand (snowmap/forecasts/, scripts/forecast/record.mjs)
+        run: |
+          node scripts/forecast/record.mjs save || echo "::warning::forecast record failed"
+          timeout 420 node scripts/forecast/record.mjs grade || echo "::warning::forecast grading failed"
       - name: Save and publish
         if: steps.due.outputs.run == '1'
         env:

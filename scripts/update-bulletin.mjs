@@ -11,6 +11,7 @@ import * as D from '../assets/js/data.js';
 import * as SP from '../assets/js/snowpack.js';
 import * as B from '../assets/js/bulletin.js';
 import { skiDays } from '../assets/js/run-weather.js';
+import { nightRecord } from './forecast/record.mjs';
 import { SITE } from '../assets/js/config.js'; // SITE_ID=toussuire for La Toussuire
 const OUT = `data/${SITE.dataDir}bulletin.json`;
 
@@ -54,10 +55,14 @@ try {
   pack = SP.runSnowpack({ hist, bands: cons, fcTime: fc.time, obs: SP.snowObservations(rows, obs, now), now });
   // flat-ground snow depth per 100 m band now, for the daily Alps snow map of the home page (scripts/make-snow-map.py)
   fs.mkdirSync(`data/${SITE.dataDir}`, { recursive: true });
-  fs.writeFileSync(`data/${SITE.dataDir}snowprofile.json`, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length,
+  // the fresh snow forecast issued before 06 UTC, kept all day for the daily forecast test (scripts/forecast/record.mjs)
+  const prof = `data/${SITE.dataDir}snowprofile.json`;
+  let rec = null;
+  try { rec = nightRecord({ fc, cons, bands: SP.BANDS, now, derivedAt: D.derivedAt }) || (fs.existsSync(prof) ? JSON.parse(fs.readFileSync(prof, 'utf8')).rec || null : null); } catch (e) { log('forecast record failed', e.message); }
+  fs.writeFileSync(prof, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length,
     // per station used: [id, elevation, measured cm, modelled cm before the station correction, distance weight, time]: the
     // daily accuracy page (scripts/accuracy.mjs) recomputes the correction without each station and compares with its reading
-    check: pack.fit.stations.map(p => [p.station, p.z, Math.round(p.hs), Math.round(p.hm * 10) / 10, Math.round(p.wd * 1000) / 1000, p.time]), fc: skiDays(cons, days, SITE.base.z, SITE.top.z) }));
+    check: pack.fit.stations.map(p => [p.station, p.z, Math.round(p.hs), Math.round(p.hm * 10) / 10, Math.round(p.wd * 1000) / 1000, p.time]), fc: skiDays(cons, days, SITE.base.z, SITE.top.z), rec }));
   const last = [...obs].reverse().find(o => o.hs !== null && o.hs !== undefined);
   if (last) obsHs = { cm: last.hs, where: SITE.auto.name, time: last.time };
 } catch (e) { log('snowpack failed', e.message); }

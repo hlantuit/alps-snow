@@ -27,5 +27,6 @@ index.html
 /snowmap/snow-map.*
 /snowmap/cover.png
 /snowmap/accuracy.json
+/snowmap/forecasts/
 /social/**/*.mp4
 /social/**/*.jpg

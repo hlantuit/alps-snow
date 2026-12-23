@@ -1,0 +1,77 @@
+// The daily test of the snowfall forecast we publish, against fresh snow measured by hand (fresh-snow.mjs).
+//   nightRecord()  called by scripts/update-bulletin.mjs: the fresh snow (cm) of the next 7 days, 06 to 06 UTC like the
+//                  measurements, per 200 m of height, as the page shows it (`us`) and from the ECMWF model alone,
+//                  uncorrected (`ec`, the baseline). Only forecasts issued before 06 UTC count: day 1 is then the first 24 h.
+//   save           (snow-map.yml, every morning) this morning's records at each station of stations.json, from the nearest
+//                  village → snowmap/forecasts/YYYY-MM.json. A day is written once and never changed.
+//   grade          reads the measurements again and scores every kept forecast → snowmap/forecasts/scores.json.
+// A station or a source that does not answer is counted as missing, never as "no snow".
+import fs from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import { readingsAll } from './fresh-snow.mjs';
+import { score } from './score.mjs';
+
+const HOUR = 3600e3, DAY = 864e5, DZ = 200, LEADS = 7;
+const DIR = 'snowmap/forecasts';
+const r1 = v => Math.round(v * 10) / 10;
+const key = ms => new Date(ms).toISOString().slice(0, 10).replaceAll('-', '');
+
+export function nightRecord({ fc, cons, bands, now, derivedAt }) {
+  if (new Date(now).getUTCHours() >= 6) return null;
+  const from = Math.floor(now / DAY) * DAY + 6 * HOUR, zs = bands.filter(z => (z - bands[0]) % DZ === 0);
+  // 24 hourly values or nothing: a day a model does not cover must not read as a dry day
+  const sum = (time, val, L) => { let n = 0, s = 0; time.forEach((t, i) => { if (t > from + L * DAY && t <= from + (L + 1) * DAY) { const v = val(i); if (v !== null && v !== undefined && Number.isFinite(v)) { n++; s += v; } } }); return n === 24 ? r1(s) : null; };
+  const leads = [...Array(LEADS).keys()], ecS = fc.series.ecmwf_ifs && { ...fc.series.ecmwf_ifs, tCorr: null };
+  return { at: new Date(now).toISOString().slice(0, 16) + 'Z', from: key(from), z0: bands[0], dz: DZ,
+    us: leads.map(L => zs.map(z => sum(cons[z].map(x => x.time), i => (cons[z][i].n ? cons[z][i].cm : null), L))),
+    ec: ecS ? leads.map(L => zs.map(z => sum(fc.time, i => derivedAt(ecS, i, z)?.cm, L))) : null };
+}
+
+const atZ = (v, z0, z) => { // linear between two heights; null as soon as one of them is missing
+  const x = Math.max(0, Math.min(v.length - 1, (z - z0) / DZ)), i = Math.min(v.length - 2, Math.floor(x));
+  return v[i] === null || v[i + 1] === null ? null : r1(v[i] + (v[i + 1] - v[i]) * (x - i));
+};
+const readJson = f => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null);
+const stations = () => readJson('scripts/forecast/stations.json').stations;
+
+async function save(now) {
+  const { ALL_DOMAINS } = await import('../../assets/js/config.js');
+  const vill = Object.fromEntries(ALL_DOMAINS.flatMap(d => d.villages.map(v => [v.id, `${d.id}/data/${v.dataDir || ''}snowprofile.json`])));
+  const today = key(now), f = `${DIR}/${today.slice(0, 4)}-${today.slice(4, 6)}.json`;
+  const month = readJson(f) || { days: {} };
+  if (month.days[today]) return console.log(`forecast record: ${today} is already kept`);
+  const day = {};
+  for (const s of stations()) {
+    const rec = vill[s.village] && readJson(vill[s.village])?.rec; if (!rec || rec.from !== today) continue;
+    day[`${s.src}:${s.id}`] = { us: rec.us.map(v => atZ(v, rec.z0, s.z)), ec: rec.ec ? rec.ec.map(v => atZ(v, rec.z0, s.z)) : null };
+  }
+  const n = Object.keys(day).length;
+  if (!n) return console.log(`forecast record: no forecast issued before 06 UTC on ${today}, nothing kept`);
+  month.days[today] = day;
+  fs.mkdirSync(DIR, { recursive: true }); fs.writeFileSync(f, JSON.stringify(month));
+  console.log(`forecast record: ${today} kept at ${n} of ${stations().length} stations`);
+}
+
+async function grade(now) {
+  const files = fs.existsSync(DIR) ? fs.readdirSync(DIR).filter(x => /^\d{4}-\d\d\.json$/.test(x)).sort().slice(-8) : [];
+  const days = Object.assign({}, ...files.map(x => readJson(`${DIR}/${x}`).days)), keys = Object.keys(days).sort();
+  if (!keys.length) return console.log('forecast test: no forecast kept yet');
+  const st = stations().filter(s => keys.some(k => days[k][`${s.src}:${s.id}`])), { obs, failed } = await readingsAll(st, keys[0]);
+  const rows = [];
+  for (const k of keys) for (const id in days[k]) for (let L = 0; L < LEADS; L++) {
+    const t0 = Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, +k.slice(6, 8)), end = key(t0 + (L + 1) * DAY), o = obs[id]?.[end];
+    const { us, ec } = days[k][id];
+    if (o === undefined || us[L] === null || !ec || ec[L] === null) continue; // the same cases for both, so that they compare
+    rows.push({ id, L: L + 1, day: end, o, us: us[L], ec: ec[L] });
+  }
+  const leads = Object.fromEntries([...Array(LEADS).keys()].map(i => i + 1).map(L => { const r = rows.filter(x => x.L === L); return [L, { us: score(r, 'us'), ec: score(r, 'ec') }]; }));
+  const out = { updated: new Date(now).toISOString(), first: keys[0], daysKept: keys.length, stations: new Set(rows.map(r => r.id)).size, failed: failed.length, leads };
+  fs.writeFileSync(`${DIR}/scores.json`, JSON.stringify(out));
+  console.log(`forecast test: ${keys.length} mornings kept, ${rows.length} forecasts scored at ${out.stations} stations, ${failed.length} stations did not answer`, failed.slice(0, 3).join(' | '));
+  for (const L in leads) if (leads[L].us.n) console.log(`day ${L}`, JSON.stringify(leads[L]));
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const cmd = process.argv[2];
+  if (cmd === 'save') await save(Date.now()); else if (cmd === 'grade') await grade(Date.now()); else { console.log('usage: record.mjs save | grade'); process.exit(2); }
+}
