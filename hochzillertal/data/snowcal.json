@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:55:16.566Z",
+ "generated": "2026-12-23T01:48:13.004Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -70,6 +70,60 @@
    "aspect": null,
    "km": 14.2,
    "weight": 0.31
+  },
+  {
+   "id": "loassattel",
+   "name": "Loassattel",
+   "z": 1674,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.6,
+   "weight": 0.49
+  },
+  {
+   "id": "sonntagskoepfl",
+   "name": "Sonntagsköpfl",
+   "z": 2060,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.8,
+   "weight": 0.44
+  },
+  {
+   "id": "alpbach_wiedersberger_horn",
+   "name": "Alpbach Wiedersberger Horn",
+   "z": 1834,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.5,
+   "weight": 0.45
+  },
+  {
+   "id": "wildekrimml",
+   "name": "Wilde Krimml",
+   "z": 2124,
+   "slope": 0,
+   "aspect": null,
+   "km": 10,
+   "weight": 0.44
+  },
+  {
+   "id": "kleinerbeil",
+   "name": "Kleiner Beil",
+   "z": 1880,
+   "slope": 0,
+   "aspect": null,
+   "km": 13,
+   "weight": 0.34
+  },
+  {
+   "id": "brandberg_kolmhaus",
+   "name": "Brandberg Kolmhaus",
+   "z": 1845,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.9,
+   "weight": 0.32
   }
  ],
  "winters": [
@@ -95,7 +149,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 290,
+   "observations": 330,
    "stations": 5
   }
  ],
@@ -103,10 +157,10 @@
   "rmseCm": {
    "free": {
     "default": 3.2,
-    "calibrated": 3.2
+    "calibrated": 3.3
    },
    "live": {
-    "default": 3.1,
+    "default": 3,
     "calibrated": 3.1
    }
   },
@@ -116,7 +170,7 @@
     "n": 374,
     "free": {
      "default": 2.2,
-     "calibrated": 2.5
+     "calibrated": 2.4
     },
     "live": {
      "default": 2.2,
@@ -124,12 +178,12 @@
     },
     "params": {
      "k": 1.075,
-     "dT": -0.125,
+     "dT": 0,
      "grad": 0,
-     "ddfW": 2,
+     "ddfW": 2.063,
      "ddfS": 5,
-     "twMid": 0.75,
-     "tauCold": 131.25,
+     "twMid": 0.719,
+     "tauCold": 135,
      "rhoCold": 347.5
     }
    },
@@ -138,19 +192,19 @@
     "n": 486,
     "free": {
      "default": 2.9,
-     "calibrated": 2.8
+     "calibrated": 2.9
     },
     "live": {
      "default": 2.7,
      "calibrated": 2.7
     },
     "params": {
-     "k": 1.025,
-     "dT": -0.063,
+     "k": 1.012,
+     "dT": 0.063,
      "grad": 0,
      "ddfW": 2,
      "ddfS": 5,
-     "twMid": 0.75,
+     "twMid": 0.719,
      "tauCold": 120,
      "rhoCold": 350
     }
@@ -167,12 +221,12 @@
      "calibrated": 2.1
     },
     "params": {
-     "k": 1.038,
-     "dT": -0.063,
+     "k": 1.05,
+     "dT": 0,
      "grad": 0,
-     "ddfW": 2.063,
+     "ddfW": 2.125,
      "ddfS": 5,
-     "twMid": 0.75,
+     "twMid": 0.719,
      "tauCold": 127.5,
      "rhoCold": 347.5
     }
@@ -189,22 +243,22 @@
      "calibrated": 4.5
     },
     "params": {
-     "k": 1.038,
+     "k": 1.025,
      "dT": 0,
      "grad": 0,
-     "ddfW": 2,
+     "ddfW": 2.063,
      "ddfS": 5,
-     "twMid": 0.75,
-     "tauCold": 123.75,
+     "twMid": 0.719,
+     "tauCold": 127.5,
      "rhoCold": 347.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 290,
+    "n": 330,
     "free": {
-     "default": 1.2,
-     "calibrated": 1.3
+     "default": 1.5,
+     "calibrated": 1.9
     },
     "live": {
      "default": 1.1,
@@ -364,15 +418,15 @@
      "id": "12015",
      "name": "Alpbach",
      "z": 929,
-     "n": 72,
-     "rmse": 1.7,
-     "bias": 0.2
+     "n": 80,
+     "rmse": 2.8,
+     "bias": 0.8
     },
     {
      "id": "61",
      "name": "Mayrhofen",
      "z": 640,
-     "n": 72,
+     "n": 80,
      "rmse": 0.7,
      "bias": 0.1
     },
@@ -380,24 +434,24 @@
      "id": "15003",
      "name": "Mayrhofen",
      "z": 640,
-     "n": 12,
-     "rmse": 0.8,
-     "bias": -0.2
+     "n": 20,
+     "rmse": 0.6,
+     "bias": -0.1
     },
     {
      "id": "42",
      "name": "Jenbach",
      "z": 529,
-     "n": 67,
-     "rmse": 1.2,
+     "n": 75,
+     "rmse": 1.1,
      "bias": -0.4
     },
     {
      "id": "11901",
      "name": "Jenbach",
      "z": 529,
-     "n": 67,
-     "rmse": 1.2,
+     "n": 75,
+     "rmse": 1.1,
      "bias": -0.4
     }
    ]
