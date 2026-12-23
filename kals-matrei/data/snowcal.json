@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-14T18:32:51.945Z",
+ "generated": "2026-12-23T18:18:32.958Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 1.262,
-  "dT": 0.063,
+  "dT": 0,
   "grad": 0,
-  "ddfW": 1.438,
+  "ddfW": 1.5,
   "ddfS": 4.75,
-  "twMid": 0.313,
+  "twMid": 0.281,
   "tauCold": 120,
   "rhoCold": 342.5
  },
@@ -43,6 +43,51 @@
    "aspect": null,
    "km": 8.5,
    "weight": 0.49
+  },
+  {
+   "id": "goldriedkessel",
+   "name": "Goldried Kessel",
+   "z": 2081,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.8,
+   "weight": 0.73
+  },
+  {
+   "id": "figol",
+   "name": "Kals am Großglockner-Figol",
+   "z": 1743,
+   "slope": 0,
+   "aspect": null,
+   "km": 7,
+   "weight": 0.56
+  },
+  {
+   "id": "eselruecken",
+   "name": "Eselrücken",
+   "z": 2450,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.8,
+   "weight": 0.44
+  },
+  {
+   "id": "landeggalm",
+   "name": "Landeggalm",
+   "z": 1705,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.7,
+   "weight": 0.45
+  },
+  {
+   "id": "stveit_zischke",
+   "name": "St Veit Zischke",
+   "z": 2115,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.6,
+   "weight": 0.38
   }
  ],
  "winters": [
@@ -68,7 +113,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 148,
+   "observations": 166,
    "stations": 2
   }
  ],
@@ -76,10 +121,10 @@
   "rmseCm": {
    "free": {
     "default": 5.7,
-    "calibrated": 5.3
+    "calibrated": 5.2
    },
    "live": {
-    "default": 3.6,
+    "default": 3.5,
     "calibrated": 3.6
    }
   },
@@ -89,19 +134,19 @@
     "n": 412,
     "free": {
      "default": 6.8,
-     "calibrated": 4.4
+     "calibrated": 4.5
     },
     "live": {
      "default": 4.2,
-     "calibrated": 4.4
+     "calibrated": 4.5
     },
     "params": {
-     "k": 1.275,
-     "dT": 0,
+     "k": 1.262,
+     "dT": 0.125,
      "grad": 0,
-     "ddfW": 1.5,
-     "ddfS": 4.875,
-     "twMid": 0.188,
+     "ddfW": 1.313,
+     "ddfS": 4.75,
+     "twMid": 0.281,
      "tauCold": 131.25,
      "rhoCold": 342.5
     }
@@ -111,20 +156,20 @@
     "n": 470,
     "free": {
      "default": 5,
-     "calibrated": 7.8
+     "calibrated": 7.5
     },
     "live": {
      "default": 4.6,
-     "calibrated": 4.6
+     "calibrated": 4.5
     },
     "params": {
-     "k": 1.125,
-     "dT": -0.875,
+     "k": 1.15,
+     "dT": -0.625,
      "grad": 0,
-     "ddfW": 1.875,
-     "ddfS": 5,
-     "twMid": 0.625,
-     "tauCold": 135,
+     "ddfW": 1.625,
+     "ddfS": 4.875,
+     "twMid": 0.563,
+     "tauCold": 123.75,
      "rhoCold": 342.5
     }
    },
@@ -140,12 +185,12 @@
      "calibrated": 1.7
     },
     "params": {
-     "k": 1.337,
+     "k": 1.325,
      "dT": 0.125,
      "grad": 0,
      "ddfW": 1.5,
      "ddfS": 4.75,
-     "twMid": 0.219,
+     "twMid": 0.25,
      "tauCold": 116.25,
      "rhoCold": 340
     }
@@ -159,29 +204,29 @@
     },
     "live": {
      "default": 3.5,
-     "calibrated": 3.4
+     "calibrated": 3.5
     },
     "params": {
      "k": 1.163,
-     "dT": 0.063,
+     "dT": 0,
      "grad": 0,
-     "ddfW": 1.313,
+     "ddfW": 1.375,
      "ddfS": 5,
-     "twMid": 0.406,
-     "tauCold": 112.5,
+     "twMid": 0.375,
+     "tauCold": 108.75,
      "rhoCold": 345
     }
    },
    {
     "winter": "2026-27",
-    "n": 148,
+    "n": 166,
     "free": {
-     "default": 1.5,
-     "calibrated": 1.6
+     "default": 2.1,
+     "calibrated": 2.3
     },
     "live": {
      "default": 1.5,
-     "calibrated": 1.5
+     "calibrated": 1.9
     },
     "params": {
      "k": 1.288,
@@ -227,16 +272,16 @@
      "name": "Kals",
      "z": 1352,
      "n": 235,
-     "rmse": 4.3,
-     "bias": 1.4
+     "rmse": 4.4,
+     "bias": 1.5
     },
     {
      "id": "15344",
      "name": "Kals",
      "z": 1352,
      "n": 235,
-     "rmse": 4.3,
-     "bias": 1.4
+     "rmse": 4.4,
+     "bias": 1.5
     }
    ]
   },
@@ -289,17 +334,17 @@
      "id": "43",
      "name": "Kals",
      "z": 1352,
-     "n": 74,
-     "rmse": 1.6,
-     "bias": -0.2
+     "n": 83,
+     "rmse": 2.2,
+     "bias": -0.1
     },
     {
      "id": "15344",
      "name": "Kals",
      "z": 1352,
-     "n": 74,
-     "rmse": 1.6,
-     "bias": -0.2
+     "n": 83,
+     "rmse": 2.2,
+     "bias": -0.1
     }
    ]
   }
