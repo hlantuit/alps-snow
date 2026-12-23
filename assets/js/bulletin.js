@@ -7,6 +7,7 @@ const HOUR = 3600e3, DAY = 24 * HOUR;
 import { SITE } from './config.js';
 import { Lin, LOCALE } from './i18n.js';
 import { Pin } from '../i18n/index.js';
+import { snowRange } from './snow-range.js';
 const BASE = SITE.base.z, TOP = SITE.top.z;
 const AT = l => Pin(l, SITE.at); // 'au Corbier' / 'at Le Corbier'
 const zTxt = (z, lang) => `${new Intl.NumberFormat(LOCALE[lang]).format(z)} m`;
@@ -87,6 +88,8 @@ export function buildDigest({ now, cons, days, freshAt, interp, ens, pack, obsHs
 // Every sentence is one L-string; its arguments are numbers or fragments already in the target language, so other
 // languages only need the dictionary (assets/i18n/<lang>.json).
 const round5 = v => (v < 10 ? Math.round(v) : Math.round(v / 5) * 5);
+// '60 cm (25–80)': the amount with the range that holds 8 times in 10; k: day ahead or kind of total (snow-range.js)
+const cmR = (v, k) => { const r = snowRange(v, k); return `${round5(v)} cm${r ? ` (${round5(r[0])}–${round5(r[1])})` : ''}`; };
 const num = (v, lang) => new Intl.NumberFormat(LOCALE[lang]).format(v).replace('-', '−');
 const sky = (c, l) => (c === null ? '' : c < 30 ? Lin(l, 'sous le soleil', 'with sunshine') : c < 65 ? Lin(l, 'avec des éclaircies', 'with sunny spells') : Lin(l, 'sous un ciel gris', 'under grey skies'));
 
@@ -112,11 +115,12 @@ export function writeBulletin(g, lang = 'fr') {
     out.push(Lin(l, '{0}, temps sec {1}, de {2} à {3} °C {4}.', '{0}: dry {1}, {2} to {3} °C {4}.', cap(when), sky(ref.cloud_pct_daytime, l), num(ref.t_min, l), num(ref.t_max, l), at));
   } else {
     const b = snowy.reduce((a, x) => a + x.fresh_cm.base, 0), t = snowy.reduce((a, x) => a + x.fresh_cm.top, 0);
+    const k = snowy.length > 1 ? '2d' : snowy[0].d;
     const lines = snowy.map(x => x.snowline_m).filter(v => v !== null); const line = lines.length ? Math.round(lines.reduce((a, v) => a + v, 0) / lines.length / 100) * 100 : null;
     const rain = snowy.reduce((a, x) => a + x.rain_mm_base, 0);
-    if (b >= 1) out.push(Lin(l, 'Neige attendue {0} : ≈ {1} cm {2} et {3} cm en haut des pistes{4}.', 'Snow {0}: about {1} cm {2} and {3} cm at the top of the slopes{4}.', list(snowy), round5(b), at, round5(t),
+    if (b >= 1) out.push(Lin(l, 'Neige attendue {0} : ≈ {1} {2} et {3} en haut des pistes{4}.', 'Snow {0}: about {1} {2} and {3} at the top of the slopes{4}.', list(snowy), cmR(b, k), at, cmR(t, k),
       line ? Lin(l, ', limite pluie-neige vers {0} m', ', rain–snow line near {0} m', num(line, l)) : ''));
-    else out.push(Lin(l, 'Neige en altitude {0} (≈ {1} cm à {2}), mais {3}{4}.', 'Snow up high {0} (about {1} cm at {2}), but {3}{4}.', list(snowy), round5(t), zTxt(TOP, l),
+    else out.push(Lin(l, 'Neige en altitude {0} : ≈ {1} à {2}, mais {3}{4}.', 'Snow up high {0}: about {1} at {2}, but {3}{4}.', list(snowy), cmR(t, k), zTxt(TOP, l),
       rain >= 1 ? Lin(l, 'pluie {0} ({1} mm)', 'rain {0} ({1} mm)', at, Math.round(rain)) : Lin(l, 'presque rien {0}', 'very little {0}', at),
       line ? Lin(l, ' : limite vers {0} m', ': snow line near {0} m', num(line, l)) : ''));
   }
@@ -129,9 +133,10 @@ export function writeBulletin(g, lang = 'fr') {
     if (!sn.length) out.push(Lin(l, "Rien de notable ensuite jusqu'à {0}{1}.", 'Nothing significant after that until {0}{1}.', name(mid[mid.length - 1]), trend));
     else {
       const t = sn.reduce((a, x) => a + x.fresh_cm.top, 0), b = sn.reduce((a, x) => a + x.fresh_cm.base, 0);
-      out.push(Lin(l, '{0} {1} : ≈ {2} cm en haut{3}{4}.', '{0} {1}: about {2} cm up top{3}{4}.',
-        near.some(x => x.fresh_cm.top >= 2) ? Lin(l, 'Nouvelles chutes', 'More snow') : Lin(l, 'Retour de la neige', 'Snow returns'), list(sn), round5(t),
-        b >= 1 ? Lin(l, ', {0} cm au village', ', {0} cm in the village', round5(b)) : Lin(l, ', peu au village', ', little in the village'), trend));
+      const k = sn.length > 1 ? 'mid' : sn[0].d;
+      out.push(Lin(l, '{0} {1} : ≈ {2} en haut{3}{4}.', '{0} {1}: about {2} up top{3}{4}.',
+        near.some(x => x.fresh_cm.top >= 2) ? Lin(l, 'Nouvelles chutes', 'More snow') : Lin(l, 'Retour de la neige', 'Snow returns'), list(sn), cmR(t, k),
+        b >= 1 ? Lin(l, ', {0} au village', ', {0} in the village', cmR(b, k)) : Lin(l, ', peu au village', ', little in the village'), trend));
     }
   }
   // 3. snow on the ground
