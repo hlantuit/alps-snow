@@ -58,7 +58,7 @@ try {
   // the fresh snow forecast issued before 06 UTC, kept all day for the daily forecast test (scripts/forecast/record.mjs)
   const prof = `data/${SITE.dataDir}snowprofile.json`;
   let rec = null;
-  try { rec = nightRecord({ fc, cons, bands: SP.BANDS, now, derivedAt: D.derivedAt, consensus: D.consensus }) || (fs.existsSync(prof) ? JSON.parse(fs.readFileSync(prof, 'utf8')).rec || null : null); } catch (e) { log('forecast record failed', e.message); }
+  try { rec = nightRecord({ fc, cons, bands: SP.BANDS, now, derivedAt: D.derivedAt, consensus: D.consensus, weight: w }) || (fs.existsSync(prof) ? JSON.parse(fs.readFileSync(prof, 'utf8')).rec || null : null); } catch (e) { log('forecast record failed', e.message); }
   fs.writeFileSync(prof, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length,
     // per station used: [id, elevation, measured cm, modelled cm before the station correction, distance weight, time]: the
     // daily accuracy page (scripts/accuracy.mjs) recomputes the correction without each station and compares with its reading

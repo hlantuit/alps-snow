@@ -82,7 +82,7 @@
       const b = bias[n] || bias[Math.max(...Object.keys(bias).map(Number).filter(x => x <= n))] || null;
       for (const k in f) {
         const v = f[k]; const hh = +k.slice(8, 10);
-        out[n][k] = { t: ok(v.t) ? v.t - (b ? b.hourly[hh] : 0) : null, p: v.p };
+        out[n][k] = { t: ok(v.t) ? v.t - (b ? b.hourly[hh] : 0) : null, p: v.p, ts: v.t }; // ts: the model's own, for the snowfall (data.js derivedAt)
       }
     }
     return out;
@@ -111,7 +111,7 @@
           const o = obs[k]; const v = f[k];
           if (o && ok(o[1])) { po += o[1]; nO++; }
           if (o && ok(o[3])) { hnf += o[3]; hnfN++; }
-          if (v && ok(v.p) && ok(v.t)) { pf += v.p; sf += snowCm(v.p, v.t); nF++; }
+          if (v && ok(v.p) && ok(v.t)) { pf += v.p; sf += snowCm(v.p, ok(v.ts) ? v.ts : v.t); nF++; }
         }
         let snowO;
         if (opts.snowObs) { // fresh snow observed at the next morning's report (e.g. Le Corbier, 06 UTC)
@@ -152,11 +152,11 @@
       for (const fc of fcs) {
         const f = fc[n]; if (!f) continue;
         for (const k in f) {
-          const v = f[k]; const a = acc[k] || (acc[k] = { t: 0, tn: 0, p: 0, pn: 0 });
-          if (ok(v.t)) { a.t += v.t; a.tn++; } if (ok(v.p)) { a.p += v.p; a.pn++; }
+          const v = f[k]; const a = acc[k] || (acc[k] = { t: 0, ts: 0, tn: 0, p: 0, pn: 0 });
+          if (ok(v.t)) { a.t += v.t; a.ts += ok(v.ts) ? v.ts : v.t; a.tn++; } if (ok(v.p)) { a.p += v.p; a.pn++; }
         }
       }
-      for (const k in acc) { const a = acc[k]; if (a.tn < 2) continue; out[n][k] = { t: a.t / a.tn, p: a.pn ? a.p / a.pn : null }; }
+      for (const k in acc) { const a = acc[k]; if (a.tn < 2) continue; out[n][k] = { t: a.t / a.tn, ts: a.ts / a.tn, p: a.pn ? a.p / a.pn : null }; }
     }
     return out;
   }

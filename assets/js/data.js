@@ -199,19 +199,23 @@ export function applyCalibration(fc, calib, now = Date.now()) {
   return fc;
 }
 
-// Derived per-model hourly quantities at an elevation z
+// Derived per-model hourly quantities at an elevation z. The temperature shown (t) is the corrected one; rain or snow, the
+// snow line and the density of the fresh snow (ts) use the model's own: the correction is learned over the whole winter,
+// mostly on days without snowfall, and made the snowfall worse at hand-measured stations in both winters tested
+// (23 Dec 2026, scripts/forecast/backtest.mjs: 0.3-0.4 cm a day on snow days at day 1, nothing gained at any lead).
 export function derivedAt(s, i, z) {
   const t0 = s.tCorr ? s.tCorr[i] : (s.temperature_2m ? s.temperature_2m[i] : null);
   if (t0 === null || t0 === undefined) return null;
-  const t = t0 + LAPSE * (z - SITE.elev);
+  const s0 = s.temperature_2m && s.temperature_2m[i] !== null && s.temperature_2m[i] !== undefined ? s.temperature_2m[i] : t0;
+  const t = t0 + LAPSE * (z - SITE.elev), ts = s0 + LAPSE * (z - SITE.elev);
   const rh = s.relative_humidity_2m ? s.relative_humidity_2m[i] : null;
   const p = s.precipitation ? s.precipitation[i] : null;
   const sfh = s.snowfall_height ? s.snowfall_height[i] : null;
   const fzl = s.freezing_level_height ? s.freezing_level_height[i] : null;
-  const tw = wetBulb(t, rh ?? 90);
+  const tw = wetBulb(ts, rh ?? 90);
   const f = snowFraction({ z, sfh, fzl, tw });
   const swe = p === null || p === undefined ? null : p * f;
-  return { t, p, f, swe, cm: swe === null ? null : sweToCm(swe, t), line: snowLine({ sfh, fzl, t: t0, rh, z0: SITE.elev }) };
+  return { t, ts, p, f, swe, cm: swe === null ? null : sweToCm(swe, ts), line: snowLine({ sfh, fzl, t: s0, rh, z0: SITE.elev }) };
 }
 
 // Hourly consensus + spread at elevation z. weighter(modelId, leadDay, 't'|'p') -> weight
@@ -220,13 +224,13 @@ export function consensus(fc, z, weighter, now = Date.now(), { hiResOnly = false
   const ids = Object.keys(fc.series).filter(id => !hiResOnly || (MODELS.find(m => m.id === id) || {}).hiRes);
   for (let i = 0; i < fc.time.length; i++) {
     const lead = Math.floor((fc.time[i] - now) / (24 * HOUR));
-    let wt = 0, wp = 0, sT = 0, sP = 0, sF = 0, sL = 0, wl = 0, sWS = 0, sWG = 0, ww = 0;
+    let wt = 0, wp = 0, sT = 0, sTs = 0, sP = 0, sF = 0, sL = 0, wl = 0, sWS = 0, sWG = 0, ww = 0;
     const vals = { t: [], p: [], cm: [], line: [] };
     let cl = 0, cm = 0, ch = 0, cn = 0, wdx = 0, wdy = 0;
     for (const id of ids) {
       const s = fc.series[id]; const d = derivedAt(s, i, z); if (!d) continue;
       const a = weighter(id, Math.max(0, lead), 't'); const b = weighter(id, Math.max(0, lead), 'p');
-      sT += a * d.t; wt += a; vals.t.push(d.t);
+      sT += a * d.t; sTs += a * d.ts; wt += a; vals.t.push(d.t);
       if (d.p !== null && d.p !== undefined) { sP += b * d.p; sF += b * d.p * d.f; wp += b; vals.p.push(d.p); vals.cm.push(d.cm); }
       if (d.line !== null && d.line !== undefined) { sL += a * d.line; wl += a; vals.line.push(d.line); }
       const ws = s.wind_speed_10m && s.wind_speed_10m[i]; const wg = s.wind_gusts_10m && s.wind_gusts_10m[i]; const wd = s.wind_direction_10m && s.wind_direction_10m[i];
@@ -235,13 +239,13 @@ export function consensus(fc, z, weighter, now = Date.now(), { hiResOnly = false
       if (l !== null && l !== undefined) { cl += l; cm += s.cloud_cover_mid[i] ?? 0; ch += s.cloud_cover_high[i] ?? 0; cn++; }
     }
     if (!wt) { out.push({ time: fc.time[i], n: 0 }); continue; }
-    const T = sT / wt; const P = wp ? sP / wp : null; const F = wp && sP > 0 ? sF / sP : (T < 0 ? 1 : 0);
+    const T = sT / wt, Ts = sTs / wt; const P = wp ? sP / wp : null; const F = wp && sP > 0 ? sF / sP : (Ts < 0 ? 1 : 0);
     const swe = P === null ? null : P * F;
     out.push({
       time: fc.time[i], n: vals.t.length, lead,
       t: T, tMin: Math.min(...vals.t), tMax: Math.max(...vals.t),
       p: P, pMin: vals.p.length ? Math.min(...vals.p) : null, pMax: vals.p.length ? Math.max(...vals.p) : null,
-      snowFrac: F, swe, cm: swe === null ? null : sweToCm(swe, T), rain: P === null ? null : P - swe,
+      snowFrac: F, swe, cm: swe === null ? null : sweToCm(swe, Ts), rain: P === null ? null : P - swe,
       line: wl ? sL / wl : null, lineMin: vals.line.length ? Math.min(...vals.line) : null, lineMax: vals.line.length ? Math.max(...vals.line) : null,
       wind: ww ? sWS / ww : null, gust: ww ? sWG / ww : null, dir: ww ? (Math.atan2(wdx, wdy) * 180 / Math.PI + 360) % 360 : null,
       cloudLow: cn ? cl / cn : null, cloudMid: cn ? cm / cn : null, cloudHigh: cn ? ch / cn : null,
@@ -305,7 +309,7 @@ export function ensembleStats(ens, z = SITE.elev, bias = () => 0) {
     const d = new Array(days.length).fill(0); const valid = new Array(days.length).fill(0);
     for (let i = 0; i < time.length; i++) {
       const T0 = m.temperature_2m[i]; const P = m.precipitation[i]; if (T0 === null || P === null || T0 === undefined || P === undefined) continue;
-      const T = T0 - corr[i] + LAPSE * (z - SITE.elev);
+      const T = T0 + LAPSE * (z - SITE.elev); // snowfall: the model's own temperature (see derivedAt)
       const tw = wetBulb(T, m.relative_humidity_2m ? m.relative_humidity_2m[i] : 90);
       const fzl = m.freezing_level_height ? m.freezing_level_height[i] : null;
       const f = snowFraction({ z, sfh: null, fzl, tw });

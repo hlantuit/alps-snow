@@ -169,9 +169,11 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Partial test: k and dT are still fitted with all stations (said on the page). Local test: `ACC_MIN_TESTS=5`.
 - **Snowfall forecast test** (23 Dec 2026, `scripts/forecast/`): every change to the forecast is judged on fresh snow measured **by hand** (`fresh-snow.mjs`:
   Météo-France HNEIGEF, SLF study plots, GeoSphere shneu_manu, DWD NSH_TAG; 130 stations in `stations.json`), never on rises of the snow depth.
-  `update-bulletin.mjs` keeps the last forecast issued before 06 UTC (`rec` in snowprofile.json: ours, raw ECMWF and the plain mean, 7 days, 06-06 UTC); `snow-map.yml` files it
+  `update-bulletin.mjs` keeps the last forecast issued before 06 UTC (`rec` in snowprofile.json: ours, raw ECMWF, the plain mean and the old corrected blend, 7 days, 06-06 UTC); `snow-map.yml` files it
   every morning in `snowmap/forecasts/YYYY-MM.json` (never rewritten) and scores all of them again in `scores.json` (`record.mjs save | grade`, branch live).
   Past winters: `backtest.mjs` replays the page's own blend on archived runs.
+  **The temperature correction does not touch the snowfall** (23 Dec 2026): `derivedAt` in data.js gives `t` (corrected, shown) and `ts` (the model's own: rain or snow,
+  snow line, density). Corrected, the snowfall was 0.3-0.4 cm a day worse on snow days at day 1 in both winters. The record keeps the old way as `tc`.
 - **Sharing and reach** (20 Dec 2026): per-area preview picture `assets/img/share/<domain>.jpg` (`python scripts/make-share-cards.py [ids]`,
   rerun for new areas) used as og:image; share button `assets/js/share.js`; RSS `/<lang>/analyses/feed.xml`; IndexNow after each publication
   (`scripts/indexnow.mjs`, public key file in the root: keep it); snow widget `/widget/?r=<village>&l=<lang>` (`scripts/widget.mjs`,
