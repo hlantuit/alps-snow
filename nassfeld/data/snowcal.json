@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:05:21.556Z",
+ "generated": "2026-12-23T04:06:43.145Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -59,7 +59,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 45,
+   "observations": 53,
    "stations": 1
   }
  ],
@@ -67,7 +67,7 @@
   "rmseCm": {
    "free": {
     "default": 5.6,
-    "calibrated": 4.2
+    "calibrated": 4.3
    },
    "live": {
     "default": 3.7,
@@ -80,19 +80,19 @@
     "n": 206,
     "free": {
      "default": 8.9,
-     "calibrated": 6
+     "calibrated": 6.1
     },
     "live": {
      "default": 6.3,
-     "calibrated": 4.7
+     "calibrated": 4.8
     },
     "params": {
-     "k": 1.05,
-     "dT": -0.938,
+     "k": 1.063,
+     "dT": -0.875,
      "grad": 0,
      "ddfW": 0.375,
      "ddfS": 4.375,
-     "twMid": 0.875,
+     "twMid": 0.938,
      "tauCold": 116.25,
      "rhoCold": 352.5
     }
@@ -115,7 +115,7 @@
      "ddfW": 0.313,
      "ddfS": 3.375,
      "twMid": 0.875,
-     "tauCold": 105,
+     "tauCold": 108.75,
      "rhoCold": 357.5
     }
    },
@@ -128,17 +128,17 @@
     },
     "live": {
      "default": 2.7,
-     "calibrated": 2
+     "calibrated": 2.1
     },
     "params": {
-     "k": 0.9,
+     "k": 0.912,
      "dT": -0.813,
-     "grad": 0.013,
+     "grad": 0.05,
      "ddfW": 0.25,
      "ddfS": 3.25,
-     "twMid": 0.813,
-     "tauCold": 108.75,
-     "rhoCold": 357.5
+     "twMid": 0.844,
+     "tauCold": 112.5,
+     "rhoCold": 355
     }
    },
    {
@@ -165,14 +165,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 45,
+    "n": 53,
     "free": {
      "default": 2.2,
      "calibrated": 0.9
     },
     "live": {
-     "default": 1.1,
-     "calibrated": 0.7
+     "default": 1.4,
+     "calibrated": 0.8
     },
     "params": {
      "k": 0.9,
@@ -248,7 +248,7 @@
      "id": "19911",
      "name": "Hermagor",
      "z": 562,
-     "n": 45,
+     "n": 53,
      "rmse": 0.8,
      "bias": 0.3
     }
