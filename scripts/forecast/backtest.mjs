@@ -29,7 +29,9 @@ for (const s of JSON.parse(fs.readFileSync(`${dir}/obs.json`, 'utf8'))) {
       const ids = Object.keys(raw); if (ids.length < 3) continue;
       const cm = (ser, w) => { const c = D.consensus({ time, series: ser }, SITE.elev, w, t0); return c.reduce((a, x) => a + (x.cm || 0), 0); };
       const some = l => Object.fromEntries(Object.entries(raw).filter(([k]) => l.includes(k))), one = () => 1;
-      const r = { id: `${s.src}:${s.id}`, src: s.src, z: s.z, L, day: d, o: s.days[d], us: cm(series, (id, _l, k) => calib.weight(id, L, k)), mean: cm(raw, one), n: ids.length };
+      const r = { id: `${s.src}:${s.id}`, src: s.src, z: s.z, L, day: d, o: s.days[d], us: cm(series, (id, _l, k) => calib.weight(id, L, k)), mean: cm(raw, one),
+        // the two halves of our blend on their own: temperature correction with equal weights, weights without the correction
+        corr: cm(series, one), weig: cm(raw, (id, _l, k) => calib.weight(id, L, k)), n: ids.length };
       if (raw.ecmwf_ifs) r.ec = cm(some(['ecmwf_ifs']), one);
       if (ids.some(i => HI.includes(i))) r.hires = cm(some(HI), one);
       for (const i of ids) r['m:' + i] = cm(some([i]), one);
@@ -51,10 +53,11 @@ function diff(r, a, b, B = 1000) {
   return `${m(W).toFixed(2)} cm (95 %: ${bs[Math.floor(B * .025)].toFixed(2)} to ${bs[Math.floor(B * .975)].toFixed(2)})`;
 }
 for (const L of [1, 3, 5]) {
-  const all = rows.filter(x => x.L === L), c = all.filter(x => x.ec !== undefined && (L === 5 || x.hires !== undefined)), ks = ['us', 'ec', 'mean', ...(L < 5 ? ['hires'] : [])];
+  const all = rows.filter(x => x.L === L), c = all.filter(x => x.ec !== undefined && (L === 5 || x.hires !== undefined)), ks = ['us', 'ec', 'mean', 'corr', 'weig', ...(L < 5 ? ['hires'] : [])];
   show(`DAY ${L}, same cases for all`, c, ks);
   for (const k of ks.slice(1)) console.log(`   us - ${k}: ${diff(c, 'us', k)}`);
   if (L < 5) console.log(`   hires - mean: ${diff(c, 'hires', 'mean')}`);
+  for (const k of ['corr', 'weig']) console.log(`   ${k} - mean: ${diff(c, k, 'mean')}`);
   for (const [n, f] of [['below 1200 m', x => x.z < 1200], ['1200-2000 m', x => x.z >= 1200 && x.z < 2000], ['2000 m and up', x => x.z >= 2000]]) show(`  day ${L} ${n}`, c.filter(f), ['us', 'ec']);
   for (const m of Object.keys(Object.assign({}, ...all)).filter(k => k.startsWith('m:'))) { const r = c.filter(x => x[m] !== undefined); if (r.length > 200) show(`  day ${L} where ${m.slice(2)} exists`, r, [m, 'us']); }
 }
