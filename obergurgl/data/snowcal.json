@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:57:43.104Z",
+ "generated": "2026-12-23T10:13:45.890Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -43,6 +43,60 @@
    "aspect": null,
    "km": 13.3,
    "weight": 0.33
+  },
+  {
+   "id": "obergurgl_sonn",
+   "name": "Sonnbergalm",
+   "z": 2529,
+   "slope": 0,
+   "aspect": null,
+   "km": 1.4,
+   "weight": 0.89
+  },
+  {
+   "id": "rosskar",
+   "name": "Rosskar",
+   "z": 2680,
+   "slope": 0,
+   "aspect": null,
+   "km": 1.8,
+   "weight": 0.86
+  },
+  {
+   "id": "vorderegg",
+   "name": "Vorderegg",
+   "z": 2200,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.4,
+   "weight": 0.5
+  },
+  {
+   "id": "soelden_hd",
+   "name": "Sölden",
+   "z": 1382,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.1,
+   "weight": 0.43
+  },
+  {
+   "id": "bartigesboedele",
+   "name": "Bartiges Bödele",
+   "z": 2104,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.7,
+   "weight": 0.41
+  },
+  {
+   "id": "giggijoch",
+   "name": "Giggijoch",
+   "z": 2532,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.3,
+   "weight": 0.36
   }
  ],
  "winters": [
@@ -68,7 +122,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 144,
+   "observations": 162,
    "stations": 2
   }
  ],
@@ -96,13 +150,13 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.375,
+     "k": 1.363,
      "dT": -0.188,
      "grad": 0.2,
-     "ddfW": 2.563,
+     "ddfW": 2.75,
      "ddfS": 4.875,
-     "twMid": 0.625,
-     "tauCold": 33.75,
+     "twMid": 1,
+     "tauCold": 24,
      "rhoCold": 250
     }
    },
@@ -174,14 +228,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 144,
+    "n": 162,
     "free": {
-     "default": 11.5,
-     "calibrated": 11.5
+     "default": 14,
+     "calibrated": 14
     },
     "live": {
-     "default": 7.2,
-     "calibrated": 7.2
+     "default": 7.4,
+     "calibrated": 7.4
     },
     "params": {
      "k": 1,
@@ -272,17 +326,17 @@
      "id": "184",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 72,
-     "rmse": 11.5,
-     "bias": -7.1
+     "n": 81,
+     "rmse": 14,
+     "bias": -9.2
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 72,
-     "rmse": 11.5,
-     "bias": -7.1
+     "n": 81,
+     "rmse": 14,
+     "bias": -9.2
     }
    ]
   }
