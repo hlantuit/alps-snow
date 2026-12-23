@@ -174,6 +174,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Past winters: `backtest.mjs` replays the page's own blend on archived runs.
   **The temperature correction does not touch the snowfall** (23 Dec 2026): `derivedAt` in data.js gives `t` (corrected, shown) and `ts` (the model's own: rain or snow,
   snow line, density). Corrected, the snowfall was 0.3-0.4 cm a day worse on snow days at day 1 in both winters. The record keeps the old way as `tc`.
+  **No height correction of the precipitation: tested and rejected** (23 Dec 2026). Village forecasts of the past winters moved to 73 hand-measured stations, 38 of them
+  300-1000 m above their village: snowfall there is already about 10-15 % too high (median), as in the villages. +17 % per km made the error worse in both winters and both
+  halves of the villages. A flat cut lowers the mean error a little but misses more days of 10 cm. Untested above about 1000 m over the village (one station).
 - **Sharing and reach** (20 Dec 2026): per-area preview picture `assets/img/share/<domain>.jpg` (`python scripts/make-share-cards.py [ids]`,
   rerun for new areas) used as og:image; share button `assets/js/share.js`; RSS `/<lang>/analyses/feed.xml`; IndexNow after each publication
   (`scripts/indexnow.mjs`, public key file in the root: keep it); snow widget `/widget/?r=<village>&l=<lang>` (`scripts/widget.mjs`,
