@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-14T09:59:05.155Z",
+ "generated": "2026-12-23T05:21:32.517Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.025,
-  "dT": 0.875,
-  "grad": 0.6,
-  "ddfW": 3.563,
+  "k": 0.95,
+  "dT": 0.813,
+  "grad": 0.688,
+  "ddfW": 3.063,
   "ddfS": 2,
-  "twMid": -0.438,
+  "twMid": -0.5,
   "tauCold": 24,
   "rhoCold": 450
  },
@@ -86,19 +86,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 286,
+   "observations": 318,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 38.6,
-    "calibrated": 31.8
+    "default": 38.4,
+    "calibrated": 30.8
    },
    "live": {
-    "default": 26.8,
-    "calibrated": 18.9
+    "default": 26.7,
+    "calibrated": 18.1
    }
   },
   "heldOut": [
@@ -107,19 +107,19 @@
     "n": 420,
     "free": {
      "default": 6.9,
-     "calibrated": 8.4
+     "calibrated": 8.6
     },
     "live": {
      "default": 6.3,
      "calibrated": 6.7
     },
     "params": {
-     "k": 0.95,
-     "dT": 0.938,
-     "grad": 0.7,
-     "ddfW": 3.313,
+     "k": 0.925,
+     "dT": 1,
+     "grad": 0.738,
+     "ddfW": 3.125,
      "ddfS": 2,
-     "twMid": -0.375,
+     "twMid": -0.344,
      "tauCold": 24,
      "rhoCold": 450
     }
@@ -129,21 +129,21 @@
     "n": 989,
     "free": {
      "default": 48.7,
-     "calibrated": 48.5
+     "calibrated": 46.7
     },
     "live": {
      "default": 39.5,
-     "calibrated": 24.2
+     "calibrated": 22
     },
     "params": {
-     "k": 1.337,
-     "dT": -0.625,
-     "grad": 0.362,
-     "ddfW": 2.563,
-     "ddfS": 4.25,
-     "twMid": 0.688,
+     "k": 1.613,
+     "dT": 1,
+     "grad": 0.225,
+     "ddfW": 2.688,
+     "ddfS": 2.25,
+     "twMid": 0.406,
      "tauCold": 24,
-     "rhoCold": 427.5
+     "rhoCold": 432.5
     }
    },
    {
@@ -151,19 +151,19 @@
     "n": 968,
     "free": {
      "default": 42.2,
-     "calibrated": 28.6
+     "calibrated": 27.9
     },
     "live": {
      "default": 21,
-     "calibrated": 17.7
+     "calibrated": 17.8
     },
     "params": {
-     "k": 1.113,
-     "dT": 1.875,
-     "grad": 0.525,
-     "ddfW": 4.688,
+     "k": 1.038,
+     "dT": 1.625,
+     "grad": 0.575,
+     "ddfW": 4.438,
      "ddfS": 2,
-     "twMid": 0.219,
+     "twMid": 0.25,
      "tauCold": 24,
      "rhoCold": 450
     }
@@ -180,10 +180,10 @@
      "calibrated": 20.1
     },
     "params": {
-     "k": 0.938,
+     "k": 0.95,
      "dT": 1.188,
-     "grad": 0.725,
-     "ddfW": 3.688,
+     "grad": 0.7,
+     "ddfW": 3.625,
      "ddfS": 2,
      "twMid": -0.125,
      "tauCold": 24,
@@ -192,14 +192,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 286,
+    "n": 318,
     "free": {
-     "default": 7.6,
-     "calibrated": 6.6
+     "default": 8.5,
+     "calibrated": 7.7
     },
     "live": {
-     "default": 7.1,
-     "calibrated": 6
+     "default": 8.2,
+     "calibrated": 7
     },
     "params": {
      "k": 0.988,
@@ -224,16 +224,16 @@
      "name": "Mallnitz",
      "z": 1197,
      "n": 210,
-     "rmse": 8.1,
-     "bias": -4.6
+     "rmse": 8.3,
+     "bias": -4.8
     },
     {
      "id": "18111",
      "name": "Mallnitz",
      "z": 1197,
      "n": 210,
-     "rmse": 8.1,
-     "bias": -4.6
+     "rmse": 8.3,
+     "bias": -4.8
     }
    ]
   },
@@ -245,15 +245,15 @@
      "name": "Kölnbreinsperre",
      "z": 1916,
      "n": 258,
-     "rmse": 39.7,
-     "bias": 26.6
+     "rmse": 39.4,
+     "bias": 27
     },
     {
      "id": "149",
      "name": "Mallnitz",
      "z": 1197,
      "n": 245,
-     "rmse": 3.6,
+     "rmse": 3.7,
      "bias": -1.6
     },
     {
@@ -261,7 +261,7 @@
      "name": "Mallnitz",
      "z": 1197,
      "n": 245,
-     "rmse": 3.6,
+     "rmse": 3.7,
      "bias": -1.6
     },
     {
@@ -269,8 +269,8 @@
      "name": "Sonnblick",
      "z": 3109,
      "n": 241,
-     "rmse": 29.7,
-     "bias": 15.5
+     "rmse": 29.5,
+     "bias": 15.3
     }
    ]
   },
@@ -282,15 +282,15 @@
      "name": "Kölnbreinsperre",
      "z": 1916,
      "n": 257,
-     "rmse": 19.5,
-     "bias": -9.5
+     "rmse": 18.5,
+     "bias": -9.1
     },
     {
      "id": "149",
      "name": "Mallnitz",
      "z": 1197,
      "n": 232,
-     "rmse": 4.2,
+     "rmse": 4.3,
      "bias": -2.1
     },
     {
@@ -298,7 +298,7 @@
      "name": "Mallnitz",
      "z": 1197,
      "n": 232,
-     "rmse": 4.2,
+     "rmse": 4.3,
      "bias": -2.1
     },
     {
@@ -306,8 +306,8 @@
      "name": "Sonnblick",
      "z": 3109,
      "n": 247,
-     "rmse": 43.8,
-     "bias": -18.5
+     "rmse": 43.2,
+     "bias": -16.9
     }
    ]
   },
@@ -319,8 +319,8 @@
      "name": "Kölnbreinsperre",
      "z": 1916,
      "n": 252,
-     "rmse": 14.1,
-     "bias": -4.6
+     "rmse": 13.4,
+     "bias": -4.3
     },
     {
      "id": "149",
@@ -328,7 +328,7 @@
      "z": 1197,
      "n": 185,
      "rmse": 14.7,
-     "bias": -7.8
+     "bias": -7.9
     },
     {
      "id": "18111",
@@ -336,7 +336,7 @@
      "z": 1197,
      "n": 185,
      "rmse": 14.7,
-     "bias": -7.8
+     "bias": -7.9
     },
     {
      "id": "213",
@@ -344,7 +344,7 @@
      "z": 3109,
      "n": 251,
      "rmse": 34.6,
-     "bias": -0.6
+     "bias": -0.3
     }
    ]
   },
@@ -355,33 +355,33 @@
      "id": "15640",
      "name": "Kölnbreinsperre",
      "z": 1916,
-     "n": 74,
-     "rmse": 7.5,
-     "bias": -4.5
+     "n": 82,
+     "rmse": 8.8,
+     "bias": -3.7
     },
     {
      "id": "149",
      "name": "Mallnitz",
      "z": 1197,
-     "n": 69,
-     "rmse": 4.3,
+     "n": 77,
+     "rmse": 4.2,
      "bias": -2.1
     },
     {
      "id": "18111",
      "name": "Mallnitz",
      "z": 1197,
-     "n": 69,
-     "rmse": 4.3,
+     "n": 77,
+     "rmse": 4.2,
      "bias": -2.1
     },
     {
      "id": "213",
      "name": "Sonnblick",
      "z": 3109,
-     "n": 74,
-     "rmse": 9.6,
-     "bias": -3.3
+     "n": 82,
+     "rmse": 11.7,
+     "bias": -0.5
     }
    ]
   }
