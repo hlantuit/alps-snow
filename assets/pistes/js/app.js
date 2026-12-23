@@ -197,7 +197,7 @@ const WX_TEXT = k => ({ sun: () => L('ensoleillé', 'sunny'), part: () => L('éc
 function forecastCard(r, s, v) {
   const box = $('#run-fc'), f = s.fc; if (!box || !f?.wz || !f.days.length) return;
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()); const days = f.days.filter(d => d.date >= today); if (!days.length) return;
-  const at = (a, z) => fcAt(f, a, z), mid = (r.top + r.bottom) / 2, rng = (d, z) => { const a = Math.round(at(d.t0, z)), b = Math.round(at(d.t1, z)); return a === b ? `${fmt(b)}°` : `${fmt(a)}° / ${fmt(b)}°`; }, cm = (v, d) => { if (v < 0.5) return '–'; const r = snowRange(v, d.d); return `${fmt(v)} cm${r ? ` <span class="faint">(${fmt(r[0])}–${fmt(r[1])})</span>` : ''}`; };
+  const at = (a, z) => fcAt(f, a, z), mid = (r.top + r.bottom) / 2, rng = (d, z) => { const a = Math.round(at(d.t0, z)), b = Math.round(at(d.t1, z)); return a === b ? `${fmt(b)}°` : `${fmt(a)}° / ${fmt(b)}°`; }, cm = (v, d) => { if (v < 0.5) return '–'; const r = snowRange(v, d.d); return `${fmt(v)} cm${r ? `<br><span class="faint">(${fmt(r[0])}–${fmt(r[1])})</span>` : ''}`; };
   const name = d => new Intl.DateTimeFormat(getLang(), { weekday: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(d.date + 'T12:00Z'));
   const row = (t, fn) => `<tr><td>${t}</td>${days.map(d => `<td class="num">${fn(d)}</td>`).join('')}</tr>`;
   const when = new Intl.DateTimeFormat(getLang(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(s.time));
