@@ -413,6 +413,7 @@ footer p { margin: 0 0 8px; }
   .days { grid-auto-columns: 46px; }
 }
 
+.kpi .hint .rg { display: block; color: var(--ink-2); margin-bottom: 3px; }
 .kpi .hint .ph { display: inline-flex; align-items: center; gap: 5px; margin-right: 12px; white-space: nowrap; }
 .kpi .hint .ph i { width: 7px; height: 7px; border-radius: 2px; display: inline-block; }
 .legend.interactive .k { cursor: pointer; padding: 2px 7px; margin: -2px -1px; border-radius: 4px; transition: background .15s; }

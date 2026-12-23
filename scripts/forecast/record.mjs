@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { readingsAll } from './fresh-snow.mjs';
 import { score } from './score.mjs';
+import { snowRange } from '../../assets/js/snow-range.js';
 
 const HOUR = 3600e3, DAY = 864e5, DZ = 200, LEADS = 7;
 const DIR = 'snowmap/forecasts';
@@ -69,7 +70,9 @@ async function grade(now) {
     if (o === undefined || us[L] === null || !ec || ec[L] === null || mn[L] === null || !tc || tc[L] === null) continue; // the same cases for all, so that they compare
     rows.push({ id, L: L + 1, day: end, o, us: us[L], ec: ec[L], mn: mn[L], tc: tc[L] });
   }
-  const leads = Object.fromEntries([...Array(LEADS).keys()].map(i => i + 1).map(L => { const r = rows.filter(x => x.L === L); return [L, { us: score(r, 'us'), ec: score(r, 'ec'), mn: score(r, 'mn'), tc: score(r, 'tc') }]; }));
+  // how often the measured snow fell in the range the page shows (3 cm or more forecast; 8 in 10 is the promise)
+  const held = (r, L) => { const x = r.filter(y => y.us >= 3).map(y => { const g = snowRange(y.us, L - 1); return g && y.o >= g[0] && y.o <= g[1]; }).filter(y => y !== null); return { n: x.length, share: x.length ? Math.round(x.filter(Boolean).length / x.length * 1000) / 1000 : null }; };
+  const leads = Object.fromEntries([...Array(LEADS).keys()].map(i => i + 1).map(L => { const r = rows.filter(x => x.L === L); return [L, { us: score(r, 'us'), ec: score(r, 'ec'), mn: score(r, 'mn'), tc: score(r, 'tc'), held: held(r, L) }]; }));
   const out = { updated: new Date(now).toISOString(), first: keys[0], daysKept: keys.length, stations: new Set(rows.map(r => r.id)).size, failed: failed.length, leads };
   fs.writeFileSync(`${DIR}/scores.json`, JSON.stringify(out));
   console.log(`forecast test: ${keys.length} mornings kept, ${rows.length} forecasts scored at ${out.stations} stations, ${failed.length} stations did not answer`, failed.slice(0, 3).join(' | '));

@@ -11,6 +11,7 @@ import { dayWx } from './run-weather.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
 import { runStatus, openLine } from './run-status.js';
 import { ONE } from './site.js';
+import { snowRange } from './snow-range.js';
 
 const HOUR = 3600e3;
 const $ = id => document.getElementById(id);
@@ -272,11 +273,12 @@ function renderKpis48() {
   const k = (label, value, unit, hint) => `<div class="kpi"><div class="label">${label}</div><div class="value num">${value}<small>${unit}</small></div><div class="hint">${hint}</div></div>`;
   // precipitation split by phase, in mm of water: what falls as snow and what falls as rain
   const split = v => `<span class="ph"><i style="background:${COLORS.snow}"></i>${L('neige', 'snow')} ${fmt(v.swe, 0)} mm</span><span class="ph"><i style="background:${COLORS.rain}"></i>${L('pluie', 'rain')} ${fmt(v.mm, 0)} mm</span>`;
+  const rg = (v, d) => { const r = snowRange(v.cm, d); return r ? `<span class="rg">${L('8 fois sur 10 : {0} cm', '8 times in 10: {0} cm', `${fmt(r[0], 0)}–${fmt(r[1], 0)}`)}</span>` : ''; };
   const fs = (h, z) => `${L('Neige fraîche', 'Fresh snow')} ${h} h · ${zm(z)}`;
   $('kpis-48').innerHTML =
-    k(fs(24, BZ), fmt(a.cm, 0), 'cm', split(a)) +
-    k(fs(48, BZ), fmt(b.cm, 0), 'cm', split(b)) +
-    k(fs(48, TZ), fmt(c.cm, 0), 'cm', split(c)) +
+    k(fs(24, BZ), fmt(a.cm, 0), 'cm', rg(a, 0) + split(a)) +
+    k(fs(48, BZ), fmt(b.cm, 0), 'cm', rg(b, '2d') + split(b)) +
+    k(fs(48, TZ), fmt(c.cm, 0), 'cm', rg(c, '2d') + split(c)) +
     k(L('Limite pluie-neige 48 h', 'Rain–snow line 48 h'), lines.length ? `${fmt(Math.round(Math.min(...lines) / 50) * 50)}–${fmt(Math.round(Math.max(...lines) / 50) * 50)}` : '–', 'm', `${L('Rafales max', 'Max gusts')} ${fmt(gust, 0)} km/h`);
 }
 
@@ -674,6 +676,7 @@ function renderMethods() {
   $('methods').innerHTML = [
     L('<p><b>Prévision.</b> Douze modèles (AROME HD, ICON-CH1/CH2, ICON-D2, ICON-2I, ICON-EU, ARPEGE, IFS, AIFS, UKMO, GFS…) sont lus en direct via Open-Meteo pour le front de neige {0}. Chacun est d’abord corrigé de son biais de température propre, heure par heure et échéance par échéance, puis pondéré selon son score local : 1/erreur² pour la température, ETS² pour les précipitations. La neige fraîche, elle, est calculée avec la température d’origine des modèles : face à la neige mesurée à la main, cette correction dégradait la prévision.</p>', '<p><b>Forecast.</b> Twelve models (AROME HD, ICON-CH1/CH2, ICON-D2, ICON-2I, ICON-EU, ARPEGE, IFS, AIFS, UKMO, GFS…) are read live through Open-Meteo for the snow front {0}. Each one first has its own temperature bias removed, hour by hour and lead time by lead time. Each is then weighted by its local score: 1/error² for temperature, ETS² for precipitation. Fresh snow is computed from the models’ original temperatures: tested against snow measured by hand, this correction made the forecast worse.</p>', P(SITE.of)),
     L('<p><b>Neige.</b> La part de neige dans les précipitations se déduit de la limite pluie-neige du modèle quand il la fournit, sinon de son isotherme 0 °C, sinon de la température humide. La hauteur de neige fraîche utilise une densité qui dépend de la température (Hedstrom &amp; Pomeroy, 1998). On ne suppose pas de gradient de précipitations avec l’altitude.</p>', '<p><b>Snow.</b> The snow share of precipitation comes from the model’s rain–snow line when it provides one, otherwise from its freezing level, otherwise from wet-bulb temperature. Fresh snow depth uses a temperature-dependent density (Hedstrom &amp; Pomeroy, 1998). No precipitation gradient with elevation is assumed.</p>'),
+    L('<p><b>Fourchettes de neige fraîche.</b> Elles viennent des erreurs passées de cette prévision : ses cumuls de deux hivers, comparés à la neige fraîche mesurée à la main à 40 stations des Alpes. La neige mesurée tombe dans la fourchette environ 8 fois sur 10. Apprises sur un hiver et vérifiées sur l’autre, elles ont tenu 84 à 87 fois sur 100 dès 3 cm prévus, un peu moins souvent dans les plus grosses chutes. Au-delà de cinq jours, aucune fourchette n’est donnée ici : voir les scénarios à 15 jours.</p>', '<p><b>Fresh snow ranges.</b> They come from this forecast’s own past errors: two winters of forecast amounts compared with fresh snow measured by hand at 40 stations in the Alps. The measured snow falls inside the range about 8 times in 10. Learned on one winter and checked on the other, they held 84 to 87 times in 100 from 3 cm forecast, somewhat less often in the biggest snowfalls. Beyond five days no range is given here: see the 15-day scenarios.</p>'),
     verifMethods(),
     L('<p><b>Nuages.</b> Pour les sept prochains jours, la couverture nuageuse des niveaux de pression de 1000 à 600 hPa (Open-Meteo) dit si le sommet du domaine est au soleil au-dessus d’une mer de nuages (couche nuageuse sous le sommet, ciel clair au sommet et au-dessus) ou dans les nuages (lumière plate), entre 9 h et 16 h ; la mention n’apparaît sous la carte que si au moins cinq heures sur huit sont d’accord.</p>',
       '<p><b>Clouds.</b> For the next seven days, the cloud cover of the pressure levels from 1000 to 600 hPa (Open-Meteo) tells whether the top of the ski area is in the sun above a sea of clouds (a cloud layer below the top, clear sky at the top and above) or in the cloud (flat light), between 9 am and 4 pm; the note only shows under the map when at least five of the eight hours agree.</p>'),
@@ -879,7 +882,8 @@ function paintDay() {
   else {
     const wet = S.cons[BZ].filter(x => x.n && x.time > w.from && x.time <= w.end && (x.p || 0) > 0.2 && x.line !== null);
     const sp = wet.reduce((a, x) => a + x.p, 0); const line = sp ? wet.reduce((a, x) => a + x.p * x.line, 0) / sp : null;
-    txt = `${when} · <b>${hi} cm</b> ${aT} · ${lo} cm ${aB}${line !== null ? ` · ${L('limite', 'line')} ≈ ${fmt(Math.round(line / 100) * 100)} m` : ''}`;
+    const rg = z => { const r = snowRange(atZ(prof, z), w.d); return r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''; }, rT = rg(TZ), rB = rg(BZ);
+    txt = `${when} · <b>${hi} cm</b>${rT} ${aT} · ${lo} cm${rB} ${aB}${rT || rB ? ` · <span style="color:var(--ink-3)">${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}</span>` : ''}${line !== null ? ` · ${L('limite', 'line')} ≈ ${fmt(Math.round(line / 100) * 100)} m` : ''}`;
   }
   const cs = D.cloudState(S.clouds, w.from, w.end, TZ);
   if (cs?.kind === 'sea') { const top = Math.round(cs.top / 100) * 100;

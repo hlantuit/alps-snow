@@ -177,6 +177,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   **No height correction of the precipitation: tested and rejected** (23 Dec 2026). Village forecasts of the past winters moved to 73 hand-measured stations, 38 of them
   300-1000 m above their village: snowfall there is already about 10-15 % too high (median), as in the villages. +17 % per km made the error worse in both winters and both
   halves of the villages. A flat cut lowers the mean error a little but misses more days of 10 cm. Untested above about 1000 m over the village (one station).
+  **Ranges** (23 Dec 2026): `assets/js/snow-range.js`, 10-90 % of the hand-measured snow for each amount forecast (table from `scripts/forecast/ranges.py`; "8 times in 10"),
+  to day 5, shown in the map's day read-out, the 24 / 48 h figures and the run's 3-day card. Relearn them when the blend changes; `scores.json` `held` tells how often
+  they hold on the published forecasts. "Day 1" in the back-tests is a forecast one day old (tomorrow, d = 1 on the page); in `record.mjs` lead 1 is the first 24 h (d = 0).
 - **Sharing and reach** (20 Dec 2026): per-area preview picture `assets/img/share/<domain>.jpg` (`python scripts/make-share-cards.py [ids]`,
   rerun for new areas) used as og:image; share button `assets/js/share.js`; RSS `/<lang>/analyses/feed.xml`; IndexNow after each publication
   (`scripts/indexnow.mjs`, public key file in the root: keep it); snow widget `/widget/?r=<village>&l=<lang>` (`scripts/widget.mjs`,
