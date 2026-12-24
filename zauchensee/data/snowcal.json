@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:09:30.963Z",
+ "generated": "2026-12-24T13:08:52.290Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -86,7 +86,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 162,
+   "observations": 198,
    "stations": 4
   }
  ],
@@ -94,7 +94,7 @@
   "rmseCm": {
    "free": {
     "default": 6.5,
-    "calibrated": 5.2
+    "calibrated": 5
    },
    "live": {
     "default": 4.7,
@@ -107,21 +107,21 @@
     "n": 668,
     "free": {
      "default": 3.2,
-     "calibrated": 5.7
+     "calibrated": 4.6
     },
     "live": {
      "default": 3.2,
-     "calibrated": 2.5
+     "calibrated": 2.3
     },
     "params": {
-     "k": 1.012,
-     "dT": -0.875,
-     "grad": 0.013,
-     "ddfW": 0.438,
-     "ddfS": 4.25,
-     "twMid": 0.875,
-     "tauCold": 91.5,
-     "rhoCold": 357.5
+     "k": 0.975,
+     "dT": -0.438,
+     "grad": 0,
+     "ddfW": 0.188,
+     "ddfS": 4,
+     "twMid": 0.813,
+     "tauCold": 110.25,
+     "rhoCold": 352.5
     }
    },
    {
@@ -129,19 +129,19 @@
     "n": 734,
     "free": {
      "default": 7.2,
-     "calibrated": 4.8
+     "calibrated": 4.9
     },
     "live": {
      "default": 5,
      "calibrated": 3.5
     },
     "params": {
-     "k": 0.863,
+     "k": 0.85,
      "dT": -0.625,
-     "grad": 0.063,
+     "grad": 0.05,
      "ddfW": 0.1,
      "ddfS": 4.75,
-     "twMid": 0.969,
+     "twMid": 1,
      "tauCold": 93.75,
      "rhoCold": 362.5
     }
@@ -151,20 +151,20 @@
     "n": 628,
     "free": {
      "default": 9.9,
-     "calibrated": 6.8
+     "calibrated": 7
     },
     "live": {
      "default": 6,
      "calibrated": 2.6
     },
     "params": {
-     "k": 0.95,
-     "dT": 0.063,
-     "grad": 0.013,
-     "ddfW": 0.1,
-     "ddfS": 4.375,
-     "twMid": 0.625,
-     "tauCold": 112.5,
+     "k": 1,
+     "dT": 0.125,
+     "grad": 0,
+     "ddfW": 0.125,
+     "ddfS": 4.5,
+     "twMid": 0.656,
+     "tauCold": 108.75,
      "rhoCold": 355
     }
    },
@@ -180,26 +180,26 @@
      "calibrated": 3.5
     },
     "params": {
-     "k": 0.9,
-     "dT": -0.313,
+     "k": 0.887,
+     "dT": -0.375,
      "grad": 0.025,
      "ddfW": 0.1,
      "ddfS": 4.375,
-     "twMid": 0.813,
+     "twMid": 0.75,
      "tauCold": 120,
-     "rhoCold": 357.5
+     "rhoCold": 355
     }
    },
    {
     "winter": "2026-27",
-    "n": 162,
+    "n": 198,
     "free": {
-     "default": 2.2,
-     "calibrated": 2.2
+     "default": 2.3,
+     "calibrated": 2
     },
     "live": {
-     "default": 2.2,
-     "calibrated": 2.1
+     "default": 2.3,
+     "calibrated": 2
     },
     "params": {
      "k": 0.863,
@@ -371,7 +371,7 @@
      "id": "73",
      "name": "Radstadt-Tandalier",
      "z": 835,
-     "n": 46,
+     "n": 55,
      "rmse": 1.4,
      "bias": -0.9
     },
@@ -379,7 +379,7 @@
      "id": "12616",
      "name": "Radstadt-Tandalier",
      "z": 835,
-     "n": 46,
+     "n": 55,
      "rmse": 1.4,
      "bias": -0.9
     },
@@ -387,17 +387,17 @@
      "id": "14",
      "name": "Bischofshofen",
      "z": 550,
-     "n": 35,
-     "rmse": 3.5,
-     "bias": -2.4
+     "n": 44,
+     "rmse": 3.2,
+     "bias": -2.1
     },
     {
      "id": "12504",
      "name": "Bischofshofen",
      "z": 550,
-     "n": 35,
-     "rmse": 3.5,
-     "bias": -2.4
+     "n": 44,
+     "rmse": 3.2,
+     "bias": -2.1
     }
    ]
   }
