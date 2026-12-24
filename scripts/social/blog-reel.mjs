@@ -1,7 +1,7 @@
 // Off-season Instagram post (account Pistemeter): a 10 s vertical reel made from the next blog post (/analyses/) not yet
 // posted, oldest first. The post's CC0 / public-domain photo slowly zooms above its title (never any text on the photo), then
 // makes way for the post's first chart, then "link in bio". Writes social/blog-reel.mp4, social/blog-reel.jpg
-// (cover) and social/blog-reel.json (caption EN then FR, `key` = the post's slug, `history` = every post already posted,
+// (cover) and social/blog-reel.json (caption in English, `key` = the post's slug, `history` = every post already posted,
 // filled in by post-instagram.mjs). Title, description and chart are read from the published pages, as people see them.
 // In season too, a new post gets its reel as soon as it is published: .github/workflows/social.yml passes its slug (--slug).
 // photo.json may name the part of the page to show instead of a chart: "social": "<CSS selector>" (the CO2 post: its calculator, shot in a
@@ -53,15 +53,15 @@ const read = async (lang, shot) => {
   }
   await pg.close(); return { ...meta, url };
 };
-const en = await read('en', true), fr = await read('fr', false), de = await read('de', false).catch(() => null); // German: in the caption when the post has a German page
+const en = await read('en', true), fr = await read('fr', false);
 if (!en.title || !fr.title) throw new Error('title missing on the published page');
 
 // ── texts ──
 const tag = s => '#' + s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
 const caption = [
-  `📊 ${en.title}`, '', en.desc, '', '—', '', `📊 ${fr.title}`, '', fr.desc, '', ...(de?.title ? ['—', '', `📊 ${de.title}`, '', de.desc, ''] : []),
+  `📊 ${en.title}`, '', en.desc, '', // the posts are about the whole Alps: English only (owner, 24 Dec 2026)
   '🌍 Available in EN · FR · DE · NL · IT',
-  'Full analysis with every ski area: link in bio · Analyse complète, toutes les stations : lien en bio · Ganze Analyse mit allen Skigebieten: Link in der Bio.',
+  'Full analysis with every ski area: link in bio',
   `Photo: ${photo.author}, ${photo.license} (${photo.site}).`,
   '', ['#skialpes', '#pistemeter', '#dataviz'].join(' '),
 ].join('\n');
@@ -91,10 +91,10 @@ const html = `<html><head><style>${font}
 #cr{position:absolute;left:80px;top:${PH + 14}px;font-size:20px;color:#8694a1}
 </style></head><body>
 <div id="pw"><div id="ph"></div></div>
-<div class="an" id="t">${MARK}${esc(en.title)}<div id="ft">${esc(fr.title)}</div></div>
+<div class="an" id="t">${MARK}${esc(en.title)}</div>
 <div id="c"><img src="${chart}"></div>
 <div class="an" id="n">${esc(photo.socialNote || '')}</div>
-<div class="an" id="e">Link in bio · lien en bio<small>Available in EN · FR · DE · NL · IT</small><small>pistemeter.com</small></div>
+<div class="an" id="e">Link in bio<small>Available in EN · FR · DE · NL · IT</small><small>pistemeter.com</small></div>
 <div id="cr">Photo: ${esc(photo.author)}, ${esc(photo.license)}</div>
 <script>
 const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3), $ = id => document.getElementById(id);

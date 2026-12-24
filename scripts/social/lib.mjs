@@ -35,6 +35,18 @@ export const tidy = n => n.replace(/\s*\.$/, ''); // "Genepy." in OpenStreetMap
 export const plate = (colour, text, small) => `<span class="plate${small ? ' s' : ''}" style="--s:${COLOUR[colour]}">${esc(tidy(text))}</span>`;
 export const place = text => `<span class="place">${esc(text)}</span>`;
 
+// ── language ── (owner, 24 Dec 2026) English first, then the language of the country the post is about: Italy Italian, France French, Austria and
+// Germany German, Switzerland the resort's own. A post about several countries: English only.
+const ROMANDY = new Set(['4-vallees', 'crans-montana', 'villars-diablerets', 'grimentz-zinal', 'saint-luc-chandolin', 'leysin', 'anzere']); // French-speaking Swiss areas; the others German, Ticino (none yet) Italian
+const country = id => ALL_DOMAINS.find(d => d.id === id)?.country || 'FR';
+export const langOf = id => ({ FR: 'fr', IT: 'it', AT: 'de', DE: 'de', LI: 'de', CH: ROMANDY.has(id) ? 'fr' : 'de' })[country(id)] || 'en'; // a country without a rule: English only
+export const second = ids => (new Set(ids.map(country)).size === 1 && new Set(ids.map(langOf)).size === 1 ? langOf(ids[0]) : 'en');
+export const say = (lang, t, sep = ' · ') => (lang === 'en' ? t.en : `${t.en}${sep}${need(lang, t)}`); // both languages on one line
+export const need = (lang, t) => { if (t[lang] == null) throw new Error(`no ${lang} text for: ${t.en}`); return t[lang]; };
+export const caption = (lang, t, end) => [...t.en, '', ...(lang === 'en' ? [] : ['—', '', ...need(lang, t), '']), ...end].join('\n');
+export const LOCALE = { en: 'en-GB', fr: 'fr-FR', de: 'de-CH', it: 'it-IT' };
+export const MEASURED = { en: 'Every run, measured: pistemeter.com, link in bio', fr: 'Toutes les pistes, mesurées : lien en bio', de: 'Alle Pisten, vermessen: Link in der Bio.', it: 'Tutte le piste, misurate: link in bio' };
+
 // ── runs ──
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 export const DOMS = ALL_DOMAINS;

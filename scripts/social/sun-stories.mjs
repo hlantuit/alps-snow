@@ -10,7 +10,7 @@ const LOC = { en: 'en-GB', fr: 'fr-FR', de: 'de-CH' };
 export const day = (d, l) => new Intl.DateTimeFormat(LOC[l], { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${d}T12:00Z`));
 const EZ = 'const ez=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x);},$=i=>document.getElementById(i);';
 
-const tail = (credit, ...t) => ['', 'Every run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.', L.LANGS, credit, '', [...t.map(L.tag), '#skialpes', '#pistemeter'].join(' ')].join('\n');
+const tail = (credit, ...t) => [L.say('fr', L.MEASURED), L.LANGS, credit, '', [...t.map(L.tag), '#skialpes', '#pistemeter'].join(' ')]; // both reels are written in English and French: French resorts only
 export const VILLAGES = { lanslebourg: { name: 'Lanslebourg', area: 'Val Cenis', dom: 'val-cenis', lat: 45.28526, lon: 6.87665, houses: 'houses-lanslebourg.json' } };
 export async function sunback(b, out, rnd, date, force = 'lanslebourg', slot = 'mon') {
   const id = force.split('/').pop(), v = VILLAGES[id], y = +date.slice(0, 4) - (date.slice(5) < '07' ? 1 : 0), from = `${y}-11-10`, to = `${y + 1}-02-07`, houses = JSON.parse(fs.readFileSync(new URL(`./${v.houses}`, import.meta.url), 'utf8')), VH = 840, VY = 512, days = Math.round((Date.parse(to) - Date.parse(from)) / 864e5);
@@ -56,18 +56,17 @@ window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})
   await L.film(pg, path.join(out, `${slot}.mp4`), H, 13, T(r.back + 5), T(r.back + 5)); await pg.close();
   if (r.gone < 1 || r.back < r.gone) throw new Error(`${v.name}: the centre keeps the sun`);
   const B = at(r.back), low = Math.round(Math.min(...r.PC) * 100), n = houses.length;
-  return { keys: [`${v.dom}/${id}`], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `The sun comes back to ${v.name}`, caption: [
-    `${v.name}, ${v.area}: in midwinter the mountain hides the sun from the centre of the village. When does it come back?`, '', `Computed for each of ${n} buildings: around the winter solstice only ${low} % of them still get some sun. The centre sees it again around ${day(B, 'en')}, give or take a week or two: trees and the exact spot matter.`, '', 'Do you live there? Tell us the day you see it.', '', '—', '',
-    `${v.name}, ${v.area} : au cœur de l’hiver, la montagne cache le soleil au centre du village. Quand revient-il ?`, '', `Calcul fait pour chacun des ${n} bâtiments : vers le solstice, seuls ${low} % ont encore un peu de soleil. Le centre le revoit autour du ${day(B, 'fr')}, à une ou deux semaines près : les arbres et l’endroit exact comptent.`, '', 'Vous y habitez ? Dites-nous quel jour vous le voyez.', '', '—', '',
-    `${v.name}, ${v.area}: Mitten im Winter verdeckt der Berg dem Dorfzentrum die Sonne. Wann kommt sie zurück?`, '', `Für jedes der ${n} Gebäude berechnet: Um die Wintersonnenwende bekommen nur noch ${low} % etwas Sonne. Das Zentrum sieht sie um den ${day(B, 'de')} wieder, auf ein bis zwei Wochen genau: Bäume und der genaue Ort spielen eine Rolle.`, '', 'Wohnen Sie dort? Sagen Sie uns, an welchem Tag Sie sie sehen.',
-    tail('Terrain: Mapterhorn. Buildings: © OpenStreetMap contributors.', v.name, v.area)].join('\n') };
+  return { keys: [`${v.dom}/${id}`], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `The sun comes back to ${v.name}`, lang: 'fr', caption: L.caption('fr', {
+    en: [`${v.name}, ${v.area}: in midwinter the mountain hides the sun from the centre of the village. When does it come back?`, '', `Computed for each of ${n} buildings: around the winter solstice only ${low} % of them still get some sun. The centre sees it again around ${day(B, 'en')}, give or take a week or two: trees and the exact spot matter.`, '', 'Do you live there? Tell us the day you see it.'],
+    fr: [`${v.name}, ${v.area} : au cœur de l’hiver, la montagne cache le soleil au centre du village. Quand revient-il ?`, '', `Calcul fait pour chacun des ${n} bâtiments : vers le solstice, seuls ${low} % ont encore un peu de soleil. Le centre le revoit autour du ${day(B, 'fr')}, à une ou deux semaines près : les arbres et l’endroit exact comptent.`, '', 'Vous y habitez ? Dites-nous quel jour vous le voyez.'],
+  }, tail('Terrain: Mapterhorn. Buildings: © OpenStreetMap contributors.', v.name, v.area)) };
 }
 
 // ── stay in the sun all day ──
 const SLOTS = [[540, 630], [630, 720], [720, 810], [810, 900], [900, 990]];
 export async function follow(b, out, rnd, date, force, slot = 'fri') {
   if (force) return followOne(b, out, date, force, slot);
-  const gone = L.used('follow'), late = L.lately(), c = L.checkedAreas().filter(id => !gone.has(id) && !late.has(id) && L.area(id).runs.length >= 40);
+  const gone = L.used('follow'), late = L.lately(), c = L.checkedAreas().filter(id => L.langOf(id) === 'fr' && !gone.has(id) && !late.has(id) && L.area(id).runs.length >= 40);
   for (let i = 0; i < 4 && c.length; i++) try { return await followOne(b, out, date, c.splice(Math.floor(rnd() * c.length), 1)[0], slot); } catch (e) { console.error(e.message.split('\n')[0]); }
   throw new Error('no area with a run in the sun at every hour');
 }
@@ -120,9 +119,8 @@ window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})
   if (r[0].some(q => q.mean < 0.85)) throw new Error(`${a.name}: no run stays in the sun at some hour`);
   await L.film(pg, path.join(out, `${slot}.mp4`), H, 14.4, 13.8, 13.8); await pg.close();
   const hm = (u, l) => { const h = (u / 60) | 0, m = u % 60; return l === 'fr' ? `${h} h${m ? ` ${m}` : ''}` : `${h}${l === 'de' ? '.' : ':'}${String(m).padStart(2, '0')}`; }, list = l => r[0].map(q => `${hm(q.slot[0], l)}  ${q.name}`).join('\n'), p0 = Math.round(r[1][0][1] * 100);
-  return { keys: [id], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `Stay in the sun all day at ${a.name}`, caption: [
-    `${a.name}: how to stay in the sun all day on ${day(date, 'en')}. Save it for the slopes.`, '', list('en'), '', `At 9:00 only ${p0} % of the runs, by length, are in the sun. Computed from the terrain for a clear sky, without the trees. Check which runs and lifts are open.`, '', '—', '',
-    `${a.name} : comment rester au soleil toute la journée, le ${day(date, 'fr')}. À garder pour les pistes.`, '', `À 9 h, seuls ${p0} % des pistes, en longueur, sont au soleil. Calculé sur le relief, par ciel clair, sans les arbres. Vérifiez les pistes et remontées ouvertes.`, '', '—', '',
-    `${a.name}: so bleiben Sie am ${day(date, 'de')} den ganzen Tag in der Sonne. Am besten gleich speichern.`, '', `Um 9 Uhr liegen erst ${p0} % der Pistenlänge in der Sonne. Aus dem Relief berechnet, bei klarem Himmel, ohne Bäume. Bitte prüfen, welche Pisten und Lifte offen sind.`,
-    tail('Terrain: Mapterhorn. Runs: © OpenStreetMap contributors.', a.name, 'skisoleil')].join('\n') };
+  return { keys: [id], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `Stay in the sun all day at ${a.name}`, lang: 'fr', caption: L.caption('fr', {
+    en: [`${a.name}: how to stay in the sun all day on ${day(date, 'en')}. Save it for the slopes.`, '', list('en'), '', `At 9:00 only ${p0} % of the runs, by length, are in the sun. Computed from the terrain for a clear sky, without the trees. Check which runs and lifts are open.`],
+    fr: [`${a.name} : comment rester au soleil toute la journée, le ${day(date, 'fr')}. À garder pour les pistes.`, '', `À 9 h, seuls ${p0} % des pistes, en longueur, sont au soleil. Calculé sur le relief, par ciel clair, sans les arbres. Vérifiez les pistes et remontées ouvertes.`],
+  }, tail('Terrain: Mapterhorn. Runs: © OpenStreetMap contributors.', a.name, 'skisoleil')) };
 }

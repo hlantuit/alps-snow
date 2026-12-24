@@ -65,37 +65,40 @@ const kind = firstWide ? 'wide' : big ? 'big' : null;
 if (!force && (!kind || days < GAP)) { say(kind ? `An event, but the last event post was ${days} days ago (minimum ${GAP}): nothing made.` : 'No snowfall event.'); process.exit(0); }
 
 // ── texts ──
-const loc = l => (l === 'fr' ? 'fr-FR' : l === 'de' ? 'de-CH' : 'en-GB');
+const loc = l => L.LOCALE[l];
 const dname = (date, l, o = { weekday: 'long' }) => new Intl.DateTimeFormat(loc(l), { timeZone: 'UTC', ...o }).format(new Date(`${date}T12:00Z`));
 const top = rows.filter(r => r.cm48 >= 1).slice(0, 10), A = rows[0], when = A.day[A.from], when2 = A.day[A.from + 1] || when;
 const span = l => (when2 === when ? dname(when.date, l) : `${dname(when.date, l)}${l === 'fr' ? '–' : '–'}${dname(when2.date, l)}`);
 const cm = v => `${Math.round(v)} cm`;
 const nWide = rows.filter(r => r.cm48 >= WIDE_CM).length;
+const lang = kind === 'wide' ? 'en' : L.second(top.map(r => r.id)); // the ten areas shown in several countries: English only
 const named = top.slice(0, 3).map(r => r.name);
 const head = {
   en: kind === 'wide' ? `First real snow of the season: ${nWide} ski areas get ${WIDE_CM} cm or more` : `Up to ${cm(A.cm48)} of fresh snow in 48 hours at ${A.name}`,
   fr: kind === 'wide' ? `Premières vraies neiges de la saison : ${nWide} domaines à ${WIDE_CM} cm ou plus` : `Jusqu’à ${cm(A.cm48)} de neige fraîche en 48 heures à ${A.name}`,
   de: kind === 'wide' ? `Der erste richtige Schnee der Saison: ${nWide} Skigebiete mit ${WIDE_CM} cm oder mehr` : `Bis zu ${cm(A.cm48)} Neuschnee in 48 Stunden in ${A.name}`,
+  it: kind === 'wide' ? `La prima vera neve della stagione: ${nWide} comprensori con ${WIDE_CM} cm o più` : `Fino a ${cm(A.cm48)} di neve fresca in 48 ore a ${A.name}`,
 };
 const list = l => top.slice(0, 5).map((r, i) => `${i + 1}. ${r.name}${l === 'fr' ? ' : ' : ': '}${cm(r.cm48)}`);
-const caption = [
-  `${named.join(', ')}: ${head.en.charAt(0).toLowerCase() + head.en.slice(1)}, ${span('en')}.`, '', ...list('en'), '', `Forecast at the top lift of each area, for the 48 hours with the most snow.`, '', '—', '',
-  `${head.fr}, ${span('fr')}.`, '', ...list('fr'), '', `Prévision au sommet de chaque domaine, sur les 48 heures les plus neigeuses.`, '', '—', '',
-  `${head.de}, ${span('de')}.`, '', ...list('de'), '', `Prognose an der Bergstation jedes Skigebiets, für die 48 Stunden mit dem meisten Schnee.`, '',
-  'Snow forecast for every resort: pistemeter.com, link in bio · Prévisions de toutes les stations : lien en bio · Prognosen für jedes Skigebiet: Link in der Bio.', L.LANGS,
+const caption = L.caption(lang, {
+  en: [`${named.join(', ')}: ${head.en.charAt(0).toLowerCase() + head.en.slice(1)}, ${span('en')}.`, '', ...list('en'), '', 'Forecast at the top lift of each area, for the 48 hours with the most snow.'],
+  fr: [`${head.fr}, ${span('fr')}.`, '', ...list('fr'), '', 'Prévision au sommet de chaque domaine, sur les 48 heures les plus neigeuses.'],
+  de: [`${head.de}, ${span('de')}.`, '', ...list('de'), '', 'Prognose an der Bergstation jedes Skigebiets, für die 48 Stunden mit dem meisten Schnee.'],
+  it: [`${head.it}, ${span('it')}.`, '', ...list('it'), '', 'Previsione in cima a ogni comprensorio, per le 48 ore con più neve.'],
+}, [L.say(lang, { en: 'Snow forecast for every resort: pistemeter.com, link in bio', fr: 'Prévisions de toutes les stations : lien en bio', de: 'Prognosen für jedes Skigebiet: Link in der Bio.', it: 'Previsioni per tutte le stazioni: link in bio' }), L.LANGS,
   'Forecast: Pistemeter, from Open-Meteo models (ECMWF, Météo-France, MeteoSwiss, DWD…).', '',
-  [...new Set([...named.slice(0, 3).map(L.tag), '#neige', '#skialpes'])].slice(0, 5).join(' '),
-].join('\n');
+  [...new Set([...named.slice(0, 3).map(L.tag), '#neige', '#skialpes'])].slice(0, 5).join(' ')]);
+const X = t => (lang === 'en' ? '' : L.need(lang, t)); // the second language on the pictures
 
 // ── reel: the number and the areas, then day by day for the five snowiest; it opens on the finished ranking; never text over a map or photo ──
 const mx = Math.max(10, top[0]?.cm48 || 10), BX = v => Math.max(4, v / mx * 370), S2 = 6.8, HEAD = kind === 'wide' ? nWide : Math.round(A.cm48);
 const B = 150 / Math.max(5, ...top.slice(0, 5).flatMap(r => r.day.map(x => x.cm)));
 const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${CSS}body{width:${W}px;height:1920px;position:relative}</style></head><body><div class="abs" style="left:70px;top:226px">${MARK}</div>
-<div id="s1"><div class="abs" style="left:70px;top:296px;width:900px;font:800 ${kind === 'wide' ? 84 : 150}px/1 var(--head)"><span id="n">${HEAD}</span>${kind === 'wide' ? ` areas, ${WIDE_CM}+ cm` : ' cm'}<div style="font:700 42px/1.15 var(--head);margin-top:10px">${kind === 'wide' ? 'The season’s first real snow' : `in 48 hours at ${esc(A.name)}`}</div><div class="fr" style="font:600 32px/1.25 var(--font);margin-top:8px;color:var(--ink-2)">${kind === 'wide' ? 'Les premières vraies neiges de la saison' : `en 48 heures à ${esc(A.name)}`} · ${esc(span('fr'))}</div></div>
+<div id="s1"><div class="abs" style="left:70px;top:296px;width:900px;font:800 ${kind === 'wide' ? 84 : 150}px/1 var(--head)"><span id="n">${HEAD}</span>${kind === 'wide' ? ` areas, ${WIDE_CM}+ cm` : ' cm'}<div style="font:700 42px/1.15 var(--head);margin-top:10px">${kind === 'wide' ? 'The season’s first real snow' : `in 48 hours at ${esc(A.name)}`}</div><div class="fr" style="font:600 32px/1.25 var(--font);margin-top:8px;color:var(--ink-2)">${lang === 'en' ? '' : `${X({ fr: 'en 48 heures à', de: 'in 48 Stunden in', it: 'in 48 ore a' })} ${esc(A.name)} · `}${esc(span(lang))}</div></div>
 ${top.map((r, i) => `<div class="abs row" data-v="${r.cm48}" data-w="${BX(r.cm48).toFixed(1)}" style="left:70px;top:${672 + i * 76}px;width:950px;height:64px"><div style="position:absolute;left:0;top:10px;width:430px;font:700 31px/1.1 var(--head);white-space:nowrap;overflow:hidden" data-fit>${esc(r.name)}</div><div class="b" style="position:absolute;left:440px;top:12px;height:36px;background:#f3f5f6"></div><div class="v" style="position:absolute;top:9px;font:800 35px/42px var(--head);white-space:nowrap"></div></div>`).join('')}</div>
-<div id="s2"><div class="abs" style="left:70px;top:296px;width:900px"><h1 style="font-size:72px">When it falls<small>Quand elle tombe · Wann er fällt</small></h1></div>
+<div id="s2"><div class="abs" style="left:70px;top:296px;width:900px"><h1 style="font-size:72px">When it falls<small>${X({ fr: 'Quand elle tombe', de: 'Wann er fällt', it: 'Quando cade' })}</small></h1></div>
 ${top.slice(0, 5).map((r, i) => `<div class="abs" style="left:70px;top:${490 + i * 188}px;width:920px"><div style="font:700 36px/1 var(--head)">${esc(r.name)}<span style="font:500 26px/1 var(--font);color:var(--ink-3)"> · ${num(r.top)} m</span></div><div style="display:flex;gap:16px;margin-top:16px">${r.day.map((x, k) => `<div style="width:290px"><div style="display:flex;align-items:center;gap:12px;height:40px"><div class="d" data-k="${k}" data-w="${Math.max(4, x.cm * B).toFixed(1)}" style="height:30px;background:#f3f5f6;flex:none"></div><b style="font:800 32px/1 var(--head);white-space:nowrap">${cm(x.cm)}</b></div><div style="font:600 22px/1.2 var(--font);color:var(--ink-2);white-space:nowrap;margin-top:6px">${esc(dname(x.date, 'en', { weekday: 'short', day: 'numeric' }))}${x.line ? ` · snow from ${num(x.line[1])} m` : ''}</div></div>`).join('')}</div></div>`).join('')}</div>
-<div class="abs foot" style="left:70px;top:1480px;width:850px"><b>Fresh snow forecast at each area’s top lift, the 48 hours with the most snow.<br>Neige fraîche prévue au sommet de chaque domaine, sur 48 heures.</b><br><span id="f2">“Snow from”: the height above which it falls as snow (neige à partir de).<br></span>Forecast: Pistemeter, from Open-Meteo models</div>
+<div class="abs foot" style="left:70px;top:1480px;width:850px"><b>Fresh snow forecast at each area’s top lift, the 48 hours with the most snow.${lang === 'en' ? '' : `<br>${X({ fr: 'Neige fraîche prévue au sommet de chaque domaine, sur 48 heures.', de: 'Neuschnee an der Bergstation jedes Skigebiets, in 48 Stunden.', it: 'Neve fresca prevista in cima a ogni comprensorio, in 48 ore.' })}`}</b><br><span id="f2">“Snow from”: the height above which it falls as snow${lang === 'en' ? '' : ` (${X({ fr: 'neige à partir de', de: 'Schnee ab', it: 'neve da' })})`}.<br></span>Forecast: Pistemeter, from Open-Meteo models</div>
 <script>const ez=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3),$=i=>document.getElementById(i),R=[...document.querySelectorAll('.row')],DD=[...document.querySelectorAll('.d')];
 window.render=t=>{const two=ez((t-${S2})/.4);$('s1').style.opacity=1-two;$('s2').style.opacity=two;$('f2').style.opacity=two;$('n').textContent=Math.round(${HEAD}*ez((t-.2)/1.8));
 R.forEach((e,i)=>{const p=ez((t-1.2-i*.22)/.9),w=e.dataset.w*p;e.style.opacity=p>0?1:0;e.querySelector('.b').style.width=w+'px';const v=e.querySelector('.v');v.style.left=(440+w+14)+'px';v.textContent=Math.round(e.dataset.v*p)+' cm';});
@@ -103,7 +106,7 @@ DD.forEach(e=>{const p=ez((t-${S2}-.4-e.dataset.k*.8)/.7);e.style.width=e.datase
 const dir = path.join('social/event', today); fs.mkdirSync(dir, { recursive: true });
 const b = await L.browser();
 try { const pg = await L.page(b, html, 1920); await L.film(pg, path.join(dir, 'ev.mp4'), 1920, 12, 6.2, 6.2); await pg.close(); } finally { await b.close(); }
-const post = { date: today, ev: kind, key: `event/${today}`, keys: [A.id], media: [`${today}/ev.mp4`], cover: `${today}/ev.jpg`, title: head.en,
+const post = { date: today, ev: kind, lang, key: `event/${today}`, keys: [A.id], media: [`${today}/ev.mp4`], cover: `${today}/ev.jpg`, title: head.en,
   caption, ok: null, posted: null, made: new Date().toISOString() };
 fs.mkdirSync('social/event', { recursive: true });
 fs.writeFileSync(FILE, JSON.stringify({ ...post, history: hist }, null, 1));

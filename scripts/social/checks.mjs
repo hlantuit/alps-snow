@@ -20,7 +20,8 @@ export function check(p, dir, history = []) {
   else {
     if (c.length > 2200) bad.push(`caption ${c.length} characters (Instagram takes 2200)`);
     const junk = c.match(/\b(undefined|NaN|null|Infinity|\[object Object\])\b/); if (junk) bad.push(`caption contains "${junk[1]}"`);
-    if (c.split('\n').filter(l => l.trim() === '—').length < 2) bad.push('caption is not in three languages (EN — FR — DE)');
+    const parts = c.split('\n').filter(l => l.trim() === '—').length, want = p.lang ? (p.lang === 'en' ? 0 : 1) : 2; // lang: the second language ('en' = none); posts made before 24 Dec 2026 have three
+    if (parts !== want) bad.push(`caption in ${parts + 1} language(s), ${want + 1} expected`);
     const tags = c.match(/#[\p{L}\p{N}_]+/gu) || []; if (tags.length > 5) bad.push(`${tags.length} hashtags (at most 5)`);
     for (const m of c.matchAll(/(-?\d[\d'’ ,.]*)\s?cm\b/g)) { const v = +m[1].replace(/[’' ,]/g, ''); if (!(v >= 0 && v <= 600)) bad.push(`snow figure out of range: ${m[0].trim()}`); }
     for (const m of c.matchAll(/(-?\d+)\s?°/g)) if (!(+m[1] >= 0 && +m[1] <= 75)) bad.push(`slope out of range: ${m[0]}`);

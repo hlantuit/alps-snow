@@ -23,12 +23,14 @@ const demCredit = a => (a.meta.dem.startsWith('IGN') ? 'IGN LiDAR HD' : 'nationa
 const tags = (...x) => [...new Set([...x.map(L.tag), '#skialpes', '#pistemeter'])].slice(0, 5).join(' ');
 // German (Swiss spelling, ss): the run colours as adjectives, 'eine rote Piste', 'zwei rote Pisten'
 const DE = { green: 'grüne', blue: 'blaue', red: 'rote', black: 'schwarze' };
-const tail = (credit, ...t) => ['', 'Every run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.', L.LANGS, credit, '', tags(...t)].join('\n');
+const tail = (lang, credit, ...t) => [L.say(lang, L.MEASURED), L.LANGS, credit, '', tags(...t)];
+// the pictures of these series are written in English and French, except the sun reel's: they only take areas whose second language is French
+const inFrench = id => L.langOf(id) === 'fr';
 const pickW = (rnd, list, w) => { const s = list.map(w), t = s.reduce((a, b) => a + b, 0); let q = rnd() * t; for (let i = 0; i < list.length; i++) if ((q -= s[i]) <= 0) return list[i]; return list.at(-1); };
 const where = (a, r) => { const v = a.resorts[r.resort]; return v && v !== a.name ? `${v} · ${a.name}` : a.name; };
 // the run's shape: distance along the ground, height and slope, every 5 m
 const shape = (a, r) => a.profiles[r.id];
-const pool = (min = 800) => L.checkedAreas().flatMap(id => { const a = L.area(id); return a.runs.filter(r => L.usable(r) && r.len >= min && shape(a, r)?.length > 20).map(r => ({ a, r })); });
+const pool = (min = 800) => L.checkedAreas().filter(inFrench).flatMap(id => { const a = L.area(id); return a.runs.filter(r => L.usable(r) && r.len >= min && shape(a, r)?.length > 20).map(r => ({ a, r })); });
 const key = x => `${x.a.id}/${x.r.id}`;
 const median = v => [...v].sort((a, b) => a - b)[v.length >> 1];
 const dstr = pts => pts.map(p => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join('L');
@@ -79,14 +81,14 @@ window.render=t=>{
  $('sum').style.opacity=ease((t-T1-.6)/.5);$('live').style.opacity=1-ease((t-T1-.1)/.4);};
 window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})();`);
   const pg = await L.page(b, html, R_H); await L.film(pg, path.join(out, `${slot}.mp4`), R_H, 14, 13.8, 13.8); await pg.close(); // opens on the whole run and its numbers
-  return { keys: [key(x)], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `${L.tidy(r.name)}, ${a.name}`, caption: [
-    `${L.tidy(r.name)}, ${a.name}: ${km(r.len, 'en')} down, and ${deg(r.slope.s100, 'en')} on its steepest 100 metres. Have you skied it?`, '',
-    `A ${NAME[r.colour][0]} run from ${num(r.top)} m to ${num(r.bottom)} m. The number is the slope where you are, read every 5 metres on a laser survey of the ground.`, '', '—', '',
-    `${L.tidy(r.name)}, ${a.name} : ${km(r.len, 'fr')} de descente, et ${deg(r.slope.s100, 'fr')} sur ses 100 mètres les plus raides. Vous l’avez skiée ?`, '',
-    `Une piste ${NAME[r.colour][1]} de ${num(r.top, 'fr')} m à ${num(r.bottom, 'fr')} m. Le chiffre donne la pente là où vous êtes, lue tous les 5 mètres sur un relevé laser du terrain.`, '', '—', '',
-    `${L.tidy(r.name)}, ${a.name}: ${km(r.len, 'de')} Abfahrt und ${deg(r.slope.s100, 'de')} auf den steilsten 100 Metern. Schon gefahren?`, '',
-    `Eine ${DE[r.colour]} Piste von ${num(r.top, 'de')} m bis ${num(r.bottom, 'de')} m. Die Zahl zeigt das Gefälle dort, wo Sie gerade sind, alle 5 Meter aus einer Laservermessung des Geländes.`,
-    tail(`Terrain: Mapterhorn, ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, ...new Set([a.name, a.resorts[r.resort] || a.name]))].join('\n') };
+  return { keys: [key(x)], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `${L.tidy(r.name)}, ${a.name}`, lang: 'fr', caption: L.caption('fr', {
+    en: [`${L.tidy(r.name)}, ${a.name}: ${km(r.len, 'en')} down, and ${deg(r.slope.s100, 'en')} on its steepest 100 metres. Have you skied it?`, '',
+    `A ${NAME[r.colour][0]} run from ${num(r.top)} m to ${num(r.bottom)} m. The number is the slope where you are, read every 5 metres on a laser survey of the ground.`],
+    fr: [`${L.tidy(r.name)}, ${a.name} : ${km(r.len, 'fr')} de descente, et ${deg(r.slope.s100, 'fr')} sur ses 100 mètres les plus raides. Vous l’avez skiée ?`, '',
+    `Une piste ${NAME[r.colour][1]} de ${num(r.top, 'fr')} m à ${num(r.bottom, 'fr')} m. Le chiffre donne la pente là où vous êtes, lue tous les 5 mètres sur un relevé laser du terrain.`],
+    de: [`${L.tidy(r.name)}, ${a.name}: ${km(r.len, 'de')} Abfahrt und ${deg(r.slope.s100, 'de')} auf den steilsten 100 Metern. Schon gefahren?`, '',
+    `Eine ${DE[r.colour]} Piste von ${num(r.top, 'de')} m bis ${num(r.bottom, 'de')} m. Die Zahl zeigt das Gefälle dort, wo Sie gerade sind, alle 5 Meter aus einer Laservermessung des Geländes.`],
+  }, tail('fr', `Terrain: Mapterhorn, ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, ...new Set([a.name, a.resorts[r.resort] || a.name]))) };
 }
 
 // ── Tuesday: guess the colour ──
@@ -122,11 +124,11 @@ window.render=t=>{const end=ez((t-.3)/3.6)*X;let k=P.findIndex(q=>q[0]>=end);if(
  Q.forEach(e=>e.style.opacity=1-on);A.forEach(e=>e.style.opacity=ez((t-${REVEAL}-.25)/.4));if(t<${REVEAL})$('st').style.opacity=ez((t-3.9)/.4);PL.forEach((e,i)=>e.style.opacity=ez((t-4.3-i*.15)/.3));
  $('bar').style.width=(100*Math.min(1,Math.max(0,(t-4.8)/${REVEAL - 4.8})))+'%';$('me').setAttribute('r',17+10*Math.max(0,1-Math.abs(t-${REVEAL}-1.1)/.5));};window.render(0);`);
   const pg = await L.page(b, html, R_H); await L.film(pg, path.join(out, `${slot}.mp4`), R_H, 13, 5.1); await pg.close(); // cover: the question, the whole shape in white
-  return { keys: [key(x)], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `${L.tidy(r.name)}, ${a.name} (${NAME[r.colour][0]})`, caption: [
-    `${where(a, r)}: green, blue, red or black? Say your colour before the answer comes.`, '', `Its steepest 100 metres are at ${deg(r.slope.s100, 'en')}. The shape is true: nothing is stretched.`, '', '—', '',
-    `${where(a, r)} : verte, bleue, rouge ou noire ? Dites votre couleur avant la réponse.`, '', `Ses 100 mètres les plus raides sont à ${deg(r.slope.s100, 'fr')}. La forme est vraie : rien n’est étiré.`, '', '—', '',
-    'Grün, blau, rot oder schwarz? Nennen Sie Ihre Farbe, bevor die Antwort kommt.', '', `Ihre steilsten 100 Meter haben ${deg(r.slope.s100, 'de')}. Die Form ist echt: nichts ist gestreckt.`,
-    tail(`Terrain: ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, ...new Set([a.name, a.resorts[r.resort] || a.name]))].join('\n') };
+  return { keys: [key(x)], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `${L.tidy(r.name)}, ${a.name} (${NAME[r.colour][0]})`, lang: 'fr', caption: L.caption('fr', {
+    en: [`${where(a, r)}: green, blue, red or black? Say your colour before the answer comes.`, '', `Its steepest 100 metres are at ${deg(r.slope.s100, 'en')}. The shape is true: nothing is stretched.`],
+    fr: [`${where(a, r)} : verte, bleue, rouge ou noire ? Dites votre couleur avant la réponse.`, '', `Ses 100 mètres les plus raides sont à ${deg(r.slope.s100, 'fr')}. La forme est vraie : rien n’est étiré.`],
+    de: ['Grün, blau, rot oder schwarz? Nennen Sie Ihre Farbe, bevor die Antwort kommt.', '', `Ihre steilsten 100 Meter haben ${deg(r.slope.s100, 'de')}. Die Form ist echt: nichts ist gestreckt.`],
+  }, tail('fr', `Terrain: ${demCredit(a)}. Runs: © OpenStreetMap contributors.`, ...new Set([a.name, a.resorts[r.resort] || a.name]))) };
 }
 
 // ── Wednesday: duel ──
@@ -152,11 +154,11 @@ const P=${J(blocks.map(q => q.pts))},D=[...document.querySelectorAll('.dot')],S=
 const LM=Math.max(...P.map(p=>p.at(-1)[0]));
 window.render=t=>{const x=LM*Math.min(1,Math.max(0,(t-.8)/5.4));P.forEach((p,i)=>{let k=p.findIndex(q=>q[0]>=x);if(k<0)k=p.length-1;D[i].setAttribute('cx',p[k][0]);D[i].setAttribute('cy',p[k][1]);S[i].style.opacity=ez((t-6.6)/.5);});$('q').style.opacity=1-ez((t-6.3)/.3);$('tb').style.opacity=ez((t-6.7)/.4);R.forEach((e,i)=>e.style.opacity=ez((t-[7.9,7,7.4][i])/.4));};window.render(0);`);
   const pg = await L.page(b, html, R_H); await L.film(pg, path.join(out, `${slot}.mp4`), R_H, 12, 0.2); await pg.close();
-  return { keys: two.map(key), media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `${L.tidy(A.r.name)} – ${L.tidy(B.r.name)}`, caption: [
-    `${L.tidy(A.r.name)} (${A.a.name}) or ${L.tidy(B.r.name)} (${B.a.name}): which is steeper? Send this to the friend who is sure they know.`, '', `Two ${NAME[A.r.colour][0]} runs at the same scale. The yellow part is the steepest 100 metres of each.`, '', '—', '',
-    `${L.tidy(A.r.name)} (${A.a.name}) ou ${L.tidy(B.r.name)} (${B.a.name}) : laquelle est la plus raide ? Envoyez à l’ami qui est sûr de savoir.`, '', `Deux pistes ${NAME[A.r.colour][1]}s à la même échelle. En jaune, les 100 mètres les plus raides de chacune.`, '', '—', '',
-    `${L.tidy(A.r.name)} (${A.a.name}) oder ${L.tidy(B.r.name)} (${B.a.name}): Welche ist steiler? Schicken Sie das jemandem, der sicher ist, es zu wissen.`, '', `Zwei ${DE[A.r.colour]} Pisten im selben Massstab. Gelb: die steilsten 100 Meter jeder Piste.`,
-    tail(`Terrain: ${demCredit(A.a)}. Runs: © OpenStreetMap contributors.`, A.a.name, B.a.name)].join('\n') };
+  return { keys: two.map(key), media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `${L.tidy(A.r.name)} – ${L.tidy(B.r.name)}`, lang: 'fr', caption: L.caption('fr', {
+    en: [`${L.tidy(A.r.name)} (${A.a.name}) or ${L.tidy(B.r.name)} (${B.a.name}): which is steeper? Send this to the friend who is sure they know.`, '', `Two ${NAME[A.r.colour][0]} runs at the same scale. The yellow part is the steepest 100 metres of each.`],
+    fr: [`${L.tidy(A.r.name)} (${A.a.name}) ou ${L.tidy(B.r.name)} (${B.a.name}) : laquelle est la plus raide ? Envoyez à l’ami qui est sûr de savoir.`, '', `Deux pistes ${NAME[A.r.colour][1]}s à la même échelle. En jaune, les 100 mètres les plus raides de chacune.`],
+    de: [`${L.tidy(A.r.name)} (${A.a.name}) oder ${L.tidy(B.r.name)} (${B.a.name}): Welche ist steiler? Schicken Sie das jemandem, der sicher ist, es zu wissen.`, '', `Zwei ${DE[A.r.colour]} Pisten im selben Massstab. Gelb: die steilsten 100 Meter jeder Piste.`],
+  }, tail('fr', `Terrain: ${demCredit(A.a)}. Runs: © OpenStreetMap contributors.`, A.a.name, B.a.name)) };
 }
 
 // ── areas for the whole-area posts: compact enough for one view, with enough runs ──
@@ -169,18 +171,19 @@ const pickArea = (rnd, kind, max, weight, force) => {
 };
 // how much the sun moves in that month: from the site's own hourly sun table, 9:00 to 15:00; under 45 points there is nothing to watch
 const sunSwing = (a, month) => { const H = a.meta.hours, m = { 12: 0, 1: 1, 2: 2, 3: 3, 4: 4 }[month] ?? 4; let t = 0; const s = H.map(() => 0); for (const r of a.runs) if (!r.liaison && r.sun) { t += r.len; r.sun.grid[m].forEach((v, i) => (s[i] += v * r.len)); } const v = s.map(x => x / t).filter((_, i) => H[i] >= 9 && H[i] <= 15), d = Math.max(...v) - Math.min(...v); return d >= 45 ? (d - 35) * Math.log(a.runs.length) : 0; };
-const day = (date, l) => new Intl.DateTimeFormat(l === 'fr' ? 'fr-FR' : l === 'de' ? 'de-CH' : 'en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${date}T12:00Z`));
+const day = (date, l) => new Intl.DateTimeFormat(L.LOCALE[l], { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${date}T12:00Z`));
 
 // ── Friday: where is the sun? ──
 export async function sun(b, out, rnd, date, force, slot = 'fri') {
   const VH = 920, { a, c, side: s0, tall } = pickArea(rnd, 'sun', 11000, a => sunSwing(a, +date.slice(5, 7)), force), side = Math.max(s0, tall * W / VH) * 1.14 + 300, pad = 9000, big = side + 2 * pad, N = Math.min(1900, Math.round(720 / side * big)); // the view is wider than tall: a tall area is shown smaller, never cut
+  const lang = L.second([a.id]), two = t => L.say(lang, t, '<br>');
   const lines = a.runs.filter(r => !r.liaison).flatMap(r => a.geo.get(r.id)?.lines || []);
   const off = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hour12: false }).format(new Date(`${date}T12:00Z`)) - 12;
   const html = doc(R_H, `<div class="abs" style="left:70px;top:226px">${MARK}</div><div class="abs" style="left:70px;top:292px" data-fit>${place(a.name)}</div>
 <canvas id="v" class="abs" width="1080" height="${VH}" style="left:0;top:384px"></canvas>
-<div class="abs" style="left:70px;top:1326px;width:850px;display:flex;justify-content:space-between;align-items:flex-end"><div id="clk" style="font:800 124px/0.9 var(--head)"></div><div style="text-align:right"><div id="pc" style="font:800 74px/1 var(--head);color:#ffc861"></div><div style="font:600 27px/1.2 var(--font);color:var(--ink-2);margin-top:6px">of the runs in the sun<br>des pistes au soleil</div></div></div>
+<div class="abs" style="left:70px;top:1326px;width:850px;display:flex;justify-content:space-between;align-items:flex-end"><div id="clk" style="font:800 124px/0.9 var(--head)"></div><div style="text-align:right"><div id="pc" style="font:800 74px/1 var(--head);color:#ffc861"></div><div style="font:600 27px/1.2 var(--font);color:var(--ink-2);margin-top:6px">${two({ en: 'of the runs in the sun', fr: 'des pistes au soleil', de: 'der Pisten in der Sonne', it: 'delle piste al sole' })}</div></div></div>
 <svg class="abs" id="g" style="left:70px;top:1480px;overflow:visible" width="850" height="60"></svg>
-<div class="abs foot" style="left:70px;top:1560px;width:850px"><b>Shadows cast by the terrain itself, computed every 10 minutes.<br>Ombres portées du relief, calculées toutes les 10 minutes.</b><br>${day(date, 'en')} · ${day(date, 'fr')}, clear sky · Mapterhorn, © OpenStreetMap</div>`, `${TERRAIN}
+<div class="abs foot" style="left:70px;top:1560px;width:850px"><b>${two({ en: 'Shadows cast by the terrain itself, computed every 10 minutes.', fr: 'Ombres portées du relief, calculées toutes les 10 minutes.', de: 'Schatten des Geländes, alle 10 Minuten berechnet.', it: 'Ombre proiettate dal rilievo, calcolate ogni 10 minuti.' })}</b><br>${day(date, 'en')}${lang === 'en' ? '' : ` · ${day(date, lang)}`}, clear sky · Mapterhorn, © OpenStreetMap</div>`, `${TERRAIN}
 const LINES=${J(lines)},$=i=>document.getElementById(i);window.ready=false;
 (async()=>{try{
 const N=${N},T=await TE.load(${c[0]},${c[1]},${big},N,13),w=Math.round(N*${side}/${big}),a0=(N-w)>>1,a1=a0+w;let zmax=0;for(const v of T.h)zmax=Math.max(zmax,v);
@@ -207,16 +210,17 @@ window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})
   const pg = await L.page(b, html, R_H), K = await pg.evaluate(() => window.K), kb = K.reduce((p, k, i) => (k[1] > K[p][1] ? i : p), 0);
   await L.film(pg, path.join(out, `${slot}.mp4`), R_H, 11, 5, 0.6 + 9.4 * kb / (K.length - 1)); await pg.close(); // opens on the sunniest moment
   const best = K.reduce((p, k) => (k[1] > p[1] ? k : p)), hm = (m, l) => `${(m / 60) | 0}${l === 'fr' ? ' h ' : l === 'de' ? '.' : ':'}${String(m % 60).padStart(2, '0')}${l === 'de' ? ' Uhr' : ''}`, pct = v => Math.round(v * 100);
-  return { keys: [a.id], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `Where is the sun at ${a.name}?`, curve: K, caption: [
-    `Where is the sun at ${a.name}? Watch the shadows move across the mountain on ${day(date, 'en')}.`, '', `At 9:00, ${pct(K[0][1])} % of the runs are in the sun. The best moment is around ${hm(best[0])}, with ${pct(best[1])} %. By 16:00 it is ${pct(K.at(-1)[1])} %.`, '', '—', '',
-    `Où est le soleil à ${a.name} ? Regardez les ombres traverser la montagne le ${day(date, 'fr')}.`, '', `À 9 h, ${pct(K[0][1])} % des pistes sont au soleil. Le meilleur moment : vers ${hm(best[0], 'fr')}, avec ${pct(best[1])} %. À 16 h, il en reste ${pct(K.at(-1)[1])} %.`, '', '—', '',
-    `Wo ist die Sonne in ${a.name}? Sehen Sie zu, wie die Schatten am ${day(date, 'de')} über den Berg wandern.`, '', `Um 9 Uhr liegen ${pct(K[0][1])} % der Pisten in der Sonne. Am besten ist es gegen ${hm(best[0], 'de')}, mit ${pct(best[1])} %. Um 16 Uhr sind es noch ${pct(K.at(-1)[1])} %.`, '', 'Shadows computed from the terrain every 10 minutes, for a clear sky, without the forests · Ombres calculées sur le relief toutes les 10 minutes, par ciel clair, sans les forêts · Schatten alle 10 Minuten aus dem Relief berechnet, bei klarem Himmel, ohne Wald.',
-    tail('Terrain: Mapterhorn. Runs: © OpenStreetMap contributors.', a.name, 'skisoleil')].join('\n') };
+  return { keys: [a.id], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `Where is the sun at ${a.name}?`, curve: K, lang, caption: L.caption(lang, {
+    en: [`Where is the sun at ${a.name}? Watch the shadows move across the mountain on ${day(date, 'en')}.`, '', `At 9:00, ${pct(K[0][1])} % of the runs are in the sun. The best moment is around ${hm(best[0])}, with ${pct(best[1])} %. By 16:00 it is ${pct(K.at(-1)[1])} %.`, '', 'Shadows computed from the terrain every 10 minutes, for a clear sky, without the forests.'],
+    fr: [`Où est le soleil à ${a.name} ? Regardez les ombres traverser la montagne le ${day(date, 'fr')}.`, '', `À 9 h, ${pct(K[0][1])} % des pistes sont au soleil. Le meilleur moment : vers ${hm(best[0], 'fr')}, avec ${pct(best[1])} %. À 16 h, il en reste ${pct(K.at(-1)[1])} %.`, '', 'Ombres calculées sur le relief toutes les 10 minutes, par ciel clair, sans les forêts.'],
+    de: [`Wo ist die Sonne in ${a.name}? Sehen Sie zu, wie die Schatten am ${day(date, 'de')} über den Berg wandern.`, '', `Um 9 Uhr liegen ${pct(K[0][1])} % der Pisten in der Sonne. Am besten ist es gegen ${hm(best[0], 'de')}, mit ${pct(best[1])} %. Um 16 Uhr sind es noch ${pct(K.at(-1)[1])} %.`, '', 'Schatten alle 10 Minuten aus dem Relief berechnet, bei klarem Himmel, ohne Wald.'],
+    it: [`Dov’è il sole a ${a.name}? Guardate le ombre attraversare la montagna. Data: ${day(date, 'it')}.`, '', `Piste al sole alle 9:00: ${pct(K[0][1])} %. Momento migliore: verso le ${hm(best[0])}, con ${pct(best[1])} %. Alle 16:00: ${pct(K.at(-1)[1])} %.`, '', 'Ombre calcolate dal rilievo ogni 10 minuti, con cielo sereno, senza i boschi.'],
+  }, tail(lang, 'Terrain: Mapterhorn. Runs: © OpenStreetMap contributors.', a.name, 'skisoleil')) };
 }
 
 // ── Saturday: one mountain, every run ──
 export async function mountain(b, out, rnd, date, force, slot = 'sat') {
-  const checked = new Set(L.checkedAreas()); // "every run" is only said of areas matched to the resort's own map: elsewhere OpenStreetMap can miss half of them
+  const checked = new Set(L.checkedAreas().filter(inFrench)); // "every run" is only said of areas matched to the resort's own map: elsewhere OpenStreetMap can miss half of them
   const { a, c, side: s0 } = pickArea(rnd, 'mountain', 16000, a => (checked.has(a.id) ? a.runs.length : 0), force), side = s0 + 5000, runs = a.runs.filter(r => !r.liaison && r.colour && a.geo.has(r.id)), kmAll = runs.reduce((s, r) => s + r.len, 0) / 1000;
   const VH = 940, VY = 400, top = Math.max(...runs.map(r => r.zmax)), low = Math.min(...runs.map(r => r.zmin)), order = ['green', 'blue', 'red', 'black'];
   const sets = order.map(k => runs.filter(r => r.colour === k)).map((v, i) => ({ k: order[i], n: v.length, km: v.reduce((s, r) => s + r.len, 0) / 1000, draw: v.map(r => ({ hex: COLOUR[r.colour], lines: a.geo.get(r.id).lines })) })).filter(q => q.n);
@@ -252,9 +256,9 @@ window.render=t=>{const two=ez((t-${S2})/.35);$('s1').style.opacity=1-two;$('s2'
  $('cr').setAttribute('width',(950*ez((t-${S2}-.4)/3.2)).toFixed(1));$('ex').style.opacity=ez((t-${S2}-3.4)/.4);};
 window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})();`);
   const pg = await L.page(b, html, R_H); await L.film(pg, path.join(out, `${slot}.mp4`), R_H, 14, 6.4, 6.4); await pg.close(); // opens on the finished mountain and its numbers
-  return { keys: [a.id], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: a.name, caption: [
-    `${a.name}: every run, where it really is. Which one is yours?`, '', `${runs.length} runs, ${num(kmAll)} km measured, from ${num(top)} m down to ${num(low)} m. Then they all leave from the same point.`, `Steepest 100 metres: ${L.tidy(st.name)}, ${deg(st.slope.s100, 'en')}. Longest run: ${L.tidy(lg.name)}, ${km(lg.len, 'en')}.`, '', '—', '',
-    `${a.name} : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?`, '', `${runs.length} pistes, ${num(kmAll, 'fr')} km mesurés, de ${num(top, 'fr')} m à ${num(low, 'fr')} m. Puis elles partent toutes du même point.`, `Les 100 mètres les plus raides : ${L.tidy(st.name)}, ${deg(st.slope.s100, 'fr')}. La plus longue : ${L.tidy(lg.name)}, ${km(lg.len, 'fr')}.`, '', '—', '',
-    `${a.name}: alle Pisten, dort wo sie wirklich liegen. Welche ist Ihre?`, '', `${runs.length} Pisten, ${num(kmAll, 'de')} km vermessen, von ${num(top, 'de')} m bis ${num(low, 'de')} m. Danach starten alle vom selben Punkt.`, `Steilste 100 Meter: ${L.tidy(st.name)}, ${deg(st.slope.s100, 'de')}. Längste Piste: ${L.tidy(lg.name)}, ${km(lg.len, 'de')}.`,
-    tail('Terrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.', a.name, 'plandespistes')].join('\n') };
+  return { keys: [a.id], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: a.name, lang: 'fr', caption: L.caption('fr', {
+    en: [`${a.name}: every run, where it really is. Which one is yours?`, '', `${runs.length} runs, ${num(kmAll)} km measured, from ${num(top)} m down to ${num(low)} m. Then they all leave from the same point.`, `Steepest 100 metres: ${L.tidy(st.name)}, ${deg(st.slope.s100, 'en')}. Longest run: ${L.tidy(lg.name)}, ${km(lg.len, 'en')}.`],
+    fr: [`${a.name} : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?`, '', `${runs.length} pistes, ${num(kmAll, 'fr')} km mesurés, de ${num(top, 'fr')} m à ${num(low, 'fr')} m. Puis elles partent toutes du même point.`, `Les 100 mètres les plus raides : ${L.tidy(st.name)}, ${deg(st.slope.s100, 'fr')}. La plus longue : ${L.tidy(lg.name)}, ${km(lg.len, 'fr')}.`],
+    de: [`${a.name}: alle Pisten, dort wo sie wirklich liegen. Welche ist Ihre?`, '', `${runs.length} Pisten, ${num(kmAll, 'de')} km vermessen, von ${num(top, 'de')} m bis ${num(low, 'de')} m. Danach starten alle vom selben Punkt.`, `Steilste 100 Meter: ${L.tidy(st.name)}, ${deg(st.slope.s100, 'de')}. Längste Piste: ${L.tidy(lg.name)}, ${km(lg.len, 'de')}.`],
+  }, tail('fr', 'Terrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.', a.name, 'plandespistes')) };
 }

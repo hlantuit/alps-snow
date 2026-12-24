@@ -1,6 +1,6 @@
 // Weekly "Snow radar" post (Instagram, account Pistemeter): fresh snow forecast for the next 7 days in every ski area of the
 // site, at the top and at the bottom of the area. Writes social/snow-radar.jpg (cover, 1080 × 1920), social/snow-radar.json
-// (caption EN then FR, numbers) and social/snow-radar.mp4 (a 10 s vertical reel, the chart building up). Posted by scripts/social/post-instagram.mjs from .github/workflows/social.yml.
+// (caption in English only, numbers) and social/snow-radar.mp4 (a 10 s vertical reel, the chart building up). Posted by scripts/social/post-instagram.mjs from .github/workflows/social.yml.
 //
 // Since 24 Dec 2026 (owner: reels instead of carousels) the post is the vertical reel alone. RADAR_CAROUSEL=1 brings back the form used before:
 // a carousel of four 10 s videos, 1080 × 1350 (social/snow-radar-1.mp4 … -4.mp4, listed in `slides`):
@@ -92,10 +92,10 @@ const land = r => r.id.startsWith('oberstdorf') ? 'DE' : r.country === 'LI' ? 'C
 const of = (c, n) => rows.filter(r => land(r) === c).map((r, i) => ({ ...r, rank: i + 1 })).filter((r, i) => i < n);
 const nDE = Math.min(3, rows.filter(r => land(r) === 'DE').length);
 const PAGES = [
-  { title: 'Snow radar', fr: 'Radar neige', groups: [{ rows: [...shown, ...(extra ? [extra] : [])] }] },
-  { title: 'France', fr: 'France', groups: [{ rows: of('FR', TOPN) }] },
-  { title: 'Switzerland & Germany', fr: 'Suisse et Allemagne', groups: [{ name: 'Switzerland / Suisse', rows: of('CH', TOPN - nDE) }, { name: 'Germany / Allemagne', rows: of('DE', nDE) }] },
-  { title: 'Austria & Italy', fr: 'Autriche et Italie', groups: [{ name: 'Austria / Autriche', rows: of('AT', 5) }, { name: 'Italy / Italie', rows: of('IT', 5) }] },
+  { title: 'Snow radar', groups: [{ rows: [...shown, ...(extra ? [extra] : [])] }] },
+  { title: 'France', groups: [{ rows: of('FR', TOPN) }] },
+  { title: 'Switzerland & Germany', groups: [{ name: 'Switzerland', rows: of('CH', TOPN - nDE) }, { name: 'Germany', rows: of('DE', nDE) }] },
+  { title: 'Austria & Italy', groups: [{ name: 'Austria', rows: of('AT', 5) }, { name: 'Italy', rows: of('IT', 5) }] },
 ];
 const caption = (() => {
   const en = dry
@@ -104,26 +104,12 @@ const caption = (() => {
        '', ...top5.map((r, i) => `${i + 1}. ${r.name}: ${cm(r.topCm)} top · ${cm(r.baseCm)} base`),
        ...(home && home.rank > 5 && home.rank <= 5 + NEAR ? [`… ${home.name}: ${cm(home.topCm)} top · ${cm(home.baseCm)} base`] : []),
        '', `Heaviest day across the Alps: ${fmtD(peakDay, 'en', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
-  const fr = dry
-    ? [`❄️ Radar neige · ${span('fr')}`, `Semaine sèche sur les Alpes : au plus ${cm(max)} au sommet de ${rows[0].name}. Bonne semaine pour les pistes damées et le soleil.`]
-    : [`❄️ Radar neige · ${span('fr')}`, `Jusqu’à ${cm(max)} de neige fraîche prévus au sommet de ${rows[0].name} (${n0(rows[0].top.z, 'fr')} m), surtout ${fmtD(rows[0].bestDay, 'fr', { weekday: 'long' })}.`,
-       '', ...top5.map((r, i) => `${i + 1}. ${r.name} : ${cm(r.topCm)} en haut · ${cm(r.baseCm)} en bas`),
-       ...(home && home.rank > 5 && home.rank <= 5 + NEAR ? [`… ${home.name} : ${cm(home.topCm)} en haut · ${cm(home.baseCm)} en bas`] : []),
-       '', `Plus grosse journée sur les Alpes : ${fmtD(peakDay, 'fr', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
-  const de = dry
-    ? [`❄️ Schneeradar · ${span('de')}`, `Trockene Woche in den Alpen: höchstens ${cm(max)} am Gipfel von ${rows[0].name}. Eine gute Woche für präparierte Pisten und Sonne.`]
-    : [`❄️ Schneeradar · ${span('de')}`, `Bis zu ${cm(max)} Neuschnee am Gipfel von ${rows[0].name} (${n0(rows[0].top.z, 'de')} m) erwartet, das meiste am ${fmtD(rows[0].bestDay, 'de', { weekday: 'long' })}.`,
-       '', ...top5.map((r, i) => `${i + 1}. ${r.name}: ${cm(r.topCm)} oben · ${cm(r.baseCm)} unten`),
-       ...(home && home.rank > 5 && home.rank <= 5 + NEAR ? [`… ${home.name}: ${cm(home.topCm)} oben · ${cm(home.baseCm)} unten`] : []),
-       '', `Stärkster Tag in den Alpen: ${fmtD(peakDay, 'de', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
-  const foot = ['', 'On Sunday we publish how far off this forecast was, against the snow stations. · Dimanche, nous publions l’écart entre cette prévision et les stations de mesure. · Am Sonntag zeigen wir, wie weit diese Prognose von den Schneestationen abwich.', 'Forecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day: link in bio.', '🌍 Available in EN · FR · DE · NL · IT',
+  const foot = ['', 'On Sunday we publish how far off this forecast was, against the snow stations.', 'Forecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day: link in bio.', '🌍 Available in EN · FR · DE · NL · IT',
     '', [...top5.slice(0, 3).map(r => tag(r.name)), '#enneigement', '#skialpes'].filter((x, i, a) => a.indexOf(x) === i).slice(0, 5).join(' ')];
   if (CAROUSEL) {
   en.push('', '👉 Swipe: France · Switzerland & Germany · Austria & Italy');
-  fr.push('', '👉 Balayez : France · Suisse et Allemagne · Autriche et Italie');
-  de.push('', '👉 Wischen: Frankreich · Schweiz und Deutschland · Österreich und Italien');
   }
-  return [...en, '', '—', '', ...fr, '', '—', '', ...de, ...foot].join('\n');
+  return [...en, ...foot].join('\n'); // several countries: English only (owner, 24 Dec 2026)
 })();
 
 // ── reel: vertical video 1080 × 1920, 10 s at 30 fps, drawn frame by frame in Chromium and encoded by ffmpeg ──
@@ -162,14 +148,14 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
   <text x="${x0}" y="390" class="t">Snow radar</text>
 </g>
 <g class="an" data-s="0.35" data-dy="16">
-  <text x="${x0}" y="445" class="s">Radar neige · ${esc(span('en'))} · ${DAYS} days / jours</text>
-  <g transform="translate(${x0} 482)"><rect width="34" height="18" fill="#f3f5f6"/><text x="46" y="16" class="lg">top / sommet</text>
-  <rect x="250" width="34" height="18" fill="#3e8ef7"/><text x="296" y="16" class="lg">base / bas</text></g>
+  <text x="${x0}" y="445" class="s">${esc(span('en'))} · ${DAYS} days</text>
+  <g transform="translate(${x0} 482)"><rect width="34" height="18" fill="#f3f5f6"/><text x="46" y="16" class="lg">top</text>
+  <rect x="250" width="34" height="18" fill="#3e8ef7"/><text x="296" y="16" class="lg">base</text></g>
 </g>
 <text x="${x0}" y="700" class="big an" data-s="0.8" data-dy="0"><tspan id="num" data-v="${dry ? -1 : Math.round(max)}">${dry ? '☀' : '0'}</tspan><tspan class="bu">${dry ? '' : ' cm'}</tspan></text>
 <g class="an" data-s="1.7" data-dy="14">
   <g class="sign" transform="translate(${x0} 718)"><path fill="#f3f5f6"/><text x="20" y="43" class="bl">${esc(rows[0].name)}</text></g>
-  <text x="${x0}" y="822" class="s">${dry ? 'dry week · semaine sèche' : `${n0(rows[0].top.z, 'en')} m · ${esc(fmtD(rows[0].bestDay, 'en', { weekday: 'long' }))}`}</text>
+  <text x="${x0}" y="822" class="s">${dry ? 'dry week' : `${n0(rows[0].top.z, 'en')} m · ${esc(fmtD(rows[0].bestDay, 'en', { weekday: 'long' }))}`}</text>
 </g>
 ${bars}
 <g class="an" data-s="${T0 + STEP * k + 1.2}" data-dy="10">
@@ -214,12 +200,12 @@ ${svg.match(/<defs>[\s\S]*?<\/defs>/)[0].replace('</style>', `.gh{font:700 30px 
 <rect width="${W}" height="${SH}" fill="#11181f"/>
 <g class="an" data-s="0" data-dy="24"><g transform="translate(${x0} 56)"><rect width="46" height="46" rx="6" fill="#1b2530"/><path transform="scale(1.353)" d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe3f8"/></g><text x="${x0 + 60}" y="90" class="k">Pistemeter${pg.title === 'Snow radar' ? '' : ' · Snow radar'}</text>
   <text x="${x0}" y="190" class="t" style="font-size:80px">${esc(pg.title)}</text></g>
-<g class="an" data-s="0.35" data-dy="16"><text x="${x0}" y="242" class="s">${esc(pg.fr)} · ${esc(span('en'))} · ${DAYS} days / jours</text>
-  <g transform="translate(${x0} 272)"><rect width="34" height="18" fill="#f3f5f6"/><text x="46" y="16" class="lg">top / sommet</text>
-  <rect x="250" width="34" height="18" fill="#3e8ef7"/><text x="296" y="16" class="lg">base / bas</text></g></g>
+<g class="an" data-s="0.35" data-dy="16"><text x="${x0}" y="242" class="s">${esc(span('en'))} · ${DAYS} days</text>
+  <g transform="translate(${x0} 272)"><rect width="34" height="18" fill="#f3f5f6"/><text x="46" y="16" class="lg">top</text>
+  <rect x="250" width="34" height="18" fill="#3e8ef7"/><text x="296" y="16" class="lg">base</text></g></g>
 <text x="${x0}" y="450" class="big an" style="font-size:170px" data-s="0.8" data-dy="0"><tspan id="num" data-v="${isDry ? -1 : Math.round(mx)}">${isDry ? '☀' : '0'}</tspan><tspan class="bu">${isDry ? '' : ' cm'}</tspan></text>
 <g class="an" data-s="1.7" data-dy="14"><g class="sign" transform="translate(${x0} 466)"><path fill="#f3f5f6"/><text x="20" y="43" class="bl">${esc(best.name)}</text></g>
-  <text x="${x0}" y="568" class="s">${isDry ? 'dry week · semaine sèche' : `${n0(best.top.z, 'en')} m · ${esc(fmtD(best.bestDay, 'en', { weekday: 'long' }))}`}</text></g>
+  <text x="${x0}" y="568" class="s">${isDry ? 'dry week' : `${n0(best.top.z, 'en')} m · ${esc(fmtD(best.bestDay, 'en', { weekday: 'long' }))}`}</text></g>
 ${body}
 <g class="an" data-s="${(T0 + STEP * n + 0.6).toFixed(2)}" data-dy="10"><text x="${x0}" y="1316" class="f">${doms.length} ski areas · checked at snow stations every Sunday · Open-Meteo · pistemeter.com</text></g>
 </svg>`;
