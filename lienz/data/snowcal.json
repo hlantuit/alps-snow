@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T15:22:50.438Z",
+ "generated": "2026-12-24T20:02:25.451Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -70,6 +70,33 @@
    "aspect": null,
    "km": 18.7,
    "weight": 0.21
+  },
+  {
+   "id": "zettersfeld",
+   "name": "Zettersfeld",
+   "z": 1903,
+   "slope": 0,
+   "aspect": null,
+   "km": 4.6,
+   "weight": 0.68
+  },
+  {
+   "id": "karlsbader_huette",
+   "name": "Karlsbader Hütte",
+   "z": 2077,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.3,
+   "weight": 0.54
+  },
+  {
+   "id": "compedal",
+   "name": "Assling Compedal",
+   "z": 1918,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.6,
+   "weight": 0.35
   }
  ],
  "winters": [
@@ -95,7 +122,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 336,
+   "observations": 381,
    "stations": 5
   }
  ],
@@ -116,21 +143,21 @@
     "n": 1062,
     "free": {
      "default": 6.5,
-     "calibrated": 5.3
+     "calibrated": 5.4
     },
     "live": {
      "default": 5.4,
-     "calibrated": 5.3
+     "calibrated": 5.4
     },
     "params": {
-     "k": 1.1,
+     "k": 1.087,
      "dT": -1,
      "grad": 0,
-     "ddfW": 1.625,
+     "ddfW": 1.813,
      "ddfS": 4.625,
-     "twMid": 1.031,
-     "tauCold": 108.75,
-     "rhoCold": 355
+     "twMid": 1,
+     "tauCold": 112.5,
+     "rhoCold": 352.5
     }
    },
    {
@@ -138,20 +165,20 @@
     "n": 1159,
     "free": {
      "default": 1.9,
-     "calibrated": 5.3
+     "calibrated": 5.2
     },
     "live": {
      "default": 1.9,
      "calibrated": 2
     },
     "params": {
-     "k": 1.025,
-     "dT": -1.438,
+     "k": 1,
+     "dT": -1.375,
      "grad": 0,
-     "ddfW": 0.688,
+     "ddfW": 0.625,
      "ddfS": 4.5,
-     "twMid": 1,
-     "tauCold": 101.25,
+     "twMid": 1.031,
+     "tauCold": 105,
      "rhoCold": 360
     }
    },
@@ -160,20 +187,20 @@
     "n": 1085,
     "free": {
      "default": 1.9,
-     "calibrated": 3
+     "calibrated": 2.9
     },
     "live": {
      "default": 1.9,
      "calibrated": 1.9
     },
     "params": {
-     "k": 0.963,
-     "dT": -1.438,
+     "k": 0.95,
+     "dT": -1.375,
      "grad": 0,
-     "ddfW": 0.688,
+     "ddfW": 0.625,
      "ddfS": 4.5,
-     "twMid": 0.938,
-     "tauCold": 97.5,
+     "twMid": 0.875,
+     "tauCold": 101.25,
      "rhoCold": 362.5
     }
    },
@@ -201,10 +228,10 @@
    },
    {
     "winter": "2026-27",
-    "n": 336,
+    "n": 381,
     "free": {
-     "default": 2.1,
-     "calibrated": 2
+     "default": 2.2,
+     "calibrated": 2.5
     },
     "live": {
      "default": 2.1,
@@ -412,41 +439,41 @@
      "id": "55",
      "name": "Lienz",
      "z": 661,
-     "n": 75,
-     "rmse": 1.8,
+     "n": 84,
+     "rmse": 1.7,
      "bias": -0.8
     },
     {
      "id": "17901",
      "name": "Lienz",
      "z": 661,
-     "n": 75,
-     "rmse": 1.8,
+     "n": 84,
+     "rmse": 1.7,
      "bias": -0.8
     },
     {
      "id": "137",
      "name": "Döllach",
      "z": 1071,
-     "n": 70,
-     "rmse": 1.1,
-     "bias": 0.5
+     "n": 79,
+     "rmse": 2.1,
+     "bias": 0.2
     },
     {
      "id": "18001",
      "name": "Döllach",
      "z": 1071,
-     "n": 70,
-     "rmse": 1.1,
-     "bias": 0.5
+     "n": 79,
+     "rmse": 2.1,
+     "bias": 0.2
     },
     {
      "id": "19711",
      "name": "Kornat",
      "z": 990,
-     "n": 46,
-     "rmse": 4.7,
-     "bias": -1.7
+     "n": 55,
+     "rmse": 4.3,
+     "bias": -1.3
     }
    ]
   }
