@@ -39,8 +39,9 @@ export const place = text => `<span class="place">${esc(text)}</span>`;
 // Germany German, Switzerland the resort's own. A post about several countries: English only.
 const ROMANDY = new Set(['4-vallees', 'crans-montana', 'villars-diablerets', 'grimentz-zinal', 'saint-luc-chandolin', 'leysin', 'anzere']); // French-speaking Swiss areas; the others German, Ticino (none yet) Italian
 const country = id => ALL_DOMAINS.find(d => d.id === id)?.country || 'FR';
-export const langOf = id => ({ FR: 'fr', IT: 'it', AT: 'de', DE: 'de', LI: 'de', CH: ROMANDY.has(id) ? 'fr' : 'de' })[country(id)] || 'en'; // a country without a rule: English only
-export const second = ids => (new Set(ids.map(country)).size === 1 && new Set(ids.map(langOf)).size === 1 ? langOf(ids[0]) : 'en');
+const southTyrol = id => ALL_DOMAINS.find(d => d.id === id)?.region?.en?.startsWith('South Tyrol'); // German there, Italian in the rest of Italy (owner, 24 Dec 2026)
+export const langOf = id => ({ FR: 'fr', IT: southTyrol(id) ? 'de' : 'it', AT: 'de', DE: 'de', LI: 'de', CH: ROMANDY.has(id) ? 'fr' : 'de' })[country(id)] || 'en'; // a country without a rule: English only
+export const second = ids => (new Set(ids.map(country)).size === 1 && new Set(ids.map(langOf)).size === 1 ? langOf(ids[0]) : ids.every(id => country(id) === 'IT') ? 'it' : 'en'); // Italian areas in and out of South Tyrol: Italian
 export const say = (lang, t, sep = ' · ') => (lang === 'en' ? t.en : `${t.en}${sep}${need(lang, t)}`); // both languages on one line
 export const need = (lang, t) => { if (t[lang] == null) throw new Error(`no ${lang} text for: ${t.en}`); return t[lang]; };
 export const caption = (lang, t, end) => [...t.en, '', ...(lang === 'en' ? [] : ['—', '', ...need(lang, t), '']), ...end].join('\n');
