@@ -1,0 +1,454 @@
+{
+ "generated": "2026-12-24T18:08:51.954Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Steinplatte Winklmoosalm 776 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "stations": [
+  {
+   "id": "178",
+   "name": "Hochfilzen",
+   "z": 971,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.5,
+   "weight": 0.33
+  },
+  {
+   "id": "12351",
+   "name": "Hochfilzen",
+   "z": 971,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.5,
+   "weight": 0.33
+  },
+  {
+   "id": "129",
+   "name": "Lofer Ort",
+   "z": 622,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.9,
+   "weight": 0.44
+  },
+  {
+   "id": "9211",
+   "name": "Lofer Ort",
+   "z": 622,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.9,
+   "weight": 0.44
+  },
+  {
+   "id": "9110",
+   "name": "Kössen",
+   "z": 588,
+   "slope": 0,
+   "aspect": null,
+   "km": 16.3,
+   "weight": 0.26
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 982,
+   "stations": 5
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1096,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1016,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1049,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 340,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 6,
+    "calibrated": 7.1
+   },
+   "live": {
+    "default": 4.2,
+    "calibrated": 4.1
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 982,
+    "free": {
+     "default": 3.2,
+     "calibrated": 2.7
+    },
+    "live": {
+     "default": 2.5,
+     "calibrated": 2.5
+    },
+    "params": {
+     "k": 1.212,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.875,
+     "ddfS": 4.75,
+     "twMid": 0.938,
+     "tauCold": 127.5,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1096,
+    "free": {
+     "default": 4.3,
+     "calibrated": 10.6
+    },
+    "live": {
+     "default": 4.1,
+     "calibrated": 4.1
+    },
+    "params": {
+     "k": 1.087,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 1.563,
+     "ddfS": 5.375,
+     "twMid": 0.813,
+     "tauCold": 127.5,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1016,
+    "free": {
+     "default": 7.2,
+     "calibrated": 5.8
+    },
+    "live": {
+     "default": 4.2,
+     "calibrated": 4.1
+    },
+    "params": {
+     "k": 1.075,
+     "dT": -0.375,
+     "grad": 0,
+     "ddfW": 2.25,
+     "ddfS": 4.875,
+     "twMid": 0.781,
+     "tauCold": 131.25,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1049,
+    "free": {
+     "default": 7.7,
+     "calibrated": 7.1
+    },
+    "live": {
+     "default": 5.8,
+     "calibrated": 5.7
+    },
+    "params": {
+     "k": 1.163,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 1.75,
+     "ddfS": 5,
+     "twMid": 0.906,
+     "tauCold": 127.5,
+     "rhoCold": 350
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 340,
+    "free": {
+     "default": 6.9,
+     "calibrated": 5.6
+    },
+    "live": {
+     "default": 1.4,
+     "calibrated": 1.4
+    },
+    "params": {
+     "k": 1.087,
+     "dT": -0.063,
+     "grad": 0,
+     "ddfW": 1.688,
+     "ddfS": 4.75,
+     "twMid": 0.844,
+     "tauCold": 135,
+     "rhoCold": 345
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 184,
+     "rmse": 4.7,
+     "bias": -1.9
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 184,
+     "rmse": 4.7,
+     "bias": -1.9
+    },
+    {
+     "id": "129",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 218,
+     "rmse": 1.7,
+     "bias": -0.3
+    },
+    {
+     "id": "9211",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 218,
+     "rmse": 1.7,
+     "bias": -0.3
+    },
+    {
+     "id": "9110",
+     "name": "Kössen",
+     "z": 588,
+     "n": 178,
+     "rmse": 2.3,
+     "bias": -0.8
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 219,
+     "rmse": 5.2,
+     "bias": 0
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 219,
+     "rmse": 5.2,
+     "bias": 0
+    },
+    {
+     "id": "129",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 220,
+     "rmse": 3.4,
+     "bias": -1.4
+    },
+    {
+     "id": "9211",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 220,
+     "rmse": 3.4,
+     "bias": -1.4
+    },
+    {
+     "id": "9110",
+     "name": "Kössen",
+     "z": 588,
+     "n": 218,
+     "rmse": 4.5,
+     "bias": -1.7
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 210,
+     "rmse": 9.6,
+     "bias": -6
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 210,
+     "rmse": 9.6,
+     "bias": -6
+    },
+    {
+     "id": "129",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 204,
+     "rmse": 4.1,
+     "bias": -1.7
+    },
+    {
+     "id": "9211",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 204,
+     "rmse": 4.1,
+     "bias": -1.7
+    },
+    {
+     "id": "9110",
+     "name": "Kössen",
+     "z": 588,
+     "n": 188,
+     "rmse": 8,
+     "bias": -4.1
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 209,
+     "rmse": 8,
+     "bias": -3.1
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 209,
+     "rmse": 8,
+     "bias": -3.1
+    },
+    {
+     "id": "129",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 211,
+     "rmse": 6.5,
+     "bias": -3
+    },
+    {
+     "id": "9211",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 211,
+     "rmse": 6.5,
+     "bias": -3
+    },
+    {
+     "id": "9110",
+     "name": "Kössen",
+     "z": 588,
+     "n": 209,
+     "rmse": 10.2,
+     "bias": -5.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "178",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 73,
+     "rmse": 11.1,
+     "bias": -5.6
+    },
+    {
+     "id": "12351",
+     "name": "Hochfilzen",
+     "z": 971,
+     "n": 73,
+     "rmse": 11.1,
+     "bias": -5.6
+    },
+    {
+     "id": "129",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 56,
+     "rmse": 1.6,
+     "bias": -0.7
+    },
+    {
+     "id": "9211",
+     "name": "Lofer Ort",
+     "z": 622,
+     "n": 56,
+     "rmse": 1.6,
+     "bias": -0.7
+    },
+    {
+     "id": "9110",
+     "name": "Kössen",
+     "z": 588,
+     "n": 82,
+     "rmse": 2.5,
+     "bias": -0.9
+    }
+   ]
+  }
+ ]
+}
