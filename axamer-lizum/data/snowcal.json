@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T06:08:53.593Z",
+ "generated": "2026-12-24T12:06:42.403Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 1.288,
-  "dT": -0.75,
+  "dT": -0.625,
   "grad": 0,
-  "ddfW": 0.75,
-  "ddfS": 5.25,
-  "twMid": 0.469,
-  "tauCold": 131.25,
+  "ddfW": 0.625,
+  "ddfS": 5.125,
+  "twMid": 0.406,
+  "tauCold": 135,
   "rhoCold": 342.5
  },
  "defaults": {
@@ -52,6 +52,60 @@
    "aspect": null,
    "km": 13.3,
    "weight": 0.33
+  },
+  {
+   "id": "axamer_lizum",
+   "name": "Speicherteich Axamer Lizum",
+   "z": 2103,
+   "slope": 0,
+   "aspect": null,
+   "km": 5.7,
+   "weight": 0.62
+  },
+  {
+   "id": "schlickeralm",
+   "name": "Schlicker Alm",
+   "z": 1645,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.7,
+   "weight": 0.48
+  },
+  {
+   "id": "inzinger_alm",
+   "name": "Inzinger Alm [Kaserboden]",
+   "z": 1790,
+   "slope": 0,
+   "aspect": null,
+   "km": 10.5,
+   "weight": 0.42
+  },
+  {
+   "id": "seegrube",
+   "name": "Seegrube",
+   "z": 1921,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.4,
+   "weight": 0.39
+  },
+  {
+   "id": "lampsenspitze",
+   "name": "Lampsenspitze",
+   "z": 2111,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.1,
+   "weight": 0.28
+  },
+  {
+   "id": "maria_waldrast",
+   "name": "Maria Waldrast",
+   "z": 1590,
+   "slope": 0,
+   "aspect": null,
+   "km": 15.2,
+   "weight": 0.28
   }
  ],
  "winters": [
@@ -77,7 +131,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 222,
+   "observations": 249,
    "stations": 3
   }
  ],
@@ -89,7 +143,7 @@
    },
    "live": {
     "default": 6,
-    "calibrated": 5.9
+    "calibrated": 6.2
    }
   },
   "heldOut": [
@@ -102,17 +156,17 @@
     },
     "live": {
      "default": 5.5,
-     "calibrated": 4.9
+     "calibrated": 5
     },
     "params": {
-     "k": 1.325,
-     "dT": -0.75,
+     "k": 1.313,
+     "dT": -0.875,
      "grad": 0,
-     "ddfW": 0.75,
-     "ddfS": 5.375,
-     "twMid": 0.406,
-     "tauCold": 131.25,
-     "rhoCold": 342.5
+     "ddfW": 0.875,
+     "ddfS": 5.125,
+     "twMid": 0.281,
+     "tauCold": 135,
+     "rhoCold": 337.5
     }
    },
    {
@@ -120,20 +174,20 @@
     "n": 616,
     "free": {
      "default": 14.8,
-     "calibrated": 7.4
+     "calibrated": 7.3
     },
     "live": {
      "default": 6.2,
-     "calibrated": 6.3
+     "calibrated": 7.2
     },
     "params": {
-     "k": 1.275,
-     "dT": -0.875,
+     "k": 1.325,
+     "dT": -0.125,
      "grad": 0,
-     "ddfW": 0.75,
-     "ddfS": 5.125,
-     "twMid": 0.594,
-     "tauCold": 112.5,
+     "ddfW": 0.313,
+     "ddfS": 4.5,
+     "twMid": 0.5,
+     "tauCold": 120,
      "rhoCold": 342.5
     }
    },
@@ -142,21 +196,21 @@
     "n": 620,
     "free": {
      "default": 15.5,
-     "calibrated": 6.7
+     "calibrated": 6.8
     },
     "live": {
      "default": 6,
-     "calibrated": 6.1
+     "calibrated": 6.2
     },
     "params": {
      "k": 1.25,
-     "dT": -0.875,
-     "grad": 0,
-     "ddfW": 0.875,
-     "ddfS": 4.625,
-     "twMid": 0.438,
-     "tauCold": 135,
-     "rhoCold": 347.5
+     "dT": -0.75,
+     "grad": 0.013,
+     "ddfW": 0.75,
+     "ddfS": 4.5,
+     "twMid": 0.406,
+     "tauCold": 138.75,
+     "rhoCold": 345
     }
    },
    {
@@ -164,33 +218,33 @@
     "n": 663,
     "free": {
      "default": 15.3,
-     "calibrated": 8.7
+     "calibrated": 8.8
     },
     "live": {
      "default": 7.1,
      "calibrated": 7
     },
     "params": {
-     "k": 1.262,
-     "dT": -0.625,
+     "k": 1.288,
+     "dT": -0.438,
      "grad": 0,
-     "ddfW": 0.813,
-     "ddfS": 5.125,
-     "twMid": 0.688,
-     "tauCold": 135,
+     "ddfW": 0.75,
+     "ddfS": 5,
+     "twMid": 0.719,
+     "tauCold": 138.75,
      "rhoCold": 342.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 222,
+    "n": 249,
     "free": {
-     "default": 1.4,
-     "calibrated": 4
+     "default": 2.6,
+     "calibrated": 4.8
     },
     "live": {
-     "default": 1.3,
-     "calibrated": 1.3
+     "default": 2,
+     "calibrated": 1.8
     },
     "params": {
      "k": 1.313,
@@ -215,8 +269,8 @@
      "name": "Neustift/Milders",
      "z": 1007,
      "n": 182,
-     "rmse": 2.6,
-     "bias": 1.5
+     "rmse": 2.4,
+     "bias": 1.3
     },
     {
      "id": "87",
@@ -224,7 +278,7 @@
      "z": 1182,
      "n": 204,
      "rmse": 6.1,
-     "bias": 1.1
+     "bias": 1.2
     },
     {
      "id": "11706",
@@ -232,7 +286,7 @@
      "z": 1182,
      "n": 204,
      "rmse": 6.1,
-     "bias": 1.1
+     "bias": 1.2
     }
    ]
   },
@@ -252,16 +306,16 @@
      "name": "Seefeld",
      "z": 1182,
      "n": 207,
-     "rmse": 6,
-     "bias": -1.2
+     "rmse": 6.2,
+     "bias": -1.5
     },
     {
      "id": "11706",
      "name": "Seefeld",
      "z": 1182,
      "n": 207,
-     "rmse": 6,
-     "bias": -1.2
+     "rmse": 6.2,
+     "bias": -1.5
     }
    ]
   },
@@ -273,8 +327,8 @@
      "name": "Neustift/Milders",
      "z": 1007,
      "n": 216,
-     "rmse": 4,
-     "bias": 1.1
+     "rmse": 3.9,
+     "bias": 0.9
     },
     {
      "id": "87",
@@ -282,7 +336,7 @@
      "z": 1182,
      "n": 202,
      "rmse": 7.3,
-     "bias": -2
+     "bias": -2.1
     },
     {
      "id": "11706",
@@ -290,7 +344,7 @@
      "z": 1182,
      "n": 202,
      "rmse": 7.3,
-     "bias": -2
+     "bias": -2.1
     }
    ]
   },
@@ -302,15 +356,15 @@
      "name": "Neustift/Milders",
      "z": 1007,
      "n": 227,
-     "rmse": 5.9,
-     "bias": 1.3
+     "rmse": 5.8,
+     "bias": 1.6
     },
     {
      "id": "87",
      "name": "Seefeld",
      "z": 1182,
      "n": 218,
-     "rmse": 9,
+     "rmse": 8.9,
      "bias": -2.7
     },
     {
@@ -318,7 +372,7 @@
      "name": "Seefeld",
      "z": 1182,
      "n": 218,
-     "rmse": 9,
+     "rmse": 8.9,
      "bias": -2.7
     }
    ]
@@ -330,25 +384,25 @@
      "id": "14701",
      "name": "Neustift/Milders",
      "z": 1007,
-     "n": 74,
-     "rmse": 4,
-     "bias": 1.9
+     "n": 83,
+     "rmse": 5.1,
+     "bias": 2.7
     },
     {
      "id": "87",
      "name": "Seefeld",
      "z": 1182,
-     "n": 74,
-     "rmse": 3.3,
-     "bias": 1.7
+     "n": 83,
+     "rmse": 3.4,
+     "bias": 1.9
     },
     {
      "id": "11706",
      "name": "Seefeld",
      "z": 1182,
-     "n": 74,
-     "rmse": 3.3,
-     "bias": 1.7
+     "n": 83,
+     "rmse": 3.4,
+     "bias": 1.9
     }
    ]
   }
