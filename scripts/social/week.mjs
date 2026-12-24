@@ -1,6 +1,7 @@
 // The week's Instagram posts: prepared on Sunday, approved by the owner, then posted one a day.
 //   node scripts/social/week.mjs prepare [monday]        makes Monday, Tuesday, Wednesday, Friday and Saturday (series.mjs) in social/week/
 //   node scripts/social/week.mjs reply "<the owner's words>"   ok · ok except tue · no wed · new tue (a new one is made and waits for an ok)
+//   node scripts/social/week.mjs remake sat              the same post (same run or area) drawn again with today's scripts; its ok is kept
 //   node scripts/social/week.mjs today                   today's post as social/week/today.json (Sunday's is made now); output none=1 when nothing is due
 // week.json may also hold `extra`: posts for days outside the week (date, ok, media in a subfolder), posted the same way.
 //   node scripts/social/week.mjs posted                  after post-instagram.mjs: notes it in week.json and history.json
@@ -38,6 +39,12 @@ if (cmd === 'prepare') {
   const monday = rest[0] || add(today, 7 - dow(today)); if (dow(monday) !== 0) throw new Error(`${monday} is not a Monday`);
   if (fs.existsSync(FILE) && load().monday === monday) { out('none', 1); process.exit(0); } // already prepared: a second start changes nothing
   const w = { monday, made: new Date().toISOString(), days: {} }; await make(w, Object.keys(KIND)); save(w); out('monday', monday);
+} else if (cmd === 'remake') {
+  const w = load(), d = rest[0], old = w.days[d]; if (!old) throw new Error(`${d}: nothing prepared`); if (old.posted) throw new Error(`${d}: already posted`); if (old.keys.length !== 1) throw new Error(`${d}: only for a post about one run or area`);
+  if (!['run', 'sun', 'mountain'].includes(old.kind)) throw new Error(`${old.kind}: this series cannot be asked for one run or area`);
+  const b = await L.browser(); let p; try { p = await S[old.kind](b, DIR, L.rng(old.date), old.date, old.keys[0], d); } finally { await b.close(); }
+  if (p.keys[0] !== old.keys[0]) throw new Error(`asked for ${old.keys[0]}, got ${p.keys[0]}`);
+  delete p.curve; delete old.alt; w.days[d] = { ...old, ...p }; w.made = new Date().toISOString(); const bad = check({ ...w.days[d], key: `${old.date}/${d}` }, DIR, L.history()); if (bad.length) throw new Error(bad.join('; ')); save(w); out('remade', d); console.log(`${d}: ${p.title}, ${p.media.join()}`);
 } else if (cmd === 'reply') {
   const w = load(), t = rest.join(' ').toLowerCase().trim(), days = s => Object.keys(w.days).filter(d => new RegExp(`\\b${d}`).test(s) && !w.days[d].posted);
   const m = t.match(/^(ok|yes|oui|no|non|skip|new)\b(.*)$/s); let say;
@@ -67,4 +74,4 @@ if (cmd === 'prepare') {
   const p = JSON.parse(fs.readFileSync(`${DIR}/today.json`, 'utf8')); if (!p.posted) throw new Error('nothing was posted');
   const h = fs.existsSync(L.HISTORY) ? JSON.parse(fs.readFileSync(L.HISTORY, 'utf8')) : []; if (!h.some(x => x.key === p.key)) h.push({ key: p.key, kind: p.kind, keys: p.keys, title: p.title, id: p.posted.id }); fs.writeFileSync(L.HISTORY, JSON.stringify(h, null, 1));
   const d = p.key.slice(11); if (fs.existsSync(FILE)) { const w = load(); const x = w.extra?.find(e => e.date === p.key.slice(0, 10)) || (w.days[d]?.date === p.key.slice(0, 10) ? w.days[d] : null); if (x) { x.posted = p.posted.id; save(w); } }
-} else throw new Error('prepare | reply | today | posted');
+} else throw new Error('prepare | remake | reply | today | posted');

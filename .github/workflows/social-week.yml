@@ -10,6 +10,10 @@ on:
         description: 'Monday of the week to prepare (YYYY-MM-DD); empty = next week'
         type: string
         default: ''
+      remake:
+        description: 'mon, wed, fri or sat: draw this post of the current week again (same subject, its ok is kept); empty = prepare a week'
+        type: string
+        default: ''
 
 # AUTO_OK: '1' = a post nobody answered goes out on its own if it passes scripts/social/checks.mjs (owner, 21 Dec 2026); '0' = only after an explicit ok
 env:
@@ -45,7 +49,8 @@ jobs:
         env:
           PLAYWRIGHT_DIR: /tmp/pw/node_modules
           MONDAY: ${{ inputs.monday }}
-        run: node scripts/social/week.mjs prepare $MONDAY
+          REMAKE: ${{ inputs.remake }}
+        run: if [ -n "$REMAKE" ]; then node scripts/social/week.mjs remake "$REMAKE"; else node scripts/social/week.mjs prepare $MONDAY; fi
       - name: Commit
         if: steps.make.outputs.none != '1'
         env:
@@ -59,7 +64,7 @@ jobs:
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
           gh workflow run publish.yml --ref main
       - name: Ask the owner
-        if: steps.make.outputs.none != '1'
+        if: steps.make.outputs.none != '1' && steps.make.outputs.remade == ''
         env:
           GH_TOKEN: ${{ github.token }}
           M: ${{ steps.make.outputs.monday }}
