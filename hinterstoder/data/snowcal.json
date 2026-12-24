@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T13:16:31.868Z",
+ "generated": "2026-12-24T19:07:08.640Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -68,15 +68,15 @@
   },
   {
    "winter": "2026-27",
-   "observations": 150,
+   "observations": 168,
    "stations": 2
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 2.5,
-    "calibrated": 2.1
+    "default": 2.7,
+    "calibrated": 2.3
    },
    "live": {
     "default": 1.9,
@@ -89,17 +89,17 @@
     "n": 392,
     "free": {
      "default": 3.1,
-     "calibrated": 2.5
+     "calibrated": 2.3
     },
     "live": {
      "default": 2.4,
      "calibrated": 2.3
     },
     "params": {
-     "k": 1.087,
-     "dT": -0.375,
+     "k": 1.1,
+     "dT": -0.25,
      "grad": 0,
-     "ddfW": 1.813,
+     "ddfW": 1.75,
      "ddfS": 5,
      "twMid": 0.781,
      "tauCold": 127.5,
@@ -140,10 +140,10 @@
      "calibrated": 1.2
     },
     "params": {
-     "k": 1.125,
+     "k": 1.113,
      "dT": -0.188,
      "grad": 0,
-     "ddfW": 1.688,
+     "ddfW": 1.625,
      "ddfS": 5,
      "twMid": 0.719,
      "tauCold": 131.25,
@@ -174,13 +174,13 @@
    },
    {
     "winter": "2026-27",
-    "n": 150,
+    "n": 168,
     "free": {
-     "default": 3.2,
-     "calibrated": 3
+     "default": 4.1,
+     "calibrated": 3.9
     },
     "live": {
-     "default": 1.6,
+     "default": 1.7,
      "calibrated": 1.7
     },
     "params": {
@@ -289,17 +289,17 @@
      "id": "108",
      "name": "Windischgarsten",
      "z": 600,
-     "n": 75,
-     "rmse": 3,
-     "bias": -0.6
+     "n": 84,
+     "rmse": 3.9,
+     "bias": -1.2
     },
     {
      "id": "9919",
      "name": "Windischgarsten",
      "z": 600,
-     "n": 75,
-     "rmse": 3,
-     "bias": -0.6
+     "n": 84,
+     "rmse": 3.9,
+     "bias": -1.2
     }
    ]
   }
