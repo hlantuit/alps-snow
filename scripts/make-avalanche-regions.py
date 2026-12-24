@@ -18,6 +18,7 @@ OPEN = {'CH': 'WSL-Institut SLF (CC BY 4.0)', 'FR': 'Météo-France (Licence Ouv
         'AT-07': 'Lawinenwarndienst Tirol (CC BY 4.0)', 'IT-32-BZ': 'Lawinenwarndienst Südtirol (CC BY 4.0)', 'IT-32-TN': 'Servizio valanghe Trentino (CC BY 4.0)',
         'IT-21': 'AINEVA, Arpa Piemonte (CC BY 4.0)', 'IT-23': 'AINEVA, Valle d’Aosta (CC BY 4.0)', 'IT-25': 'AINEVA, ARPA Lombardia (CC BY 4.0)', 'IT-34': 'AINEVA, ARPAV (CC BY 4.0)',
         'IT-36': 'AINEVA, Friuli Venezia Giulia (CC BY 4.0)', 'SI': 'ARSO'}
+# same list as assets/js/ava-open.js (resort pages)
 CLOSED = {'IT-25-SO-LI': 'Livigno (Alpsolut)', 'AT-03': 'Lawinenwarndienst Niederösterreich', 'AT-04': 'Lawinenwarndienst Oberösterreich', 'AT-06': 'Lawinenwarndienst Steiermark', 'AT-08': 'Lawinenwarndienst Vorarlberg', 'DE-BY': 'Lawinenwarndienst Bayern'}
 KEYS = sorted([*OPEN, *CLOSED], key=len, reverse=True)
 svc = lambda i: 'CH' if i.startswith('LI') else next((k for k in KEYS if i == k or i.startswith(k + '-')), None)

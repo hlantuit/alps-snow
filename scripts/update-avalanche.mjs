@@ -8,6 +8,8 @@
 import { getJSON, log, writeJSON } from './common.mjs';
 import { DOMAIN_INFO } from '../assets/js/config.js';
 import { AREA_IDS } from '../assets/js/areas/index.js';
+import { avaOpen } from '../assets/js/ava-open.js';
+import fs from 'node:fs';
 
 const LEVEL = { low: 1, moderate: 2, considerable: 3, high: 4, very_high: 5 };
 // one CAAML bulletin -> the region entries it covers
@@ -44,7 +46,9 @@ const PROVIDERS = {
 // the regions this domain's villages need
 const mod = await import(`../assets/js/areas/${DOMAIN_INFO.id}.js`);
 if (!AREA_IDS.includes(DOMAIN_INFO.id)) throw new Error(`unknown domain ${DOMAIN_INFO.id}`);
-const want = Object.values(mod.RESORTS).map(r => r.ava).filter(a => a?.region && PROVIDERS[a.provider]);
+const named = Object.values(mod.RESORTS).map(r => r.ava).filter(a => a?.region && PROVIDERS[a.provider]), want = named.filter(a => avaOpen(a.region));
+// services without an open licence: no level is kept, and one saved earlier is emptied
+if (named.length && !want.length) { if (fs.existsSync('data/avalanche.json')) writeJSON('data/avalanche.json', { fetched: new Date().toISOString(), regions: {} }); log('no open licence for', named[0].region, ': no level kept'); process.exit(0); }
 if (!want.length) { log('no avalanche region with an open bulletin here'); process.exit(0); }
 const regions = {};
 for (const p of new Set(want.map(a => a.provider))) {

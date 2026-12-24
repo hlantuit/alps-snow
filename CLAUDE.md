@@ -124,7 +124,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   **Avalanche layer** (24 Dec 2026, owner; `Avalanche` in home.js): the day's danger level per warning region, read in the browser from avalanche.report's `ratings.json`
   when the layer is opened (tomorrow's file from 17:00 Paris once 70 % of the regions have a level). Outlines, services and bulletin links: `assets/data/avalanche-regions.json`
   (`python scripts/make-avalanche-regions.py`, rerun each autumn). Levels only from services with an open licence; the others (Bavaria, Styria, Vorarlberg, Upper Austria, Livigno) are
-  hatched and link to their bulletin: move one from `CLOSED` to `OPEN` in the script when it agrees.
+  hatched and link to their bulletin; their nine resort areas show the link without a level (owner, 24 Dec 2026). When one agrees: move it from `CLOSED` to `OPEN` in the script and out of
+  `assets/js/ava-open.js`.
   **Radar layer** (22 Dec 2026, home map only, owner): `assets/js/radar.js` reads the EUMETNET OPERA rain-rate composite (CC BY 4.0, 2 km, 15 min,
   cloud-optimised GeoTIFF, anonymous S3 with open CORS) in the browser, last hour as a loop, clipped to the snow map's coverage (`snowmap/cover.png` +
   `cover` in snow-map.json, written by make-snow-map.py). No Austrian or Italian radar is in the composite: its quality index (band 2) pales those areas.

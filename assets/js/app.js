@@ -12,6 +12,7 @@ import { initRunsToday, renderRunsToday } from './runs-today.js';
 import { runStatus, openLine } from './run-status.js';
 import { ONE } from './site.js';
 import { snowRange, eventKind } from './snow-range.js';
+import { avaOpen } from './ava-open.js';
 
 const HOUR = 3600e3;
 const $ = id => document.getElementById(id);
@@ -239,11 +240,21 @@ const AVA_FEED = {
 };
 function renderAvaFeed(box) {
   const a = S.ava?.regions?.[SITE.ava.region], F = AVA_FEED[SITE.ava.provider];
+  if (F && !avaOpen(SITE.ava.region)) { // no open licence: the way to the bulletin, without the level
+    $('ava').className = 'ava'; $('ava-n').textContent = '–';
+    $('resort-t1').textContent = L('Bulletin d’avalanches officiel', 'Official avalanche bulletin'); $('resort-t2').textContent = `${SITE.ava.service}, ${P(SITE.ava)}`;
+    box.href = SITE.ava.url; box.title = F.title(); box.hidden = false; fitHero(); return;
+  }
   if (!a || !F || (a.validTo && Date.parse(a.validTo) < Date.now() - 12 * HOUR)) { box.hidden = true; return; }
   const sub = { minus: '−', plus: '+' }[a.sub] || '';
-  $('ava').className = 'ava' + ` l${a.level}`; $('ava-n').textContent = a.level + sub;
+  // the badge shows the day's highest level, like the title; a limit without metres is the tree line (EAWS "treeline")
+  const top = Math.max(a.level, a.levelHigh || 0);
+  $('ava').className = 'ava' + ` l${top}`; $('ava-n').textContent = top + (top === a.level ? sub : '');
   $('resort-t1').textContent = a.levelHigh && a.levelHigh !== a.level
-    ? L('Risque d’avalanche {0}/5 · {1} au-dessus de {2}', 'Avalanche danger {0}/5 · {1} above {2}', a.levelHigh, RISK_NAME(a.levelHigh), zm(a.bound))
+    ? !a.bound ? (a.levelHigh > a.level ? L('Risque d’avalanche {0}/5 · {1} au-dessus de la limite de la forêt', 'Avalanche danger {0}/5 · {1} above the tree line', a.levelHigh, RISK_NAME(a.levelHigh))
+        : L('Risque d’avalanche {0}/5 · {1} sous la limite de la forêt', 'Avalanche danger {0}/5 · {1} below the tree line', a.level, RISK_NAME(a.level)))
+      : a.levelHigh < a.level ? L('Risque d’avalanche {0}/5 · {1} en dessous de {2}', 'Avalanche danger {0}/5 · {1} below {2}', a.level, RISK_NAME(a.level), zm(a.bound))
+      : L('Risque d’avalanche {0}/5 · {1} au-dessus de {2}', 'Avalanche danger {0}/5 · {1} above {2}', a.levelHigh, RISK_NAME(a.levelHigh), zm(a.bound))
     : L('Risque d’avalanche {0}/5 · {1}', 'Avalanche danger {0}/5 · {1}', a.level + sub, RISK_NAME(a.level));
   $('resort-t2').textContent = F.src();
   box.href = SITE.ava.url; box.title = F.title();
@@ -925,7 +936,7 @@ async function main() {
   D.fetchBaked('resort.json').then(r => { S.resort = r; renderResort(); });
   // how many runs are open, where the resort says it: a line of its own in the weather card, instead of the report's count
   runStatus().then(st => { const a = $('open-line'); if (!st || !a) return; S.open = st; a.innerHTML = openLine(st); a.hidden = false; renderResort(); fitHero(); });
-  if (SITE.ava?.region) D.fetchBaked('avalanche.json').then(a => { S.ava = a; renderResort(); });
+  if (SITE.ava?.region && avaOpen(SITE.ava.region)) D.fetchBaked('avalanche.json').then(a => { S.ava = a; renderResort(); });
   const [verif, climate, cal] = await Promise.all([D.fetchBaked('verification.json'), D.fetchBaked('climate.json'), D.fetchBaked('snowcal.json')]);
   // snowpack constants fitted over past winters (scripts/calibrate-snowpack.mjs), used only if they beat the defaults
   S.verif = verif; S.verifTried = true;
@@ -974,7 +985,7 @@ async function refresh() {
     const [fc, obs, obsC, ai] = await Promise.all([D.fetchModels(), D.fetchObs(SITE.auto, 168).catch(() => S.obs), D.fetchObs(SITE.nivo, 8).catch(() => S.obsC), D.fetchBaked('bulletin.json')]);
     S.now = now; S.obs = obs; S.obsC = obsC; if (ai) S.ai = ai;
     D.fetchBaked('resort.json').then(r => { if (r) { S.resort = r; renderResort(); } });
-    if (SITE.ava?.region) D.fetchBaked('avalanche.json').then(a => { if (a) { S.ava = a; renderResort(); } });
+    if (SITE.ava?.region && avaOpen(SITE.ava.region)) D.fetchBaked('avalanche.json').then(a => { if (a) { S.ava = a; renderResort(); } });
     D.fetchCloudLayers().then(c => { S.clouds = c; if (S.mapReady && document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
     S.fc = D.applyCalibration(fc, S.calib, S.now);
     computeConsensus(); computeBands();

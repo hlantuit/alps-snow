@@ -62,10 +62,12 @@ function text(area, S, mode, lang, run = null, sector = '') {
       name: run.name, h1: Lin(l, '{0}, {1} {2}', '{0}, {1} at {3}', run.name, kind, dof, dn),
     };
   }
-  if (mode === 'meteo') return {
+  if (mode === 'meteo') return { // no danger level on the page: not promised in the description
     title: S.hasCams ? Lin(l, 'Météo {0} : enneigement, prévisions neige à 15 jours, webcams', '{0} snow report and weather: 15-day snow forecast, webcams', S.name)
       : Lin(l, 'Météo {0} : enneigement et prévisions neige à 15 jours', '{0} snow report and weather: 15-day snow forecast', S.name),
-    desc: Lin(l, 'Enneigement et météo, {0} ({1}) : hauteur de neige, neige fraîche par altitude, limite pluie-neige, vent et risque d’avalanche. Prévisions vérifiées sur place.',
+    desc: S.ava?.region && !avaOpen(S.ava.region) ? Lin(l, 'Enneigement et météo, {0} ({1}) : hauteur de neige, neige fraîche par altitude, limite pluie-neige et vent. Prévisions vérifiées sur place.',
+      'Snow report and weather for {0} ({1}): snow depth, fresh snow by elevation, rain–snow line and wind. Forecasts verified on site.', S.name, region)
+      : Lin(l, 'Enneigement et météo, {0} ({1}) : hauteur de neige, neige fraîche par altitude, limite pluie-neige, vent et risque d’avalanche. Prévisions vérifiées sur place.',
       'Snow report and weather for {0} ({1}): snow depth, fresh snow by elevation, rain–snow line, wind and avalanche danger. Forecasts verified on site.', S.name, region),
     h1: Lin(l, '{0} : météo et enneigement', '{0}: snow report and weather', S.name),
   };
@@ -208,6 +210,7 @@ const { rankable, MIN_RANKED } = await import('../assets/js/run-weather.js');
 const ranked = {}; const rankedRuns = id => (ranked[id] ??= (readJson(`${id}/pistes/data/runs.json`)?.runs || []).filter(rankable).length); // "runs today" block: enough named runs?
 const { footLine, buildContact } = await import('./contact.mjs');
 const { RANK_PATH, buildSnowRanking, snowRows } = await import('./snow-ranking.mjs');
+const { avaOpen } = await import('../assets/js/ava-open.js');
 // today's typical error of the modelled snow on the runs (the /precision/ test, scripts/accuracy.mjs), for the quiet method
 // lines on the resort pages and under the home page's "Today in the Alps". Today's tests when there are enough, else the last
 // saved day if it is at most 2 days old, else nothing (the lines then say how it is tested, without a number).
@@ -277,11 +280,11 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
           <li>${esc(Lin(lang, 'Relief', 'Terrain'))} — <a href="https://geoservices.buergernetz.bz.it/" target="_blank" rel="noopener">${esc(Lin(lang, 'Province de Bolzano', 'Province of Bolzano'))}</a> DTM 2.5 m (CC0) · <a href="https://tinitaly.pi.ingv.it/" target="_blank" rel="noopener">INGV TINITALY</a> 10 m (CC BY 4.0) · <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a></li>`
       : S.D.country === 'DE'
       ? `<li><a href="https://opendata.dwd.de/" target="_blank" rel="noopener">Deutscher Wetterdienst</a> — ${esc(Lin(lang, 'stations météorologiques', 'weather stations'))} (CC BY 4.0)</li>
-          <li><a href="https://avalanche.report/" target="_blank" rel="noopener">EAWS / avalanche.report</a> — ${esc(Lin(lang, 'bulletin d’avalanches du Lawinenwarndienst Bayern', 'avalanche bulletin of the Lawinenwarndienst Bayern'))} (CC BY 4.0)</li>
+          ${avaOpen(S.ava?.region) ? `<li><a href="https://avalanche.report/" target="_blank" rel="noopener">EAWS / avalanche.report</a> — ${esc(Lin(lang, 'bulletin d’avalanches du Lawinenwarndienst Bayern', 'avalanche bulletin of the Lawinenwarndienst Bayern'))} (CC BY 4.0)</li>` : ''}
           <li><a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a> — ${esc(Lin(lang, 'relief', 'terrain'))}</li>`
       : S.D.country === 'AT'
       ? `<li><a href="https://data.hub.geosphere.at/" target="_blank" rel="noopener">GeoSphere Austria</a> — ${esc(Lin(lang, 'stations météorologiques', 'weather stations'))} (CC BY 4.0)</li>
-          <li><a href="https://avalanche.report/" target="_blank" rel="noopener">EAWS / avalanche.report</a> — ${esc(Lin(lang, 'bulletins d’avalanches des services autrichiens', 'avalanche bulletins of the Austrian services'))} (CC BY 4.0)</li>
+          ${avaOpen(S.ava?.region) ? `<li><a href="https://avalanche.report/" target="_blank" rel="noopener">EAWS / avalanche.report</a> — ${esc(Lin(lang, 'bulletins d’avalanches des services autrichiens', 'avalanche bulletins of the Austrian services'))} (CC BY 4.0)</li>` : ''}
           <li><a href="https://www.bev.gv.at/" target="_blank" rel="noopener">BEV</a> — ALS DTM · <a href="https://basemap.at/" target="_blank" rel="noopener">basemap.at</a> — ${esc(Lin(lang, 'ombrage', 'hillshade'))} · <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a></li>`
       : `<li><a href="https://opendata.swiss/" target="_blank" rel="noopener">${esc(Lin(lang, 'MétéoSuisse', 'MeteoSwiss'))}</a> — SwissMetNet (CC BY 4.0)</li>
           <li><a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> — ${esc(Lin(lang, 'stations IMIS, bulletin d’avalanches', 'IMIS stations, avalanche bulletin'))} (CC BY 4.0)</li>

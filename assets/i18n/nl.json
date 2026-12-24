@@ -4101,5 +4101,10 @@
  "Ce service ne publie pas ses niveaux sous une licence ouverte connue de nous.": "Deze dienst publiceert zijn niveaus niet onder een ons bekende open licentie.",
  "Le niveau de danger publié chaque jour par les services d’avalanches, sur l’échelle européenne de 1 à 5. Chaque région prend ici son niveau le plus élevé de la journée ; il est souvent plus bas à basse altitude. Il concerne les terrains hors des pistes ouvertes. Un niveau ne suffit pas pour décider d’une sortie : lisez le bulletin officiel, qui décrit les pentes et les altitudes dangereuses.": "Het gevarenniveau dat de lawinediensten elke dag publiceren, op de Europese schaal van 1 tot 5. Elke regio krijgt hier het hoogste niveau van de dag; op lage hoogte is het vaak lager. Het geldt voor terrein buiten de geopende pistes. Een niveau alleen is niet genoeg om over een tocht te beslissen: lees het officiële bulletin, dat de gevaarlijke hellingen en hoogtes beschrijft.",
  "Sources :": "Bronnen:",
- "Niveaux réunis par avalanche.report ; contours : EAWS (CC0).": "Niveaus verzameld door avalanche.report; omtrekken: EAWS (CC0)."
+ "Niveaux réunis par avalanche.report ; contours : EAWS (CC0).": "Niveaus verzameld door avalanche.report; omtrekken: EAWS (CC0).",
+ "Bulletin d’avalanches officiel": "Officieel lawinebulletin",
+ "Enneigement et météo, {0} ({1}) : hauteur de neige, neige fraîche par altitude, limite pluie-neige et vent. Prévisions vérifiées sur place.": "Sneeuwbericht en weer voor {0} ({1}): sneeuwhoogte, verse sneeuw per hoogte, sneeuwgrens en wind. Ter plaatse getoetste verwachtingen.",
+ "Risque d’avalanche {0}/5 · {1} au-dessus de la limite de la forêt": "Lawinegevaar {0}/5 · {1} boven de boomgrens",
+ "Risque d’avalanche {0}/5 · {1} sous la limite de la forêt": "Lawinegevaar {0}/5 · {1} onder de boomgrens",
+ "Risque d’avalanche {0}/5 · {1} en dessous de {2}": "Lawinegevaar {0}/5 · {1} onder {2}"
 }

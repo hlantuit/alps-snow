@@ -4101,5 +4101,10 @@
  "Ce service ne publie pas ses niveaux sous une licence ouverte connue de nous.": "Questo servizio non pubblica i suoi gradi con una licenza aperta a noi nota.",
  "Le niveau de danger publié chaque jour par les services d’avalanches, sur l’échelle européenne de 1 à 5. Chaque région prend ici son niveau le plus élevé de la journée ; il est souvent plus bas à basse altitude. Il concerne les terrains hors des pistes ouvertes. Un niveau ne suffit pas pour décider d’une sortie : lisez le bulletin officiel, qui décrit les pentes et les altitudes dangereuses.": "Il grado di pericolo pubblicato ogni giorno dai servizi valanghe, sulla scala europea da 1 a 5. Ogni regione ha qui il suo grado più alto della giornata; a bassa quota è spesso inferiore. Riguarda i terreni fuori dalle piste aperte. Un grado non basta per decidere un’uscita: leggete il bollettino ufficiale, che descrive i pendii e le quote pericolose.",
  "Sources :": "Fonti:",
- "Niveaux réunis par avalanche.report ; contours : EAWS (CC0).": "Gradi raccolti da avalanche.report; contorni: EAWS (CC0)."
+ "Niveaux réunis par avalanche.report ; contours : EAWS (CC0).": "Gradi raccolti da avalanche.report; contorni: EAWS (CC0).",
+ "Bulletin d’avalanches officiel": "Bollettino valanghe ufficiale",
+ "Enneigement et météo, {0} ({1}) : hauteur de neige, neige fraîche par altitude, limite pluie-neige et vent. Prévisions vérifiées sur place.": "Bollettino neve e meteo per {0} ({1}): altezza della neve, neve fresca per quota, limite pioggia-neve e vento. Previsioni verificate sul posto.",
+ "Risque d’avalanche {0}/5 · {1} au-dessus de la limite de la forêt": "Pericolo valanghe {0}/5 · {1} sopra il limite del bosco",
+ "Risque d’avalanche {0}/5 · {1} sous la limite de la forêt": "Pericolo valanghe {0}/5 · {1} sotto il limite del bosco",
+ "Risque d’avalanche {0}/5 · {1} en dessous de {2}": "Pericolo valanghe {0}/5 · {1} sotto i {2}"
 }

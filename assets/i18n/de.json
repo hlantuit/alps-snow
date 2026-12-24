@@ -4101,5 +4101,10 @@
  "Ce service ne publie pas ses niveaux sous une licence ouverte connue de nous.": "Dieser Dienst veröffentlicht seine Stufen nicht unter einer uns bekannten offenen Lizenz.",
  "Le niveau de danger publié chaque jour par les services d’avalanches, sur l’échelle européenne de 1 à 5. Chaque région prend ici son niveau le plus élevé de la journée ; il est souvent plus bas à basse altitude. Il concerne les terrains hors des pistes ouvertes. Un niveau ne suffit pas pour décider d’une sortie : lisez le bulletin officiel, qui décrit les pentes et les altitudes dangereuses.": "Die Gefahrenstufe, die die Lawinenwarndienste täglich veröffentlichen, auf der europäischen Skala von 1 bis 5. Jede Region hat hier ihre höchste Stufe des Tages; in tiefen Lagen ist sie oft niedriger. Sie gilt für das Gelände abseits der offenen Pisten. Eine Stufe allein reicht nicht, um über eine Tour zu entscheiden: Lesen Sie das offizielle Bulletin, das die gefährlichen Hänge und Höhenlagen beschreibt.",
  "Sources :": "Quellen:",
- "Niveaux réunis par avalanche.report ; contours : EAWS (CC0).": "Stufen zusammengestellt von avalanche.report; Umrisse: EAWS (CC0)."
+ "Niveaux réunis par avalanche.report ; contours : EAWS (CC0).": "Stufen zusammengestellt von avalanche.report; Umrisse: EAWS (CC0).",
+ "Bulletin d’avalanches officiel": "Offizielles Lawinenbulletin",
+ "Enneigement et météo, {0} ({1}) : hauteur de neige, neige fraîche par altitude, limite pluie-neige et vent. Prévisions vérifiées sur place.": "Schneebericht und Wetter für {0} ({1}): Schneehöhe, Neuschnee nach Höhe, Schneefallgrenze und Wind. Vor Ort verifizierte Prognosen.",
+ "Risque d’avalanche {0}/5 · {1} au-dessus de la limite de la forêt": "Lawinengefahr {0}/5 · {1} oberhalb der Waldgrenze",
+ "Risque d’avalanche {0}/5 · {1} sous la limite de la forêt": "Lawinengefahr {0}/5 · {1} unterhalb der Waldgrenze",
+ "Risque d’avalanche {0}/5 · {1} en dessous de {2}": "Lawinengefahr {0}/5 · {1} unterhalb von {2}"
 }
