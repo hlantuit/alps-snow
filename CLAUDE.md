@@ -120,7 +120,11 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Lakes: OSM outlines via Nominatim (`scripts/make-alps-lakes.mjs`, 59 lakes, replaces the Natural Earth ones).
   **Layer menu** (24 Dec 2026, owner; `LayerMenu` in home.js, top left, a strip above the map on phones): one layer at a time, snow depth first, then new snow (24 h, 3 and 7 days, from `rec.us`),
   rain or snow by altitude (3 days, from `fc.days[].line` and `wx`), radar. The pictures `snowmap/new-*.png`, `line-*.png` are made by make-snow-map.py with the snow map (`fresh`, `rain` in
-  snow-map.json); spread over 15 km between villages (best of 8-45 km, leaving each village out). Planned next: avalanche level, wind gusts and sun (MeteoSwiss ICON-CH2).
+  snow-map.json); spread over 15 km between villages (best of 8-45 km, leaving each village out). Planned next: wind gusts and sun (MeteoSwiss ICON-CH2).
+  **Avalanche layer** (24 Dec 2026, owner; `Avalanche` in home.js): the day's danger level per warning region, read in the browser from avalanche.report's `ratings.json`
+  when the layer is opened (tomorrow's file from 17:00 Paris once 70 % of the regions have a level). Outlines, services and bulletin links: `assets/data/avalanche-regions.json`
+  (`python scripts/make-avalanche-regions.py`, rerun each autumn). Levels only from services with an open licence; the others (Bavaria, Styria, Vorarlberg, Upper Austria, Livigno) are
+  hatched and link to their bulletin: move one from `CLOSED` to `OPEN` in the script when it agrees.
   **Radar layer** (22 Dec 2026, home map only, owner): `assets/js/radar.js` reads the EUMETNET OPERA rain-rate composite (CC BY 4.0, 2 km, 15 min,
   cloud-optimised GeoTIFF, anonymous S3 with open CORS) in the browser, last hour as a loop, clipped to the snow map's coverage (`snowmap/cover.png` +
   `cover` in snow-map.json, written by make-snow-map.py). No Austrian or Italian radar is in the composite: its quality index (band 2) pales those areas.
@@ -197,6 +201,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   the Alps (`assets/img/alps-relief.jpg`, rendered once by `scripts/make-alps-relief.py` from AWS Terrain Tiles, which
   have no CORS) with Natural Earth borders and lakes (`assets/data/alps-geo.json`), a dot per domain opening a card,
   a resort search box and the same list as plain links.
+  **Articles as a mosaic** (24 Dec 2026, owner; `readsMosaic()` in build-pages): newest large, then the snow ranking (its picture is the day's snow map), then seven more; titles under
+  the pictures. After adding an article photo run `python scripts/make-thumbs.py` (else the full-size photo is used).
   **Order of the resorts** (owner, 16 Dec 2026: an international site, no favourites first): header menu, home search and home list all use
   `resortsByCountry()` in build-pages: countries, then resorts, A-Z in the page's language, countries closed; resorts seen lately on top. Search:
   `assets/js/resort-search.js` (name, town, area, region, country; larger areas first). Areas named after a brand need their towns in

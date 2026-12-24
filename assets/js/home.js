@@ -174,7 +174,8 @@ class LayerMenu {
     if (rain.length) this.defs.rain = { name: D.rain, title: D.rainTitle, opacity: RAIN_OPACITY, more: more(DATA.snow.how, D.rainNote),
       key: `<div class="keys">${s.rain.classes.map(k => `<span><i style="background:${escT(k.color)}"></i>${escT(D.kinds[k.k])}</span>`).join('')}</div>` + nod,
       times: rain.map(x => { const d = new Date(x.date + 'T12:00:00Z'); return { url: url(x.png), dry: !x.wet, tab: x.date === today ? D.today : x.date === tomorrow ? D.tomorrow : fmtT({ weekday: 'long' }, d), when: fmtT({ weekday: 'short', day: 'numeric', month: 'short' }, d) }; }) };
-    if (s.cover && DATA.radar) { this.defs.radar = { name: DATA.radar.btn, radar: true }; this.radar = new Radar(this.m, s, html => { if (this.lay === 'radar') this.body.innerHTML = html; }); }
+    if (DATA.ava) { this.defs.ava = { name: DATA.ava.name, own: true }; this.ava = new Avalanche(this.m, html => { if (this.lay === 'ava') this.body.innerHTML = html; }); }
+    if (s.cover && DATA.radar) { this.defs.radar = { name: DATA.radar.btn, own: true }; this.radar = new Radar(this.m, s, html => { if (this.lay === 'radar') this.body.innerHTML = html; }); }
     this.body = this.el.querySelector('.lay-body'); const tabs = this.el.querySelector('.lay-tabs'); tabs.setAttribute('aria-label', D.menu);
     tabs.innerHTML = Object.entries(this.defs).map(([k, d]) => `<button type="button" data-lay="${k}" aria-pressed="false">${escT(d.name)}</button>`).join('');
     if (s.nodata?.length) {
@@ -188,8 +189,8 @@ class LayerMenu {
   async pick(lay, t = 0) { // lay null: no layer
     this.lay = lay; const d = this.defs[lay], turn = this.turn = (this.turn || 0) + 1;
     for (const b of this.el.querySelectorAll('[data-lay]')) b.setAttribute('aria-pressed', String(b.dataset.lay === lay));
-    this.radar?.stop();
-    if (!d || d.radar) { this.see('snow', false); this.see('snow-nodata', false); this.body.innerHTML = ''; if (d) this.radar.start(); return; }
+    this.radar?.stop(); this.ava?.stop();
+    if (!d || d.own) { this.see('snow', false); this.see('snow-nodata', false); this.body.innerHTML = ''; if (d) this[lay].start(); return; }
     const x = d.times[t], tabs = d.times.length > 1 || x.tab ? `<div class="lay-times" role="group">${d.times.map((y, k) => `<button type="button" data-t="${k}" aria-pressed="${k === t}">${escT(y.tab)}</button>`).join('')}</div>` : '';
     this.body.innerHTML = `${tabs}<div class="lay-t"><b>${escT(d.title)}</b> · ${escT(x.when)}</div>${x.dry ? `<div>${escT(DATA.layers.dry)}</div>` : ''}${d.key}${d.more}`;
     // the old picture must not stand under the new legend: hidden until the new one is there
@@ -206,6 +207,65 @@ class LayerMenu {
     }
     this.m.setPaintProperty('snow', 'raster-opacity', d.opacity || SNOW_OPACITY);
     this.see('snow', true); this.see('snow-nodata', true);
+  }
+}
+
+// avalanche danger of the day by warning region. Levels: the services' bulletins as gathered by avalanche.report (one small file a day, read
+// when the layer is opened); outlines and services: assets/data/avalanche-regions.json (scripts/make-avalanche-regions.py). A region
+// takes its highest level of the day; its card gives the upper and lower parts and leads to the official bulletin. Services
+// without an open licence are hatched, without a level. Colours: the European scale's own (EAWS)
+const AVA_COLORS = ['#ccff66', '#ffff00', '#ff9900', '#ff0000', '#8a0000'];
+class Avalanche {
+  constructor(m, say) { this.m = m; this.say = say; this.on = false; }
+  see(on) { for (const id of ['ava', 'ava-none', 'ava-line']) if (this.m.getLayer(id)) this.m.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'); }
+  stop() { this.on = false; this.see(false); this.pop?.remove(); }
+  async start() {
+    const A = DATA.ava, line = t => this.say(`<div class="lay-t"><b>${escT(A.title)}</b> · ${escT(t)}</div>`); this.on = true;
+    // read again after half an hour: bulletins are renewed at 17:00, some at 8:00
+    if (this.html && Date.now() - this.at < 18e5) { this.see(true); this.say(this.html); return; }
+    line(DATA.radar?.loading || '…'); if (this.loading) return;
+    this.loading = true;
+    try {
+      this.geo ||= await (await fetch(A.regions)).json();
+      const S = this.geo.services, open = this.geo.features.filter(f => S[f.properties.s].open);
+      const day = async ms => { const d = parisDay(ms), r = await fetch(`https://static.avalanche.report/eaws_bulletins/${d}/${d}.ratings.json`, { cache: 'no-cache' }); if (!r.ok) throw new Error(`avalanche ${r.status}`);
+        const l = (await r.json()).maxDangerRatings; return { d, l, n: open.filter(f => l[f.properties.id] > 0).length }; };
+      // the bulletin of a day holds from 17:00 the evening before; until most services have issued it, today's stays
+      let b = null; const now = Date.now(), evening = +fmtT({ hour: '2-digit', hourCycle: 'h23' }, now).replace(/\D/g, '') >= 17;
+      if (evening) b = await day(now + 864e5).catch(() => null);
+      if (!b || b.n < 0.7 * open.length) b = await day(now);
+      if (!b.n) throw new Error('no level');
+      this.b = b; this.at = now;
+      for (const f of this.geo.features) f.properties.l = S[f.properties.s].open ? b.l[f.properties.id] || 0 : 0;
+      this.draw();
+      this.html = `<div class="lay-t"><b>${escT(A.title)}</b> · ${escT(fmtT({ weekday: 'short', day: 'numeric', month: 'short' }, new Date(b.d + 'T12:00:00Z')))}</div>`
+        + `<div class="keys">${AVA_COLORS.map((c, i) => `<span><i style="background:${c}"></i>${i + 1} ${escT(A.levels[i])}</span>`).join('')}</div>`
+        + `<div class="nod"><i></i>${escT(A.none)}</div><div>${escT(A.tap)}</div>`
+        + `<details><summary>${escT(A.how)}</summary><p>${escT(A.note)}</p><p>${escT(A.src)} ${Object.values(S).filter(x => x.open).map(x => escT(x.name)).join(', ')}. ${escT(A.via)}</p></details>`;
+      if (this.on) this.say(this.html);
+    } catch (e) { console.warn('avalanche:', e.message); line(DATA.layers.fail); this.see(false); } finally { this.loading = false; }
+  }
+  draw() {
+    const src = this.m.getSource('ava'), vis = { visibility: this.on ? 'visible' : 'none' };
+    if (src) { src.setData(this.geo); this.see(this.on); return; }
+    if (!this.m.hasImage(HATCH)) this.m.addImage(HATCH, hatchImage(), { pixelRatio: 2 });
+    this.m.addSource('ava', { type: 'geojson', data: this.geo });
+    this.m.addLayer({ id: 'ava', type: 'fill', source: 'ava', filter: ['>', ['get', 'l'], 0], layout: vis, paint: { 'fill-color': ['match', ['get', 'l'], ...AVA_COLORS.flatMap((c, i) => [i + 1, c]), '#888'], 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.68, 10, 0.42, 12, 0.25], 'fill-antialias': false } }, 'lakes');
+    this.m.addLayer({ id: 'ava-none', type: 'fill', source: 'ava', filter: ['==', ['get', 'l'], 0], layout: vis, paint: { 'fill-pattern': HATCH, 'fill-opacity': 0.6, 'fill-antialias': false } }, 'lakes');
+    this.m.addLayer({ id: 'ava-line', type: 'line', source: 'ava', layout: vis, paint: { 'line-color': '#11181f', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.4, 9, 1.4], 'line-opacity': 0.7 } }, 'lakes');
+    for (const id of ['ava', 'ava-none']) {
+      this.m.on('click', id, e => this.card(e));
+      this.m.on('mouseenter', id, () => { this.m.getCanvas().style.cursor = 'pointer'; }); this.m.on('mouseleave', id, () => { this.m.getCanvas().style.cursor = ''; });
+    }
+  }
+  card(e) {
+    const A = DATA.ava, f = this.geo.features.find(x => x.properties.id === e.features[0].properties.id); if (!f) return;
+    const { id, n, s, l } = f.properties, S = this.geo.services[s], L = this.b.l, hi = L[`${id}:high`], lo = L[`${id}:low`], lang = LANG in S.url ? LANG : 'en' in S.url ? 'en' : Object.keys(S.url)[0];
+    const lev = k => `${k} · ${A.levels[k - 1]}`;
+    const text = !l ? (S.open ? A.noLevel : A.closed) : hi && lo && hi !== lo ? `${A.upper} ${lev(hi)}<br>${A.lower} ${lev(lo)}` : lev(l);
+    this.pop?.remove(); // a new card each time: the open one closes itself on the same click
+    this.pop = new maplibregl.Popup({ closeButton: true, maxWidth: '270px', className: 'area-pop ava-pop' });
+    this.pop.setLngLat(e.lngLat).setHTML(`<b>${escT(typeof n === 'string' ? n : n[LANG] || n.en)}</b><p>${l ? `<i style="background:${AVA_COLORS[l - 1]}"></i>` : ''}<span>${text}</span></p><a href="${escT(S.url[lang])}" target="_blank" rel="noopener">${escT(A.official)} →</a><small>${escT(S.name.replace(/ \(.*\)$/, ''))}</small>`).addTo(this.m);
   }
 }
 
@@ -287,7 +347,7 @@ for (const a of DATA.areas) {
   el.innerHTML = `<i></i><span>${a.name.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]))}</span>`;
   el.setAttribute('aria-label', a.name);
   el.addEventListener('click', e => {
-    e.stopPropagation(); open?.classList.remove('on'); open = el; el.classList.add('on');
+    e.stopPropagation(); menu.ava?.pop?.remove(); open?.classList.remove('on'); open = el; el.classList.add('on');
     popup.setLngLat([a.lon, a.lat]).setHTML(a.card).addTo(map);
   });
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([a.lon, a.lat]).addTo(map);

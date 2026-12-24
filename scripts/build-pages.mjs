@@ -407,10 +407,23 @@ function analysisLinks(lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), out = [], dir = 'content/analyses';
   if (fs.existsSync(dir)) for (const d of fs.readdirSync(dir).filter(x => /^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/.test(x)).sort().reverse()) {
     const f = [lang, 'fr'].map(l => path.join(dir, d, `${l}.md`)).find(x => fs.existsSync(x)); if (!f) continue;
-    const t = fs.readFileSync(f, 'utf8').match(/^---\r?\n[\s\S]*?^title:\s*(.+?)\s*$/m)?.[1]; if (t) out.push([`analyses/${d.slice(11)}/`, t]);
+    const t = fs.readFileSync(f, 'utf8').match(/^---\r?\n[\s\S]*?^title:\s*(.+?)\s*$/m)?.[1]; if (!t) continue;
+    const pf = path.join(dir, d, 'photo.json'); out.push([`analyses/${d.slice(11)}/`, t, fs.existsSync(pf) ? thumb(JSON.parse(fs.readFileSync(pf, 'utf8')).file) : null]);
   }
-  if (fs.existsSync('assets/data/pass-prices.json')) out.push(['forfaits/', L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas')]);
+  if (fs.existsSync('assets/data/pass-prices.json')) out.push(['forfaits/', L('Forfaits : combien coûte un kilomètre de piste ? Le rapport qualité-prix des domaines', 'Ski passes: what does one kilometre of run cost? Value for money of the ski areas'), thumb('assets/img/analyses/forfaits.jpg')]);
   return out;
+}
+// the small version of an article photo (scripts/make-thumbs.py), else the photo itself
+function thumb(f) { const t = f.replace(/([^/]+)$/, 'thumb/$1'); return fs.existsSync(t) ? t : f; }
+// the articles under the home map as a mosaic: the newest large, then today's snow ranking (its picture is the day's snow
+// map itself), then the others; nine tiles, the rest behind "All analyses"
+function readsMosaic(lang, R, p) {
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), [first, ...rest] = analysisLinks(lang);
+  const pic = f => f ? `<img src="${R}${f}?v=${V}" alt="" loading="lazy">` : '';
+  const tile = ([u, t, f], c = '') => `<li${c}><a href="${R}${p}${u}"><span class="pic">${pic(f)}</span><b>${esc(t)}</b></a></li>`;
+  let snow = null; try { snow = JSON.parse(fs.readFileSync('snowmap/snow-map.json', 'utf8')).generated; } catch { /* no snow map: the relief alone */ } // same address as home.js, loaded once
+  const rank = `<li><a href="${R}${p}${RANK_PATH}"><span class="pic map"><span>${pic('assets/img/alps-relief.jpg')}${snow ? `<img class="sn" src="${R}snowmap/snow-map.png?d=${encodeURIComponent(snow)}" alt="" loading="lazy">` : ''}</span></span><b>${esc(L('Où y a-t-il de la neige ? Le classement des stations aujourd’hui', 'Where is the snow? Today’s ranking of the resorts'))}</b></a></li>`;
+  return `<section class="list reads"><div class="rh"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2>${fs.existsSync('content/analyses') ? `<a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a>` : ''}</div><ul>${first ? tile(first, ' class="big"') : ''}${rank}${rest.slice(0, 7).map(x => tile(x)).join('')}</ul></section>`;
 }
 // "Today in the Alps": three figures above the home map, from the same snow profiles as the /enneigement/ ranking (built
 // once, all languages): the area with the most snow half-way up, the most fresh snow over the next three days, and the
@@ -469,6 +482,15 @@ function home(lang) {
       today: L('Aujourd’hui', 'Today'), tomorrow: L('Demain', 'Tomorrow'), dry: L('Temps sec prévu partout.', 'Dry weather expected everywhere.'), fail: L('Cette carte n’a pas pu être chargée.', 'This map could not be loaded.'),
       rainNote: L('Pour chaque jour, l’altitude où la pluie devient neige, prise sur les pages des stations et étendue entre les villages. « Les deux » : cette limite monte ou descend dans la journée, il peut donc pleuvoir puis neiger, ou l’inverse. Sans couleur : moins de 1 mm d’eau prévu dans la journée. La carte est refaite chaque matin et ne dit pas combien il tombera.',
         'For each day, the altitude where rain turns to snow, taken from the resort pages and spread between the villages. “Both”: this limit moves up or down during the day, so it may rain and then snow, or the other way round. No colour: less than 1 mm of water forecast that day. The map is remade every morning and does not say how much will fall.') },
+    ava: { regions: `${R}assets/data/avalanche-regions.json?v=${V}`, name: L('Avalanches', 'Avalanches'), title: L('Risque d’avalanche', 'Avalanche danger'),
+      levels: [L('faible', 'low'), L('limité', 'moderate'), L('marqué', 'considerable'), L('fort', 'high'), L('très fort', 'very high')],
+      none: L('Niveau non affiché : voir le bulletin officiel', 'Level not shown: see the official bulletin'), tap: L('Touchez une région pour ouvrir son bulletin.', 'Tap a region to open its bulletin.'),
+      how: L('Comment lire cette carte ?', 'How to read this map?'), upper: L('En haut :', 'Upper part:'), lower: L('Plus bas :', 'Lower down:'),
+      official: L('Bulletin officiel', 'Official bulletin'), noLevel: L('Pas de niveau publié pour ce jour.', 'No level published for this day.'),
+      closed: L('Ce service ne publie pas ses niveaux sous une licence ouverte connue de nous.', 'This service does not publish its levels under an open licence that we know of.'),
+      note: L('Le niveau de danger publié chaque jour par les services d’avalanches, sur l’échelle européenne de 1 à 5. Chaque région prend ici son niveau le plus élevé de la journée ; il est souvent plus bas à basse altitude. Il concerne les terrains hors des pistes ouvertes. Un niveau ne suffit pas pour décider d’une sortie : lisez le bulletin officiel, qui décrit les pentes et les altitudes dangereuses.',
+        'The danger level published every day by the avalanche services, on the European scale from 1 to 5. Each region takes its highest level of the day here; it is often lower at low altitude. It is about terrain away from the open runs. A level is not enough to decide on a tour: read the official bulletin, which describes the dangerous slopes and altitudes.'),
+      src: L('Sources :', 'Sources:'), via: L('Niveaux réunis par avalanche.report ; contours : EAWS (CC0).', 'Levels gathered by avalanche.report; outlines: EAWS (CC0).') },
     radar: { btn: L('Radar', 'Radar'),
       title: L('Précipitations au radar', 'Precipitation radar'), loading: L('chargement…', 'loading…'), none: L('pas d’image radar récente', 'no recent radar picture'),
       how: L('D’où vient cette image ?', 'Where does this picture come from?'),
@@ -516,7 +538,7 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Météo, neige et pistes des stations de ski des Alpes', 'Snow, weather and ski runs of the Alpine ski resorts'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
     </section>
-    <section class="list reads"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2><ul><li><a href="${R}${p}${RANK_PATH}">${esc(L('Où y a-t-il de la neige ? Le classement des stations aujourd’hui', 'Where is the snow? Today’s ranking of the resorts'))} →</a></li>${analysisLinks(lang).map(([u, t]) => `<li><a href="${R}${p}${u}">${esc(t)} →</a></li>`).join('')}${fs.existsSync('content/analyses') ? `<li class="all"><a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a></li>` : ''}</ul></section>
+    ${readsMosaic(lang, R, p)}
     <section class="list resorts"><h2>${esc(L('Les stations', 'The resorts'))}</h2>${list}</section>
   </main>
   <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
