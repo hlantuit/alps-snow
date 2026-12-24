@@ -40,11 +40,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Playwright
+      - name: Playwright and ffmpeg
         if: inputs.mode != 'due'
         run: |
           mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1 >/dev/null
           npx --prefix /tmp/pw playwright install --with-deps chromium
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - name: Look for an event
         id: ev
         if: inputs.mode != 'due'
@@ -71,9 +72,7 @@ jobs:
           {
             echo "A snowfall event in the forecast: **$T**"
             echo
-            echo "Pictures (online about half an hour after this message):"
-            echo "- https://pistemeter.com/social/event/$D/ev-1.jpg"
-            echo "- https://pistemeter.com/social/event/$D/ev-2.jpg"
+            echo "Reel (online about half an hour after this message): https://pistemeter.com/social/event/$D/ev.mp4"
             echo
             echo '```'
             node -p "require('./social/event/event.json').caption"
@@ -105,7 +104,7 @@ jobs:
         if: steps.due.outputs.due == '1'
         run: |
           D=$(node -p "require('./social/event/event.json').date")
-          for i in $(seq 1 360); do curl -sfI "https://pistemeter.com/social/event/$D/ev-2.jpg" >/dev/null && echo online && exit 0; sleep 10; done
+          for i in $(seq 1 360); do curl -sfI "https://pistemeter.com/social/event/$D/ev.jpg" >/dev/null && curl -sfI "https://pistemeter.com/social/event/$D/ev.mp4" >/dev/null && echo online && exit 0; sleep 10; done
           echo 'Pages did not publish the pictures in 60 minutes'; exit 1
       - name: Post to Instagram
         if: steps.due.outputs.due == '1'

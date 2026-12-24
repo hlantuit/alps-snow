@@ -2,7 +2,8 @@
 // site, at the top and at the bottom of the area. Writes social/snow-radar.jpg (cover, 1080 × 1920), social/snow-radar.json
 // (caption EN then FR, numbers) and social/snow-radar.mp4 (a 10 s vertical reel, the chart building up). Posted by scripts/social/post-instagram.mjs from .github/workflows/social.yml.
 //
-// Since 15 Dec 2026 the post is a carousel of four 10 s videos, 1080 × 1350 (social/snow-radar-1.mp4 … -4.mp4, listed in `slides`):
+// Since 24 Dec 2026 (owner: reels instead of carousels) the post is the vertical reel alone. RADAR_CAROUSEL=1 brings back the form used before:
+// a carousel of four 10 s videos, 1080 × 1350 (social/snow-radar-1.mp4 … -4.mp4, listed in `slides`):
 // the whole Alps, France, Switzerland + Germany, Austria + Italy, each with the same figures. Instagram takes no Reels in a
 // carousel; the vertical reel is still made, as the fallback post-instagram.mjs uses when the carousel is refused.
 //
@@ -16,7 +17,7 @@ import { ALL_DOMAINS } from '../../assets/js/config.js';
 import { FONTS, short } from './lib.mjs'; // the site's look (piste signs): flat slate, Sofia Sans, a direction sign for the place
 
 const HOME = 'les-sybelles', TOPN = 10, DAYS = 7, TZ = 'Europe/Zurich';
-const OUT = 'social';
+const OUT = 'social', CAROUSEL = process.env.RADAR_CAROUSEL === '1';
 const fixture = process.argv.includes('--fixture') ? process.argv[process.argv.indexOf('--fixture') + 1] : null;
 
 // points: top and base of every domain
@@ -117,9 +118,11 @@ const caption = (() => {
        '', `Stärkster Tag in den Alpen: ${fmtD(peakDay, 'de', { weekday: 'long', day: 'numeric', month: 'long' })}.`];
   const foot = ['', 'On Sunday we publish how far off this forecast was, against the snow stations. · Dimanche, nous publions l’écart entre cette prévision et les stations de mesure. · Am Sonntag zeigen wir, wie weit diese Prognose von den Schneestationen abwich.', 'Forecast: Open-Meteo (ECMWF, Météo-France, MeteoSwiss, DWD…), snow computed at the top and the base of each area. Every resort, every day: link in bio.', '🌍 Available in EN · FR · DE · NL · IT',
     '', [...top5.slice(0, 3).map(r => tag(r.name)), '#enneigement', '#skialpes'].filter((x, i, a) => a.indexOf(x) === i).slice(0, 5).join(' ')];
+  if (CAROUSEL) {
   en.push('', '👉 Swipe: France · Switzerland & Germany · Austria & Italy');
   fr.push('', '👉 Balayez : France · Suisse et Allemagne · Autriche et Italie');
   de.push('', '👉 Wischen: Frankreich · Schweiz und Deutschland · Österreich und Italien');
+  }
   return [...en, '', '—', '', ...fr, '', '—', '', ...de, ...foot].join('\n');
 })();
 
@@ -253,7 +256,7 @@ async function film(markup, h, name, { hold = 0, poster = false } = {}) {
 }
 await film(svg, H, 'snow-radar', { hold: HOLD, poster: true }); // opens on the finished chart too
 const slides = [];
-try { for (const [i, pg] of PAGES.entries()) { const name = `snow-radar-${i + 1}`; await film(pageSvg(pg), SH, name, { hold: HOLD }); slides.push(`${name}.mp4`); }
+if (CAROUSEL) try { for (const [i, pg] of PAGES.entries()) { const name = `snow-radar-${i + 1}`; await film(pageSvg(pg), SH, name, { hold: HOLD }); slides.push(`${name}.mp4`); }
 } catch (e) { console.error(`country pages failed (${e.message}): the single reel goes out`); slides.length = 0; }
 await b.close();
 const prev = fs.existsSync(path.join(OUT, 'snow-radar.json')) ? JSON.parse(fs.readFileSync(path.join(OUT, 'snow-radar.json'), 'utf8')) : {};

@@ -8,8 +8,10 @@
 // checks.mjs; one that fails waits for an explicit ok (output held=<why>). `no` always wins. Without AUTO_OK only `ok: true` is posted.
 // Thursday's snow radar (social.yml) and Sunday's check are made from that day's figures and need no ok.
 // social/week/index.html shows the week (not indexed, not linked). Env TODAY=YYYY-MM-DD for a test.
+// social/plan.json may put another series on a day ({ "2026-12-28": { "kind": "sun", "area": "livigno" } }); `new mon` then draws another area of that series.
 import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import * as L from './lib.mjs'; import * as S from './series.mjs'; import { check } from './checks.mjs';
 const DIR = 'social/week', FILE = `${DIR}/week.json`, DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], KIND = { mon: 'run', tue: 'guess', wed: 'duel', fri: 'sun', sat: 'mountain' };
+const PLAN = fs.existsSync('social/plan.json') ? JSON.parse(fs.readFileSync('social/plan.json', 'utf8')) : {};
 const LABEL = { mon: 'Monday: one run, measured', tue: 'Tuesday: guess the colour', wed: 'Wednesday: duel', thu: 'Thursday: snow radar', fri: 'Friday: where is the sun?', sat: 'Saturday: one mountain, every run', sun: 'Sunday: what really fell' };
 const [cmd, ...rest] = process.argv.slice(2), out = (k, v) => { console.log(`${k}=${v}`); if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
 const today = process.env.TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()), add = (d, n) => new Date(Date.parse(`${d}T12:00Z`) + n * 864e5).toISOString().slice(0, 10), dow = d => (new Date(`${d}T12:00Z`).getUTCDay() + 6) % 7;
@@ -18,17 +20,17 @@ const load = () => JSON.parse(fs.readFileSync(FILE, 'utf8')), save = w => { fs.w
 async function make(w, days) {
   fs.mkdirSync(DIR, { recursive: true });
   for (const d of days) { // a fresh browser for each: the 3D scenes use a lot of memory
-    const old = w.days[d], n = (old?.try || 0) + 1, date = add(w.monday, DAYS.indexOf(d));
-    L.pending.length = 0; L.pending.push(...Object.values(w.days), ...(old?.refused || []).map(keys => ({ kind: KIND[d], keys })));
-    let p; for (let i = 0; !p; i++) { const b = await L.browser(); try { p = await S[KIND[d]](b, DIR, L.rng(`${date}/${n}`), date); } catch (e) { if (i === 1) throw e; console.error(`${d}: ${e.message.split('\n')[0]}, once more`); } finally { await b.close().catch(() => {}); } }
+    const old = w.days[d], n = (old?.try || 0) + 1, date = add(w.monday, DAYS.indexOf(d)), kind = PLAN[date]?.kind || KIND[d], force = n === 1 ? PLAN[date]?.area : undefined;
+    L.pending.length = 0; L.pending.push(...Object.values(w.days), ...(old?.refused || []).map(keys => ({ kind, keys })));
+    let p; for (let i = 0; !p; i++) { const b = await L.browser(); try { p = await S[kind](b, DIR, L.rng(`${date}/${n}`), date, force, d); } catch (e) { if (i === 1) throw e; console.error(`${d}: ${e.message.split('\n')[0]}, once more`); } finally { await b.close().catch(() => {}); } }
     delete p.curve;
-    w.days[d] = { date, kind: KIND[d], try: n, ok: null, ...p, refused: [...(old?.refused || []), ...(old ? [old.keys] : [])] }; console.log(`${d}: ${p.title}`);
+    w.days[d] = { date, kind, try: n, ok: null, ...p, refused: [...(old?.refused || []), ...(old ? [old.keys] : [])] }; console.log(`${d}: ${p.title}`);
   }
 }
 function page(w) {
-  const day = d => new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${d}T12:00Z`)), v = encodeURIComponent(w.made);
+  const day = d => new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${d}T12:00Z`)), v = encodeURIComponent(w.made), name = d => { const k = w.days[d]?.kind; return !k || k === KIND[d] ? LABEL[d] : `${LABEL[d].split(':')[0]}:${LABEL[Object.keys(KIND).find(x => KIND[x] === k)].split(':')[1]}`; };
   const block = d => { const p = w.days[d]; if (!p) return `<section><h2>${LABEL[d]}</h2><p>Made on the day, from that day's figures.</p></section>`;
-    return `<section><h2>${LABEL[d]} <em class="${p.ok === false ? 'no' : ''}">${p.posted ? 'posted' : p.ok ? 'approved' : p.ok === false ? 'will not be posted' : 'waiting for your ok'}</em></h2><p>${day(p.date)} · ${L.esc(p.title)}</p><div class="m">${p.media.map(f => (f.endsWith('.mp4') ? `<video controls playsinline muted loop preload="metadata" poster="${p.cover}?v=${v}" src="${f}?v=${v}"></video>` : `<img src="${f}?v=${v}" alt="">`)).join('')}</div><details><summary>Caption</summary><pre>${L.esc(p.caption)}</pre></details></section>`; };
+    return `<section><h2>${name(d)} <em class="${p.ok === false ? 'no' : ''}">${p.posted ? 'posted' : p.ok ? 'approved' : p.ok === false ? 'will not be posted' : 'waiting for your ok'}</em></h2><p>${day(p.date)} · ${L.esc(p.title)}</p><div class="m">${p.media.map(f => (f.endsWith('.mp4') ? `<video controls playsinline muted loop preload="metadata" poster="${p.cover}?v=${v}" src="${f}?v=${v}"></video>` : `<img src="${f}?v=${v}" alt="">`)).join('')}</div><details><summary>Caption</summary><pre>${L.esc(p.caption)}</pre></details></section>`; };
   fs.writeFileSync(`${DIR}/index.html`, `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Instagram, week of ${day(w.monday)}</title><style>@font-face{font-family:'Sofia Sans';font-weight:200 900;src:url(../../assets/fonts/sofia-sans-latin-wght-normal.woff2)}@font-face{font-family:'Sofia Sans Semi Condensed';font-weight:200 900;src:url(../../assets/fonts/sofia-sans-semi-condensed-latin-wght-normal.woff2)}body{margin:0 auto;max-width:900px;padding:24px 16px 60px;background:#11181f;color:#f3f5f6;font:18px/1.45 'Sofia Sans',system-ui,sans-serif}h1,h2{font-family:'Sofia Sans Semi Condensed',system-ui,sans-serif;line-height:1.1}h1{font-size:38px}h2{font-size:27px;margin:44px 0 4px}em{font:600 16px/1 'Sofia Sans',system-ui;color:#11181f;background:#f3f5f6;padding:4px 9px;border-radius:4px;vertical-align:middle}em.no{background:#ffd630}p{margin:0 0 12px;color:#b3bec8}.m{display:flex;gap:10px;flex-wrap:wrap}video,img{width:min(100%,400px);display:block;background:#1b2530}pre{white-space:pre-wrap;font:inherit;color:#b3bec8}summary{cursor:pointer;margin-top:10px}</style></head><body><h1>Instagram, week of ${day(w.monday)}</h1><p>Answer in the GitHub issue: ok · ok except tue · new wed</p>${DAYS.map(block).join('')}</body></html>`);
 }
 
