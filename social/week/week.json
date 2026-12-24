@@ -1,6 +1,6 @@
 {
  "monday": "2026-12-21",
- "made": "2026-12-17T19:06:42.470Z",
+ "made": "2026-12-24T08:44:30.268Z",
  "days": {
   "mon": {
    "date": "2026-12-21",
@@ -83,16 +83,12 @@
     "espace-killy"
    ],
    "media": [
-    "sat-1.jpg",
-    "sat-2.jpg"
+    "sat.mp4"
    ],
    "title": "Tignes – Val d'Isère",
-   "caption": "Tignes – Val d'Isère: every run, where it really is. Which one is yours?\n\n140 runs, 158 km measured, from 3,183 m down to 1,559 m. Swipe to see them all leave from the same point.\nSteepest 100 metres: Paquerettes, 36°. Longest run: Genepy, 4.5 km.\n\n—\n\nTignes – Val d'Isère : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?\n\n140 pistes, 158 km mesurés, de 3 183 m à 1 559 m. Balayez pour les voir toutes partir du même point.\nLes 100 mètres les plus raides : Paquerettes, 36°. La plus longue : Genepy, 4,5 km.\n\n—\n\nTignes – Val d'Isère: alle Pisten, dort wo sie wirklich liegen. Welche ist Ihre?\n\n140 Pisten, 158 km vermessen, von 3'183 m bis 1'559 m. Wischen Sie, um alle vom selben Punkt starten zu sehen.\nSteilste 100 Meter: Paquerettes, 36°. Längste Piste: Genepy, 4.5 km.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.\n\n#tignesvaldisere #plandespistes #skialpes #pistemeter",
+   "caption": "Tignes – Val d'Isère: every run, where it really is. Which one is yours?\n\n140 runs, 158 km measured, from 3,183 m down to 1,559 m. Then they all leave from the same point.\nSteepest 100 metres: Paquerettes, 36°. Longest run: Genepy, 4.5 km.\n\n—\n\nTignes – Val d'Isère : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?\n\n140 pistes, 158 km mesurés, de 3 183 m à 1 559 m. Puis elles partent toutes du même point.\nLes 100 mètres les plus raides : Paquerettes, 36°. La plus longue : Genepy, 4,5 km.\n\n—\n\nTignes – Val d'Isère: alle Pisten, dort wo sie wirklich liegen. Welche ist Ihre?\n\n140 Pisten, 158 km vermessen, von 3'183 m bis 1'559 m. Danach starten alle vom selben Punkt.\nSteilste 100 Meter: Paquerettes, 36°. Längste Piste: Genepy, 4.5 km.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.\n\n#tignesvaldisere #plandespistes #skialpes #pistemeter",
    "refused": [],
-   "alt": [
-    "3D view of Tignes – Val d'Isère with its 140 runs coloured green, blue, red and black: 158 km, 3,183 m down to 1,559 m.",
-    "Profiles of the 140 runs of Tignes – Val d'Isère drawn from one start point, true scale. Steepest 100 m: Paquerettes, 36°. Longest: Genepy, 4.5 km."
-   ]
+   "cover": "sat.jpg"
   }
  },
  "extra": [
