@@ -11,7 +11,9 @@ export const day = (d, l) => new Intl.DateTimeFormat(LOC[l], { day: 'numeric', m
 const EZ = 'const ez=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x);},$=i=>document.getElementById(i);';
 
 const tail = (credit, ...t) => [L.say('fr', L.MEASURED), L.LANGS, credit, '', [...t.map(L.tag), '#skialpes', '#pistemeter'].join(' ')]; // both reels are written in English and French: French resorts only
-export const VILLAGES = { lanslebourg: { name: 'Lanslebourg', area: 'Val Cenis', dom: 'val-cenis', lat: 45.28526, lon: 6.87665, houses: 'houses-lanslebourg.json' } };
+// back: what the caption says (owner, 24 Dec 2026), later than the computed date because that was too early in all three villages with published dates
+export const VILLAGES = { lanslebourg: { name: 'Lanslebourg', area: 'Val Cenis', dom: 'val-cenis', lat: 45.28526, lon: 6.87665, houses: 'houses-lanslebourg.json',
+  back: { en: 'late January or early February', fr: 'fin janvier ou début février' } } };
 export async function sunback(b, out, rnd, date, force = 'lanslebourg', slot = 'mon') {
   const id = force.split('/').pop(), v = VILLAGES[id], y = +date.slice(0, 4) - (date.slice(5) < '07' ? 1 : 0), from = `${y}-11-10`, to = `${y + 1}-02-07`, houses = JSON.parse(fs.readFileSync(new URL(`./${v.houses}`, import.meta.url), 'utf8')), VH = 840, VY = 512, days = Math.round((Date.parse(to) - Date.parse(from)) / 864e5);
   const html = doc(`<div class="abs" style="left:70px;top:226px">${MARK}</div><div class="abs" style="left:70px;top:290px" data-fit>${place(`${v.name}, ${v.area}`)}</div>
@@ -55,10 +57,10 @@ window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})
   console.log('houses in the sun', [0, 20, 41, r.back - 1, r.back, r.back + 3, r.back + 7, days].map(q => `${at(q)} ${Math.round(r.PC[q] * 100)}%`).join(', '), '| never dark', r.first.filter(n => !n).length);
   await L.film(pg, path.join(out, `${slot}.mp4`), H, 13, T(r.back + 5), T(r.back + 5)); await pg.close();
   if (r.gone < 1 || r.back < r.gone) throw new Error(`${v.name}: the centre keeps the sun`);
-  const B = at(r.back), low = Math.round(Math.min(...r.PC) * 100), n = houses.length;
+  const low = Math.round(Math.min(...r.PC) * 100), n = houses.length;
   return { keys: [`${v.dom}/${id}`], media: [`${slot}.mp4`], cover: `${slot}.jpg`, title: `The sun comes back to ${v.name}`, lang: 'fr', caption: L.caption('fr', {
-    en: [`${v.name}, ${v.area}: in midwinter the mountain hides the sun from the centre of the village. When does it come back?`, '', `Computed for each of ${n} buildings: around the winter solstice only ${low} % of them still get some sun. The centre sees it again around ${day(B, 'en')}, give or take a week or two: trees and the exact spot matter.`, '', 'Do you live there? Tell us the day you see it.'],
-    fr: [`${v.name}, ${v.area} : au cœur de l’hiver, la montagne cache le soleil au centre du village. Quand revient-il ?`, '', `Calcul fait pour chacun des ${n} bâtiments : vers le solstice, seuls ${low} % ont encore un peu de soleil. Le centre le revoit autour du ${day(B, 'fr')}, à une ou deux semaines près : les arbres et l’endroit exact comptent.`, '', 'Vous y habitez ? Dites-nous quel jour vous le voyez.'],
+    en: [`${v.name}, ${v.area}: in midwinter the mountain hides the sun from the centre of the village. When does it come back?`, '', `Computed for each of ${n} buildings: around the winter solstice only ${low} % of them still get some sun. The sun probably returns to the centre in ${v.back.en}: trees and the exact spot matter.`, '', 'Do you live there? Tell us the day you see it.'],
+    fr: [`${v.name}, ${v.area} : au cœur de l’hiver, la montagne cache le soleil au centre du village. Quand revient-il ?`, '', `Calcul fait pour chacun des ${n} bâtiments : vers le solstice, seuls ${low} % ont encore un peu de soleil. Le soleil revient sans doute au centre ${v.back.fr} : les arbres et l’endroit exact comptent.`, '', 'Vous y habitez ? Dites-nous quel jour vous le voyez.'],
   }, tail('Terrain: Mapterhorn. Buildings: © OpenStreetMap contributors.', v.name, v.area)) };
 }
 
