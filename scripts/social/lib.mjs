@@ -81,7 +81,7 @@ export async function page(b, html, h) {
   pg.on('pageerror', e => { throw e; }); pg.on('console', m => { if (m.type() === 'error') console.error('page:', m.text()); });
   await pg.route('https://pistemeter.local/', r => r.fulfill({ contentType: 'text/html; charset=utf-8', body: html })); // a real origin: the terrain tiles need CORS
   await pg.goto('https://pistemeter.local/'); await pg.evaluate(() => document.fonts.ready);
-  if (await pg.evaluate(() => 'ready' in window)) await pg.waitForFunction(() => window.ready === true || window.ready instanceof Error || typeof window.ready === 'string', null, { timeout: 120000 });
+  if (await pg.evaluate(() => 'ready' in window)) await pg.waitForFunction(() => window.ready === true || window.ready instanceof Error || typeof window.ready === 'string', null, { timeout: 300000 });
   const err = await pg.evaluate(() => (typeof window.ready === 'string' ? window.ready : null)); if (err) throw new Error(err);
   await overflow(pg); return pg;
 }

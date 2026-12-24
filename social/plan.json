@@ -10,5 +10,13 @@
  "2027-01-01": {
   "kind": "sun",
   "area": "ischgl"
+ },
+ "2027-01-08": {
+  "kind": "follow",
+  "area": "la-clusaz"
+ },
+ "2027-01-18": {
+  "kind": "sunback",
+  "area": "val-cenis/lanslebourg"
  }
 }
