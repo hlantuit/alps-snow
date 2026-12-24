@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-15T05:16:21.784Z",
+ "generated": "2026-12-24T10:46:04.082Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 1.025,
   "dT": 0.25,
   "grad": 0,
-  "ddfW": 0.688,
+  "ddfW": 0.75,
   "ddfS": 3.5,
-  "twMid": 0.25,
+  "twMid": 0.313,
   "tauCold": 24,
   "rhoCold": 415
  },
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 253,
+   "observations": 298,
    "stations": 5
   }
  ],
@@ -103,11 +103,11 @@
   "rmseCm": {
    "free": {
     "default": 12,
-    "calibrated": 9.1
+    "calibrated": 9
    },
    "live": {
     "default": 9.8,
-    "calibrated": 7.4
+    "calibrated": 7.3
    }
   },
   "heldOut": [
@@ -116,19 +116,19 @@
     "n": 896,
     "free": {
      "default": 11.1,
-     "calibrated": 6.7
+     "calibrated": 6.5
     },
     "live": {
      "default": 10.2,
      "calibrated": 6.3
     },
     "params": {
-     "k": 1,
-     "dT": 0,
-     "grad": 0.013,
-     "ddfW": 0.938,
+     "k": 1.012,
+     "dT": 0.063,
+     "grad": 0,
+     "ddfW": 0.875,
      "ddfS": 3.5,
-     "twMid": 0.344,
+     "twMid": 0.281,
      "tauCold": 24,
      "rhoCold": 412.5
     }
@@ -138,7 +138,7 @@
     "n": 891,
     "free": {
      "default": 14.5,
-     "calibrated": 10.1
+     "calibrated": 9.9
     },
     "live": {
      "default": 12.8,
@@ -146,13 +146,13 @@
     },
     "params": {
      "k": 1,
-     "dT": 0,
+     "dT": 0.25,
      "grad": 0,
-     "ddfW": 0.75,
+     "ddfW": 0.5,
      "ddfS": 3.5,
      "twMid": 0.375,
      "tauCold": 24,
-     "rhoCold": 397.5
+     "rhoCold": 400
     }
    },
    {
@@ -164,17 +164,17 @@
     },
     "live": {
      "default": 6.5,
-     "calibrated": 6.2
+     "calibrated": 6.1
     },
     "params": {
      "k": 1,
-     "dT": 0,
-     "grad": 0,
-     "ddfW": 1.125,
-     "ddfS": 3.25,
-     "twMid": 0.063,
+     "dT": 0.063,
+     "grad": 0.013,
+     "ddfW": 1,
+     "ddfS": 3.375,
+     "twMid": 0.094,
      "tauCold": 24,
-     "rhoCold": 402.5
+     "rhoCold": 407.5
     }
    },
    {
@@ -189,26 +189,26 @@
      "calibrated": 8.6
     },
     "params": {
-     "k": 1,
+     "k": 0.988,
      "dT": 0,
      "grad": 0,
-     "ddfW": 1.375,
-     "ddfS": 3.75,
-     "twMid": 0.469,
+     "ddfW": 1.313,
+     "ddfS": 3.625,
+     "twMid": 0.375,
      "tauCold": 24,
-     "rhoCold": 415
+     "rhoCold": 412.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 253,
+    "n": 298,
     "free": {
-     "default": 7.2,
-     "calibrated": 4.6
+     "default": 8.8,
+     "calibrated": 5.3
     },
     "live": {
-     "default": 3.3,
-     "calibrated": 3.4
+     "default": 3.7,
+     "calibrated": 3.6
     },
     "params": {
      "k": 1,
@@ -233,32 +233,32 @@
      "name": "Abtenau",
      "z": 709,
      "n": 177,
-     "rmse": 2,
-     "bias": 0.6
+     "rmse": 2.1,
+     "bias": 0.7
     },
     {
      "id": "9501",
      "name": "Abtenau",
      "z": 709,
      "n": 177,
-     "rmse": 2,
-     "bias": 0.6
+     "rmse": 2.1,
+     "bias": 0.7
     },
     {
      "id": "73",
      "name": "Radstadt-Tandalier",
      "z": 835,
      "n": 167,
-     "rmse": 2.5,
-     "bias": 0.5
+     "rmse": 2.6,
+     "bias": 0.6
     },
     {
      "id": "12616",
      "name": "Radstadt-Tandalier",
      "z": 835,
      "n": 167,
-     "rmse": 2.5,
-     "bias": 0.5
+     "rmse": 2.6,
+     "bias": 0.6
     },
     {
      "id": "12721",
@@ -266,7 +266,7 @@
      "z": 2520,
      "n": 208,
      "rmse": 15.8,
-     "bias": 5.8
+     "bias": 5.7
     }
    ]
   },
@@ -279,7 +279,7 @@
      "z": 709,
      "n": 190,
      "rmse": 5.1,
-     "bias": -0.8
+     "bias": -0.9
     },
     {
      "id": "9501",
@@ -287,7 +287,7 @@
      "z": 709,
      "n": 190,
      "rmse": 5.1,
-     "bias": -0.8
+     "bias": -0.9
     },
     {
      "id": "73",
@@ -310,8 +310,8 @@
      "name": "Dachstein-Schladminger Gletscher",
      "z": 2520,
      "n": 217,
-     "rmse": 18.7,
-     "bias": 5.1
+     "rmse": 18.8,
+     "bias": 4.9
     }
    ]
   },
@@ -323,23 +323,23 @@
      "name": "Abtenau",
      "z": 709,
      "n": 181,
-     "rmse": 2.6,
-     "bias": -1
+     "rmse": 2.7,
+     "bias": -1.1
     },
     {
      "id": "9501",
      "name": "Abtenau",
      "z": 709,
      "n": 181,
-     "rmse": 2.6,
-     "bias": -1
+     "rmse": 2.7,
+     "bias": -1.1
     },
     {
      "id": "73",
      "name": "Radstadt-Tandalier",
      "z": 835,
      "n": 154,
-     "rmse": 8.2,
+     "rmse": 8.3,
      "bias": -5.6
     },
     {
@@ -347,7 +347,7 @@
      "name": "Radstadt-Tandalier",
      "z": 835,
      "n": 154,
-     "rmse": 8.2,
+     "rmse": 8.3,
      "bias": -5.6
     },
     {
@@ -355,7 +355,7 @@
      "name": "Dachstein-Schladminger Gletscher",
      "z": 2520,
      "n": 241,
-     "rmse": 17.3,
+     "rmse": 17.2,
      "bias": 10.8
     }
    ]
@@ -368,23 +368,23 @@
      "name": "Abtenau",
      "z": 709,
      "n": 163,
-     "rmse": 5.3,
-     "bias": -2.5
+     "rmse": 5.4,
+     "bias": -2.6
     },
     {
      "id": "9501",
      "name": "Abtenau",
      "z": 709,
      "n": 163,
-     "rmse": 5.3,
-     "bias": -2.5
+     "rmse": 5.4,
+     "bias": -2.6
     },
     {
      "id": "73",
      "name": "Radstadt-Tandalier",
      "z": 835,
      "n": 183,
-     "rmse": 2.4,
+     "rmse": 2.5,
      "bias": -0.3
     },
     {
@@ -392,7 +392,7 @@
      "name": "Radstadt-Tandalier",
      "z": 835,
      "n": 183,
-     "rmse": 2.4,
+     "rmse": 2.5,
      "bias": -0.3
     },
     {
@@ -400,8 +400,8 @@
      "name": "Dachstein-Schladminger Gletscher",
      "z": 2520,
      "n": 165,
-     "rmse": 24.1,
-     "bias": -6
+     "rmse": 24.2,
+     "bias": -6.2
     }
    ]
   },
@@ -412,41 +412,41 @@
      "id": "165",
      "name": "Abtenau",
      "z": 709,
-     "n": 45,
-     "rmse": 3.3,
-     "bias": -1.8
+     "n": 55,
+     "rmse": 3.5,
+     "bias": -2
     },
     {
      "id": "9501",
      "name": "Abtenau",
      "z": 709,
-     "n": 45,
-     "rmse": 3.3,
-     "bias": -1.8
+     "n": 55,
+     "rmse": 3.5,
+     "bias": -2
     },
     {
      "id": "73",
      "name": "Radstadt-Tandalier",
      "z": 835,
-     "n": 45,
-     "rmse": 1,
-     "bias": -0.5
+     "n": 55,
+     "rmse": 0.9,
+     "bias": -0.3
     },
     {
      "id": "12616",
      "name": "Radstadt-Tandalier",
      "z": 835,
-     "n": 45,
-     "rmse": 1,
-     "bias": -0.5
+     "n": 55,
+     "rmse": 0.9,
+     "bias": -0.3
     },
     {
      "id": "12721",
      "name": "Dachstein-Schladminger Gletscher",
      "z": 2520,
-     "n": 73,
-     "rmse": 10.2,
-     "bias": 6.8
+     "n": 78,
+     "rmse": 12.2,
+     "bias": 8.1
     }
    ]
   }
