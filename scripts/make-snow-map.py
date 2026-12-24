@@ -8,6 +8,11 @@
 #      weight (30 km scale) that shrinks to 0 away from the villages;
 #   3. depth = H(z) + R(x, z) on a terrain grid (AWS Terrain Tiles, zoom 9, ≈ 215 m: twice as fine as the home relief image),
 #      so the snow line follows the valleys. Cells more than ~60 km from any village are left blank.
+# Then the forecast layers of the same map (menu of the home page), same grid, same coverage:
+#   new-1/3/7.png   fresh snow of the next 24 h, 3 and 7 days from 06 UTC today: the forecast each village page shows (`rec.us` in
+#                   snowprofile.json, cm per 200 m of height), spread between villages;
+#   line-0/1/2.png  rain, snow or both, today and the next two days: the height where rain turns to snow (`fc.days[].line`), only
+#                   where the page's weather of the day is wet (`wx` rain / snow / mixed: 1 mm or more).
 # Not modelled: wind drift, avalanches, slope and aspect (the profiles are for flat open ground), glaciers.
 # Usage (repo root): python scripts/make-snow-map.py [--profiles GLOB] [--force]
 # Without --force it does nothing when today's map (Paris date) is already made, or before 06:00 Paris time.
@@ -137,6 +142,59 @@ for i in range(cmid.shape[0]):
         if not on and run is not None:
             w_, n_ = lonlat(x0 + run * STEP / 256, y0 + i * STEP / 256); e_, s_ = lonlat(x0 + min(j * STEP, Wpx) / 256, y0 + min((i + 1) * STEP, Hpx) / 256)
             nodata.append([round(w_, 4), round(s_, 4), round(e_, 4), round(n_, 4)]); run = None
+# 4. forecast layers. The forecast is spread over 15 km, not 30: leaving each village out in turn (24 Dec 2026) that gave the
+# smallest error (2.2 cm for 24 h, against 2.6 with 30 km and 14.9 with one curve for the whole Alps)
+wf = np.exp(-(d / 15.0) ** 2) + 1e-12 / (1 + d)                      # the tiny term: nearest villages far from all of them
+def spread(V, ok):  # villages × n → coarse cells × n, weighted mean of the villages that have a value
+    w1 = wf[..., ok]
+    return (w1 @ V[ok]) / w1.sum(axis=-1, keepdims=True)
+dither = np.random.default_rng(0).random(alpha.shape)
+gone = (alpha <= 0.02) | ((alpha < 1) & (dither > alpha))
+def save_png(img, colors, name):
+    img = np.where(gone, 0, img).astype(np.uint8)
+    im = Image.fromarray(img, 'P'); pl = [0, 0, 0] + [int(c[i:i + 2], 16) for c in colors for i in (1, 3, 5)]
+    im.putpalette(pl + [0] * (768 - len(pl))); im.save(f'{a.out}/{name}', optimize=True, transparency=0)
+ENOUGH = 0.8 * len(profs)                                            # fewer villages than this: no layer rather than a patchy one
+
+NEW = [(1, '#b9e3ff'), (5, '#86c8ff'), (10, '#4fa3ff'), (20, '#3d6fe6'), (30, '#6b4fd8'), (50, '#a24fcf'), (80, '#e05fb0')]
+utc = now.strftime('%Y%m%d'); t0 = dt.datetime(now.year, now.month, now.day, 6, tzinfo=dt.timezone.utc)
+fresh = {'classes': [{'cm': c[0], 'color': c[1]} for c in NEW], 'maps': []}
+recs = [p.get('rec') if (p.get('rec') or {}).get('from') == utc else None for p in profs]
+for n in (1, 3, 7):
+    ok = np.array([bool(r) and len(r['us']) >= n and all(v is not None for lead in r['us'][:n] for v in lead) for r in recs])
+    if ok.sum() < ENOUGH: print('new snow,', n, 'days: only', int(ok.sum()), 'villages, no map'); continue
+    r0 = next(r for r in recs if r); nz = len(r0['us'][0])
+    V = np.zeros((len(profs), nz))
+    for i, r in enumerate(recs):
+        if ok[i]: V[i] = np.sum(r['us'][:n], axis=0)
+    G = spread(V, ok)
+    f = np.clip((dem - r0['z0']) / r0['dz'], 0, nz - 1 - 1e-6); b0 = np.floor(f).astype(int); tf = f - b0
+    cm = np.zeros_like(dem)
+    for b in range(nz):
+        m0, m1 = b0 == b, b0 == b - 1
+        if not (m0.any() or m1.any()): continue
+        Gb = up(G[..., b]); cm[m0] += Gb[m0] * (1 - tf[m0]); cm[m1] += Gb[m1] * tf[m1]
+    save_png(np.digitize(cm, [c[0] for c in NEW]), [c[1] for c in NEW], f'new-{n}.png')
+    fresh['maps'].append({'png': f'new-{n}.png', 'days': n, 'end': (t0 + dt.timedelta(days=n)).strftime('%Y-%m-%dT%H:%MZ')})
+
+LINE = [('rain', '#3fb58f'), ('both', '#a98be0'), ('snow', '#cfe9ff')]
+rain = {'classes': [{'k': k_, 'color': c} for k_, c in LINE], 'maps': []}
+for n in (0, 1, 2):
+    day = (paris.date() + dt.timedelta(days=n)).isoformat()
+    ds = [next((x for x in (p.get('fc') or {}).get('days', []) if x['date'] == day), None) for p in profs]
+    have = np.array([x is not None for x in ds])
+    if have.sum() < ENOUGH: print('rain or snow,', day, ': only', int(have.sum()), 'villages, no map'); continue
+    wet = np.array([bool(x) and any(v in ('rain', 'snow', 'mixed') for v in x['wx']) for x in ds])
+    lined = np.array([bool(x) and bool(x['line']) and bool(wet[i]) for i, x in enumerate(ds)])
+    img = np.zeros(dem.shape, np.uint8)
+    if lined.any():
+        share = up(spread(wet[:, None].astype(float), have)[..., 0])
+        lo_hi = spread(np.array([x['line'] if lined[i] else [0, 0] for i, x in enumerate(ds)], float), lined)
+        lo, hi = up(lo_hi[..., 0]), up(lo_hi[..., 1])
+        img = np.where(share < 0.5, 0, np.where(dem < lo, 1, np.where(dem < hi, 2, 3)))
+    save_png(img, [c for _, c in LINE], f'line-{n}.png')
+    rain['maps'].append({'png': f'line-{n}.png', 'date': day, 'wet': int(wet.sum())})
+
 area = lambda th: float(((depth >= th) & show).sum() * pxkm ** 2)
 meta = {
     'generated': now.strftime('%Y-%m-%dT%H:%MZ'), 'date': today, 'villages': len(profs),
@@ -145,7 +203,7 @@ meta = {
     'classes': [{'cm': c[0], 'color': c[1]} for c in CLASSES],
     'median': {'z0': z0, 'dz': dz, 'cm': [round(v, 1) for v in H]},
     'km2': {'1': round(area(1)), '30': round(area(30)), '100': round(area(100))},
-    'nodata': nodata,
+    'nodata': nodata, 'fresh': fresh, 'rain': rain,
     'cover': {'png': 'cover.png', 'z': Z, 'x0': x0 * 256, 'y0': y0 * 256, 'step': STEP, 'w': int(cover.shape[1]), 'h': int(cover.shape[0])},
 }
 json.dump(meta, open(OUTJ, 'w', encoding='utf-8'), separators=(',', ':'))

@@ -138,18 +138,26 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 }
 .btn-3d { font: 700 13px var(--font) !important; color: var(--ink) !important; }
 .btn-3d[aria-pressed="true"] { background: var(--accent) !important; color: #11181f !important; }
-.btn-radar { width: auto !important; padding: 0 7px !important; }
-.radar-legend { margin-top: 6px; }
-.radar-legend .rt { color: var(--ink); font-variant-numeric: tabular-nums; }
-.radar-legend .rt.old { color: var(--ink-3); }
-.radar-legend .cr { margin-top: 3px; font-size: 11px; color: var(--ink-3); }
-.radar-legend .cr a { color: inherit; }
+.snow-legend .rt { color: var(--ink); font-variant-numeric: tabular-nums; }
+.snow-legend .rt.old { color: var(--ink-3); }
+.snow-legend .cr { margin-top: 3px; font-size: 11px; color: var(--ink-3); }
+.snow-legend .cr a { color: inherit; }
 
-/* snow on the ground legend (home.js SnowLegend), top left of the map */
-.snow-legend { max-width: 290px; padding: 8px 11px 7px; background: rgba(17, 24, 31, 0.85); border: 1px solid var(--line); border-radius: 4px; color: var(--ink-2); font: 13px/1.4 var(--font); }
-.snow-legend label { display: flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; }
-.snow-legend label b { color: var(--ink); }
-.snow-legend input { accent-color: var(--accent); margin: 0; }
+/* the map's layer menu and its legend (home.js LayerMenu), top left of the map */
+.snow-legend { max-width: 345px; padding: 8px 11px 7px; background: rgba(17, 24, 31, 0.85); border: 1px solid var(--line); border-radius: 4px; color: var(--ink-2); font: 13px/1.4 var(--font); }
+.snow-legend .lay-tabs, .snow-legend .lay-times { display: flex; flex-wrap: wrap; gap: 4px; }
+.snow-legend .lay-times { margin-top: 7px; }
+.snow-legend button { padding: 4px 8px; border: 1px solid var(--line); border-radius: 4px; background: #1b2530; color: var(--ink); font: 600 13px/1.25 var(--font); cursor: pointer; }
+.snow-legend button:hover { background: #2a3643; }
+.snow-legend button[aria-pressed="true"] { background: var(--sign); border-color: var(--sign); color: #11181f; }
+.snow-legend .lay-times button { padding: 2px 8px; font-size: 12px; font-weight: 500; background: none; color: var(--ink-2); }
+.snow-legend .lay-times button::first-letter { text-transform: uppercase; }
+.snow-legend .lay-times button[aria-pressed="true"] { background: none; color: var(--ink); border-color: var(--ink); }
+.snow-legend .lay-t { margin-top: 7px; }
+.snow-legend .lay-t b { color: var(--ink); }
+.snow-legend .keys { display: flex; flex-wrap: wrap; gap: 3px 12px; margin-top: 6px; font-size: 12px; }
+.snow-legend .keys span { display: flex; align-items: center; gap: 5px; }
+.snow-legend .keys i { width: 18px; height: 8px; }
 .snow-legend .ramp { display: flex; align-items: flex-end; gap: 1px; margin-top: 6px; }
 .snow-legend .ramp span { display: flex; flex-direction: column; align-items: flex-start; width: 30px; font-size: 11px; color: var(--ink-3); }
 .snow-legend .ramp i { display: block; width: 100%; height: 8px; margin-bottom: 2px; }
@@ -160,7 +168,12 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 .snow-legend details { margin-top: 4px; }
 .snow-legend summary { cursor: pointer; color: var(--accent); font-size: 12px; }
 .snow-legend details p { margin: 4px 0 0; white-space: normal; font-size: 12px; color: var(--ink-2); }
-@media (max-width: 640px) { .snow-legend { max-width: 240px; } .snow-legend .ramp span { width: 24px; } }
+@media (max-width: 640px) { .snow-legend button { padding: 5px 8px; } .snow-legend .lay-times button { padding: 4px 9px; } }
+/* phone: a strip above the map, not over it */
+.snow-legend.strip { max-width: none; padding: 9px 12px 8px; background: var(--bg); border: 0; border-radius: 0; }
+.snow-legend.strip .lay-body { min-height: 128px; } /* the map does not jump from one layer to the next */
+.snow-legend.strip .ramp { max-width: 300px; }
+.snow-legend.strip .ramp span { flex: 1; }
 
 /* "My resorts": the visitor's starred resorts, a row above the map */
 .favs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 8px clamp(12px, 3vw, 28px); border-bottom: 1px solid var(--line, #2a3542); }

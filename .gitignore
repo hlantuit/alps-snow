@@ -26,6 +26,8 @@ index.html
 /*/data/**/s2-snow.png
 /snowmap/snow-map.*
 /snowmap/cover.png
+/snowmap/new-*.png
+/snowmap/line-*.png
 /snowmap/accuracy.json
 /snowmap/forecasts/
 /social/**/*.mp4

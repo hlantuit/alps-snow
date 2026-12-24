@@ -133,10 +133,14 @@ class Toggle3D {
 }
 map.addControl(new Toggle3D(), 'bottom-right');
 
-// snow on the ground today, made once a day by scripts/make-snow-map.py from every village's snowpack model
-// (snowmap/snow-map.png, zoom-9 terrain grid); shown under the lakes and borders, with its legend top left. Mountains
-// too far from any village for the map (snow-map.json nodata: rectangles of the ≈ 3.4 km grid) are hatched, so a blank
-// range reads "no data", not "no snow"
+// The map's layers, one at a time, chosen in the panel top left: snow on the ground (shown first), new snow, rain or snow, and
+// the radar. The first three are pictures made once a day by scripts/make-snow-map.py (snowmap/*.png, zoom-9 terrain grid) and share
+// one image source: each is a 4608 × 2816 texture, too heavy for a phone to keep them all. Mountains too far from any
+// village (snow-map.json nodata: rectangles of the ≈ 3.4 km grid) are hatched, so a blank range reads "no data", not "no snow"
+const LANG = document.documentElement.lang || 'fr';
+const escT = t => String(t).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+const fmtT = (o, d) => new Intl.DateTimeFormat(LANG === 'en' ? 'en-GB' : LANG, { timeZone: 'Europe/Paris', ...o }).format(d);
+const parisDay = ms => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(ms);
 const HATCH = 'hatch-nodata';
 function hatchImage() { // diagonal lines, 2× pixels, seamless when tiled
   const n = 24, c = document.createElement('canvas'); c.width = c.height = n; const g = c.getContext('2d');
@@ -144,102 +148,121 @@ function hatchImage() { // diagonal lines, 2× pixels, seamless when tiled
   for (const o of [-n, 0, n]) { g.beginPath(); g.moveTo(o, n); g.lineTo(o + n, 0); g.stroke(); }
   return g.getImageData(0, 0, n, n);
 }
-class SnowLegend {
-  constructor(m) { this.m = m; }
-  onAdd() {
-    const c = this.el = document.createElement('div'); c.className = 'maplibregl-ctrl snow-legend'; c.hidden = true;
+const SNOW_OPACITY = ['interpolate', ['linear'], ['zoom'], 6, 0.62, 10, 0.42, 12, 0.25];
+const RAIN_OPACITY = ['interpolate', ['linear'], ['zoom'], 6, 0.5, 10, 0.38, 12, 0.25];
+class LayerMenu {
+  onAdd(m) {
+    this.m = m; const c = this.el = document.createElement('div'); c.className = 'maplibregl-ctrl snow-legend'; c.hidden = true;
+    c.innerHTML = '<div class="lay-tabs" role="group"></div><div class="lay-body" aria-live="polite"></div>';
+    c.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+      if (b.dataset.lay) this.pick(b.dataset.lay === this.lay ? null : b.dataset.lay); else if (b.dataset.t) this.pick(this.lay, +b.dataset.t); });
     return c;
   }
-  show(s) {
-    const esc = t => String(t).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
-    const day = new Intl.DateTimeFormat(document.documentElement.lang || 'fr', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Europe/Paris' }).format(new Date(s.date + 'T12:00:00Z'));
-    const sw = s.classes.map(k => `<span><i style="background:${esc(k.color)}"></i>${k.cm}</span>`).join('');
-    this.el.innerHTML = `<label><input type="checkbox" checked> <b>${esc(DATA.snow.title)}</b> · ${esc(day)}</label>`
-      + `<div class="ramp">${sw}<em>cm</em></div>`
-      + (s.nodata?.length ? `<div class="nod"><i></i>${esc(DATA.snow.nodata)}</div>` : '')
-      + `<details><summary>${esc(DATA.snow.how)}</summary><p>${esc(DATA.snow.note.replace('{0}', s.villages))}</p></details>`;
-    this.el.querySelector('input').addEventListener('change', e => { for (const id of ['snow', 'snow-nodata']) if (this.m.getLayer(id)) this.m.setLayoutProperty(id, 'visibility', e.target.checked ? 'visible' : 'none'); });
-    this.el.hidden = false;
-  }
   onRemove() {}
-}
-const legend = new SnowLegend(map); map.addControl(legend, 'top-left');
-map.on('load', async () => {
-  try {
-    const r = await fetch(DATA.snow.json, { cache: 'no-cache' }); if (!r.ok) return;
-    const s = await r.json();
-    if (Date.now() - Date.parse(s.date + 'T12:00:00Z') > 4 * 86400e3) return; // stale: show nothing rather than an old map
-    const [a, b] = s.corners;
-    map.addSource('snow', { type: 'image', url: `${DATA.snow.png}?d=${encodeURIComponent(s.generated)}`, coordinates: [[a[0], a[1]], [b[0], a[1]], [b[0], b[1]], [a[0], b[1]]] });
-    map.addLayer({ id: 'snow', type: 'raster', source: 'snow', paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.62, 10, 0.42, 12, 0.25], 'raster-fade-duration': 0, 'raster-resampling': 'linear' } }, 'lakes');
+  start(s) {
+    this.s = s; const D = DATA.layers, now = Date.now(), base = DATA.snow.json.replace(/[^/]*$/, ''), url = f => `${base}${f}?d=${encodeURIComponent(s.generated)}`;
+    const ramp = cl => `<div class="ramp">${cl.map(k => `<span><i style="background:${escT(k.color)}"></i>${k.cm}</span>`).join('')}<em>cm</em></div>`;
+    const more = (how, note) => `<details><summary>${escT(how)}</summary><p>${escT(note)}</p></details>`;
+    const nod = s.nodata?.length ? `<div class="nod"><i></i>${escT(DATA.snow.nodata)}</div>` : '';
+    this.defs = { depth: { name: D.depth, times: [{ url: url('snow-map.png'), when: fmtT({ weekday: 'short', day: 'numeric', month: 'short' }, new Date(s.date + 'T12:00:00Z')) }],
+      title: DATA.snow.title, key: ramp(s.classes) + nod, more: more(DATA.snow.how, DATA.snow.note.replace('{0}', s.villages)) } };
+    // forecasts whose time is over are not offered: a map made yesterday morning still has its next days
+    const fresh = (s.fresh?.maps || []).filter(x => Date.parse(x.end) > now + 3 * 3600e3);
+    if (fresh.length) this.defs.fresh = { name: D.fresh, title: D.freshTitle, key: ramp(s.fresh.classes) + nod, more: more(DATA.snow.how, D.freshNote),
+      times: fresh.map(x => ({ url: url(x.png), tab: D.spans[x.days], when: D.until.replace('{0}', fmtT({ weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }, new Date(x.end))) })) };
+    const today = parisDay(now), tomorrow = parisDay(now + 864e5), rain = (s.rain?.maps || []).filter(x => x.date >= today);
+    if (rain.length) this.defs.rain = { name: D.rain, title: D.rainTitle, opacity: RAIN_OPACITY, more: more(DATA.snow.how, D.rainNote),
+      key: `<div class="keys">${s.rain.classes.map(k => `<span><i style="background:${escT(k.color)}"></i>${escT(D.kinds[k.k])}</span>`).join('')}</div>` + nod,
+      times: rain.map(x => { const d = new Date(x.date + 'T12:00:00Z'); return { url: url(x.png), dry: !x.wet, tab: x.date === today ? D.today : x.date === tomorrow ? D.tomorrow : fmtT({ weekday: 'long' }, d), when: fmtT({ weekday: 'short', day: 'numeric', month: 'short' }, d) }; }) };
+    if (s.cover && DATA.radar) { this.defs.radar = { name: DATA.radar.btn, radar: true }; this.radar = new Radar(this.m, s, html => { if (this.lay === 'radar') this.body.innerHTML = html; }); }
+    this.body = this.el.querySelector('.lay-body'); const tabs = this.el.querySelector('.lay-tabs'); tabs.setAttribute('aria-label', D.menu);
+    tabs.innerHTML = Object.entries(this.defs).map(([k, d]) => `<button type="button" data-lay="${k}" aria-pressed="false">${escT(d.name)}</button>`).join('');
     if (s.nodata?.length) {
-      map.addSource('snow-nodata', { type: 'geojson', data: { type: 'FeatureCollection', features: s.nodata.map(([w, so, e, n]) => ({ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [[[w, so], [e, so], [e, n], [w, n], [w, so]]] } })) } });
-      if (!map.hasImage(HATCH)) map.addImage(HATCH, hatchImage(), { pixelRatio: 2 });
-      map.addLayer({ id: 'snow-nodata', type: 'fill', source: 'snow-nodata', paint: { 'fill-pattern': HATCH, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.8, 10, 0.5], 'fill-antialias': false } }, 'lakes');
+      this.m.addSource('snow-nodata', { type: 'geojson', data: { type: 'FeatureCollection', features: s.nodata.map(([w, so, e, n]) => ({ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [[[w, so], [e, so], [e, n], [w, n], [w, so]]] } })) } });
+      if (!this.m.hasImage(HATCH)) this.m.addImage(HATCH, hatchImage(), { pixelRatio: 2 });
+      this.m.addLayer({ id: 'snow-nodata', type: 'fill', source: 'snow-nodata', paint: { 'fill-pattern': HATCH, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.8, 10, 0.5], 'fill-antialias': false } }, 'lakes');
     }
-    legend.show(s);
-    if (s.cover && DATA.radar) map.addControl(new RadarControl(s), 'bottom-right');
-  } catch (e) { console.warn('snow map:', e.message); }
-});
+    this.el.hidden = false; this.pick('depth');
+  }
+  see(id, on) { if (this.m.getLayer(id)) this.m.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'); }
+  async pick(lay, t = 0) { // lay null: no layer
+    this.lay = lay; const d = this.defs[lay], turn = this.turn = (this.turn || 0) + 1;
+    for (const b of this.el.querySelectorAll('[data-lay]')) b.setAttribute('aria-pressed', String(b.dataset.lay === lay));
+    this.radar?.stop();
+    if (!d || d.radar) { this.see('snow', false); this.see('snow-nodata', false); this.body.innerHTML = ''; if (d) this.radar.start(); return; }
+    const x = d.times[t], tabs = d.times.length > 1 || x.tab ? `<div class="lay-times" role="group">${d.times.map((y, k) => `<button type="button" data-t="${k}" aria-pressed="${k === t}">${escT(y.tab)}</button>`).join('')}</div>` : '';
+    this.body.innerHTML = `${tabs}<div class="lay-t"><b>${escT(d.title)}</b> · ${escT(x.when)}</div>${x.dry ? `<div>${escT(DATA.layers.dry)}</div>` : ''}${d.key}${d.more}`;
+    // the old picture must not stand under the new legend: hidden until the new one is there
+    if (this.url !== x.url) {
+      this.see('snow', false);
+      try { const im = new Image(); im.src = x.url; await im.decode(); } catch { if (turn === this.turn) this.body.insertAdjacentHTML('beforeend', `<div>${escT(DATA.layers.fail)}</div>`); return; }
+      if (turn !== this.turn) return;
+      const [a, b] = this.s.corners, src = this.m.getSource('snow');
+      if (src) src.updateImage({ url: x.url }); else {
+        this.m.addSource('snow', { type: 'image', url: x.url, coordinates: [[a[0], a[1]], [b[0], a[1]], [b[0], b[1]], [a[0], b[1]]] });
+        this.m.addLayer({ id: 'snow', type: 'raster', source: 'snow', paint: { 'raster-opacity': SNOW_OPACITY, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } }, 'lakes');
+      }
+      this.url = x.url;
+    }
+    this.m.setPaintProperty('snow', 'raster-opacity', d.opacity || SNOW_OPACITY);
+    this.see('snow', true); this.see('snow-nodata', true);
+  }
+}
 
 // precipitation radar (assets/js/radar.js: EUMETNET OPERA, last hour every 15 min), on the snow map's area only; loaded
-// when the button is pressed, then played as a loop that rests on the newest picture
-class RadarLegend {
-  onAdd() { const c = this.el = document.createElement('div'); c.className = 'maplibregl-ctrl snow-legend radar-legend'; c.hidden = true; return c; }
-  onRemove() {}
-}
-class RadarControl {
-  constructor(s) { this.s = s; this.frames = []; this.k = 0; this.timer = 0; }
-  onAdd(m) {
-    this.m = m; const R = DATA.radar;
-    const c = document.createElement('div'); c.className = 'maplibregl-ctrl maplibregl-ctrl-group';
-    const b = this.b = document.createElement('button'); b.type = 'button'; b.className = 'btn-3d btn-radar'; b.textContent = R.btn;
-    b.title = R.tip; b.setAttribute('aria-label', R.tip); b.setAttribute('aria-pressed', 'false');
-    b.addEventListener('click', () => this.toggle());
-    this.legend = new RadarLegend(); m.addControl(this.legend, 'top-left');
-    c.appendChild(b); return c;
-  }
-  onRemove() {}
-  esc(t) { return String(t).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch])); }
-  hhmm(d) { return new Intl.DateTimeFormat(document.documentElement.lang || 'fr', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(d); }
-  say(html) { this.legend.el.innerHTML = html; this.legend.el.hidden = false; }
-  async toggle() {
-    const on = this.b.getAttribute('aria-pressed') !== 'true', R = DATA.radar;
-    this.b.setAttribute('aria-pressed', String(on));
-    if (!on) { clearTimeout(this.timer); if (this.m.getLayer('radar')) this.m.setLayoutProperty('radar', 'visibility', 'none'); this.legend.el.hidden = true; return; }
-    if (this.m.getLayer('radar')) { this.m.setLayoutProperty('radar', 'visibility', 'visible'); this.legend.el.hidden = false; this.play(); return; }
-    this.say(`<b>${this.esc(R.title)}</b> · ${this.esc(R.loading)}`);
+// when it is chosen, then played as a loop that rests on the newest picture. say(html) writes in the panel
+class Radar {
+  constructor(m, s, say) { this.m = m; this.s = s; this.say = say; this.frames = []; this.k = 0; this.timer = 0; this.on = false; }
+  see(on) { if (this.m.getLayer('radar')) this.m.setLayoutProperty('radar', 'visibility', on ? 'visible' : 'none'); }
+  stop() { this.on = false; clearTimeout(this.timer); this.see(false); }
+  async start() {
+    const R = DATA.radar, line = t => this.say(`<div class="lay-t"><b>${escT(R.title)}</b> · ${escT(t)}</div>`); this.on = true;
+    if (this.frames.length) { this.see(true); this.show(); this.play(); return; }
+    line(R.loading); if (this.loading) return;
+    this.loading = true;
     try {
       const { loadGrid, loadFrames, CLASSES } = await import('./radar.js');
       this.classes = CLASSES;
       const base = DATA.snow.json.replace(/[^/]*$/, '');
       const grid = await loadGrid(this.s.cover, `${base}${this.s.cover.png}?d=${encodeURIComponent(this.s.generated)}`);
-      this.frames = await loadFrames(grid, fr => { if (!this.m.getSource('radar') && fr.length) this.add(grid, fr[0]); });
-      if (!this.frames.length) { this.say(`<b>${this.esc(R.title)}</b> · ${this.esc(R.none)}`); return; }
-      this.k = this.frames.length - 1; this.show(); this.play();
-    } catch (e) { console.warn('radar:', e.message); this.say(`<b>${this.esc(R.title)}</b> · ${this.esc(R.none)}`); }
+      const fr = await loadFrames(grid, fr => { if (!this.m.getSource('radar') && fr.length) this.add(grid, fr[0]); });
+      if (!fr.length) { line(R.none); return; }
+      this.frames = fr; this.k = fr.length - 1; if (this.on) { this.show(); this.play(); }
+    } catch (e) { console.warn('radar:', e.message); line(R.none); } finally { this.loading = false; }
   }
   add(grid, f) {
     this.m.addSource('radar', { type: 'image', url: f.url, coordinates: grid.corners });
-    this.m.addLayer({ id: 'radar', type: 'raster', source: 'radar', paint: { 'raster-opacity': 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } }, 'lakes');
+    this.m.addLayer({ id: 'radar', type: 'raster', source: 'radar', layout: { visibility: this.on ? 'visible' : 'none' }, paint: { 'raster-opacity': 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } }, 'lakes');
   }
   show() {
     const f = this.frames[this.k], R = DATA.radar, last = this.k === this.frames.length - 1;
-    if (this.m.getSource('radar')) this.m.getSource('radar').updateImage({ url: f.url });
-    const sw = this.classes.map(([v, c]) => `<span><i style="background:${c}"></i>${v.toLocaleString(document.documentElement.lang || 'fr')}</span>`).join('');
-    this.say(`<b>${this.esc(R.title)}</b> · <span class="rt${last ? '' : ' old'}">${this.esc(this.hhmm(f.time))}</span>`
-      + `<div class="ramp">${sw}<em>mm/h</em></div>`
-      + `<div class="cr">${R.credit}</div>`
-      + `<details><summary>${this.esc(R.how)}</summary><p>${this.esc(R.note)}</p></details>`);
+    this.m.getSource('radar')?.updateImage({ url: f.url });
+    const time = document.querySelector('.lay-body .rt'), hhmm = fmtT({ hour: '2-digit', minute: '2-digit' }, f.time);
+    if (time) { time.textContent = hhmm; time.classList.toggle('old', !last); return; } // only the time changes: the note stays open
+    const sw = this.classes.map(([v, c]) => `<span><i style="background:${c}"></i>${v.toLocaleString(LANG)}</span>`).join('');
+    this.say(`<div class="lay-t"><b>${escT(R.title)}</b> · <span class="rt${last ? '' : ' old'}" aria-live="off">${escT(hhmm)}</span></div>`
+      + `<div class="ramp">${sw}<em>mm/h</em></div><div class="cr">${R.credit}</div>`
+      + `<details><summary>${escT(R.how)}</summary><p>${escT(R.note)}</p></details>`);
   }
   play() {
     clearTimeout(this.timer);
-    const step = () => { if (this.b.getAttribute('aria-pressed') !== 'true') return;
+    const step = () => { if (!this.on) return;
       this.k = (this.k + 1) % this.frames.length; this.show();
       this.timer = setTimeout(step, this.k === this.frames.length - 1 ? 2600 : 650); };
     if (this.frames.length > 1) this.timer = setTimeout(step, 2600);
   }
 }
+const menu = new LayerMenu();
+// on a phone the panel would cover half of the Alps: it stands above the map instead
+if (matchMedia('(max-width: 640px)').matches) { const el = menu.onAdd(map); el.classList.add('strip'); map.getContainer().before(el); } else map.addControl(menu, 'top-left');
+map.on('load', async () => {
+  try {
+    const r = await fetch(DATA.snow.json, { cache: 'no-cache' }); if (!r.ok) return;
+    const s = await r.json();
+    if (Date.now() - Date.parse(s.date + 'T12:00:00Z') > 4 * 86400e3) return; // stale: show nothing rather than an old map
+    menu.start(s);
+  } catch (e) { console.warn('snow map:', e.message); }
+});
 
 for (const [name, lon, lat] of CITIES) {
   const el = document.createElement('div'); el.className = 'city'; el.textContent = name;

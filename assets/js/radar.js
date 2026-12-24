@@ -46,10 +46,17 @@ async function listFrames(now = new Date()) {
 
 // ---------- a minimal cloud-optimised GeoTIFF reader (what these files use: classic little-endian TIFF, tiled,
 // deflate, no predictor, float32, 2 samples per pixel interleaved) ----------
-async function range(url, a, b) {
-  const r = await fetch(url, { headers: { Range: `bytes=${a}-${b}` } });
-  if (r.status !== 206 && r.status !== 200) throw new Error(`radar ${r.status}`);
-  return new DataView(await r.arrayBuffer());
+// no-store: Chrome's cache handed back cut-off bodies for these ranges (status 206, 11 of 100 requests, 24 Dec 2026; none
+// without the cache), and those pictures were missing from the loop. A short or failed answer is asked for again
+async function range(url, a, b, tries = 3) {
+  for (let i = 1; ; i++) {
+    try {
+      const r = await fetch(url, { headers: { Range: `bytes=${a}-${b}` }, cache: 'no-store' });
+      if (r.status !== 206) throw new Error(`radar ${r.status}`);
+      const d = await r.arrayBuffer(); if (d.byteLength !== b - a + 1) throw new Error('radar: cut-off answer');
+      return new DataView(d);
+    } catch (e) { if (i >= tries) throw e; await new Promise(ok => setTimeout(ok, 400 * i)); }
+  }
 }
 async function header(url) {
   const v = await range(url, 0, 32767);
@@ -80,41 +87,62 @@ async function tile(url, h, i) {
 export const CLASSES = [[0.1, '#7fd7a0'], [0.5, '#3fb45f'], [1, '#c7d84a'], [2, '#f2c230'], [5, '#f08a2c'], [10, '#e0453a'], [20, '#c2307e']];
 const RGB = CLASSES.map(([, c]) => [1, 3, 5].map(k => parseInt(c.slice(k, k + 2), 16)));
 
+const LOGS = CLASSES.map(([v]) => Math.log(v)), DRY = Math.log(0.05);
+
 // grid: { W, H, lonlat: Float64Array(2·W·H) pixel centres, cover: Float32Array(W·H) 0-1 }
+// Smooth picture (owner, 24 Dec 2026): the 2 km cells are not drawn as squares. The logarithm of the rain rate (dry = 0.05 mm/h, so that the
+// 0.1 mm/h edge falls between a wet and a dry cell) and the quality are interpolated with a cubic B-spline over the 4 × 4 cells
+// around each output pixel, and the colours blend from one class to the next. Single peaks come out a little lower.
 async function frame(url, grid) {
   const h = await header(url);
-  const px = h.scale[0], py = h.scale[1], X0 = h.tie[3], Y0 = h.tie[4];
-  // radar pixel of every output pixel; which tiles that needs
-  const N = grid.W * grid.H, col = new Int32Array(N), row = new Int32Array(N), need = new Set(), tx = Math.ceil(h.w / h.tw);
-  for (let k = 0; k < N; k++) {
-    if (!(grid.cover[k] > 0)) { col[k] = -1; continue; }
-    const [x, y] = laea(grid.lonlat[2 * k], grid.lonlat[2 * k + 1]);
-    const c = Math.floor((x - X0) / px), r = Math.floor((Y0 - y) / py);
-    if (c < 0 || r < 0 || c >= h.w || r >= h.h) { col[k] = -1; continue; }
-    col[k] = c; row[k] = r; need.add(Math.floor(r / h.th) * tx + Math.floor(c / h.tw));
+  const px = h.scale[0], py = h.scale[1], X0 = h.tie[3], Y0 = h.tie[4], N = grid.W * grid.H, tx = Math.ceil(h.w / h.tw);
+  // position of every output pixel in radar cells (cell centres = whole numbers) and the window of cells needed: same for all frames
+  const id = [px, py, X0, Y0, h.w, h.h].join();
+  if (grid.pos?.id !== id) {
+    const u = new Float32Array(N).fill(-1), v = new Float32Array(N); let c0 = 1e9, c1 = -1, r0 = 1e9, r1 = -1;
+    for (let k = 0; k < N; k++) {
+      if (!(grid.cover[k] > 0)) continue;
+      const [x, y] = laea(grid.lonlat[2 * k], grid.lonlat[2 * k + 1]), c = (x - X0) / px - 0.5, r = (Y0 - y) / py - 0.5;
+      if (c < 1 || r < 1 || c >= h.w - 3 || r >= h.h - 3) continue;
+      u[k] = c; v[k] = r; c0 = Math.min(c0, c); c1 = Math.max(c1, c); r0 = Math.min(r0, r); r1 = Math.max(r1, r);
+    }
+    grid.pos = { id, u, v, c0: Math.floor(c0) - 1, r0: Math.floor(r0) - 1, c1: Math.floor(c1) + 2, r1: Math.floor(r1) + 2 };
   }
-  const tiles = new Map(await Promise.all([...need].map(async i => [i, await tile(url, h, i)])));
-  const img = new ImageData(grid.W, grid.H), d = img.data;
+  const { u, v, c0, r0, c1, r1 } = grid.pos, w = c1 - c0 + 1, n = r1 - r0 + 1;
+  if (!(w > 0 && n > 0)) throw new Error('radar: the map lies outside the composite');
+  const L = new Float32Array(w * n).fill(DRY), Q = new Float32Array(w * n), jobs = [];
+  for (let ty = Math.floor(r0 / h.th); ty <= Math.floor(r1 / h.th); ty++) for (let t = Math.floor(c0 / h.tw); t <= Math.floor(c1 / h.tw); t++) jobs.push(tile(url, h, ty * tx + t).then(a => {
+    for (let r = Math.max(r0, ty * h.th); r <= Math.min(r1, (ty + 1) * h.th - 1); r++) for (let c = Math.max(c0, t * h.tw); c <= Math.min(c1, (t + 1) * h.tw - 1); c++) {
+      const o = ((r - ty * h.th) * h.tw + c - t * h.tw) * h.spp, rate = a[o], q = h.spp > 1 ? a[o + 1] : 1, k = (r - r0) * w + c - c0;
+      if (rate > 0.05) L[k] = Math.log(rate); // NaN (no echo) and nodata (-9999000) stay dry
+      Q[k] = q >= 0 ? Math.min(1, q / 0.6) : 0;
+    }
+  }));
+  await Promise.all(jobs);
+  const img = new ImageData(grid.W, grid.H), d = img.data, wx = new Float64Array(4), wy = new Float64Array(4);
+  const spline = (o, t) => { const i = 1 - t; o[0] = i * i * i / 6; o[1] = (3 * t * t * t - 6 * t * t + 4) / 6; o[2] = (3 * i * i * i - 6 * i * i + 4) / 6; o[3] = t * t * t / 6; };
   for (let k = 0; k < N; k++) {
-    if (col[k] < 0) continue;
-    const c = col[k], r = row[k], t = tiles.get(Math.floor(r / h.th) * tx + Math.floor(c / h.tw));
-    const o = ((r % h.th) * h.tw + (c % h.tw)) * h.spp, rate = t[o], q = h.spp > 1 ? t[o + 1] : 1;
-    if (!(rate >= CLASSES[0][0])) continue; // NaN (no echo), nodata (-9999000), or under 0.1 mm/h
-    let j = 0; while (j + 1 < CLASSES.length && rate >= CLASSES[j + 1][0]) j++;
-    const qa = q >= 0 ? 0.35 + 0.65 * Math.min(1, q / 0.6) : 0.35;
-    d.set(RGB[j], 4 * k); d[4 * k + 3] = Math.round(255 * 0.9 * grid.cover[k] * qa);
+    if (u[k] < 0) continue;
+    const c = Math.floor(u[k]), r = Math.floor(v[k]); spline(wx, u[k] - c); spline(wy, v[k] - r);
+    let l = 0, q = 0;
+    for (let i = 0; i < 4; i++) { const at = (r - 1 + i - r0) * w + c - 1 - c0; for (let j = 0; j < 4; j++) { const f = wy[i] * wx[j]; l += f * L[at + j]; q += f * Q[at + j]; } }
+    const edge = Math.min(1, (l - LOGS[0]) / 0.35 + 0.5); if (edge <= 0) continue; // soft edge around 0.1 mm/h
+    let j = 0; while (j + 1 < LOGS.length && l >= LOGS[j + 1]) j++;
+    const f = j + 1 < LOGS.length ? Math.max(0, (l - LOGS[j]) / (LOGS[j + 1] - LOGS[j])) : 0, A = RGB[j], B = RGB[Math.min(j + 1, RGB.length - 1)];
+    for (let i = 0; i < 3; i++) d[4 * k + i] = A[i] + (B[i] - A[i]) * f;
+    d[4 * k + 3] = Math.round(255 * 0.9 * edge * grid.cover[k] * (0.35 + 0.65 * q));
   }
   return img;
 }
 
-// output grid: the snow map's coverage grid, 4 output pixels per coverage cell (≈ 0.85 km), Web Mercator so that a
+// output grid: the snow map's coverage grid, 6 output pixels per coverage cell (≈ 0.57 km), Web Mercator so that a
 // MapLibre image source places it exactly; coverage interpolated bilinearly like the snow map does
 export async function loadGrid(coverMeta, coverUrl) {
   const im = new Image(); im.crossOrigin = 'anonymous'; im.src = coverUrl; await im.decode();
   const c = document.createElement('canvas'); c.width = coverMeta.w; c.height = coverMeta.h;
   const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0);
   const cv = g.getImageData(0, 0, c.width, c.height).data;
-  const S = 4, W = (coverMeta.w - 1) * S, H = (coverMeta.h - 1) * S, N = W * H;
+  const S = 6, W = (coverMeta.w - 1) * S, H = (coverMeta.h - 1) * S, N = W * H;
   const world = 256 * 2 ** coverMeta.z, cell = coverMeta.step / S;
   const lonlat = new Float64Array(2 * N), cover = new Float32Array(N);
   const at = (i, j) => cv[4 * (i * coverMeta.w + j)] / 255;
@@ -130,7 +158,7 @@ export async function loadGrid(coverMeta, coverUrl) {
   return { W, H, lonlat, cover, corners: [[nw[0], nw[1]], [se[0], nw[1]], [se[0], se[1]], [nw[0], se[1]]] };
 }
 
-// the last hour's frames as PNG data URLs, oldest first; [] when the newest is stale
+// the last hour's frames as PNG object URLs, oldest first; [] when the newest is stale
 export async function loadFrames(grid, onFrame) {
   const list = await listFrames();
   if (!list.length || Date.now() - list.at(-1).time > STALE) return [];
@@ -138,7 +166,7 @@ export async function loadFrames(grid, onFrame) {
   const out = [];
   // newest first, so it shows as soon as it is ready; the older ones fill in the loop behind it
   for (const f of [...list].reverse()) {
-    try { g.putImageData(await frame(BUCKET + f.key, grid), 0, 0); out.unshift({ time: f.time, url: c.toDataURL('image/png') }); onFrame?.(out); }
+    try { g.putImageData(await frame(BUCKET + f.key, grid), 0, 0); const b = await new Promise(ok => c.toBlob(ok, 'image/png')); out.unshift({ time: f.time, url: URL.createObjectURL(b) }); onFrame?.(out); }
     catch (e) { console.warn('radar frame', f.key, e.message); }
   }
   return out;

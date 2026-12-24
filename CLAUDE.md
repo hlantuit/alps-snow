@@ -118,9 +118,13 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   labels; other charts are magnified as they are.
 - **Home map**: 3D toggle (button by the zoom control) sets Mapterhorn terrain (own `dem3d` source), tilt and rotation.
   Lakes: OSM outlines via Nominatim (`scripts/make-alps-lakes.mjs`, 59 lakes, replaces the Natural Earth ones).
-  **Radar button** (22 Dec 2026, home map only, owner): `assets/js/radar.js` reads the EUMETNET OPERA rain-rate composite (CC BY 4.0, 2 km, 15 min,
+  **Layer menu** (24 Dec 2026, owner; `LayerMenu` in home.js, top left, a strip above the map on phones): one layer at a time, snow depth first, then new snow (24 h, 3 and 7 days, from `rec.us`),
+  rain or snow by altitude (3 days, from `fc.days[].line` and `wx`), radar. The pictures `snowmap/new-*.png`, `line-*.png` are made by make-snow-map.py with the snow map (`fresh`, `rain` in
+  snow-map.json); spread over 15 km between villages (best of 8-45 km, leaving each village out). Planned next: avalanche level, wind gusts and sun (MeteoSwiss ICON-CH2).
+  **Radar layer** (22 Dec 2026, home map only, owner): `assets/js/radar.js` reads the EUMETNET OPERA rain-rate composite (CC BY 4.0, 2 km, 15 min,
   cloud-optimised GeoTIFF, anonymous S3 with open CORS) in the browser, last hour as a loop, clipped to the snow map's coverage (`snowmap/cover.png` +
   `cover` in snow-map.json, written by make-snow-map.py). No Austrian or Italian radar is in the composite: its quality index (band 2) pales those areas.
+  Smoothed between the 2 km cells (cubic B-spline of the log rate). Read with `cache: 'no-store'`: Chrome's cache returns cut-off ranges.
 - **Snow on the ground needs the season history** (Open-Meteo historical-forecast, quota per IP): `update-bulletin.mjs`
   bakes `data/<dataDir>history.json` once a day; `fetchHistory` falls back to it, and the toggle greys out if both fail
   (test: `HIST_FAIL=1` in the weather render test).
