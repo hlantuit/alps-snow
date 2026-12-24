@@ -11,7 +11,7 @@ export const day = (d, l) => new Intl.DateTimeFormat(LOC[l], { day: 'numeric', m
 const EZ = 'const ez=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x);},$=i=>document.getElementById(i);';
 
 const tail = (credit, ...t) => [L.say('fr', L.MEASURED), L.LANGS, credit, '', [...t.map(L.tag), '#skialpes', '#pistemeter'].join(' ')]; // both reels are written in English and French: French resorts only
-// back: what the caption says (owner, 24 Dec 2026), later than the computed date because that was too early in all three villages with published dates
+// back: what the caption and the video say (owner, 24 Dec 2026; the video shows months, no exact day), later than the computed date because that was too early in all three villages with published dates
 export const VILLAGES = { lanslebourg: { name: 'Lanslebourg', area: 'Val Cenis', dom: 'val-cenis', lat: 45.28526, lon: 6.87665, houses: 'houses-lanslebourg.json',
   back: { en: 'late January or early February', fr: 'fin janvier ou début février' } } };
 export async function sunback(b, out, rnd, date, force = 'lanslebourg', slot = 'mon') {
@@ -21,7 +21,7 @@ export async function sunback(b, out, rnd, date, force = 'lanslebourg', slot = '
 <canvas id="v" class="abs" width="${W}" height="${VH}" style="left:0;top:${VY}px"></canvas>
 <div class="abs" style="left:70px;top:1366px;width:850px;display:flex;justify-content:space-between;align-items:flex-end"><div><div id="d" style="font:800 88px/0.95 var(--head);white-space:nowrap"></div></div><div style="text-align:right"><div id="n" style="font:800 74px/1 var(--head);color:#ffc861"></div><div style="font:600 26px/1.2 var(--font);color:var(--ink-2);margin-top:4px">of the buildings get some sun<br>des bâtiments ont du soleil</div></div></div>
 <svg class="abs" id="g" style="left:70px;top:1520px;overflow:visible" width="850" height="50"></svg>
-<div class="abs foot" style="left:70px;top:1584px;width:850px"><b>The shadow of the mountains, computed for each of ${houses.length} buildings.<br>L’ombre des montagnes, calculée pour chacun des ${houses.length} bâtiments.</b><br>Clear sky. Real dates can differ by one to two weeks · Mapterhorn, © OpenStreetMap</div>`, `
+<div class="abs foot" style="left:70px;top:1584px;width:850px"><b>The sun probably returns in ${v.back.en}.<br>Le soleil revient sans doute ${v.back.fr}.</b><br>The shadow of the mountains, computed for each of ${houses.length} buildings.<br>L’ombre des montagnes, calculée pour chacun des ${houses.length} bâtiments.<br>Clear sky · Mapterhorn, © OpenStreetMap</div>`, `
 const HO=${J(houses)},LAT=${v.lat},LON=${v.lon},ND=${days},D0=Date.parse('${from}T00:00Z');${EZ}window.ready=false;
 (async()=>{try{
 const A=await TE.load(LON,LAT,6400,1280,15),B=await TE.load(LON,LAT,30000,1200,12),R=Math.PI/180,z=(x,y,d)=>{const S=d<1500?A:B;return S.at(x/S.side+.5,.5-y/S.side);};
@@ -48,8 +48,8 @@ const zc=T.at(.5,.5),gx=q=>q/ND*850,gy=p=>48-p*44,line=PC.map((p,q)=>gx(q).toFix
 const gone=CEN.findIndex(m=>!m),back=CEN.findIndex((m,q)=>q>gone&&m>0);window.R.gone=gone;window.R.back=back;
 window.render=t=>{const x=Math.min(ND,Math.max(0,(t-.5)/10.5*ND)),n=Math.round(x),dt=new Date(D0+n*864e5);paint(x);
  const g0=(-14+22*Math.min(1,t/12))*R;V.draw([120+Math.sin(g0)*1330,-Math.cos(g0)*1330,zc+1650],[120,70,zc],37);
- $('d').textContent=dt.getUTCDate()+' '+MO[dt.getUTCMonth()];$('n').textContent=Math.round(PC[n]*100)+' %';
- const s=n<gone?0:n<back?1:2;$('ti').textContent=['The sun is leaving','No sun for the centre','The sun is back'][s];$('tf').textContent=['Le soleil s’en va','Le centre n’a plus de soleil','Le soleil est de retour'][s];
+ $('d').textContent=MO[dt.getUTCMonth()];$('n').textContent=Math.round(PC[n]*100)+' %';
+ const s=n<gone?0:n<back?1:2;$('ti').textContent=['The sun is leaving','No sun for the centre','The sun comes back'][s];$('tf').textContent=['Le soleil s’en va','Le centre n’a plus de soleil','Le soleil revient'][s];
  $('g').innerHTML='<path d="M0,48L'+line+'L850,48Z" fill="#33414e"/><path d="M'+line+'" fill="none" stroke="#8694a1" stroke-width="3"/><circle cx="'+gx(x)+'" cy="'+gy(PC[n])+'" r="10" fill="#ffc861"/>';};
 window.render(0);window.ready=true;}catch(e){window.ready=String(e.stack||e);}})();`);
   const pg = await L.page(b, html, H), r = await pg.evaluate(() => window.R), at = q => new Date(Date.parse(from) + q * 864e5).toISOString().slice(0, 10), T = q => 0.5 + 10.5 * q / days;
