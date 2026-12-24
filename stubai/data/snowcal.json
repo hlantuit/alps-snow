@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-14T22:01:34.574Z",
+ "generated": "2026-12-24T02:11:30.678Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.225,
+  "k": 1.238,
   "dT": 0,
   "grad": 0.2,
   "ddfW": 0.1,
-  "ddfS": 5,
+  "ddfS": 5.125,
   "twMid": -0.344,
-  "tauCold": 93.75,
+  "tauCold": 75,
   "rhoCold": 282.5
  },
  "defaults": {
@@ -52,6 +52,78 @@
    "aspect": null,
    "km": 14.9,
    "weight": 0.29
+  },
+  {
+   "id": "dresdnerhuette",
+   "name": "Dresdner Hütte",
+   "z": 2290,
+   "slope": 0,
+   "aspect": null,
+   "km": 2,
+   "weight": 0.85
+  },
+  {
+   "id": "schoeckbichl",
+   "name": "Schöckbichl",
+   "z": 2520,
+   "slope": 0,
+   "aspect": null,
+   "km": 2.6,
+   "weight": 0.8
+  },
+  {
+   "id": "stubaiergletscher",
+   "name": "Eissee",
+   "z": 2620,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.2,
+   "weight": 0.76
+  },
+  {
+   "id": "franz_senn_huette",
+   "name": "Franz-Senn-Hütte Kl Horntal",
+   "z": 2503,
+   "slope": 0,
+   "aspect": null,
+   "km": 9.4,
+   "weight": 0.46
+  },
+  {
+   "id": "gries_im_sulztal",
+   "name": "Gries im Sulztal",
+   "z": 1585,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.2,
+   "weight": 0.36
+  },
+  {
+   "id": "soelden_hd",
+   "name": "Sölden",
+   "z": 1382,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.4,
+   "weight": 0.36
+  },
+  {
+   "id": "elferspitze",
+   "name": "Elferspitze",
+   "z": 2142,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.8,
+   "weight": 0.34
+  },
+  {
+   "id": "breiter_grieskogel",
+   "name": "Breiter Grieskogel",
+   "z": 2385,
+   "slope": 0,
+   "aspect": null,
+   "km": 12.8,
+   "weight": 0.34
   }
  ],
  "winters": [
@@ -77,19 +149,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 217,
+   "observations": 244,
    "stations": 3
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 55.2,
-    "calibrated": 19.3
+    "default": 55,
+    "calibrated": 18.5
    },
    "live": {
-    "default": 15.3,
-    "calibrated": 13.5
+    "default": 15.2,
+    "calibrated": 13.3
    }
   },
   "heldOut": [
@@ -105,14 +177,14 @@
      "calibrated": 2.4
     },
     "params": {
-     "k": 1.225,
+     "k": 1.238,
      "dT": 0,
      "grad": 0.2,
      "ddfW": 0.1,
-     "ddfS": 5,
+     "ddfS": 5.125,
      "twMid": -0.375,
-     "tauCold": 86.25,
-     "rhoCold": 280
+     "tauCold": 78.75,
+     "rhoCold": 282.5
     }
    },
    {
@@ -120,21 +192,21 @@
     "n": 718,
     "free": {
      "default": 77,
-     "calibrated": 21.8
+     "calibrated": 19.5
     },
     "live": {
      "default": 19,
-     "calibrated": 17
+     "calibrated": 16.6
     },
     "params": {
      "k": 1.2,
-     "dT": -0.813,
-     "grad": 0.237,
-     "ddfW": 2.313,
-     "ddfS": 6.625,
-     "twMid": -0.625,
-     "tauCold": 71.25,
-     "rhoCold": 267.5
+     "dT": -0.625,
+     "grad": 0.225,
+     "ddfW": 1.688,
+     "ddfS": 6.125,
+     "twMid": -0.438,
+     "tauCold": 75,
+     "rhoCold": 270
     }
    },
    {
@@ -142,7 +214,7 @@
     "n": 730,
     "free": {
      "default": 46.4,
-     "calibrated": 13.9
+     "calibrated": 13.4
     },
     "live": {
      "default": 16.4,
@@ -150,13 +222,13 @@
     },
     "params": {
      "k": 1.2,
-     "dT": -0.688,
-     "grad": 0.2,
+     "dT": -0.438,
+     "grad": 0.212,
      "ddfW": 0.1,
-     "ddfS": 5.875,
-     "twMid": -0.656,
-     "tauCold": 75,
-     "rhoCold": 280
+     "ddfS": 5.625,
+     "twMid": -0.375,
+     "tauCold": 71.25,
+     "rhoCold": 282.5
     }
    },
    {
@@ -183,13 +255,13 @@
    },
    {
     "winter": "2026-27",
-    "n": 217,
+    "n": 244,
     "free": {
-     "default": 7.3,
-     "calibrated": 12
+     "default": 9.8,
+     "calibrated": 13
     },
     "live": {
-     "default": 4.8,
+     "default": 5,
      "calibrated": 4.7
     },
     "params": {
@@ -228,16 +300,16 @@
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 258,
-     "rmse": 22.5,
-     "bias": 0.9
+     "rmse": 22.3,
+     "bias": 1.1
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 258,
-     "rmse": 22.5,
-     "bias": 0.9
+     "rmse": 22.3,
+     "bias": 1.1
     },
     {
      "id": "14701",
@@ -257,16 +329,16 @@
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 16.1,
-     "bias": 0.9
+     "rmse": 16.3,
+     "bias": 0.6
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 16.1,
-     "bias": 0.9
+     "rmse": 16.3,
+     "bias": 0.6
     },
     {
      "id": "14701",
@@ -286,16 +358,16 @@
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 24.4,
-     "bias": -17
+     "rmse": 24.7,
+     "bias": -17.5
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 24.4,
-     "bias": -17
+     "rmse": 24.7,
+     "bias": -17.5
     },
     {
      "id": "14701",
@@ -314,25 +386,25 @@
      "id": "184",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 72,
-     "rmse": 13.7,
-     "bias": 10.6
+     "n": 81,
+     "rmse": 13.3,
+     "bias": 10.5
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 72,
-     "rmse": 13.7,
-     "bias": 10.6
+     "n": 81,
+     "rmse": 13.3,
+     "bias": 10.5
     },
     {
      "id": "14701",
      "name": "Neustift/Milders",
      "z": 1007,
-     "n": 73,
-     "rmse": 2.6,
-     "bias": -1
+     "n": 82,
+     "rmse": 2.4,
+     "bias": -0.9
     }
    ]
   }
