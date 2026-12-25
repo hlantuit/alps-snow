@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:45:07.487Z",
+ "generated": "2026-12-25T14:42:03.757Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -8,8 +8,8 @@
   "grad": 0.2,
   "ddfW": 0.688,
   "ddfS": 5.625,
-  "twMid": 0.281,
-  "tauCold": 86.25,
+  "twMid": 0.313,
+  "tauCold": 78.75,
   "rhoCold": 270
  },
  "defaults": {
@@ -43,6 +43,51 @@
    "aspect": null,
    "km": 17.4,
    "weight": 0.23
+  },
+  {
+   "id": "weisssee_lwd",
+   "name": "Weisssee LWD",
+   "z": 2480,
+   "slope": 0,
+   "aspect": null,
+   "km": 1.6,
+   "weight": 0.87
+  },
+  {
+   "id": "valdafur",
+   "name": "Valdafur",
+   "z": 2500,
+   "slope": 0,
+   "aspect": null,
+   "km": 12,
+   "weight": 0.37
+  },
+  {
+   "id": "gamoarbach",
+   "name": "Gamoarbach",
+   "z": 2581,
+   "slope": 0,
+   "aspect": null,
+   "km": 13,
+   "weight": 0.34
+  },
+  {
+   "id": "rifflsee",
+   "name": "Rifflsee Talstation Grubenkopf",
+   "z": 2227,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.4,
+   "weight": 0.33
+  },
+  {
+   "id": "nauders_ganderbild",
+   "name": "Nauders Ganderbild",
+   "z": 2150,
+   "slope": 0,
+   "aspect": null,
+   "km": 14,
+   "weight": 0.31
   }
  ],
  "winters": [
@@ -68,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 144,
+   "observations": 162,
    "stations": 2
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 62.8,
-    "calibrated": 18.9
+    "default": 62.6,
+    "calibrated": 18.7
    },
    "live": {
-    "default": 16.2,
-    "calibrated": 14.4
+    "default": 16.1,
+    "calibrated": 14.2
    }
   },
   "heldOut": [
@@ -89,7 +134,7 @@
     "n": 188,
     "free": {
      "default": 3.6,
-     "calibrated": 6
+     "calibrated": 6.1
     },
     "live": {
      "default": 3.5,
@@ -100,9 +145,9 @@
      "dT": -1,
      "grad": 0.2,
      "ddfW": 0.688,
-     "ddfS": 5.625,
-     "twMid": 0.313,
-     "tauCold": 86.25,
+     "ddfS": 5.75,
+     "twMid": 0.438,
+     "tauCold": 78.75,
      "rhoCold": 270
     }
    },
@@ -111,7 +156,7 @@
     "n": 463,
     "free": {
      "default": 90.6,
-     "calibrated": 26.5
+     "calibrated": 25.7
     },
     "live": {
      "default": 20.3,
@@ -121,11 +166,11 @@
      "k": 1.325,
      "dT": -0.813,
      "grad": 0.2,
-     "ddfW": 0.813,
+     "ddfW": 0.75,
      "ddfS": 6.5,
      "twMid": 0.625,
-     "tauCold": 45,
-     "rhoCold": 272.5
+     "tauCold": 41.25,
+     "rhoCold": 275
     }
    },
    {
@@ -133,20 +178,20 @@
     "n": 455,
     "free": {
      "default": 53.9,
-     "calibrated": 14
+     "calibrated": 14.1
     },
     "live": {
      "default": 18.5,
      "calibrated": 13.1
     },
     "params": {
-     "k": 1.212,
-     "dT": -1,
+     "k": 1.225,
+     "dT": -0.875,
      "grad": 0.2,
      "ddfW": 0.625,
-     "ddfS": 6.125,
-     "twMid": 0.063,
-     "tauCold": 82.5,
+     "ddfS": 6,
+     "twMid": 0.188,
+     "tauCold": 71.25,
      "rhoCold": 275
     }
    },
@@ -155,32 +200,32 @@
     "n": 459,
     "free": {
      "default": 59.1,
-     "calibrated": 19.4
+     "calibrated": 19.6
     },
     "live": {
      "default": 14.2,
-     "calibrated": 15
+     "calibrated": 14.8
     },
     "params": {
-     "k": 1.175,
-     "dT": -1,
+     "k": 1.188,
+     "dT": -0.813,
      "grad": 0.2,
-     "ddfW": 0.75,
-     "ddfS": 5.625,
-     "twMid": 0.875,
-     "tauCold": 56.25,
-     "rhoCold": 265
+     "ddfW": 0.688,
+     "ddfS": 5.375,
+     "twMid": 1,
+     "tauCold": 52.5,
+     "rhoCold": 267.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 144,
+    "n": 162,
     "free": {
-     "default": 12,
-     "calibrated": 10
+     "default": 14.6,
+     "calibrated": 11.5
     },
     "live": {
-     "default": 5.7,
+     "default": 5.6,
      "calibrated": 5.2
     },
     "params": {
@@ -219,16 +264,16 @@
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 258,
-     "rmse": 24.6,
-     "bias": 3.7
+     "rmse": 24.4,
+     "bias": 3
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 205,
-     "rmse": 8,
-     "bias": 0.9
+     "rmse": 7.9,
+     "bias": 1
     }
    ]
   },
@@ -240,15 +285,15 @@
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 16.9,
-     "bias": -6.1
+     "rmse": 17.1,
+     "bias": -6.4
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 4.4,
+     "rmse": 4.3,
      "bias": 0.4
     }
    ]
@@ -261,16 +306,16 @@
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 22,
-     "bias": -13.6
+     "rmse": 22.4,
+     "bias": -14.1
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 202,
-     "rmse": 7.3,
-     "bias": 3.4
+     "rmse": 7.2,
+     "bias": 3.3
     }
    ]
   },
@@ -281,17 +326,17 @@
      "id": "184",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 74,
-     "rmse": 10.5,
-     "bias": 5.7
+     "n": 83,
+     "rmse": 11,
+     "bias": 6.5
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
-     "n": 70,
-     "rmse": 2.1,
-     "bias": -0.8
+     "n": 79,
+     "rmse": 2.6,
+     "bias": -1.1
     }
    ]
   }
