@@ -126,8 +126,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   **404.html** (`notFound()` in build-pages): a removed run's address leads to its area's runs. The 121 runs taken out on 22 Dec 2026 (605 addresses) are 404 on purpose.
   **Avalanche layer** (24 Dec 2026, owner; `Avalanche` in home.js): the day's danger level per warning region, read in the browser from avalanche.report's `ratings.json`
   when the layer is opened (tomorrow's file from 17:00 Paris once 70 % of the regions have a level). Outlines, services and bulletin links: `assets/data/avalanche-regions.json`
-  (`python scripts/make-avalanche-regions.py`, rerun each autumn). Levels only from services with an open licence; the others (Vorarlberg, Upper and Lower Austria, Livigno) are
-  hatched and link to their bulletin; their five resort areas show the link without a level (owner, 24 Dec 2026). Bavaria and Styria opened 25 Dec 2026 (CC BY 4.0 on their own sites). When one agrees: move it from `CLOSED` to `OPEN` in the script and out of
+  (`python scripts/make-avalanche-regions.py`, rerun each autumn). Levels only from services with an open licence; the others (Vorarlberg, Lower Austria, Livigno) are
+  hatched and link to their bulletin; their four resort areas show the link without a level (owner, 24 Dec 2026). Bavaria, Styria and Upper Austria opened 25 Dec 2026 (CC BY 4.0 on their own sites). When one agrees: move it from `CLOSED` to `OPEN` in the script and out of
   `assets/js/ava-open.js`.
   **Radar layer** (22 Dec 2026, home map only, owner): `assets/js/radar.js` reads the EUMETNET OPERA rain-rate composite (CC BY 4.0, 2 km, 15 min,
   cloud-optimised GeoTIFF, anonymous S3 with open CORS) in the browser, last hour as a loop, clipped to the snow map's coverage (`snowmap/cover.png` +
