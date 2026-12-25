@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:34:33.806Z",
+ "generated": "2026-12-25T11:45:59.189Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -86,7 +86,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 298,
+   "observations": 328,
    "stations": 4
   }
  ],
@@ -114,14 +114,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.425,
-     "dT": 2.188,
-     "grad": 0.25,
-     "ddfW": 0.163,
+     "k": 1.262,
+     "dT": 1.875,
+     "grad": 0.412,
+     "ddfW": 0.375,
      "ddfS": 2.25,
      "twMid": -0.719,
-     "tauCold": 180,
-     "rhoCold": 402.5
+     "tauCold": 191.25,
+     "rhoCold": 397.5
     }
    },
    {
@@ -192,14 +192,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 298,
+    "n": 328,
     "free": {
-     "default": 9.9,
-     "calibrated": 9.9
+     "default": 14.6,
+     "calibrated": 14.6
     },
     "live": {
-     "default": 8.6,
-     "calibrated": 8.6
+     "default": 12.5,
+     "calibrated": 12.5
     },
     "params": {
      "k": 1,
@@ -314,33 +314,33 @@
      "id": "EIN",
      "name": "Einsiedeln",
      "z": 911,
-     "n": 76,
-     "rmse": 1.8,
-     "bias": 0.8
+     "n": 85,
+     "rmse": 1.7,
+     "bias": 0.7
     },
     {
      "id": "YBR2",
      "name": "Wanne",
      "z": 1701,
-     "n": 74,
-     "rmse": 6.1,
-     "bias": -2.6
+     "n": 81,
+     "rmse": 6.2,
+     "bias": -2.7
     },
     {
      "id": "MUO2",
      "name": "Rupperslaui",
      "z": 2083,
-     "n": 74,
-     "rmse": 12.6,
-     "bias": 4.1
+     "n": 81,
+     "rmse": 19.5,
+     "bias": -0.8
     },
     {
      "id": "SCA3",
      "name": "Alpler Tor",
      "z": 2338,
-     "n": 74,
-     "rmse": 13.5,
-     "bias": 7.2
+     "n": 81,
+     "rmse": 20.2,
+     "bias": 2
     }
    ]
   }
