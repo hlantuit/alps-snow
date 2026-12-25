@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:39:19.889Z",
+ "generated": "2026-12-25T20:03:47.350Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 152,
+   "observations": 170,
    "stations": 2
   }
  ],
@@ -123,14 +123,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.663,
-     "dT": -0.5,
+     "k": 1.688,
+     "dT": -0.188,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 7.625,
-     "twMid": 0,
-     "tauCold": 90,
-     "rhoCold": 347.5
+     "ddfS": 7.125,
+     "twMid": 0.313,
+     "tauCold": 93.75,
+     "rhoCold": 350
     }
    },
    {
@@ -201,14 +201,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 152,
+    "n": 170,
     "free": {
-     "default": 9.6,
-     "calibrated": 9.6
+     "default": 12.4,
+     "calibrated": 12.4
     },
     "live": {
-     "default": 7.6,
-     "calibrated": 7.6
+     "default": 8.4,
+     "calibrated": 8.4
     },
     "params": {
      "k": 1,
@@ -299,17 +299,17 @@
      "id": "74200MS",
      "name": "Alpe di Siusi Zallinger / Seiser Alm Zallinger",
      "z": 2055,
-     "n": 76,
-     "rmse": 11.2,
-     "bias": -10.4
+     "n": 85,
+     "rmse": 15,
+     "bias": -12.6
     },
     {
      "id": "62270SF",
      "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
      "z": 2297,
-     "n": 76,
-     "rmse": 7.1,
-     "bias": -5.2
+     "n": 85,
+     "rmse": 8,
+     "bias": -5.8
     }
    ]
   }
