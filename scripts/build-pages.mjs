@@ -418,24 +418,26 @@ function analysisLinks(lang) {
 }
 // the small version of an article photo (scripts/make-thumbs.py), else the photo itself
 function thumb(f) { const t = f.replace(/([^/]+)$/, 'thumb/$1'); return fs.existsSync(t) ? t : f; }
-// the articles under the home map as a mosaic: the newest large, then today's snow ranking (its picture is the day's snow
-// map itself), then the others; nine tiles, the rest behind "All analyses"
+// the articles under the home map as a mosaic: today's snow ranking large (the day's snow map and the first five areas; owner, 25 Dec
+// 2026: it changes every day), then the articles, newest first; without enough fresh profiles the newest article is large. Nine tiles, the rest behind "All analyses"
 function readsMosaic(lang, R, p) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), [first, ...rest] = analysisLinks(lang);
   const pic = f => f ? `<img src="${R}${f}?v=${V}" alt="" loading="lazy">` : '';
   const tile = ([u, t, f], c = '') => `<li${c}><a href="${R}${p}${u}"><span class="pic">${pic(f)}</span><b>${esc(t)}</b></a></li>`;
   let snow = null; try { snow = JSON.parse(fs.readFileSync('snowmap/snow-map.json', 'utf8')).generated; } catch { /* no snow map: the relief alone */ } // same address as home.js, loaded once
-  const rank = `<li><a href="${R}${p}${RANK_PATH}"><span class="pic map"><span>${pic('assets/img/alps-relief.jpg')}${snow ? `<img class="sn" src="${R}snowmap/snow-map.png?d=${encodeURIComponent(snow)}" alt="" loading="lazy">` : ''}</span></span><b>${esc(L('Où y a-t-il de la neige ? Le classement des stations aujourd’hui', 'Where is the snow? Today’s ranking of the resorts'))}</b></a></li>`;
-  return `<section class="list reads"><div class="rh"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2>${fs.existsSync('content/analyses') ? `<a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a>` : ''}</div><ul>${first ? tile(first, ' class="big"') : ''}${rank}${rest.slice(0, 7).map(x => tile(x)).join('')}</ul></section>`;
+  const t = todayRows(), n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)), top = t && t.rows[0].cm[1] >= 1 ? t.rows.slice(0, 5) : null;
+  const five = top ? `<ol>${top.map(r => `<li><span>${esc(r.d.name)}</span><i><i style="width:${Math.round(100 * r.cm[1] / top[0].cm[1])}%"></i></i><em>${n(r.cm[1])} cm</em></li>`).join('')}</ol><small>${esc(L('Neige au sol à mi-pistes, {0}', 'Snow on the ground half-way up the runs, {0}', new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(t.time))))}</small>` : '';
+  const rank = `<li${top ? ' class="big rk"' : ''}><a href="${R}${p}${RANK_PATH}"><span class="pic map"><span>${pic('assets/img/alps-relief.jpg')}${snow ? `<img class="sn" src="${R}snowmap/snow-map.png?d=${encodeURIComponent(snow)}" alt="" loading="lazy">` : ''}</span></span><b>${esc(L('Où y a-t-il de la neige ? Le classement des stations aujourd’hui', 'Where is the snow? Today’s ranking of the resorts'))}</b>${five}</a></li>`;
+  return `<section class="list reads"><div class="rh"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2>${fs.existsSync('content/analyses') ? `<a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a>` : ''}</div><ul>${top ? rank : ''}${first ? tile(first, top ? '' : ' class="big"') : ''}${top ? '' : rank}${rest.slice(0, 7).map(x => tile(x)).join('')}</ul></section>`;
 }
 // "Today in the Alps": three figures above the home map, from the same snow profiles as the /enneigement/ ranking (built
 // once, all languages): the area with the most snow half-way up, the most fresh snow over the next three days, and the
 // most snow at the bottom of the runs (skiing back to the village; another area than the first card). Nothing when fewer
 // than 20 areas have fresh profiles.
 var TODAY; // var: home() runs above this line
+function todayRows() { if (TODAY === undefined) { const t = snowRows(ALL_DOMAINS); TODAY = t.rows.length >= 20 ? t : null; } return TODAY; }
 function todayStrip(lang, R, p) {
-  if (TODAY === undefined) { const t = snowRows(ALL_DOMAINS); TODAY = t.rows.length >= 20 ? t : null; }
-  if (!TODAY) return '';
+  if (!todayRows()) return '';
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), { rows, days, time } = TODAY;
   const n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)).replace(/\u202f/g, '\u00a0');
   const link = d => `${R}${d.villages.length > 1 ? `${p}${d.id}/` : pagePath(d.villages[0].id, 'meteo', lang)}`;

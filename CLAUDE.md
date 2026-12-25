@@ -205,7 +205,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   the Alps (`assets/img/alps-relief.jpg`, rendered once by `scripts/make-alps-relief.py` from AWS Terrain Tiles, which
   have no CORS) with Natural Earth borders and lakes (`assets/data/alps-geo.json`), a dot per domain opening a card,
   a resort search box and the same list as plain links.
-  **Articles as a mosaic** (24 Dec 2026, owner; `readsMosaic()` in build-pages): newest large, then the snow ranking (its picture is the day's snow map), then seven more; titles under
+  **Articles as a mosaic** (24 Dec 2026, owner; `readsMosaic()` in build-pages): the snow ranking pinned large with the day's top five (owner, 25 Dec 2026), then the eight newest; titles under
   the pictures. After adding an article photo run `python scripts/make-thumbs.py` (else the full-size photo is used).
   **Order of the resorts** (owner, 16 Dec 2026: an international site, no favourites first): header menu, home search and home list all use
   `resortsByCountry()` in build-pages: countries, then resorts, A-Z in the page's language, countries closed; resorts seen lately on top. Search:

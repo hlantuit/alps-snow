@@ -122,7 +122,19 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 .reads .map .sn { top: 8.333%; height: 91.667%; object-fit: fill; }
 .reads a:hover b { color: var(--accent); }
 .reads a:hover .pic:not(.map) img { transform: scale(1.03); }
-@media (max-width: 900px) { .reads ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .reads .big { grid-row: auto; } .reads .big .pic { flex: none; aspect-ratio: 16 / 9; min-height: 0; } .reads .big b { font-size: 20px; padding: 12px 14px 14px; } .reads li b { padding: 9px 11px 12px; font-size: 15px; } }
+/* the wide tile shows the whole Alps: the picture by its height, its sides faded into the tile */
+.reads .rk .map > span { left: 50%; top: -9%; width: auto; height: 118%; transform: translateX(-50%); -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
+.reads .rk b { padding-bottom: 8px; }
+.reads .rk ol { margin: 0; padding: 0 18px; list-style: none; counter-reset: r; }
+.reads .rk ol li { display: grid; grid-template-columns: 18px minmax(0, 1.5fr) minmax(0, 1fr) 62px; align-items: center; gap: 8px; padding: 4px 0; background: none; border: 0; border-radius: 0; font-size: 15px; counter-increment: r; }
+.reads .rk ol li::before { content: counter(r); color: var(--ink-3); }
+.reads .rk ol span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.reads .rk ol i { display: block; height: 6px; }
+.reads .rk ol i i { background: #4fa3ff; }
+.reads .rk ol em { font-style: normal; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.reads .rk small { padding: 6px 18px 16px; color: var(--ink-3); font-size: 13px; }
+@media (max-width: 520px) { .reads .rk ol li { grid-template-columns: 18px minmax(0, 1fr) 62px; } .reads .rk ol i { display: none; } .reads .rk ol span { white-space: normal; } }
+@media (max-width: 900px) { .reads .big { grid-column: 1 / -1; } .reads .rk ol { padding: 0 14px; } .reads .rk small { padding: 6px 14px 14px; } .reads ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .reads .big { grid-row: auto; } .reads .big .pic { flex: none; aspect-ratio: 16 / 9; min-height: 0; } .reads .big b { font-size: 20px; padding: 12px 14px 14px; } .reads li b { padding: 9px 11px 12px; font-size: 15px; } }
 @media (prefers-reduced-motion: reduce) { .reads .pic img { transition: none; } .reads a:hover .pic:not(.map) img { transform: none; } }
 
 /* the resorts under the map: a country unfolds its ski areas, A-Z */
