@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:57:57.677Z",
+ "generated": "2026-12-25T03:01:49.841Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 294,
+   "observations": 322,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 27.2,
+    "default": 27.1,
     "calibrated": 26.1
    },
    "live": {
     "default": 22.2,
-    "calibrated": 21.2
+    "calibrated": 21.1
    }
   },
   "heldOut": [
@@ -126,11 +126,11 @@
      "k": 1.225,
      "dT": 1.125,
      "grad": 0.025,
-     "ddfW": 0.688,
+     "ddfW": 0.625,
      "ddfS": 5.625,
-     "twMid": 0.156,
+     "twMid": 0.125,
      "tauCold": 24,
-     "rhoCold": 342.5
+     "rhoCold": 345
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1032,
     "free": {
      "default": 27.9,
-     "calibrated": 28.6
+     "calibrated": 28.7
     },
     "live": {
      "default": 26.1,
-     "calibrated": 23.4
+     "calibrated": 23.3
     },
     "params": {
-     "k": 1.262,
-     "dT": 1.188,
+     "k": 1.25,
+     "dT": 1,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.125,
-     "twMid": 0.094,
-     "tauCold": 33.75,
-     "rhoCold": 322.5
+     "ddfS": 5.25,
+     "twMid": -0.156,
+     "tauCold": 26.25,
+     "rhoCold": 315
     }
    },
    {
@@ -201,14 +201,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 294,
+    "n": 322,
     "free": {
-     "default": 7.8,
-     "calibrated": 7.9
+     "default": 8.1,
+     "calibrated": 8.3
     },
     "live": {
-     "default": 6.9,
-     "calibrated": 6.9
+     "default": 7.4,
+     "calibrated": 7.4
     },
     "params": {
      "k": 1.188,
@@ -356,33 +356,33 @@
      "id": "GOR2",
      "name": "Gornergratsee",
      "z": 2953,
-     "n": 74,
-     "rmse": 4.9,
-     "bias": 1.2
+     "n": 81,
+     "rmse": 5.8,
+     "bias": 1.7
     },
     {
      "id": "ZER2",
      "name": "Triftchumme",
      "z": 2752,
-     "n": 74,
+     "n": 81,
      "rmse": 9.2,
-     "bias": -3.9
+     "bias": -4.2
     },
     {
      "id": "ZER4",
      "name": "Stafelalp",
      "z": 2408,
-     "n": 74,
-     "rmse": 9.3,
-     "bias": -6.5
+     "n": 81,
+     "rmse": 9.9,
+     "bias": -7.1
     },
     {
      "id": "ARO3",
      "name": "Bréona",
      "z": 2602,
-     "n": 72,
-     "rmse": 4.3,
-     "bias": 0.7
+     "n": 79,
+     "rmse": 4.9,
+     "bias": 0.8
     }
    ]
   }
