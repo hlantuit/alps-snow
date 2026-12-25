@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:07:36.944Z",
+ "generated": "2026-12-25T22:34:56.670Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -70,6 +70,33 @@
    "aspect": null,
    "km": 19.1,
    "weight": 0.2
+  },
+  {
+   "id": "leckfeldalm",
+   "name": "Leckfeldalm",
+   "z": 1920,
+   "slope": 0,
+   "aspect": null,
+   "km": 5.4,
+   "weight": 0.64
+  },
+  {
+   "id": "mosesgipfel",
+   "name": "Mosesgipfel",
+   "z": 2235,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.1,
+   "weight": 0.34
+  },
+  {
+   "id": "raucheggen",
+   "name": "Raucheggen",
+   "z": 2217,
+   "slope": 0,
+   "aspect": null,
+   "km": 15,
+   "weight": 0.29
   }
  ],
  "winters": [
@@ -95,7 +122,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 152,
+   "observations": 170,
    "stations": 2
   }
  ],
@@ -123,14 +150,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.975,
+     "k": 2,
      "dT": -0.688,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.5,
+     "ddfS": 6.625,
      "twMid": -0.688,
-     "tauCold": 56.25,
-     "rhoCold": 325
+     "tauCold": 52.5,
+     "rhoCold": 327.5
     }
    },
    {
@@ -201,14 +228,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 152,
+    "n": 170,
     "free": {
-     "default": 10.6,
-     "calibrated": 10.6
+     "default": 13.5,
+     "calibrated": 13.5
     },
     "live": {
-     "default": 6.7,
-     "calibrated": 6.7
+     "default": 7.1,
+     "calibrated": 7.1
     },
     "params": {
      "k": 1,
@@ -299,17 +326,17 @@
      "id": "91180SF",
      "name": "Sesto Prati di Croda Rossa / Sexten Rotwandwiesen",
      "z": 1910,
-     "n": 76,
-     "rmse": 11,
-     "bias": -7.5
+     "n": 85,
+     "rmse": 14.3,
+     "bias": -9.9
     },
     {
      "id": "45200SF",
      "name": "Casies Malga Pfinn / Gsies Pfinnalm",
      "z": 2152,
-     "n": 76,
-     "rmse": 8.7,
-     "bias": -6.7
+     "n": 85,
+     "rmse": 10.5,
+     "bias": -8.1
     }
    ]
   }
