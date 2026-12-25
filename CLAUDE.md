@@ -120,7 +120,10 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Lakes: OSM outlines via Nominatim (`scripts/make-alps-lakes.mjs`, 59 lakes, replaces the Natural Earth ones).
   **Layer menu** (24 Dec 2026, owner; `LayerMenu` in home.js, top left, a strip above the map on phones): one layer at a time, snow depth first, then new snow (24 h, 3 and 7 days, from `rec.us`),
   rain or snow by altitude (3 days, from `fc.days[].line` and `wx`), radar. The pictures `snowmap/new-*.png`, `line-*.png` are made by make-snow-map.py with the snow map (`fresh`, `rain` in
-  snow-map.json); spread over 15 km between villages (best of 8-45 km, leaving each village out). Planned next: wind gusts and sun (MeteoSwiss ICON-CH2).
+  snow-map.json); spread over 15 km between villages (best of 8-45 km, leaving each village out).
+  **Wind and sun layers** (25 Dec 2026, owner): `scripts/make-wind-sun-map.py` (same workflow, after the snow map) reads MeteoSwiss's ICON-CH2-EPS (CC BY, GRIB, 2.1 km): strongest gust 9:00-17:00 and hours
+  of sunshine, today and two days, median of the 21 runs; `gust` / `sun` in snow-map.json. If MeteoSwiss does not answer the layers are absent and the next hourly run tries again.
+  **404.html** (`notFound()` in build-pages): a removed run's address leads to its area's runs. The 121 runs taken out on 22 Dec 2026 (605 addresses) are 404 on purpose.
   **Avalanche layer** (24 Dec 2026, owner; `Avalanche` in home.js): the day's danger level per warning region, read in the browser from avalanche.report's `ratings.json`
   when the layer is opened (tomorrow's file from 17:00 Paris once 70 % of the regions have a level). Outlines, services and bulletin links: `assets/data/avalanche-regions.json`
   (`python scripts/make-avalanche-regions.py`, rerun each autumn). Levels only from services with an open licence; the others (Bavaria, Styria, Vorarlberg, Upper Austria, Livigno) are

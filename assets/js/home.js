@@ -134,8 +134,9 @@ class Toggle3D {
 map.addControl(new Toggle3D(), 'bottom-right');
 
 // The map's layers, one at a time, chosen in the panel top left: snow on the ground (shown first), new snow, rain or snow, and
-// the radar. The first three are pictures made once a day by scripts/make-snow-map.py (snowmap/*.png, zoom-9 terrain grid) and share
-// one image source: each is a 4608 × 2816 texture, too heavy for a phone to keep them all. Mountains too far from any
+// wind gusts, sunshine, avalanche danger and the radar. All but the last two are pictures made once a day by scripts/make-snow-map.py
+// and make-wind-sun-map.py (snowmap/*.png, zoom-9 terrain grid) and share
+// one image source: each is up to a 4608 × 2816 texture, too heavy for a phone to keep them all. Mountains too far from any
 // village (snow-map.json nodata: rectangles of the ≈ 3.4 km grid) are hatched, so a blank range reads "no data", not "no snow"
 const LANG = document.documentElement.lang || 'fr';
 const escT = t => String(t).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
@@ -150,6 +151,7 @@ function hatchImage() { // diagonal lines, 2× pixels, seamless when tiled
 }
 const SNOW_OPACITY = ['interpolate', ['linear'], ['zoom'], 6, 0.62, 10, 0.42, 12, 0.25];
 const RAIN_OPACITY = ['interpolate', ['linear'], ['zoom'], 6, 0.5, 10, 0.38, 12, 0.25];
+const MODEL_OPACITY = ['interpolate', ['linear'], ['zoom'], 6, 0.68, 10, 0.45, 12, 0.28];
 class LayerMenu {
   onAdd(m) {
     this.m = m; const c = this.el = document.createElement('div'); c.className = 'maplibregl-ctrl snow-legend'; c.hidden = true;
@@ -161,7 +163,7 @@ class LayerMenu {
   onRemove() {}
   start(s) {
     this.s = s; const D = DATA.layers, now = Date.now(), base = DATA.snow.json.replace(/[^/]*$/, ''), url = f => `${base}${f}?d=${encodeURIComponent(s.generated)}`;
-    const ramp = cl => `<div class="ramp">${cl.map(k => `<span><i style="background:${escT(k.color)}"></i>${k.cm}</span>`).join('')}<em>cm</em></div>`;
+    const ramp = (cl, unit = 'cm') => `<div class="ramp">${cl.map(k => `<span><i style="background:${escT(k.color)}"></i>${k.cm ?? k.v}</span>`).join('')}<em>${escT(unit)}</em></div>`;
     const more = (how, note) => `<details><summary>${escT(how)}</summary><p>${escT(note)}</p></details>`;
     const nod = s.nodata?.length ? `<div class="nod"><i></i>${escT(DATA.snow.nodata)}</div>` : '';
     this.defs = { depth: { name: D.depth, times: [{ url: url('snow-map.png'), when: fmtT({ weekday: 'short', day: 'numeric', month: 'short' }, new Date(s.date + 'T12:00:00Z')) }],
@@ -171,9 +173,15 @@ class LayerMenu {
     if (fresh.length) this.defs.fresh = { name: D.fresh, title: D.freshTitle, key: ramp(s.fresh.classes) + nod, more: more(DATA.snow.how, D.freshNote),
       times: fresh.map(x => ({ url: url(x.png), tab: D.spans[x.days], when: D.until.replace('{0}', fmtT({ weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }, new Date(x.end))) })) };
     const today = parisDay(now), tomorrow = parisDay(now + 864e5), rain = (s.rain?.maps || []).filter(x => x.date >= today);
+    const days = (maps, dry) => maps.map(x => { const d = new Date(x.date + 'T12:00:00Z'); return { url: url(x.png), dry: dry(x), tab: x.date === today ? D.today : x.date === tomorrow ? D.tomorrow : fmtT({ weekday: 'long' }, d), when: fmtT({ weekday: 'short', day: 'numeric', month: 'short' }, d) }; });
     if (rain.length) this.defs.rain = { name: D.rain, title: D.rainTitle, opacity: RAIN_OPACITY, more: more(DATA.snow.how, D.rainNote),
       key: `<div class="keys">${s.rain.classes.map(k => `<span><i style="background:${escT(k.color)}"></i>${escT(D.kinds[k.k])}</span>`).join('')}</div>` + nod,
-      times: rain.map(x => { const d = new Date(x.date + 'T12:00:00Z'); return { url: url(x.png), dry: !x.wet, tab: x.date === today ? D.today : x.date === tomorrow ? D.tomorrow : fmtT({ weekday: 'long' }, d), when: fmtT({ weekday: 'short', day: 'numeric', month: 'short' }, d) }; }) };
+      times: days(rain, x => !x.wet && D.dry) };
+    // wind gusts and sunshine: MeteoSwiss's forecast (scripts/make-wind-sun-map.py), absent on a day it could not be read
+    for (const k of ['gust', 'sun']) {
+      const maps = (s[k]?.maps || []).filter(x => x.date >= today), T = D[k];
+      if (maps.length) this.defs[k] = { name: T.name, title: T.title, opacity: MODEL_OPACITY, key: ramp(s[k].classes, T.unit) + nod + `<div class="cr">${T.credit}</div>`, more: more(DATA.snow.how, T.note), times: days(maps, x => !x.some && T.none) };
+    }
     if (DATA.ava) { this.defs.ava = { name: DATA.ava.name, own: true }; this.ava = new Avalanche(this.m, html => { if (this.lay === 'ava') this.body.innerHTML = html; }); }
     if (s.cover && DATA.radar) { this.defs.radar = { name: DATA.radar.btn, own: true }; this.radar = new Radar(this.m, s, html => { if (this.lay === 'radar') this.body.innerHTML = html; }); }
     this.body = this.el.querySelector('.lay-body'); const tabs = this.el.querySelector('.lay-tabs'); tabs.setAttribute('aria-label', D.menu);
@@ -192,7 +200,7 @@ class LayerMenu {
     this.radar?.stop(); this.ava?.stop();
     if (!d || d.own) { this.see('snow', false); this.see('snow-nodata', false); this.body.innerHTML = ''; if (d) this[lay].start(); return; }
     const x = d.times[t], tabs = d.times.length > 1 || x.tab ? `<div class="lay-times" role="group">${d.times.map((y, k) => `<button type="button" data-t="${k}" aria-pressed="${k === t}">${escT(y.tab)}</button>`).join('')}</div>` : '';
-    this.body.innerHTML = `${tabs}<div class="lay-t"><b>${escT(d.title)}</b> · ${escT(x.when)}</div>${x.dry ? `<div>${escT(DATA.layers.dry)}</div>` : ''}${d.key}${d.more}`;
+    this.body.innerHTML = `${tabs}<div class="lay-t"><b>${escT(d.title)}</b> · ${escT(x.when)}</div>${x.dry ? `<div>${escT(x.dry)}</div>` : ''}${d.key}${d.more}`;
     // the old picture must not stand under the new legend: hidden until the new one is there
     if (this.url !== x.url) {
       this.see('snow', false);

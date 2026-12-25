@@ -4106,5 +4106,17 @@
  "Enneigement et météo, {0} ({1}) : hauteur de neige, neige fraîche par altitude, limite pluie-neige et vent. Prévisions vérifiées sur place.": "Bollettino neve e meteo per {0} ({1}): altezza della neve, neve fresca per quota, limite pioggia-neve e vento. Previsioni verificate sul posto.",
  "Risque d’avalanche {0}/5 · {1} au-dessus de la limite de la forêt": "Pericolo valanghe {0}/5 · {1} sopra il limite del bosco",
  "Risque d’avalanche {0}/5 · {1} sous la limite de la forêt": "Pericolo valanghe {0}/5 · {1} sotto il limite del bosco",
- "Risque d’avalanche {0}/5 · {1} en dessous de {2}": "Pericolo valanghe {0}/5 · {1} sotto i {2}"
+ "Risque d’avalanche {0}/5 · {1} en dessous de {2}": "Pericolo valanghe {0}/5 · {1} sotto i {2}",
+ "Rafales de 9 h à 17 h": "Raffiche dalle 9 alle 17",
+ "Aucune rafale de plus de 30 km/h prévue.": "Nessuna raffica oltre 30 km/h prevista.",
+ "Prévision : {0} (CC BY)": "Previsione: {0} (CC BY)",
+ "La plus forte rafale prévue à 10 m du sol entre 9 h et 17 h. Prévision du modèle suisse ICON-CH2, maille de 2 km : la carte montre la médiane de ses 21 calculs. Le relief du modèle est adouci : sur les crêtes et aux gares d’arrivée exposées, le vent peut être plus fort. Sans couleur : moins de 30 km/h. La carte est refaite chaque matin. Elle ne dit pas quelles remontées fermeront.": "La raffica più forte prevista a 10 m dal suolo tra le 9 e le 17. Previsione del modello svizzero ICON-CH2, con maglia di 2 km: la carta mostra la mediana dei suoi 21 calcoli. Il rilievo del modello è smussato: sulle creste e alle stazioni a monte esposte il vento può essere più forte. Senza colore: meno di 30 km/h. La carta viene rifatta ogni mattina. Non dice quali impianti chiuderanno.",
+ "Heures de soleil prévues": "Ore di sole previste",
+ "Moins d’une heure de soleil prévue partout.": "Meno di un’ora di sole prevista ovunque.",
+ "Le nombre d’heures de soleil prévues dans la journée. Prévision du modèle suisse ICON-CH2, maille de 2 km : la carte montre la médiane de ses 21 calculs. Une pente à l’ombre d’une montagne proche en reçoit moins. En décembre, le maximum possible est d’environ huit heures et demie. Sans couleur : moins d’une heure. La carte est refaite chaque matin.": "Il numero di ore di sole previste nella giornata. Previsione del modello svizzero ICON-CH2, con maglia di 2 km: la carta mostra la mediana dei suoi 21 calcoli. Un pendio all’ombra di una montagna vicina ne riceve meno. In dicembre il massimo possibile è di circa otto ore e mezza. Senza colore: meno di un’ora. La carta viene rifatta ogni mattina.",
+ "Cette page n’existe pas": "Questa pagina non esiste",
+ "L’adresse a peut-être changé, ou la page a été retirée.": "L’indirizzo potrebbe essere cambiato, oppure la pagina è stata rimossa.",
+ "Cette piste n’est plus dans nos listes": "Questa pista non è più nei nostri elenchi",
+ "Nous avons retiré les itinéraires et les pistes abandonnées, ou la piste a changé de nom.": "Abbiamo tolto gli itinerari e le piste abbandonate, oppure la pista ha cambiato nome.",
+ "Toutes les pistes : {0}": "Tutte le piste: {0}"
 }

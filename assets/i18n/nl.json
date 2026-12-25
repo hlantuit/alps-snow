@@ -4106,5 +4106,17 @@
  "Enneigement et météo, {0} ({1}) : hauteur de neige, neige fraîche par altitude, limite pluie-neige et vent. Prévisions vérifiées sur place.": "Sneeuwbericht en weer voor {0} ({1}): sneeuwhoogte, verse sneeuw per hoogte, sneeuwgrens en wind. Ter plaatse getoetste verwachtingen.",
  "Risque d’avalanche {0}/5 · {1} au-dessus de la limite de la forêt": "Lawinegevaar {0}/5 · {1} boven de boomgrens",
  "Risque d’avalanche {0}/5 · {1} sous la limite de la forêt": "Lawinegevaar {0}/5 · {1} onder de boomgrens",
- "Risque d’avalanche {0}/5 · {1} en dessous de {2}": "Lawinegevaar {0}/5 · {1} onder {2}"
+ "Risque d’avalanche {0}/5 · {1} en dessous de {2}": "Lawinegevaar {0}/5 · {1} onder {2}",
+ "Rafales de 9 h à 17 h": "Windstoten van 9 tot 17 uur",
+ "Aucune rafale de plus de 30 km/h prévue.": "Geen windstoten boven 30 km/u verwacht.",
+ "Prévision : {0} (CC BY)": "Verwachting: {0} (CC BY)",
+ "La plus forte rafale prévue à 10 m du sol entre 9 h et 17 h. Prévision du modèle suisse ICON-CH2, maille de 2 km : la carte montre la médiane de ses 21 calculs. Le relief du modèle est adouci : sur les crêtes et aux gares d’arrivée exposées, le vent peut être plus fort. Sans couleur : moins de 30 km/h. La carte est refaite chaque matin. Elle ne dit pas quelles remontées fermeront.": "De sterkste windstoot die tussen 9 en 17 uur op 10 m hoogte wordt verwacht. Verwachting van het Zwitserse model ICON-CH2 met een raster van 2 km: de kaart toont de mediaan van de 21 berekeningen. Het reliëf van het model is afgevlakt: op graten en bij onbeschutte bergstations kan het harder waaien. Zonder kleur: minder dan 30 km/u. De kaart wordt elke ochtend opnieuw gemaakt. Ze zegt niet welke liften dichtgaan.",
+ "Heures de soleil prévues": "Verwachte uren zon",
+ "Moins d’une heure de soleil prévue partout.": "Overal minder dan een uur zon verwacht.",
+ "Le nombre d’heures de soleil prévues dans la journée. Prévision du modèle suisse ICON-CH2, maille de 2 km : la carte montre la médiane de ses 21 calculs. Une pente à l’ombre d’une montagne proche en reçoit moins. En décembre, le maximum possible est d’environ huit heures et demie. Sans couleur : moins d’une heure. La carte est refaite chaque matin.": "Het aantal uren zon dat voor de dag wordt verwacht. Verwachting van het Zwitserse model ICON-CH2 met een raster van 2 km: de kaart toont de mediaan van de 21 berekeningen. Een helling in de schaduw van een nabije berg krijgt minder. In december is hooguit ongeveer achtenhalf uur mogelijk. Zonder kleur: minder dan een uur. De kaart wordt elke ochtend opnieuw gemaakt.",
+ "Cette page n’existe pas": "Deze pagina bestaat niet",
+ "L’adresse a peut-être changé, ou la page a été retirée.": "Het adres is misschien gewijzigd, of de pagina is verwijderd.",
+ "Cette piste n’est plus dans nos listes": "Deze piste staat niet meer in onze lijsten",
+ "Nous avons retiré les itinéraires et les pistes abandonnées, ou la piste a changé de nom.": "We hebben skiroutes en verlaten pistes verwijderd, of de piste heeft een andere naam gekregen.",
+ "Toutes les pistes : {0}": "Alle pistes: {0}"
 }

@@ -15,7 +15,7 @@ files() { # live files in the working tree, below the given folders (a ski area,
   [ $# -gt 0 ] || set -- $(ls -d */data | cut -d/ -f1) snowmap social
   for d in "$@"; do d=${d%/}
     case $d in
-    snowmap) [ ! -d $d ] || find $d -type f \( -name snow-map.json -o -name snow-map.png -o -name 'new-*.png' -o -name 'line-*.png' -o -name cover.png -o -name accuracy.json -o -path '*/forecasts/*.json' \) ;;
+    snowmap) [ ! -d $d ] || find $d -type f \( -name snow-map.json -o -name snow-map.png -o -name 'new-*.png' -o -name 'line-*.png' -o -name 'gust-*.png' -o -name 'sun-*.png' -o -name cover.png -o -name accuracy.json -o -path '*/forecasts/*.json' \) ;;
     social) [ ! -d $d ] || find $d -type f \( -name '*.mp4' -o -name '*.jpg' \) ;;
     *) [ ! -d "$d/data" ] || find "$d/data" -type f \( -name snowprofile.json -o -name avalanche.json -o -name obs.json -o -name resort.json \
          -o -name open.json -o -name history.json -o -name bulletin.json -o -name s2.json -o -name s2-rgb.jpg -o -name s2-snow.png \) ;;

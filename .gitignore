@@ -9,6 +9,7 @@ index.html
 !/social/week/index.html
 !/test/**/index.html
 /menu/
+/404.html
 /sitemap*.xml
 /analyses/feed.xml
 /*/analyses/feed.xml
@@ -28,6 +29,8 @@ index.html
 /snowmap/cover.png
 /snowmap/new-*.png
 /snowmap/line-*.png
+/snowmap/gust-*.png
+/snowmap/sun-*.png
 /snowmap/accuracy.json
 /snowmap/forecasts/
 /social/**/*.mp4

@@ -4106,5 +4106,17 @@
  "Enneigement et météo, {0} ({1}) : hauteur de neige, neige fraîche par altitude, limite pluie-neige et vent. Prévisions vérifiées sur place.": "Schneebericht und Wetter für {0} ({1}): Schneehöhe, Neuschnee nach Höhe, Schneefallgrenze und Wind. Vor Ort verifizierte Prognosen.",
  "Risque d’avalanche {0}/5 · {1} au-dessus de la limite de la forêt": "Lawinengefahr {0}/5 · {1} oberhalb der Waldgrenze",
  "Risque d’avalanche {0}/5 · {1} sous la limite de la forêt": "Lawinengefahr {0}/5 · {1} unterhalb der Waldgrenze",
- "Risque d’avalanche {0}/5 · {1} en dessous de {2}": "Lawinengefahr {0}/5 · {1} unterhalb von {2}"
+ "Risque d’avalanche {0}/5 · {1} en dessous de {2}": "Lawinengefahr {0}/5 · {1} unterhalb von {2}",
+ "Rafales de 9 h à 17 h": "Böen von 9 bis 17 Uhr",
+ "Aucune rafale de plus de 30 km/h prévue.": "Keine Böen über 30 km/h erwartet.",
+ "Prévision : {0} (CC BY)": "Vorhersage: {0} (CC BY)",
+ "La plus forte rafale prévue à 10 m du sol entre 9 h et 17 h. Prévision du modèle suisse ICON-CH2, maille de 2 km : la carte montre la médiane de ses 21 calculs. Le relief du modèle est adouci : sur les crêtes et aux gares d’arrivée exposées, le vent peut être plus fort. Sans couleur : moins de 30 km/h. La carte est refaite chaque matin. Elle ne dit pas quelles remontées fermeront.": "Die stärkste vorhergesagte Böe 10 m über dem Boden zwischen 9 und 17 Uhr. Vorhersage des Schweizer Modells ICON-CH2 mit 2 km Maschenweite: Die Karte zeigt den Median seiner 21 Berechnungen. Das Gelände des Modells ist geglättet: Auf Graten und an exponierten Bergstationen kann der Wind stärker sein. Ohne Farbe: weniger als 30 km/h. Die Karte wird jeden Morgen neu erstellt. Sie sagt nicht, welche Anlagen schliessen.",
+ "Heures de soleil prévues": "Vorhergesagte Sonnenstunden",
+ "Moins d’une heure de soleil prévue partout.": "Überall weniger als eine Stunde Sonne erwartet.",
+ "Le nombre d’heures de soleil prévues dans la journée. Prévision du modèle suisse ICON-CH2, maille de 2 km : la carte montre la médiane de ses 21 calculs. Une pente à l’ombre d’une montagne proche en reçoit moins. En décembre, le maximum possible est d’environ huit heures et demie. Sans couleur : moins d’une heure. La carte est refaite chaque matin.": "Die Zahl der Sonnenstunden, die für den Tag vorhergesagt sind. Vorhersage des Schweizer Modells ICON-CH2 mit 2 km Maschenweite: Die Karte zeigt den Median seiner 21 Berechnungen. Ein Hang im Schatten eines nahen Berges bekommt weniger. Im Dezember sind höchstens etwa achteinhalb Stunden möglich. Ohne Farbe: weniger als eine Stunde. Die Karte wird jeden Morgen neu erstellt.",
+ "Cette page n’existe pas": "Diese Seite gibt es nicht",
+ "L’adresse a peut-être changé, ou la page a été retirée.": "Die Adresse hat sich vielleicht geändert, oder die Seite wurde entfernt.",
+ "Cette piste n’est plus dans nos listes": "Diese Piste ist nicht mehr in unseren Listen",
+ "Nous avons retiré les itinéraires et les pistes abandonnées, ou la piste a changé de nom.": "Wir haben Skirouten und aufgegebene Pisten entfernt, oder die Piste hat einen neuen Namen.",
+ "Toutes les pistes : {0}": "Alle Pisten: {0}"
 }

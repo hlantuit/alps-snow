@@ -25,7 +25,7 @@ concurrency:
 jobs:
   map:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Fast-changing data (branch "live")
@@ -36,9 +36,11 @@ jobs:
           # cheap check without Python packages: the map's date against today's in Paris, and the 06:00 start
           TODAY=$(TZ=Europe/Paris date +%F); H=$((10#$(TZ=Europe/Paris date +%H)))
           OLD=$(grep -o '"date":"[0-9-]*"' snowmap/snow-map.json 2>/dev/null | cut -d'"' -f4)
-          if [ "${{ inputs.force }}" = "true" ] || { [ "$OLD" != "$TODAY" ] && [ $H -ge 6 ]; }; then echo "run=1" >> $GITHUB_OUTPUT; else echo "Not due (map of $OLD, $H h Paris)"; fi
+          if [ "${{ inputs.force }}" = "true" ] || { [ "$OLD" != "$TODAY" ] && [ $H -ge 6 ]; }; then echo "run=1" >> $GITHUB_OUTPUT; echo "wind=1" >> $GITHUB_OUTPUT
+          elif [ $H -ge 6 ] && ! grep -q '"gust":' snowmap/snow-map.json; then echo "wind=1" >> $GITHUB_OUTPUT  # MeteoSwiss did not answer earlier today
+          else echo "Not due (map of $OLD, $H h Paris)"; fi
       - uses: actions/setup-python@v5
-        if: steps.due.outputs.run == '1'
+        if: steps.due.outputs.wind == '1'
         with:
           python-version: '3.12'
       - name: Make the map
@@ -46,6 +48,13 @@ jobs:
         run: |
           pip install --quiet numpy pillow requests
           python scripts/make-snow-map.py ${{ inputs.force == 'true' && '--force' || '' }}
+      - name: Wind gusts and sunshine
+        id: wind
+        if: steps.due.outputs.wind == '1'
+        # adds its maps to snow-map.json; without them the other layers still go online, and the next hour tries again
+        run: |
+          pip install --quiet numpy scipy pillow eccodes
+          if timeout 600 python scripts/make-wind-sun-map.py; then echo "ok=1" >> $GITHUB_OUTPUT; else echo "::warning::wind and sun maps failed"; fi
       - uses: actions/setup-node@v4
         if: steps.due.outputs.run == '1'
         with:
@@ -62,7 +71,7 @@ jobs:
           node scripts/forecast/record.mjs save || echo "::warning::forecast record failed"
           timeout 420 node scripts/forecast/record.mjs grade || echo "::warning::forecast grading failed"
       - name: Save and publish
-        if: steps.due.outputs.run == '1'
+        if: steps.due.outputs.run == '1' || steps.wind.outputs.ok == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

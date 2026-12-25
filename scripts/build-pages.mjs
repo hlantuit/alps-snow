@@ -452,7 +452,28 @@ function todayStrip(lang, R, p) {
   ].join('');
   return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div>${ACC.medAbs != null && ACC.stations ? `<p class="today-m">${esc(L('Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
 }
+function notFound() {
+  const T = Object.fromEntries(LANGS.map(l => { const L = (fr, en, ...a) => Lin(l, fr, en, ...a); return [l, {
+    t: L('Cette page n’existe pas', 'This page does not exist'), p: L('L’adresse a peut-être changé, ou la page a été retirée.', 'The address may have changed, or the page was removed.'),
+    rt: L('Cette piste n’est plus dans nos listes', 'This run is no longer in our lists'), rp: L('Nous avons retiré les itinéraires et les pistes abandonnées, ou la piste a changé de nom.', 'We removed ski routes and abandoned runs, or the run has changed its name.'),
+    r: L('Toutes les pistes : {0}', 'All runs: {0}', '{0}'), h: L('Carte des stations', 'Map of the resorts') }]; }));
+  return `<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Pistemeter</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;padding:24px;box-sizing:border-box;background:#11181f;color:#e8eef5;font:17px/1.5 system-ui,sans-serif}main{max-width:520px}h1{font-size:28px;line-height:1.2;margin:0 0 10px}p{margin:0 0 22px;color:#b9c6d8}a{display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:4px;background:#fff;color:#11181f;text-decoration:none;font-weight:600}a+a{background:#1b2530;color:#e8eef5}</style></head>
+<body><main><h1>${esc(T.en.t)}</h1><p>${esc(T.en.p)}</p><a href="/en/">${esc(T.en.h)}</a></main>
+<script>
+var T = ${JSON.stringify(T)}, A = ${JSON.stringify(Object.fromEntries(ALL_DOMAINS.map(d => [d.id, d.name])))};
+var s = location.pathname.split('/').filter(Boolean), l = T.hasOwnProperty(s[0]) ? s.shift() : 'fr', x = T[l], root = l === 'fr' ? '/' : '/' + l + '/', run = A.hasOwnProperty(s[0]) && s[1] === 'pistes' && s[2];
+document.documentElement.lang = l;
+var m = document.querySelector('main'), link = function (u, t) { var a = document.createElement('a'); a.href = u; a.textContent = t; m.append(a); };
+m.querySelector('a').remove(); m.querySelector('h1').textContent = document.title = run ? x.rt : x.t; m.querySelector('p').textContent = run ? x.rp : x.p;
+if (run) link(root + s[0] + '/pistes/', x.r.replace('{0}', A[s[0]]));
+link(root, x.h);
+</script></body></html>
+`;
+}
 function home(lang) {
+  const METEOSWISS = '<a href="https://www.meteoswiss.admin.ch/services-and-publications/service/open-data.html" target="_blank" rel="noopener">MeteoSwiss ICON-CH2-EPS</a>';
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const p = lang === 'fr' ? '' : lang + '/'; const R = lang === 'fr' ? '' : '../';
   const title = L('Météo, enneigement et pistes des stations de ski des Alpes — Pistemeter', 'Snow reports, weather and ski runs of Alpine ski resorts — Pistemeter');
   const desc = L('Enneigement, prévisions de neige à 15 jours et pistes mesurées une à une dans {0} domaines skiables des Alpes : France, Suisse, Autriche, Italie, Allemagne.', 'Snow reports, 15-day snow forecasts and every ski run measured in {0} ski areas of the Alps: France, Switzerland, Austria, Italy, Germany.', ALL_DOMAINS.length);
@@ -484,7 +505,15 @@ function home(lang) {
       rainTitle: L('Ce qui tombe, selon l’altitude', 'What falls, by altitude'), kinds: { rain: L('Pluie', 'Rain'), both: L('Les deux', 'Both'), snow: L('Neige', 'Snow') },
       today: L('Aujourd’hui', 'Today'), tomorrow: L('Demain', 'Tomorrow'), dry: L('Temps sec prévu partout.', 'Dry weather expected everywhere.'), fail: L('Cette carte n’a pas pu être chargée.', 'This map could not be loaded.'),
       rainNote: L('Pour chaque jour, l’altitude où la pluie devient neige, prise sur les pages des stations et étendue entre les villages. « Les deux » : cette limite monte ou descend dans la journée, il peut donc pleuvoir puis neiger, ou l’inverse. Sans couleur : moins de 1 mm d’eau prévu dans la journée. La carte est refaite chaque matin et ne dit pas combien il tombera.',
-        'For each day, the altitude where rain turns to snow, taken from the resort pages and spread between the villages. “Both”: this limit moves up or down during the day, so it may rain and then snow, or the other way round. No colour: less than 1 mm of water forecast that day. The map is remade every morning and does not say how much will fall.') },
+        'For each day, the altitude where rain turns to snow, taken from the resort pages and spread between the villages. “Both”: this limit moves up or down during the day, so it may rain and then snow, or the other way round. No colour: less than 1 mm of water forecast that day. The map is remade every morning and does not say how much will fall.'),
+      gust: { name: L('Vent', 'Wind'), title: L('Rafales de 9 h à 17 h', 'Gusts from 9:00 to 17:00'), unit: 'km/h', none: L('Aucune rafale de plus de 30 km/h prévue.', 'No gust above 30 km/h expected.'),
+        credit: L('Prévision : {0} (CC BY)', 'Forecast: {0} (CC BY)', METEOSWISS),
+        note: L('La plus forte rafale prévue à 10 m du sol entre 9 h et 17 h. Prévision du modèle suisse ICON-CH2, maille de 2 km : la carte montre la médiane de ses 21 calculs. Le relief du modèle est adouci : sur les crêtes et aux gares d’arrivée exposées, le vent peut être plus fort. Sans couleur : moins de 30 km/h. La carte est refaite chaque matin. Elle ne dit pas quelles remontées fermeront.',
+          'The strongest gust forecast 10 m above the ground between 9:00 and 17:00. Forecast of the Swiss model ICON-CH2 on a 2 km grid: the map shows the median of its 21 runs. The model’s terrain is smoothed: on ridges and at exposed top stations the wind can be stronger. No colour: less than 30 km/h. The map is remade every morning. It does not say which lifts will close.') },
+      sun: { name: L('Soleil', 'Sun'), title: L('Heures de soleil prévues', 'Hours of sunshine forecast'), unit: 'h', none: L('Moins d’une heure de soleil prévue partout.', 'Less than an hour of sunshine expected everywhere.'),
+        credit: L('Prévision : {0} (CC BY)', 'Forecast: {0} (CC BY)', METEOSWISS),
+        note: L('Le nombre d’heures de soleil prévues dans la journée. Prévision du modèle suisse ICON-CH2, maille de 2 km : la carte montre la médiane de ses 21 calculs. Une pente à l’ombre d’une montagne proche en reçoit moins. En décembre, le maximum possible est d’environ huit heures et demie. Sans couleur : moins d’une heure. La carte est refaite chaque matin.',
+          'The number of hours of sunshine forecast for the day. Forecast of the Swiss model ICON-CH2 on a 2 km grid: the map shows the median of its 21 runs. A slope in the shade of a nearby mountain gets less. In December the most possible is about eight and a half hours. No colour: less than an hour. The map is remade every morning.') } },
     ava: { regions: `${R}assets/data/avalanche-regions.json?v=${V}`, name: L('Avalanches', 'Avalanches'), title: L('Risque d’avalanche', 'Avalanche danger'),
       levels: [L('faible', 'low'), L('limité', 'moderate'), L('marqué', 'considerable'), L('fort', 'high'), L('très fort', 'very high')],
       none: L('Niveau non affiché : voir le bulletin officiel', 'Level not shown: see the official bulletin'), tap: L('Touchez une région pour ouvrir son bulletin.', 'Tap a region to open its bulletin.'),
@@ -892,6 +921,9 @@ if (!ONLY) {
   for (const l of LANGS) set(`sitemap-runs-${l}.xml`, pages.filter(x => x.run && x.lang === l).map(x => `  <url><loc>${BASE}${x.p}</loc>${built[x.area] ? `<lastmod>${built[x.area]}</lastmod>` : ''}</url>`));
   fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['sitemap-pages', ...LANGS.map(l => `sitemap-runs-${l}`)].map(f => `  <sitemap><loc>${BASE}${f}.xml</loc></sitemap>`).join('\n')}\n</sitemapindex>\n`);
 }
+// 404.html: GitHub Pages shows it, with the status 404, at every address without a page. Runs taken out of our lists on purpose (ski
+// routes, abandoned runs) end here: the page leads to the area's runs. Its links start at the root, as it is shown at any depth
+fs.writeFileSync('404.html', notFound());
 fs.writeFileSync('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${BASE}sitemap.xml\n`);
 const man = JSON.parse(fs.readFileSync('templates/manifest.webmanifest', 'utf8'));
 Object.assign(man, { name: 'Pistemeter', short_name: 'Pistemeter', description: 'Neige, météo et pistes des Alpes', start_url: './', scope: './', id: './' });
