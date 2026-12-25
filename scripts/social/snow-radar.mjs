@@ -14,7 +14,7 @@
 // Usage: node scripts/social/snow-radar.mjs [--fixture file.json]   (env PLAYWRIGHT_DIR: where the playwright package is; FFMPEG: ffmpeg binary)
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
 import { ALL_DOMAINS } from '../../assets/js/config.js';
-import { FONTS, short } from './lib.mjs'; // the site's look (piste signs): flat slate, Sofia Sans, a direction sign for the place
+import { FONTS, short, mention } from './lib.mjs'; // the site's look (piste signs): flat slate, Sofia Sans, a direction sign for the place
 
 const HOME = 'les-sybelles', TOPN = 10, DAYS = 7, TZ = 'Europe/Zurich';
 const OUT = 'social', CAROUSEL = process.env.RADAR_CAROUSEL === '1';
@@ -109,7 +109,7 @@ const caption = (() => {
   if (CAROUSEL) {
   en.push('', '👉 Swipe: France · Switzerland & Germany · Austria & Italy');
   }
-  return [...en, ...foot].join('\n'); // several countries: English only (owner, 24 Dec 2026)
+  return mention([...en, ...foot].join('\n'), top5.map(r => r.id), true); // several countries: English only (owner, 24 Dec 2026)
 })();
 
 // ── reel: vertical video 1080 × 1920, 10 s at 30 fps, drawn frame by frame in Chromium and encoded by ffmpeg ──

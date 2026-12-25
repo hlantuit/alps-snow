@@ -107,7 +107,7 @@ const dir = path.join('social/event', today); fs.mkdirSync(dir, { recursive: tru
 const b = await L.browser();
 try { const pg = await L.page(b, html, 1920); await L.film(pg, path.join(dir, 'ev.mp4'), 1920, 12, 6.2, 6.2); await pg.close(); } finally { await b.close(); }
 const post = { date: today, ev: kind, lang, key: `event/${today}`, keys: [A.id], media: [`${today}/ev.mp4`], cover: `${today}/ev.jpg`, title: head.en,
-  caption, ok: null, posted: null, made: new Date().toISOString() };
+  caption: L.mention(caption, top.slice(0, 5).map(r => r.id), true), ok: null, posted: null, made: new Date().toISOString() };
 fs.mkdirSync('social/event', { recursive: true });
 fs.writeFileSync(FILE, JSON.stringify({ ...post, history: hist }, null, 1));
 say(`Made: ${head.en} (${span('en')}).`); out('event', 1); out('title', head.en);

@@ -25,7 +25,7 @@ async function make(w, days) {
     const old = w.days[d], n = (old?.try || 0) + 1, date = add(w.monday, DAYS.indexOf(d)), kind = (n > 1 && PLAN[date]?.kind === 'sunback' ? null : PLAN[date]?.kind) || KIND[d], force = n === 1 ? PLAN[date]?.area : undefined;
     L.pending.length = 0; L.pending.push(...Object.values(w.days), ...(old?.refused || []).map(keys => ({ kind, keys })));
     let p; for (let i = 0; !p; i++) { const b = await L.browser(); try { p = await S[kind](b, DIR, L.rng(`${date}/${n}`), date, force, d); } catch (e) { if (i === 1) throw e; console.error(`${d}: ${e.message.split('\n')[0]}, once more`); } finally { await b.close().catch(() => {}); } }
-    delete p.curve;
+    delete p.curve; p.caption = L.mention(p.caption, p.keys);
     w.days[d] = { date, kind, try: n, ok: null, ...p, refused: [...(old?.refused || []), ...(old ? [old.keys] : [])] }; console.log(`${d}: ${p.title}`);
   }
 }
@@ -45,7 +45,7 @@ if (cmd === 'prepare') {
   if (!['run', 'sun', 'mountain', 'follow', 'sunback'].includes(old.kind)) throw new Error(`${old.kind}: this series cannot be asked for one run or area`);
   const b = await L.browser(); let p; try { p = await S[old.kind](b, DIR, L.rng(old.date), old.date, old.keys[0], d); } finally { await b.close(); }
   if (p.keys[0] !== old.keys[0]) throw new Error(`asked for ${old.keys[0]}, got ${p.keys[0]}`);
-  delete p.curve; delete old.alt; w.days[d] = { ...old, ...p }; w.made = new Date().toISOString(); const bad = check({ ...w.days[d], key: `${old.date}/${d}` }, DIR, L.history()); if (bad.length) throw new Error(bad.join('; ')); save(w); out('remade', d); console.log(`${d}: ${p.title}, ${p.media.join()}`);
+  delete p.curve; p.caption = L.mention(p.caption, p.keys); delete old.alt; w.days[d] = { ...old, ...p }; w.made = new Date().toISOString(); const bad = check({ ...w.days[d], key: `${old.date}/${d}` }, DIR, L.history()); if (bad.length) throw new Error(bad.join('; ')); save(w); out('remade', d); console.log(`${d}: ${p.title}, ${p.media.join()}`);
 } else if (cmd === 'reply') {
   const w = load(), t = rest.join(' ').toLowerCase().trim(), days = s => Object.keys(w.days).filter(d => new RegExp(`\\b${d}`).test(s) && !w.days[d].posted);
   const m = t.match(/^(ok|yes|oui|no|non|skip|new)\b(.*)$/s); let say;

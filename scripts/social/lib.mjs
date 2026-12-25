@@ -48,6 +48,12 @@ export const caption = (lang, t, end) => [...t.en, '', ...(lang === 'en' ? [] : 
 export const LOCALE = { en: 'en-GB', fr: 'fr-FR', de: 'de-CH', it: 'it-IT' };
 export const MEASURED = { en: 'Every run, measured: pistemeter.com, link in bio', fr: 'Toutes les pistes, mesurées : lien en bio', de: 'Alle Pisten, vermessen: Link in der Bio.', it: 'Tutte le piste, misurate: link in bio' };
 
+// ── the resorts' own Instagram accounts ── (owner, 25 Dec 2026) handles.json: area id -> official account(s), taken from the resort's own website or
+// its profile, checked 25 Dec 2026; an area without an entry has none we could confirm and is not mentioned. One line above LANGS; `one`: only the first account of each area.
+const HANDLES = JSON.parse(fs.readFileSync(new URL('./handles.json', import.meta.url), 'utf8'));
+export const handles = (ids, one = false) => [...new Set(ids.flatMap(id => (HANDLES[id.split('/')[0]] || []).slice(0, one ? 1 : 9)))].map(h => `@${h}`);
+export const mention = (text, ids, one) => { const h = handles(ids, one); return !h.length || text.includes('\n📍 @') ? text : text.replace(LANGS, `📍 ${h.join(' ')}\n${LANGS}`); };
+
 // ── runs ──
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 export const DOMS = ALL_DOMAINS;
