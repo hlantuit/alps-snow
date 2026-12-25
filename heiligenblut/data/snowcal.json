@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16T16:28:33.119Z",
+ "generated": "2026-12-25T15:49:14.572Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.238,
+  "k": 1.225,
   "dT": -1.938,
   "grad": 0.2,
   "ddfW": 3,
-  "ddfS": 2.5,
+  "ddfS": 2.25,
   "twMid": 0.563,
   "tauCold": 24,
-  "rhoCold": 347.5
+  "rhoCold": 345
  },
  "defaults": {
   "k": 1,
@@ -77,19 +77,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 223,
+   "observations": 250,
    "stations": 3
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 46,
-    "calibrated": 23.1
+    "default": 45.8,
+    "calibrated": 22.6
    },
    "live": {
     "default": 20.5,
-    "calibrated": 17.5
+    "calibrated": 16
    }
   },
   "heldOut": [
@@ -105,14 +105,14 @@
      "calibrated": 2.9
     },
     "params": {
-     "k": 1.3,
-     "dT": -1.25,
+     "k": 1.325,
+     "dT": -1,
      "grad": 0.2,
-     "ddfW": 2.313,
+     "ddfW": 2.063,
      "ddfS": 2,
-     "twMid": 0.625,
+     "twMid": 0.688,
      "tauCold": 24,
-     "rhoCold": 365
+     "rhoCold": 375
     }
    },
    {
@@ -120,21 +120,21 @@
     "n": 720,
     "free": {
      "default": 57.5,
-     "calibrated": 29.9
+     "calibrated": 28.4
     },
     "live": {
      "default": 23.8,
-     "calibrated": 17.4
+     "calibrated": 17.3
     },
     "params": {
-     "k": 1.475,
+     "k": 1.387,
      "dT": -1.438,
-     "grad": 0.2,
-     "ddfW": 3.188,
-     "ddfS": 3.875,
+     "grad": 0.25,
+     "ddfW": 2.938,
+     "ddfS": 3.75,
      "twMid": 0.469,
      "tauCold": 24,
-     "rhoCold": 370
+     "rhoCold": 375
     }
    },
    {
@@ -142,21 +142,21 @@
     "n": 683,
     "free": {
      "default": 51.4,
-     "calibrated": 24.9
+     "calibrated": 25.1
     },
     "live": {
      "default": 22.5,
-     "calibrated": 22
+     "calibrated": 16.7
     },
     "params": {
-     "k": 1.212,
+     "k": 1.225,
      "dT": -1.938,
-     "grad": 0.2,
-     "ddfW": 2.875,
-     "ddfS": 2,
+     "grad": 0.212,
+     "ddfW": 2.938,
+     "ddfS": 2.25,
      "twMid": 0.594,
      "tauCold": 24,
-     "rhoCold": 352.5
+     "rhoCold": 365
     }
    },
    {
@@ -164,33 +164,33 @@
     "n": 650,
     "free": {
      "default": 48.1,
-     "calibrated": 23.3
+     "calibrated": 23.4
     },
     "live": {
      "default": 23.8,
-     "calibrated": 20.3
+     "calibrated": 20.5
     },
     "params": {
-     "k": 1.25,
+     "k": 1.225,
      "dT": -1.438,
      "grad": 0.2,
      "ddfW": 2.375,
-     "ddfS": 2.875,
-     "twMid": 0.625,
+     "ddfS": 2.25,
+     "twMid": 0.563,
      "tauCold": 24,
-     "rhoCold": 355
+     "rhoCold": 350
     }
    },
    {
     "winter": "2026-27",
-    "n": 223,
+    "n": 250,
     "free": {
-     "default": 6.7,
-     "calibrated": 6.3
+     "default": 7.7,
+     "calibrated": 9.7
     },
     "live": {
-     "default": 5.7,
-     "calibrated": 5.1
+     "default": 7.5,
+     "calibrated": 6.5
     },
     "params": {
      "k": 1.3,
@@ -236,8 +236,8 @@
      "name": "Sonnblick",
      "z": 3109,
      "n": 241,
-     "rmse": 29.4,
-     "bias": 13.5
+     "rmse": 29.1,
+     "bias": 12.7
     },
     {
      "id": "43",
@@ -245,7 +245,7 @@
      "z": 1352,
      "n": 235,
      "rmse": 5.7,
-     "bias": 2.3
+     "bias": 2.2
     },
     {
      "id": "137",
@@ -265,8 +265,8 @@
      "name": "Sonnblick",
      "z": 3109,
      "n": 247,
-     "rmse": 38,
-     "bias": -3.5
+     "rmse": 38.1,
+     "bias": -3.8
     },
     {
      "id": "43",
@@ -294,16 +294,16 @@
      "name": "Sonnblick",
      "z": 3109,
      "n": 251,
-     "rmse": 35.2,
-     "bias": -7.9
+     "rmse": 35.3,
+     "bias": -8
     },
     {
      "id": "43",
      "name": "Kals",
      "z": 1352,
      "n": 214,
-     "rmse": 5.8,
-     "bias": -0.4
+     "rmse": 5.9,
+     "bias": -0.3
     },
     {
      "id": "137",
@@ -322,25 +322,25 @@
      "id": "213",
      "name": "Sonnblick",
      "z": 3109,
-     "n": 76,
-     "rmse": 9.5,
-     "bias": 4.5
+     "n": 85,
+     "rmse": 14.7,
+     "bias": 7.6
     },
     {
      "id": "43",
      "name": "Kals",
      "z": 1352,
-     "n": 76,
-     "rmse": 2.4,
-     "bias": 0.6
+     "n": 85,
+     "rmse": 3.9,
+     "bias": 1.4
     },
     {
      "id": "137",
      "name": "Döllach",
      "z": 1071,
-     "n": 71,
-     "rmse": 2.9,
-     "bias": 0.5
+     "n": 80,
+     "rmse": 3.5,
+     "bias": 0.3
     }
    ]
   }
