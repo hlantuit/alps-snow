@@ -37,12 +37,18 @@ function match(runs, lines, entries) {
   for (const e of entries) for (const n of e.names) { put('f' + full(n), e); put('b' + base(n), e); }
   const twins = new Map(); for (const r of runs) { const k = base(r.name); twins.set(k, (twins.get(k) || 0) + 1); }
   const out = { open: [], part: [], plan: [], closed: [] }; let unsure = 0;
+  // two runs of one name and colour more than a kilometre apart (Glacier at Solaise and on the Grande Motte), but fewer such runs in the
+  // feed: nothing tells which one it means, so neither gets its state
+  const alike = (r, name, colour) => base(name) === base(r.name) && (!colour || colour === r.colour);
+  const apart = (p, q) => p && q && !p.some(a => q.some(b => dist(a, b) < 1000));
+  const lost = r => { const far = runs.filter(o => o !== r && alike(r, o.name, o.colour) && apart(lines.get(r.id), lines.get(o.id))).length; return far > 0 && entries.filter(e => e.names.some(n => alike(r, n, e.colour))).length < far + 1; };
   for (const r of runs) {
     let c = []; for (const n of [r.name, ...r.name.split(/\s[-–/]\s/)]) { c = idx.get('f' + full(n)) || idx.get('b' + base(n)) || []; if (c.length) break; }
     c = [...new Set(c)]; if (!c.length) continue;
     if (c.length > 1 && c.some(e => e.colour === r.colour)) c = c.filter(e => !e.colour || e.colour === r.colour);
     const pts = lines.get(r.id);
     if (c.some(e => e.at?.length) && pts) c = c.filter(e => !e.at?.length || e.at.some(p => pts.some(q => dist(p, q) < e.near)));
+    else if (lost(r)) { unsure++; continue; }
     else if (new Set(c.map(e => e.zone)).size > 1 || twins.get(base(r.name)) > 1) { if (new Set(c.map(e => e.state)).size > 1) { unsure++; continue; } } // two namesakes that disagree
     const s = combine(c.map(e => e.state).filter(Boolean)); if (s) out[s].push(r.id);
   }

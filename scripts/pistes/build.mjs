@@ -102,6 +102,7 @@ if (OFFICIAL) {
     // OSM uses the plain name where the official map has Haut/Bas halves: every such OSM piece is the whole run
     const spans = !wHasHalf && halves.length > 0;
     if (spans) halves.forEach(o => { o.used = true; });
+    w.osmName = w.name; w.sameName = !w.name || strip(w.name) === strip(t.name);
     w.name = spans ? title(t.name.replace(/\s+(haut|bas)$/i, '')) : t.title; w.colour = t.colour; w.d = { green: 'novice', blue: 'easy', red: 'intermediate', black: 'advanced' }[t.colour]; w.official = spans ? 'base-' + t.b : t.id; t.used = true; officialReport.matched++;
     keep.push(w);
   }
@@ -214,8 +215,25 @@ const wParent = ways.map((_, i) => i); const wf = i => { while (wParent[i] !== i
 const keyOf = w => (w.official ? 'official-' + w.official + '|' + w.name : (w.name ? w.name.toLowerCase() : '') + '|' + w.d);
 const byNode = new Map();
 segs.forEach(s => { for (const n of [s.a, s.b]) { const k = n + '#' + keyOf(ways[s.wi]); if (byNode.has(k)) { const a = wf(byNode.get(k)), b = wf(s.wi); if (a !== b) wParent[a] = b; } else byNode.set(k, s.wi); } });
-// every piece of one official run is one run, even where OSM leaves a gap between pieces
-{ const first = new Map(); ways.forEach((w, i) => { if (!w.official) return; const k = keyOf(w); if (first.has(k)) { const a = wf(first.get(k)), b = wf(i); if (a !== b) wParent[a] = b; } else first.set(k, i); }); }
+// every piece of one official run is one run, even where OSM leaves a gap between pieces; but two runs of one large area
+// can share a name and a colour (two red "Glacier" 9 km apart in Tignes - Val d'Isère, where the official list has no
+// lines to tell them apart): pieces more than JOIN_M from all the others are another run (gaps: 0-700 m, then 2-15 km)
+// (a scrap under OWN_M of drawing is no run of its own and stays with the longest part)
+const JOIN_M = 1000, OWN_M = 200;
+{ const same = new Map(); ways.forEach((w, i) => { if (w.official) { const k = keyOf(w); if (!same.has(k)) same.set(k, []); same.get(k).push(i); } });
+  const pts = w => { const out = []; w.coords.forEach((c, i) => { if (i) { const p = w.coords[i - 1], n = Math.ceil(hav(p, c) / 50); for (let k = 1; k <= n; k++) out.push(LF.fwd(p[0] + (c[0] - p[0]) * k / n, p[1] + (c[1] - p[1]) * k / n)); } else out.push(LF.fwd(...c)); }); return out; };
+  for (const [k, l] of same) {
+    const P = l.map(i => pts(ways[i]));
+    for (let i = 0; i < l.length; i++) for (let j = i + 1; j < l.length; j++) {
+      const a = wf(l[i]), b = wf(l[j]); if (a === b) continue;
+      if (P[i].some(p => P[j].some(q => Math.hypot(p[0] - q[0], p[1] - q[1]) <= JOIN_M))) wParent[a] = b;
+    }
+    const parts = [...new Set(l.map(wf))].map(r => { const ws = l.filter(i => wf(i) === r); return { r, ws, len: ws.reduce((s, i) => s + ways[i].coords.slice(1).reduce((u, c, n) => u + hav(ways[i].coords[n], c), 0), 0) }; }).sort((p, q) => q.len - p.len);
+    const own = parts.filter((p, n) => { if (!n || p.len >= OWN_M) return true; wParent[wf(p.r)] = wf(parts[0].r); return false; });
+    // a separate run that OpenStreetMap calls otherwise ("Les Granges", not the official "Grange") keeps its own name
+    for (const p of own.slice(1)) { const names = new Set(p.ws.map(i => ways[i].osmName)); if (names.size === 1 && p.ws.every(i => ways[i].osmName && !ways[i].sameName)) p.ws.forEach(i => { ways[i].name = ways[i].osmName; }); }
+    if (own.length > 1) log('same name, separate runs:', k, own.map(p => `${ways[p.ws[0]].name} ${r0(p.len)} m`).join(' | '));
+  } }
 const groups = new Map(); ways.forEach((w, i) => { const r = wf(i); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(i); });
 const segsOf = new Map(); segs.forEach((s, i) => { const r = wf(s.wi); if (!segsOf.has(r)) segsOf.set(r, []); segsOf.get(r).push(i); });
 

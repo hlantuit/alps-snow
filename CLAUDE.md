@@ -155,6 +155,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   hidden elsewhere and in the installed app); the manifest starts on the home page. **Open-Meteo terms** (read 15 Dec 2026): free use
   is for sites without ads or subscriptions; tip-jar donations are allowed; product promotion counts as commercial; a link to
   Open-Meteo.com must sit by the weather data (`WEATHERATTRIB` under the map). No ads, no paid app without a paid plan.
+- **Same name, two runs** (25 Dec 2026): the official lists often have no lines, and every piece with one official name and colour used to become one run, even
+  9 km apart (Glacier at Solaise / on the Grande Motte: the area's top was 263 m too low). Pieces over `JOIN_M` = 1 km from the others are now a run of their own
+  (37 in nine French areas), scraps under 200 m excepted. `update-open.mjs` gives neither its state when the feed cannot tell them apart.
 - **Old run addresses** (15 Dec 2026): when a run is joined to another or gets a new id, `scripts/pistes/build.mjs` notes it in
   `<domain>/pistes/data/moved.json` (`lib/moved.mjs`, matched on the OSM ways) and build-pages leaves a forwarding page there.
   `runsApp.short` is optional (five areas have none; its absence used to empty their runs pages).
