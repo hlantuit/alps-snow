@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:37:08.955Z",
+ "generated": "2026-12-25T06:00:59.901Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -8,9 +8,9 @@
   "grad": 0,
   "ddfW": 0.1,
   "ddfS": 5.25,
-  "twMid": -0.188,
-  "tauCold": 24,
-  "rhoCold": 370
+  "twMid": -0.156,
+  "tauCold": 30,
+  "rhoCold": 375
  },
  "defaults": {
   "k": 1,
@@ -86,18 +86,18 @@
   },
   {
    "winter": "2026-27",
-   "observations": 233,
+   "observations": 267,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 23.1,
+    "default": 23,
     "calibrated": 11.8
    },
    "live": {
-    "default": 13.1,
+    "default": 13,
     "calibrated": 10.4
    }
   },
@@ -114,13 +114,13 @@
      "calibrated": 7.5
     },
     "params": {
-     "k": 1.712,
-     "dT": 0.75,
+     "k": 1.675,
+     "dT": 0.5,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.625,
-     "twMid": -0.063,
-     "tauCold": 24,
+     "ddfS": 4.875,
+     "twMid": -0.219,
+     "tauCold": 30,
      "rhoCold": 375
     }
    },
@@ -129,21 +129,21 @@
     "n": 837,
     "free": {
      "default": 29.8,
-     "calibrated": 15
+     "calibrated": 15.1
     },
     "live": {
      "default": 16.7,
-     "calibrated": 14.2
+     "calibrated": 14.3
     },
     "params": {
      "k": 1.75,
      "dT": 0.75,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.5,
-     "twMid": -0.063,
+     "ddfS": 6.625,
+     "twMid": 0,
      "tauCold": 24,
-     "rhoCold": 355
+     "rhoCold": 357.5
     }
    },
    {
@@ -164,8 +164,8 @@
      "ddfW": 0.1,
      "ddfS": 5,
      "twMid": -0.313,
-     "tauCold": 24,
-     "rhoCold": 370
+     "tauCold": 33.75,
+     "rhoCold": 372.5
     }
    },
    {
@@ -173,18 +173,18 @@
     "n": 840,
     "free": {
      "default": 23.9,
-     "calibrated": 15
+     "calibrated": 15.1
     },
     "live": {
      "default": 16.4,
-     "calibrated": 11.3
+     "calibrated": 11.4
     },
     "params": {
      "k": 1.625,
      "dT": 0.5,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.625,
+     "ddfS": 4.5,
      "twMid": 0.063,
      "tauCold": 24,
      "rhoCold": 375
@@ -192,14 +192,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 233,
+    "n": 267,
     "free": {
-     "default": 7.9,
+     "default": 8.4,
      "calibrated": 6.2
     },
     "live": {
-     "default": 7.7,
-     "calibrated": 6.3
+     "default": 7.6,
+     "calibrated": 6.1
     },
     "params": {
      "k": 1.738,
@@ -241,7 +241,7 @@
      "z": 2100,
      "n": 98,
      "rmse": 16.7,
-     "bias": -5.9
+     "bias": -5.8
     }
    ]
   },
@@ -269,16 +269,16 @@
      "name": "Pra Loup",
      "z": 2100,
      "n": 85,
-     "rmse": 28.9,
-     "bias": -1.7
+     "rmse": 28.8,
+     "bias": -1.2
     },
     {
      "id": "04096401",
      "name": "Restefond (Nivôse)",
      "z": 2550,
      "n": 258,
-     "rmse": 24.5,
-     "bias": 14.7
+     "rmse": 24.8,
+     "bias": 15.2
     }
    ]
   },
@@ -306,16 +306,16 @@
      "name": "Pra Loup",
      "z": 2100,
      "n": 107,
-     "rmse": 12,
-     "bias": -8.9
+     "rmse": 11.8,
+     "bias": -8.8
     },
     {
      "id": "04096401",
      "name": "Restefond (Nivôse)",
      "z": 2550,
      "n": 257,
-     "rmse": 21.8,
-     "bias": 16.9
+     "rmse": 21.9,
+     "bias": 17
     }
    ]
   },
@@ -327,7 +327,7 @@
      "name": "Montclar",
      "z": 1197,
      "n": 239,
-     "rmse": 3.1,
+     "rmse": 3,
      "bias": -1.1
     },
     {
@@ -343,16 +343,16 @@
      "name": "Pra Loup",
      "z": 2100,
      "n": 101,
-     "rmse": 19.9,
-     "bias": -15.5
+     "rmse": 19.7,
+     "bias": -15.3
     },
     {
      "id": "04096401",
      "name": "Restefond (Nivôse)",
      "z": 2550,
      "n": 257,
-     "rmse": 54.5,
-     "bias": 44
+     "rmse": 55,
+     "bias": 44.5
     }
    ]
   },
@@ -363,15 +363,15 @@
      "id": "04126001",
      "name": "Montclar",
      "z": 1197,
-     "n": 74,
-     "rmse": 0,
+     "n": 83,
+     "rmse": 0.2,
      "bias": 0
     },
     {
      "id": "04019001",
      "name": "Barcelonnette",
      "z": 1155,
-     "n": 73,
+     "n": 80,
      "rmse": 0.1,
      "bias": 0
     },
@@ -379,17 +379,17 @@
      "id": "04019404",
      "name": "Pra Loup",
      "z": 2100,
-     "n": 12,
-     "rmse": 11.1,
-     "bias": -4.1
+     "n": 21,
+     "rmse": 10.3,
+     "bias": -5.5
     },
     {
      "id": "04096401",
      "name": "Restefond (Nivôse)",
      "z": 2550,
-     "n": 74,
-     "rmse": 19.6,
-     "bias": 14.7
+     "n": 83,
+     "rmse": 21.4,
+     "bias": 16.5
     }
    ]
   }
