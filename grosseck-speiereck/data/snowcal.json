@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:58:30.730Z",
+ "generated": "2026-12-25T16:46:58.915Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -68,7 +68,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 118,
+   "observations": 136,
    "stations": 2
   }
  ],
@@ -80,7 +80,7 @@
    },
    "live": {
     "default": 6.3,
-    "calibrated": 5.9
+    "calibrated": 5.8
    }
   },
   "heldOut": [
@@ -89,21 +89,21 @@
     "n": 426,
     "free": {
      "default": 8.7,
-     "calibrated": 8
+     "calibrated": 7.9
     },
     "live": {
      "default": 7.9,
-     "calibrated": 7.3
+     "calibrated": 7.2
     },
     "params": {
-     "k": 1,
-     "dT": -0.25,
+     "k": 1.012,
+     "dT": -0.188,
      "grad": 0,
-     "ddfW": 3.188,
+     "ddfW": 3.125,
      "ddfS": 6,
-     "twMid": 1.094,
-     "tauCold": 157.5,
-     "rhoCold": 325
+     "twMid": 1.125,
+     "tauCold": 165,
+     "rhoCold": 322.5
     }
    },
    {
@@ -111,7 +111,7 @@
     "n": 455,
     "free": {
      "default": 8.3,
-     "calibrated": 12.7
+     "calibrated": 12.8
     },
     "live": {
      "default": 7.3,
@@ -120,12 +120,12 @@
     "params": {
      "k": 1.175,
      "dT": -0.25,
-     "grad": 0,
+     "grad": 0.025,
      "ddfW": 2.25,
      "ddfS": 6,
-     "twMid": 0.938,
-     "tauCold": 161.25,
-     "rhoCold": 332.5
+     "twMid": 0.875,
+     "tauCold": 165,
+     "rhoCold": 327.5
     }
    },
    {
@@ -141,13 +141,13 @@
     },
     "params": {
      "k": 1.05,
-     "dT": 0,
+     "dT": -0.063,
      "grad": 0,
-     "ddfW": 3.188,
+     "ddfW": 3.313,
      "ddfS": 6.125,
-     "twMid": 1.219,
+     "twMid": 1.188,
      "tauCold": 195,
-     "rhoCold": 315
+     "rhoCold": 310
     }
    },
    {
@@ -155,32 +155,32 @@
     "n": 430,
     "free": {
      "default": 7.6,
-     "calibrated": 7.5
+     "calibrated": 7.4
     },
     "live": {
      "default": 6.3,
      "calibrated": 6.3
     },
     "params": {
-     "k": 1.025,
-     "dT": 0,
+     "k": 1.05,
+     "dT": -0.063,
      "grad": 0,
-     "ddfW": 3.125,
-     "ddfS": 6.125,
-     "twMid": 1.156,
+     "ddfW": 3.313,
+     "ddfS": 6.25,
+     "twMid": 1.125,
      "tauCold": 191.25,
-     "rhoCold": 315
+     "rhoCold": 317.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 118,
+    "n": 136,
     "free": {
-     "default": 5.9,
-     "calibrated": 5.2
+     "default": 6.9,
+     "calibrated": 6
     },
     "live": {
-     "default": 5,
+     "default": 5.2,
      "calibrated": 4.7
     },
     "params": {
@@ -289,17 +289,17 @@
      "id": "15715",
      "name": "Katschberg",
      "z": 1635,
-     "n": 71,
-     "rmse": 6.5,
-     "bias": -3.3
+     "n": 80,
+     "rmse": 8.8,
+     "bias": -4.9
     },
     {
      "id": "92",
      "name": "St.Michael im Lungau",
      "z": 1052,
-     "n": 47,
-     "rmse": 5.4,
-     "bias": -2.9
+     "n": 56,
+     "rmse": 5,
+     "bias": -2.5
     }
    ]
   }
