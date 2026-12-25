@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16T03:03:34.431Z",
+ "generated": "2026-12-25T08:44:16.208Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.55,
-  "dT": 0.75,
+  "k": 1.587,
+  "dT": 1,
   "grad": 0,
   "ddfW": 0.1,
   "ddfS": 3,
-  "twMid": -0.75,
+  "twMid": -0.531,
   "tauCold": 217.5,
-  "rhoCold": 425
+  "rhoCold": 427.5
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 370,
+   "observations": 408,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 47.7,
-    "calibrated": 43.8
+    "default": 47.6,
+    "calibrated": 44.6
    },
    "live": {
-    "default": 24.1,
-    "calibrated": 21
+    "default": 24,
+    "calibrated": 21.1
    }
   },
   "heldOut": [
@@ -116,21 +116,21 @@
     "n": 218,
     "free": {
      "default": 20,
-     "calibrated": 23.6
+     "calibrated": 23.8
     },
     "live": {
      "default": 12.3,
-     "calibrated": 10.8
+     "calibrated": 10.7
     },
     "params": {
-     "k": 1.587,
+     "k": 1.575,
      "dT": 0.75,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 3.125,
-     "twMid": -0.75,
-     "tauCold": 210,
-     "rhoCold": 435
+     "twMid": -0.719,
+     "tauCold": 225,
+     "rhoCold": 432.5
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1029,
     "free": {
      "default": 40.9,
-     "calibrated": 65.8
+     "calibrated": 68.6
     },
     "live": {
      "default": 34,
-     "calibrated": 26.4
+     "calibrated": 26.8
     },
     "params": {
-     "k": 1.387,
-     "dT": 0.188,
-     "grad": 0.388,
+     "k": 1.35,
+     "dT": 0.25,
+     "grad": 0.438,
      "ddfW": 0.1,
      "ddfS": 3.875,
-     "twMid": -0.125,
-     "tauCold": 135,
-     "rhoCold": 382.5
+     "twMid": 0.188,
+     "tauCold": 127.5,
+     "rhoCold": 380
     }
    },
    {
@@ -160,21 +160,21 @@
     "n": 1194,
     "free": {
      "default": 38.3,
-     "calibrated": 21.9
+     "calibrated": 21.8
     },
     "live": {
      "default": 22.4,
-     "calibrated": 21.3
+     "calibrated": 21.4
     },
     "params": {
-     "k": 1.587,
-     "dT": 1,
+     "k": 1.563,
+     "dT": 0.875,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 2.75,
-     "twMid": -0.719,
-     "tauCold": 251.25,
-     "rhoCold": 432.5
+     "twMid": -0.75,
+     "tauCold": 266.25,
+     "rhoCold": 430
     }
    },
    {
@@ -182,33 +182,33 @@
     "n": 1281,
     "free": {
      "default": 66.4,
-     "calibrated": 45.2
+     "calibrated": 44.7
     },
     "live": {
      "default": 20.3,
-     "calibrated": 19.5
+     "calibrated": 19.4
     },
     "params": {
-     "k": 1.35,
-     "dT": 0.25,
+     "k": 1.337,
+     "dT": 0.375,
      "grad": 0,
-     "ddfW": 0.625,
-     "ddfS": 3.375,
-     "twMid": -0.594,
-     "tauCold": 153.75,
-     "rhoCold": 410
+     "ddfW": 0.563,
+     "ddfS": 3.25,
+     "twMid": -0.438,
+     "tauCold": 172.5,
+     "rhoCold": 402.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 370,
+    "n": 408,
     "free": {
-     "default": 15.2,
-     "calibrated": 13.6
+     "default": 18.4,
+     "calibrated": 16
     },
     "live": {
-     "default": 9,
-     "calibrated": 9.2
+     "default": 9.3,
+     "calibrated": 9.8
     },
     "params": {
      "k": 1.625,
@@ -233,8 +233,8 @@
      "name": "Chenau",
      "z": 1708,
      "n": 218,
-     "rmse": 22.9,
-     "bias": 17.2
+     "rmse": 22.5,
+     "bias": 16.7
     }
    ]
   },
@@ -246,32 +246,32 @@
      "name": "Col des Mosses",
      "z": 1412,
      "n": 258,
-     "rmse": 6.9,
-     "bias": 2.7
+     "rmse": 6.4,
+     "bias": 2.2
     },
     {
      "id": "CHA2",
      "name": "Pierres Fendues",
      "z": 2218,
      "n": 258,
-     "rmse": 57.7,
-     "bias": 51.2
+     "rmse": 59,
+     "bias": 52.6
     },
     {
      "id": "ALI2",
      "name": "Chenau",
      "z": 1708,
      "n": 257,
-     "rmse": 20.9,
-     "bias": 15.7
+     "rmse": 20,
+     "bias": 14.9
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
      "n": 256,
-     "rmse": 20.4,
-     "bias": -4.8
+     "rmse": 20,
+     "bias": -3.8
     }
    ]
   },
@@ -283,40 +283,40 @@
      "name": "Col des Mosses",
      "z": 1412,
      "n": 257,
-     "rmse": 5,
-     "bias": 1.3
+     "rmse": 4.8,
+     "bias": 1
     },
     {
      "id": "CHA3",
      "name": "Col de Bretaye",
      "z": 1780,
      "n": 198,
-     "rmse": 13,
-     "bias": -6.1
+     "rmse": 12.9,
+     "bias": -6.5
     },
     {
      "id": "CHA2",
      "name": "Pierres Fendues",
      "z": 2218,
      "n": 225,
-     "rmse": 32.5,
-     "bias": 25.4
+     "rmse": 33.1,
+     "bias": 26.1
     },
     {
      "id": "ALI2",
      "name": "Chenau",
      "z": 1708,
      "n": 257,
-     "rmse": 8.4,
-     "bias": -1.5
+     "rmse": 7.9,
+     "bias": -1.8
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
      "n": 257,
-     "rmse": 40.1,
-     "bias": -34.1
+     "rmse": 39.6,
+     "bias": -33.7
     }
    ]
   },
@@ -328,24 +328,24 @@
      "name": "Col des Mosses",
      "z": 1412,
      "n": 255,
-     "rmse": 12.1,
-     "bias": -5
+     "rmse": 12.4,
+     "bias": -5.4
     },
     {
      "id": "CHA3",
      "name": "Col de Bretaye",
      "z": 1780,
      "n": 257,
-     "rmse": 26.1,
-     "bias": -19.3
+     "rmse": 25.9,
+     "bias": -19.2
     },
     {
      "id": "CHA2",
      "name": "Pierres Fendues",
      "z": 2218,
      "n": 257,
-     "rmse": 47.9,
-     "bias": -33.5
+     "rmse": 47.2,
+     "bias": -33.1
     },
     {
      "id": "ALI2",
@@ -353,15 +353,15 @@
      "z": 1708,
      "n": 256,
      "rmse": 23.7,
-     "bias": -17.7
+     "bias": -17.9
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
      "n": 256,
-     "rmse": 64.5,
-     "bias": -54.4
+     "rmse": 64.3,
+     "bias": -54.3
     }
    ]
   },
@@ -372,41 +372,41 @@
      "id": "CDM",
      "name": "Col des Mosses",
      "z": 1412,
-     "n": 75,
-     "rmse": 12.9,
-     "bias": -7.1
+     "n": 85,
+     "rmse": 15,
+     "bias": -9.3
     },
     {
      "id": "CHA3",
      "name": "Col de Bretaye",
      "z": 1780,
-     "n": 73,
-     "rmse": 12.5,
-     "bias": -7.3
+     "n": 80,
+     "rmse": 14.7,
+     "bias": -9.2
     },
     {
      "id": "CHA2",
      "name": "Pierres Fendues",
      "z": 2218,
-     "n": 74,
-     "rmse": 13.9,
-     "bias": -1.6
+     "n": 81,
+     "rmse": 18.2,
+     "bias": -5.3
     },
     {
      "id": "ALI2",
      "name": "Chenau",
      "z": 1708,
-     "n": 74,
-     "rmse": 7.1,
-     "bias": -3.5
+     "n": 81,
+     "rmse": 8.4,
+     "bias": -4.5
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
-     "n": 74,
-     "rmse": 13.3,
-     "bias": -7.5
+     "n": 81,
+     "rmse": 15,
+     "bias": -9.3
     }
    ]
   }
