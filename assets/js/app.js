@@ -256,7 +256,7 @@ function renderAvaFeed(box) {
       : a.levelHigh < a.level ? L('Risque d’avalanche {0}/5 · {1} en dessous de {2}', 'Avalanche danger {0}/5 · {1} below {2}', a.level, RISK_NAME(a.level), zm(a.bound))
       : L('Risque d’avalanche {0}/5 · {1} au-dessus de {2}', 'Avalanche danger {0}/5 · {1} above {2}', a.levelHigh, RISK_NAME(a.levelHigh), zm(a.bound))
     : L('Risque d’avalanche {0}/5 · {1}', 'Avalanche danger {0}/5 · {1}', a.level + sub, RISK_NAME(a.level));
-  $('resort-t2').textContent = F.src();
+  $('resort-t2').textContent = F.src() + (a.validTo ? ` · ${L('valable jusqu’à {0}', 'valid until {0}', dayTime(Date.parse(a.validTo)))}` : '');
   box.href = SITE.ava.url; box.title = F.title();
   box.hidden = false; fitHero();
 }

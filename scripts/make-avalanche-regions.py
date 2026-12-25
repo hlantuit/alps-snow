@@ -3,8 +3,9 @@
 # coverage (snowmap/cover.png: at least 30 % of the region), simplified together so that neighbours still share their edges.
 # Properties: id, n (names {en, fr, de, it}; one string when all are the same), s (warning service, key of `services`).
 # The danger levels are not stored: home.js reads the day's file in the browser when the layer is opened. Levels are shown only where the service
-# puts its bulletin under an open licence (`open`, checked 24 Dec 2026); elsewhere the region is hatched and links to the official
-# bulletin. Not open or not stated: Styria, Upper and Lower Austria, Vorarlberg (nothing found), Bavaria (consent needed), Livigno (own bulletin by a private
+# puts its bulletin under an open licence (`open`, checked 25 Dec 2026); elsewhere the region is hatched and links to the official
+# bulletin. Styria: lawine-steiermark.at/content/api/open_data_stmk.html; Bavaria: lawinenwarndienst.bayern.de/presse (names
+# the source, links to the bulletin, shows its validity). Not open or not stated: Upper and Lower Austria, Vorarlberg (nothing found; avalanche.report's licence leaves it out), Livigno (own bulletin by a private
 # firm, not part of AINEVA's).
 # Rerun each autumn (regions change between winters): python scripts/make-avalanche-regions.py   (needs shapely ≥ 2.1, snowmap/ from live.sh load)
 import datetime as dt, json, math, re, requests, numpy as np, shapely
@@ -15,11 +16,12 @@ get = lambda u: requests.get(u, headers={'User-Agent': 'alps-snow'}, timeout=120
 geo = get('https://regions.avalanches.org/micro-regions.geojson'); names = {l: get(f'{B}micro-regions_names/{l}.json') for l in ('en', 'fr', 'de', 'it')}
 outl = {x['id']: x for x in get(B + 'outline_properties/index.json')}
 OPEN = {'CH': 'WSL-Institut SLF (CC BY 4.0)', 'FR': 'Météo-France (Licence Ouverte)', 'AT-02': 'Lawinenwarndienst Kärnten (CC BY 4.0)', 'AT-05': 'Land Salzburg, Lawinenwarndienst Salzburg (CC BY 4.0)',
+        'AT-06': 'Lawinenwarndienst Steiermark, Amt der Steiermärkischen Landesregierung (CC BY 4.0)', 'DE-BY': 'Lawinenwarndienst Bayern (CC BY 4.0)',
         'AT-07': 'Lawinenwarndienst Tirol (CC BY 4.0)', 'IT-32-BZ': 'Lawinenwarndienst Südtirol (CC BY 4.0)', 'IT-32-TN': 'Servizio valanghe Trentino (CC BY 4.0)',
         'IT-21': 'AINEVA, Arpa Piemonte (CC BY 4.0)', 'IT-23': 'AINEVA, Valle d’Aosta (CC BY 4.0)', 'IT-25': 'AINEVA, ARPA Lombardia (CC BY 4.0)', 'IT-34': 'AINEVA, ARPAV (CC BY 4.0)',
         'IT-36': 'AINEVA, Friuli Venezia Giulia (CC BY 4.0)', 'SI': 'ARSO'}
 # same list as assets/js/ava-open.js (resort pages)
-CLOSED = {'IT-25-SO-LI': 'Livigno (Alpsolut)', 'AT-03': 'Lawinenwarndienst Niederösterreich', 'AT-04': 'Lawinenwarndienst Oberösterreich', 'AT-06': 'Lawinenwarndienst Steiermark', 'AT-08': 'Lawinenwarndienst Vorarlberg', 'DE-BY': 'Lawinenwarndienst Bayern'}
+CLOSED = {'IT-25-SO-LI': 'Livigno (Alpsolut)', 'AT-03': 'Lawinenwarndienst Niederösterreich', 'AT-04': 'Lawinenwarndienst Oberösterreich', 'AT-08': 'Lawinenwarndienst Vorarlberg'}
 KEYS = sorted([*OPEN, *CLOSED], key=len, reverse=True)
 svc = lambda i: 'CH' if i.startswith('LI') else next((k for k in KEYS if i == k or i.startswith(k + '-')), None)
 c = json.load(open('snowmap/snow-map.json', encoding='utf-8'))['cover']; cov = np.asarray(Image.open('snowmap/cover.png'), float) / 255
