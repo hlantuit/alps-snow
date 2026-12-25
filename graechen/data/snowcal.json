@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16T12:48:07.608Z",
+ "generated": "2026-12-25T13:34:23.772Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.188,
-  "dT": 2.375,
-  "grad": 0.463,
-  "ddfW": 3.5,
+  "k": 1.15,
+  "dT": 2.438,
+  "grad": 0.512,
+  "ddfW": 3.313,
   "ddfS": 2,
   "twMid": -0.75,
   "tauCold": 31.5,
-  "rhoCold": 437.5
+  "rhoCold": 442.5
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 351,
+   "observations": 388,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 34.9,
-    "calibrated": 27.6
+    "default": 34.8,
+    "calibrated": 26.9
    },
    "live": {
-    "default": 25.5,
-    "calibrated": 15.8
+    "default": 25.4,
+    "calibrated": 15.5
    }
   },
   "heldOut": [
@@ -120,17 +120,17 @@
     },
     "live": {
      "default": 26.2,
-     "calibrated": 13.6
+     "calibrated": 13.4
     },
     "params": {
-     "k": 1.087,
-     "dT": 2.625,
-     "grad": 0.55,
-     "ddfW": 2.688,
+     "k": 1.15,
+     "dT": 2.563,
+     "grad": 0.487,
+     "ddfW": 3.063,
      "ddfS": 2,
      "twMid": -0.75,
-     "tauCold": 27.75,
-     "rhoCold": 437.5
+     "tauCold": 31.5,
+     "rhoCold": 445
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1164,
     "free": {
      "default": 37.3,
-     "calibrated": 42.2
+     "calibrated": 40.8
     },
     "live": {
      "default": 34.1,
-     "calibrated": 19.9
+     "calibrated": 19.3
     },
     "params": {
-     "k": 1.05,
-     "dT": 2.188,
+     "k": 1.063,
+     "dT": 2.25,
      "grad": 0.7,
-     "ddfW": 4.188,
+     "ddfW": 4.063,
      "ddfS": 2.375,
-     "twMid": 0.438,
+     "twMid": 0.344,
      "tauCold": 24,
-     "rhoCold": 395
+     "rhoCold": 405
     }
    },
    {
@@ -167,14 +167,14 @@
      "calibrated": 15.5
     },
     "params": {
-     "k": 1.063,
-     "dT": 2.188,
+     "k": 1.075,
+     "dT": 2.375,
      "grad": 0.588,
-     "ddfW": 3.563,
+     "ddfW": 3.125,
      "ddfS": 2,
      "twMid": -0.75,
      "tauCold": 46.5,
-     "rhoCold": 447.5
+     "rhoCold": 450
     }
    },
    {
@@ -182,33 +182,33 @@
     "n": 1283,
     "free": {
      "default": 36.6,
-     "calibrated": 24.1
+     "calibrated": 23.8
     },
     "live": {
      "default": 23.1,
-     "calibrated": 14.7
+     "calibrated": 14.6
     },
     "params": {
      "k": 1.25,
-     "dT": 1.875,
-     "grad": 0.325,
-     "ddfW": 4.938,
+     "dT": 2.063,
+     "grad": 0.375,
+     "ddfW": 4.75,
      "ddfS": 2,
      "twMid": -0.75,
      "tauCold": 24,
-     "rhoCold": 427.5
+     "rhoCold": 445
     }
    },
    {
     "winter": "2026-27",
-    "n": 351,
+    "n": 388,
     "free": {
-     "default": 8.5,
-     "calibrated": 6.9
+     "default": 9.8,
+     "calibrated": 8.3
     },
     "live": {
-     "default": 6.9,
-     "calibrated": 6.3
+     "default": 7.6,
+     "calibrated": 7.1
     },
     "params": {
      "k": 1.063,
@@ -233,15 +233,15 @@
      "name": "Seetal",
      "z": 2480,
      "n": 218,
-     "rmse": 12.8,
-     "bias": -5.8
+     "rmse": 13,
+     "bias": -6.3
     },
     {
      "id": "STN2",
      "name": "Oberer Stelligletscher",
      "z": 2914,
      "n": 217,
-     "rmse": 28,
+     "rmse": 27.9,
      "bias": -20.6
     },
     {
@@ -249,8 +249,8 @@
      "name": "Gibidum",
      "z": 2680,
      "n": 218,
-     "rmse": 28.1,
-     "bias": -25.2
+     "rmse": 28.3,
+     "bias": -25.4
     }
    ]
   },
@@ -270,32 +270,32 @@
      "name": "Seetal",
      "z": 2480,
      "n": 256,
-     "rmse": 18.6,
-     "bias": 14.6
+     "rmse": 18,
+     "bias": 14.1
     },
     {
      "id": "STN2",
      "name": "Oberer Stelligletscher",
      "z": 2914,
      "n": 258,
-     "rmse": 20.7,
-     "bias": 16.2
+     "rmse": 20.8,
+     "bias": 16.1
     },
     {
      "id": "SAA4",
      "name": "Gibidum",
      "z": 2680,
      "n": 257,
-     "rmse": 16.3,
-     "bias": 3.1
+     "rmse": 16,
+     "bias": 2.2
     },
     {
      "id": "SAA5",
      "name": "Mälliga",
      "z": 2952,
      "n": 258,
-     "rmse": 35.7,
-     "bias": 27.1
+     "rmse": 35.5,
+     "bias": 27
     }
    ]
   },
@@ -315,32 +315,32 @@
      "name": "Seetal",
      "z": 2480,
      "n": 257,
-     "rmse": 18.2,
-     "bias": 13.9
+     "rmse": 17.8,
+     "bias": 13.6
     },
     {
      "id": "STN2",
      "name": "Oberer Stelligletscher",
      "z": 2914,
      "n": 222,
-     "rmse": 14.1,
-     "bias": 1.1
+     "rmse": 14.3,
+     "bias": 1.2
     },
     {
      "id": "SAA4",
      "name": "Gibidum",
      "z": 2680,
      "n": 257,
-     "rmse": 13.4,
-     "bias": -0.1
+     "rmse": 13.3,
+     "bias": -0.3
     },
     {
      "id": "SAA5",
      "name": "Mälliga",
      "z": 2952,
      "n": 257,
-     "rmse": 20.6,
-     "bias": -15.5
+     "rmse": 20.5,
+     "bias": -15.3
     }
    ]
   },
@@ -360,32 +360,32 @@
      "name": "Seetal",
      "z": 2480,
      "n": 257,
-     "rmse": 9,
-     "bias": 0.1
+     "rmse": 9.2,
+     "bias": 0
     },
     {
      "id": "STN2",
      "name": "Oberer Stelligletscher",
      "z": 2914,
      "n": 256,
-     "rmse": 33,
-     "bias": -23
+     "rmse": 32.9,
+     "bias": -22.8
     },
     {
      "id": "SAA4",
      "name": "Gibidum",
      "z": 2680,
      "n": 256,
-     "rmse": 19.1,
-     "bias": -14.5
+     "rmse": 19.2,
+     "bias": -14.4
     },
     {
      "id": "SAA5",
      "name": "Mälliga",
      "z": 2952,
      "n": 257,
-     "rmse": 23.7,
-     "bias": -15.3
+     "rmse": 23.4,
+     "bias": -15
     }
    ]
   },
@@ -396,41 +396,41 @@
      "id": "SIM",
      "name": "Simplon-Dorf",
      "z": 1465,
-     "n": 76,
-     "rmse": 1.6,
-     "bias": -0.5
+     "n": 85,
+     "rmse": 6.5,
+     "bias": -2
     },
     {
      "id": "SAA2",
      "name": "Seetal",
      "z": 2480,
-     "n": 74,
-     "rmse": 5.3,
-     "bias": -1.2
+     "n": 81,
+     "rmse": 7,
+     "bias": 0.1
     },
     {
      "id": "STN2",
      "name": "Oberer Stelligletscher",
      "z": 2914,
-     "n": 74,
-     "rmse": 9,
-     "bias": 5.9
+     "n": 81,
+     "rmse": 10.1,
+     "bias": 6.8
     },
     {
      "id": "SAA4",
      "name": "Gibidum",
      "z": 2680,
-     "n": 53,
-     "rmse": 7.7,
-     "bias": -2.4
+     "n": 60,
+     "rmse": 8.3,
+     "bias": -1.1
     },
     {
      "id": "SAA5",
      "name": "Mälliga",
      "z": 2952,
-     "n": 74,
-     "rmse": 5.9,
-     "bias": -0.8
+     "n": 81,
+     "rmse": 7,
+     "bias": 0.3
     }
    ]
   }
