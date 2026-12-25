@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-15T23:04:24.302Z",
+ "generated": "2026-12-25T07:02:07.703Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.587,
+  "k": 1.613,
   "dT": -0.625,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 7.375,
+  "ddfS": 7.625,
   "twMid": -0.75,
-  "tauCold": 24,
-  "rhoCold": 387.5
+  "tauCold": 39,
+  "rhoCold": 407.5
  },
  "defaults": {
   "k": 1,
@@ -86,19 +86,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 159,
-   "stations": 3
+   "observations": 196,
+   "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 56.2,
-    "calibrated": 38.7
+    "default": 55.9,
+    "calibrated": 37.4
    },
    "live": {
-    "default": 31,
-    "calibrated": 27.2
+    "default": 30.8,
+    "calibrated": 26.9
    }
   },
   "heldOut": [
@@ -107,21 +107,21 @@
     "n": 425,
     "free": {
      "default": 55.9,
-     "calibrated": 27.3
+     "calibrated": 27.2
     },
     "live": {
      "default": 23.1,
-     "calibrated": 18.8
+     "calibrated": 18.7
     },
     "params": {
-     "k": 1.637,
-     "dT": -0.25,
+     "k": 1.65,
+     "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 7.5,
-     "twMid": -0.531,
-     "tauCold": 31.5,
-     "rhoCold": 402.5
+     "ddfS": 7.125,
+     "twMid": -0.25,
+     "tauCold": 50.25,
+     "rhoCold": 422.5
     }
    },
    {
@@ -129,21 +129,21 @@
     "n": 704,
     "free": {
      "default": 58.9,
-     "calibrated": 50.3
+     "calibrated": 47.1
     },
     "live": {
      "default": 28.8,
-     "calibrated": 25.1
+     "calibrated": 24.4
     },
     "params": {
-     "k": 1.762,
-     "dT": -0.438,
+     "k": 1.725,
+     "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 9.375,
-     "twMid": 1.031,
+     "ddfS": 8,
+     "twMid": 1.375,
      "tauCold": 24,
-     "rhoCold": 432.5
+     "rhoCold": 422.5
     }
    },
    {
@@ -151,21 +151,21 @@
     "n": 724,
     "free": {
      "default": 52.2,
-     "calibrated": 25.9
+     "calibrated": 26
     },
     "live": {
      "default": 25.3,
      "calibrated": 22.4
     },
     "params": {
-     "k": 1.637,
-     "dT": -0.313,
+     "k": 1.675,
+     "dT": 0.125,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.75,
-     "twMid": -0.75,
-     "tauCold": 27.75,
-     "rhoCold": 392.5
+     "ddfS": 6.25,
+     "twMid": -0.313,
+     "tauCold": 41.25,
+     "rhoCold": 407.5
     }
    },
    {
@@ -181,25 +181,25 @@
     },
     "params": {
      "k": 1.462,
-     "dT": -0.75,
+     "dT": -0.5,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.375,
-     "twMid": -0.688,
+     "ddfS": 6,
+     "twMid": -0.406,
      "tauCold": 24,
-     "rhoCold": 387.5
+     "rhoCold": 382.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 159,
+    "n": 196,
     "free": {
-     "default": 16.2,
-     "calibrated": 20.1
+     "default": 20.6,
+     "calibrated": 15.9
     },
     "live": {
-     "default": 13.8,
-     "calibrated": 12.5
+     "default": 13.7,
+     "calibrated": 13.6
     },
     "params": {
      "k": 1.625,
@@ -224,16 +224,16 @@
      "name": "La Foux d’Allos",
      "z": 1900,
      "n": 114,
-     "rmse": 35.3,
-     "bias": -34.4
+     "rmse": 35.1,
+     "bias": -34.2
     },
     {
      "id": "04019404",
      "name": "Pra Loup",
      "z": 2100,
      "n": 98,
-     "rmse": 13.3,
-     "bias": 6
+     "rmse": 13.2,
+     "bias": 6.1
     },
     {
      "id": "04019001",
@@ -253,16 +253,16 @@
      "name": "La Foux d’Allos",
      "z": 1900,
      "n": 114,
-     "rmse": 15.3,
-     "bias": -3.8
+     "rmse": 15.1,
+     "bias": -3.2
     },
     {
      "id": "04019404",
      "name": "Pra Loup",
      "z": 2100,
      "n": 85,
-     "rmse": 25.2,
-     "bias": 19.9
+     "rmse": 26.2,
+     "bias": 20.7
     },
     {
      "id": "04019001",
@@ -277,8 +277,8 @@
      "name": "Restefond (Nivôse)",
      "z": 2550,
      "n": 258,
-     "rmse": 49.3,
-     "bias": 40.9
+     "rmse": 50,
+     "bias": 41.4
     }
    ]
   },
@@ -290,16 +290,16 @@
      "name": "La Foux d’Allos",
      "z": 1900,
      "n": 115,
-     "rmse": 31.1,
-     "bias": -29.1
+     "rmse": 30.7,
+     "bias": -28.7
     },
     {
      "id": "04019404",
      "name": "Pra Loup",
      "z": 2100,
      "n": 107,
-     "rmse": 12.4,
-     "bias": -10.9
+     "rmse": 12,
+     "bias": -10.5
     },
     {
      "id": "04019001",
@@ -314,7 +314,7 @@
      "name": "Restefond (Nivôse)",
      "z": 2550,
      "n": 257,
-     "rmse": 28.4,
+     "rmse": 28.7,
      "bias": 21.6
     }
    ]
@@ -327,16 +327,16 @@
      "name": "La Foux d’Allos",
      "z": 1900,
      "n": 109,
-     "rmse": 50.5,
-     "bias": -44.9
+     "rmse": 49.9,
+     "bias": -44.3
     },
     {
      "id": "04019404",
      "name": "Pra Loup",
      "z": 2100,
      "n": 101,
-     "rmse": 21.1,
-     "bias": -16.4
+     "rmse": 20.4,
+     "bias": -15.8
     },
     {
      "id": "04019001",
@@ -351,8 +351,8 @@
      "name": "Restefond (Nivôse)",
      "z": 2550,
      "n": 257,
-     "rmse": 64.7,
-     "bias": 55.1
+     "rmse": 64.5,
+     "bias": 54.9
     }
    ]
   },
@@ -360,18 +360,26 @@
    "winter": "2026-27",
    "stations": [
     {
+     "id": "04006400",
+     "name": "La Foux d’Allos",
+     "z": 1900,
+     "n": 12,
+     "rmse": 8.1,
+     "bias": -5.8
+    },
+    {
      "id": "04019404",
      "name": "Pra Loup",
      "z": 2100,
-     "n": 12,
-     "rmse": 12.8,
-     "bias": 3
+     "n": 21,
+     "rmse": 11.7,
+     "bias": 2.3
     },
     {
      "id": "04019001",
      "name": "Barcelonnette",
      "z": 1155,
-     "n": 73,
+     "n": 80,
      "rmse": 0.1,
      "bias": 0
     },
@@ -379,9 +387,9 @@
      "id": "04096401",
      "name": "Restefond (Nivôse)",
      "z": 2550,
-     "n": 74,
-     "rmse": 28.3,
-     "bias": 20.9
+     "n": 83,
+     "rmse": 31.1,
+     "bias": 23.6
     }
    ]
   }
