@@ -180,7 +180,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .day:hover { background: rgba(170, 190, 208, 0.11); color: var(--ink); }
 .day[aria-pressed="true"] { background: var(--sign); }
 .day[aria-pressed="true"] > *, .day[aria-pressed="true"]::before { color: #11181f; }
-.day.first-trend[aria-pressed="true"]::before { color: var(--ink-3); }
 .day[aria-pressed="true"] .bar { background: #c9d2da; }
 .day[aria-pressed="true"] .bar i { background: #2d7fd8; }
 .day .dw { font-size: 11.5px; font-weight: 700; text-transform: capitalize; }
@@ -202,8 +201,10 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .day .hi { font-size: 13.5px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
 .day .lo { font-size: 11.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .day .zero { color: var(--ink-3); font-weight: 600; }
-.day.trend { opacity: .62; }
-.day.trend .bar i { background: repeating-linear-gradient(180deg, #b6d5f8 0 3px, rgba(182, 213, 248, .45) 3px 5px); }
+.day.far { cursor: default; opacity: .7; align-content: start; }
+.day.far:hover { background: none; color: var(--ink-2); }
+.week2 { margin: 8px 0 0; font-size: 13.5px; line-height: 1.45; color: var(--ink-2); }
+.week2 b { color: var(--ink); }
 .day.first-trend::before { content: attr(data-trend); position: absolute; top: -11px; left: 6px; font-size: 10.5px; color: var(--ink-3); white-space: nowrap; }
 .day.first-trend { border-left: 1px dashed var(--line-2); border-radius: 0 4px 4px 0; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }

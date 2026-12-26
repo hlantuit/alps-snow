@@ -164,7 +164,6 @@
  "signal très incertain": "un segnale molto incerto",
  "signal incertain": "un segnale incerto",
  "signal assez net": "un segnale abbastanza chiaro",
- "Tendance à 14 jours : {0} ({1} à {2} cm selon les 51 scénarios), {3} % de chances de dépasser 30 cm{4} — {5}.": "Tendenza a 14 giorni: {0} ({1}–{2} cm secondo i 51 scenari), {3} % di probabilità di superare 30 cm{4} — {5}.",
  "pas de neige notable en médiane {0}": "nessuna nevicata rilevante {0} nella mediana",
  "≈ {0} cm de neige fraîche {1} en médiane": "circa {0} cm di neve fresca {1} nella mediana",
  " ; neige probable vers {0}": "; neve probabile verso {0}",
@@ -4176,13 +4175,11 @@
  "Détails": "Dettagli",
  "et {0} mm de pluie": "e {0} mm di pioggia",
  "Zone grisée : écart entre les {0} modèles météo. Bandes sombres : nuit.": "Zona grigia: differenza tra i {0} modelli meteo. Fasce scure: notte.",
- "sans doute {0} à {1} cm": "probabilmente da {0} a {1} cm",
  "Chance d’au moins 10 cm en 7 jours": "Probabilità di almeno 10 cm in 7 giorni",
  "Neige attendue en 7 jours": "Neve prevista in 7 giorni",
  "Ligne blanche : quantité attendue · barre haute : quantité incertaine · en haut : chance d’avoir au moins 1 cm.": "Linea bianca: quantità prevista · barra alta: quantità incerta · in alto: probabilità di almeno 1 cm.",
  "Ligne : température attendue · bande : fourchette probable.": "Linea: temperatura prevista · fascia: intervallo probabile.",
  "Plus l’éventail s’ouvre, moins c’est sûr.": "Più il ventaglio si apre, meno è sicuro.",
- "Quantité attendue : médiane des 51 scénarios ; fourchette probable : 10–90 % des scénarios.": "Quantità prevista: mediana dei 51 scenari; intervallo probabile: 10–90 % degli scenari.",
  "Comparés aux mesures": "Confrontati con le misure",
  "Chaque modèle météo est comparé à ce qui a vraiment été mesuré près d’ici.": "Ogni modello meteo è confrontato con ciò che è stato davvero misurato qui vicino.",
  "De novembre à avril, {0} → {1}. J+1 : un jour à l’avance. Cadre blanc : le meilleur.": "Da novembre ad aprile, {0} → {1}. G+1: un giorno prima. Riquadro bianco: il migliore.",
@@ -4298,5 +4295,9 @@
  "Du soleil, presque pas de neige fraîche.": "Sole, quasi niente neve fresca.",
  "Des éclaircies, presque pas de neige fraîche.": "Schiarite, quasi niente neve fresca.",
  "Plutôt gris, presque pas de neige fraîche.": "Piuttosto grigio, quasi niente neve fresca.",
- "{0} km en ligne droite": "{0} km in linea d’aria"
+ "{0} km en ligne droite": "{0} km in linea d’aria",
+ "au village, sans doute {0} à {1} cm": "in paese, probabilmente da {0} a {1} cm",
+ "Quantité attendue : notre prévision, celle des jours sous la carte, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : 10–90 % des scénarios, élargie pour tenir 8 fois sur 10 (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).": "Quantità attesa: per i primi 7 giorni la nostra previsione, quella dei giorni sotto la mappa, poi la mediana dei 51 scenari. Forbice probabile dei totali: 10–90 % degli scenari, allargata perché valga 8 volte su 10 (verificata su 33 previsioni passate e sulla neve misurata a mano in 236 stazioni).",
+ "Tendance à 14 jours : {0} ({1} à {2} cm, 8 fois sur 10), {3} % de chances de dépasser 30 cm{4} — {5}.": "Tendenza a 14 giorni: {0} (da {1} a {2} cm, 8 volte su 10), {3} % di probabilità di superare i 30 cm{4} — {5}.",
+ "<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour un chiffre par jour.": "<b>{0}</b>, in tutto: circa <b>{1} cm</b> di neve fresca in alto ({2}), {3} cm in paese ({4}). Troppo lontano per una cifra al giorno."
 }

@@ -1,0 +1,41 @@
+// The next two weeks, one source per week everywhere on the page: days 0 to 6 are our own forecast (the blend of models, the same figures
+// as the days under the map), days 7 to 13 the 51 ECMWF scenarios. Beyond day 6 the blend is three runs at most: tested on 33 forecasts of
+// Dec 2025 - Dec 2026 against snow measured by hand at 236 stations, the scenarios were off by 15.0 cm over days 8 to 14, three runs by
+// 15.5, the usual snowfall by 18.7. No figure per day there, only the week.
+// The scenarios are too sure of themselves: their middle 80 % held 6 times in 10. Spread stretched around the median until it held 8 times
+// in 10 (the two halves of the dates: 7 and 9).
+import { quantile } from './data.js';
+export const OWN_DAYS = 7, TO = 14; // days 0..6, then 7..13
+const STRETCH = [2, 1.3];
+const med = a => quantile([...a].sort((x, y) => x - y), 0.5);
+const qs = (a, mid) => {
+  const s = [...a].sort((x, y) => x - y), q = p => quantile(s, p);
+  return { p10: Math.min(q(0.1), mid), p25: Math.min(q(0.25), mid), p50: mid, p75: Math.max(q(0.75), mid), p90: Math.max(q(0.9), mid) };
+};
+// Snow of each scenario over the days d0..d1, stretched: { mid, members }
+function sum(st, days, d0, d1, k) {
+  const at = days.slice(d0, d1 + 1).map(w => st.days.indexOf(w.key)).filter(i => i >= 0);
+  const raw = st.memberDaily.map(m => at.reduce((a, i) => a + (m[i] || 0), 0)), mid = med(raw);
+  return { mid, members: raw.map(v => mid + k * (v - mid)) };
+}
+// st = ensembleStats() at the village; own(d) = our fresh snow (cm) there on day d; days = dayWindows(). Same shape as st, with the two joined.
+export function twoWeeks(st, days, own) {
+  const zero = v => Math.max(0, v), none = st.days.map(() => null), dq = [...none], cq = [...none], cum = st.memberDaily.map(() => [...none]);
+  let ours = 0, first = null;
+  days.forEach((w, d) => {
+    const i = st.days.indexOf(w.key); if (i < 0 || !st.dq[i]) return;
+    const v = st.memberDaily.map(m => m[i] || 0), mine = d < OWN_DAYS ? own(d) : null, shift = mine === null ? 0 : mine - med(v), one = v.map(x => zero(x + shift));
+    dq[i] = { ...qs(one, mine ?? med(v)), pAny: one.filter(x => x >= 1).length / one.length, n: one.length };
+    let mid, tot;
+    if (d < OWN_DAYS) { ours += mine; const s = sum(st, days, 0, d, STRETCH[0]); mid = ours; tot = first = s.members.map(x => zero(x - s.mid + ours)); }
+    else { const s = sum(st, days, OWN_DAYS, d, STRETCH[1]); mid = ours + s.mid; tot = s.members.map((x, m) => (first ? first[m] : 0) + zero(x)); }
+    cq[i] = qs(tot, mid); tot.forEach((x, m) => { cum[m][i] = x; });
+  });
+  const prob = (n, thr) => { const i = st.days.indexOf(days[n - 1]?.key); const v = i < 0 ? [] : cum.map(c => c[i]).filter(x => x !== null); return v.length ? v.filter(x => x >= thr).length / v.length : null; };
+  return { ...st, dq, cq, cum, prob, joined: true };
+}
+// The second week alone: { p10, p50, p90 } in cm; null when the scenarios do not reach its end
+export function secondWeek(st, days) {
+  if (!days[TO - 1] || !st.days.includes(days[TO - 1].key)) return null;
+  const s = sum(st, days, OWN_DAYS, TO - 1, STRETCH[1]); return qs(s.members.map(x => Math.max(0, x)), s.mid);
+}

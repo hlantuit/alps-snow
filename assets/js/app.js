@@ -13,12 +13,13 @@ import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
 import { snowRange, eventKind } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
+import { twoWeeks, secondWeek, OWN_DAYS, TO } from './two-weeks.js';
 import { renderDayTable, skiDay } from './day-table.js';
 
 const HOUR = 3600e3;
 const $ = id => document.getElementById(id);
 const S = { now: Date.now(), verif: null, climate: null, fc: null, calib: null, cons: {}, ens: null, ensStats: null, sub: null, seas: null, c3s: null, obs: null, map: null, horizon: 48, lineHour: 0, snowMode: 'fresh', day: 0, cumul: false, pack: null };
-const DAYS = 15, TREND_FROM = 7; // today + 14 days; beyond D+6 the strip shows a trend
+const DAYS = 15, TREND_FROM = OWN_DAYS; // today + 14 days; beyond D+6 the strip shows the weather only and one amount for the week (two-weeks.js)
 // Reference elevations of the selected resort: base (village), top (highest named point), low (lower hamlet)
 const BZ = SITE.base.z, TZ = SITE.top.z, LZ = SITE.low.z;
 const AT = () => P(SITE.at);
@@ -358,12 +359,14 @@ async function render15() {
       S.ens = await D.fetchEnsemble('ecmwf_ifs025_ensemble', 15);
     }
     const bias = ms => { const ld = Math.max(0, Math.floor((ms - S.now) / (24 * HOUR))); return S.calib.tBias('ecmwf_ifs', ld, new Date(ms).getUTCHours()); };
-    S.ensStats = D.ensembleStats(S.ens, BZ, bias);
+    const raw = D.ensembleStats(S.ens, BZ, bias);
+    S.ensStats = S.fresh ? twoWeeks(raw, S.days, d => atZ(freshProfile(d, false), BZ)) : raw;
+    S.week2 = S.days ? { base: secondWeek(raw, S.days), top: secondWeek(D.ensembleStats(S.ens, TZ, bias), S.days) } : null; paintWeek2();
     const st = S.ensStats;
     const k = (label, value, unit, hint) => `<div class="kpi"><div class="label">${label}</div><div class="value num">${value}<small>${unit}</small></div><div class="hint">${hint}</div></div>`;
     // 51 scenarios cannot tell 97 from 100 %: the ends of the scale are given as "over 95" and "under 5"
     const chance = p => [p > 0.95 ? '> 95' : p < 0.05 ? '< 5' : fmt(p * 100, 0), '%'];
-    const likely = q => L('sans doute {0} à {1} cm', 'probably {0} to {1} cm', fmt(q.p10, 0), fmt(q.p90, 0));
+    const likely = q => L('au village, sans doute {0} à {1} cm', 'in the village, probably {0} to {1} cm', fmt(q.p10, 0), fmt(q.p90, 0));
     const p10 = st.prob(7, 10), p30 = st.prob(14, 30), last = st.cq[Math.min(13, st.cq.length - 1)]; // two weeks, as in the bulletin
     const q7 = st.cq[Math.min(6, st.cq.length - 1)];
     $('kpis-15').innerHTML =
@@ -376,7 +379,7 @@ async function render15() {
       + (past.length ? (L(' À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', ' Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name)) : '');
     $('d15-temp-sub').textContent = L('Ligne : température attendue · bande : fourchette probable.', 'Line: expected temperature · band: likely range.');
     $('d15-cum-sub').textContent = L('Plus l’éventail s’ouvre, moins c’est sûr.', 'The wider the fan, the less certain.');
-    how('d15', t('d15.how'), L('Quantité attendue : médiane des 51 scénarios ; fourchette probable : 10–90 % des scénarios.', 'Expected amount: median of the 51 scenarios; likely range: 10–90 % of the scenarios.'),
+    how('d15', t('d15.how'), L('Quantité attendue : notre prévision, celle des jours sous la carte, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : 10–90 % des scénarios, élargie pour tenir 8 fois sur 10 (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).', 'Expected amount: our own forecast, the one of the days under the map, for the first 7 days, then the median of the 51 scenarios. Likely range of the totals: 10–90 % of the scenarios, widened so that it holds 8 times in 10 (tested on 33 past forecasts and the snow measured by hand at 236 stations).'),
       L('Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 1 cm.', 'Box: 25–75 % of scenarios · whisker: 10–90 % · white line: median · on top: chance of at least 1 cm.'),
       L('Corrigée du biais local de l’IFS. Fines lignes : chaque scénario ; bande : 10–90 %.', 'Corrected for IFS’s local bias. Thin lines: each scenario; band: 10–90 %.'));
     C.legend('leg-d15-temp', [{ color: COLORS.consensus, label: t('leg.median') }, { color: 'rgba(127,212,255,.45)', label: t('leg.p1090'), shape: 'sq' }]);
@@ -829,7 +832,7 @@ function syncMap() {
   }
   if (S.snowMode === 'sun') { paintSun(ctl, lab, val, tools, leg); return; }
   const depth = S.snowMode === 'depth';
-  S.day = Math.min(S.day, DAYS - 1);
+  S.day = Math.min(S.day, TREND_FROM - 1);
   // header: title, day/total switch, play
   const hb = L('haut {0} · bas {1}', 'top {0} · base {1}', zm(TZ), zm(BZ));
   lab.innerHTML = depth ? `${L('Neige au sol', 'Snow on the ground')}<small>${hb}</small>`
@@ -839,26 +842,27 @@ function syncMap() {
   tools.querySelectorAll('.seg-mini button').forEach(b => b.onclick = () => { S.cumul = b.dataset.c === '1'; syncMap(); });
   tools.querySelector('.play').onclick = () => {
     if (playTimer) { stopPlay(); return; }
-    if (S.day >= DAYS - 1) S.day = 0;
-    playTimer = setInterval(() => { if (S.day >= DAYS - 1) { stopPlay(); return; } S.day++; paintDay(); }, 1000);
+    if (S.day >= TREND_FROM - 1) S.day = 0;
+    playTimer = setInterval(() => { if (S.day >= TREND_FROM - 1) { stopPlay(); return; } S.day++; paintDay(); }, 1000);
     tools.querySelector('.play').innerHTML = PAUSE_ICON; paintDay();
   };
   // values for the strip
   const wx = S.days.map(dayWeather);
-  const vals = S.days.map(w => {
+  const vals = S.days.slice(0, TREND_FROM).map(w => {
     const prof = depth ? depthProfile(w.d) : freshProfile(w.d, S.cumul);
     return { hi: atZ(prof, TZ), lo: atZ(prof, BZ) };
   });
   const scale = Math.max(depth ? 100 : S.cumul ? 30 : 20, ...vals.map(v => v.hi));
-  ctl.innerHTML = `<div class="days" role="group" aria-label="${L('Jours', 'Days')}">${S.days.map((w, i) => {
-    const v = vals[i]; const tr = w.d >= TREND_FROM;
-    const k = wx[i];
-    return `<button type="button" class="day${tr ? ' trend' : ''}${w.d === TREND_FROM ? ' first-trend' : ''}" data-d="${w.d}" data-trend="${L('tendance', 'trend')}" aria-pressed="${w.d === S.day}" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}">
+  ctl.innerHTML = `<div class="days" role="group" aria-label="${L('Jours', 'Days')}">${S.days.slice(0, TO).map((w, i) => {
+    const v = vals[i], k = wx[i];
+    if (!v) return `<div class="day far${w.d === TREND_FROM ? ' first-trend' : ''}" data-trend="${L('tendance', 'trend')}" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}"><span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${WX_ICON[k]}</svg>` : ''}</div>`;
+    return `<button type="button" class="day" data-d="${w.d}" aria-pressed="${w.d === S.day}" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}">
       <span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${WX_ICON[k]}</svg>` : '<span class="wx"></span>'}
       <span class="bar"><i style="--h:${Math.min(100, (v.hi / scale) * 100).toFixed(0)}%"></i></span>
       <span class="hi${v.hi < 0.5 ? ' zero' : ''}">${cm0(v.hi)}</span><span class="lo">${cm0(v.lo)}</span></button>`;
-  }).join('')}</div>`;
-  ctl.querySelectorAll('.day').forEach(b => b.onclick = () => { stopPlay(); S.day = +b.dataset.d; S.dayKey = S.days[S.day].key; paintTable(); paintDay(); });
+  }).join('')}</div><p class="week2" id="tl-week2" hidden></p>`;
+  paintWeek2();
+  ctl.querySelectorAll('button.day').forEach(b => b.onclick = () => { stopPlay(); S.day = +b.dataset.d; S.dayKey = S.days[S.day].key; paintTable(); paintDay(); });
   paintDay(); fitHero();
   // legend in the layer panel
   const ramp = depth ? DEPTH_RAMP : SNOW_RAMP;
@@ -935,11 +939,20 @@ function cloudNote(w) {
     return top > BZ ? L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m (village dedans)', 'sun at the top, sea of clouds up to ≈ {0} m (village in it)', fmt(top)) : L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m', 'sun at the top, sea of clouds up to ≈ {0} m', fmt(top)); }
   return cs?.kind === 'flat' ? L('sommets dans les nuages : lumière plate', 'summits in the cloud: flat light') : '';
 }
+// The second week under the strip: one amount for the seven days, from the 51 scenarios
+function paintWeek2() {
+  const el = $('tl-week2'), w = S.week2; if (!el || !w?.base || !w.top) return;
+  const r = v => fmt(v < 10 ? v : Math.round(v / 5) * 5, 0), rg = q => `${r(q.p10)}–${r(q.p90)}`;
+  const span = new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', timeZone: 'UTC' }).formatRange(new Date(S.days[OWN_DAYS].label), new Date(S.days[TO - 1].label));
+  el.innerHTML = L('<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour un chiffre par jour.', '<b>{0}</b>, in all: about <b>{1} cm</b> of fresh snow at the top ({2}), {3} cm in the village ({4}). Too far ahead for a figure per day.',
+    span, r(w.top.p50), rg(w.top), r(w.base.p50), rg(w.base));
+  el.hidden = false; fitHero();
+}
 function paintDay() {
   { const c = $('map-day'), d = dayName(S.days[S.day], true); // phones: what the map shows, above it (the read-out is under it)
     if (c) { c.hidden = false; c.textContent = S.snowMode === 'depth' ? L('Carte : neige au sol, {0}', 'Map: snow on the ground, {0}', d) : S.cumul ? L('Carte : neige fraîche d’ici {0}', 'Map: fresh snow until {0}', d) : L('Carte : neige fraîche, {0}', 'Map: fresh snow, {0}', d); } }
   const depth = S.snowMode === 'depth'; const w = S.days[S.day];
-  document.querySelectorAll('#tl-control .day').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === S.day)));
+  document.querySelectorAll('#tl-control button.day').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === S.day)));
   // bring the selected day into view inside the strip only: scrollIntoView would also scroll the page
   // (on a phone the strip sits below the first screen, and the page jumped to the map on load)
   const sel = document.querySelector(`#tl-control .day[data-d="${S.day}"]`);
@@ -968,7 +981,6 @@ function paintDay() {
     txt = `${when} · <b>${hi} cm</b>${rT} ${aT} · ${lo} cm${rB} ${aB}${rT || rB ? ` · <span style="color:var(--ink-3)">${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}</span>` : ''}${line !== null ? ` · ${L('limite', 'line')} ≈ ${fmt(Math.round(line / 100) * 100)} m` : ''}`;
   }
   const cn = cloudNote(w); if (cn) txt += ` · <span class="cloud-note">${cn}</span>`;
-  if (w.d >= TREND_FROM) txt += L(' · <span style="color:var(--ink-3)">tendance</span>', ' · <span style="color:var(--ink-3)">trend</span>');
   $('tl-value').innerHTML = txt;
 }
 

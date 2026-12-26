@@ -226,7 +226,7 @@ export function writeBulletin(g, lang = 'fr') {
     const q = e.d14; const spread = (q.p90 - q.p10) / (q.p50 + 5);
     const conf = spread > 3 ? Lin(l, 'signal très incertain', 'a very uncertain signal') : spread > 1.5 ? Lin(l, 'signal incertain', 'an uncertain signal') : Lin(l, 'signal assez net', 'a fairly clear signal');
     const late = D.find(x => x.d >= 7 && x.ensemble_base_cm && x.ensemble_base_cm.chance_1cm_pct >= 50 && x.ensemble_base_cm.p50 >= 2);
-    out.push(Lin(l, 'Tendance à 14 jours : {0} ({1} à {2} cm selon les 51 scénarios), {3} % de chances de dépasser 30 cm{4} — {5}.', '14-day trend: {0} ({1} to {2} cm across the 51 scenarios), {3} % chance of more than 30 cm{4} — {5}.',
+    out.push(Lin(l, 'Tendance à 14 jours : {0} ({1} à {2} cm, 8 fois sur 10), {3} % de chances de dépasser 30 cm{4} — {5}.', '14-day trend: {0} ({1} to {2} cm, 8 times in 10), {3} % chance of more than 30 cm{4} — {5}.',
       q.p50 < 1 ? Lin(l, 'pas de neige notable en médiane {0}', 'no significant snow {0} in the median', at) : Lin(l, '≈ {0} cm de neige fraîche {1} en médiane', 'about {0} cm of fresh snow {1} in the median', round5(q.p50), at),
       q.p10, q.p90, e.chance_30cm_in_14d_pct, late ? Lin(l, ' ; neige probable vers {0}', '; snow likely around {0}', name(late)) : '', conf));
   } else {

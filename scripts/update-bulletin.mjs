@@ -12,6 +12,7 @@ import * as SP from '../assets/js/snowpack.js';
 import * as B from '../assets/js/bulletin.js';
 import { skiDays } from '../assets/js/run-weather.js';
 import { nightRecord } from './forecast/record.mjs';
+import { twoWeeks } from '../assets/js/two-weeks.js';
 import { SITE } from '../assets/js/config.js'; // SITE_ID=toussuire for La Toussuire
 const OUT = `data/${SITE.dataDir}bulletin.json`;
 
@@ -41,7 +42,7 @@ let ens = null;
 try {
   const e = await D.fetchEnsemble('ecmwf_ifs025_ensemble', 15);
   const bias = ms => calib.tBias('ecmwf_ifs', Math.max(0, Math.floor((ms - now) / (24 * HOUR))), new Date(ms).getUTCHours());
-  ens = D.ensembleStats(e, SITE.base.z, bias);
+  ens = twoWeeks(D.ensembleStats(e, SITE.base.z, bias), days, d => freshAt(SITE.base.z, d));
 } catch (e) { log('ensemble failed', e.message); }
 
 let pack = null, obsHs = null;

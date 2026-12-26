@@ -164,7 +164,6 @@
  "signal très incertain": "een zeer onzeker signaal",
  "signal incertain": "een onzeker signaal",
  "signal assez net": "een vrij duidelijk signaal",
- "Tendance à 14 jours : {0} ({1} à {2} cm selon les 51 scénarios), {3} % de chances de dépasser 30 cm{4} — {5}.": "Trend voor 14 dagen: {0} ({1} tot {2} cm over de 51 scenario's), {3} % kans op meer dan 30 cm{4} — {5}.",
  "pas de neige notable en médiane {0}": "geen noemenswaardige sneeuw {0} in de mediaan",
  "≈ {0} cm de neige fraîche {1} en médiane": "ongeveer {0} cm verse sneeuw {1} in de mediaan",
  " ; neige probable vers {0}": "; sneeuw waarschijnlijk rond {0}",
@@ -4176,13 +4175,11 @@
  "Détails": "Details",
  "et {0} mm de pluie": "en {0} mm regen",
  "Zone grisée : écart entre les {0} modèles météo. Bandes sombres : nuit.": "Grijs vlak: spreiding van de {0} weermodellen. Donkere banden: nacht.",
- "sans doute {0} à {1} cm": "waarschijnlijk {0} tot {1} cm",
  "Chance d’au moins 10 cm en 7 jours": "Kans op minstens 10 cm in 7 dagen",
  "Neige attendue en 7 jours": "Verwachte sneeuw in 7 dagen",
  "Ligne blanche : quantité attendue · barre haute : quantité incertaine · en haut : chance d’avoir au moins 1 cm.": "Witte lijn: verwachte hoeveelheid · hoge balk: onzekere hoeveelheid · bovenaan: kans op minstens 1 cm.",
  "Ligne : température attendue · bande : fourchette probable.": "Lijn: verwachte temperatuur · band: waarschijnlijke marge.",
  "Plus l’éventail s’ouvre, moins c’est sûr.": "Hoe breder de waaier, hoe onzekerder.",
- "Quantité attendue : médiane des 51 scénarios ; fourchette probable : 10–90 % des scénarios.": "Verwachte hoeveelheid: mediaan van de 51 scenario’s; waarschijnlijke marge: 10–90 % van de scenario’s.",
  "Comparés aux mesures": "Vergeleken met metingen",
  "Chaque modèle météo est comparé à ce qui a vraiment été mesuré près d’ici.": "Elk weermodel wordt vergeleken met wat hier in de buurt echt is gemeten.",
  "De novembre à avril, {0} → {1}. J+1 : un jour à l’avance. Cadre blanc : le meilleur.": "November tot april, {0} → {1}. D+1: een dag vooruit. Wit kader: het beste.",
@@ -4298,5 +4295,9 @@
  "Du soleil, presque pas de neige fraîche.": "Zonnig, bijna geen verse sneeuw.",
  "Des éclaircies, presque pas de neige fraîche.": "Af en toe zon, bijna geen verse sneeuw.",
  "Plutôt gris, presque pas de neige fraîche.": "Vrij grijs, bijna geen verse sneeuw.",
- "{0} km en ligne droite": "{0} km in vogelvlucht"
+ "{0} km en ligne droite": "{0} km in vogelvlucht",
+ "au village, sans doute {0} à {1} cm": "in het dorp, waarschijnlijk {0} tot {1} cm",
+ "Quantité attendue : notre prévision, celle des jours sous la carte, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : 10–90 % des scénarios, élargie pour tenir 8 fois sur 10 (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).": "Verwachte hoeveelheid: voor de eerste 7 dagen onze eigen verwachting, dezelfde als bij de dagen onder de kaart, daarna de mediaan van de 51 scenario’s. Waarschijnlijke marge van de totalen: 10–90 % van de scenario’s, zo verbreed dat ze 8 van de 10 keer klopt (getest op 33 eerdere verwachtingen en de met de hand gemeten sneeuw op 236 stations).",
+ "Tendance à 14 jours : {0} ({1} à {2} cm, 8 fois sur 10), {3} % de chances de dépasser 30 cm{4} — {5}.": "Trend voor 14 dagen: {0} ({1} tot {2} cm, 8 van de 10 keer), {3} % kans op meer dan 30 cm{4} — {5}.",
+ "<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour un chiffre par jour.": "<b>{0}</b>, in totaal: ongeveer <b>{1} cm</b> verse sneeuw boven ({2}), {3} cm in het dorp ({4}). Te ver vooruit voor een cijfer per dag."
 }

@@ -166,6 +166,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 - **One day for the whole page** (owner, 26 Dec 2026): `S.dayKey` in app.js: the day tapped in the table moves the map, its labels and the day strip, and the other way round (`paintTable()`, `skiDay()`);
   the map opens on the table's day. Map labels: `+7 cm` new snow, `≈ 7 cm` on the ground; `#map-day` names the day above the map on phones. Icons of the day strip are those of the top, like its bold number.
   Weather card: snow on the ground is the bulletin's estimate, village / top, with the stations' measurements under it.
+- **Two weeks, one source per week** (owner, 26 Dec 2026): `assets/js/two-weeks.js`: days 0-6 are our own blend, days 7-13 the 51 ECMWF scenarios, in the strip, the tiles, the charts and the bulletin (`twoWeeks()` replaces the
+  ensemble statistics, also in update-bulletin.mjs). No centimetres per day after day 6, one line for the week (`#tl-week2`). Tested on 33 forecasts against hand-measured snow: 15.0 cm error for days 8-14 with the scenarios, 15.5 with three
+  runs (not a certain difference), 18.7 with the usual snowfall. Spread of the scenarios stretched (x 2 and x 1.3) to hold 8 times in 10. ECMWF's past ensembles: storage.googleapis.com/ecmwf-open-data (snowfall `sf` since Dec 2025).
 - **Which runs are open** (owner, 26 Dec 2026): the line `#open-line` under the day table: the count where we have a reading, else a link to the resort's own page of open lifts, `official.open` in the area file
   (114 areas, read on 26 Dec 2026; a new area needs one), else `official.url`. Resorts move these pages: check them each autumn.
 - **Plain words on the resort page (26 Dec 2026):** leads and chart captions use everyday words (expected, likely range, 8 cases in 10,
