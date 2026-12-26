@@ -436,6 +436,11 @@ footer p { margin: 0 0 8px; }
   .b-tag { grid-row: auto; justify-self: start; }
   #b-short { display: block; } #b-short p { display: block; margin: 0 0 7px; } #b-short b { display: block; }
 }
+/* what the map shows and for which day: phones only, elsewhere the day strip touches the map */
+.map-day { display: none; }
+@media (max-width: 760px) { .map-day:not([hidden]) { display: block; margin: 4px 16px 8px; font-weight: 700; font-size: 15px; } }
+#now-hs-hint { white-space: pre-line; }
+#now-hs i { font-style: normal; font-weight: 400; color: var(--ink-3); margin: 0 .22em; }
 /* Your ski day: right of the bulletin on a wide screen, under it elsewhere */
 .b-side { max-width: 620px; margin-top: 16px; } .b-side .open-line strong { color: var(--ink); }
 .dt-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; } .dt-head h2 { font-size: 18px; margin: 0; }

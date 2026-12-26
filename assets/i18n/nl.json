@@ -4285,5 +4285,18 @@
  "https://www.matheysine-tourisme.com/fr/alpedugrandserre/": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/",
  "https://www.grossarltal.info/": "https://www.grossarltal.info/",
  "https://www.kuehtai.info/": "https://www.kuehtai.info/",
- "https://www.obersaxen-mundaun.ch/": "https://www.obersaxen-mundaun.ch/"
+ "https://www.obersaxen-mundaun.ch/": "https://www.obersaxen-mundaun.ch/",
+ "{0}, temps presque sec {1}, de {2} à {3} °C {4}.": "{0}: grotendeels droog {1}, {2} tot {3} °C {4}.",
+ "Prochaine neige : {0}, jusqu’à {1} au moins": "Volgende sneeuwval: {0}, minstens tot {1}",
+ "Prochaine neige : {0}": "Volgende sneeuwval: {0}",
+ "Prochaine neige : {0}, jusqu’à {1}": "Volgende sneeuwval: {0}, tot {1}",
+ "village / en haut, estimation": "dorp / boven, schatting",
+ "mesuré à {0} : {1} cm, {2}": "gemeten in {0}: {1} cm, {2}",
+ "Carte : neige au sol, {0}": "Kaart: sneeuw op de grond, {0}",
+ "Carte : neige fraîche d’ici {0}": "Kaart: verse sneeuw tot {0}",
+ "Carte : neige fraîche, {0}": "Kaart: verse sneeuw, {0}",
+ "Du soleil, presque pas de neige fraîche.": "Zonnig, bijna geen verse sneeuw.",
+ "Des éclaircies, presque pas de neige fraîche.": "Af en toe zon, bijna geen verse sneeuw.",
+ "Plutôt gris, presque pas de neige fraîche.": "Vrij grijs, bijna geen verse sneeuw.",
+ "{0} km en ligne droite": "{0} km in vogelvlucht"
 }

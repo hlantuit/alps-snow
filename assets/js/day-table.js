@@ -4,15 +4,16 @@ import { L, fmt, zm, locale } from './i18n.js';
 import { dayWx, SKI_FROM, SKI_TO } from './run-weather.js';
 
 const HOUR = 3600e3, DAYS = 5, SLOTS = [[SKI_FROM, 12], [12, 14], [14, SKI_TO]];
-let chosen = null; // the visitor's day, 'YYYY-MM-DD'; null: today while three hours of skiing are left, else tomorrow
 const sum = (rows, k) => rows.reduce((a, x) => a + (x[k] || 0), 0);
 const deg = v => `${fmt(Math.round(v) || 0, 0)} °C`; // || 0: no '-0'
 
-// cons = { z: hourly rows }, days = dayWindows(); icon(k), name(k) of a weather; cloudNote(day) = sentence or ''
-export function renderDayTable(el, { now, cons, days, top, base, icon, name, cloudNote }) {
+// The days shown, and the one opened: the visitor's (key 'YYYY-MM-DD'), else today while three hours of skiing are left, else tomorrow. The map opens on the same one.
+const shown = (days, now, key) => days.slice(0, DAYS).filter(w => now < w.start + (SKI_TO - 3) * HOUR || w.key === key && w.d > 0);
+export const skiDay = (days, now, key) => { const l = shown(days, now, key); return l.find(x => x.key === key) || l[0]; };
+// cons = { z: hourly rows }, days = dayWindows(); icon(k), name(k) of a weather; cloudNote(day) = sentence or ''; key = the day chosen; onDay(day) when one is tapped
+export function renderDayTable(el, { now, cons, days, top, base, icon, name, cloudNote, key, onDay }) {
   if (!el) return;
-  const list = days.slice(0, DAYS).filter(w => now < w.start + (SKI_TO - 3) * HOUR || w.key === chosen && w.d > 0);
-  const w = list.find(x => x.key === chosen) || list[0]; if (!w) { el.hidden = true; return; }
+  const list = shown(days, now, key), w = skiDay(days, now, key); if (!w) { el.hidden = true; return; }
   const rows = (z, from, to) => (cons[z] || []).filter(x => x.n && x.time > w.start + from * HOUR && x.time <= w.start + to * HOUR);
   const past = ([, b]) => w.d === 0 && now >= w.start + b * HOUR, cls = (...c) => { const t = c.filter(Boolean).join(' '); return t ? ` class="${t}"` : ''; }; // a slot that is over is shown pale
   const cell = (z, [a, b]) => {
@@ -36,6 +37,6 @@ export function renderDayTable(el, { now, cons, days, top, base, icon, name, clo
     <tr><th scope="row">${L('Au village', 'In the village')}<small>${zm(base)}</small></th>${SLOTS.map(s => cell(base, s)).join('')}</tr>
     <tr class="w"><th scope="row">${L('Rafales', 'Gusts')}</th>${gusts.map((v, i) => `<td${cls(v >= 50 && 'hard', past(SLOTS[i]) && 'past')}>${v === null ? '–' : `${fmt(Math.round(v / 5) * 5, 0)} km/h`}</td>`).join('')}</tr></tbody></table>
     ${notes.length ? `<p>${notes.join(' ')}</p>` : ''}`;
-  el.querySelectorAll('.seg button').forEach(b => { b.onclick = () => { chosen = b.dataset.k; renderDayTable(el, { now, cons, days, top, base, icon, name, cloudNote }); el.querySelector(`[data-k="${chosen}"]`)?.focus({ preventScroll: true }); }; });
+  el.querySelectorAll('.seg button').forEach(b => { b.onclick = () => { onDay(list.find(x => x.key === b.dataset.k)); el.querySelector(`[data-k="${b.dataset.k}"]`)?.focus({ preventScroll: true }); }; });
   el.hidden = false;
 }

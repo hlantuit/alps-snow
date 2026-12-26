@@ -30,7 +30,7 @@ if (el) {
   }
   function card({ r, d }) {
     const li = node('li'), a = node('a'), wind = d[2] < 30 ? t.calm : d[2] >= 80 ? say(t.storm, num(Math.round(d[2] / 5) * 5)) : d[2] >= 50 ? say(t.windy, num(Math.round(d[2] / 5) * 5)) : '';
-    a.href = r.url; a.append(node('b', '', r.name), node('small', '', [land[r.land], r.km === null ? '' : `${num(Math.round(r.km))} km`, price(r)].filter(Boolean).join(' · ')),
+    a.href = r.url; a.append(node('b', '', r.name), node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
       node('span', 'wx', [t[d[1]], `${num(d[3])} °C`, wind].filter(Boolean).join(' · ')),
       node('span', '', say(t.ground, num(r.cm), num(r.low)) + (d[4] >= 1 ? `, ${say(d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : t.fresh, num(d[4]), weekday(d[0]))}` : '')));
     li.append(a); return li;

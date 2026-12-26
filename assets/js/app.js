@@ -13,7 +13,7 @@ import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
 import { snowRange, eventKind } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
-import { renderDayTable } from './day-table.js';
+import { renderDayTable, skiDay } from './day-table.js';
 
 const HOUR = 3600e3;
 const $ = id => document.getElementById(id);
@@ -91,8 +91,9 @@ function nextSnowEvent() {
   const start = fut.findIndex((d, i) => snows(d) && (sum(i, 12) >= 2 || sum(i, 24) >= 3));
   if (start < 0) return null;
   let end = start, dry = 0; for (let i = start; i < fut.length; i++) { if (snows(fut[i])) { end = i; dry = 0; } else if (++dry > 12) break; }
+  const open = dry <= 12; // still snowing now and then when the seven days end
   const t0 = fut[start].time, t1 = fut[end].time, cm = z => S.cons[z].filter(d => d.time >= t0 && d.time <= t1).reduce((a, d) => a + (d.cm || 0), 0);
-  return { t0, t1, top: cm(TZ), base: cm(BZ) };
+  return { t0, t1, open, top: cm(TZ), base: cm(BZ) };
 }
 
 // Fresh snow measured on each of the last days (Paris calendar days): Le Corbier's manual report when there is one,
@@ -127,9 +128,16 @@ function latestDepth() {
 
 // Bulletin at the top of the page: the AI-written text baked by the GitHub Action when it is recent,
 // otherwise the same digest phrased in the browser
+// one day for the whole page: a day tapped in the table moves the map and its strip, and the other way round
+function paintTable() {
+  try {
+    renderDayTable($('day-table'), { now: S.now, cons: S.cons, days: S.days, top: TZ, base: BZ, icon: k => WX_ICON[k], name: WX_NAME, cloudNote, key: S.dayKey,
+      onDay: w => { stopPlay(); S.dayKey = w.key; S.day = w.d; paintTable(); if (S.fresh && (S.snowMode === 'fresh' || S.snowMode === 'depth') && document.querySelector('#tl-control .day')) paintDay(); fitHero(); } });
+  } catch (e) { console.error('day table', e); }
+}
 function renderBulletin() {
   if (!S.fc || !S.days) return;
-  try { renderDayTable($('day-table'), { now: S.now, cons: S.cons, days: S.days, top: TZ, base: BZ, icon: k => WX_ICON[k], name: WX_NAME, cloudNote }); } catch (e) { console.error('day table', e); }
+  paintTable();
   try {
     S.digest = B.buildDigest({ now: S.now, cons: S.cons, days: S.days, freshAt: (z, d) => atZ(freshProfile(d, false), z), interp: atZ, ens: S.ensStats, pack: S.pack, obsHs: latestDepth() });
   } catch (e) { console.error('bulletin', e); return; }
@@ -199,10 +207,14 @@ function renderNow() {
   // Snow on the ground: Le Corbier's own observation when there is a recent one (ski season),
   // otherwise the automatic station at Saint-Jean-d'Arves (4 km, same elevation)
   const recent = o => o && Date.now() - o.time < 4 * 24 * HOUR;
-  const lastObs = latestDepth();
-  $('now-hs').innerHTML = lastObs ? `${fmt(lastObs.cm, 0)}<small>cm</small>` : '–';
+  const lastObs = latestDepth(), g = S.pack && S.pack.at(S.now), r5 = z => { const v = atZ(g, z); return fmt(v < 10 ? v : Math.round(v / 5) * 5, 0); };
+  // the bulletin's own figures, village and top, then what the stations near the village measured
+  if (g) $('now-hs').innerHTML = `${r5(BZ)}<i>/</i>${r5(TZ)}<small>cm</small>`;
+  else $('now-hs').innerHTML = lastObs ? `${fmt(lastObs.cm, 0)}<small>cm</small>` : '–';
   const high = (s, n) => (s.elev ? `${n}, ${fmt(s.elev, 0)} m` : n); // a station named after the village can stand 900 m above it
-  $('now-hs-hint').textContent = !lastObs ? '' : lastObs.corbier
+  const last = rows => (rows ? [...rows].reverse().find(o => o.hs !== null && o.hs !== undefined && recent(o)) : null), seen = [[SITE.nivo, last(S.obsC)], [SITE.auto, last(S.obs)]].filter((x, i, a) => x[1] && !(i && a[0][1] && x[0].name === a[0][0].name));
+  if (g) $('now-hs-hint').textContent = [L('village / en haut, estimation', 'village / top, estimate'), ...seen.map(([s, o]) => L('mesuré à {0} : {1} cm, {2}', 'measured at {0}: {1} cm, {2}', high(s, s.name), fmt(o.hs, 0), ago(o.time)))].join('\n');
+  else $('now-hs-hint').textContent = !lastObs ? '' : lastObs.corbier
     ? `${high(SITE.nivo, SITE.nivo.name)} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
     : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
   $('now-line').innerHTML = d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)}<small>m</small>` : '–';
@@ -222,7 +234,10 @@ function renderNow() {
   box.hidden = false;
   if (ev) {
     const kind = eventKind((ev.t0 - S.now) / HOUR, (ev.t1 - S.now) / HOUR), amt = v => { const r = kind === null ? null : snowRange(v, kind); return `${fmt(v, 0)} cm${r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''}`; };
-    $('next-snow-t1').textContent = `${t('now.next')} : ${dayTime(ev.t0)}`;
+    const same = parisDay(ev.t0) === parisDay(ev.t1), at = o => new Intl.DateTimeFormat(locale(), { timeZone: 'Europe/Paris', ...o }).format(new Date(ev.t1)), from = dayTime(ev.t0);
+    $('next-snow-t1').textContent = ev.open ? L('Prochaine neige : {0}, jusqu’à {1} au moins', 'Next snowfall: {0}, until {1} at least', from, at({ weekday: 'long', day: 'numeric' }))
+      : same ? L('Prochaine neige : {0}', 'Next snowfall: {0}', ev.t1 > ev.t0 ? `${from}–${at({ hour: '2-digit', minute: '2-digit' })}` : from)
+        : L('Prochaine neige : {0}, jusqu’à {1}', 'Next snowfall: {0}, until {1}', from, dayTime(ev.t1));
     $('next-snow-t2').textContent = L('En haut ({0}) : ≈ {1} · au village ({2}) : ≈ {3}', 'At the top ({0}): ≈ {1} · in the village ({2}): ≈ {3}', zm(TZ), amt(ev.top), zm(BZ), amt(ev.base))
       + (kind !== null ? ` · ${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}` : '');
   } else { $('next-snow-t1').textContent = t('now.next'); $('next-snow-t2').textContent = t('now.none7d'); }
@@ -777,7 +792,7 @@ function chooseInitialView() {
   S.modeChosen = true;
   const summit = d => atZ(freshProfile(d, false), TZ);
   const first = S.days.findIndex(w => w.d < TREND_FROM && summit(w.d) >= 3);
-  if (first < 0 && S.pack) { S.snowMode = 'depth'; S.day = 0; } else { S.snowMode = 'fresh'; S.day = Math.max(0, first); }
+  S.snowMode = first < 0 && S.pack ? 'depth' : 'fresh'; S.day = skiDay(S.days, S.now, S.dayKey)?.d ?? 0; // the day of the table above
   markMode();
 }
 let playTimer = null;
@@ -794,6 +809,7 @@ const cm0 = v => (v < 0.5 ? '0' : fmt(v, 0));
 function syncMap() {
   if (!S.fc || !S.fresh) return;
   chooseInitialView();
+  if ($('map-day')) $('map-day').hidden = true; // paintDay() writes it
   const ctl = $('tl-control'), lab = $('tl-label'), val = $('tl-value'), tools = $('tl-tools'), leg = $('layer-legend');
   if (S.snowMode === 'depth' && !S.pack) { S.snowMode = 'fresh'; markMode(); }
   if (S.snowMode === 'line') {
@@ -842,7 +858,7 @@ function syncMap() {
       <span class="bar"><i style="--h:${Math.min(100, (v.hi / scale) * 100).toFixed(0)}%"></i></span>
       <span class="hi${v.hi < 0.5 ? ' zero' : ''}">${cm0(v.hi)}</span><span class="lo">${cm0(v.lo)}</span></button>`;
   }).join('')}</div>`;
-  ctl.querySelectorAll('.day').forEach(b => b.onclick = () => { stopPlay(); S.day = +b.dataset.d; paintDay(); });
+  ctl.querySelectorAll('.day').forEach(b => b.onclick = () => { stopPlay(); S.day = +b.dataset.d; S.dayKey = S.days[S.day].key; paintTable(); paintDay(); });
   paintDay(); fitHero();
   // legend in the layer panel
   const ramp = depth ? DEPTH_RAMP : SNOW_RAMP;
@@ -884,10 +900,10 @@ function paintSun(ctl, lab, val, tools, leg) {
   leg.innerHTML = `<div class="legend" style="margin:4px 8px"><span class="k"><span class="sq" style="background:#fff3d6"></span>${L('Plein soleil', 'Full sun')}</span><span class="k"><span class="sq" style="background:#8fa6c4"></span>${L('Soleil rasant', 'Low sun')}</span><span class="k"><span class="sq" style="background:#0d1a2e"></span>${L('Ombre', 'Shade')}</span></div>`
     + `<div class="ramp-labels" style="margin:4px 8px;display:block;line-height:1.35">${L('Ombres des montagnes calculées sur le relief jusqu’à 25 km, par ciel dégagé.', 'Mountain shadows computed from the terrain up to 25 km away, for a clear sky.')}</div>`;
 }
-// Weather of a forecast day, at the village, from the blended forecast: precipitation decides snow / rain / mixed,
+// Weather of a forecast day, at the top like the bold number under it (rain in the village can be 18 cm up there), from the blended forecast: precipitation decides snow / rain / mixed,
 // otherwise the daytime (09–17 h) cloud cover decides sun / sun and cloud / cloud. Drawn as a small line icon.
 function dayWeather(w) {
-  return dayWx((S.cons[BZ] || []).filter(x => x.n && x.time > w.from && x.time <= w.end));
+  return dayWx((S.cons[TZ] || []).filter(x => x.n && x.time > w.from && x.time <= w.end));
 }
 const WX_NAME = k => ({ sun: () => L('ensoleillé', 'sunny'), part: () => L('éclaircies', 'sunny spells'), cloud: () => L('nuageux', 'cloudy'), snow: () => L('neige', 'snow'), rain: () => L('pluie', 'rain'), mixed: () => L('pluie et neige', 'rain and snow') })[k]?.() ?? '';
 const CLOUD = 'M4.6 11.2h7.1a2.6 2.6 0 0 0 .2-5.2 3.6 3.6 0 0 0-6.9-.6A2.9 2.9 0 0 0 4.6 11.2z';
@@ -920,6 +936,8 @@ function cloudNote(w) {
   return cs?.kind === 'flat' ? L('sommets dans les nuages : lumière plate', 'summits in the cloud: flat light') : '';
 }
 function paintDay() {
+  { const c = $('map-day'), d = dayName(S.days[S.day], true); // phones: what the map shows, above it (the read-out is under it)
+    if (c) { c.hidden = false; c.textContent = S.snowMode === 'depth' ? L('Carte : neige au sol, {0}', 'Map: snow on the ground, {0}', d) : S.cumul ? L('Carte : neige fraîche d’ici {0}', 'Map: fresh snow until {0}', d) : L('Carte : neige fraîche, {0}', 'Map: fresh snow, {0}', d); } }
   const depth = S.snowMode === 'depth'; const w = S.days[S.day];
   document.querySelectorAll('#tl-control .day').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === S.day)));
   // bring the selected day into view inside the strip only: scrollIntoView would also scroll the page

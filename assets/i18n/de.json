@@ -4285,5 +4285,18 @@
  "https://www.matheysine-tourisme.com/fr/alpedugrandserre/": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/",
  "https://www.grossarltal.info/": "https://www.grossarltal.info/",
  "https://www.kuehtai.info/": "https://www.kuehtai.info/",
- "https://www.obersaxen-mundaun.ch/": "https://www.obersaxen-mundaun.ch/"
+ "https://www.obersaxen-mundaun.ch/": "https://www.obersaxen-mundaun.ch/",
+ "{0}, temps presque sec {1}, de {2} à {3} °C {4}.": "{0}: meist trocken {1}, {2} bis {3} °C {4}.",
+ "Prochaine neige : {0}, jusqu’à {1} au moins": "Nächster Schneefall: {0}, mindestens bis {1}",
+ "Prochaine neige : {0}": "Nächster Schneefall: {0}",
+ "Prochaine neige : {0}, jusqu’à {1}": "Nächster Schneefall: {0}, bis {1}",
+ "village / en haut, estimation": "Ort / oben, Schätzung",
+ "mesuré à {0} : {1} cm, {2}": "gemessen in {0}: {1} cm, {2}",
+ "Carte : neige au sol, {0}": "Karte: Schneehöhe, {0}",
+ "Carte : neige fraîche d’ici {0}": "Karte: Neuschnee bis {0}",
+ "Carte : neige fraîche, {0}": "Karte: Neuschnee, {0}",
+ "Du soleil, presque pas de neige fraîche.": "Sonnig, kaum Neuschnee.",
+ "Des éclaircies, presque pas de neige fraîche.": "Sonnige Abschnitte, kaum Neuschnee.",
+ "Plutôt gris, presque pas de neige fraîche.": "Eher grau, kaum Neuschnee.",
+ "{0} km en ligne droite": "{0} km Luftlinie"
 }

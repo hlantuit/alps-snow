@@ -252,7 +252,7 @@ export function createMap(container, { onReady, onRunClick } = {}) {
       }
       if (stops[stops.length - 1][0] !== 3600) stops.push([3600, colorAt(3600)]);
       map.setPaintProperty('relief', 'color-relief-color', reliefExpr(stops));
-      updateLabelValues(state, z => `${fmt(interp(amounts, z), 0)} cm`);
+      updateLabelValues(state, z => `+${fmt(interp(amounts, z), 0)} cm`); // '+': new snow, not the depth ('≈')
     },
     // Snow on the ground (cm) as a function of elevation: amounts = [[z, cm], ...]
     // grid (optional): depth by band × slope × aspect from the snowpack model, drawn pixel by pixel

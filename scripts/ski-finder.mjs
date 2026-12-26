@@ -59,6 +59,7 @@ export function finderSection({ esc, lang, link, snow }) {
     price: L('forfait {0}', 'day pass {0}'), noprice: L('prix du forfait inconnu', 'pass price not known'),
     byFresh: L('Le plus de neige fraîche d’abord.', 'Most fresh snow first.'), byDepth: L('Le plus de neige au sol d’abord.', 'Most snow on the ground first.'), bySun: L('Les plus ensoleillées d’abord, puis selon la neige.', 'The sunniest first, then by snow.'),
     count: L('{0} stations correspondent.', '{0} resorts match.'), one: L('Une station correspond.', 'One resort matches.'), none: L('Aucune station ne réunit tout cela ce jour-là. Retirez un critère, ou essayez un autre jour.', 'No resort has all of this on that day. Remove a wish, or try another day.'),
+    line: L('{0} km en ligne droite', '{0} km in a straight line'),
     within: L('À moins de {0} km', 'Within {0} km'), wait: L('Recherche de votre position…', 'Finding your position…'), nopos: L('Position non disponible : choisissez une ville.', 'Position not available: choose a town.'),
     more: L('En voir plus', 'Show more') } };
   const chip = (k, t) => `<button type="button" data-k="${k}" aria-pressed="false">${esc(t)}</button>`;

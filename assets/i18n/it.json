@@ -4285,5 +4285,18 @@
  "https://www.matheysine-tourisme.com/fr/alpedugrandserre/": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/",
  "https://www.grossarltal.info/": "https://www.grossarltal.info/",
  "https://www.kuehtai.info/": "https://www.kuehtai.info/",
- "https://www.obersaxen-mundaun.ch/": "https://www.obersaxen-mundaun.ch/"
+ "https://www.obersaxen-mundaun.ch/": "https://www.obersaxen-mundaun.ch/",
+ "{0}, temps presque sec {1}, de {2} à {3} °C {4}.": "{0}: tempo quasi asciutto {1}, da {2} a {3} °C {4}.",
+ "Prochaine neige : {0}, jusqu’à {1} au moins": "Prossima nevicata: {0}, almeno fino a {1}",
+ "Prochaine neige : {0}": "Prossima nevicata: {0}",
+ "Prochaine neige : {0}, jusqu’à {1}": "Prossima nevicata: {0}, fino a {1}",
+ "village / en haut, estimation": "paese / in alto, stima",
+ "mesuré à {0} : {1} cm, {2}": "misurato a {0}: {1} cm, {2}",
+ "Carte : neige au sol, {0}": "Mappa: neve al suolo, {0}",
+ "Carte : neige fraîche d’ici {0}": "Mappa: neve fresca entro {0}",
+ "Carte : neige fraîche, {0}": "Mappa: neve fresca, {0}",
+ "Du soleil, presque pas de neige fraîche.": "Sole, quasi niente neve fresca.",
+ "Des éclaircies, presque pas de neige fraîche.": "Schiarite, quasi niente neve fresca.",
+ "Plutôt gris, presque pas de neige fraîche.": "Piuttosto grigio, quasi niente neve fresca.",
+ "{0} km en ligne droite": "{0} km in linea d’aria"
 }

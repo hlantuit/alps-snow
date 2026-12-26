@@ -130,6 +130,8 @@ export function writeShort(g, lang = 'fr') {
     const b = x.fresh_cm.base, t = x.fresh_cm.top, rain = x.rain_mm_base, say = [];
     if (t >= 2) say.push(b >= 1 ? amounts(b, t, 8, 25) : rain >= 1 ? rainy(t, x.snowline_m) : high(t));
     else if (rain >= 1) say.push(Lin(l, 'Un peu de pluie, presque pas de neige.', 'Some rain, hardly any snow.'));
+    else if (t >= 1) say.push(s.wx === 'sun' ? Lin(l, 'Du soleil, presque pas de neige fraîche.', 'Sunny, hardly any fresh snow.') : s.wx === 'part' ? Lin(l, 'Des éclaircies, presque pas de neige fraîche.', 'Sunny spells, hardly any fresh snow.')
+      : Lin(l, 'Plutôt gris, presque pas de neige fraîche.', 'Rather grey, hardly any fresh snow.')); // 1 cm, as the day table shows it
     else say.push(s.wx === 'sun' ? Lin(l, 'Du soleil, pas de neige fraîche.', 'Sunny, no fresh snow.') : s.wx === 'part' ? Lin(l, 'Des éclaircies, pas de neige fraîche.', 'Sunny spells, no fresh snow.')
       : Lin(l, 'Plutôt gris, pas de neige fraîche.', 'Rather grey, no fresh snow.'));
     if (t >= 2 && b >= 1 && rain >= 3) say.push(Lin(l, 'Pluie par moments au village.', 'Rain at times in the village.'));
@@ -185,7 +187,8 @@ export function writeBulletin(g, lang = 'fr') {
   if (!snowy.length) {
     const ref = near[near.length - 1];
     const when = near.length > 1 ? Lin(l, "aujourd'hui et demain", 'today and tomorrow') : Lin(l, "aujourd'hui", 'today');
-    out.push(Lin(l, '{0}, temps sec {1}, de {2} à {3} °C {4}.', '{0}: dry {1}, {2} to {3} °C {4}.', cap(when), sky(ref.cloud_pct_daytime, l), num(ref.t_min, l), num(ref.t_max, l), at));
+    const damp = near.some(x => x.fresh_cm.top >= 1 || x.rain_mm_base >= 1);
+    out.push((damp ? (...a) => Lin(l, '{0}, temps presque sec {1}, de {2} à {3} °C {4}.', '{0}: mostly dry {1}, {2} to {3} °C {4}.', ...a) : (...a) => Lin(l, '{0}, temps sec {1}, de {2} à {3} °C {4}.', '{0}: dry {1}, {2} to {3} °C {4}.', ...a))(cap(when), sky(ref.cloud_pct_daytime, l), num(ref.t_min, l), num(ref.t_max, l), at));
   } else {
     const b = snowy.reduce((a, x) => a + x.fresh_cm.base, 0), t = snowy.reduce((a, x) => a + x.fresh_cm.top, 0);
     const k = snowy.length > 1 ? '2d' : snowy[0].d;
