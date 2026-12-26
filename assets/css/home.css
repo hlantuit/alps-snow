@@ -244,3 +244,32 @@ a.tday:hover { background: #1d2833; }
   .tday .nm, .tday small { white-space: normal; }
   .tday.more { grid-auto-columns: auto; min-width: 150px; }
 }
+
+/* "Where to ski tomorrow?" (assets/js/ski-finder.js), under the map; the button in the "Today" line leads to it */
+.today-h { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; }
+.go-ski { margin-left: auto; padding: 5px 12px; border-radius: 4px; background: var(--ink); color: #11181f; font: 700 14px/1.3 var(--font); letter-spacing: 0; }
+.go-ski[hidden], .finder[hidden] { display: none; }
+.finder { max-width: 1240px; margin: 0 auto; padding: 30px 22px 6px; scroll-margin-top: 60px; }
+.finder h2 { margin: 0 0 14px; font-size: 28px; line-height: 1.15; }
+.fd-c { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
+.fd-g { display: flex; flex-wrap: wrap; gap: 6px; }
+.finder button, .finder select { min-height: 40px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 4px; background: #1b2530; color: var(--ink); font: 600 15px/1.25 var(--font); cursor: pointer; }
+.finder button:hover { background: #2a3643; }
+.finder button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #11181f; }
+.finder button:focus-visible, .finder select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.finder label { color: var(--ink-2); font-size: 15px; }
+.finder select { margin-left: 4px; }
+.fd-n { margin: 14px 0 10px; color: var(--ink-2); font-size: 15px; }
+.fd-r { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.fd-r a { display: block; height: 100%; padding: 13px 15px; border-radius: 6px; background: #1b2530; color: var(--ink-2); font-size: 15px; line-height: 1.45; text-decoration: none; }
+.fd-r a:hover { background: #24313f; }
+.fd-r b { margin-right: 8px; color: var(--ink); font: 700 19px/1.25 var(--head); }
+.fd-r small { color: var(--ink-3); font-size: 13px; }
+.fd-r span { display: block; margin-top: 3px; }
+.fd-r .wx { color: var(--ink); font-weight: 600; }
+.fd-r .no { color: var(--ink-3); }
+.finder .fd-o { display: block; margin-top: 8px; }
+.fd-m { margin-top: 12px; }
+@media (max-width: 760px) { .finder { scroll-margin-top: 112px; padding-top: 20px; } .finder label { flex: 1 1 100%; } }
+.fd-m[hidden] { display: none; }
+.fd-h { max-width: 100ch; margin: 14px 0 0; color: var(--ink-3); font-size: 13px; }

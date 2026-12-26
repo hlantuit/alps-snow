@@ -210,6 +210,7 @@ const { rankable, MIN_RANKED } = await import('../assets/js/run-weather.js');
 const ranked = {}; const rankedRuns = id => (ranked[id] ??= (readJson(`${id}/pistes/data/runs.json`)?.runs || []).filter(rankable).length); // "runs today" block: enough named runs?
 const { footLine, buildContact } = await import('./contact.mjs');
 const { RANK_PATH, buildSnowRanking, snowRows } = await import('./snow-ranking.mjs');
+const { finderSection } = await import('./ski-finder.mjs');
 const { avaOpen } = await import('../assets/js/ava-open.js');
 // today's typical error of the modelled snow on the runs (the /precision/ test, scripts/accuracy.mjs), for the quiet method
 // lines on the resort pages and under the home page's "Today in the Alps". Today's tests when there are enough, else the last
@@ -452,8 +453,10 @@ function todayStrip(lang, R, p) {
       : `<div class="tday"><span class="k">${esc(L('Neige fraîche d’ici {0}', 'Fresh snow by {0}', until))}</span><b class="v">0<i> cm</i></b><span class="nm">${esc(L('Pas de chute prévue', 'No snowfall forecast'))}</span></div>`,
     low ? card(esc(L('Le plus de neige en bas des pistes', 'Most snow at the bottom of the runs')), low, `${n(low.cm[0])}<i> cm</i>`, esc(L('en bas des pistes, {0} m', 'bottom of the runs, {0} m', n(Math.round(low.h[0] / 10) * 10)))) : '',
   ].join('');
-  return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div>${ACC.medAbs != null && ACC.stations ? `<p class="today-m">${esc(L('Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
+  return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small><a class="go-ski" id="go-ski" href="#ski" hidden>${esc(L('Où skier demain ?', 'Where to ski tomorrow?'))} ↓</a></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div>${ACC.medAbs != null && ACC.stations ? `<p class="today-m">${esc(L('Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
 }
+// "Where to ski tomorrow?" under the home map (scripts/ski-finder.mjs)
+function finder(lang, R, p) { return todayRows() ? finderSection({ esc, lang, snow: TODAY, link: d => `${R}${d.villages.length > 1 ? `${p}${d.id}/` : pagePath(d.villages[0].id, 'meteo', lang)}` }) : ''; }
 function notFound() {
   const T = Object.fromEntries(LANGS.map(l => { const L = (fr, en, ...a) => Lin(l, fr, en, ...a); return [l, {
     t: L('Cette page n’existe pas', 'This page does not exist'), p: L('L’adresse a peut-être changé, ou la page a été retirée.', 'The address may have changed, or the page was removed.'),
@@ -572,12 +575,14 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Météo, neige et pistes des stations de ski des Alpes', 'Snow, weather and ski runs of the Alpine ski resorts'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
     </section>
+    ${finder(lang, R, p)}
     ${readsMosaic(lang, R, p)}
     <section class="list resorts"><h2>${esc(L('Les stations', 'The resorts'))}</h2>${list}</section>
   </main>
   <script type="application/json" id="home-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
   <script src="${R}vendor/maplibre-gl.js?v=${V}"></script>
   <script type="module" src="${R}assets/js/install.js?v=${V}"></script>
+  <script type="module" src="${R}assets/js/ski-finder.js?v=${V}"></script>
   <script type="module" src="${R}assets/js/home.js?v=${V}"></script>
 </body>
 </html>
