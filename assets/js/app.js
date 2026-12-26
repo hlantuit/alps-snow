@@ -741,12 +741,12 @@ function renderMethods() {
 
 // ---------- map wiring ----------
 function initMap() {
-  try {
-    S.map = createMap('map', { onReady: () => { S.mapReady = true; initSatToggle(); syncMap(); }, onRunClick: ONE ? id => { location.hash = '#/piste/' + encodeURIComponent(id); } : null });
-  } catch (e) { console.error(e); $('map-loading').textContent = t('misc.error'); return; }
   document.querySelectorAll('input[name="snowlayer"]').forEach(r => r.addEventListener('change', () => {
     S.snowMode = r.value; S.modeChosen = true; stopPlay(); markMode(); syncMap();
   }));
+  try {
+    S.map = createMap('map', { onReady: initSatToggle, onRunClick: ONE ? id => { location.hash = '#/piste/' + encodeURIComponent(id); } : null });
+  } catch (e) { console.error(e); $('map-loading').textContent = t('misc.error'); return; }
   if (!HAS_SHADE) $('lyr-lidar').closest('.toggle').hidden = true; // no relief shading service in this country
   [['lyr-buildings', 'buildings'], ['lyr-lifts', 'lifts'], ['lyr-pistes', 'pistes'], ['lyr-lidar', 'lidar']].forEach(([id, l]) => $(id).addEventListener('change', e => { S.map && S.map.setVisible(l, e.target.checked); e.target.closest('.toggle').classList.toggle('on', e.target.checked); }));
   $('lyr-sat').addEventListener('change', e => { S.map.setSatellite(e.target.checked); e.target.closest('.toggle').classList.toggle('on', e.target.checked); });
@@ -786,8 +786,10 @@ const wd = w => w.d === 0 ? (L('auj.', 'today')) : new Intl.DateTimeFormat(local
 const dn = w => new Intl.DateTimeFormat(locale(), { day: 'numeric', timeZone: 'UTC' }).format(new Date(w.label));
 const cm0 = v => (v < 0.5 ? '0' : fmt(v, 0));
 
+// The day strip and its read-out need only the forecast: they show before the map has loaded (it keeps the last
+// colouring asked for, see createMap) and without a map at all (no WebGL).
 function syncMap() {
-  if (!S.map || !S.mapReady || !S.fc || !S.fresh) return;
+  if (!S.fc || !S.fresh) return;
   chooseInitialView();
   const ctl = $('tl-control'), lab = $('tl-label'), val = $('tl-value'), tools = $('tl-tools'), leg = $('layer-legend');
   if (S.snowMode === 'depth' && !S.pack) { S.snowMode = 'fresh'; markMode(); }
@@ -799,7 +801,7 @@ function syncMap() {
     const apply = () => {
       S.lineHour = +input.value; input.style.setProperty('--p', `${(S.lineHour / max) * 100}%`);
       const target = S.now + S.lineHour * HOUR; const c = S.cons[BZ]; const d = c.reduce((a, x) => (Math.abs(x.time - target) < Math.abs(a.time - target) ? x : a), c[0]);
-      S.map.setSnowLine(d.line);
+      S.map?.setSnowLine(d.line);
       val.innerHTML = `${new Intl.DateTimeFormat(locale(), { weekday: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(d.time))} · <b>${d.line !== null ? fmt(Math.round(d.line / 50) * 50) + ' m' : '–'}</b>`;
     };
     input.addEventListener('input', apply); apply(); fitHero();
@@ -873,7 +875,7 @@ function paintSun(ctl, lab, val, tools, leg) {
     S.sunAt = rise + +input.value * Q; input.style.setProperty('--p', `${(+input.value / n) * 100}%`);
     const p = sunPos(S.sunAt, lat, lon), deg = Math.round(p.alt * 180 / Math.PI);
     val.innerHTML = `${fmtT(S.sunAt)} · <b>${L('soleil à {0}°', 'sun at {0}°', deg)}</b> <span style="color:var(--ink-2)">(${L('lever {0}, coucher {1}', 'sunrise {0}, sunset {1}', fmtT(rise), fmtT(set))})</span>`;
-    clearTimeout(timer); if (draw) S.map.setSun(S.sunAt); else timer = setTimeout(() => S.map.setSun(S.sunAt), 180);
+    clearTimeout(timer); if (draw) S.map?.setSun(S.sunAt); else timer = setTimeout(() => S.map?.setSun(S.sunAt), 180);
   };
   input.addEventListener('input', () => apply(false)); apply(true); fitHero();
   leg.innerHTML = `<div class="legend" style="margin:4px 8px"><span class="k"><span class="sq" style="background:#fff3d6"></span>${L('Plein soleil', 'Full sun')}</span><span class="k"><span class="sq" style="background:#8fa6c4"></span>${L('Soleil rasant', 'Low sun')}</span><span class="k"><span class="sq" style="background:#0d1a2e"></span>${L('Ombre', 'Shade')}</span></div>`
@@ -921,7 +923,7 @@ function paintDay() {
     }
   }
   const prof = depth ? depthProfile(S.day) : freshProfile(S.day, S.cumul);
-  if (depth) S.map.setSnowDepth(prof, S.pack.grid(S.day)); else S.map.setFreshSnow(prof);
+  if (depth) S.map?.setSnowDepth(prof, S.pack.grid(S.day)); else S.map?.setFreshSnow(prof);
   const hi = fmt(atZ(prof, TZ), 0), lo = fmt(atZ(prof, BZ), 0);
   const aT = `${L('à', 'at')} ${zm(TZ)}`, aB = `${L('à', 'at')} ${zm(BZ)}`;
   const when = w.d === 0 ? (depth ? (L('Maintenant', 'Now')) : (L('Reste de la journée', 'Rest of today'))) : dayName(w, false);
@@ -987,7 +989,7 @@ async function main() {
   const start = SP.seasonStart(S.now);
   const histP = D.fetchHistory(start, S.now), snowP = D.fetchSnowObs(start, S.now);
   try {
-    D.fetchCloudLayers().then(c => { S.clouds = c; if (S.mapReady && document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
+    D.fetchCloudLayers().then(c => { S.clouds = c; if (document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
     S.fc = D.applyCalibration(await D.fetchModels(), S.calib, S.now);
     D.fetchPreviousDay(S.calib).then(p => { S.prev = p; renderYesterday(); }).catch(e => console.warn('previous day', e));
     computeConsensus(); computeBands();
@@ -1024,7 +1026,7 @@ async function refresh() {
     S.now = now; S.obs = obs; S.obsC = obsC; if (ai) S.ai = ai;
     D.fetchBaked('resort.json').then(r => { if (r) { S.resort = r; renderResort(); } });
     if (SITE.ava?.region && avaOpen(SITE.ava.region)) D.fetchBaked('avalanche.json').then(a => { if (a) { S.ava = a; renderResort(); } });
-    D.fetchCloudLayers().then(c => { S.clouds = c; if (S.mapReady && document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
+    D.fetchCloudLayers().then(c => { S.clouds = c; if (document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
     S.fc = D.applyCalibration(fc, S.calib, S.now);
     computeConsensus(); computeBands();
     const [h, s] = await Promise.allSettled([histP, snowP]);

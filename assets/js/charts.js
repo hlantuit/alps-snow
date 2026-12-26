@@ -26,11 +26,11 @@ export function observe(el) { ro.observe(el); }
 window.addEventListener('langchange', () => mounted.forEach((r, el) => safeRender(el, r)));
 
 // Paris local time as a shifted UTC timestamp (lets d3.scaleUtc produce local ticks)
-const offCache = new Map();
+const offCache = new Map(), PARIS = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' });
 export function paris(ms) {
   const h = Math.floor(ms / HOUR);
   if (!offCache.has(h)) {
-    const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(new Date(ms));
+    const parts = PARIS.formatToParts(new Date(ms));
     const g = k => +parts.find(p => p.type === k).value;
     offCache.set(h, Date.UTC(g('year'), g('month') - 1, g('day'), g('hour'), g('minute')) - Math.floor(ms / 60000) * 60000);
   }

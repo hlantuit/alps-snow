@@ -227,14 +227,16 @@ export function createMap(container, { onReady, onRunClick } = {}) {
     map.setPaintProperty('hillshade', 'hillshade-illumination-direction', 315); map.setPaintProperty('hillshade', 'hillshade-exaggeration', 0.75);
   };
 
+  let loaded = false, pending = null; // the last colouring asked for before the map was ready
   map.on('load', () => {
     addLabels(map, state);
+    loaded = true; if (pending) pending();
     const hide = () => { const el = document.getElementById('map-loading'); if (el) el.style.opacity = 0; };
     map.once('idle', hide); setTimeout(hide, 6000);
     loadSentinel2(map, state).finally(() => { if (onReady) onReady(); });
   });
 
-  return {
+  const api = {
     map, base,
     // Paint the terrain by fresh snow amount as a function of elevation: amounts = [[z, cm], ...]
     setFreshSnow(amounts) {
@@ -309,6 +311,10 @@ export function createMap(container, { onReady, onRunClick } = {}) {
       step();
     },
   };
+  for (const k of ['setFreshSnow', 'setSnowDepth', 'setSnowLine', 'setSun']) {
+    const paint = api[k]; api[k] = (...a) => { if (loaded) paint(...a); else pending = () => paint(...a); };
+  }
+  return api;
 }
 
 

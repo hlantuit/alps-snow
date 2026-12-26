@@ -131,7 +131,7 @@ export async function fetchCloudLayers() {
 // 'flat' = cloud (≥ 70 %) at the top. Needs 5 of the 8 hours to agree, else null.
 export function cloudState(cl, from, to, tz) {
   if (!cl) return null;
-  const hr = t => +new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Paris' }).format(new Date(t));
+  const hrFmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Paris' }), hr = t => +hrFmt.format(new Date(t));
   const sea = [], flat = []; let n = 0;
   cl.time.forEach((t, i) => {
     if (t <= from || t > to || hr(t) < 9 || hr(t) > 16) return;
@@ -301,10 +301,10 @@ export function quantile(sorted, q) {
 export function ensembleStats(ens, z = SITE.elev, bias = () => 0) {
   const { time, members } = ens;
   const corr = time.map(tt => bias(tt));
-  const tz = 'Europe/Paris';
-  const dayKey = ms => new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ms));
+  // one formatter, and each hour's day worked out once: building one per hour and member froze the page for seconds
+  const dayFmt = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }), dayKey = ms => dayFmt.format(new Date(ms));
   const days = []; const dayIndex = {};
-  time.forEach((tt, i) => { const k = dayKey(tt - HOUR); if (!(k in dayIndex)) { dayIndex[k] = days.length; days.push(k); } });
+  const dayAt = time.map(tt => { const k = dayKey(tt - HOUR); if (!(k in dayIndex)) { dayIndex[k] = days.length; days.push(k); } return dayIndex[k]; });
   const memberDaily = members.map(m => {
     const d = new Array(days.length).fill(0); const valid = new Array(days.length).fill(0);
     for (let i = 0; i < time.length; i++) {
@@ -313,7 +313,7 @@ export function ensembleStats(ens, z = SITE.elev, bias = () => 0) {
       const tw = wetBulb(T, m.relative_humidity_2m ? m.relative_humidity_2m[i] : 90);
       const fzl = m.freezing_level_height ? m.freezing_level_height[i] : null;
       const f = snowFraction({ z, sfh: null, fzl, tw });
-      const di = dayIndex[dayKey(time[i] - HOUR)];
+      const di = dayAt[i];
       d[di] += sweToCm(P * f, T); valid[di]++;
     }
     return d.map((v, i) => (valid[i] ? v : null));
