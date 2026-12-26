@@ -71,7 +71,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   **17 more (15 Dec 2026, 160 domains, 194 villages)**, from a comparison with other 160-resort lists: Leysin, Anzère,
   Hoch-Ybrig, Mythenregion (without Sattel-Hochstuckli: not on its pass), Leukerbad, Grächen; Kaunertal (glacier only),
   Heiligenblut, Grosseck-Speiereck, Lofer, Kappl; Schöneben, Gitschberg-Jochtal, Bormio; Montclar, Le Seignus, Hirmentaz.
-  Leysin has no pass price yet (its shop sold no high-season day on 15 Dec). A new domain also needs its region in
+  Leysin has no pass price yet (its shop sold no 1-day ski pass on 15 and 26 Dec). It is the only area without one: 33 prices were added on 26 Dec 2026 for the home finder, marked `finder: true` in `pass-prices-world.json` and left out of `/forfaits/` until `measure.py` has their size. A new domain also needs its region in
   `scripts/holidays/area-region.json` **and** `areas` of `assets/data/holidays.json`, or the page build stops.
 - **Weather ↔ runs, step 1 (15 Dec 2026, every area)**: "Which runs today / tomorrow?" on the weather pages
   (`assets/js/runs-today.js`, loads runs.json when near the screen; built only where at least `MIN_RANKED` = 12 named runs

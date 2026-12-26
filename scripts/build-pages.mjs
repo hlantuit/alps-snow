@@ -607,6 +607,7 @@ const PASS_REGIONS = [
 function passWorld() {
   const W = readJson('assets/data/pass-prices-world.json'), S = readJson('assets/data/pass-world-size.json');
   if (!W || !S) return null;
+  W.passes = W.passes.filter(e => !e.finder); // prices for the finder only: no size measured yet
   const fx = W.fx; const eur = (cur, v) => cur === 'EUR' ? v : v / fx.rates[cur];
   const wIds = new Set(W.passes.map(e => e.id));
   // a portal domain with its own price wins over the world entry of the same id; an unpriced one gives way to it
