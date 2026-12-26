@@ -114,7 +114,12 @@ export function sunRatio(ms, slope, aspect) {
   if (!sunCache.has(key)) sunCache.set(key, dailySun(doy, slope, aspect) / dailySun(doy, 0, 0));
   return sunCache.get(key);
 }
-const meltScaleFor = c => (c.s ? ms => 0.4 + 0.6 * sunRatio(ms, c.s, c.a) : null);
+// the sunshine is that of the day: worked out once a day, not looked up every hour
+const meltScaleFor = c => {
+  if (!c.s) return null;
+  let day = NaN, v = 1;
+  return ms => { const d = Math.floor(ms / DAY); if (d !== day) { day = d; v = 0.4 + 0.6 * sunRatio(ms, c.s, c.a); } return v; };
+};
 // Melt scale of a measuring site on its own slope (stations are not on flat ground: Saint-Jean-d'Arves sits on a 21°
 // south-west slope). Slope rounded to 1°, aspect to 5° so the daily sunshine cache stays small.
 export const siteMeltScale = (slope, aspect) => (slope >= 3 && Number.isFinite(aspect) ? meltScaleFor({ s: Math.round(slope), a: Math.round(aspect / 5) * 5 % 360 }) : null);
@@ -134,7 +139,7 @@ export function snowObservations(daily, hourlyStJean, now) {
 
 // Fit the precipitation factor k and temperature offset dT to the measured snow depths.
 // obs: [{ time, z, hs, w, wd, station }] — hourly timestamps (UTC); w = fitting weight, wd = distance weight
-function fit(hist, obs, until) {
+function* fit(hist, obs, until) {
   const use = obs.filter(o => o.time >= hist.time[0] && o.time <= until);
   if (use.length < 3) return { k: P.k, dT: P.dT, rmse: null, n: use.length };
   const groups = [...new Set(use.map(o => o.station))].map(id => {
@@ -157,9 +162,9 @@ function fit(hist, obs, until) {
     const cost = mse + 25 * ((k - P.k) / 0.5) ** 2 + 25 * ((dT - P.dT) / 1.5) ** 2;
     if (!best || cost < best.cost) best = { k: +k.toFixed(2), dT: +dT.toFixed(2), cost, rmse: Math.sqrt(mse) };
   };
-  for (let dT = P.dT - 2; dT <= P.dT + 2.001; dT += 0.5) for (let k = P.k - 0.4; k <= P.k + 0.801; k += 0.2) tryOne(+k.toFixed(2), +dT.toFixed(2));
+  for (let dT = P.dT - 2; dT <= P.dT + 2.001; dT += 0.5) for (let k = P.k - 0.4; k <= P.k + 0.801; k += 0.2) { tryOne(+k.toFixed(2), +dT.toFixed(2)); yield; }
   const c = { ...best };
-  for (let dT = c.dT - 0.5; dT <= c.dT + 0.501; dT += 0.25) for (let k = c.k - 0.2; k <= c.k + 0.201; k += 0.1) tryOne(+k.toFixed(2), +dT.toFixed(2));
+  for (let dT = c.dT - 0.5; dT <= c.dT + 0.501; dT += 0.25) for (let k = c.k - 0.2; k <= c.k + 0.201; k += 0.1) { tryOne(+k.toFixed(2), +dT.toFixed(2)); yield; }
   return { ...best, n: use.length };
 }
 
@@ -188,9 +193,20 @@ function nudgeFactors(hist, obs, par, until) {
 
 // hist: { time[], t[], rh[], p[], z0 } hourly, up to now. bands: { z: consensus[] } aligned with fcTime.
 // obs: measured snow depths. Returns depth (cm) per band for every forecast hour from now on.
-export function runSnowpack({ hist, bands, fcTime, obs, now, times = [] }) {
+// The work is cut into short steps: runSnowpack does them all at once (scripts), runSnowpackGently lets the page breathe in between.
+export function runSnowpack(o) { const g = steps(o); for (;;) { const r = g.next(); if (r.done) return r.value; } }
+export async function runSnowpackGently(o, slice = 25) {
+  const g = steps(o), ch = new MessageChannel(); let t = performance.now(); // a message, not a timer: timers are slowed down in background tabs
+  try {
+    for (;;) {
+      const r = g.next(); if (r.done) return r.value;
+      if (performance.now() - t > slice) { await new Promise(go => { ch.port1.onmessage = go; ch.port2.postMessage(0); }); t = performance.now(); }
+    }
+  } finally { ch.port1.close(); }
+}
+function* steps({ hist, bands, fcTime, obs, now, times = [] }) {
   const until = Math.min(now, hist.time[hist.time.length - 1]);
-  const par = fit(hist, obs, until);
+  const par = yield* fit(hist, obs, until);
   const nudge = nudgeFactors(hist, obs, par, until);
   const iNow = fcTime.findIndex(t => t > until);
   const out = {}, nowDepth = {};
@@ -198,10 +214,10 @@ export function runSnowpack({ hist, bands, fcTime, obs, now, times = [] }) {
   const nb = BANDS.length, nc = CLASSES.length;
   const grid = times.map(() => new Float32Array(nb * nc));
   const tIdx = times.map(t => (t <= until || iNow < 0 ? -1 : Math.max(iNow, fcTime.findIndex(x => x >= t))));
-  BANDS.forEach((z, bi) => {
+  for (const [bi, z] of BANDS.entries()) {
     const ph = pastPhase(hist, z, par.dT);
     const r = nudge.factor(z);
-    CLASSES.forEach((c, ci) => {
+    for (const [ci, c] of CLASSES.entries()) {
       const ms = meltScaleFor(c); let nudged = nudge.at === null;
       const st = runPast(hist, ph, par.k, until, (i, s) => {
         if (!nudged && hist.time[i] >= nudge.at) { s.s *= r; s.h *= r; nudged = true; }
@@ -217,8 +233,9 @@ export function runSnowpack({ hist, bands, fcTime, obs, now, times = [] }) {
         tIdx.forEach((ti, k) => { if (ti === i) grid[k][bi * nc + ci] = st.h; });
       }
       if (series) out[z] = series;
-    });
-  });
+      yield;
+    }
+  }
   return {
     fit: { ...par, stations: nudge.pts },
     now: nowDepth,

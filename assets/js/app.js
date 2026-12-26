@@ -62,10 +62,10 @@ const atZ = (pairs, z) => { for (let i = 1; i < pairs.length; i++) if (z <= pair
 const freshProfile = (d, cumul) => SP.BANDS.map(z => [z, (cumul ? S.freshCum : S.fresh)[z][d]]);
 const depthProfile = d => S.pack.at(S.days[d].morning);
 // Snow on the ground: the model calibrated on the stations
-function runPack(hist, rows) {
+async function runPack(hist, rows) {
   try {
     const obs = SP.snowObservations(rows || [], S.obs, S.now);
-    S.pack = SP.runSnowpack({ hist, bands: S.bands, fcTime: S.fc.time, obs, now: S.now, times: S.days.map(w => w.morning) });
+    S.pack = await SP.runSnowpackGently({ hist, bands: S.bands, fcTime: S.fc.time, obs, now: S.now, times: S.days.map(w => w.morning) });
   } catch (e) { console.error('snowpack', e); S.pack = null; }
 }
 
@@ -994,8 +994,8 @@ async function main() {
     D.fetchPreviousDay(S.calib).then(p => { S.prev = p; renderYesterday(); }).catch(e => console.warn('previous day', e));
     computeConsensus(); computeBands();
     renderNow(); renderKpis48(); render48(); renderModels(); renderBulletin(); renderRunsToday();
-    Promise.allSettled([histP, snowP, obsP]).then(([h, s]) => {
-      if (h.status === 'fulfilled') runPack(h.value, s.status === 'fulfilled' ? s.value : []);
+    Promise.allSettled([histP, snowP, obsP]).then(async ([h, s]) => {
+      if (h.status === 'fulfilled') await runPack(h.value, s.status === 'fulfilled' ? s.value : []);
       else console.warn('history', h.reason);
       S.packTried = true; markMode(); syncMap(); renderNow(); renderBulletin();
     });
@@ -1030,7 +1030,7 @@ async function refresh() {
     S.fc = D.applyCalibration(fc, S.calib, S.now);
     computeConsensus(); computeBands();
     const [h, s] = await Promise.allSettled([histP, snowP]);
-    if (h.status === 'fulfilled') runPack(h.value, s.status === 'fulfilled' ? s.value : []);
+    if (h.status === 'fulfilled') await runPack(h.value, s.status === 'fulfilled' ? s.value : []);
     markMode(); S.ens = null;
     renderAll(); render15();
   } catch (e) { console.warn('refresh', e); S.now = Date.now() - REFRESH + 5 * 60e3; } // retry in 5 minutes
