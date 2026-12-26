@@ -8,6 +8,7 @@ import { SITE } from './config.js';
 import { Lin, LOCALE } from './i18n.js';
 import { Pin } from '../i18n/index.js';
 import { snowRange } from './snow-range.js';
+import { dayWx, SKI_FROM, SKI_TO } from './run-weather.js';
 const BASE = SITE.base.z, TOP = SITE.top.z;
 const AT = l => Pin(l, SITE.at); // 'au Corbier' / 'at Le Corbier'
 const zTxt = (z, lang) => `${new Intl.NumberFormat(LOCALE[lang]).format(z)} m`;
@@ -55,7 +56,11 @@ export function buildDigest({ now, cons, days, freshAt, interp, ens, pack, obsHs
     const sp = wet.reduce((a, x) => a + x.p, 0);
     const cloud = x => 100 * (1 - (1 - (x.cloudLow || 0) / 100) * (1 - (x.cloudMid || 0) / 100) * (1 - (x.cloudHigh || 0) / 100));
     const e = ensByDay[w.key];
+    // the hours people ski, for the short text; null once fewer than 3 are left (today, from mid-afternoon)
+    const inSki = rows => rows.filter(x => local(x) >= SKI_FROM && local(x) <= SKI_TO), topHrs = top.filter(x => x.n && x.time > w.from && x.time <= w.end);
+    const sb = inSki(hrs), st = inSki(topHrs), hi = rows => r0(Math.max(...rows.map(x => x.t)));
     out.days.push({
+      ski: sb.length >= 3 && st.length >= 3 ? { wx: dayWx(topHrs), t_base: hi(sb), t_top: hi(st), gust: r0(Math.max(...sb.map(x => x.gust ?? NaN))) } : null,
       date: w.key, d: w.d, partial: w.d === 0,
       fresh_cm: { base: r0(freshAt(BASE, w.d)), top: r0(freshAt(TOP, w.d)) },
       rain_mm_base: r0(hrs.reduce((a, x) => a + (x.rain || 0), 0)),
@@ -93,18 +98,79 @@ const cmR = (v, k) => { const r = snowRange(v, k); return `${round5(v)} cm${r ? 
 const num = (v, lang) => new Intl.NumberFormat(LOCALE[lang]).format(v).replace('-', '−');
 const sky = (c, l) => (c === null ? '' : c < 30 ? Lin(l, 'sous le soleil', 'with sunshine') : c < 65 ? Lin(l, 'avec des éclaircies', 'with sunny spells') : Lin(l, 'sous un ciel gris', 'under grey skies'));
 
-export function writeBulletin(g, lang = 'fr') {
-  const l = lang, at = AT(l);
-  const D = g.days; if (!D.length) return '';
+// Names of days in a sentence: name(day), list(days) = 'Monday and Thursday' or 'from Wednesday to Friday'
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+function dayNames(l) {
   const name = day => day.d === 0 ? Lin(l, "aujourd'hui", 'today') : day.d === 1 ? Lin(l, 'demain', 'tomorrow')
     : new Intl.DateTimeFormat(LOCALE[l], { weekday: 'long', ...(day.d >= 7 ? { day: 'numeric' } : {}), timeZone: 'UTC' }).format(new Date(day.date + 'T12:00:00Z'));
-  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   const list = ds => {
     if (ds.length === 1) return name(ds[0]);
     const consecutive = ds.every((x, i) => !i || x.d === ds[i - 1].d + 1);
     if (consecutive && ds.length > 2) return Lin(l, 'de {0} à {1}', 'from {0} to {1}', name(ds[0]), name(ds[ds.length - 1]));
     return Lin(l, '{0} et {1}', '{0} and {1}', ds.slice(0, -1).map(name).join(', '), name(ds[ds.length - 1]));
   };
+  return { name, list };
+}
+
+// The short version shown first (26 Dec 2026): [{ k: label, t: text }], everyday words and few, rounded numbers; the full text of
+// writeBulletin(), with the ranges, opens under it. A day that is over for skiers is no longer in it.
+export function writeShort(g, lang = 'fr') {
+  const l = lang, D = g.days; if (!D.length) return [];
+  const { name, list } = dayNames(l), out = [];
+  const amounts = (b, t, some, lots) => t >= lots ? Lin(l, 'Beaucoup de neige : environ {0} cm au village, {1} cm en haut.', 'A lot of snow: about {0} cm in the village, {1} cm at the top.', round5(b), round5(t))
+    : t >= some ? Lin(l, 'De la neige : environ {0} cm au village, {1} cm en haut.', 'Snow: about {0} cm in the village, {1} cm at the top.', round5(b), round5(t))
+      : Lin(l, 'Un peu de neige : environ {0} cm au village, {1} cm en haut.', 'A little snow: about {0} cm in the village, {1} cm at the top.', round5(b), round5(t));
+  const high = t => Lin(l, 'De la neige en altitude, environ {0} cm en haut, presque rien au village.', 'Snow up high, about {0} cm at the top, hardly any in the village.', round5(t));
+  const rainy = (t, line) => line ? Lin(l, 'Pluie au village, neige au-dessus de {0} m environ : {1} cm en haut.', 'Rain in the village, snow above about {0} m: {1} cm at the top.', num(line, l), round5(t))
+    : Lin(l, 'Pluie au village, environ {0} cm de neige en haut.', 'Rain in the village, about {0} cm of snow at the top.', round5(t));
+  // 1. today (while there is skiing left) and tomorrow
+  for (const x of D.filter(y => y.d <= 1 && y.ski)) {
+    const s = x.ski;
+    const b = x.fresh_cm.base, t = x.fresh_cm.top, rain = x.rain_mm_base, say = [];
+    if (t >= 2) say.push(b >= 1 ? amounts(b, t, 8, 25) : rain >= 1 ? rainy(t, x.snowline_m) : high(t));
+    else if (rain >= 1) say.push(Lin(l, 'Un peu de pluie, presque pas de neige.', 'Some rain, hardly any snow.'));
+    else say.push(s.wx === 'sun' ? Lin(l, 'Du soleil, pas de neige fraîche.', 'Sunny, no fresh snow.') : s.wx === 'part' ? Lin(l, 'Des éclaircies, pas de neige fraîche.', 'Sunny spells, no fresh snow.')
+      : Lin(l, 'Plutôt gris, pas de neige fraîche.', 'Rather grey, no fresh snow.'));
+    if (t >= 2 && b >= 1 && rain >= 3) say.push(Lin(l, 'Pluie par moments au village.', 'Rain at times in the village.'));
+    if (s.t_base !== null && s.t_top !== null) say.push(Lin(l, 'Jusqu’à {0} °C au village, {1} °C en haut.', 'Up to {0} °C in the village, {1} °C at the top.', num(s.t_base || 0, l), num(s.t_top || 0, l))); // || 0: no '-0'
+    if (s.gust >= 80) say.push(Lin(l, 'Vent très fort, rafales à {0} km/h : des remontées peuvent fermer.', 'Very strong wind, gusts of {0} km/h: lifts may close.', round5(s.gust)));
+    else if (s.gust >= 50) say.push(Lin(l, 'Du vent, rafales à {0} km/h.', 'Windy, gusts of {0} km/h.', round5(s.gust)));
+    else if (s.gust !== null && s.gust < 30) say.push(Lin(l, 'Peu de vent.', 'Little wind.'));
+    out.push({ k: cap(name(x)), t: say.join(' ') });
+  }
+  // 2. days 3 to 7
+  const mid = D.filter(x => x.d >= 2 && x.d <= 6);
+  if (mid.length) {
+    const sn = mid.filter(x => x.fresh_cm.top >= 3), sum = k => sn.reduce((a, x) => a + x.fresh_cm[k], 0), mean = ds => ds.reduce((a, x) => a + x.t_max, 0) / ds.length;
+    const near = D.filter(x => x.d <= 1), dT = near.length ? mean(mid) - mean(near) : 0, turn = dT > 2.5 ? Lin(l, 'Il fera plus doux.', 'Milder.') : dT < -2.5 ? Lin(l, 'Il fera plus froid.', 'Colder.') : '';
+    const lines = sn.map(x => x.snowline_m).filter(v => v !== null), b = sum('base'), t = sum('top');
+    const text = !sn.length ? Lin(l, 'Pas de neige notable en vue.', 'No real snowfall in sight.') : b >= 1 ? amounts(b, t, 10, 40)
+      : sn.reduce((a, x) => a + x.rain_mm_base, 0) >= 1 ? rainy(t, lines.length ? Math.round(lines.reduce((a, v) => a + v, 0) / lines.length / 100) * 100 : null) : high(t);
+    out.push({ k: sn.length ? cap(list(sn)) : Lin(l, 'Jusqu’à {0}', 'Until {0}', name(mid.at(-1))), t: [text, turn].filter(Boolean).join(' ') });
+  }
+  // 3. the two weeks ahead
+  const e = g.ensemble_totals_base_cm;
+  if (e && e.d14) {
+    const p = e.chance_30cm_in_14d_pct;
+    out.push({ k: Lin(l, 'D’ici deux semaines', 'Next two weeks'), t: p >= 95 ? Lin(l, 'Plus de 30 cm de neige fraîche au village : presque certain.', 'More than 30 cm of fresh snow in the village: almost certain.')
+      : p >= 70 ? Lin(l, 'Plus de 30 cm de neige fraîche au village : probable ({0} %).', 'More than 30 cm of fresh snow in the village: likely ({0} %).', p)
+        : p >= 30 ? Lin(l, 'Plus de 30 cm de neige fraîche au village : possible ({0} %).', 'More than 30 cm of fresh snow in the village: possible ({0} %).', p)
+          : p >= 5 ? Lin(l, 'Plus de 30 cm de neige fraîche au village : peu probable ({0} %).', 'More than 30 cm of fresh snow in the village: unlikely ({0} %).', p)
+            : Lin(l, 'Plus de 30 cm de neige fraîche au village : très peu probable.', 'More than 30 cm of fresh snow in the village: very unlikely.') });
+  }
+  // 4. natural snow: the model stands for flat ground beside the runs, where a resort's own figure is for groomed runs, often with made snow
+  if (g.snow_on_ground_cm) {
+    const s = g.snow_on_ground_cm.now;
+    out.push({ k: Lin(l, 'Au sol', 'On the ground'), t: round5(s.base) < 1 ? Lin(l, 'Pas de neige au village, environ {0} cm en haut, hors des pistes damées.', 'No snow in the village, about {0} cm at the top, off the groomed runs.', round5(s.top))
+      : Lin(l, 'Environ {0} cm au village et {1} cm en haut, hors des pistes damées.', 'About {0} cm in the village and {1} cm at the top, off the groomed runs.', round5(s.base), round5(s.top)) });
+  }
+  return out;
+}
+
+export function writeBulletin(g, lang = 'fr') {
+  const l = lang, at = AT(l);
+  const D = g.days; if (!D.length) return '';
+  const { name, list } = dayNames(l);
   const out = [];
   // 1. next 48 hours
   const near = D.filter(x => x.d <= 1);

@@ -134,13 +134,18 @@ function renderBulletin() {
   const text = ai ? ai[getLang()] : B.writeBulletin(S.digest, getLang());
   if (!text) return;
   $('bulletin').hidden = false;
+  // the short version first; the full text with its ranges opens under it (open at once when there is no short one)
+  let rows = []; try { rows = B.writeShort(S.digest, getLang()); } catch (e) { console.error('bulletin', e); }
+  $('b-short').replaceChildren(...rows.map(r => { const p = document.createElement('p'), b = document.createElement('b'), s = document.createElement('span'); b.textContent = r.k; s.textContent = r.t; p.append(b, ' ', s); return p; }));
+  $('b-sum').textContent = L('Le détail, avec les fourchettes', 'Details, with the ranges'); $('b-sum').hidden = !rows.length; if (!rows.length) $('b-more').open = true;
+  $('b-more').ontoggle = fitHero;
   $('b-text').textContent = text; fitHero();
   const at = new Intl.DateTimeFormat(locale(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ai ? Date.parse(ai.generated) : S.now));
   $('b-label').textContent = L('Bulletin', 'Bulletin');
   $('b-meta').innerHTML = ai
     ? (L('Rédigé par IA ({0}, via {1}) à partir des données de cette page · {2}', "Written by AI ({0}, via {1}) from this page's data · {2}", ai.model, ai.provider || 'GitHub Models', at))
-    : (L('Rédigé automatiquement à partir des prévisions ci-dessous · {0}', 'Written automatically from the forecasts below · {0}', at))
-      + (/ cm \(\d+–\d+\)/.test(text) ? ` · ${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}` : '');
+    : (L('Rédigé automatiquement à partir des prévisions ci-dessous · {0}', 'Written automatically from the forecasts below · {0}', at));
+  $('b-range').textContent = !ai && / cm \(\d+–\d+\)/.test(text) ? L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10') : '';
 }
 
 // ---------- renderers ----------
@@ -186,16 +191,17 @@ function renderNow() {
   const upd = $('now-updated'); if (upd) upd.textContent = L('Mis à jour à {0} · actualisé toutes les 30 min', 'Updated at {0} · refreshed every 30 min',
     new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(S.now)));
   $('now-cond').textContent = code !== null ? wmoText(code) : '';
-  $('now-where').textContent = `${SITE.base.name}, ${zm(BZ)} · ${L('prévision corrigée', 'bias-corrected forecast')}`;
+  $('now-where').textContent = `${SITE.base.name}, ${zm(BZ)} · ${L('prévision', 'forecast')}`;
   $('now-summit-label').textContent = `${SITE.top.name} ${zm(TZ)}`;
   // Snow on the ground: Le Corbier's own observation when there is a recent one (ski season),
   // otherwise the automatic station at Saint-Jean-d'Arves (4 km, same elevation)
   const recent = o => o && Date.now() - o.time < 4 * 24 * HOUR;
   const lastObs = latestDepth();
   $('now-hs').innerHTML = lastObs ? `${fmt(lastObs.cm, 0)}<small>cm</small>` : '–';
+  const high = (s, n) => (s.elev ? `${n}, ${fmt(s.elev, 0)} m` : n); // a station named after the village can stand 900 m above it
   $('now-hs-hint').textContent = !lastObs ? '' : lastObs.corbier
-    ? `${SITE.nivo.name} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
-    : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', SITE.auto.short, ago(lastObs.time), SITE.nivo.name));
+    ? `${high(SITE.nivo, SITE.nivo.name)} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
+    : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
   $('now-line').innerHTML = d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)}<small>m</small>` : '–';
   $('now-line-hint').textContent = d.lineMin !== null ? `${fmt(Math.round(d.lineMin / 50) * 50)} – ${fmt(Math.round(d.lineMax / 50) * 50)} m` : '';
   $('now-wind').innerHTML = d.wind !== null ? `${fmt(d.wind, 0)}<small>km/h</small>` : '–';

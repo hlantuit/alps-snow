@@ -158,6 +158,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
 - **Same name, two runs** (25 Dec 2026): the official lists often have no lines, and every piece with one official name and colour used to become one run, even
   9 km apart (Glacier at Solaise / on the Grande Motte: the area's top was 263 m too low). Pieces over `JOIN_M` = 1 km from the others are now a run of their own
   (37 in nine French areas), scraps under 200 m excepted. `update-open.mjs` gives neither its state when the feed cannot tell them apart.
+- **Bulletin in plain words** (owner, 26 Dec 2026): `writeShort()` in `assets/js/bulletin.js` gives 3 to 5 labelled lines with few rounded numbers; the full text with
+  ranges (`writeBulletin()`) opens under "Details". Snow on the ground is called "off the groomed runs" (a resort's own figure is for groomed runs); no jargon at the top of the page.
 - **Old run addresses** (15 Dec 2026): when a run is joined to another or gets a new id, `scripts/pistes/build.mjs` notes it in
   `<domain>/pistes/data/moved.json` (`lib/moved.mjs`, matched on the OSM ways) and build-pages leaves a forwarding page there.
   `runsApp.short` is optional (five areas have none; its absence used to empty their runs pages).
