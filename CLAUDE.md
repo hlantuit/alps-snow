@@ -165,6 +165,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   written by `how(id, ...texts)` in `app.js`. Chances from the scenarios stop at « > 95 % ». Snowflakes in the day icons are white, rain blue.
 - **"Where to ski tomorrow?"** (owner, 26 Dec 2026): section under the home map, baked by `scripts/ski-finder.mjs` (forecast half-way up the runs, snow, price), filtered by
   `assets/js/ski-finder.js`. Wishes are filters and each resort shows its reasons: never a score or a "best". Areas without a price are shown last under a price limit. Price ids that differ: `SAME`.
+  Rebuilt smaller the same day (owner): three cards, start from a town (`TOWNS`) or the visitor's position (never stored or sent), straight-line km to the nearest village, 150 km by default;
+  price and distance limits under "More filters". Snow at the bottom of the runs is shown on every card and is a wish (10 cm), never a filter by default: the estimate leaves out snowmaking.
 - **Old run addresses** (15 Dec 2026): when a run is joined to another or gets a new id, `scripts/pistes/build.mjs` notes it in
   `<domain>/pistes/data/moved.json` (`lib/moved.mjs`, matched on the OSM ways) and build-pages leaves a forwarding page there.
   `runsApp.short` is optional (five areas have none; its absence used to empty their runs pages).

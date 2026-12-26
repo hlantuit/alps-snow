@@ -260,16 +260,20 @@ a.tday:hover { background: #1d2833; }
 .finder label { color: var(--ink-2); font-size: 15px; }
 .finder select { margin-left: 4px; }
 .fd-n { margin: 14px 0 10px; color: var(--ink-2); font-size: 15px; }
-.fd-r { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
-.fd-r a { display: block; height: 100%; padding: 13px 15px; border-radius: 6px; background: #1b2530; color: var(--ink-2); font-size: 15px; line-height: 1.45; text-decoration: none; }
+.fd-r { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.fd-r a { display: block; height: 100%; box-sizing: border-box; padding: 10px 14px; border-radius: 6px; background: #1b2530; color: var(--ink-2); font-size: 15px; line-height: 1.45; text-decoration: none; }
 .fd-r a:hover { background: #24313f; }
 .fd-r b { margin-right: 8px; color: var(--ink); font: 700 19px/1.25 var(--head); }
 .fd-r small { color: var(--ink-3); font-size: 13px; }
 .fd-r span { display: block; margin-top: 3px; }
 .fd-r .wx { color: var(--ink); font-weight: 600; }
-.fd-r .no { color: var(--ink-3); }
+.fd-x { margin-top: 10px; color: var(--ink-2); font-size: 15px; }
+.fd-x summary { display: inline-block; padding: 4px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.fd-x summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.fd-x .fd-c { margin: 6px 0 4px; }
+.finder select:disabled { opacity: .5; cursor: default; }
 .finder .fd-o { display: block; margin-top: 8px; }
 .fd-m { margin-top: 12px; }
-@media (max-width: 760px) { .finder { scroll-margin-top: 112px; padding-top: 20px; } .finder label { flex: 1 1 100%; } }
+@media (max-width: 760px) { .finder { scroll-margin-top: 112px; padding-top: 20px; } .fd-c { gap: 8px; } #fd-want { display: contents; } .finder h2 { margin-bottom: 10px; font-size: 24px; } .finder button, .finder select { padding: 7px 11px; } .fd-r span { font-size: 14px; } }
 .fd-m[hidden] { display: none; }
 .fd-h { max-width: 100ch; margin: 14px 0 0; color: var(--ink-3); font-size: 13px; }
