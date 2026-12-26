@@ -36,6 +36,8 @@ export function paris(ms) {
   }
   return ms + offCache.get(h);
 }
+// every nth day across the months (d3's utcDay.every starts again on the 1st: "Thu 31" and "Fri 1" on top of each other)
+const dayTicks = (x, n) => d3.utcDays(...x.domain()).filter(d => Math.round(d / (24 * HOUR)) % n === 0);
 const fmtUtc = (ms, o) => new Intl.DateTimeFormat(locale(), { ...o, timeZone: 'UTC' }).format(new Date(ms));
 const dayLabel = ms => fmtUtc(ms, { weekday: 'short', day: 'numeric' });
 const hourLabel = ms => fmtUtc(ms, { hour: '2-digit', minute: '2-digit' });
@@ -212,7 +214,7 @@ export function meteogram(el, data) {
     }
     // x axis
     root.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b + 4})`)
-      .call(d3.axisBottom(x).ticks(d3.utcHour.every(W < 600 ? 12 : 6)).tickSize(0).tickPadding(6).tickFormat(d => hourLabel(+d))).call(s => s.select('.domain').remove());
+      .call(d3.axisBottom(x).ticks(d3.utcHour.every(W < 340 ? 24 : W < 600 ? 12 : 6)).tickSize(0).tickPadding(6).tickFormat(d => hourLabel(+d))).call(s => s.select('.domain').remove());
     // now marker
     root.append('line').attr('class', 'now-line').attr('x1', x(paris(now))).attr('x2', x(paris(now))).attr('y1', 30).attr('y2', H - m.b);
     root.append('text').attr('class', 'now-text').attr('x', x(paris(now)) + 5).attr('y', 26).text(L('MAINTENANT', 'NOW'));
@@ -303,7 +305,7 @@ export function ensembleDaily(el, st, now, past = []) {
     const bw = Math.min(24, x.bandwidth());
     const g = svg.append('g');
     const narrowAll = x.bandwidth() < 30;
-    const dayTicks = (cx, dt, k) => {
+    const dayText = (cx, dt, k) => {
       if (!narrowAll) g.append('text').attr('class', 'tick').attr('x', cx).attr('y', H - m.b + 16).attr('text-anchor', 'middle').text(fmtUtc(+dt, { weekday: 'short' }));
       if (!narrowAll || k % 2 === 0) g.append('text').attr('class', 'tick').attr('x', cx).attr('y', H - m.b + (narrowAll ? 16 : 30)).attr('text-anchor', 'middle').attr('fill', narrowAll ? COLORS.ink2 : COLORS.ink3).text(fmtUtc(+dt, { day: 'numeric' }));
     };
@@ -313,7 +315,7 @@ export function ensembleDaily(el, st, now, past = []) {
       const h = Math.max(o.cm > 0 ? 2 : 1, y(0) - y(o.cm));
       g.append('rect').attr('x', cx - bw / 2).attr('width', bw).attr('y', y(0) - h).attr('height', h).attr('rx', 4).attr('fill', COLORS.obs).attr('opacity', o.cm > 0 ? 0.9 : 0.35);
       if (o.cm >= 1) g.append('text').attr('class', 'tick').attr('x', cx).attr('y', y(o.cm) - 6).attr('text-anchor', 'middle').attr('fill', COLORS.obs).style('font-weight', 800).text(fmt(o.cm, 0));
-      dayTicks(cx, dt, k - obs.length);
+      dayText(cx, dt, k - obs.length);
       g.append('rect').attr('x', x(o.d)).attr('width', x.bandwidth()).attr('y', m.t).attr('height', H - m.t - m.b).attr('fill', 'transparent')
         .on('pointermove', evt => showTip(evt, `<div class="tt-title">${fmtUtc(+dt, { weekday: 'long', day: 'numeric', month: 'long' })}</div>` +
           row(L('Neige fraîche mesurée', 'Measured fresh snow'), `${fmt(o.cm, 0)} cm`, COLORS.obs) +
@@ -333,9 +335,9 @@ export function ensembleDaily(el, st, now, past = []) {
       g.append('line').attr('x1', cx - bw / 2).attr('x2', cx + bw / 2).attr('y1', y(q.p50)).attr('y2', y(q.p50)).attr('stroke', COLORS.snow).attr('stroke-width', 2.5).attr('stroke-linecap', 'round');
       // probability of ≥1 cm as a small pill above
       const pr = Math.round(q.pAny * 100); const prT = pr > 95 ? '>95' : pr; const narrow = narrowAll; const k = days.indexOf(o);
-      if ((!narrow || k % 2 === 0) && !(obs.length && k === 0 && narrow)) g.append('text').attr('class', 'tick').attr('x', cx).attr('y', m.t - 8).attr('text-anchor', 'middle').attr('fill', pr >= 50 ? COLORS.snow : COLORS.ink3).style('font-weight', pr >= 50 ? 800 : 600).text(`${prT}%`);
+      if (k % Math.ceil(34 / x.step()) === 0 && !(obs.length && k === 0 && narrow)) g.append('text').attr('class', 'tick').attr('x', cx).attr('y', m.t - 8).attr('text-anchor', 'middle').attr('fill', pr >= 50 ? COLORS.snow : COLORS.ink3).style('font-weight', pr >= 50 ? 800 : 600).text(`${prT}%`);
       const dt = new Date(o.d + 'T12:00:00Z');
-      dayTicks(cx, dt, k);
+      dayText(cx, dt, k);
       g.append('rect').attr('x', x(o.d)).attr('width', x.bandwidth()).attr('y', m.t).attr('height', H - m.t - m.b).attr('fill', 'transparent')
         .on('pointermove', evt => showTip(evt, `<div class="tt-title">${fmtUtc(+dt, { weekday: 'long', day: 'numeric', month: 'long' })}</div>` +
           row(t('leg.median'), `${fmt(q.p50, 0)} cm`, COLORS.snow) + row(t('leg.p2575'), `${fmt(q.p25, 0)} – ${fmt(q.p75, 0)} cm`) + row(t('leg.p1090'), `${fmt(q.p10, 0)} – ${fmt(q.p90, 0)} cm`) +
@@ -356,7 +358,7 @@ export function ensembleTemp(el, ens, st) {
     const y = d3.scaleLinear().domain([Math.min(-12, d3.min(vals, q => q.p10) - 2), Math.max(6, d3.max(vals, q => q.p90) + 2)]).nice().range([H - m.b, m.t]);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(0).tickPadding(8).tickFormat(d => `${yFmt(y, 5)(d)}°`)).call(s => s.select('.domain').remove());
-    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b + 4})`).call(d3.axisBottom(x).ticks(d3.utcDay.every(W < 600 ? 3 : 2)).tickSize(0).tickPadding(6).tickFormat(d => dayLabel(+d))).call(s => s.select('.domain').remove());
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b + 4})`).call(d3.axisBottom(x).tickValues(dayTicks(x, W < 600 ? 3 : 2)).tickSize(0).tickPadding(6).tickFormat(d => dayLabel(+d))).call(s => s.select('.domain').remove());
     svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).attr('stroke', '#5aa9ff').attr('opacity', .6);
     const line = d3.line().x((d, i) => x(T[i])).y(d => y(d)).defined(d => d !== null && d !== undefined).curve(d3.curveMonotoneX);
     const g = svg.append('g');
@@ -385,7 +387,7 @@ export function ensembleCum(el, st) {
     const y = d3.scaleLinear().domain([0, Math.max(20, d3.max(data, o => o.q.p90))]).nice().range([H - m.b, m.t]);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(0).tickPadding(8).tickFormat(yFmt(y, 5))).call(s => s.select('.domain').remove());
-    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b + 4})`).call(d3.axisBottom(x).ticks(d3.utcDay.every(W < 500 ? 4 : 3)).tickSize(0).tickPadding(6).tickFormat(d => dayLabel(+d))).call(s => s.select('.domain').remove());
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b + 4})`).call(d3.axisBottom(x).tickValues(dayTicks(x, W < 500 ? 4 : 3)).tickSize(0).tickPadding(6).tickFormat(d => dayLabel(+d))).call(s => s.select('.domain').remove());
     const area = (a, b) => d3.area().x(o => x(o.x)).y0(o => y(o.q[a])).y1(o => y(o.q[b])).curve(d3.curveMonotoneX);
     svg.append('path').datum(data).attr('fill', 'rgba(127,212,255,.14)').attr('d', area('p10', 'p90'));
     svg.append('path').datum(data).attr('fill', 'rgba(127,212,255,.26)').attr('d', area('p25', 'p75'));
@@ -416,7 +418,7 @@ export function comparator(el, series, consensusSeries, opts) {
     const y = d3.scaleLinear().domain(ext).nice().range([H - m.b, m.t]);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(0).tickPadding(8).tickFormat(yFmt(y, 5))).call(s => s.select('.domain').remove());
-    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b + 4})`).call(d3.axisBottom(x).ticks(d3.utcDay.every(W < 700 ? 3 : 1)).tickSize(0).tickPadding(6).tickFormat(d => dayLabel(+d))).call(s => s.select('.domain').remove());
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b + 4})`).call(d3.axisBottom(x).tickValues(dayTicks(x, W < 700 ? 3 : 1)).tickSize(0).tickPadding(6).tickFormat(d => dayLabel(+d))).call(s => s.select('.domain').remove());
     svg.append('text').attr('class', 'ref-text').attr('x', m.l).attr('y', m.t - 2).text(opts.unit);
     if (opts.zeroLine) svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).attr('stroke', '#5aa9ff').attr('opacity', .6);
     const line = d3.line().x(d => x(paris(d.time))).y(d => y(d.v)).defined(d => d.v !== null && d.v !== undefined).curve(d3.curveMonotoneX);
