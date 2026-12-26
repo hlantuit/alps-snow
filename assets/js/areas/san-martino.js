@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'san-martino', name: 'San Martino di Castrozza – P
   },
   runsApp: {
     unit: 'sector', center: [11.787, 46.27], zoom: 12.3,
-    official: { url: 'https://www.sanmartino.com/', host: 'sanmartino.com', of: { fr: 'de San Martino di Castrozza – Passo Rolle', en: 'San Martino di Castrozza – Passo Rolle' } },
+    official: { open: 'https://www.sanmartino.com/en/lifts-and-slopes-live-info/lifts-open', url: 'https://www.sanmartino.com/', host: 'sanmartino.com', of: { fr: 'de San Martino di Castrozza – Passo Rolle', en: 'San Martino di Castrozza – Passo Rolle' } },
     short: {'san-martino':'San Martino',rolle:'Passo Rolle'},
     kicker: { fr: 'San Martino di Castrozza – Passo Rolle en chiffres', en: 'San Martino di Castrozza – Passo Rolle in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de San Martino di Castrozza – Passo Rolle, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

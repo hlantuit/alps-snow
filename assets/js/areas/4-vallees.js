@@ -27,7 +27,7 @@ export const DOMAIN = { id: '4-vallees', name: '4 Vallées', country: 'CH', regi
   },
   runsApp: {
     unit: 'sector', center: [7.275, 46.126], zoom: 11.3,
-    official: { url: 'https://www.verbier4vallees.ch/', host: 'verbier4vallees.ch', of: { fr: 'des 4 Vallées', en: '4 Vallées' } },
+    official: { open: 'https://verbier4vallees.ch/en/useful-information/live-information-winter', url: 'https://www.verbier4vallees.ch/', host: 'verbier4vallees.ch', of: { fr: 'des 4 Vallées', en: '4 Vallées' } },
     short: {verbier:'Verbier','la-tzoumaz':'La Tzoumaz',nendaz:'Nendaz','veysonnaz-thyon':'Veysonnaz'},
     kicker: { fr: '4 Vallées en chiffres', en: '4 Vallées in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste des 4 Vallées, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

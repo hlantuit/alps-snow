@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'katschberg', name: 'Katschberg', country: 'AT', reg
   },
   runsApp: {
     unit: 'sector', center: [13.634, 47.075], zoom: 12.6,
-    official: { url: 'https://www.katschberg.at/', host: 'katschberg.at', of: { fr: 'de Katschberg', en: 'Katschberg' } },
+    official: { open: 'https://www.katschberg.at/en/live-info.html', url: 'https://www.katschberg.at/', host: 'katschberg.at', of: { fr: 'de Katschberg', en: 'Katschberg' } },
     short: {katschberg:'Katschberg',aineck:'Aineck'},
     kicker: { fr: 'Katschberg en chiffres', en: 'Katschberg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Katschberg, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'serfaus-fiss-ladis', name: 'Serfaus-Fiss-Ladis', co
   },
   runsApp: {
     unit: 'sector', center: [10.6, 47.052], zoom: 11.9,
-    official: { url: 'https://www.serfaus-fiss-ladis.at/', host: 'serfaus-fiss-ladis.at', of: { fr: 'de Serfaus-Fiss-Ladis', en: 'Serfaus-Fiss-Ladis' } },
+    official: { open: 'https://www.serfaus-fiss-ladis.at/en/winter-holiday/ski-area-status%20and%20piste%20map', url: 'https://www.serfaus-fiss-ladis.at/', host: 'serfaus-fiss-ladis.at', of: { fr: 'de Serfaus-Fiss-Ladis', en: 'Serfaus-Fiss-Ladis' } },
     short: {serfaus:'Serfaus','fiss-ladis':'Fiss'},
     kicker: { fr: 'Serfaus-Fiss-Ladis en chiffres', en: 'Serfaus-Fiss-Ladis in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Serfaus-Fiss-Ladis, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

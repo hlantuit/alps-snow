@@ -38,7 +38,7 @@ export const DOMAIN = { id: 'montgenevre', name: 'Montgenèvre', region: { fr: '
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'sector', center: [6.722, 44.928], zoom: 12.6,
-    official: { url: 'https://montgenevre.com/hiver/ski/plan-des-pistes', host: 'montgenevre.com', of: { fr: 'de Montgenèvre', en: 'Montgenèvre' } },
+    official: { open: 'https://montgenevre.com/hiver/en-direct/infos-neige', url: 'https://montgenevre.com/hiver/ski/plan-des-pistes', host: 'montgenevre.com', of: { fr: 'de Montgenèvre', en: 'Montgenèvre' } },
     short: {},
     kicker: { fr: 'Montgenèvre en chiffres', en: 'Montgenèvre in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Montgenèvre, côté français de la Via Lattea, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

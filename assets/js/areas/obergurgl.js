@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'obergurgl', name: 'Obergurgl-Hochgurgl', country: '
   },
   runsApp: {
     unit: 'sector', center: [11.051, 46.876], zoom: 12.6,
-    official: { url: 'https://www.obergurgl.com/', host: 'obergurgl.com', of: { fr: 'd’Obergurgl-Hochgurgl', en: 'Obergurgl-Hochgurgl' } },
+    official: { open: 'https://www.gurgl.com/en/live-information/status?card=lifts', url: 'https://www.obergurgl.com/', host: 'obergurgl.com', of: { fr: 'd’Obergurgl-Hochgurgl', en: 'Obergurgl-Hochgurgl' } },
     short: {obergurgl:'Obergurgl',hochgurgl:'Hochgurgl'},
     kicker: { fr: 'Obergurgl-Hochgurgl en chiffres', en: 'Obergurgl-Hochgurgl in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Obergurgl-Hochgurgl, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

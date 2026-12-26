@@ -23,7 +23,7 @@ export const DOMAIN = { id: 'leysin', name: 'Leysin', country: 'CH', region: { f
   },
   runsApp: {
     unit: 'sector', center: [7.024, 46.36], zoom: 13,
-    official: { url: 'https://www.aigle-leysin-lesmosses.ch/', host: 'aigle-leysin-lesmosses.ch', of: { fr: 'de Leysin', en: 'Leysin' } },
+    official: { open: 'https://www.alpesvaudoises.ch/fr/Z55/tlml-info-live', url: 'https://www.aigle-leysin-lesmosses.ch/', host: 'aigle-leysin-lesmosses.ch', of: { fr: 'de Leysin', en: 'Leysin' } },
     short: {leysin:'Leysin'},
     kicker: { fr: 'Leysin en chiffres', en: 'Leysin in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Leysin, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

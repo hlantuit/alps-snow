@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'ischgl', name: 'Silvretta Arena Ischgl – Samnaun'
   },
   runsApp: {
     unit: 'sector', center: [10.337, 46.969], zoom: 12,
-    official: { url: 'https://www.ischgl.com/', host: 'ischgl.com', of: { fr: 'de Silvretta Arena Ischgl – Samnaun', en: 'Silvretta Arena Ischgl – Samnaun' } },
+    official: { open: 'https://www.ischgl.com/en/winter/silvretta-arena/open-facilities', url: 'https://www.ischgl.com/', host: 'ischgl.com', of: { fr: 'de Silvretta Arena Ischgl – Samnaun', en: 'Silvretta Arena Ischgl – Samnaun' } },
     short: {ischgl:'Ischgl',samnaun:'Samnaun'},
     kicker: { fr: 'Silvretta Arena Ischgl – Samnaun en chiffres', en: 'Silvretta Arena Ischgl – Samnaun in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Silvretta Arena Ischgl – Samnaun, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'snow-space-salzburg', name: 'Snow Space Salzburg', 
   },
   runsApp: {
     unit: 'sector', center: [13.299, 47.329], zoom: 11.5,
-    official: { url: 'https://www.snow-space.com/', host: 'snow-space.com', of: { fr: 'de Snow Space Salzburg', en: 'Snow Space Salzburg' } },
+    official: { open: 'https://www.snow-space.com/openlifts', url: 'https://www.snow-space.com/', host: 'snow-space.com', of: { fr: 'de Snow Space Salzburg', en: 'Snow Space Salzburg' } },
     short: {flachau:'Flachau',wagrain:'Wagrain',alpendorf:'St. Johann'},
     kicker: { fr: 'Snow Space Salzburg en chiffres', en: 'Snow Space Salzburg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Snow Space Salzburg, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

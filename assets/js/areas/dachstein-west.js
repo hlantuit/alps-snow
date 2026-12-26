@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'dachstein-west', name: 'Dachstein West', country: '
   },
   runsApp: {
     unit: 'sector', center: [13.452, 47.559], zoom: 11.7,
-    official: { url: 'https://www.dachstein.at/', host: 'dachstein.at', of: { fr: 'de Dachstein West', en: 'Dachstein West' } },
+    official: { open: 'https://www.dachstein.at/en/winter/panorama-map-open-lift-facilities', url: 'https://www.dachstein.at/', host: 'dachstein.at', of: { fr: 'de Dachstein West', en: 'Dachstein West' } },
     short: {gosau:'Gosau',russbach:'Russbach',annaberg:'Annaberg'},
     kicker: { fr: 'Dachstein West en chiffres', en: 'Dachstein West in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Dachstein West, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

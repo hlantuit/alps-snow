@@ -36,7 +36,7 @@ export const DOMAIN = { id: 'autrans-meaudre', name: 'Autrans-Méaudre', region:
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'resort', center: [5.548, 45.175], zoom: 11.8,
-    official: { url: 'https://www.vercors-experience.com/ski-autrans-meaudre-alpin-la-sure-le-chatelard.html', host: 'vercors-experience.com', of: { fr: "d'Autrans-Méaudre", en: 'Autrans-Méaudre' } },
+    official: { open: 'https://www.vercors-experience.com/ski-autrans-meaudre-infos-pistes-ouverture-enneigement.html', url: 'https://www.vercors-experience.com/ski-autrans-meaudre-alpin-la-sure-le-chatelard.html', host: 'vercors-experience.com', of: { fr: "d'Autrans-Méaudre", en: 'Autrans-Méaudre' } },
     short: { autrans: 'La Sure', meaudre: 'Le Chatelard' },
     kicker: { fr: 'Autrans-Méaudre en chiffres', en: 'Autrans-Méaudre in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Autrans-Méaudre, de La Sure au Chatelard, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

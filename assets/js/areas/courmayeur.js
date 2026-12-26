@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'courmayeur', name: 'Courmayeur', country: 'IT', reg
   },
   runsApp: {
     unit: 'sector', center: [6.935, 45.81], zoom: 12.1,
-    official: { url: 'https://www.courmayeur-montblanc.com/', host: 'courmayeur-montblanc.com', of: { fr: 'de Courmayeur', en: 'Courmayeur' } },
+    official: { open: 'https://www.courmayeur-montblanc.com/piste-impianti/situazione-live/', url: 'https://www.courmayeur-montblanc.com/', host: 'courmayeur-montblanc.com', of: { fr: 'de Courmayeur', en: 'Courmayeur' } },
     short: {courmayeur:'Courmayeur'},
     kicker: { fr: 'Courmayeur en chiffres', en: 'Courmayeur in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Courmayeur, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'heiligenblut', name: 'Heiligenblut – Grossglockne
   },
   runsApp: {
     unit: 'sector', center: [12.865, 47.058], zoom: 12.8,
-    official: { url: 'https://skisport.com/grossglockner/de', host: 'skisport.com', of: { fr: 'de Heiligenblut – Grossglockner', en: 'Heiligenblut – Grossglockner' } },
+    official: { open: 'https://skisport.com/grossglockner/de/live-info/lifte-pisten', url: 'https://skisport.com/grossglockner/de', host: 'skisport.com', of: { fr: 'de Heiligenblut – Grossglockner', en: 'Heiligenblut – Grossglockner' } },
     short: {heiligenblut:'Schareck'},
     kicker: { fr: 'Heiligenblut – Grossglockner en chiffres', en: 'Heiligenblut – Grossglockner in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Heiligenblut – Grossglockner, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

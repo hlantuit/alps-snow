@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'saas-fee', name: 'Saas-Fee', country: 'CH', region:
   },
   runsApp: {
     unit: 'sector', center: [7.932, 46.087], zoom: 12.3,
-    official: { url: 'https://www.saas-fee.ch/', host: 'saas-fee.ch', of: { fr: 'de Saas-Fee', en: 'Saas-Fee' } },
+    official: { open: 'https://www.saas-fee.ch/de/offene-anlagen/saas-fee', url: 'https://www.saas-fee.ch/', host: 'saas-fee.ch', of: { fr: 'de Saas-Fee', en: 'Saas-Fee' } },
     short: {'saas-fee':'Saas-Fee'},
     kicker: { fr: 'Saas-Fee en chiffres', en: 'Saas-Fee in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Saas-Fee, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

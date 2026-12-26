@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'brandnertal', name: 'Brandnertal', country: 'AT', r
   },
   runsApp: {
     unit: 'sector', center: [9.735, 47.122], zoom: 12.6,
-    official: { url: 'https://www.brandnertal.at/', host: 'brandnertal.at', of: { fr: 'de Brandnertal', en: 'Brandnertal' } },
+    official: { open: 'https://www.vorarlberg-alpenregion.at/brandnertal/en/services/winter-report', url: 'https://www.brandnertal.at/', host: 'brandnertal.at', of: { fr: 'de Brandnertal', en: 'Brandnertal' } },
     short: {brand:'Brand',buerserberg:'Bürserberg'},
     kicker: { fr: 'Brandnertal en chiffres', en: 'Brandnertal in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Brandnertal, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

@@ -22,7 +22,7 @@ export const DOMAIN = { id: 'alpe-du-grand-serre', name: 'L’Alpe du Grand Serr
   },
   runsApp: {
     unit: 'sector', center: [5.846, 45.008], zoom: 13.3,
-    official: { url: 'https://www.alpedugrandserre.info/', host: 'alpedugrandserre.info', of: { fr: 'de l’Alpe du Grand Serre', en: 'L’Alpe du Grand Serre' } },
+    official: { url: 'https://www.matheysine-tourisme.com/fr/alpedugrandserre/', host: 'matheysine-tourisme.com', of: { fr: 'de l’Alpe du Grand Serre', en: 'L’Alpe du Grand Serre' } },
     short: { 'grand-serre': 'Grand Serre' },
     kicker: { fr: 'L’Alpe du Grand Serre en chiffres', en: 'L’Alpe du Grand Serre in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de l’Alpe du Grand Serre, du front de neige au Perollier, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
@@ -58,7 +58,7 @@ export const RESORTS = {
       { z: 2165, fr: 'Sommet du Perollier', en: 'Top of Perollier' },
     ],
     map: { center: [5.8460, 45.0080], zoom: 13.2 },
-    resortPage: { fr: 'https://www.alpedugrandserre.info/', en: 'https://www.alpedugrandserre.info/' },
+    resortPage: { fr: 'https://www.matheysine-tourisme.com/fr/alpedugrandserre/', en: 'https://www.matheysine-tourisme.com/fr/alpedugrandserre/' },
     // Météo-France avalanche bulletin (BERA): the Taillefer is in the Oisans massif
     ava: { fr: "massif de l'Oisans", en: 'Oisans massif', pick: 'Oisans', url: 'https://meteofrance.com/meteo-montagne/oisans' },
     avaMassif: 'Oisans',

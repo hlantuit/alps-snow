@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'kals-matrei', name: 'Großglockner Resort Kals-Matr
   },
   runsApp: {
     unit: 'sector', center: [12.593, 47.002], zoom: 12.3,
-    official: { url: 'https://www.gg-resort.at/', host: 'gg-resort.at', of: { fr: 'de Großglockner Resort Kals-Matrei', en: 'Großglockner Resort Kals-Matrei' } },
+    official: { open: 'https://www.gg-resort.at/winter/lifte-und-pisten', url: 'https://www.gg-resort.at/', host: 'gg-resort.at', of: { fr: 'de Großglockner Resort Kals-Matrei', en: 'Großglockner Resort Kals-Matrei' } },
     short: {matrei:'Matrei',kals:'Kals'},
     kicker: { fr: 'Großglockner Resort Kals-Matrei en chiffres', en: 'Großglockner Resort Kals-Matrei in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Großglockner Resort Kals-Matrei, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

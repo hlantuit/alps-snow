@@ -23,7 +23,7 @@ export const DOMAIN = { id: 'adelboden-lenk', name: 'Adelboden-Lenk', country: '
   },
   runsApp: {
     unit: 'sector', center: [7.515, 46.475], zoom: 11.4,
-    official: { url: 'https://www.adelboden-lenk.ch/', host: 'adelboden-lenk.ch', of: { fr: 'd’Adelboden-Lenk', en: 'Adelboden-Lenk' } },
+    official: { open: 'https://www.adelboden-lenk.ch/betriebszeiten', url: 'https://www.adelboden-lenk.ch/', host: 'adelboden-lenk.ch', of: { fr: 'd’Adelboden-Lenk', en: 'Adelboden-Lenk' } },
     short: {adelboden:'Adelboden',lenk:'Lenk'},
     kicker: { fr: 'Adelboden-Lenk en chiffres', en: 'Adelboden-Lenk in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Adelboden-Lenk, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

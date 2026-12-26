@@ -23,7 +23,7 @@ export const DOMAIN = { id: 'graechen', name: 'Grächen', country: 'CH', region:
   },
   runsApp: {
     unit: 'sector', center: [7.854, 46.194], zoom: 12.9,
-    official: { url: 'https://www.graechen.ch/', host: 'graechen.ch', of: { fr: 'de Grächen', en: 'Grächen' } },
+    official: { open: 'https://graechen.ch/en/Info-service/Lift-Info', url: 'https://www.graechen.ch/', host: 'graechen.ch', of: { fr: 'de Grächen', en: 'Grächen' } },
     short: {graechen:'Grächen'},
     kicker: { fr: 'Grächen en chiffres', en: 'Grächen in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Grächen, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

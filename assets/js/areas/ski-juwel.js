@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'ski-juwel', name: 'Ski Juwel Alpbachtal Wildschöna
   },
   runsApp: {
     unit: 'sector', center: [12.002, 47.401], zoom: 11.8,
-    official: { url: 'https://skijuwel.com/', host: 'skijuwel.com', of: { fr: 'de Ski Juwel Alpbachtal Wildschönau', en: 'Ski Juwel Alpbachtal Wildschönau' } },
+    official: { open: 'https://www.skijuwel.com/en/winter/lifts-and-pistes', url: 'https://skijuwel.com/', host: 'skijuwel.com', of: { fr: 'de Ski Juwel Alpbachtal Wildschönau', en: 'Ski Juwel Alpbachtal Wildschönau' } },
     short: {alpbach:'Alpbach',wildschoenau:'Wildschönau'},
     kicker: { fr: 'Ski Juwel Alpbachtal Wildschönau en chiffres', en: 'Ski Juwel Alpbachtal Wildschönau in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Ski Juwel Alpbachtal Wildschönau, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

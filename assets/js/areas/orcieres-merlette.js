@@ -34,7 +34,7 @@ export const DOMAIN = { id: 'orcieres-merlette', name: 'Orcières Merlette', reg
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'sector', center: [6.328, 44.715], zoom: 12.8,
-    official: { url: 'https://www.orcieres.com/activites/hiver/ski/domaine-skiable/plan-des-pistes/', host: 'orcieres.com', of: { fr: 'd’Orcières Merlette', en: 'Orcières Merlette' } },
+    official: { open: 'https://www.orcieres.com/live/ouvertures-station/', url: 'https://www.orcieres.com/activites/hiver/ski/domaine-skiable/plan-des-pistes/', host: 'orcieres.com', of: { fr: 'd’Orcières Merlette', en: 'Orcières Merlette' } },
     short: { rocherousse: 'Rocherousse' },
     kicker: { fr: 'Orcières Merlette en chiffres', en: 'Orcières Merlette in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Orcières Merlette, du front de neige au Drouvet et aux Estaris, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

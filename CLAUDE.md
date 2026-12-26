@@ -163,6 +163,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Several snowy days: each day its own amount, never one sum. The "Next snowfall" box looks at the top of the runs (`TZ`), not the village; the finder says "+15 cm by Tuesday evening"; the two-week chance is 14 days in both the bulletin and the tiles.
 - **"Your ski day"** (owner, 26 Dec 2026): `assets/js/day-table.js`, beside the bulletin (under it on phones): morning / midday / afternoon at the top and in the village, five days at most,
   weather, temperature, new snow, gusts. Snow of the night before and of the evening is said under it: a day's snow often falls outside ski hours and the table would seem to contradict the bulletin.
+- **Which runs are open** (owner, 26 Dec 2026): the line `#open-line` under the day table: the count where we have a reading, else a link to the resort's own page of open lifts, `official.open` in the area file
+  (114 areas, read on 26 Dec 2026; a new area needs one), else `official.url`. Resorts move these pages: check them each autumn.
 - **Plain words on the resort page (26 Dec 2026):** leads and chart captions use everyday words (expected, likely range, 8 cases in 10,
   score 0 to 1); the exact terms (median, 51 scenarios, bias, ETS, ERA5, EC46 …) go in the one closed « Details » line per section,
   written by `how(id, ...texts)` in `app.js`. Chances from the scenarios stop at « > 95 % ». Snowflakes in the day icons are white, rain blue.

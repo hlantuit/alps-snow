@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'val-gardena', name: 'Val Gardena – Alpe di Siusi'
   },
   runsApp: {
     unit: 'sector', center: [11.692, 46.549], zoom: 11.2,
-    official: { url: 'https://www.valgardena.it/', host: 'valgardena.it', of: { fr: 'de Val Gardena – Alpe di Siusi', en: 'Val Gardena – Alpe di Siusi' } },
+    official: { open: 'https://www.valgardena.it/en/winter-holidays-dolomites/slopes-ski-lifts/open-lifts/', url: 'https://www.valgardena.it/', host: 'valgardena.it', of: { fr: 'de Val Gardena – Alpe di Siusi', en: 'Val Gardena – Alpe di Siusi' } },
     short: {selva:'Selva','santa-cristina':'Santa Cristina',ortisei:'Ortisei','seiser-alm':'Alpe di Siusi'},
     kicker: { fr: 'Val Gardena – Alpe di Siusi en chiffres', en: 'Val Gardena – Alpe di Siusi in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Val Gardena – Alpe di Siusi, calculée à partir du relief laser de la Province de Bolzano (2,5 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

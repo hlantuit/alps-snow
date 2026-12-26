@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'st-moritz', name: 'St. Moritz – Corviglia & Corva
   },
   runsApp: {
     unit: 'sector', center: [9.786, 46.468], zoom: 11.4,
-    official: { url: 'https://www.mountains.ch/', host: 'mountains.ch', of: { fr: 'de St. Moritz – Corviglia & Corvatsch', en: 'St. Moritz – Corviglia & Corvatsch' } },
+    official: { open: 'https://www.mountains.ch/de/anlagen', url: 'https://www.mountains.ch/', host: 'mountains.ch', of: { fr: 'de St. Moritz – Corviglia & Corvatsch', en: 'St. Moritz – Corviglia & Corvatsch' } },
     short: {corviglia:'Corviglia',corvatsch:'Corvatsch'},
     kicker: { fr: 'St. Moritz – Corviglia & Corvatsch en chiffres', en: 'St. Moritz – Corviglia & Corvatsch in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de St. Moritz – Corviglia & Corvatsch, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

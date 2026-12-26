@@ -22,7 +22,7 @@ export const DOMAIN = { id: 'hoch-ybrig', name: 'Hoch-Ybrig', country: 'CH', reg
   },
   runsApp: {
     unit: 'sector', center: [8.787, 47.016], zoom: 12.8,
-    official: { url: 'https://www.hoch-ybrig.ch/', host: 'hoch-ybrig.ch', of: { fr: 'de Hoch-Ybrig', en: 'Hoch-Ybrig' } },
+    official: { open: 'https://www.hoch-ybrig.ch/winter/gebiet/schnee-pistenbericht/', url: 'https://www.hoch-ybrig.ch/', host: 'hoch-ybrig.ch', of: { fr: 'de Hoch-Ybrig', en: 'Hoch-Ybrig' } },
     short: {'hoch-ybrig':'Hoch-Ybrig'},
     kicker: { fr: 'Hoch-Ybrig en chiffres', en: 'Hoch-Ybrig in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Hoch-Ybrig, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

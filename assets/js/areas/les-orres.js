@@ -34,7 +34,7 @@ export const DOMAIN = { id: 'les-orres', name: 'Les Orres', region: { fr: 'Embru
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'sector', center: [6.567, 44.485], zoom: 13.2,
-    official: { url: 'https://www.lesorres.com/infos-pratiques/plans-des-pistes-et-de-la-station', host: 'lesorres.com', of: { fr: 'des Orres', en: 'Les Orres' } },
+    official: { open: 'https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes', url: 'https://www.lesorres.com/infos-pratiques/plans-des-pistes-et-de-la-station', host: 'lesorres.com', of: { fr: 'des Orres', en: 'Les Orres' } },
     kicker: { fr: 'Les Orres en chiffres', en: 'Les Orres in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste des Orres, de Pramouton au Génépi, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
       en: 'Length, drop, slope, sun, snow: every run of Les Orres, from Pramouton to the Génépi, computed from the IGN LiDAR terrain and the OpenStreetMap map. Tap a run on the map to open its card.' },

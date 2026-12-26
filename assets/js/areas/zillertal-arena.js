@@ -28,7 +28,7 @@ export const DOMAIN = { id: 'zillertal-arena', name: 'Zillertal Arena', country:
   },
   runsApp: {
     unit: 'sector', center: [12.013, 47.241], zoom: 11,
-    official: { url: 'https://www.zillertalarena.com/', host: 'zillertalarena.com', of: { fr: 'de Zillertal Arena', en: 'Zillertal Arena' } },
+    official: { open: 'https://www.zillertalarena.com/winter/skigebiet/lifte-pisten/', url: 'https://www.zillertalarena.com/', host: 'zillertalarena.com', of: { fr: 'de Zillertal Arena', en: 'Zillertal Arena' } },
     short: {zell:'Zell am Ziller',gerlos:'Gerlos',koenigsleiten:'Königsleiten',hochkrimml:'Hochkrimml'},
     kicker: { fr: 'Zillertal Arena en chiffres', en: 'Zillertal Arena in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Zillertal Arena, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

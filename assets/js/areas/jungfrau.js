@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'jungfrau', name: 'Jungfrau Ski Region', country: 'C
   },
   runsApp: {
     unit: 'sector', center: [7.962, 46.611], zoom: 11.2,
-    official: { url: 'https://www.jungfrau.ch/', host: 'jungfrau.ch', of: { fr: 'de la Jungfrau Ski Region', en: 'Jungfrau Ski Region' } },
+    official: { open: 'https://www.jungfrau.ch/de-ch/live/betriebsdaten/', url: 'https://www.jungfrau.ch/', host: 'jungfrau.ch', of: { fr: 'de la Jungfrau Ski Region', en: 'Jungfrau Ski Region' } },
     short: {'kleine-scheidegg':'Kleine Scheidegg',first:'Grindelwald',muerren:'Mürren'},
     kicker: { fr: 'Jungfrau Ski Region en chiffres', en: 'Jungfrau Ski Region in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de la Jungfrau Ski Region, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

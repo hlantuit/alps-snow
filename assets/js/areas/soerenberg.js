@@ -22,7 +22,7 @@ export const DOMAIN = { id: 'soerenberg', name: 'Sörenberg', country: 'CH', reg
   },
   runsApp: {
     unit: 'sector', center: [8.04, 46.809], zoom: 12.9,
-    official: { url: 'https://www.soerenberg.ch/', host: 'soerenberg.ch', of: { fr: 'de Sörenberg', en: 'Sörenberg' } },
+    official: { open: 'https://www.soerenberg.ch/en/information-service/mountain-cableways/ski-area-map', url: 'https://www.soerenberg.ch/', host: 'soerenberg.ch', of: { fr: 'de Sörenberg', en: 'Sörenberg' } },
     short: {soerenberg:'Sörenberg'},
     kicker: { fr: 'Sörenberg en chiffres', en: 'Sörenberg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Sörenberg, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

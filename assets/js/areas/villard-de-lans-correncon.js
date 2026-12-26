@@ -36,7 +36,7 @@ export const DOMAIN = { id: 'villard-de-lans-correncon', name: 'Villard-de-Lans 
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'resort', center: [5.555, 45.025], zoom: 12.6,
-    official: { url: 'https://www.villarddelans-correnconenvercors.com/activites/ski-et-activites-de-neige/ski-alpin/', host: 'villarddelans-correnconenvercors.com', of: { fr: 'de Villard-de-Lans – Corrençon', en: 'Villard-de-Lans – Corrençon' } },
+    official: { open: 'https://www.villarddelans-correnconenvercors.com/live/info-pistes/', url: 'https://www.villarddelans-correnconenvercors.com/activites/ski-et-activites-de-neige/ski-alpin/', host: 'villarddelans-correnconenvercors.com', of: { fr: 'de Villard-de-Lans – Corrençon', en: 'Villard-de-Lans – Corrençon' } },
     short: { correncon: 'Corrençon' },
     kicker: { fr: 'Villard-de-Lans – Corrençon en chiffres', en: 'Villard-de-Lans – Corrençon in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Villard-de-Lans et Corrençon, de la Côte 2000 au Clos de la Balme, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

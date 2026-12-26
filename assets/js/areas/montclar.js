@@ -21,7 +21,7 @@ export const DOMAIN = { id: 'montclar', name: 'Saint-Jean-Montclar', region: { f
   },
   runsApp: {
     unit: 'sector', center: [6.38,44.401], zoom: 13,
-    official: { url: 'https://www.montclar.com/', host: 'montclar.com', of: { fr: 'de Saint-Jean-Montclar', en: 'Saint-Jean-Montclar' } },
+    official: { open: 'https://www.montclar.com/infos-neige/bulletin-des-pistes/', url: 'https://www.montclar.com/', host: 'montclar.com', of: { fr: 'de Saint-Jean-Montclar', en: 'Saint-Jean-Montclar' } },
     short: { 'montclar': 'Montclar' },
     kicker: { fr: 'Saint-Jean-Montclar en chiffres', en: 'Saint-Jean-Montclar in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Saint-Jean-Montclar, du pied du Belvédère au sommet de Dormillouse, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

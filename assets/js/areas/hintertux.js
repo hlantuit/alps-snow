@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'hintertux', name: 'Hintertuxer Gletscher', country:
   },
   runsApp: {
     unit: 'sector', center: [11.665, 47.081], zoom: 12.4,
-    official: { url: 'https://www.hintertuxergletscher.at/', host: 'hintertuxergletscher.at', of: { fr: 'de Hintertuxer Gletscher', en: 'Hintertuxer Gletscher' } },
+    official: { open: 'https://www.hintertuxergletscher.at/de/informationen/aktuelles/geoeffnete-anlagen/', url: 'https://www.hintertuxergletscher.at/', host: 'hintertuxergletscher.at', of: { fr: 'de Hintertuxer Gletscher', en: 'Hintertuxer Gletscher' } },
     short: {hintertux:'Hintertuxer Gletscher'},
     kicker: { fr: 'Hintertuxer Gletscher en chiffres', en: 'Hintertuxer Gletscher in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Hintertuxer Gletscher, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

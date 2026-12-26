@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'axamer-lizum', name: 'Axamer Lizum – Muttereralm'
   },
   runsApp: {
     unit: 'sector', center: [11.321, 47.2], zoom: 12,
-    official: { url: 'https://www.axamer-lizum.at/', host: 'axamer-lizum.at', of: { fr: 'd’Axamer Lizum – Muttereralm', en: 'Axamer Lizum – Muttereralm' } },
+    official: { open: 'https://www.axamer-lizum.at/winter/skigebiet#lifte', url: 'https://www.axamer-lizum.at/', host: 'axamer-lizum.at', of: { fr: 'd’Axamer Lizum – Muttereralm', en: 'Axamer Lizum – Muttereralm' } },
     short: {'axamer-lizum':'Axamer Lizum',muttereralm:'Muttereralm'},
     kicker: { fr: 'Axamer Lizum – Muttereralm en chiffres', en: 'Axamer Lizum – Muttereralm in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Axamer Lizum – Muttereralm, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

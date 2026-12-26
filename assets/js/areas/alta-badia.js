@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'alta-badia', name: 'Alta Badia', country: 'IT', reg
   },
   runsApp: {
     unit: 'sector', center: [11.903, 46.566], zoom: 11.8,
-    official: { url: 'https://www.altabadia.org/', host: 'altabadia.org', of: { fr: 'd’Alta Badia', en: 'Alta Badia' } },
+    official: { open: 'https://www.altabadia.org/en/open-lifts-snow-report-dolomites', url: 'https://www.altabadia.org/', host: 'altabadia.org', of: { fr: 'd’Alta Badia', en: 'Alta Badia' } },
     short: {corvara:'Corvara','la-villa':'La Villa','san-cassiano':'San Cassiano'},
     kicker: { fr: 'Alta Badia en chiffres', en: 'Alta Badia in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Alta Badia, calculée à partir du relief laser de la Province de Bolzano (2,5 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

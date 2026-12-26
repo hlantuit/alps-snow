@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'silvretta-montafon', name: 'Silvretta Montafon', co
   },
   runsApp: {
     unit: 'sector', center: [9.961, 47.035], zoom: 11.9,
-    official: { url: 'https://www.silvretta-montafon.at/', host: 'silvretta-montafon.at', of: { fr: 'de Silvretta Montafon', en: 'Silvretta Montafon' } },
+    official: { open: 'https://www.silvretta-montafon.at/en/info-service/lift-info', url: 'https://www.silvretta-montafon.at/', host: 'silvretta-montafon.at', of: { fr: 'de Silvretta Montafon', en: 'Silvretta Montafon' } },
     short: {hochjoch:'Hochjoch',nova:'Nova'},
     kicker: { fr: 'Silvretta Montafon en chiffres', en: 'Silvretta Montafon in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Silvretta Montafon, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

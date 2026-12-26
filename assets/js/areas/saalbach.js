@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'saalbach', name: 'Skicircus Saalbach Hinterglemm Le
   },
   runsApp: {
     unit: 'sector', center: [12.65, 47.425], zoom: 11.4,
-    official: { url: 'https://www.saalbach.com/', host: 'saalbach.com', of: { fr: 'de Skicircus Saalbach Hinterglemm Leogang Fieberbrunn', en: 'Skicircus Saalbach Hinterglemm Leogang Fieberbrunn' } },
+    official: { open: 'https://www.saalbach.com/en/live-info/lifts-and-pistes', url: 'https://www.saalbach.com/', host: 'saalbach.com', of: { fr: 'de Skicircus Saalbach Hinterglemm Leogang Fieberbrunn', en: 'Skicircus Saalbach Hinterglemm Leogang Fieberbrunn' } },
     short: {'saalbach-hinterglemm':'Saalbach',leogang:'Leogang',fieberbrunn:'Fieberbrunn'},
     kicker: { fr: 'Skicircus Saalbach Hinterglemm Leogang Fieberbrunn en chiffres', en: 'Skicircus Saalbach Hinterglemm Leogang Fieberbrunn in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Skicircus Saalbach Hinterglemm Leogang Fieberbrunn, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

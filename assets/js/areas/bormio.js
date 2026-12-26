@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'bormio', name: 'Bormio', country: 'IT', region: { f
   },
   runsApp: {
     unit: 'sector', center: [10.393, 46.445], zoom: 12.7,
-    official: { url: 'https://www.bormioski.eu/', host: 'bormioski.eu', of: { fr: 'de Bormio', en: 'Bormio' } },
+    official: { open: 'https://www.bormioski.eu/info-impianti-e-piste/', url: 'https://www.bormioski.eu/', host: 'bormioski.eu', of: { fr: 'de Bormio', en: 'Bormio' } },
     short: {bormio:'Bormio 2000'},
     kicker: { fr: 'Bormio en chiffres', en: 'Bormio in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Bormio, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

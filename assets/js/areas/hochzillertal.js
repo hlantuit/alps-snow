@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'hochzillertal', name: 'Hochzillertal – Hochfügen
   },
   runsApp: {
     unit: 'sector', center: [11.817, 47.268], zoom: 12.1,
-    official: { url: 'https://www.hochzillertal.com/', host: 'hochzillertal.com', of: { fr: 'de Hochzillertal – Hochfügen', en: 'Hochzillertal – Hochfügen' } },
+    official: { open: 'https://www.hochzillertal.com/skiregion/lifte-und-pisten', url: 'https://www.hochzillertal.com/', host: 'hochzillertal.com', of: { fr: 'de Hochzillertal – Hochfügen', en: 'Hochzillertal – Hochfügen' } },
     short: {hochzillertal:'Hochzillertal',hochfuegen:'Hochfügen'},
     kicker: { fr: 'Hochzillertal – Hochfügen en chiffres', en: 'Hochzillertal – Hochfügen in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Hochzillertal – Hochfügen, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

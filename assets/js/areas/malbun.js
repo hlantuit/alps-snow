@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'malbun', name: 'Malbun', country: 'LI', region: { f
   },
   runsApp: {
     unit: 'sector', center: [9.611, 47.1], zoom: 13.6,
-    official: { url: 'https://www.bergbahnen.li/', host: 'bergbahnen.li', of: { fr: 'de Malbun', en: 'Malbun' } },
+    official: { open: 'https://www.bergbahnen.li/winter/pisten-und-bahnen', url: 'https://www.bergbahnen.li/', host: 'bergbahnen.li', of: { fr: 'de Malbun', en: 'Malbun' } },
     short: {malbun:'Malbun'},
     kicker: { fr: 'Malbun en chiffres', en: 'Malbun in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Malbun, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

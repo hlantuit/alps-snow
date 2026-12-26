@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'toggenburg', name: 'Toggenburg – Chäserrugg', co
   },
   runsApp: {
     unit: 'sector', center: [9.334, 47.181], zoom: 12.4,
-    official: { url: 'https://www.chaeserrugg.ch/', host: 'chaeserrugg.ch', of: { fr: 'de Toggenburg – Chäserrugg', en: 'Toggenburg – Chäserrugg' } },
+    official: { open: 'https://www.chaeserrugg.ch/en/opening-hours', url: 'https://www.chaeserrugg.ch/', host: 'chaeserrugg.ch', of: { fr: 'de Toggenburg – Chäserrugg', en: 'Toggenburg – Chäserrugg' } },
     short: {wildhaus:'Wildhaus',chaeserrugg:'Unterwasser','alt-st-johann':'Alt St. Johann'},
     kicker: { fr: 'Toggenburg – Chäserrugg en chiffres', en: 'Toggenburg – Chäserrugg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Toggenburg – Chäserrugg, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

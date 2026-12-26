@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'gerlitzen', name: 'Gerlitzen Alpe', country: 'AT', 
   },
   runsApp: {
     unit: 'sector', center: [13.924, 46.691], zoom: 12.4,
-    official: { url: 'https://www.gerlitzen.com/', host: 'gerlitzen.com', of: { fr: 'de Gerlitzen Alpe', en: 'Gerlitzen Alpe' } },
+    official: { open: 'https://www.gerlitzen.com/de/anlagen-pisten', url: 'https://www.gerlitzen.com/', host: 'gerlitzen.com', of: { fr: 'de Gerlitzen Alpe', en: 'Gerlitzen Alpe' } },
     short: {gerlitzen:'Gerlitzen Alpe'},
     kicker: { fr: 'Gerlitzen Alpe en chiffres', en: 'Gerlitzen Alpe in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Gerlitzen Alpe, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

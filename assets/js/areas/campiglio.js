@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'campiglio', name: 'Skiarea Campiglio Dolomiti di Br
   },
   runsApp: {
     unit: 'sector', center: [10.834, 46.235], zoom: 11.4,
-    official: { url: 'https://www.campigliodolomiti.it/', host: 'campigliodolomiti.it', of: { fr: 'de Skiarea Campiglio Dolomiti di Brenta', en: 'Skiarea Campiglio Dolomiti di Brenta' } },
+    official: { open: 'https://www.campigliodolomiti.it/en/live-info/lift-and-slopes', url: 'https://www.campigliodolomiti.it/', host: 'campigliodolomiti.it', of: { fr: 'de Skiarea Campiglio Dolomiti di Brenta', en: 'Skiarea Campiglio Dolomiti di Brenta' } },
     short: {campiglio:'Madonna di Campiglio',pinzolo:'Pinzolo',folgarida:'Folgarida'},
     kicker: { fr: 'Skiarea Campiglio Dolomiti di Brenta en chiffres', en: 'Skiarea Campiglio Dolomiti di Brenta in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Skiarea Campiglio Dolomiti di Brenta, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

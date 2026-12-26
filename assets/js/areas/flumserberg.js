@@ -22,7 +22,7 @@ export const DOMAIN = { id: 'flumserberg', name: 'Flumserberg', country: 'CH', r
   },
   runsApp: {
     unit: 'sector', center: [9.269, 47.079], zoom: 12.8,
-    official: { url: 'https://www.flumserberg.ch/', host: 'flumserberg.ch', of: { fr: 'de Flumserberg', en: 'Flumserberg' } },
+    official: { open: 'https://www.flumserberg.ch/en/information/Open-facilities/Winter', url: 'https://www.flumserberg.ch/', host: 'flumserberg.ch', of: { fr: 'de Flumserberg', en: 'Flumserberg' } },
     short: {flumserberg:'Flumserberg'},
     kicker: { fr: 'Flumserberg en chiffres', en: 'Flumserberg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Flumserberg, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

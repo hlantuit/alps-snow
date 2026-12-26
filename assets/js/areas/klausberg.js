@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'klausberg', name: 'Klausberg', country: 'IT', regio
   },
   runsApp: {
     unit: 'sector', center: [11.968, 46.974], zoom: 12.7,
-    official: { url: 'https://www.klausberg.it/', host: 'klausberg.it', of: { fr: 'de Klausberg', en: 'Klausberg' } },
+    official: { open: 'https://www.skiworldahrntal.it/de/winter/information/allgemein/geoeffnete-pisten-lifte/', url: 'https://www.klausberg.it/', host: 'klausberg.it', of: { fr: 'de Klausberg', en: 'Klausberg' } },
     short: {klausberg:'Klausberg'},
     kicker: { fr: 'Klausberg en chiffres', en: 'Klausberg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Klausberg, calculée à partir du relief laser de la Province de Bolzano (2,5 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

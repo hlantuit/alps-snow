@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'crans-montana', name: 'Crans-Montana', country: 'CH
   },
   runsApp: {
     unit: 'sector', center: [7.464, 46.334], zoom: 11.9,
-    official: { url: 'https://www.crans-montana.ch/', host: 'crans-montana.ch', of: { fr: 'de Crans-Montana', en: 'Crans-Montana' } },
+    official: { open: 'https://www.crans-montana.ch/fr/etat_des_pistes_et_installations', url: 'https://www.crans-montana.ch/', host: 'crans-montana.ch', of: { fr: 'de Crans-Montana', en: 'Crans-Montana' } },
     short: {crans:'Crans',aminona:'Montana'},
     kicker: { fr: 'Crans-Montana en chiffres', en: 'Crans-Montana in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Crans-Montana, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

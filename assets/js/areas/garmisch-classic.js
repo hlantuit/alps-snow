@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'garmisch-classic', name: 'Garmisch-Classic', countr
   },
   runsApp: {
     unit: 'sector', center: [11.072, 47.460], zoom: 12.8,
-    official: { url: 'https://zugspitze.de/', host: 'zugspitze.de', of: { fr: 'de Garmisch-Classic', en: 'Garmisch-Classic' } },
+    official: { open: 'https://zugspitze.de/en/Service-information/Facilities', url: 'https://zugspitze.de/', host: 'zugspitze.de', of: { fr: 'de Garmisch-Classic', en: 'Garmisch-Classic' } },
     short: { hausberg: 'Hausberg', kreuzeck: 'Kreuzeck' },
     kicker: { fr: 'Garmisch-Classic en chiffres', en: 'Garmisch-Classic in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Garmisch-Classic, du Hausberg à l’Osterfelderkopf, calculée à partir du relief Mapterhorn et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

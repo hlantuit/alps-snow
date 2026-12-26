@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'obersaxen', name: 'Obersaxen Mundaun Val Lumnezia',
   },
   runsApp: {
     unit: 'sector', center: [9.122, 46.741], zoom: 12.1,
-    official: { url: 'https://www.obersaxen-mundaun.swiss/', host: 'obersaxen-mundaun.swiss', of: { fr: 'd’Obersaxen Mundaun Val Lumnezia', en: 'Obersaxen Mundaun Val Lumnezia' } },
+    official: { url: 'https://www.obersaxen-mundaun.ch/', host: 'obersaxen-mundaun.ch', of: { fr: 'd’Obersaxen Mundaun Val Lumnezia', en: 'Obersaxen Mundaun Val Lumnezia' } },
     short: {obersaxen:'Obersaxen',mundaun:'Mundaun'},
     kicker: { fr: 'Obersaxen Mundaun Val Lumnezia en chiffres', en: 'Obersaxen Mundaun Val Lumnezia in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Obersaxen Mundaun Val Lumnezia, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
@@ -58,7 +58,7 @@ export const RESORTS = {
       { z: 2269, fr: 'Piz Sezner', en: 'Piz Sezner' },
     ],
     map: { center: [9.122, 46.741], zoom: 12 },
-    resortPage: { fr: 'https://www.obersaxen-mundaun.swiss/', en: 'https://www.obersaxen-mundaun.swiss/' },
+    resortPage: { fr: 'https://www.obersaxen-mundaun.ch/', en: 'https://www.obersaxen-mundaun.ch/' },
     // SLF avalanche bulletin, warning sector 5214 "Obersaxen - Safiental" (findByLocWGS84 at the village)
     ava: { fr: 'secteur Obersaxen - Safiental', en: 'Obersaxen - Safiental sector', region: 'CH-5214', provider: 'slf', url: 'https://www.slf.ch/fr/bulletin-davalanches-et-situation-nivologique/' },
     avaMassif: null,

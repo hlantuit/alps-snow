@@ -28,7 +28,7 @@ export const DOMAIN = { id: 'oberstdorf-kleinwalsertal', name: 'Oberstdorf – K
   },
   runsApp: {
     unit: 'sector', center: [10.227, 47.37], zoom: 11.3,
-    official: { url: 'https://www.ok-bergbahnen.com/', host: 'ok-bergbahnen.com', of: { fr: 'd’Oberstdorf – Kleinwalsertal', en: 'Oberstdorf – Kleinwalsertal' } },
+    official: { open: 'https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/', url: 'https://www.ok-bergbahnen.com/', host: 'ok-bergbahnen.com', of: { fr: 'd’Oberstdorf – Kleinwalsertal', en: 'Oberstdorf – Kleinwalsertal' } },
     short: {'kanzelwand-fellhorn':'Kanzelwand',ifen:'Ifen',walmendingerhorn:'Walmendingerhorn',soellereck:'Söllereck',nebelhorn:'Nebelhorn'},
     kicker: { fr: 'Oberstdorf – Kleinwalsertal en chiffres', en: 'Oberstdorf – Kleinwalsertal in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Oberstdorf – Kleinwalsertal, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

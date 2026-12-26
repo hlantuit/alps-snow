@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'nauders', name: 'Nauders', country: 'AT', region: {
   },
   runsApp: {
     unit: 'sector', center: [10.528, 46.855], zoom: 12.2,
-    official: { url: 'https://www.nauders.com/', host: 'nauders.com', of: { fr: 'de Nauders', en: 'Nauders' } },
+    official: { open: 'https://www.nauders.com/de/Aktuelles/Anlagen-Nauders', url: 'https://www.nauders.com/', host: 'nauders.com', of: { fr: 'de Nauders', en: 'Nauders' } },
     short: {nauders:'Bergkastel'},
     kicker: { fr: 'Nauders en chiffres', en: 'Nauders in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Nauders, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

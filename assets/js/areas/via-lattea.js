@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'via-lattea', name: 'Via Lattea', country: 'IT', reg
   },
   runsApp: {
     unit: 'sector', center: [6.843, 44.968], zoom: 11.5,
-    official: { url: 'https://www.vialattea.it/', host: 'vialattea.it', of: { fr: 'de Via Lattea', en: 'Via Lattea' } },
+    official: { open: 'https://www.vialattea.it/piste-e-impianti/', url: 'https://www.vialattea.it/', host: 'vialattea.it', of: { fr: 'de Via Lattea', en: 'Via Lattea' } },
     short: {sestriere:'Sestriere',sauze:'Sauze d’Oulx',sansicario:'Sansicario',claviere:'Claviere'},
     kicker: { fr: 'Via Lattea en chiffres', en: 'Via Lattea in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Via Lattea, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

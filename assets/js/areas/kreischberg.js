@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'kreischberg', name: 'Kreischberg', country: 'AT', r
   },
   runsApp: {
     unit: 'sector', center: [14.055, 47.078], zoom: 12.8,
-    official: { url: 'https://www.kreischberg.at/', host: 'kreischberg.at', of: { fr: 'de Kreischberg', en: 'Kreischberg' } },
+    official: { open: 'https://www.kreischberg.at/pisten/pistenplan/', url: 'https://www.kreischberg.at/', host: 'kreischberg.at', of: { fr: 'de Kreischberg', en: 'Kreischberg' } },
     short: {kreischberg:'Kreischberg'},
     kicker: { fr: 'Kreischberg en chiffres', en: 'Kreischberg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Kreischberg, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

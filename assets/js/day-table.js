@@ -28,7 +28,7 @@ export function renderDayTable(el, { now, cons, days, top, base, icon, name, clo
     nT >= 1 ? `<b>${L('La nuit d’avant : {0} cm de neige fraîche en haut, {1} cm au village.', 'The night before: {0} cm of fresh snow at the top, {1} cm in the village.', fmt(nT, 0), fmt(nB, 0))}</b>` : '',
     eT >= 1 ? `<b>${L('Le soir, après 17 h : {0} cm en haut, {1} cm au village.', 'In the evening, after 17:00: {0} cm at the top, {1} cm in the village.', fmt(eT, 0), fmt(eve(base), 0))}</b>` : '',
     cloud ? `${cloud.charAt(0).toUpperCase()}${cloud.slice(1)}.` : '',
-    gusts.some(v => v >= 30) ? L('Vent pour l’ensemble du domaine : il souffle plus fort sur les crêtes.', 'Wind for the area as a whole: it blows harder on the ridges.') : '',
+    gusts.some(v => v >= 27.5) ? L('Vent pour l’ensemble du domaine : il souffle plus fort sur les crêtes.', 'Wind for the area as a whole: it blows harder on the ridges.') : '',
     w.d >= 3 ? L('À cette échéance, les heures peuvent encore changer.', 'This far ahead, the hours can still change.') : ''].filter(Boolean);
   el.innerHTML = `<div class="dt-head"><h2>${L('Votre journée de ski', 'Your ski day')}</h2><div class="seg" role="group" aria-label="${L('Jours', 'Days')}">${list.map(x => `<button type="button" data-k="${x.key}" aria-pressed="${x === w}">${label(x)}</button>`).join('')}</div></div>
     <table><caption>${long}</caption><thead><tr><td></td>${[L('Matin', 'Morning'), L('Midi', 'Midday'), L('Après-midi', 'Afternoon')].map((x, i) => `<th scope="col">${x}<small>${L('{0}–{1} h', '{0}:00–{1}:00', ...SLOTS[i])}</small></th>`).join('')}</tr></thead>

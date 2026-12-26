@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'bad-kleinkirchheim', name: 'Bad Kleinkirchheim', co
   },
   runsApp: {
     unit: 'sector', center: [13.782, 46.823], zoom: 11.9,
-    official: { url: 'https://www.badkleinkirchheim.com/', host: 'badkleinkirchheim.com', of: { fr: 'de Bad Kleinkirchheim', en: 'Bad Kleinkirchheim' } },
+    official: { open: 'https://www.badkleinkirchheim.com/skigebiet/pisten-anlagen/', url: 'https://www.badkleinkirchheim.com/', host: 'badkleinkirchheim.com', of: { fr: 'de Bad Kleinkirchheim', en: 'Bad Kleinkirchheim' } },
     short: {'bad-kleinkirchheim':'Bad Kleinkirchheim','st-oswald':'St. Oswald'},
     kicker: { fr: 'Bad Kleinkirchheim en chiffres', en: 'Bad Kleinkirchheim in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Bad Kleinkirchheim, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

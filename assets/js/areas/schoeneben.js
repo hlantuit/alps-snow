@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'schoeneben', name: 'Schöneben – Haideralm', coun
   },
   runsApp: {
     unit: 'sector', center: [10.504, 46.797], zoom: 12.2,
-    official: { url: 'https://www.schoeneben.it/', host: 'schoeneben.it', of: { fr: 'de Schöneben – Haideralm', en: 'Schöneben – Haideralm' } },
+    official: { open: 'https://www.schoeneben.it/en/winter/slopes-lifts/', url: 'https://www.schoeneben.it/', host: 'schoeneben.it', of: { fr: 'de Schöneben – Haideralm', en: 'Schöneben – Haideralm' } },
     short: {schoeneben:'Belpiano',haideralm:'San Valentino'},
     kicker: { fr: 'Schöneben – Haideralm en chiffres', en: 'Schöneben – Haideralm in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Schöneben – Haideralm, calculée à partir du relief laser de la Province de Bolzano (2,5 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'lofer', name: 'Almenwelt Lofer', country: 'AT', reg
   },
   runsApp: {
     unit: 'sector', center: [12.665, 47.601], zoom: 13.1,
-    official: { url: 'https://www.skialm-lofer.com/', host: 'skialm-lofer.com', of: { fr: 'd’Almenwelt Lofer', en: 'Almenwelt Lofer' } },
+    official: { open: 'https://www.skialm-lofer.com/de/informationen/liftanlagen', url: 'https://www.skialm-lofer.com/', host: 'skialm-lofer.com', of: { fr: 'd’Almenwelt Lofer', en: 'Almenwelt Lofer' } },
     short: {lofer:'Almenwelt Lofer'},
     kicker: { fr: 'Almenwelt Lofer en chiffres', en: 'Almenwelt Lofer in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Almenwelt Lofer, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

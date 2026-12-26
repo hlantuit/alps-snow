@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'nassfeld', name: 'Nassfeld', country: 'AT', region:
   },
   runsApp: {
     unit: 'sector', center: [13.271, 46.585], zoom: 12.5,
-    official: { url: 'https://www.nassfeld.at/', host: 'nassfeld.at', of: { fr: 'de Nassfeld', en: 'Nassfeld' } },
+    official: { open: 'https://www.nassfeld.at/en/Winter-World/Sun-Ski-World/Skigebiet-Nassfeld/Anlagen', url: 'https://www.nassfeld.at/', host: 'nassfeld.at', of: { fr: 'de Nassfeld', en: 'Nassfeld' } },
     short: {nassfeld:'Nassfeld'},
     kicker: { fr: 'Nassfeld en chiffres', en: 'Nassfeld in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Nassfeld, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

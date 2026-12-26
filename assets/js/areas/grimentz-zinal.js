@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'grimentz-zinal', name: 'Grimentz-Zinal', country: '
   },
   runsApp: {
     unit: 'sector', center: [7.576, 46.165], zoom: 12.2,
-    official: { url: 'https://www.grimentz-zinal.ch/', host: 'grimentz-zinal.ch', of: { fr: 'de Grimentz-Zinal', en: 'Grimentz-Zinal' } },
+    official: { open: 'https://www.valdanniviers.ch/fr/Z15114/infolive', url: 'https://www.grimentz-zinal.ch/', host: 'grimentz-zinal.ch', of: { fr: 'de Grimentz-Zinal', en: 'Grimentz-Zinal' } },
     short: {grimentz:'Grimentz',zinal:'Zinal'},
     kicker: { fr: 'Grimentz-Zinal en chiffres', en: 'Grimentz-Zinal in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Grimentz-Zinal, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

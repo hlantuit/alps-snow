@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'kappl', name: 'Kappl', country: 'AT', region: { fr:
   },
   runsApp: {
     unit: 'sector', center: [10.359, 47.074], zoom: 13.3,
-    official: { url: 'https://www.kappl-see.com/', host: 'kappl-see.com', of: { fr: 'de Kappl', en: 'Kappl' } },
+    official: { open: 'https://www.kappl-see.com/en/winter/ski-area/open-facilities', url: 'https://www.kappl-see.com/', host: 'kappl-see.com', of: { fr: 'de Kappl', en: 'Kappl' } },
     short: {kappl:'Dias'},
     kicker: { fr: 'Kappl en chiffres', en: 'Kappl in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Kappl, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

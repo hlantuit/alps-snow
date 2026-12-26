@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'unterbaech-eischoll', name: 'Unterbäch – Eischol
   },
   runsApp: {
     unit: 'sector', center: [7.795, 46.27], zoom: 12.8,
-    official: { url: 'https://www.unterbaech.ch/', host: 'unterbaech.ch', of: { fr: 'd’Unterbäch – Eischoll – Bürchen', en: 'Unterbäch – Eischoll – Bürchen' } },
+    official: { open: 'https://unterbaech.ch/live-aktuelles/wintersportbericht/', url: 'https://www.unterbaech.ch/', host: 'unterbaech.ch', of: { fr: 'd’Unterbäch – Eischoll – Bürchen', en: 'Unterbäch – Eischoll – Bürchen' } },
     short: {unterbaech:'Unterbäch',eischoll:'Eischoll',buerchen:'Bürchen'},
     kicker: { fr: 'Unterbäch – Eischoll – Bürchen en chiffres', en: 'Unterbäch – Eischoll – Bürchen in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Unterbäch – Eischoll – Bürchen, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

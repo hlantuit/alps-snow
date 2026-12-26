@@ -23,7 +23,7 @@ export const DOMAIN = { id: 'pizol', name: 'Pizol', country: 'CH', region: { fr:
   },
   runsApp: {
     unit: 'sector', center: [9.457, 47.005], zoom: 12.5,
-    official: { url: 'https://www.pizol.com/', host: 'pizol.com', of: { fr: 'de Pizol', en: 'Pizol' } },
+    official: { open: 'https://pizol.com/en/book-plan/betriebszeiten-winter/', url: 'https://www.pizol.com/', host: 'pizol.com', of: { fr: 'de Pizol', en: 'Pizol' } },
     short: {wangs:'Wangs','bad-ragaz':'Bad Ragaz'},
     kicker: { fr: 'Pizol en chiffres', en: 'Pizol in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Pizol, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

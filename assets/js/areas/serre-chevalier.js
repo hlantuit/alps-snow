@@ -38,7 +38,7 @@ export const DOMAIN = { id: 'serre-chevalier', name: 'Serre Chevalier', region: 
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'resort', center: [6.56, 44.93], zoom: 11.8,
-    official: { url: 'https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif', host: 'serre-chevalier.com', of: { fr: 'de Serre Chevalier', en: 'Serre Chevalier' } },
+    official: { open: 'https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif', url: 'https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif', host: 'serre-chevalier.com', of: { fr: 'de Serre Chevalier', en: 'Serre Chevalier' } },
     short: { monetier: 'Le Monêtier' },
     kicker: { fr: 'Serre Chevalier en chiffres', en: 'Serre Chevalier in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Serre Chevalier, de Briançon au Monêtier-les-Bains, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

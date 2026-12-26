@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'st-johann-in-tirol', name: 'St. Johann in Tirol –
   },
   runsApp: {
     unit: 'sector', center: [12.417, 47.5], zoom: 12.8,
-    official: { url: 'https://www.bergbahnen-stjohann.at/', host: 'bergbahnen-stjohann.at', of: { fr: 'de St. Johann in Tirol – Oberndorf', en: 'St. Johann in Tirol – Oberndorf' } },
+    official: { open: 'https://www.bergbahnen-stjohann.at/en/lifts-pistes.html', url: 'https://www.bergbahnen-stjohann.at/', host: 'bergbahnen-stjohann.at', of: { fr: 'de St. Johann in Tirol – Oberndorf', en: 'St. Johann in Tirol – Oberndorf' } },
     short: {'st-johann':'St. Johann',oberndorf:'Oberndorf'},
     kicker: { fr: 'St. Johann in Tirol – Oberndorf en chiffres', en: 'St. Johann in Tirol – Oberndorf in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de St. Johann in Tirol – Oberndorf, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

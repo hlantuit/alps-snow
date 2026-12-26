@@ -22,7 +22,7 @@ export const DOMAIN = { id: 'scuol', name: 'Scuol – Motta Naluns', country: 'C
   },
   runsApp: {
     unit: 'sector', center: [10.289, 46.82], zoom: 12.4,
-    official: { url: 'https://www.scuol.ch/', host: 'scuol.ch', of: { fr: 'de Scuol – Motta Naluns', en: 'Scuol – Motta Naluns' } },
+    official: { open: 'https://www.engadin.com/de/interaktiver-pistenplan-wintersportbericht', url: 'https://www.scuol.ch/', host: 'scuol.ch', of: { fr: 'de Scuol – Motta Naluns', en: 'Scuol – Motta Naluns' } },
     short: {'motta-naluns':'Motta Naluns'},
     kicker: { fr: 'Scuol – Motta Naluns en chiffres', en: 'Scuol – Motta Naluns in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Scuol – Motta Naluns, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

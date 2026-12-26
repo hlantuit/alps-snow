@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'riserva-bianca', name: 'Riserva Bianca – Limone P
   },
   runsApp: {
     unit: 'sector', center: [7.577, 44.177], zoom: 12.6,
-    official: { url: 'https://www.riservabianca.it/', host: 'riservabianca.it', of: { fr: 'de Riserva Bianca – Limone Piemonte', en: 'Riserva Bianca – Limone Piemonte' } },
+    official: { open: 'https://riservabianca.it/impianti-piste', url: 'https://www.riservabianca.it/', host: 'riservabianca.it', of: { fr: 'de Riserva Bianca – Limone Piemonte', en: 'Riserva Bianca – Limone Piemonte' } },
     short: {limone:'Limone Piemonte',limonetto:'Limonetto'},
     kicker: { fr: 'Riserva Bianca – Limone Piemonte en chiffres', en: 'Riserva Bianca – Limone Piemonte in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Riserva Bianca – Limone Piemonte, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

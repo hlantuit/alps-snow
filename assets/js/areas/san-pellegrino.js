@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'san-pellegrino', name: 'San Pellegrino – Falcade 
   },
   runsApp: {
     unit: 'sector', center: [11.765, 46.363], zoom: 11.6,
-    official: { url: 'https://www.skiareasanpellegrino.it/', host: 'skiareasanpellegrino.it', of: { fr: 'de San Pellegrino – Falcade – Alpe Lusia', en: 'San Pellegrino – Falcade – Alpe Lusia' } },
+    official: { open: 'https://www.skiareasanpellegrino.it/skiarea/piste-e-impianti/', url: 'https://www.skiareasanpellegrino.it/', host: 'skiareasanpellegrino.it', of: { fr: 'de San Pellegrino – Falcade – Alpe Lusia', en: 'San Pellegrino – Falcade – Alpe Lusia' } },
     short: {'san-pellegrino':'Passo San Pellegrino',falcade:'Falcade',lusia:'Alpe Lusia'},
     kicker: { fr: 'San Pellegrino – Falcade – Alpe Lusia en chiffres', en: 'San Pellegrino – Falcade – Alpe Lusia in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de San Pellegrino – Falcade – Alpe Lusia, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

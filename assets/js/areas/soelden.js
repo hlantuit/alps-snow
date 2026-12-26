@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'soelden', name: 'Sölden', country: 'AT', region: {
   },
   runsApp: {
     unit: 'sector', center: [10.985, 46.934], zoom: 11.9,
-    official: { url: 'https://www.soelden.com/', host: 'soelden.com', of: { fr: 'de Sölden', en: 'Sölden' } },
+    official: { open: 'https://www.soelden.com/en/live-information/status?card=lifts', url: 'https://www.soelden.com/', host: 'soelden.com', of: { fr: 'de Sölden', en: 'Sölden' } },
     short: {soelden:'Giggijoch',gletscher:'Rettenbach'},
     kicker: { fr: 'Sölden en chiffres', en: 'Sölden in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Sölden, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

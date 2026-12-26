@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'civetta', name: 'Ski Civetta', country: 'IT', regio
   },
   runsApp: {
     unit: 'sector', center: [12.069, 46.406], zoom: 12.2,
-    official: { url: 'https://www.skicivetta.com/', host: 'skicivetta.com', of: { fr: 'de Ski Civetta', en: 'Ski Civetta' } },
+    official: { open: 'https://skicivetta.com/it/live/impianti-e-piste', url: 'https://www.skicivetta.com/', host: 'skicivetta.com', of: { fr: 'de Ski Civetta', en: 'Ski Civetta' } },
     short: {alleghe:'Alleghe',palafavera:'Palafavera',zoldo:'Pecol'},
     kicker: { fr: 'Ski Civetta en chiffres', en: 'Ski Civetta in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Ski Civetta, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

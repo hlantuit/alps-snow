@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'bardonecchia', name: 'Bardonecchia', country: 'IT',
   },
   runsApp: {
     unit: 'sector', center: [6.695, 45.06], zoom: 12,
-    official: { url: 'https://www.bardonecchiaski.com/', host: 'bardonecchiaski.com', of: { fr: 'de Bardonecchia', en: 'Bardonecchia' } },
+    official: { open: 'https://www.bardonecchiaski.com/en/live-info/open-lifts', url: 'https://www.bardonecchiaski.com/', host: 'bardonecchiaski.com', of: { fr: 'de Bardonecchia', en: 'Bardonecchia' } },
     short: {'campo-smith':'Campo Smith',jafferau:'Jafferau',melezet:'Melezet'},
     kicker: { fr: 'Bardonecchia en chiffres', en: 'Bardonecchia in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Bardonecchia, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

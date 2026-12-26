@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'aletsch-arena', name: 'Aletsch Arena', country: 'CH
   },
   runsApp: {
     unit: 'sector', center: [8.054, 46.398], zoom: 11.9,
-    official: { url: 'https://www.aletscharena.ch/', host: 'aletscharena.ch', of: { fr: 'd’Aletsch Arena', en: 'Aletsch Arena' } },
+    official: { open: 'https://www.aletscharena.ch/hier-jetzt/live/statusbericht/statusbericht-winter', url: 'https://www.aletscharena.ch/', host: 'aletscharena.ch', of: { fr: 'd’Aletsch Arena', en: 'Aletsch Arena' } },
     short: {riederalp:'Riederalp',bettmeralp:'Bettmeralp',fiescheralp:'Fiescheralp'},
     kicker: { fr: 'Aletsch Arena en chiffres', en: 'Aletsch Arena in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Aletsch Arena, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

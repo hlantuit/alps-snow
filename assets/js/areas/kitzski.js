@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'kitzski', name: 'KitzSki', country: 'AT', region: {
   },
   runsApp: {
     unit: 'sector', center: [12.365, 47.39], zoom: 11.2,
-    official: { url: 'https://www.kitzski.at/', host: 'kitzski.at', of: { fr: 'de KitzSki', en: 'KitzSki' } },
+    official: { open: 'https://www.kitzski.at/de/aktuelle-info/kitzski-liftstatus.html', url: 'https://www.kitzski.at/', host: 'kitzski.at', of: { fr: 'de KitzSki', en: 'KitzSki' } },
     short: {hahnenkamm:'Hahnenkamm',resterhoehe:'Jochberg','kitzbueheler-horn':'Kitzbüheler Horn'},
     kicker: { fr: 'KitzSki en chiffres', en: 'KitzSki in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de KitzSki, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

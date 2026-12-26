@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'steinplatte', name: 'Steinplatte Winklmoosalm', cou
   },
   runsApp: {
     unit: 'sector', center: [12.578, 47.63], zoom: 12.4,
-    official: { url: 'https://www.steinplatte.tirol/', host: 'steinplatte.tirol', of: { fr: 'de Steinplatte Winklmoosalm', en: 'Steinplatte Winklmoosalm' } },
+    official: { open: 'https://www.steinplatte.tirol/de/liftstatus.html', url: 'https://www.steinplatte.tirol/', host: 'steinplatte.tirol', of: { fr: 'de Steinplatte Winklmoosalm', en: 'Steinplatte Winklmoosalm' } },
     short: {steinplatte:'Steinplatte',winklmoosalm:'Winklmoosalm'},
     kicker: { fr: 'Steinplatte Winklmoosalm en chiffres', en: 'Steinplatte Winklmoosalm in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Steinplatte Winklmoosalm, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'tre-cime', name: '3 Zinnen Dolomites', country: 'IT
   },
   runsApp: {
     unit: 'sector', center: [12.318, 46.685], zoom: 10.9,
-    official: { url: 'https://www.dreizinnen.com/', host: 'dreizinnen.com', of: { fr: 'de 3 Zinnen Dolomites', en: '3 Zinnen Dolomites' } },
+    official: { open: 'https://www.dreizinnen.com/en/skiing/skiing/cable-cars-lifts', url: 'https://www.dreizinnen.com/', host: 'dreizinnen.com', of: { fr: 'de 3 Zinnen Dolomites', en: '3 Zinnen Dolomites' } },
     short: {helm:'Monte Elmo',rotwand:'Croda Rossa',haunold:'Baranci'},
     kicker: { fr: '3 Zinnen Dolomites en chiffres', en: '3 Zinnen Dolomites in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de 3 Zinnen Dolomites, calculée à partir du relief laser de la Province de Bolzano (2,5 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

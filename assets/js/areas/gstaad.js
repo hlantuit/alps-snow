@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'gstaad', name: 'Gstaad', country: 'CH', region: { f
   },
   runsApp: {
     unit: 'sector', center: [7.318, 46.489], zoom: 11.3,
-    official: { url: 'https://www.gstaad.ch/', host: 'gstaad.ch', of: { fr: 'de Gstaad', en: 'Gstaad' } },
+    official: { open: 'https://www.gstaad.ch/winter/erleben-geniessen/ski-snowboard/pistenbericht', url: 'https://www.gstaad.ch/', host: 'gstaad.ch', of: { fr: 'de Gstaad', en: 'Gstaad' } },
     short: {hornberg:'Saanerslochgrat',rinderberg:'Rinderberg','wispile-eggli':'Eggli'},
     kicker: { fr: 'Gstaad en chiffres', en: 'Gstaad in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Gstaad, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

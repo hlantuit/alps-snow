@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'hochkoenig', name: 'Hochkönig', country: 'AT', reg
   },
   runsApp: {
     unit: 'sector', center: [13.01, 47.387], zoom: 11.2,
-    official: { url: 'https://www.hochkoenig.at/', host: 'hochkoenig.at', of: { fr: 'de Hochkönig', en: 'Hochkönig' } },
+    official: { open: 'https://www.hochkoenig.at/en/winter/ski-area/cable-cars-live.html', url: 'https://www.hochkoenig.at/', host: 'hochkoenig.at', of: { fr: 'de Hochkönig', en: 'Hochkönig' } },
     short: {'maria-alm':'Maria Alm',dienten:'Dienten',muehlbach:'Mühlbach'},
     kicker: { fr: 'Hochkönig en chiffres', en: 'Hochkönig in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Hochkönig, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

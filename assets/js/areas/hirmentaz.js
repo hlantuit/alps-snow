@@ -22,7 +22,7 @@ export const DOMAIN = { id: 'hirmentaz', name: 'Hirmentaz – Les Habères', reg
   },
   runsApp: {
     unit: 'sector', center: [6.492,46.238], zoom: 13.2,
-    official: { url: 'https://hirmentaz-bellevaux.com/', host: 'hirmentaz-bellevaux.com', of: { fr: 'd’Hirmentaz', en: 'Hirmentaz – Les Habères' } },
+    official: { open: 'https://hirmentaz-bellevaux.com/ouverture-pistes-et-remontees-mecaniques/contenu_5164.html', url: 'https://hirmentaz-bellevaux.com/', host: 'hirmentaz-bellevaux.com', of: { fr: 'd’Hirmentaz', en: 'Hirmentaz – Les Habères' } },
     short: { 'hirmentaz': 'Hirmentaz', 'haberes': 'Les Habères' },
     kicker: { fr: 'Hirmentaz – Les Habères en chiffres', en: 'Hirmentaz – Les Habères in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Hirmentaz, des Habères à la montagne d’Hirmentaz, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

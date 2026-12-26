@@ -41,7 +41,7 @@ export const DOMAIN = { id: 'les-contamines', name: 'Les Contamines-Montjoie', r
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'sector', center: [6.688, 45.795], zoom: 12.7,
-    official: { url: 'https://www.lescontamines.net/ouverture.html', host: 'lescontamines.net', of: { fr: 'des Contamines', en: 'Les Contamines' } },
+    official: { open: 'https://www.lescontamines.net/ouverture.html', url: 'https://www.lescontamines.net/ouverture.html', host: 'lescontamines.net', of: { fr: 'des Contamines', en: 'Les Contamines' } },
     short: { montjoie: 'Le Lay – La Gorge', signal: 'Le Signal', 'col-du-joly': 'Col du Joly' },
     kicker: { fr: 'Les Contamines en chiffres', en: 'Les Contamines in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste des Contamines-Montjoie, du Lay au col du Joly, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

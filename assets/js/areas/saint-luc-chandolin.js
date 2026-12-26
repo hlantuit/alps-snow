@@ -23,7 +23,7 @@ export const DOMAIN = { id: 'saint-luc-chandolin', name: 'Saint-Luc – Chandoli
   },
   runsApp: {
     unit: 'sector', center: [7.607, 46.224], zoom: 12.3,
-    official: { url: 'https://www.saint-luc-chandolin.ch/', host: 'saint-luc-chandolin.ch', of: { fr: 'de Saint-Luc – Chandolin', en: 'Saint-Luc – Chandolin' } },
+    official: { open: 'https://www.valdanniviers.ch/fr/Z15114/infolive', url: 'https://www.saint-luc-chandolin.ch/', host: 'saint-luc-chandolin.ch', of: { fr: 'de Saint-Luc – Chandolin', en: 'Saint-Luc – Chandolin' } },
     short: {'saint-luc':'Saint-Luc',chandolin:'Chandolin'},
     kicker: { fr: 'Saint-Luc – Chandolin en chiffres', en: 'Saint-Luc – Chandolin in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Saint-Luc – Chandolin, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

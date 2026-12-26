@@ -36,7 +36,7 @@ export const DOMAIN = { id: 'zermatt', name: 'Zermatt', country: 'CH', region: {
   // ---- runs app (assets/pistes/): opening view, official map, texts ----
   runsApp: {
     unit: 'sector', center: [7.748, 45.983], zoom: 12.0,
-    official: { url: 'https://www.matterhornparadise.ch/', host: 'matterhornparadise.ch', of: { fr: 'de Zermatt Bergbahnen', en: 'Zermatt Bergbahnen' } },
+    official: { open: 'https://www.matterhornparadise.ch/en/information/lifts-and-pistes', url: 'https://www.matterhornparadise.ch/', host: 'matterhornparadise.ch', of: { fr: 'de Zermatt Bergbahnen', en: 'Zermatt Bergbahnen' } },
     short: { sunnegga: 'Sunnegga', gornergrat: 'Gornergrat', 'glacier-paradise': 'Glacier Paradise' },
     kicker: { fr: 'Zermatt en chiffres', en: 'Zermatt in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Zermatt, de Sunnegga au Gornergrat et au Matterhorn Glacier Paradise, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

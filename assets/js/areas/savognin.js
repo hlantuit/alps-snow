@@ -22,7 +22,7 @@ export const DOMAIN = { id: 'savognin', name: 'Savognin', country: 'CH', region:
   },
   runsApp: {
     unit: 'sector', center: [9.557, 46.582], zoom: 12.6,
-    official: { url: 'https://www.savognin.ch/', host: 'savognin.ch', of: { fr: 'de Savognin', en: 'Savognin' } },
+    official: { open: 'https://sdds4.intermaps.com/savognin/snowreport_savognin_bivio_albula.aspx?lang=de', url: 'https://www.savognin.ch/', host: 'savognin.ch', of: { fr: 'de Savognin', en: 'Savognin' } },
     short: {savognin:'Savognin'},
     kicker: { fr: 'Savognin en chiffres', en: 'Savognin in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Savognin, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

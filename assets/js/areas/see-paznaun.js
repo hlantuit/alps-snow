@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'see-paznaun', name: 'See im Paznaun', country: 'AT'
   },
   runsApp: {
     unit: 'sector', center: [10.486, 47.066], zoom: 12.8,
-    official: { url: 'https://www.see.at/', host: 'see.at', of: { fr: 'de See im Paznaun', en: 'See im Paznaun' } },
+    official: { open: 'https://www.kappl-see.com/de/winter/skigebiet/geoeffnete-anlagen', url: 'https://www.see.at/', host: 'see.at', of: { fr: 'de See im Paznaun', en: 'See im Paznaun' } },
     short: {see:'See'},
     kicker: { fr: 'See im Paznaun en chiffres', en: 'See im Paznaun in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de See im Paznaun, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

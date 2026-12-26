@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'cervinia', name: 'Breuil-Cervinia – Valtournenche
   },
   runsApp: {
     unit: 'sector', center: [7.671, 45.9], zoom: 11.8,
-    official: { url: 'https://www.cervinia.it/', host: 'cervinia.it', of: { fr: 'de Breuil-Cervinia – Valtournenche', en: 'Breuil-Cervinia – Valtournenche' } },
+    official: { open: 'https://www.cervinia.it/impianti', url: 'https://www.cervinia.it/', host: 'cervinia.it', of: { fr: 'de Breuil-Cervinia – Valtournenche', en: 'Breuil-Cervinia – Valtournenche' } },
     short: {breuil:'Breuil-Cervinia',valtournenche:'Valtournenche'},
     kicker: { fr: 'Breuil-Cervinia – Valtournenche en chiffres', en: 'Breuil-Cervinia – Valtournenche in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Breuil-Cervinia – Valtournenche, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

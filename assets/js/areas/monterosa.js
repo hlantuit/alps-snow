@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'monterosa', name: 'Monterosa Ski', country: 'IT', r
   },
   runsApp: {
     unit: 'sector', center: [7.819, 45.869], zoom: 11.2,
-    official: { url: 'https://monterosaski.eu/', host: 'monterosaski.eu', of: { fr: 'de Monterosa Ski', en: 'Monterosa Ski' } },
+    official: { open: 'https://monterosaski.eu/situazione-impianti-dettaglio-30700', url: 'https://monterosaski.eu/', host: 'monterosaski.eu', of: { fr: 'de Monterosa Ski', en: 'Monterosa Ski' } },
     short: {champoluc:'Champoluc',gressoney:'Gressoney',alagna:'Alagna Valsesia'},
     kicker: { fr: 'Monterosa Ski en chiffres', en: 'Monterosa Ski in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Monterosa Ski, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

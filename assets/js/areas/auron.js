@@ -38,7 +38,7 @@ export const DOMAIN = { id: 'auron', name: 'Auron', region: { fr: 'Mercantour, A
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'sector', center: [6.905, 44.225], zoom: 12.6,
-    official: { url: 'https://hiver.auron.com/domaine-skiable/', host: 'hiver.auron.com', of: { fr: "d'Auron", en: 'Auron' } },
+    official: { open: 'https://hiver.auron.com/bulletin-des-pistes/', url: 'https://hiver.auron.com/domaine-skiable/', host: 'hiver.auron.com', of: { fr: "d'Auron", en: 'Auron' } },
     kicker: { fr: 'Auron en chiffres', en: 'Auron in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Auron, de Las Donnas à Lieuson, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
       en: 'Length, drop, slope, sun, snow: every run of Auron, from Las Donnas to Lieuson, computed from the IGN LiDAR terrain and the OpenStreetMap map. Tap a run on the map to open its card.' },

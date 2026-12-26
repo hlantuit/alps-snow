@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'livigno', name: 'Livigno', country: 'IT', region: {
   },
   runsApp: {
     unit: 'sector', center: [10.124, 46.528], zoom: 12.4,
-    official: { url: 'https://www.skipasslivigno.com/', host: 'skipasslivigno.com', of: { fr: 'de Livigno', en: 'Livigno' } },
+    official: { open: 'https://www.skipasslivigno.com/it/impianti-e-piste/', url: 'https://www.skipasslivigno.com/', host: 'skipasslivigno.com', of: { fr: 'de Livigno', en: 'Livigno' } },
     short: {carosello:'Carosello 3000',mottolino:'Mottolino'},
     kicker: { fr: 'Livigno en chiffres', en: 'Livigno in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Livigno, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

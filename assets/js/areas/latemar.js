@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'latemar', name: 'Latemar – Obereggen – Pampeago
   },
   runsApp: {
     unit: 'sector', center: [11.566, 46.352], zoom: 12.1,
-    official: { url: 'https://www.latemar.it/', host: 'latemar.it', of: { fr: 'de Latemar – Obereggen – Pampeago – Predazzo', en: 'Latemar – Obereggen – Pampeago – Predazzo' } },
+    official: { open: 'https://www.latemar.it/impianti-e-piste/', url: 'https://www.latemar.it/', host: 'latemar.it', of: { fr: 'de Latemar – Obereggen – Pampeago – Predazzo', en: 'Latemar – Obereggen – Pampeago – Predazzo' } },
     short: {obereggen:'Obereggen',pampeago:'Pampeago',predazzo:'Predazzo'},
     kicker: { fr: 'Latemar – Obereggen – Pampeago – Predazzo en chiffres', en: 'Latemar – Obereggen – Pampeago – Predazzo in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Latemar – Obereggen – Pampeago – Predazzo, calculée à partir du relief laser de la Province de Bolzano (2,5 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

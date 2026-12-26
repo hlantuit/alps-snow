@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'andermatt-sedrun', name: 'Andermatt Sedrun Disentis
   },
   runsApp: {
     unit: 'sector', center: [8.717, 46.66], zoom: 11.2,
-    official: { url: 'https://www.andermatt-sedrun-disentis.ch/', host: 'andermatt-sedrun-disentis.ch', of: { fr: 'd’Andermatt Sedrun Disentis', en: 'Andermatt Sedrun Disentis' } },
+    official: { open: 'https://live.andermatt-sedrun-disentis.ch/start/alle', url: 'https://www.andermatt-sedrun-disentis.ch/', host: 'andermatt-sedrun-disentis.ch', of: { fr: 'd’Andermatt Sedrun Disentis', en: 'Andermatt Sedrun Disentis' } },
     short: {gemsstock:'Gemsstock',oberalp:'Nätschen',sedrun:'Sedrun',disentis:'Disentis'},
     kicker: { fr: 'Andermatt Sedrun Disentis en chiffres', en: 'Andermatt Sedrun Disentis in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Andermatt Sedrun Disentis, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

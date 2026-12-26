@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'damuels-mellau', name: 'Damüls Mellau Faschina', c
   },
   runsApp: {
     unit: 'sector', center: [9.901, 47.307], zoom: 11.7,
-    official: { url: 'https://www.damuels-mellau.at/', host: 'damuels-mellau.at', of: { fr: 'de Damüls Mellau Faschina', en: 'Damüls Mellau Faschina' } },
+    official: { open: 'https://www.damuels-mellau.at/en/lift-status.html', url: 'https://www.damuels-mellau.at/', host: 'damuels-mellau.at', of: { fr: 'de Damüls Mellau Faschina', en: 'Damüls Mellau Faschina' } },
     short: {damuels:'Damüls',mellau:'Mellau',faschina:'Faschina'},
     kicker: { fr: 'Damüls Mellau Faschina en chiffres', en: 'Damüls Mellau Faschina in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Damüls Mellau Faschina, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

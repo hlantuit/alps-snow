@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'arabba', name: 'Arabba – Marmolada', country: 'IT
   },
   runsApp: {
     unit: 'sector', center: [11.886, 46.474], zoom: 11.9,
-    official: { url: 'https://www.arabba.it/', host: 'arabba.it', of: { fr: 'd’Arabba – Marmolada', en: 'Arabba – Marmolada' } },
+    official: { open: 'https://www.arabba.it/en/information/lifts/45-0.html', url: 'https://www.arabba.it/', host: 'arabba.it', of: { fr: 'd’Arabba – Marmolada', en: 'Arabba – Marmolada' } },
     short: {arabba:'Arabba',marmolada:'Marmolada'},
     kicker: { fr: 'Arabba – Marmolada en chiffres', en: 'Arabba – Marmolada in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Arabba – Marmolada, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

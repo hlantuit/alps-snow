@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'kronplatz', name: 'Kronplatz – Plan de Corones', 
   },
   runsApp: {
     unit: 'sector', center: [11.952, 46.744], zoom: 11.8,
-    official: { url: 'https://www.kronplatz.com/', host: 'kronplatz.com', of: { fr: 'de Kronplatz – Plan de Corones', en: 'Kronplatz – Plan de Corones' } },
+    official: { open: 'https://www.kronplatz.com/en/the-kronplatz/skilifts-slopes', url: 'https://www.kronplatz.com/', host: 'kronplatz.com', of: { fr: 'de Kronplatz – Plan de Corones', en: 'Kronplatz – Plan de Corones' } },
     short: {reischach:'Riscone',olang:'Valdaora','st-vigil':'San Vigilio di Marebbe'},
     kicker: { fr: 'Kronplatz – Plan de Corones en chiffres', en: 'Kronplatz – Plan de Corones in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Kronplatz – Plan de Corones, calculée à partir du relief laser de la Province de Bolzano (2,5 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'zauchensee', name: 'Zauchensee – Flachauwinkl –
   },
   runsApp: {
     unit: 'sector', center: [13.388, 47.318], zoom: 11.7,
-    official: { url: 'https://www.skiamade.com/', host: 'skiamade.com', of: { fr: 'de Zauchensee – Flachauwinkl – Kleinarl', en: 'Zauchensee – Flachauwinkl – Kleinarl' } },
+    official: { open: 'https://www.skiamade.com/en/live-infos/facilities-overview', url: 'https://www.skiamade.com/', host: 'skiamade.com', of: { fr: 'de Zauchensee – Flachauwinkl – Kleinarl', en: 'Zauchensee – Flachauwinkl – Kleinarl' } },
     short: {zauchensee:'Zauchensee',flachauwinkl:'Flachauwinkl',kleinarl:'Kleinarl'},
     kicker: { fr: 'Zauchensee – Flachauwinkl – Kleinarl en chiffres', en: 'Zauchensee – Flachauwinkl – Kleinarl in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Zauchensee – Flachauwinkl – Kleinarl, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

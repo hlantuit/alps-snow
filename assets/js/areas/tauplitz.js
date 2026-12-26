@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'tauplitz', name: 'Tauplitz – Bad Mitterndorf', co
   },
   runsApp: {
     unit: 'sector', center: [13.972, 47.579], zoom: 12.7,
-    official: { url: 'https://www.dietauplitz.com/', host: 'dietauplitz.com', of: { fr: 'de Tauplitz – Bad Mitterndorf', en: 'Tauplitz – Bad Mitterndorf' } },
+    official: { open: 'https://www.dietauplitz.com/de/ski/geoeffnete-pisten-und-lifte.php', url: 'https://www.dietauplitz.com/', host: 'dietauplitz.com', of: { fr: 'de Tauplitz – Bad Mitterndorf', en: 'Tauplitz – Bad Mitterndorf' } },
     short: {tauplitzalm:'Tauplitzalm','bad-mitterndorf':'Bad Mitterndorf'},
     kicker: { fr: 'Tauplitz – Bad Mitterndorf en chiffres', en: 'Tauplitz – Bad Mitterndorf in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Tauplitz – Bad Mitterndorf, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'la-thuile', name: 'La Thuile', country: 'IT', regio
   },
   runsApp: {
     unit: 'sector', center: [6.914, 45.687], zoom: 12.5,
-    official: { url: 'https://www.lathuile.it/', host: 'lathuile.it', of: { fr: 'de La Thuile', en: 'La Thuile' } },
+    official: { open: 'https://www.lathuile.it/it/piste-impianti', url: 'https://www.lathuile.it/', host: 'lathuile.it', of: { fr: 'de La Thuile', en: 'La Thuile' } },
     short: {'la-thuile':'La Thuile'},
     kicker: { fr: 'La Thuile en chiffres', en: 'La Thuile in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de La Thuile, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

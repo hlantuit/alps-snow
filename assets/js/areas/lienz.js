@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'lienz', name: 'Lienz – Zettersfeld & Hochstein', 
   },
   runsApp: {
     unit: 'sector', center: [12.754, 46.835], zoom: 12.2,
-    official: { url: 'https://www.lienzer-bergbahnen.at/', host: 'lienzer-bergbahnen.at', of: { fr: 'de Lienz – Zettersfeld & Hochstein', en: 'Lienz – Zettersfeld & Hochstein' } },
+    official: { open: 'https://www.lienzer-bergbahnen.at/en/lift-status-operating-hours/', url: 'https://www.lienzer-bergbahnen.at/', host: 'lienzer-bergbahnen.at', of: { fr: 'de Lienz – Zettersfeld & Hochstein', en: 'Lienz – Zettersfeld & Hochstein' } },
     short: {zettersfeld:'Zettersfeld',hochstein:'Hochstein'},
     kicker: { fr: 'Lienz – Zettersfeld & Hochstein en chiffres', en: 'Lienz – Zettersfeld & Hochstein in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Lienz – Zettersfeld & Hochstein, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

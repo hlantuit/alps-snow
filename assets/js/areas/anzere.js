@@ -22,7 +22,7 @@ export const DOMAIN = { id: 'anzere', name: 'Anzère', country: 'CH', region: { 
   },
   runsApp: {
     unit: 'sector', center: [7.408, 46.314], zoom: 13,
-    official: { url: 'https://www.anzere.ch/', host: 'anzere.ch', of: { fr: 'd’Anzère', en: 'Anzère' } },
+    official: { open: 'https://www.anzere.ch/fr/remontees-mecaniques/info-snow--ouvertures-en-direct-342', url: 'https://www.anzere.ch/', host: 'anzere.ch', of: { fr: 'd’Anzère', en: 'Anzère' } },
     short: {anzere:'Anzère'},
     kicker: { fr: 'Anzère en chiffres', en: 'Anzère in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Anzère, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

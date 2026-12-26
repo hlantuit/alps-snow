@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'aprica', name: 'Aprica', country: 'IT', region: { f
   },
   runsApp: {
     unit: 'sector', center: [10.159, 46.14], zoom: 13.2,
-    official: { url: 'https://www.apricaonline.com/', host: 'apricaonline.com', of: { fr: 'd’Aprica', en: 'Aprica' } },
+    official: { open: 'https://www.apricaonline.com/it/situazione-neve-e-piste', url: 'https://www.apricaonline.com/', host: 'apricaonline.com', of: { fr: 'd’Aprica', en: 'Aprica' } },
     short: {aprica:'Aprica'},
     kicker: { fr: 'Aprica en chiffres', en: 'Aprica in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Aprica, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

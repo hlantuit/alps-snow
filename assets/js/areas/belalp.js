@@ -22,7 +22,7 @@ export const DOMAIN = { id: 'belalp', name: 'Belalp', country: 'CH', region: { f
   },
   runsApp: {
     unit: 'sector', center: [7.991, 46.383], zoom: 12.7,
-    official: { url: 'https://www.belalp.ch/', host: 'belalp.ch', of: { fr: 'de Belalp', en: 'Belalp' } },
+    official: { open: 'https://www.belalp.ch/de/pisten-status', url: 'https://www.belalp.ch/', host: 'belalp.ch', of: { fr: 'de Belalp', en: 'Belalp' } },
     short: {belalp:'Belalp'},
     kicker: { fr: 'Belalp en chiffres', en: 'Belalp in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Belalp, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

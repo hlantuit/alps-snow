@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'davos-klosters', name: 'Davos Klosters', country: '
   },
   runsApp: {
     unit: 'sector', center: [9.829, 46.826], zoom: 11,
-    official: { url: 'https://www.davos.ch/', host: 'davos.ch', of: { fr: 'de Davos Klosters', en: 'Davos Klosters' } },
+    official: { open: 'https://www.davos.ch/en/discover/mountains-in-davos-klosters/winter-sports-report/lifts-and-piste-report', url: 'https://www.davos.ch/', host: 'davos.ch', of: { fr: 'de Davos Klosters', en: 'Davos Klosters' } },
     short: {parsenn:'Parsenn',jakobshorn:'Jakobshorn',rinerhorn:'Rinerhorn',madrisa:'Madrisa'},
     kicker: { fr: 'Davos Klosters en chiffres', en: 'Davos Klosters in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Davos Klosters, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

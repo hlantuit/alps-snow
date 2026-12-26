@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'hochzeiger', name: 'Hochzeiger', country: 'AT', reg
   },
   runsApp: {
     unit: 'sector', center: [10.771, 47.168], zoom: 12.7,
-    official: { url: 'https://www.hochzeiger.com/', host: 'hochzeiger.com', of: { fr: 'de Hochzeiger', en: 'Hochzeiger' } },
+    official: { open: 'https://www.hochzeiger.com/de/liftstatus-hochzeiger.html', url: 'https://www.hochzeiger.com/', host: 'hochzeiger.com', of: { fr: 'de Hochzeiger', en: 'Hochzeiger' } },
     short: {hochzeiger:'Hochzeiger'},
     kicker: { fr: 'Hochzeiger en chiffres', en: 'Hochzeiger in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Hochzeiger, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

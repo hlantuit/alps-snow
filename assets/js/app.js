@@ -1,5 +1,5 @@
 // Orchestration: fetch everything, compute, and render.
-import { COUNTRY, SITE, MODELS, COLORS, CAMS, SKAPING_S3 } from './config.js';
+import { COUNTRY, DOMAIN_INFO, SITE, MODELS, COLORS, CAMS, SKAPING_S3 } from './config.js';
 import { t, fmt, zm, getLang, setLang, applyStatic, L, P, locale } from './i18n.js';
 import * as D from './data.js';
 import * as C from './charts.js';
@@ -9,7 +9,7 @@ import * as B from './bulletin.js';
 import { HAS_SHADE } from './basemap.js';
 import { dayWx } from './run-weather.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
-import { runStatus, openLine } from './run-status.js';
+import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
 import { snowRange, eventKind } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
@@ -981,8 +981,12 @@ async function main() {
   renderCams(); renderMethods();
   D.fetchBaked('bulletin.json').then(b => { S.ai = b; renderBulletin(); });
   D.fetchBaked('resort.json').then(r => { S.resort = r; renderResort(); });
-  // how many runs are open, where the resort says it: a line of its own in the weather card, instead of the report's count
-  runStatus().then(st => { const a = $('open-line'); if (!st || !a) return; S.open = st; a.innerHTML = openLine(st); a.hidden = false; renderResort(); fitHero(); });
+  // how many runs are open, where the resort says it: a line of its own under the day table, instead of the report's count; else a link to the resort's own page
+  runStatus().then(st => {
+    const a = $('open-line'); if (!a) return;
+    if (st) { S.open = st; a.innerHTML = openLine(st); renderResort(); } else if (!openLink(a, DOMAIN_INFO.runsApp?.official)) return;
+    a.hidden = false; fitHero();
+  });
   if (SITE.ava?.region && avaOpen(SITE.ava.region)) D.fetchBaked('avalanche.json').then(a => { S.ava = a; renderResort(); });
   const [verif, climate, cal] = await Promise.all([D.fetchBaked('verification.json'), D.fetchBaked('climate.json'), D.fetchBaked('snowcal.json')]);
   // snowpack constants fitted over past winters (scripts/calibrate-snowpack.mjs), used only if they beat the defaults

@@ -39,6 +39,13 @@ const openWords = s => (s.early ? L('Pistes annoncées pour la journée, relevé
 const openSum = s => [s.count.open + s.count.part + (s.early ? s.count.plan : 0), s.count.open + s.count.part + s.count.plan + s.count.closed];
 // how many runs are open, for the weather card
 export const openLine = s => (s.running ? `<b class="num">${openSum(s).map(n => fmt(n)).join('/')}</b> ${openWords(s)}` : openWords(s));
+// without a reading: the resort's own page of open lifts and runs (`runsApp.official.open` in the area file), else its site
+export function openLink(a, official) {
+  const url = official?.open || official?.url; if (!url) return false;
+  const w = document.createElement('strong'); w.textContent = L('Quelles pistes sont ouvertes ?', 'Which runs are open?');
+  a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.replaceChildren(w, ` ${L('Voir sur le site de la station', 'See the resort’s own site')} (${new URL(url).hostname.replace(/^www\./, '')})\u00a0↗`);
+  return true;
+}
 // the same with the count of each colour (runs: the area's run list) and the source
 export function openBoard(s, runs) {
   const by = ['green', 'blue', 'red', 'black'].map(c => { const k = runs.filter(r => r.colour === c).map(r => s.of(r.id)).filter(Boolean); return [c, k.filter(x => x === 'open' || x === 'part' || s.early && x === 'plan').length, k.length]; }).filter(x => x[2]);

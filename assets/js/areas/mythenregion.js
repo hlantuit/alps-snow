@@ -23,7 +23,7 @@ export const DOMAIN = { id: 'mythenregion', name: 'Mythenregion', country: 'CH',
   },
   runsApp: {
     unit: 'sector', center: [8.711, 47.028], zoom: 12.7,
-    official: { url: 'https://www.mythenregion.ch/', host: 'mythenregion.ch', of: { fr: 'de la Mythenregion', en: 'Mythenregion' } },
+    official: { open: 'https://www.mythenregion.ch/winter/info/anlagenbericht/', url: 'https://www.mythenregion.ch/', host: 'mythenregion.ch', of: { fr: 'de la Mythenregion', en: 'Mythenregion' } },
     short: {rotenflue:'Rotenflue',brunni:'Brunni'},
     kicker: { fr: 'Mythenregion en chiffres', en: 'Mythenregion in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de la Mythenregion, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

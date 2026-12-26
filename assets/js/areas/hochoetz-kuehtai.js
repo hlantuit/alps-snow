@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'hochoetz-kuehtai', name: 'Hochoetz – Kühtai', co
   },
   runsApp: {
     unit: 'sector', center: [10.976, 47.204], zoom: 11.8,
-    official: { url: 'https://www.hochoetz.at/', host: 'hochoetz.at', of: { fr: 'de Hochoetz – Kühtai', en: 'Hochoetz – Kühtai' } },
+    official: { url: 'https://www.kuehtai.info/', host: 'kuehtai.info', of: { fr: 'de Hochoetz – Kühtai', en: 'Hochoetz – Kühtai' } },
     short: {hochoetz:'Hochoetz',kuehtai:'Kühtai'},
     kicker: { fr: 'Hochoetz – Kühtai en chiffres', en: 'Hochoetz – Kühtai in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Hochoetz – Kühtai, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
@@ -57,7 +57,7 @@ export const RESORTS = {
       { z: 2507, fr: 'Hochalter', en: 'Hochalter' },
     ],
     map: { center: [10.976, 47.204], zoom: 11.7 },
-    resortPage: { fr: 'https://www.hochoetz.at/', en: 'https://www.hochoetz.at/' },
+    resortPage: { fr: 'https://www.kuehtai.info/', en: 'https://www.kuehtai.info/' },
     // EAWS avalanche bulletin (Lawinenwarndienst Tirol), micro-region AT-07-14-02 "Kühtai - Geigenkamm" at the village
     ava: { fr: 'région Kühtai - Geigenkamm', en: 'Kühtai - Geigenkamm region', region: 'AT-07-14-02', provider: 'eaws', service: 'Lawinenwarndienst Tirol', url: 'https://lawinen.report/' },
     avaMassif: null,

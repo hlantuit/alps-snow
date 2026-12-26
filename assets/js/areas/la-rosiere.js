@@ -37,7 +37,7 @@ export const DOMAIN = { id: 'la-rosiere', name: 'La Rosière', region: { fr: 'Ha
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'sector', center: [6.862, 45.640], zoom: 12.6,
-    official: { url: 'https://www.larosiere.net/plan-des-pistes/', host: 'larosiere.net', of: { fr: 'de La Rosière', en: 'La Rosière' } },
+    official: { open: 'https://www.larosiere.net/ouverture-des-pistes/', url: 'https://www.larosiere.net/plan-des-pistes/', host: 'larosiere.net', of: { fr: 'de La Rosière', en: 'La Rosière' } },
     short: { traversette: 'Traversette' },
     kicker: { fr: 'La Rosière en chiffres', en: 'La Rosière in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de La Rosière, côté français de l’Espace San Bernardo, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

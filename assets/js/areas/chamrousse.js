@@ -32,7 +32,7 @@ export const DOMAIN = { id: 'chamrousse', name: 'Chamrousse', region: { fr: 'Bel
   // ---- runs app (assets/pistes/): opening view, official map, texts. `unit`: 'sector' or 'resort' (villages) ----
   runsApp: {
     unit: 'sector', center: [5.892, 45.118], zoom: 13.0,
-    official: { url: 'https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html', host: 'chamrousse.com', of: { fr: 'de Chamrousse', en: 'Chamrousse' } },
+    official: { open: 'https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html', url: 'https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html', host: 'chamrousse.com', of: { fr: 'de Chamrousse', en: 'Chamrousse' } },
     short: { recoin: 'Recoin', 'roche-beranger': 'Roche Béranger' },
     kicker: { fr: 'Chamrousse en chiffres', en: 'Chamrousse in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Chamrousse, de Recoin et Roche Béranger à la Croix, calculée à partir du relief LiDAR de l’IGN et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

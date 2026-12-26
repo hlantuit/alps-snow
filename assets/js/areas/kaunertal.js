@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'kaunertal', name: 'Kaunertaler Gletscher', country:
   },
   runsApp: {
     unit: 'sector', center: [10.707, 46.868], zoom: 13,
-    official: { url: 'https://www.kaunertaler-gletscher.at/', host: 'kaunertaler-gletscher.at', of: { fr: 'du Kaunertaler Gletscher', en: 'Kaunertaler Gletscher' } },
+    official: { open: 'https://www.kaunertaler-gletscher.at/kaunertaler-gletscher/nowbox.html', url: 'https://www.kaunertaler-gletscher.at/', host: 'kaunertaler-gletscher.at', of: { fr: 'du Kaunertaler Gletscher', en: 'Kaunertaler Gletscher' } },
     short: {kaunertal:'Kaunertal'},
     kicker: { fr: 'Kaunertaler Gletscher en chiffres', en: 'Kaunertaler Gletscher in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste du Kaunertaler Gletscher, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

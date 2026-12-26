@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'tonale', name: 'Pontedilegno-Tonale', country: 'IT'
   },
   runsApp: {
     unit: 'sector', center: [10.532, 46.251], zoom: 12.1,
-    official: { url: 'https://www.pontedilegnotonale.com/', host: 'pontedilegnotonale.com', of: { fr: 'de Pontedilegno-Tonale', en: 'Pontedilegno-Tonale' } },
+    official: { open: 'https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/impianti/', url: 'https://www.pontedilegnotonale.com/', host: 'pontedilegnotonale.com', of: { fr: 'de Pontedilegno-Tonale', en: 'Pontedilegno-Tonale' } },
     short: {tonale:'Passo del Tonale','ponte-di-legno':'Ponte di Legno'},
     kicker: { fr: 'Pontedilegno-Tonale en chiffres', en: 'Pontedilegno-Tonale in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Pontedilegno-Tonale, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

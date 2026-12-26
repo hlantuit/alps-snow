@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'paganella', name: 'Paganella', country: 'IT', regio
   },
   runsApp: {
     unit: 'sector', center: [11.032, 46.159], zoom: 12.8,
-    official: { url: 'https://www.paganella.net/', host: 'paganella.net', of: { fr: 'de Paganella', en: 'Paganella' } },
+    official: { open: 'https://www.paganella.net/en/live/lifts-opening-times', url: 'https://www.paganella.net/', host: 'paganella.net', of: { fr: 'de Paganella', en: 'Paganella' } },
     short: {andalo:'Andalo',fai:'Fai della Paganella'},
     kicker: { fr: 'Paganella en chiffres', en: 'Paganella in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Paganella, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

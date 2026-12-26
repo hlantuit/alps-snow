@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'ski-arlberg', name: 'Ski Arlberg', country: 'AT', r
   },
   runsApp: {
     unit: 'sector', center: [10.19, 47.188], zoom: 11.3,
-    official: { url: 'https://www.skiarlberg.at/', host: 'skiarlberg.at', of: { fr: 'de Ski Arlberg', en: 'Ski Arlberg' } },
+    official: { open: 'https://www.skiarlberg.at/en/live-info/cable-cars-lifts', url: 'https://www.skiarlberg.at/', host: 'skiarlberg.at', of: { fr: 'de Ski Arlberg', en: 'Ski Arlberg' } },
     short: {'st-anton':'St. Anton','lech-zuers':'Lech','warth-schroecken':'Warth'},
     kicker: { fr: 'Ski Arlberg en chiffres', en: 'Ski Arlberg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Ski Arlberg, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

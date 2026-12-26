@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'stubai', name: 'Stubaier Gletscher', country: 'AT',
   },
   runsApp: {
     unit: 'sector', center: [11.11, 46.986], zoom: 12.4,
-    official: { url: 'https://www.stubaier-gletscher.com/', host: 'stubaier-gletscher.com', of: { fr: 'de Stubaier Gletscher', en: 'Stubaier Gletscher' } },
+    official: { open: 'https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/', url: 'https://www.stubaier-gletscher.com/', host: 'stubaier-gletscher.com', of: { fr: 'de Stubaier Gletscher', en: 'Stubaier Gletscher' } },
     short: {stubai:'Stubaier Gletscher'},
     kicker: { fr: 'Stubaier Gletscher en chiffres', en: 'Stubaier Gletscher in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Stubaier Gletscher, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

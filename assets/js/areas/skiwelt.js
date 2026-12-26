@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'skiwelt', name: 'SkiWelt Wilder Kaiser – Brixenta
   },
   runsApp: {
     unit: 'sector', center: [12.19, 47.463], zoom: 11.4,
-    official: { url: 'https://www.skiwelt.at/', host: 'skiwelt.at', of: { fr: 'de SkiWelt Wilder Kaiser – Brixental', en: 'SkiWelt Wilder Kaiser – Brixental' } },
+    official: { open: 'https://www.skiwelt.at/de/betriebszeiten-lifte-bergbahnkassen.html', url: 'https://www.skiwelt.at/', host: 'skiwelt.at', of: { fr: 'de SkiWelt Wilder Kaiser – Brixental', en: 'SkiWelt Wilder Kaiser – Brixental' } },
     short: {'soell-ellmau':'Söll','hopfgarten-itter':'Hopfgarten','brixen-westendorf':'Brixen'},
     kicker: { fr: 'SkiWelt Wilder Kaiser – Brixental en chiffres', en: 'SkiWelt Wilder Kaiser – Brixental in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de SkiWelt Wilder Kaiser – Brixental, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

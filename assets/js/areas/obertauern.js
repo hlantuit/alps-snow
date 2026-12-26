@@ -24,7 +24,7 @@ export const DOMAIN = { id: 'obertauern', name: 'Obertauern', country: 'AT', reg
   },
   runsApp: {
     unit: 'sector', center: [13.553, 47.255], zoom: 13.1,
-    official: { url: 'https://www.obertauern.com/', host: 'obertauern.com', of: { fr: 'd’Obertauern', en: 'Obertauern' } },
+    official: { open: 'https://www.obertauern.com/winter/liftanlagen.html', url: 'https://www.obertauern.com/', host: 'obertauern.com', of: { fr: 'd’Obertauern', en: 'Obertauern' } },
     short: {obertauern:'Obertauern'},
     kicker: { fr: 'Obertauern en chiffres', en: 'Obertauern in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Obertauern, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

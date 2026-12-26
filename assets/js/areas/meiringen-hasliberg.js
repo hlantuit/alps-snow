@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'meiringen-hasliberg', name: 'Meiringen-Hasliberg', 
   },
   runsApp: {
     unit: 'sector', center: [8.237, 46.769], zoom: 12.2,
-    official: { url: 'https://www.meiringen-hasliberg.ch/', host: 'meiringen-hasliberg.ch', of: { fr: 'de Meiringen-Hasliberg', en: 'Meiringen-Hasliberg' } },
+    official: { open: 'https://meiringen-hasliberg.ch/Infos/heute-offen', url: 'https://www.meiringen-hasliberg.ch/', host: 'meiringen-hasliberg.ch', of: { fr: 'de Meiringen-Hasliberg', en: 'Meiringen-Hasliberg' } },
     short: {hasliberg:'Hasliberg'},
     kicker: { fr: 'Meiringen-Hasliberg en chiffres', en: 'Meiringen-Hasliberg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Meiringen-Hasliberg, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

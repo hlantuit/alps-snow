@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'wildkogel', name: 'Wildkogel-Arena Neukirchen & Bra
   },
   runsApp: {
     unit: 'sector', center: [12.318, 47.275], zoom: 12.3,
-    official: { url: 'https://www.wildkogel-arena.at/', host: 'wildkogel-arena.at', of: { fr: 'de Wildkogel-Arena Neukirchen & Bramberg', en: 'Wildkogel-Arena Neukirchen & Bramberg' } },
+    official: { open: 'https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html', url: 'https://www.wildkogel-arena.at/', host: 'wildkogel-arena.at', of: { fr: 'de Wildkogel-Arena Neukirchen & Bramberg', en: 'Wildkogel-Arena Neukirchen & Bramberg' } },
     short: {neukirchen:'Neukirchen',bramberg:'Bramberg'},
     kicker: { fr: 'Wildkogel-Arena Neukirchen & Bramberg en chiffres', en: 'Wildkogel-Arena Neukirchen & Bramberg in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Wildkogel-Arena Neukirchen & Bramberg, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'gastein', name: 'Ski Gastein – Schlossalm, Stubne
   },
   runsApp: {
     unit: 'sector', center: [13.103, 47.138], zoom: 12.2,
-    official: { url: 'https://www.skigastein.com/', host: 'skigastein.com', of: { fr: 'de Ski Gastein – Schlossalm, Stubnerkogel, Graukogel', en: 'Ski Gastein – Schlossalm, Stubnerkogel, Graukogel' } },
+    official: { open: 'https://www.skigastein.com/lifte-pisten-winter/', url: 'https://www.skigastein.com/', host: 'skigastein.com', of: { fr: 'de Ski Gastein – Schlossalm, Stubnerkogel, Graukogel', en: 'Ski Gastein – Schlossalm, Stubnerkogel, Graukogel' } },
     short: {stubnerkogel:'Stubnerkogel',schlossalm:'Schlossalm',graukogel:'Graukogel'},
     kicker: { fr: 'Ski Gastein – Schlossalm, Stubnerkogel, Graukogel en chiffres', en: 'Ski Gastein – Schlossalm, Stubnerkogel, Graukogel in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Ski Gastein – Schlossalm, Stubnerkogel, Graukogel, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

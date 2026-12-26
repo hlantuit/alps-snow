@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'folgaria', name: 'Folgaria – Lavarone (Alpe Cimbr
   },
   runsApp: {
     unit: 'sector', center: [11.235, 45.913], zoom: 11.8,
-    official: { url: 'https://www.alpecimbra.it/', host: 'alpecimbra.it', of: { fr: 'de Folgaria – Lavarone (Alpe Cimbra)', en: 'Folgaria – Lavarone (Alpe Cimbra)' } },
+    official: { open: 'https://www.alpecimbra.it/en/alpe-cimbra-ski-area/alpe-cimbra-ski-area/ski-lifts/163-0.html', url: 'https://www.alpecimbra.it/', host: 'alpecimbra.it', of: { fr: 'de Folgaria – Lavarone (Alpe Cimbra)', en: 'Folgaria – Lavarone (Alpe Cimbra)' } },
     short: {folgaria:'Folgaria',lavarone:'Lavarone'},
     kicker: { fr: 'Folgaria – Lavarone (Alpe Cimbra) en chiffres', en: 'Folgaria – Lavarone (Alpe Cimbra) in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Folgaria – Lavarone (Alpe Cimbra), calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

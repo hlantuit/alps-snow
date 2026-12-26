@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'schmitten', name: 'Schmittenhöhe Zell am See', cou
   },
   runsApp: {
     unit: 'sector', center: [12.755, 47.31], zoom: 12.1,
-    official: { url: 'https://www.schmitten.at/', host: 'schmitten.at', of: { fr: 'de Schmittenhöhe Zell am See', en: 'Schmittenhöhe Zell am See' } },
+    official: { open: 'https://www.schmitten.at/en/Winter-on-the-mountain/Skiing/Open-slopes-facilities', url: 'https://www.schmitten.at/', host: 'schmitten.at', of: { fr: 'de Schmittenhöhe Zell am See', en: 'Schmittenhöhe Zell am See' } },
     short: {schmitten:'Schmittenhöhe'},
     kicker: { fr: 'Schmittenhöhe Zell am See en chiffres', en: 'Schmittenhöhe Zell am See in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Schmittenhöhe Zell am See, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

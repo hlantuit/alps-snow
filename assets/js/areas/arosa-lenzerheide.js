@@ -26,7 +26,7 @@ export const DOMAIN = { id: 'arosa-lenzerheide', name: 'Arosa Lenzerheide', coun
   },
   runsApp: {
     unit: 'sector', center: [9.591, 46.764], zoom: 11.6,
-    official: { url: 'https://arosalenzerheide.swiss/', host: 'arosalenzerheide.swiss', of: { fr: 'd’Arosa Lenzerheide', en: 'Arosa Lenzerheide' } },
+    official: { open: 'https://arosalenzerheide.swiss/en/Ski-Area/Lift-Company/Winter-sports-report', url: 'https://arosalenzerheide.swiss/', host: 'arosalenzerheide.swiss', of: { fr: 'd’Arosa Lenzerheide', en: 'Arosa Lenzerheide' } },
     short: {arosa:'Arosa',lenzerheide:'Lenzerheide'},
     kicker: { fr: 'Arosa Lenzerheide en chiffres', en: 'Arosa Lenzerheide in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste d’Arosa Lenzerheide, calculée à partir du relief swissALTI3D de swisstopo et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

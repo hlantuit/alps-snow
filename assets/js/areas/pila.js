@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'pila', name: 'Pila', country: 'IT', region: { fr: '
   },
   runsApp: {
     unit: 'sector', center: [7.307, 45.683], zoom: 12.5,
-    official: { url: 'https://www.pila.it/', host: 'pila.it', of: { fr: 'de Pila', en: 'Pila' } },
+    official: { open: 'https://pila.it/tempo-reale/apertura-piste-impianti/', url: 'https://www.pila.it/', host: 'pila.it', of: { fr: 'de Pila', en: 'Pila' } },
     short: {pila:'Pila'},
     kicker: { fr: 'Pila en chiffres', en: 'Pila in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Pila, calculée à partir du relief TINITALY de l’INGV (10 m) et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

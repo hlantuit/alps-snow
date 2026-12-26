@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'grossarl-dorfgastein', name: 'Großarltal – Dorfg
   },
   runsApp: {
     unit: 'sector', center: [13.145, 47.214], zoom: 12.3,
-    official: { url: 'https://www.skiamade.com/grossarltal-dorfgastein', host: 'skiamade.com', of: { fr: 'de Großarltal – Dorfgastein', en: 'Großarltal – Dorfgastein' } },
+    official: { open: 'https://www.skiamade.com/en/live-infos/facilities-overview', url: 'https://www.grossarltal.info/', host: 'grossarltal.info', of: { fr: 'de Großarltal – Dorfgastein', en: 'Großarltal – Dorfgastein' } },
     short: {grossarl:'Großarl',dorfgastein:'Dorfgastein'},
     kicker: { fr: 'Großarltal – Dorfgastein en chiffres', en: 'Großarltal – Dorfgastein in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Großarltal – Dorfgastein, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
@@ -58,7 +58,7 @@ export const RESORTS = {
       { z: 2027, fr: 'Fulseck', en: 'Fulseck' },
     ],
     map: { center: [13.145, 47.214], zoom: 12.2 },
-    resortPage: { fr: 'https://www.skiamade.com/grossarltal-dorfgastein', en: 'https://www.skiamade.com/grossarltal-dorfgastein' },
+    resortPage: { fr: 'https://www.grossarltal.info/', en: 'https://www.grossarltal.info/' },
     // EAWS avalanche bulletin (Lawinenwarndienst Salzburg), micro-region AT-05-08 "Niedere Tauern Nord" at the village
     ava: { fr: 'région Niedere Tauern Nord', en: 'Niedere Tauern Nord region', region: 'AT-05-08', provider: 'eaws', service: 'Lawinenwarndienst Salzburg', url: 'https://lawine.salzburg.at/' },
     avaMassif: null,

@@ -25,7 +25,7 @@ export const DOMAIN = { id: 'kaprun', name: 'Kitzsteinhorn Kaprun', country: 'AT
   },
   runsApp: {
     unit: 'sector', center: [12.718, 47.24], zoom: 11.8,
-    official: { url: 'https://www.kitzsteinhorn.at/', host: 'kitzsteinhorn.at', of: { fr: 'de Kitzsteinhorn Kaprun', en: 'Kitzsteinhorn Kaprun' } },
+    official: { open: 'https://www.kitzsteinhorn.at/en/winter/information/ski-map-opening-times', url: 'https://www.kitzsteinhorn.at/', host: 'kitzsteinhorn.at', of: { fr: 'de Kitzsteinhorn Kaprun', en: 'Kitzsteinhorn Kaprun' } },
     short: {kitzsteinhorn:'Kitzsteinhorn',maiskogel:'Maiskogel'},
     kicker: { fr: 'Kitzsteinhorn Kaprun en chiffres', en: 'Kitzsteinhorn Kaprun in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Kitzsteinhorn Kaprun, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',

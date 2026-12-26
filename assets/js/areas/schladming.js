@@ -27,7 +27,7 @@ export const DOMAIN = { id: 'schladming', name: 'Schladming 4-Berge', country: '
   },
   runsApp: {
     unit: 'sector', center: [13.688, 47.383], zoom: 11.5,
-    official: { url: 'https://www.schladming-dachstein.at/', host: 'schladming-dachstein.at', of: { fr: 'de Schladming 4-Berge', en: 'Schladming 4-Berge' } },
+    official: { open: 'https://www.schladming-dachstein.at/en/activities/skiing/open-slopes-facilities', url: 'https://www.schladming-dachstein.at/', host: 'schladming-dachstein.at', of: { fr: 'de Schladming 4-Berge', en: 'Schladming 4-Berge' } },
     short: {planai:'Planai',hochwurzen:'Hochwurzen','hauser-kaibling':'Hauser Kaibling',reiteralm:'Reiteralm'},
     kicker: { fr: 'Schladming 4-Berge en chiffres', en: 'Schladming 4-Berge in numbers' },
     lead: { fr: 'Longueur, dénivelé, pente, soleil, neige : chaque piste de Schladming 4-Berge, calculée à partir du relief laser ALS du BEV et de la carte OpenStreetMap. Touchez une piste sur la carte pour ouvrir sa fiche.',
