@@ -13,6 +13,7 @@ import { runStatus, openLine } from './run-status.js';
 import { ONE } from './site.js';
 import { snowRange, eventKind } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
+import { renderDayTable } from './day-table.js';
 
 const HOUR = 3600e3;
 const $ = id => document.getElementById(id);
@@ -128,6 +129,7 @@ function latestDepth() {
 // otherwise the same digest phrased in the browser
 function renderBulletin() {
   if (!S.fc || !S.days) return;
+  try { renderDayTable($('day-table'), { now: S.now, cons: S.cons, days: S.days, top: TZ, base: BZ, icon: k => WX_ICON[k], name: WX_NAME, cloudNote }); } catch (e) { console.error('day table', e); }
   try {
     S.digest = B.buildDigest({ now: S.now, cons: S.cons, days: S.days, freshAt: (z, d) => atZ(freshProfile(d, false), z), interp: atZ, ens: S.ensStats, pack: S.pack, obsHs: latestDepth() });
   } catch (e) { console.error('bulletin', e); return; }
@@ -910,6 +912,13 @@ function fitHero() {
 }
 window.addEventListener('resize', () => requestAnimationFrame(fitHero));
 { const ro = new ResizeObserver(() => requestAnimationFrame(fitHero)); ['now-card', 'map-panel'].forEach(id => $(id) && ro.observe($(id))); } // they grow as data comes in
+// Sea of clouds under the top, or the summits in the cloud: a sentence for the day, or ''
+function cloudNote(w) {
+  const cs = D.cloudState(S.clouds, w.from, w.end, TZ);
+  if (cs?.kind === 'sea') { const top = Math.round(cs.top / 100) * 100;
+    return top > BZ ? L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m (village dedans)', 'sun at the top, sea of clouds up to ≈ {0} m (village in it)', fmt(top)) : L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m', 'sun at the top, sea of clouds up to ≈ {0} m', fmt(top)); }
+  return cs?.kind === 'flat' ? L('sommets dans les nuages : lumière plate', 'summits in the cloud: flat light') : '';
+}
 function paintDay() {
   const depth = S.snowMode === 'depth'; const w = S.days[S.day];
   document.querySelectorAll('#tl-control .day').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === S.day)));
@@ -940,10 +949,7 @@ function paintDay() {
     const rg = z => { const r = snowRange(atZ(prof, z), w.d); return r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''; }, rT = rg(TZ), rB = rg(BZ);
     txt = `${when} · <b>${hi} cm</b>${rT} ${aT} · ${lo} cm${rB} ${aB}${rT || rB ? ` · <span style="color:var(--ink-3)">${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}</span>` : ''}${line !== null ? ` · ${L('limite', 'line')} ≈ ${fmt(Math.round(line / 100) * 100)} m` : ''}`;
   }
-  const cs = D.cloudState(S.clouds, w.from, w.end, TZ);
-  if (cs?.kind === 'sea') { const top = Math.round(cs.top / 100) * 100;
-    txt += ` · <span class="cloud-note">${top > BZ ? L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m (village dedans)', 'sun at the top, sea of clouds up to ≈ {0} m (village in it)', fmt(top)) : L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m', 'sun at the top, sea of clouds up to ≈ {0} m', fmt(top))}</span>`; }
-  else if (cs?.kind === 'flat') txt += ` · <span class="cloud-note">${L('sommets dans les nuages : lumière plate', 'summits in the cloud: flat light')}</span>`;
+  const cn = cloudNote(w); if (cn) txt += ` · <span class="cloud-note">${cn}</span>`;
   if (w.d >= TREND_FROM) txt += L(' · <span style="color:var(--ink-3)">tendance</span>', ' · <span style="color:var(--ink-3)">trend</span>');
   $('tl-value').innerHTML = txt;
 }

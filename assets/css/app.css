@@ -436,6 +436,22 @@ footer p { margin: 0 0 8px; }
   .b-tag { grid-row: auto; justify-self: start; }
   #b-short { display: block; } #b-short p { display: block; margin: 0 0 7px; } #b-short b { display: block; }
 }
+/* Your ski day: right of the bulletin on a wide screen, under it elsewhere */
+.day-table { max-width: 620px; margin-top: 16px; }
+.dt-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; } .dt-head h2 { font-size: 18px; margin: 0; }
+.day-table table { width: 100%; border-collapse: collapse; margin-top: 8px; table-layout: fixed; font-size: 14.5px; line-height: 1.3; }
+.day-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.day-table th, .day-table td { text-align: left; vertical-align: top; padding: 6px 8px 6px 0; font-weight: 400; }
+.day-table th { font-weight: 700; } .day-table small { display: block; font-size: 12.5px; font-weight: 400; color: var(--ink-2); }
+.day-table tbody tr { border-top: 1px solid var(--line); }
+.day-table .wx { width: 22px; height: 22px; margin: -2px 6px -5px 0; fill: none; stroke: var(--ink-2); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+.day-table .wx .a { stroke: #e8c25a; } .day-table .wx path.a:not(.r)[stroke-width] { stroke: #fff; } .day-table .wx .a.r { stroke: #79aef0; }
+.day-table .cm { color: var(--ink); font-weight: 700; white-space: nowrap; } .day-table .hard { font-weight: 700; } .day-table .past { opacity: .45; }
+.day-table p { margin: 4px 0 0; font-size: 13px; line-height: 1.45; color: var(--ink-2); } .day-table p b { color: var(--ink); }
+@media (min-width: 1200px) {
+  .bulletin:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); column-gap: 48px; align-items: start; }
+  .day-table { margin-top: 0; }
+}
 
 @media (max-width: 760px) {
   .timeline { position: relative; inset: auto; margin: 0; border-bottom: 1px solid var(--line-2); }

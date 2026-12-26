@@ -1,0 +1,41 @@
+// "Your ski day": one day at a glance beside the bulletin, morning / midday / afternoon, at the top and in the village: weather, temperature,
+// new snow, gusts (owner, 26 Dec 2026). Same blended forecast as the rest of the page; the hours of a slot are those ending in it.
+import { L, fmt, zm, locale } from './i18n.js';
+import { dayWx, SKI_FROM, SKI_TO } from './run-weather.js';
+
+const HOUR = 3600e3, DAYS = 5, SLOTS = [[SKI_FROM, 12], [12, 14], [14, SKI_TO]];
+let chosen = null; // the visitor's day, 'YYYY-MM-DD'; null: today while three hours of skiing are left, else tomorrow
+const sum = (rows, k) => rows.reduce((a, x) => a + (x[k] || 0), 0);
+const deg = v => `${fmt(Math.round(v) || 0, 0)} °C`; // || 0: no '-0'
+
+// cons = { z: hourly rows }, days = dayWindows(); icon(k), name(k) of a weather; cloudNote(day) = sentence or ''
+export function renderDayTable(el, { now, cons, days, top, base, icon, name, cloudNote }) {
+  if (!el) return;
+  const list = days.slice(0, DAYS).filter(w => now < w.start + (SKI_TO - 3) * HOUR || w.key === chosen && w.d > 0);
+  const w = list.find(x => x.key === chosen) || list[0]; if (!w) { el.hidden = true; return; }
+  const rows = (z, from, to) => (cons[z] || []).filter(x => x.n && x.time > w.start + from * HOUR && x.time <= w.start + to * HOUR);
+  const past = ([, b]) => w.d === 0 && now >= w.start + b * HOUR, cls = (...c) => { const t = c.filter(Boolean).join(' '); return t ? ` class="${t}"` : ''; }; // a slot that is over is shown pale
+  const cell = (z, [a, b]) => {
+    const r = rows(z, a, b); if (!r.length) return `<td${cls(past([a, b]) && 'past')}>–</td>`;
+    const cm = Math.round(sum(r, 'cm')), wx = dayWx(r, 0.5), k = cm < 1 || wx === 'snow' ? wx : wx === 'rain' || wx === 'mixed' ? 'mixed' : 'snow'; // never 'cloudy, +1 cm'
+    return `<td${cls(past([a, b]) && 'past')}>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${icon(k)}</svg>` : ''}<b>${deg(sum(r, 't') / r.length)}</b><small>${[k ? name(k) : '', cm >= 1 ? `<span class="cm">+${fmt(cm, 0)} cm</span>` : ''].filter(Boolean).join(' ')}</small></td>`;
+  };
+  const gust = s => { const v = rows(base, ...s).map(x => x.gust).filter(x => x !== null && x !== undefined); return v.length ? Math.max(...v) : null; }, gusts = SLOTS.map(gust);
+  const label = x => (x.d === 0 ? L('Aujourd’hui', 'Today') : x.d === 1 ? L('Demain', 'Tomorrow') : new Intl.DateTimeFormat(locale(), { weekday: 'short', timeZone: 'UTC' }).format(new Date(x.label)).replace('.', ''));
+  const night = z => sum(rows(z, SKI_TO - 24, SKI_FROM), 'cm'), nT = Math.round(night(top)), nB = Math.round(night(base)), eve = z => Math.round(sum(rows(z, SKI_TO, 24), 'cm')), eT = eve(top);
+  const long = new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(w.label));
+  const cloud = cloudNote(w), notes = [
+    nT >= 1 ? `<b>${L('La nuit d’avant : {0} cm de neige fraîche en haut, {1} cm au village.', 'The night before: {0} cm of fresh snow at the top, {1} cm in the village.', fmt(nT, 0), fmt(nB, 0))}</b>` : '',
+    eT >= 1 ? `<b>${L('Le soir, après 17 h : {0} cm en haut, {1} cm au village.', 'In the evening, after 17:00: {0} cm at the top, {1} cm in the village.', fmt(eT, 0), fmt(eve(base), 0))}</b>` : '',
+    cloud ? `${cloud.charAt(0).toUpperCase()}${cloud.slice(1)}.` : '',
+    gusts.some(v => v >= 30) ? L('Vent pour l’ensemble du domaine : il souffle plus fort sur les crêtes.', 'Wind for the area as a whole: it blows harder on the ridges.') : '',
+    w.d >= 3 ? L('À cette échéance, les heures peuvent encore changer.', 'This far ahead, the hours can still change.') : ''].filter(Boolean);
+  el.innerHTML = `<div class="dt-head"><h2>${L('Votre journée de ski', 'Your ski day')}</h2><div class="seg" role="group" aria-label="${L('Jours', 'Days')}">${list.map(x => `<button type="button" data-k="${x.key}" aria-pressed="${x === w}">${label(x)}</button>`).join('')}</div></div>
+    <table><caption>${long}</caption><thead><tr><td></td>${[L('Matin', 'Morning'), L('Midi', 'Midday'), L('Après-midi', 'Afternoon')].map((x, i) => `<th scope="col">${x}<small>${L('{0}–{1} h', '{0}:00–{1}:00', ...SLOTS[i])}</small></th>`).join('')}</tr></thead>
+    <tbody><tr><th scope="row">${L('En haut', 'At the top')}<small>${zm(top)}</small></th>${SLOTS.map(s => cell(top, s)).join('')}</tr>
+    <tr><th scope="row">${L('Au village', 'In the village')}<small>${zm(base)}</small></th>${SLOTS.map(s => cell(base, s)).join('')}</tr>
+    <tr class="w"><th scope="row">${L('Rafales', 'Gusts')}</th>${gusts.map((v, i) => `<td${cls(v >= 50 && 'hard', past(SLOTS[i]) && 'past')}>${v === null ? '–' : `${fmt(Math.round(v / 5) * 5, 0)} km/h`}</td>`).join('')}</tr></tbody></table>
+    ${notes.length ? `<p>${notes.join(' ')}</p>` : ''}`;
+  el.querySelectorAll('.seg button').forEach(b => { b.onclick = () => { chosen = b.dataset.k; renderDayTable(el, { now, cons, days, top, base, icon, name, cloudNote }); el.querySelector(`[data-k="${chosen}"]`)?.focus({ preventScroll: true }); }; });
+  el.hidden = false;
+}

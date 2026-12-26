@@ -4273,5 +4273,15 @@
  "Pluie au village, neige au-dessus de {0} m environ.": "Regen in het dorp, sneeuw boven ongeveer {0} m.",
  "Pluie au village.": "Regen in het dorp.",
  "+{0} cm d’ici ce soir": "+{0} cm tot vanavond",
- "+{0} cm d’ici demain soir": "+{0} cm tot morgenavond"
+ "+{0} cm d’ici demain soir": "+{0} cm tot morgenavond",
+ "Votre journée de ski": "Je skidag",
+ "La nuit d’avant : {0} cm de neige fraîche en haut, {1} cm au village.": "De nacht ervoor: {0} cm verse sneeuw boven, {1} cm in het dorp.",
+ "Vent pour l’ensemble du domaine : il souffle plus fort sur les crêtes.": "Wind voor het hele gebied: op de graten waait het harder.",
+ "À cette échéance, les heures peuvent encore changer.": "Zo ver vooruit kunnen de tijden nog veranderen.",
+ "Matin": "Ochtend",
+ "Midi": "Middag",
+ "Après-midi": "Namiddag",
+ "{0}–{1} h": "{0}–{1} uur",
+ "Au village": "In het dorp",
+ "Le soir, après 17 h : {0} cm en haut, {1} cm au village.": "’s Avonds, na 17 uur: {0} cm boven, {1} cm in het dorp."
 }

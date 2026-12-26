@@ -6,11 +6,11 @@ const hourOf = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h
 export const parisHour = ms => +hourOf.format(new Date(ms));
 export const SKI_FROM = 9, SKI_TO = 17;
 
-// Weather of a day from the hourly consensus rows: 'sun' | 'part' | 'cloud' | 'snow' | 'rain' | 'mixed' | null
-export function dayWx(rows) {
+// Weather of a day (or of a part of it: smaller `wet`, mm) from the hourly consensus rows: 'sun' | 'part' | 'cloud' | 'snow' | 'rain' | 'mixed' | null
+export function dayWx(rows, wet = 1) {
   if (!rows.length) return null;
   const PR = rows.reduce((a, x) => a + (x.p || 0), 0), SWE = rows.reduce((a, x) => a + (x.swe || 0), 0);
-  if (PR >= 1) { const f = SWE / PR; return f >= 0.7 ? 'snow' : f <= 0.3 ? 'rain' : 'mixed'; }
+  if (PR >= wet) { const f = SWE / PR; return f >= 0.7 ? 'snow' : f <= 0.3 ? 'rain' : 'mixed'; }
   const cloudy = rows.filter(x => x.cloudLow !== null && x.cloudLow !== undefined);
   let day = cloudy.filter(x => parisHour(x.time) >= 9 && parisHour(x.time) <= 17);
   if (!day.length) day = cloudy;

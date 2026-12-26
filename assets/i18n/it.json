@@ -4273,5 +4273,15 @@
  "Pluie au village, neige au-dessus de {0} m environ.": "Pioggia in paese, neve sopra i {0} m circa.",
  "Pluie au village.": "Pioggia in paese.",
  "+{0} cm d’ici ce soir": "+{0} cm entro stasera",
- "+{0} cm d’ici demain soir": "+{0} cm entro domani sera"
+ "+{0} cm d’ici demain soir": "+{0} cm entro domani sera",
+ "Votre journée de ski": "La vostra giornata sugli sci",
+ "La nuit d’avant : {0} cm de neige fraîche en haut, {1} cm au village.": "La notte prima: {0} cm di neve fresca in alto, {1} cm in paese.",
+ "Vent pour l’ensemble du domaine : il souffle plus fort sur les crêtes.": "Vento per l’intero comprensorio: sulle creste soffia più forte.",
+ "À cette échéance, les heures peuvent encore changer.": "A questa distanza gli orari possono ancora cambiare.",
+ "Matin": "Mattina",
+ "Midi": "Mezzogiorno",
+ "Après-midi": "Pomeriggio",
+ "{0}–{1} h": "{0}–{1}",
+ "Au village": "In paese",
+ "Le soir, après 17 h : {0} cm en haut, {1} cm au village.": "La sera, dopo le 17: {0} cm in alto, {1} cm in paese."
 }
