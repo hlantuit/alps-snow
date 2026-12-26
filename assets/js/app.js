@@ -285,14 +285,23 @@ function renderResort() {
   box.hidden = false; fitHero();
 }
 
+// The exact terms of a section, under its plain first sentence: one closed "Details" line per section.
+function how(id, ...parts) {
+  const lead = document.querySelector(`#${id} > .lead`); if (!lead) return;
+  let d = document.querySelector(`#${id} > .how`);
+  if (!d) { d = document.createElement('details'); d.className = 'how'; d.append(document.createElement('summary'), document.createElement('div')); lead.after(d); }
+  d.firstChild.textContent = L('Détails', 'Details');
+  d.lastChild.replaceChildren(...parts.filter(Boolean).map(s => { const p = document.createElement('p'); p.textContent = s.trim(); return p; }));
+}
+
 function renderKpis48() {
   const a = totalsBetween(BZ, S.now, S.now + 24 * HOUR), b = totalsBetween(BZ, S.now, S.now + 48 * HOUR), c = totalsBetween(TZ, S.now, S.now + 48 * HOUR);
   const fut = S.cons[BZ].filter(d => d.time > S.now && d.time <= S.now + 48 * HOUR && d.n);
   const lines = fut.map(d => d.line).filter(v => v !== null);
   const gust = Math.max(...fut.map(d => d.gust || 0));
   const k = (label, value, unit, hint) => `<div class="kpi"><div class="label">${label}</div><div class="value num">${value}<small>${unit}</small></div><div class="hint">${hint}</div></div>`;
-  // precipitation split by phase, in mm of water: what falls as snow and what falls as rain
-  const split = v => `<span class="ph"><i style="background:${COLORS.snow}"></i>${L('neige', 'snow')} ${fmt(v.swe, 0)} mm</span><span class="ph"><i style="background:${COLORS.rain}"></i>${L('pluie', 'rain')} ${fmt(v.mm, 0)} mm</span>`;
+  // rain on top of the snow, in mm; the water content of the snow stays out (« snow 2 mm » next to « 1 cm » misleads)
+  const split = v => v.mm >= 0.5 ? `<span class="ph"><i style="background:${COLORS.rain}"></i>${L('et {0} mm de pluie', 'and {0} mm of rain', fmt(v.mm, 0))}</span>` : '';
   const rg = (v, d) => { const r = snowRange(v.cm, d); return r ? `<span class="rg">${L('8 fois sur 10 : {0} cm', '8 times in 10: {0} cm', `${fmt(r[0], 0)}–${fmt(r[1], 0)}`)}</span>` : ''; };
   const fs = (h, z) => `${L('Neige fraîche', 'Fresh snow')} ${h} h · ${zm(z)}`;
   $('kpis-48').innerHTML =
@@ -303,7 +312,8 @@ function renderKpis48() {
 }
 
 function render48() {
-  $('h48-sub').textContent = L('Consensus pondéré et corrigé, {0} modèles. Zone grisée : écart entre modèles. Bandes sombres : nuit.', 'Weighted, bias-corrected consensus of {0} models. Shaded: model spread. Dark bands: night.', Object.keys(S.fc.series).length);
+  $('h48-sub').textContent = L('Zone grisée : écart entre les {0} modèles météo. Bandes sombres : nuit.', 'Shaded: range of the {0} weather models. Dark bands: night.', Object.keys(S.fc.series).length);
+  how('h48', S.verif ? t('h48.how') : verifMethods().replace(/<[^>]+>/g, ''), t('alt.how'));
   C.legend('leg-48', [{ color: COLORS.consensus, label: zm(BZ) }, { color: '#9dc8f7', label: zm(TZ) }, { color: '#2370cd', label: zm(LZ) }, { color: COLORS.snow, label: t('leg.snow'), shape: 'sq' }, { color: COLORS.rain, label: t('leg.rain'), shape: 'sq' }, { color: COLORS.obs, label: L('Mesuré ({0}, {1})', 'Measured ({0}, {1})', SITE.auto.short, zm(SITE.auto.elev)), shape: 'dot' }]);
   C.meteogram('chart-48', { base: S.cons[BZ], top: S.cons[TZ], low: S.cons[LZ], z: { base: BZ, top: TZ, low: LZ }, names: { base: SITE.base.name, top: SITE.top.short }, now: S.now, obs: S.obs });
   renderAltitude();
@@ -333,18 +343,24 @@ async function render15() {
     S.ensStats = D.ensembleStats(S.ens, BZ, bias);
     const st = S.ensStats;
     const k = (label, value, unit, hint) => `<div class="kpi"><div class="label">${label}</div><div class="value num">${value}<small>${unit}</small></div><div class="hint">${hint}</div></div>`;
+    // 51 scenarios cannot tell 97 from 100 %: the ends of the scale are given as "over 95" and "under 5"
+    const chance = p => [p > 0.95 ? '> 95' : p < 0.05 ? '< 5' : fmt(p * 100, 0), '%'];
+    const likely = q => L('sans doute {0} à {1} cm', 'probably {0} to {1} cm', fmt(q.p10, 0), fmt(q.p90, 0));
     const p10 = st.prob(7, 10), p30 = st.prob(15, 30); const last = st.cq[st.cq.length - 1];
     const q7 = st.cq[Math.min(6, st.cq.length - 1)];
     $('kpis-15').innerHTML =
-      k(L('≥ 10 cm en 7 jours', '≥ 10 cm within 7 days'), fmt(p10 * 100, 0), '%', L('part des 51 scénarios', 'share of the 51 scenarios')) +
-      k(L('≥ 30 cm en 15 jours', '≥ 30 cm within 15 days'), fmt(p30 * 100, 0), '%', L('part des 51 scénarios', 'share of the 51 scenarios')) +
-      k(L('Cumul médian 7 jours', 'Median total, 7 days'), fmt(q7 ? q7.p50 : null, 0), 'cm', q7 ? `${fmt(q7.p10, 0)} – ${fmt(q7.p90, 0)} cm (10–90 %)` : '') +
-      k(L('Cumul médian 15 jours', 'Median total, 15 days'), fmt(last ? last.p50 : null, 0), 'cm', last ? `${fmt(last.p10, 0)} – ${fmt(last.p90, 0)} cm (10–90 %)` : '');
+      k(L('Chance d’au moins 10 cm en 7 jours', 'Chance of at least 10 cm in 7 days'), ...chance(p10), '') +
+      k(L('Chance d’au moins 30 cm en 15 jours', 'Chance of at least 30 cm in 15 days'), ...chance(p30), '') +
+      k(L('Neige attendue en 7 jours', 'Snow expected in 7 days'), fmt(q7 ? q7.p50 : null, 0), 'cm', q7 ? likely(q7) : '') +
+      k(L('Neige attendue en 15 jours', 'Snow expected in 15 days'), fmt(last ? last.p50 : null, 0), 'cm', last ? likely(last) : '');
     const past = observedDaily(7);
-    $('d15-daily-sub').textContent = (L('Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 1 cm.', 'Box: 25–75 % of scenarios · whisker: 10–90 % · white line: median · on top: chance of at least 1 cm.'))
+    $('d15-daily-sub').textContent = L('Ligne blanche : quantité attendue · barre haute : quantité incertaine · en haut : chance d’avoir au moins 1 cm.', 'White line: expected amount · tall bar: uncertain amount · on top: chance of at least 1 cm.')
       + (past.length ? (L(' À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', ' Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name)) : '');
-    $('d15-temp-sub').textContent = L('Corrigée du biais local de l’IFS. Fines lignes : chaque scénario ; bande : 10–90 %.', 'Corrected for IFS’s local bias. Thin lines: each scenario; band: 10–90 %.');
-    $('d15-cum-sub').textContent = L('Éventail des 51 scénarios.', 'Fan of the 51 scenarios.');
+    $('d15-temp-sub').textContent = L('Ligne : température attendue · bande : fourchette probable.', 'Line: expected temperature · band: likely range.');
+    $('d15-cum-sub').textContent = L('Plus l’éventail s’ouvre, moins c’est sûr.', 'The wider the fan, the less certain.');
+    how('d15', t('d15.how'), L('Quantité attendue : médiane des 51 scénarios ; fourchette probable : 10–90 % des scénarios.', 'Expected amount: median of the 51 scenarios; likely range: 10–90 % of the scenarios.'),
+      L('Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 1 cm.', 'Box: 25–75 % of scenarios · whisker: 10–90 % · white line: median · on top: chance of at least 1 cm.'),
+      L('Corrigée du biais local de l’IFS. Fines lignes : chaque scénario ; bande : 10–90 %.', 'Corrected for IFS’s local bias. Thin lines: each scenario; band: 10–90 %.'));
     C.legend('leg-d15-temp', [{ color: COLORS.consensus, label: t('leg.median') }, { color: 'rgba(127,212,255,.45)', label: t('leg.p1090'), shape: 'sq' }]);
     C.legend('leg-d15-cum', [{ color: COLORS.snow, label: t('leg.median') }, { color: 'rgba(127,212,255,.5)', label: t('leg.p2575'), shape: 'sq' }, { color: 'rgba(127,212,255,.25)', label: t('leg.p1090'), shape: 'sq' }]);
     C.ensembleDaily('chart-d15-daily', st, S.now, past);
@@ -380,16 +396,17 @@ function verifLead() {
     + (noP ? L(' Cette station ne mesure pas les précipitations : pas de score de pluie ni de pondération des précipitations ici.', ' This station does not measure precipitation: no precipitation score or precipitation weighting here.') : '')
     + (noHS ? L(' Pas d’archive de hauteur de neige à cette station : pas de score de neige ici.', ' No archive of snow depth at this station: no snow score here.') : '');
 }
+let renderModelsHow = () => {};
 function renderModels() {
   const v = S.verif;
-  $('models-over').textContent = L('Vérification locale', 'Local verification');
-  const lead = document.querySelector('[data-i18n="models.lead"]'); if (lead) lead.textContent = v ? verifLead() : verifMethods().replace(/<[^>]+>/g, '');
+  $('models-over').textContent = L('Comparés aux mesures', 'Checked against measurements');
+  const lead = document.querySelector('[data-i18n="models.lead"]'); if (lead) lead.textContent = v ? L('Chaque modèle météo est comparé à ce qui a vraiment été mesuré près d’ici.', 'Every weather model is compared with what was really measured near here.') : verifMethods().replace(/<[^>]+>/g, '');
   if (!v) { $('verif-table').innerHTML = `<div class="error">${t('misc.error')}</div>`; if (S.fc) renderComparator(); return; } // the comparator needs only the live forecasts
   const p0 = v.period[0], p1 = v.period[1];
   const dd = k => new Intl.DateTimeFormat(locale(), { month: 'short', year: 'numeric' }).format(new Date(Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, 15)));
   const startCold = +p0.slice(4, 6) >= 5 && +p0.slice(4, 6) <= 10 ? `${p0.slice(0, 4)}11` : p0.slice(0, 6);
-  $('verif-sub').textContent = L('Saisons froides (nov.–avr.), {0} → {1}. Cadre blanc : meilleur modèle à cette échéance.', 'Cold seasons (Nov–Apr), {0} → {1}. White frame: best model at that lead time.', dd(startCold), dd(p1));
-  const metrics = [['snow', L('Jours de neige', 'Snow days')], ['precip', L('Jours de pluie/neige', 'Wet days')], ['temp', L('Température', 'Temperature')], ['tempraw', L('Temp. brute', 'Raw temp.')]]
+  $('verif-sub').textContent = L('De novembre à avril, {0} → {1}. J+1 : un jour à l’avance. Cadre blanc : le meilleur.', 'November to April, {0} → {1}. D+1: one day ahead. White frame: the best.', dd(startCold), dd(p1));
+  const metrics = [['snow', L('Jours de neige', 'Snow days')], ['precip', L('Jours de pluie/neige', 'Wet days')], ['temp', L('Température', 'Temperature')], ['tempraw', L('Temp. non corrigée', 'Uncorrected temp.')]]
     .filter(([k]) => hasScore(v, { snow: 's', precip: 'p' }[k] || 't')); // no tab for what the station does not measure
   if (!metrics.some(([k]) => k === verifMetric)) verifMetric = metrics[0][0];
   const seg = $('verif-metric');
@@ -407,7 +424,14 @@ function renderModels() {
   };
   const st = VS.auto;
   const src = verifMetric === 'snow' && v.snowSource === 'corbier' ? '' : (L(' Station automatique {0} ({1}, à {2} km).', ' Automatic station at {3} ({1}, {2} km away).', P(st.of), zm(st.elev), st.km, st.name));
-  $('verif-note').textContent = notes[verifMetric] + src + (L(' Mise à jour : {0}.', ' Updated {1}.', new Date(v.generated).toLocaleDateString('fr-FR'), new Date(v.generated).toLocaleDateString('en-GB')));
+  const plain = {
+    snow: L('Score de 0 (hasard) à 1 (parfait) pour annoncer les jours avec au moins 5 cm de neige fraîche.', 'Score from 0 (chance) to 1 (perfect) for forecasting the days with at least 5 cm of fresh snow.'),
+    precip: L('Score de 0 (hasard) à 1 (parfait) pour annoncer les jours de pluie ou de neige.', 'Score from 0 (chance) to 1 (perfect) for forecasting the days with rain or snow.'),
+    temp: L('Erreur moyenne en °C : plus elle est petite, mieux c’est.', 'Average error in °C: the smaller, the better.'),
+    tempraw: L('Erreur moyenne en °C avant correction : plus elle est petite, mieux c’est.', 'Average error in °C before correction: the smaller, the better.'),
+  };
+  $('verif-note').textContent = plain[verifMetric] + (L(' Mise à jour : {0}.', ' Updated {1}.', new Date(v.generated).toLocaleDateString('fr-FR'), new Date(v.generated).toLocaleDateString('en-GB')));
+  renderModelsHow = () => how('models', verifLead(), notes[verifMetric] + src, cmpHow());
   renderFindings();
   renderComparator();
 }
@@ -435,22 +459,23 @@ function renderFindings() {
   const biases = Object.entries(v.scores).filter(([id, s]) => !id.startsWith('mean') && s[0] && s[0].t && s[0].t[2] !== null).map(([id, s]) => [id, s[0].t[2]]).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
   const f2 = x => fmt(x, 2), f1 = x => fmt(x, 1), sg = x => (x > 0 ? '+' : '') + f1(x);
   // one sentence per score, left out when the station gives no such score (no snow depth, no precipitation)
-  const wet = b => b && L('<b>{0}</b> repère le mieux les jours de précipitations (ETS {1}).', '<b>{0}</b> best catches wet days (ETS {1}).', name(b.id), f2(b.v));
+  const wet = b => b && L('<b>{0}</b> annonce le mieux les jours de pluie ou de neige (score {1}).', '<b>{0}</b> is best at forecasting days with rain or snow (score {1}).', name(b.id), f2(b.v));
   const tmp = b => b && L('<b>{0}</b> est le meilleur pour la température ({1} °C d’erreur).', '<b>{0}</b> is best for temperature ({1} °C error).', name(b.id), f1(b.v));
-  const snw = b => b && L('<b>{0}</b> est le plus fiable pour la neige (ETS {1}).', '<b>{0}</b> is the most reliable for snow (ETS {1}).', name(b.id), f2(b.v));
+  const snw = b => b && L('<b>{0}</b> est le plus fiable pour la neige (score {1}).', '<b>{0}</b> is the most reliable for snow (score {1}).', name(b.id), f2(b.v));
   const snw01 = b01s && mhs !== null && mhs > b01s.v
-    ? L('Pour la neige, <b>la moyenne des modèles kilométriques</b> (ETS {0}) bat chaque modèle pris seul (meilleur : {1}, {2}).', 'For snow, <b>the average of the km-scale models</b> (ETS {0}) beats every single model (best: {1}, {2}).', f2(mhs), name(b01s.id), f2(b01s.v)) : snw(b01s);
+    ? L('Pour la neige, <b>la moyenne des modèles les plus fins</b> (score {0}) fait mieux que chaque modèle seul (meilleur : {1}, {2}).', 'For snow, <b>the average of the finest models</b> (score {0}) does better than any single model (best: {1}, {2}).', f2(mhs), name(b01s.id), f2(b01s.v)) : snw(b01s);
   const items = [
     ['0 – 48 h', [wet(b01p), tmp(b01t), snw01]],
-    [L('J+2 – J+4', 'D+2 – D+4'), [snw(b24s) || wet(b24p), tmp(b24t)]],
-    [L('J+5 – J+7', 'D+5 – D+7'), [b57p && L('La qualité chute pour tous (ETS précipitations ≈ {0} au mieux).', 'Skill drops for every model (precipitation ETS ≈ {0} at best).', f2(b57p.v)), tmp(b57t), L('Au-delà, seules les probabilités des ensembles ont un sens.', 'Beyond that, only ensemble probabilities make sense.')]],
-    [L('Biais', 'Bias'), [biases.length > 1 && L('Sans correction, les plus gros écarts moyens de température ici : <b>{0}</b> {1} °C et <b>{2}</b> {3} °C (+ : trop chaud, − : trop froid). Le site corrige chaque modèle heure par heure.', 'Uncorrected, the largest mean temperature errors here: <b>{0}</b> {1} °C and <b>{2}</b> {3} °C (+ too warm, − too cold). The site corrects each model hour by hour.', name(biases[0][0]), sg(biases[0][1]), name(biases[1][0]), sg(biases[1][1]))]],
+    [L('Dans 2 à 4 jours', 'In 2 to 4 days'), [snw(b24s) || wet(b24p), tmp(b24t)]],
+    [L('Dans 5 à 7 jours', 'In 5 to 7 days'), [b57p && L('Tous deviennent moins fiables (meilleur score pour la pluie et la neige : {0}).', 'Every model gets less reliable (best score for rain and snow: {0}).', f2(b57p.v)), tmp(b57t), L('Au-delà, regardez les chances plutôt que les chiffres exacts.', 'Beyond that, look at the chances rather than the exact figures.')]],
+    [L('Trop chaud ou trop froid', 'Too warm or too cold'), [biases.length > 1 && L('Les plus gros écarts de température ici : <b>{0}</b> {1} °C et <b>{2}</b> {3} °C (+ : trop chaud, − : trop froid). Le site corrige ces écarts dans les températures affichées.', 'The largest temperature errors here: <b>{0}</b> {1} °C and <b>{2}</b> {3} °C (+ too warm, − too cold). The site corrects them in the temperatures it shows.', name(biases[0][0]), sg(biases[0][1]), name(biases[1][0]), sg(biases[1][1]))]],
   ].map(([h, parts]) => [h, parts.filter(Boolean).join(' ')]).filter(([, txt]) => txt);
   $('findings-title').textContent = L('Ce qu’il faut retenir', 'Key takeaways');
-  $('findings-sub').textContent = L('Calculé à partir du tableau, mis à jour chaque semaine.', 'Derived from the table, refreshed weekly.');
+  $('findings-sub').textContent = L('Mis à jour chaque semaine.', 'Updated every week.');
   $('findings').innerHTML = items.map(([h, txt]) => `<li><span class="h">${h}</span>${txt}</li>`).join('');
 }
 
+const cmpHow = () => cmpVar === 'snow' || cmpVar === 'precip' ? L('Cumul à {0} sur 10 jours, modèle par modèle. La neige est calculée avec la température propre à chaque modèle, sans correction.', 'Running total at {0} over 10 days, model by model. Snow is computed from each model’s own temperature, uncorrected.', zm(BZ)) : L('À {0}, modèle par modèle, températures corrigées du biais local.', 'At {0}, model by model, bias-corrected temperatures.', zm(BZ));
 function renderComparator() {
   const vars = [['snow', t('models.var.snow')], ['precip', t('models.var.precip')], ['temp', t('models.var.temp')], ['snowline', t('models.var.snowline')]];
   const seg = $('cmp-var');
@@ -476,7 +501,8 @@ function renderComparator() {
     if (cmpVar === 'temp') return { time: tt, v: d.t }; if (cmpVar === 'snowline') return { time: tt, v: d.line };
     if (tt <= t0) return { time: tt, v: 0 }; acc += cmpVar === 'snow' ? (d.cm || 0) : (d.p || 0); return { time: tt, v: acc }; });
   const opts = { snow: { unit: 'cm', zeroBased: true, endLabels: true, digits: 0 }, precip: { unit: 'mm', zeroBased: true, endLabels: true, digits: 0 }, temp: { unit: '°C', zeroLine: true, digits: 1 }, snowline: { unit: 'm', digits: 0 } }[cmpVar];
-  $('cmp-sub').textContent = cmpVar === 'snow' || cmpVar === 'precip' ? L('Cumul à {0} sur 10 jours, modèle par modèle. La neige est calculée avec la température propre à chaque modèle, sans correction.', 'Running total at {0} over 10 days, model by model. Snow is computed from each model’s own temperature, uncorrected.', zm(BZ)) : L('À {0}, modèle par modèle, températures corrigées du biais local.', 'At {0}, model by model, bias-corrected temperatures.', zm(BZ));
+  $('cmp-sub').textContent = cmpVar === 'snow' || cmpVar === 'precip' ? L('Total à {0} sur 10 jours, selon chaque modèle.', 'Total at {0} over 10 days, according to each model.', zm(BZ)) : L('À {0}, selon chaque modèle.', 'At {0}, according to each model.', zm(BZ));
+  renderModelsHow();
   C.legend('leg-cmp', [{ id: 'consensus', color: COLORS.consensus, label: t('leg.consensus') }, ...MODELS.filter(m => S.fc.series[m.id] && m.color).map(m => ({ id: m.id, color: m.color, label: `${m.short} <span style="color:var(--ink-3)">${m.res}</span>` })), { id: 'extra', color: '#6b7d97', label: 'ICON-2I, ICON-EU' }]);
   // hover a model in the legend to isolate its curve, click to keep it
   const legEl = $('leg-cmp'); legEl.classList.add('interactive');
@@ -513,7 +539,7 @@ async function renderSeason() {
       const f = d => new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(d);
       return { label: (L('S', 'W')) + (k + 1), sub: f(d0), title: `${f(d0)} – ${f(d1)}`, v: o.v };
     });
-    $('weekly-sub').textContent = L('Moyenne des 101 membres EC46, par rapport aux 20 dernières années du modèle. Grille de 36 km : à lire comme une tendance régionale.', 'Mean of the 101 EC46 members versus the model’s last 20 years. 36 km grid: read as a regional tendency.');
+    $('weekly-sub').textContent = L('Une tendance pour toute la région, pas pour la station.', 'A trend for the whole region, not for the resort.');
     C.anomalyBars('chart-weekly', items, { ...V });
   }
   const mo = S.seas && S.seas.monthly;
@@ -526,10 +552,13 @@ async function renderSeason() {
       const systems = S.c3s && S.c3s.months && S.c3s.months[ym] && S.c3s.months[ym][c3sKey] ? Object.entries(S.c3s.months[ym][c3sKey]).map(([name, v]) => ({ name, v })) : [];
       return { label: new Intl.DateTimeFormat(locale(), { month: 'short', timeZone: 'UTC' }).format(d), sub: String(d.getUTCFullYear()).slice(2), title: new Intl.DateTimeFormat(locale(), { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(d), v: mo[V.key] ? mo[V.key][i] : null, systems };
     });
-    $('monthly-sub').textContent = S.c3s ? (L('Barres : ECMWF SEAS5 · points : autres systèmes Copernicus C3S.', 'Bars: ECMWF SEAS5 · dots: other Copernicus C3S systems.')) : (L('ECMWF SEAS5, moyenne des 51 membres, grille de 36 km.', 'ECMWF SEAS5, mean of 51 members, 36 km grid.'));
-    $('monthly-note').textContent = L('Dans les Alpes, la prévision saisonnière a peu de savoir-faire en hiver, surtout pour la neige : la température porte un peu d’information, les précipitations très peu. À lire comme une indication, pas une prévision.', 'In the Alps, seasonal forecasts have little skill in winter, especially for snow: temperature carries some information, precipitation very little. Read as a hint, not a forecast.');
+    $('monthly-sub').textContent = S.c3s ? L('Barres : centre européen (ECMWF) · points : autres centres météo.', 'Bars: European centre (ECMWF) · dots: other weather centres.') : L('Une tendance pour toute la région, pas pour la station.', 'A trend for the whole region, not for the resort.');
+    $('monthly-note').textContent = L('Dans les Alpes, ces tendances se trompent souvent, surtout pour la neige. À lire comme une indication, pas une prévision.', 'In the Alps these trends are often wrong, especially for snow. Read them as a hint, not a forecast.');
     C.anomalyBars('chart-monthly', items, { ...V });
   }
+  how('season', S.sub && S.sub.weekly && L('Moyenne des 101 membres EC46, par rapport aux 20 dernières années du modèle. Grille de 36 km : à lire comme une tendance régionale.', 'Mean of the 101 EC46 members versus the model’s last 20 years. 36 km grid: read as a regional tendency.'),
+    mo && (S.c3s ? (L('Barres : ECMWF SEAS5 · points : autres systèmes Copernicus C3S.', 'Bars: ECMWF SEAS5 · dots: other Copernicus C3S systems.')) : (L('ECMWF SEAS5, moyenne des 51 membres, grille de 36 km.', 'ECMWF SEAS5, mean of 51 members, 36 km grid.'))),
+    mo && L('Dans les Alpes, la prévision saisonnière a peu de savoir-faire en hiver, surtout pour la neige : la température porte un peu d’information, les précipitations très peu. À lire comme une indication, pas une prévision.', 'In the Alps, seasonal forecasts have little skill in winter, especially for snow: temperature carries some information, precipitation very little. Read as a hint, not a forecast.'));
 }
 
 // ---------- webcams ----------
@@ -646,7 +675,10 @@ function renderArchiveCum() {
   const where = atTop ? ` (${SITE.top.name})` : '';
   // ERA5 re-split at the summit: above ~1,700 m nearly all winter precipitation is already snow, so the curve saturates
   const note = !atTop ? '' : L(' Au-dessus de 1 700 m environ, presque toutes les précipitations d’hiver tombent déjà en neige dans ERA5 : le cumul y plafonne (pas de gradient de précipitations avec l’altitude).', ' Above about 1,700 m nearly all winter precipitation already falls as snow in ERA5, so the total levels off (no precipitation gradient with elevation).');
-  $('arch-cum-sub').textContent = (L('Réanalyse ERA5 à {0}{1}, jusqu’au {2}. Bandes : 10–90 % et 25–75 % des hivers 1991–2020.', 'ERA5 reanalysis at {0}{1}, up to {2}. Bands: 10–90 % and 25–75 % of the 1991–2020 winters.', zm(z), where, lastDay)) + note;
+  $('arch-cum-sub').textContent = L('À {0}{1}, jusqu’au {2}. Bande foncée : un hiver sur deux · bande claire : 8 hivers sur 10 (1991–2020).', 'At {0}{1}, up to {2}. Dark band: one winter in two · light band: 8 winters in 10 (1991–2020).', zm(z), where, lastDay);
+  const full = c0.winters.filter(w => !w.partial), mean = full.reduce((a, w) => a + w.snow, 0) / full.length;
+  how('archive', t('archive.how'), L('Réanalyse ERA5 à {0}{1}, jusqu’au {2}. Bandes : 10–90 % et 25–75 % des hivers 1991–2020.', 'ERA5 reanalysis at {0}{1}, up to {2}. Bands: 10–90 % and 25–75 % of the 1991–2020 winters.', zm(z), where, lastDay) + note,
+    L('Neige tombée entre novembre et avril à {0} selon ERA5 (moyenne {1} cm). La réanalyse à 25–30 km lisse le relief : à lire en tendance, pas en valeur absolue.', 'Snowfall between November and April at {0} according to ERA5 (mean {1} cm). At 25–30 km the reanalysis smooths the terrain: read the trend, not the absolute value.', zm(BZ), fmt(mean, 0)));
   C.legend('leg-arch-cum', [{ color: COLORS.snow, label: t('leg.thisSeason') }, { color: '#9887ef', label: c.lastLabel }, { color: COLORS.ink2, label: t('leg.normal') }]);
   C.archiveCum('chart-arch-cum', c);
 }
@@ -665,12 +697,12 @@ function renderArchive() {
     C.archiveDepth('chart-arch-depth', c.station.seasons);
   }
   const mean = full.reduce((a, w) => a + w.snow, 0) / full.length;
-  $('arch-tot-sub').textContent = L('Neige tombée entre novembre et avril à {0} selon ERA5 (moyenne {1} cm). La réanalyse à 25–30 km lisse le relief : à lire en tendance, pas en valeur absolue.', 'Snowfall between November and April at {0} according to ERA5 (mean {1} cm). At 25–30 km the reanalysis smooths the terrain: read the trend, not the absolute value.', zm(BZ), fmt(mean, 0));
-  C.legend('leg-arch-tot', [{ color: '#338ced', label: L('Hiver complet', 'Full winter'), shape: 'sq' }, { color: COLORS.warm, label: L('Tendance linéaire', 'Linear trend') }]);
+  $('arch-tot-sub').textContent = L('De novembre à avril à {0} : {1} cm en moyenne. Chiffres calculés, pas mesurés : regardez surtout la tendance.', 'November to April at {0}: {1} cm on average. Calculated, not measured: look at the trend above all.', zm(BZ), fmt(mean, 0));
+  C.legend('leg-arch-tot', [{ color: '#338ced', label: L('Hiver complet', 'Full winter'), shape: 'sq' }, { color: COLORS.warm, label: L('Tendance', 'Trend') }]);
   C.archiveTotals('chart-arch-totals', c);
   const ref = full.filter(w => w.year >= 1971 && w.year <= 2000); const rec = full.slice(-10);
   const m = a => a.reduce((s, w) => s + w.tdjf, 0) / a.length;
-  $('arch-stripes-sub').textContent = L('Température moyenne de décembre à février, écart à 1971–2000. Les dix derniers hivers sont {0} °C plus doux.', 'Mean December–February temperature, departure from 1971–2000. The last ten winters are {0} °C milder.', fmt(m(rec) - m(ref), 1));
+  $('arch-stripes-sub').textContent = L('Température moyenne de décembre à février, comparée à 1971–2000. Les dix derniers hivers sont {0} °C plus doux.', 'Average December–February temperature, compared with 1971–2000. The last ten winters are {0} °C milder.', fmt(m(rec) - m(ref), 1));
   C.winterStripes('chart-stripes', c);
 }
 
@@ -859,9 +891,9 @@ const WX_ICON = { // class "a": the part drawn in colour (sun, snowflakes, raind
   sun: '<g class="a"><circle cx="8" cy="8" r="2.7"/><path d="M8 1.6v1.6M8 12.8v1.6M1.6 8h1.6M12.8 8h1.6M3.5 3.5l1.1 1.1M11.4 11.4l1.1 1.1M3.5 12.5l1.1-1.1M11.4 4.6l1.1-1.1"/></g>',
   part: '<path class="a" d="M6.2 4.3a2.4 2.4 0 0 1 3.5 1.1M5.8 1.9v1M2.5 5.3h1M3.4 2.8l.7.7"/><path d="' + CLOUD + '"/>',
   cloud: '<path d="' + CLOUD + '"/>',
-  snow: '<path d="' + CLOUD_HI + '"/><path class="a" d="M5.5 12v.01M8 13.5v.01M10.5 12v.01M6.7 14.8v.01M9.3 14.8v.01" stroke-width="1.9"/>',
+  snow: '<path d="' + CLOUD_HI + '"/><path class="a" d="M5.5 12v.01M8 13.5v.01M10.5 12v.01M6.7 14.8v.01M9.3 14.8v.01" stroke-width="2.1"/>',
   rain: '<path d="' + CLOUD_HI + '"/><path class="a r" d="M5.6 11.6l-.7 1.8M8.2 11.6l-.7 1.8M10.8 11.6l-.7 1.8"/>',
-  mixed: '<path d="' + CLOUD_HI + '"/><path class="a r" d="M5.6 11.6l-.7 1.8M10.8 11.6l-.7 1.8"/><path class="a" d="M8 13v.01" stroke-width="1.9"/>',
+  mixed: '<path d="' + CLOUD_HI + '"/><path class="a r" d="M5.6 11.6l-.7 1.8M10.8 11.6l-.7 1.8"/><path class="a" d="M8 13v.01" stroke-width="2.1"/>',
 };
 // Paint the selected day on the map and in the read-out
 // Keep the map above the docked day strip, and the hero within the first screen under the bulletin

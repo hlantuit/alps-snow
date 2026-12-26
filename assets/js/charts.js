@@ -231,7 +231,7 @@ export function meteogram(el, data) {
           row(t('now.snowline'), d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)} m` : '–') +
           row(t('now.wind'), `${fmt(d.wind, 0)} / ${fmt(d.gust, 0)} km/h`) +
           (o ? row(L('Mesuré {0}', 'Measured {0}', SITE.auto.short), `${fmt(o.t, 1)} °C · ${fmt(o.rr, 1)} mm${o.hs !== null && o.hs !== undefined ? ` · ${fmt(o.hs, 0)} cm` : ''}`, COLORS.obs) : '') +
-          `<div class="tt-row" style="margin-top:4px"><span>${t('misc.lead')}</span><b>${d.n} ${L('modèles', 'models')}</b></div>`);
+          `<div class="tt-row" style="margin-top:4px"><span>${L('Basé sur', 'Based on')}</span><b>${d.n} ${L('modèles', 'models')}</b></div>`);
       })
       .on('pointerleave', () => { cross.attr('opacity', 0); hideTip(); });
   });
@@ -332,14 +332,14 @@ export function ensembleDaily(el, st, now, past = []) {
       g.append('rect').attr('x', cx - bw / 2).attr('width', bw).attr('y', y(q.p75)).attr('height', Math.max(1.5, y(q.p25) - y(q.p75))).attr('rx', 4).attr('fill', 'rgba(127,212,255,.35)');
       g.append('line').attr('x1', cx - bw / 2).attr('x2', cx + bw / 2).attr('y1', y(q.p50)).attr('y2', y(q.p50)).attr('stroke', COLORS.snow).attr('stroke-width', 2.5).attr('stroke-linecap', 'round');
       // probability of ≥1 cm as a small pill above
-      const pr = Math.round(q.pAny * 100); const narrow = narrowAll; const k = days.indexOf(o);
-      if ((!narrow || k % 2 === 0) && !(obs.length && k === 0 && narrow)) g.append('text').attr('class', 'tick').attr('x', cx).attr('y', m.t - 8).attr('text-anchor', 'middle').attr('fill', pr >= 50 ? COLORS.snow : COLORS.ink3).style('font-weight', pr >= 50 ? 800 : 600).text(`${pr}%`);
+      const pr = Math.round(q.pAny * 100); const prT = pr > 95 ? '>95' : pr; const narrow = narrowAll; const k = days.indexOf(o);
+      if ((!narrow || k % 2 === 0) && !(obs.length && k === 0 && narrow)) g.append('text').attr('class', 'tick').attr('x', cx).attr('y', m.t - 8).attr('text-anchor', 'middle').attr('fill', pr >= 50 ? COLORS.snow : COLORS.ink3).style('font-weight', pr >= 50 ? 800 : 600).text(`${prT}%`);
       const dt = new Date(o.d + 'T12:00:00Z');
       dayTicks(cx, dt, k);
       g.append('rect').attr('x', x(o.d)).attr('width', x.bandwidth()).attr('y', m.t).attr('height', H - m.t - m.b).attr('fill', 'transparent')
         .on('pointermove', evt => showTip(evt, `<div class="tt-title">${fmtUtc(+dt, { weekday: 'long', day: 'numeric', month: 'long' })}</div>` +
-          row(t('leg.median'), `${fmt(q.p50, 0)} cm`, COLORS.snow) + row('25 – 75 %', `${fmt(q.p25, 0)} – ${fmt(q.p75, 0)} cm`) + row('10 – 90 %', `${fmt(q.p10, 0)} – ${fmt(q.p90, 0)} cm`) +
-          row(t('misc.prob') + ' ≥ 1 cm', `${pr} %`)))
+          row(t('leg.median'), `${fmt(q.p50, 0)} cm`, COLORS.snow) + row(t('leg.p2575'), `${fmt(q.p25, 0)} – ${fmt(q.p75, 0)} cm`) + row(t('leg.p1090'), `${fmt(q.p10, 0)} – ${fmt(q.p90, 0)} cm`) +
+          row(t('misc.prob') + ' ≥ 1 cm', `${prT} %`)))
         .on('pointerleave', hideTip);
     });
   });
@@ -369,7 +369,7 @@ export function ensembleTemp(el, ens, st) {
       .on('pointermove', evt => {
         const [mx] = d3.pointer(evt); const i = d3.bisector(v => v).center(T, +x.invert(mx)); const q = st.tq[i]; if (!q) return;
         cross.attr('x1', x(T[i])).attr('x2', x(T[i])).attr('opacity', .45);
-        showTip(evt, `<div class="tt-title">${dayLabel(T[i])} · ${hourLabel(T[i])}</div>` + row(t('leg.median'), `${fmt(q.p50, 1)} °C`, COLORS.consensus) + row('10 – 90 %', `${fmt(q.p10, 1)} … ${fmt(q.p90, 1)} °C`, '#7fd4ff'));
+        showTip(evt, `<div class="tt-title">${dayLabel(T[i])} · ${hourLabel(T[i])}</div>` + row(t('leg.median'), `${fmt(q.p50, 1)} °C`, COLORS.consensus) + row(t('leg.p1090'), `${fmt(q.p10, 1)} … ${fmt(q.p90, 1)} °C`, '#7fd4ff'));
       }).on('pointerleave', () => { cross.attr('opacity', 0); hideTip(); });
   });
 }
@@ -398,7 +398,7 @@ export function ensembleCum(el, st) {
     svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
       .on('pointermove', evt => {
         const [mx] = d3.pointer(evt); const i = d3.bisector(o => o.x).center(data, +x.invert(mx)); const o = data[i]; if (!o) return;
-        showTip(evt, `<div class="tt-title">${fmtUtc(o.x, { weekday: 'long', day: 'numeric', month: 'short' })}</div>` + row(t('leg.median'), `${fmt(o.q.p50, 0)} cm`, COLORS.snow) + row('25 – 75 %', `${fmt(o.q.p25, 0)} – ${fmt(o.q.p75, 0)} cm`) + row('10 – 90 %', `${fmt(o.q.p10, 0)} – ${fmt(o.q.p90, 0)} cm`));
+        showTip(evt, `<div class="tt-title">${fmtUtc(o.x, { weekday: 'long', day: 'numeric', month: 'short' })}</div>` + row(t('leg.median'), `${fmt(o.q.p50, 0)} cm`, COLORS.snow) + row(t('leg.p2575'), `${fmt(o.q.p25, 0)} – ${fmt(o.q.p75, 0)} cm`) + row(t('leg.p1090'), `${fmt(o.q.p10, 0)} – ${fmt(o.q.p90, 0)} cm`));
       }).on('pointerleave', hideTip);
   });
 }
@@ -427,7 +427,7 @@ export function comparator(el, series, consensusSeries, opts) {
     if (opts.focus) highlight(node, opts.focus);
     // end labels for cumulative views (models end at different times)
     if (opts.endLabels) {
-      const ends = series.concat([{ short: t('leg.consensus').split(' ')[0], color: COLORS.consensus, values: consensusSeries }]).map(s => {
+      const ends = series.concat([{ short: L('Prévision', 'Forecast'), color: COLORS.consensus, values: consensusSeries }]).map(s => {
         const v = s.values.filter(d => d.v !== null && d.v !== undefined); const l = v[v.length - 1];
         return l ? { y: y(l.v), x: x(paris(l.time)), lab: `${s.short} ${fmt(l.v, yDigits(y, 5))}`, c: s.color || '#6b7d97' } : null;
       }).filter(Boolean).filter(e => e.x > W - m.r - 40).sort((a, b) => a.y - b.y);
@@ -480,7 +480,7 @@ export function anomalyBars(el, items, opts) {
       if (it.sub) svg.append('text').attr('class', 'tick').attr('x', cx).attr('y', H - m.b + 30).attr('text-anchor', 'middle').attr('fill', COLORS.ink3).text(it.sub);
       svg.append('rect').attr('x', x(i)).attr('width', x.bandwidth()).attr('y', m.t).attr('height', H - m.t - m.b).attr('fill', 'transparent')
         .on('pointermove', evt => showTip(evt, `<div class="tt-title">${it.title || it.label}</div>` + row(opts.name, v === null || v === undefined ? '–' : `${v > 0 ? '+' : ''}${fmt(v, opts.digits || 1)} ${opts.unit}`) +
-          (it.lo !== undefined && it.lo !== null ? row('10 – 90 %', `${fmt(it.lo, 1)} … ${fmt(it.hi, 1)}`) : '') + (it.extra || '') + (it.systems || []).map(s => row(s.name, `${s.v > 0 ? '+' : ''}${fmt(s.v, 1)}`)).join('')))
+          (it.lo !== undefined && it.lo !== null ? row(t('leg.p1090'), `${fmt(it.lo, 1)} … ${fmt(it.hi, 1)}`) : '') + (it.extra || '') + (it.systems || []).map(s => row(s.name, `${s.v > 0 ? '+' : ''}${fmt(s.v, 1)}`)).join('')))
         .on('pointerleave', hideTip);
     });
   });
@@ -508,7 +508,7 @@ export function verificationTable(el, verif, metric) {
     if (!verif.scores[id]) return;
     const lab = verif.models[id] || [id, ''];
     const isBlend = id.startsWith('mean');
-    const name = isBlend ? (id === 'mean_hires' ? (L('Moyenne modèles km', 'Km-scale average')) : (L('Moyenne tous modèles', 'All-model average'))) : lab[0];
+    const name = isBlend ? (id === 'mean_hires' ? (L('Moyenne des plus fins', 'Average of the finest')) : (L('Moyenne tous modèles', 'All-model average'))) : lab[0];
     html += `<tr class="${isBlend ? 'blend' : ''}${id === 'mean_hires' ? ' sep' : ''}"><th class="row">${name}<small>${isBlend ? '' : lab[1]}</small></th>`;
     leads.forEach((ld, li) => {
       const s = verif.scores[id][ld]; const v = s ? M.get(s) : null;
@@ -551,12 +551,12 @@ export function archiveCum(el, clim) {
       svg.append('text').attr('class', 'tick').attr('x', x(X(ci)) + 9).attr('y', y(clim.current[ci]) - 8).attr('fill', COLORS.ink).style('font-weight', 800).text(`${fmt(clim.current[ci], 0)} cm`);
     }
     const lastI = n - 1;
-    [['p50', t('leg.normal')], ['p90', '90 %'], ['p10', '10 %']].forEach(([k, lab]) => svg.append('text').attr('class', 'tick').attr('x', W - m.r + 6).attr('y', y(clim.pct[k][lastI]) + 4).text(`${lab}`));
+    [['p50', L('hiver normal', 'normal winter')], ['p90', L('hiver enneigé', 'snowy winter')], ['p10', L('hiver maigre', 'lean winter')]].forEach(([k, lab]) => svg.append('text').attr('class', 'tick').attr('x', W - m.r + 6).attr('y', y(clim.pct[k][lastI]) + 4).text(`${lab}`));
     svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
       .on('pointermove', evt => {
         const [mx] = d3.pointer(evt); const i = Math.max(0, Math.min(n - 1, Math.round((+x.invert(mx) - base) / 864e5)));
         showTip(evt, `<div class="tt-title">${fmtUtc(X(i), { day: 'numeric', month: 'long' })}</div>` + row(t('leg.thisSeason'), clim.current[i] === null ? '–' : `${fmt(clim.current[i], 0)} cm`, COLORS.snow) +
-          (clim.last ? row(clim.lastLabel, `${fmt(clim.last[i], 0)} cm`, '#9887ef') : '') + row(t('leg.normal'), `${fmt(clim.pct.p50[i], 0)} cm`, COLORS.ink2) + row('10 – 90 %', `${fmt(clim.pct.p10[i], 0)} – ${fmt(clim.pct.p90[i], 0)} cm`));
+          (clim.last ? row(clim.lastLabel, `${fmt(clim.last[i], 0)} cm`, '#9887ef') : '') + row(t('leg.normal'), `${fmt(clim.pct.p50[i], 0)} cm`, COLORS.ink2) + row(L('8 hivers sur 10', '8 winters in 10'), `${fmt(clim.pct.p10[i], 0)} – ${fmt(clim.pct.p90[i], 0)} cm`));
       }).on('pointerleave', hideTip);
   });
 }

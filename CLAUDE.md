@@ -160,6 +160,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   (37 in nine French areas), scraps under 200 m excepted. `update-open.mjs` gives neither its state when the feed cannot tell them apart.
 - **Bulletin in plain words** (owner, 26 Dec 2026): `writeShort()` in `assets/js/bulletin.js` gives 3 to 5 labelled lines with few rounded numbers; the full text with
   ranges (`writeBulletin()`) opens under "Details". Snow on the ground is called "off the groomed runs" (a resort's own figure is for groomed runs); no jargon at the top of the page.
+- **Plain words on the resort page (26 Dec 2026):** leads and chart captions use everyday words (expected, likely range, 8 cases in 10,
+  score 0 to 1); the exact terms (median, 51 scenarios, bias, ETS, ERA5, EC46 …) go in the one closed « Details » line per section,
+  written by `how(id, ...texts)` in `app.js`. Chances from the scenarios stop at « > 95 % ». Snowflakes in the day icons are white, rain blue.
 - **"Where to ski tomorrow?"** (owner, 26 Dec 2026): section under the home map, baked by `scripts/ski-finder.mjs` (forecast half-way up the runs, snow, price), filtered by
   `assets/js/ski-finder.js`. Wishes are filters and each resort shows its reasons: never a score or a "best". Areas without a price are shown last under a price limit. Price ids that differ: `SAME`.
 - **Old run addresses** (15 Dec 2026): when a run is joined to another or gets a new id, `scripts/pistes/build.mjs` notes it in

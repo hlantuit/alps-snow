@@ -189,9 +189,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .day .wx { width: 22px; height: 22px; margin-top: 1px; fill: none; stroke: var(--ink-3); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; opacity: .9; }
 .day:hover .wx { stroke: var(--ink-2); }
 .day[aria-pressed="true"] .wx { stroke: #11181f; }
-/* sun gold, snowflakes pale blue, raindrops blue; the selected day stays dark on its light tile */
+/* sun gold, snowflakes white (pale blue read as rain), raindrops blue; the selected day stays dark on its light tile */
 .day .wx .a { stroke: #e8c25a; }
-.day .wx path.a:not(.r)[stroke-width] { stroke: #a9d0fa; }
+.day .wx path.a:not(.r)[stroke-width] { stroke: #fff; }
 .day .wx .a.r { stroke: #79aef0; }
 .day[aria-pressed="true"] .wx .a, .day[aria-pressed="true"] .wx path.a:not(.r)[stroke-width] { stroke: #11181f; }
 /* the numbers of the selected day: dark on its light tile (they were white on white) */
@@ -247,6 +247,8 @@ h2 { font-size: clamp(28px, 3vw, 34px); line-height: 1.1; font-weight: 800; marg
 .span-8 { grid-column: span 8; } .span-4 { grid-column: span 4; } .span-6 { grid-column: span 6; } .span-12 { grid-column: span 12; } .span-7 { grid-column: span 7; } .span-5 { grid-column: span 5; }
 .card { position: relative; padding: 20px 22px 18px; background: var(--surface); border-radius: var(--radius); min-width: 0; }
 .card h3 { margin: 0 0 2px; font-size: 19px; line-height: 1.2; font-weight: 800; }
+.lead:has(+ .how) { margin-bottom: 8px; }
+.how { margin: 0 0 24px; color: var(--ink-3); font-size: 14px; line-height: 1.5; } .how summary { cursor: pointer; width: fit-content; } .how summary:hover { color: var(--ink); } .how p { margin: 6px 0 0; max-width: 90ch; }
 .card .sub { color: var(--ink-2); font-size: 13.5px; margin: 0 0 12px; }
 .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--ink-2); margin: 6px 0 4px; }
