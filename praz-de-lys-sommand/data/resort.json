@@ -1,0 +1,26 @@
+{
+ "fetched": "2026-12-26T23:13:38.337Z",
+ "updated": "2026-12-26T00:12",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=praz-lys-sommand&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Haut Fleury",
+   "z": 1970,
+   "total": 140,
+   "quality": "Dure",
+   "lastSnowfall": 20,
+   "lastSnowfallDate": "21/12/2026",
+   "avalancheLevel": 2
+  },
+  {
+   "name": "Centre station",
+   "z": 1450,
+   "total": 95,
+   "quality": "Dure",
+   "lastSnowfall": 20,
+   "lastSnowfallDate": "21/12/2026",
+   "avalancheLevel": 2
+  }
+ ],
+ "pistes": {}
+}

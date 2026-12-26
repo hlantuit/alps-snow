@@ -1,0 +1,44 @@
+{
+ "fetched": "2026-12-26T23:13:43.152Z",
+ "updated": "2026-12-26T00:12",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Domaine Alpin Autrans- Méaudre - Bas des pistes",
+   "z": 1000,
+   "total": 35,
+   "quality": null,
+   "lastSnowfall": 10,
+   "lastSnowfallDate": "22/12/2026",
+   "avalancheLevel": null
+  },
+  {
+   "name": "Domaine Nordique Autrans-Méaudre Gève",
+   "z": 1250,
+   "total": 40,
+   "quality": null,
+   "lastSnowfall": 10,
+   "lastSnowfallDate": "22/12/2026",
+   "avalancheLevel": null
+  },
+  {
+   "name": "Domaine Alpin Autrans- Méaudre – Sommet",
+   "z": 1600,
+   "total": 65,
+   "quality": null,
+   "lastSnowfall": 25,
+   "lastSnowfallDate": "22/12/2026",
+   "avalancheLevel": null
+  },
+  {
+   "name": "Domaine nordique Méaudre",
+   "z": 940,
+   "total": 25,
+   "quality": null,
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "22/12/2026",
+   "avalancheLevel": null
+  }
+ ],
+ "pistes": {}
+}

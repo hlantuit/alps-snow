@@ -1,0 +1,44 @@
+{
+ "fetched": "2026-12-26T23:13:46.089Z",
+ "updated": "2026-12-26T00:13",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=les-arcs&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "GRAND COL",
+   "z": 3000,
+   "total": 238,
+   "quality": "Douce",
+   "lastSnowfall": 5,
+   "lastSnowfallDate": "22/12/2026",
+   "avalancheLevel": 3
+  },
+  {
+   "name": "ARC 2000",
+   "z": 2000,
+   "total": 97,
+   "quality": "Douce",
+   "lastSnowfall": 3,
+   "lastSnowfallDate": "22/12/2026",
+   "avalancheLevel": 3
+  },
+  {
+   "name": "ARC 1800",
+   "z": 1800,
+   "total": 49,
+   "quality": "Dure",
+   "lastSnowfall": 2,
+   "lastSnowfallDate": "22/12/2026",
+   "avalancheLevel": 3
+  },
+  {
+   "name": "ARC 1600",
+   "z": 1600,
+   "total": 48,
+   "quality": "Dure",
+   "lastSnowfall": 2,
+   "lastSnowfallDate": "22/12/2026",
+   "avalancheLevel": 3
+  }
+ ],
+ "pistes": {}
+}
