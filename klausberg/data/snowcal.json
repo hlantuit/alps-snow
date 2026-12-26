@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:10:33.273Z",
+ "generated": "2026-12-26T13:35:51.377Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 385,
+   "observations": 430,
    "stations": 5
   }
  ],
@@ -123,14 +123,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.2,
+     "k": 1.25,
      "dT": -1,
-     "grad": 0.388,
+     "grad": 0.325,
      "ddfW": 1.063,
-     "ddfS": 5.75,
+     "ddfS": 5.875,
      "twMid": 0.094,
-     "tauCold": 108.75,
-     "rhoCold": 357.5
+     "tauCold": 112.5,
+     "rhoCold": 362.5
     }
    },
    {
@@ -201,14 +201,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 385,
+    "n": 430,
     "free": {
-     "default": 9.8,
-     "calibrated": 9.8
+     "default": 14.6,
+     "calibrated": 14.6
     },
     "live": {
-     "default": 5.4,
-     "calibrated": 5.4
+     "default": 6.7,
+     "calibrated": 6.7
     },
     "params": {
      "k": 1,
@@ -355,41 +355,41 @@
      "id": "53200SF",
      "name": "Rio Bianco Malga Fadner / Weissenbach Fadner Alm",
      "z": 2155,
-     "n": 77,
-     "rmse": 7.6,
-     "bias": -5.1
+     "n": 86,
+     "rmse": 12.7,
+     "bias": -7.9
     },
     {
      "id": "50360SF",
      "name": "Predoi Malga Merbe / Prettau Merbalm",
      "z": 2006,
-     "n": 77,
-     "rmse": 6.7,
-     "bias": -4.8
+     "n": 86,
+     "rmse": 10.5,
+     "bias": -7
     },
     {
      "id": "66100SF",
      "name": "Fundres Malga Stutzen / Pfunders Stutzenalm",
      "z": 2050,
-     "n": 77,
-     "rmse": 4.7,
-     "bias": -1.2
+     "n": 86,
+     "rmse": 11.8,
+     "bias": -4.1
     },
     {
      "id": "54100SF",
      "name": "Rein i.T. Tristenboden",
      "z": 2450,
-     "n": 77,
-     "rmse": 15.4,
-     "bias": -10.5
+     "n": 86,
+     "rmse": 21.5,
+     "bias": -14.5
     },
     {
      "id": "45200SF",
      "name": "Casies Malga Pfinn / Gsies Pfinnalm",
      "z": 2152,
-     "n": 77,
-     "rmse": 7.8,
-     "bias": -6.8
+     "n": 86,
+     "rmse": 8.4,
+     "bias": -7.3
     }
    ]
   }
