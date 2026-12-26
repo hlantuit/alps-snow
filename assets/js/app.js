@@ -83,14 +83,15 @@ function snowProfile(hours) {
   }
   return out;
 }
+// The next snowfall at the top of the runs (3 cm in a day or 2 cm in 12 hours), with what the village gets of it
 function nextSnowEvent() {
-  const c = S.cons[BZ]; const fut = c.filter(d => d.time > S.now && d.time < S.now + 7 * 24 * HOUR && d.n);
-  let start = -1; for (let i = 0; i < fut.length; i++) { const w = fut.slice(i, i + 6).reduce((a, d) => a + (d.cm || 0), 0); if (w >= 2) { start = i; break; } }
+  const fut = S.cons[TZ].filter(d => d.time > S.now && d.time < S.now + 7 * 24 * HOUR && d.n);
+  const sum = (i, h) => fut.reduce((a, d, j) => a + (j >= i && d.time < fut[i].time + h * HOUR ? d.cm || 0 : 0), 0), snows = d => (d.cm || 0) > 0.1;
+  const start = fut.findIndex((d, i) => snows(d) && (sum(i, 12) >= 2 || sum(i, 24) >= 3));
   if (start < 0) return null;
-  let end = start, dry = 0; for (let i = start; i < fut.length; i++) { if ((fut[i].cm || 0) > 0.2) { end = i; dry = 0; } else if (++dry > 12) break; }
-  const ev = fut.slice(start, end + 1);
-  const atTop = S.cons[TZ].filter(d => d.time >= ev[0].time && d.time <= ev[ev.length - 1].time).reduce((a, d) => a + (d.cm || 0), 0);
-  return { t0: ev[0].time, t1: ev[ev.length - 1].time, cm: ev.reduce((a, d) => a + (d.cm || 0), 0), cmHigh: atTop };
+  let end = start, dry = 0; for (let i = start; i < fut.length; i++) { if (snows(fut[i])) { end = i; dry = 0; } else if (++dry > 12) break; }
+  const t0 = fut[start].time, t1 = fut[end].time, cm = z => S.cons[z].filter(d => d.time >= t0 && d.time <= t1).reduce((a, d) => a + (d.cm || 0), 0);
+  return { t0, t1, top: cm(TZ), base: cm(BZ) };
 }
 
 // Fresh snow measured on each of the last days (Paris calendar days): Le Corbier's manual report when there is one,
@@ -220,7 +221,7 @@ function renderNow() {
   if (ev) {
     const kind = eventKind((ev.t0 - S.now) / HOUR, (ev.t1 - S.now) / HOUR), amt = v => { const r = kind === null ? null : snowRange(v, kind); return `${fmt(v, 0)} cm${r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''}`; };
     $('next-snow-t1').textContent = `${t('now.next')} : ${dayTime(ev.t0)}`;
-    $('next-snow-t2').textContent = L('≈ {0} à {1} · {2} à {3}', '≈ {0} at {1} · {2} at {3}', amt(ev.cm), zm(BZ), amt(ev.cmHigh), zm(TZ))
+    $('next-snow-t2').textContent = L('En haut ({0}) : ≈ {1} · au village ({2}) : ≈ {3}', 'At the top ({0}): ≈ {1} · in the village ({2}): ≈ {3}', zm(TZ), amt(ev.top), zm(BZ), amt(ev.base))
       + (kind !== null ? ` · ${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}` : '');
   } else { $('next-snow-t1').textContent = t('now.next'); $('next-snow-t2').textContent = t('now.none7d'); }
 }
@@ -346,13 +347,13 @@ async function render15() {
     // 51 scenarios cannot tell 97 from 100 %: the ends of the scale are given as "over 95" and "under 5"
     const chance = p => [p > 0.95 ? '> 95' : p < 0.05 ? '< 5' : fmt(p * 100, 0), '%'];
     const likely = q => L('sans doute {0} à {1} cm', 'probably {0} to {1} cm', fmt(q.p10, 0), fmt(q.p90, 0));
-    const p10 = st.prob(7, 10), p30 = st.prob(15, 30); const last = st.cq[st.cq.length - 1];
+    const p10 = st.prob(7, 10), p30 = st.prob(14, 30), last = st.cq[Math.min(13, st.cq.length - 1)]; // two weeks, as in the bulletin
     const q7 = st.cq[Math.min(6, st.cq.length - 1)];
     $('kpis-15').innerHTML =
       k(L('Chance d’au moins 10 cm en 7 jours', 'Chance of at least 10 cm in 7 days'), ...chance(p10), '') +
-      k(L('Chance d’au moins 30 cm en 15 jours', 'Chance of at least 30 cm in 15 days'), ...chance(p30), '') +
+      k(L('Chance d’au moins 30 cm en 14 jours', 'Chance of at least 30 cm in 14 days'), ...chance(p30), '') +
       k(L('Neige attendue en 7 jours', 'Snow expected in 7 days'), fmt(q7 ? q7.p50 : null, 0), 'cm', q7 ? likely(q7) : '') +
-      k(L('Neige attendue en 15 jours', 'Snow expected in 15 days'), fmt(last ? last.p50 : null, 0), 'cm', last ? likely(last) : '');
+      k(L('Neige attendue en 14 jours', 'Snow expected in 14 days'), fmt(last ? last.p50 : null, 0), 'cm', last ? likely(last) : '');
     const past = observedDaily(7);
     $('d15-daily-sub').textContent = L('Ligne blanche : quantité attendue · barre haute : quantité incertaine · en haut : chance d’avoir au moins 1 cm.', 'White line: expected amount · tall bar: uncertain amount · on top: chance of at least 1 cm.')
       + (past.length ? (L(' À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', ' Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name)) : '');

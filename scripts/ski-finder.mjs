@@ -55,7 +55,7 @@ export function finderSection({ esc, lang, link, snow }) {
     today: L('Aujourd’hui', 'Today'), tomorrow: L('Demain', 'Tomorrow'),
     sun: L('Du soleil', 'Sunny'), part: L('Des éclaircies', 'Sunny spells'), cloud: L('Nuageux', 'Cloudy'), snow: L('Il neige', 'Snowfall'), mixed: L('Neige et pluie mêlées', 'Snow and rain mixed'),
     calm: L('peu de vent', 'little wind'), windy: L('du vent, rafales à {0} km/h', 'windy, gusts of {0} km/h'), storm: L('vent très fort, rafales à {0} km/h', 'very strong wind, gusts of {0} km/h'),
-    ground: L('Neige : {0} cm à mi-pistes, {1} en bas', 'Snow: {0} cm half-way up, {1} at the bottom'), fresh: L('+{0} fraîche', '+{0} fresh'),
+    ground: L('Neige : {0} cm à mi-pistes, {1} en bas', 'Snow: {0} cm half-way up, {1} at the bottom'), fresh: L('+{0} cm d’ici {1} soir', '+{0} cm by {1} evening'), fresh0: L('+{0} cm d’ici ce soir', '+{0} cm by this evening'), fresh1: L('+{0} cm d’ici demain soir', '+{0} cm by tomorrow evening'),
     price: L('forfait {0}', 'day pass {0}'), noprice: L('prix du forfait inconnu', 'pass price not known'),
     byFresh: L('Le plus de neige fraîche d’abord.', 'Most fresh snow first.'), byDepth: L('Le plus de neige au sol d’abord.', 'Most snow on the ground first.'), bySun: L('Les plus ensoleillées d’abord, puis selon la neige.', 'The sunniest first, then by snow.'),
     count: L('{0} stations correspondent.', '{0} resorts match.'), one: L('Une station correspond.', 'One resort matches.'), none: L('Aucune station ne réunit tout cela ce jour-là. Retirez un critère, ou essayez un autre jour.', 'No resort has all of this on that day. Remove a wish, or try another day.'),

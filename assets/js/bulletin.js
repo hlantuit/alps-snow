@@ -145,9 +145,15 @@ export function writeShort(g, lang = 'fr') {
     const sn = mid.filter(x => x.fresh_cm.top >= 3), sum = k => sn.reduce((a, x) => a + x.fresh_cm[k], 0), mean = ds => ds.reduce((a, x) => a + x.t_max, 0) / ds.length;
     const near = D.filter(x => x.d <= 1), dT = near.length ? mean(mid) - mean(near) : 0, turn = dT > 2.5 ? Lin(l, 'Il fera plus doux.', 'Milder.') : dT < -2.5 ? Lin(l, 'Il fera plus froid.', 'Colder.') : '';
     const lines = sn.map(x => x.snowline_m).filter(v => v !== null), b = sum('base'), t = sum('top');
-    const text = !sn.length ? Lin(l, 'Pas de neige notable en vue.', 'No real snowfall in sight.') : b >= 1 ? amounts(b, t, 10, 40)
-      : sn.reduce((a, x) => a + x.rain_mm_base, 0) >= 1 ? rainy(t, lines.length ? Math.round(lines.reduce((a, v) => a + v, 0) / lines.length / 100) * 100 : null) : high(t);
-    out.push({ k: sn.length ? cap(list(sn)) : Lin(l, 'Jusqu’à {0}', 'Until {0}', name(mid.at(-1))), t: [text, turn].filter(Boolean).join(' ') });
+    // several days: each its own amount at the top, a sum would read as the snow of each of them; more than three: the total and the biggest day
+    const on = x => Lin(l, '{0} cm {1}', '{0} cm on {1}', round5(x.fresh_cm.top), name(x)), big = [...sn].sort((x, y) => y.fresh_cm.top - x.fresh_cm.top)[0];
+    const line = lines.length ? Math.round(lines.reduce((a, v) => a + v, 0) / lines.length / 100) * 100 : null, wet = sn.reduce((a, x) => a + x.rain_mm_base, 0) >= 1;
+    const each = () => [sn.length > 3 ? Lin(l, 'Environ {0} cm en tout en haut, dont {1}.', 'About {0} cm in all at the top, including {1}.', round5(t), on(big))
+      : Lin(l, 'Environ {0} en haut.', 'About {0} at the top.', Lin(l, '{0} et {1}', '{0} and {1}', sn.slice(0, -1).map(on).join(', '), on(sn.at(-1)))),
+    b >= 1 ? Lin(l, 'Au village, environ {0} cm en tout.', 'In the village, about {0} cm in all.', round5(b)) : !wet ? Lin(l, 'Presque rien au village.', 'Hardly any in the village.')
+      : line ? Lin(l, 'Pluie au village, neige au-dessus de {0} m environ.', 'Rain in the village, snow above about {0} m.', num(line, l)) : Lin(l, 'Pluie au village.', 'Rain in the village.')].join(' ');
+    const text = !sn.length ? Lin(l, 'Pas de neige notable en vue.', 'No real snowfall in sight.') : sn.length > 1 ? each() : b >= 1 ? amounts(b, t, 10, 40) : wet ? rainy(t, line) : high(t);
+    out.push({ k: sn.length === 1 || sn.length > 3 ? cap(list(sn)) : Lin(l, 'Jusqu’à {0}', 'Until {0}', name(sn.length ? sn.at(-1) : mid.at(-1))), t: [text, turn].filter(Boolean).join(' ') });
   }
   // 3. the two weeks ahead
   const e = g.ensemble_totals_base_cm;
