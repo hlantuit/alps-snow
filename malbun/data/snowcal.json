@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T18:06:51.683Z",
+ "generated": "2026-12-26T18:53:57.809Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.113,
-  "dT": -0.188,
-  "grad": 0.275,
+  "k": 1.075,
+  "dT": -0.313,
+  "grad": 0.325,
   "ddfW": 0.1,
-  "ddfS": 3.75,
-  "twMid": -0.719,
-  "tauCold": 97.5,
+  "ddfS": 3.875,
+  "twMid": -0.75,
+  "tauCold": 101.25,
   "rhoCold": 440
  },
  "defaults": {
@@ -68,19 +68,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 147,
+   "observations": 161,
    "stations": 2
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 39.3,
+    "default": 39.2,
     "calibrated": 27.4
    },
    "live": {
-    "default": 15.8,
-    "calibrated": 12.1
+    "default": 15.7,
+    "calibrated": 12.3
    }
   },
   "heldOut": [
@@ -89,21 +89,21 @@
     "n": 424,
     "free": {
      "default": 48.3,
-     "calibrated": 17.6
+     "calibrated": 17.5
     },
     "live": {
      "default": 12.5,
-     "calibrated": 10.1
+     "calibrated": 9.9
     },
     "params": {
-     "k": 1.075,
+     "k": 1.1,
      "dT": 0.063,
-     "grad": 0.325,
+     "grad": 0.3,
      "ddfW": 0.1,
-     "ddfS": 3.5,
+     "ddfS": 3.625,
      "twMid": -0.75,
-     "tauCold": 105,
-     "rhoCold": 435
+     "tauCold": 108.75,
+     "rhoCold": 440
     }
    },
    {
@@ -111,7 +111,7 @@
     "n": 513,
     "free": {
      "default": 38.5,
-     "calibrated": 36
+     "calibrated": 36.4
     },
     "live": {
      "default": 19.7,
@@ -123,7 +123,7 @@
      "grad": 0.45,
      "ddfW": 0.1,
      "ddfS": 4,
-     "twMid": 0.094,
+     "twMid": 0.125,
      "tauCold": 78.75,
      "rhoCold": 417.5
     }
@@ -133,21 +133,21 @@
     "n": 512,
     "free": {
      "default": 20.4,
-     "calibrated": 11
+     "calibrated": 10.8
     },
     "live": {
      "default": 8.8,
-     "calibrated": 6.1
+     "calibrated": 6.3
     },
     "params": {
      "k": 1.137,
-     "dT": 0,
-     "grad": 0.275,
+     "dT": -0.188,
+     "grad": 0.263,
      "ddfW": 0.1,
-     "ddfS": 3.5,
+     "ddfS": 3.75,
      "twMid": -0.75,
      "tauCold": 97.5,
-     "rhoCold": 435
+     "rhoCold": 440
     }
    },
    {
@@ -155,33 +155,33 @@
     "n": 514,
     "free": {
      "default": 50.2,
-     "calibrated": 37.3
+     "calibrated": 37.5
     },
     "live": {
      "default": 20.5,
-     "calibrated": 17.1
+     "calibrated": 17.6
     },
     "params": {
-     "k": 1.125,
-     "dT": -1.25,
-     "grad": 0.1,
-     "ddfW": 1.188,
-     "ddfS": 5.375,
-     "twMid": 0.094,
-     "tauCold": 54,
-     "rhoCold": 435
+     "k": 1.2,
+     "dT": -1,
+     "grad": 0.037,
+     "ddfW": 1.563,
+     "ddfS": 5,
+     "twMid": 0.219,
+     "tauCold": 57.75,
+     "rhoCold": 437.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 147,
+    "n": 161,
     "free": {
-     "default": 5,
-     "calibrated": 5.9
+     "default": 6.6,
+     "calibrated": 6
     },
     "live": {
-     "default": 4.4,
-     "calibrated": 4.9
+     "default": 5.4,
+     "calibrated": 5.4
     },
     "params": {
      "k": 1.087,
@@ -206,16 +206,16 @@
      "name": "Bärgtälli",
      "z": 1974,
      "n": 218,
-     "rmse": 13.6,
-     "bias": -9
+     "rmse": 13.7,
+     "bias": -9.1
     },
     {
      "id": "TAM2",
      "name": "Wildsee",
      "z": 2468,
      "n": 206,
-     "rmse": 17.2,
-     "bias": 1.1
+     "rmse": 17.1,
+     "bias": 2.1
     }
    ]
   },
@@ -227,16 +227,16 @@
      "name": "Bärgtälli",
      "z": 1974,
      "n": 255,
-     "rmse": 13.6,
-     "bias": 7.1
+     "rmse": 13.3,
+     "bias": 6.9
     },
     {
      "id": "TAM2",
      "name": "Wildsee",
      "z": 2468,
      "n": 258,
-     "rmse": 35.8,
-     "bias": 29
+     "rmse": 37.5,
+     "bias": 30.8
     }
    ]
   },
@@ -248,16 +248,16 @@
      "name": "Bärgtälli",
      "z": 1974,
      "n": 255,
-     "rmse": 9.4,
-     "bias": 6.3
+     "rmse": 8.8,
+     "bias": 5.8
     },
     {
      "id": "TAM2",
      "name": "Wildsee",
      "z": 2468,
      "n": 257,
-     "rmse": 11.3,
-     "bias": 2.7
+     "rmse": 11.6,
+     "bias": 3.4
     }
    ]
   },
@@ -269,16 +269,16 @@
      "name": "Bärgtälli",
      "z": 1974,
      "n": 257,
-     "rmse": 15,
-     "bias": -9.3
+     "rmse": 15.5,
+     "bias": -9.7
     },
     {
      "id": "TAM2",
      "name": "Wildsee",
      "z": 2468,
      "n": 257,
-     "rmse": 62.6,
-     "bias": -44.3
+     "rmse": 61.8,
+     "bias": -43.5
     }
    ]
   },
@@ -289,17 +289,17 @@
      "id": "MLB2",
      "name": "Bärgtälli",
      "z": 1974,
-     "n": 73,
-     "rmse": 3.6,
-     "bias": 1
+     "n": 80,
+     "rmse": 4.1,
+     "bias": 0.6
     },
     {
      "id": "TAM2",
      "name": "Wildsee",
      "z": 2468,
-     "n": 74,
-     "rmse": 10.8,
-     "bias": 4.7
+     "n": 81,
+     "rmse": 11.1,
+     "bias": 4
     }
    ]
   }
