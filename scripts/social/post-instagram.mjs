@@ -52,8 +52,8 @@ const ready = async id => { // a container is ready once Instagram has fetched a
 const media = params => call('POST', `${API}/${me.user_id}/media`, params);
 // an optional extra (alt text, trial reel): if Instagram refuses it, the same container is asked again without it
 const mediaTry = async (params, extra, what) => { if (!Object.keys(extra).length) return media(params); try { return await media({ ...params, ...extra }); } catch (e) { note(`${what} refused (${e.message}): sent without it.`); return media(params); } };
-// trial reel (shown first to people who do not follow the account), only with IG_TRIAL=1; Instagram shares it to followers when it does well
-const trial = process.env.IG_TRIAL === '1' ? { trial_params: JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' }) } : {};
+// trial reel (shown first to people who do not follow the account), only with IG_TRIAL=1 or `trial` in the .json; Instagram shares it to followers when it does well
+const trial = process.env.IG_TRIAL === '1' || j.trial === true ? { trial_params: JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' }) } : {};
 // a run that stopped just after publishing has left no record: look at the account itself before posting the same thing again
 try {
   const last = await call('GET', `${API}/${me.user_id}/media`, { fields: 'id,caption,timestamp', limit: '6' });

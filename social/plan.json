@@ -1,4 +1,11 @@
 {
+ "2026-12-27": {
+  "kind": "stake",
+  "area": "katschberg",
+  "station": "geosphere:15715",
+  "from": "2026-12-24T10",
+  "to": "2026-12-25T09"
+ },
  "2026-12-28": {
   "kind": "sun",
   "area": "livigno"
