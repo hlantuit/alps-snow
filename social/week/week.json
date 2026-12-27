@@ -1,6 +1,6 @@
 {
  "monday": "2026-12-28",
- "made": "2026-12-27T06:14:05.689Z",
+ "made": "2026-12-27T09:47:44.744Z",
  "days": {
   "mon": {
    "date": "2026-12-28",
@@ -21,20 +21,21 @@
   },
   "tue": {
    "date": "2026-12-29",
-   "kind": "guess",
    "try": 1,
-   "ok": null,
+   "refused": [],
+   "kind": "intro",
+   "lang": "en",
    "keys": [
-    "la-foret-blanche/serre-meyrand-vars-blue"
+    "zermatt",
+    "katschberg"
    ],
    "media": [
     "tue.mp4"
    ],
    "cover": "tue.jpg",
-   "title": "Serre Meyrand, La Forêt Blanche (blue)",
-   "lang": "fr",
-   "caption": "Vars · La Forêt Blanche: green, blue, red or black? Say your colour before the answer comes.\n\nIts steepest 100 metres are at 17°. The shape is true: nothing is stretched.\n\n—\n\nVars · La Forêt Blanche : verte, bleue, rouge ou noire ? Dites votre couleur avant la réponse.\n\nSes 100 mètres les plus raides sont à 17°. La forme est vraie : rien n’est étiré.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio\n📍 @vars_fob @risoul_1850\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#laforetblanche #vars #skialpes #pistemeter",
-   "refused": []
+   "title": "Your ski runs, measured",
+   "caption": "Where is the sun? How long is that run, really? How much snow fell, and how much was forecast?\n\nPistemeter measures it, for 160 ski areas and more than 12,000 runs in the Alps. Free and without ads.\n\nIn this video: Zermatt, in the sun and run by run, and a storm of 42 cm in 23 hours at Katschberg.\n\nWhich ski area is yours?\n\nYour resort: pistemeter.com, link in bio\n📍 @zermatt.matterhorn @katschberg.at\n🌍 Available in EN · FR · DE · NL · IT\nRuns: © OpenStreetMap contributors. Terrain: Mapterhorn. Snow: GeoSphere Austria. Forecast: Open-Meteo.\n\n#skiing #alps #skialpes #pistemeter",
+   "ok": true
   },
   "wed": {
    "date": "2026-12-30",
