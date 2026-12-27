@@ -14,7 +14,7 @@ import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
 import { snowRange, eventKind } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
-import { twoWeeks, secondWeek, dayChances, dayIcons, OWN_DAYS, TO, DAY_CM } from './two-weeks.js';
+import { twoWeeks, secondWeek, dayChances, dayIcons, shown, OWN_DAYS, TO, DAY_CM } from './two-weeks.js';
 import { renderDayTable, skiDay } from './day-table.js';
 
 const HOUR = 3600e3;
@@ -369,7 +369,7 @@ async function render15() {
     const raw = D.ensembleStats(S.ens, BZ, bias);
     S.ensStats = S.fresh ? twoWeeks(raw, S.days, d => atZ(freshProfile(d, false), BZ)) : raw;
     const high = D.ensembleStats(S.ens, TZ, bias);
-    S.week2 = S.days ? { base: secondWeek(raw, S.days), top: secondWeek(high, S.days), pBase: dayChances(raw, S.days), pTop: dayChances(high, S.days) } : null;
+    S.week2 = S.days ? { base: secondWeek(raw, S.days), top: secondWeek(high, S.days), pBase: dayChances(raw, S.days, BZ), pTop: dayChances(high, S.days, TZ) } : null;
     if (S.week2) S.week2.wx = dayIcons(S.ens, S.days, S.week2.pTop); paintWeek2();
     const st = S.ensStats;
     const k = (label, value, unit, hint) => `<div class="kpi"><div class="label">${label}</div><div class="value num">${value}<small>${unit}</small></div><div class="hint">${hint}</div></div>`;
@@ -948,9 +948,9 @@ function cloudNote(w) {
     return top > BZ ? L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m (village dedans)', 'sun at the top, sea of clouds up to ≈ {0} m (village in it)', fmt(top)) : L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m', 'sun at the top, sea of clouds up to ≈ {0} m', fmt(top)); }
   return cs?.kind === 'flat' ? L('sommets dans les nuages : lumière plate', 'summits in the cloud: flat light') : '';
 }
-// Days 8 to 14 of the strip: the chance of snow at the top (bar and bold) and in the village, to 10 %. The icon follows the same scenarios.
+// Days 8 to 14 of the strip: the chance of snow at the top (bar and bold) and in the village, to 5 %. The icon follows the same scenarios.
 function paintFar(w) {
-  const pc = p => (p === null ? '' : `${p > 0.95 ? '> 95' : p < 0.05 ? '< 5' : fmt(Math.round(p * 10) * 10, 0)} %`);
+  const pc = p => (p === null ? '' : `${p > 0.95 ? '> 95' : p < 0.05 ? '< 5' : fmt(shown(p), 0)} %`);
   document.querySelectorAll('#tl-control .day.far').forEach(el => {
     const i = +el.dataset.far, p = w.pTop[i], q = w.pBase[i]; if (p === null || p === undefined) return;
     const k = w.wx[i]; if (k) el.querySelector('.wx').innerHTML = WX_ICON[k];

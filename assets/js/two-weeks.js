@@ -45,23 +45,24 @@ export function twoWeeks(st, days, own) {
   return { ...st, dq, cq, cum, prob, joined: true };
 }
 export const DAY_CM = 5;
-// Chance (0..1) of DAY_CM of fresh snow or more on each day of the second week; null without scenarios. The share of the scenarios is too
-// sure of itself: on 33 past forecasts (15 742 station days above 1000 m, snow measured by hand) '58 %' came true 35 times in 100. Drawn
-// towards the usual chance, more with every day, it holds: 36 % came true 37 times in 100, 58 % 61. Better than the usual chance on
-// days 8 and 11, no better on day 14.
-const USUAL = 0.18, SAID = 0.21, KEEP = i => 0.71 - 0.07 * i;
-export const dayChances = (st, days) => days.slice(OWN_DAYS, TO).map((w, n) => {
+// Chance (0..1) of DAY_CM of fresh snow or more at z metres on each day of the second week; null without scenarios. The share of the scenarios
+// is too sure of itself and hardly knows the height: on 33 past forecasts it said 16 % below 800 m (5 % measured by hand) and 22 % above 1600 m
+// (21 %). Corrected by a line in the share, the day (the further, the less it counts) and the height; dates left out in turn, it holds:
+// 7 / 14 / 21 % said, 7 / 14 / 21 % measured below 1000 m, up to 1600 m and above; 41 % said came true 40 times in 100.
+const corrected = (p, n, z) => Math.max(0, 0.014 + p * (0.664 - 0.061 * n) + 0.105 * (Math.min(z, 2400) / 1000 - 1.5) + 0.017 * n);
+export const dayChances = (st, days, z) => days.slice(OWN_DAYS, TO).map((w, n) => {
   const i = st.days.indexOf(w.key), v = i < 0 ? [] : st.memberDaily.map(m => m[i]).filter(x => x !== null);
-  return v.length ? Math.max(0, USUAL + KEEP(n) * (v.filter(x => x >= DAY_CM).length / v.length - SAID)) : null;
+  return v.length ? corrected(v.filter(x => x >= DAY_CM).length / v.length, n, z) : null;
 });
-// Icon of each of those days from the same scenarios, so that it never contradicts the chance beside it: snow from 40 % (as shown, to 10 %),
+export const shown = p => Math.round(p * 20) * 5; // %, to 5
+// Icon of each of those days from the same scenarios, so that it never contradicts the chance beside it: snow from 40 % (as shown),
 // else the mean daytime cloud cover (9:00-17:00, all scenarios); sun only under 30 %. ens = fetchEnsemble(); p = dayChances() at the top
 export const dayIcons = (ens, days, p) => days.slice(OWN_DAYS, TO).map((w, n) => {
   if (p[n] === null) return null;
-  const c = Math.round(p[n] * 10); if (c >= 4) return 'snow';
+  const c = shown(p[n]); if (c >= 40) return 'snow';
   const at = ens.time.map((t, i) => (t > w.from && t <= w.end && parisHour(t) >= 9 && parisHour(t) <= 17 ? i : -1)).filter(i => i >= 0);
   const v = ens.members.flatMap(m => at.map(i => m.cloud_cover?.[i])).filter(x => x !== null && x !== undefined); if (!v.length) return 'cloud';
-  const mean = v.reduce((a, x) => a + x, 0) / v.length; return mean >= 70 ? 'cloud' : mean < 30 && c < 3 ? 'sun' : 'part';
+  const mean = v.reduce((a, x) => a + x, 0) / v.length; return mean >= 70 ? 'cloud' : mean < 30 && c < 30 ? 'sun' : 'part';
 });
 // The second week alone: { p10, p50, p90 } in cm; null when the scenarios do not reach its end
 export function secondWeek(st, days) {
