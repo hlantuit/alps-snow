@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:18:18.319Z",
+ "generated": "2026-12-27T10:01:58.866Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -122,18 +122,18 @@
   },
   {
    "winter": "2026-27",
-   "observations": 383,
+   "observations": 422,
    "stations": 6
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 36.2,
-    "calibrated": 42
+    "default": 36.1,
+    "calibrated": 41.7
    },
    "live": {
-    "default": 20.4,
+    "default": 20.3,
     "calibrated": 20.3
    }
   },
@@ -147,17 +147,17 @@
     },
     "live": {
      "default": 15.3,
-     "calibrated": 13.5
+     "calibrated": 13.9
     },
     "params": {
-     "k": 0.725,
-     "dT": -1.25,
+     "k": 0.738,
+     "dT": -1.188,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 6.125,
-     "twMid": -0.375,
-     "tauCold": 202.5,
-     "rhoCold": 267.5
+     "twMid": -0.344,
+     "tauCold": 206.25,
+     "rhoCold": 272.5
     }
    },
    {
@@ -165,7 +165,7 @@
     "n": 1465,
     "free": {
      "default": 45,
-     "calibrated": 67.2
+     "calibrated": 66.7
     },
     "live": {
      "default": 20.1,
@@ -173,13 +173,13 @@
     },
     "params": {
      "k": 1.125,
-     "dT": -0.125,
+     "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.375,
-     "twMid": 0.688,
+     "ddfS": 6.25,
+     "twMid": 0.813,
      "tauCold": 120,
-     "rhoCold": 422.5
+     "rhoCold": 420
     }
    },
    {
@@ -220,22 +220,22 @@
      "dT": -1.5,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.375,
-     "twMid": -0.625,
-     "tauCold": 210,
-     "rhoCold": 262.5
+     "ddfS": 6.5,
+     "twMid": -0.594,
+     "tauCold": 206.25,
+     "rhoCold": 260
     }
    },
    {
     "winter": "2026-27",
-    "n": 383,
+    "n": 422,
     "free": {
-     "default": 4.3,
-     "calibrated": 4
+     "default": 5.7,
+     "calibrated": 5.4
     },
     "live": {
-     "default": 3.2,
-     "calibrated": 3.6
+     "default": 4.3,
+     "calibrated": 4.7
     },
     "params": {
      "k": 0.725,
@@ -527,9 +527,9 @@
      "id": "74136005",
      "name": "Le Grand-Bornand",
      "z": 1430,
-     "n": 77,
-     "rmse": 8.1,
-     "bias": -4
+     "n": 86,
+     "rmse": 11.2,
+     "bias": -6.2
     },
     {
      "id": "74136003",
@@ -543,33 +543,33 @@
      "id": "74136403",
      "name": "Le Chinaillon",
      "z": 1447,
-     "n": 31,
-     "rmse": 0.5,
-     "bias": 0.1
+     "n": 38,
+     "rmse": 2.1,
+     "bias": -0.4
     },
     {
      "id": "74045001",
      "name": "Le Bouchet",
      "z": 925,
-     "n": 77,
-     "rmse": 0,
+     "n": 86,
+     "rmse": 0.3,
      "bias": 0
     },
     {
      "id": "74173402",
      "name": "Megève",
      "z": 1080,
-     "n": 61,
-     "rmse": 0.5,
-     "bias": -0.1
+     "n": 66,
+     "rmse": 2.1,
+     "bias": -0.5
     },
     {
      "id": "73132003",
      "name": "Col des Saisies",
      "z": 1614,
-     "n": 76,
-     "rmse": 7,
-     "bias": -3.1
+     "n": 85,
+     "rmse": 7.1,
+     "bias": -3.3
     }
    ]
   }
