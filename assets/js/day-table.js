@@ -28,7 +28,11 @@ export function renderDayTable(el, { now, cons, days, top, base, icon, name, clo
   const label = x => (x.d === 0 ? L('Aujourd’hui', 'Today') : x.d === 1 ? L('Demain', 'Tomorrow') : new Intl.DateTimeFormat(locale(), { weekday: 'short', timeZone: 'UTC' }).format(new Date(x.label)).replace('.', ''));
   const night = z => sum(rows(z, SKI_TO - 24, SKI_FROM), 'cm'), nT = Math.round(night(top)), nB = Math.round(night(base)), eve = z => Math.round(sum(rows(z, SKI_TO, 24), 'cm')), eT = eve(top);
   const long = new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(w.label));
+  // rain the bulletin speaks of but no box shows: too little in each of them, or outside ski hours
+  const wet = (a, b) => rows(base, a, b).filter(x => x.time > w.from).reduce((t, x) => t + (x.rain || 0), 0), parts = [wet(0, SKI_FROM), wet(SKI_FROM, SKI_TO), wet(SKI_TO, 24)], most = parts.indexOf(Math.max(...parts));
+  const boxed = SLOTS.some(s => rows(base, ...s).length && ['rain', 'mixed'].includes(dayWx(rows(base, ...s), 0.5))), drops = Math.round(parts[0] + parts[1] + parts[2]) >= 1 && !boxed;
   const cloud = cloudNote(w), notes = [
+    !drops ? '' : most === 0 ? L('Pluie au village avant 9 h.', 'Rain in the village before 9:00.') : most === 1 ? L('Un peu de pluie par moments au village.', 'A little rain at times in the village.') : L('Pluie au village le soir, après 17 h.', 'Rain in the village in the evening, after 17:00.'),
     nT >= 1 ? `<b>${L('La nuit d’avant : {0} cm de neige fraîche en haut, {1} cm au village.', 'The night before: {0} cm of fresh snow at the top, {1} cm in the village.', fmt(nT, 0), fmt(nB, 0))}</b>` : '',
     eT >= 1 ? `<b>${L('Le soir, après 17 h : {0} cm en haut, {1} cm au village.', 'In the evening, after 17:00: {0} cm at the top, {1} cm in the village.', fmt(eT, 0), fmt(eve(base), 0))}</b>` : '',
     cloud ? `${cloud.charAt(0).toUpperCase()}${cloud.slice(1)}.` : '',

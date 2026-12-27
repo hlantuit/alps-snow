@@ -1,6 +1,8 @@
 // D3 charts. Every chart re-renders on resize and language change through `mount()`.
 import { t, fmt, getLang, L, P, locale } from './i18n.js';
 import { COLORS, SITE, MODELS } from './config.js';
+// a model's grid size as written in config.js ('1,3 km', '25 km (IA)') in the page's language
+export const resText = s => String(s).replace(/(\d),(\d)/g, (_, a, b) => a + fmt(1.5, 1)[1] + b).replace('(IA)', `(${L('IA', 'AI')})`);
 
 const d3 = window.d3;
 const HOUR = 3600e3;
@@ -511,7 +513,7 @@ export function verificationTable(el, verif, metric) {
     const lab = verif.models[id] || [id, ''];
     const isBlend = id.startsWith('mean');
     const name = isBlend ? (id === 'mean_hires' ? (L('Moyenne des plus fins', 'Average of the finest')) : (L('Moyenne tous modèles', 'All-model average'))) : lab[0];
-    html += `<tr class="${isBlend ? 'blend' : ''}${id === 'mean_hires' ? ' sep' : ''}"><th class="row">${name}<small>${isBlend ? '' : lab[1]}</small></th>`;
+    html += `<tr class="${isBlend ? 'blend' : ''}${id === 'mean_hires' ? ' sep' : ''}"><th class="row">${name}<small>${isBlend ? '' : resText(lab[1])}</small></th>`;
     leads.forEach((ld, li) => {
       const s = verif.scores[id][ld]; const v = s ? M.get(s) : null;
       if (v === null || v === undefined) { html += '<td class="na">·</td>'; return; }

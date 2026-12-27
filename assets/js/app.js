@@ -12,7 +12,7 @@ import { fetchSummitGust } from './summit-wind.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
 import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
-import { snowRange, eventKind } from './snow-range.js';
+import { snowRange, eventKind, RANGE_DAYS } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
 import { twoWeeks, secondWeek, dayChances, dayIcons, shown, OWN_DAYS, TO, DAY_CM } from './two-weeks.js';
 import { renderDayTable, skiDay } from './day-table.js';
@@ -95,7 +95,7 @@ function nextSnowEvent() {
   let end = start, dry = 0; for (let i = start; i < fut.length; i++) { if (snows(fut[i])) { end = i; dry = 0; } else if (++dry > 12) break; }
   const open = dry <= 12; // still snowing now and then when the seven days end
   const t0 = fut[start].time, t1 = fut[end].time, cm = z => S.cons[z].filter(d => d.time >= t0 && d.time <= t1).reduce((a, d) => a + (d.cm || 0), 0);
-  return { t0, t1, open, top: cm(TZ), base: cm(BZ) };
+  return { t0, t1, open, top: cm(TZ), base: cm(BZ), before: fut.slice(0, start).reduce((a, d) => a + (d.cm || 0), 0) }; // before: a centimetre or two falling earlier
 }
 
 // Fresh snow measured on each of the last days (Paris calendar days): Le Corbier's manual report when there is one,
@@ -124,8 +124,8 @@ function latestDepth() {
   const recent = o => o && Date.now() - o.time < 4 * 24 * HOUR;
   const lastC = S.obsC ? [...S.obsC].reverse().find(o => o.hs !== null && o.hs !== undefined) : null;
   const lastJ = S.obs ? [...S.obs].reverse().find(o => o.hs !== null && o.hs !== undefined) : null;
-  if (recent(lastC)) return { cm: lastC.hs, where: SITE.nivo.name, time: lastC.time, hn: lastC.hn, corbier: true };
-  return lastJ ? { cm: lastJ.hs, where: SITE.auto.name, time: lastJ.time } : null;
+  if (recent(lastC)) return { cm: lastC.hs, where: SITE.nivo.name, elev: SITE.nivo.elev, time: lastC.time, hn: lastC.hn, corbier: true };
+  return lastJ ? { cm: lastJ.hs, where: SITE.auto.name, elev: SITE.auto.elev, time: lastJ.time } : null;
 }
 
 // Bulletin at the top of the page: the AI-written text baked by the GitHub Action when it is recent,
@@ -232,7 +232,7 @@ function renderNow() {
   const lastTC = S.obsC ? [...S.obsC].reverse().find(o => o.t !== null && o.t !== undefined) : null;
   const lastTJ = S.obs ? [...S.obs].reverse().find(o => o.t !== null && o.t !== undefined) : null;
   const lastT = recent(lastTC) && (!lastTJ || lastTC.time >= lastTJ.time - 6 * HOUR) ? { ...lastTC, where: P(SITE.nivo.at) } : (lastTJ ? { ...lastTJ, where: P(SITE.auto.at) } : null);
-  $('now-foot').textContent = lastT ? `${t('now.observed')} : ${fmt(lastT.t, 1)} °C ${lastT.where} (${ago(lastT.time)}). ${L('Modèles : ', 'Models: ')}${Object.keys(S.fc.series).length}.` : '';
+  $('now-foot').textContent = lastT ? `${t('now.observed')} : ${fmt(lastT.t, 1)} °C ${lastT.where} (${ago(lastT.time)}). ${L('Prévision établie avec {0} modèles météo.', 'Forecast made from {0} weather models.', Object.keys(S.fc.series).length)}` : '';
   const ev = nextSnowEvent(); const box = $('next-snow');
   box.hidden = false;
   if (ev) {
@@ -242,6 +242,7 @@ function renderNow() {
       : same ? L('Prochaine neige : {0}', 'Next snowfall: {0}', ev.t1 > ev.t0 ? `${from}–${at({ hour: '2-digit', minute: '2-digit' })}` : from)
         : L('Prochaine neige : {0}, jusqu’à {1}', 'Next snowfall: {0}, until {1}', from, dayTime(ev.t1));
     $('next-snow-t2').textContent = L('En haut ({0}) : ≈ {1} · au village ({2}) : ≈ {3}', 'At the top ({0}): ≈ {1} · in the village ({2}): ≈ {3}', zm(TZ), amt(ev.top), zm(BZ), amt(ev.base))
+      + (ev.before >= 1 ? ` · ${L('d’ici là, {0} cm environ en haut', 'until then, about {0} cm at the top', fmt(ev.before, 0))}` : '')
       + (kind !== null ? ` · ${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}` : '');
   } else { $('next-snow-t1').textContent = t('now.next'); $('next-snow-t2').textContent = t('now.none7d'); }
 }
@@ -505,13 +506,13 @@ function renderFindings() {
   $('findings').innerHTML = items.map(([h, txt]) => `<li><span class="h">${h}</span>${txt}</li>`).join('');
 }
 
-const cmpHow = () => cmpVar === 'snow' || cmpVar === 'precip' ? L('Cumul à {0} sur 10 jours, modèle par modèle. La neige est calculée avec la température propre à chaque modèle, sans correction.', 'Running total at {0} over 10 days, model by model. Snow is computed from each model’s own temperature, uncorrected.', zm(BZ)) : L('À {0}, modèle par modèle, températures corrigées du biais local.', 'At {0}, model by model, bias-corrected temperatures.', zm(BZ));
+const cmpHow = () => cmpVar === 'snow' || cmpVar === 'precip' ? L('Cumul à {0} sur 7 jours, modèle par modèle. La neige est calculée avec la température propre à chaque modèle, sans correction.', 'Running total at {0} over 7 days, model by model. Snow is computed from each model’s own temperature, uncorrected.', zm(BZ)) : L('À {0}, modèle par modèle, températures corrigées du biais local.', 'At {0}, model by model, bias-corrected temperatures.', zm(BZ));
 function renderComparator() {
   const vars = [['snow', t('models.var.snow')], ['precip', t('models.var.precip')], ['temp', t('models.var.temp')], ['snowline', t('models.var.snowline')]];
   const seg = $('cmp-var');
   seg.innerHTML = vars.map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="${k === cmpVar}">${l}</button>`).join('');
   seg.querySelectorAll('button').forEach(b => b.onclick = () => { cmpVar = b.dataset.k; renderComparator(); });
-  const t0 = S.now, t1 = S.now + 10 * 24 * HOUR;
+  const t0 = S.now, t1 = cmpVar === 'snow' || cmpVar === 'precip' ? S.days[OWN_DAYS - 1].end : S.now + 10 * 24 * HOUR; // totals: our own forecast's days only, so that they agree with the tiles
   const idx = S.fc.time.map((tt, i) => [tt, i]).filter(([tt]) => tt >= t0 - 6 * HOUR && tt <= t1);
   const z = BZ;
   const series = MODELS.filter(m => S.fc.series[m.id]).map(m => {
@@ -531,9 +532,9 @@ function renderComparator() {
     if (cmpVar === 'temp') return { time: tt, v: d.t }; if (cmpVar === 'snowline') return { time: tt, v: d.line };
     if (tt <= t0) return { time: tt, v: 0 }; acc += cmpVar === 'snow' ? (d.cm || 0) : (d.p || 0); return { time: tt, v: acc }; });
   const opts = { snow: { unit: 'cm', zeroBased: true, endLabels: true, digits: 0 }, precip: { unit: 'mm', zeroBased: true, endLabels: true, digits: 0 }, temp: { unit: '°C', zeroLine: true, digits: 1 }, snowline: { unit: 'm', digits: 0 } }[cmpVar];
-  $('cmp-sub').textContent = cmpVar === 'snow' || cmpVar === 'precip' ? L('Total à {0} sur 10 jours, selon chaque modèle.', 'Total at {0} over 10 days, according to each model.', zm(BZ)) : L('À {0}, selon chaque modèle.', 'At {0}, according to each model.', zm(BZ));
+  $('cmp-sub').textContent = cmpVar === 'snow' || cmpVar === 'precip' ? L('Total à {0} sur 7 jours, selon chaque modèle.', 'Total at {0} over 7 days, according to each model.', zm(BZ)) : L('À {0}, selon chaque modèle.', 'At {0}, according to each model.', zm(BZ));
   renderModelsHow();
-  C.legend('leg-cmp', [{ id: 'consensus', color: COLORS.consensus, label: t('leg.consensus') }, ...MODELS.filter(m => S.fc.series[m.id] && m.color).map(m => ({ id: m.id, color: m.color, label: `${m.short} <span style="color:var(--ink-3)">${m.res}</span>` })), { id: 'extra', color: '#6b7d97', label: 'ICON-2I, ICON-EU' }]);
+  C.legend('leg-cmp', [{ id: 'consensus', color: COLORS.consensus, label: t('leg.consensus') }, ...MODELS.filter(m => S.fc.series[m.id] && m.color).map(m => ({ id: m.id, color: m.color, label: `${m.short} <span style="color:var(--ink-3)">${C.resText(m.res)}</span>` })), { id: 'extra', color: '#6b7d97', label: 'ICON-2I, ICON-EU' }]);
   // hover a model in the legend to isolate its curve, click to keep it
   const legEl = $('leg-cmp'); legEl.classList.add('interactive');
   legEl.querySelectorAll('.k[data-id]').forEach(k => {
@@ -997,7 +998,7 @@ function paintDay() {
     const wet = S.cons[BZ].filter(x => x.n && x.time > w.from && x.time <= w.end && (x.p || 0) > 0.2 && x.line !== null);
     const sp = wet.reduce((a, x) => a + x.p, 0); const line = sp ? wet.reduce((a, x) => a + x.p * x.line, 0) / sp : null;
     const rg = z => { const r = snowRange(atZ(prof, z), w.d); return r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''; }, rT = rg(TZ), rB = rg(BZ);
-    txt = `${when} · <b>${hi} cm</b>${rT} ${aT} · ${lo} cm${rB} ${aB}${rT || rB ? ` · <span style="color:var(--ink-3)">${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}</span>` : ''}${line !== null ? ` · ${L('limite', 'line')} ≈ ${fmt(Math.round(line / 100) * 100)} m` : ''}`;
+    txt = `${when} · <b>${hi} cm</b>${rT} ${aT} · ${lo} cm${rB} ${aB}${rT || rB ? ` · <span style="color:var(--ink-3)">${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}</span>` : w.d > RANGE_DAYS && atZ(prof, TZ) >= 1 ? ` · <span style="color:var(--ink-3)">${L('quantité encore très incertaine', 'amount still very uncertain')}</span>` : ''}${line !== null ? ` · ${L('limite', 'line')} ≈ ${fmt(Math.round(line / 100) * 100)} m` : ''}`;
   }
   const cn = cloudNote(w); if (cn) txt += ` · <span class="cloud-note">${cn}</span>`;
   $('tl-value').innerHTML = txt;

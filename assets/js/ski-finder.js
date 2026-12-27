@@ -29,8 +29,9 @@ if (el) {
     return say(t.price, r.own ? money(r.own[1], r.own[0]) + (S.max ? ` (≈ ${money(Math.round(r.eur), 'EUR')})` : '') : money(r.eur, 'EUR'));
   }
   function card({ r, d }) {
-    const li = node('li'), a = node('a'), wind = d[2] <= 30 ? t.calm : d[2] >= 80 ? say(t.storm, num(d[2])) : d[2] >= 45 ? say(t.windy, num(d[2])) : '';
-    a.href = r.url; const nm = node('b', '', r.name); nm.translate = false; a.append(nm, node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
+    const li = node('li'), a = node('a'), wind = d[2] <= 30 ? t.calm : d[2] >= 80 ? say(t.storm, num(d[2])) : d[2] >= 60 ? say(t.strong, num(d[2])) : d[2] >= 45 ? say(t.windy, num(d[2])) : '';
+    a.href = r.urls[S.pos ? r.at.reduce((b, v, i) => (line(S.pos, v) < line(S.pos, r.at[b]) ? i : b), 0) : 0]; // the village nearest to the start: an area's own page has no forecast
+    const nm = node('b', '', r.name); nm.translate = false; a.append(nm, node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
       node('span', 'wx', [t[d[1]], `${num(d[3])} °C`, wind].filter(Boolean).join(' · ')),
       node('span', '', say(t.ground, num(r.cm), num(r.low)) + (d[4] >= 1 ? `, ${say(d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : t.fresh, num(d[4]), weekday(d[0]))}` : '')));
     li.append(a); return li;

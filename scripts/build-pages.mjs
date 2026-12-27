@@ -441,7 +441,7 @@ function todayStrip(lang, R, p) {
   if (!todayRows()) return '';
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), { rows, days, time } = TODAY;
   const n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)).replace(/\u202f/g, '\u00a0');
-  const link = d => `${R}${d.villages.length > 1 ? `${p}${d.id}/` : pagePath(d.villages[0].id, 'meteo', lang)}`;
+  const link = d => R + pagePath(d.villages[0].id, 'meteo', lang); // a page with a forecast, not the area's list of villages
   const fmt = (o, t) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
   const mid = r => L('à mi-pistes, {0} m', 'half-way up, {0} m', n(Math.round(r.h[1] / 10) * 10));
   const deep = rows[0], fresh = rows.filter(r => r.fresh != null).sort((a, b) => b.fresh - a.fresh)[0], low = [...rows].sort((a, b) => b.cm[0] - a.cm[0]).find(r => r !== deep);
@@ -456,7 +456,7 @@ function todayStrip(lang, R, p) {
   return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small><a class="go-ski" id="go-ski" href="#ski" hidden>${esc(L('Où skier demain ?', 'Where to ski tomorrow?'))} ↓</a></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div>${ACC.medAbs != null && ACC.stations ? `<p class="today-m">${esc(L('Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
 }
 // "Where to ski tomorrow?" under the home map (scripts/ski-finder.mjs)
-function finder(lang, R, p) { return todayRows() ? finderSection({ esc, lang, snow: TODAY, link: d => `${R}${d.villages.length > 1 ? `${p}${d.id}/` : pagePath(d.villages[0].id, 'meteo', lang)}` }) : ''; }
+function finder(lang, R, p) { return todayRows() ? finderSection({ esc, lang, snow: TODAY, link: d => d.villages.map(v => R + pagePath(v.id, 'meteo', lang)) }) : ''; }
 function notFound() {
   const T = Object.fromEntries(LANGS.map(l => { const L = (fr, en, ...a) => Lin(l, fr, en, ...a); return [l, {
     t: L('Cette page n’existe pas', 'This page does not exist'), p: L('L’adresse a peut-être changé, ou la page a été retirée.', 'The address may have changed, or the page was removed.'),

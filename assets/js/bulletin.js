@@ -45,7 +45,7 @@ export function buildDigest({ now, cons, days, freshAt, interp, ens, pack, obsHs
     issued: new Date(now).toISOString(),
     place: `${SITE.name}, ${SITE.region.fr}`, base_m: BASE, top_m: TOP,
     now: { t: r1(cur && cur.t), snowline_m: cur && cur.line !== null ? Math.round(cur.line / 50) * 50 : null },
-    measured_snow_depth: obsHs ? { cm: r0(obsHs.cm), station: obsHs.where, hours_ago: Math.round((now - obsHs.time) / HOUR) } : null,
+    measured_snow_depth: obsHs ? { cm: r0(obsHs.cm), station: obsHs.where, station_m: obsHs.elev || null, hours_ago: Math.round((now - obsHs.time) / HOUR) } : null,
     days: [],
   };
   for (const w of days) {
@@ -63,6 +63,7 @@ export function buildDigest({ now, cons, days, freshAt, interp, ens, pack, obsHs
     out.days.push({
       ski: sb.length >= 3 && st.length >= 3 ? { wx: dayWx(topHrs), t_base: hi(sb), t_top: hi(st), gust: r0(Math.max(...sb.map(x => x.gust ?? NaN))), gust_top: r0(peakGust(peak, st)) } : null,
       date: w.key, d: w.d, partial: w.d === 0,
+      ...(w.d === 0 ? { fell_top_cm: r0(top.filter(x => x.n && x.time > w.start + SKI_FROM * HOUR && x.time <= w.from).reduce((a, x) => a + (x.cm || 0), 0)) } : {}), // already fallen since 9:00: the day table shows it
       fresh_cm: { base: r0(freshAt(BASE, w.d)), top: r0(freshAt(TOP, w.d)) },
       rain_mm_base: r0(hrs.reduce((a, x) => a + (x.rain || 0), 0)),
       t_min: r0(Math.min(...hrs.map(x => x.t))), t_max: r0(Math.max(...hrs.map(x => x.t))),
@@ -122,15 +123,16 @@ export function writeShort(g, lang = 'fr') {
     : t >= some ? Lin(l, 'De la neige : environ {0} cm au village, {1} cm en haut.', 'Snow: about {0} cm in the village, {1} cm at the top.', round5(b), round5(t))
       : Lin(l, 'Un peu de neige : environ {0} cm au village, {1} cm en haut.', 'A little snow: about {0} cm in the village, {1} cm at the top.', round5(b), round5(t));
   const high = t => Lin(l, 'De la neige en altitude, environ {0} cm en haut, presque rien au village.', 'Snow up high, about {0} cm at the top, hardly any in the village.', round5(t));
-  const rainy = (t, line) => line ? Lin(l, 'Pluie au village, neige au-dessus de {0} m environ : {1} cm en haut.', 'Rain in the village, snow above about {0} m: {1} cm at the top.', num(line, l), round5(t))
+  const rainy = (t, line, mm = 9) => mm < 3 ? (line ? Lin(l, 'Un peu de pluie au village, neige au-dessus de {0} m environ : {1} cm en haut.', 'A little rain in the village, snow above about {0} m: {1} cm at the top.', num(line, l), round5(t))
+    : Lin(l, 'Un peu de pluie au village, environ {0} cm de neige en haut.', 'A little rain in the village, about {0} cm of snow at the top.', round5(t))) : line ? Lin(l, 'Pluie au village, neige au-dessus de {0} m environ : {1} cm en haut.', 'Rain in the village, snow above about {0} m: {1} cm at the top.', num(line, l), round5(t))
     : Lin(l, 'Pluie au village, environ {0} cm de neige en haut.', 'Rain in the village, about {0} cm of snow at the top.', round5(t));
   // 1. today (while there is skiing left) and tomorrow
   for (const x of D.filter(y => y.d <= 1 && y.ski)) {
     const s = x.ski;
     const b = x.fresh_cm.base, t = x.fresh_cm.top, rain = x.rain_mm_base, say = [];
-    if (t >= 2) say.push(b >= 1 ? amounts(b, t, 8, 25) : rain >= 1 ? rainy(t, x.snowline_m) : high(t));
+    if (t >= 2) say.push(b >= 1 ? amounts(b, t, 8, 25) : rain >= 1 ? rainy(t, x.snowline_m, rain) : high(t));
     else if (rain >= 1) say.push(Lin(l, 'Un peu de pluie, presque pas de neige.', 'Some rain, hardly any snow.'));
-    else if (t >= 1) say.push(s.wx === 'sun' ? Lin(l, 'Du soleil, presque pas de neige fraîche.', 'Sunny, hardly any fresh snow.') : s.wx === 'part' ? Lin(l, 'Des éclaircies, presque pas de neige fraîche.', 'Sunny spells, hardly any fresh snow.')
+    else if (t >= 1 || x.fell_top_cm >= 1) say.push(s.wx === 'sun' ? Lin(l, 'Du soleil, presque pas de neige fraîche.', 'Sunny, hardly any fresh snow.') : s.wx === 'part' ? Lin(l, 'Des éclaircies, presque pas de neige fraîche.', 'Sunny spells, hardly any fresh snow.')
       : Lin(l, 'Plutôt gris, presque pas de neige fraîche.', 'Rather grey, hardly any fresh snow.')); // 1 cm, as the day table shows it
     else say.push(s.wx === 'sun' ? Lin(l, 'Du soleil, pas de neige fraîche.', 'Sunny, no fresh snow.') : s.wx === 'part' ? Lin(l, 'Des éclaircies, pas de neige fraîche.', 'Sunny spells, no fresh snow.')
       : Lin(l, 'Plutôt gris, pas de neige fraîche.', 'Rather grey, no fresh snow.'));
@@ -225,7 +227,7 @@ export function writeBulletin(g, lang = 'fr') {
   if (g.snow_on_ground_cm) {
     const s = g.snow_on_ground_cm.now;
     out.push(Lin(l, 'Au sol : ≈ {0} cm au village, {1} cm en haut des pistes.', 'On the ground: about {0} cm in the village, {1} cm at the top.', round5(s.base), round5(s.top)));
-  } else if (g.measured_snow_depth) out.push(Lin(l, 'Au sol : {0} cm mesurés à {1}.', 'On the ground: {0} cm measured at {1}.', g.measured_snow_depth.cm, g.measured_snow_depth.station));
+  } else if (g.measured_snow_depth) out.push(Lin(l, 'Au sol : {0} cm mesurés à {1}.', 'On the ground: {0} cm measured at {1}.', g.measured_snow_depth.cm, g.measured_snow_depth.station + (g.measured_snow_depth.station_m ? ` (${zTxt(g.measured_snow_depth.station_m, l)})` : '')));
   // 4. 14-day trend (always)
   const e = g.ensemble_totals_base_cm;
   if (e && e.d14) {

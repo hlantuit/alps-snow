@@ -67,7 +67,7 @@ try {
     // daily accuracy page (scripts/accuracy.mjs) recomputes the correction without each station and compares with its reading
     check: pack.fit.stations.map(p => [p.station, p.z, Math.round(p.hs), Math.round(p.hm * 10) / 10, Math.round(p.wd * 1000) / 1000, p.time]), fc: skiDays(cons, days, SITE.base.z, SITE.top.z, 3, peak), rec }));
   const last = [...obs].reverse().find(o => o.hs !== null && o.hs !== undefined);
-  if (last) obsHs = { cm: last.hs, where: SITE.auto.name, time: last.time };
+  if (last) obsHs = { cm: last.hs, where: SITE.auto.name, elev: SITE.auto.elev, time: last.time };
 } catch (e) { log('snowpack failed', e.message); }
 
 const digest = B.buildDigest({ now, cons, days, freshAt, interp, ens, pack, obsHs, peak });

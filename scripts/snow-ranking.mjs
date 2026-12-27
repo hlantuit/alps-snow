@@ -44,7 +44,7 @@ export function buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains, p
     const title = L('Où y a-t-il de la neige dans les Alpes ? L’enneigement des stations aujourd’hui', 'Where is the snow in the Alps? Snow depth at every ski resort today');
     const desc = L('{0} domaines skiables des Alpes classés selon la neige au sol à mi-pistes, avec la neige en bas, en haut et celle attendue dans les trois jours. Mis à jour plusieurs fois par jour.', '{0} ski areas of the Alps ranked by the snow on the ground half-way up the runs, with the snow at the bottom, at the top and expected over the next three days. Updated several times a day.', rows.length);
     const cs = [...new Set(rows.map(r => r.d.country || 'FR'))].map(c => [c, land(c), rows.filter(r => (r.d.country || 'FR') === c).length]).sort((a, b) => b[2] - a[2]);
-    const link = d => `${R}${d.villages.length > 1 ? `${pre(lang)}${d.id}/` : pagePath(d.villages[0].id, 'meteo', lang)}`;
+    const link = d => R + pagePath(d.villages[0].id, 'meteo', lang);
     const where = d => { const c = land(d.country || 'FR'), g = Pin(lang, d.region) || ''; return !g ? c : g.includes(c) ? g : `${g}, ${c}`; }; // some regions name their country
     const cell = (r, i, t) => `<td class="n" data-l="${esc(t)}" data-v="${r.cm[i].toFixed(1)}"><b>${n(r.cm[i])}</b> cm<small>${n(Math.round(r.h[i] / 10) * 10)} m</small></td>`;
     const tr = (r, i) => `<tr data-c="${r.d.country || 'FR'}"${i >= FIRST ? ' class="more"' : ''}><td class="n r">${i + 1}</td><th scope="row"><a href="${link(r.d)}">${esc(r.d.name)}</a><small>${esc(where(r.d))}${r.measured ? '' : ` · ${esc(L('modèle seul, sans station proche', 'model only, no station nearby'))}`}</small></th>`
