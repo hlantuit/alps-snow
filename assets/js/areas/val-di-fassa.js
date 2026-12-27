@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.4769, lon: 11.7711, elev: 1449,
     base: { z: 1449, name: 'Canazei' },
-    top: { z: 2941, name: 'Sass Pordoi' },
+    top: { z: 2941, at: [46.5003, 11.8078], name: 'Sass Pordoi' },
     low: { z: 1449, name: 'Canazei' },
     levels: [
       { z: 1449, fr: 'Canazei', en: 'Canazei' },

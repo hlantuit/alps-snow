@@ -63,7 +63,7 @@ const AUTO = st('38548001', 'Villard-de-Lans', 1027, 45.0785, 5.561, 'auto', { f
 const village = o => ({ ...o, nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO], ava: VERCORS, avaMassif: 'Vercors' });
 // top of the domain, shared: top of the Belvédère chairlift, 2,055 m (RGE ALTI at the IGN BD TOPO lift top; BD TOPO
 // 2,065 m; the resort says "2,050 m")
-const TOP = { z: 2055, name: 'Le Belvédère', short: 'Belvédère' };
+const TOP = { z: 2055, at: [45.0014, 5.5531], name: 'Le Belvédère', short: 'Belvédère' };
 export const RESORTS = {
   'villard-de-lans': village({
     id: 'villard-de-lans', name: 'Villard-de-Lans', app: 'Villard Météo',

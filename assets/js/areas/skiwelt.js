@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.5038, lon: 12.1915, elev: 689,
     base: { z: 689, name: 'Söll' },
-    top: { z: 1866, name: 'Fleiding' },
+    top: { z: 1866, at: [47.4028, 12.2499], name: 'Fleiding' },
     low: { z: 689, name: 'Söll' },
     levels: [
       { z: 689, fr: 'Söll', en: 'Söll' },

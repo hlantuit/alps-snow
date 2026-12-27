@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.8027, lon: 9.836, elev: 1562,
     base: { z: 1562, name: 'Davos' },
-    top: { z: 2811, name: 'Weissfluhgipfel' },
+    top: { z: 2811, at: [46.8343, 9.7962], name: 'Weissfluhgipfel' },
     low: { z: 1562, name: 'Davos' },
     levels: [
       { z: 1562, fr: 'Davos', en: 'Davos' },

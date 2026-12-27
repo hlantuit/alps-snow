@@ -73,7 +73,7 @@ export const RESORTS = {
     // bulletin). low: Taninges (IGN, 638 m), the valley town below.
     lat: 46.1467, lon: 6.5903, elev: 1470,
     base: { z: 1470, name: 'Praz de Lys' },
-    top: { z: 1966, name: 'Haut Fleury', short: 'Haut Fleury' },
+    top: { z: 1966, at: [46.1481, 6.5635], name: 'Haut Fleury', short: 'Haut Fleury' },
     low: { z: 638, name: 'Taninges' },
     levels: [
       { z: 1470, fr: 'Praz de Lys', en: 'Praz de Lys' },
@@ -94,7 +94,7 @@ export const RESORTS = {
     // with Praz de Lys, BD TOPO 1,966 m). low: Mieussy (IGN, 686 m), the valley village below.
     lat: 46.1608, lon: 6.5518, elev: 1415,
     base: { z: 1415, name: 'Sommand' },
-    top: { z: 1966, name: 'Haut Fleury', short: 'Haut Fleury' },
+    top: { z: 1966, at: [46.1481, 6.5635], name: 'Haut Fleury', short: 'Haut Fleury' },
     low: { z: 686, name: 'Mieussy' },
     levels: [
       { z: 1415, fr: 'Sommand', en: 'Sommand' },

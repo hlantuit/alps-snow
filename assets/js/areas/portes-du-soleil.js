@@ -81,7 +81,7 @@ export const RESORTS = {
     // chairlift arrives somewhat lower, its top elevation was not found)
     lat: 46.1925, lon: 6.7737, elev: 1820,
     base: { z: 1820, name: 'Avoriaz' },
-    top: { z: 2447, name: 'Les Hauts Forts', short: 'Hauts Forts' },
+    top: { z: 2447, at: [46.1685, 6.7771], name: 'Les Hauts Forts', short: 'Hauts Forts' },
     low: { z: 1168, name: 'Les Prodains' },
     levels: [
       { z: 1168, fr: 'Les Prodains', en: 'Les Prodains' },
@@ -103,7 +103,7 @@ export const RESORTS = {
     // "2,000 m" in the Lumiplan bulletin). low: Montriond (IGN, 942 m), the village below Morzine.
     lat: 46.1797, lon: 6.7018, elev: 980,
     base: { z: 980, name: 'Morzine' },
-    top: { z: 2013, name: 'Pointe de Nyon', short: 'Pte de Nyon' },
+    top: { z: 2013, at: [46.1467, 6.7222], name: 'Pointe de Nyon', short: 'Pte de Nyon' },
     low: { z: 942, name: 'Montriond' },
     levels: [
       { z: 980, fr: 'Morzine', en: 'Morzine' },
@@ -126,7 +126,7 @@ export const RESORTS = {
     // (IGN summit 1,823 m; 1,826 m for the resort)
     lat: 46.1570, lon: 6.6687, elev: 1170,
     base: { z: 1170, name: 'Les Gets' },
-    top: { z: 1823, name: 'Mont Chéry', short: 'Mont Chéry' },
+    top: { z: 1823, at: [46.1690, 6.6480], name: 'Mont Chéry', short: 'Mont Chéry' },
     low: { z: 980, name: 'Morzine' },
     levels: [
       { z: 980, fr: 'Morzine', en: 'Morzine' },
@@ -150,7 +150,7 @@ export const RESORTS = {
     // 2,200 m, its place is not named). low: lower station of the Linga gondola (IGN, 1,127 m).
     lat: 46.2646, lon: 6.8317, elev: 1190,
     base: { z: 1190, name: 'Châtel' },
-    top: { z: 2148, name: 'Tête de Linga', short: 'Linga' },
+    top: { z: 2148, at: [46.2303, 6.8205], name: 'Tête de Linga', short: 'Linga' },
     low: { z: 1127, name: 'Linga (départ)' },
     levels: [
       { z: 1190, fr: 'Châtel', en: 'Châtel' },

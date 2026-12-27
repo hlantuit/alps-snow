@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.1289, lon: 10.2664, elev: 1291,
     base: { z: 1291, name: 'St. Anton am Arlberg' },
-    top: { z: 2807, name: 'Valluga' },
+    top: { z: 2807, at: [47.1576, 10.2130], name: 'Valluga' },
     low: { z: 1291, name: 'St. Anton am Arlberg' },
     levels: [
       { z: 1291, fr: 'St. Anton am Arlberg', en: 'St. Anton am Arlberg' },

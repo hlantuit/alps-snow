@@ -53,7 +53,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, verify: VERIFY, stations: [NIVO, AUTO],
     lat: 47.2308, lon: 11.2793, elev: 873,
     base: { z: 873, name: 'Axams' },
-    top: { z: 2335, name: 'Hoadl' },
+    top: { z: 2335, at: [47.1835, 11.2814], name: 'Hoadl' },
     low: { z: 873, name: 'Axams' },
     levels: [
       { z: 873, fr: 'Axams', en: 'Axams' },

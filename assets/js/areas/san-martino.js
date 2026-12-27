@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.2623, lon: 11.8028, elev: 1466,
     base: { z: 1466, name: 'San Martino di Castrozza' },
-    top: { z: 2618, name: 'Rosetta' },
+    top: { z: 2618, at: [46.2648, 11.8329], name: 'Rosetta' },
     low: { z: 1466, name: 'San Martino di Castrozza' },
     levels: [
       { z: 1466, fr: 'San Martino di Castrozza', en: 'San Martino di Castrozza' },

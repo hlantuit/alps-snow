@@ -53,7 +53,7 @@ export const RESORTS = {
     // Chaudannes, 2,520 m (resort figure; IGN summit 2,519 m; the Chaudannes chairlift ends at 2,491 m in BD TOPO).
     lat: 45.2271, lon: 6.4046, elev: 1600,
     base: { z: 1600, name: 'Les Karellis' },
-    top: { z: 2520, name: 'Pointe des Chaudannes', short: 'Chaudannes' },
+    top: { z: 2520, at: [45.2057, 6.3857], name: 'Pointe des Chaudannes', short: 'Chaudannes' },
     // Saint-Michel-de-Maurienne (valley floor; Météo-France station 698 m)
     low: { z: 700, name: 'Saint-Michel-de-Maurienne' },
     levels: [

@@ -47,7 +47,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.342, lon: 7.013, elev: 1263,
     base: { z: 1263, name: 'Leysin' },
-    top: { z: 2195, name: 'Chaux-de-Mont' },
+    top: { z: 2195, at: [46.3721, 6.9985], name: 'Chaux-de-Mont' },
     low: { z: 1263, name: 'Leysin' },
     levels: [
       { z: 1263, fr: 'Leysin', en: 'Leysin' },

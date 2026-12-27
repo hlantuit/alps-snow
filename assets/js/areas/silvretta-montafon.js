@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.0802, lon: 9.9197, elev: 689,
     base: { z: 689, name: 'Schruns' },
-    top: { z: 2371, name: 'Kreuzjoch' },
+    top: { z: 2371, at: [47.0606, 9.9761], name: 'Kreuzjoch' },
     low: { z: 689, name: 'Schruns' },
     levels: [
       { z: 689, fr: 'Schruns', en: 'Schruns' },

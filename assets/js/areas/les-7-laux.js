@@ -62,7 +62,7 @@ const AUTO = st('38504002', 'Pipay', 1578, 45.265333, 6.016, 'auto', { fr: 'à P
 const village = o => ({ ...o, nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO], ava: BELLEDONNE, avaMassif: 'Belledonne' });
 // top of the domain, shared: Col du Pouta, top of the Gypaète chairlift, 2,374 m (Lumiplan lift data; IGN BD TOPO
 // 2,380 m, RGE ALTI 2,371 m; the resort's bulletin says "2,400 m")
-const TOP = { z: 2374, name: 'Col du Pouta', short: 'Col du Pouta' };
+const TOP = { z: 2374, at: [45.2446, 6.0323], name: 'Col du Pouta', short: 'Col du Pouta' };
 export const RESORTS = {
   prapoutel: village({
     id: 'prapoutel', name: 'Prapoutel', app: 'Prapoutel Météo',

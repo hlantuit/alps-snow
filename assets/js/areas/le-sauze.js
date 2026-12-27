@@ -66,7 +66,7 @@ export const RESORTS = {
     base: { z: 1383, name: 'Le Sauze' },
     // Highest lift-served point: top of the Dôme T-bar (IGN BD TOPO lift end, 2,394 m); Col de Fours T-bar 2,293 m.
     // (The Lumiplan bulletin's "Col de Fours" point says 2,400 m; IGN gives the col 2,312 m.)
-    top: { z: 2394, name: 'Le Dôme', short: 'Le Dôme' },
+    top: { z: 2394, at: [44.3482, 6.7291], name: 'Le Dôme', short: 'Le Dôme' },
     levels: [
       { z: 1383, fr: 'Le Sauze', en: 'Le Sauze' },
       { z: 1693, fr: 'Super Sauze', en: 'Super Sauze' },

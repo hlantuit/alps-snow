@@ -60,7 +60,7 @@ export const RESORTS = {
     // low: the village, bottom of the Rosay and Joyère gondolas (BD TOPO 939-941 m; IGN "Le Grand-Bornand" 955 m).
     lat: 45.9731, lon: 6.4568, elev: 1270,
     base: { z: 1270, name: 'Le Chinaillon' },
-    top: { z: 2034, name: 'Mont Lachat', short: 'Mont Lachat' },
+    top: { z: 2034, at: [45.9597, 6.4761], name: 'Mont Lachat', short: 'Mont Lachat' },
     low: { z: 940, name: 'Le Grand-Bornand' },
     levels: [
       { z: 940, fr: 'Le Grand-Bornand', en: 'Le Grand-Bornand' },

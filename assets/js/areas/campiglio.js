@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.227, lon: 10.827, elev: 1495,
     base: { z: 1495, name: 'Madonna di Campiglio' },
-    top: { z: 2506, name: 'VIII Torrione' },
+    top: { z: 2506, at: [46.2111, 10.9021], name: 'VIII Torrione' },
     low: { z: 1495, name: 'Madonna di Campiglio' },
     levels: [
       { z: 1495, fr: 'Madonna di Campiglio', en: 'Madonna di Campiglio' },

@@ -46,7 +46,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.596, lon: 9.599, elev: 1204,
     base: { z: 1204, name: 'Savognin' },
-    top: { z: 2696, name: 'Piz Cartas' },
+    top: { z: 2696, at: [46.5695, 9.5140], name: 'Piz Cartas' },
     low: { z: 1204, name: 'Savognin' },
     levels: [
       { z: 1204, fr: 'Savognin', en: 'Savognin' },

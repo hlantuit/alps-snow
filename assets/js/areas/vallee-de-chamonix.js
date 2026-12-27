@@ -89,7 +89,7 @@ export const RESORTS = {
     // BD TOPO 2,514 m; 2,525 m in the bulletin). The Aiguille du Midi (3,842 m) serves no run.
     lat: 45.9216, lon: 6.8651, elev: 1058,
     base: { z: 1058, name: 'Chamonix' },
-    top: { z: 2514, name: 'Le Brévent', short: 'Brévent' },
+    top: { z: 2514, at: [45.9338, 6.8375], name: 'Le Brévent', short: 'Brévent' },
     low: { z: 1058, name: 'Chamonix' },
     levels: [
       { z: 1058, fr: 'Chamonix', en: 'Chamonix' },
@@ -112,7 +112,7 @@ export const RESORTS = {
     // Le Tour - Balme (Charamillon, 1,499 m, to 2,258 m) is the other ski area of the village.
     lat: 45.9840, lon: 6.9269, elev: 1253,
     base: { z: 1253, name: 'Argentière' },
-    top: { z: 2765, name: 'Bochard', short: 'Bochard' },
+    top: { z: 2765, at: [45.9481, 6.9451], name: 'Bochard', short: 'Bochard' },
     low: { z: 1248, name: 'Argentière' },
     levels: [
       { z: 1253, fr: 'Argentière', en: 'Argentière' },
@@ -133,7 +133,7 @@ export const RESORTS = {
     // chairlift, BD TOPO 1,893 m; "1,900 m" in the bulletin).
     lat: 45.8946, lon: 6.7815, elev: 1013,
     base: { z: 1013, name: 'Les Houches' },
-    top: { z: 1893, name: 'Le Prarion', short: 'Prarion' },
+    top: { z: 1893, at: [45.8808, 6.7501], name: 'Le Prarion', short: 'Prarion' },
     low: { z: 1007, name: 'Les Houches' }, // bottom of the Bellevue cable car (BD TOPO)
     levels: [
       { z: 1013, fr: 'Les Houches', en: 'Les Houches' },

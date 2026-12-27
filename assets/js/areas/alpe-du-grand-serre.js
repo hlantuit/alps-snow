@@ -49,7 +49,7 @@ export const RESORTS = {
     // front de neige at the bottom of the Blache chairlift (RGE ALTI 1,376 m); top: Perollier drag lift, 2,165 m
     lat: 45.0215, lon: 5.8610, elev: 1376,
     base: { z: 1376, name: 'L’Alpe du Grand Serre' },
-    top: { z: 2165, name: 'Sommet du Perollier', short: 'Perollier' },
+    top: { z: 2165, at: [44.9914, 5.8451], name: 'Sommet du Perollier', short: 'Perollier' },
     low: { z: 1363, name: 'Les Bambins' },
     levels: [
       { z: 1376, fr: 'L’Alpe du Grand Serre', en: 'L’Alpe du Grand Serre' },

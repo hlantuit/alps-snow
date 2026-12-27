@@ -190,18 +190,18 @@ function header(area, S, mode, lang, run, R) {
     + `<input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="${esc(L('Chercher une station…', 'Search a resort…'))}" aria-label="${esc(L('Chercher une station', 'Search a resort'))}">`
     + `<a class="all" href="${LANG_R}">${esc(L('Toutes les stations (carte)', 'All resorts (map)'))}</a>`
     + `<p class="none" hidden>${esc(L('Aucune station trouvée', 'No resort found'))}</p>`
-    + `<span class="dom">Pistemeter</span><a class="own" href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a>`
+    + `<span class="dom" translate="no">Pistemeter</span><a class="own" href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a>`
     + '</div></details>';
   // the logo leads to the home page (map of every resort); the resort's name next to it to its weather page
   return `  <header class="sitebar">
     <a class="home" href="${R}${lang === 'fr' ? '' : lang + '/'}" aria-label="${esc(L('Pistemeter : toutes les stations', 'Pistemeter: all resorts'))}" title="${esc(L('Toutes les stations', 'All resorts'))}">
       <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg><span class="home-t">Pistemeter</span></a>
     <a class="brand" id="brand" href="${weather}"${wAttr} aria-label="${esc(name)}">
-      <span><b id="brand-name">${esc(name)}</b><small>${esc(sub)}</small></span>
+      <span><b id="brand-name" translate="no">${esc(name)}</b><small>${esc(sub)}</small></span>
     </a>${villages}
     <nav class="nav" id="nav" aria-label="${esc(L('Dans cette page', 'On this page'))}">${sections}</nav>
     <nav class="site" aria-label="Pistemeter"><a href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a></nav>
-    <details class="langs"><summary aria-label="Langue / Language: ${LANG_NAME[lang]}">${lang.toUpperCase()}</summary><div>${LANGS.map(l => `<a href="${here(l)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}><b>${l.toUpperCase()}</b> ${LANG_NAME[l]}</a>`).join('')}</div></details>
+    <details class="langs" translate="no"><summary aria-label="Langue / Language: ${LANG_NAME[lang]}">${lang.toUpperCase()}</summary><div>${LANGS.map(l => `<a href="${here(l)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}><b>${l.toUpperCase()}</b> ${LANG_NAME[l]}</a>`).join('')}</div></details>
   </header>`;
 }
 
@@ -358,8 +358,8 @@ ${!dom && lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|
 ` : ''}  <style>body{margin:0;background:#11181f;color:#f3f5f6;font:16px/1.6 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:48px 20px}a{color:#7fd4ff}h1{font-size:28px;margin:0 0 8px}p{color:#b9c6d8}li{margin:8px 0}.lang a{margin-right:10px}</style>
 </head>
 <body><main>
-  <p class="lang">${LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}${dom ? dom.id + '/' : ''}" hreflang="${l}" title="${LANG_NAME[l]}" onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('')}${dom ? ` · <a href="${R}${lang === 'fr' ? '' : lang + '/'}">Pistemeter</a>` : ''}</p>
-  <h1>${esc(dom ? dom.name : 'Pistemeter')}</h1>
+  <p class="lang" translate="no">${LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}${dom ? dom.id + '/' : ''}" hreflang="${l}" title="${LANG_NAME[l]}" onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('')}${dom ? ` · <a href="${R}${lang === 'fr' ? '' : lang + '/'}">Pistemeter</a>` : ''}</p>
+  <h1 translate="no">${esc(dom ? dom.name : 'Pistemeter')}</h1>
   <p>${esc(desc)}</p>
   <ul>${items.join('')}</ul>
 </main></body>
@@ -445,7 +445,7 @@ function todayStrip(lang, R, p) {
   const fmt = (o, t) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
   const mid = r => L('à mi-pistes, {0} m', 'half-way up, {0} m', n(Math.round(r.h[1] / 10) * 10));
   const deep = rows[0], fresh = rows.filter(r => r.fresh != null).sort((a, b) => b.fresh - a.fresh)[0], low = [...rows].sort((a, b) => b.cm[0] - a.cm[0]).find(r => r !== deep);
-  const card = (k, r, big, sub) => `<a class="tday" href="${link(r.d)}"><span class="k">${k}</span><b class="v">${big}</b><span class="nm">${esc(r.d.name)}</span><small>${sub}</small></a>`;
+  const card = (k, r, big, sub) => `<a class="tday" href="${link(r.d)}"><span class="k">${k}</span><b class="v">${big}</b><span class="nm" translate="no">${esc(r.d.name)}</span><small>${sub}</small></a>`;
   const until = days.length ? fmt({ weekday: 'long' }, days.at(-1) + 'T12:00Z') : '';
   const cards = [
     card(esc(L('Le plus de neige au sol', 'Most snow on the ground')), deep, `${n(deep.cm[1])}<i> cm</i>`, esc(mid(deep))),
@@ -564,9 +564,9 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${p}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" translate="no" href="${R}${p}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <div class="pick" role="search"><label class="sr" for="pick">${esc(L('Chercher une station', 'Search a resort'))}</label><input id="pick" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="pick-list" aria-autocomplete="list" placeholder="${esc(L('Chercher une station, un village…', 'Search a resort, a village…'))}"><ul id="pick-list" role="listbox" hidden></ul></div>
-    <nav class="langs" aria-label="Langue / Language">${langs}</nav>
+    <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>
   <main>
     <nav class="favs" id="favs" hidden></nav>
@@ -874,9 +874,9 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" translate="no" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <span class="pick"></span>
-    <nav class="langs" aria-label="Langue / Language">${langs}</nav>
+    <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>
   <main class="passes">
     <h1>${esc(title)}</h1>
@@ -917,7 +917,7 @@ fs.mkdirSync('menu', { recursive: true });
 for (const lang of LANGS) {
   const at = (k, v) => v ? ` data-${k}="${esc(v)}"` : '';
   fs.writeFileSync(`menu/${lang}-meteo.html`, resortsByCountry(lang).map(g => `<details class="ctry" name="ctry" data-c="${esc(g.all)}"><summary>${esc(g.name)} <small>${g.items.length}</small></summary>`
-    + g.items.map(e => `<a href="${e.u}" data-id="${e.id}"${at('d', e.d)}${at('r', e.r)}${at('t', e.t.join('|'))}${at('x', e.x.join('|'))}${at('k', e.k)}><b>${esc(e.n)}</b>${e.sub ? `<small>${esc(e.sub)}</small>` : ''}</a>`).join('') + '</details>').join('\n'));
+    + g.items.map(e => `<a href="${e.u}" data-id="${e.id}"${at('d', e.d)}${at('r', e.r)}${at('t', e.t.join('|'))}${at('x', e.x.join('|'))}${at('k', e.k)}><b translate="no">${esc(e.n)}</b>${e.sub ? `<small>${esc(e.sub)}</small>` : ''}</a>`).join('') + '</details>').join('\n'));
 }
 // Sitemaps: one file may hold 50 000 addresses at most, so sitemap.xml is an index: the main pages with their language
 // versions, then the run pages, one file per language (their language versions are in the pages themselves). A run

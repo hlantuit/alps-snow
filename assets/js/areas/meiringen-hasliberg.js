@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.745, lon: 8.198, elev: 1203,
     base: { z: 1203, name: 'Hasliberg' },
-    top: { z: 2432, name: 'Glogghüs' },
+    top: { z: 2432, at: [46.7634, 8.2589], name: 'Glogghüs' },
     low: { z: 1203, name: 'Hasliberg' },
     levels: [
       { z: 1203, fr: 'Hasliberg', en: 'Hasliberg' },

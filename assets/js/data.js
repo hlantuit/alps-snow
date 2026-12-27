@@ -7,7 +7,7 @@ OBS.setBaked(`${dataUrl()}obs.json`); // stations the page cannot read live (scr
 
 const HOUR = 3600e3;
 
-async function getJSON(url, { retries = 2 } = {}) {
+export async function getJSON(url, { retries = 2 } = {}) {
   // in Node (update-bulletin.mjs) a relative URL is a baked file of the domain folder (data/obs.json): read it from disk
   if (typeof window === 'undefined' && !/^[a-z]+:/i.test(url)) {
     const fs = await import('node:fs');

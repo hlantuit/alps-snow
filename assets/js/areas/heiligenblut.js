@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.0385, lon: 12.8408, elev: 1237,
     base: { z: 1237, name: 'Heiligenblut' },
-    top: { z: 2921, name: 'Gosinkopf' },
+    top: { z: 2921, at: [47.0624, 12.9093], name: 'Gosinkopf' },
     low: { z: 1237, name: 'Heiligenblut' },
     levels: [
       { z: 1237, fr: 'Heiligenblut', en: 'Heiligenblut' },

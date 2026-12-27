@@ -197,7 +197,7 @@ const WX_TEXT = k => ({ sun: () => L('ensoleillé', 'sunny'), part: () => L('éc
 function forecastCard(r, s, v) {
   const box = $('#run-fc'), f = s.fc; if (!box || !f?.wz || !f.days.length) return;
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()); const days = f.days.filter(d => d.date >= today); if (!days.length) return;
-  const at = (a, z) => fcAt(f, a, z), mid = (r.top + r.bottom) / 2, rng = (d, z) => { const a = Math.round(at(d.t0, z)), b = Math.round(at(d.t1, z)); return a === b ? `${fmt(b)}°` : `${fmt(a)}° / ${fmt(b)}°`; }, cm = (v, d) => { if (v < 0.5) return '–'; const r = snowRange(v, d.d); return `${fmt(v)} cm${r ? `<br><span class="faint">(${fmt(r[0])}–${fmt(r[1])})</span>` : ''}`; };
+  const at = (a, z) => fcAt(f, a, z), mid = (r.top + r.bottom) / 2, rng = (d, z) => { const a = Math.round(at(d.t0, z)) || 0, b = Math.round(at(d.t1, z)) || 0; /* never '-0' */ return a === b ? `${fmt(b)}°` : `${fmt(a)}° / ${fmt(b)}°`; }, cm = (v, d) => { if (v < 0.5) return '–'; const r = snowRange(v, d.d); return `${fmt(v)} cm${r ? `<br><span class="faint">(${fmt(r[0])}–${fmt(r[1])})</span>` : ''}`; };
   const name = d => new Intl.DateTimeFormat(getLang(), { weekday: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(d.date + 'T12:00Z'));
   const row = (t, fn) => `<tr><td>${t}</td>${days.map(d => `<td class="num">${fn(d)}</td>`).join('')}</tr>`;
   const when = new Intl.DateTimeFormat(getLang(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(s.time));
@@ -207,8 +207,9 @@ function forecastCard(r, s, v) {
     ${row(`${L('Température, arrivée', 'Temperature, bottom')} <span class="faint">${fmt(r.bottom)} m</span>`, d => rng(d, r.bottom))}
     ${row(L('Neige fraîche, départ', 'Fresh snow, top'), d => cm(at(d.cm, r.top), d))}
     ${row(L('Neige fraîche, arrivée', 'Fresh snow, bottom'), d => cm(at(d.cm, r.bottom), d))}
-    ${row(L('Rafales', 'Gusts'), d => `${fmt(d.gust)} km/h`)}
-    </tbody></table></div><p class="note">${L('Températures la plus basse et la plus haute entre 9 h et 17 h ; neige fraîche sur la journée entière, entre parenthèses la fourchette tenue 8 fois sur 10. Moyenne des modèles corrigée avec les stations, calculée {0} ; les rafales valent pour le secteur, pas pour les crêtes.', 'Lowest and highest temperature between 9:00 and 17:00; fresh snow over the whole day, in brackets the range that holds 8 times in 10. Model average corrected with the stations, computed {0}; gusts are for the area, not the ridges.', when)} <a href="${ROOT}${getLang() === 'fr' ? '' : getLang() + '/'}${v.id}/">${L('Météo complète : {0}', 'Full weather: {0}', esc(v.name))} →</a></p></div>`;
+    ${days.some(d => d.peak !== undefined) ? row(L('Rafales, haut du domaine', 'Gusts, top of the area'), d => (d.peak === undefined ? '–' : `${fmt(Math.round(d.peak / 5) * 5)} km/h`)) : ''}
+    ${row(L('Rafales, village', 'Gusts, village'), d => `${fmt(Math.round(d.gust / 5) * 5)} km/h`)}
+    </tbody></table></div><p class="note">${L('Températures la plus basse et la plus haute entre 9 h et 17 h ; neige fraîche sur la journée entière, entre parenthèses la fourchette tenue 8 fois sur 10. Moyenne des modèles corrigée avec les stations, calculée {0}.', 'Lowest and highest temperature between 9:00 and 17:00; fresh snow over the whole day, in brackets the range that holds 8 times in 10. Model average corrected with the stations, computed {0}.', when)} <a href="${ROOT}${getLang() === 'fr' ? '' : getLang() + '/'}${v.id}/">${L('Météo complète : {0}', 'Full weather: {0}', esc(v.name))} →</a></p></div>`;
   box.hidden = false;
 }
 const pctRank = (r, f) => { const pool = D.named.filter(x => x.colour === r.colour && x.len >= 150); return Math.round(pool.filter(x => f(x) < f(r)).length / Math.max(1, pool.length - 1) * 100); };

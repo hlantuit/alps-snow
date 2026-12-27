@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.394, lon: 13.6868, elev: 734,
     base: { z: 734, name: 'Schladming' },
-    top: { z: 2004, name: 'Hauser Kaibling' },
+    top: { z: 2004, at: [47.3738, 13.7784], name: 'Hauser Kaibling' },
     low: { z: 734, name: 'Schladming' },
     levels: [
       { z: 734, fr: 'Schladming', en: 'Schladming' },

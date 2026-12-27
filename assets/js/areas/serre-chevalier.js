@@ -73,7 +73,7 @@ export const RESORTS = {
     // (Rocher Blanc chairlift, 2,410 m, IGN BD TOPO; the col itself 2,401 m)
     lat: 44.8968, lon: 6.6297, elev: 1207,
     base: { z: 1207, name: 'Briançon' },
-    top: { z: 2410, name: 'Col du Prorel', short: 'Prorel' },
+    top: { z: 2410, at: [44.9040, 6.5750], name: 'Col du Prorel', short: 'Prorel' },
     low: { z: 1190, name: 'Prelles' },
     levels: [
       { z: 1207, fr: 'Briançon', en: 'Briançon' },
@@ -93,7 +93,7 @@ export const RESORTS = {
     // (cable car top 2,485 m, IGN BD TOPO; summit 2,481 m)
     lat: 44.9329, lon: 6.5873, elev: 1357,
     base: { z: 1357, name: 'Chantemerle' },
-    top: { z: 2485, name: 'Serre Chevalier', short: 'Serre Chevalier' },
+    top: { z: 2485, at: [44.9108, 6.5497], name: 'Serre Chevalier', short: 'Serre Chevalier' },
     low: { z: 1207, name: 'Briançon' },
     levels: [
       { z: 1357, fr: 'Chantemerle', en: 'Chantemerle' },
@@ -113,7 +113,7 @@ export const RESORTS = {
     // (2,649 m, IGN BD TOPO; summit 2,654 m)
     lat: 44.9428, lon: 6.5642, elev: 1397,
     base: { z: 1397, name: 'Villeneuve' },
-    top: { z: 2650, name: 'L’Eychauda', short: 'Eychauda' },
+    top: { z: 2650, at: [44.9070, 6.5286], name: 'L’Eychauda', short: 'Eychauda' },
     low: { z: 1357, name: 'Chantemerle' },
     levels: [
       { z: 1397, fr: 'Villeneuve', en: 'Villeneuve' },
@@ -133,7 +133,7 @@ export const RESORTS = {
     // lift-served point of the valley (2,770 m, IGN BD TOPO; "2,800 m" in the resort bulletin; Rocher de l'Yret 2,793 m)
     lat: 44.9711, lon: 6.5092, elev: 1465,
     base: { z: 1465, name: 'Le Monêtier' },
-    top: { z: 2770, name: 'L’Yret', short: 'Yret' },
+    top: { z: 2770, at: [44.9349, 6.4915], name: 'L’Yret', short: 'Yret' },
     low: { z: 1397, name: 'Villeneuve' },
     levels: [
       { z: 1465, fr: 'Le Monêtier', en: 'Le Monêtier' },

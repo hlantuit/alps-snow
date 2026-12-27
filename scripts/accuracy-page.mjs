@@ -73,9 +73,9 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" translate="no" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
     <span class="pick"></span>
-    <nav class="langs" aria-label="Langue / Language">${langs}</nav>
+    <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>
   <main class="acc">
     <h1>${esc(L('Quelle est la précision de nos hauteurs de neige ?', 'How accurate are our snow depths?'))}</h1>${body}

@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 45.915, lon: 11.173, elev: 1159,
     base: { z: 1159, name: 'Folgaria' },
-    top: { z: 1804, name: 'Costa d\'Agra' },
+    top: { z: 1804, at: [45.8780, 11.2419], name: 'Costa d\'Agra' },
     low: { z: 1159, name: 'Folgaria' },
     levels: [
       { z: 1159, fr: 'Folgaria', en: 'Folgaria' },

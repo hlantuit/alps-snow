@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 45.0783, lon: 6.7032, elev: 1285,
     base: { z: 1285, name: 'Bardonecchia' },
-    top: { z: 2715, name: 'Ban' },
+    top: { z: 2715, at: [45.0872, 6.7666], name: 'Ban' },
     low: { z: 1285, name: 'Bardonecchia' },
     levels: [
       { z: 1285, fr: 'Bardonecchia', en: 'Bardonecchia' },

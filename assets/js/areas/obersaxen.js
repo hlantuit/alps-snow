@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.748, lon: 9.097, elev: 1260,
     base: { z: 1260, name: 'Obersaxen' },
-    top: { z: 2269, name: 'Piz Sezner' },
+    top: { z: 2269, at: [46.7090, 9.1002], name: 'Piz Sezner' },
     low: { z: 1260, name: 'Obersaxen' },
     levels: [
       { z: 1260, fr: 'Obersaxen', en: 'Obersaxen' },

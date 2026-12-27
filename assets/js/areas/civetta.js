@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.4066, lon: 12.0215, elev: 989,
     base: { z: 989, name: 'Alleghe' },
-    top: { z: 2078, name: 'Cima Fertazza' },
+    top: { z: 2078, at: [46.4238, 12.0455], name: 'Cima Fertazza' },
     low: { z: 989, name: 'Alleghe' },
     levels: [
       { z: 989, fr: 'Alleghe', en: 'Alleghe' },

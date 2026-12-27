@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.0592, lon: 13.6157, elev: 1642,
     base: { z: 1642, name: 'Katschberghöhe' },
-    top: { z: 2210, name: 'Aineck' },
+    top: { z: 2210, at: [47.0555, 13.6373], name: 'Aineck' },
     low: { z: 1642, name: 'Katschberghöhe' },
     levels: [
       { z: 1642, fr: 'Katschberghöhe', en: 'Katschberghöhe' },

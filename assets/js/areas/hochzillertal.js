@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.2908, lon: 11.8744, elev: 552,
     base: { z: 552, name: 'Kaltenbach' },
-    top: { z: 2373, name: 'Hüttenkogel' },
+    top: { z: 2373, at: [47.2571, 11.8073], name: 'Hüttenkogel' },
     low: { z: 552, name: 'Kaltenbach' },
     levels: [
       { z: 552, fr: 'Kaltenbach', en: 'Kaltenbach' },

@@ -47,7 +47,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 44.2405, lon: 6.6162, elev: 1523,
     base: { z: 1523, name: 'Le Seignus' },
-    top: { z: 2415, name: 'Sommet de l’Autapie' },
+    top: { z: 2415, at: [44.2164, 6.5983], name: 'Sommet de l’Autapie' },
     low: { z: 1515, name: 'Le Seignus' },
     levels: [
       { z: 1523, fr: 'Le Seignus', en: 'Le Seignus' },

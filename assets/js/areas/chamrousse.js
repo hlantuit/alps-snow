@@ -60,7 +60,7 @@ export const RESORTS = {
     // top: top of the Croix gondola by the Croix de Chamrousse, 2,255 m (IGN BD TOPO)
     lat: 45.1252, lon: 5.8790, elev: 1660,
     base: { z: 1660, name: 'Chamrousse 1650' },
-    top: { z: 2255, name: 'Croix de Chamrousse', short: 'La Croix' },
+    top: { z: 2255, at: [45.1258, 5.9026], name: 'Croix de Chamrousse', short: 'La Croix' },
     low: { z: 1414, name: 'Casserousse' }, // bottom of the Casserousse lift (RGE ALTI 1,414 m; BD TOPO 1,418 m)
     levels: [
       { z: 1414, fr: 'Bas de Casserousse', en: 'Bottom of Casserousse' },

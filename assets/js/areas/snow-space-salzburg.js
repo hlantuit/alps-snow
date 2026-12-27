@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.3336, lon: 13.3032, elev: 896,
     base: { z: 896, name: 'Wagrain' },
-    top: { z: 1977, name: 'Grießenkareck' },
+    top: { z: 1977, at: [47.3156, 13.3476], name: 'Grießenkareck' },
     low: { z: 896, name: 'Wagrain' },
     levels: [
       { z: 896, fr: 'Wagrain', en: 'Wagrain' },

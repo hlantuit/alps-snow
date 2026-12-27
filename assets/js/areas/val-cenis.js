@@ -54,7 +54,7 @@ export const RESORTS = {
     // chairlift (BD TOPO 2,743 m; IGN Col de la Met 2,731 m; the resort's "2,800 m" is a rounded figure).
     lat: 45.2854, lon: 6.8830, elev: 1400,
     base: { z: 1400, name: 'Lanslebourg' },
-    top: { z: 2743, name: 'Col de la Met', short: 'Col de la Met' },
+    top: { z: 2743, at: [45.2611, 6.9328], name: 'Col de la Met', short: 'Col de la Met' },
     low: { z: 1300, name: 'Termignon' },
     levels: [
       { z: 1300, fr: 'Termignon', en: 'Termignon' },

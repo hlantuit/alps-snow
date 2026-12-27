@@ -59,7 +59,7 @@ export const RESORTS = {
     base: { z: 1860, name: 'Montgenèvre' },
     // Highest lift-served point on the French side: top of the Rocher de l'Aigle gondola, 2,589 m (IGN BD TOPO). The
     // resort gives "1,850 m to 2,648 m" for Montgenèvre; 2,648 m may be an Italian-side lift (not checked).
-    top: { z: 2589, name: 'Rocher de l’Aigle', short: 'Rocher de l’Aigle' },
+    top: { z: 2589, at: [44.9076, 6.7445], name: 'Rocher de l’Aigle', short: 'Rocher de l’Aigle' },
     low: { z: 1366, name: 'Les Alberts' },
     levels: [
       { z: 1860, fr: 'Montgenèvre', en: 'Montgenèvre' },

@@ -70,7 +70,7 @@ export const RESORTS = {
     // the summit 2,746 m)
     lat: 44.5724, lon: 6.6788, elev: 1860,
     base: { z: 1860, name: 'Vars Les Claux' },
-    top: { z: 2733, name: 'Pic de Chabrières', short: 'Chabrières' },
+    top: { z: 2733, at: [44.5716, 6.6424], name: 'Pic de Chabrières', short: 'Chabrières' },
     low: { z: 1631, name: 'Vars Sainte-Marie' },
     levels: [
       { z: 1631, fr: 'Sainte-Marie', en: 'Sainte-Marie' },
@@ -92,7 +92,7 @@ export const RESORTS = {
     // Plate de la Nonne chairlifts (2,555 m, IGN BD TOPO; "2,570 m" in the bulletin)
     lat: 44.6208, lon: 6.6329, elev: 1876,
     base: { z: 1876, name: 'Risoul 1850' },
-    top: { z: 2555, name: 'Razis', short: 'Razis' },
+    top: { z: 2555, at: [44.5964, 6.6479], name: 'Razis', short: 'Razis' },
     low: { z: 1087, name: 'Risoul (village)' },
     levels: [
       { z: 1876, fr: 'Risoul 1850', en: 'Risoul 1850' },

@@ -46,7 +46,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 44.4103, lon: 6.3517, elev: 1335,
     base: { z: 1335, name: 'Saint-Jean-Montclar' },
-    top: { z: 2464, name: 'Dormillouse' },
+    top: { z: 2464, at: [44.4078, 6.3857], name: 'Dormillouse' },
     low: { z: 1333, name: 'Saint-Jean-Montclar' },
     levels: [
       { z: 1335, fr: 'Saint-Jean-Montclar', en: 'Saint-Jean-Montclar' },

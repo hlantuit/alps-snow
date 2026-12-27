@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.2933, lon: 13.4569, elev: 1347,
     base: { z: 1347, name: 'Zauchensee' },
-    top: { z: 2108, name: 'Gamskogel' },
+    top: { z: 2108, at: [47.2744, 13.4460], name: 'Gamskogel' },
     low: { z: 1347, name: 'Zauchensee' },
     levels: [
       { z: 1347, fr: 'Zauchensee', en: 'Zauchensee' },

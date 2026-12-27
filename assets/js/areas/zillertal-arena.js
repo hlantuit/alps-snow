@@ -52,7 +52,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.2336, lon: 11.882, elev: 576,
     base: { z: 576, name: 'Zell am Ziller' },
-    top: { z: 2500, name: 'Kapauns' },
+    top: { z: 2500, at: [47.2537, 11.9772], name: 'Kapauns' },
     low: { z: 576, name: 'Zell am Ziller' },
     levels: [
       { z: 576, fr: 'Zell am Ziller', en: 'Zell am Ziller' },

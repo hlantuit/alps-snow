@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.4677, lon: 10.3775, elev: 1214,
     base: { z: 1214, name: 'Bormio' },
-    top: { z: 3018, name: 'Cima Bianca' },
+    top: { z: 3018, at: [46.4207, 10.4113], name: 'Cima Bianca' },
     low: { z: 1214, name: 'Bormio' },
     levels: [
       { z: 1214, fr: 'Bormio', en: 'Bormio' },

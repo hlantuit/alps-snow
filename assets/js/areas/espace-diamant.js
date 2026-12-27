@@ -74,7 +74,7 @@ export const RESORTS = {
     // (Lumiplan "Val d'Arly sommet") is the Plan des Fours drag lift next to it (BD TOPO 2,057 m).
     lat: 45.7561, lon: 6.5407, elev: 1620,
     base: { z: 1620, name: 'Les Saisies' },
-    top: { z: 2053, name: 'Bellastat', short: 'Bellastat' },
+    top: { z: 2053, at: [45.7834, 6.5954], name: 'Bellastat', short: 'Bellastat' },
     low: { z: 1140, name: 'Hauteluce' },
     levels: [
       { z: 1140, fr: 'Hauteluce', en: 'Hauteluce' },
@@ -96,7 +96,7 @@ export const RESORTS = {
     // The IGN "Mont Lachat" summit (1,762 m, 45.852 N) is another hill, near Flumet.
     lat: 45.7960, lon: 6.5100, elev: 1240,
     base: { z: 1240, name: 'Crest-Voland' },
-    top: { z: 1610, name: 'Mont Lachat', short: 'Mont Lachat' },
+    top: { z: 1610, at: [45.7860, 6.5258], name: 'Mont Lachat', short: 'Mont Lachat' },
     low: { z: 1220, name: 'La Logère' },
     levels: [
       { z: 1240, fr: 'Crest-Voland', en: 'Crest-Voland' },
@@ -118,7 +118,7 @@ export const RESORTS = {
     // Low: bottom of the Seigneurs drag lift (BD TOPO 957 m).
     lat: 45.8077, lon: 6.5244, elev: 1190,
     base: { z: 1190, name: 'Notre-Dame-de-Bellecombe' },
-    top: { z: 2057, name: 'Plan des Fours', short: 'Plan des Fours' },
+    top: { z: 2057, at: [45.7812, 6.5893], name: 'Plan des Fours', short: 'Plan des Fours' },
     low: { z: 960, name: 'Les Seigneurs' },
     levels: [
       { z: 960, fr: 'Les Seigneurs', en: 'Les Seigneurs' },

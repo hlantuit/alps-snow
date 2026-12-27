@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.2374, lon: 13.2014, elev: 894,
     base: { z: 894, name: 'Großarl' },
-    top: { z: 2027, name: 'Fulseck' },
+    top: { z: 2027, at: [47.2348, 13.1479], name: 'Fulseck' },
     low: { z: 894, name: 'Großarl' },
     levels: [
       { z: 894, fr: 'Großarl', en: 'Großarl' },

@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.624, lon: 8.034, elev: 1034,
     base: { z: 1034, name: 'Grindelwald' },
-    top: { z: 2955, name: 'Schilthorn' },
+    top: { z: 2955, at: [46.5573, 7.8354], name: 'Schilthorn' },
     low: { z: 1034, name: 'Grindelwald' },
     levels: [
       { z: 1034, fr: 'Grindelwald', en: 'Grindelwald' },

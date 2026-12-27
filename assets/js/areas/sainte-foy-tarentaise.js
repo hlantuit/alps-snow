@@ -57,7 +57,7 @@ export const RESORTS = {
     // 2,622 m).
     lat: 45.5771, lon: 6.8940, elev: 1520,
     base: { z: 1520, name: 'Sainte-Foy Station' },
-    top: { z: 2622, name: 'Sommet de l’Aiguille', short: 'Aiguille' },
+    top: { z: 2622, at: [45.5729, 6.9270], name: 'Sommet de l’Aiguille', short: 'Aiguille' },
     // the village of Sainte-Foy-Tarentaise (IGN 1,079 m)
     low: { z: 1080, name: 'Sainte-Foy-Tarentaise' },
     levels: [

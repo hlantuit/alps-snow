@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.0833, lon: 10.4667, elev: 1034,
     base: { z: 1034, name: 'See' },
-    top: { z: 2566, name: 'Medrig' },
+    top: { z: 2566, at: [47.0569, 10.5045], name: 'Medrig' },
     low: { z: 1034, name: 'See' },
     levels: [
       { z: 1034, fr: 'See', en: 'See' },

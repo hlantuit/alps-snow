@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.385, lon: 11.526, elev: 1575,
     base: { z: 1575, name: 'Obereggen' },
-    top: { z: 2423, name: 'Pala di Santa' },
+    top: { z: 2423, at: [46.3457, 11.5205], name: 'Pala di Santa' },
     low: { z: 1575, name: 'Obereggen' },
     levels: [
       { z: 1575, fr: 'Obereggen', en: 'Obereggen' },

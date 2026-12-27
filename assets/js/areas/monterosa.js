@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 45.8316, lon: 7.726, elev: 1559,
     base: { z: 1559, name: 'Champoluc' },
-    top: { z: 3897, name: 'Gobba di Rollin' },
+    top: { z: 3897, at: [45.9240, 7.7350], name: 'Gobba di Rollin' },
     low: { z: 1559, name: 'Champoluc' },
     levels: [
       { z: 1559, fr: 'Champoluc', en: 'Champoluc' },

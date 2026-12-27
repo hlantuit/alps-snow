@@ -46,7 +46,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.295, lon: 7.394, elev: 1557,
     base: { z: 1557, name: 'Anzère' },
-    top: { z: 2413, name: 'Le Baté' },
+    top: { z: 2413, at: [46.3265, 7.4019], name: 'Le Baté' },
     low: { z: 1557, name: 'Anzère' },
     levels: [
       { z: 1557, fr: 'Anzère', en: 'Anzère' },

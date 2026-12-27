@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.887, lon: 10.719, elev: 2188,
     base: { z: 2188, name: 'Ochsenalm' },
-    top: { z: 3107, name: 'Falginjoch' },
+    top: { z: 3107, at: [46.8488, 10.7022], name: 'Falginjoch' },
     low: { z: 2188, name: 'Ochsenalm' },
     levels: [
       { z: 2188, fr: 'Ochsenalm', en: 'Ochsenalm' },

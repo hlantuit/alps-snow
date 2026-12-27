@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 46.6129, lon: 13.2782, elev: 604,
     base: { z: 604, name: 'Tröpolach' },
-    top: { z: 1999, name: 'Troghöhe' },
+    top: { z: 1999, at: [46.5644, 13.2267], name: 'Troghöhe' },
     low: { z: 604, name: 'Tröpolach' },
     levels: [
       { z: 604, fr: 'Tröpolach', en: 'Tröpolach' },

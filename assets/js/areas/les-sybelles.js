@@ -59,7 +59,7 @@ export const RESORTS = {
     // Front de neige (resort centre)
     lat: 45.2406, lon: 6.2688, elev: 1550,
     base: { z: 1550, name: 'Le Corbier' },
-    top: { z: 2265, name: 'Pointe du Corbier', short: 'Pte du Corbier' },
+    top: { z: 2265, at: [45.2343, 6.2434], name: 'Pointe du Corbier', short: 'Pte du Corbier' },
     low: { z: 1300, name: 'Villarembert' },
     // Elevation levels shown in snow-by-altitude views
     levels: [
@@ -83,7 +83,7 @@ export const RESORTS = {
     // Village centre / front de neige (IGN BD TOPO), 1,705 m
     lat: 45.2539, lon: 6.2589, elev: 1700,
     base: { z: 1700, name: 'La Toussuire' },
-    top: { z: 2206, name: 'Le Grand Truc', short: 'Grand Truc' },
+    top: { z: 2206, at: [45.2743, 6.2564], name: 'Le Grand Truc', short: 'Grand Truc' },
     low: { z: 1300, name: 'Les Bottières' },
     levels: [
       { z: 1300, fr: 'Les Bottières', en: 'Les Bottières' },
@@ -105,7 +105,7 @@ export const RESORTS = {
     // Village centre (IGN BD TOPO, 1,526 m); the ski area rises to the Perrons (top of the Trois Lacs chairlift)
     lat: 45.2208, lon: 6.2285, elev: 1550,
     base: { z: 1550, name: "Saint-Sorlin-d'Arves" },
-    top: { z: 2582, name: 'Les Perrons', short: 'Les Perrons' },
+    top: { z: 2582, at: [45.2090, 6.1824], name: 'Les Perrons', short: 'Les Perrons' },
     low: { z: 1300, name: 'Fond de vallée' },
     levels: [
       { z: 1300, fr: 'Fond de vallée', en: 'Valley floor' },
@@ -129,7 +129,7 @@ export const RESORTS = {
     // ridge of the Pointe du Corbier, shared with Le Corbier
     lat: 45.2065, lon: 6.2730, elev: 1550,
     base: { z: 1550, name: "Saint-Jean-d'Arves" },
-    top: { z: 2265, name: 'Pointe du Corbier', short: 'Pte du Corbier' },
+    top: { z: 2265, at: [45.2343, 6.2434], name: 'Pointe du Corbier', short: 'Pte du Corbier' },
     low: { z: 1300, name: 'Fond de vallée' },
     levels: [
       { z: 1300, fr: 'Fond de vallée', en: 'Valley floor' },

@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.115, lon: 11.6825, elev: 1485,
     base: { z: 1485, name: 'Hintertux' },
-    top: { z: 3245, name: 'Gefrorene Wand 3b' },
+    top: { z: 3245, at: [47.0636, 11.6795], name: 'Gefrorene Wand 3b' },
     low: { z: 1485, name: 'Hintertux' },
     levels: [
       { z: 1485, fr: 'Hintertux', en: 'Hintertux' },

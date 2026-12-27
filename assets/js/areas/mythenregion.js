@@ -47,7 +47,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.013, lon: 8.671, elev: 605,
     base: { z: 605, name: 'Rickenbach' },
-    top: { z: 1585, name: 'Brünnelistock' },
+    top: { z: 1585, at: [47.0250, 8.7296], name: 'Brünnelistock' },
     low: { z: 605, name: 'Rickenbach' },
     levels: [
       { z: 605, fr: 'Rickenbach', en: 'Rickenbach' },

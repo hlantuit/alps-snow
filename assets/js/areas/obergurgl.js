@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.8712, lon: 11.0282, elev: 1924,
     base: { z: 1924, name: 'Obergurgl' },
-    top: { z: 3024, name: 'Hinterer Wurmkogel' },
+    top: { z: 3024, at: [46.8803, 11.0838], name: 'Hinterer Wurmkogel' },
     low: { z: 1924, name: 'Obergurgl' },
     levels: [
       { z: 1924, fr: 'Obergurgl', en: 'Obergurgl' },

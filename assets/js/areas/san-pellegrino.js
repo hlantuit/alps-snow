@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.3552, lon: 11.8575, elev: 1313,
     base: { z: 1313, name: 'Falcade' },
-    top: { z: 2513, name: 'Col Margherita' },
+    top: { z: 2513, at: [46.3671, 11.7933], name: 'Col Margherita' },
     low: { z: 1313, name: 'Falcade' },
     levels: [
       { z: 1313, fr: 'Falcade', en: 'Falcade' },

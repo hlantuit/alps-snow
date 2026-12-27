@@ -52,7 +52,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.3594, lon: 10.1883, elev: 1085,
     base: { z: 1085, name: 'Riezlern' },
-    top: { z: 2171, name: 'Nebelhorn' },
+    top: { z: 2171, at: [47.4218, 10.3426], name: 'Nebelhorn' },
     low: { z: 1085, name: 'Riezlern' },
     levels: [
       { z: 1085, fr: 'Riezlern', en: 'Riezlern' },

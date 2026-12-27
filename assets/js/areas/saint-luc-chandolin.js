@@ -47,7 +47,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.22, lon: 7.597, elev: 1641,
     base: { z: 1641, name: 'Saint-Luc' },
-    top: { z: 2972, name: 'Bella Tola' },
+    top: { z: 2972, at: [46.2389, 7.6546], name: 'Bella Tola' },
     low: { z: 1641, name: 'Saint-Luc' },
     levels: [
       { z: 1641, fr: 'Saint-Luc', en: 'Saint-Luc' },

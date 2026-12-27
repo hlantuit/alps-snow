@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.0114, lon: 11.1538, elev: 1747,
     base: { z: 1747, name: 'Mutterberg' },
-    top: { z: 3208, name: 'Wildspitz' },
+    top: { z: 3208, at: [46.9806, 11.1043], name: 'Wildspitz' },
     low: { z: 1747, name: 'Mutterberg' },
     levels: [
       { z: 1747, fr: 'Mutterberg', en: 'Mutterberg' },

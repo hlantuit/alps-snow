@@ -67,7 +67,7 @@ export const RESORTS = {
     // says "3,600 m"; the Girose T-bar above belongs to La Grave)
     lat: 45.0098, lon: 6.1267, elev: 1660,
     base: { z: 1660, name: 'Les 2 Alpes' },
-    top: { z: 3520, name: 'Dôme de la Lauze', short: 'Dôme de la Lauze' },
+    top: { z: 3520, at: [44.9967, 6.2458], name: 'Dôme de la Lauze', short: 'Dôme de la Lauze' },
     low: { z: 970, name: 'Venosc' }, // bottom of the Venosc gondola (Lumiplan 970 m, IGN BD TOPO 964 m)
     levels: [
       { z: 970, fr: 'Venosc', en: 'Venosc' },

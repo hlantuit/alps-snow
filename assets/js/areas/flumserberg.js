@@ -46,7 +46,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.092, lon: 9.282, elev: 1389,
     base: { z: 1389, name: 'Flumserberg Tannenbodenalp' },
-    top: { z: 2217, name: 'Leist' },
+    top: { z: 2217, at: [47.0651, 9.2332], name: 'Leist' },
     low: { z: 1389, name: 'Flumserberg Tannenbodenalp' },
     levels: [
       { z: 1389, fr: 'Flumserberg Tannenbodenalp', en: 'Flumserberg Tannenbodenalp' },

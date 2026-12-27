@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.2714, lon: 12.7574, elev: 768,
     base: { z: 768, name: 'Kaprun' },
-    top: { z: 3024, name: 'Kitzsteinhorn' },
+    top: { z: 3024, at: [47.1892, 12.6852], name: 'Kitzsteinhorn' },
     low: { z: 768, name: 'Kaprun' },
     levels: [
       { z: 768, fr: 'Kaprun', en: 'Kaprun' },

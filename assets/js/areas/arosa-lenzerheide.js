@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.728, lon: 9.558, elev: 1477,
     base: { z: 1477, name: 'Lenzerheide' },
-    top: { z: 2853, name: 'Rothorn' },
+    top: { z: 2853, at: [46.7426, 9.5973], name: 'Rothorn' },
     low: { z: 1477, name: 'Lenzerheide' },
     levels: [
       { z: 1477, fr: 'Lenzerheide', en: 'Lenzerheide' },

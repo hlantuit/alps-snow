@@ -63,7 +63,7 @@ export const RESORTS = {
     // la Pendine above is 2,744 m)
     lat: 44.8200, lon: 6.4905, elev: 1600,
     base: { z: 1600, name: 'Puy-Saint-Vincent 1600' },
-    top: { z: 2671, name: 'La Pendine', short: 'La Pendine' },
+    top: { z: 2671, at: [44.8029, 6.4558], name: 'La Pendine', short: 'La Pendine' },
     low: { z: 1416, name: 'Puy-Saint-Vincent 1400' }, // bottom of the Prés chairlift (BD TOPO)
     levels: [
       { z: 1416, fr: 'Puy-Saint-Vincent 1400', en: 'Puy-Saint-Vincent 1400' },

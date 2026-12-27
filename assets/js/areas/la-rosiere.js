@@ -57,7 +57,7 @@ export const RESORTS = {
     // resort bulletin's measuring point; the IGN summit, Mont Valezan, is 2,888 m)
     lat: 45.6270, lon: 6.8491, elev: 1830,
     base: { z: 1830, name: 'La Rosière' },
-    top: { z: 2800, name: 'Mont Valaisan', short: 'Mont Valaisan' },
+    top: { z: 2800, at: [45.6637, 6.8970], name: 'Mont Valaisan', short: 'Mont Valaisan' },
     low: { z: 820, name: 'Bourg-Saint-Maurice' },
     levels: [
       { z: 1830, fr: 'La Rosière', en: 'La Rosière' },

@@ -70,7 +70,7 @@ export const RESORTS = {
     // south-west of it, BD TOPO 1,614 m; the tourist office says "1,650 m").
     lat: 45.2270, lon: 5.5810, elev: 1260,
     base: { z: 1260, name: 'La Sure' },
-    top: { z: 1614, name: 'La Sure', short: 'La Sure' },
+    top: { z: 1614, at: [45.2351, 5.5979], name: 'La Sure', short: 'La Sure' },
     low: { z: 1210, name: 'Téléski de la Sure' }, // bottom of the Sure T-bar (RGE ALTI 1,209 m)
     levels: [
       { z: 1045, fr: 'Autrans', en: 'Autrans' },
@@ -91,7 +91,7 @@ export const RESORTS = {
     // Lumiplan bulletin and the tourist office).
     lat: 45.1268, lon: 5.5205, elev: 1010,
     base: { z: 1010, name: 'Le Chatelard' },
-    top: { z: 1575, name: 'Télésiège de la Forêt', short: 'La Forêt' },
+    top: { z: 1575, at: [45.1278, 5.4923], name: 'Télésiège de la Forêt', short: 'La Forêt' },
     levels: [
       { z: 1010, fr: 'Méaudre', en: 'Méaudre' },
       { z: 1287, fr: 'Le Gonçon', en: 'Le Gonçon' }, // top of the Gonçon chairlift (IGN BD TOPO)

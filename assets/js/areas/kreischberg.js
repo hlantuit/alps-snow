@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.08, lon: 14.08, elev: 1200,
     base: { z: 1200, name: 'St. Georgen am Kreischberg' },
-    top: { z: 2116, name: 'Rosenkranzhöhe' },
+    top: { z: 2116, at: [47.0559, 14.0491], name: 'Rosenkranzhöhe' },
     low: { z: 1200, name: 'St. Georgen am Kreischberg' },
     levels: [
       { z: 1200, fr: 'St. Georgen am Kreischberg', en: 'St. Georgen am Kreischberg' },

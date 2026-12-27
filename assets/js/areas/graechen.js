@@ -47,7 +47,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.195, lon: 7.837, elev: 1606,
     base: { z: 1606, name: 'Grächen' },
-    top: { z: 2864, name: 'Plattja' },
+    top: { z: 2864, at: [46.1757, 7.8586], name: 'Plattja' },
     low: { z: 1606, name: 'Grächen' },
     levels: [
       { z: 1606, fr: 'Grächen', en: 'Grächen' },

@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.18, lon: 7.576, elev: 1566,
     base: { z: 1566, name: 'Grimentz' },
-    top: { z: 2870, name: 'Corne de Sorebois' },
+    top: { z: 2870, at: [46.1507, 7.5878], name: 'Corne de Sorebois' },
     low: { z: 1566, name: 'Grimentz' },
     levels: [
       { z: 1566, fr: 'Grimentz', en: 'Grimentz' },

@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.7963, lon: 11.9355, elev: 834,
     base: { z: 834, name: 'Brunico' },
-    top: { z: 2273, name: 'Belvedere' },
+    top: { z: 2273, at: [46.7384, 11.9593], name: 'Belvedere' },
     low: { z: 834, name: 'Brunico' },
     levels: [
       { z: 834, fr: 'Brunico', en: 'Brunico' },

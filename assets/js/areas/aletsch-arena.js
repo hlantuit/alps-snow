@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.38, lon: 8.025, elev: 2057,
     base: { z: 2057, name: 'Riederalp' },
-    top: { z: 2867, name: 'Eggishorn' },
+    top: { z: 2867, at: [46.4271, 8.0934], name: 'Eggishorn' },
     low: { z: 2057, name: 'Riederalp' },
     levels: [
       { z: 2057, fr: 'Riederalp', en: 'Riederalp' },

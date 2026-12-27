@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.2494, lon: 13.557, elev: 1766,
     base: { z: 1766, name: 'Obertauern' },
-    top: { z: 2297, name: 'Gamsleitenspitze' },
+    top: { z: 2297, at: [47.2393, 13.5481], name: 'Gamsleitenspitze' },
     low: { z: 1766, name: 'Obertauern' },
     levels: [
       { z: 1766, fr: 'Obertauern', en: 'Obertauern' },

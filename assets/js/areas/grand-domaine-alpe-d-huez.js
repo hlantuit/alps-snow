@@ -78,7 +78,7 @@ export const RESORTS = {
     // car, 3,318 m (Lumiplan lift data; IGN BD TOPO 3,325 m, IGN summit 3,314 m)
     lat: 45.0979, lon: 6.0704, elev: 1860,
     base: { z: 1860, name: "L'Alpe d'Huez" },
-    top: { z: 3318, name: 'Pic Blanc', short: 'Pic Blanc' },
+    top: { z: 3318, at: [45.1252, 6.1278], name: 'Pic Blanc', short: 'Pic Blanc' },
     low: { z: 1500, name: 'Huez' }, // bottom of the Huez Express (IGN BD TOPO 1,499 m)
     levels: [
       { z: 1500, fr: 'Huez', en: 'Huez' },
@@ -99,7 +99,7 @@ export const RESORTS = {
     // bulletin); top: Dôme des Rousses, top of the Alpette-Rousses cable car, 2,817 m (Lumiplan lift data; IGN 2,808 m)
     lat: 45.1574, lon: 6.0790, elev: 1240,
     base: { z: 1240, name: 'Vaujany' },
-    top: { z: 2817, name: 'Dôme des Rousses', short: 'Dôme des Rousses' },
+    top: { z: 2817, at: [45.1275, 6.1050], name: 'Dôme des Rousses', short: 'Dôme des Rousses' },
     low: { z: 740, name: 'Allemont' }, // bottom of the Eau d'Olle Express (IGN BD TOPO 739 m, RGE ALTI 724 m)
     levels: [
       { z: 740, fr: 'Allemont', en: 'Allemont' },
@@ -121,7 +121,7 @@ export const RESORTS = {
     // Rousses via L'Alpette, 2,817 m (Lumiplan lift data)
     lat: 45.1277, lon: 6.0713, elev: 1350,
     base: { z: 1350, name: 'Oz-en-Oisans' },
-    top: { z: 2817, name: 'Dôme des Rousses', short: 'Dôme des Rousses' },
+    top: { z: 2817, at: [45.1275, 6.1050], name: 'Dôme des Rousses', short: 'Dôme des Rousses' },
     low: { z: 740, name: 'Allemont' },
     levels: [
       { z: 740, fr: 'Allemont', en: 'Allemont' },

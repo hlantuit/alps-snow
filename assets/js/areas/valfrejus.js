@@ -53,7 +53,7 @@ export const RESORTS = {
     // Top: Punta Bagna, 2,737 m (Lumiplan; BD TOPO chairlift top 2,733 m; Météo-France uses "2735m").
     lat: 45.1725, lon: 6.6524, elev: 1550,
     base: { z: 1550, name: 'Valfréjus' },
-    top: { z: 2737, name: 'Punta Bagna', short: 'Punta Bagna' },
+    top: { z: 2737, at: [45.1445, 6.6708], name: 'Punta Bagna', short: 'Punta Bagna' },
     // Modane (valley floor, IGN 1,063 m)
     low: { z: 1060, name: 'Modane' },
     levels: [

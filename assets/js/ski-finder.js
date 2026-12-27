@@ -1,5 +1,5 @@
 // "Where to ski tomorrow?" (home page): filters and orders the areas baked by scripts/ski-finder.mjs. Wishes are filters, never a score:
-// fresh snow = 5 cm or more by the end of the day, sun = sunny or sunny spells, little wind = gusts under 30 km/h, snow to the bottom = 10 cm there.
+// fresh snow = 5 cm or more by the end of the day, sun = sunny or sunny spells, little wind = gusts of 30 km/h at most at the top, snow to the bottom = 10 cm there.
 // The visitor's own position is used on the page only: never stored, never sent.
 const el = document.getElementById('fd-data');
 if (el) {
@@ -17,7 +17,7 @@ if (el) {
   // straight line to the nearest village of the area, km
   const rad = Math.PI / 180, line = ([a, b], [c, d]) => 12742 * Math.asin(Math.sqrt(Math.sin((c - a) * rad / 2) ** 2 + Math.cos(a * rad) * Math.cos(c * rad) * Math.sin((d - b) * rad / 2) ** 2));
   const measure = () => rows.forEach(r => { r.km = S.pos ? Math.min(...r.at.map(v => line(S.pos, v))) : null; });
-  const OK = { fresh: d => d[4] >= 5, sun: d => d[1] === 'sun' || d[1] === 'part', calm: d => d[2] < 30, low: (d, r) => r.low >= 10 };
+  const OK = { fresh: d => d[4] >= 5, sun: d => d[1] === 'sun' || d[1] === 'part', calm: d => d[2] <= 30, low: (d, r) => r.low >= 10 };
   const pick = (want, { all = false, day = S.day, km = S.km } = {}) => rows.map(r => ({ r, d: r.days.find(x => x[0] === day) })).filter(({ r, d }) => d && !r.shut && d[1] !== 'rain' && r.cm >= 10
     && (all || ((r.km === null || r.km <= km) && (!S.max || r.eur === null || r.eur <= +S.max))) && [...want].every(k => OK[k](d, r)))
     .sort((a, b) => (S.max && !all ? (a.r.eur === null) - (b.r.eur === null) : 0) || (want.has('sun') ? (b.d[1] === 'sun') - (a.d[1] === 'sun') : 0) || (want.has('fresh') ? b.d[4] - a.d[4] : 0) || b.r.cm - a.r.cm);
@@ -29,8 +29,8 @@ if (el) {
     return say(t.price, r.own ? money(r.own[1], r.own[0]) + (S.max ? ` (≈ ${money(Math.round(r.eur), 'EUR')})` : '') : money(r.eur, 'EUR'));
   }
   function card({ r, d }) {
-    const li = node('li'), a = node('a'), wind = d[2] < 30 ? t.calm : d[2] >= 80 ? say(t.storm, num(Math.round(d[2] / 5) * 5)) : d[2] >= 50 ? say(t.windy, num(Math.round(d[2] / 5) * 5)) : '';
-    a.href = r.url; a.append(node('b', '', r.name), node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
+    const li = node('li'), a = node('a'), wind = d[2] <= 30 ? t.calm : d[2] >= 80 ? say(t.storm, num(d[2])) : d[2] >= 45 ? say(t.windy, num(d[2])) : '';
+    a.href = r.url; const nm = node('b', '', r.name); nm.translate = false; a.append(nm, node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
       node('span', 'wx', [t[d[1]], `${num(d[3])} °C`, wind].filter(Boolean).join(' · ')),
       node('span', '', say(t.ground, num(r.cm), num(r.low)) + (d[4] >= 1 ? `, ${say(d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : t.fresh, num(d[4]), weekday(d[0]))}` : '')));
     li.append(a); return li;

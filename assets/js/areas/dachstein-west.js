@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.5167, lon: 13.4333, elev: 796,
     base: { z: 796, name: 'Annaberg im Lammertal' },
-    top: { z: 1616, name: 'Törleck' },
+    top: { z: 1616, at: [47.5322, 13.4765], name: 'Törleck' },
     low: { z: 796, name: 'Annaberg im Lammertal' },
     levels: [
       { z: 796, fr: 'Annaberg im Lammertal', en: 'Annaberg im Lammertal' },

@@ -73,7 +73,7 @@ export const RESORTS = {
     // Courchevel (1850): La Croisette, front de neige (IGN, 1,750 m); the ski area climbs to the Saulire (2,700 m)
     lat: 45.4151, lon: 6.6328, elev: 1750,
     base: { z: 1750, name: 'Courchevel' },
-    top: { z: 2700, name: 'La Saulire', short: 'Saulire' },
+    top: { z: 2700, at: [45.3833, 6.6103], name: 'La Saulire', short: 'Saulire' },
     low: { z: 1260, name: 'Courchevel Le Praz' },
     levels: [
       { z: 1260, fr: 'Le Praz', en: 'Le Praz' },
@@ -94,7 +94,7 @@ export const RESORTS = {
     // Méribel centre, La Chaudanne (IGN, 1,445 m); Mottaret at 1,720 m; top: Mont Vallon (2,952 m, Lumiplan)
     lat: 45.3901, lon: 6.5685, elev: 1450,
     base: { z: 1450, name: 'Méribel' },
-    top: { z: 2952, name: 'Mont Vallon', short: 'Mont Vallon' },
+    top: { z: 2952, at: [45.3286, 6.6096], name: 'Mont Vallon', short: 'Mont Vallon' },
     low: { z: 1140, name: 'Les Allues' },
     levels: [
       { z: 1140, fr: 'Les Allues', en: 'Les Allues' },
@@ -116,7 +116,7 @@ export const RESORTS = {
     // La Croisette, front de neige (IGN, 1,810 m); top: Pointe de la Masse (2,780 m, IGN; 2,800 m in the bulletin)
     lat: 45.3237, lon: 6.5376, elev: 1810,
     base: { z: 1810, name: 'Les Menuires' },
-    top: { z: 2780, name: 'Pointe de la Masse', short: 'Pte de la Masse' },
+    top: { z: 2780, at: [45.2974, 6.5085], name: 'Pointe de la Masse', short: 'Pte de la Masse' },
     low: { z: 1390, name: 'Saint-Martin-de-Belleville' },
     levels: [
       { z: 1390, fr: 'Saint-Martin', en: 'Saint-Martin' },
@@ -137,7 +137,7 @@ export const RESORTS = {
     // village (IGN, 2,270 m; "2,300 m"); top: Cime de Caron (3,191 m, IGN)
     lat: 45.2972, lon: 6.5772, elev: 2270,
     base: { z: 2270, name: 'Val Thorens' },
-    top: { z: 3191, name: 'Cime de Caron', short: 'Cime de Caron' },
+    top: { z: 3191, at: [45.2633, 6.5609], name: 'Cime de Caron', short: 'Cime de Caron' },
     low: { z: 1810, name: 'Les Menuires' },
     levels: [
       { z: 1810, fr: 'Les Menuires', en: 'Les Menuires' },

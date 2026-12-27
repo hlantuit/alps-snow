@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.1512, lon: 10.7469, elev: 1136,
     base: { z: 1136, name: 'Jerzens' },
-    top: { z: 2482, name: 'Hochzeiger 2.5' },
+    top: { z: 2482, at: [47.1453, 10.7930], name: 'Hochzeiger 2.5' },
     low: { z: 1136, name: 'Jerzens' },
     levels: [
       { z: 1136, fr: 'Jerzens', en: 'Jerzens' },

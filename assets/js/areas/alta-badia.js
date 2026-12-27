@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.5496, lon: 11.874, elev: 1536,
     base: { z: 1536, name: 'Corvara' },
-    top: { z: 2525, name: 'Vallon' },
+    top: { z: 2525, at: [46.5223, 11.8497], name: 'Vallon' },
     low: { z: 1536, name: 'Corvara' },
     levels: [
       { z: 1536, fr: 'Corvara', en: 'Corvara' },

@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.82, lon: 8.405, elev: 1000,
     base: { z: 1000, name: 'Engelberg' },
-    top: { z: 3039, name: 'Klein Titlis' },
+    top: { z: 3039, at: [46.7709, 8.4264], name: 'Klein Titlis' },
     low: { z: 1000, name: 'Engelberg' },
     levels: [
       { z: 1000, fr: 'Engelberg', en: 'Engelberg' },

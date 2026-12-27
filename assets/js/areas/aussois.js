@@ -55,7 +55,7 @@ export const RESORTS = {
     // Top: La Fournache, 2,700 m (Lumiplan; BD TOPO chairlift top 2,685 m; Météo-France uses "2750m").
     lat: 45.2327, lon: 6.7404, elev: 1530,
     base: { z: 1530, name: 'Aussois' },
-    top: { z: 2700, name: 'La Fournache', short: 'Fournache' },
+    top: { z: 2700, at: [45.2646, 6.7405], name: 'La Fournache', short: 'Fournache' },
     // Avrieux (valley floor below Aussois, IGN 1,105 m)
     low: { z: 1110, name: 'Avrieux' },
     levels: [

@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.0634, lon: 10.3755, elev: 1261,
     base: { z: 1261, name: 'Kappl' },
-    top: { z: 2639, name: 'Alblittköpfe' },
+    top: { z: 2639, at: [47.0846, 10.3386], name: 'Alblittköpfe' },
     low: { z: 1261, name: 'Kappl' },
     levels: [
       { z: 1261, fr: 'Kappl', en: 'Kappl' },

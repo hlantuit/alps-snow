@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.6599, lon: 13.9007, elev: 535,
     base: { z: 535, name: 'Annenheim' },
-    top: { z: 1909, name: 'Gerlitzen' },
+    top: { z: 1909, at: [46.6952, 13.9147], name: 'Gerlitzen' },
     low: { z: 535, name: 'Annenheim' },
     levels: [
       { z: 535, fr: 'Annenheim', en: 'Annenheim' },

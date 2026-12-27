@@ -12,6 +12,7 @@ import * as SP from '../assets/js/snowpack.js';
 import * as B from '../assets/js/bulletin.js';
 import { skiDays } from '../assets/js/run-weather.js';
 import { nightRecord } from './forecast/record.mjs';
+import { fetchSummitGust } from '../assets/js/summit-wind.js';
 import { twoWeeks } from '../assets/js/two-weeks.js';
 import { SITE } from '../assets/js/config.js'; // SITE_ID=toussuire for La Toussuire
 const OUT = `data/${SITE.dataDir}bulletin.json`;
@@ -35,6 +36,7 @@ for (const z of [...SP.BANDS, SITE.base.z, SITE.top.z]) cons[z] = D.consensus(fc
 log('models', Object.keys(fc.series).length);
 
 const days = B.dayWindows(now, 15);
+const peak = await fetchSummitGust(SITE.top).catch(e => { log('summit wind failed', e.message); return null; });
 const freshAt = (z, d) => { const win = days[d]; return cons[z].reduce((a, x) => a + (x.n && x.time > win.from && x.time <= win.end ? (x.cm || 0) : 0), 0); };
 const interp = (pairs, z) => { for (let i = 1; i < pairs.length; i++) if (z <= pairs[i][0]) { const [z0, v0] = pairs[i - 1], [z1, v1] = pairs[i]; return v0 + (v1 - v0) * (z - z0) / (z1 - z0); } return pairs[pairs.length - 1][1]; };
 
@@ -63,12 +65,12 @@ try {
   fs.writeFileSync(prof, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length,
     // per station used: [id, elevation, measured cm, modelled cm before the station correction, distance weight, time]: the
     // daily accuracy page (scripts/accuracy.mjs) recomputes the correction without each station and compares with its reading
-    check: pack.fit.stations.map(p => [p.station, p.z, Math.round(p.hs), Math.round(p.hm * 10) / 10, Math.round(p.wd * 1000) / 1000, p.time]), fc: skiDays(cons, days, SITE.base.z, SITE.top.z), rec }));
+    check: pack.fit.stations.map(p => [p.station, p.z, Math.round(p.hs), Math.round(p.hm * 10) / 10, Math.round(p.wd * 1000) / 1000, p.time]), fc: skiDays(cons, days, SITE.base.z, SITE.top.z, 3, peak), rec }));
   const last = [...obs].reverse().find(o => o.hs !== null && o.hs !== undefined);
   if (last) obsHs = { cm: last.hs, where: SITE.auto.name, time: last.time };
 } catch (e) { log('snowpack failed', e.message); }
 
-const digest = B.buildDigest({ now, cons, days, freshAt, interp, ens, pack, obsHs });
+const digest = B.buildDigest({ now, cons, days, freshAt, interp, ens, pack, obsHs, peak });
 const draft = { fr: B.writeBulletin(digest, 'fr'), en: B.writeBulletin(digest, 'en') };
 log('draft fr:', draft.fr);
 

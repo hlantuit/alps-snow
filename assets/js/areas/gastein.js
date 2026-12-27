@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.1145, lon: 13.1352, elev: 1011,
     base: { z: 1011, name: 'Bad Gastein' },
-    top: { z: 2294, name: 'Hohe Scharte' },
+    top: { z: 2294, at: [47.1536, 13.0451], name: 'Hohe Scharte' },
     low: { z: 1011, name: 'Bad Gastein' },
     levels: [
       { z: 1011, fr: 'Bad Gastein', en: 'Bad Gastein' },

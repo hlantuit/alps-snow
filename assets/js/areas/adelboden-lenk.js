@@ -47,7 +47,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.492, lon: 7.56, elev: 1331,
     base: { z: 1331, name: 'Adelboden' },
-    top: { z: 2341, name: 'Daubensee' },
+    top: { z: 2341, at: [46.3981, 7.6162], name: 'Daubensee' },
     low: { z: 1331, name: 'Adelboden' },
     levels: [
       { z: 1331, fr: 'Adelboden', en: 'Adelboden' },

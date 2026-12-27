@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 46.8918, lon: 10.5026, elev: 1367,
     base: { z: 1367, name: 'Nauders' },
-    top: { z: 2658, name: 'Nauders' },
+    top: { z: 2658, at: [46.8886, 10.5703], name: 'Nauders' },
     low: { z: 1367, name: 'Nauders' },
     levels: [
       { z: 1367, fr: 'Nauders', en: 'Nauders' },

@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.4464, lon: 12.3911, elev: 761,
     base: { z: 761, name: 'Kitzbühel' },
-    top: { z: 1992, name: 'Zweitausender' },
+    top: { z: 1992, at: [47.3209, 12.3485], name: 'Zweitausender' },
     low: { z: 761, name: 'Kitzbühel' },
     levels: [
       { z: 761, fr: 'Kitzbühel', en: 'Kitzbühel' },

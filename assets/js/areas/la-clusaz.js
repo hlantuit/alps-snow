@@ -56,7 +56,7 @@ export const RESORTS = {
     base: { z: 1100, name: 'La Clusaz' },
     // Highest lift-served point: top of the Col de Balme lift, about 2,480 m (2,477-2,485 m in the lift databases;
     // the resort's "2,600 m" is a marketing figure). The lift is being replaced for 2026-27.
-    top: { z: 2480, name: 'Col de Balme', short: 'Col de Balme' },
+    top: { z: 2480, at: [45.8966, 6.5015], name: 'Col de Balme', short: 'Col de Balme' },
     low: { z: 950, name: 'Le Grand-Bornand' },
     levels: [
       { z: 1100, fr: 'La Clusaz', en: 'La Clusaz' },

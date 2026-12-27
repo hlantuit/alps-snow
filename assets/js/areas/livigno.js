@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.5382, lon: 10.136, elev: 1819,
     base: { z: 1819, name: 'Livigno' },
-    top: { z: 2787, name: 'Blesaccia' },
+    top: { z: 2787, at: [46.5264, 10.0907], name: 'Blesaccia' },
     low: { z: 1819, name: 'Livigno' },
     levels: [
       { z: 1819, fr: 'Livigno', en: 'Livigno' },

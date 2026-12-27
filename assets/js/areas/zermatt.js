@@ -63,7 +63,7 @@ export const RESORTS = {
     // the village centre (swisstopo geocoder), swissALTI3D 1,617 m
     lat: 46.0175, lon: 7.7466, elev: 1617,
     base: { z: 1617, name: 'Zermatt' },
-    top: { z: 3883, name: 'Matterhorn Glacier Paradise', short: 'Glacier Paradise' }, // Klein Matterhorn summit platform
+    top: { z: 3883, at: [45.9384, 7.7299], name: 'Matterhorn Glacier Paradise', short: 'Glacier Paradise' }, // Klein Matterhorn summit platform
     low: { z: 1617, name: 'Zermatt' },
     levels: [
       { z: 1617, fr: 'Zermatt', en: 'Zermatt' },

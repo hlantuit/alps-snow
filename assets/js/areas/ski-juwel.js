@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.3988, lon: 11.9435, elev: 969,
     base: { z: 969, name: 'Alpbach' },
-    top: { z: 2026, name: 'Wiedersberger Horn' },
+    top: { z: 2026, at: [47.3581, 11.9240], name: 'Wiedersberger Horn' },
     low: { z: 969, name: 'Alpbach' },
     levels: [
       { z: 969, fr: 'Alpbach', en: 'Alpbach' },

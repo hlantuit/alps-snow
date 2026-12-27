@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.818, lon: 9.257, elev: 1222,
     base: { z: 1222, name: 'Laax' },
-    top: { z: 2973, name: 'Vorab Gletscher' },
+    top: { z: 2973, at: [46.8778, 9.1541], name: 'Vorab Gletscher' },
     low: { z: 1222, name: 'Laax' },
     levels: [
       { z: 1222, fr: 'Laax', en: 'Laax' },

@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.4972, lon: 11.8741, elev: 1601,
     base: { z: 1601, name: 'Arabba' },
-    top: { z: 3242, name: 'Punta Rocca' },
+    top: { z: 3242, at: [46.4336, 11.8624], name: 'Punta Rocca' },
     low: { z: 1601, name: 'Arabba' },
     levels: [
       { z: 1601, fr: 'Arabba', en: 'Arabba' },

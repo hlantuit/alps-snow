@@ -78,7 +78,7 @@ export const RESORTS = {
     // tignes.net)
     lat: 45.4683, lon: 6.9063, elev: 2090,
     base: { z: 2090, name: 'Tignes le Lac' },
-    top: { z: 3456, name: 'Grande Motte', short: 'Grande Motte' },
+    top: { z: 3456, at: [45.4136, 6.8746], name: 'Grande Motte', short: 'Grande Motte' },
     low: { z: 1560, name: 'Tignes les Brévières' },
     levels: [
       { z: 1560, fr: 'Les Brévières', en: 'Les Brévières' },
@@ -100,7 +100,7 @@ export const RESORTS = {
     // (Lumiplan map)
     lat: 45.4504, lon: 6.9782, elev: 1820,
     base: { z: 1820, name: 'Val d\'Isère' },
-    top: { z: 3185, name: 'Glacier du Pisaillas', short: 'Pisaillas' },
+    top: { z: 3185, at: [45.4225, 7.0664], name: 'Glacier du Pisaillas', short: 'Pisaillas' },
     low: { z: 1800, name: 'La Daille' },
     levels: [
       { z: 1820, fr: 'Val d\'Isère', en: 'Val d\'Isère' },

@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.311, lon: 7.479, elev: 1497,
     base: { z: 1497, name: 'Crans-Montana' },
-    top: { z: 2910, name: 'Wysshore' },
+    top: { z: 2910, at: [46.3824, 7.4726], name: 'Wysshore' },
     low: { z: 1497, name: 'Crans-Montana' },
     levels: [
       { z: 1497, fr: 'Crans-Montana', en: 'Crans-Montana' },

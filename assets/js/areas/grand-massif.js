@@ -71,7 +71,7 @@ export const RESORTS = {
     // arrives there; "2,500 m" for the resort and the Lumiplan bulletin)
     lat: 46.0053, lon: 6.6935, elev: 1600,
     base: { z: 1600, name: 'Flaine' },
-    top: { z: 2478, name: 'Les Grandes Platières', short: 'Gdes Platières' },
+    top: { z: 2478, at: [45.9843, 6.7223], name: 'Les Grandes Platières', short: 'Gdes Platières' },
     low: { z: 1117, name: 'Les Carroz' },
     levels: [
       { z: 1117, fr: 'Les Carroz', en: 'Les Carroz' },
@@ -93,7 +93,7 @@ export const RESORTS = {
     // Saix" by IGN; 2,120 m in the Lumiplan bulletin). low: Arâches (IGN, 1,020 m).
     lat: 46.0263, lon: 6.6392, elev: 1120,
     base: { z: 1120, name: 'Les Carroz' },
-    top: { z: 2116, name: 'Tête des Saix', short: 'Tête des Saix' },
+    top: { z: 2116, at: [46.0312, 6.6973], name: 'Tête des Saix', short: 'Tête des Saix' },
     low: { z: 1020, name: 'Arâches' },
     levels: [
       { z: 1020, fr: 'Arâches', en: 'Arâches' },
@@ -116,7 +116,7 @@ export const RESORTS = {
     // Top: Tête des Saix (IGN 2,116 m; 2,120 m in the Lumiplan bulletin).
     lat: 46.0545, lon: 6.6969, elev: 1580,
     base: { z: 1580, name: 'Samoëns 1600' },
-    top: { z: 2116, name: 'Tête des Saix', short: 'Tête des Saix' },
+    top: { z: 2116, at: [46.0312, 6.6973], name: 'Tête des Saix', short: 'Tête des Saix' },
     low: { z: 700, name: 'Samoëns' },
     levels: [
       { z: 700, fr: 'Samoëns', en: 'Samoëns' },
@@ -136,7 +136,7 @@ export const RESORTS = {
     // 691 m) is the low level. Top: Le Sairon (1,714 m, Lumiplan bulletin; not found in the IGN geocoder).
     lat: 46.0649, lon: 6.6730, elev: 1080,
     base: { z: 1080, name: 'Morillon 1100' },
-    top: { z: 1714, name: 'Le Sairon', short: 'Sairon' },
+    top: { z: 1714, at: [46.0407, 6.6679], name: 'Le Sairon', short: 'Sairon' },
     low: { z: 690, name: 'Morillon' },
     levels: [
       { z: 690, fr: 'Morillon', en: 'Morillon' },

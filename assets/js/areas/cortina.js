@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.5383, lon: 12.1374, elev: 1218,
     base: { z: 1218, name: 'Cortina d\'Ampezzo' },
-    top: { z: 3178, name: 'Cima Tofana' },
+    top: { z: 3178, at: [46.5518, 12.0676], name: 'Cima Tofana' },
     low: { z: 1218, name: 'Cortina d\'Ampezzo' },
     levels: [
       { z: 1218, fr: 'Cortina d\'Ampezzo', en: 'Cortina d\'Ampezzo' },

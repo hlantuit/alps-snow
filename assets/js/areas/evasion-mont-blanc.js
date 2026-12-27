@@ -83,7 +83,7 @@ export const RESORTS = {
     // Megève skiers also reach Saint-Gervais' Mont Joly lift (2,378 m).
     lat: 45.8557, lon: 6.6180, elev: 1112,
     base: { z: 1112, name: 'Megève' },
-    top: { z: 2017, name: 'Côte 2000', short: 'Côte 2000' },
+    top: { z: 2017, at: [45.8037, 6.6427], name: 'Côte 2000', short: 'Côte 2000' },
     low: { z: 1065, name: 'La Princesse' }, // bottom of the Princesse gondola (BD TOPO)
     levels: [
       { z: 1112, fr: 'Megève', en: 'Megève' },
@@ -107,7 +107,7 @@ export const RESORTS = {
     // (BD TOPO 2,378 m; the summit itself is 2,511 m).
     lat: 45.8747, lon: 6.6853, elev: 1410,
     base: { z: 1410, name: 'Le Bettex' },
-    top: { z: 2378, name: 'Mont Joly', short: 'Mont Joly' },
+    top: { z: 2378, at: [45.8296, 6.6926], name: 'Mont Joly', short: 'Mont Joly' },
     low: { z: 806, name: 'Saint-Gervais' },
     levels: [
       { z: 806, fr: 'Saint-Gervais', en: 'Saint-Gervais' },
@@ -130,7 +130,7 @@ export const RESORTS = {
     // "1,930 m" in the bulletin).
     lat: 45.8915, lon: 6.6218, elev: 1209,
     base: { z: 1209, name: 'Combloux' },
-    top: { z: 1932, name: 'Tête du Torraz', short: 'Torraz' },
+    top: { z: 1932, at: [45.8618, 6.5326], name: 'Tête du Torraz', short: 'Torraz' },
     low: { z: 1023, name: 'Le Bouchet' }, // bottom of the Bouchet drag lift (BD TOPO)
     levels: [
       { z: 1048, fr: 'Combloux', en: 'Combloux' },

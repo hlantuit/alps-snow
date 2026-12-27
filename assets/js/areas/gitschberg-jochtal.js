@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.8134, lon: 11.662, elev: 1414,
     base: { z: 1414, name: 'Maranza' },
-    top: { z: 2497, name: 'Monte Cuzzo' },
+    top: { z: 2497, at: [46.8592, 11.6870], name: 'Monte Cuzzo' },
     low: { z: 1414, name: 'Maranza' },
     levels: [
       { z: 1414, fr: 'Maranza', en: 'Maranza' },

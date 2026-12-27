@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.299, lon: 7.055, elev: 1257,
     base: { z: 1257, name: 'Villars-sur-Ollon' },
-    top: { z: 2195, name: 'Chaux-de-Mont' },
+    top: { z: 2195, at: [46.3721, 6.9984], name: 'Chaux-de-Mont' },
     low: { z: 1257, name: 'Villars-sur-Ollon' },
     levels: [
       { z: 1257, fr: 'Villars-sur-Ollon', en: 'Villars-sur-Ollon' },

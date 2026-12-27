@@ -63,7 +63,7 @@ export const RESORTS = {
     base: { z: 1666, name: 'Les Orres 1650' },
     // Highest lift-served point: top of the Génépi T-bar (IGN BD TOPO lift end, 2,709 m; the resort says 2,720 m);
     // Crêtes chairlift tops at 2,664 m
-    top: { z: 2709, name: 'Le Génépi', short: 'Génépi' },
+    top: { z: 2709, at: [44.4673, 6.5791], name: 'Le Génépi', short: 'Génépi' },
     // lowest lift: bottom of the Pramouton T-bar (1,560 m)
     low: { z: 1560, name: 'Pramouton' },
     levels: [

@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.475, lon: 7.286, elev: 1050,
     base: { z: 1050, name: 'Gstaad' },
-    top: { z: 2158, name: 'La Videmanette' },
+    top: { z: 2158, at: [46.4597, 7.2046], name: 'La Videmanette' },
     low: { z: 1050, name: 'Gstaad' },
     levels: [
       { z: 1050, fr: 'Gstaad', en: 'Gstaad' },

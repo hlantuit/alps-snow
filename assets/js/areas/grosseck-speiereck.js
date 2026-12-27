@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.1339, lon: 13.6797, elev: 1123,
     base: { z: 1123, name: 'Mauterndorf' },
-    top: { z: 2338, name: 'Speiereck' },
+    top: { z: 2338, at: [47.1268, 13.6267], name: 'Speiereck' },
     low: { z: 1123, name: 'Mauterndorf' },
     levels: [
       { z: 1123, fr: 'Mauterndorf', en: 'Mauterndorf' },

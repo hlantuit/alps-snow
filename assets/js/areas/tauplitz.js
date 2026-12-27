@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.5959, lon: 14.0066, elev: 1615,
     base: { z: 1615, name: 'Tauplitzalm' },
-    top: { z: 1961, name: 'Lawinenstein' },
+    top: { z: 1961, at: [47.5975, 13.9540], name: 'Lawinenstein' },
     low: { z: 1615, name: 'Tauplitzalm' },
     levels: [
       { z: 1615, fr: 'Tauplitzalm', en: 'Tauplitzalm' },

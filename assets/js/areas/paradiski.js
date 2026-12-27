@@ -81,7 +81,7 @@ export const RESORTS = {
     // map and la-plagne.com webcam page)
     lat: 45.5077, lon: 6.6771, elev: 1970,
     base: { z: 1970, name: 'Plagne Centre' },
-    top: { z: 3080, name: 'Glacier de Bellecôte', short: 'Glacier' },
+    top: { z: 3080, at: [45.4972, 6.7727], name: 'Glacier de Bellecôte', short: 'Glacier' },
     low: { z: 1250, name: 'Montchavin' },
     levels: [
       { z: 1250, fr: 'Montchavin', en: 'Montchavin' },
@@ -103,7 +103,7 @@ export const RESORTS = {
     // 3,210 m on the Lumiplan map)
     lat: 45.5733, lon: 6.7804, elev: 1730,
     base: { z: 1730, name: 'Arc 1800' },
-    top: { z: 3226, name: 'Aiguille Rouge', short: 'Aig. Rouge' },
+    top: { z: 3226, at: [45.5518, 6.8486], name: 'Aiguille Rouge', short: 'Aig. Rouge' },
     low: { z: 810, name: 'Bourg-Saint-Maurice' },
     levels: [
       { z: 810, fr: 'Bourg-Saint-Maurice', en: 'Bourg-Saint-Maurice' },

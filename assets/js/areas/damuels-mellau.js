@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.2804, lon: 9.891, elev: 1417,
     base: { z: 1417, name: 'Damüls' },
-    top: { z: 2022, name: 'Ragaz' },
+    top: { z: 2022, at: [47.3051, 9.8554], name: 'Ragaz' },
     low: { z: 1417, name: 'Damüls' },
     levels: [
       { z: 1417, fr: 'Damüls', en: 'Damüls' },

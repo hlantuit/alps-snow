@@ -61,7 +61,7 @@ export const RESORTS = {
     // Forclaz (IGN, RGE ALTI 2,374 m). low: Beaufort (IGN, town hall, 741 m), the valley town below.
     lat: 45.6852, lon: 6.5659, elev: 1030,
     base: { z: 1030, name: 'Arêches' },
-    top: { z: 2339, name: 'Col de la Forclaz', short: 'La Forclaz' },
+    top: { z: 2339, at: [45.6365, 6.5508], name: 'Col de la Forclaz', short: 'La Forclaz' },
     low: { z: 741, name: 'Beaufort' },
     levels: [
       { z: 1030, fr: 'Arêches', en: 'Arêches' },

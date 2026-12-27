@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO, NIVO],
     lat: 45.7163, lon: 6.9486, elev: 1441,
     base: { z: 1441, name: 'La Thuile' },
-    top: { z: 2760, name: 'Mont Valaisan' },
+    top: { z: 2760, at: [45.6637, 6.8970], name: 'Mont Valaisan' },
     low: { z: 1441, name: 'La Thuile' },
     levels: [
       { z: 1441, fr: 'La Thuile', en: 'La Thuile' },

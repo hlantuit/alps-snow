@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.012, lon: 10.2913, elev: 1377,
     base: { z: 1377, name: 'Ischgl' },
-    top: { z: 2868, name: 'Greitspitze' },
+    top: { z: 2868, at: [46.9701, 10.3342], name: 'Greitspitze' },
     low: { z: 1377, name: 'Ischgl' },
     levels: [
       { z: 1377, fr: 'Ischgl', en: 'Ischgl' },

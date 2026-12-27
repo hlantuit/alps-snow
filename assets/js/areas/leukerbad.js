@@ -46,7 +46,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.379, lon: 7.627, elev: 1377,
     base: { z: 1377, name: 'Leukerbad' },
-    top: { z: 2596, name: 'Schwalbennest' },
+    top: { z: 2596, at: [46.3744, 7.6626], name: 'Schwalbennest' },
     low: { z: 1377, name: 'Leukerbad' },
     levels: [
       { z: 1377, fr: 'Leukerbad', en: 'Leukerbad' },

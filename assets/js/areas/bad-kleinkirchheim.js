@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.8144, lon: 13.7984, elev: 1072,
     base: { z: 1072, name: 'Bad Kleinkirchheim' },
-    top: { z: 2127, name: 'Falkertköpfl' },
+    top: { z: 2127, at: [46.8702, 13.8192], name: 'Falkertköpfl' },
     low: { z: 1072, name: 'Bad Kleinkirchheim' },
     levels: [
       { z: 1072, fr: 'Bad Kleinkirchheim', en: 'Bad Kleinkirchheim' },

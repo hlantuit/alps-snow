@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.324, lon: 12.7963, elev: 767,
     base: { z: 767, name: 'Zell am See' },
-    top: { z: 1964, name: 'Schmittenhöhe' },
+    top: { z: 1964, at: [47.3292, 12.7373], name: 'Schmittenhöhe' },
     low: { z: 767, name: 'Zell am See' },
     levels: [
       { z: 767, fr: 'Zell am See', en: 'Zell am See' },

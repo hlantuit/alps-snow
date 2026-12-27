@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.498, lon: 9.838, elev: 1832,
     base: { z: 1832, name: 'St. Moritz' },
-    top: { z: 3296, name: 'Corvatsch' },
+    top: { z: 3296, at: [46.4180, 9.8214], name: 'Corvatsch' },
     low: { z: 1832, name: 'St. Moritz' },
     levels: [
       { z: 1832, fr: 'St. Moritz', en: 'St. Moritz' },

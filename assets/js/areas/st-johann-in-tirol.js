@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.5224, lon: 12.4287, elev: 658,
     base: { z: 658, name: 'St. Johann in Tirol' },
-    top: { z: 1968, name: 'Brunelle' },
+    top: { z: 1968, at: [47.4754, 12.4297], name: 'Brunelle' },
     low: { z: 658, name: 'St. Johann in Tirol' },
     levels: [
       { z: 658, fr: 'St. Johann in Tirol', en: 'St. Johann in Tirol' },

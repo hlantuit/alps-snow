@@ -54,7 +54,7 @@ export const RESORTS = {
     // chairlift top 2,727 m; the summit of La Norma itself is 2,909 m, not lift-served).
     lat: 45.2005, lon: 6.6970, elev: 1360,
     base: { z: 1360, name: 'La Norma' },
-    top: { z: 2750, name: 'Norma 2', short: 'Norma 2' },
+    top: { z: 2750, at: [45.1797, 6.7163], name: 'Norma 2', short: 'Norma 2' },
     // Villarodin (IGN, town-hall annex, RGE ALTI 1,179 m)
     low: { z: 1180, name: 'Villarodin' },
     levels: [

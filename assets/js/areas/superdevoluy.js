@@ -62,7 +62,7 @@ export const RESORTS = {
     // is private)
     lat: 44.6745, lon: 5.9285, elev: 1490,
     base: { z: 1490, name: 'SuperDévoluy' },
-    top: { z: 2505, name: 'Le Pierra', short: 'Le Pierra' },
+    top: { z: 2505, at: [44.6390, 5.8998], name: 'Le Pierra', short: 'Le Pierra' },
     low: { z: 1287, name: 'Saint-Étienne-en-Dévoluy' }, // IGN geocoder, RGE ALTI
     levels: [
       { z: 1460, fr: 'La Joue du Loup', en: 'La Joue du Loup' }, // Fontettes télémix bottom (BD TOPO 1,466 m, RGE ALTI 1,456 m)

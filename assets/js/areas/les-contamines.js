@@ -63,7 +63,7 @@ export const RESORTS = {
     // (IGN, town hall, 810 m), the valley town below.
     lat: 45.8109, lon: 6.7243, elev: 1165,
     base: { z: 1165, name: 'Le Lay' },
-    top: { z: 2451, name: 'Tête du Véleray', short: 'Véleray' },
+    top: { z: 2451, at: [45.8107, 6.6743], name: 'Tête du Véleray', short: 'Véleray' },
     low: { z: 810, name: 'Saint-Gervais' },
     levels: [
       { z: 1165, fr: 'Les Contamines', en: 'Les Contamines' },

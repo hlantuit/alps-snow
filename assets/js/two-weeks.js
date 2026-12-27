@@ -5,8 +5,17 @@
 // The scenarios are too sure of themselves: their middle 80 % held 6 times in 10. Spread stretched around the median until it held 8 times
 // in 10 (the two halves of the dates: 7 and 9).
 import { quantile } from './data.js';
+import { snowRange } from './snow-range.js';
 export const OWN_DAYS = 7, TO = 14; // days 0..6, then 7..13
 const STRETCH = [2, 1.3];
+// The first week takes the range learned from our own forecasts (snow-range.js, as in the bulletin): on the same 33 forecasts it held 81 % of the
+// time (84 % above 1200 m), the stretched scenarios 71 % (78 %), and it is narrower. The scenarios keep their order within it.
+const KIND = d => (d < 1 ? 0 : d === 1 ? '2d' : d < 5 ? 'near' : 'mid');
+function ranked(members, mid, r) {
+  const o = members.map((x, m) => [x, m]).sort((a, b) => a[0] - b[0] || a[1] - b[1]), out = [];
+  o.forEach(([, m], i) => { const p = i / (o.length - 1) - 0.5; out[m] = Math.max(0, mid + (p < 0 ? mid - r[0] : r[1] - mid) * p / 0.4); });
+  return out;
+}
 const med = a => quantile([...a].sort((x, y) => x - y), 0.5);
 const qs = (a, mid) => {
   const s = [...a].sort((x, y) => x - y), q = p => quantile(s, p);
@@ -27,7 +36,7 @@ export function twoWeeks(st, days, own) {
     const v = st.memberDaily.map(m => m[i] || 0), mine = d < OWN_DAYS ? own(d) : null, shift = mine === null ? 0 : mine - med(v), one = v.map(x => zero(x + shift));
     dq[i] = { ...qs(one, mine ?? med(v)), pAny: one.filter(x => x >= 1).length / one.length, n: one.length };
     let mid, tot;
-    if (d < OWN_DAYS) { ours += mine; const s = sum(st, days, 0, d, STRETCH[0]); mid = ours; tot = first = s.members.map(x => zero(x - s.mid + ours)); }
+    if (d < OWN_DAYS) { ours += mine; const s = sum(st, days, 0, d, STRETCH[0]), r = snowRange(ours, KIND(d)); mid = ours; tot = first = r ? ranked(s.members, ours, r) : s.members.map(x => zero(x - s.mid + ours)); }
     else { const s = sum(st, days, OWN_DAYS, d, STRETCH[1]); mid = ours + s.mid; tot = s.members.map((x, m) => (first ? first[m] : 0) + zero(x)); }
     cq[i] = qs(tot, mid); tot.forEach((x, m) => { cum[m][i] = x; });
   });

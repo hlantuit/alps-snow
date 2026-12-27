@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.2586, lon: 10.5087, elev: 1245,
     base: { z: 1245, name: 'Ponte di Legno' },
-    top: { z: 2997, name: 'Cima Presena' },
+    top: { z: 2997, at: [46.2201, 10.5853], name: 'Cima Presena' },
     low: { z: 1245, name: 'Ponte di Legno' },
     levels: [
       { z: 1245, fr: 'Ponte di Legno', en: 'Ponte di Legno' },

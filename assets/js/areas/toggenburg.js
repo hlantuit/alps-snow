@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.205, lon: 9.353, elev: 1096,
     base: { z: 1096, name: 'Wildhaus' },
-    top: { z: 2260, name: 'Chäserrugg' },
+    top: { z: 2260, at: [47.1552, 9.3125], name: 'Chäserrugg' },
     low: { z: 1096, name: 'Wildhaus' },
     levels: [
       { z: 1096, fr: 'Wildhaus', en: 'Wildhaus' },

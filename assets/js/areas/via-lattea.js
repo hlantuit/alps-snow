@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 44.9585, lon: 6.8787, elev: 2045,
     base: { z: 2045, name: 'Sestriere' },
-    top: { z: 2800, name: 'Monte Motta' },
+    top: { z: 2800, at: [44.9541, 6.9216], name: 'Monte Motta' },
     low: { z: 2045, name: 'Sestriere' },
     levels: [
       { z: 2045, fr: 'Sestriere', en: 'Sestriere' },

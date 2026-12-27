@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.0375, lon: 10.6103, elev: 1434,
     base: { z: 1434, name: 'Serfaus' },
-    top: { z: 2022, name: 'Alpkopf' },
+    top: { z: 2022, at: [47.0361, 10.5707], name: 'Alpkopf' },
     low: { z: 1434, name: 'Serfaus' },
     levels: [
       { z: 1434, fr: 'Serfaus', en: 'Serfaus' },

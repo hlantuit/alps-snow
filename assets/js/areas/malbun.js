@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.1026, lon: 9.6083, elev: 1603,
     base: { z: 1603, name: 'Malbun' },
-    top: { z: 1991, name: 'Sareis' },
+    top: { z: 1991, at: [47.1029, 9.6195], name: 'Sareis' },
     low: { z: 1603, name: 'Malbun' },
     levels: [
       { z: 1603, fr: 'Malbun', en: 'Malbun' },

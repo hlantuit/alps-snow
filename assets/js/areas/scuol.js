@@ -46,7 +46,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.797, lon: 10.3, elev: 1226,
     base: { z: 1226, name: 'Scuol' },
-    top: { z: 2793, name: 'Piz Champatsch' },
+    top: { z: 2793, at: [46.8434, 10.2692], name: 'Piz Champatsch' },
     low: { z: 1226, name: 'Scuol' },
     levels: [
       { z: 1226, fr: 'Scuol', en: 'Scuol' },

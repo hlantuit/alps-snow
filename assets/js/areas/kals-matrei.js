@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.0011, lon: 12.5387, elev: 974,
     base: { z: 974, name: 'Matrei in Osttirol' },
-    top: { z: 2422, name: 'Cimaross' },
+    top: { z: 2422, at: [46.9918, 12.5970], name: 'Cimaross' },
     low: { z: 974, name: 'Matrei in Osttirol' },
     levels: [
       { z: 974, fr: 'Matrei in Osttirol', en: 'Matrei in Osttirol' },

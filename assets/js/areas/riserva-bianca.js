@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 44.2027, lon: 7.5763, elev: 985,
     base: { z: 985, name: 'Limone Piemonte' },
-    top: { z: 2049, name: 'Pian del Leone Pancani' },
+    top: { z: 2049, at: [44.1559, 7.5960], name: 'Pian del Leone Pancani' },
     low: { z: 985, name: 'Limone Piemonte' },
     levels: [
       { z: 985, fr: 'Limone Piemonte', en: 'Limone Piemonte' },

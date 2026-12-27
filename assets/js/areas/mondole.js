@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 44.2475, lon: 7.7556, elev: 1291,
     base: { z: 1291, name: 'Artesina' },
-    top: { z: 2082, name: 'Cima Durand' },
+    top: { z: 2082, at: [44.2315, 7.7370], name: 'Cima Durand' },
     low: { z: 1291, name: 'Artesina' },
     levels: [
       { z: 1291, fr: 'Artesina', en: 'Artesina' },

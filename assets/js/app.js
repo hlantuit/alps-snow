@@ -7,7 +7,8 @@ import { createMap, SNOW_RAMP, SNOW_CLASSES, DEPTH_RAMP, BARE_COLOR, sunPos } fr
 import * as SP from './snowpack.js';
 import * as B from './bulletin.js';
 import { HAS_SHADE } from './basemap.js';
-import { dayWx } from './run-weather.js';
+import { dayWx, peakGust } from './run-weather.js';
+import { fetchSummitGust } from './summit-wind.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
 import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
@@ -132,7 +133,7 @@ function latestDepth() {
 // one day for the whole page: a day tapped in the table moves the map and its strip, and the other way round
 function paintTable() {
   try {
-    renderDayTable($('day-table'), { now: S.now, cons: S.cons, days: S.days, top: TZ, base: BZ, icon: k => WX_ICON[k], name: WX_NAME, cloudNote, key: S.dayKey,
+    renderDayTable($('day-table'), { now: S.now, cons: S.cons, days: S.days, top: TZ, base: BZ, icon: k => WX_ICON[k], name: WX_NAME, cloudNote, key: S.dayKey, peak: S.peak,
       onDay: w => { stopPlay(); S.dayKey = w.key; S.day = w.d; paintTable(); if (S.fresh && (S.snowMode === 'fresh' || S.snowMode === 'depth') && document.querySelector('#tl-control .day')) paintDay(); fitHero(); } });
   } catch (e) { console.error('day table', e); }
 }
@@ -140,7 +141,7 @@ function renderBulletin() {
   if (!S.fc || !S.days) return;
   paintTable();
   try {
-    S.digest = B.buildDigest({ now: S.now, cons: S.cons, days: S.days, freshAt: (z, d) => atZ(freshProfile(d, false), z), interp: atZ, ens: S.ensStats, pack: S.pack, obsHs: latestDepth() });
+    S.digest = B.buildDigest({ now: S.now, cons: S.cons, days: S.days, freshAt: (z, d) => atZ(freshProfile(d, false), z), interp: atZ, ens: S.ensStats, pack: S.pack, obsHs: latestDepth(), peak: S.peak });
   } catch (e) { console.error('bulletin', e); return; }
   const ai = S.ai && S.ai[getLang()] && Date.now() - Date.parse(S.ai.generated) < 3 * HOUR ? S.ai : null;
   const text = ai ? ai[getLang()] : B.writeBulletin(S.digest, getLang());
@@ -220,8 +221,9 @@ function renderNow() {
     : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
   $('now-line').innerHTML = d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)}<small>m</small>` : '–';
   $('now-line-hint').textContent = d.lineMin !== null ? `${fmt(Math.round(d.lineMin / 50) * 50)} – ${fmt(Math.round(d.lineMax / 50) * 50)} m` : '';
+  const pkNow = peakGust(S.peak, [d]);
   $('now-wind').innerHTML = d.wind !== null ? `${fmt(d.wind, 0)}<small>km/h</small>` : '–';
-  $('now-wind-hint').textContent = d.dir !== null ? `${dirName(d.dir)} · ${L('rafales', 'gusts')} ${fmt(d.gust, 0)} km/h` : '';
+  $('now-wind-hint').textContent = d.dir !== null ? `${dirName(d.dir)} · ${L('rafales', 'gusts')} ${L('{0} km/h', '{0} km/h', fmt(d.gust, 0))}${pkNow === null ? '' : ` · ${L('en haut {0} km/h', 'at the top {0} km/h', fmt(Math.round(pkNow / 5) * 5, 0))}`}` : '';
   $('now-summit').innerHTML = sum ? `${fmt(sum.t, 0)}<small>°C</small>` : '–';
   const f48 = fmt(totalsBetween(TZ, S.now, S.now + 48 * HOUR).cm, 0);
   $('now-summit-hint').textContent = !sum ? '' : S.pack
@@ -313,11 +315,16 @@ function how(id, ...parts) {
   d.lastChild.replaceChildren(...parts.filter(Boolean).map(s => { const p = document.createElement('p'); p.textContent = s.trim(); return p; }));
 }
 
+// The gusts at the top come on their own: the page does not wait for them
+function loadPeak() {
+  fetchSummitGust(SITE.top).then(p => { if (!p) return; S.peak = p; if (S.fc && S.days) { renderNow(); renderKpis48(); renderBulletin(); } }).catch(e => console.warn('summit wind', e));
+}
+
 function renderKpis48() {
   const a = totalsBetween(BZ, S.now, S.now + 24 * HOUR), b = totalsBetween(BZ, S.now, S.now + 48 * HOUR), c = totalsBetween(TZ, S.now, S.now + 48 * HOUR);
   const fut = S.cons[BZ].filter(d => d.time > S.now && d.time <= S.now + 48 * HOUR && d.n);
   const lines = fut.map(d => d.line).filter(v => v !== null);
-  const gust = Math.max(...fut.map(d => d.gust || 0));
+  const pk = peakGust(S.peak, fut), gust = pk ?? Math.max(...fut.map(d => d.gust || 0));
   const k = (label, value, unit, hint) => `<div class="kpi"><div class="label">${label}</div><div class="value num">${value}<small>${unit}</small></div><div class="hint">${hint}</div></div>`;
   // rain on top of the snow, in mm; the water content of the snow stays out (« snow 2 mm » next to « 1 cm » misleads)
   const split = v => v.mm >= 0.5 ? `<span class="ph"><i style="background:${COLORS.rain}"></i>${L('et {0} mm de pluie', 'and {0} mm of rain', fmt(v.mm, 0))}</span>` : '';
@@ -327,7 +334,7 @@ function renderKpis48() {
     k(fs(24, BZ), fmt(a.cm, 0), 'cm', rg(a, 0) + split(a)) +
     k(fs(48, BZ), fmt(b.cm, 0), 'cm', rg(b, '2d') + split(b)) +
     k(fs(48, TZ), fmt(c.cm, 0), 'cm', rg(c, '2d') + split(c)) +
-    k(L('Limite pluie-neige 48 h', 'Rain–snow line 48 h'), lines.length ? `${fmt(Math.round(Math.min(...lines) / 50) * 50)}–${fmt(Math.round(Math.max(...lines) / 50) * 50)}` : '–', 'm', `${L('Rafales max', 'Max gusts')} ${fmt(gust, 0)} km/h`);
+    k(L('Limite pluie-neige 48 h', 'Rain–snow line 48 h'), lines.length ? `${fmt(Math.round(Math.min(...lines) / 50) * 50)}–${fmt(Math.round(Math.max(...lines) / 50) * 50)}` : '–', 'm', `${pk === null ? L('Rafales max au village', 'Max gusts in the village') : L('Rafales max en haut', 'Max gusts at the top')} ${L('{0} km/h', '{0} km/h', fmt(Math.round(gust / 5) * 5, 0))}`);
 }
 
 function render48() {
@@ -379,7 +386,7 @@ async function render15() {
       + (past.length ? (L(' À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', ' Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name)) : '');
     $('d15-temp-sub').textContent = L('Ligne : température attendue · bande : fourchette probable.', 'Line: expected temperature · band: likely range.');
     $('d15-cum-sub').textContent = L('Plus l’éventail s’ouvre, moins c’est sûr.', 'The wider the fan, the less certain.');
-    how('d15', t('d15.how'), L('Quantité attendue : notre prévision, celle des jours sous la carte, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : 10–90 % des scénarios, élargie pour tenir 8 fois sur 10 (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).', 'Expected amount: our own forecast, the one of the days under the map, for the first 7 days, then the median of the 51 scenarios. Likely range of the totals: 10–90 % of the scenarios, widened so that it holds 8 times in 10 (tested on 33 past forecasts and the snow measured by hand at 236 stations).'),
+    how('d15', t('d15.how'), L('Quantité attendue : notre prévision, celle des jours sous la carte, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : elle tient 8 fois sur 10 ; apprise de nos propres prévisions pour les 7 premiers jours, puis des scénarios, élargis (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).', 'Expected amount: our own forecast, the one of the days under the map, for the first 7 days, then the median of the 51 scenarios. Likely range of the totals: it holds 8 times in 10; learned from our own forecasts for the first 7 days, then from the scenarios, widened (tested on 33 past forecasts and the snow measured by hand at 236 stations).'),
       L('Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 1 cm.', 'Box: 25–75 % of scenarios · whisker: 10–90 % · white line: median · on top: chance of at least 1 cm.'),
       L('Corrigée du biais local de l’IFS. Fines lignes : chaque scénario ; bande : 10–90 %.', 'Corrected for IFS’s local bias. Thin lines: each scenario; band: 10–90 %.'));
     C.legend('leg-d15-temp', [{ color: COLORS.consensus, label: t('leg.median') }, { color: 'rgba(127,212,255,.45)', label: t('leg.p1090'), shape: 'sq' }]);
@@ -1031,6 +1038,7 @@ async function main() {
   const histP = D.fetchHistory(start, S.now), snowP = D.fetchSnowObs(start, S.now);
   try {
     D.fetchCloudLayers().then(c => { S.clouds = c; if (document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
+    loadPeak();
     S.fc = D.applyCalibration(await D.fetchModels(), S.calib, S.now);
     D.fetchPreviousDay(S.calib).then(p => { S.prev = p; renderYesterday(); }).catch(e => console.warn('previous day', e));
     computeConsensus(); computeBands();
@@ -1068,6 +1076,7 @@ async function refresh() {
     D.fetchBaked('resort.json').then(r => { if (r) { S.resort = r; renderResort(); } });
     if (SITE.ava?.region && avaOpen(SITE.ava.region)) D.fetchBaked('avalanche.json').then(a => { if (a) { S.ava = a; renderResort(); } });
     D.fetchCloudLayers().then(c => { S.clouds = c; if (document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
+    loadPeak();
     S.fc = D.applyCalibration(fc, S.calib, S.now);
     computeConsensus(); computeBands();
     const [h, s] = await Promise.allSettled([histP, snowP]);

@@ -71,7 +71,7 @@ export const RESORTS = {
     // 2,532 m (IGN summit; top of the Brive 2 chairlift 2,530 m in BD TOPO; 2,534 m in the Lumiplan bulletin)
     lat: 45.1648, lon: 6.4311, elev: 1400,
     base: { z: 1400, name: 'Valloire' },
-    top: { z: 2532, name: 'Crey du Quart', short: 'Crey du Quart' },
+    top: { z: 2532, at: [45.1591, 6.4710], name: 'Crey du Quart', short: 'Crey du Quart' },
     low: { z: 1400, name: 'Valloire' },
     levels: [
       { z: 1400, fr: 'Valloire', en: 'Valloire' },
@@ -93,7 +93,7 @@ export const RESORTS = {
     // the Sandonière chairlift, 2,746 m (IGN BD TOPO; "2,750 m" in the Lumiplan bulletin)
     lat: 45.1744, lon: 6.4945, elev: 1790,
     base: { z: 1790, name: 'Valmeinier 1800' },
-    top: { z: 2746, name: 'La Sandonière', short: 'Sandonière' },
+    top: { z: 2746, at: [45.1700, 6.5330], name: 'La Sandonière', short: 'Sandonière' },
     low: { z: 1540, name: 'Valmeinier 1500' }, // bottom of the Grandes Drozes chairlift (IGN BD TOPO)
     levels: [
       { z: 1540, fr: 'Valmeinier 1500', en: 'Valmeinier 1500' },

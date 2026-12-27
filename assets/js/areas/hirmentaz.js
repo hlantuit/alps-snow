@@ -47,7 +47,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.2468, lon: 6.5061, elev: 1221,
     base: { z: 1221, name: 'Hirmentaz' },
-    top: { z: 1604, name: 'Montagne d’Hirmentaz' },
+    top: { z: 1604, at: [46.2302, 6.4950], name: 'Montagne d’Hirmentaz' },
     low: { z: 940, name: 'Les Habères' },
     levels: [
       { z: 940, fr: 'Les Habères', en: 'Les Habères' },

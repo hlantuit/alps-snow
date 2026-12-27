@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.5552, lon: 11.7601, elev: 1569,
     base: { z: 1569, name: 'Selva di Val Gardena' },
-    top: { z: 2686, name: 'Il Cobra' },
+    top: { z: 2686, at: [46.5145, 11.7395], name: 'Il Cobra' },
     low: { z: 1569, name: 'Selva di Val Gardena' },
     levels: [
       { z: 1569, fr: 'Selva di Val Gardena', en: 'Selva di Val Gardena' },

@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.154, lon: 10.1526, elev: 1175,
     base: { z: 1175, name: 'Aprica' },
-    top: { z: 2251, name: 'Monte Palabione' },
+    top: { z: 2251, at: [46.1241, 10.1667], name: 'Monte Palabione' },
     low: { z: 1175, name: 'Aprica' },
     levels: [
       { z: 1175, fr: 'Aprica', en: 'Aprica' },

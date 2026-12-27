@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.5843, lon: 12.5687, elev: 776,
     base: { z: 776, name: 'Waidring' },
-    top: { z: 1853, name: 'Steinplatte' },
+    top: { z: 1853, at: [47.6066, 12.5802], name: 'Steinplatte' },
     low: { z: 776, name: 'Waidring' },
     levels: [
       { z: 776, fr: 'Waidring', en: 'Waidring' },

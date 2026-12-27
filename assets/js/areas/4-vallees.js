@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.0963, lon: 7.2286, elev: 1491,
     base: { z: 1491, name: 'Verbier' },
-    top: { z: 3304, name: 'Mont-Fort' },
+    top: { z: 3304, at: [46.0801, 7.3184], name: 'Mont-Fort' },
     low: { z: 1491, name: 'Verbier' },
     levels: [
       { z: 1491, fr: 'Verbier', en: 'Verbier' },

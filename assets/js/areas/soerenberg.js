@@ -46,7 +46,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.822, lon: 8.036, elev: 1164,
     base: { z: 1164, name: 'Sörenberg' },
-    top: { z: 2257, name: 'Brienzer Rothorn' },
+    top: { z: 2257, at: [46.7878, 8.0490], name: 'Brienzer Rothorn' },
     low: { z: 1164, name: 'Sörenberg' },
     levels: [
       { z: 1164, fr: 'Sörenberg', en: 'Sörenberg' },

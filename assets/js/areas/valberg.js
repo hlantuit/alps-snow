@@ -67,7 +67,7 @@ export const RESORTS = {
     base: { z: 1677, name: 'Valberg' },
     // Highest lift-served point: top of the Raton T-bar (IGN BD TOPO lift end, 2,020 m), below the Cime de Raton
     // (IGN 2,064 m); Dreccia chairlift tops at 2,014 m
-    top: { z: 2020, name: 'Raton', short: 'Raton' },
+    top: { z: 2020, at: [44.0584, 6.9377], name: 'Raton', short: 'Raton' },
     // lowest lift: bottom of the Condamine T-bar at Beuil-Les Launes (1,420 m)
     low: { z: 1420, name: 'Beuil-Les Launes' },
     levels: [

@@ -46,7 +46,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.359, lon: 7.983, elev: 1333,
     base: { z: 1333, name: 'Blatten bei Naters' },
-    top: { z: 3116, name: 'Hohstock' },
+    top: { z: 3116, at: [46.4055, 7.9637], name: 'Hohstock' },
     low: { z: 1333, name: 'Blatten bei Naters' },
     levels: [
       { z: 1333, fr: 'Blatten bei Naters', en: 'Blatten bei Naters' },

@@ -47,7 +47,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.032, lon: 9.437, elev: 494,
     base: { z: 494, name: 'Wangs' },
-    top: { z: 2250, name: 'Tagweidlichopf' },
+    top: { z: 2250, at: [46.9795, 9.4270], name: 'Tagweidlichopf' },
     low: { z: 494, name: 'Wangs' },
     levels: [
       { z: 494, fr: 'Wangs', en: 'Wangs' },

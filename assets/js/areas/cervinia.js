@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 45.9356, lon: 7.6304, elev: 2000,
     base: { z: 2000, name: 'Breuil-Cervinia' },
-    top: { z: 3465, name: 'Testa Grigia' },
+    top: { z: 3465, at: [45.9345, 7.7077], name: 'Testa Grigia' },
     low: { z: 2000, name: 'Breuil-Cervinia' },
     levels: [
       { z: 2000, fr: 'Breuil-Cervinia', en: 'Breuil-Cervinia' },

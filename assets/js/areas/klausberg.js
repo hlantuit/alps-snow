@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.996, lon: 11.9812, elev: 1055,
     base: { z: 1055, name: 'Steinhaus' },
-    top: { z: 2473, name: 'Klaussee' },
+    top: { z: 2473, at: [46.9637, 12.0064], name: 'Klaussee' },
     low: { z: 1055, name: 'Steinhaus' },
     levels: [
       { z: 1055, fr: 'Steinhaus', en: 'Steinhaus' },

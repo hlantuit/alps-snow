@@ -73,7 +73,7 @@ export const RESORTS = {
     // chairlift (BD TOPO 2,406 m; IGN Col du Mottet 2,375 m).
     lat: 45.4591, lon: 6.4437, elev: 1380,
     base: { z: 1380, name: 'Valmorel' },
-    top: { z: 2406, name: 'Col du Mottet', short: 'Col du Mottet' },
+    top: { z: 2406, at: [45.4300, 6.4266], name: 'Col du Mottet', short: 'Col du Mottet' },
     low: { z: 1300, name: 'Doucy-Combelouvière' },
     levels: [
       { z: 1300, fr: 'Combelouvière', en: 'Combelouvière' },
@@ -94,7 +94,7 @@ export const RESORTS = {
     // bulletin). Top: Lauzière chairlift (BD TOPO 2,523 m; "Altitude 2,550 m" in the bulletin).
     lat: 45.4179, lon: 6.3639, elev: 1600,
     base: { z: 1600, name: 'Saint-François-Longchamp' },
-    top: { z: 2523, name: 'La Lauzière', short: 'Lauzière' },
+    top: { z: 2523, at: [45.4440, 6.3586], name: 'La Lauzière', short: 'Lauzière' },
     low: { z: 1415, name: 'Saint-François 1450' },
     levels: [
       { z: 1415, fr: 'Saint-François 1450', en: 'Saint-François 1450' },

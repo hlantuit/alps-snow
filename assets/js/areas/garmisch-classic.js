@@ -51,7 +51,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.4924, lon: 11.0963, elev: 704,
     base: { z: 704, name: 'Garmisch-Partenkirchen' },
-    top: { z: 2016, name: 'Osterfelderkopf' },
+    top: { z: 2016, at: [47.4385, 11.0498], name: 'Osterfelderkopf' },
     low: { z: 704, name: 'Garmisch-Partenkirchen' },
     levels: [
       { z: 704, fr: 'Garmisch-Partenkirchen', en: 'Garmisch-Partenkirchen' },

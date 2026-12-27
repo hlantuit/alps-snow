@@ -80,7 +80,7 @@ export const RESORTS = {
     lat: 44.3694, lon: 6.6000, elev: 1641,
     base: { z: 1641, name: 'Pra Loup 1600' },
     // top of Pra Loup's own side: Lac I and II T-bars (IGN BD TOPO lift end, 2,504 m; the resort says 2,500 m)
-    top: { z: 2504, name: 'Le Lac', short: 'Le Lac' },
+    top: { z: 2504, at: [44.3482, 6.5651], name: 'Le Lac', short: 'Le Lac' },
     // Pra Loup 1500 (Les Molanès): bottom of the Molanès gondola (1,501 m)
     low: { z: 1501, name: 'Les Molanès' },
     levels: [
@@ -107,7 +107,7 @@ export const RESORTS = {
     base: { z: 1842, name: 'La Foux d’Allos' },
     // Highest lift-served point of the Espace Lumière: top of the Observatoire chairlift (IGN BD TOPO lift end,
     // 2,579 m; the resort says 2,600 m)
-    top: { z: 2579, name: 'L’Observatoire', short: 'Observatoire' },
+    top: { z: 2579, at: [44.2843, 6.5365], name: 'L’Observatoire', short: 'Observatoire' },
     // lowest lift: bottom of the Pont de l'Abrau chairlift (1,770 m)
     low: { z: 1770, name: 'Pont de l’Abrau' },
     levels: [

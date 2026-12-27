@@ -68,7 +68,7 @@ export const RESORTS = {
     base: { z: 1610, name: 'Auron' },
     // Highest lift-served point: top of the Dôme chairlift (IGN BD TOPO lift end, RGE ALTI 2,444 m); Haute Plane
     // chairlift tops at 2,425 m, Les Abris at 2,407 m
-    top: { z: 2444, name: 'Le Dôme', short: 'Le Dôme' },
+    top: { z: 2444, at: [44.2126, 6.8984], name: 'Le Dôme', short: 'Le Dôme' },
     low: { z: 1150, name: 'Saint-Étienne-de-Tinée' },
     levels: [
       { z: 1150, fr: 'Saint-Étienne-de-Tinée', en: 'Saint-Étienne-de-Tinée' },

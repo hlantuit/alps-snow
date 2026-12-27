@@ -64,7 +64,7 @@ export const RESORTS = {
     // resort's own top figure was not checked)
     lat: 44.6975, lon: 6.3245, elev: 1850,
     base: { z: 1850, name: 'Orcières Merlette' },
-    top: { z: 2733, name: 'Gnourou', short: 'Gnourou' },
+    top: { z: 2733, at: [44.7344, 6.3519], name: 'Gnourou', short: 'Gnourou' },
     low: { z: 1442, name: 'Orcières' }, // the village of Orcières (IGN geocoder, RGE ALTI)
     levels: [
       { z: 1850, fr: 'Orcières Merlette', en: 'Orcières Merlette' },

@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [AUTO],
     lat: 47.3915, lon: 12.6364, elev: 998,
     base: { z: 998, name: 'Saalbach' },
-    top: { z: 2088, name: 'Schattberg West' },
+    top: { z: 2088, at: [47.3648, 12.6225], name: 'Schattberg West' },
     low: { z: 998, name: 'Saalbach' },
     levels: [
       { z: 998, fr: 'Saalbach', en: 'Saalbach' },

@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.2516, lon: 12.2762, elev: 851,
     base: { z: 851, name: 'Neukirchen am Großvenediger' },
-    top: { z: 2125, name: 'Pfeifferköpfl' },
+    top: { z: 2125, at: [47.2822, 12.2878], name: 'Pfeifferköpfl' },
     low: { z: 851, name: 'Neukirchen am Großvenediger' },
     levels: [
       { z: 851, fr: 'Neukirchen am Großvenediger', en: 'Neukirchen am Großvenediger' },

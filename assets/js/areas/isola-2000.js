@@ -63,7 +63,7 @@ export const RESORTS = {
     base: { z: 2010, name: 'Isola 2000' },
     // Highest lift-served point: top of the Sistron chairlift by the Cime de Sistron (IGN summit, RGE ALTI 2,600 m;
     // 2,603 m in the Lumiplan bulletin)
-    top: { z: 2600, name: 'Cime de Sistron', short: 'Sistron' },
+    top: { z: 2600, at: [44.1733, 7.1244], name: 'Cime de Sistron', short: 'Sistron' },
     // lowest lift: bottom of the Méné chairlift (IGN BD TOPO, 1,833 m)
     low: { z: 1830, name: 'Méné' },
     levels: [

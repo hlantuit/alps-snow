@@ -48,7 +48,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.284, lon: 7.799, elev: 1238,
     base: { z: 1238, name: 'Unterbäch' },
-    top: { z: 2431, name: 'Seefeld' },
+    top: { z: 2431, at: [46.2370, 7.7747], name: 'Seefeld' },
     low: { z: 1238, name: 'Unterbäch' },
     levels: [
       { z: 1238, fr: 'Unterbäch', en: 'Unterbäch' },

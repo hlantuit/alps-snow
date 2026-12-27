@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 46.1661, lon: 11.0034, elev: 1014,
     base: { z: 1014, name: 'Andalo' },
-    top: { z: 2120, name: 'Cima Paganella' },
+    top: { z: 2120, at: [46.1439, 11.0377], name: 'Cima Paganella' },
     low: { z: 1014, name: 'Andalo' },
     levels: [
       { z: 1014, fr: 'Andalo', en: 'Andalo' },

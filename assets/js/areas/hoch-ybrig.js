@@ -46,7 +46,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.038, lon: 8.783, elev: 1091,
     base: { z: 1091, name: 'Oberiberg' },
-    top: { z: 1830, name: 'Hesisbol' },
+    top: { z: 1830, at: [46.9966, 8.7911], name: 'Hesisbol' },
     low: { z: 1091, name: 'Oberiberg' },
     levels: [
       { z: 1091, fr: 'Oberiberg', en: 'Oberiberg' },

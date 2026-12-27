@@ -50,7 +50,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.4053, lon: 12.9027, elev: 798,
     base: { z: 798, name: 'Maria Alm' },
-    top: { z: 1891, name: 'Abergalm' },
+    top: { z: 1891, at: [47.3572, 12.9199], name: 'Abergalm' },
     low: { z: 798, name: 'Maria Alm' },
     levels: [
       { z: 798, fr: 'Maria Alm', en: 'Maria Alm' },

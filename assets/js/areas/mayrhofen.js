@@ -49,7 +49,7 @@ export const RESORTS = {
     nivo: NIVO, auto: AUTO, stations: [NIVO, AUTO],
     lat: 47.1671, lon: 11.8642, elev: 637,
     base: { z: 637, name: 'Mayrhofen' },
-    top: { z: 2468, name: 'Krukarkogel' },
+    top: { z: 2468, at: [47.1937, 11.7639], name: 'Krukarkogel' },
     low: { z: 637, name: 'Mayrhofen' },
     levels: [
       { z: 637, fr: 'Mayrhofen', en: 'Mayrhofen' },
