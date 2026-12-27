@@ -335,7 +335,7 @@ export function ensembleStats(ens, z = SITE.elev, bias = () => 0) {
     const v = cum.map(c => c[Math.min(nDays, c.length) - 1]).filter(x => x !== null);
     return v.length ? v.filter(x => x >= thr).length / v.length : null;
   };
-  return { days, memberDaily, tq, dq, cum, cq, prob, corr };
+  return { z, days, memberDaily, tq, dq, cum, cq, prob, corr };
 }
 
 // ---------- Sub-seasonal and seasonal ----------

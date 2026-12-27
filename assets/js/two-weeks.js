@@ -8,7 +8,10 @@ import { quantile } from './data.js';
 import { snowRange } from './snow-range.js';
 import { parisHour } from './run-weather.js';
 export const OWN_DAYS = 7, TO = 14; // days 0..6, then 7..13
-const STRETCH = [2, 1.3];
+const STRETCH = [2, 1.5];
+// Centimetres of the second week: the scenarios give too many, the lower the more (same 33 forecasts, 6065 station weeks: 6.1 cm for 3.9 measured
+// below 700 m, 28.2 for 25.8 above 2000 m). Times this, dates left out in turn: 3.8 and 26.4; error 12.5 cm instead of 13.2, better on 27 of the 33.
+const amount = z => (Number.isFinite(z) ? 0.5 + 0.195 * Math.min(2.4, Math.max(0.5, z / 1000)) : 0.8);
 // The first week takes the range learned from our own forecasts (snow-range.js, as in the bulletin): on the same 33 forecasts it held 81 % of the
 // time (84 % above 1200 m), the stretched scenarios 71 % (78 %), and it is narrower. The scenarios keep their order within it.
 const KIND = d => (d < 1 ? 0 : d === 1 ? '2d' : d < 5 ? 'near' : 'mid');
@@ -24,8 +27,9 @@ const qs = (a, mid) => {
 };
 // Snow of each scenario over the days d0..d1, stretched: { mid, members }
 function sum(st, days, d0, d1, k) {
+  const f = d0 >= OWN_DAYS ? amount(st.z) : 1;
   const at = days.slice(d0, d1 + 1).map(w => st.days.indexOf(w.key)).filter(i => i >= 0);
-  const raw = st.memberDaily.map(m => at.reduce((a, i) => a + (m[i] || 0), 0)), mid = med(raw);
+  const raw = st.memberDaily.map(m => f * at.reduce((a, i) => a + (m[i] || 0), 0)), mid = med(raw);
   return { mid, members: raw.map(v => mid + k * (v - mid)) };
 }
 // st = ensembleStats() at the village; own(d) = our fresh snow (cm) there on day d; days = dayWindows(). Same shape as st, with the two joined.
@@ -34,7 +38,7 @@ export function twoWeeks(st, days, own) {
   let ours = 0, first = null;
   days.forEach((w, d) => {
     const i = st.days.indexOf(w.key); if (i < 0 || !st.dq[i]) return;
-    const v = st.memberDaily.map(m => m[i] || 0), mine = d < OWN_DAYS ? own(d) : null, shift = mine === null ? 0 : mine - med(v), one = v.map(x => zero(x + shift));
+    const v = st.memberDaily.map(m => (m[i] || 0) * (d < OWN_DAYS ? 1 : amount(st.z))), mine = d < OWN_DAYS ? own(d) : null, shift = mine === null ? 0 : mine - med(v), one = v.map(x => zero(x + shift));
     dq[i] = { ...qs(one, mine ?? med(v)), pAny: one.filter(x => x >= 1).length / one.length, n: one.length };
     let mid, tot;
     if (d < OWN_DAYS) { ours += mine; const s = sum(st, days, 0, d, STRETCH[0]), r = snowRange(ours, KIND(d)); mid = ours; tot = first = r ? ranked(s.members, ours, r) : s.members.map(x => zero(x - s.mid + ours)); }
@@ -46,10 +50,11 @@ export function twoWeeks(st, days, own) {
 }
 export const DAY_CM = 5;
 // Chance (0..1) of DAY_CM of fresh snow or more at z metres on each day of the second week; null without scenarios. The share of the scenarios
-// is too sure of itself and hardly knows the height: on 33 past forecasts it said 16 % below 800 m (5 % measured by hand) and 22 % above 1600 m
-// (21 %). Corrected by a line in the share, the day (the further, the less it counts) and the height; dates left out in turn, it holds:
-// 7 / 14 / 21 % said, 7 / 14 / 21 % measured below 1000 m, up to 1600 m and above; 41 % said came true 40 times in 100.
-const corrected = (p, n, z) => Math.max(0, 0.014 + p * (0.664 - 0.061 * n) + 0.105 * (Math.min(z, 2400) / 1000 - 1.5) + 0.017 * n);
+// is too sure of itself: corrected by a line in the share, the day (the further, the less it counts) and, lightly, the height. Learned on the
+// page's own calculation replayed on 33 past forecasts (47 276 station days, snow measured by hand); dates left out in turn, below 700 m
+// 4.0 % said and 4.5 % measured, 1300-1600 m 15.1 and 14.7, above 2000 m 21.0 and 20.7. Learned with 12 scenarios, the weight of the share
+// is x 1.26 for the 51 of the page (more scenarios, less chance in the share; the same rule foretold the step from 6 to 12).
+const corrected = (p, n, z) => Math.max(0, -0.024 + p * (0.855 - 0.067 * n) + 0.033 * (Math.min(z, 2400) / 1000 - 1.5) + 0.013 * n);
 export const dayChances = (st, days, z) => days.slice(OWN_DAYS, TO).map((w, n) => {
   const i = st.days.indexOf(w.key), v = i < 0 ? [] : st.memberDaily.map(m => m[i]).filter(x => x !== null);
   return v.length ? corrected(v.filter(x => x >= DAY_CM).length / v.length, n, z) : null;
