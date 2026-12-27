@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T01:35:18.214Z",
+ "generated": "2026-12-27T19:33:45.405Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 322,
-   "stations": 5
+   "observations": 366,
+   "stations": 6
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
     "default": 26.6,
-    "calibrated": 28.2
+    "calibrated": 27.7
    },
    "live": {
     "default": 13.2,
-    "calibrated": 13.5
+    "calibrated": 13.3
    }
   },
   "heldOut": [
@@ -134,21 +134,21 @@
     "n": 1114,
     "free": {
      "default": 23.5,
-     "calibrated": 12.9
+     "calibrated": 12.5
     },
     "live": {
      "default": 10,
-     "calibrated": 9.6
+     "calibrated": 9.2
     },
     "params": {
-     "k": 1.375,
+     "k": 1.337,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.5,
-     "twMid": -0.75,
-     "tauCold": 187.5,
-     "rhoCold": 412.5
+     "ddfS": 6.25,
+     "twMid": -0.688,
+     "tauCold": 183.75,
+     "rhoCold": 392.5
     }
    },
    {
@@ -156,21 +156,21 @@
     "n": 1535,
     "free": {
      "default": 16.3,
-     "calibrated": 39.9
+     "calibrated": 39.3
     },
     "live": {
      "default": 12.7,
-     "calibrated": 12.8
+     "calibrated": 12.5
     },
     "params": {
      "k": 1.288,
-     "dT": -0.625,
+     "dT": -0.5,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.75,
-     "twMid": -0.719,
+     "ddfS": 5.5,
+     "twMid": -0.594,
      "tauCold": 146.25,
-     "rhoCold": 362.5
+     "rhoCold": 367.5
     }
    },
    {
@@ -178,21 +178,21 @@
     "n": 1487,
     "free": {
      "default": 18.2,
-     "calibrated": 15.2
+     "calibrated": 14.8
     },
     "live": {
      "default": 10.3,
-     "calibrated": 12.4
+     "calibrated": 12.3
     },
     "params": {
-     "k": 1.2,
+     "k": 1.212,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 3.75,
+     "ddfS": 3.875,
      "twMid": -0.625,
-     "tauCold": 183.75,
-     "rhoCold": 340
+     "tauCold": 191.25,
+     "rhoCold": 342.5
     }
    },
    {
@@ -200,33 +200,33 @@
     "n": 1410,
     "free": {
      "default": 43.1,
-     "calibrated": 34.6
+     "calibrated": 34
     },
     "live": {
      "default": 18.7,
-     "calibrated": 18.5
+     "calibrated": 18.3
     },
     "params": {
-     "k": 1,
+     "k": 1.025,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.625,
-     "twMid": -0.031,
-     "tauCold": 172.5,
-     "rhoCold": 332.5
+     "ddfS": 5,
+     "twMid": -0.063,
+     "tauCold": 176.25,
+     "rhoCold": 330
     }
    },
    {
     "winter": "2026-27",
-    "n": 322,
+    "n": 366,
     "free": {
-     "default": 5.7,
-     "calibrated": 7.8
+     "default": 10.4,
+     "calibrated": 8.3
     },
     "live": {
-     "default": 5.2,
-     "calibrated": 5.6
+     "default": 5.9,
+     "calibrated": 5.9
     },
     "params": {
      "k": 1.2,
@@ -483,6 +483,14 @@
    "winter": "2026-27",
    "stations": [
     {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 12,
+     "rmse": 16.4,
+     "bias": -16
+    },
+    {
      "id": "74085001",
      "name": "Les Contamines (village)",
      "z": 1180,
@@ -494,33 +502,33 @@
      "id": "74173402",
      "name": "Megève",
      "z": 1080,
-     "n": 61,
-     "rmse": 0.7,
-     "bias": -0.1
+     "n": 66,
+     "rmse": 3.2,
+     "bias": -0.8
     },
     {
      "id": "73132003",
      "name": "Col des Saisies",
      "z": 1614,
-     "n": 76,
-     "rmse": 13.3,
-     "bias": -7.4
+     "n": 85,
+     "rmse": 15.6,
+     "bias": -9.6
     },
     {
      "id": "74056001",
      "name": "Chamonix",
      "z": 1042,
-     "n": 77,
-     "rmse": 1.8,
-     "bias": -0.7
+     "n": 86,
+     "rmse": 3,
+     "bias": -1.3
     },
     {
      "id": "73093001",
      "name": "Grande Parei (Nivose)",
      "z": 2260,
-     "n": 77,
-     "rmse": 10.3,
-     "bias": 0.1
+     "n": 86,
+     "rmse": 10.7,
+     "bias": -1.2
     }
    ]
   }
