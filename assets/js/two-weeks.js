@@ -6,6 +6,7 @@
 // in 10 (the two halves of the dates: 7 and 9).
 import { quantile } from './data.js';
 import { snowRange } from './snow-range.js';
+import { parisHour } from './run-weather.js';
 export const OWN_DAYS = 7, TO = 14; // days 0..6, then 7..13
 const STRETCH = [2, 1.3];
 // The first week takes the range learned from our own forecasts (snow-range.js, as in the bulletin): on the same 33 forecasts it held 81 % of the
@@ -52,6 +53,15 @@ const USUAL = 0.18, SAID = 0.21, KEEP = i => 0.71 - 0.07 * i;
 export const dayChances = (st, days) => days.slice(OWN_DAYS, TO).map((w, n) => {
   const i = st.days.indexOf(w.key), v = i < 0 ? [] : st.memberDaily.map(m => m[i]).filter(x => x !== null);
   return v.length ? Math.max(0, USUAL + KEEP(n) * (v.filter(x => x >= DAY_CM).length / v.length - SAID)) : null;
+});
+// Icon of each of those days from the same scenarios, so that it never contradicts the chance beside it: snow from 40 % (as shown, to 10 %),
+// else the mean daytime cloud cover (9:00-17:00, all scenarios); sun only under 30 %. ens = fetchEnsemble(); p = dayChances() at the top
+export const dayIcons = (ens, days, p) => days.slice(OWN_DAYS, TO).map((w, n) => {
+  if (p[n] === null) return null;
+  const c = Math.round(p[n] * 10); if (c >= 4) return 'snow';
+  const at = ens.time.map((t, i) => (t > w.from && t <= w.end && parisHour(t) >= 9 && parisHour(t) <= 17 ? i : -1)).filter(i => i >= 0);
+  const v = ens.members.flatMap(m => at.map(i => m.cloud_cover?.[i])).filter(x => x !== null && x !== undefined); if (!v.length) return 'cloud';
+  const mean = v.reduce((a, x) => a + x, 0) / v.length; return mean >= 70 ? 'cloud' : mean < 30 && c < 3 ? 'sun' : 'part';
 });
 // The second week alone: { p10, p50, p90 } in cm; null when the scenarios do not reach its end
 export function secondWeek(st, days) {

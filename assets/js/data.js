@@ -273,7 +273,7 @@ export function snowTotals(fc, z, t0, t1) {
 // ---------- Ensembles ----------
 
 export async function fetchEnsemble(model = 'ecmwf_ifs025_ensemble', days = 15) {
-  const vars = ['temperature_2m', 'relative_humidity_2m', 'precipitation', 'freezing_level_height'];
+  const vars = ['temperature_2m', 'relative_humidity_2m', 'precipitation', 'freezing_level_height', 'cloud_cover'];
   const url = `${API.ensemble}?` + qs({
     latitude: SITE.lat, longitude: SITE.lon, elevation: SITE.elev, hourly: vars.join(','), models: model,
     forecast_days: days, timeformat: 'unixtime', timezone: 'GMT',

@@ -14,7 +14,7 @@ import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
 import { snowRange, eventKind } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
-import { twoWeeks, secondWeek, dayChances, OWN_DAYS, TO, DAY_CM } from './two-weeks.js';
+import { twoWeeks, secondWeek, dayChances, dayIcons, OWN_DAYS, TO, DAY_CM } from './two-weeks.js';
 import { renderDayTable, skiDay } from './day-table.js';
 
 const HOUR = 3600e3;
@@ -369,7 +369,8 @@ async function render15() {
     const raw = D.ensembleStats(S.ens, BZ, bias);
     S.ensStats = S.fresh ? twoWeeks(raw, S.days, d => atZ(freshProfile(d, false), BZ)) : raw;
     const high = D.ensembleStats(S.ens, TZ, bias);
-    S.week2 = S.days ? { base: secondWeek(raw, S.days), top: secondWeek(high, S.days), pBase: dayChances(raw, S.days), pTop: dayChances(high, S.days) } : null; paintWeek2();
+    S.week2 = S.days ? { base: secondWeek(raw, S.days), top: secondWeek(high, S.days), pBase: dayChances(raw, S.days), pTop: dayChances(high, S.days) } : null;
+    if (S.week2) S.week2.wx = dayIcons(S.ens, S.days, S.week2.pTop); paintWeek2();
     const st = S.ensStats;
     const k = (label, value, unit, hint) => `<div class="kpi"><div class="label">${label}</div><div class="value num">${value}<small>${unit}</small></div><div class="hint">${hint}</div></div>`;
     // 51 scenarios cannot tell 97 from 100 %: the ends of the scale are given as "over 95" and "under 5"
@@ -863,7 +864,7 @@ function syncMap() {
   const scale = Math.max(depth ? 100 : S.cumul ? 30 : 20, ...vals.map(v => v.hi));
   ctl.innerHTML = `<div class="days" role="group" aria-label="${L('Jours', 'Days')}">${S.days.slice(0, TO).map((w, i) => {
     const v = vals[i], k = wx[i];
-    if (!v) return `<div class="day far${w.d === TREND_FROM ? ' first-trend' : ''}" data-far="${w.d - TREND_FROM}" data-wx="${k || ''}" data-trend="${L('chance d’au moins {0} cm de neige fraîche', 'chance of {0} cm or more of fresh snow', DAY_CM)}" title="${dayName(w, true)}"><span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span><svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${k ? WX_ICON[k] : ''}</svg><span class="bar"><i></i></span><span class="hi"></span><span class="lo"></span></div>`;
+    if (!v) return `<div class="day far${w.d === TREND_FROM ? ' first-trend' : ''}" data-far="${w.d - TREND_FROM}" data-trend="${L('chance d’au moins {0} cm de neige fraîche', 'chance of {0} cm or more of fresh snow', DAY_CM)}" title="${dayName(w, true)}"><span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span><svg class="wx" viewBox="0 0 16 16" aria-hidden="true"></svg><span class="bar"><i></i></span><span class="hi"></span><span class="lo"></span></div>`;
     return `<button type="button" class="day" data-d="${w.d}" aria-pressed="${w.d === S.day}" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}">
       <span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${WX_ICON[k]}</svg>` : '<span class="wx"></span>'}
       <span class="bar"><i style="--h:${Math.min(100, (v.hi / scale) * 100).toFixed(0)}%"></i></span>
@@ -952,8 +953,7 @@ function paintFar(w) {
   const pc = p => (p === null ? '' : `${p > 0.95 ? '> 95' : p < 0.05 ? '< 5' : fmt(Math.round(p * 10) * 10, 0)} %`);
   document.querySelectorAll('#tl-control .day.far').forEach(el => {
     const i = +el.dataset.far, p = w.pTop[i], q = w.pBase[i]; if (p === null || p === undefined) return;
-    const k = p >= 0.4 ? 'snow' : p < 0.2 && ['snow', 'mixed', 'rain'].includes(el.dataset.wx) ? 'cloud' : el.dataset.wx;
-    if (k) el.querySelector('.wx').innerHTML = WX_ICON[k];
+    const k = w.wx[i]; if (k) el.querySelector('.wx').innerHTML = WX_ICON[k];
     el.querySelector('.bar i').style.setProperty('--h', `${Math.round(p * 100)}%`); el.querySelector('.hi').textContent = pc(p); el.querySelector('.lo').textContent = pc(q);
     el.title = `${dayName(S.days[TREND_FROM + i], true)}${k ? ` · ${WX_NAME(k)}` : ''} · ${L('chance d’au moins {0} cm : {1} en haut, {2} au village', 'chance of {0} cm or more: {1} at the top, {2} in the village', DAY_CM, pc(p), pc(q))}`;
   });
