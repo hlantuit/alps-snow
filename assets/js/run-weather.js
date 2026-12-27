@@ -5,6 +5,8 @@ const HOUR = 3600e3;
 const hourOf = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Paris' });
 export const parisHour = ms => +hourOf.format(new Date(ms));
 export const SKI_FROM = 9, SKI_TO = 17;
+// Rain worth a word (mm): the blend keeps the drops of the mildest models even when it is freezing
+export const rainOf = x => (x.t > 0 ? x.rain || 0 : 0);
 
 // Weather of a day (or of a part of it: smaller `wet`, mm) from the hourly consensus rows: 'sun' | 'part' | 'cloud' | 'snow' | 'rain' | 'mixed' | null
 export function dayWx(rows, wet = 1) {
@@ -34,7 +36,7 @@ export const peakGust = (peak, rows) => { const v = peak ? rows.map(x => peak.ge
 // Kept small, as it is committed every hour for every village. t0 / t1 = lowest / highest temperature in ski hours at
 // Z0 and Z1 (linear between: one lapse rate); cm = fresh snow of the calendar day (today: from now on) every 200 m from
 // Z0 to Z1, as in the weather page's day strip, [] when none; wx = weather at the village and at the top (wz, m: rain
-// below can be snow above); gust (km/h) = in the village, peak = at the top (summit-wind.js), only when known; line (m) holds for the area.
+// below can be snow above), ski = the same from 9:00 to 17:00; gust (km/h) = in the village, peak = at the top (summit-wind.js), only when known; line (m) holds for the area.
 const Z0 = 800, Z1 = 3600, DZ = 200;
 export function skiDays(cons, days, base, top, n = 3, peak = null) {
   const r1 = v => Math.round(v * 10) / 10, band = z => Math.max(400, Math.min(3600, Math.round(z / 100) * 100));
@@ -47,7 +49,7 @@ export function skiDays(cons, days, base, top, n = 3, peak = null) {
     const lines = ref.filter(x => (x.p || 0) >= 0.1 && x.line !== null && x.line !== undefined).map(x => x.line);
     const ends = [Z0, Z1].map(z => ski(inDay(z, w)).map(x => x.t)), cm = [];
     for (let z = Z0; z <= Z1; z += DZ) cm.push(r1(inDay(z, w).reduce((a, x) => a + (x.cm || 0), 0)));
-    out.push({ d: w.d, date: w.key, wx: [dayWx(ref), dayWx(inDay(band(top), w))], gust: Math.round(Math.max(...sk.map(x => x.gust || 0))), ...(pk === null ? {} : { peak: Math.round(pk) }),
+    out.push({ d: w.d, date: w.key, wx: [dayWx(ref), dayWx(inDay(band(top), w))], ski: [dayWx(sk), dayWx(ski(inDay(band(top), w)))], gust: Math.round(Math.max(...sk.map(x => x.gust || 0))), ...(pk === null ? {} : { peak: Math.round(pk) }),
       line: lines.length ? [Math.min(...lines), Math.max(...lines)].map(v => Math.round(v / 50) * 50) : null,
       t0: ends.map(v => r1(Math.min(...v))), t1: ends.map(v => r1(Math.max(...v))), cm: cm.some(v => v >= 0.5) ? cm : [] });
   }
@@ -55,7 +57,8 @@ export function skiDays(cons, days, base, top, n = 3, peak = null) {
 }
 // Value of t0, t1 or cm at elevation z; weather at elevation z (the nearer of village and top)
 export const fcAt = (fc, v, z) => (v.length ? atElev(v, fc.z[0], (fc.z[1] - fc.z[0]) / (v.length - 1), z) : 0);
-export const wxAt = (fc, d, z) => d.wx[Math.abs(z - fc.wz[0]) < Math.abs(z - fc.wz[1]) ? 0 : 1];
+// in the hours people ski (a day of snow at night and sun after nine is a sunny one); whole = the whole day; old files have the whole day only
+export const wxAt = (fc, d, z, whole = false) => (whole ? d.wx : d.ski || d.wx)[Math.abs(z - fc.wz[0]) < Math.abs(z - fc.wz[1]) ? 0 : 1];
 
 // Value at elevation z of an array given every dz from z0 (clamped at the ends)
 export function atElev(v, z0, dz, z) {

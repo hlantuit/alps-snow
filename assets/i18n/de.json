@@ -4316,7 +4316,6 @@
  "chance d’au moins {0} cm de neige fraîche": "Chance auf mindestens {0} cm Neuschnee",
  "chance d’au moins {0} cm : {1} en haut, {2} au village": "Chance auf mindestens {0} cm: {1} oben, {2} im Ort",
  "<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour des centimètres par jour : au-dessus, la chance d’au moins {5} cm, en haut puis au village.": "<b>{0}</b>, insgesamt: oben rund <b>{1} cm</b> Neuschnee ({2}), im Ort {3} cm ({4}). Zu weit weg für Zentimeter pro Tag: Darüber steht die Chance auf mindestens {5} cm, zuerst oben, dann im Ort.",
- "Neige : {0} cm à mi-pistes, {1} en bas des pistes": "Schnee: {0} cm auf halber Höhe der Pisten, {1} am Fuss der Pisten",
  "vent très fort en haut, rafales à {0} km/h : des remontées peuvent fermer": "oben sehr starker Wind, Böen bis {0} km/h: Lifte können schliessen",
  "vent fort en haut, rafales à {0} km/h : les remontées les plus hautes peuvent fermer": "oben starker Wind, Böen bis {0} km/h: Die höchsten Lifte können schliessen",
  "Total à {0} sur 7 jours, selon chaque modèle.": "Summe auf {0} über 7 Tage, nach jedem Modell.",
@@ -4329,5 +4328,16 @@
  "Pluie au village avant 9 h.": "Regen im Ort vor 9 Uhr.",
  "Un peu de pluie par moments au village.": "Zeitweise etwas Regen im Ort.",
  "Pluie au village le soir, après 17 h.": "Regen im Ort am Abend, nach 17 Uhr.",
- "IA": "KI"
+ "IA": "KI",
+ "Neige : {0} cm à mi-pistes, {1} en bas des pistes ({2} m)": "Schnee: {0} cm auf halber Höhe der Pisten, {1} am Fuss der Pisten ({2} m)",
+ "Village · {0}": "Ort · {0}",
+ "{0}<small>km/h</small>": "{0}<small>km/h</small>",
+ "km/h": "km/h",
+ "Du soleil en haut, au-dessus des nuages, mais gris au village.": "Oben Sonne über den Wolken, im Ort aber grau.",
+ "Du soleil en haut, au-dessus des nuages.": "Oben Sonne über den Wolken.",
+ "Des éclaircies d’abord, puis plus gris.": "Zuerst sonnige Abschnitte, dann grauer.",
+ "Gris d’abord, puis des éclaircies.": "Zuerst grau, dann sonnige Abschnitte.",
+ "Presque pas de neige fraîche.": "Kaum Neuschnee.",
+ "Pas de neige fraîche.": "Kein Neuschnee.",
+ "Quantité de {0} encore très incertaine.": "Die Menge am {0} ist noch sehr unsicher."
 }

@@ -110,7 +110,7 @@ export function meteogram(el, data) {
       { key: 'temp', h: 150, title: t('h48.temp') + ' (°C)' },
       { key: 'precip', h: 96, title: t('h48.precip') + ' (mm/h)' },
       { key: 'line', h: 120, title: t('h48.snowline') + ' (m)' },
-      { key: 'wind', h: 86, title: t('h48.wind') + ' (km/h)' },
+      { key: 'wind', h: 86, title: `${t('h48.wind')} (${L('km/h', 'km/h')})` },
       { key: 'cloud', h: 46, title: t('h48.cloud') },
     ];
     const gap = 26; const H = m.t + panels.reduce((s, p) => s + p.h + gap, 0) + m.b;
@@ -233,7 +233,7 @@ export function meteogram(el, data) {
           row(zl(Z.base), `${fmt(d.t, 1)} °C`, COLORS.consensus) + row(zl(Z.top), `${fmt(s && s.t, 1)} °C`, '#9dc8f7') + row(zl(Z.low), `${fmt(v && v.t, 1)} °C`, '#2370cd') +
           row(t('leg.snow'), `${fmt(d.cm, 1)} cm`, COLORS.snow) + row(t('leg.rain'), `${fmt(d.rain, 1)} mm`, COLORS.rain) +
           row(t('now.snowline'), d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)} m` : '–') +
-          row(t('now.wind'), `${fmt(d.wind, 0)} / ${fmt(d.gust, 0)} km/h`) +
+          row(t('now.wind'), `${fmt(d.wind, 0)} / ${L('{0} km/h', '{0} km/h', fmt(d.gust, 0))}`) +
           (o ? row(L('Mesuré {0}', 'Measured {0}', SITE.auto.short), `${fmt(o.t, 1)} °C · ${fmt(o.rr, 1)} mm${o.hs !== null && o.hs !== undefined ? ` · ${fmt(o.hs, 0)} cm` : ''}`, COLORS.obs) : '') +
           `<div class="tt-row" style="margin-top:4px"><span>${L('Basé sur', 'Based on')}</span><b>${d.n} ${L('modèles', 'models')}</b></div>`);
       })

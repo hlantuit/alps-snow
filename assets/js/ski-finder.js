@@ -33,10 +33,12 @@ if (el) {
     a.href = r.urls[S.pos ? r.at.reduce((b, v, i) => (line(S.pos, v) < line(S.pos, r.at[b]) ? i : b), 0) : 0]; // the village nearest to the start: an area's own page has no forecast
     const nm = node('b', '', r.name); nm.translate = false; a.append(nm, node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
       node('span', 'wx', [t[d[1]], `${num(d[3])} °C`, wind].filter(Boolean).join(' · ')),
-      node('span', '', say(t.ground, num(r.cm), num(r.low)) + (d[4] >= 1 ? `, ${say(d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : t.fresh, num(d[4]), weekday(d[0]))}` : '')));
+      node('span', '', say(t.ground, num(r.cm), num(r.low), num(r.lz)) + (d[4] >= 1 ? `, ${say(d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : t.fresh, num(d[4]), weekday(d[0]))}` : '')));
     li.append(a); return li;
   }
-  const again = () => { S.n = STEP; draw(); };
+  // what the day is good for, until the visitor chooses: fresh snow when it falls in a few places within reach, else sun, else no wish
+  const suit = () => { if (S.chosen) return; S.want.clear(); const k = ['fresh', 'sun'].find(x => pick(new Set([x])).length >= (S.pos ? STEP : 6)); if (k) S.want.add(k); };
+  const again = () => { S.n = STEP; suit(); draw(); };
   function draw() {
     const list = pick(S.want), shown = list.slice(0, S.n), out = $('fd-n'), n = k => (k === 1 ? t.one : say(t.count, k)), colon = loc.startsWith('fr') ? ' : ' : ': ';
     $('fd-day').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.d === S.day));
@@ -59,15 +61,13 @@ if (el) {
   }
   if (days.length) {
     $('fd-day').append(...days.map(d => { const b = node('button', '', name(d)); b.type = 'button'; b.dataset.d = d; b.onclick = () => { S.day = d; again(); }; return b; }));
-    $('fd-want').onclick = e => { const k = e.target.dataset.k; if (!k) return; S.want.has(k) ? S.want.delete(k) : S.want.add(k); again(); };
+    $('fd-want').onclick = e => { const k = e.target.dataset.k; if (!k) return; S.chosen = true; S.want.has(k) ? S.want.delete(k) : S.want.add(k); again(); };
     $('fd-from').value = S.from; $('fd-from').onchange = e => from(e.target.value);
     $('fd-km').value = S.km; $('fd-km').onchange = e => { S.km = +e.target.value; save(); again(); };
     $('fd-max').value = S.max; $('fd-max').onchange = e => { S.max = e.target.value; save(); again(); };
     if (S.max) $('fd-max').closest('details').open = true; // a remembered limit must be seen
     $('fd-m').textContent = t.more; $('fd-m').onclick = () => { S.n += 2 * STEP; draw(); };
-    // what the day is good for: fresh snow when it falls in a few places at least, else sun
-    const first = ['fresh', 'sun'].find(k => pick(new Set([k]), { all: true }).length >= 6); if (first) S.want.add(first);
-    measure(); draw(); $('ski').hidden = false; const go = document.getElementById('go-ski'); if (go) go.hidden = false;
+    measure(); again(); $('ski').hidden = false; const go = document.getElementById('go-ski'); if (go) go.hidden = false;
     if (location.hash === '#ski') $('ski').scrollIntoView();
   }
 }

@@ -7,7 +7,7 @@ import { createMap, SNOW_RAMP, SNOW_CLASSES, DEPTH_RAMP, BARE_COLOR, sunPos } fr
 import * as SP from './snowpack.js';
 import * as B from './bulletin.js';
 import { HAS_SHADE } from './basemap.js';
-import { dayWx, peakGust } from './run-weather.js';
+import { dayWx, peakGust, parisHour, rainOf, SKI_FROM, SKI_TO } from './run-weather.js';
 import { fetchSummitGust } from './summit-wind.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
 import { runStatus, openLine, openLink } from './run-status.js';
@@ -74,7 +74,7 @@ async function runPack(hist, rows) {
 
 function totalsBetween(z, t0, t1) {
   const cons = S.cons[z] || D.consensus(S.fc, z, (id, ld, k) => S.calib.weight(id, ld, k), S.now);
-  let cm = 0, mm = 0, swe = 0; cons.forEach(d => { if (d.time > t0 && d.time <= t1 && d.n) { cm += d.cm || 0; mm += d.rain || 0; swe += d.swe || 0; } });
+  let cm = 0, mm = 0, swe = 0; cons.forEach(d => { if (d.time > t0 && d.time <= t1 && d.n) { cm += d.cm || 0; mm += rainOf(d); swe += d.swe || 0; } });
   return { cm, mm, swe };
 }
 function snowProfile(hours) {
@@ -133,7 +133,7 @@ function latestDepth() {
 // one day for the whole page: a day tapped in the table moves the map and its strip, and the other way round
 function paintTable() {
   try {
-    renderDayTable($('day-table'), { now: S.now, cons: S.cons, days: S.days, top: TZ, base: BZ, icon: k => WX_ICON[k], name: WX_NAME, cloudNote, key: S.dayKey, peak: S.peak,
+    renderDayTable($('day-table'), { now: S.now, cons: S.cons, days: S.days, top: TZ, base: BZ, icon: k => WX_ICON[k], name: WX_NAME, cloudNote, seaTop, key: S.dayKey, peak: S.peak,
       onDay: w => { stopPlay(); S.dayKey = w.key; S.day = w.d; paintTable(); if (S.fresh && (S.snowMode === 'fresh' || S.snowMode === 'depth') && document.querySelector('#tl-control .day')) paintDay(); fitHero(); } });
   } catch (e) { console.error('day table', e); }
 }
@@ -141,7 +141,7 @@ function renderBulletin() {
   if (!S.fc || !S.days) return;
   paintTable();
   try {
-    S.digest = B.buildDigest({ now: S.now, cons: S.cons, days: S.days, freshAt: (z, d) => atZ(freshProfile(d, false), z), interp: atZ, ens: S.ensStats, pack: S.pack, obsHs: latestDepth(), peak: S.peak });
+    S.digest = B.buildDigest({ now: S.now, cons: S.cons, days: S.days, freshAt: (z, d) => atZ(freshProfile(d, false), z), interp: atZ, ens: S.ensStats, pack: S.pack, obsHs: latestDepth(), peak: S.peak, sea: seaTop });
   } catch (e) { console.error('bulletin', e); return; }
   const ai = S.ai && S.ai[getLang()] && Date.now() - Date.parse(S.ai.generated) < 3 * HOUR ? S.ai : null;
   const text = ai ? ai[getLang()] : B.writeBulletin(S.digest, getLang());
@@ -212,17 +212,18 @@ function renderNow() {
   const lastObs = latestDepth(), g = S.pack && S.pack.at(S.now), r5 = z => { const v = atZ(g, z); return fmt(v < 10 ? v : Math.round(v / 5) * 5, 0); };
   // the bulletin's own figures, village and top, then what the stations near the village measured
   if (g) $('now-hs').innerHTML = `${r5(BZ)}<i>/</i>${r5(TZ)}<small>cm</small>`;
+  else if (!S.packTried && !S.hsLate) $('now-hs').textContent = '…'; // not a far station's reading for a moment
   else $('now-hs').innerHTML = lastObs ? `${fmt(lastObs.cm, 0)}<small>cm</small>` : '–';
   const high = (s, n) => (s.elev ? `${n}, ${fmt(s.elev, 0)} m` : n); // a station named after the village can stand 900 m above it
   const last = rows => (rows ? [...rows].reverse().find(o => o.hs !== null && o.hs !== undefined && recent(o)) : null), seen = [[SITE.nivo, last(S.obsC)], [SITE.auto, last(S.obs)]].filter((x, i, a) => x[1] && !(i && a[0][1] && x[0].name === a[0][0].name));
   if (g) $('now-hs-hint').textContent = [L('village / en haut, estimation', 'village / top, estimate'), ...seen.map(([s, o]) => L('mesuré à {0} : {1} cm, {2}', 'measured at {0}: {1} cm, {2}', high(s, s.name), fmt(o.hs, 0), ago(o.time)))].join('\n');
-  else $('now-hs-hint').textContent = !lastObs ? '' : lastObs.corbier
+  else $('now-hs-hint').textContent = !lastObs || (!S.packTried && !S.hsLate) ? '' : lastObs.corbier
     ? `${high(SITE.nivo, SITE.nivo.name)} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
     : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
   $('now-line').innerHTML = d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)}<small>m</small>` : '–';
   $('now-line-hint').textContent = d.lineMin !== null ? `${fmt(Math.round(d.lineMin / 50) * 50)} – ${fmt(Math.round(d.lineMax / 50) * 50)} m` : '';
   const pkNow = peakGust(S.peak, [d]);
-  $('now-wind').innerHTML = d.wind !== null ? `${fmt(d.wind, 0)}<small>km/h</small>` : '–';
+  $('now-wind').innerHTML = d.wind !== null ? `${L('{0}<small>km/h</small>', '{0}<small>km/h</small>', fmt(d.wind, 0))}` : '–';
   $('now-wind-hint').textContent = d.dir !== null ? `${dirName(d.dir)} · ${L('rafales', 'gusts')} ${L('{0} km/h', '{0} km/h', fmt(d.gust, 0))}${pkNow === null ? '' : ` · ${L('en haut {0} km/h', 'at the top {0} km/h', fmt(Math.round(pkNow / 5) * 5, 0))}`}` : '';
   $('now-summit').innerHTML = sum ? `${fmt(sum.t, 0)}<small>°C</small>` : '–';
   const f48 = fmt(totalsBetween(TZ, S.now, S.now + 48 * HOUR).cm, 0);
@@ -696,7 +697,7 @@ function renderArchiveCum() {
   const atTop = hasTop && S.archTop, c = atTop ? c0.top : c0, z = atTop ? TZ : BZ;
   seg.querySelectorAll('button').forEach(b => {
     const top = b.dataset.z === 'top';
-    b.textContent = top ? `${SITE.top.short || SITE.top.name} · ${zm(TZ)}` : `Village · ${zm(BZ)}`;
+    b.textContent = top ? `${SITE.top.short || SITE.top.name} · ${zm(TZ)}` : L('Village · {0}', 'Village · {0}', zm(BZ));
     b.setAttribute('aria-pressed', String(top === !!atTop));
     b.onclick = () => { S.archTop = top; renderArchiveCum(); };
   });
@@ -917,7 +918,8 @@ function paintSun(ctl, lab, val, tools, leg) {
 // Weather of a forecast day, at the top like the bold number under it (rain in the village can be 18 cm up there), from the blended forecast: precipitation decides snow / rain / mixed,
 // otherwise the daytime (09–17 h) cloud cover decides sun / sun and cloud / cloud. Drawn as a small line icon.
 function dayWeather(w) {
-  return dayWx((S.cons[TZ] || []).filter(x => x.n && x.time > w.from && x.time <= w.end));
+  const all = (S.cons[TZ] || []).filter(x => x.n && x.time > w.from && x.time <= w.end), ski = all.filter(x => { const h = parisHour(x.time); return h >= SKI_FROM && h <= SKI_TO; });
+  return dayWx(ski.length >= 3 ? ski : all); // the hours people ski, as in the table; the bar shows the snow of the night
 }
 const WX_NAME = k => ({ sun: () => L('ensoleillé', 'sunny'), part: () => L('éclaircies', 'sunny spells'), cloud: () => L('nuageux', 'cloudy'), snow: () => L('neige', 'snow'), rain: () => L('pluie', 'rain'), mixed: () => L('pluie et neige', 'rain and snow') })[k]?.() ?? '';
 const CLOUD = 'M4.6 11.2h7.1a2.6 2.6 0 0 0 .2-5.2 3.6 3.6 0 0 0-6.9-.6A2.9 2.9 0 0 0 4.6 11.2z';
@@ -943,6 +945,8 @@ function fitHero() {
 window.addEventListener('resize', () => requestAnimationFrame(fitHero));
 { const ro = new ResizeObserver(() => requestAnimationFrame(fitHero)); ['now-card', 'map-panel'].forEach(id => $(id) && ro.observe($(id))); } // they grow as data comes in
 // Sea of clouds under the top, or the summits in the cloud: a sentence for the day, or ''
+// top (m) of the day's sea of clouds when the summit is in the sun above it, else null
+function seaTop(w) { const cs = D.cloudState(S.clouds, w.from, w.end, TZ); return cs?.kind === 'sea' ? cs.top : null; }
 function cloudNote(w) {
   const cs = D.cloudState(S.clouds, w.from, w.end, TZ);
   if (cs?.kind === 'sea') { const top = Math.round(cs.top / 100) * 100;
@@ -1050,12 +1054,13 @@ async function main() {
   const start = SP.seasonStart(S.now);
   const histP = D.fetchHistory(start, S.now), snowP = D.fetchSnowObs(start, S.now);
   try {
-    D.fetchCloudLayers().then(c => { S.clouds = c; if (document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
+    D.fetchCloudLayers().then(c => { S.clouds = c; renderBulletin(); if (document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
     loadPeak();
     S.fc = D.applyCalibration(await D.fetchModels(), S.calib, S.now);
     D.fetchPreviousDay(S.calib).then(p => { S.prev = p; renderYesterday(); }).catch(e => console.warn('previous day', e));
     computeConsensus(); computeBands();
     renderNow(); renderKpis48(); render48(); renderModels(); renderBulletin(); renderRunsToday();
+    setTimeout(() => { if (S.packTried) return; S.hsLate = true; renderNow(); }, 15000); // the estimate does not come: the station's reading, with its name
     Promise.allSettled([histP, snowP, obsP]).then(async ([h, s]) => {
       if (h.status === 'fulfilled') await runPack(h.value, s.status === 'fulfilled' ? s.value : []);
       else console.warn('history', h.reason);
@@ -1088,7 +1093,7 @@ async function refresh() {
     S.now = now; S.obs = obs; S.obsC = obsC; if (ai) S.ai = ai;
     D.fetchBaked('resort.json').then(r => { if (r) { S.resort = r; renderResort(); } });
     if (SITE.ava?.region && avaOpen(SITE.ava.region)) D.fetchBaked('avalanche.json').then(a => { if (a) { S.ava = a; renderResort(); } });
-    D.fetchCloudLayers().then(c => { S.clouds = c; if (document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
+    D.fetchCloudLayers().then(c => { S.clouds = c; renderBulletin(); if (document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));
     loadPeak();
     S.fc = D.applyCalibration(fc, S.calib, S.now);
     computeConsensus(); computeBands();

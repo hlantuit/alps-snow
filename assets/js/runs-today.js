@@ -50,7 +50,7 @@ export function renderRunsToday() {
   const sunny = [...ok].sort((a, b) => b.h - a.h).slice(0, TOP);
   const shade = [...ok].sort((a, b) => a.h - b.h || a.t1 - b.t1).slice(0, TOP);
   const date = new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Paris' }).format(new Date(S.days[day.d].start + 12 * 36e5));
-  const wx = day.wx[1], grey = ['cloud', 'snow', 'rain', 'mixed'].includes(wx); // up on the runs
+  const wx = (day.ski || day.wx)[1], grey = ['cloud', 'snow', 'rain', 'mixed'].includes(wx); // up on the runs
   const cm = v => `<span class="rt-v"><b>${fmt(v, 0)}</b> cm</span>`, hrs = x => `<span class="rt-v">${strip(x)}<b>${fmt(x.h, 1)}</b> h</span>`, tmp = x => `<span class="rt-v">${strip(x)}<b>${fmt(x.t1, 0)}</b> °C</span>`;
   const head = day.d === 0 ? L('Quelles pistes aujourd’hui ?', 'Which runs today?') : day.d === 1 ? L('Quelles pistes demain ?', 'Which runs tomorrow?') : L('Quelles pistes ?', 'Which runs?');
   const chip = (c, t) => `<button type="button" data-c="${c}" aria-pressed="${c === colour}">${c ? `<i class="rt-dot ${c}"></i>` : ''}${t}</button>`;

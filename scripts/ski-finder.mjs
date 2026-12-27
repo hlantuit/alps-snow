@@ -18,7 +18,7 @@ function prices() {
 }
 
 // the day's weather at height z: rain or snow by the rain-snow line of the wet hours, as the profile's own weather is the village's or the top's
-const weather = (fc, d, z) => { const w = wxAt(fc, d, z); return !d.line || !['snow', 'mixed', 'rain'].includes(w) ? w : d.line[1] <= z ? 'snow' : d.line[0] > z ? 'rain' : 'mixed'; };
+const weather = (fc, d, z, whole) => { const w = wxAt(fc, d, z, whole); return !d.line || !['snow', 'mixed', 'rain'].includes(w) ? w : d.line[1] <= z ? 'snow' : d.line[0] > z ? 'rain' : 'mixed'; };
 let ROWS;
 export function finderRows(snow, now = Date.now()) {
   if (ROWS) return ROWS;
@@ -28,12 +28,12 @@ export function finderRows(snow, now = Date.now()) {
     const dates = ps[0].fc.days.map(x => x.date).filter(d => ps.every(p => p.fc.days.some(x => x.date === d)));
     const sum = ps.map(() => 0), days = dates.map(date => {
       const D = ps.map(p => p.fc.days.find(x => x.date === date)); D.forEach((d, i) => { sum[i] += fcAt(ps[i].fc, d.cm, z); });
-      const wx = D.map((d, i) => weather(ps[i].fc, d, z)).filter(Boolean), often = [...new Set(wx)].sort((a, b) => wx.filter(x => x === b).length - wx.filter(x => x === a).length)[0] || null;
+      const wx = D.map((d, i) => (weather(ps[i].fc, d, z, true) === 'rain' ? 'rain' : weather(ps[i].fc, d, z))).filter(Boolean), often = [...new Set(wx)].sort((a, b) => wx.filter(x => x === b).length - wx.filter(x => x === a).length)[0] || null;
       // gusts at the top, to 5 km/h; when that forecast is missing, estimated from the village's (line fitted at 25 summit stations)
       return [date, often, Math.round(Math.max(...D.map(d => d.peak ?? d.gust * 1.5 + 14)) / 5) * 5, Math.round(mean(D.map((d, i) => fcAt(ps[i].fc, d.t1, z)))), Math.round(mean(sum))]; // fresh snow: from now to the end of that day
     });
     const o = read(`${r.d.id}/data/open.json`), known = o && now - Date.parse(o.at) < 30 * HOUR, p = P[r.d.id];
-    ROWS.push({ d: r.d, z: Math.round(z / 10) * 10, cm: Math.round(r.cm[1]), low: Math.round(r.cm[0]), at: r.d.villages.map(v => [v.lat, v.lon].map(x => Math.round(x * 100) / 100)), days, closed: !!known && !o.open.length && !o.part.length && !o.plan.length && o.closed.length > 0, price: p || null });
+    ROWS.push({ d: r.d, z: Math.round(z / 10) * 10, cm: Math.round(r.cm[1]), low: Math.round(r.cm[0]), lz: Math.round(r.h[0] / 10) * 10, at: r.d.villages.map(v => [v.lat, v.lon].map(x => Math.round(x * 100) / 100)), days, closed: !!known && !o.open.length && !o.part.length && !o.plan.length && o.closed.length > 0, price: p || null });
   }
   return ROWS;
 }
@@ -52,12 +52,12 @@ export function finderSection({ esc, lang, link, snow }) {
   const land = c => new Intl.DisplayNames([LOCALE[lang]], { type: 'region' }).of(c), c = r => r.d.country || 'FR';
   const byName = (a, b) => a[1].localeCompare(b[1], lang), towns = Object.entries(TOWNS).map(([k, v]) => [k, land(k), v.map(x => [x[0], x[3]?.[lang] || x[0], x[1], x[2]]).sort(byName)]).sort(byName);
   const data = { loc: LOCALE[lang], land: Object.fromEntries(rows.map(r => [c(r), land(c(r))])), towns: Object.fromEntries(towns.flatMap(x => x[2].map(v => [v[0], v.slice(1)]))),
-    rows: rows.map(r => ({ name: r.d.name, land: c(r), urls: link(r.d), at: r.at, cm: r.cm, low: r.low, shut: r.closed ? 1 : 0, eur: r.price ? Math.round(r.price.eur * 10) / 10 : null, ...(r.price?.cur ? { own: [r.price.cur, r.price.own] } : {}), days: r.days })), t: {
+    rows: rows.map(r => ({ name: r.d.name, land: c(r), urls: link(r.d), at: r.at, cm: r.cm, low: r.low, lz: r.lz, shut: r.closed ? 1 : 0, eur: r.price ? Math.round(r.price.eur * 10) / 10 : null, ...(r.price?.cur ? { own: [r.price.cur, r.price.own] } : {}), days: r.days })), t: {
     today: L('Aujourd’hui', 'Today'), tomorrow: L('Demain', 'Tomorrow'),
     sun: L('Du soleil', 'Sunny'), part: L('Des éclaircies', 'Sunny spells'), cloud: L('Nuageux', 'Cloudy'), snow: L('Il neige', 'Snowfall'), mixed: L('Neige et pluie mêlées', 'Snow and rain mixed'),
     calm: L('peu de vent', 'little wind'), windy: L('du vent en haut, rafales à {0} km/h', 'windy at the top, gusts of {0} km/h'), storm: L('vent très fort en haut, rafales à {0} km/h : des remontées peuvent fermer', 'very strong wind at the top, gusts of {0} km/h: lifts may close'),
     strong: L('vent fort en haut, rafales à {0} km/h : les remontées les plus hautes peuvent fermer', 'strong wind at the top, gusts of {0} km/h: the highest lifts may close'),
-    ground: L('Neige : {0} cm à mi-pistes, {1} en bas des pistes', 'Snow: {0} cm half-way up the runs, {1} at the bottom of the runs'), fresh: L('+{0} cm d’ici {1} soir', '+{0} cm by {1} evening'), fresh0: L('+{0} cm d’ici ce soir', '+{0} cm by this evening'), fresh1: L('+{0} cm d’ici demain soir', '+{0} cm by tomorrow evening'),
+    ground: L('Neige : {0} cm à mi-pistes, {1} en bas des pistes ({2} m)', 'Snow: {0} cm half-way up the runs, {1} at the bottom of the runs ({2} m)'), fresh: L('+{0} cm d’ici {1} soir', '+{0} cm by {1} evening'), fresh0: L('+{0} cm d’ici ce soir', '+{0} cm by this evening'), fresh1: L('+{0} cm d’ici demain soir', '+{0} cm by tomorrow evening'),
     price: L('forfait {0}', 'day pass {0}'), noprice: L('prix du forfait inconnu', 'pass price not known'),
     byFresh: L('Le plus de neige fraîche d’abord.', 'Most fresh snow first.'), byDepth: L('Le plus de neige au sol d’abord.', 'Most snow on the ground first.'), bySun: L('Les plus ensoleillées d’abord, puis selon la neige.', 'The sunniest first, then by snow.'),
     count: L('{0} stations correspondent.', '{0} resorts match.'), one: L('Une station correspond.', 'One resort matches.'), none: L('Aucune station ne réunit tout cela ce jour-là. Retirez un critère, ou essayez un autre jour.', 'No resort has all of this on that day. Remove a wish, or try another day.'),

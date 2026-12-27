@@ -1,7 +1,7 @@
 // "Your ski day": one day at a glance beside the bulletin, morning / midday / afternoon, at the top and in the village: weather, temperature,
 // new snow, gusts in both places (owner, 26-27 Dec 2026; peak = the gusts at the top, summit-wind.js). Same blended forecast as the rest of the page; the hours of a slot are those ending in it.
 import { L, fmt, zm, locale } from './i18n.js';
-import { dayWx, SKI_FROM, SKI_TO, peakGust, STRONG, STORM } from './run-weather.js';
+import { dayWx, rainOf, SKI_FROM, SKI_TO, peakGust, STRONG, STORM } from './run-weather.js';
 
 const HOUR = 3600e3, DAYS = 5, SLOTS = [[SKI_FROM, 12], [12, 14], [14, SKI_TO]];
 const sum = (rows, k) => rows.reduce((a, x) => a + (x[k] || 0), 0);
@@ -12,14 +12,15 @@ const deg = v => `${fmt(Math.round(v) || 0, 0)} °C`; // || 0: no '-0'
 const shown = (days, now, key) => days.slice(0, DAYS).filter(w => now < w.start + (SKI_TO - 3) * HOUR || w.key === key && w.d > 0);
 export const skiDay = (days, now, key) => { const l = shown(days, now, key); return l.find(x => x.key === key) || l[0]; };
 // cons = { z: hourly rows }, days = dayWindows(); icon(k), name(k) of a weather; cloudNote(day) = sentence or ''; key = the day chosen; onDay(day) when one is tapped
-export function renderDayTable(el, { now, cons, days, top, base, icon, name, cloudNote, key, onDay, peak }) {
+export function renderDayTable(el, { now, cons, days, top, base, icon, name, cloudNote, seaTop = () => null, key, onDay, peak }) {
   if (!el) return;
   const list = shown(days, now, key), w = skiDay(days, now, key); if (!w) { el.hidden = true; return; }
   const rows = (z, from, to) => (cons[z] || []).filter(x => x.n && x.time > w.start + from * HOUR && x.time <= w.start + to * HOUR);
   const past = ([, b]) => w.d === 0 && now >= w.start + b * HOUR, cls = (...c) => { const t = c.filter(Boolean).join(' '); return t ? ` class="${t}"` : ''; }; // a slot that is over is shown pale
+  const grey = (seaTop(w) ?? 0) > base; // the village lies in the sea of clouds
   const cell = (z, [a, b]) => {
     const r = rows(z, a, b); if (!r.length) return `<td${cls(past([a, b]) && 'past')}>–</td>`;
-    const cm = Math.round(sum(r, 'cm')), wx = dayWx(r, 0.5), k = cm < 1 || wx === 'snow' ? wx : wx === 'rain' || wx === 'mixed' ? 'mixed' : 'snow'; // never 'cloudy, +1 cm'
+    const cm = Math.round(sum(r, 'cm')), wx = (v => (grey && z === base && (v === 'sun' || v === 'part') ? 'cloud' : v))(dayWx(r, 0.5)), k = cm < 1 || wx === 'snow' ? wx : wx === 'rain' || wx === 'mixed' ? 'mixed' : 'snow'; // never 'cloudy, +1 cm'
     return `<td${cls(past([a, b]) && 'past')}>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${icon(k)}</svg>` : ''}<b>${deg(sum(r, 't') / r.length)}</b><small>${[k ? name(k) : '', cm >= 1 ? `<span class="cm">+${fmt(cm, 0)} cm</span>` : ''].filter(Boolean).join(' ')}</small></td>`;
   };
   const gust = s => { const v = rows(base, ...s).map(x => x.gust).filter(x => x !== null && x !== undefined); return v.length ? Math.max(...v) : null; }, gusts = SLOTS.map(gust);
@@ -29,7 +30,7 @@ export function renderDayTable(el, { now, cons, days, top, base, icon, name, clo
   const night = z => sum(rows(z, SKI_TO - 24, SKI_FROM), 'cm'), nT = Math.round(night(top)), nB = Math.round(night(base)), eve = z => Math.round(sum(rows(z, SKI_TO, 24), 'cm')), eT = eve(top);
   const long = new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(w.label));
   // rain the bulletin speaks of but no box shows: too little in each of them, or outside ski hours
-  const wet = (a, b) => rows(base, a, b).filter(x => x.time > w.from).reduce((t, x) => t + (x.rain || 0), 0), parts = [wet(0, SKI_FROM), wet(SKI_FROM, SKI_TO), wet(SKI_TO, 24)], most = parts.indexOf(Math.max(...parts));
+  const wet = (a, b) => rows(base, a, b).filter(x => x.time > w.from).reduce((t, x) => t + rainOf(x), 0), parts = [wet(0, SKI_FROM), wet(SKI_FROM, SKI_TO), wet(SKI_TO, 24)], most = parts.indexOf(Math.max(...parts));
   const boxed = SLOTS.some(s => rows(base, ...s).length && ['rain', 'mixed'].includes(dayWx(rows(base, ...s), 0.5))), drops = Math.round(parts[0] + parts[1] + parts[2]) >= 1 && !boxed;
   const cloud = cloudNote(w), notes = [
     !drops ? '' : most === 0 ? L('Pluie au village avant 9 h.', 'Rain in the village before 9:00.') : most === 1 ? L('Un peu de pluie par moments au village.', 'A little rain at times in the village.') : L('Pluie au village le soir, après 17 h.', 'Rain in the village in the evening, after 17:00.'),

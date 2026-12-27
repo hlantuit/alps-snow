@@ -4316,7 +4316,6 @@
  "chance d’au moins {0} cm de neige fraîche": "kans op minstens {0} cm verse sneeuw",
  "chance d’au moins {0} cm : {1} en haut, {2} au village": "kans op minstens {0} cm: {1} boven, {2} in het dorp",
  "<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour des centimètres par jour : au-dessus, la chance d’au moins {5} cm, en haut puis au village.": "<b>{0}</b>, in totaal: ongeveer <b>{1} cm</b> verse sneeuw boven ({2}), {3} cm in het dorp ({4}). Te ver vooruit voor centimeters per dag: hierboven de kans op minstens {5} cm, eerst boven, dan in het dorp.",
- "Neige : {0} cm à mi-pistes, {1} en bas des pistes": "Sneeuw: {0} cm halverwege de pistes, {1} onderaan de pistes",
  "vent très fort en haut, rafales à {0} km/h : des remontées peuvent fermer": "boven zeer harde wind, windstoten van {0} km/u: liften kunnen sluiten",
  "vent fort en haut, rafales à {0} km/h : les remontées les plus hautes peuvent fermer": "boven harde wind, windstoten van {0} km/u: de hoogste liften kunnen sluiten",
  "Total à {0} sur 7 jours, selon chaque modèle.": "Totaal op {0} over 7 dagen, volgens elk model.",
@@ -4329,5 +4328,16 @@
  "Pluie au village avant 9 h.": "Regen in het dorp vóór 9 uur.",
  "Un peu de pluie par moments au village.": "Af en toe wat regen in het dorp.",
  "Pluie au village le soir, après 17 h.": "Regen in het dorp in de avond, na 17 uur.",
- "IA": "AI"
+ "IA": "AI",
+ "Neige : {0} cm à mi-pistes, {1} en bas des pistes ({2} m)": "Sneeuw: {0} cm halverwege de pistes, {1} onderaan de pistes ({2} m)",
+ "Village · {0}": "Dorp · {0}",
+ "{0}<small>km/h</small>": "{0}<small>km/u</small>",
+ "km/h": "km/u",
+ "Du soleil en haut, au-dessus des nuages, mais gris au village.": "Boven zon, boven de wolken, maar grijs in het dorp.",
+ "Du soleil en haut, au-dessus des nuages.": "Boven zon, boven de wolken.",
+ "Des éclaircies d’abord, puis plus gris.": "Eerst opklaringen, daarna grijzer.",
+ "Gris d’abord, puis des éclaircies.": "Eerst grijs, daarna opklaringen.",
+ "Presque pas de neige fraîche.": "Bijna geen verse sneeuw.",
+ "Pas de neige fraîche.": "Geen verse sneeuw.",
+ "Quantité de {0} encore très incertaine.": "De hoeveelheid van {0} is nog zeer onzeker."
 }

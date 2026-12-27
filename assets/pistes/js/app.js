@@ -186,7 +186,7 @@ async function snowNow(r, prof) {
     const a = prof[j - 1], b = prof[j]; return a[1] + (b[1] - a[1]) * (d - a[0]) / ((b[0] - a[0]) || 1);
   };
   const pts = [['START', 0], ['INT 1', 0.25], ['INT 2', 0.5], ['INT 3', 0.75], [L('ARRIVÉE', 'FINISH'), 1]].map(([k, f]) => { const z = zAt(f); return [k, z, cmAt(z)]; });
-  const when = new Intl.DateTimeFormat(getLang(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(s.time));
+  const when = new Intl.DateTimeFormat(getLang(), { weekday: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Paris' }).format(new Date(s.time));
   box.innerHTML = `<div class="caps" style="margin:12px 0 4px">${L('Neige au sol aujourd’hui (modèle)', 'Snow on the ground today (model)')}</div>
       <dl class="kv">${pts.map(([k, z, c]) => `<dt>${k} <span class="faint">· ${fmt(z)} m</span></dt><dd>${c < 1 ? L('pas de neige', 'no snow') : `<b>${fmt(c)}</b> cm`}</dd>`).join('')}</dl>
       <p class="note">${L('Modèle de manteau neigeux du site, calé sur les mesures des stations, pour {0} : terrain plat à la même altitude, {1}. Sans neige de culture ni damage.', 'The site’s snowpack model, fitted to station measurements, for {0}: flat ground at the same elevation, {1}. Snowmaking and grooming not included.', esc(v.name), when)}</p>`;
@@ -200,7 +200,7 @@ function forecastCard(r, s, v) {
   const at = (a, z) => fcAt(f, a, z), mid = (r.top + r.bottom) / 2, rng = (d, z) => { const a = Math.round(at(d.t0, z)) || 0, b = Math.round(at(d.t1, z)) || 0; /* never '-0' */ return a === b ? `${fmt(b)}°` : `${fmt(a)}° / ${fmt(b)}°`; }, cm = (v, d) => { if (v < 0.5) return '–'; const r = snowRange(v, d.d); return `${fmt(v)} cm${r ? `<br><span class="faint">(${fmt(r[0])}–${fmt(r[1])})</span>` : ''}`; };
   const name = d => new Intl.DateTimeFormat(getLang(), { weekday: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(d.date + 'T12:00Z'));
   const row = (t, fn) => `<tr><td>${t}</td>${days.map(d => `<td class="num">${fn(d)}</td>`).join('')}</tr>`;
-  const when = new Intl.DateTimeFormat(getLang(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(s.time));
+  const when = new Intl.DateTimeFormat(getLang(), { weekday: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Paris' }).format(new Date(s.time));
   box.innerHTML = `<div class="card"><h3>${L('La météo sur cette piste', 'The weather on this run')}</h3><div class="tablewrap"><table class="data fc"><thead><tr><th></th>${days.map(d => `<th>${esc(name(d))}</th>`).join('')}</tr></thead><tbody>
     ${row(L('Temps', 'Sky'), d => WX_TEXT(wxAt(f, d, mid)))}
     ${row(`${L('Température, départ', 'Temperature, top')} <span class="faint">${fmt(r.top)} m</span>`, d => rng(d, r.top))}
