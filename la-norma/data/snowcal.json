@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-18T13:42:04.710Z",
+ "generated": "2026-12-27T11:12:00.601Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.525,
-  "dT": 0.625,
-  "grad": 0.087,
+  "k": 1.475,
+  "dT": 0.813,
+  "grad": 0.15,
   "ddfW": 0.1,
-  "ddfS": 4.75,
-  "twMid": -0.5,
-  "tauCold": 120,
-  "rhoCold": 395
+  "ddfS": 4.5,
+  "twMid": -0.313,
+  "tauCold": 116.25,
+  "rhoCold": 397.5
  },
  "defaults": {
   "k": 1,
@@ -104,19 +104,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 183,
+   "observations": 215,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 43.3,
+    "default": 43.1,
     "calibrated": 33.5
    },
    "live": {
     "default": 20.4,
-    "calibrated": 20
+    "calibrated": 19.9
    }
   },
   "heldOut": [
@@ -129,17 +129,17 @@
     },
     "live": {
      "default": 17.1,
-     "calibrated": 16.8
+     "calibrated": 16.9
     },
     "params": {
-     "k": 1.663,
+     "k": 1.563,
      "dT": 0.938,
-     "grad": 0,
+     "grad": 0.063,
      "ddfW": 0.1,
-     "ddfS": 4.5,
-     "twMid": -0.469,
+     "ddfS": 4.25,
+     "twMid": -0.375,
      "tauCold": 120,
-     "rhoCold": 405
+     "rhoCold": 402.5
     }
    },
    {
@@ -147,21 +147,21 @@
     "n": 923,
     "free": {
      "default": 39,
-     "calibrated": 52.5
+     "calibrated": 52.8
     },
     "live": {
      "default": 25.8,
-     "calibrated": 25.5
+     "calibrated": 25.4
     },
     "params": {
-     "k": 1.275,
-     "dT": -0.625,
-     "grad": 0.325,
+     "k": 1.2,
+     "dT": -0.688,
+     "grad": 0.45,
      "ddfW": 0.1,
-     "ddfS": 8,
-     "twMid": 1.25,
-     "tauCold": 31.5,
-     "rhoCold": 372.5
+     "ddfS": 8.125,
+     "twMid": 1.188,
+     "tauCold": 24,
+     "rhoCold": 375
     }
    },
    {
@@ -169,20 +169,20 @@
     "n": 938,
     "free": {
      "default": 34,
-     "calibrated": 16.6
+     "calibrated": 16.3
     },
     "live": {
      "default": 16.4,
-     "calibrated": 15.5
+     "calibrated": 15.3
     },
     "params": {
-     "k": 1.563,
-     "dT": 0.875,
-     "grad": 0.1,
+     "k": 1.587,
+     "dT": 0.938,
+     "grad": 0.05,
      "ddfW": 0.1,
-     "ddfS": 4.25,
-     "twMid": -0.375,
-     "tauCold": 131.25,
+     "ddfS": 4.125,
+     "twMid": -0.219,
+     "tauCold": 138.75,
      "rhoCold": 402.5
     }
    },
@@ -191,32 +191,32 @@
     "n": 953,
     "free": {
      "default": 59.6,
-     "calibrated": 32.8
+     "calibrated": 33
     },
     "live": {
      "default": 21.7,
-     "calibrated": 21.2
+     "calibrated": 21.4
     },
     "params": {
-     "k": 1.288,
-     "dT": 0.25,
-     "grad": 0.263,
+     "k": 1.25,
+     "dT": 0.188,
+     "grad": 0.287,
      "ddfW": 0.1,
-     "ddfS": 5.5,
-     "twMid": -0.625,
-     "tauCold": 56.25,
-     "rhoCold": 387.5
+     "ddfS": 5.375,
+     "twMid": -0.688,
+     "tauCold": 57.75,
+     "rhoCold": 382.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 183,
+    "n": 215,
     "free": {
-     "default": 15.3,
-     "calibrated": 13.3
+     "default": 14.6,
+     "calibrated": 13.6
     },
     "live": {
-     "default": 12.1,
+     "default": 11.7,
      "calibrated": 12.2
     },
     "params": {
@@ -242,40 +242,40 @@
      "name": "La Norma",
      "z": 1985,
      "n": 218,
-     "rmse": 13,
-     "bias": -5.4
+     "rmse": 13.1,
+     "bias": -6
     },
     {
      "id": "73157400",
      "name": "Val Fréjus",
      "z": 2208,
      "n": 119,
-     "rmse": 24.9,
-     "bias": -21.8
+     "rmse": 25.1,
+     "bias": -22.1
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 148,
-     "rmse": 17.7,
-     "bias": -13.9
+     "rmse": 17.1,
+     "bias": -13.5
     },
     {
      "id": "73144404",
      "name": "Val Cenis (La Berche)",
      "z": 2101,
      "n": 122,
-     "rmse": 30.4,
-     "bias": -28.7
+     "rmse": 30.8,
+     "bias": -29.2
     },
     {
      "id": "73306403",
      "name": "Valloire",
      "z": 2295,
      "n": 118,
-     "rmse": 14.3,
-     "bias": 7.8
+     "rmse": 13.7,
+     "bias": 7.5
     }
    ]
   },
@@ -287,40 +287,40 @@
      "name": "La Norma",
      "z": 1985,
      "n": 258,
-     "rmse": 20.4,
-     "bias": 15.4
+     "rmse": 19.5,
+     "bias": 14.6
     },
     {
      "id": "73157400",
      "name": "Val Fréjus",
      "z": 2208,
      "n": 92,
-     "rmse": 19.1,
-     "bias": 7.3
+     "rmse": 18.8,
+     "bias": 6.9
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 118,
-     "rmse": 22.9,
-     "bias": 18.4
+     "rmse": 23.1,
+     "bias": 19
     },
     {
      "id": "73144404",
      "name": "Val Cenis (La Berche)",
      "z": 2101,
      "n": 96,
-     "rmse": 30.4,
-     "bias": -12.3
+     "rmse": 30.8,
+     "bias": -13.4
     },
     {
      "id": "73306401",
      "name": "Les Rochilles (nivose)",
      "z": 2444,
      "n": 252,
-     "rmse": 43.6,
-     "bias": 34.2
+     "rmse": 44.4,
+     "bias": 35.8
     },
     {
      "id": "73306403",
@@ -328,7 +328,7 @@
      "z": 2295,
      "n": 107,
      "rmse": 33.3,
-     "bias": 31
+     "bias": 31.3
     }
    ]
   },
@@ -340,8 +340,8 @@
      "name": "La Norma",
      "z": 1985,
      "n": 257,
-     "rmse": 9.4,
-     "bias": 3.6
+     "rmse": 9,
+     "bias": 2.8
     },
     {
      "id": "73157400",
@@ -349,38 +349,38 @@
      "z": 2208,
      "n": 85,
      "rmse": 12,
-     "bias": -3.2
+     "bias": -3.7
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 130,
-     "rmse": 12.6,
-     "bias": -2.4
+     "rmse": 12.9,
+     "bias": -2
     },
     {
      "id": "73144404",
      "name": "Val Cenis (La Berche)",
      "z": 2101,
      "n": 97,
-     "rmse": 10.7,
-     "bias": -5.5
+     "rmse": 10.8,
+     "bias": -6.3
     },
     {
      "id": "73306401",
      "name": "Les Rochilles (nivose)",
      "z": 2444,
      "n": 257,
-     "rmse": 45.5,
-     "bias": 37.7
+     "rmse": 46.5,
+     "bias": 38.5
     },
     {
      "id": "73306403",
      "name": "Valloire",
      "z": 2295,
      "n": 112,
-     "rmse": 11.1,
+     "rmse": 11.3,
      "bias": 5.8
     }
    ]
@@ -393,48 +393,48 @@
      "name": "La Norma",
      "z": 1985,
      "n": 256,
-     "rmse": 10.8,
-     "bias": -6.2
+     "rmse": 11.5,
+     "bias": -6.8
     },
     {
      "id": "73157400",
      "name": "Val Fréjus",
      "z": 2208,
      "n": 97,
-     "rmse": 45.1,
-     "bias": -42.7
+     "rmse": 45.6,
+     "bias": -43.3
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 143,
-     "rmse": 20,
-     "bias": -17.7
+     "rmse": 19.5,
+     "bias": -17.1
     },
     {
      "id": "73144404",
      "name": "Val Cenis (La Berche)",
      "z": 2101,
      "n": 95,
-     "rmse": 34.6,
-     "bias": -33.2
+     "rmse": 35.3,
+     "bias": -34.1
     },
     {
      "id": "73306401",
      "name": "Les Rochilles (nivose)",
      "z": 2444,
      "n": 257,
-     "rmse": 25.9,
-     "bias": 20.2
+     "rmse": 26.6,
+     "bias": 21.2
     },
     {
      "id": "73306403",
      "name": "Valloire",
      "z": 2295,
      "n": 105,
-     "rmse": 13.4,
-     "bias": -0.5
+     "rmse": 13.1,
+     "bias": -0.4
     }
    ]
   },
@@ -445,33 +445,33 @@
      "id": "73322001",
      "name": "La Norma",
      "z": 1985,
-     "n": 77,
-     "rmse": 4.7,
+     "n": 86,
+     "rmse": 5,
      "bias": -1.7
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
-     "n": 15,
-     "rmse": 5.9,
-     "bias": -0.2
+     "n": 24,
+     "rmse": 9.5,
+     "bias": 4.2
     },
     {
      "id": "73144404",
      "name": "Val Cenis (La Berche)",
      "z": 2101,
-     "n": 14,
-     "rmse": 26.8,
-     "bias": -26.5
+     "n": 19,
+     "rmse": 24.8,
+     "bias": -23.2
     },
     {
      "id": "73306401",
      "name": "Les Rochilles (nivose)",
      "z": 2444,
-     "n": 77,
-     "rmse": 24.9,
-     "bias": 15.4
+     "n": 86,
+     "rmse": 27.3,
+     "bias": 18.1
     }
    ]
   }
