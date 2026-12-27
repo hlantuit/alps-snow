@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T05:06:06.213Z",
+ "generated": "2026-12-27T22:04:59.281Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.288,
-  "dT": 0.063,
+  "k": 1.3,
+  "dT": 0,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 6,
-  "twMid": -0.125,
+  "ddfS": 6.125,
+  "twMid": -0.219,
   "tauCold": 146.25,
-  "rhoCold": 412.5
+  "rhoCold": 417.5
  },
  "defaults": {
   "k": 1,
@@ -122,19 +122,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 434,
+   "observations": 504,
    "stations": 8
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 40.5,
-    "calibrated": 35.3
+    "default": 40.4,
+    "calibrated": 35.8
    },
    "live": {
-    "default": 24.3,
-    "calibrated": 23.3
+    "default": 24.2,
+    "calibrated": 23.2
    }
   },
   "heldOut": [
@@ -156,8 +156,8 @@
      "ddfW": 0.1,
      "ddfS": 6,
      "twMid": -0.219,
-     "tauCold": 146.25,
-     "rhoCold": 407.5
+     "tauCold": 142.5,
+     "rhoCold": 405
     }
    },
    {
@@ -165,7 +165,7 @@
     "n": 1774,
     "free": {
      "default": 33.8,
-     "calibrated": 53.9
+     "calibrated": 55.5
     },
     "live": {
      "default": 29.5,
@@ -173,13 +173,13 @@
     },
     "params": {
      "k": 1.2,
-     "dT": -0.813,
-     "grad": 0.063,
+     "dT": -0.625,
+     "grad": 0.075,
      "ddfW": 0.1,
-     "ddfS": 8,
-     "twMid": 0.094,
-     "tauCold": 97.5,
-     "rhoCold": 360
+     "ddfS": 7.75,
+     "twMid": 0.406,
+     "tauCold": 101.25,
+     "rhoCold": 365
     }
    },
    {
@@ -191,17 +191,17 @@
     },
     "live": {
      "default": 19.3,
-     "calibrated": 19.9
+     "calibrated": 20
     },
     "params": {
-     "k": 1.262,
-     "dT": 0.063,
+     "k": 1.275,
+     "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.625,
-     "twMid": -0.125,
+     "ddfS": 5.75,
+     "twMid": -0.219,
      "tauCold": 165,
-     "rhoCold": 417.5
+     "rhoCold": 422.5
     }
    },
    {
@@ -209,33 +209,33 @@
     "n": 1751,
     "free": {
      "default": 54.1,
-     "calibrated": 31.7
+     "calibrated": 31.5
     },
     "live": {
      "default": 28.4,
-     "calibrated": 26.5
+     "calibrated": 26.4
     },
     "params": {
-     "k": 1.2,
+     "k": 1.212,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.625,
-     "twMid": -0.031,
-     "tauCold": 142.5,
-     "rhoCold": 400
+     "ddfS": 5.75,
+     "twMid": -0.063,
+     "tauCold": 131.25,
+     "rhoCold": 397.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 434,
+    "n": 504,
     "free": {
-     "default": 22.5,
-     "calibrated": 17.5
+     "default": 24.6,
+     "calibrated": 18.1
     },
     "live": {
-     "default": 9.4,
-     "calibrated": 10.7
+     "default": 9.7,
+     "calibrated": 10.9
     },
     "params": {
      "k": 1.3,
@@ -260,16 +260,16 @@
      "name": "La Plagne",
      "z": 1980,
      "n": 217,
-     "rmse": 12.4,
-     "bias": -8
+     "rmse": 12.3,
+     "bias": -7.8
     },
     {
      "id": "73054401",
      "name": "Les Arcs",
      "z": 2040,
      "n": 161,
-     "rmse": 16.5,
-     "bias": -11.9
+     "rmse": 16.1,
+     "bias": -11.5
     },
     {
      "id": "73054001",
@@ -290,15 +290,15 @@
      "z": 1980,
      "n": 164,
      "rmse": 10.4,
-     "bias": 1.2
+     "bias": 1
     },
     {
      "id": "73150004",
      "name": "La Plagne (auto)",
      "z": 2120,
      "n": 258,
-     "rmse": 46,
-     "bias": 38.2
+     "rmse": 46.3,
+     "bias": 38.5
     },
     {
      "id": "73054401",
@@ -306,7 +306,7 @@
      "z": 2040,
      "n": 150,
      "rmse": 12.9,
-     "bias": 4.1
+     "bias": 4.3
     },
     {
      "id": "73054001",
@@ -321,32 +321,32 @@
      "name": "Bellecôte (Nivose)",
      "z": 2992,
      "n": 258,
-     "rmse": 37.3,
-     "bias": 27.3
+     "rmse": 37.5,
+     "bias": 28
     },
     {
      "id": "73093001",
      "name": "Grande Parei (Nivose)",
      "z": 2260,
      "n": 258,
-     "rmse": 23,
-     "bias": -10.2
+     "rmse": 22.6,
+     "bias": -9.7
     },
     {
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
      "n": 170,
-     "rmse": 38.6,
-     "bias": -26.9
+     "rmse": 38.7,
+     "bias": -27
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
      "n": 258,
-     "rmse": 28.6,
-     "bias": 23.8
+     "rmse": 28.7,
+     "bias": 24
     }
    ]
   },
@@ -358,24 +358,24 @@
      "name": "La Plagne",
      "z": 1980,
      "n": 152,
-     "rmse": 10.6,
-     "bias": -0.8
+     "rmse": 10.7,
+     "bias": -0.5
     },
     {
      "id": "73150004",
      "name": "La Plagne (auto)",
      "z": 2120,
      "n": 257,
-     "rmse": 18.4,
-     "bias": 12.8
+     "rmse": 19,
+     "bias": 13.3
     },
     {
      "id": "73054401",
      "name": "Les Arcs",
      "z": 2040,
      "n": 143,
-     "rmse": 26.2,
-     "bias": -24.7
+     "rmse": 25.6,
+     "bias": -24.2
     },
     {
      "id": "73054001",
@@ -390,32 +390,32 @@
      "name": "Bellecôte (Nivose)",
      "z": 2992,
      "n": 257,
-     "rmse": 19.9,
-     "bias": -4.9
+     "rmse": 19.6,
+     "bias": -4.3
     },
     {
      "id": "73093001",
      "name": "Grande Parei (Nivose)",
      "z": 2260,
      "n": 257,
-     "rmse": 26,
-     "bias": -19.1
+     "rmse": 25.4,
+     "bias": -18.5
     },
     {
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
      "n": 180,
-     "rmse": 44.5,
-     "bias": -36
+     "rmse": 44.3,
+     "bias": -35.8
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
      "n": 257,
-     "rmse": 10.2,
-     "bias": 1.6
+     "rmse": 10.5,
+     "bias": 2.1
     }
    ]
   },
@@ -427,31 +427,31 @@
      "name": "La Plagne",
      "z": 1980,
      "n": 139,
-     "rmse": 27.5,
-     "bias": -25
+     "rmse": 27,
+     "bias": -24.4
     },
     {
      "id": "73150004",
      "name": "La Plagne (auto)",
      "z": 2120,
      "n": 257,
-     "rmse": 21,
-     "bias": 8.9
+     "rmse": 21.4,
+     "bias": 9.3
     },
     {
      "id": "73054401",
      "name": "Les Arcs",
      "z": 2040,
      "n": 152,
-     "rmse": 37.2,
-     "bias": -33.7
+     "rmse": 36.5,
+     "bias": -33.1
     },
     {
      "id": "73054001",
      "name": "Bourg-Saint-Maurice",
      "z": 865,
      "n": 257,
-     "rmse": 3.9,
+     "rmse": 3.8,
      "bias": -0.6
     },
     {
@@ -459,32 +459,32 @@
      "name": "Bellecôte (Nivose)",
      "z": 2992,
      "n": 257,
-     "rmse": 27.1,
-     "bias": -18.3
+     "rmse": 27,
+     "bias": -17.7
     },
     {
      "id": "73093001",
      "name": "Grande Parei (Nivose)",
      "z": 2260,
      "n": 257,
-     "rmse": 43.8,
-     "bias": -37.1
+     "rmse": 43.2,
+     "bias": -36.5
     },
     {
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
      "n": 175,
-     "rmse": 51.1,
-     "bias": -41.9
+     "rmse": 50.7,
+     "bias": -41.6
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
      "n": 257,
-     "rmse": 18.4,
-     "bias": 9.2
+     "rmse": 19,
+     "bias": 9.7
     }
    ]
   },
@@ -495,31 +495,31 @@
      "id": "73150400",
      "name": "La Plagne",
      "z": 1980,
-     "n": 15,
-     "rmse": 13.5,
-     "bias": -13
+     "n": 24,
+     "rmse": 12.9,
+     "bias": -12.5
     },
     {
      "id": "73150004",
      "name": "La Plagne (auto)",
      "z": 2120,
-     "n": 77,
-     "rmse": 9.2,
-     "bias": -4
+     "n": 86,
+     "rmse": 8.9,
+     "bias": -4.1
     },
     {
      "id": "73054401",
      "name": "Les Arcs",
      "z": 2040,
-     "n": 11,
-     "rmse": 15.4,
-     "bias": -12.5
+     "n": 18,
+     "rmse": 17,
+     "bias": -15
     },
     {
      "id": "73054001",
      "name": "Bourg-Saint-Maurice",
      "z": 865,
-     "n": 77,
+     "n": 86,
      "rmse": 0,
      "bias": 0
     },
@@ -527,33 +527,33 @@
      "id": "73071403",
      "name": "Bellecôte (Nivose)",
      "z": 2992,
-     "n": 77,
-     "rmse": 19,
-     "bias": -10.9
+     "n": 86,
+     "rmse": 19.3,
+     "bias": -11.7
     },
     {
      "id": "73093001",
      "name": "Grande Parei (Nivose)",
      "z": 2260,
-     "n": 77,
-     "rmse": 19.4,
-     "bias": -11.3
+     "n": 86,
+     "rmse": 21.6,
+     "bias": -13.7
     },
     {
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
-     "n": 23,
-     "rmse": 39.8,
-     "bias": -34.7
+     "n": 32,
+     "rmse": 42,
+     "bias": -38.1
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
-     "n": 77,
-     "rmse": 9.2,
-     "bias": -3.7
+     "n": 86,
+     "rmse": 9.1,
+     "bias": -3
     }
    ]
   }
