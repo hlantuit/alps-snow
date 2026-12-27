@@ -1,16 +1,14 @@
 {
- "kind": "check",
+ "kind": "stake",
+ "lang": "de",
+ "trial": true,
  "keys": [
-  "2026-12-18"
+  "katschberg"
  ],
  "media": [
-  "sun-1.jpg",
-  "sun-2.jpg"
+  "sun.mp4"
  ],
- "alt": [
-  "Snow forecast on Thursday against snow measured at the stations, 18–20 December, in 68 ski areas.",
-  "Forecast and measured fresh snow, area by area: 24 % of the forecasts within 5 cm where it snowed."
- ],
- "title": "Forecast against measured, 18–20 December",
- "caption": "Skiarea Campiglio, Paganella: what really fell this weekend?\n\nOn Thursday we said how much snow would fall. Here is what the stations measured.\n\n68 ski areas with snow stations, 18–20 December. Where it snowed or should have (49 areas), 24 % of the forecasts were right to within 5 cm. Overall, the forecast promised too much.\nLargest miss: Folgaria, 42 cm forecast and 7 cm measured.\nWe publish this every Sunday, good or bad. How much did you find?\n\n—\n\nJeudi, nous annoncions la neige à venir. Voici ce que les stations ont mesuré.\n\n68 domaines équipés de stations, 18–20 décembre. Là où il a neigé, ou aurait dû (49 domaines), 24 % des prévisions étaient justes à 5 cm près. Dans l’ensemble, la prévision en promettait trop.\nPlus gros écart : Folgaria, 42 cm prévus et 7 cm mesurés.\nNous le publions chaque dimanche, que ce soit bon ou mauvais. Et chez vous, combien ?\n\n—\n\nAm Donnerstag haben wir gesagt, wie viel Schnee fallen würde. Hier ist, was die Stationen gemessen haben.\n\n68 Skigebiete mit Schneestationen, 18.–20. Dezember. Wo es geschneit hat oder hätte schneien sollen (49 Gebiete), lagen 24 % der Prognosen höchstens 5 cm daneben. Insgesamt versprach die Prognose zu viel.\nGrösster Fehler: Folgaria, 42 cm vorhergesagt und 7 cm gemessen.\nWir veröffentlichen das jeden Sonntag, ob gut oder schlecht. Wie viel war es bei Ihnen?\n\nSnow and forecast for every resort: pistemeter.com, link in bio · Neige et prévisions de toutes les stations : lien en bio · Schnee und Prognosen für jedes Skigebiet: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nForecast: Open-Meteo. Stations: SLF, MeteoSwiss, GeoSphere Austria, Arpa Piemonte, Province of Bolzano, ARPAV, ARPA Lombardia, Meteotrentino.\n\n#skiareacampiglio #paganella #lessybelles #enneigement #skialpes"
+ "cover": "sun.jpg",
+ "title": "Katschberg: 42 cm of snow in 23 hours",
+ "caption": "Katschberg: 42 cm of snow in 23 hours. Watch the bench disappear.\n\nEvery hour as the snow station measured it, from Thursday 11:00 to Friday 10:00. The dashed line is the forecast of the day before: 38 cm.\n\nDid it snow more or less where you are?\n\n—\n\nKatschberg: 42 cm Schnee in 23 Stunden. Sehen Sie zu, wie die Bank verschwindet.\n\nStunde für Stunde, wie es die Schneestation gemessen hat, von Donnerstag 11 Uhr bis Freitag 10 Uhr. Die gestrichelte Linie ist die Prognose vom Vortag: 38 cm.\n\nHat es bei Ihnen mehr oder weniger geschneit?\n\nSnow and forecast for every resort: pistemeter.com, link in bio · Schnee und Prognose für jedes Skigebiet: Link in der Bio.\n📍 @katschberg.at\n🌍 Available in EN · FR · DE · NL · IT\nMeasured at Katschberg, 1,635 m: GeoSphere Austria. Forecast: Open-Meteo.\n\n#katschberg #neuschnee #skialpes #pistemeter"
 }
