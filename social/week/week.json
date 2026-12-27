@@ -1,130 +1,91 @@
 {
- "monday": "2026-12-21",
- "made": "2026-12-25T12:35:17.192Z",
+ "monday": "2026-12-28",
+ "made": "2026-12-27T06:14:05.689Z",
  "days": {
   "mon": {
-   "date": "2026-12-21",
-   "kind": "run",
+   "date": "2026-12-28",
+   "kind": "sun",
    "try": 1,
-   "ok": true,
+   "ok": null,
    "keys": [
-    "le-sauze/fontaine-ronde-super-sauze-red"
+    "livigno"
    ],
    "media": [
     "mon.mp4"
    ],
    "cover": "mon.jpg",
-   "title": "Fontaine Ronde, Le Sauze",
-   "caption": "Fontaine Ronde, Le Sauze: 1.6 km down, and 28° on its steepest 100 metres. Have you skied it?\n\nA red run from 2,388 m to 2,050 m. The number is the slope where you are, read every 5 metres on a laser survey of the ground.\n\n—\n\nFontaine Ronde, Le Sauze : 1,6 km de descente, et 28° sur ses 100 mètres les plus raides. Vous l’avez skiée ?\n\nUne piste rouge de 2 388 m à 2 050 m. Le chiffre donne la pente là où vous êtes, lue tous les 5 mètres sur un relevé laser du terrain.\n\n—\n\nFontaine Ronde, Le Sauze: 1.6 km Abfahrt und 28° auf den steilsten 100 Metern. Schon gefahren?\n\nEine rote Piste von 2'388 m bis 2'050 m. Die Zahl zeigt das Gefälle dort, wo Sie gerade sind, alle 5 Meter aus einer Laservermessung des Geländes.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn, IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#lesauze #supersauze #skialpes #pistemeter",
-   "refused": [],
-   "posted": "17907513216612023"
+   "title": "Where is the sun at Livigno?",
+   "lang": "it",
+   "caption": "Where is the sun at Livigno? Watch the shadows move across the mountain on 28 December.\n\nAt 9:00, 40 % of the runs are in the sun. The best moment is around 12:50, with 93 %. By 16:00 it is 16 %.\n\nShadows computed from the terrain every 10 minutes, for a clear sky, without the forests.\n\n—\n\nDov’è il sole a Livigno? Guardate le ombre attraversare la montagna. Data: 28 dicembre.\n\nPiste al sole alle 9:00: 40 %. Momento migliore: verso le 12:50, con 93 %. Alle 16:00: 16 %.\n\nOmbre calcolate dal rilievo ogni 10 minuti, con cielo sereno, senza i boschi.\n\nEvery run, measured: pistemeter.com, link in bio · Tutte le piste, misurate: link in bio\n📍 @livigno\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs: © OpenStreetMap contributors.\n\n#livigno #skisoleil #skialpes #pistemeter",
+   "refused": []
   },
   "tue": {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "kind": "guess",
    "try": 1,
-   "ok": true,
+   "ok": null,
    "keys": [
-    "grand-domaine-alpe-d-huez/chez-roger-alpe-d-huez-green"
+    "la-foret-blanche/serre-meyrand-vars-blue"
    ],
    "media": [
-    "tue-1.jpg",
-    "tue-2.jpg"
+    "tue.mp4"
    ],
-   "title": "Chez Roger, Alpe d'Huez Grand Domaine (green)",
-   "caption": "L'Alpe d'Huez · Alpe d'Huez Grand Domaine: green, blue, red or black? Say your colour in the comments, then swipe.\n\nIts steepest 100 metres are at 14°. The shape is true: nothing is stretched.\n\n—\n\nL'Alpe d'Huez · Alpe d'Huez Grand Domaine : verte, bleue, rouge ou noire ? Dites votre couleur en commentaire, puis balayez.\n\nSes 100 mètres les plus raides sont à 14°. La forme est vraie : rien n’est étiré.\n\n—\n\nL'Alpe d'Huez · Alpe d'Huez Grand Domaine: grün, blau, rot oder schwarz? Schreiben Sie Ihre Farbe in die Kommentare, dann wischen.\n\nIhre steilsten 100 Meter haben 14°. Die Form ist echt: nichts ist gestreckt.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#alpedhuezgranddomaine #lalpedhuez #skialpes #pistemeter",
-   "refused": [],
-   "alt": [
-    "Profile of a ski run at L'Alpe d'Huez · Alpe d'Huez Grand Domaine, true scale: 2.6 km long, 336 m drop, 14° on its steepest 100 m. Which colour is it?",
-    "Answer: a green run. Steepest 100 m of the runs checked in French ski areas, by colour, this run marked."
-   ],
-   "posted": "18354823225255835"
+   "cover": "tue.jpg",
+   "title": "Serre Meyrand, La Forêt Blanche (blue)",
+   "lang": "fr",
+   "caption": "Vars · La Forêt Blanche: green, blue, red or black? Say your colour before the answer comes.\n\nIts steepest 100 metres are at 17°. The shape is true: nothing is stretched.\n\n—\n\nVars · La Forêt Blanche : verte, bleue, rouge ou noire ? Dites votre couleur avant la réponse.\n\nSes 100 mètres les plus raides sont à 17°. La forme est vraie : rien n’est étiré.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio\n📍 @vars_fob @risoul_1850\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#laforetblanche #vars #skialpes #pistemeter",
+   "refused": []
   },
   "wed": {
-   "date": "2026-12-23",
-   "kind": "duel",
+   "date": "2026-12-30",
+   "kind": "sun",
    "try": 1,
-   "ok": true,
+   "ok": null,
    "keys": [
-    "grand-domaine/les-creches-saint-francois-longchamp-red",
-    "les-sybelles/villarine-toussuire-red"
+    "serre-chevalier"
    ],
    "media": [
     "wed.mp4"
    ],
    "cover": "wed.jpg",
-   "title": "Les Creches – Villarine",
-   "caption": "Les Creches (Le Grand Domaine) or Villarine (Les Sybelles): which is steeper? Send this to the friend who is sure they know.\n\nTwo red runs at the same scale. The yellow part is the steepest 100 metres of each.\n\n—\n\nLes Creches (Le Grand Domaine) ou Villarine (Les Sybelles) : laquelle est la plus raide ? Envoyez à l’ami qui est sûr de savoir.\n\nDeux pistes rouges à la même échelle. En jaune, les 100 mètres les plus raides de chacune.\n\n—\n\nLes Creches (Le Grand Domaine) oder Villarine (Les Sybelles): Welche ist steiler? Schicken Sie das jemandem, der sicher ist, es zu wissen.\n\nZwei rote Pisten im selben Massstab. Gelb: die steilsten 100 Meter jeder Piste.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: IGN LiDAR HD. Runs: © OpenStreetMap contributors.\n\n#legranddomaine #lessybelles #skialpes #pistemeter",
-   "refused": [],
-   "posted": "18109288775356647"
+   "title": "Where is the sun at Serre Chevalier?",
+   "lang": "fr",
+   "caption": "Where is the sun at Serre Chevalier? Watch the shadows move across the mountain on 30 December.\n\nAt 9:00, 28 % of the runs are in the sun. The best moment is around 12:00, with 75 %. By 16:00 it is 7 %.\n\nShadows computed from the terrain every 10 minutes, for a clear sky, without the forests.\n\n—\n\nOù est le soleil à Serre Chevalier ? Regardez les ombres traverser la montagne le 30 décembre.\n\nÀ 9 h, 28 % des pistes sont au soleil. Le meilleur moment : vers 12 h 00, avec 75 %. À 16 h, il en reste 7 %.\n\nOmbres calculées sur le relief toutes les 10 minutes, par ciel clair, sans les forêts.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio\n📍 @serrechevalier\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs: © OpenStreetMap contributors.\n\n#serrechevalier #skisoleil #skialpes #pistemeter",
+   "refused": []
   },
   "fri": {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "kind": "sun",
    "try": 1,
-   "ok": true,
+   "ok": null,
    "keys": [
-    "pizol"
+    "ischgl"
    ],
    "media": [
     "fri.mp4"
    ],
    "cover": "fri.jpg",
-   "title": "Where is the sun at Pizol?",
-   "caption": "Where is the sun at Pizol? Watch the shadows move across the mountain on 25 December.\n\nAt 9:00, 19 % of the runs are in the sun. The best moment is around 12:10, with 73 %. By 16:00 it is 0 %.\n\nShadows computed from the terrain every 10 minutes, for a clear sky, without the forests.\n\n—\n\nWo ist die Sonne in Pizol? Sehen Sie zu, wie die Schatten am 25. Dezember über den Berg wandern.\n\nUm 9 Uhr liegen 19 % der Pisten in der Sonne. Am besten ist es gegen 12.10 Uhr, mit 73 %. Um 16 Uhr sind es noch 0 %.\n\nSchatten alle 10 Minuten aus dem Relief berechnet, bei klarem Himmel, ohne Wald.\n\nEvery run, measured: pistemeter.com, link in bio · Alle Pisten, vermessen: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs: © OpenStreetMap contributors.\n\n#pizol #skisoleil #skialpes #pistemeter",
-   "refused": [],
+   "title": "Where is the sun at Silvretta Arena Ischgl?",
    "lang": "de",
-   "posted": "18124826404988933"
+   "caption": "Where is the sun at Silvretta Arena Ischgl? Watch the shadows move across the mountain on 1 January.\n\nAt 9:00, 20 % of the runs are in the sun. The best moment is around 12:30, with 78 %. By 16:00 it is 22 %.\n\nShadows computed from the terrain every 10 minutes, for a clear sky, without the forests.\n\n—\n\nWo ist die Sonne in Silvretta Arena Ischgl? Sehen Sie zu, wie die Schatten am 1. Januar über den Berg wandern.\n\nUm 9 Uhr liegen 20 % der Pisten in der Sonne. Am besten ist es gegen 12.30 Uhr, mit 78 %. Um 16 Uhr sind es noch 22 %.\n\nSchatten alle 10 Minuten aus dem Relief berechnet, bei klarem Himmel, ohne Wald.\n\nEvery run, measured: pistemeter.com, link in bio · Alle Pisten, vermessen: Link in der Bio.\n📍 @ischgl_com\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs: © OpenStreetMap contributors.\n\n#silvrettaarenaischgl #skisoleil #skialpes #pistemeter",
+   "refused": []
   },
   "sat": {
-   "date": "2026-12-26",
+   "date": "2027-01-02",
    "kind": "mountain",
    "try": 1,
-   "ok": true,
+   "ok": null,
    "keys": [
-    "espace-killy"
+    "espace-diamant"
    ],
    "media": [
     "sat.mp4"
    ],
-   "title": "Tignes – Val d'Isère",
-   "caption": "Tignes – Val d'Isère: every run, where it really is. Which one is yours?\n\n141 runs, 160 km measured, from 3,454 m down to 1,559 m. Then they all leave from the same point.\nSteepest 100 metres: Paquerettes, 36°. Longest run: Genepy, 4.5 km.\n\n—\n\nTignes – Val d'Isère : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?\n\n141 pistes, 160 km mesurés, de 3 454 m à 1 559 m. Puis elles partent toutes du même point.\nLes 100 mètres les plus raides : Paquerettes, 36°. La plus longue : Genepy, 4,5 km.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio\n📍 @tignesofficiel @valdisere\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.\n\n#tignesvaldisere #plandespistes #skialpes #pistemeter",
-   "refused": [],
    "cover": "sat.jpg",
+   "title": "Espace Diamant",
    "lang": "fr",
-   "posted": "18405018721160402"
+   "caption": "Espace Diamant: every run, where it really is. Which one is yours?\n\n133 runs, 141 km measured, from 2,050 m down to 918 m. Then they all leave from the same point.\nSteepest 100 metres: Kamikaze, 30°. Longest run: Planay, 3.6 km.\n\n—\n\nEspace Diamant : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?\n\n133 pistes, 141 km mesurés, de 2 050 m à 918 m. Puis elles partent toutes du même point.\nLes 100 mètres les plus raides : Kamikaze, 30°. La plus longue : Planay, 3,6 km.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio\n📍 @domaineespacediamant\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.\n\n#espacediamant #plandespistes #skialpes #pistemeter",
+   "refused": []
   }
- },
- "extra": [
-  {
-   "date": "2026-12-18",
-   "kind": "sun",
-   "ok": true,
-   "keys": [
-    "obertauern"
-   ],
-   "media": [
-    "x18/fri.mp4"
-   ],
-   "cover": "x18/fri.jpg",
-   "title": "Obertauern",
-   "caption": "Where is the sun at Obertauern? Watch the shadows move across the mountain on 19 December.\n\nAt 9:00, 39 % of the runs are in the sun. The best moment is around 11:10, with 77 %. By 16:00 it is 1 %.\n\n—\n\nOù est le soleil à Obertauern ? Regardez les ombres traverser la montagne le 19 décembre.\n\nÀ 9 h, 39 % des pistes sont au soleil. Le meilleur moment : vers 11 h 10, avec 77 %. À 16 h, il en reste 1 %.\n\nShadows computed from the terrain every 10 minutes, for a clear sky, without the forests · Ombres calculées sur le relief toutes les 10 minutes, par ciel clair, sans les forêts.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs: © OpenStreetMap contributors.\n\n#ski #skiing #alps #alpes #pistes #skiresort #montagne #dataviz #obertauern #sun #soleil",
-   "posted": "18044093561905441"
-  },
-  {
-   "date": "2026-12-19",
-   "kind": "mountain",
-   "ok": true,
-   "keys": [
-    "les-2-alpes"
-   ],
-   "media": [
-    "x19/sat-1.jpg",
-    "x19/sat-2.jpg"
-   ],
-   "title": "Les 2 Alpes",
-   "caption": "Les 2 Alpes: every run, where it really is. Which one is yours?\n\n83 runs, 88 km measured, from 3,495 m down to 1,301 m. Swipe to see them all leave from the same point.\nSteepest 100 metres: Super Diable, 33°. Longest run: Demoiselles, 3.0 km.\n\n—\n\nLes 2 Alpes : toutes ses pistes, à leur vraie place. Laquelle est la vôtre ?\n\n83 pistes, 88 km mesurés, de 3 495 m à 1 301 m. Balayez pour les voir toutes partir du même point.\nLes 100 mètres les plus raides : Super Diable, 33°. La plus longue : Demoiselles, 3,0 km.\n\n—\n\nLes 2 Alpes: alle Pisten, dort wo sie wirklich liegen. Welche ist Ihre?\n\n83 Pisten, 88 km vermessen, von 3'495 m bis 1'301 m. Wischen Sie, um alle vom selben Punkt starten zu sehen.\nSteilste 100 Meter: Super Diable, 33°. Längste Piste: Demoiselles, 3.0 km.\n\nEvery run, measured: pistemeter.com, link in bio · Toutes les pistes, mesurées : lien en bio · Alle Pisten, vermessen: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs and colours: © OpenStreetMap contributors.\n\n#ski #skiing #alps #alpes #pistes #skiresort #montagne #dataviz #les2alpes #pistemap #plandespistes",
-   "posted": "17879420745649756"
-  }
- ]
+ }
 }
