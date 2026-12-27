@@ -13,7 +13,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import * as L from './lib.mjs'; import * as SERIES from './series.mjs'; import * as SUN from './sun-stories.mjs'; import { check } from './checks.mjs';
 const S = { ...SERIES, ...SUN }, DIR = process.env.WEEK_DIR || 'social/week', FILE = `${DIR}/week.json`, DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], KIND = { mon: 'run', tue: 'guess', wed: 'duel', fri: 'sun', sat: 'mountain' };
 const PLAN = fs.existsSync('social/plan.json') ? JSON.parse(fs.readFileSync('social/plan.json', 'utf8')) : {};
-const EXTRA = { follow: 'stay in the sun all day', sunback: 'the sun comes back' }; // series without a day of their own (sun-stories.mjs), only from plan.json
+const EXTRA = { follow: 'stay in the sun all day', sunback: 'the sun comes back', intro: 'what Pistemeter is' }; // series without a day of their own (sun-stories.mjs), only from plan.json
 const LABEL = { mon: 'Monday: one run, measured', tue: 'Tuesday: guess the colour', wed: 'Wednesday: duel', thu: 'Thursday: snow radar', fri: 'Friday: where is the sun?', sat: 'Saturday: one mountain, every run', sun: 'Sunday: what really fell' };
 const [cmd, ...rest] = process.argv.slice(2), out = (k, v) => { console.log(`${k}=${v}`); if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
 const today = process.env.TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()), add = (d, n) => new Date(Date.parse(`${d}T12:00Z`) + n * 864e5).toISOString().slice(0, 10), dow = d => (new Date(`${d}T12:00Z`).getUTCDay() + 6) % 7;
@@ -22,7 +22,7 @@ const load = () => JSON.parse(fs.readFileSync(FILE, 'utf8')), save = w => { fs.w
 async function make(w, days) {
   fs.mkdirSync(DIR, { recursive: true });
   for (const d of days) { // a fresh browser for each: the 3D scenes use a lot of memory
-    const old = w.days[d], n = (old?.try || 0) + 1, date = add(w.monday, DAYS.indexOf(d)), kind = (n > 1 && PLAN[date]?.kind === 'sunback' ? null : PLAN[date]?.kind) || KIND[d], force = n === 1 ? PLAN[date]?.area : undefined;
+    const old = w.days[d], n = (old?.try || 0) + 1, date = add(w.monday, DAYS.indexOf(d)), kind = (n > 1 && ['sunback', 'intro'].includes(PLAN[date]?.kind) ? null : PLAN[date]?.kind) || KIND[d], force = n === 1 ? PLAN[date]?.area : undefined;
     L.pending.length = 0; L.pending.push(...Object.values(w.days), ...(old?.refused || []).map(keys => ({ kind, keys })));
     let p; for (let i = 0; !p; i++) { const b = await L.browser(); try { p = await S[kind](b, DIR, L.rng(`${date}/${n}`), date, force, d); } catch (e) { if (i === 1) throw e; console.error(`${d}: ${e.message.split('\n')[0]}, once more`); } finally { await b.close().catch(() => {}); } }
     delete p.curve; p.caption = L.mention(p.caption, p.keys);
@@ -41,7 +41,13 @@ if (cmd === 'prepare') {
   if (fs.existsSync(FILE) && load().monday === monday) { out('none', 1); process.exit(0); } // already prepared: a second start changes nothing
   const w = { monday, made: new Date().toISOString(), days: {} }; await make(w, Object.keys(KIND)); save(w); out('monday', monday);
 } else if (cmd === 'remake') {
-  const w = load(), d = rest[0], old = w.days[d]; if (!old) throw new Error(`${d}: nothing prepared`); if (old.posted) throw new Error(`${d}: already posted`); if (old.keys.length !== 1) throw new Error(`${d}: only for a post about one run or area`);
+  const w = load(), d = rest[0], old = w.days[d]; if (!old) throw new Error(`${d}: nothing prepared`); if (old.posted) throw new Error(`${d}: already posted`);
+  if (PLAN[old.date]?.kind === 'intro') { // the introduction reel (intro.mjs) takes the place of the post prepared for that day; asked for by the owner, so approved
+    const r = spawnSync(process.execPath, ['scripts/social/intro.mjs', DIR, d], { stdio: 'inherit' }); if (r.status !== 0) throw new Error('the introduction reel was not made');
+    const p = JSON.parse(fs.readFileSync(`${DIR}/${d}.json`, 'utf8')); fs.rmSync(`${DIR}/${d}.json`);
+    w.days[d] = { date: old.date, try: old.try, refused: old.refused, ...p, ok: true }; w.made = new Date().toISOString(); const bad = check({ ...w.days[d], key: `${old.date}/${d}` }, DIR, L.history()); if (bad.length) throw new Error(bad.join('; ')); save(w); out('remade', d); process.exit(0);
+  }
+  if (old.keys.length !== 1) throw new Error(`${d}: only for a post about one run or area`);
   if (!['run', 'sun', 'mountain', 'follow', 'sunback'].includes(old.kind)) throw new Error(`${old.kind}: this series cannot be asked for one run or area`);
   const b = await L.browser(); let p; try { p = await S[old.kind](b, DIR, L.rng(old.date), old.date, old.keys[0], d); } finally { await b.close(); }
   if (p.keys[0] !== old.keys[0]) throw new Error(`asked for ${old.keys[0]}, got ${p.keys[0]}`);
