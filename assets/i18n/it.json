@@ -4317,5 +4317,8 @@
  "Températures la plus basse et la plus haute entre 9 h et 17 h ; neige fraîche sur la journée entière, entre parenthèses la fourchette tenue 8 fois sur 10. Moyenne des modèles corrigée avec les stations, calculée {0}.": "Temperatura minima e massima tra le 9 e le 17; neve fresca sull’intera giornata, tra parentesi l’intervallo che vale 8 volte su 10. Media dei modelli corretta con le stazioni, calcolata {0}.",
  "du vent en haut, rafales à {0} km/h": "ventoso in alto, raffiche a {0} km/h",
  "vent très fort en haut, rafales à {0} km/h": "vento molto forte in alto, raffiche a {0} km/h",
- "{0} km/h": "{0} km/h"
+ "{0} km/h": "{0} km/h",
+ "chance d’au moins {0} cm de neige fraîche": "probabilità di almeno {0} cm di neve fresca",
+ "chance d’au moins {0} cm : {1} en haut, {2} au village": "probabilità di almeno {0} cm: {1} in alto, {2} in paese",
+ "<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour des centimètres par jour : au-dessus, la chance d’au moins {5} cm, en haut puis au village.": "<b>{0}</b>, in tutto: circa <b>{1} cm</b> di neve fresca in alto ({2}), {3} cm in paese ({4}). Troppo lontano per i centimetri al giorno: qui sopra la probabilità di almeno {5} cm, prima in alto, poi in paese."
 }

@@ -43,6 +43,16 @@ export function twoWeeks(st, days, own) {
   const prob = (n, thr) => { const i = st.days.indexOf(days[n - 1]?.key); const v = i < 0 ? [] : cum.map(c => c[i]).filter(x => x !== null); return v.length ? v.filter(x => x >= thr).length / v.length : null; };
   return { ...st, dq, cq, cum, prob, joined: true };
 }
+export const DAY_CM = 5;
+// Chance (0..1) of DAY_CM of fresh snow or more on each day of the second week; null without scenarios. The share of the scenarios is too
+// sure of itself: on 33 past forecasts (15 742 station days above 1000 m, snow measured by hand) '58 %' came true 35 times in 100. Drawn
+// towards the usual chance, more with every day, it holds: 36 % came true 37 times in 100, 58 % 61. Better than the usual chance on
+// days 8 and 11, no better on day 14.
+const USUAL = 0.18, SAID = 0.21, KEEP = i => 0.71 - 0.07 * i;
+export const dayChances = (st, days) => days.slice(OWN_DAYS, TO).map((w, n) => {
+  const i = st.days.indexOf(w.key), v = i < 0 ? [] : st.memberDaily.map(m => m[i]).filter(x => x !== null);
+  return v.length ? Math.max(0, USUAL + KEEP(n) * (v.filter(x => x >= DAY_CM).length / v.length - SAID)) : null;
+});
 // The second week alone: { p10, p50, p90 } in cm; null when the scenarios do not reach its end
 export function secondWeek(st, days) {
   if (!days[TO - 1] || !st.days.includes(days[TO - 1].key)) return null;

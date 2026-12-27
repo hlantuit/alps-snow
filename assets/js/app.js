@@ -14,13 +14,13 @@ import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
 import { snowRange, eventKind } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
-import { twoWeeks, secondWeek, OWN_DAYS, TO } from './two-weeks.js';
+import { twoWeeks, secondWeek, dayChances, OWN_DAYS, TO, DAY_CM } from './two-weeks.js';
 import { renderDayTable, skiDay } from './day-table.js';
 
 const HOUR = 3600e3;
 const $ = id => document.getElementById(id);
 const S = { now: Date.now(), verif: null, climate: null, fc: null, calib: null, cons: {}, ens: null, ensStats: null, sub: null, seas: null, c3s: null, obs: null, map: null, horizon: 48, lineHour: 0, snowMode: 'fresh', day: 0, cumul: false, pack: null };
-const DAYS = 15, TREND_FROM = OWN_DAYS; // today + 14 days; beyond D+6 the strip shows the weather only and one amount for the week (two-weeks.js)
+const DAYS = 15, TREND_FROM = OWN_DAYS; // today + 14 days; beyond D+6 the strip shows the chance of snow per day and one amount for the week (two-weeks.js)
 // Reference elevations of the selected resort: base (village), top (highest named point), low (lower hamlet)
 const BZ = SITE.base.z, TZ = SITE.top.z, LZ = SITE.low.z;
 const AT = () => P(SITE.at);
@@ -368,7 +368,8 @@ async function render15() {
     const bias = ms => { const ld = Math.max(0, Math.floor((ms - S.now) / (24 * HOUR))); return S.calib.tBias('ecmwf_ifs', ld, new Date(ms).getUTCHours()); };
     const raw = D.ensembleStats(S.ens, BZ, bias);
     S.ensStats = S.fresh ? twoWeeks(raw, S.days, d => atZ(freshProfile(d, false), BZ)) : raw;
-    S.week2 = S.days ? { base: secondWeek(raw, S.days), top: secondWeek(D.ensembleStats(S.ens, TZ, bias), S.days) } : null; paintWeek2();
+    const high = D.ensembleStats(S.ens, TZ, bias);
+    S.week2 = S.days ? { base: secondWeek(raw, S.days), top: secondWeek(high, S.days), pBase: dayChances(raw, S.days), pTop: dayChances(high, S.days) } : null; paintWeek2();
     const st = S.ensStats;
     const k = (label, value, unit, hint) => `<div class="kpi"><div class="label">${label}</div><div class="value num">${value}<small>${unit}</small></div><div class="hint">${hint}</div></div>`;
     // 51 scenarios cannot tell 97 from 100 %: the ends of the scale are given as "over 95" and "under 5"
@@ -862,7 +863,7 @@ function syncMap() {
   const scale = Math.max(depth ? 100 : S.cumul ? 30 : 20, ...vals.map(v => v.hi));
   ctl.innerHTML = `<div class="days" role="group" aria-label="${L('Jours', 'Days')}">${S.days.slice(0, TO).map((w, i) => {
     const v = vals[i], k = wx[i];
-    if (!v) return `<div class="day far${w.d === TREND_FROM ? ' first-trend' : ''}" data-trend="${L('tendance', 'trend')}" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}"><span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${WX_ICON[k]}</svg>` : ''}</div>`;
+    if (!v) return `<div class="day far${w.d === TREND_FROM ? ' first-trend' : ''}" data-far="${w.d - TREND_FROM}" data-wx="${k || ''}" data-trend="${L('chance d’au moins {0} cm de neige fraîche', 'chance of {0} cm or more of fresh snow', DAY_CM)}" title="${dayName(w, true)}"><span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span><svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${k ? WX_ICON[k] : ''}</svg><span class="bar"><i></i></span><span class="hi"></span><span class="lo"></span></div>`;
     return `<button type="button" class="day" data-d="${w.d}" aria-pressed="${w.d === S.day}" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}">
       <span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${WX_ICON[k]}</svg>` : '<span class="wx"></span>'}
       <span class="bar"><i style="--h:${Math.min(100, (v.hi / scale) * 100).toFixed(0)}%"></i></span>
@@ -946,14 +947,25 @@ function cloudNote(w) {
     return top > BZ ? L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m (village dedans)', 'sun at the top, sea of clouds up to ≈ {0} m (village in it)', fmt(top)) : L('soleil au sommet, mer de nuages jusqu’à ≈ {0} m', 'sun at the top, sea of clouds up to ≈ {0} m', fmt(top)); }
   return cs?.kind === 'flat' ? L('sommets dans les nuages : lumière plate', 'summits in the cloud: flat light') : '';
 }
+// Days 8 to 14 of the strip: the chance of snow at the top (bar and bold) and in the village, to 10 %. The icon follows the same scenarios.
+function paintFar(w) {
+  const pc = p => (p === null ? '' : `${p > 0.95 ? '> 95' : p < 0.05 ? '< 5' : fmt(Math.round(p * 10) * 10, 0)} %`);
+  document.querySelectorAll('#tl-control .day.far').forEach(el => {
+    const i = +el.dataset.far, p = w.pTop[i], q = w.pBase[i]; if (p === null || p === undefined) return;
+    const k = p >= 0.4 ? 'snow' : p < 0.2 && ['snow', 'mixed', 'rain'].includes(el.dataset.wx) ? 'cloud' : el.dataset.wx;
+    if (k) el.querySelector('.wx').innerHTML = WX_ICON[k];
+    el.querySelector('.bar i').style.setProperty('--h', `${Math.round(p * 100)}%`); el.querySelector('.hi').textContent = pc(p); el.querySelector('.lo').textContent = pc(q);
+    el.title = `${dayName(S.days[TREND_FROM + i], true)}${k ? ` · ${WX_NAME(k)}` : ''} · ${L('chance d’au moins {0} cm : {1} en haut, {2} au village', 'chance of {0} cm or more: {1} at the top, {2} in the village', DAY_CM, pc(p), pc(q))}`;
+  });
+}
 // The second week under the strip: one amount for the seven days, from the 51 scenarios
 function paintWeek2() {
   const el = $('tl-week2'), w = S.week2; if (!el || !w?.base || !w.top) return;
   const r = v => fmt(v < 10 ? v : Math.round(v / 5) * 5, 0), rg = q => `${r(q.p10)}–${r(q.p90)}`;
   const span = new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', timeZone: 'UTC' }).formatRange(new Date(S.days[OWN_DAYS].label), new Date(S.days[TO - 1].label));
-  el.innerHTML = L('<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour un chiffre par jour.', '<b>{0}</b>, in all: about <b>{1} cm</b> of fresh snow at the top ({2}), {3} cm in the village ({4}). Too far ahead for a figure per day.',
-    span, r(w.top.p50), rg(w.top), r(w.base.p50), rg(w.base));
-  el.hidden = false; fitHero();
+  el.innerHTML = L('<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour des centimètres par jour : au-dessus, la chance d’au moins {5} cm, en haut puis au village.', '<b>{0}</b>, in all: about <b>{1} cm</b> of fresh snow at the top ({2}), {3} cm in the village ({4}). Too far ahead for centimetres per day: above, the chance of {5} cm or more, at the top, then in the village.',
+    span, r(w.top.p50), rg(w.top), r(w.base.p50), rg(w.base), DAY_CM);
+  paintFar(w); el.hidden = false; fitHero();
 }
 function paintDay() {
   { const c = $('map-day'), d = dayName(S.days[S.day], true); // phones: what the map shows, above it (the read-out is under it)

@@ -4317,5 +4317,8 @@
  "Températures la plus basse et la plus haute entre 9 h et 17 h ; neige fraîche sur la journée entière, entre parenthèses la fourchette tenue 8 fois sur 10. Moyenne des modèles corrigée avec les stations, calculée {0}.": "Laagste en hoogste temperatuur tussen 9 en 17 uur; verse sneeuw over de hele dag, tussen haakjes de marge die 8 van de 10 keer klopt. Gemiddelde van de modellen, gecorrigeerd met de stations, berekend {0}.",
  "du vent en haut, rafales à {0} km/h": "boven winderig, windstoten van {0} km/u",
  "vent très fort en haut, rafales à {0} km/h": "boven zeer harde wind, windstoten van {0} km/u",
- "{0} km/h": "{0} km/u"
+ "{0} km/h": "{0} km/u",
+ "chance d’au moins {0} cm de neige fraîche": "kans op minstens {0} cm verse sneeuw",
+ "chance d’au moins {0} cm : {1} en haut, {2} au village": "kans op minstens {0} cm: {1} boven, {2} in het dorp",
+ "<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour des centimètres par jour : au-dessus, la chance d’au moins {5} cm, en haut puis au village.": "<b>{0}</b>, in totaal: ongeveer <b>{1} cm</b> verse sneeuw boven ({2}), {3} cm in het dorp ({4}). Te ver vooruit voor centimeters per dag: hierboven de kans op minstens {5} cm, eerst boven, dan in het dorp."
 }
