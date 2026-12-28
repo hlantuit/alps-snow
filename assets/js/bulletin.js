@@ -180,12 +180,6 @@ export function writeShort(g, lang = 'fr') {
           : p >= 5 ? Lin(l, 'Plus de 30 cm de neige fraîche au village : peu probable ({0} %).', 'More than 30 cm of fresh snow in the village: unlikely ({0} %).', p)
             : Lin(l, 'Plus de 30 cm de neige fraîche au village : très peu probable.', 'More than 30 cm of fresh snow in the village: very unlikely.') });
   }
-  // 4. natural snow: the model stands for flat ground beside the runs, where a resort's own figure is for groomed runs, often with made snow
-  if (g.snow_on_ground_cm) {
-    const s = g.snow_on_ground_cm.now;
-    out.push({ k: Lin(l, 'Au sol', 'On the ground'), t: round5(s.base) < 1 ? Lin(l, 'Pas de neige au village, environ {0} cm en haut, hors des pistes damées.', 'No snow in the village, about {0} cm at the top, off the groomed runs.', round5(s.top))
-      : Lin(l, 'Environ {0} cm au village et {1} cm en haut, hors des pistes damées.', 'About {0} cm in the village and {1} cm at the top, off the groomed runs.', round5(s.base), round5(s.top)) });
-  }
   return out;
 }
 

@@ -107,7 +107,7 @@
 .about-resort a { color: #9fd0f2; }
 .about-resort summary { cursor: pointer; color: #9fd0f2; padding: 6px 0; }
 .about-resort ul { margin: 0; padding-left: 18px; columns: 280px; column-gap: 28px; }
-.now-card h1.eyebrow { margin: 0; line-height: 1.5; }
+.sum h1.eyebrow { margin: 0; line-height: 1.4; }
 
 /* Signs. A run is an arrow plate in its colour, as on the mountain; a closed run's plate is dimmed and crossed with the
    yellow of a closure tape, so it never looks like another run colour. */

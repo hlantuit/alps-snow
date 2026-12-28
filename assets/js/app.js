@@ -12,8 +12,11 @@ import { fetchSummitGust } from './summit-wind.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
 import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
+// The page comes with the last known values (scripts/baked-now.mjs): they stay until the live ones are there, and when these do not come
+const BAKED = Date.parse(document.getElementById('now')?.dataset.at || ''), hasBaked = () => Date.now() - BAKED < 36 * 3600e3;
 import { snowRange, eventKind, RANGE_DAYS } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
+import { avaText, avaSource } from './ava-text.js';
 import { twoWeeks, secondWeek, dayChances, dayIcons, shown, OWN_DAYS, TO, DAY_CM } from './two-weeks.js';
 import { renderDayTable, skiDay } from './day-table.js';
 
@@ -199,9 +202,10 @@ function renderNow() {
   // condition from the best km-scale model available now
   const pick = ['meteofrance_arome_france_hd', 'meteoswiss_icon_seamless', 'icon_d2'].map(id => S.fc.series[id]).find(s => s && s.weather_code && s.weather_code[i] !== null);
   const code = pick ? pick.weather_code[i] : null;
-  $('now-temp').innerHTML = `${fmt(d.t, 0)}<sup>°C</sup>`;
+  $('now-main').hidden = $('sum-more').hidden = false;
+  $('now-temp').textContent = `${fmt(d.t, 0)} °C`;
   // when the page last fetched the forecasts (refreshed every 30 minutes while it is open), in the Alps' time
-  const upd = $('now-updated'); if (upd) upd.textContent = L('Mis à jour à {0} · actualisé toutes les 30 min', 'Updated at {0} · refreshed every 30 min',
+  const upd = $('now-updated'); upd.classList.remove('late'); upd.textContent = L('Mis à jour à {0} · actualisé toutes les 30 min', 'Updated at {0} · refreshed every 30 min',
     new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(S.now)));
   $('now-cond').textContent = code !== null ? wmoText(code) : '';
   $('now-where').textContent = `${SITE.base.name}, ${zm(BZ)} · ${L('prévision', 'forecast')}`;
@@ -211,12 +215,15 @@ function renderNow() {
   const recent = o => o && Date.now() - o.time < 4 * 24 * HOUR;
   const lastObs = latestDepth(), g = S.pack && S.pack.at(S.now), r5 = z => { const v = atZ(g, z); return fmt(v < 10 ? v : Math.round(v / 5) * 5, 0); };
   // the bulletin's own figures, village and top, then what the stations near the village measured
-  if (g) $('now-hs').innerHTML = `${r5(BZ)}<i>/</i>${r5(TZ)}<small>cm</small>`;
+  const keep = !g && hasBaked(); // no estimate yet, or none today: the last known one stays
+  if (keep) { if (S.packTried) $('now-hs-hint').textContent = L('estimation du {0}', 'estimate of {0}', dayTime(BAKED)); }
+  else if (g) $('now-hs').innerHTML = `${r5(BZ)}<i>/</i>${r5(TZ)}<small>cm</small>`;
   else if (!S.packTried && !S.hsLate) $('now-hs').textContent = '…'; // not a far station's reading for a moment
   else $('now-hs').innerHTML = lastObs ? `${fmt(lastObs.cm, 0)}<small>cm</small>` : '–';
   const high = (s, n) => (s.elev ? `${n}, ${fmt(s.elev, 0)} m` : n); // a station named after the village can stand 900 m above it
   const last = rows => (rows ? [...rows].reverse().find(o => o.hs !== null && o.hs !== undefined && recent(o)) : null), seen = [[SITE.nivo, last(S.obsC)], [SITE.auto, last(S.obs)]].filter((x, i, a) => x[1] && !(i && a[0][1] && x[0].name === a[0][0].name));
-  if (g) $('now-hs-hint').textContent = [L('village / en haut, estimation', 'village / top, estimate'), ...seen.map(([s, o]) => L('mesuré à {0} : {1} cm, {2}', 'measured at {0}: {1} cm, {2}', high(s, s.name), fmt(o.hs, 0), ago(o.time)))].join('\n');
+  if (keep) ;
+  else if (g) $('now-hs-hint').textContent = [S.pack.fit?.stations.length === 0 ? L('village / en haut, modèle seul, sans station proche', 'village / top, model only, no station nearby') : L('village / en haut, estimation', 'village / top, estimate'), ...seen.map(([s, o]) => L('mesuré à {0} : {1} cm, {2}', 'measured at {0}: {1} cm, {2}', high(s, s.name), fmt(o.hs, 0), ago(o.time)))].join('\n');
   else $('now-hs-hint').textContent = !lastObs || (!S.packTried && !S.hsLate) ? '' : lastObs.corbier
     ? `${high(SITE.nivo, SITE.nivo.name)} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
     : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
@@ -225,27 +232,22 @@ function renderNow() {
   const pkNow = peakGust(S.peak, [d]);
   $('now-wind').innerHTML = d.wind !== null ? `${L('{0}<small>km/h</small>', '{0}<small>km/h</small>', fmt(d.wind, 0))}` : '–';
   $('now-wind-hint').textContent = d.dir !== null ? `${dirName(d.dir)} · ${L('rafales', 'gusts')} ${L('{0} km/h', '{0} km/h', fmt(d.gust, 0))}${pkNow === null ? '' : ` · ${L('en haut {0} km/h', 'at the top {0} km/h', fmt(Math.round(pkNow / 5) * 5, 0))}`}` : '';
-  $('now-summit').innerHTML = sum ? `${fmt(sum.t, 0)}<small>°C</small>` : '–';
-  const f48 = fmt(totalsBetween(TZ, S.now, S.now + 48 * HOUR).cm, 0);
-  $('now-summit-hint').textContent = !sum ? '' : S.pack
-    ? (L('≈ {0} cm au sol · +{1} cm en 48 h', '≈ {0} cm on the ground · +{1} cm in 48 h', fmt(atZ(S.pack.at(S.now), TZ), 0), f48))
-    : `${L('neige', 'snow')} 48 h : ${f48} cm`;
+  $('now-summit').textContent = sum ? `${fmt(sum.t, 0)} °C` : '–';
   const lastTC = S.obsC ? [...S.obsC].reverse().find(o => o.t !== null && o.t !== undefined) : null;
   const lastTJ = S.obs ? [...S.obs].reverse().find(o => o.t !== null && o.t !== undefined) : null;
   const lastT = recent(lastTC) && (!lastTJ || lastTC.time >= lastTJ.time - 6 * HOUR) ? { ...lastTC, where: P(SITE.nivo.at) } : (lastTJ ? { ...lastTJ, where: P(SITE.auto.at) } : null);
   $('now-foot').textContent = lastT ? `${t('now.observed')} : ${fmt(lastT.t, 1)} °C ${lastT.where} (${ago(lastT.time)}). ${L('Prévision établie avec {0} modèles météo.', 'Forecast made from {0} weather models.', Object.keys(S.fc.series).length)}` : '';
-  const ev = nextSnowEvent(); const box = $('next-snow');
-  box.hidden = false;
+  const ev = nextSnowEvent(), note = $('next-snow-note'); note.hidden = true;
   if (ev) {
     const kind = eventKind((ev.t0 - S.now) / HOUR, (ev.t1 - S.now) / HOUR), amt = v => { const r = kind === null ? null : snowRange(v, kind); return `${fmt(v, 0)} cm${r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''}`; };
-    const same = parisDay(ev.t0) === parisDay(ev.t1), at = o => new Intl.DateTimeFormat(locale(), { timeZone: 'Europe/Paris', ...o }).format(new Date(ev.t1)), from = dayTime(ev.t0);
-    $('next-snow-t1').textContent = ev.open ? L('Prochaine neige : {0}, jusqu’à {1} au moins', 'Next snowfall: {0}, until {1} at least', from, at({ weekday: 'long', day: 'numeric' }))
-      : same ? L('Prochaine neige : {0}', 'Next snowfall: {0}', ev.t1 > ev.t0 ? `${from}–${at({ hour: '2-digit', minute: '2-digit' })}` : from)
-        : L('Prochaine neige : {0}, jusqu’à {1}', 'Next snowfall: {0}, until {1}', from, dayTime(ev.t1));
-    $('next-snow-t2').textContent = L('En haut ({0}) : ≈ {1} · au village ({2}) : ≈ {3}', 'At the top ({0}): ≈ {1} · in the village ({2}): ≈ {3}', zm(TZ), amt(ev.top), zm(BZ), amt(ev.base))
-      + (ev.before >= 1 ? ` · ${L('d’ici là, {0} cm environ en haut', 'until then, about {0} cm at the top', fmt(ev.before, 0))}` : '')
-      + (kind !== null ? ` · ${L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10')}` : '');
-  } else { $('next-snow-t1').textContent = t('now.next'); $('next-snow-t2').textContent = t('now.none7d'); }
+    const same = parisDay(ev.t0) === parisDay(ev.t1), at = o => new Intl.DateTimeFormat(locale(), { timeZone: 'Europe/Paris', ...o }).format(new Date(ev.t1));
+    $('next-snow-v').textContent = new Intl.DateTimeFormat(locale(), { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ev.t0));
+    $('next-snow-t1').textContent = ev.open ? L('jusqu’à {0} au moins', 'until {0} at least', at({ weekday: 'long', day: 'numeric' }))
+      : same ? L('jusqu’à {0}', 'until {0}', at({ hour: '2-digit', minute: '2-digit' })) : L('jusqu’à {0}', 'until {0}', dayTime(ev.t1));
+    $('next-snow-t2').textContent = L('≈ {0} en haut, ≈ {1} au village', '≈ {0} at the top, ≈ {1} in the village', amt(ev.top), amt(ev.base))
+      + (ev.before >= 1 ? ` · ${L('d’ici là, {0} cm environ en haut', 'until then, about {0} cm at the top', fmt(ev.before, 0))}` : '');
+    if (kind !== null) { note.hidden = false; note.textContent = L('Prochaine neige, entre parenthèses : la fourchette tenue 8 fois sur 10.', 'Next snowfall, in brackets: the range that holds 8 times in 10.'); }
+  } else { $('next-snow-v').innerHTML = '0<small>cm</small>'; $('next-snow-t1').textContent = t('now.none7d'); $('next-snow-t2').textContent = ''; }
 }
 
 // Resort report (baked hourly from the resort's Lumiplan bulletin): avalanche danger and open runs
@@ -253,17 +255,14 @@ function renderNow() {
 const OBS_SRC = () => [...new Set(SITE.snowStations.map(s => P(D.srcName(s))))].join(', ');
 const TERRAIN = COUNTRY === 'FR' ? 'IGN' : 'Mapterhorn';
 const AVA_URL = SITE.ava.url;
-const RISK_NAME = lvl => [() => '', () => L('faible', 'low'), () => L('limité', 'moderate'), () => L('marqué', 'considerable'), () => L('fort', 'high'), () => L('très fort', 'very high')][lvl]?.() ?? ''; // European avalanche danger scale
 // Avalanche bulletin read directly from a national service's open feed (data/avalanche.json, scripts/update-avalanche.mjs)
 // when the village names its warning region (`ava.region`, outside France); Swiss sublevels shown as 2−, 2, 2+
 const AVA_FEED = {
   slf: {
-    src: () => L('Bulletin d’avalanches SLF, {0}', 'SLF avalanche bulletin, {0}', P(SITE.ava)),
     title: () => L('Bulletin d’avalanches de l’Institut WSL pour l’étude de la neige et des avalanches SLF, {0}, publié chaque jour à 17 h (et 8 h en hiver)', 'Avalanche bulletin of the WSL Institute for Snow and Avalanche Research SLF, {0}, issued daily at 5 pm (and 8 am in winter)', P(SITE.ava)),
   },
   // EAWS members (Austrian Lawinenwarndienste), the service named in the village's `ava.service`
   eaws: {
-    src: () => L('Bulletin d’avalanches {0}, {1}', 'Avalanche bulletin {0}, {1}', SITE.ava.service, P(SITE.ava)),
     title: () => L('Bulletin d’avalanches du {0} (format européen EAWS), {1}, publié chaque jour vers 17 h pour le lendemain', 'Avalanche bulletin of the {0} (European EAWS format), {1}, issued daily around 5 pm for the next day', SITE.ava.service, P(SITE.ava)),
   },
 };
@@ -274,34 +273,28 @@ function renderAvaFeed(box) {
     $('resort-t1').textContent = L('Bulletin d’avalanches officiel', 'Official avalanche bulletin'); $('resort-t2').textContent = `${SITE.ava.service}, ${P(SITE.ava)}`;
     box.href = SITE.ava.url; box.title = F.title(); box.hidden = false; fitHero(); return;
   }
+  if (S.ava === undefined || (S.ava === null && hasBaked())) return; // not read yet, or no answer: the level written in the page stays
   if (!a || !F || (a.validTo && Date.parse(a.validTo) < Date.now() - 12 * HOUR)) { box.hidden = true; return; }
-  const sub = { minus: '−', plus: '+' }[a.sub] || '';
-  // the badge shows the day's highest level, like the title; a limit without metres is the tree line (EAWS "treeline")
-  const top = Math.max(a.level, a.levelHigh || 0);
-  $('ava').className = 'ava' + ` l${top}`; $('ava-n').textContent = top + (top === a.level ? sub : '');
-  $('resort-t1').textContent = a.levelHigh && a.levelHigh !== a.level
-    ? !a.bound ? (a.levelHigh > a.level ? L('Risque d’avalanche {0}/5 · {1} au-dessus de la limite de la forêt', 'Avalanche danger {0}/5 · {1} above the tree line', a.levelHigh, RISK_NAME(a.levelHigh))
-        : L('Risque d’avalanche {0}/5 · {1} sous la limite de la forêt', 'Avalanche danger {0}/5 · {1} below the tree line', a.level, RISK_NAME(a.level)))
-      : a.levelHigh < a.level ? L('Risque d’avalanche {0}/5 · {1} en dessous de {2}', 'Avalanche danger {0}/5 · {1} below {2}', a.level, RISK_NAME(a.level), zm(a.bound))
-      : L('Risque d’avalanche {0}/5 · {1} au-dessus de {2}', 'Avalanche danger {0}/5 · {1} above {2}', a.levelHigh, RISK_NAME(a.levelHigh), zm(a.bound))
-    : L('Risque d’avalanche {0}/5 · {1}', 'Avalanche danger {0}/5 · {1}', a.level + sub, RISK_NAME(a.level));
-  $('resort-t2').textContent = F.src() + (a.validTo ? ` · ${L('valable jusqu’à {0}', 'valid until {0}', dayTime(Date.parse(a.validTo)))}` : '');
+  const x = avaText(L, zm, a);
+  $('ava').className = `ava l${x.top}`; $('ava-n').textContent = x.badge; $('resort-t1').textContent = x.title;
+  $('resort-t2').textContent = avaSource(L, P, SITE.ava) + (a.validTo ? ` · ${L('valable jusqu’à {0}', 'valid until {0}', dayTime(Date.parse(a.validTo)))}` : '');
   box.href = SITE.ava.url; box.title = F.title();
   box.hidden = false; fitHero();
 }
 function renderResort() {
   const R = S.resort, box = $('resort'); if (!box) return;
   if (SITE.ava?.region) { renderAvaFeed(box); return; }
+  if (SITE.avaMassif && (R === undefined || (R === null && hasBaked()))) return;
   if (!SITE.avaMassif || !R || !R.stations || !R.stations.length || Date.now() - Date.parse(R.fetched) > 2 * 24 * HOUR) { box.hidden = true; return; }
   const st = R.stations; const lvl = st.map(s => s.avalancheLevel).find(v => v);
   $('ava').className = 'ava' + (lvl ? ` l${lvl}` : ''); $('ava-n').textContent = lvl || '–';
   $('resort-t1').textContent = lvl
-    ? (L('Risque d’avalanche {0}/5 · {1}', 'Avalanche danger {0}/5 · {1}', lvl, RISK_NAME(lvl)))
+    ? avaText(L, zm, { level: lvl }).title
     : (L('Bulletin de la station', 'Resort report'));
   // The resort's snow depths are not shown: they carry no measurement time and no documented site (Lumiplan feed),
   // so they would contradict the dated Météo-France measurement above. Only the danger level and open runs are kept.
   const pv = S.open ? [] : SITE.report || SITE.feedRuns || SITE.domain === SITE.id ? Object.values(R.pistes || {}) : []; const open = pv.reduce((a, p) => a + p.open, 0), tot = pv.reduce((a, p) => a + p.total, 0);
-  $('resort-t2').textContent = [L('Bulletin Météo-France, {0}, relayé par la station', 'Météo-France bulletin, {0}, via the resort', P(SITE.ava)), tot ? (L('{0}/{1} pistes ouvertes', '{0}/{1} runs open', open, tot)) : ''].filter(Boolean).join(' · ');
+  $('resort-t2').textContent = [avaSource(L, P, SITE.ava), tot ? (L('{0}/{1} pistes ouvertes', '{0}/{1} runs open', open, tot)) : ''].filter(Boolean).join(' · ');
   // the card opens Météo-France's page for the massif, with its avalanche bulletin (BERA, issued daily at 16 h)
   box.href = AVA_URL;
   box.title = L('Bulletin d’estimation du risque d’avalanche (BERA) de Météo-France, {0}, publié chaque jour à 16 h pour le lendemain', 'Météo-France avalanche bulletin (BERA), {0}, issued daily at 4 pm for the next day', P(SITE.ava));
@@ -310,8 +303,8 @@ function renderResort() {
 
 // The exact terms of a section, under its plain first sentence: one closed "Details" line per section.
 function how(id, ...parts) {
-  const lead = document.querySelector(`#${id} > .lead`); if (!lead) return;
-  let d = document.querySelector(`#${id} > .how`);
+  const lead = document.querySelector(`#${id} > .lead, #${id} > details > .lead`); if (!lead) return;
+  let d = document.querySelector(`#${id} > .how, #${id} > details > .how`);
   if (!d) { d = document.createElement('details'); d.className = 'how'; d.append(document.createElement('summary'), document.createElement('div')); lead.after(d); }
   d.firstChild.textContent = L('Détails', 'Details');
   d.lastChild.replaceChildren(...parts.filter(Boolean).map(s => { const p = document.createElement('p'); p.textContent = s.trim(); return p; }));
@@ -827,7 +820,7 @@ const cm0 = v => (v < 0.5 ? '0' : fmt(v, 0));
 function syncMap() {
   if (!S.fc || !S.fresh) return;
   chooseInitialView();
-  if ($('map-day')) $('map-day').hidden = true; // paintDay() writes it
+  if ($('map-day')) $('map-day').textContent = S.snowMode === 'line' ? L('Carte : limite pluie-neige', 'Map: rain–snow line') : L('Carte : soleil et ombre', 'Map: sun and shade'); // paintDay() names the snow and its day
   const ctl = $('tl-control'), lab = $('tl-label'), val = $('tl-value'), tools = $('tl-tools'), leg = $('layer-legend');
   if (S.snowMode === 'depth' && !S.pack) { S.snowMode = 'fresh'; markMode(); }
   if (S.snowMode === 'line') {
@@ -939,15 +932,14 @@ const WX_ICON = { // class "a": the part drawn in colour (sun, snowflakes, raind
 // Paint the selected day on the map and in the read-out
 // Keep the map above the docked day strip, and the hero within the first screen under the bulletin
 function fitHero() {
-  const hero = $('now'), tl = $('timeline'), b = $('bulletin');
+  const hero = $('hero'), tl = $('timeline');
   if (tl) hero.style.setProperty('--tlh', `${tl.offsetHeight}px`);
-  document.documentElement.style.setProperty('--bh', `${b && !b.hidden ? b.offsetHeight : 0}px`);
-  // tall enough for the weather card and the layers panel above the timeline
-  const low = Math.max(...['now-card', 'map-panel'].map(id => { const e = $(id); return e ? e.offsetTop + e.offsetHeight : 0; }));
+  // tall enough for the layers panel above the timeline
+  const e = $('map-panel'), low = e ? e.offsetTop + e.offsetHeight : 0;
   if (tl && low) hero.style.setProperty('--cards', `${low + 14 + tl.offsetHeight}px`);
 }
 window.addEventListener('resize', () => requestAnimationFrame(fitHero));
-{ const ro = new ResizeObserver(() => requestAnimationFrame(fitHero)); ['now-card', 'map-panel'].forEach(id => $(id) && ro.observe($(id))); } // they grow as data comes in
+{ const ro = new ResizeObserver(() => requestAnimationFrame(fitHero)); if ($('map-panel')) ro.observe($('map-panel')); } // it grows as data comes in
 // Sea of clouds under the top, or the summits in the cloud: a sentence for the day, or ''
 // top (m) of the day's sea of clouds when the summit is in the sun above it, else null
 function seaTop(w) { const cs = D.cloudState(S.clouds, w.from, w.end, TZ); return cs?.kind === 'sea' ? cs.top : null; }
@@ -977,8 +969,8 @@ function paintWeek2() {
   paintFar(w); el.hidden = false; fitHero();
 }
 function paintDay() {
-  { const c = $('map-day'), d = dayName(S.days[S.day], true); // phones: what the map shows, above it (the read-out is under it)
-    if (c) { c.hidden = false; c.textContent = S.snowMode === 'depth' ? L('Carte : neige au sol, {0}', 'Map: snow on the ground, {0}', d) : S.cumul ? L('Carte : neige fraîche d’ici {0}', 'Map: fresh snow until {0}', d) : L('Carte : neige fraîche, {0}', 'Map: fresh snow, {0}', d); } }
+  { const c = $('map-day'), d = dayName(S.days[S.day], true); // what the map shows, above it
+    if (c) { c.textContent = S.snowMode === 'depth' ? L('Carte : neige au sol, {0}', 'Map: snow on the ground, {0}', d) : S.cumul ? L('Carte : neige fraîche d’ici {0}', 'Map: fresh snow until {0}', d) : L('Carte : neige fraîche, {0}', 'Map: fresh snow, {0}', d); } }
   const depth = S.snowMode === 'depth'; const w = S.days[S.day];
   document.querySelectorAll('#tl-control button.day').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === S.day)));
   // bring the selected day into view inside the strip only: scrollIntoView would also scroll the page
@@ -1030,6 +1022,13 @@ function initSite() {
 
 async function main() {
   document.getElementById('prerender')?.remove(); // static summary written by build-pages.mjs, for search engines
+  { const u = $('now-updated');
+    if (hasBaked()) u.textContent += ` · ${L('mise à jour en cours…', 'updating…')}`;
+    else { u.textContent = L('Chargement de la prévision…', 'Loading the forecast…'); ['now-hs', 'next-snow-v', 'now-line', 'now-wind'].forEach(id => { $(id).textContent = '…'; }); ['now-hs-hint', 'next-snow-t1', 'now-line-hint', 'now-wind-hint'].forEach(id => { $(id).textContent = ''; }); $('resort').hidden = true; } }
+  // sections folded by default open when a link or the address points at them
+  const unfold = id => { const d = id && document.getElementById(id)?.querySelector(':scope > details:not(.how)'); if (d) d.open = true; };
+  unfold(location.hash.slice(1)); addEventListener('hashchange', () => unfold(location.hash.slice(1)));
+  document.addEventListener('click', e => { const h = e.target.closest?.('a[href^="#"]')?.hash; if (h) unfold(h.slice(1)); }, true);
   initSite();
   initLang();
   ['chart-48', 'chart-alt', 'chart-d15-daily', 'chart-d15-temp', 'chart-d15-cum', 'chart-cmp', 'chart-weekly', 'chart-monthly', 'chart-arch-cum', 'chart-arch-depth', 'chart-arch-totals', 'chart-stripes'].forEach(id => C.observe($(id)));
@@ -1074,13 +1073,16 @@ async function main() {
   } catch (e) {
     console.error(e);
     ['chart-48', 'chart-alt', 'chart-cmp'].forEach(id => $(id).innerHTML = `<div class="error">${t('misc.error')}</div>`);
+    $('now-updated').textContent = hasBaked() ? L('La prévision en direct ne répond pas : valeurs du {0}. Nouvel essai dans quelques minutes.', 'The live forecast is not answering: values from {0}. Trying again in a few minutes.', dayTime(BAKED)) : L('La prévision en direct ne répond pas. Nouvel essai dans quelques minutes.', 'The live forecast is not answering. Trying again in a few minutes.');
+    $('now-updated').classList.add('late'); if (!hasBaked()) ['now-hs', 'next-snow-v', 'now-line', 'now-wind'].forEach(id => { $(id).textContent = '–'; });
+    S.now = Date.now() - REFRESH + 5 * 60e3; // refresh() tries again in 5 minutes
   }
   render15();
   renderSeason();
   // nav highlight
   const links = [...document.querySelectorAll('.nav a')];
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', (a.dataset.ids || a.getAttribute('href').slice(1)).split(' ').includes(e.target.id))); }), { rootMargin: '-40% 0px -55% 0px' });
-  ['now', 'h48', 'd15', 'models', 'season', 'cams', 'archive', ...(ONE ? ['runs-today', 'runs'] : [])].forEach(id => $(id) && io.observe($(id)));
+  ['now', 'h48', 'd15', 'map-sec', 'models', 'season', 'cams', 'archive', ...(ONE ? ['runs-today', 'runs'] : [])].forEach(id => $(id) && io.observe($(id)));
   // keep a page left open current: everything live is fetched again every 30 minutes while it is visible
   setInterval(() => { if (!document.hidden && Date.now() - S.now > REFRESH) refresh(); }, 60e3);
   document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - S.now > REFRESH) refresh(); });

@@ -94,12 +94,15 @@ export function setLang(l) {
 }
 // Elevation as text: '1 550 m' / '1,550 m'
 export const zm = z => `${fmt(z, 0)} m`;
-const fill = s => s.replace(/\{(terrain|obs|obsAll|site|at|base|top|topName|region|nivoAt|nivoOf|nivoZ|auto|autoOf|autoZ|autoKm)\}/g, (_, k) => ({
+const fill = (s, SITE, COUNTRY, P, zm) => s.replace(/\{(terrain|obs|obsAll|site|at|base|top|topName|region|nivoAt|nivoOf|nivoZ|auto|autoOf|autoZ|autoKm)\}/g, (_, k) => ({
   terrain: COUNTRY === 'FR' ? 'IGN' : 'Mapterhorn', obs: P(srcName(SITE.nivo)), obsAll: [...new Set(SITE.snowStations.map(s => P(srcName(s))))].join(', '),
   site: SITE.name, at: P(SITE.at), base: zm(SITE.base.z), top: zm(SITE.top.z), topName: SITE.top.name, region: P(SITE.region),
   nivoAt: P(SITE.nivo.at), nivoOf: SITE.nivo.of.fr, nivoZ: zm(SITE.nivo.elev), auto: SITE.auto.name, autoOf: SITE.auto.of.fr, autoZ: zm(SITE.auto.elev), autoKm: SITE.auto.km,
 })[k]);
-export function t(key) { return fill(STR[lang]?.[key] || (STR.fr[key] && Tin(lang, STR.fr[key])) || STR.en[key] || STR.fr[key] || key); }
+const str = (lang, key) => STR[lang]?.[key] || (STR.fr[key] && Tin(lang, STR.fr[key])) || STR.en[key] || STR.fr[key] || key;
+export function t(key) { return fill(str(lang, key), SITE, COUNTRY, P, zm); }
+// the same for a given page (scripts/build-pages.mjs writes them into the HTML)
+export const tOf = (l, site, country, key) => fill(str(l, key), site, country, o => Pin(l, o), z => `${new Intl.NumberFormat(LOCALE[l]).format(z)} m`);
 export function applyStatic(root = document) {
   root.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
 }

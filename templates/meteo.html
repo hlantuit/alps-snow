@@ -24,6 +24,29 @@
 <body>
 {{HEADER}}
 
+  <!-- ======================= SUMMARY: the last known values are written here by build-pages.mjs, then app.js keeps them live ======================= -->
+  <section class="sum" id="now" data-at="{{BAKEDAT}}">
+    <div class="sum-head">
+      <h1 class="eyebrow"><span>{{H1}}</span><button type="button" class="fav-star" id="fav-star" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg></button><button type="button" class="share-btn" id="share-btn" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sh-a" d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6"/><path class="sh-b" d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></h1>
+      <p class="now-line" id="now-main" hidden><b class="num" id="now-temp"></b> <span id="now-cond"></span> <small id="now-where"></small> <span class="now-top"><b class="num" id="now-summit"></b> <small id="now-summit-label">{{TOPLABEL}}</small></span></p>
+      <p class="now-updated" id="now-updated" aria-live="polite">{{BAKEDNOTE}}</p>
+    </div>
+    <div class="sum-grid">
+      <div class="stat"><div class="label" data-i18n="now.snowDepth">Neige au sol</div><div class="value num" id="now-hs">{{B_HS}}</div><div class="hint" id="now-hs-hint">{{B_HSHINT}}</div></div>
+      <div class="stat" id="next-snow"><div class="label" data-i18n="now.next">Prochaine neige</div><div class="value num" id="next-snow-v">{{B_NEXT}}</div><div class="hint" id="next-snow-t1">{{B_NEXTHINT}}</div><div class="hint" id="next-snow-t2"></div></div>
+      <div class="stat"><div class="label" data-i18n="now.snowline">Limite pluie-neige</div><div class="value num" id="now-line">{{B_LINE}}</div><div class="hint" id="now-line-hint">{{B_LINEHINT}}</div></div>
+      <div class="stat"><div class="label" data-i18n="now.wind">Vent</div><div class="value num" id="now-wind">{{B_WIND}}</div><div class="hint" id="now-wind-hint">{{B_WINDHINT}}</div></div>
+      {{B_AVA}}
+    </div>
+    {{METHOD}}
+    <details class="sum-more" id="sum-more" hidden><summary>{{MORE}}</summary>
+      <p class="method" id="yday" hidden></p>
+      <p class="method" id="now-foot"></p>
+      <p class="method" id="next-snow-note" hidden></p>
+    </details>
+    <noscript><p class="method">{{NOJS}}</p><style>.loading, .map-loading { display: none !important; }</style></noscript>
+  </section>
+
 {{PRE}}
   <!-- ======================= BULLETIN ======================= -->
   <section class="bulletin" id="bulletin" aria-live="polite" hidden>
@@ -37,75 +60,7 @@
     <a class="open-line" id="open-line" href="#runs" hidden></a></div>
   </section>
 
-  <!-- ======================= HERO: map + now ======================= -->
-  <section id="now" class="hero" aria-label="Carte">
-    <p class="map-day" id="map-day" hidden></p>
-    <div class="map-box" id="map-box">
-      <div id="map" role="img" aria-label="{{MAPLABEL}}"></div>
-      <div class="map-loading" id="map-loading" data-i18n="map.loading">{{LOADREL}}</div>
-      <div class="map-btns">
-        <button class="btn" type="button" id="btn-layers" aria-expanded="false" aria-controls="layers"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg><span data-i18n="map.layers">Couches</span></button>
-        <span class="map-3d"><button class="btn" type="button" id="btn-orbit" aria-pressed="false" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg><span data-i18n="map.orbit">Survol</span></button>
-        <button class="btn" type="button" id="btn-3d">3D</button></span>
-      </div>
-    </div>
-
-    <div class="now-card glass" id="now-card">
-      <h1 class="eyebrow"><span class="live-dot"></span><span data-i18n="now.title">{{SITENAME}} : météo et neige, maintenant</span><button type="button" class="fav-star" id="fav-star" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg></button><button type="button" class="share-btn" id="share-btn" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sh-a" d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6"/><path class="sh-b" d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></h1>
-      <div class="now-updated" id="now-updated"></div>
-      <div class="now-main">
-        <div class="hero-figure num" id="now-temp">–<sup>°C</sup></div>
-        <div class="now-cond"><strong id="now-cond">…</strong><span id="now-where">{{BASEZ}}</span></div>
-      </div>
-      <div class="now-grid">
-        <div class="stat"><div class="label" data-i18n="now.snowDepth">Neige au sol</div><div class="value num" id="now-hs">–</div><div class="hint" id="now-hs-hint"></div></div>
-        <div class="stat"><div class="label" data-i18n="now.snowline">Limite pluie-neige</div><div class="value num" id="now-line">–</div><div class="hint" id="now-line-hint"></div></div>
-        <div class="stat"><div class="label" data-i18n="now.wind">Vent</div><div class="value num" id="now-wind">–</div><div class="hint" id="now-wind-hint"></div></div>
-        <div class="stat"><div class="label" id="now-summit-label">{{TOPLABEL}}</div><div class="value num" id="now-summit">–</div><div class="hint" id="now-summit-hint"></div></div>
-      </div>
-      {{METHOD}}
-      <p class="method" id="yday" hidden></p>
-      <div class="next-snow" id="next-snow" hidden>
-        <div class="flake" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#dff3ff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></div>
-        <div><div class="t1" id="next-snow-t1"></div><div class="t2" id="next-snow-t2"></div></div>
-      </div>
-      <a class="resort" id="resort" hidden target="_blank" rel="noopener" href="https://meteofrance.com/meteo-montagne/aravis">
-        <div class="ava" id="ava" aria-hidden="true"><b id="ava-n">–</b></div>
-        <div><div class="t1" id="resort-t1"></div><div class="t2" id="resort-t2"></div></div>
-      </a>
-      <div class="now-foot" id="now-foot"></div>
-    </div>
-
-    <div class="map-panel glass" id="map-panel">
-      <div class="layers" id="layers"><h3 data-i18n="map.layers">Couches</h3>
-      <div class="layer-list">
-        <label class="toggle on"><input type="radio" name="snowlayer" value="fresh" checked><span data-i18n="map.snowFc">Neige fraîche prévue</span></label>
-        <label class="toggle"><input type="radio" name="snowlayer" value="line"><span data-i18n="map.snowline">Limite pluie-neige</span></label>
-        <label class="toggle"><input type="radio" name="snowlayer" value="depth"><span data-i18n="map.snowNow">Neige au sol</span></label>
-        <label class="toggle"><input type="radio" name="snowlayer" value="sun"><span data-i18n="map.sun">Soleil et ombre</span></label>
-        <div id="layer-legend"></div>
-        <label class="toggle on"><input type="checkbox" id="lyr-buildings" checked><span data-i18n="map.buildings">Bâtiments</span></label>
-        <label class="toggle on"><input type="checkbox" id="lyr-lifts" checked><span data-i18n="map.lifts">Remontées</span></label>
-        <label class="toggle on"><input type="checkbox" id="lyr-pistes" checked><span data-i18n="map.pistes">Pistes</span></label>
-        <label class="toggle"><input type="checkbox" id="lyr-lidar"><span data-i18n="map.relief">Relief LiDAR</span></label>
-        <label class="toggle" id="lyr-sat-row" hidden><input type="checkbox" id="lyr-sat"><span id="lyr-sat-label">Image satellite</span></label>
-      </div></div>
-    </div>
-
-    <div class="timeline glass" id="timeline">
-      <div class="tl-head">
-        <span class="label" id="tl-label"></span>
-        <div class="tl-tools" id="tl-tools"></div>
-        <span class="value num" id="tl-value"></span>
-      </div>
-      <div id="tl-control"></div>
-      <div class="map-attrib">{{MAPATTRIB}}{{TREEATTRIB}}{{WEATHERATTRIB}}</div>
-    </div>
-
-
-  </section>
-
-  <main>{{RUNSTODAY}}
+  <main>
     <!-- ======================= 48 h ======================= -->
     <section class="block" id="h48">
       <div class="sh"><h2 data-i18n="h48.title">Les 48 prochaines heures</h2><span class="overline">0 – 48 h</span></div>
@@ -146,9 +101,59 @@
       </div>
     </section>
 
-{{ONERUNS}}    <!-- ======================= Models ======================= -->
-    <section class="block" id="models">
-      <div class="sh"><h2 data-i18n="models.title">Quel modèle croire, et quand ?</h2><span class="overline" id="models-over">Comparés aux mesures</span></div>
+    <!-- ======================= Map ======================= -->
+    <section id="map-sec">
+    <h2 class="map-day" id="map-day">{{MAPH}}</h2>
+    <div class="hero" id="hero">
+    <div class="map-box" id="map-box">
+      <div id="map" role="img" aria-label="{{MAPLABEL}}"></div>
+      <div class="map-loading" id="map-loading" data-i18n="map.loading">{{LOADREL}}</div>
+      <div class="map-btns">
+        <button class="btn" type="button" id="btn-layers" aria-expanded="false" aria-controls="layers"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg><span data-i18n="map.layers">Couches</span></button>
+        <span class="map-3d"><button class="btn" type="button" id="btn-orbit" aria-pressed="false" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg><span data-i18n="map.orbit">Survol</span></button>
+        <button class="btn" type="button" id="btn-3d">3D</button></span>
+      </div>
+    </div>
+
+    <div class="map-panel glass" id="map-panel">
+      <div class="layers" id="layers"><h3 data-i18n="map.layers">Couches</h3>
+      <div class="layer-list">
+        <label class="toggle on"><input type="radio" name="snowlayer" value="fresh" checked><span data-i18n="map.snowFc">Neige fraîche prévue</span></label>
+        <label class="toggle"><input type="radio" name="snowlayer" value="line"><span data-i18n="map.snowline">Limite pluie-neige</span></label>
+        <label class="toggle"><input type="radio" name="snowlayer" value="depth"><span data-i18n="map.snowNow">Neige au sol</span></label>
+        <label class="toggle"><input type="radio" name="snowlayer" value="sun"><span data-i18n="map.sun">Soleil et ombre</span></label>
+        <div id="layer-legend"></div>
+        <label class="toggle on"><input type="checkbox" id="lyr-buildings" checked><span data-i18n="map.buildings">Bâtiments</span></label>
+        <label class="toggle on"><input type="checkbox" id="lyr-lifts" checked><span data-i18n="map.lifts">Remontées</span></label>
+        <label class="toggle on"><input type="checkbox" id="lyr-pistes" checked><span data-i18n="map.pistes">Pistes</span></label>
+        <label class="toggle"><input type="checkbox" id="lyr-lidar"><span data-i18n="map.relief">Relief LiDAR</span></label>
+        <label class="toggle" id="lyr-sat-row" hidden><input type="checkbox" id="lyr-sat"><span id="lyr-sat-label"></span></label>
+      </div></div>
+    </div>
+
+    <div class="timeline glass" id="timeline">
+      <div class="tl-head">
+        <span class="label" id="tl-label"></span>
+        <div class="tl-tools" id="tl-tools"></div>
+        <span class="value num" id="tl-value"></span>
+      </div>
+      <div id="tl-control"></div>
+      <div class="map-attrib">{{MAPATTRIB}}{{TREEATTRIB}}{{WEATHERATTRIB}}</div>
+    </div>
+    </div>
+    </section>
+
+{{RUNSTODAY}}
+{{ONERUNS}}    <!-- ======================= Webcams ======================= -->
+    <section class="block" id="cams"{{NOCAMS}}>
+      <div class="sh"><h2 data-i18n="cams.title">Webcams</h2><span class="overline">Live</span></div>
+      <p class="lead" data-i18n="cams.lead"></p>
+      <div class="cams" id="cam-grid"></div>
+    </section>
+
+    <!-- ======================= Models ======================= -->
+    <section class="block fold" id="models">
+      <details><summary class="sh"><h2 data-i18n="models.title">Quel modèle croire, et quand ?</h2><span class="overline" id="models-over"></span></summary>
       <p class="lead" data-i18n="models.lead"></p>
       <div class="grid cols-12">
         <div class="card span-7">
@@ -157,7 +162,7 @@
           <p class="note" id="verif-note"></p>
         </div>
         <div class="card span-5">
-          <h3 id="findings-title">Ce qu'il faut retenir</h3>
+          <h3 id="findings-title"></h3>
           <p class="sub" id="findings-sub"></p>
           <ul class="findings" id="findings"></ul>
         </div>
@@ -167,11 +172,12 @@
           <div class="chart" id="chart-cmp"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
         </div>
       </div>
+      </details>
     </section>
 
     <!-- ======================= Season ======================= -->
-    <section class="block" id="season">
-      <div class="sh"><h2 data-i18n="season.title">Semaines et saison</h2><span class="overline" id="season-over">Semaines 1 – 6 · Mois 1 – 6</span></div>
+    <section class="block fold" id="season">
+      <details><summary class="sh"><h2 data-i18n="season.title">Semaines et saison</h2><span class="overline" id="season-over"></span></summary>
       <p class="lead" data-i18n="season.lead"></p>
       <div class="grid cols-12">
         <div class="card span-6">
@@ -184,22 +190,16 @@
           <p class="note" id="monthly-note"></p>
         </div>
       </div>
-    </section>
-
-    <!-- ======================= Webcams ======================= -->
-    <section class="block" id="cams"{{NOCAMS}}>
-      <div class="sh"><h2 data-i18n="cams.title">Webcams</h2><span class="overline">Live</span></div>
-      <p class="lead" data-i18n="cams.lead"></p>
-      <div class="cams" id="cam-grid"></div>
+      </details>
     </section>
 
     <!-- ======================= Archive ======================= -->
-    <section class="block" id="archive">
-      <div class="sh"><h2 data-i18n="archive.title">Les hivers passés</h2><span class="overline" id="archive-over">1950 → 2026</span></div>
+    <section class="block fold" id="archive">
+      <details><summary class="sh"><h2 data-i18n="archive.title">Les hivers passés</h2><span class="overline" id="archive-over">1950 → 2026</span></summary>
       <p class="lead" data-i18n="archive.lead"></p>
       <div class="grid cols-12">
         <div class="card span-7">
-          <div class="card-head"><div><h3 id="arch-cum-title">Cumul de neige depuis le 1ᵉʳ novembre</h3><p class="sub" id="arch-cum-sub"></p></div><div class="arch-cum-tools"><div class="seg-mini" id="arch-cum-z" role="group" aria-label="Altitude"><button type="button" data-z="base" aria-pressed="true"></button><button type="button" data-z="top" aria-pressed="false"></button></div><div class="legend" id="leg-arch-cum"></div></div></div>
+          <div class="card-head"><div><h3 id="arch-cum-title"></h3><p class="sub" id="arch-cum-sub"></p></div><div class="arch-cum-tools"><div class="seg-mini" id="arch-cum-z" role="group"><button type="button" data-z="base" aria-pressed="true"></button><button type="button" data-z="top" aria-pressed="false"></button></div><div class="legend" id="leg-arch-cum"></div></div></div>
           <div class="chart" id="chart-arch-cum"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
         </div>
         <div class="card span-5">
@@ -214,6 +214,7 @@
           <div class="chart" id="chart-stripes"></div>
         </div>
       </div>
+      </details>
     </section>
   </main>
 

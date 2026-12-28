@@ -15,6 +15,8 @@ import { zoomButton } from './chart-zoom.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 
 export const BASE = 'https://pistemeter.com/';
+import { bakedNow } from './baked-now.mjs';
+import { tOf } from '../assets/js/i18n.js';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin, Pin, loadDict } from '../assets/i18n/index.js';
 for (const l of LANGS) await loadDict(l);
 // Version stamp for cache busting: a hash of the code and templates (line endings and path separators normalised, so a
@@ -84,7 +86,7 @@ const OGIMG = `<meta property="og:site_name" content="Pistemeter"><meta property
 // resort, runs and run pages: the area's own card (relief, runs, name; scripts/make-share-cards.py), else the Alps
 const ogImg = id => fs.existsSync(`assets/img/share/${id}.jpg`) ? `<meta property="og:site_name" content="Pistemeter"><meta property="og:image" content="${BASE}assets/img/share/${id}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">` : OGIMG;
 function prerender(area, S, mode, lang, tx, run = null) {
-  const l = lang; const out = [`<h1>${esc(tx.h1)}</h1>`, `<p>${esc(tx.desc)}</p>`];
+  const l = lang; const out = [...(mode === 'meteo' ? [] : [`<h1>${esc(tx.h1)}</h1>`]), `<p>${esc(tx.desc)}</p>`]; // weather pages: the h1 is in the summary
   const dom = S.domain;
   if (run) out.push(`<p><a href="../">${esc(Lin(l, 'Toutes les pistes {0}', 'All runs of {1}', S.D.of.fr, S.D.name))}</a></p>`);
   else if (mode === 'meteo') {
@@ -92,10 +94,8 @@ function prerender(area, S, mode, lang, tx, run = null) {
     if (b && b[lang]) out.push(`<p>${esc(b[lang])}</p>`); // DE / IT / NL: the browser writes the bulletin
     const r = readJson(`${dom}/data/${S.report ? S.dataDir || '' : ''}resort.json`);
     if (r && r.stations?.length && (S.report || S.feedRuns || dom === S.id)) {
-      out.push(`<h2>${esc(Lin(l, 'Hauteur de neige', 'Snow depth'))}${r.updated ? ` (${esc(r.updated.slice(0, 10))})` : ''}</h2><ul>`
+      out.push(`<h2>${esc(Lin(l, 'Hauteur de neige annoncée par la station', 'Snow depth announced by the resort'))}${r.updated ? ` (${esc(r.updated.slice(0, 10))})` : ''}</h2><ul>`
         + r.stations.map(s => `<li>${esc(Lin(l, '{0} ({1} m) : {2} cm', '{0} ({1} m): {2} cm', s.name, fmtN(s.z, l), s.total))}${typeof s.lastSnowfall === "number" ? esc(Lin(l, ', dernière chute {0} cm', ', last snowfall {0} cm', s.lastSnowfall)) : ''}</li>`).join('') + '</ul>');
-      const lvl = r.stations.find(s => s.avalancheLevel)?.avalancheLevel;
-      if (lvl && S.avaMassif) out.push(`<p>${esc(Lin(l, 'Risque d’avalanche : {0}/5 ({1}).', 'Avalanche danger: {0}/5 ({1}).', lvl, Pin(l, S.ava)))}</p>`);
     }
   } else {
     const j = readJson(`${dom}/pistes/data/runs.json`);
@@ -175,7 +175,7 @@ function header(area, S, mode, lang, run, R) {
   const weather = `${R}${pagePath(mode === 'meteo' ? area : dom.villages[0].id, 'meteo', lang)}`; const wAttr = mode === 'pistes' ? ' data-weather' : '';
   // one menu for both kinds of page; on a runs or run page its links lead to the village page (data-weather, see site.js)
   const at = mode === 'meteo' ? '' : weather;
-  const sections = [['now', L('Aujourd’hui', 'Today'), 'now runs-today'], ['h48', L('Prévisions', 'Forecast'), 'h48 d15'], ['runs', L('Pistes', 'Runs')], ['season', L('Saison', 'Season'), 'models season'], ...(S.hasCams ? [['cams', 'Webcams']] : []), ['archive', L('Archives', 'Archive')]]
+  const sections = [['now', L('Aujourd’hui', 'Today'), 'now'], ['h48', L('Prévisions', 'Forecast'), 'h48 d15'], ['runs', L('Pistes', 'Runs'), 'map-sec runs-today runs'], ...(S.hasCams ? [['cams', 'Webcams']] : []), ['season', L('Saison', 'Season'), 'models season'], ['archive', L('Archives', 'Archive')]]
     .map(([id, t, ids]) => `<a href="${at}#${id}"${ids && !at ? ` data-ids="${ids}"` : ''}${at ? wAttr : ''}${at && id === 'runs' ? ' class="on"' : ''}>${esc(t)}</a>`).join('');
   const name = mode === 'meteo' ? S.name : S.D.name; const sub = mode === 'meteo' && many ? S.D.name : Pin(lang, S.region);
   // every resort, grouped by domain (weather pages: the villages; runs pages: each domain's runs), and the map of the
@@ -256,7 +256,11 @@ const ONE_JS = ['assets/js/one.js', ...['app', 'area', 'charts', 'data', 'i18n',
 function writePage(area, S, mode, lang, run = null, sector = '') {
   const one = mode === 'meteo', p = pagePath(area, mode, lang, run?.id); const R = '../'.repeat(p.split('/').filter(Boolean).length);
   const tx = text(area, S, mode, lang, run, sector);
-  const html = T[mode].replace(/\{\{(\w+)\}\}/g, (_, k) => ({
+  const now = one ? { ...bakedNow(S, lang), H1: esc(tx.h1), MORE: esc(Lin(lang, 'Détails', 'Details')), MAPH: esc(Lin(lang, 'Carte', 'Map')),
+    NOJS: esc(Lin(lang, 'Les graphiques et la carte ont besoin de JavaScript.', 'The charts and the map need JavaScript.')) } : {};
+  // the fixed labels in the page's language, also without JavaScript
+  const src = one ? T.meteo.replace(/(data-i18n="([\w.]+)"[^>]*>)[^<{]*(?=<)/g, (_, tag, k) => tag + esc(tOf(lang, S, S.D.country || 'FR', k))) : T[mode];
+  const html = src.replace(/\{\{(\w+)\}\}/g, (_, k) => ({
     R, V, LANG: lang, AREA: area, TITLE: esc(tx.title), DESC: esc(tx.desc), HEAD: head(area, S, mode, lang, tx, run?.id),
     ONEATTR: one ? ' data-one' : '', NOCAMS: S.hasCams ? '' : ' hidden', ONERUNS: one ? oneRuns(S, lang) : '', ONEPANEL: one ? onePanel(lang) : '',
     ONEMAP: one ? ONE_JS.map(f => `\n      "${R}${f}": "${R}${f}?v=${V}",`).join('') : '',
@@ -290,7 +294,7 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
       : `<li><a href="https://opendata.swiss/" target="_blank" rel="noopener">${esc(Lin(lang, 'MétéoSuisse', 'MeteoSwiss'))}</a> — SwissMetNet (CC BY 4.0)</li>
           <li><a href="https://www.slf.ch/" target="_blank" rel="noopener">SLF</a> — ${esc(Lin(lang, 'stations IMIS, bulletin d’avalanches', 'IMIS stations, avalanche bulletin'))} (CC BY 4.0)</li>
           <li><a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> — swissALTI3D, ${esc(Lin(lang, 'ombrage', 'hillshade'))} · <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a></li>`, SRCRUNS: esc(Lin(lang, 'pistes', 'runs')),
-  })[k] ?? `{{${k}}}`);
+    ...now })[k] ?? `{{${k}}}`);
   if (/\{\{\w+\}\}/.test(html)) throw new Error(`unfilled placeholder in ${p}: ${html.match(/\{\{\w+\}\}/)[0]}`);
   fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), stats(html));
   pages.push({ p, area, mode, lang, run: run?.id });

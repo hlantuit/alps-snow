@@ -39,7 +39,7 @@ export function labelMajorPeaks(map, [w, s, e, n], fmt) {
   const EDGE = 6, hit = (a, b) => a.right > b.left && a.left < b.right && a.bottom > b.top && a.top < b.bottom;
   const place = () => {
     const box = map.getContainer().getBoundingClientRect(); if (!box.width) return;
-    const panels = [...(map.getContainer().closest('.hero')?.querySelectorAll('.now-card, .map-panel, .maplibregl-ctrl-group') || [])].map(x => x.getBoundingClientRect());
+    const panels = [...(map.getContainer().closest('.hero')?.querySelectorAll('.map-panel, .map-btns .btn, .maplibregl-ctrl-group') || [])].map(x => x.getBoundingClientRect());
     const taken = marks.map(({ p, t }) => {
       t.style.transform = '';
       const at = map.project([p.lon, p.lat]), r = t.getBoundingClientRect();
