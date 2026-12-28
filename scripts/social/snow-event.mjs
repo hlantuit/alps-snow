@@ -8,13 +8,15 @@
 // Thresholds chosen from four winters of archived forecasts (2022-23 to 2025-26, Open-Meteo, the same rule at each area's top):
 // see the comment at THRESHOLDS. At most one event post every GAP days, and never two for the same storm.
 // When there is one: a reel (ev.mp4, cover ev.jpg; two pictures until 24 Dec 2026) in social/event/<date>/ and its post in social/event/event.json (ok: null).
+// Since 28 Dec 2026 (owner) the reel of a big fall is the snow reel (snow-reel.mjs), the same as the Thursday radar's: so no alert on a Thursday with a radar,
+// nor in the two days after one. The bars below remain for the season's first snow, and when that reel fails or its total stays under BIG (a fall that is mostly today's).
 // Nothing is posted here. The owner answers "ok" (posts now) or "no" in the GitHub issue the workflow opens (social-event-approve.yml).
 // With AUTO_OK=1 (owner, 21 Dec 2026) a post nobody answered goes out on its own two hours after it was made, the same day, if it passes
 // checks.mjs; one that fails waits for an explicit ok.
 //   node scripts/social/snow-event.mjs check [--date YYYY-MM-DD] [--force]   prints event=1 (GITHUB_OUTPUT) when a post was made
 //   node scripts/social/snow-event.mjs due     prints due=1 when today's post may go out on its own now, held=<why> when a check failed
 import fs from 'node:fs'; import path from 'node:path';
-import * as L from './lib.mjs'; import { check } from './checks.mjs';
+import * as L from './lib.mjs'; import { check } from './checks.mjs'; import { snowReel, snowCaption } from './snow-reel.mjs';
 const { esc, num, MARK, CSS, W } = L;
 
 // THRESHOLDS (see the header). Archive, Nov–Apr, at most one post every 4 days: ≥ 50 cm would have fired 18 / 24 / 9 / 16 times in
@@ -63,6 +65,15 @@ const big = rows[0].cm48 >= BIG, last = hist.at(-1), days = last ? (Date.parse(t
 say(`${rows.length} areas; largest 48 h fall at the top: ${rows[0].name} ${Math.round(rows[0].cm48)} cm; ${Math.round(wide * 100)} % of areas ≥ ${WIDE_CM} cm${last ? `; last event post ${last.date}` : ''}`);
 const kind = firstWide ? 'wide' : big ? 'big' : null;
 if (!force && (!kind || days < GAP)) { say(kind ? `An event, but the last event post was ${days} days ago (minimum ${GAP}): nothing made.` : 'No snowfall event.'); process.exit(0); }
+const radar = fs.existsSync('social/snow-radar.json') ? JSON.parse(fs.readFileSync('social/snow-radar.json', 'utf8')).posted?.at?.slice(0, 10) : null, since = radar ? (Date.parse(today) - Date.parse(radar)) / 864e5 : 99, md = today.slice(5);
+if (!force && kind === 'big' && ((new Date(`${today}T12:00Z`).getUTCDay() === 4 && (md >= '11-15' || md <= '04-30')) || (since >= 0 && since <= 2))) { say('An event, but the snow radar shows it (today or in the last two days): nothing made.'); process.exit(0); }
+const save = p => { fs.mkdirSync('social/event', { recursive: true }); fs.writeFileSync(FILE, JSON.stringify({ ...p, ok: null, posted: null, made: new Date().toISOString(), history: hist }, null, 1)); };
+const files = { key: `event/${today}`, media: [`${today}/ev.mp4`], cover: `${today}/ev.jpg` };
+if (kind !== 'wide' && process.env.EVENT_OLD !== '1') try {
+  const r = await snowReel(path.join('social/event', today), 'ev', { today });
+  if (r && (r.max >= BIG || force)) { const caption = snowCaption(r); save({ date: today, ev: kind, lang: 'en', ...files, keys: [r.rows[0].id], title: r.title, caption }); say(`Made: ${r.title} (${r.span}).`); out('event', 1); out('title', r.title); process.exit(0); }
+  say(`The snow reel shows ${r ? r.max : 'under 20'} cm: the bars instead.`);
+} catch (e) { say(`Snow reel failed (${e.message}): the bars instead.`); }
 
 // ── texts ──
 const loc = l => L.LOCALE[l];
@@ -106,8 +117,5 @@ DD.forEach(e=>{const p=ez((t-${S2}-.4-e.dataset.k*.8)/.7);e.style.width=e.datase
 const dir = path.join('social/event', today); fs.mkdirSync(dir, { recursive: true });
 const b = await L.browser();
 try { const pg = await L.page(b, html, 1920); await L.film(pg, path.join(dir, 'ev.mp4'), 1920, 12, 6.2, 6.2); await pg.close(); } finally { await b.close(); }
-const post = { date: today, ev: kind, lang, key: `event/${today}`, keys: [A.id], media: [`${today}/ev.mp4`], cover: `${today}/ev.jpg`, title: head.en,
-  caption: L.mention(caption, top.slice(0, 5).map(r => r.id), true), ok: null, posted: null, made: new Date().toISOString() };
-fs.mkdirSync('social/event', { recursive: true });
-fs.writeFileSync(FILE, JSON.stringify({ ...post, history: hist }, null, 1));
+save({ date: today, ev: kind, lang, ...files, keys: [A.id], title: head.en, caption: L.mention(caption, top.slice(0, 5).map(r => r.id), true) });
 say(`Made: ${head.en} (${span('en')}).`); out('event', 1); out('title', head.en);

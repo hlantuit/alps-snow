@@ -11,14 +11,26 @@
 // the area's height (top: highest village's top lift, base: lowest village's bottom) so Open-Meteo downscales the temperature.
 // Snow: precipitation × snow fraction (1 at ≤ 0 °C, 0 at ≥ 2 °C, linear between), 1 mm of water = 1 cm of new snow.
 // Les Sybelles: like any other area, shown only when it makes the list (owner, 21 Dec 2026); the video opens on the finished chart.
+// Since 28 Dec 2026 (owner: "Yes, replace both") the post is the snow reel of snow-reel.mjs (map, ranges, last week's check), made from the site's own
+// forecasts. The chart below is what goes out in a dry week, or when that reel cannot be made; RADAR_OLD=1 forces it.
 // Usage: node scripts/social/snow-radar.mjs [--fixture file.json]   (env PLAYWRIGHT_DIR: where the playwright package is; FFMPEG: ffmpeg binary)
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
 import { ALL_DOMAINS } from '../../assets/js/config.js';
-import { FONTS, short, mention } from './lib.mjs'; // the site's look (piste signs): flat slate, Sofia Sans, a direction sign for the place
+import { FONTS, short, mention } from './lib.mjs'; import { snowReel, snowCaption } from './snow-reel.mjs'; // the site's look (piste signs): flat slate, Sofia Sans, a direction sign for the place
 
 const HOME = 'les-sybelles', TOPN = 10, DAYS = 7, TZ = 'Europe/Zurich';
 const OUT = 'social', CAROUSEL = process.env.RADAR_CAROUSEL === '1';
 const fixture = process.argv.includes('--fixture') ? process.argv[process.argv.indexOf('--fixture') + 1] : null;
+
+if (!fixture && !CAROUSEL && process.env.RADAR_OLD !== '1') {
+  let r = null, caption;
+  try { r = await snowReel(OUT, 'snow-radar'); if (r) caption = snowCaption(r); else console.log('Hardly any snow in the forecast: the chart goes out.'); } catch (e) { r = null; console.error(`Snow reel failed (${e.message}): the chart goes out.`); }
+  if (r) {
+    const f = path.join(OUT, 'snow-radar.json'), prev = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {};
+    fs.writeFileSync(f, JSON.stringify({ generated: new Date().toISOString(), days: r.days, posted: prev.posted || null, slides: [], title: r.title, rows: r.rows, last: r.last, caption }, null, 1));
+    console.log(`snow reel: ${r.title} (${r.span})`); process.exit(0);
+  }
+}
 
 // points: top and base of every domain
 const doms = ALL_DOMAINS.map(d => {

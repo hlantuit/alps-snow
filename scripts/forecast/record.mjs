@@ -90,7 +90,9 @@ async function grade(now) {
   // how often the measured snow fell in the range the page shows (3 cm or more forecast; 8 in 10 is the promise)
   const held = (r, L) => { const x = r.filter(y => y.us >= 3).map(y => { const g = snowRange(y.us, L - 1); return g && y.o >= g[0] && y.o <= g[1]; }).filter(y => y !== null); return { n: x.length, share: x.length ? Math.round(x.filter(Boolean).length / x.length * 1000) / 1000 : null }; };
   const leads = Object.fromEntries([...Array(LEADS).keys()].map(i => i + 1).map(L => { const r = rows.filter(x => x.L === L); return [L, { us: score(r, 'us'), ec: score(r, 'ec'), mn: score(r, 'mn'), tc: score(r, 'tc'), held: held(r, L) }]; }));
-  const out = { updated: new Date(now).toISOString(), first: keys[0], daysKept: keys.length, stations: new Set(rows.map(r => r.id)).size, failed: failed.length, leads };
+  // the last seven days of first-day forecasts beside what was measured [station, day, forecast, measured], for the weekly snow reel (scripts/social/snow-reel.mjs)
+  const ago = key(now - 7 * DAY), pairs = rows.filter(r => r.L === 1 && r.day > ago).map(r => [r.id, r.day, r.us, r.o]);
+  const out = { updated: new Date(now).toISOString(), first: keys[0], daysKept: keys.length, stations: new Set(rows.map(r => r.id)).size, failed: failed.length, leads, pairs };
   fs.writeFileSync(`${DIR}/scores.json`, JSON.stringify(out));
   console.log(`forecast test: ${keys.length} mornings kept, ${rows.length} forecasts scored at ${out.stations} stations, ${failed.length} stations did not answer`, failed.slice(0, 3).join(' | '));
   for (const L in leads) if (leads[L].us.n) console.log(`day ${L}`, JSON.stringify(leads[L]));
