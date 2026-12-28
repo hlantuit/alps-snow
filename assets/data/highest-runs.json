@@ -1,0 +1,7803 @@
+{
+ "about": "The runs that start highest and finish lowest outside the Alps, for /analyses/departs-les-plus-hauts/.",
+ "areas": {
+  "grandvalira": {
+   "name": "Grandvalira",
+   "country": "AD",
+   "nRuns": 130,
+   "nLifts": 118,
+   "served": [
+    {
+     "name": "Pista Llarga",
+     "top": 2617,
+     "bottom": 2121,
+     "len": 2095,
+     "lift": "TSD6 Pic Blanc",
+     "osm": [
+      143428578
+     ]
+    },
+    {
+     "name": "Jordi Angles",
+     "top": 2600,
+     "bottom": 2288,
+     "len": 1050,
+     "lift": "TSD6 Font Negre",
+     "osm": [
+      271448754
+     ]
+    },
+    {
+     "name": "Directa I",
+     "top": 2593,
+     "bottom": 2113,
+     "len": 2094,
+     "lift": "TSD6 Font Negre",
+     "osm": [
+      749607403,
+      759294347
+     ]
+    },
+    {
+     "name": "Cortalets",
+     "top": 2555,
+     "bottom": 2384,
+     "len": 1079,
+     "lift": "TSF4 Assaladors",
+     "osm": [
+      52172918
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Pista Llarga",
+     "top": 2617,
+     "bottom": 2121,
+     "len": 2095,
+     "lift": "TSD6 Pic Blanc",
+     "osm": [
+      143428578
+     ]
+    },
+    {
+     "name": "Jordi Angles",
+     "top": 2600,
+     "bottom": 2288,
+     "len": 1050,
+     "lift": "TSD6 Font Negre",
+     "osm": [
+      271448754
+     ]
+    },
+    {
+     "name": "Directa I",
+     "top": 2593,
+     "bottom": 2113,
+     "len": 2094,
+     "lift": "TSD6 Font Negre",
+     "osm": [
+      749607403,
+      759294347
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Gall de Bosc",
+     "top": 2551,
+     "bottom": 1674,
+     "len": 7867,
+     "lift": "TSF4 Assaladors",
+     "osm": [
+      48979062,
+      143299086,
+      759038522,
+      759038523
+     ]
+    },
+    {
+     "name": "Esquirol",
+     "top": 2463,
+     "bottom": 1674,
+     "len": 5387,
+     "lift": "TSD6 Tosa Espiolets",
+     "osm": [
+      52163745,
+      385226002
+     ]
+    }
+   ],
+   "unnamed": 61
+  },
+  "pal-arinsal": {
+   "name": "Pal Arinsal",
+   "country": "AD",
+   "nRuns": 38,
+   "nLifts": 31,
+   "served": [
+    {
+     "name": "la Capa",
+     "top": 2493,
+     "bottom": 2239,
+     "len": 568,
+     "lift": "la Capa",
+     "osm": [
+      52122469
+     ]
+    },
+    {
+     "name": "les Fonts",
+     "top": 2488,
+     "bottom": 1919,
+     "len": 2428,
+     "lift": "Port Negre",
+     "osm": [
+      52692956
+     ]
+    },
+    {
+     "name": "la Pala",
+     "top": 2488,
+     "bottom": 2278,
+     "len": 695,
+     "lift": "Port Negre",
+     "osm": [
+      52692960
+     ]
+    },
+    {
+     "name": "Tub Estadi",
+     "top": 2487,
+     "bottom": 2278,
+     "len": 583,
+     "lift": "Port Negre",
+     "osm": [
+      52692959
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "la Capa",
+     "top": 2493,
+     "bottom": 2239,
+     "len": 568,
+     "lift": "la Capa",
+     "osm": [
+      52122469
+     ]
+    },
+    {
+     "name": "les Fonts",
+     "top": 2488,
+     "bottom": 1919,
+     "len": 2428,
+     "lift": "Port Negre",
+     "osm": [
+      52692956
+     ]
+    },
+    {
+     "name": "la Pala",
+     "top": 2488,
+     "bottom": 2278,
+     "len": 695,
+     "lift": "Port Negre",
+     "osm": [
+      52692960
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "les Marrades",
+     "top": 1924,
+     "bottom": 1554,
+     "len": 1841,
+     "lift": "el Cortal",
+     "osm": [
+      52123917
+     ]
+    },
+    {
+     "name": "el Besurt II",
+     "top": 2074,
+     "bottom": 1788,
+     "len": 1274,
+     "lift": "la Serra",
+     "osm": [
+      52112651
+     ]
+    }
+   ],
+   "unnamed": 18
+  },
+  "baqueira": {
+   "name": "Baqueira Beret",
+   "country": "ES",
+   "nRuns": 118,
+   "nLifts": 35,
+   "served": [
+    {
+     "name": "Roca Blanca",
+     "top": 2599,
+     "bottom": 2204,
+     "len": 1762,
+     "lift": "TQ Baciver",
+     "osm": [
+      759240630
+     ]
+    },
+    {
+     "name": "Estanholets",
+     "top": 2597,
+     "bottom": 2204,
+     "len": 1619,
+     "lift": "TQ Baciver",
+     "osm": [
+      759410580,
+      1582434220
+     ]
+    },
+    {
+     "name": "Baciver",
+     "top": 2597,
+     "bottom": 2430,
+     "len": 584,
+     "lift": "TQ Baciver",
+     "osm": [
+      1582434221,
+      1582434222
+     ]
+    },
+    {
+     "name": "La Llança",
+     "top": 2512,
+     "bottom": 2333,
+     "len": 1013,
+     "lift": "TQ Tuc de la Llança 2",
+     "osm": [
+      331861987
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Roca Blanca",
+     "top": 2599,
+     "bottom": 2204,
+     "len": 1762,
+     "lift": "TQ Baciver",
+     "osm": [
+      759240630
+     ]
+    },
+    {
+     "name": "Estanholets",
+     "top": 2597,
+     "bottom": 2204,
+     "len": 1619,
+     "lift": "TQ Baciver",
+     "osm": [
+      759410580,
+      1582434220
+     ]
+    },
+    {
+     "name": "Baciver",
+     "top": 2597,
+     "bottom": 2430,
+     "len": 584,
+     "lift": "TQ Baciver",
+     "osm": [
+      1582434221,
+      1582434222
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Dera Cascada",
+     "top": 1839,
+     "bottom": 1504,
+     "len": 1939,
+     "lift": "TSD Jorge Jordana",
+     "osm": [
+      221200736
+     ]
+    },
+    {
+     "name": "Tortuga 2",
+     "top": 1617,
+     "bottom": 1504,
+     "len": 389,
+     "lift": "TS Esquirós",
+     "osm": [
+      329171010
+     ]
+    }
+   ],
+   "unnamed": 10
+  },
+  "sierra-nevada": {
+   "name": "Sierra Nevada",
+   "country": "ES",
+   "nRuns": 115,
+   "nLifts": 25,
+   "served": [
+    {
+     "name": "Águila",
+     "top": 3301,
+     "bottom": 2150,
+     "len": 6086,
+     "lift": "Telesilla Laguna",
+     "osm": [
+      42671230,
+      250196856,
+      252696808,
+      654712198
+     ]
+    },
+    {
+     "name": "Trucha",
+     "top": 3300,
+     "bottom": 2653,
+     "len": 2187,
+     "lift": "Telesilla Laguna",
+     "osm": [
+      251023032,
+      252696811
+     ]
+    },
+    {
+     "name": "W",
+     "top": 3299,
+     "bottom": 2874,
+     "len": 1395,
+     "lift": "Telesilla Laguna",
+     "osm": [
+      660048599
+     ]
+    },
+    {
+     "name": "Lagunillos",
+     "top": 3290,
+     "bottom": 2942,
+     "len": 1057,
+     "lift": "Telesilla Laguna",
+     "osm": [
+      660217588
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Águila",
+     "top": 3301,
+     "bottom": 2150,
+     "len": 6086,
+     "lift": "Telesilla Laguna",
+     "osm": [
+      42671230,
+      250196856,
+      252696808,
+      654712198
+     ]
+    },
+    {
+     "name": "Trucha",
+     "top": 3300,
+     "bottom": 2653,
+     "len": 2187,
+     "lift": "Telesilla Laguna",
+     "osm": [
+      251023032,
+      252696811
+     ]
+    },
+    {
+     "name": "W",
+     "top": 3299,
+     "bottom": 2874,
+     "len": 1395,
+     "lift": "Telesilla Laguna",
+     "osm": [
+      660048599
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "El Río",
+     "top": 2678,
+     "bottom": 2138,
+     "len": 3242,
+     "lift": "Telesilla Veleta",
+     "osm": [
+      146616585,
+      251023004,
+      252696789,
+      654720875
+     ]
+    },
+    {
+     "name": "Águila",
+     "top": 3301,
+     "bottom": 2150,
+     "len": 6086,
+     "lift": "Telesilla Laguna",
+     "osm": [
+      42671230,
+      250196856,
+      252696808,
+      654712198
+     ]
+    }
+   ],
+   "unnamed": 4
+  },
+  "vail": {
+   "name": "Vail",
+   "country": "US",
+   "nRuns": 206,
+   "nLifts": 33,
+   "served": [
+    {
+     "name": "Resolution",
+     "top": 3525,
+     "bottom": 3206,
+     "len": 1520,
+     "lift": "Pete's Express Lift",
+     "osm": [
+      191587653,
+      1543256493,
+      1543256494
+     ]
+    },
+    {
+     "name": "Grand Review",
+     "top": 3525,
+     "bottom": 3394,
+     "len": 801,
+     "lift": "Pete's Express Lift",
+     "osm": [
+      1345259399
+     ]
+    },
+    {
+     "name": "The Divide",
+     "top": 3498,
+     "bottom": 2926,
+     "len": 2529,
+     "lift": "Skyline Express Lift",
+     "osm": [
+      97567847
+     ]
+    },
+    {
+     "name": "Pete'S Bowl Skiway Road",
+     "top": 3498,
+     "bottom": 3088,
+     "len": 3865,
+     "lift": "Skyline Express Lift",
+     "osm": [
+      191585289,
+      1352801452
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Resolution",
+     "top": 3525,
+     "bottom": 3206,
+     "len": 1520,
+     "lift": "Pete's Express Lift",
+     "osm": [
+      191587653,
+      1543256493,
+      1543256494
+     ]
+    },
+    {
+     "name": "Grand Review",
+     "top": 3525,
+     "bottom": 3394,
+     "len": 801,
+     "lift": "Pete's Express Lift",
+     "osm": [
+      1345259399
+     ]
+    },
+    {
+     "name": "The Divide",
+     "top": 3498,
+     "bottom": 2926,
+     "len": 2529,
+     "lift": "Skyline Express Lift",
+     "osm": [
+      97567847
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Cascade Way",
+     "top": 2586,
+     "bottom": 2457,
+     "len": 963,
+     "lift": null,
+     "osm": [
+      190560473,
+      1583553705
+     ]
+    },
+    {
+     "name": "Born Free",
+     "top": 3126,
+     "bottom": 2466,
+     "len": 2867,
+     "lift": "Surface Lift",
+     "osm": [
+      95401207,
+      95401573,
+      95401574,
+      190601954
+     ]
+    }
+   ],
+   "unnamed": 64
+  },
+  "breckenridge": {
+   "name": "Breckenridge",
+   "country": "US",
+   "nRuns": 155,
+   "nLifts": 38,
+   "served": [
+    {
+     "name": "Imperial Bowl",
+     "top": 3909,
+     "bottom": 3628,
+     "len": 764,
+     "lift": "Imperial SuperChair",
+     "osm": [
+      1224657749
+     ]
+    },
+    {
+     "name": "Imperial Ridge",
+     "top": 3891,
+     "bottom": 3710,
+     "len": 537,
+     "lift": "Imperial SuperChair",
+     "osm": [
+      685758983
+     ]
+    },
+    {
+     "name": "Bliss",
+     "top": 3748,
+     "bottom": 3556,
+     "len": 548,
+     "lift": "Kensho SuperChair",
+     "osm": [
+      268512447
+     ]
+    },
+    {
+     "name": "Intuition",
+     "top": 3746,
+     "bottom": 3438,
+     "len": 1410,
+     "lift": "Kensho SuperChair",
+     "osm": [
+      268512507
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Imperial Bowl",
+     "top": 3909,
+     "bottom": 3628,
+     "len": 764,
+     "lift": "Imperial SuperChair",
+     "osm": [
+      1224657749
+     ]
+    },
+    {
+     "name": "Imperial Ridge",
+     "top": 3891,
+     "bottom": 3710,
+     "len": 537,
+     "lift": "Imperial SuperChair",
+     "osm": [
+      685758983
+     ]
+    },
+    {
+     "name": "Whiskey River",
+     "top": 3841,
+     "bottom": 3490,
+     "len": 1428,
+     "lift": null,
+     "osm": [
+      776343585
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Gondola Ski Back",
+     "top": 2972,
+     "bottom": 2919,
+     "len": 728,
+     "lift": "Snowflake",
+     "osm": [
+      128941955,
+      129449251,
+      129449253
+     ]
+    },
+    {
+     "name": "Lowest 4 O'Clock",
+     "top": 2958,
+     "bottom": 2924,
+     "len": 435,
+     "lift": "Snowflake",
+     "osm": [
+      723895958,
+      1344849234
+     ]
+    }
+   ],
+   "unnamed": 4
+  },
+  "park-city": {
+   "name": "Park City",
+   "country": "US",
+   "nRuns": 336,
+   "nLifts": 106,
+   "served": [
+    {
+     "name": "Silver Cliff",
+     "top": 3047,
+     "bottom": 2852,
+     "len": 511,
+     "lift": "Jupiter Lift",
+     "osm": [
+      137624982
+     ]
+    },
+    {
+     "name": "Fortune Teller",
+     "top": 3042,
+     "bottom": 2880,
+     "len": 412,
+     "lift": "Jupiter Lift",
+     "osm": [
+      137624958
+     ]
+    },
+    {
+     "name": "Main Bowl",
+     "top": 3040,
+     "bottom": 2883,
+     "len": 444,
+     "lift": "Jupiter Lift",
+     "osm": [
+      137624975
+     ]
+    },
+    {
+     "name": "Shadow Ridge",
+     "top": 3034,
+     "bottom": 2859,
+     "len": 477,
+     "lift": "Jupiter Lift",
+     "osm": [
+      137624964
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Silver Cliff",
+     "top": 3047,
+     "bottom": 2852,
+     "len": 511,
+     "lift": "Jupiter Lift",
+     "osm": [
+      137624982
+     ]
+    },
+    {
+     "name": "1st Bowl",
+     "top": 3046,
+     "bottom": 2808,
+     "len": 536,
+     "lift": null,
+     "osm": [
+      137624962
+     ]
+    },
+    {
+     "name": "East Face",
+     "top": 3046,
+     "bottom": 2788,
+     "len": 554,
+     "lift": null,
+     "osm": [
+      137625231
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Ligity Split",
+     "top": 2427,
+     "bottom": 2104,
+     "len": 1236,
+     "lift": "Eaglet Lift",
+     "osm": [
+      770890705,
+      1103646549
+     ]
+    },
+    {
+     "name": "C.B.'s Run",
+     "top": 2457,
+     "bottom": 2105,
+     "len": 1186,
+     "lift": "Eagle Lift",
+     "osm": [
+      137754929
+     ]
+    }
+   ],
+   "unnamed": 71
+  },
+  "aspen-snowmass": {
+   "name": "Aspen Snowmass",
+   "country": "US",
+   "nRuns": 367,
+   "nLifts": 37,
+   "served": [
+    {
+     "name": "Rocky Mountain High",
+     "top": 3815,
+     "bottom": 3581,
+     "len": 1314,
+     "lift": "Cirque T-Bar",
+     "osm": [
+      556749651
+     ]
+    },
+    {
+     "name": "High Pass",
+     "top": 3815,
+     "bottom": 3606,
+     "len": 1906,
+     "lift": "Cirque T-Bar",
+     "osm": [
+      772798770
+     ]
+    },
+    {
+     "name": "AMF",
+     "top": 3640,
+     "bottom": 3454,
+     "len": 568,
+     "lift": "Sheer Bliss",
+     "osm": [
+      772798777
+     ]
+    },
+    {
+     "name": "Headwall",
+     "top": 3634,
+     "bottom": 3482,
+     "len": 546,
+     "lift": "High Alpine",
+     "osm": [
+      1451781831
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Rocky Mountain High",
+     "top": 3815,
+     "bottom": 3581,
+     "len": 1314,
+     "lift": "Cirque T-Bar",
+     "osm": [
+      556749651
+     ]
+    },
+    {
+     "name": "High Pass",
+     "top": 3815,
+     "bottom": 3606,
+     "len": 1906,
+     "lift": "Cirque T-Bar",
+     "osm": [
+      772798770
+     ]
+    },
+    {
+     "name": "Cirque Headwall",
+     "top": 3789,
+     "bottom": 3113,
+     "len": 2665,
+     "lift": null,
+     "osm": [
+      772798771
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Panda Hill",
+     "top": 2431,
+     "bottom": 2402,
+     "len": 308,
+     "lift": "Panda Peak",
+     "osm": [
+      772491602
+     ]
+    },
+    {
+     "name": "Spruce Face",
+     "top": 2480,
+     "bottom": 2403,
+     "len": 364,
+     "lift": null,
+     "osm": [
+      99957843
+     ]
+    }
+   ],
+   "unnamed": 5
+  },
+  "jackson-hole": {
+   "name": "Jackson Hole",
+   "country": "US",
+   "nRuns": 112,
+   "nLifts": 16,
+   "served": [
+    {
+     "name": "Rendezvous Bowl",
+     "top": 3149,
+     "bottom": 2928,
+     "len": 478,
+     "lift": "Aerial Tram",
+     "osm": [
+      318672179
+     ]
+    },
+    {
+     "name": "Tensleep",
+     "top": 3017,
+     "bottom": 2890,
+     "len": 581,
+     "lift": "Sublette Quad Chair",
+     "osm": [
+      1490029862
+     ]
+    },
+    {
+     "name": "Hanging Rock",
+     "top": 3016,
+     "bottom": 2928,
+     "len": 726,
+     "lift": "Sublette Quad Chair",
+     "osm": [
+      445030080,
+      1293308181,
+      1490029863
+     ]
+    },
+    {
+     "name": "Dog Face",
+     "top": 3012,
+     "bottom": 2887,
+     "len": 323,
+     "lift": "Sublette Quad Chair",
+     "osm": [
+      445009826
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Rendezvous Bowl",
+     "top": 3149,
+     "bottom": 2928,
+     "len": 478,
+     "lift": "Aerial Tram",
+     "osm": [
+      318672179
+     ]
+    },
+    {
+     "name": "Rendezvous Bowl",
+     "top": 3123,
+     "bottom": 2922,
+     "len": 542,
+     "lift": null,
+     "osm": [
+      1289229113
+     ]
+    },
+    {
+     "name": "Tensleep",
+     "top": 3017,
+     "bottom": 2890,
+     "len": 581,
+     "lift": "Sublette Quad Chair",
+     "osm": [
+      1490029862
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Lower Teewinot",
+     "top": 2040,
+     "bottom": 1929,
+     "len": 974,
+     "lift": "Apres Vous High Speed Quad",
+     "osm": [
+      318672169
+     ]
+    },
+    {
+     "name": "Lower Sundance",
+     "top": 2246,
+     "bottom": 1929,
+     "len": 1462,
+     "lift": "Casper Bowl High Speed Quad",
+     "osm": [
+      318672219
+     ]
+    }
+   ],
+   "unnamed": 29
+  },
+  "big-sky": {
+   "name": "Big Sky",
+   "country": "US",
+   "nRuns": 257,
+   "nLifts": 61,
+   "served": [
+    {
+     "name": "Marx",
+     "top": 3330,
+     "bottom": 2914,
+     "len": 736,
+     "lift": "Lone Peak Tram",
+     "osm": [
+      261246288
+     ]
+    },
+    {
+     "name": "Liberty Bowl",
+     "top": 3321,
+     "bottom": 2960,
+     "len": 655,
+     "lift": "Lone Peak Tram",
+     "osm": [
+      593488063
+     ]
+    },
+    {
+     "name": "Lenin",
+     "top": 3289,
+     "bottom": 2923,
+     "len": 624,
+     "lift": "Lone Peak Tram",
+     "osm": [
+      593488067,
+      1463230589
+     ]
+    },
+    {
+     "name": "Dictator Chutes",
+     "top": 3286,
+     "bottom": 2913,
+     "len": 747,
+     "lift": "Lone Peak Tram",
+     "osm": [
+      1366636753,
+      1463179699
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Marx",
+     "top": 3330,
+     "bottom": 2914,
+     "len": 736,
+     "lift": "Lone Peak Tram",
+     "osm": [
+      261246288
+     ]
+    },
+    {
+     "name": "Liberty Bowl",
+     "top": 3321,
+     "bottom": 2960,
+     "len": 655,
+     "lift": "Lone Peak Tram",
+     "osm": [
+      593488063
+     ]
+    },
+    {
+     "name": "Lenin",
+     "top": 3289,
+     "bottom": 2923,
+     "len": 624,
+     "lift": "Lone Peak Tram",
+     "osm": [
+      593488067,
+      1463230589
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Lone Moose Access",
+     "top": 2123,
+     "bottom": 2078,
+     "len": 818,
+     "lift": "Thunder Wolf",
+     "osm": [
+      260463290,
+      371294855
+     ]
+    },
+    {
+     "name": "Little Calf",
+     "top": 2465,
+     "bottom": 2086,
+     "len": 2571,
+     "lift": "Highlands",
+     "osm": [
+      260463287
+     ]
+    }
+   ],
+   "unnamed": 123
+  },
+  "alta": {
+   "name": "Alta",
+   "country": "US",
+   "nRuns": 94,
+   "nLifts": 22,
+   "served": [
+    {
+     "name": "Devil's Elbow",
+     "top": 3216,
+     "bottom": 2806,
+     "len": 2170,
+     "lift": "Sugarloaf",
+     "osm": [
+      564199041,
+      564199042
+     ]
+    },
+    {
+     "name": "Sugar Bowl",
+     "top": 3204,
+     "bottom": 3128,
+     "len": 258,
+     "lift": "Sugarloaf",
+     "osm": [
+      564199040
+     ]
+    },
+    {
+     "name": "Sunset",
+     "top": 3200,
+     "bottom": 3171,
+     "len": 539,
+     "lift": "Supreme",
+     "osm": [
+      776839636
+     ]
+    },
+    {
+     "name": "Sidewinder",
+     "top": 3198,
+     "bottom": 2858,
+     "len": 1192,
+     "lift": "Supreme",
+     "osm": [
+      776839640
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Little Chute",
+     "top": 3343,
+     "bottom": 3105,
+     "len": 304,
+     "lift": null,
+     "osm": [
+      1380440281
+     ]
+    },
+    {
+     "name": "Main Chute",
+     "top": 3327,
+     "bottom": 3104,
+     "len": 299,
+     "lift": null,
+     "osm": [
+      1246996010
+     ]
+    },
+    {
+     "name": "Devil's Elbow",
+     "top": 3216,
+     "bottom": 2806,
+     "len": 2170,
+     "lift": "Sugarloaf",
+     "osm": [
+      564199041,
+      564199042
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Black Jack Snowbird Return",
+     "top": 2811,
+     "bottom": 2596,
+     "len": 1167,
+     "lift": null,
+     "osm": [
+      776844940
+     ]
+    },
+    {
+     "name": "Corkscrew",
+     "top": 2721,
+     "bottom": 2602,
+     "len": 481,
+     "lift": null,
+     "osm": [
+      564199018
+     ]
+    }
+   ],
+   "unnamed": 18
+  },
+  "snowbird": {
+   "name": "Snowbird",
+   "country": "US",
+   "nRuns": 158,
+   "nLifts": 22,
+   "served": [
+    {
+     "name": "Peruvian Gulch Road",
+     "top": 3341,
+     "bottom": 3202,
+     "len": 1161,
+     "lift": "Mineral Basin",
+     "osm": [
+      557342084,
+      978281033,
+      994105793
+     ]
+    },
+    {
+     "name": "Cirque Trail",
+     "top": 3341,
+     "bottom": 3281,
+     "len": 272,
+     "lift": "Aerial Tram",
+     "osm": [
+      976137517,
+      978281032
+     ]
+    },
+    {
+     "name": "Not Quite Corn",
+     "top": 3336,
+     "bottom": 3034,
+     "len": 568,
+     "lift": "Aerial Tram",
+     "osm": [
+      776844961
+     ]
+    },
+    {
+     "name": "Path To Paradise",
+     "top": 3336,
+     "bottom": 3221,
+     "len": 898,
+     "lift": "Mineral Basin",
+     "osm": [
+      1566310673
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Peruvian Gulch Road",
+     "top": 3341,
+     "bottom": 3202,
+     "len": 1161,
+     "lift": "Mineral Basin",
+     "osm": [
+      557342084,
+      978281033,
+      994105793
+     ]
+    },
+    {
+     "name": "Cirque Trail",
+     "top": 3341,
+     "bottom": 3281,
+     "len": 272,
+     "lift": "Aerial Tram",
+     "osm": [
+      976137517,
+      978281032
+     ]
+    },
+    {
+     "name": "Not Quite Corn",
+     "top": 3336,
+     "bottom": 3034,
+     "len": 568,
+     "lift": "Aerial Tram",
+     "osm": [
+      776844961
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Figure 8 Gully",
+     "top": 2537,
+     "bottom": 2356,
+     "len": 666,
+     "lift": null,
+     "osm": [
+      557342082
+     ]
+    },
+    {
+     "name": "Lower Mini Miners' Camp",
+     "top": 2432,
+     "bottom": 2366,
+     "len": 427,
+     "lift": "Thunder Tube",
+     "osm": [
+      557342078
+     ]
+    }
+   ],
+   "unnamed": 15
+  },
+  "palisades-tahoe": {
+   "name": "Palisades Tahoe",
+   "country": "US",
+   "nRuns": 197,
+   "nLifts": 44,
+   "served": [
+    {
+     "name": "Funnel",
+     "top": 2666,
+     "bottom": 2425,
+     "len": 529,
+     "lift": "Emigrant",
+     "osm": [
+      249112994
+     ]
+    },
+    {
+     "name": "Monument Ridge",
+     "top": 2664,
+     "bottom": 2590,
+     "len": 441,
+     "lift": "Emigrant",
+     "osm": [
+      553033636
+     ]
+    },
+    {
+     "name": "Emigrant Face",
+     "top": 2664,
+     "bottom": 2564,
+     "len": 250,
+     "lift": "Emigrant",
+     "osm": [
+      553033639
+     ]
+    },
+    {
+     "name": "Backside",
+     "top": 2658,
+     "bottom": 2576,
+     "len": 336,
+     "lift": "Emigrant",
+     "osm": [
+      762727967
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Main Chute",
+     "top": 2698,
+     "bottom": 2556,
+     "len": 227,
+     "lift": null,
+     "osm": [
+      1103347933
+     ]
+    },
+    {
+     "name": "Kitchen Wall",
+     "top": 2682,
+     "bottom": 2461,
+     "len": 395,
+     "lift": null,
+     "osm": [
+      1494112085
+     ]
+    },
+    {
+     "name": "Funnel",
+     "top": 2666,
+     "bottom": 2425,
+     "len": 529,
+     "lift": "Emigrant",
+     "osm": [
+      249112994
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Sunnyside",
+     "top": 2404,
+     "bottom": 1897,
+     "len": 2977,
+     "lift": "Wa She Shu",
+     "osm": [
+      249144527,
+      553033661
+     ]
+    },
+    {
+     "name": "Crystal Palace",
+     "top": 1983,
+     "bottom": 1897,
+     "len": 311,
+     "lift": null,
+     "osm": [
+      906204539
+     ]
+    }
+   ],
+   "unnamed": 43
+  },
+  "mammoth": {
+   "name": "Mammoth Mountain",
+   "country": "US",
+   "nRuns": 148,
+   "nLifts": 28,
+   "served": [
+    {
+     "name": "Upper Road Runner",
+     "top": 3359,
+     "bottom": 2852,
+     "len": 3486,
+     "lift": "Panorama Gondola Upper",
+     "osm": [
+      98535561
+     ]
+    },
+    {
+     "name": "Huevos Grande",
+     "top": 3356,
+     "bottom": 3146,
+     "len": 506,
+     "lift": "Panorama Gondola Upper",
+     "osm": [
+      87276362
+     ]
+    },
+    {
+     "name": "Climax",
+     "top": 3352,
+     "bottom": 3130,
+     "len": 455,
+     "lift": "Panorama Gondola Upper",
+     "osm": [
+      87276350
+     ]
+    },
+    {
+     "name": "Daves Run",
+     "top": 3343,
+     "bottom": 3172,
+     "len": 450,
+     "lift": "Panorama Gondola Upper",
+     "osm": [
+      87276338
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Upper Road Runner",
+     "top": 3359,
+     "bottom": 2852,
+     "len": 3486,
+     "lift": "Panorama Gondola Upper",
+     "osm": [
+      98535561
+     ]
+    },
+    {
+     "name": "Huevos Grande",
+     "top": 3356,
+     "bottom": 3146,
+     "len": 506,
+     "lift": "Panorama Gondola Upper",
+     "osm": [
+      87276362
+     ]
+    },
+    {
+     "name": "Climax",
+     "top": 3352,
+     "bottom": 3130,
+     "len": 455,
+     "lift": "Panorama Gondola Upper",
+     "osm": [
+      87276350
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Ski Back Trail",
+     "top": 2635,
+     "bottom": 2458,
+     "len": 2365,
+     "lift": "Chair 7",
+     "osm": [
+      858680590,
+      858680591
+     ]
+    },
+    {
+     "name": "Lupin",
+     "top": 2760,
+     "bottom": 2468,
+     "len": 1730,
+     "lift": "Eagle Express",
+     "osm": [
+      87208043,
+      769175915
+     ]
+    }
+   ],
+   "unnamed": 35
+  },
+  "telluride": {
+   "name": "Telluride",
+   "country": "US",
+   "nRuns": 120,
+   "nLifts": 19,
+   "served": [
+    {
+     "name": "Gold Hill 2",
+     "top": 3822,
+     "bottom": 3366,
+     "len": 989,
+     "lift": "Revelation Lift",
+     "osm": [
+      775384458
+     ]
+    },
+    {
+     "name": "Bee's Run",
+     "top": 3813,
+     "bottom": 3571,
+     "len": 586,
+     "lift": "Revelation Lift",
+     "osm": [
+      530919257
+     ]
+    },
+    {
+     "name": "See Forever",
+     "top": 3812,
+     "bottom": 3202,
+     "len": 4255,
+     "lift": "Revelation Lift",
+     "osm": [
+      530467527,
+      530467531,
+      530467542,
+      530919255
+     ]
+    },
+    {
+     "name": "Gold Hill 1",
+     "top": 3812,
+     "bottom": 3556,
+     "len": 507,
+     "lift": "Revelation Lift",
+     "osm": [
+      775384457
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Senior's",
+     "top": 4035,
+     "bottom": 3762,
+     "len": 470,
+     "lift": null,
+     "osm": [
+      1123255233
+     ]
+    },
+    {
+     "name": "Roy Boy",
+     "top": 3956,
+     "bottom": 3783,
+     "len": 269,
+     "lift": null,
+     "osm": [
+      1123255234
+     ]
+    },
+    {
+     "name": "Gold Hill 9",
+     "top": 3921,
+     "bottom": 3770,
+     "len": 254,
+     "lift": null,
+     "osm": [
+      1123255241
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Stumper",
+     "top": 2940,
+     "bottom": 2661,
+     "len": 840,
+     "lift": "Oak Street Lift",
+     "osm": [
+      1055162341,
+      1055162342
+     ]
+    },
+    {
+     "name": "Kid's Hill",
+     "top": 2742,
+     "bottom": 2662,
+     "len": 487,
+     "lift": null,
+     "osm": [
+      1055162335
+     ]
+    }
+   ],
+   "unnamed": 4
+  },
+  "steamboat": {
+   "name": "Steamboat",
+   "country": "US",
+   "nRuns": 165,
+   "nLifts": 28,
+   "served": [
+    {
+     "name": "The Gully",
+     "top": 3214,
+     "bottom": 3041,
+     "len": 518,
+     "lift": "Morningside Lift",
+     "osm": [
+      902039604
+     ]
+    },
+    {
+     "name": "Chute 1",
+     "top": 3212,
+     "bottom": 3049,
+     "len": 431,
+     "lift": "Morningside Lift",
+     "osm": [
+      961812245
+     ]
+    },
+    {
+     "name": "Corridor",
+     "top": 3211,
+     "bottom": 3153,
+     "len": 429,
+     "lift": "Morningside Lift",
+     "osm": [
+      862397839
+     ]
+    },
+    {
+     "name": "Over Easy",
+     "top": 3211,
+     "bottom": 3115,
+     "len": 447,
+     "lift": "Morningside Lift",
+     "osm": [
+      862397840
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "The Gully",
+     "top": 3214,
+     "bottom": 3041,
+     "len": 518,
+     "lift": "Morningside Lift",
+     "osm": [
+      902039604
+     ]
+    },
+    {
+     "name": "Chute 1",
+     "top": 3212,
+     "bottom": 3049,
+     "len": 431,
+     "lift": "Morningside Lift",
+     "osm": [
+      961812245
+     ]
+    },
+    {
+     "name": "Corridor",
+     "top": 3211,
+     "bottom": 3153,
+     "len": 429,
+     "lift": "Morningside Lift",
+     "osm": [
+      862397839
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Right-o-Way",
+     "top": 2261,
+     "bottom": 2102,
+     "len": 1796,
+     "lift": "Thunderhead Express",
+     "osm": [
+      975247599
+     ]
+    },
+    {
+     "name": "Lil' Rodeo Park",
+     "top": 2163,
+     "bottom": 2108,
+     "len": 402,
+     "lift": null,
+     "osm": [
+      144866024
+     ]
+    }
+   ],
+   "unnamed": 4
+  },
+  "sun-valley": {
+   "name": "Sun Valley",
+   "country": "US",
+   "nRuns": 117,
+   "nLifts": 17,
+   "served": [
+    {
+     "name": "Bowl Lane",
+     "top": 2780,
+     "bottom": 2590,
+     "len": 1527,
+     "lift": "Mayday",
+     "osm": [
+      342307962
+     ]
+    },
+    {
+     "name": "Lookout Bowl",
+     "top": 2778,
+     "bottom": 2242,
+     "len": 1147,
+     "lift": "Lookout",
+     "osm": [
+      342092665
+     ]
+    },
+    {
+     "name": "Mayday Bowl",
+     "top": 2768,
+     "bottom": 2343,
+     "len": 883,
+     "lift": "Mayday",
+     "osm": [
+      342307983
+     ]
+    },
+    {
+     "name": "Easter Bowl",
+     "top": 2756,
+     "bottom": 2290,
+     "len": 1043,
+     "lift": "Lookout",
+     "osm": [
+      342092651
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Bowl Lane",
+     "top": 2780,
+     "bottom": 2590,
+     "len": 1527,
+     "lift": "Mayday",
+     "osm": [
+      342307962
+     ]
+    },
+    {
+     "name": "Lookout Bowl",
+     "top": 2778,
+     "bottom": 2242,
+     "len": 1147,
+     "lift": "Lookout",
+     "osm": [
+      342092665
+     ]
+    },
+    {
+     "name": "Mayday Bowl",
+     "top": 2768,
+     "bottom": 2343,
+     "len": 883,
+     "lift": "Mayday",
+     "osm": [
+      342307983
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Lower River Run",
+     "top": 2029,
+     "bottom": 1756,
+     "len": 1304,
+     "lift": null,
+     "osm": [
+      342092683
+     ]
+    },
+    {
+     "name": "Lower Warm Springs",
+     "top": 2204,
+     "bottom": 1792,
+     "len": 1281,
+     "lift": null,
+     "osm": [
+      59003178
+     ]
+    }
+   ],
+   "unnamed": 48
+  },
+  "deer-valley": {
+   "name": "Deer Valley",
+   "country": "US",
+   "nRuns": 215,
+   "nLifts": 55,
+   "served": [
+    {
+     "name": "Solace",
+     "top": 2912,
+     "bottom": 2592,
+     "len": 1234,
+     "lift": "Empire Express",
+     "osm": [
+      261447174,
+      261448817
+     ]
+    },
+    {
+     "name": "Supreme",
+     "top": 2912,
+     "bottom": 2542,
+     "len": 1504,
+     "lift": "Empire Express",
+     "osm": [
+      261447175
+     ]
+    },
+    {
+     "name": "Orion",
+     "top": 2912,
+     "bottom": 2542,
+     "len": 1698,
+     "lift": "Empire Express",
+     "osm": [
+      261447176
+     ]
+    },
+    {
+     "name": "Conviction",
+     "top": 2912,
+     "bottom": 2742,
+     "len": 364,
+     "lift": "Empire Express",
+     "osm": [
+      261448822
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Solace",
+     "top": 2912,
+     "bottom": 2592,
+     "len": 1234,
+     "lift": "Empire Express",
+     "osm": [
+      261447174,
+      261448817
+     ]
+    },
+    {
+     "name": "Supreme",
+     "top": 2912,
+     "bottom": 2542,
+     "len": 1504,
+     "lift": "Empire Express",
+     "osm": [
+      261447175
+     ]
+    },
+    {
+     "name": "Orion",
+     "top": 2912,
+     "bottom": 2542,
+     "len": 1698,
+     "lift": "Empire Express",
+     "osm": [
+      261447176
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Magnolia",
+     "top": 2084,
+     "bottom": 1964,
+     "len": 1578,
+     "lift": null,
+     "osm": [
+      1383473532,
+      1383473533
+     ]
+    },
+    {
+     "name": "Dart",
+     "top": 1984,
+     "bottom": 1964,
+     "len": 350,
+     "lift": "Pioche Express",
+     "osm": [
+      1383474495
+     ]
+    }
+   ],
+   "unnamed": 84
+  },
+  "killington": {
+   "name": "Killington",
+   "country": "US",
+   "nRuns": 135,
+   "nLifts": 29,
+   "served": [
+    {
+     "name": "Great Northern",
+     "top": 1260,
+     "bottom": 857,
+     "len": 2732,
+     "lift": "K-1 Express Gondola",
+     "osm": [
+      894580001,
+      907958048,
+      1103203851
+     ]
+    },
+    {
+     "name": "Cascade - Headwall",
+     "top": 1260,
+     "bottom": 1195,
+     "len": 231,
+     "lift": "K-1 Express Gondola",
+     "osm": [
+      1447279273
+     ]
+    },
+    {
+     "name": "Blue Heaven",
+     "top": 1242,
+     "bottom": 1165,
+     "len": 457,
+     "lift": "K-1 Express Gondola",
+     "osm": [
+      204614050
+     ]
+    },
+    {
+     "name": "Downdraft",
+     "top": 1240,
+     "bottom": 940,
+     "len": 769,
+     "lift": "K-1 Express Gondola",
+     "osm": [
+      204493081
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Great Northern",
+     "top": 1260,
+     "bottom": 857,
+     "len": 2732,
+     "lift": "K-1 Express Gondola",
+     "osm": [
+      894580001,
+      907958048,
+      1103203851
+     ]
+    },
+    {
+     "name": "Cascade - Headwall",
+     "top": 1260,
+     "bottom": 1195,
+     "len": 231,
+     "lift": "K-1 Express Gondola",
+     "osm": [
+      1447279273
+     ]
+    },
+    {
+     "name": "Blue Heaven",
+     "top": 1242,
+     "bottom": 1165,
+     "len": 457,
+     "lift": "K-1 Express Gondola",
+     "osm": [
+      204614050
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Great Eastern",
+     "top": 1132,
+     "bottom": 355,
+     "len": 5778,
+     "lift": "Skyeship Express Gondola Stage 2",
+     "osm": [
+      204609684,
+      204693641,
+      1154844461
+     ]
+    },
+    {
+     "name": "Touch Down",
+     "top": 478,
+     "bottom": 374,
+     "len": 617,
+     "lift": null,
+     "osm": [
+      204693638,
+      1395881746
+     ]
+    }
+   ],
+   "unnamed": 25
+  },
+  "whistler": {
+   "name": "Whistler Blackcomb",
+   "country": "CA",
+   "nRuns": 381,
+   "nLifts": 36,
+   "served": [
+    {
+     "name": "Blackcomb Glacier",
+     "top": 2278,
+     "bottom": 1908,
+     "len": 1036,
+     "lift": "Showcase Quad",
+     "osm": [
+      1315102975
+     ]
+    },
+    {
+     "name": "Blow Hole",
+     "top": 2272,
+     "bottom": 2108,
+     "len": 403,
+     "lift": "Showcase Quad",
+     "osm": [
+      870601787
+     ]
+    },
+    {
+     "name": "Showcase",
+     "top": 2262,
+     "bottom": 2134,
+     "len": 499,
+     "lift": "Showcase Quad",
+     "osm": [
+      33199917
+     ]
+    },
+    {
+     "name": "Southside Green",
+     "top": 2248,
+     "bottom": 1913,
+     "len": 2383,
+     "lift": "7th Heaven Express",
+     "osm": [
+      29512221
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Poop Chutes",
+     "top": 2354,
+     "bottom": 1654,
+     "len": 1769,
+     "lift": null,
+     "osm": [
+      460133633
+     ]
+    },
+    {
+     "name": "Corona Bowl",
+     "top": 2294,
+     "bottom": 1864,
+     "len": 914,
+     "lift": null,
+     "osm": [
+      460133634
+     ]
+    },
+    {
+     "name": "Wind Lip",
+     "top": 2282,
+     "bottom": 2129,
+     "len": 327,
+     "lift": null,
+     "osm": [
+      1167657603
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Dave Murray Downhill - Lower",
+     "top": 1238,
+     "bottom": 654,
+     "len": 2222,
+     "lift": null,
+     "osm": [
+      48083138
+     ]
+    },
+    {
+     "name": "Peak to Creek - Lower",
+     "top": 1700,
+     "bottom": 654,
+     "len": 3828,
+     "lift": null,
+     "osm": [
+      474638482
+     ]
+    }
+   ],
+   "unnamed": 109
+  },
+  "sunshine": {
+   "name": "Banff Sunshine",
+   "country": "CA",
+   "nRuns": 117,
+   "nLifts": 14,
+   "served": [
+    {
+     "name": "World Cup Downhill",
+     "top": 2690,
+     "bottom": 2200,
+     "len": 3016,
+     "lift": "Great Divide Express Quad",
+     "osm": [
+      23302107,
+      842305629,
+      842305630,
+      842305631
+     ]
+    },
+    {
+     "name": "South Divide",
+     "top": 2690,
+     "bottom": 2504,
+     "len": 542,
+     "lift": "Great Divide Express Quad",
+     "osm": [
+      93536755
+     ]
+    },
+    {
+     "name": "North Divide",
+     "top": 2690,
+     "bottom": 2540,
+     "len": 447,
+     "lift": "Great Divide Express Quad",
+     "osm": [
+      686319253
+     ]
+    },
+    {
+     "name": "Bye Bye Bowl",
+     "top": 2690,
+     "bottom": 2448,
+     "len": 760,
+     "lift": "Great Divide Express Quad",
+     "osm": [
+      686319256
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "World Cup Downhill",
+     "top": 2690,
+     "bottom": 2200,
+     "len": 3016,
+     "lift": "Great Divide Express Quad",
+     "osm": [
+      23302107,
+      842305629,
+      842305630,
+      842305631
+     ]
+    },
+    {
+     "name": "South Divide",
+     "top": 2690,
+     "bottom": 2504,
+     "len": 542,
+     "lift": "Great Divide Express Quad",
+     "osm": [
+      93536755
+     ]
+    },
+    {
+     "name": "North Divide",
+     "top": 2690,
+     "bottom": 2540,
+     "len": 447,
+     "lift": "Great Divide Express Quad",
+     "osm": [
+      686319253
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Upper Access Road",
+     "top": 2020,
+     "bottom": 1660,
+     "len": 3211,
+     "lift": "Goat's Eye Express Quad",
+     "osm": [
+      1352142028
+     ]
+    },
+    {
+     "name": "Healy Pass Trail",
+     "top": 1736,
+     "bottom": 1663,
+     "len": 697,
+     "lift": "Sunshine Village Gondola I",
+     "osm": [
+      24831453,
+      1186350073
+     ]
+    }
+   ],
+   "unnamed": 2
+  },
+  "lake-louise": {
+   "name": "Lake Louise",
+   "country": "CA",
+   "nRuns": 135,
+   "nLifts": 14,
+   "served": [
+    {
+     "name": "Outer Limits",
+     "top": 2646,
+     "bottom": 2294,
+     "len": 927,
+     "lift": "Summit",
+     "osm": [
+      883614833
+     ]
+    },
+    {
+     "name": "Boomerang",
+     "top": 2644,
+     "bottom": 2305,
+     "len": 2067,
+     "lift": "Summit",
+     "osm": [
+      23301797
+     ]
+    },
+    {
+     "name": "E Gully",
+     "top": 2644,
+     "bottom": 2452,
+     "len": 261,
+     "lift": "Summit",
+     "osm": [
+      1379191301
+     ]
+    },
+    {
+     "name": "C Gully",
+     "top": 2642,
+     "bottom": 2458,
+     "len": 301,
+     "lift": "Summit",
+     "osm": [
+      1379191297
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Outer Limits",
+     "top": 2646,
+     "bottom": 2294,
+     "len": 927,
+     "lift": "Summit",
+     "osm": [
+      883614833
+     ]
+    },
+    {
+     "name": "Boomerang",
+     "top": 2644,
+     "bottom": 2305,
+     "len": 2067,
+     "lift": "Summit",
+     "osm": [
+      23301797
+     ]
+    },
+    {
+     "name": "E Gully",
+     "top": 2644,
+     "bottom": 2452,
+     "len": 261,
+     "lift": "Summit",
+     "osm": [
+      1379191301
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Ski Out",
+     "top": 1999,
+     "bottom": 1648,
+     "len": 4046,
+     "lift": "Larch Express",
+     "osm": [
+      85798966,
+      465327283,
+      465327286
+     ]
+    },
+    {
+     "name": "Sunny Side",
+     "top": 1682,
+     "bottom": 1648,
+     "len": 302,
+     "lift": "?",
+     "osm": [
+      474516937
+     ]
+    }
+   ],
+   "unnamed": 7
+  },
+  "revelstoke": {
+   "name": "Revelstoke",
+   "country": "CA",
+   "nRuns": 60,
+   "nLifts": 7,
+   "served": [
+    {
+     "name": "Critical Path",
+     "top": 2228,
+     "bottom": 1645,
+     "len": 1962,
+     "lift": "The Stoke",
+     "osm": [
+      373396434
+     ]
+    },
+    {
+     "name": "The Last Spike",
+     "top": 2224,
+     "bottom": 774,
+     "len": 12203,
+     "lift": "The Stoke",
+     "osm": [
+      373396458,
+      373396459,
+      373396460,
+      373396461
+     ]
+    },
+    {
+     "name": "Vertigo Ridge",
+     "top": 2224,
+     "bottom": 1809,
+     "len": 1444,
+     "lift": "The Stoke",
+     "osm": [
+      373396464
+     ]
+    },
+    {
+     "name": "Snow Rodeo",
+     "top": 2222,
+     "bottom": 810,
+     "len": 3768,
+     "lift": "The Stoke",
+     "osm": [
+      137286058,
+      373396457
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Discipline",
+     "top": 2321,
+     "bottom": 1966,
+     "len": 772,
+     "lift": null,
+     "osm": [
+      392716051
+     ]
+    },
+    {
+     "name": "Powder Assault",
+     "top": 2320,
+     "bottom": 1829,
+     "len": 1415,
+     "lift": null,
+     "osm": [
+      392716050,
+      1317062105
+     ]
+    },
+    {
+     "name": "Mania",
+     "top": 2318,
+     "bottom": 1982,
+     "len": 671,
+     "lift": null,
+     "osm": [
+      392716052
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "The Last Spike (Lower)",
+     "top": 774,
+     "bottom": 514,
+     "len": 2201,
+     "lift": "Little Bit",
+     "osm": [
+      137286067
+     ]
+    },
+    {
+     "name": "Home Run",
+     "top": 692,
+     "bottom": 552,
+     "len": 516,
+     "lift": "Little Bit",
+     "osm": [
+      373396430
+     ]
+    }
+   ],
+   "unnamed": 9
+  },
+  "big-white": {
+   "name": "Big White",
+   "country": "CA",
+   "nRuns": 101,
+   "nLifts": 15,
+   "served": [
+    {
+     "name": "Sun Run",
+     "top": 2273,
+     "bottom": 1845,
+     "len": 1917,
+     "lift": "Alpine T-bar",
+     "osm": [
+      327502740,
+      327502745
+     ]
+    },
+    {
+     "name": "Whitefoot Trail",
+     "top": 2271,
+     "bottom": 2209,
+     "len": 298,
+     "lift": "Alpine T-bar",
+     "osm": [
+      94330531
+     ]
+    },
+    {
+     "name": "Grizzly",
+     "top": 2263,
+     "bottom": 2069,
+     "len": 526,
+     "lift": "Falcon Chair",
+     "osm": [
+      99811003
+     ]
+    },
+    {
+     "name": "Falcon Easy Out",
+     "top": 2263,
+     "bottom": 2140,
+     "len": 965,
+     "lift": "Falcon Chair",
+     "osm": [
+      99811004,
+      878027103
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Sun Run",
+     "top": 2273,
+     "bottom": 1845,
+     "len": 1917,
+     "lift": "Alpine T-bar",
+     "osm": [
+      327502740,
+      327502745
+     ]
+    },
+    {
+     "name": "Whitefoot Trail",
+     "top": 2271,
+     "bottom": 2209,
+     "len": 298,
+     "lift": "Alpine T-bar",
+     "osm": [
+      94330531
+     ]
+    },
+    {
+     "name": "Grizzly",
+     "top": 2263,
+     "bottom": 2069,
+     "len": 526,
+     "lift": "Falcon Chair",
+     "osm": [
+      99811003
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Moonlight Run",
+     "top": 1879,
+     "bottom": 1511,
+     "len": 3268,
+     "lift": null,
+     "osm": [
+      99370617
+     ]
+    },
+    {
+     "name": "Blue Ribbon",
+     "top": 1970,
+     "bottom": 1512,
+     "len": 1725,
+     "lift": null,
+     "osm": [
+      94330537
+     ]
+    }
+   ],
+   "unnamed": 9
+  },
+  "tremblant": {
+   "name": "Mont-Tremblant",
+   "country": "CA",
+   "nRuns": 101,
+   "nLifts": 17,
+   "served": [
+    {
+     "name": "Banzai",
+     "top": 874,
+     "bottom": 677,
+     "len": 776,
+     "lift": "Duncan Express",
+     "osm": [
+      30734987
+     ]
+    },
+    {
+     "name": "Marie-Claude Asselin",
+     "top": 874,
+     "bottom": 675,
+     "len": 754,
+     "lift": "Duncan Express",
+     "osm": [
+      30734988
+     ]
+    },
+    {
+     "name": "Lowell Thomas",
+     "top": 874,
+     "bottom": 638,
+     "len": 1141,
+     "lift": "Lowell Thomas Express",
+     "osm": [
+      31534916
+     ]
+    },
+    {
+     "name": "Duncan Haut",
+     "top": 872,
+     "bottom": 628,
+     "len": 971,
+     "lift": "Duncan Express",
+     "osm": [
+      30735024
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Banzai",
+     "top": 874,
+     "bottom": 677,
+     "len": 776,
+     "lift": "Duncan Express",
+     "osm": [
+      30734987
+     ]
+    },
+    {
+     "name": "Marie-Claude Asselin",
+     "top": 874,
+     "bottom": 675,
+     "len": 754,
+     "lift": "Duncan Express",
+     "osm": [
+      30734988
+     ]
+    },
+    {
+     "name": "Lowell Thomas",
+     "top": 874,
+     "bottom": 638,
+     "len": 1141,
+     "lift": "Lowell Thomas Express",
+     "osm": [
+      31534916
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Nansen Bas",
+     "top": 628,
+     "bottom": 256,
+     "len": 3241,
+     "lift": null,
+     "osm": [
+      30794032,
+      1007462125,
+      1007462126,
+      1007478758
+     ]
+    },
+    {
+     "name": "Johannsen",
+     "top": 349,
+     "bottom": 257,
+     "len": 379,
+     "lift": null,
+     "osm": [
+      30794125
+     ]
+    }
+   ],
+   "unnamed": 33
+  },
+  "kicking-horse": {
+   "name": "Kicking Horse",
+   "country": "CA",
+   "nRuns": 42,
+   "nLifts": 6,
+   "served": [
+    {
+     "name": "My Blue Heaven",
+     "top": 2426,
+     "bottom": 2246,
+     "len": 476,
+     "lift": "Stairway to Heaven",
+     "osm": [
+      870955521
+     ]
+    },
+    {
+     "name": "Cloud Nine",
+     "top": 2424,
+     "bottom": 2061,
+     "len": 1629,
+     "lift": "Stairway to Heaven",
+     "osm": [
+      48836251,
+      86573421,
+      86573427
+     ]
+    },
+    {
+     "name": "Sluiceway",
+     "top": 2334,
+     "bottom": 2002,
+     "len": 1437,
+     "lift": "Golden Eagle Express",
+     "osm": [
+      48836250,
+      316623723,
+      316623724
+     ]
+    },
+    {
+     "name": "Flying Dutchman",
+     "top": 2334,
+     "bottom": 2175,
+     "len": 476,
+     "lift": "Golden Eagle Express",
+     "osm": [
+      1482439815
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "My Blue Heaven",
+     "top": 2426,
+     "bottom": 2246,
+     "len": 476,
+     "lift": "Stairway to Heaven",
+     "osm": [
+      870955521
+     ]
+    },
+    {
+     "name": "Cloud Nine",
+     "top": 2424,
+     "bottom": 2061,
+     "len": 1629,
+     "lift": "Stairway to Heaven",
+     "osm": [
+      48836251,
+      86573421,
+      86573427
+     ]
+    },
+    {
+     "name": "Glory",
+     "top": 2401,
+     "bottom": 2166,
+     "len": 431,
+     "lift": null,
+     "osm": [
+      316623713
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Wiley Coyote",
+     "top": 1800,
+     "bottom": 1262,
+     "len": 1919,
+     "lift": "Pioneer",
+     "osm": [
+      48836258,
+      86573426
+     ]
+    },
+    {
+     "name": "It's a Ten",
+     "top": 2333,
+     "bottom": 1262,
+     "len": 7130,
+     "lift": "Golden Eagle Express",
+     "osm": [
+      165806742
+     ]
+    }
+   ],
+   "unnamed": 16
+  },
+  "niseko": {
+   "name": "Niseko United",
+   "country": "JP",
+   "nRuns": 74,
+   "nLifts": 34,
+   "served": [
+    {
+     "name": "ラージコース",
+     "top": 1184,
+     "bottom": 1016,
+     "len": 383,
+     "lift": "エース第4ペア",
+     "osm": [
+      213556375
+     ]
+    },
+    {
+     "name": "ダイナミックコース",
+     "top": 1174,
+     "bottom": 1023,
+     "len": 522,
+     "lift": "キング第4リフト",
+     "osm": [
+      213556364
+     ]
+    },
+    {
+     "name": "チャンピオンコース",
+     "top": 1154,
+     "bottom": 970,
+     "len": 563,
+     "lift": "ジャンボ第4ペアリフト",
+     "osm": [
+      331235412,
+      1232434029
+     ]
+    },
+    {
+     "name": "迂回路",
+     "top": 1150,
+     "bottom": 917,
+     "len": 1013,
+     "lift": "ワンダーランドチェアB線",
+     "osm": [
+      331235413,
+      1155802477
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "ラージコース",
+     "top": 1184,
+     "bottom": 1016,
+     "len": 383,
+     "lift": "エース第4ペア",
+     "osm": [
+      213556375
+     ]
+    },
+    {
+     "name": "ダイナミックコース",
+     "top": 1174,
+     "bottom": 1023,
+     "len": 522,
+     "lift": "キング第4リフト",
+     "osm": [
+      213556364
+     ]
+    },
+    {
+     "name": "チャンピオンコース",
+     "top": 1154,
+     "bottom": 970,
+     "len": 563,
+     "lift": "ジャンボ第4ペアリフト",
+     "osm": [
+      331235412,
+      1232434029
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "ファミリーコース",
+     "top": 380,
+     "bottom": 256,
+     "len": 910,
+     "lift": "エースファミリークワッド",
+     "osm": [
+      213542145
+     ]
+    },
+    {
+     "name": "Ageimo",
+     "top": 310,
+     "bottom": 285,
+     "len": 459,
+     "lift": "ニセコゴンドラ",
+     "osm": [
+      1231378319,
+      1231378320
+     ]
+    }
+   ],
+   "unnamed": 75
+  },
+  "happo-one": {
+   "name": "Hakuba Happo-one",
+   "country": "JP",
+   "nRuns": 26,
+   "nLifts": 42,
+   "served": [
+    {
+     "name": "リーゼングラートコース",
+     "top": 1829,
+     "bottom": 1651,
+     "len": 745,
+     "lift": "グラートクワッドリフト",
+     "osm": [
+      454576761
+     ]
+    },
+    {
+     "name": "リーゼンスラロームコース",
+     "top": 1677,
+     "bottom": 956,
+     "len": 2242,
+     "lift": "アルペンクワッドリフト",
+     "osm": [
+      454576787,
+      454576788,
+      1560753385,
+      1560753386
+     ]
+    },
+    {
+     "name": "裏黒",
+     "top": 1676,
+     "bottom": 1422,
+     "len": 798,
+     "lift": "黒菱第3ペア",
+     "osm": [
+      454576762
+     ]
+    },
+    {
+     "name": "黒菱ゲレンデ",
+     "top": 1676,
+     "bottom": 1502,
+     "len": 402,
+     "lift": "黒菱第3ペア",
+     "osm": [
+      454576763
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "リーゼングラートコース",
+     "top": 1829,
+     "bottom": 1651,
+     "len": 745,
+     "lift": "グラートクワッドリフト",
+     "osm": [
+      454576761
+     ]
+    },
+    {
+     "name": "リーゼンスラロームコース",
+     "top": 1677,
+     "bottom": 956,
+     "len": 2242,
+     "lift": "アルペンクワッドリフト",
+     "osm": [
+      454576787,
+      454576788,
+      1560753385,
+      1560753386
+     ]
+    },
+    {
+     "name": "裏黒",
+     "top": 1676,
+     "bottom": 1422,
+     "len": 798,
+     "lift": "黒菱第3ペア",
+     "osm": [
+      454576762
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "名木山ゲレンデ",
+     "top": 900,
+     "bottom": 750,
+     "len": 552,
+     "lift": "名木山第3トリプルリフトB線",
+     "osm": [
+      454576789,
+      1560753382
+     ]
+    },
+    {
+     "name": "パブリックコース",
+     "top": 956,
+     "bottom": 752,
+     "len": 790,
+     "lift": null,
+     "osm": [
+      454576790
+     ]
+    }
+   ],
+   "unnamed": 10
+  },
+  "rusutsu": {
+   "name": "Rusutsu",
+   "country": "JP",
+   "nRuns": 36,
+   "nLifts": 18,
+   "served": [
+    {
+     "name": "イゾラグランドコース",
+     "top": 990,
+     "bottom": 454,
+     "len": 3002,
+     "lift": "イゾラ第３クワッド",
+     "osm": [
+      266209828
+     ]
+    },
+    {
+     "name": "スティームボートB",
+     "top": 990,
+     "bottom": 548,
+     "len": 1927,
+     "lift": "イゾラ第３クワッド",
+     "osm": [
+      266209846
+     ]
+    },
+    {
+     "name": "ヘブンリー・ビュー・コース",
+     "top": 989,
+     "bottom": 578,
+     "len": 2599,
+     "lift": "イゾラ第３クワッド",
+     "osm": [
+      506293690
+     ]
+    },
+    {
+     "name": "ヘブンリーキャニオン",
+     "top": 987,
+     "bottom": 607,
+     "len": 1465,
+     "lift": "イゾラ第３クワッド",
+     "osm": [
+      506293683
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "イゾラグランドコース",
+     "top": 990,
+     "bottom": 454,
+     "len": 3002,
+     "lift": "イゾラ第３クワッド",
+     "osm": [
+      266209828
+     ]
+    },
+    {
+     "name": "スティームボートB",
+     "top": 990,
+     "bottom": 548,
+     "len": 1927,
+     "lift": "イゾラ第３クワッド",
+     "osm": [
+      266209846
+     ]
+    },
+    {
+     "name": "ヘブンリー・ビュー・コース",
+     "top": 989,
+     "bottom": 578,
+     "len": 2599,
+     "lift": "イゾラ第３クワッド",
+     "osm": [
+      506293690
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "ファミリーコース",
+     "top": 526,
+     "bottom": 426,
+     "len": 676,
+     "lift": "ウエスト第１クワッド",
+     "osm": [
+      506293710
+     ]
+    },
+    {
+     "name": "ホワイトラバーコース",
+     "top": 526,
+     "bottom": 426,
+     "len": 714,
+     "lift": "ウエスト第１クワッド",
+     "osm": [
+      506293711
+     ]
+    }
+   ],
+   "unnamed": 0
+  },
+  "nozawa": {
+   "name": "Nozawa Onsen",
+   "country": "JP",
+   "nRuns": 35,
+   "nLifts": 17,
+   "served": [
+    {
+     "name": "やまびこゲレンデEコース",
+     "top": 1608,
+     "bottom": 1395,
+     "len": 1359,
+     "lift": "やまびこ第2フォー",
+     "osm": [
+      503404964,
+      1446643259,
+      1446643373
+     ]
+    },
+    {
+     "name": "スカイラインコース",
+     "top": 1450,
+     "bottom": 710,
+     "len": 3295,
+     "lift": "スカイライン連絡ペア",
+     "osm": [
+      503280497,
+      503280500
+     ]
+    },
+    {
+     "name": "小毛無ゲレンデAコース",
+     "top": 1450,
+     "bottom": 1404,
+     "len": 224,
+     "lift": "スカイライン連絡ペア",
+     "osm": [
+      503404975
+     ]
+    },
+    {
+     "name": "小毛無ゲレンデBコース",
+     "top": 1450,
+     "bottom": 1402,
+     "len": 253,
+     "lift": "スカイライン連絡ペア",
+     "osm": [
+      503404976
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "やまびこゲレンデDコース",
+     "top": 1644,
+     "bottom": 1381,
+     "len": 1111,
+     "lift": null,
+     "osm": [
+      503404965
+     ]
+    },
+    {
+     "name": "やまびこゲレンデEコース",
+     "top": 1608,
+     "bottom": 1395,
+     "len": 1359,
+     "lift": "やまびこ第2フォー",
+     "osm": [
+      503404964,
+      1446643259,
+      1446643373
+     ]
+    },
+    {
+     "name": "スカイラインコース",
+     "top": 1450,
+     "bottom": 710,
+     "len": 3295,
+     "lift": "スカイライン連絡ペア",
+     "osm": [
+      503280497,
+      503280500
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "柄沢ゲレンデ",
+     "top": 971,
+     "bottom": 565,
+     "len": 2636,
+     "lift": null,
+     "osm": [
+      503280499
+     ]
+    },
+    {
+     "name": "柄沢連絡コース",
+     "top": 623,
+     "bottom": 568,
+     "len": 970,
+     "lift": "長坂フォー",
+     "osm": [
+      503280494
+     ]
+    }
+   ],
+   "unnamed": 15
+  },
+  "shiga-kogen": {
+   "name": "Shiga Kogen",
+   "country": "JP",
+   "nRuns": 89,
+   "nLifts": 95,
+   "served": [
+    {
+     "name": "横手山キングコース",
+     "top": 2303,
+     "bottom": 2096,
+     "len": 1128,
+     "lift": "横手山第3スカイリフト",
+     "osm": [
+      164014369
+     ]
+    },
+    {
+     "name": "渋峠ウェーバーコース",
+     "top": 2291,
+     "bottom": 2156,
+     "len": 694,
+     "lift": "渋峠第1ロマンスリフト",
+     "osm": [
+      456260148
+     ]
+    },
+    {
+     "name": "渋峠ゲミュートコース",
+     "top": 2291,
+     "bottom": 2156,
+     "len": 713,
+     "lift": "渋峠第1ロマンスリフト",
+     "osm": [
+      456260149
+     ]
+    },
+    {
+     "name": "横手山ジャンボコース(上部)",
+     "top": 2287,
+     "bottom": 2183,
+     "len": 284,
+     "lift": "横手山第3スカイリフト",
+     "osm": [
+      456260150
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "横手山キングコース",
+     "top": 2303,
+     "bottom": 2096,
+     "len": 1128,
+     "lift": "横手山第3スカイリフト",
+     "osm": [
+      164014369
+     ]
+    },
+    {
+     "name": "渋峠ウェーバーコース",
+     "top": 2291,
+     "bottom": 2156,
+     "len": 694,
+     "lift": "渋峠第1ロマンスリフト",
+     "osm": [
+      456260148
+     ]
+    },
+    {
+     "name": "渋峠ゲミュートコース",
+     "top": 2291,
+     "bottom": 2156,
+     "len": 713,
+     "lift": "渋峠第1ロマンスリフト",
+     "osm": [
+      456260149
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "西館山中級上部コース",
+     "top": 1462,
+     "bottom": 1330,
+     "len": 531,
+     "lift": "西館山クワッド",
+     "osm": [
+      456207439
+     ]
+    },
+    {
+     "name": "ブナ平ゲレンデ",
+     "top": 1568,
+     "bottom": 1331,
+     "len": 1294,
+     "lift": "ブナ平ゴンドラリフト",
+     "osm": [
+      456207438,
+      456207447
+     ]
+    }
+   ],
+   "unnamed": 98
+  },
+  "furano": {
+   "name": "Furano",
+   "country": "JP",
+   "nRuns": 25,
+   "nLifts": 11,
+   "served": [
+    {
+     "name": "パノラマ",
+     "top": 1064,
+     "bottom": 919,
+     "len": 513,
+     "lift": "ダウンヒル第3ロマンス",
+     "osm": [
+      507273141
+     ]
+    },
+    {
+     "name": "テクニカル",
+     "top": 1064,
+     "bottom": 888,
+     "len": 606,
+     "lift": "ダウンヒル第3ロマンス",
+     "osm": [
+      507273143
+     ]
+    },
+    {
+     "name": "レディースダウンヒル",
+     "top": 942,
+     "bottom": 658,
+     "len": 906,
+     "lift": "北の峰ゴンドラ",
+     "osm": [
+      507322337,
+      667069892,
+      667069894
+     ]
+    },
+    {
+     "name": "プレミアムぞゾーン",
+     "top": 940,
+     "bottom": 598,
+     "len": 870,
+     "lift": "北の峰ゴンドラ",
+     "osm": [
+      507322331
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "パノラマ",
+     "top": 1064,
+     "bottom": 919,
+     "len": 513,
+     "lift": "ダウンヒル第3ロマンス",
+     "osm": [
+      507273141
+     ]
+    },
+    {
+     "name": "テクニカル",
+     "top": 1064,
+     "bottom": 888,
+     "len": 606,
+     "lift": "ダウンヒル第3ロマンス",
+     "osm": [
+      507273143
+     ]
+    },
+    {
+     "name": "レディースダウンヒル",
+     "top": 942,
+     "bottom": 658,
+     "len": 906,
+     "lift": "北の峰ゴンドラ",
+     "osm": [
+      507322337,
+      667069892,
+      667069894
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "レッスン",
+     "top": 434,
+     "bottom": 235,
+     "len": 1270,
+     "lift": "北の峰 第2ロマンス",
+     "osm": [
+      507322357
+     ]
+    },
+    {
+     "name": "ファミリー",
+     "top": 426,
+     "bottom": 248,
+     "len": 1021,
+     "lift": "北の峰第一高速",
+     "osm": [
+      507322354
+     ]
+    }
+   ],
+   "unnamed": 30
+  },
+  "myoko-akakura": {
+   "name": "Myoko Akakura",
+   "country": "JP",
+   "nRuns": 14,
+   "nLifts": 37,
+   "served": [
+    {
+     "name": "Alpen Course",
+     "top": 1152,
+     "bottom": 1052,
+     "len": 374,
+     "lift": "?",
+     "osm": [
+      455394420
+     ]
+    },
+    {
+     "name": "Mogul Challenge Course",
+     "top": 1145,
+     "bottom": 1048,
+     "len": 259,
+     "lift": "?",
+     "osm": [
+      455394418
+     ]
+    },
+    {
+     "name": "Sekini Gelande",
+     "top": 1000,
+     "bottom": 947,
+     "len": 339,
+     "lift": "?",
+     "osm": [
+      1353754199
+     ]
+    },
+    {
+     "name": "Utopia B Course",
+     "top": 976,
+     "bottom": 855,
+     "len": 626,
+     "lift": "?",
+     "osm": [
+      455394403
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Alpen Course",
+     "top": 1152,
+     "bottom": 1052,
+     "len": 374,
+     "lift": "?",
+     "osm": [
+      455394420
+     ]
+    },
+    {
+     "name": "Mogul Challenge Course",
+     "top": 1145,
+     "bottom": 1048,
+     "len": 259,
+     "lift": "?",
+     "osm": [
+      455394418
+     ]
+    },
+    {
+     "name": "Sekini Gelande",
+     "top": 1000,
+     "bottom": 947,
+     "len": 339,
+     "lift": "?",
+     "osm": [
+      1353754199
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Ginrei No. 5 Gelande",
+     "top": 738,
+     "bottom": 686,
+     "len": 500,
+     "lift": "?",
+     "osm": [
+      455394384
+     ]
+    },
+    {
+     "name": "Ginrei No. 2 Gelande",
+     "top": 804,
+     "bottom": 724,
+     "len": 496,
+     "lift": "?",
+     "osm": [
+      455394389
+     ]
+    }
+   ],
+   "unnamed": 14
+  },
+  "valle-nevado": {
+   "name": "Valle Nevado",
+   "country": "CL",
+   "nRuns": 187,
+   "nLifts": 46,
+   "served": [
+    {
+     "name": "Vals",
+     "top": 3674,
+     "bottom": 3234,
+     "len": 3604,
+     "lift": "Tres Puntas",
+     "osm": [
+      294739792
+     ]
+    },
+    {
+     "name": "Shake",
+     "top": 3668,
+     "bottom": 3386,
+     "len": 836,
+     "lift": "Tres Puntas",
+     "osm": [
+      294739799
+     ]
+    },
+    {
+     "name": "La Felicidad",
+     "top": 3590,
+     "bottom": 3266,
+     "len": 2137,
+     "lift": "Ancla",
+     "osm": [
+      294739786
+     ]
+    },
+    {
+     "name": "A Todo Pulmon",
+     "top": 3588,
+     "bottom": 3367,
+     "len": 794,
+     "lift": "Ancla",
+     "osm": [
+      294739797
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Vals",
+     "top": 3674,
+     "bottom": 3234,
+     "len": 3604,
+     "lift": "Tres Puntas",
+     "osm": [
+      294739792
+     ]
+    },
+    {
+     "name": "Shake",
+     "top": 3668,
+     "bottom": 3386,
+     "len": 836,
+     "lift": "Tres Puntas",
+     "osm": [
+      294739799
+     ]
+    },
+    {
+     "name": "Twist",
+     "top": 3644,
+     "bottom": 3444,
+     "len": 528,
+     "lift": null,
+     "osm": [
+      294739795
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": null,
+     "top": 2466,
+     "bottom": 2337,
+     "len": 1382,
+     "lift": "Farellones Express",
+     "osm": [
+      696791121
+     ]
+    },
+    {
+     "name": null,
+     "top": 2425,
+     "bottom": 2339,
+     "len": 1148,
+     "lift": null,
+     "osm": [
+      793278699
+     ]
+    }
+   ],
+   "unnamed": 0
+  },
+  "portillo": {
+   "name": "Portillo",
+   "country": "CL",
+   "nRuns": 6,
+   "nLifts": 12,
+   "served": [
+    {
+     "name": "Plateau",
+     "top": 3165,
+     "bottom": 2996,
+     "len": 407,
+     "lift": "Plateau",
+     "osm": [
+      26598283,
+      26598529
+     ]
+    },
+    {
+     "name": "Garganta",
+     "top": 3164,
+     "bottom": 2920,
+     "len": 698,
+     "lift": "Plateau",
+     "osm": [
+      26598202
+     ]
+    },
+    {
+     "name": "Las Lomas",
+     "top": 3022,
+     "bottom": 2862,
+     "len": 741,
+     "lift": "Plateau",
+     "osm": [
+      28277528,
+      1577716042
+     ]
+    },
+    {
+     "name": "Bajada Del Tren",
+     "top": 2996,
+     "bottom": 2872,
+     "len": 1219,
+     "lift": "Los Canarios",
+     "osm": [
+      294766127,
+      1577716044,
+      1577716045
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Lake Run",
+     "top": 3338,
+     "bottom": 2921,
+     "len": 854,
+     "lift": null,
+     "osm": [
+      1565578715
+     ]
+    },
+    {
+     "name": "Roca Jack",
+     "top": 3294,
+     "bottom": 2986,
+     "len": 654,
+     "lift": null,
+     "osm": [
+      26598593
+     ]
+    },
+    {
+     "name": "Plateau",
+     "top": 3165,
+     "bottom": 2996,
+     "len": 407,
+     "lift": "Plateau",
+     "osm": [
+      26598283,
+      26598529
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Las Lomas",
+     "top": 3022,
+     "bottom": 2862,
+     "len": 741,
+     "lift": "Plateau",
+     "osm": [
+      28277528,
+      1577716042
+     ]
+    },
+    {
+     "name": "Bajada Del Tren",
+     "top": 2996,
+     "bottom": 2872,
+     "len": 1219,
+     "lift": "Los Canarios",
+     "osm": [
+      294766127,
+      1577716044,
+      1577716045
+     ]
+    }
+   ],
+   "unnamed": 23
+  },
+  "la-parva": {
+   "name": "La Parva",
+   "country": "CL",
+   "nRuns": 188,
+   "nLifts": 46,
+   "served": [
+    {
+     "name": "La Felicidad",
+     "top": 3590,
+     "bottom": 3266,
+     "len": 2137,
+     "lift": "Ancla",
+     "osm": [
+      294739786
+     ]
+    },
+    {
+     "name": "A Todo Pulmon",
+     "top": 3588,
+     "bottom": 3367,
+     "len": 794,
+     "lift": "Ancla",
+     "osm": [
+      294739797
+     ]
+    },
+    {
+     "name": "Travesía",
+     "top": 3588,
+     "bottom": 3456,
+     "len": 1172,
+     "lift": "Ancla",
+     "osm": [
+      696787052
+     ]
+    },
+    {
+     "name": "Camino La Muela",
+     "top": 3572,
+     "bottom": 3481,
+     "len": 1166,
+     "lift": "4 - Tórtolas",
+     "osm": [
+      696792151
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "La Felicidad",
+     "top": 3590,
+     "bottom": 3266,
+     "len": 2137,
+     "lift": "Ancla",
+     "osm": [
+      294739786
+     ]
+    },
+    {
+     "name": "A Todo Pulmon",
+     "top": 3588,
+     "bottom": 3367,
+     "len": 794,
+     "lift": "Ancla",
+     "osm": [
+      294739797
+     ]
+    },
+    {
+     "name": "Travesía",
+     "top": 3588,
+     "bottom": 3456,
+     "len": 1172,
+     "lift": "Ancla",
+     "osm": [
+      696787052
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": null,
+     "top": 2466,
+     "bottom": 2337,
+     "len": 1382,
+     "lift": "Farellones Express",
+     "osm": [
+      696791121
+     ]
+    },
+    {
+     "name": null,
+     "top": 2425,
+     "bottom": 2339,
+     "len": 1148,
+     "lift": null,
+     "osm": [
+      793278699
+     ]
+    }
+   ],
+   "unnamed": 0
+  },
+  "el-colorado": {
+   "name": "El Colorado",
+   "country": "CL",
+   "nRuns": 188,
+   "nLifts": 46,
+   "served": [
+    {
+     "name": "La Felicidad",
+     "top": 3590,
+     "bottom": 3266,
+     "len": 2137,
+     "lift": "Ancla",
+     "osm": [
+      294739786
+     ]
+    },
+    {
+     "name": "A Todo Pulmon",
+     "top": 3588,
+     "bottom": 3367,
+     "len": 794,
+     "lift": "Ancla",
+     "osm": [
+      294739797
+     ]
+    },
+    {
+     "name": "Travesía",
+     "top": 3588,
+     "bottom": 3456,
+     "len": 1172,
+     "lift": "Ancla",
+     "osm": [
+      696787052
+     ]
+    },
+    {
+     "name": "Camino La Muela",
+     "top": 3572,
+     "bottom": 3481,
+     "len": 1166,
+     "lift": "4 - Tórtolas",
+     "osm": [
+      696792151
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "La Felicidad",
+     "top": 3590,
+     "bottom": 3266,
+     "len": 2137,
+     "lift": "Ancla",
+     "osm": [
+      294739786
+     ]
+    },
+    {
+     "name": "A Todo Pulmon",
+     "top": 3588,
+     "bottom": 3367,
+     "len": 794,
+     "lift": "Ancla",
+     "osm": [
+      294739797
+     ]
+    },
+    {
+     "name": "Travesía",
+     "top": 3588,
+     "bottom": 3456,
+     "len": 1172,
+     "lift": "Ancla",
+     "osm": [
+      696787052
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": null,
+     "top": 2466,
+     "bottom": 2337,
+     "len": 1382,
+     "lift": "Farellones Express",
+     "osm": [
+      696791121
+     ]
+    },
+    {
+     "name": null,
+     "top": 2425,
+     "bottom": 2339,
+     "len": 1148,
+     "lift": null,
+     "osm": [
+      793278699
+     ]
+    }
+   ],
+   "unnamed": 0
+  },
+  "nevados-chillan": {
+   "name": "Nevados de Chillán",
+   "country": "CL",
+   "nRuns": 29,
+   "nLifts": 13,
+   "served": [
+    {
+     "name": "Tres Marías Altas",
+     "top": 2402,
+     "bottom": 2190,
+     "len": 1468,
+     "lift": "Mirador",
+     "osm": [
+      814983083
+     ]
+    },
+    {
+     "name": "Fresco",
+     "top": 2401,
+     "bottom": 2267,
+     "len": 859,
+     "lift": "Mirador",
+     "osm": [
+      227401134
+     ]
+    },
+    {
+     "name": "Quebrada",
+     "top": 2401,
+     "bottom": 2294,
+     "len": 660,
+     "lift": "Mirador",
+     "osm": [
+      814983084
+     ]
+    },
+    {
+     "name": "Pillín",
+     "top": 2396,
+     "bottom": 2129,
+     "len": 1579,
+     "lift": "Otto",
+     "osm": [
+      227400789
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Tres Marías Altas",
+     "top": 2402,
+     "bottom": 2190,
+     "len": 1468,
+     "lift": "Mirador",
+     "osm": [
+      814983083
+     ]
+    },
+    {
+     "name": "Fresco",
+     "top": 2401,
+     "bottom": 2267,
+     "len": 859,
+     "lift": "Mirador",
+     "osm": [
+      227401134
+     ]
+    },
+    {
+     "name": "Quebrada",
+     "top": 2401,
+     "bottom": 2294,
+     "len": 660,
+     "lift": "Mirador",
+     "osm": [
+      814983084
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": null,
+     "top": 1548,
+     "bottom": 1523,
+     "len": 443,
+     "lift": "Termas de Chillan",
+     "osm": [
+      1562263084
+     ]
+    },
+    {
+     "name": "Cascada",
+     "top": 1568,
+     "bottom": 1526,
+     "len": 419,
+     "lift": "Cascada",
+     "osm": [
+      227230923
+     ]
+    }
+   ],
+   "unnamed": 0
+  },
+  "catedral": {
+   "name": "Cerro Catedral",
+   "country": "AR",
+   "nRuns": 51,
+   "nLifts": 33,
+   "served": [
+    {
+     "name": "Frey",
+     "top": 2092,
+     "bottom": 1998,
+     "len": 551,
+     "lift": "Nubes",
+     "osm": [
+      331812651
+     ]
+    },
+    {
+     "name": "Panoramica",
+     "top": 2092,
+     "bottom": 1721,
+     "len": 2062,
+     "lift": "Nubes",
+     "osm": [
+      331812652,
+      989247543
+     ]
+    },
+    {
+     "name": "Patrulla",
+     "top": 2091,
+     "bottom": 1876,
+     "len": 500,
+     "lift": "Nubes",
+     "osm": [
+      331812654
+     ]
+    },
+    {
+     "name": "A Punta",
+     "top": 1998,
+     "bottom": 1942,
+     "len": 812,
+     "lift": "Lenga",
+     "osm": [
+      331812623
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Frey",
+     "top": 2092,
+     "bottom": 1998,
+     "len": 551,
+     "lift": "Nubes",
+     "osm": [
+      331812651
+     ]
+    },
+    {
+     "name": "Panoramica",
+     "top": 2092,
+     "bottom": 1721,
+     "len": 2062,
+     "lift": "Nubes",
+     "osm": [
+      331812652,
+      989247543
+     ]
+    },
+    {
+     "name": "Patrulla",
+     "top": 2091,
+     "bottom": 1876,
+     "len": 500,
+     "lift": "Nubes",
+     "osm": [
+      331812654
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Cóndor I",
+     "top": 1239,
+     "bottom": 1040,
+     "len": 651,
+     "lift": "Cóndor I",
+     "osm": [
+      331812640
+     ]
+    },
+    {
+     "name": "1200",
+     "top": 1246,
+     "bottom": 1048,
+     "len": 2582,
+     "lift": "Esquiadores",
+     "osm": [
+      917116870
+     ]
+    }
+   ],
+   "unnamed": 40
+  },
+  "las-lenas": {
+   "name": "Las Leñas",
+   "country": "AR",
+   "nRuns": 32,
+   "nLifts": 13,
+   "served": [
+    {
+     "name": "Iris",
+     "top": 3417,
+     "bottom": 3364,
+     "len": 422,
+     "lift": "Iris",
+     "osm": [
+      525414272
+     ]
+    },
+    {
+     "name": "Apolo",
+     "top": 3414,
+     "bottom": 2810,
+     "len": 3338,
+     "lift": "Iris",
+     "osm": [
+      1563805635
+     ]
+    },
+    {
+     "name": "Conexión Marte - Iris",
+     "top": 3406,
+     "bottom": 3364,
+     "len": 284,
+     "lift": "Marte",
+     "osm": [
+      525414273
+     ]
+    },
+    {
+     "name": "Jupiter 1",
+     "top": 3402,
+     "bottom": 3146,
+     "len": 1144,
+     "lift": "Marte",
+     "osm": [
+      1563925713
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Iris",
+     "top": 3417,
+     "bottom": 3364,
+     "len": 422,
+     "lift": "Iris",
+     "osm": [
+      525414272
+     ]
+    },
+    {
+     "name": "Apolo",
+     "top": 3414,
+     "bottom": 2810,
+     "len": 3338,
+     "lift": "Iris",
+     "osm": [
+      1563805635
+     ]
+    },
+    {
+     "name": "Conexión Marte - Iris",
+     "top": 3406,
+     "bottom": 3364,
+     "len": 284,
+     "lift": "Marte",
+     "osm": [
+      525414273
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Eros II",
+     "top": 2290,
+     "bottom": 2248,
+     "len": 245,
+     "lift": "Eros II",
+     "osm": [
+      525414274
+     ]
+    },
+    {
+     "name": "Eros I",
+     "top": 2302,
+     "bottom": 2254,
+     "len": 261,
+     "lift": "Eros I",
+     "osm": [
+      1564707636
+     ]
+    }
+   ],
+   "unnamed": 3
+  },
+  "cerro-castor": {
+   "name": "Cerro Castor",
+   "country": "AR",
+   "nRuns": 25,
+   "nLifts": 11,
+   "served": [
+    {
+     "name": "Aguila Mora",
+     "top": 948,
+     "bottom": 422,
+     "len": 2105,
+     "lift": "Telesilla Las Piedras",
+     "osm": [
+      222235109
+     ]
+    },
+    {
+     "name": "Halcón Peregrino",
+     "top": 929,
+     "bottom": 208,
+     "len": 2784,
+     "lift": "Telesilla Las Piedras",
+     "osm": [
+      222582868,
+      222582870
+     ]
+    },
+    {
+     "name": "Chulengo",
+     "top": 914,
+     "bottom": 609,
+     "len": 1390,
+     "lift": "Telesilla Las Piedras",
+     "osm": [
+      222235111
+     ]
+    },
+    {
+     "name": "La Brecha",
+     "top": 866,
+     "bottom": 595,
+     "len": 1248,
+     "lift": "Telesilla del Filo",
+     "osm": [
+      222234818,
+      942757379
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Aguila Mora",
+     "top": 948,
+     "bottom": 422,
+     "len": 2105,
+     "lift": "Telesilla Las Piedras",
+     "osm": [
+      222235109
+     ]
+    },
+    {
+     "name": "Halcón Peregrino",
+     "top": 929,
+     "bottom": 208,
+     "len": 2784,
+     "lift": "Telesilla Las Piedras",
+     "osm": [
+      222582868,
+      222582870
+     ]
+    },
+    {
+     "name": "Chulengo",
+     "top": 914,
+     "bottom": 609,
+     "len": 1390,
+     "lift": "Telesilla Las Piedras",
+     "osm": [
+      222235111
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "El Cóndor",
+     "top": 469,
+     "bottom": 189,
+     "len": 985,
+     "lift": "Telesilla del Bosque",
+     "osm": [
+      240290397,
+      240290399,
+      294594936,
+      294594938
+     ]
+    },
+    {
+     "name": "Caminito del Bosque",
+     "top": 416,
+     "bottom": 208,
+     "len": 1774,
+     "lift": "Telesilla del Parque",
+     "osm": [
+      221671382
+     ]
+    }
+   ],
+   "unnamed": 15
+  },
+  "cerro-bayo": {
+   "name": "Cerro Bayo",
+   "country": "AR",
+   "nRuns": 23,
+   "nLifts": 13,
+   "served": [
+    {
+     "name": "Camino Provinciales",
+     "top": 1783,
+     "bottom": 1489,
+     "len": 1833,
+     "lift": "Telecabina Cumbre",
+     "osm": [
+      1362073556
+     ]
+    },
+    {
+     "name": "Del Sargento",
+     "top": 1714,
+     "bottom": 1498,
+     "len": 626,
+     "lift": "Telecabina Cumbre",
+     "osm": [
+      1362076070
+     ]
+    },
+    {
+     "name": "Cóndor",
+     "top": 1696,
+     "bottom": 1598,
+     "len": 505,
+     "lift": "Telesilla Lenga",
+     "osm": [
+      1362073549
+     ]
+    },
+    {
+     "name": "T-Bar",
+     "top": 1688,
+     "bottom": 1451,
+     "len": 507,
+     "lift": "Telesilla Lenga",
+     "osm": [
+      294553160
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Camino Provinciales",
+     "top": 1783,
+     "bottom": 1489,
+     "len": 1833,
+     "lift": "Telecabina Cumbre",
+     "osm": [
+      1362073556
+     ]
+    },
+    {
+     "name": "Del Sargento",
+     "top": 1714,
+     "bottom": 1498,
+     "len": 626,
+     "lift": "Telecabina Cumbre",
+     "osm": [
+      1362076070
+     ]
+    },
+    {
+     "name": "Cóndor",
+     "top": 1696,
+     "bottom": 1598,
+     "len": 505,
+     "lift": "Telesilla Lenga",
+     "osm": [
+      1362073549
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Panorámico",
+     "top": 1472,
+     "bottom": 1045,
+     "len": 4382,
+     "lift": "Principiantes 1",
+     "osm": [
+      294553151,
+      976096157
+     ]
+    },
+    {
+     "name": "Principal",
+     "top": 1365,
+     "bottom": 1057,
+     "len": 777,
+     "lift": "Telesilla Sillita",
+     "osm": [
+      294553153,
+      1362073530
+     ]
+    }
+   ],
+   "unnamed": 10
+  },
+  "perisher": {
+   "name": "Perisher",
+   "country": "AU",
+   "nRuns": 101,
+   "nLifts": 44,
+   "served": [
+    {
+     "name": "Legends",
+     "top": 2041,
+     "bottom": 1732,
+     "len": 1358,
+     "lift": "Mt Perisher 6",
+     "osm": [
+      168808600
+     ]
+    },
+    {
+     "name": "Vista",
+     "top": 2034,
+     "bottom": 1910,
+     "len": 612,
+     "lift": "Eyre T-Bar",
+     "osm": [
+      1557730786
+     ]
+    },
+    {
+     "name": "Wylie's",
+     "top": 2032,
+     "bottom": 1801,
+     "len": 864,
+     "lift": "Eyre T-Bar",
+     "osm": [
+      427154936
+     ]
+    },
+    {
+     "name": "Fall line",
+     "top": 2028,
+     "bottom": 1770,
+     "len": 890,
+     "lift": "Eyre T-Bar",
+     "osm": [
+      703817076
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Legends",
+     "top": 2041,
+     "bottom": 1732,
+     "len": 1358,
+     "lift": "Mt Perisher 6",
+     "osm": [
+      168808600
+     ]
+    },
+    {
+     "name": "Vista",
+     "top": 2034,
+     "bottom": 1910,
+     "len": 612,
+     "lift": "Eyre T-Bar",
+     "osm": [
+      1557730786
+     ]
+    },
+    {
+     "name": "Wylie's",
+     "top": 2032,
+     "bottom": 1801,
+     "len": 864,
+     "lift": "Eyre T-Bar",
+     "osm": [
+      427154936
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Rollercoaster",
+     "top": 1810,
+     "bottom": 1604,
+     "len": 1143,
+     "lift": "Brumby T-Bar",
+     "osm": [
+      4953671
+     ]
+    },
+    {
+     "name": "Excelerator",
+     "top": 1942,
+     "bottom": 1605,
+     "len": 1258,
+     "lift": "Ridge Quad Chair",
+     "osm": [
+      172509194,
+      1557743421
+     ]
+    }
+   ],
+   "unnamed": 89
+  },
+  "thredbo": {
+   "name": "Thredbo",
+   "country": "AU",
+   "nRuns": 55,
+   "nLifts": 16,
+   "served": [
+    {
+     "name": "Upper Village Trail, Supertrail",
+     "top": 2039,
+     "bottom": 1955,
+     "len": 894,
+     "lift": "Karels T-Bar",
+     "osm": [
+      1524291742
+     ]
+    },
+    {
+     "name": "Frank's Face",
+     "top": 2038,
+     "bottom": 1826,
+     "len": 853,
+     "lift": "Karels T-Bar",
+     "osm": [
+      822561071
+     ]
+    },
+    {
+     "name": "Vista",
+     "top": 2037,
+     "bottom": 1953,
+     "len": 486,
+     "lift": "Karels T-Bar",
+     "osm": [
+      822508565
+     ]
+    },
+    {
+     "name": "Sasha's Schuss",
+     "top": 2036,
+     "bottom": 1904,
+     "len": 626,
+     "lift": "Karels T-Bar",
+     "osm": [
+      123562695
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Upper Village Trail, Supertrail",
+     "top": 2039,
+     "bottom": 1955,
+     "len": 894,
+     "lift": "Karels T-Bar",
+     "osm": [
+      1524291742
+     ]
+    },
+    {
+     "name": "Frank's Face",
+     "top": 2038,
+     "bottom": 1826,
+     "len": 853,
+     "lift": "Karels T-Bar",
+     "osm": [
+      822561071
+     ]
+    },
+    {
+     "name": "Vista",
+     "top": 2037,
+     "bottom": 1953,
+     "len": 486,
+     "lift": "Karels T-Bar",
+     "osm": [
+      822508565
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Friday Flat",
+     "top": 1416,
+     "bottom": 1366,
+     "len": 397,
+     "lift": "The Burrow Snow Runner",
+     "osm": [
+      60613828
+     ]
+    },
+    {
+     "name": "Sundowner",
+     "top": 1548,
+     "bottom": 1366,
+     "len": 1189,
+     "lift": null,
+     "osm": [
+      70515590,
+      1524291741
+     ]
+    }
+   ],
+   "unnamed": 12
+  },
+  "falls-creek": {
+   "name": "Falls Creek",
+   "country": "AU",
+   "nRuns": 66,
+   "nLifts": 14,
+   "served": [
+    {
+     "name": "Zipper",
+     "top": 1774,
+     "bottom": 1507,
+     "len": 1128,
+     "lift": "International",
+     "osm": [
+      969751190
+     ]
+    },
+    {
+     "name": "Wishing Well",
+     "top": 1772,
+     "bottom": 1544,
+     "len": 1181,
+     "lift": "Summit",
+     "osm": [
+      969751194
+     ]
+    },
+    {
+     "name": "Skyline",
+     "top": 1770,
+     "bottom": 1648,
+     "len": 624,
+     "lift": "Summit",
+     "osm": [
+      969751183
+     ]
+    },
+    {
+     "name": "Exhibition",
+     "top": 1768,
+     "bottom": 1600,
+     "len": 533,
+     "lift": "Summit",
+     "osm": [
+      969751161
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Zipper",
+     "top": 1774,
+     "bottom": 1507,
+     "len": 1128,
+     "lift": "International",
+     "osm": [
+      969751190
+     ]
+    },
+    {
+     "name": "Wishing Well",
+     "top": 1772,
+     "bottom": 1544,
+     "len": 1181,
+     "lift": "Summit",
+     "osm": [
+      969751194
+     ]
+    },
+    {
+     "name": "Skyline",
+     "top": 1770,
+     "bottom": 1648,
+     "len": 624,
+     "lift": "Summit",
+     "osm": [
+      969751183
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Le Plunge",
+     "top": 1538,
+     "bottom": 1494,
+     "len": 417,
+     "lift": null,
+     "osm": [
+      1205669731
+     ]
+    },
+    {
+     "name": "Zipper",
+     "top": 1774,
+     "bottom": 1507,
+     "len": 1128,
+     "lift": "International",
+     "osm": [
+      969751190
+     ]
+    }
+   ],
+   "unnamed": 4
+  },
+  "hotham": {
+   "name": "Mt Hotham",
+   "country": "AU",
+   "nRuns": 91,
+   "nLifts": 14,
+   "served": [
+    {
+     "name": "Australia Drift",
+     "top": 1856,
+     "bottom": 1760,
+     "len": 765,
+     "lift": "The Drift",
+     "osm": [
+      215035962,
+      777205852,
+      777261575
+     ]
+    },
+    {
+     "name": "Drift Return",
+     "top": 1856,
+     "bottom": 1797,
+     "len": 820,
+     "lift": "The Drift",
+     "osm": [
+      215035964,
+      777261574
+     ]
+    },
+    {
+     "name": "Rambo's Revenge",
+     "top": 1856,
+     "bottom": 1767,
+     "len": 524,
+     "lift": "The Drift",
+     "osm": [
+      777255503
+     ]
+    },
+    {
+     "name": "Summit Run",
+     "top": 1847,
+     "bottom": 1754,
+     "len": 706,
+     "lift": "The Summit",
+     "osm": [
+      112795598
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Australia Drift",
+     "top": 1856,
+     "bottom": 1760,
+     "len": 765,
+     "lift": "The Drift",
+     "osm": [
+      215035962,
+      777205852,
+      777261575
+     ]
+    },
+    {
+     "name": "Drift Return",
+     "top": 1856,
+     "bottom": 1797,
+     "len": 820,
+     "lift": "The Drift",
+     "osm": [
+      215035964,
+      777261574
+     ]
+    },
+    {
+     "name": "Rambo's Revenge",
+     "top": 1856,
+     "bottom": 1767,
+     "len": 524,
+     "lift": "The Drift",
+     "osm": [
+      777255503
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Lower Swindlers Trail",
+     "top": 1492,
+     "bottom": 1450,
+     "len": 851,
+     "lift": "Village",
+     "osm": [
+      777262643
+     ]
+    },
+    {
+     "name": "Lower Wood Run",
+     "top": 1596,
+     "bottom": 1452,
+     "len": 438,
+     "lift": "Blue Ribbon",
+     "osm": [
+      506036484,
+      506036485,
+      506036486
+     ]
+    }
+   ],
+   "unnamed": 7
+  },
+  "buller": {
+   "name": "Mt Buller",
+   "country": "AU",
+   "nRuns": 82,
+   "nLifts": 20,
+   "served": [
+    {
+     "name": "Frenchmans",
+     "top": 1784,
+     "bottom": 1520,
+     "len": 397,
+     "lift": "Summit",
+     "osm": [
+      397959607
+     ]
+    },
+    {
+     "name": "Fanny's Finish",
+     "top": 1778,
+     "bottom": 1604,
+     "len": 686,
+     "lift": "Summit",
+     "osm": [
+      212943908
+     ]
+    },
+    {
+     "name": "Ridge Run",
+     "top": 1778,
+     "bottom": 1585,
+     "len": 766,
+     "lift": "Grimus",
+     "osm": [
+      212945265
+     ]
+    },
+    {
+     "name": "SCV Hut Run",
+     "top": 1778,
+     "bottom": 1575,
+     "len": 593,
+     "lift": "Grimus",
+     "osm": [
+      212945269
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Frenchmans",
+     "top": 1784,
+     "bottom": 1520,
+     "len": 397,
+     "lift": "Summit",
+     "osm": [
+      397959607
+     ]
+    },
+    {
+     "name": "Fanny's Finish",
+     "top": 1778,
+     "bottom": 1604,
+     "len": 686,
+     "lift": "Summit",
+     "osm": [
+      212943908
+     ]
+    },
+    {
+     "name": "Ridge Run",
+     "top": 1778,
+     "bottom": 1585,
+     "len": 766,
+     "lift": "Grimus",
+     "osm": [
+      212945265
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Dam Run",
+     "top": 1656,
+     "bottom": 1387,
+     "len": 1034,
+     "lift": "Northside Express",
+     "osm": [
+      167582955
+     ]
+    },
+    {
+     "name": "Home Trail",
+     "top": 1584,
+     "bottom": 1387,
+     "len": 2016,
+     "lift": "Northside Express",
+     "osm": [
+      212947986
+     ]
+    }
+   ],
+   "unnamed": 1
+  },
+  "remarkables": {
+   "name": "The Remarkables",
+   "country": "NZ",
+   "nRuns": 36,
+   "nLifts": 7,
+   "served": [
+    {
+     "name": "Escalator",
+     "top": 1988,
+     "bottom": 1799,
+     "len": 615,
+     "lift": "Shadow Basin",
+     "osm": [
+      1507385515
+     ]
+    },
+    {
+     "name": "Calypso",
+     "top": 1984,
+     "bottom": 1617,
+     "len": 2143,
+     "lift": "Shadow Basin",
+     "osm": [
+      297323783
+     ]
+    },
+    {
+     "name": "Ross Shots",
+     "top": 1968,
+     "bottom": 1939,
+     "len": 203,
+     "lift": "Shadow Basin",
+     "osm": [
+      1507381416
+     ]
+    },
+    {
+     "name": "Alta Chute",
+     "top": 1947,
+     "bottom": 1726,
+     "len": 1083,
+     "lift": "Shadow Basin",
+     "osm": [
+      1507381417
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Elevator",
+     "top": 2009,
+     "bottom": 1812,
+     "len": 450,
+     "lift": null,
+     "osm": [
+      1507385516
+     ]
+    },
+    {
+     "name": "Escalator",
+     "top": 1988,
+     "bottom": 1799,
+     "len": 615,
+     "lift": "Shadow Basin",
+     "osm": [
+      1507385515
+     ]
+    },
+    {
+     "name": "Calypso",
+     "top": 1984,
+     "bottom": 1617,
+     "len": 2143,
+     "lift": "Shadow Basin",
+     "osm": [
+      297323783
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Outward Bound Run",
+     "top": 1825,
+     "bottom": 1473,
+     "len": 1007,
+     "lift": null,
+     "osm": [
+      680792225
+     ]
+    },
+    {
+     "name": "Homeward Bound Run",
+     "top": 1866,
+     "bottom": 1480,
+     "len": 1177,
+     "lift": null,
+     "osm": [
+      680792230
+     ]
+    }
+   ],
+   "unnamed": 2
+  },
+  "cardrona": {
+   "name": "Cardrona",
+   "country": "NZ",
+   "nRuns": 54,
+   "nLifts": 10,
+   "served": [
+    {
+     "name": "Highway 89",
+     "top": 1871,
+     "bottom": 1596,
+     "len": 1313,
+     "lift": "Soho Express",
+     "osm": [
+      184273100
+     ]
+    },
+    {
+     "name": "Queenstown Return",
+     "top": 1870,
+     "bottom": 1808,
+     "len": 1029,
+     "lift": "Soho Express",
+     "osm": [
+      1394842467,
+      1394843621
+     ]
+    },
+    {
+     "name": "In The Schist",
+     "top": 1870,
+     "bottom": 1708,
+     "len": 585,
+     "lift": "Soho Express",
+     "osm": [
+      1394843625
+     ]
+    },
+    {
+     "name": "Drop In",
+     "top": 1865,
+     "bottom": 1804,
+     "len": 214,
+     "lift": "Soho Express",
+     "osm": [
+      1394843627
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Mr. Anderson",
+     "top": 1909,
+     "bottom": 1748,
+     "len": 563,
+     "lift": null,
+     "osm": [
+      1394843631
+     ]
+    },
+    {
+     "name": "Highway 89",
+     "top": 1871,
+     "bottom": 1596,
+     "len": 1313,
+     "lift": "Soho Express",
+     "osm": [
+      184273100
+     ]
+    },
+    {
+     "name": "Queenstown Return",
+     "top": 1870,
+     "bottom": 1808,
+     "len": 1029,
+     "lift": "Soho Express",
+     "osm": [
+      1394842467,
+      1394843621
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Tail Race",
+     "top": 1521,
+     "bottom": 1268,
+     "len": 872,
+     "lift": "Valley View",
+     "osm": [
+      184273119
+     ]
+    },
+    {
+     "name": "Outer Limits",
+     "top": 1507,
+     "bottom": 1268,
+     "len": 1011,
+     "lift": "Kindy Conveyor",
+     "osm": [
+      1394831468
+     ]
+    }
+   ],
+   "unnamed": 7
+  },
+  "mt-hutt": {
+   "name": "Mt Hutt",
+   "country": "NZ",
+   "nRuns": 31,
+   "nLifts": 5,
+   "served": [
+    {
+     "name": "Morning Glory",
+     "top": 2065,
+     "bottom": 1885,
+     "len": 962,
+     "lift": "Summit Six Chair",
+     "osm": [
+      996826044
+     ]
+    },
+    {
+     "name": "Jans Face",
+     "top": 2057,
+     "bottom": 1622,
+     "len": 1683,
+     "lift": "Summit Six Chair",
+     "osm": [
+      627625382
+     ]
+    },
+    {
+     "name": "Virgin Mile",
+     "top": 2057,
+     "bottom": 1690,
+     "len": 2290,
+     "lift": "Summit Six Chair",
+     "osm": [
+      996826048
+     ]
+    },
+    {
+     "name": "Low Dive",
+     "top": 1920,
+     "bottom": 1786,
+     "len": 333,
+     "lift": "Summit Six Chair",
+     "osm": [
+      40421744
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Morning Glory",
+     "top": 2065,
+     "bottom": 1885,
+     "len": 962,
+     "lift": "Summit Six Chair",
+     "osm": [
+      996826044
+     ]
+    },
+    {
+     "name": "Jans Face",
+     "top": 2057,
+     "bottom": 1622,
+     "len": 1683,
+     "lift": "Summit Six Chair",
+     "osm": [
+      627625382
+     ]
+    },
+    {
+     "name": "Virgin Mile",
+     "top": 2057,
+     "bottom": 1690,
+     "len": 2290,
+     "lift": "Summit Six Chair",
+     "osm": [
+      996826048
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "International",
+     "top": 1657,
+     "bottom": 1418,
+     "len": 884,
+     "lift": null,
+     "osm": [
+      996823155
+     ]
+    },
+    {
+     "name": "Log Chute",
+     "top": 1597,
+     "bottom": 1433,
+     "len": 419,
+     "lift": "Sunkid Carpet",
+     "osm": [
+      40421802
+     ]
+    }
+   ],
+   "unnamed": 13
+  },
+  "treble-cone": {
+   "name": "Treble Cone",
+   "country": "NZ",
+   "nRuns": 54,
+   "nLifts": 3,
+   "served": [
+    {
+     "name": "Upper High Street",
+     "top": 1956,
+     "bottom": 1872,
+     "len": 998,
+     "lift": "Saddle Basin Quad",
+     "osm": [
+      426504382,
+      949552467,
+      949552468
+     ]
+    },
+    {
+     "name": "South Ridge",
+     "top": 1954,
+     "bottom": 1574,
+     "len": 1113,
+     "lift": "Saddle Basin Quad",
+     "osm": [
+      426512778
+     ]
+    },
+    {
+     "name": "Upper Mineshaft",
+     "top": 1951,
+     "bottom": 1833,
+     "len": 260,
+     "lift": "Saddle Basin Quad",
+     "osm": [
+      1426603051
+     ]
+    },
+    {
+     "name": "Wide Glide",
+     "top": 1951,
+     "bottom": 1770,
+     "len": 557,
+     "lift": "Saddle Basin Quad",
+     "osm": [
+      1426603057
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Upper High Street",
+     "top": 1956,
+     "bottom": 1872,
+     "len": 998,
+     "lift": "Saddle Basin Quad",
+     "osm": [
+      426504382,
+      949552467,
+      949552468
+     ]
+    },
+    {
+     "name": "South Ridge",
+     "top": 1954,
+     "bottom": 1574,
+     "len": 1113,
+     "lift": "Saddle Basin Quad",
+     "osm": [
+      426512778
+     ]
+    },
+    {
+     "name": "Upper Mineshaft",
+     "top": 1951,
+     "bottom": 1833,
+     "len": 260,
+     "lift": "Saddle Basin Quad",
+     "osm": [
+      1426603051
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Nice 'n' Easy",
+     "top": 1294,
+     "bottom": 1251,
+     "len": 311,
+     "lift": "Nice ‘n’ Easy Platter",
+     "osm": [
+      426503304
+     ]
+    },
+    {
+     "name": "Triple Treat",
+     "top": 1757,
+     "bottom": 1258,
+     "len": 2951,
+     "lift": "Home Basin Express",
+     "osm": [
+      426504352
+     ]
+    }
+   ],
+   "unnamed": 3
+  },
+  "are": {
+   "name": "Åre",
+   "country": "SE",
+   "nRuns": 73,
+   "nLifts": 52,
+   "served": [
+    {
+     "name": "Kabinleden",
+     "top": 1326,
+     "bottom": 1272,
+     "len": 672,
+     "lift": "Tusenmetersliften",
+     "osm": [
+      1581272645
+     ]
+    },
+    {
+     "name": "Långbacken",
+     "top": 1315,
+     "bottom": 1022,
+     "len": 956,
+     "lift": "Tusenmetersliften",
+     "osm": [
+      1581272644
+     ]
+    },
+    {
+     "name": "Långsvängen högzon",
+     "top": 1276,
+     "bottom": 904,
+     "len": 2961,
+     "lift": "H23 - Gondolen",
+     "osm": [
+      1573808883,
+      1573808887,
+      1573808888
+     ]
+    },
+    {
+     "name": "Störtloppet Högzon",
+     "top": 1275,
+     "bottom": 784,
+     "len": 2318,
+     "lift": "H23 - Gondolen",
+     "osm": [
+      36299950,
+      36299953,
+      482926447
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Kabinleden",
+     "top": 1326,
+     "bottom": 1272,
+     "len": 672,
+     "lift": "Tusenmetersliften",
+     "osm": [
+      1581272645
+     ]
+    },
+    {
+     "name": "Långbacken",
+     "top": 1315,
+     "bottom": 1022,
+     "len": 956,
+     "lift": "Tusenmetersliften",
+     "osm": [
+      1581272644
+     ]
+    },
+    {
+     "name": "Långsvängen högzon",
+     "top": 1276,
+     "bottom": 904,
+     "len": 2961,
+     "lift": "H23 - Gondolen",
+     "osm": [
+      1573808883,
+      1573808887,
+      1573808888
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Byspåret",
+     "top": 420,
+     "bottom": 394,
+     "len": 286,
+     "lift": "D1 - Byliften",
+     "osm": [
+      1446957484
+     ]
+    },
+    {
+     "name": "17 Minitege",
+     "top": 427,
+     "bottom": 396,
+     "len": 311,
+     "lift": "D9 - Tegeliften",
+     "osm": [
+      328538356
+     ]
+    }
+   ],
+   "unnamed": 133
+  },
+  "salen": {
+   "name": "Sälen",
+   "country": "SE",
+   "nRuns": 101,
+   "nLifts": 123,
+   "served": [
+    {
+     "name": "Tina",
+     "top": 886,
+     "bottom": 730,
+     "len": 973,
+     "lift": "Vargen 1",
+     "osm": [
+      151062376
+     ]
+    },
+    {
+     "name": "Kent",
+     "top": 880,
+     "bottom": 748,
+     "len": 918,
+     "lift": "Vargen 2",
+     "osm": [
+      151062371
+     ]
+    },
+    {
+     "name": "Mats",
+     "top": 880,
+     "bottom": 729,
+     "len": 899,
+     "lift": "Vargen 2",
+     "osm": [
+      151062375
+     ]
+    },
+    {
+     "name": "Åsa",
+     "top": 872,
+     "bottom": 727,
+     "len": 966,
+     "lift": "Vargen 2",
+     "osm": [
+      151062382
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Tina",
+     "top": 886,
+     "bottom": 730,
+     "len": 973,
+     "lift": "Vargen 1",
+     "osm": [
+      151062376
+     ]
+    },
+    {
+     "name": "Kent",
+     "top": 880,
+     "bottom": 748,
+     "len": 918,
+     "lift": "Vargen 2",
+     "osm": [
+      151062371
+     ]
+    },
+    {
+     "name": "Mats",
+     "top": 880,
+     "bottom": 729,
+     "len": 899,
+     "lift": "Vargen 2",
+     "osm": [
+      151062375
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Pernilla",
+     "top": 859,
+     "bottom": 567,
+     "len": 1517,
+     "lift": "Söderåsen Express",
+     "osm": [
+      154483804
+     ]
+    },
+    {
+     "name": "Eva",
+     "top": 842,
+     "bottom": 567,
+     "len": 1444,
+     "lift": "Experium Express",
+     "osm": [
+      204856832,
+      1498304068
+     ]
+    }
+   ],
+   "unnamed": 6
+  },
+  "vemdalen": {
+   "name": "Vemdalen",
+   "country": "SE",
+   "nRuns": 45,
+   "nLifts": 40,
+   "served": [
+    {
+     "name": "Långsvängen",
+     "top": 948,
+     "bottom": 562,
+     "len": 2640,
+     "lift": "Grizzly Express",
+     "osm": [
+      47737364,
+      628065950
+     ]
+    },
+    {
+     "name": "Kodiak",
+     "top": 948,
+     "bottom": 480,
+     "len": 2116,
+     "lift": "Grizzly Express",
+     "osm": [
+      1242758840
+     ]
+    },
+    {
+     "name": "Riket",
+     "top": 946,
+     "bottom": 480,
+     "len": 2110,
+     "lift": "Grizzly Express",
+     "osm": [
+      1242758442,
+      1369388229,
+      1369388230
+     ]
+    },
+    {
+     "name": "Skals",
+     "top": 944,
+     "bottom": 597,
+     "len": 1314,
+     "lift": "Pass Express",
+     "osm": [
+      21347159
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Långsvängen",
+     "top": 948,
+     "bottom": 562,
+     "len": 2640,
+     "lift": "Grizzly Express",
+     "osm": [
+      47737364,
+      628065950
+     ]
+    },
+    {
+     "name": "Kodiak",
+     "top": 948,
+     "bottom": 480,
+     "len": 2116,
+     "lift": "Grizzly Express",
+     "osm": [
+      1242758840
+     ]
+    },
+    {
+     "name": "Riket",
+     "top": 946,
+     "bottom": 480,
+     "len": 2110,
+     "lift": "Grizzly Express",
+     "osm": [
+      1242758442,
+      1369388229,
+      1369388230
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Riket",
+     "top": 946,
+     "bottom": 480,
+     "len": 2110,
+     "lift": "Grizzly Express",
+     "osm": [
+      1242758442,
+      1369388229,
+      1369388230
+     ]
+    },
+    {
+     "name": "Kodiak",
+     "top": 948,
+     "bottom": 480,
+     "len": 2116,
+     "lift": "Grizzly Express",
+     "osm": [
+      1242758840
+     ]
+    }
+   ],
+   "unnamed": 21
+  },
+  "hemsedal": {
+   "name": "Hemsedal",
+   "country": "NO",
+   "nRuns": 46,
+   "nLifts": 23,
+   "served": [
+    {
+     "name": "Solløypa",
+     "top": 1441,
+     "bottom": 1246,
+     "len": 1038,
+     "lift": "Totten 2",
+     "osm": [
+      23607061
+     ]
+    },
+    {
+     "name": "Fjellvegen",
+     "top": 1348,
+     "bottom": 1279,
+     "len": 476,
+     "lift": "Tindenheisen",
+     "osm": [
+      32663149
+     ]
+    },
+    {
+     "name": "Veslebreidalen",
+     "top": 1345,
+     "bottom": 948,
+     "len": 2231,
+     "lift": "Tindenheisen",
+     "osm": [
+      32665099
+     ]
+    },
+    {
+     "name": "Superbreidalen",
+     "top": 1322,
+     "bottom": 1145,
+     "len": 982,
+     "lift": "Tindenheisen",
+     "osm": [
+      23607062
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Solløypa",
+     "top": 1441,
+     "bottom": 1246,
+     "len": 1038,
+     "lift": "Totten 2",
+     "osm": [
+      23607061
+     ]
+    },
+    {
+     "name": "Fjellvegen",
+     "top": 1348,
+     "bottom": 1279,
+     "len": 476,
+     "lift": "Tindenheisen",
+     "osm": [
+      32663149
+     ]
+    },
+    {
+     "name": "Veslebreidalen",
+     "top": 1345,
+     "bottom": 948,
+     "len": 2231,
+     "lift": "Tindenheisen",
+     "osm": [
+      32665099
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Sentrumsløypa",
+     "top": 1206,
+     "bottom": 617,
+     "len": 4142,
+     "lift": "Fjellheisen 1",
+     "osm": [
+      371177854
+     ]
+    },
+    {
+     "name": "Rådyrstien",
+     "top": 692,
+     "bottom": 642,
+     "len": 395,
+     "lift": "Hollvin Express",
+     "osm": [
+      160841906
+     ]
+    }
+   ],
+   "unnamed": 33
+  },
+  "trysil": {
+   "name": "Trysil",
+   "country": "NO",
+   "nRuns": 77,
+   "nLifts": 39,
+   "served": [
+    {
+     "name": "46",
+     "top": 1104,
+     "bottom": 862,
+     "len": 1091,
+     "lift": "F12 Familietrekket",
+     "osm": [
+      31185219
+     ]
+    },
+    {
+     "name": "44",
+     "top": 1104,
+     "bottom": 830,
+     "len": 1751,
+     "lift": "F12 Familietrekket",
+     "osm": [
+      31185220,
+      32923954,
+      1494403515
+     ]
+    },
+    {
+     "name": "53",
+     "top": 1090,
+     "bottom": 782,
+     "len": 1694,
+     "lift": "F2 Toppekspressen",
+     "osm": [
+      31185222,
+      147186226
+     ]
+    },
+    {
+     "name": "52",
+     "top": 1090,
+     "bottom": 930,
+     "len": 754,
+     "lift": "F2 Toppekspressen",
+     "osm": [
+      31185225
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "46",
+     "top": 1104,
+     "bottom": 862,
+     "len": 1091,
+     "lift": "F12 Familietrekket",
+     "osm": [
+      31185219
+     ]
+    },
+    {
+     "name": "44",
+     "top": 1104,
+     "bottom": 830,
+     "len": 1751,
+     "lift": "F12 Familietrekket",
+     "osm": [
+      31185220,
+      32923954,
+      1494403515
+     ]
+    },
+    {
+     "name": "53",
+     "top": 1090,
+     "bottom": 782,
+     "len": 1694,
+     "lift": "F2 Toppekspressen",
+     "osm": [
+      31185222,
+      147186226
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "36",
+     "top": 812,
+     "bottom": 408,
+     "len": 3444,
+     "lift": "F1 Brynebekken",
+     "osm": [
+      50884601,
+      1494403534,
+      1494403535
+     ]
+    },
+    {
+     "name": "63",
+     "top": 770,
+     "bottom": 408,
+     "len": 1683,
+     "lift": null,
+     "osm": [
+      31230551,
+      1582411295
+     ]
+    }
+   ],
+   "unnamed": 61
+  },
+  "levi": {
+   "name": "Levi",
+   "country": "FI",
+   "nRuns": 9,
+   "nLifts": 27,
+   "served": [
+    {
+     "name": "Siirtymäreitti",
+     "top": 518,
+     "bottom": 470,
+     "len": 483,
+     "lift": "Levi West",
+     "osm": [
+      23490667
+     ]
+    },
+    {
+     "name": "Siirtymäreitti",
+     "top": 517,
+     "bottom": 313,
+     "len": 2950,
+     "lift": "Utsuvaara",
+     "osm": [
+      33434590,
+      106485218,
+      1378406750,
+      1378406774
+     ]
+    },
+    {
+     "name": "South Park",
+     "top": 462,
+     "bottom": 282,
+     "len": 921,
+     "lift": "Aurinko",
+     "osm": [
+      23490796
+     ]
+    },
+    {
+     "name": "Alpine Training Park",
+     "top": 394,
+     "bottom": 264,
+     "len": 578,
+     "lift": "Vesirikka-autto",
+     "osm": [
+      1378406761
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Siirtymäreitti",
+     "top": 518,
+     "bottom": 470,
+     "len": 483,
+     "lift": "Levi West",
+     "osm": [
+      23490667
+     ]
+    },
+    {
+     "name": "Siirtymäreitti",
+     "top": 517,
+     "bottom": 313,
+     "len": 2950,
+     "lift": "Utsuvaara",
+     "osm": [
+      33434590,
+      106485218,
+      1378406750,
+      1378406774
+     ]
+    },
+    {
+     "name": "South Park",
+     "top": 462,
+     "bottom": 282,
+     "len": 921,
+     "lift": "Aurinko",
+     "osm": [
+      23490796
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Leevilandia",
+     "top": 216,
+     "bottom": 200,
+     "len": 306,
+     "lift": "Leevilandian mattohissi 2",
+     "osm": [
+      854933527,
+      854933528,
+      854933530,
+      854933531
+     ]
+    },
+    {
+     "name": "Mini Park",
+     "top": 256,
+     "bottom": 202,
+     "len": 463,
+     "lift": "Etelän sompahissi",
+     "osm": [
+      854933526
+     ]
+    }
+   ],
+   "unnamed": 141
+  },
+  "ruka": {
+   "name": "Ruka",
+   "country": "FI",
+   "nRuns": 32,
+   "nLifts": 23,
+   "served": [
+    {
+     "name": "FIS-rinne",
+     "top": 490,
+     "bottom": 320,
+     "len": 788,
+     "lift": "Village Express",
+     "osm": [
+      99999889
+     ]
+    },
+    {
+     "name": "Helppo reitti kylään",
+     "top": 490,
+     "bottom": 406,
+     "len": 555,
+     "lift": "Village Express",
+     "osm": [
+      396800337,
+      1332885068
+     ]
+    },
+    {
+     "name": "Eturinne Ykkönen",
+     "top": 490,
+     "bottom": 371,
+     "len": 422,
+     "lift": "Village Express",
+     "osm": [
+      1332885052
+     ]
+    },
+    {
+     "name": "Kelo",
+     "top": 484,
+     "bottom": 363,
+     "len": 541,
+     "lift": "Kelo",
+     "osm": [
+      55094666
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "FIS-rinne",
+     "top": 490,
+     "bottom": 320,
+     "len": 788,
+     "lift": "Village Express",
+     "osm": [
+      99999889
+     ]
+    },
+    {
+     "name": "Helppo reitti kylään",
+     "top": 490,
+     "bottom": 406,
+     "len": 555,
+     "lift": "Village Express",
+     "osm": [
+      396800337,
+      1332885068
+     ]
+    },
+    {
+     "name": "Eturinne Ykkönen",
+     "top": 490,
+     "bottom": 371,
+     "len": 422,
+     "lift": "Village Express",
+     "osm": [
+      1332885052
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Pessari",
+     "top": 432,
+     "bottom": 286,
+     "len": 716,
+     "lift": "Pessari",
+     "osm": [
+      55094683
+     ]
+    },
+    {
+     "name": "Pessarin jyrkkä",
+     "top": 432,
+     "bottom": 286,
+     "len": 781,
+     "lift": "Pessari",
+     "osm": [
+      99857873,
+      1327477192
+     ]
+    }
+   ],
+   "unnamed": 55
+  },
+  "gulmarg": {
+   "name": "Gulmarg",
+   "country": "IN",
+   "nRuns": 12,
+   "nLifts": 6,
+   "served": [
+    {
+     "name": null,
+     "top": 3944,
+     "bottom": 3490,
+     "len": 1068,
+     "lift": "Gulmarg Gondola G3-G4",
+     "osm": [
+      1479259458
+     ]
+    },
+    {
+     "name": null,
+     "top": 3896,
+     "bottom": 3070,
+     "len": 2632,
+     "lift": "Gulmarg Gondola G3-G4",
+     "osm": [
+      1479259460
+     ]
+    },
+    {
+     "name": null,
+     "top": 3508,
+     "bottom": 3314,
+     "len": 481,
+     "lift": "Kongdoori - Marry Shoulder",
+     "osm": [
+      1479259465
+     ]
+    },
+    {
+     "name": null,
+     "top": 3506,
+     "bottom": 3074,
+     "len": 1212,
+     "lift": "Kongdoori - Marry Shoulder",
+     "osm": [
+      1479259466
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": null,
+     "top": 3944,
+     "bottom": 3490,
+     "len": 1068,
+     "lift": "Gulmarg Gondola G3-G4",
+     "osm": [
+      1479259458
+     ]
+    },
+    {
+     "name": null,
+     "top": 3896,
+     "bottom": 3070,
+     "len": 2632,
+     "lift": "Gulmarg Gondola G3-G4",
+     "osm": [
+      1479259460
+     ]
+    },
+    {
+     "name": null,
+     "top": 3508,
+     "bottom": 3314,
+     "len": 481,
+     "lift": "Kongdoori - Marry Shoulder",
+     "osm": [
+      1479259465
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Groomer Run",
+     "top": 3065,
+     "bottom": 2670,
+     "len": 2980,
+     "lift": "Gulmarg Gondola G1-G2",
+     "osm": [
+      1358174206
+     ]
+    },
+    {
+     "name": null,
+     "top": 3896,
+     "bottom": 3070,
+     "len": 2632,
+     "lift": "Gulmarg Gondola G3-G4",
+     "osm": [
+      1479259460
+     ]
+    }
+   ],
+   "unnamed": 8
+  },
+  "elbrus": {
+   "name": "Elbrus – Azau",
+   "country": "RU",
+   "nRuns": 14,
+   "nLifts": 13,
+   "served": [
+    {
+     "name": null,
+     "top": 3690,
+     "bottom": 3530,
+     "len": 570,
+     "lift": "?",
+     "osm": [
+      464923271
+     ]
+    },
+    {
+     "name": null,
+     "top": 3454,
+     "bottom": 3216,
+     "len": 1029,
+     "lift": "?",
+     "osm": [
+      264156815
+     ]
+    },
+    {
+     "name": null,
+     "top": 3036,
+     "bottom": 2746,
+     "len": 1299,
+     "lift": "Чегет - II",
+     "osm": [
+      374062852
+     ]
+    },
+    {
+     "name": null,
+     "top": 2866,
+     "bottom": 2693,
+     "len": 677,
+     "lift": "Эльбрус-1",
+     "osm": [
+      547073170
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": null,
+     "top": 3690,
+     "bottom": 3530,
+     "len": 570,
+     "lift": "?",
+     "osm": [
+      464923271
+     ]
+    },
+    {
+     "name": null,
+     "top": 3519,
+     "bottom": 3454,
+     "len": 345,
+     "lift": null,
+     "osm": [
+      1080241909
+     ]
+    },
+    {
+     "name": null,
+     "top": 3454,
+     "bottom": 3216,
+     "len": 1029,
+     "lift": "?",
+     "osm": [
+      264156815
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": null,
+     "top": 2508,
+     "bottom": 2360,
+     "len": 611,
+     "lift": null,
+     "osm": [
+      266080835
+     ]
+    },
+    {
+     "name": null,
+     "top": 2444,
+     "bottom": 2362,
+     "len": 338,
+     "lift": "?",
+     "osm": [
+      902267752
+     ]
+    }
+   ],
+   "unnamed": 0
+  },
+  "tochal": {
+   "name": "Tochal",
+   "country": "IR",
+   "nRuns": 2,
+   "nLifts": 9,
+   "served": [
+    {
+     "name": null,
+     "top": 3850,
+     "bottom": 3578,
+     "len": 1264,
+     "lift": "?",
+     "osm": [
+      632945268
+     ]
+    },
+    {
+     "name": null,
+     "top": 3748,
+     "bottom": 3576,
+     "len": 967,
+     "lift": "?",
+     "osm": [
+      632945265
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": null,
+     "top": 3850,
+     "bottom": 3578,
+     "len": 1264,
+     "lift": "?",
+     "osm": [
+      632945268
+     ]
+    },
+    {
+     "name": null,
+     "top": 3748,
+     "bottom": 3576,
+     "len": 967,
+     "lift": "?",
+     "osm": [
+      632945265
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": null,
+     "top": 3748,
+     "bottom": 3576,
+     "len": 967,
+     "lift": "?",
+     "osm": [
+      632945265
+     ]
+    },
+    {
+     "name": null,
+     "top": 3850,
+     "bottom": 3578,
+     "len": 1264,
+     "lift": "?",
+     "osm": [
+      632945268
+     ]
+    }
+   ],
+   "unnamed": 2
+  },
+  "dizin": {
+   "name": "Dizin",
+   "country": "IR",
+   "nRuns": 16,
+   "nLifts": 21,
+   "served": [
+    {
+     "name": null,
+     "top": 3623,
+     "bottom": 3096,
+     "len": 2015,
+     "lift": "تله کابین قله",
+     "osm": [
+      1319019948
+     ]
+    },
+    {
+     "name": null,
+     "top": 3519,
+     "bottom": 3322,
+     "len": 526,
+     "lift": "?",
+     "osm": [
+      326904274
+     ]
+    },
+    {
+     "name": null,
+     "top": 3514,
+     "bottom": 3324,
+     "len": 1097,
+     "lift": "?",
+     "osm": [
+      1256686997
+     ]
+    },
+    {
+     "name": null,
+     "top": 3368,
+     "bottom": 3326,
+     "len": 309,
+     "lift": "?",
+     "osm": [
+      1256686998
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": null,
+     "top": 3623,
+     "bottom": 3096,
+     "len": 2015,
+     "lift": "تله کابین قله",
+     "osm": [
+      1319019948
+     ]
+    },
+    {
+     "name": null,
+     "top": 3519,
+     "bottom": 3322,
+     "len": 526,
+     "lift": "?",
+     "osm": [
+      326904274
+     ]
+    },
+    {
+     "name": null,
+     "top": 3514,
+     "bottom": 3324,
+     "len": 1097,
+     "lift": "?",
+     "osm": [
+      1256686997
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": null,
+     "top": 2942,
+     "bottom": 2617,
+     "len": 994,
+     "lift": "?",
+     "osm": [
+      326904260
+     ]
+    },
+    {
+     "name": null,
+     "top": 2720,
+     "bottom": 2632,
+     "len": 629,
+     "lift": null,
+     "osm": [
+      326904428
+     ]
+    }
+   ],
+   "unnamed": 8
+  },
+  "arapahoe-basin": {
+   "name": "Arapahoe Basin",
+   "country": "US",
+   "nRuns": 102,
+   "nLifts": 12,
+   "served": [
+    {
+     "name": "Long Chute",
+     "top": 3812,
+     "bottom": 3592,
+     "len": 560,
+     "lift": "Beavers",
+     "osm": [
+      403361326
+     ]
+    },
+    {
+     "name": "Black Bear",
+     "top": 3810,
+     "bottom": 3646,
+     "len": 364,
+     "lift": "Zuma Lift",
+     "osm": [
+      403361327
+     ]
+    },
+    {
+     "name": "Gentling",
+     "top": 3800,
+     "bottom": 3466,
+     "len": 1527,
+     "lift": "Zuma Lift",
+     "osm": [
+      129284070,
+      1046885327
+     ]
+    },
+    {
+     "name": "Cooper",
+     "top": 3800,
+     "bottom": 3462,
+     "len": 1353,
+     "lift": "Zuma Lift",
+     "osm": [
+      129284071
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Long Chute",
+     "top": 3812,
+     "bottom": 3592,
+     "len": 560,
+     "lift": "Beavers",
+     "osm": [
+      403361326
+     ]
+    },
+    {
+     "name": "Black Bear",
+     "top": 3810,
+     "bottom": 3646,
+     "len": 364,
+     "lift": "Zuma Lift",
+     "osm": [
+      403361327
+     ]
+    },
+    {
+     "name": "Gentling",
+     "top": 3800,
+     "bottom": 3466,
+     "len": 1527,
+     "lift": "Zuma Lift",
+     "osm": [
+      129284070,
+      1046885327
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Grand Portage",
+     "top": 3286,
+     "bottom": 3194,
+     "len": 774,
+     "lift": "Beavers",
+     "osm": [
+      1561869960
+     ]
+    },
+    {
+     "name": "Janitors Only",
+     "top": 3398,
+     "bottom": 3214,
+     "len": 342,
+     "lift": null,
+     "osm": [
+      778414399
+     ]
+    }
+   ],
+   "unnamed": 0
+  },
+  "loveland": {
+   "name": "Loveland",
+   "country": "US",
+   "nRuns": 82,
+   "nLifts": 16,
+   "served": [
+    {
+     "name": "Primer Bowl",
+     "top": 3866,
+     "bottom": 3678,
+     "len": 684,
+     "lift": "Lift 9",
+     "osm": [
+      624146755
+     ]
+    },
+    {
+     "name": "Patrol Bowl",
+     "top": 3866,
+     "bottom": 3700,
+     "len": 899,
+     "lift": "Lift 9",
+     "osm": [
+      624146763,
+      624146764
+     ]
+    },
+    {
+     "name": "Rookie Road",
+     "top": 3866,
+     "bottom": 3626,
+     "len": 1443,
+     "lift": "Lift 9",
+     "osm": [
+      624146765
+     ]
+    },
+    {
+     "name": "Telestar",
+     "top": 3716,
+     "bottom": 3632,
+     "len": 413,
+     "lift": "Lift 4",
+     "osm": [
+      624124516
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Rock Chutes",
+     "top": 3960,
+     "bottom": 3685,
+     "len": 2581,
+     "lift": null,
+     "osm": [
+      624120258,
+      624124527,
+      1047195410,
+      1047195418
+     ]
+    },
+    {
+     "name": "Marmot",
+     "top": 3920,
+     "bottom": 3693,
+     "len": 751,
+     "lift": null,
+     "osm": [
+      624124526
+     ]
+    },
+    {
+     "name": "Field of Dreams",
+     "top": 3917,
+     "bottom": 3756,
+     "len": 694,
+     "lift": null,
+     "osm": [
+      624124525
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Over the Rainbow",
+     "top": 3614,
+     "bottom": 3315,
+     "len": 867,
+     "lift": "Chet's Dream",
+     "osm": [
+      377602620
+     ]
+    },
+    {
+     "name": "Cat's Meow",
+     "top": 3518,
+     "bottom": 3320,
+     "len": 552,
+     "lift": "Chet's Dream",
+     "osm": [
+      208425179
+     ]
+    }
+   ],
+   "unnamed": 6
+  },
+  "keystone": {
+   "name": "Keystone",
+   "country": "US",
+   "nRuns": 141,
+   "nLifts": 28,
+   "served": [
+    {
+     "name": "Ten Mile",
+     "top": 3744,
+     "bottom": 3488,
+     "len": 1623,
+     "lift": "Bergman Express",
+     "osm": [
+      1208361048
+     ]
+    },
+    {
+     "name": "Wichita",
+     "top": 3744,
+     "bottom": 3472,
+     "len": 1349,
+     "lift": "Bergman Express",
+     "osm": [
+      1208361058
+     ]
+    },
+    {
+     "name": "Torrey's",
+     "top": 3729,
+     "bottom": 3502,
+     "len": 775,
+     "lift": "Bergman Express",
+     "osm": [
+      1208361059
+     ]
+    },
+    {
+     "name": "Nuchu",
+     "top": 3728,
+     "bottom": 3330,
+     "len": 1290,
+     "lift": "Bergman Express",
+     "osm": [
+      1213732409
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Two If By Sea",
+     "top": 3804,
+     "bottom": 3506,
+     "len": 752,
+     "lift": null,
+     "osm": [
+      1208688709
+     ]
+    },
+    {
+     "name": "Eagle's Nest",
+     "top": 3778,
+     "bottom": 3482,
+     "len": 801,
+     "lift": null,
+     "osm": [
+      1213732411
+     ]
+    },
+    {
+     "name": "Indy Face",
+     "top": 3768,
+     "bottom": 3541,
+     "len": 608,
+     "lift": null,
+     "osm": [
+      1208688710
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Learning Area",
+     "top": 2858,
+     "bottom": 2828,
+     "len": 270,
+     "lift": "Discovery",
+     "osm": [
+      889064123
+     ]
+    },
+    {
+     "name": "Lower Go Devil",
+     "top": 3020,
+     "bottom": 2830,
+     "len": 799,
+     "lift": null,
+     "osm": [
+      185132629
+     ]
+    }
+   ],
+   "unnamed": 36
+  },
+  "copper": {
+   "name": "Copper Mountain",
+   "country": "US",
+   "nRuns": 133,
+   "nLifts": 29,
+   "served": [
+    {
+     "name": "Boardwalk",
+     "top": 3754,
+     "bottom": 3716,
+     "len": 334,
+     "lift": "Storm King",
+     "osm": [
+      87104962
+     ]
+    },
+    {
+     "name": "Bariloche",
+     "top": 3754,
+     "bottom": 3616,
+     "len": 542,
+     "lift": "Storm King",
+     "osm": [
+      270663571
+     ]
+    },
+    {
+     "name": "Spaulding Ridge",
+     "top": 3754,
+     "bottom": 3669,
+     "len": 579,
+     "lift": "Storm King",
+     "osm": [
+      463797962
+     ]
+    },
+    {
+     "name": "Lillie G",
+     "top": 3754,
+     "bottom": 3406,
+     "len": 1363,
+     "lift": "Storm King",
+     "osm": [
+      464847377
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Iron Mask",
+     "top": 3763,
+     "bottom": 3548,
+     "len": 689,
+     "lift": null,
+     "osm": [
+      464848346
+     ]
+    },
+    {
+     "name": "Lallarookn",
+     "top": 3758,
+     "bottom": 3608,
+     "len": 522,
+     "lift": null,
+     "osm": [
+      464848348
+     ]
+    },
+    {
+     "name": "Boardwalk",
+     "top": 3754,
+     "bottom": 3716,
+     "len": 334,
+     "lift": "Storm King",
+     "osm": [
+      87104962
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Rosi's Run",
+     "top": 3308,
+     "bottom": 2961,
+     "len": 1132,
+     "lift": null,
+     "osm": [
+      87103618
+     ]
+    },
+    {
+     "name": "Skid Road",
+     "top": 3204,
+     "bottom": 2961,
+     "len": 1810,
+     "lift": null,
+     "osm": [
+      146977617
+     ]
+    }
+   ],
+   "unnamed": 1
+  },
+  "winter-park": {
+   "name": "Winter Park",
+   "country": "US",
+   "nRuns": 155,
+   "nLifts": 24,
+   "served": [
+    {
+     "name": "Vasquez Cirque Access",
+     "top": 3661,
+     "bottom": 3576,
+     "len": 3055,
+     "lift": "Panoramic Express",
+     "osm": [
+      410144937
+     ]
+    },
+    {
+     "name": "Village Way",
+     "top": 3653,
+     "bottom": 2774,
+     "len": 7615,
+     "lift": "Panoramic Express",
+     "osm": [
+      107391903,
+      107391923,
+      216511176,
+      442937148
+     ]
+    },
+    {
+     "name": "Parry's Peek",
+     "top": 3653,
+     "bottom": 3163,
+     "len": 2563,
+     "lift": "Panoramic Express",
+     "osm": [
+      410142416,
+      410142419
+     ]
+    },
+    {
+     "name": "Forget-Me-Not",
+     "top": 3651,
+     "bottom": 3346,
+     "len": 1145,
+     "lift": "Panoramic Express",
+     "osm": [
+      410142411
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Vasquez Cirque Access",
+     "top": 3661,
+     "bottom": 3576,
+     "len": 3055,
+     "lift": "Panoramic Express",
+     "osm": [
+      410144937
+     ]
+    },
+    {
+     "name": "Village Way",
+     "top": 3653,
+     "bottom": 2774,
+     "len": 7615,
+     "lift": "Panoramic Express",
+     "osm": [
+      107391903,
+      107391923,
+      216511176,
+      442937148
+     ]
+    },
+    {
+     "name": "Parry's Peek",
+     "top": 3653,
+     "bottom": 3163,
+     "len": 2563,
+     "lift": "Panoramic Express",
+     "osm": [
+      410142416,
+      410142419
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Larry Sale",
+     "top": 2946,
+     "bottom": 2771,
+     "len": 854,
+     "lift": "Arrow",
+     "osm": [
+      377599477,
+      1587015965
+     ]
+    },
+    {
+     "name": "Corridor",
+     "top": 2888,
+     "bottom": 2772,
+     "len": 1299,
+     "lift": "Super Gauge Express",
+     "osm": [
+      778411770
+     ]
+    }
+   ],
+   "unnamed": 5
+  },
+  "crested-butte": {
+   "name": "Crested Butte",
+   "country": "US",
+   "nRuns": 109,
+   "nLifts": 15,
+   "served": [
+    {
+     "name": "Eflin's Way",
+     "top": 3550,
+     "bottom": 3486,
+     "len": 205,
+     "lift": "The High Lift",
+     "osm": [
+      546370918
+     ]
+    },
+    {
+     "name": "Teo Tongue",
+     "top": 3539,
+     "bottom": 3411,
+     "len": 322,
+     "lift": "The High Lift",
+     "osm": [
+      1046111367
+     ]
+    },
+    {
+     "name": "Figure 11 Chutes",
+     "top": 3496,
+     "bottom": 3388,
+     "len": 228,
+     "lift": "Silver Queen Express Lift",
+     "osm": [
+      543537469
+     ]
+    },
+    {
+     "name": "Silver Queen Road",
+     "top": 3489,
+     "bottom": 3387,
+     "len": 917,
+     "lift": "Silver Queen Express Lift",
+     "osm": [
+      377784035
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Eflin's Way",
+     "top": 3550,
+     "bottom": 3486,
+     "len": 205,
+     "lift": "The High Lift",
+     "osm": [
+      546370918
+     ]
+    },
+    {
+     "name": "Big Chute",
+     "top": 3540,
+     "bottom": 3392,
+     "len": 221,
+     "lift": null,
+     "osm": [
+      543537470
+     ]
+    },
+    {
+     "name": "Teo Tongue",
+     "top": 3539,
+     "bottom": 3411,
+     "len": 322,
+     "lift": "The High Lift",
+     "osm": [
+      1046111367
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Lower Treasury",
+     "top": 3034,
+     "bottom": 2782,
+     "len": 1032,
+     "lift": "East River Express Lift",
+     "osm": [
+      377784006
+     ]
+    },
+    {
+     "name": "Lower Gallowich",
+     "top": 2917,
+     "bottom": 2782,
+     "len": 669,
+     "lift": "Teocalli Lift",
+     "osm": [
+      549380341
+     ]
+    }
+   ],
+   "unnamed": 5
+  },
+  "taos": {
+   "name": "Taos",
+   "country": "US",
+   "nRuns": 87,
+   "nLifts": 14,
+   "served": [
+    {
+     "name": "Main Street",
+     "top": 3794,
+     "bottom": 3474,
+     "len": 693,
+     "lift": "Kachina Peak Lift",
+     "osm": [
+      580268649
+     ]
+    },
+    {
+     "name": "Highline Ridge",
+     "top": 3794,
+     "bottom": 3598,
+     "len": 1605,
+     "lift": "Kachina Peak Lift",
+     "osm": [
+      1013180799,
+      1569803342
+     ]
+    },
+    {
+     "name": "Hunziker",
+     "top": 3794,
+     "bottom": 3470,
+     "len": 630,
+     "lift": "Kachina Peak Lift",
+     "osm": [
+      1316315772
+     ]
+    },
+    {
+     "name": "K5",
+     "top": 3762,
+     "bottom": 3562,
+     "len": 338,
+     "lift": "Kachina Peak Lift",
+     "osm": [
+      1253088005
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Main Street",
+     "top": 3794,
+     "bottom": 3474,
+     "len": 693,
+     "lift": "Kachina Peak Lift",
+     "osm": [
+      580268649
+     ]
+    },
+    {
+     "name": "Highline Ridge",
+     "top": 3794,
+     "bottom": 3598,
+     "len": 1605,
+     "lift": "Kachina Peak Lift",
+     "osm": [
+      1013180799,
+      1569803342
+     ]
+    },
+    {
+     "name": "Hunziker",
+     "top": 3794,
+     "bottom": 3470,
+     "len": 630,
+     "lift": "Kachina Peak Lift",
+     "osm": [
+      1316315772
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Rueggli Beginner's Hill",
+     "top": 2891,
+     "bottom": 2850,
+     "len": 340,
+     "lift": "Rueggli",
+     "osm": [
+      1151055585
+     ]
+    },
+    {
+     "name": "Al's Run",
+     "top": 3378,
+     "bottom": 2882,
+     "len": 1006,
+     "lift": "Lift 1",
+     "osm": [
+      53770122
+     ]
+    }
+   ],
+   "unnamed": 49
+  },
+  "monarch": {
+   "name": "Monarch",
+   "country": "US",
+   "nRuns": 62,
+   "nLifts": 10,
+   "served": [
+    {
+     "name": "Great Divide",
+     "top": 3597,
+     "bottom": 3528,
+     "len": 437,
+     "lift": "Panorama",
+     "osm": [
+      96659913
+     ]
+    },
+    {
+     "name": "Skywalker",
+     "top": 3595,
+     "bottom": 3532,
+     "len": 839,
+     "lift": "Panorama",
+     "osm": [
+      96518786
+     ]
+    },
+    {
+     "name": "Sheer-Rocko",
+     "top": 3594,
+     "bottom": 3422,
+     "len": 445,
+     "lift": "Panorama",
+     "osm": [
+      96659862
+     ]
+    },
+    {
+     "name": "Mirage",
+     "top": 3593,
+     "bottom": 3372,
+     "len": 773,
+     "lift": "Panorama",
+     "osm": [
+      96659900
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Great Divide",
+     "top": 3597,
+     "bottom": 3528,
+     "len": 437,
+     "lift": "Panorama",
+     "osm": [
+      96659913
+     ]
+    },
+    {
+     "name": "Skywalker",
+     "top": 3595,
+     "bottom": 3532,
+     "len": 839,
+     "lift": "Panorama",
+     "osm": [
+      96518786
+     ]
+    },
+    {
+     "name": "Sheer-Rocko",
+     "top": 3594,
+     "bottom": 3422,
+     "len": 445,
+     "lift": "Panorama",
+     "osm": [
+      96659862
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "North Star Glades",
+     "top": 3446,
+     "bottom": 3252,
+     "len": 653,
+     "lift": null,
+     "osm": [
+      1394824554
+     ]
+    },
+    {
+     "name": "Bonanza",
+     "top": 3490,
+     "bottom": 3260,
+     "len": 690,
+     "lift": null,
+     "osm": [
+      1394824545
+     ]
+    }
+   ],
+   "unnamed": 4
+  },
+  "alyeska": {
+   "name": "Alyeska",
+   "country": "US",
+   "nRuns": 68,
+   "nLifts": 8,
+   "served": [
+    {
+     "name": "New Year's Chute",
+     "top": 844,
+     "bottom": 291,
+     "len": 1024,
+     "lift": "Glacier Bowl Express",
+     "osm": [
+      932527083
+     ]
+    },
+    {
+     "name": "Mighty Mite",
+     "top": 838,
+     "bottom": 697,
+     "len": 626,
+     "lift": "Glacier Bowl Express",
+     "osm": [
+      929871273
+     ]
+    },
+    {
+     "name": "Silvertip",
+     "top": 836,
+     "bottom": 600,
+     "len": 962,
+     "lift": "Glacier Bowl Express",
+     "osm": [
+      929871267
+     ]
+    },
+    {
+     "name": "Christmas Chute",
+     "top": 831,
+     "bottom": 458,
+     "len": 564,
+     "lift": "Glacier Bowl Express",
+     "osm": [
+      932527084
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Money 2",
+     "top": 952,
+     "bottom": 596,
+     "len": 445,
+     "lift": null,
+     "osm": [
+      932527064
+     ]
+    },
+    {
+     "name": "Money 1",
+     "top": 938,
+     "bottom": 596,
+     "len": 420,
+     "lift": null,
+     "osm": [
+      932527065
+     ]
+    },
+    {
+     "name": "Saddle",
+     "top": 916,
+     "bottom": 735,
+     "len": 221,
+     "lift": null,
+     "osm": [
+      929871231
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Blueberry Hill",
+     "top": 180,
+     "bottom": 80,
+     "len": 919,
+     "lift": "Chair 7",
+     "osm": [
+      489509953
+     ]
+    },
+    {
+     "name": "Chair 3 Road",
+     "top": 180,
+     "bottom": 82,
+     "len": 757,
+     "lift": "Chair 7",
+     "osm": [
+      929871245
+     ]
+    }
+   ],
+   "unnamed": 1
+  },
+  "narvik": {
+   "name": "Narvikfjellet",
+   "country": "NO",
+   "nRuns": 4,
+   "nLifts": 8,
+   "served": [
+    {
+     "name": "Holstkleiva",
+     "top": 500,
+     "bottom": 272,
+     "len": 805,
+     "lift": "Puddertransporten",
+     "osm": [
+      106938014,
+      1095555853
+     ]
+    },
+    {
+     "name": "Black Kid",
+     "top": 500,
+     "bottom": 273,
+     "len": 1008,
+     "lift": "Puddertransporten",
+     "osm": [
+      107881815
+     ]
+    },
+    {
+     "name": "Familien",
+     "top": 272,
+     "bottom": 124,
+     "len": 905,
+     "lift": "Byheisen",
+     "osm": [
+      106938010
+     ]
+    },
+    {
+     "name": "Førstebakken",
+     "top": 272,
+     "bottom": 124,
+     "len": 580,
+     "lift": "Byheisen",
+     "osm": [
+      106938091
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "Holstkleiva",
+     "top": 500,
+     "bottom": 272,
+     "len": 805,
+     "lift": "Puddertransporten",
+     "osm": [
+      106938014,
+      1095555853
+     ]
+    },
+    {
+     "name": "Black Kid",
+     "top": 500,
+     "bottom": 273,
+     "len": 1008,
+     "lift": "Puddertransporten",
+     "osm": [
+      107881815
+     ]
+    },
+    {
+     "name": "Familien",
+     "top": 272,
+     "bottom": 124,
+     "len": 905,
+     "lift": "Byheisen",
+     "osm": [
+      106938010
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "Familien",
+     "top": 272,
+     "bottom": 124,
+     "len": 905,
+     "lift": "Byheisen",
+     "osm": [
+      106938010
+     ]
+    },
+    {
+     "name": "Førstebakken",
+     "top": 272,
+     "bottom": 124,
+     "len": 580,
+     "lift": "Byheisen",
+     "osm": [
+      106938091
+     ]
+    }
+   ],
+   "unnamed": 16
+  },
+  "stranda": {
+   "name": "Strandafjellet",
+   "country": "NO",
+   "nRuns": 29,
+   "nLifts": 12,
+   "served": [
+    {
+     "name": null,
+     "top": 1138,
+     "bottom": 1058,
+     "len": 324,
+     "lift": "Roaldshorn fjelltrekk",
+     "osm": [
+      1117075272
+     ]
+    },
+    {
+     "name": null,
+     "top": 1066,
+     "bottom": 881,
+     "len": 888,
+     "lift": "Roaldheisa",
+     "osm": [
+      319728903
+     ]
+    },
+    {
+     "name": null,
+     "top": 1066,
+     "bottom": 456,
+     "len": 3337,
+     "lift": "Roaldheisa",
+     "osm": [
+      1117075269
+     ]
+    },
+    {
+     "name": null,
+     "top": 1058,
+     "bottom": 763,
+     "len": 976,
+     "lift": "Roaldheisa",
+     "osm": [
+      1117075268
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": null,
+     "top": 1138,
+     "bottom": 1058,
+     "len": 324,
+     "lift": "Roaldshorn fjelltrekk",
+     "osm": [
+      1117075272
+     ]
+    },
+    {
+     "name": null,
+     "top": 1066,
+     "bottom": 881,
+     "len": 888,
+     "lift": "Roaldheisa",
+     "osm": [
+      319728903
+     ]
+    },
+    {
+     "name": null,
+     "top": 1066,
+     "bottom": 456,
+     "len": 3337,
+     "lift": "Roaldheisa",
+     "osm": [
+      1117075269
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": null,
+     "top": 618,
+     "bottom": 367,
+     "len": 1176,
+     "lift": "T-trekket",
+     "osm": [
+      1116748532
+     ]
+    },
+    {
+     "name": null,
+     "top": 744,
+     "bottom": 367,
+     "len": 1076,
+     "lift": "Pomatrekket",
+     "osm": [
+      1116748534
+     ]
+    }
+   ],
+   "unnamed": 14
+  },
+  "sapporo-teine": {
+   "name": "Sapporo Teine",
+   "country": "JP",
+   "nRuns": 14,
+   "nLifts": 12,
+   "served": [
+    {
+     "name": "北かべ",
+     "top": 985,
+     "bottom": 628,
+     "len": 809,
+     "lift": "サミット エクスプレス",
+     "osm": [
+      918333011
+     ]
+    },
+    {
+     "name": "シティビューパノラマ",
+     "top": 984,
+     "bottom": 760,
+     "len": 1033,
+     "lift": "パノラマ2号リフト",
+     "osm": [
+      506729391
+     ]
+    },
+    {
+     "name": "ナチュラル",
+     "top": 984,
+     "bottom": 576,
+     "len": 3541,
+     "lift": "パノラマ2号リフト",
+     "osm": [
+      918333012
+     ]
+    },
+    {
+     "name": "（札幌オリンピック）女子大回転",
+     "top": 983,
+     "bottom": 624,
+     "len": 1151,
+     "lift": "パノラマ2号リフト",
+     "osm": [
+      506729390
+     ]
+    }
+   ],
+   "any": [
+    {
+     "name": "北かべ",
+     "top": 985,
+     "bottom": 628,
+     "len": 809,
+     "lift": "サミット エクスプレス",
+     "osm": [
+      918333011
+     ]
+    },
+    {
+     "name": "シティビューパノラマ",
+     "top": 984,
+     "bottom": 760,
+     "len": 1033,
+     "lift": "パノラマ2号リフト",
+     "osm": [
+      506729391
+     ]
+    },
+    {
+     "name": "ナチュラル",
+     "top": 984,
+     "bottom": 576,
+     "len": 3541,
+     "lift": "パノラマ2号リフト",
+     "osm": [
+      918333012
+     ]
+    }
+   ],
+   "low": [
+    {
+     "name": "聖火台 オーシャンストリーム",
+     "top": 466,
+     "bottom": 340,
+     "len": 811,
+     "lift": "聖火台第1リフト",
+     "osm": [
+      506729429
+     ]
+    },
+    {
+     "name": "聖火台 オーシャンダイブ",
+     "top": 468,
+     "bottom": 342,
+     "len": 477,
+     "lift": "聖火台第1リフト",
+     "osm": [
+      506729426
+     ]
+    }
+   ],
+   "unnamed": 6
+  }
+ }
+}

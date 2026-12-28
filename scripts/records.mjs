@@ -47,6 +47,8 @@ export function records(readJson) {
   const ALPS = new Set(['CH', 'AT', 'IT', 'FR', 'DE', 'LI', 'SI']);
   const world = Object.entries(W).map(([id, a]) => ({ id, ...a, alps: ALPS.has(a.country), vert: WS[id]?.vert }));
   const wRuns = world.filter(a => !a.alps).flatMap(a => a.runs.map(r => ({ ...r, area: a.name, cc: a.country })));
+  // world-records.json holds each area's longest runs only: the highest starts come from highest.py, which looks at every named run
+  const HI = readJson('assets/data/highest-runs.json')?.areas || {}, wHigh = by(world.filter(a => !a.alps && HI[a.id]).flatMap(a => HI[a.id].served.map(r => ({ ...r, area: a.name, cc: a.country }))), r => r.top);
   const wLifts = world.filter(a => !a.alps).flatMap(a => a.lifts.map(l => ({ ...l, area: a.name, cc: a.country })));
   return {
     nAreas: areas.length, nRuns: runs.length, nLifts: lifts.length, nWorld: world.filter(a => !a.alps && a.runs.length).length,
@@ -65,7 +67,7 @@ export function records(readJson) {
     runsOf: id => runs.filter(r => r.aid === id),
     descents: by(areas, a => a.descent.km), verts: by(areas, a => a.vert), areas,
     lifts: by(lifts, l => l.len3), rise: by(lifts, l => l.rise), liftTop: by(lifts, l => l.zt),
-    world: { runs: by(wRuns, r => r.len), drop: by(wRuns, r => r.drop), high: by(wRuns, r => r.top), lifts: by(wLifts, l => l.len), rise: by(wLifts, l => l.rise),
+    world: { runs: by(wRuns, r => r.len), drop: by(wRuns, r => r.drop), high: wHigh.length ? wHigh : by(wRuns, r => r.top), lifts: by(wLifts, l => l.len), rise: by(wLifts, l => l.rise),
       verts: by(world.filter(a => !a.alps && a.vert), a => a.vert), areas: world },
     syb: (() => { const R = runs.filter(r => r.aid === 'les-sybelles'), L = by(R.filter(r => r.len >= 300), r => r.slope.s100);
       return { longest: by(R, r => r.len)[0], steepest: L[0], drop: by(R, r => r.drop)[0], area: areas.find(a => a.id === 'les-sybelles'),

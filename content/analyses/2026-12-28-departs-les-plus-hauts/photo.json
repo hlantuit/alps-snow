@@ -1,0 +1,22 @@
+{
+ "file": "assets/img/analyses/departs-les-plus-hauts.jpg",
+ "w": 1400,
+ "h": 803,
+ "author": "Walter Mittelholzer, 1928 (ETH-Bibliothek Zürich)",
+ "license": "Public domain",
+ "source": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Theodulhorn,_Theodulgletscher,_Klein_Matterhorn,_Grand_Tournalin_v._N._aus_4500_m-Inlandfl%C3%BCge-LBS_MH01-005682.tif",
+ "site": "Wikimedia Commons",
+ "alt": {
+  "fr": "Le Petit Cervin (à gauche) et le glacier du Théodule vus d’avion en 1928 : les plus hautes pistes des Alpes partent aujourd’hui de là",
+  "en": "The Klein Matterhorn (left) and the Theodul glacier seen from a plane in 1928: the highest runs in the Alps start there today",
+  "de": "Das Klein Matterhorn (links) und der Theodulgletscher 1928 vom Flugzeug aus: Hier beginnen heute die höchsten Pisten der Alpen",
+  "it": "Il Piccolo Cervino (a sinistra) e il ghiacciaio del Teodulo visti dall’aereo nel 1928: oggi le piste più alte delle Alpi partono da qui",
+  "nl": "De Klein Matterhorn (links) en de Theodulgletsjer vanuit een vliegtuig in 1928: hier beginnen nu de hoogste pistes van de Alpen"
+ },
+ "reel": {
+  "fig": 0,
+  "first": 8,
+  "head": "Height of the start, measured",
+  "note": "Bar: from finish to start. Yellow: outside the Alps."
+ }
+}

@@ -49,7 +49,7 @@ const rows = o => {
     const labs = T.filter(t => t.x + t.w <= x0 + 1 && t.s.length > 3), of = l => labs.reduce((a, t) => (Math.abs(t.y - l.y) < Math.abs(a.y - l.y) ? t : a)).s;
     pick = o.groups.flatMap(g => out.filter(l => of(l) === g && l.value).map((l, i) => { const k = key.find(k => k.f === l.b[0].f), name = T.filter(t => t.x > k.x && Math.abs(t.y - k.y) < 6).sort((a, b) => a.x - b.x)[0].s; return { ...l, label: name, group: i ? null : g }; }).filter(l => o.names?.[l.label] !== null)).map(l => ({ ...l, label: o.names?.[l.label] || l.label }));
   } else { const ok = out.filter(l => l.label && l.value && !(o.skip && new RegExp(o.skip).test(l.label))); pick = o.only ? o.only.map(n => ok.find(l => l.label === n)).filter(Boolean) : [...ok.slice(0, o.first || 0), ...(o.last ? ok.slice(-o.last) : [])]; }
-  return { pick: pick.map(l => ({ ...l, label: l.label.replace(/ (FR|CH|AT|IT|DE|LI|US|CA|AD|ES|JP|NO|SE)$/, ''), value: o.value ? l.value.match(new RegExp(o.value))[0] : l.value })), all: out.map(l => l.label + ': ' + l.value), cap: o.cap ? fig.querySelector('figcaption').textContent.match(new RegExp(o.cap))[1] : '' };
+  return { pick: pick.map(l => ({ ...l, label: l.label.replace(/ (FR|CH|AT|IT|DE|LI|US|CA|AD|ES|JP|NO|SE|IN|IR|AR|FI)$/, ''), value: o.value ? l.value.match(new RegExp(o.value))[0] : l.value })), all: out.map(l => l.label + ': ' + l.value), cap: o.cap ? fig.querySelector('figcaption').textContent.match(new RegExp(o.cap))[1] : '' };
 };
 const read = async (lang, shot) => {
   const pg = await b.newPage({ viewport: { width: shot && photo.social ? 660 : 900, height: 1400 }, deviceScaleFactor: 2 });

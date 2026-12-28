@@ -16,6 +16,7 @@ import fs from 'node:fs'; import path from 'node:path';
 import { zoomButton } from './chart-zoom.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 import { ALL_DOMAINS } from '../assets/js/config.js';
+import { starts, startFacts, startFigs } from './starts.mjs';
 import { records, recordFacts, recordFigs } from './records.mjs';
 import { wildlife, wildlifeFacts, wildlifeFigs } from './wildlife.mjs';
 import { holidays, holidayFacts, holidayFigs } from './holidays.mjs';
@@ -118,6 +119,7 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const nets = rows.map(x => ({ x, n: network(x.id, readJson) })).filter(o => o.n);
   const DF = difficulty(readJson);
   const RC = records(readJson), RF = new Map();
+  const ST = starts(RC, readJson), SF = new Map();
   const WL = wildlife(readJson), WF = new Map();
   const HL = holidays(readJson), HF = new Map();
   const CB = carbon(readJson), CF = new Map();
@@ -143,6 +145,10 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
     }
     if (k.startsWith('c-')) { // the CO2 post
       if (!CF.has(lang)) CF.set(lang, carbonFacts(CB, n)); const v = CF.get(lang)[k];
+      if (v == null || /NaN|undefined/.test(v)) throw new Error(`analyses: no value ${key}`); return v;
+    }
+    if (k.startsWith('s-')) { // the highest and lowest starts
+      if (!SF.has(lang)) SF.set(lang, startFacts(ST, n)); const v = SF.get(lang)[k];
       if (v == null || /NaN|undefined/.test(v)) throw new Error(`analyses: no value ${key}`); return v;
     }
     if (k.startsWith('r-')) { // the records post
@@ -245,6 +251,7 @@ ${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y 
 
   // every area of the site: share of its network in each measured class, hardest first (country after the name)
   Object.assign(FIGS, recordFigs(RC, { esc, fmtN, Lin }));
+  if (ST) Object.assign(FIGS, startFigs(ST, { esc, fmtN, Lin }));
   Object.assign(FIGS, wildlifeFigs(WL, { esc, fmtN, Lin }));
   Object.assign(FIGS, holidayFigs(HL, { esc, fmtN, Lin }));
   Object.assign(FIGS, carbonFigs(CB, { esc, fmtN, Lin }));
@@ -298,7 +305,7 @@ ${out}
   const md = (src, lang, R) => {
     const root = R + (lang === 'fr' ? '' : lang + '/');
     // a name with a page (records post: run page or the area's runs map) becomes a link
-    const href = k => k.startsWith('r-') ? (RF.has(lang) || values(lang, k), RF.get(lang)[`${k}@href`]) : null;
+    const href = k => k.startsWith('r-') ? (RF.has(lang) || values(lang, k), RF.get(lang)[`${k}@href`]) : k.startsWith('s-') ? (SF.has(lang) || values(lang, k), SF.get(lang)[`${k}@href`]) : null;
     const sub = k => k === 'root' ? root : k.startsWith('n:') ? (v => (h => h ? `<a href="${root}${h}">${v}</a>` : v)(href(k.slice(2))))(esc(values(lang, k.slice(2)))) : (() => { throw new Error(`analyses: unknown {{${k}}}`); })();
     const inline = s => esc(s).replace(/\{\{([^}|]+)\}\}/g, (_, k) => sub(k.trim()))
       .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>')
