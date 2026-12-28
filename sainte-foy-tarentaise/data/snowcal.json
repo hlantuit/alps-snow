@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T09:05:49.418Z",
+ "generated": "2026-12-28T02:03:47.682Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.113,
-  "dT": -0.938,
+  "k": 1.125,
+  "dT": -1,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 5.125,
-  "twMid": -0.656,
-  "tauCold": 86.25,
-  "rhoCold": 377.5
+  "ddfS": 5.375,
+  "twMid": -0.719,
+  "tauCold": 97.5,
+  "rhoCold": 387.5
  },
  "defaults": {
   "k": 1,
@@ -122,7 +122,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 386,
+   "observations": 448,
    "stations": 8
   }
  ],
@@ -130,11 +130,11 @@
   "rmseCm": {
    "free": {
     "default": 44.9,
-    "calibrated": 39.5
+    "calibrated": 39.2
    },
    "live": {
     "default": 25,
-    "calibrated": 22.2
+    "calibrated": 22.1
    }
   },
   "heldOut": [
@@ -143,21 +143,21 @@
     "n": 665,
     "free": {
      "default": 35.6,
-     "calibrated": 20.1
+     "calibrated": 19.6
     },
     "live": {
      "default": 12.4,
      "calibrated": 10.4
     },
     "params": {
-     "k": 1.175,
-     "dT": 0,
+     "k": 1.163,
+     "dT": -0.125,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.625,
-     "twMid": 0.156,
+     "ddfS": 4.75,
+     "twMid": 0.094,
      "tauCold": 93.75,
-     "rhoCold": 395
+     "rhoCold": 390
     }
    },
    {
@@ -165,21 +165,21 @@
     "n": 1635,
     "free": {
      "default": 33.6,
-     "calibrated": 59.4
+     "calibrated": 59.5
     },
     "live": {
      "default": 28.9,
-     "calibrated": 24.1
+     "calibrated": 24.2
     },
     "params": {
-     "k": 1.313,
+     "k": 1.3,
      "dT": -0.5,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 5.625,
-     "twMid": 0.25,
-     "tauCold": 45,
-     "rhoCold": 372.5
+     "twMid": 0.313,
+     "tauCold": 48.75,
+     "rhoCold": 370
     }
    },
    {
@@ -187,7 +187,7 @@
     "n": 1620,
     "free": {
      "default": 43.4,
-     "calibrated": 23.5
+     "calibrated": 23.3
     },
     "live": {
      "default": 20.2,
@@ -199,8 +199,8 @@
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 4,
-     "twMid": 0.375,
-     "tauCold": 101.25,
+     "twMid": 0.406,
+     "tauCold": 105,
      "rhoCold": 375
     }
    },
@@ -209,33 +209,33 @@
     "n": 1620,
     "free": {
      "default": 61.2,
-     "calibrated": 36.9
+     "calibrated": 36.4
     },
     "live": {
      "default": 30.3,
-     "calibrated": 28.5
+     "calibrated": 28.3
     },
     "params": {
      "k": 1.1,
-     "dT": -0.125,
-     "grad": 0.025,
+     "dT": -0.25,
+     "grad": 0,
      "ddfW": 0.1,
      "ddfS": 4.75,
-     "twMid": 0.188,
-     "tauCold": 75,
-     "rhoCold": 390
+     "twMid": 0.063,
+     "tauCold": 82.5,
+     "rhoCold": 380
     }
    },
    {
     "winter": "2026-27",
-    "n": 386,
+    "n": 448,
     "free": {
-     "default": 20.2,
-     "calibrated": 17.1
+     "default": 23.2,
+     "calibrated": 18.5
     },
     "live": {
-     "default": 15.9,
-     "calibrated": 15.4
+     "default": 16.9,
+     "calibrated": 16
     },
     "params": {
      "k": 1.137,
@@ -260,8 +260,8 @@
      "name": "Sainte-Foy Station",
      "z": 1524,
      "n": 127,
-     "rmse": 22.3,
-     "bias": -17.7
+     "rmse": 22.4,
+     "bias": -17.6
     },
     {
      "id": "73054001",
@@ -276,16 +276,16 @@
      "name": "Les Arcs",
      "z": 2040,
      "n": 161,
-     "rmse": 15.5,
-     "bias": -7.4
+     "rmse": 15.2,
+     "bias": -6.8
     },
     {
      "id": "73304404",
      "name": "Val d'Isère",
      "z": 1854,
      "n": 159,
-     "rmse": 13.4,
-     "bias": -10.8
+     "rmse": 13.2,
+     "bias": -10.4
     }
    ]
   },
@@ -297,8 +297,8 @@
      "name": "Sainte-Foy Station",
      "z": 1524,
      "n": 122,
-     "rmse": 7.1,
-     "bias": 4.2
+     "rmse": 7.4,
+     "bias": 4.6
     },
     {
      "id": "73054001",
@@ -313,48 +313,48 @@
      "name": "Les Arcs",
      "z": 2040,
      "n": 150,
-     "rmse": 35.8,
-     "bias": 32.5
+     "rmse": 36.8,
+     "bias": 33.7
     },
     {
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
      "n": 170,
-     "rmse": 35.4,
-     "bias": 31.3
+     "rmse": 36.3,
+     "bias": 32.1
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
      "n": 258,
-     "rmse": 51.1,
-     "bias": 44.6
+     "rmse": 51.6,
+     "bias": 45.1
     },
     {
      "id": "73296406",
      "name": "Le Chevril (Nivose)",
      "z": 2559,
      "n": 258,
-     "rmse": 57,
-     "bias": 52.2
+     "rmse": 58,
+     "bias": 53.2
     },
     {
      "id": "73304404",
      "name": "Val d'Isère",
      "z": 1854,
      "n": 161,
-     "rmse": 44.3,
-     "bias": 42.2
+     "rmse": 45,
+     "bias": 43.1
     },
     {
      "id": "73071403",
      "name": "Bellecôte (Nivose)",
      "z": 2992,
      "n": 258,
-     "rmse": 28.3,
-     "bias": -14.5
+     "rmse": 28.5,
+     "bias": -14.2
     }
    ]
   },
@@ -366,8 +366,8 @@
      "name": "Sainte-Foy Station",
      "z": 1524,
      "n": 117,
-     "rmse": 12.9,
-     "bias": -7.8
+     "rmse": 13,
+     "bias": -7.4
     },
     {
      "id": "73054001",
@@ -382,48 +382,48 @@
      "name": "Les Arcs",
      "z": 2040,
      "n": 143,
-     "rmse": 29.9,
-     "bias": -28.5
+     "rmse": 29.1,
+     "bias": -27.6
     },
     {
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
      "n": 180,
-     "rmse": 34,
-     "bias": -23.6
+     "rmse": 33.3,
+     "bias": -23
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
      "n": 257,
-     "rmse": 14.6,
-     "bias": -0.5
+     "rmse": 14.2,
+     "bias": -0.1
     },
     {
      "id": "73296406",
      "name": "Le Chevril (Nivose)",
      "z": 2559,
      "n": 257,
-     "rmse": 16.1,
-     "bias": -7.5
+     "rmse": 15.8,
+     "bias": -7.1
     },
     {
      "id": "73304404",
      "name": "Val d'Isère",
      "z": 1854,
      "n": 152,
-     "rmse": 12.3,
-     "bias": 7.6
+     "rmse": 12.6,
+     "bias": 8.3
     },
     {
      "id": "73071403",
      "name": "Bellecôte (Nivose)",
      "z": 2992,
      "n": 257,
-     "rmse": 21.4,
-     "bias": -4.3
+     "rmse": 21.7,
+     "bias": -4.1
     }
    ]
   },
@@ -435,8 +435,8 @@
      "name": "Sainte-Foy Station",
      "z": 1524,
      "n": 119,
-     "rmse": 20.6,
-     "bias": -16.2
+     "rmse": 20.5,
+     "bias": -15.7
     },
     {
      "id": "73054001",
@@ -451,48 +451,48 @@
      "name": "Les Arcs",
      "z": 2040,
      "n": 152,
-     "rmse": 46.5,
-     "bias": -41.1
+     "rmse": 45.8,
+     "bias": -40.4
     },
     {
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
      "n": 175,
-     "rmse": 51.5,
-     "bias": -39.2
+     "rmse": 50.9,
+     "bias": -38.8
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
      "n": 257,
-     "rmse": 13.2,
-     "bias": 5.8
+     "rmse": 13,
+     "bias": 6
     },
     {
      "id": "73296406",
      "name": "Le Chevril (Nivose)",
      "z": 2559,
      "n": 257,
-     "rmse": 30.3,
-     "bias": 24.9
+     "rmse": 30.4,
+     "bias": 25
     },
     {
      "id": "73304404",
      "name": "Val d'Isère",
      "z": 1854,
      "n": 146,
-     "rmse": 13.2,
-     "bias": -6.4
+     "rmse": 12.7,
+     "bias": -6
     },
     {
      "id": "73071403",
      "name": "Bellecôte (Nivose)",
      "z": 2992,
      "n": 257,
-     "rmse": 46.3,
-     "bias": -39.5
+     "rmse": 45.9,
+     "bias": -39.2
     }
    ]
   },
@@ -503,15 +503,15 @@
      "id": "73232400",
      "name": "Sainte-Foy Station",
      "z": 1524,
-     "n": 12,
-     "rmse": 3.9,
-     "bias": -1.2
+     "n": 20,
+     "rmse": 7.3,
+     "bias": -4.6
     },
     {
      "id": "73054001",
      "name": "Bourg-Saint-Maurice",
      "z": 865,
-     "n": 78,
+     "n": 86,
      "rmse": 0,
      "bias": 0
     },
@@ -519,49 +519,49 @@
      "id": "73054401",
      "name": "Les Arcs",
      "z": 2040,
-     "n": 12,
-     "rmse": 17.5,
-     "bias": -10.1
+     "n": 18,
+     "rmse": 18.7,
+     "bias": -13.2
     },
     {
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
-     "n": 24,
-     "rmse": 28.9,
-     "bias": -23.3
+     "n": 32,
+     "rmse": 30.7,
+     "bias": -26.2
     },
     {
      "id": "73296005",
      "name": "Tignes (auto)",
      "z": 2084,
-     "n": 78,
-     "rmse": 11.4,
-     "bias": -3.5
+     "n": 86,
+     "rmse": 10.8,
+     "bias": -2.6
     },
     {
      "id": "73296406",
      "name": "Le Chevril (Nivose)",
      "z": 2559,
-     "n": 78,
-     "rmse": 19.4,
-     "bias": 12.4
+     "n": 86,
+     "rmse": 21.3,
+     "bias": 14.3
     },
     {
      "id": "73304404",
      "name": "Val d'Isère",
      "z": 1854,
-     "n": 26,
-     "rmse": 7.6,
-     "bias": 3.9
+     "n": 34,
+     "rmse": 9,
+     "bias": 5.8
     },
     {
      "id": "73071403",
      "name": "Bellecôte (Nivose)",
      "z": 2992,
-     "n": 78,
-     "rmse": 25.3,
-     "bias": -17.8
+     "n": 86,
+     "rmse": 25.9,
+     "bias": -18.6
     }
    ]
   }
