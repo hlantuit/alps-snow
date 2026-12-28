@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-20T05:03:56.599Z",
- "used": true,
- "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "generated": "2026-12-28T18:07:10.964Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
-  "k": 1.5,
-  "dT": -0.938,
-  "grad": 0.388,
-  "ddfW": 0.1,
-  "ddfS": 6.5,
-  "twMid": 0.188,
-  "tauCold": 27.75,
-  "rhoCold": 335
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
  },
  "defaults": {
   "k": 1,
@@ -104,19 +104,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 245,
-   "stations": 4
+   "observations": 296,
+   "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 50.2,
-    "calibrated": 22.5
+    "default": 50,
+    "calibrated": 22.2
    },
    "live": {
     "default": 16.4,
-    "calibrated": 16.8
+    "calibrated": 17
    }
   },
   "heldOut": [
@@ -125,21 +125,21 @@
     "n": 951,
     "free": {
      "default": 51.5,
-     "calibrated": 31.7
+     "calibrated": 30.8
     },
     "live": {
      "default": 15,
-     "calibrated": 10.9
+     "calibrated": 10.4
     },
     "params": {
-     "k": 1.587,
-     "dT": -0.25,
-     "grad": 0.3,
-     "ddfW": 0.438,
-     "ddfS": 7.375,
-     "twMid": 1.406,
-     "tauCold": 75,
-     "rhoCold": 355
+     "k": 1.525,
+     "dT": 0,
+     "grad": 0.375,
+     "ddfW": 0.188,
+     "ddfS": 7.125,
+     "twMid": 1.469,
+     "tauCold": 56.25,
+     "rhoCold": 347.5
     }
    },
    {
@@ -147,21 +147,21 @@
     "n": 1060,
     "free": {
      "default": 62,
-     "calibrated": 24
+     "calibrated": 23.7
     },
     "live": {
      "default": 20.1,
-     "calibrated": 21.8
+     "calibrated": 22.9
     },
     "params": {
-     "k": 1.462,
-     "dT": -0.938,
-     "grad": 0.388,
+     "k": 1.438,
+     "dT": -0.75,
+     "grad": 0.425,
      "ddfW": 0.1,
-     "ddfS": 4.625,
-     "twMid": -0.25,
-     "tauCold": 116.25,
-     "rhoCold": 337.5
+     "ddfS": 4.125,
+     "twMid": -0.156,
+     "tauCold": 75,
+     "rhoCold": 312.5
     }
    },
    {
@@ -169,21 +169,21 @@
     "n": 1071,
     "free": {
      "default": 45.4,
-     "calibrated": 18
+     "calibrated": 18.4
     },
     "live": {
      "default": 17.6,
-     "calibrated": 17.3
+     "calibrated": 17.5
     },
     "params": {
-     "k": 1.65,
-     "dT": -0.938,
-     "grad": 0.263,
+     "k": 1.738,
+     "dT": -1,
+     "grad": 0.212,
      "ddfW": 0.1,
-     "ddfS": 6.625,
-     "twMid": -0.063,
+     "ddfS": 6.875,
+     "twMid": -0.313,
      "tauCold": 24,
-     "rhoCold": 332.5
+     "rhoCold": 340
     }
    },
    {
@@ -191,33 +191,33 @@
     "n": 1121,
     "free": {
      "default": 46.1,
-     "calibrated": 17.1
+     "calibrated": 17.2
     },
     "live": {
      "default": 14,
      "calibrated": 16.5
     },
     "params": {
-     "k": 1.45,
-     "dT": -0.875,
-     "grad": 0.55,
+     "k": 1.575,
+     "dT": -0.625,
+     "grad": 0.425,
      "ddfW": 0.1,
-     "ddfS": 5.875,
-     "twMid": 0.25,
+     "ddfS": 5.625,
+     "twMid": 0.344,
      "tauCold": 24,
-     "rhoCold": 360
+     "rhoCold": 365
     }
    },
    {
     "winter": "2026-27",
-    "n": 245,
+    "n": 296,
     "free": {
-     "default": 12.2,
-     "calibrated": 6
+     "default": 16.2,
+     "calibrated": 9.3
     },
     "live": {
-     "default": 5.3,
-     "calibrated": 5.3
+     "default": 6.7,
+     "calibrated": 6
     },
     "params": {
      "k": 1.5,
@@ -242,48 +242,48 @@
      "name": "Montgenèvre",
      "z": 2134,
      "n": 104,
-     "rmse": 28.3,
-     "bias": -27.4
+     "rmse": 66,
+     "bias": -64.8
     },
     {
      "id": "05027001",
      "name": "Cervières",
      "z": 1614,
      "n": 177,
-     "rmse": 17,
-     "bias": -11.9
+     "rmse": 29.5,
+     "bias": -20.6
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
      "n": 218,
-     "rmse": 7.8,
-     "bias": -4.4
+     "rmse": 11.7,
+     "bias": -6.8
     },
     {
      "id": "05133400",
      "name": "Chantemerle",
      "z": 1905,
      "n": 115,
-     "rmse": 28.1,
-     "bias": -26.6
+     "rmse": 54.4,
+     "bias": -52.9
     },
     {
      "id": "05079400",
      "name": "Le Monêtier-les-Bains",
      "z": 2185,
      "n": 119,
-     "rmse": 45.2,
-     "bias": -42.5
+     "rmse": 83.5,
+     "bias": -80.1
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
      "n": 218,
-     "rmse": 14,
-     "bias": -8.8
+     "rmse": 31.2,
+     "bias": -21
     }
    ]
   },
@@ -295,48 +295,48 @@
      "name": "Montgenèvre",
      "z": 2134,
      "n": 99,
-     "rmse": 26.1,
-     "bias": 15.7
+     "rmse": 76.5,
+     "bias": -75.8
     },
     {
      "id": "05027001",
      "name": "Cervières",
      "z": 1614,
      "n": 206,
-     "rmse": 6.5,
-     "bias": -2.5
+     "rmse": 12.1,
+     "bias": -7.6
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
      "n": 258,
-     "rmse": 4.9,
-     "bias": -0.5
+     "rmse": 4.1,
+     "bias": -1.2
     },
     {
      "id": "05133400",
      "name": "Chantemerle",
      "z": 1905,
      "n": 125,
-     "rmse": 15.7,
-     "bias": -5.2
+     "rmse": 55.6,
+     "bias": -53.9
     },
     {
      "id": "05079400",
      "name": "Le Monêtier-les-Bains",
      "z": 2185,
      "n": 116,
-     "rmse": 43.5,
-     "bias": -41.1
+     "rmse": 134.4,
+     "bias": -131
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
      "n": 256,
-     "rmse": 10.4,
-     "bias": 3.6
+     "rmse": 19.1,
+     "bias": -13.5
     }
    ]
   },
@@ -348,48 +348,48 @@
      "name": "Montgenèvre",
      "z": 2134,
      "n": 101,
-     "rmse": 17.9,
-     "bias": 6.2
+     "rmse": 51.4,
+     "bias": -50.9
     },
     {
      "id": "05027001",
      "name": "Cervières",
      "z": 1614,
      "n": 211,
-     "rmse": 9.7,
-     "bias": -5.3
+     "rmse": 30.8,
+     "bias": -22
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
      "n": 256,
-     "rmse": 2.9,
-     "bias": -0.7
+     "rmse": 5,
+     "bias": -2.2
     },
     {
      "id": "05133400",
      "name": "Chantemerle",
      "z": 1905,
      "n": 116,
-     "rmse": 14.6,
-     "bias": 9.6
+     "rmse": 42.2,
+     "bias": -40.1
     },
     {
      "id": "05079400",
      "name": "Le Monêtier-les-Bains",
      "z": 2185,
      "n": 130,
-     "rmse": 41.1,
-     "bias": -37.3
+     "rmse": 93.4,
+     "bias": -89.3
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
      "n": 257,
-     "rmse": 12.5,
-     "bias": 7.8
+     "rmse": 26.8,
+     "bias": -18.1
     }
    ]
   },
@@ -401,48 +401,48 @@
      "name": "Montgenèvre",
      "z": 2134,
      "n": 105,
-     "rmse": 19.8,
-     "bias": 6.8
+     "rmse": 54.5,
+     "bias": -51.8
     },
     {
      "id": "05027001",
      "name": "Cervières",
      "z": 1614,
      "n": 257,
-     "rmse": 7,
-     "bias": -3.6
+     "rmse": 32.2,
+     "bias": -21.1
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
      "n": 254,
-     "rmse": 4.8,
-     "bias": 2.3
+     "rmse": 10.7,
+     "bias": -4.6
     },
     {
      "id": "05133400",
      "name": "Chantemerle",
      "z": 1905,
      "n": 127,
-     "rmse": 18.3,
-     "bias": -12
+     "rmse": 58.7,
+     "bias": -52.8
     },
     {
      "id": "05079400",
      "name": "Le Monêtier-les-Bains",
      "z": 2185,
      "n": 121,
-     "rmse": 17.8,
-     "bias": -9.6
+     "rmse": 75.4,
+     "bias": -69.9
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
      "n": 257,
-     "rmse": 18.5,
-     "bias": 11.3
+     "rmse": 17.1,
+     "bias": -9.7
     }
    ]
   },
@@ -453,33 +453,41 @@
      "id": "05027001",
      "name": "Cervières",
      "z": 1614,
-     "n": 78,
-     "rmse": 5.7,
-     "bias": -3.5
+     "n": 87,
+     "rmse": 14.9,
+     "bias": -9.8
     },
     {
      "id": "05183001",
      "name": "Villar-Saint-Pancrace",
      "z": 1310,
-     "n": 78,
+     "n": 87,
      "rmse": 2.6,
-     "bias": 0.7
+     "bias": -1
     },
     {
      "id": "05133400",
      "name": "Chantemerle",
      "z": 1905,
-     "n": 11,
-     "rmse": 7.2,
-     "bias": 5.1
+     "n": 19,
+     "rmse": 20.4,
+     "bias": -20.2
+    },
+    {
+     "id": "05079400",
+     "name": "Le Monêtier-les-Bains",
+     "z": 2185,
+     "n": 16,
+     "rmse": 30.2,
+     "bias": -29.7
     },
     {
      "id": "05007003",
      "name": "Arvieux",
      "z": 1825,
-     "n": 78,
-     "rmse": 7.7,
-     "bias": 5
+     "n": 87,
+     "rmse": 5.9,
+     "bias": -3.2
     }
    ]
   }
