@@ -8,6 +8,7 @@ name: Instagram posts
 # And at any time of year, as soon as a new blog post is pushed (a new content/analyses/<date>-<slug>/en.md; edits to an old post do
 # nothing): its reel, once. Commit the built pages with the post: the run waits for the page to be online. Put [no instagram] in
 # the commit message to publish a post without it.
+# A new post that social/plan.json puts on a Tuesday gets its reel that day instead (week.mjs, `blog`).
 # The other days of the week: social-week.yml (prepares), social-approve.yml (the owner's answer), social-daily.yml (posts).
 # Posting needs the repo secret IG_TOKEN (Meta system-user token from the app's Unified login, or an Instagram user token);
 # without it the run only makes the reel. It posts only as @pistemeter.
@@ -65,6 +66,10 @@ jobs:
             # the posts added by this push; with several, the newest (the others stay in the off-season queue)
             slug=$(git diff --name-only --no-renames --diff-filter=A "$BEFORE" HEAD -- 'content/analyses/*/en.md' | sort | tail -1 | sed -E 's#^content/analyses/[0-9]{4}-[0-9]{2}-[0-9]{2}-(.+)/en\.md$#\1#')
             case "$MESSAGE" in *'[no instagram]'*) slug= ;; esac
+            # planned for a Tuesday (social/plan.json): social-daily.yml posts its reel that day, not now
+            if [ -n "$slug" ] && node -e "const t=new Date().toISOString().slice(0,10);process.exit(Object.entries(require('./social/plan.json')).some(([d,p])=>p.kind==='blog'&&p.slug===process.argv[1]&&d>=t)?0:1)" "$slug"; then
+              echo "The reel of $slug goes out on its Tuesday (social/plan.json)." >> "$GITHUB_STEP_SUMMARY"; slug=
+            fi
             [ -n "$slug" ] && what=blog
           fi
           echo "slug=$slug" >> "$GITHUB_OUTPUT"

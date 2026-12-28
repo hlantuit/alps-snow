@@ -12,5 +12,23 @@
   "de": "Ein Murmeltier am Rand eines Schneefelds bei der Herpie-Mine, Skigebiet Alpe d’Huez",
   "it": "Una marmotta al bordo di un nevaio vicino alla miniera dell’Herpie, comprensorio dell’Alpe d’Huez",
   "nl": "Een alpenmarmot aan de rand van een sneeuwveld bij de Herpie-mijn, skigebied Alpe d’Huez"
+ },
+ "reel": {
+  "fig": 2,
+  "only": [
+   "Alpine chough",
+   "Golden eagle",
+   "Alpine marmot",
+   "Bearded vulture",
+   "Alpine ibex",
+   "Wolf",
+   "Lynx",
+   "Brown bear"
+  ],
+  "value": "^\\d+",
+  "head": "Around how many ski areas have they been seen?",
+  "note": "Out of {0} ski areas, records since 2000. Source: GBIF.",
+  "cap": "out of (\\d+)",
+  "colour": "#9fd0f2"
  }
 }

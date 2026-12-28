@@ -12,5 +12,11 @@
   "de": "Blick die Pisten hinunter über dem Arvan-Tal, Saint-Sorlin-d’Arves (Les Sybelles)",
   "it": "Vista sulle piste sopra la valle dell’Arvan, Saint-Sorlin-d’Arves (Les Sybelles)",
   "nl": "Uitzicht over de pistes boven het Arvan-dal, Saint-Sorlin-d’Arves (Les Sybelles)"
+ },
+ "reel": {
+  "fig": 0,
+  "first": 7,
+  "head": "The longest runs we measured",
+  "note": "Bar: the run’s colour. Yellow: outside the Alps."
  }
 }

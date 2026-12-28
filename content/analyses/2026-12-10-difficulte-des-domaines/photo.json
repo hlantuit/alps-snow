@@ -12,5 +12,13 @@
   "de": "Eine Skischulgruppe in der Buckelpiste, Piste Edelweiss, Les Arcs",
   "it": "Una lezione di sci sulle gobbe, pista Edelweiss, Les Arcs",
   "nl": "Een skiles op de bulten, piste Edelweiss, Les Arcs"
+ },
+ "reel": {
+  "fig": 0,
+  "first": 4,
+  "last": 3,
+  "head": "Share of difficult runs",
+  "note": "By measured steepness, not by the colour on the map. Black and red: 20° and more.",
+  "skip": "Sybelles"
  }
 }

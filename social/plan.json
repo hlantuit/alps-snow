@@ -21,12 +21,48 @@
   "kind": "sun",
   "area": "ischgl"
  },
+ "2027-01-05": {
+  "kind": "blog",
+  "slug": "records"
+ },
  "2027-01-08": {
   "kind": "follow",
   "area": "la-clusaz"
  },
+ "2027-01-12": {
+  "kind": "blog",
+  "slug": "departs-les-plus-hauts"
+ },
  "2027-01-18": {
   "kind": "sunback",
   "area": "val-cenis/lanslebourg"
+ },
+ "2027-01-19": {
+  "kind": "blog",
+  "slug": "difficulte-des-domaines"
+ },
+ "2027-01-26": {
+  "kind": "blog",
+  "slug": "soleil-et-orientation"
+ },
+ "2027-02-02": {
+  "kind": "blog",
+  "slug": "prix-du-kilometre"
+ },
+ "2027-02-09": {
+  "kind": "blog",
+  "slug": "retour-au-village"
+ },
+ "2027-02-16": {
+  "kind": "blog",
+  "slug": "longueur-des-pistes"
+ },
+ "2027-02-23": {
+  "kind": "blog",
+  "slug": "noms-des-pistes"
+ },
+ "2027-03-02": {
+  "kind": "blog",
+  "slug": "faune"
  }
 }

@@ -11,20 +11,35 @@
 // social/week/index.html shows the week (not indexed, not linked). Env TODAY=YYYY-MM-DD, WEEK_DIR=<folder> for a test.
 // social/plan.json may put another series on a day ({ "2026-12-28": { "kind": "sun", "area": "livigno" } }); `new mon` then draws another area of that series.
 import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import * as L from './lib.mjs'; import * as SERIES from './series.mjs'; import * as SUN from './sun-stories.mjs'; import { check } from './checks.mjs';
-const S = { ...SERIES, ...SUN }, DIR = process.env.WEEK_DIR || 'social/week', FILE = `${DIR}/week.json`, DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], KIND = { mon: 'run', tue: 'guess', wed: 'duel', fri: 'sun', sat: 'mountain' };
+const S = { ...SERIES, ...SUN }, DIR = process.env.WEEK_DIR || 'social/week', FILE = `${DIR}/week.json`, DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], KIND = { mon: 'run', tue: 'blog', wed: 'duel', fri: 'sun', sat: 'mountain' };
 const PLAN = fs.existsSync('social/plan.json') ? JSON.parse(fs.readFileSync('social/plan.json', 'utf8')) : {};
-const EXTRA = { follow: 'stay in the sun all day', sunback: 'the sun comes back', intro: 'what Pistemeter is' }; // series without a day of their own (sun-stories.mjs), only from plan.json
-const LABEL = { mon: 'Monday: one run, measured', tue: 'Tuesday: guess the colour', wed: 'Wednesday: duel', thu: 'Thursday: snow radar', fri: 'Friday: where is the sun?', sat: 'Saturday: one mountain, every run', sun: 'Sunday: what really fell' };
+const EXTRA = { follow: 'stay in the sun all day', sunback: 'the sun comes back', intro: 'what Pistemeter is', guess: 'guess the colour' }; // series without a day of their own (sun-stories.mjs), only from plan.json
+const LABEL = { mon: 'Monday: one run, measured', tue: 'Tuesday: from the blog', wed: 'Wednesday: duel', thu: 'Thursday: snow radar', fri: 'Friday: where is the sun?', sat: 'Saturday: one mountain, every run', sun: 'Sunday: what really fell' };
 const [cmd, ...rest] = process.argv.slice(2), out = (k, v) => { console.log(`${k}=${v}`); if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
 const today = process.env.TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()), add = (d, n) => new Date(Date.parse(`${d}T12:00Z`) + n * 864e5).toISOString().slice(0, 10), dow = d => (new Date(`${d}T12:00Z`).getUTCDay() + 6) % 7;
 const load = () => JSON.parse(fs.readFileSync(FILE, 'utf8')), save = w => { fs.writeFileSync(FILE, JSON.stringify(w, null, 1)); page(w); };
 
+// Tuesday (owner, 28 Dec 2026): a reel of one blog post. plan.json names it ({ "kind": "blog", "slug": "records" }); a new article must be online by the Saturday
+// before. Not there yet: the next planned one, then any other never posted; none left: null, and the guess is made instead.
+const BLOG = 'social/blog-reel.json';
+function blog(d, date, refused) {
+  const done = new Set([...JSON.parse(fs.readFileSync(BLOG, 'utf8')).history.map(h => h.key), ...L.history().filter(h => h.kind === 'blog').flatMap(h => h.keys), ...refused.flat()]);
+  const have = fs.readdirSync('content/analyses').filter(f => /^\d{4}-\d\d-\d\d-/.test(f)).sort().map(f => f.slice(11)), planned = Object.entries(PLAN).filter(([, p]) => p.kind === 'blog').sort().map(([, p]) => p.slug);
+  for (const slug of new Set([PLAN[date]?.slug, ...planned, ...have])) {
+    if (!have.includes(slug) || done.has(slug)) continue;
+    const r = spawnSync(process.execPath, ['scripts/social/blog-reel.mjs', '--slug', slug], { stdio: 'inherit', env: { ...process.env, REEL_OUT: DIR, REEL_NAME: d } }), f = `${DIR}/${d}.json`;
+    if (r.status !== 0 || !fs.existsSync(f)) { console.error(`${d}: no reel of ${slug}, the next one`); continue; }
+    const j = JSON.parse(fs.readFileSync(f, 'utf8')); fs.rmSync(f); return { kind: 'blog', lang: 'en', keys: [slug], media: [`${d}.mp4`], cover: `${d}.jpg`, title: j.title.en, caption: j.caption };
+  }
+  return null;
+}
 async function make(w, days) {
   fs.mkdirSync(DIR, { recursive: true });
   for (const d of days) { // a fresh browser for each: the 3D scenes use a lot of memory
-    const old = w.days[d], n = (old?.try || 0) + 1, date = add(w.monday, DAYS.indexOf(d)), kind = (n > 1 && ['sunback', 'intro'].includes(PLAN[date]?.kind) ? null : PLAN[date]?.kind) || KIND[d], force = n === 1 ? PLAN[date]?.area : undefined;
+    const old = w.days[d], n = (old?.try || 0) + 1, date = add(w.monday, DAYS.indexOf(d)), kind0 = (n > 1 && ['sunback', 'intro'].includes(PLAN[date]?.kind) ? null : PLAN[date]?.kind) || KIND[d], force = n === 1 ? PLAN[date]?.area : undefined;
     L.pending.length = 0; L.pending.push(...Object.values(w.days), ...(old?.refused || []).map(keys => ({ kind, keys })));
-    let p; for (let i = 0; !p; i++) { const b = await L.browser(); try { p = await S[kind](b, DIR, L.rng(`${date}/${n}`), date, force, d); } catch (e) { if (i === 1) throw e; console.error(`${d}: ${e.message.split('\n')[0]}, once more`); } finally { await b.close().catch(() => {}); } }
+    let p = kind0 === 'blog' ? blog(d, date, [...(old?.refused || []), ...(old ? [old.keys] : [])]) : null; const kind = kind0 === 'blog' && !p ? 'guess' : kind0;
+    for (let i = 0; !p; i++) { const b = await L.browser(); try { p = await S[kind](b, DIR, L.rng(`${date}/${n}`), date, force, d); } catch (e) { if (i === 1) throw e; console.error(`${d}: ${e.message.split('\n')[0]}, once more`); } finally { await b.close().catch(() => {}); } }
     delete p.curve; p.caption = L.mention(p.caption, p.keys);
     w.days[d] = { date, kind, try: n, ok: null, ...p, refused: [...(old?.refused || []), ...(old ? [old.keys] : [])] }; console.log(`${d}: ${p.title}`);
   }
@@ -87,5 +102,6 @@ if (cmd === 'prepare') {
 } else if (cmd === 'posted') {
   const p = JSON.parse(fs.readFileSync(`${DIR}/today.json`, 'utf8')); if (!p.posted) throw new Error('nothing was posted');
   const h = fs.existsSync(L.HISTORY) ? JSON.parse(fs.readFileSync(L.HISTORY, 'utf8')) : []; if (!h.some(x => x.key === p.key)) h.push({ key: p.key, kind: p.kind, keys: p.keys, title: p.title, id: p.posted.id }); fs.writeFileSync(L.HISTORY, JSON.stringify(h, null, 1));
+  if (p.kind === 'blog') { const j = JSON.parse(fs.readFileSync(BLOG, 'utf8')); if (!j.history.some(x => x.key === p.keys[0])) j.history.push({ ...p.posted, key: p.keys[0] }); fs.writeFileSync(BLOG, JSON.stringify(j, null, 1)); } // social.yml must not post it a second time
   const d = p.key.slice(11); if (fs.existsSync(FILE)) { const w = load(); const x = w.extra?.find(e => e.date === p.key.slice(0, 10)) || (w.days[d]?.date === p.key.slice(0, 10) ? w.days[d] : null); if (x) { x.posted = p.posted.id; save(w); } }
 } else throw new Error('prepare | remake | reply | today | posted');
