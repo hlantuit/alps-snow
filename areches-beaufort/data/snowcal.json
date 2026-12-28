@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:12:20.952Z",
+ "generated": "2026-12-28T03:51:36.803Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 263,
-   "stations": 4
+   "observations": 299,
+   "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 34.4,
-    "calibrated": 42.9
+    "default": 34.3,
+    "calibrated": 42.6
    },
    "live": {
     "default": 17.4,
-    "calibrated": 15.4
+    "calibrated": 15.3
    }
   },
   "heldOut": [
@@ -134,21 +134,21 @@
     "n": 1005,
     "free": {
      "default": 13.3,
-     "calibrated": 10.6
+     "calibrated": 10.7
     },
     "live": {
      "default": 13,
-     "calibrated": 10.5
+     "calibrated": 10.6
     },
     "params": {
-     "k": 0.975,
+     "k": 0.988,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 3.75,
+     "ddfS": 3.875,
      "twMid": -0.75,
      "tauCold": 217.5,
-     "rhoCold": 385
+     "rhoCold": 387.5
     }
    },
    {
@@ -156,21 +156,21 @@
     "n": 1383,
     "free": {
      "default": 38.7,
-     "calibrated": 63.8
+     "calibrated": 63.5
     },
     "live": {
      "default": 19,
-     "calibrated": 14.6
+     "calibrated": 15
     },
     "params": {
-     "k": 1.113,
-     "dT": 0,
+     "k": 1.087,
+     "dT": -0.125,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.25,
-     "twMid": 0.25,
-     "tauCold": 135,
-     "rhoCold": 360
+     "ddfS": 4.375,
+     "twMid": 0.219,
+     "tauCold": 138.75,
+     "rhoCold": 357.5
     }
    },
    {
@@ -178,21 +178,21 @@
     "n": 1279,
     "free": {
      "default": 20.3,
-     "calibrated": 22
+     "calibrated": 21.8
     },
     "live": {
      "default": 14.3,
-     "calibrated": 15.4
+     "calibrated": 14.8
     },
     "params": {
-     "k": 0.963,
-     "dT": 0.25,
+     "k": 1.025,
+     "dT": 0.375,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 3.125,
+     "ddfS": 3.625,
      "twMid": -0.75,
-     "tauCold": 225,
-     "rhoCold": 385
+     "tauCold": 217.5,
+     "rhoCold": 400
     }
    },
    {
@@ -200,32 +200,32 @@
     "n": 1275,
     "free": {
      "default": 51.4,
-     "calibrated": 50.2
+     "calibrated": 50
     },
     "live": {
      "default": 22.3,
-     "calibrated": 20
+     "calibrated": 19.8
     },
     "params": {
      "k": 0.8,
      "dT": 0,
      "grad": 0.05,
      "ddfW": 0.1,
-     "ddfS": 3.875,
-     "twMid": -0.438,
-     "tauCold": 195,
-     "rhoCold": 357.5
+     "ddfS": 4,
+     "twMid": -0.375,
+     "tauCold": 198.75,
+     "rhoCold": 352.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 263,
+    "n": 299,
     "free": {
-     "default": 7.6,
-     "calibrated": 9.9
+     "default": 9.1,
+     "calibrated": 11.8
     },
     "live": {
-     "default": 6.5,
+     "default": 6.9,
      "calibrated": 7.4
     },
     "params": {
@@ -494,25 +494,33 @@
      "id": "73093001",
      "name": "Grande Parei (Nivose)",
      "z": 2260,
-     "n": 78,
-     "rmse": 11.9,
-     "bias": -1.8
+     "n": 86,
+     "rmse": 12.2,
+     "bias": -2.9
     },
     {
      "id": "73132003",
      "name": "Col des Saisies",
      "z": 1614,
-     "n": 77,
-     "rmse": 10.5,
-     "bias": -5.5
+     "n": 85,
+     "rmse": 11.9,
+     "bias": -6.9
     },
     {
      "id": "73054001",
      "name": "Bourg-Saint-Maurice",
      "z": 865,
-     "n": 78,
+     "n": 86,
      "rmse": 0,
      "bias": 0
+    },
+    {
+     "id": "74085406",
+     "name": "Les Contamines-Montjoie",
+     "z": 1780,
+     "n": 12,
+     "rmse": 14.9,
+     "bias": -14
     }
    ]
   }
