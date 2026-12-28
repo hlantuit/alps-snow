@@ -3,6 +3,9 @@
 //                  measurements, per 200 m of height, as the page shows it (`us`) and from the ECMWF model alone,
 //                  uncorrected (`ec`, the baseline), and as the plain mean of the uncorrected models (`mn`: do our weights help?)
 //                  and with the snowfall computed from corrected temperatures, as before 23 Dec 2026 (`tc`). Only forecasts issued before 06 UTC count: day 1 is then the first 24 h.
+//                  `w2` (since 28 Dec 2026): days 8 to 14 from the 51 scenarios, their mean (cm, corrected like the page's totals) and the share
+//                  of them with 5 cm or more; `cm`: the snow on the ground that morning. Kept, not scored yet: for the test by lead time.
+//   withPrev()     keeps the morning before beside it (`prev`), for "what changed since yesterday".
 //   save           (snow-map.yml, every morning) this morning's records at each station of stations.json, from the nearest
 //                  village → snowmap/forecasts/YYYY-MM.json. A day is written once and never changed.
 //   grade          reads the measurements again and scores every kept forecast → snowmap/forecasts/scores.json.
@@ -12,13 +15,14 @@ import { pathToFileURL } from 'node:url';
 import { readingsAll } from './fresh-snow.mjs';
 import { score } from './score.mjs';
 import { snowRange } from '../../assets/js/snow-range.js';
+import { amount, DAY_CM } from '../../assets/js/two-weeks.js';
 
 const HOUR = 3600e3, DAY = 864e5, DZ = 200, LEADS = 7;
 const DIR = 'snowmap/forecasts';
 const r1 = v => Math.round(v * 10) / 10;
 const key = ms => new Date(ms).toISOString().slice(0, 10).replaceAll('-', '');
 
-export function nightRecord({ fc, cons, bands, now, derivedAt, consensus, weight }) {
+export function nightRecord({ fc, cons, bands, now, derivedAt, consensus, weight, scenarios = null, depth = null }) {
   if (new Date(now).getUTCHours() >= 6) return null;
   const from = Math.floor(now / DAY) * DAY + 6 * HOUR, zs = bands.filter(z => (z - bands[0]) % DZ === 0);
   // 24 hourly values or nothing: a day a model does not cover must not read as a dry day
@@ -26,13 +30,25 @@ export function nightRecord({ fc, cons, bands, now, derivedAt, consensus, weight
   const leads = [...Array(LEADS).keys()], ecS = fc.series.ecmwf_ifs && { ...fc.series.ecmwf_ifs, tCorr: null };
   const raw = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, tCorr: null }])) }, mn = zs.map(z => consensus(raw, z, () => 1, now));
   const old = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, temperature_2m: x.tCorr || x.temperature_2m }])) }, tc = zs.map(z => consensus(old, z, weight, now));
+  // the scenarios' days run from midnight in Paris: seven hours earlier, 06-06 UTC days fall into them
+  const day = L => new Date(from + L * DAY).toISOString().slice(0, 10), shifted = scenarios && { ...scenarios.ens, time: scenarios.ens.time.map(t => t - 7 * HOUR) };
+  const w2 = shifted ? zs.map(z => { const st = scenarios.stats(shifted, z); return leads.map(L => { const i = st.days.indexOf(day(L + LEADS)), v = i < 0 ? [] : st.memberDaily.map(m => m[i]).filter(x => x !== null);
+    return v.length ? [r1(amount(z) * v.reduce((a, x) => a + x, 0) / v.length), Math.round(100 * v.filter(x => x >= DAY_CM).length / v.length) / 100] : null; }); }) : null;
   return { at: new Date(now).toISOString().slice(0, 16) + 'Z', from: key(from), z0: bands[0], dz: DZ,
     us: leads.map(L => zs.map(z => sum(cons[z].map(x => x.time), i => (cons[z][i].n ? cons[z][i].cm : null), L))),
     ec: ecS ? leads.map(L => zs.map(z => sum(fc.time, i => derivedAt(ecS, i, z)?.cm, L))) : null,
     mn: leads.map(L => mn.map(c => sum(fc.time, i => (c[i].n ? c[i].cm : null), L))),
-    tc: leads.map(L => tc.map(c => sum(fc.time, i => (c[i].n ? c[i].cm : null), L))) };
+    tc: leads.map(L => tc.map(c => sum(fc.time, i => (c[i].n ? c[i].cm : null), L))),
+    ...(w2 ? { w2: { cm: leads.map(L => w2.map(d => d[L]?.[0] ?? null)), p5: leads.map(L => w2.map(d => d[L]?.[1] ?? null)) } } : {}), ...(depth ? { cm: zs.map(z => r1(depth[z])) } : {}) };
+}
+// rec = this morning's record or null (after 06 UTC, or it failed); old = the profile's record so far
+export function withPrev(rec, old) {
+  if (!rec || !old) return rec || old || null;
+  const prev = old.from === rec.from ? old.prev : { from: old.from, us: old.us, cm: old.cm };
+  return prev ? { ...rec, prev } : rec;
 }
 
+const at2 = (v, z0, z) => { const i = Math.max(0, Math.min(v.length - 1, Math.round((z - z0) / DZ))); return v[i]; }; // a share: the nearest height
 const atZ = (v, z0, z) => { // linear between two heights; null as soon as one of them is missing
   const x = Math.max(0, Math.min(v.length - 1, (z - z0) / DZ)), i = Math.min(v.length - 2, Math.floor(x));
   return v[i] === null || v[i + 1] === null ? null : r1(v[i] + (v[i + 1] - v[i]) * (x - i));
@@ -49,7 +65,8 @@ async function save(now) {
   const day = {};
   for (const s of stations()) {
     const rec = vill[s.village] && readJson(vill[s.village])?.rec; if (!rec || rec.from !== today) continue;
-    day[`${s.src}:${s.id}`] = { us: rec.us.map(v => atZ(v, rec.z0, s.z)), ec: rec.ec ? rec.ec.map(v => atZ(v, rec.z0, s.z)) : null, mn: rec.mn.map(v => atZ(v, rec.z0, s.z)), tc: rec.tc ? rec.tc.map(v => atZ(v, rec.z0, s.z)) : null };
+    day[`${s.src}:${s.id}`] = { us: rec.us.map(v => atZ(v, rec.z0, s.z)), ec: rec.ec ? rec.ec.map(v => atZ(v, rec.z0, s.z)) : null, mn: rec.mn.map(v => atZ(v, rec.z0, s.z)), tc: rec.tc ? rec.tc.map(v => atZ(v, rec.z0, s.z)) : null,
+      ...(rec.w2 ? { w2: { cm: rec.w2.cm.map(v => atZ(v, rec.z0, s.z)), p5: rec.w2.p5.map(v => at2(v, rec.z0, s.z)) } } : {}) };
   }
   const n = Object.keys(day).length;
   if (!n) return console.log(`forecast record: no forecast issued before 06 UTC on ${today}, nothing kept`);

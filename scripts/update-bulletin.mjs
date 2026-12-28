@@ -11,7 +11,7 @@ import * as D from '../assets/js/data.js';
 import * as SP from '../assets/js/snowpack.js';
 import * as B from '../assets/js/bulletin.js';
 import { skiDays } from '../assets/js/run-weather.js';
-import { nightRecord } from './forecast/record.mjs';
+import { nightRecord, withPrev } from './forecast/record.mjs';
 import { fetchSummitGust } from '../assets/js/summit-wind.js';
 import { twoWeeks } from '../assets/js/two-weeks.js';
 import { SITE } from '../assets/js/config.js'; // SITE_ID=toussuire for La Toussuire
@@ -40,9 +40,9 @@ const peak = await fetchSummitGust(SITE.top).catch(e => { log('summit wind faile
 const freshAt = (z, d) => { const win = days[d]; return cons[z].reduce((a, x) => a + (x.n && x.time > win.from && x.time <= win.end ? (x.cm || 0) : 0), 0); };
 const interp = (pairs, z) => { for (let i = 1; i < pairs.length; i++) if (z <= pairs[i][0]) { const [z0, v0] = pairs[i - 1], [z1, v1] = pairs[i]; return v0 + (v1 - v0) * (z - z0) / (z1 - z0); } return pairs[pairs.length - 1][1]; };
 
-let ens = null;
+let ens = null, scen = null;
 try {
-  const e = await D.fetchEnsemble('ecmwf_ifs025_ensemble', 15);
+  const e = scen = await D.fetchEnsemble('ecmwf_ifs025_ensemble', 15);
   const bias = ms => calib.tBias('ecmwf_ifs', Math.max(0, Math.floor((ms - now) / (24 * HOUR))), new Date(ms).getUTCHours());
   ens = twoWeeks(D.ensembleStats(e, SITE.base.z, bias), days, d => freshAt(SITE.base.z, d));
 } catch (e) { log('ensemble failed', e.message); }
@@ -61,7 +61,7 @@ try {
   // the fresh snow forecast issued before 06 UTC, kept all day for the daily forecast test (scripts/forecast/record.mjs)
   const prof = `data/${SITE.dataDir}snowprofile.json`;
   let rec = null;
-  try { rec = nightRecord({ fc, cons, bands: SP.BANDS, now, derivedAt: D.derivedAt, consensus: D.consensus, weight: w }) || (fs.existsSync(prof) ? JSON.parse(fs.readFileSync(prof, 'utf8')).rec || null : null); } catch (e) { log('forecast record failed', e.message); }
+  try { rec = withPrev(nightRecord({ fc, cons, bands: SP.BANDS, now, derivedAt: D.derivedAt, consensus: D.consensus, weight: w, scenarios: scen && { ens: scen, stats: D.ensembleStats }, depth: pack.now }), fs.existsSync(prof) ? JSON.parse(fs.readFileSync(prof, 'utf8')).rec : null); } catch (e) { log('forecast record failed', e.message); }
   fs.writeFileSync(prof, JSON.stringify({ time: new Date(now).toISOString(), id: SITE.id, name: SITE.name, lat: SITE.lat, lon: SITE.lon, z0: SP.BANDS[0], dz: SP.BANDS[1] - SP.BANDS[0], cm: SP.BANDS.map(z => Math.round(pack.now[z] * 10) / 10), stations: pack.fit.stations.length,
     // per station used: [id, elevation, measured cm, modelled cm before the station correction, distance weight, time]: the
     // daily accuracy page (scripts/accuracy.mjs) recomputes the correction without each station and compares with its reading

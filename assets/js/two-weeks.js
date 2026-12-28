@@ -11,7 +11,7 @@ export const OWN_DAYS = 7, TO = 14; // days 0..6, then 7..13
 const STRETCH = [2, 1.5];
 // Centimetres of the second week: the scenarios give too many, the lower the more (same 33 forecasts, 6065 station weeks: 6.1 cm for 3.9 measured
 // below 700 m, 28.2 for 25.8 above 2000 m). Times this, dates left out in turn: 3.8 and 26.4; error 12.5 cm instead of 13.2, better on 27 of the 33.
-const amount = z => (Number.isFinite(z) ? 0.5 + 0.195 * Math.min(2.4, Math.max(0.5, z / 1000)) : 0.8);
+export const amount = z => (Number.isFinite(z) ? 0.5 + 0.195 * Math.min(2.4, Math.max(0.5, z / 1000)) : 0.8);
 // The first week takes the range learned from our own forecasts (snow-range.js, as in the bulletin): on the same 33 forecasts it held 81 % of the
 // time (84 % above 1200 m), the stretched scenarios 71 % (78 %), and it is narrower. The scenarios keep their order within it.
 const KIND = d => (d < 1 ? 0 : d === 1 ? '2d' : d < 5 ? 'near' : 'mid');

@@ -174,6 +174,11 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   false (3 in 10). Used in the day table, the bulletin, the weather card, the 48 h figure, the finder and the run card (`peak` in `fc`); from 60 km/h "the highest lifts may close" is a rule of thumb. Not tested in France, Italy or Germany.
 - **First-week range** (27 Dec 2026): the two-week tiles use the bulletin's own range (`snow-range.js`) for days 0-6: it held 81 % of the time on the 33 forecasts, the stretched scenarios 71 %.
 - **Never translated by the browser** (owner, 27 Dec 2026): `translate="no"` on the site's name, the language links and the resort names (Google turned Pistemeter into "track gauge"). Keep it on new headers.
+- **Resort page order** (owner's brief, 28 Dec 2026): one summary (`#now`: snow, next snowfall, rain-snow line, wind, avalanche), bulletin and ski day, 48 h, 15 days, map (`#map-sec`, `#hero`), runs, webcams;
+  models, season and archive are folded (`.fold`) and open when the menu or a link leads to them. The summary's last known values are written into the HTML with their time by `scripts/baked-now.mjs` (from snowprofile.json and the
+  avalanche files); app.js replaces them, keeps them for 36 h when the live forecast fails, and says so. Snow on the ground is given once, not again in the bulletin. 3D and Layers sit on the map (`.map-btns`, 44 px); the layers are a sheet
+  over the map up to 960 px wide. The menu and home list count areas and villages apart (`howMany()`). "Model only, no station nearby" goes wherever such an area is highlighted (`measured` in `snowRows`).
+- **Snapshots for later features** (28 Dec 2026, `record.mjs`): `rec` also keeps days 8-14 from the scenarios (`w2`), the morning's snow depth (`cm`) and the morning before (`prev`); not scored or shown yet.
 - **Which runs are open** (owner, 26 Dec 2026): the line `#open-line` under the day table: the count where we have a reading, else a link to the resort's own page of open lifts, `official.open` in the area file
   (114 areas, read on 26 Dec 2026; a new area needs one), else `official.url`. Resorts move these pages: check them each autumn.
 - **Plain words on the resort page (26 Dec 2026):** leads and chart captions use everyday words (expected, likely range, 8 cases in 10,
@@ -197,8 +202,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Hungerburg's archive starts 1 Dec 2026). The script needs ≥ 2000 cold-season hours (exit 2, no archive) and every model
   answering (exit 3, Open-Meteo quota); Meteotrentino and Arpa Piemonte stations have no open archive.
 - **Snow ranking** (`/enneigement/`, 17 Dec 2026): `scripts/snow-ranking.mjs` (page, five languages, rebuilt with every publication) +
-  `assets/js/snow-ranking.js`: ski areas by snow on the ground half-way up their runs, from `snowprofile.json` and `runs.json`. Les Sybelles row
-  (`data-keep`) always in view. A wrong profile lands at the top: near a border, `snowStations` must include the neighbour country's stations
+  `assets/js/snow-ranking.js`: ski areas by snow on the ground half-way up their runs, from `snowprofile.json` and `runs.json`. A wrong profile lands at the top: near a border, `snowStations` must include the neighbour country's stations
   (Ischgl used only Galzig, 20 km away in the Arlberg: 199 cm, with the Samnaun station 7 km away 78 cm). Providers can be mixed in one area. French stations may come from any département (`MF_DEPT` in obs.js) and a 07 UTC reading
   stands in for a missing 06 UTC one: before 17 Dec 2026 both were dropped without a word (La Thuile ran on none). Every area was checked that day.
   Tyrol has its own provider `tirol` (Land Tirol `ogd.geojson`, CC BY 4.0, fixed credit wording in `credits`): present values only, so the depths of past mornings
