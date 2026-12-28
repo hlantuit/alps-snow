@@ -199,6 +199,7 @@
       <details><summary class="sh"><h2 data-i18n="archive.title">Les hivers passés</h2><span class="overline" id="archive-over">1950 → 2026</span></summary>
       <p class="lead" data-i18n="archive.lead"></p>
       <div class="grid cols-12">
+        <div class="card span-12" id="when" data-crowd='{{CROWD}}' hidden></div>
         <div class="card span-7">
           <div class="card-head"><div><h3 id="arch-cum-title"></h3><p class="sub" id="arch-cum-sub"></p></div><div class="arch-cum-tools"><div class="seg-mini" id="arch-cum-z" role="group"><button type="button" data-z="base" aria-pressed="true"></button><button type="button" data-z="top" aria-pressed="false"></button></div><div class="legend" id="leg-arch-cum"></div></div></div>
           <div class="chart" id="chart-arch-cum"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
@@ -207,8 +208,8 @@
           <div class="card-head"><div><h3 data-i18n="archive.depth">Hauteur de neige mesurée</h3><p class="sub" id="arch-depth-sub"></p></div><div class="legend" id="leg-arch-depth"></div></div>
           <div class="chart" id="chart-arch-depth"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
         </div>
-        <div class="card span-12">
-          <div class="card-head"><div><h3 data-i18n="archive.totals">Neige tombée par hiver</h3><p class="sub" id="arch-tot-sub"></p></div><div class="legend" id="leg-arch-tot"></div></div>
+        <div class="card span-12" id="arch-tot-card">
+          <div class="card-head"><div><h3 id="arch-tot-title" data-i18n="archive.totals">Neige tombée par hiver</h3><p class="sub" id="arch-tot-sub"></p></div><div class="seg-mini" id="arch-days-z" role="group" hidden></div><div class="legend" id="leg-arch-tot"></div></div>
           <div class="chart" id="chart-arch-totals"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
           <h3 style="margin-top:22px" data-i18n="archive.stripes">Hivers à 1 550 m</h3>
           <p class="sub" id="arch-stripes-sub"></p>
@@ -264,6 +265,8 @@
       "{{R}}assets/js/trees.js": "{{R}}assets/js/trees.js?v={{V}}",
       "{{R}}assets/js/run-weather.js": "{{R}}assets/js/run-weather.js?v={{V}}",
       "{{R}}assets/js/run-status.js": "{{R}}assets/js/run-status.js?v={{V}}",
+      "{{R}}assets/js/when.js": "{{R}}assets/js/when.js?v={{V}}",
+      "{{R}}assets/js/snow-days.js": "{{R}}assets/js/snow-days.js?v={{V}}",
       "{{R}}assets/js/runs-today.js": "{{R}}assets/js/runs-today.js?v={{V}}",{{ONEMAP}}
       "{{R}}assets/js/site.js": "{{R}}assets/js/site.js?v={{V}}"
     }

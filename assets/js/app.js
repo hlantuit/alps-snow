@@ -10,6 +10,7 @@ import { HAS_SHADE } from './basemap.js';
 import { dayWx, peakGust, parisHour, rainOf, SKI_FROM, SKI_TO } from './run-weather.js';
 import { fetchSummitGust } from './summit-wind.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
+import { renderWhen, daysText, heights } from './when.js';
 import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
 // The page comes with the last known values (scripts/baked-now.mjs): they stay until the live ones are there, and when these do not come
@@ -716,7 +717,7 @@ function renderArchiveCum() {
   $('arch-cum-sub').textContent = L('À {0}{1}, jusqu’au {2}. Bande foncée : un hiver sur deux · bande claire : 8 hivers sur 10 (1991–2020).', 'At {0}{1}, up to {2}. Dark band: one winter in two · light band: 8 winters in 10 (1991–2020).', zm(z), where, lastDay);
   const full = c0.winters.filter(w => !w.partial), mean = full.reduce((a, w) => a + w.snow, 0) / full.length;
   how('archive', t('archive.how'), L('Réanalyse ERA5 à {0}{1}, jusqu’au {2}. Bandes : 10–90 % et 25–75 % des hivers 1991–2020.', 'ERA5 reanalysis at {0}{1}, up to {2}. Bands: 10–90 % and 25–75 % of the 1991–2020 winters.', zm(z), where, lastDay) + note,
-    L('Neige tombée entre novembre et avril à {0} selon ERA5 (moyenne {1} cm). La réanalyse à 25–30 km lisse le relief : à lire en tendance, pas en valeur absolue.', 'Snowfall between November and April at {0} according to ERA5 (mean {1} cm). At 25–30 km the reanalysis smooths the terrain: read the trend, not the absolute value.', zm(BZ), fmt(mean, 0)));
+    c0.rel ? L('Neige au sol : précipitations et températures d’ERA5 ramenées à l’altitude, puis chute, tassement et fonte jour par jour, sur terrain plat et dégagé. Comparé à 11 stations françaises (18 à 34 hivers), l’erreur est d’environ 17 jours par hiver. Sur 12 séries de 34 à 65 hivers, les bons et les mauvais hivers ressortent bien, mais la baisse est exagérée dans trois vallées sèches (Bessans, Les Orres, Arvieux). Les années 1950 n’ont pas pu être vérifiées, ni les autres pays.', 'Snow on the ground: ERA5 precipitation and temperature brought to the height, then snowfall, settling and melt day by day, on flat open ground. Against 11 French stations (18 to 34 winters) the error is about 17 days a winter. Against 12 series of 34 to 65 winters the good and bad winters come out well, but the decline is overstated in three dry valleys (Bessans, Les Orres, Arvieux). The 1950s could not be checked, nor could other countries.') : L('Neige tombée entre novembre et avril à {0} selon ERA5 (moyenne {1} cm). La réanalyse à 25–30 km lisse le relief : à lire en tendance, pas en valeur absolue.', 'Snowfall between November and April at {0} according to ERA5 (mean {1} cm). At 25–30 km the reanalysis smooths the terrain: read the trend, not the absolute value.', zm(BZ), fmt(mean, 0)));
   C.legend('leg-arch-cum', [{ color: COLORS.snow, label: t('leg.thisSeason') }, { color: '#9887ef', label: c.lastLabel }, { color: COLORS.ink2, label: t('leg.normal') }]);
   C.archiveCum('chart-arch-cum', c);
 }
@@ -738,6 +739,15 @@ function renderArchive() {
   $('arch-tot-sub').textContent = L('De novembre à avril à {0} : {1} cm en moyenne. Chiffres calculés, pas mesurés : regardez surtout la tendance.', 'November to April at {0}: {1} cm on average. Calculated, not measured: look at the trend above all.', zm(BZ), fmt(mean, 0));
   C.legend('leg-arch-tot', [{ color: '#338ced', label: L('Hiver complet', 'Full winter'), shape: 'sq' }, { color: COLORS.warm, label: L('Tendance', 'Trend') }]);
   C.archiveTotals('chart-arch-totals', c);
+  // the new calculation, once climate.json has it: days with enough snow per winter instead of the centimetres fallen
+  renderWhen($('when'), c.rel);
+  if (c.rel) {
+    const seg = $('arch-days-z'); S.archDays ??= 1; seg.hidden = false; $('arch-tot-title').textContent = L('La neige est-elle fiable ?', 'Is the snow reliable?');
+    const draw = () => { seg.innerHTML = heights().map((h, i) => `<button type="button" aria-pressed="${i === S.archDays}">${h} · ${zm(c.rel.z[i])}</button>`).join('');
+      [...seg.children].forEach((b, i) => { b.onclick = () => { S.archDays = i; draw(); seg.children[i].focus({ preventScroll: true }); }; });
+      $('arch-tot-sub').textContent = daysText(c.rel, S.archDays); C.archiveDays('chart-arch-totals', c.rel, S.archDays); };
+    C.legend('leg-arch-tot', [{ color: '#338ced', label: L('Un hiver', 'One winter'), shape: 'sq' }, { color: COLORS.warm, label: L('Moyenne sur 11 hivers', '11-winter average') }]); draw();
+  }
   const ref = full.filter(w => w.year >= 1971 && w.year <= 2000); const rec = full.slice(-10);
   const m = a => a.reduce((s, w) => s + w.tdjf, 0) / a.length;
   $('arch-stripes-sub').textContent = L('Température moyenne de décembre à février, comparée à 1971–2000. Les dix derniers hivers sont {0} °C plus doux.', 'Average December–February temperature, compared with 1971–2000. The last ten winters are {0} °C milder.', fmt(m(rec) - m(ref), 1));

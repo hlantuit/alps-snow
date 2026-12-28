@@ -12,7 +12,8 @@
 // Run from the repo root after any change to templates/ or assets/, and by the data workflows after new data.
 // Usage: node scripts/build-pages.mjs
 import { zoomButton } from './chart-zoom.mjs';
-import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
+import fs from 'node:fs';
+import { holidays } from './holidays.mjs'; import path from 'node:path'; import crypto from 'node:crypto';
 
 export const BASE = 'https://pistemeter.com/';
 import { bakedNow } from './baked-now.mjs';
@@ -175,7 +176,7 @@ function header(area, S, mode, lang, run, R) {
   const weather = `${R}${pagePath(mode === 'meteo' ? area : dom.villages[0].id, 'meteo', lang)}`; const wAttr = mode === 'pistes' ? ' data-weather' : '';
   // one menu for both kinds of page; on a runs or run page its links lead to the village page (data-weather, see site.js)
   const at = mode === 'meteo' ? '' : weather;
-  const sections = [['now', L('Aujourd’hui', 'Today'), 'now'], ['h48', L('Prévisions', 'Forecast'), 'h48 d15'], ['runs', L('Pistes', 'Runs'), 'map-sec runs-today runs'], ...(S.hasCams ? [['cams', 'Webcams']] : []), ['season', L('Saison', 'Season'), 'models season'], ['archive', L('Archives', 'Archive')]]
+  const sections = [['now', L('Aujourd’hui', 'Today'), 'now'], ['h48', L('Prévisions', 'Forecast'), 'h48 d15'], ['runs', L('Pistes', 'Runs'), 'map-sec runs-today runs'], ...(S.hasCams ? [['cams', 'Webcams']] : []), ['season', L('Saison', 'Season'), 'models season'], ['archive', L('Quand partir', 'When to go')]]
     .map(([id, t, ids]) => `<a href="${at}#${id}"${ids && !at ? ` data-ids="${ids}"` : ''}${at ? wAttr : ''}${at && id === 'runs' ? ' class="on"' : ''}>${esc(t)}</a>`).join('');
   const name = mode === 'meteo' ? S.name : S.D.name; const sub = mode === 'meteo' && many ? S.D.name : Pin(lang, S.region);
   // every resort, grouped by domain (weather pages: the villages; runs pages: each domain's runs), and the map of the
@@ -207,6 +208,8 @@ function header(area, S, mode, lang, run, R) {
 
 // visit counts: GoatCounter (no cookies, no personal data; public counter, no key) on every generated page
 const { rankable, MIN_RANKED } = await import('../assets/js/run-weather.js');
+// share of the area's usual visitors on school holidays, per ski week ("When to go", when.js); null for an area without a region
+let HOL; const crowdOf = id => { HOL ??= holidays(readJson); const a = HOL.areas.find(x => x.id === id); return a ? JSON.stringify({ from: HOL.weeks[0], season: `${HOL.weeks[0].slice(0, 4)}-${HOL.weeks.at(-1).slice(2, 4)}`, v: a.ix.map(x => Math.round(100 * x)) }) : ''; };
 const ranked = {}; const rankedRuns = id => (ranked[id] ??= (readJson(`${id}/pistes/data/runs.json`)?.runs || []).filter(rankable).length); // "runs today" block: enough named runs?
 const { footLine, buildContact } = await import('./contact.mjs');
 const { RANK_PATH, buildSnowRanking, snowRows } = await import('./snow-ranking.mjs');
@@ -274,6 +277,7 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
     WEATHERATTRIB: Lin(lang, ' · météo <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)', ' · weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)'),
     TREEATTRIB: S.D.trees !== false ? Lin(lang, ' · arbres <a href="https://esa-worldcover.org/" target="_blank" rel="noopener">ESA WorldCover</a> (CC BY 4.0)', ' · trees <a href="https://esa-worldcover.org/" target="_blank" rel="noopener">ESA WorldCover</a> (CC BY 4.0)') : '',
     LOADREL: Lin(lang, 'Chargement du relief…', 'Loading terrain…'),
+    CROWD: mode === 'meteo' ? crowdOf(S.domain) : '',
     RUNSTODAY: mode === 'meteo' && rankedRuns(S.domain) >= MIN_RANKED ? '\n    <!-- runs today: assets/js/runs-today.js -->\n    <section class="block" id="runs-today"></section>' : '',
     MAPATTRIB: ((S.D.country || 'FR') === 'FR' ? Lin(lang, 'Relief, bâtiments, remontées © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>',
       'Terrain, buildings, lifts © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : S.D.country === 'AT' ? Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, ombrage © <a href="https://basemap.at/" target="_blank" rel="noopener">basemap.at</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, shading © <a href="https://basemap.at/" target="_blank" rel="noopener">basemap.at</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : S.D.country === 'IT' || S.D.country === 'DE' ? Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, ombrage © <a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, shading © <a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>')),

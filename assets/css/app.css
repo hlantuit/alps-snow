@@ -334,6 +334,7 @@ h2 { font-size: clamp(28px, 3vw, 34px); line-height: 1.1; font-weight: 800; marg
 .rt-seg button[data-c="green"] { background: #12804a; } .rt-seg button[data-c="blue"] { background: #1f63c9; } .rt-seg button[data-c="red"] { background: #cf2a30; }
 .rt-seg button[data-c="black"] { background: #000; box-shadow: inset 0 0 0 1.5px #cdd5dc; }
 .rt-seg button[aria-pressed="true"] { background: var(--sign); color: #11181f; }
+.rt-open { margin: 0 0 14px; font-size: 15px; color: var(--ink-2); max-width: 70ch; } .rt-open.no { padding-left: 12px; border-left: 4px solid var(--ink-3); } .rt-open b { color: var(--ink); }
 .rt-list { list-style: none; margin: 0; padding: 0; }
 .rt-list li + li { border-top: 1px solid var(--line); }
 .rt-list a { display: flex; align-items: center; gap: 10px; padding: 10px 6px; margin: 0 -6px; border-radius: 4px; color: var(--ink); text-decoration: none; }
@@ -347,6 +348,13 @@ h2 { font-size: clamp(28px, 3vw, 34px); line-height: 1.1; font-weight: 800; marg
 .rt-sun i { width: 6px; height: 12px; background: linear-gradient(rgba(255, 200, 97, var(--p)), rgba(255, 200, 97, var(--p))), #2f3c49; }
 @media (max-width: 760px) { .rt-seg { gap: 5px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .rt-seg button { padding: 6px 9px; font-size: 15px; white-space: nowrap; } }
 .rt-none { color: var(--ink-3); font-size: 14px; padding: 14px 0; }
+.wh-line { margin: 4px 0 16px; font-size: 17px; line-height: 1.45; max-width: 62ch; }
+.wh-row { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+.wh-n { flex: 0 0 150px; font-weight: 700; font-size: 14.5px; line-height: 1.2; } .wh-n small { display: block; font-weight: 400; color: var(--ink-3); font-size: 12.5px; }
+.wh-c { flex: 1; display: flex; gap: 2px; min-width: 0; } .wh-c i { flex: 1; height: 30px; border-radius: 2px; }
+.wh-row.snow i { background: color-mix(in srgb, #bfe3ff calc(var(--v) * 100%), #22303d); } .wh-row.crowd i { background: color-mix(in srgb, #f0913a calc(var(--v) * 100%), #22303d); }
+.wh-m em { flex: 1; width: 0; font-style: normal; font-size: 13px; color: var(--ink-2); white-space: nowrap; overflow: visible; }
+@media (max-width: 700px) { .wh-row { display: block; margin-top: 12px; } .wh-row.wh-m { margin-top: 0; } .wh-n small { display: inline; margin-left: 8px; } .wh-c { margin-top: 5px; } .wh-m .wh-n { display: none; } #arch-days-z { flex-wrap: wrap; } }
 .rt-all { margin: 14px 0 0; font-weight: 700; font-size: 15px; }
 
 /* Webcams */
