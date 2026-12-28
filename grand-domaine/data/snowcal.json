@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:04:45.491Z",
+ "generated": "2026-12-28T04:40:35.151Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -104,19 +104,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 140,
-   "stations": 4
+   "observations": 193,
+   "stations": 6
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 26.5,
-    "calibrated": 28.2
+    "default": 26.4,
+    "calibrated": 28.4
    },
    "live": {
-    "default": 16.5,
-    "calibrated": 16
+    "default": 16.4,
+    "calibrated": 16.2
    }
   },
   "heldOut": [
@@ -125,7 +125,7 @@
     "n": 858,
     "free": {
      "default": 18.1,
-     "calibrated": 15.4
+     "calibrated": 15.5
     },
     "live": {
      "default": 16.4,
@@ -137,8 +137,8 @@
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 4,
-     "twMid": -0.75,
-     "tauCold": 195,
+     "twMid": -0.719,
+     "tauCold": 202.5,
      "rhoCold": 347.5
     }
    },
@@ -147,21 +147,21 @@
     "n": 842,
     "free": {
      "default": 37,
-     "calibrated": 33.9
+     "calibrated": 35.5
     },
     "live": {
      "default": 18.3,
-     "calibrated": 16.8
+     "calibrated": 17.9
     },
     "params": {
-     "k": 0.75,
-     "dT": -0.375,
+     "k": 0.863,
+     "dT": -0.438,
      "grad": 0,
-     "ddfW": 0.1,
-     "ddfS": 5.5,
-     "twMid": -0.031,
-     "tauCold": 157.5,
-     "rhoCold": 390
+     "ddfW": 1.063,
+     "ddfS": 4.5,
+     "twMid": 0.094,
+     "tauCold": 161.25,
+     "rhoCold": 447.5
     }
    },
    {
@@ -169,21 +169,21 @@
     "n": 851,
     "free": {
      "default": 19.4,
-     "calibrated": 15.9
+     "calibrated": 15.8
     },
     "live": {
      "default": 14,
-     "calibrated": 15.8
+     "calibrated": 15.7
     },
     "params": {
      "k": 0.775,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 3.625,
-     "twMid": -0.75,
-     "tauCold": 195,
-     "rhoCold": 345
+     "ddfS": 3.75,
+     "twMid": -0.688,
+     "tauCold": 202.5,
+     "rhoCold": 347.5
     }
    },
    {
@@ -191,33 +191,33 @@
     "n": 848,
     "free": {
      "default": 29,
-     "calibrated": 40.9
+     "calibrated": 40.6
     },
     "live": {
      "default": 18.2,
-     "calibrated": 17.7
+     "calibrated": 17.8
     },
     "params": {
      "k": 0.5,
      "dT": -0.938,
      "grad": 0,
-     "ddfW": 1.125,
-     "ddfS": 6.875,
-     "twMid": 0.563,
-     "tauCold": 206.25,
-     "rhoCold": 340
+     "ddfW": 1,
+     "ddfS": 7.125,
+     "twMid": 0.438,
+     "tauCold": 210,
+     "rhoCold": 332.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 140,
+    "n": 193,
     "free": {
-     "default": 13.6,
-     "calibrated": 11.7
+     "default": 13.9,
+     "calibrated": 11.1
     },
     "live": {
-     "default": 5.6,
-     "calibrated": 7.4
+     "default": 7.6,
+     "calibrated": 7.5
     },
     "params": {
      "k": 0.787,
@@ -453,33 +453,49 @@
      "id": "73024400",
      "name": "Valmorel",
      "z": 1333,
-     "n": 14,
-     "rmse": 5.7,
-     "bias": -3.6
+     "n": 22,
+     "rmse": 6.9,
+     "bias": -4.6
+    },
+    {
+     "id": "73235400",
+     "name": "Saint-François-Longchamp",
+     "z": 1595,
+     "n": 13,
+     "rmse": 12.4,
+     "bias": 11
     },
     {
      "id": "73257001",
      "name": "Saint-Martin-de-Belleville",
      "z": 1443,
-     "n": 78,
-     "rmse": 8.7,
-     "bias": 5
+     "n": 85,
+     "rmse": 9.4,
+     "bias": 5.7
     },
     {
      "id": "73257400",
      "name": "Les Menuires",
      "z": 1800,
-     "n": 22,
-     "rmse": 28.8,
-     "bias": 26.3
+     "n": 30,
+     "rmse": 31,
+     "bias": 28.8
     },
     {
      "id": "73015400",
      "name": "Méribel-Mottaret",
      "z": 1700,
-     "n": 26,
-     "rmse": 17.3,
-     "bias": 13
+     "n": 33,
+     "rmse": 15.8,
+     "bias": 11.8
+    },
+    {
+     "id": "73318400",
+     "name": "Le Corbier",
+     "z": 1585,
+     "n": 10,
+     "rmse": 13.8,
+     "bias": 12.8
     }
    ]
   }
