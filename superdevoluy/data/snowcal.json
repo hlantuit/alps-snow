@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-20T10:58:32.243Z",
+ "generated": "2026-12-28T22:52:08.636Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.938,
-  "dT": 1.188,
+  "k": 1.925,
+  "dT": 1.25,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 6.625,
-  "twMid": 0.094,
+  "ddfS": 6.5,
+  "twMid": 0.188,
   "tauCold": 24,
   "rhoCold": 450
  },
@@ -113,18 +113,18 @@
   },
   {
    "winter": "2026-27",
-   "observations": 295,
+   "observations": 319,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 27.3,
-    "calibrated": 21.6
+    "default": 27.2,
+    "calibrated": 21.5
    },
    "live": {
-    "default": 18.1,
+    "default": 18,
     "calibrated": 15.9
    }
   },
@@ -134,7 +134,7 @@
     "n": 591,
     "free": {
      "default": 18.5,
-     "calibrated": 15.3
+     "calibrated": 15.1
     },
     "live": {
      "default": 14.9,
@@ -146,7 +146,7 @@
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 6.625,
-     "twMid": 0.688,
+     "twMid": 0.656,
      "tauCold": 24,
      "rhoCold": 450
     }
@@ -156,19 +156,19 @@
     "n": 932,
     "free": {
      "default": 18,
-     "calibrated": 14.1
+     "calibrated": 14
     },
     "live": {
      "default": 10.3,
-     "calibrated": 10.4
+     "calibrated": 10.3
     },
     "params": {
-     "k": 1.95,
-     "dT": 1.063,
+     "k": 1.938,
+     "dT": 1,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 6.75,
-     "twMid": -0.031,
+     "twMid": -0.063,
      "tauCold": 24,
      "rhoCold": 450
     }
@@ -178,19 +178,19 @@
     "n": 1140,
     "free": {
      "default": 10.9,
-     "calibrated": 9.2
+     "calibrated": 9.1
     },
     "live": {
      "default": 6.8,
-     "calibrated": 6.7
+     "calibrated": 6.8
     },
     "params": {
-     "k": 1.988,
-     "dT": 1.5,
+     "k": 1.962,
+     "dT": 1,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6.25,
-     "twMid": 0.281,
+     "ddfS": 6.625,
+     "twMid": -0.219,
      "tauCold": 24,
      "rhoCold": 450
     }
@@ -208,21 +208,21 @@
     },
     "params": {
      "k": 1.2,
-     "dT": 0,
-     "grad": 0.05,
-     "ddfW": 0.438,
-     "ddfS": 5.5,
-     "twMid": 0.531,
-     "tauCold": 30,
-     "rhoCold": 380
+     "dT": 0.125,
+     "grad": 0.063,
+     "ddfW": 0.375,
+     "ddfS": 5.375,
+     "twMid": 0.594,
+     "tauCold": 24,
+     "rhoCold": 377.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 295,
+    "n": 319,
     "free": {
-     "default": 2.5,
-     "calibrated": 3.3
+     "default": 2.7,
+     "calibrated": 4
     },
     "live": {
      "default": 2.2,
@@ -252,7 +252,7 @@
      "z": 1915,
      "n": 14,
      "rmse": 15,
-     "bias": 4.2
+     "bias": 4.3
     },
     {
      "id": "38264400",
@@ -260,7 +260,7 @@
      "z": 1382,
      "n": 73,
      "rmse": 23.8,
-     "bias": -21.8
+     "bias": -21.9
     },
     {
      "id": "05064403",
@@ -283,8 +283,8 @@
      "name": "Réallon",
      "z": 1716,
      "n": 80,
-     "rmse": 17.5,
-     "bias": 15.4
+     "rmse": 17.6,
+     "bias": 15.6
     }
    ]
   },
@@ -320,16 +320,16 @@
      "name": "Orcières (Nivose)",
      "z": 2280,
      "n": 258,
-     "rmse": 29.4,
-     "bias": 10.4
+     "rmse": 29,
+     "bias": 10.3
     },
     {
      "id": "05114402",
      "name": "Réallon",
      "z": 1716,
      "n": 85,
-     "rmse": 10.4,
-     "bias": -3.2
+     "rmse": 10.2,
+     "bias": -3
     }
    ]
   },
@@ -342,7 +342,7 @@
      "z": 1244,
      "n": 212,
      "rmse": 3.3,
-     "bias": -0.2
+     "bias": -0.3
     },
     {
      "id": "38264400",
@@ -350,7 +350,7 @@
      "z": 1382,
      "n": 79,
      "rmse": 24.4,
-     "bias": -23.4
+     "bias": -23.3
     },
     {
      "id": "05064403",
@@ -373,16 +373,16 @@
      "name": "Orcières (Nivose)",
      "z": 2280,
      "n": 257,
-     "rmse": 23.2,
-     "bias": 14.6
+     "rmse": 22.8,
+     "bias": 14.2
     },
     {
      "id": "05114402",
      "name": "Réallon",
      "z": 1716,
      "n": 92,
-     "rmse": 16.3,
-     "bias": -6.5
+     "rmse": 16,
+     "bias": -6.4
     }
    ]
   },
@@ -394,8 +394,8 @@
      "name": "SuperDévoluy",
      "z": 1915,
      "n": 59,
-     "rmse": 28.6,
-     "bias": -0.6
+     "rmse": 28.8,
+     "bias": -1.1
     },
     {
      "id": "05139006",
@@ -410,8 +410,8 @@
      "name": "L’Alpe du Grand Serre",
      "z": 1382,
      "n": 71,
-     "rmse": 43.3,
-     "bias": -37.5
+     "rmse": 43.2,
+     "bias": -37.4
     },
     {
      "id": "05064403",
@@ -434,16 +434,16 @@
      "name": "Orcières (Nivose)",
      "z": 2280,
      "n": 257,
-     "rmse": 34.7,
-     "bias": 20.2
+     "rmse": 34.1,
+     "bias": 19.7
     },
     {
      "id": "05114402",
      "name": "Réallon",
      "z": 1716,
      "n": 92,
-     "rmse": 11.4,
-     "bias": 0.2
+     "rmse": 11.6,
+     "bias": 0.7
     }
    ]
   },
@@ -462,25 +462,25 @@
      "id": "05064403",
      "name": "Les Portes-en-Valgaudemar",
      "z": 1270,
-     "n": 76,
-     "rmse": 1.9,
-     "bias": -0.6
+     "n": 84,
+     "rmse": 2,
+     "bias": -0.7
     },
     {
      "id": "05145002",
      "name": "Saint-Jean-Saint-Nicolas",
      "z": 1210,
-     "n": 79,
-     "rmse": 0.1,
-     "bias": 0
+     "n": 87,
+     "rmse": 0.5,
+     "bias": 0.1
     },
     {
      "id": "05096404",
      "name": "Orcières (Nivose)",
      "z": 2280,
-     "n": 79,
-     "rmse": 9,
-     "bias": 4.5
+     "n": 87,
+     "rmse": 12.2,
+     "bias": 6.6
     }
    ]
   }
