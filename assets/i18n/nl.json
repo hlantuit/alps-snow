@@ -4364,5 +4364,16 @@
  "pas de neige notable d’ici {0}": "geen noemenswaardige sneeuw tot {0}",
  "temps sec d’ici {0}": "droog tot {0}",
  "rafales au village, {0}": "windstoten in het dorp, {0}",
- "rafales en haut, {0}": "windstoten boven, {0}"
+ "rafales en haut, {0}": "windstoten boven, {0}",
+ "Neige fraîche prévue à {0}, en cm": "Verwachte verse sneeuw op {0}, in cm",
+ "Carte © OpenStreetMap · météo Open-Meteo.com": "Kaart © OpenStreetMap · weer Open-Meteo.com",
+ "Neige attendue en haut d’ici {0} : ≈ {1} cm, presque comme dans la prévision d’hier.": "Verwachte sneeuw boven tot {0}: ≈ {1} cm, bijna gelijk aan de verwachting van gisteren.",
+ "Neige attendue en haut d’ici {0} : ≈ {1} cm ce matin, ≈ {2} cm dans la prévision d’hier.": "Verwachte sneeuw boven tot {0}: ≈ {1} cm vanochtend, ≈ {2} cm in de verwachting van gisteren.",
+ "Neige au sol en haut depuis hier matin : {0} cm (estimation).": "Sneeuw op de grond boven sinds gisterochtend: {0} cm (schatting).",
+ "beaucoup moins que d’habitude": "veel minder dan gewoonlijk",
+ "moins que d’habitude": "minder dan gewoonlijk",
+ "à peu près comme d’habitude": "ongeveer zoals gewoonlijk",
+ "plus que d’habitude": "meer dan gewoonlijk",
+ "beaucoup plus que d’habitude": "veel meer dan gewoonlijk",
+ "Neige tombée en haut du 1ᵉʳ novembre au {0} : {1} (≈ {2} % de la normale 1991–2020, calculée et non mesurée).": "Sneeuw gevallen boven van 1 november tot {0}: {1} (≈ {2} % van de norm 1991–2020, berekend, niet gemeten)."
 }

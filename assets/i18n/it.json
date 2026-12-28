@@ -4364,5 +4364,16 @@
  "pas de neige notable d’ici {0}": "nessuna neve significativa entro {0}",
  "temps sec d’ici {0}": "tempo secco fino a {0}",
  "rafales au village, {0}": "raffiche in paese, {0}",
- "rafales en haut, {0}": "raffiche in alto, {0}"
+ "rafales en haut, {0}": "raffiche in alto, {0}",
+ "Neige fraîche prévue à {0}, en cm": "Neve fresca prevista a {0}, in cm",
+ "Carte © OpenStreetMap · météo Open-Meteo.com": "Mappa © OpenStreetMap · meteo Open-Meteo.com",
+ "Neige attendue en haut d’ici {0} : ≈ {1} cm, presque comme dans la prévision d’hier.": "Neve attesa in alto entro {0}: ≈ {1} cm, quasi come nella previsione di ieri.",
+ "Neige attendue en haut d’ici {0} : ≈ {1} cm ce matin, ≈ {2} cm dans la prévision d’hier.": "Neve attesa in alto entro {0}: ≈ {1} cm stamattina, ≈ {2} cm nella previsione di ieri.",
+ "Neige au sol en haut depuis hier matin : {0} cm (estimation).": "Neve al suolo in alto da ieri mattina: {0} cm (stima).",
+ "beaucoup moins que d’habitude": "molto meno del solito",
+ "moins que d’habitude": "meno del solito",
+ "à peu près comme d’habitude": "più o meno come al solito",
+ "plus que d’habitude": "più del solito",
+ "beaucoup plus que d’habitude": "molto più del solito",
+ "Neige tombée en haut du 1ᵉʳ novembre au {0} : {1} (≈ {2} % de la normale 1991–2020, calculée et non mesurée).": "Neve caduta in alto dal 1° novembre al {0}: {1} (≈ {2} % della norma 1991–2020, calcolata, non misurata)."
 }

@@ -117,6 +117,10 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .share-btn:focus-visible { outline: 2px solid var(--accent); }
 .share-btn .sh-b, .share-btn.done .sh-a { display: none; }
 .share-btn.done .sh-b { display: inline; stroke: var(--ink); }
+.share-box { width: min(720px, calc(100vw - 24px)); box-sizing: border-box; padding: 12px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--bg); color: var(--ink); } .share-box::backdrop { background: rgba(0, 0, 0, .65); }
+.share-box img { display: block; width: 100%; height: auto; border-radius: 4px; } .share-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.share-row .btn { flex: 1 1 140px; box-sizing: border-box; height: 46px; padding: 0 12px; justify-content: center; font-size: 15px; } .share-row .btn.main { background: var(--ink); color: #11181f; }
+.sum .sum-note { margin: 8px 0 0; font-size: 14px; line-height: 1.45; color: var(--ink-2); max-width: 110ch; } .sum .sum-note b { color: var(--ink); } .sum-note + .sum-note { margin-top: 2px !important; }
 .now-updated { color: var(--ink-3); font-size: 12.5px; margin-top: 2px; }
 .sum .method { margin: 9px 0 0; font-size: 11.5px; line-height: 1.45; color: var(--ink-3); }
 .sum .method a { color: inherit; text-decoration: underline; text-decoration-color: rgba(170,190,208,.35); text-underline-offset: 2px; white-space: nowrap; }

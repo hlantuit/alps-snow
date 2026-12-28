@@ -178,6 +178,12 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   models, season and archive are folded (`.fold`) and open when the menu or a link leads to them. The summary's last known values are written into the HTML with their time by `scripts/baked-now.mjs` (from snowprofile.json and the
   avalanche files); app.js replaces them, keeps them for 36 h when the live forecast fails, and says so. Snow on the ground is given once, not again in the bulletin. 3D and Layers sit on the map (`.map-btns`, 44 px); the layers are a sheet
   over the map up to 960 px wide. The menu and home list count areas and villages apart (`howMany()`). "Model only, no station nearby" goes wherever such an area is highlighted (`measured` in `snowRows`).
+- **Phase 2 of the brief** (28 Dec 2026, owner's go-ahead). Two lines under the summary, written by baked-now.mjs (`.sum-note`), absent when the data are not there:
+  **Versus normal**: snowfall since 1 November at the top against 1991-2020, from `climate.json` `top` with `method: 'pt'` (ERA5 precipitation, snow or rain by the temperature at the top; files from before have ERA5's own
+  `snowfall_sum`, which is the grid cell's: 2 % of normal at Autrans where the new way says 98 %; renewed by backfill.yml in about 4 days). Tested on hand-measured snow, 11 French stations, 18-34 winters: typical error 23 points of the
+  normal by 20 December, 14 by 31 January; hence words and steps of 10 %. The village curve and the winter totals still use `snowfall_sum`. The source runs about a week late: the line gives its date.
+  **Since yesterday**: `rec` against `rec.prev`, same six days, top of the runs, and the snow on the ground of the two mornings.
+  **Share picture**: `share-card.js`, drawn in the browser from the page's figures (event `share-data`, answered by app.js), over the map half of `assets/img/share/<domain>.jpg`; the link preview (og:image) stays the fixed card.
 - **Snapshots for later features** (28 Dec 2026, `record.mjs`): `rec` also keeps days 8-14 from the scenarios (`w2`), the morning's snow depth (`cm`) and the morning before (`prev`); not scored or shown yet.
 - **Which runs are open** (owner, 26 Dec 2026): the line `#open-line` under the day table: the count where we have a reading, else a link to the resort's own page of open lifts, `official.open` in the area file
   (114 areas, read on 26 Dec 2026; a new area needs one), else `official.url`. Resorts move these pages: check them each autumn.

@@ -4364,5 +4364,16 @@
  "pas de neige notable d’ici {0}": "kein nennenswerter Schnee bis {0}",
  "temps sec d’ici {0}": "trocken bis {0}",
  "rafales au village, {0}": "Böen im Dorf, {0}",
- "rafales en haut, {0}": "Böen oben, {0}"
+ "rafales en haut, {0}": "Böen oben, {0}",
+ "Neige fraîche prévue à {0}, en cm": "Neuschneeprognose auf {0}, in cm",
+ "Carte © OpenStreetMap · météo Open-Meteo.com": "Karte © OpenStreetMap · Wetter Open-Meteo.com",
+ "Neige attendue en haut d’ici {0} : ≈ {1} cm, presque comme dans la prévision d’hier.": "Neuschnee oben bis {0}: ≈ {1} cm, fast wie in der Prognose von gestern.",
+ "Neige attendue en haut d’ici {0} : ≈ {1} cm ce matin, ≈ {2} cm dans la prévision d’hier.": "Neuschnee oben bis {0}: ≈ {1} cm heute Morgen, ≈ {2} cm in der Prognose von gestern.",
+ "Neige au sol en haut depuis hier matin : {0} cm (estimation).": "Schnee am Boden oben seit gestern Morgen: {0} cm (Schätzung).",
+ "beaucoup moins que d’habitude": "viel weniger als üblich",
+ "moins que d’habitude": "weniger als üblich",
+ "à peu près comme d’habitude": "etwa wie üblich",
+ "plus que d’habitude": "mehr als üblich",
+ "beaucoup plus que d’habitude": "viel mehr als üblich",
+ "Neige tombée en haut du 1ᵉʳ novembre au {0} : {1} (≈ {2} % de la normale 1991–2020, calculée et non mesurée).": "Schneefall oben vom 1. November bis {0}: {1} (≈ {2} % der Norm 1991–2020, berechnet, nicht gemessen)."
 }

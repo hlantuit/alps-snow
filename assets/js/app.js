@@ -315,6 +315,19 @@ function loadPeak() {
   fetchSummitGust(SITE.top).then(p => { if (!p) return; S.peak = p; if (S.fc && S.days) { renderNow(); renderKpis48(); renderBulletin(); } }).catch(e => console.warn('summit wind', e));
 }
 
+// What the share picture shows (share.js asks for it): the figures of this page, or nothing before they are there
+document.addEventListener('share-data', e => {
+  const g = S.pack?.at(S.now); if (!g || !S.days || !S.fresh) return;
+  const r5 = z => { const v = atZ(g, z); return fmt(v < 10 ? v : Math.round(v / 5) * 5, 0); }, day = o => new Intl.DateTimeFormat(locale(), { timeZone: 'Europe/Paris', ...o });
+  const depth = `${r5(BZ)} / ${r5(TZ)} cm`;
+  Object.assign(e.detail, { name: SITE.name, img: new URL(`../img/share/${SITE.domain}.jpg`, import.meta.url).href, file: `pistemeter-${SITE.id}-${new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(S.now))}.jpg`,
+    when: day({ weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(S.now)), depthLabel: t('now.snowDepth'), depth,
+    depthHint: S.pack.fit?.stations.length === 0 ? L('village / en haut, modèle seul, sans station proche', 'village / top, model only, no station nearby') : L('village / en haut, estimation', 'village / top, estimate'),
+    freshLabel: L('Neige fraîche prévue à {0}, en cm', 'Fresh snow forecast at {0}, in cm', zm(TZ)), credit: L('Carte © OpenStreetMap · météo Open-Meteo.com', 'Map © OpenStreetMap · weather Open-Meteo.com'),
+    days: S.days.slice(0, 7).map((w, d) => { const cm = atZ(freshProfile(d, false), TZ) || 0; return { cm, txt: fmt(cm, 0), day: day({ weekday: 'short' }).format(new Date(w.morning)) }; }),
+    alt: `${SITE.name}: ${t('now.snowDepth')} ${depth}` });
+});
+
 function renderKpis48() {
   const a = totalsBetween(BZ, S.now, S.now + 24 * HOUR), b = totalsBetween(BZ, S.now, S.now + 48 * HOUR), c = totalsBetween(TZ, S.now, S.now + 48 * HOUR);
   const fut = S.cons[BZ].filter(d => d.time > S.now && d.time <= S.now + 48 * HOUR && d.n);
@@ -1021,6 +1034,7 @@ function initSite() {
 }
 
 async function main() {
+  if (!hasBaked()) document.querySelectorAll('.sum-note').forEach(p => p.remove()); // an old copy of the page
   document.getElementById('prerender')?.remove(); // static summary written by build-pages.mjs, for search engines
   { const u = $('now-updated');
     if (hasBaked()) u.textContent += ` · ${L('mise à jour en cours…', 'updating…')}`;

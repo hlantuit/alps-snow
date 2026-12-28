@@ -2,7 +2,7 @@
 // avalanche bulletin: what a reader sees before the live forecast answers, when it does not, or without JavaScript. Always dated.
 import fs from 'node:fs';
 import { Lin, Pin, LOCALE } from '../assets/i18n/index.js';
-import { depthAt, fcAt } from '../assets/js/run-weather.js';
+import { depthAt, fcAt, atElev } from '../assets/js/run-weather.js';
 import { avaText, avaSource } from '../assets/js/ava-text.js';
 import { avaOpen } from '../assets/js/ava-open.js';
 
@@ -15,8 +15,9 @@ export function bakedNow(S, lang) {
   const fmt = (t, o) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
   const day = d => fmt(`${d.date}T12:00Z`, { weekday: 'long' }), hm = { weekday: 'long', hour: '2-digit', minute: '2-digit' };
   const p = json(`${dir}${S.dataDir || ''}snowprofile.json`), ok = p?.cm?.length && Date.now() - Date.parse(p.time) < 48 * HOUR;
-  const out = { BAKEDAT: '', BAKEDNOTE: '', B_HS: '–', B_HSHINT: '', B_NEXT: '–', B_NEXTHINT: '', B_LINE: '–', B_LINEHINT: '', B_WIND: '–', B_WINDHINT: '', B_AVA: ava() };
+  const out = { BAKEDAT: '', BAKEDNOTE: '', B_HS: '–', B_HSHINT: '', B_NEXT: '–', B_NEXTHINT: '', B_LINE: '–', B_LINEHINT: '', B_WIND: '–', B_WINDHINT: '', B_AVA: ava(), B_NOTES: '' };
   if (!ok) return { ...out, BAKEDNOTE: esc(L('Pas de valeurs récentes pour ce village.', 'No recent values for this village.')) };
+  out.B_NOTES = [normal(), since()].filter(Boolean).map(x => `<p class="sum-note">${esc(x)}</p>`).join('\n    ');
   const r5 = z => { const v = depthAt(p, z); return n(v < 10 ? v : Math.round(v / 5) * 5); };
   out.BAKEDAT = p.time;
   out.BAKEDNOTE = esc(L('Valeurs du {0}', 'Values from {0}', fmt(p.time, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })));
@@ -33,6 +34,31 @@ export function bakedNow(S, lang) {
   const g = windy.peak ?? windy.gust;
   if (g != null) { out.B_WIND = `${n(Math.round(g / 5) * 5)}<small>km/h</small>`; out.B_WINDHINT = esc(windy.peak == null ? L('rafales au village, {0}', 'gusts in the village, {0}', day(windy)) : L('rafales en haut, {0}', 'gusts at the top, {0}', day(windy))); }
   return out;
+
+  // Snowfall since 1 November at the top of the runs against 1991-2020: the same calculation for every winter (climate.json top, update-climate.mjs).
+  // In words, and rounded to 10 %: the typical error against measured snow is about 20 points. The source runs about a week late, so the line gives its date.
+  function normal() {
+    const c = json(`${dir}${S.dataDir || ''}climate.json`)?.top; if (c?.method !== 'pt' || !c.current?.length) return '';
+    const i = c.current.length - 1, last = Date.UTC(c.currentWinter - 1, 10, 1 + i), usual = c.pct.p50[i];
+    if (i < 20 || !(usual >= 15) || c.current[i] == null || Date.now() - last > 16 * 24 * HOUR) return '';
+    const q = c.current[i] / usual, word = q < 0.6 ? L('beaucoup moins que d’habitude', 'much less than usual') : q < 0.8 ? L('moins que d’habitude', 'less than usual') : q <= 1.2 ? L('à peu près comme d’habitude', 'about as usual')
+      : q <= 1.5 ? L('plus que d’habitude', 'more than usual') : L('beaucoup plus que d’habitude', 'much more than usual');
+    return L('Neige tombée en haut du 1ᵉʳ novembre au {0} : {1} (≈ {2} % de la normale 1991–2020, calculée et non mesurée).', 'Snow fallen at the top from 1 November to {0}: {1} (≈ {2} % of the 1991–2020 normal, calculated, not measured).', fmt(last, { day: 'numeric', month: 'long' }), word, n(Math.round(q * 10) * 10));
+  }
+
+  // What changed since yesterday: this morning's forecast and yesterday morning's (rec, rec.prev: forecast/record.mjs) for the same six days
+  // at the top of the runs, and the snow on the ground of the two mornings. Nothing without both, or when neither sees snow.
+  function since() {
+    const r = p.rec, q = r?.prev, ms = k => Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, +k.slice(6, 8)); if (!q?.us || r.from !== new Date().toISOString().slice(0, 10).replaceAll('-', '') || ms(r.from) - ms(q.from) !== 24 * HOUR) return '';
+    const at = v => atElev(v, r.z0, r.dz, S.top.z), sum = (us, a, b) => { let s = 0; for (let i = a; i <= b; i++) { if (!us[i] || us[i].some(x => x === null)) return null; s += at(us[i]); } return s; };
+    const a = sum(q.us, 1, 6), b = sum(r.us, 0, 5), out = [];
+    const until = fmt(ms(r.from) + 6 * 24 * HOUR, { weekday: 'long', day: 'numeric', month: 'long' });
+    if (a !== null && b !== null && Math.max(a, b) >= 3) out.push(Math.abs(a - b) < Math.max(3, 0.1 * a) ? L('Neige attendue en haut d’ici {0} : ≈ {1} cm, presque comme dans la prévision d’hier.', 'Snow expected at the top by {0}: ≈ {1} cm, almost the same as in yesterday’s forecast.', until, n(b))
+      : L('Neige attendue en haut d’ici {0} : ≈ {1} cm ce matin, ≈ {2} cm dans la prévision d’hier.', 'Snow expected at the top by {0}: ≈ {1} cm this morning, ≈ {2} cm in yesterday’s forecast.', until, n(b), n(a)));
+    const h = r.cm && q.cm ? Math.round(at(r.cm) - at(q.cm)) : 0;
+    if (Math.abs(h) >= 2) out.push(L('Neige au sol en haut depuis hier matin : {0} cm (estimation).', 'Snow on the ground at the top since yesterday morning: {0} cm (estimate).', `${h > 0 ? '+' : '−'}${Math.abs(h)}`));
+    return out.join(' ');
+  }
 
   // same rules as renderResort() in app.js, which replaces it
   function ava() {
