@@ -72,6 +72,10 @@ export const COMMON = {
   snowStations: [
     { src: 'meteoswiss', id: 'EBK', name: 'Ebnat-Kappel', elev: 623, lat: 47.273389, lon: 9.108494 },
     { src: 'slf', id: 'AMD2', name: 'Bärenfall', elev: 1610, lat: 47.1708, lon: 9.1469 },
+    // higher up: with Bärenfall alone nothing held the top of the runs (28 Dec 2026: 168 cm there, 95 to 125 cm at these stations)
+    { src: 'slf', id: 'ELM2', name: 'Chüebodensee', elev: 2058, lat: 46.9356087844, lon: 9.1365005833 },
+    { src: 'slf', id: 'TAM2', name: 'Wildsee', elev: 2468, lat: 46.9683642525, lon: 9.3909247472 },
+    { src: 'slf', id: 'ENG2', name: 'Fitteren', elev: 2162, lat: 46.992781719, lon: 9.1894476808 },
   ],
   bounds: [[9.158, 47.068], [9.51, 47.293]],
   places: [
