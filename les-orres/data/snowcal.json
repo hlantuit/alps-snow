@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-20T07:38:00.131Z",
+ "generated": "2026-12-28T21:04:56.978Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 1.262,
-  "dT": -0.75,
+  "dT": -0.813,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 5.5,
-  "twMid": -0.031,
+  "ddfS": 5.625,
+  "twMid": -0.094,
   "tauCold": 24,
   "rhoCold": 420
  },
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 248,
-   "stations": 4
+   "observations": 304,
+   "stations": 6
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 40.2,
-    "calibrated": 26.9
+    "default": 39.9,
+    "calibrated": 25.3
    },
    "live": {
-    "default": 21.9,
-    "calibrated": 20.3
+    "default": 21.8,
+    "calibrated": 20
    }
   },
   "heldOut": [
@@ -134,21 +134,21 @@
     "n": 555,
     "free": {
      "default": 34.9,
-     "calibrated": 16.4
+     "calibrated": 16.5
     },
     "live": {
      "default": 12.3,
-     "calibrated": 11.7
+     "calibrated": 11.8
     },
     "params": {
-     "k": 1.225,
-     "dT": -0.875,
+     "k": 1.2,
+     "dT": -1,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 5.375,
-     "twMid": -0.156,
-     "tauCold": 24,
-     "rhoCold": 417.5
+     "twMid": -0.281,
+     "tauCold": 27.75,
+     "rhoCold": 412.5
     }
    },
    {
@@ -156,21 +156,21 @@
     "n": 1118,
     "free": {
      "default": 46.9,
-     "calibrated": 35.5
+     "calibrated": 31.6
     },
     "live": {
      "default": 26.2,
-     "calibrated": 23.7
+     "calibrated": 22.9
     },
     "params": {
-     "k": 1.363,
-     "dT": -0.5,
+     "k": 1.313,
+     "dT": -0.75,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 6.375,
-     "twMid": 1.344,
+     "twMid": 0.906,
      "tauCold": 24,
-     "rhoCold": 440
+     "rhoCold": 430
     }
    },
    {
@@ -178,21 +178,21 @@
     "n": 1117,
     "free": {
      "default": 34.2,
-     "calibrated": 16.3
+     "calibrated": 16.4
     },
     "live": {
      "default": 18.2,
      "calibrated": 16
     },
     "params": {
-     "k": 1.288,
-     "dT": -0.625,
+     "k": 1.238,
+     "dT": -0.75,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.25,
-     "twMid": -0.094,
-     "tauCold": 24,
-     "rhoCold": 422.5
+     "ddfS": 5.125,
+     "twMid": -0.125,
+     "tauCold": 27.75,
+     "rhoCold": 415
     }
    },
    {
@@ -204,29 +204,29 @@
     },
     "live": {
      "default": 25.7,
-     "calibrated": 24.8
+     "calibrated": 25
     },
     "params": {
-     "k": 1.175,
-     "dT": -1,
+     "k": 1.163,
+     "dT": -1.125,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.25,
-     "twMid": -0.063,
+     "ddfS": 5.375,
+     "twMid": -0.188,
      "tauCold": 24,
-     "rhoCold": 430
+     "rhoCold": 425
     }
    },
    {
     "winter": "2026-27",
-    "n": 248,
+    "n": 304,
     "free": {
-     "default": 19,
-     "calibrated": 22.8
+     "default": 18,
+     "calibrated": 18.3
     },
     "live": {
-     "default": 11.2,
-     "calibrated": 12.2
+     "default": 10.3,
+     "calibrated": 9.9
     },
     "params": {
      "k": 1.288,
@@ -260,7 +260,7 @@
      "z": 2050,
      "n": 73,
      "rmse": 17.1,
-     "bias": -13.7
+     "bias": -13.6
     },
     {
      "id": "05114402",
@@ -275,7 +275,7 @@
      "name": "Pra Loup",
      "z": 2100,
      "n": 98,
-     "rmse": 23.4,
+     "rmse": 23.3,
      "bias": -14.3
     },
     {
@@ -297,7 +297,7 @@
      "z": 1895,
      "n": 101,
      "rmse": 15.5,
-     "bias": -1.1
+     "bias": -1
     },
     {
      "id": "05044400",
@@ -313,23 +313,23 @@
      "z": 2050,
      "n": 95,
      "rmse": 21.3,
-     "bias": -1.1
+     "bias": -1
     },
     {
      "id": "05114402",
      "name": "Réallon",
      "z": 1716,
      "n": 85,
-     "rmse": 8.6,
-     "bias": -6.1
+     "rmse": 8.5,
+     "bias": -6
     },
     {
      "id": "04019404",
      "name": "Pra Loup",
      "z": 2100,
      "n": 85,
-     "rmse": 30.6,
-     "bias": -2.1
+     "rmse": 30.5,
+     "bias": -2
     },
     {
      "id": "05026400",
@@ -358,7 +358,7 @@
      "z": 1895,
      "n": 103,
      "rmse": 14.1,
-     "bias": -7.3
+     "bias": -7.2
     },
     {
      "id": "05044400",
@@ -373,7 +373,7 @@
      "name": "Risoul",
      "z": 2050,
      "n": 79,
-     "rmse": 16.5,
+     "rmse": 16.4,
      "bias": -14.5
     },
     {
@@ -381,8 +381,8 @@
      "name": "Réallon",
      "z": 1716,
      "n": 92,
-     "rmse": 16.3,
-     "bias": -13.8
+     "rmse": 16.2,
+     "bias": -13.7
     },
     {
      "id": "04019404",
@@ -397,7 +397,7 @@
      "name": "Ceillac",
      "z": 1665,
      "n": 234,
-     "rmse": 13.6,
+     "rmse": 13.7,
      "bias": 8.8
     },
     {
@@ -418,7 +418,7 @@
      "name": "Les Orres",
      "z": 1895,
      "n": 98,
-     "rmse": 27.6,
+     "rmse": 27.5,
      "bias": -22.5
     },
     {
@@ -434,7 +434,7 @@
      "name": "Risoul",
      "z": 2050,
      "n": 101,
-     "rmse": 36.3,
+     "rmse": 36.2,
      "bias": -31.8
     },
     {
@@ -450,8 +450,8 @@
      "name": "Pra Loup",
      "z": 2100,
      "n": 101,
-     "rmse": 41.6,
-     "bias": -36.6
+     "rmse": 41.5,
+     "bias": -36.5
     },
     {
      "id": "05026400",
@@ -475,34 +475,50 @@
    "winter": "2026-27",
    "stations": [
     {
+     "id": "05098402",
+     "name": "Les Orres",
+     "z": 1895,
+     "n": 13,
+     "rmse": 6.1,
+     "bias": 5
+    },
+    {
      "id": "05044400",
      "name": "Parpaillon (Nivose)",
      "z": 2545,
-     "n": 79,
-     "rmse": 29.7,
-     "bias": 22.8
+     "n": 87,
+     "rmse": 31.7,
+     "bias": 24.9
+    },
+    {
+     "id": "05119402",
+     "name": "Risoul",
+     "z": 2050,
+     "n": 11,
+     "rmse": 7.8,
+     "bias": -5.1
     },
     {
      "id": "04019404",
      "name": "Pra Loup",
      "z": 2100,
-     "n": 17,
-     "rmse": 12.4,
-     "bias": -0.7
+     "n": 25,
+     "rmse": 13.8,
+     "bias": -5.4
     },
     {
      "id": "05026400",
      "name": "Ceillac",
      "z": 1665,
-     "n": 73,
-     "rmse": 5.6,
-     "bias": -2.5
+     "n": 81,
+     "rmse": 5.5,
+     "bias": -2.6
     },
     {
      "id": "05046001",
      "name": "Embrun",
      "z": 873,
-     "n": 79,
+     "n": 87,
      "rmse": 0,
      "bias": 0
     }
