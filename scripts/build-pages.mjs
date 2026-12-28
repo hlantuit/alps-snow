@@ -219,7 +219,7 @@ const ACC = await (async () => {
   const { accuracyNow } = await import('./accuracy.mjs'), { ACC_PATH } = await import('./accuracy-page.mjs');
   let a = null; try { a = (await accuracyNow(ALL_DOMAINS)).all; } catch { }
   if (!a || a.n < 30) { const d = (readJson('snowmap/accuracy.json')?.days || []).at(-1); a = d && Date.now() - Date.parse(d.date + 'T12:00Z') < 2.5 * 864e5 ? d : null; }
-  return { path: ACC_PATH, medAbs: a?.medAbs ?? null, stations: a?.stations ?? null };
+  return { path: ACC_PATH, medAbs: a?.medAbs ?? null, stations: a?.stations ?? null, n: a?.n ?? null, p10: a?.p10 ?? null, p90: a?.p90 ?? null };
 })();
 const accN = (lang, v) => new Intl.NumberFormat(LOCALE[lang], { maximumFractionDigits: 0 }).format(v);
 function methodLine(lang, R) {
@@ -387,6 +387,11 @@ function resortsByCountry(lang) {
   for (const g of Object.values(by)) { g.areas.sort((a, b) => cmp(a.name, b.name)); g.items.sort((a, b) => cmp(a.n, b.n)); }
   return Object.values(by).sort((a, b) => cmp(a.name, b.name));
 }
+// how many ski areas a country has here, and villages when some areas have several: the same words in the menu, the search and the home list
+function howMany(lang, g) {
+  const a = g.areas.length, v = g.items.length, L = (fr, en, ...x) => Lin(lang, fr, en, ...x);
+  return (a === 1 ? L('1 domaine', '1 area') : L('{0} domaines', '{0} areas', a)) + (v === a ? '' : ' · ' + L('{0} villages', '{0} villages', v));
+}
 for (const lang of LANGS) home(lang);
 
 // The site's home page (/, /en/, …): the Alps with a dot per ski area (assets/js/home.js), a menu of every resort, and
@@ -427,7 +432,7 @@ function readsMosaic(lang, R, p) {
   const tile = ([u, t, f], c = '') => `<li${c}><a href="${R}${p}${u}"><span class="pic">${pic(f)}</span><b>${esc(t)}</b></a></li>`;
   let snow = null; try { snow = JSON.parse(fs.readFileSync('snowmap/snow-map.json', 'utf8')).generated; } catch { /* no snow map: the relief alone */ } // same address as home.js, loaded once
   const t = todayRows(), n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)), top = t && t.rows[0].cm[1] >= 1 ? t.rows.slice(0, 5) : null;
-  const five = top ? `<ol>${top.map(r => `<li><span>${esc(r.d.name)}</span><i><i style="width:${Math.round(100 * r.cm[1] / top[0].cm[1])}%"></i></i><em>${n(r.cm[1])} cm</em></li>`).join('')}</ol><small>${esc(L('Neige au sol à mi-pistes, {0}', 'Snow on the ground half-way up the runs, {0}', new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(t.time))))}</small>` : '';
+  const five = top ? `<ol>${top.map(r => `<li><span>${esc(r.d.name)}${r.measured ? '' : ' *'}</span><i><i style="width:${Math.round(100 * r.cm[1] / top[0].cm[1])}%"></i></i><em>${n(r.cm[1])} cm</em></li>`).join('')}</ol><small>${esc(L('Neige au sol à mi-pistes, {0}', 'Snow on the ground half-way up the runs, {0}', new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(t.time))))}${top.some(r => !r.measured) ? ` · * ${esc(L('modèle seul, sans station proche', 'model only, no station nearby'))}` : ''}</small>` : '';
   const rank = `<li${top ? ' class="big rk"' : ''}><a href="${R}${p}${RANK_PATH}"><span class="pic map"><span>${pic('assets/img/alps-relief.jpg')}${snow ? `<img class="sn" src="${R}snowmap/snow-map.png?d=${encodeURIComponent(snow)}" alt="" loading="lazy">` : ''}</span></span><b>${esc(L('Où y a-t-il de la neige ? Le classement des stations aujourd’hui', 'Where is the snow? Today’s ranking of the resorts'))}</b>${five}</a></li>`;
   return `<section class="list reads"><div class="rh"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2>${fs.existsSync('content/analyses') ? `<a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a>` : ''}</div><ul>${top ? rank : ''}${first ? tile(first, top ? '' : ' class="big"') : ''}${top ? '' : rank}${rest.slice(0, 7).map(x => tile(x)).join('')}</ul></section>`;
 }
@@ -445,7 +450,7 @@ function todayStrip(lang, R, p) {
   const fmt = (o, t) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
   const mid = r => L('à mi-pistes, {0} m', 'half-way up, {0} m', n(Math.round(r.h[1] / 10) * 10));
   const deep = rows[0], fresh = rows.filter(r => r.fresh != null).sort((a, b) => b.fresh - a.fresh)[0], low = [...rows].sort((a, b) => b.cm[0] - a.cm[0]).find(r => r !== deep);
-  const card = (k, r, big, sub) => `<a class="tday" href="${link(r.d)}"><span class="k">${k}</span><b class="v">${big}</b><span class="nm" translate="no">${esc(r.d.name)}</span><small>${sub}</small></a>`;
+  const card = (k, r, big, sub) => `<a class="tday" href="${link(r.d)}"><span class="k">${k}</span><b class="v">${big}</b><span class="nm" translate="no">${esc(r.d.name)}</span><small>${sub}${r.measured ? '' : ` · ${esc(L('modèle seul, sans station proche', 'model only, no station nearby'))}`}</small></a>`;
   const until = days.length ? fmt({ weekday: 'long' }, days.at(-1) + 'T12:00Z') : '';
   const cards = [
     card(esc(L('Le plus de neige au sol', 'Most snow on the ground')), deep, `${n(deep.cm[1])}<i> cm</i>`, esc(mid(deep))),
@@ -494,7 +499,7 @@ function home(lang) {
   });
   // resort search (home.js) and the list under the map: by country, A-Z
   const countries = resortsByCountry(lang);
-  const search = countries.map(g => ({ c: g.c, name: g.name, all: g.all, items: g.items.map(({ u, ...e }) => ({ ...e, u: R + u })) }));
+  const search = countries.map(g => ({ c: g.c, name: g.name, all: g.all, n: howMany(lang, g), items: g.items.map(({ u, ...e }) => ({ ...e, u: R + u })) }));
   const data = { relief: `${R}assets/img/alps-relief.jpg?v=${V}`, geo: `${R}assets/data/alps-geo.json?v=${V}`,
     attrib: L('Relief : AWS Terrain Tiles (SRTM, EU-DEM…) · frontières : Natural Earth · lacs © OpenStreetMap', 'Terrain: AWS Terrain Tiles (SRTM, EU-DEM…) · borders: Natural Earth · lakes © OpenStreetMap'),
     t3d: L('Relief en 3D : incliner et tourner la carte', '3D terrain: tilt and turn the map'), t2d: L('Revenir à la carte à plat', 'Back to the flat map'),
@@ -537,7 +542,7 @@ function home(lang) {
     recent: L('Vues récemment', 'Recently viewed'), favs: L('Mes stations', 'My resorts'), none: L('Aucune station trouvée', 'No resort found') };
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
   const facts = Object.fromEntries(areas.map(a => [a.d.id, a]));
-  const list = countries.map(g => `<details class="ctry"><summary><h3>${esc(g.name)}</h3> <small>${g.items.length}</small></summary><ul>${g.areas.map(d => { const { f } = facts[d.id], t = d.villages.length < 2 ? (TOWNS[d.villages[0].id]?.t || []).join(', ') : '';
+  const list = countries.map(g => `<details class="ctry"><summary><h3>${esc(g.name)}</h3> <small>${esc(howMany(lang, g))}</small></summary><ul>${g.areas.map(d => { const { f } = facts[d.id], t = d.villages.length < 2 ? (TOWNS[d.villages[0].id]?.t || []).join(', ') : '';
     return `<li><b>${esc(d.name)}</b>${t ? ` <span>${esc(t)}</span>` : ''}<small>${esc(Pin(lang, d.region))} · ${esc(f.line)}</small><p>${d.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', lang)}">${esc(d.villages.length < 2 ? L('Neige, météo et pistes', 'Snow, weather and runs') : v.name)}</a>`).join(', ')}</p></li>`; }).join('')}</ul></details>`).join('');
   const html = `<!DOCTYPE html>
 <html lang="${lang}">
@@ -900,7 +905,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
 }
 if (fs.existsSync('assets/data/pass-prices.json')) for (const lang of LANGS) passes(lang);
 // "Where is the snow?": the ski areas ranked by snow on the ground
-buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS, pagePath });
+buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS, pagePath, acc: ACC });
 // "How accurate are our snow depths?": each station left out of the model in turn (scripts/accuracy-page.mjs)
 await import('./accuracy-page.mjs').then(m => m.buildAccuracy({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS }));
 // the blog /analyses/ (scripts/analyses.mjs, posts in content/analyses/)
@@ -916,7 +921,7 @@ buildContact({ esc, V, BASE, pages, stats });
 fs.mkdirSync('menu', { recursive: true });
 for (const lang of LANGS) {
   const at = (k, v) => v ? ` data-${k}="${esc(v)}"` : '';
-  fs.writeFileSync(`menu/${lang}-meteo.html`, resortsByCountry(lang).map(g => `<details class="ctry" name="ctry" data-c="${esc(g.all)}"><summary>${esc(g.name)} <small>${g.items.length}</small></summary>`
+  fs.writeFileSync(`menu/${lang}-meteo.html`, resortsByCountry(lang).map(g => `<details class="ctry" name="ctry" data-c="${esc(g.all)}"><summary>${esc(g.name)} <small>${esc(howMany(lang, g))}</small></summary>`
     + g.items.map(e => `<a href="${e.u}" data-id="${e.id}"${at('d', e.d)}${at('r', e.r)}${at('t', e.t.join('|'))}${at('x', e.x.join('|'))}${at('k', e.k)}><b translate="no">${esc(e.n)}</b>${e.sub ? `<small>${esc(e.sub)}</small>` : ''}</a>`).join('') + '</details>').join('\n'));
 }
 // Sitemaps: one file may hold 50 000 addresses at most, so sitemap.xml is an index: the main pages with their language

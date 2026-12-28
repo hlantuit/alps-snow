@@ -4339,5 +4339,10 @@
  "Gris d’abord, puis des éclaircies.": "Zuerst grau, dann sonnige Abschnitte.",
  "Presque pas de neige fraîche.": "Kaum Neuschnee.",
  "Pas de neige fraîche.": "Kein Neuschnee.",
- "Quantité de {0} encore très incertaine.": "Die Menge am {0} ist noch sehr unsicher."
+ "Quantité de {0} encore très incertaine.": "Die Menge am {0} ist noch sehr unsicher.",
+ "Précision : chaque jour, le modèle est comparé aux hauteurs mesurées par des stations qu’il n’a pas utilisées pour ce calcul. Dernier test : {0} mesures de {1} stations, écart typique {2} cm ; huit estimations sur dix tombent entre {3} et {4} fois la hauteur mesurée. Quelques centimètres d’écart entre deux domaines ne veulent donc rien dire.": "Genauigkeit: Jeden Tag wird das Modell mit Schneehöhen von Stationen verglichen, die es für diese Berechnung nicht verwendet hat. Letzter Test: {0} Messungen an {1} Stationen, typische Abweichung {2} cm; acht von zehn Schätzungen liegen zwischen dem {3}- und dem {4}-Fachen der gemessenen Höhe. Ein paar Zentimeter Unterschied zwischen zwei Gebieten bedeuten also nichts.",
+ "1 domaine": "1 Skigebiet",
+ "{0} domaines": "{0} Skigebiete",
+ "{0} villages": "{0} Orte",
+ "à mi-pistes": "auf halber Höhe"
 }

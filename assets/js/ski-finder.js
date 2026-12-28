@@ -33,7 +33,7 @@ if (el) {
     a.href = r.urls[S.pos ? r.at.reduce((b, v, i) => (line(S.pos, v) < line(S.pos, r.at[b]) ? i : b), 0) : 0]; // the village nearest to the start: an area's own page has no forecast
     const nm = node('b', '', r.name); nm.translate = false; a.append(nm, node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
       node('span', 'wx', [t[d[1]], `${num(d[3])} °C`, wind].filter(Boolean).join(' · ')),
-      node('span', '', say(t.ground, num(r.cm), num(r.low), num(r.lz)) + (d[4] >= 1 ? `, ${say(d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : t.fresh, num(d[4]), weekday(d[0]))}` : '')));
+      node('span', '', say(t.ground, num(r.cm), num(r.low), num(r.lz)) + (d[4] >= 1 ? `, ${say(d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : t.fresh, num(d[4]), weekday(d[0]))}` : '') + (r.model ? ` · ${t.model}` : '')));
     li.append(a); return li;
   }
   // what the day is good for, until the visitor chooses: fresh snow when it falls in a few places within reach, else sun, else no wish

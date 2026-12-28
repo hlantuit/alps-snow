@@ -28,7 +28,7 @@ const DATA = JSON.parse(document.getElementById('home-data').textContent);
       if (shown.length) html += '<li class="sep" role="presentation"></li>';
       for (const g of GROUPS) {
         const k = shown.push({ g }) - 1, on = open === g.c;
-        html += `<li role="option" id="pk${k}" class="land${on ? ' on' : ''}" aria-selected="false" aria-expanded="${on}" data-k="${k}"><b>${escH(g.name)}</b><small>${g.items.length}</small></li>`;
+        html += `<li role="option" id="pk${k}" class="land${on ? ' on' : ''}" aria-selected="false" aria-expanded="${on}" data-k="${k}"><b>${escH(g.name)}</b><small>${escH(g.n || String(g.items.length))}</small></li>`;
         if (on) for (const e of g.items) html += row({ ...e, land: '' }, shown.push(e) - 1).replace('<li ', '<li class="in" ');
       }
     }

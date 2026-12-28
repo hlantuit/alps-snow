@@ -4339,5 +4339,10 @@
  "Gris d’abord, puis des éclaircies.": "Prima grigio, poi schiarite.",
  "Presque pas de neige fraîche.": "Quasi niente neve fresca.",
  "Pas de neige fraîche.": "Niente neve fresca.",
- "Quantité de {0} encore très incertaine.": "La quantità di {0} è ancora molto incerta."
+ "Quantité de {0} encore très incertaine.": "La quantità di {0} è ancora molto incerta.",
+ "Précision : chaque jour, le modèle est comparé aux hauteurs mesurées par des stations qu’il n’a pas utilisées pour ce calcul. Dernier test : {0} mesures de {1} stations, écart typique {2} cm ; huit estimations sur dix tombent entre {3} et {4} fois la hauteur mesurée. Quelques centimètres d’écart entre deux domaines ne veulent donc rien dire.": "Precisione: ogni giorno il modello è confrontato con le altezze misurate da stazioni che non ha usato per quel calcolo. Ultimo test: {0} misure di {1} stazioni, errore tipico {2} cm; otto stime su dieci cadono tra {3} e {4} volte l’altezza misurata. Pochi centimetri di differenza tra due comprensori non vogliono quindi dire nulla.",
+ "1 domaine": "1 comprensorio",
+ "{0} domaines": "{0} comprensori",
+ "{0} villages": "{0} località",
+ "à mi-pistes": "a metà piste"
 }
