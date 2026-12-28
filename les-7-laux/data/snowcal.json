@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T22:05:18.017Z",
+ "generated": "2026-12-28T12:10:41.216Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.212,
-  "dT": -0.938,
-  "grad": 0.463,
-  "ddfW": 3.5,
-  "ddfS": 6.125,
-  "twMid": -0.063,
-  "tauCold": 54,
+  "k": 1.238,
+  "dT": -0.813,
+  "grad": 0.425,
+  "ddfW": 3.438,
+  "ddfS": 5.875,
+  "twMid": 0.094,
+  "tauCold": 56.25,
   "rhoCold": 365
  },
  "defaults": {
@@ -122,19 +122,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 325,
-   "stations": 6
+   "observations": 390,
+   "stations": 7
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 49.4,
-    "calibrated": 31.4
+    "default": 49.3,
+    "calibrated": 31
    },
    "live": {
-    "default": 26.9,
-    "calibrated": 24.5
+    "default": 26.8,
+    "calibrated": 24.3
    }
   },
   "heldOut": [
@@ -147,14 +147,14 @@
     },
     "live": {
      "default": 14.1,
-     "calibrated": 13.9
+     "calibrated": 14
     },
     "params": {
-     "k": 1.238,
-     "dT": -0.813,
-     "grad": 0.463,
-     "ddfW": 2.938,
-     "ddfS": 6.125,
+     "k": 1.2,
+     "dT": -1,
+     "grad": 0.5,
+     "ddfW": 3.313,
+     "ddfS": 6.375,
      "twMid": -0.25,
      "tauCold": 61.5,
      "rhoCold": 375
@@ -165,21 +165,21 @@
     "n": 1396,
     "free": {
      "default": 56.3,
-     "calibrated": 32.6
+     "calibrated": 32.3
     },
     "live": {
      "default": 25.9,
-     "calibrated": 24
+     "calibrated": 23.7
     },
     "params": {
-     "k": 1.225,
-     "dT": -0.875,
-     "grad": 0.575,
-     "ddfW": 3.625,
-     "ddfS": 7,
-     "twMid": 0.313,
-     "tauCold": 41.25,
-     "rhoCold": 352.5
+     "k": 1.25,
+     "dT": -0.688,
+     "grad": 0.563,
+     "ddfW": 3.375,
+     "ddfS": 6.875,
+     "twMid": 0.5,
+     "tauCold": 39,
+     "rhoCold": 357.5
     }
    },
    {
@@ -187,21 +187,21 @@
     "n": 1420,
     "free": {
      "default": 35.4,
-     "calibrated": 25.5
+     "calibrated": 25.7
     },
     "live": {
      "default": 19.8,
-     "calibrated": 21.7
+     "calibrated": 21.8
     },
     "params": {
-     "k": 1.238,
+     "k": 1.25,
      "dT": -0.75,
-     "grad": 0.475,
-     "ddfW": 3.188,
-     "ddfS": 5.5,
-     "twMid": 0.219,
-     "tauCold": 60,
-     "rhoCold": 385
+     "grad": 0.425,
+     "ddfW": 3.313,
+     "ddfS": 5.25,
+     "twMid": 0.281,
+     "tauCold": 63.75,
+     "rhoCold": 380
     }
    },
    {
@@ -209,33 +209,33 @@
     "n": 1472,
     "free": {
      "default": 69,
-     "calibrated": 44.1
+     "calibrated": 43.4
     },
     "live": {
      "default": 39.6,
-     "calibrated": 33.4
+     "calibrated": 33
     },
     "params": {
-     "k": 1.212,
-     "dT": 0.063,
-     "grad": 0.512,
-     "ddfW": 2.125,
-     "ddfS": 5.5,
-     "twMid": 0.531,
-     "tauCold": 27.75,
-     "rhoCold": 377.5
+     "k": 1.2,
+     "dT": 0,
+     "grad": 0.487,
+     "ddfW": 2.313,
+     "ddfS": 5.375,
+     "twMid": 0.625,
+     "tauCold": 45,
+     "rhoCold": 372.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 325,
+    "n": 390,
     "free": {
-     "default": 16.6,
-     "calibrated": 13.1
+     "default": 22.4,
+     "calibrated": 15
     },
     "live": {
-     "default": 13,
-     "calibrated": 12.7
+     "default": 15.6,
+     "calibrated": 14.9
     },
     "params": {
      "k": 1.238,
@@ -260,40 +260,40 @@
      "name": "Vaujany",
      "z": 1720,
      "n": 118,
-     "rmse": 13.1,
-     "bias": -8.6
+     "rmse": 13,
+     "bias": -8.5
     },
     {
      "id": "38289401",
      "name": "Olmet",
      "z": 1350,
      "n": 123,
-     "rmse": 12.9,
-     "bias": -9.4
+     "rmse": 12.7,
+     "bias": -9.3
     },
     {
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
      "n": 218,
-     "rmse": 10.1,
-     "bias": 5.7
+     "rmse": 10,
+     "bias": 5.5
     },
     {
      "id": "38567407",
      "name": "Chamrousse (Niverolles)",
      "z": 2022,
      "n": 109,
-     "rmse": 15.8,
-     "bias": -1.4
+     "rmse": 15.7,
+     "bias": -1.3
     },
     {
      "id": "38472403",
      "name": "Col de Porte (nivose)",
      "z": 1325,
      "n": 218,
-     "rmse": 10.1,
-     "bias": -6.3
+     "rmse": 10,
+     "bias": -6.2
     },
     {
      "id": "38395403",
@@ -301,7 +301,7 @@
      "z": 1756,
      "n": 218,
      "rmse": 16.9,
-     "bias": 11.6
+     "bias": 11.5
     }
    ]
   },
@@ -313,24 +313,24 @@
      "name": "Aigleton (nivose)",
      "z": 2240,
      "n": 258,
-     "rmse": 26.6,
-     "bias": 13.1
+     "rmse": 26.5,
+     "bias": 12.9
     },
     {
      "id": "38527400",
      "name": "Vaujany",
      "z": 1720,
      "n": 125,
-     "rmse": 14.8,
-     "bias": -7.1
+     "rmse": 14.7,
+     "bias": -6.6
     },
     {
      "id": "38289401",
      "name": "Olmet",
      "z": 1350,
      "n": 128,
-     "rmse": 20.5,
-     "bias": -17.3
+     "rmse": 20.3,
+     "bias": -17.2
     },
     {
      "id": "38567002",
@@ -345,7 +345,7 @@
      "name": "Chamrousse (Niverolles)",
      "z": 2022,
      "n": 115,
-     "rmse": 39.5,
+     "rmse": 39.6,
      "bias": 34
     },
     {
@@ -353,16 +353,16 @@
      "name": "Col de Porte (nivose)",
      "z": 1325,
      "n": 254,
-     "rmse": 11,
-     "bias": -4.8
+     "rmse": 10.9,
+     "bias": -4.6
     },
     {
      "id": "38395403",
      "name": "Saint-Hilaire (nivose)",
      "z": 1756,
      "n": 258,
-     "rmse": 27.6,
-     "bias": 18.4
+     "rmse": 27.4,
+     "bias": 18.3
     }
    ]
   },
@@ -374,63 +374,63 @@
      "name": "Prapoutel",
      "z": 1595,
      "n": 69,
-     "rmse": 8.4,
-     "bias": -2
+     "rmse": 8.3,
+     "bias": -1.2
     },
     {
      "id": "38005402",
      "name": "Aigleton (nivose)",
      "z": 2240,
      "n": 257,
-     "rmse": 26.9,
-     "bias": 3.6
+     "rmse": 27,
+     "bias": 3.4
     },
     {
      "id": "38527400",
      "name": "Vaujany",
      "z": 1720,
      "n": 111,
-     "rmse": 10.1,
-     "bias": 5.4
+     "rmse": 10.5,
+     "bias": 6.1
     },
     {
      "id": "38289401",
      "name": "Olmet",
      "z": 1350,
      "n": 110,
-     "rmse": 23.1,
-     "bias": -19.9
+     "rmse": 22.9,
+     "bias": -19.8
     },
     {
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
      "n": 257,
-     "rmse": 26.7,
-     "bias": 13.4
+     "rmse": 26.8,
+     "bias": 13.5
     },
     {
      "id": "38567407",
      "name": "Chamrousse (Niverolles)",
      "z": 2022,
      "n": 103,
-     "rmse": 23.8,
-     "bias": 15.3
+     "rmse": 23.7,
+     "bias": 15.1
     },
     {
      "id": "38472403",
      "name": "Col de Porte (nivose)",
      "z": 1325,
      "n": 256,
-     "rmse": 26.1,
-     "bias": -15.5
+     "rmse": 26,
+     "bias": -15.4
     },
     {
      "id": "38395403",
      "name": "Saint-Hilaire (nivose)",
      "z": 1756,
      "n": 257,
-     "rmse": 41.1,
+     "rmse": 41,
      "bias": 25
     }
    ]
@@ -443,40 +443,40 @@
      "name": "Prapoutel",
      "z": 1595,
      "n": 92,
-     "rmse": 18.3,
-     "bias": -14.2
+     "rmse": 17.9,
+     "bias": -13.6
     },
     {
      "id": "38005402",
      "name": "Aigleton (nivose)",
      "z": 2240,
      "n": 257,
-     "rmse": 41.7,
-     "bias": -33.2
+     "rmse": 41.6,
+     "bias": -33.1
     },
     {
      "id": "38527400",
      "name": "Vaujany",
      "z": 1720,
      "n": 119,
-     "rmse": 35.5,
-     "bias": -32.7
+     "rmse": 34.9,
+     "bias": -32
     },
     {
      "id": "38289401",
      "name": "Olmet",
      "z": 1350,
      "n": 130,
-     "rmse": 52.8,
-     "bias": -45.4
+     "rmse": 52.3,
+     "bias": -44.9
     },
     {
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
      "n": 257,
-     "rmse": 15.5,
-     "bias": 5.3
+     "rmse": 15.7,
+     "bias": 5.4
     },
     {
      "id": "38567407",
@@ -484,22 +484,22 @@
      "z": 2022,
      "n": 103,
      "rmse": 63,
-     "bias": -57.7
+     "bias": -57.6
     },
     {
      "id": "38472403",
      "name": "Col de Porte (nivose)",
      "z": 1325,
      "n": 257,
-     "rmse": 39.8,
-     "bias": -25.5
+     "rmse": 39.5,
+     "bias": -25.3
     },
     {
      "id": "38395403",
      "name": "Saint-Hilaire (nivose)",
      "z": 1756,
      "n": 257,
-     "rmse": 48.4,
+     "rmse": 48.3,
      "bias": 30
     }
    ]
@@ -511,49 +511,57 @@
      "id": "38005402",
      "name": "Aigleton (nivose)",
      "z": 2240,
-     "n": 70,
-     "rmse": 11.5,
-     "bias": 0.3
+     "n": 79,
+     "rmse": 11.9,
+     "bias": -0.6
     },
     {
      "id": "38527400",
      "name": "Vaujany",
      "z": 1720,
-     "n": 10,
-     "rmse": 11.6,
-     "bias": -8.2
+     "n": 17,
+     "rmse": 10,
+     "bias": -6.1
     },
     {
      "id": "38289401",
      "name": "Olmet",
      "z": 1350,
-     "n": 11,
-     "rmse": 12.6,
-     "bias": -12.3
+     "n": 20,
+     "rmse": 17.9,
+     "bias": -16.2
     },
     {
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
-     "n": 78,
-     "rmse": 9.4,
-     "bias": 4.9
+     "n": 87,
+     "rmse": 11.1,
+     "bias": 6
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 13,
+     "rmse": 14.6,
+     "bias": -2.1
     },
     {
      "id": "38472403",
      "name": "Col de Porte (nivose)",
      "z": 1325,
-     "n": 78,
-     "rmse": 1.4,
-     "bias": 0.4
+     "n": 87,
+     "rmse": 5,
+     "bias": -0.5
     },
     {
      "id": "38395403",
      "name": "Saint-Hilaire (nivose)",
      "z": 1756,
-     "n": 78,
-     "rmse": 19.3,
-     "bias": 11.3
+     "n": 87,
+     "rmse": 23.2,
+     "bias": 14.7
     }
    ]
   }
