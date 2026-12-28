@@ -9,6 +9,13 @@ import { avaOpen } from '../assets/js/ava-open.js';
 const read = {}, json = f => { if (!(f in read)) { try { read[f] = JSON.parse(fs.readFileSync(f, 'utf8')); } catch { read[f] = null; } } return read[f]; };
 const HOUR = 3600e3, esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
+// Snowfall since 1 November at the top against 1991-2020: { q: ratio, last: day (ms) }, or null when it cannot be said
+export function versusNormal(S) {
+  const c = json(`${S.domain}/data/${S.dataDir || ''}climate.json`)?.top; if (c?.method !== 'pt' || !c.current?.length) return null;
+  const i = c.current.length - 1, last = Date.UTC(c.currentWinter - 1, 10, 1 + i), usual = c.pct.p50[i];
+  return i < 20 || !(usual >= 15) || c.current[i] == null || Date.now() - last > 16 * 24 * HOUR ? null : { q: c.current[i] / usual, last };
+}
+
 export function bakedNow(S, lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), P = o => Pin(lang, o), dir = `${S.domain}/data/`;
   const n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)), zm = z => `${n(z)} m`;
@@ -38,10 +45,8 @@ export function bakedNow(S, lang) {
   // Snowfall since 1 November at the top of the runs against 1991-2020: the same calculation for every winter (climate.json top, update-climate.mjs).
   // In words, and rounded to 10 %: the typical error against measured snow is about 20 points. The source runs about a week late, so the line gives its date.
   function normal() {
-    const c = json(`${dir}${S.dataDir || ''}climate.json`)?.top; if (c?.method !== 'pt' || !c.current?.length) return '';
-    const i = c.current.length - 1, last = Date.UTC(c.currentWinter - 1, 10, 1 + i), usual = c.pct.p50[i];
-    if (i < 20 || !(usual >= 15) || c.current[i] == null || Date.now() - last > 16 * 24 * HOUR) return '';
-    const q = c.current[i] / usual, word = q < 0.6 ? L('beaucoup moins que d’habitude', 'much less than usual') : q < 0.8 ? L('moins que d’habitude', 'less than usual') : q <= 1.2 ? L('à peu près comme d’habitude', 'about as usual')
+    const v = versusNormal(S); if (!v) return '';
+    const { q, last } = v, word = q < 0.6 ? L('beaucoup moins que d’habitude', 'much less than usual') : q < 0.8 ? L('moins que d’habitude', 'less than usual') : q <= 1.2 ? L('à peu près comme d’habitude', 'about as usual')
       : q <= 1.5 ? L('plus que d’habitude', 'more than usual') : L('beaucoup plus que d’habitude', 'much more than usual');
     return L('Neige tombée en haut du 1ᵉʳ novembre au {0} : {1} (≈ {2} % de la normale 1991–2020, calculée et non mesurée).', 'Snow fallen at the top from 1 November to {0}: {1} (≈ {2} % of the 1991–2020 normal, calculated, not measured).', fmt(last, { day: 'numeric', month: 'long' }), word, n(Math.round(q * 10) * 10));
   }

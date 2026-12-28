@@ -25,15 +25,17 @@ export function finderRows(snow, now = Date.now()) {
   const P = prices(); ROWS = [];
   for (const r of snow.rows) {
     const z = r.h[1], ps = r.ps.filter(p => p.fc?.days?.length); if (!ps.length) continue;
-    const dates = ps[0].fc.days.map(x => x.date).filter(d => ps.every(p => p.fc.days.some(x => x.date === d)));
+    const week = ps.map(p => [...p.fc.days, ...(p.fc.more || [])]), dates = week[0].map(x => x.date).filter(d => week.every(w => w.some(x => x.date === d)));
     const sum = ps.map(() => 0), days = dates.map(date => {
-      const D = ps.map(p => p.fc.days.find(x => x.date === date)); D.forEach((d, i) => { sum[i] += fcAt(ps[i].fc, d.cm, z); });
+      const D = week.map(w => w.find(x => x.date === date)); D.forEach((d, i) => { sum[i] += fcAt(ps[i].fc, d.cm, z); });
       const wx = D.map((d, i) => (weather(ps[i].fc, d, z, true) === 'rain' ? 'rain' : weather(ps[i].fc, d, z))).filter(Boolean), often = [...new Set(wx)].sort((a, b) => wx.filter(x => x === b).length - wx.filter(x => x === a).length)[0] || null;
       // gusts at the top, to 5 km/h; when that forecast is missing, estimated from the village's (line fitted at 25 summit stations)
       return [date, often, Math.round(Math.max(...D.map(d => d.peak ?? d.gust * 1.5 + 14)) / 5) * 5, Math.round(mean(D.map((d, i) => fcAt(ps[i].fc, d.t1, z)))), Math.round(mean(sum))]; // fresh snow: from now to the end of that day
     });
+    // the next three days, and the first Saturday and Sunday when the week's forecast reaches both
+    const sat = days.findIndex((x, i) => new Date(x[0] + 'T12:00Z').getUTCDay() === 6 && days[i + 1]), keep = days.filter((_, i) => i < 3 || (sat >= 0 && (i === sat || i === sat + 1)));
     const o = read(`${r.d.id}/data/open.json`), known = o && now - Date.parse(o.at) < 30 * HOUR, p = P[r.d.id];
-    ROWS.push({ d: r.d, z: Math.round(z / 10) * 10, cm: Math.round(r.cm[1]), low: Math.round(r.cm[0]), lz: Math.round(r.h[0] / 10) * 10, at: r.d.villages.map(v => [v.lat, v.lon].map(x => Math.round(x * 100) / 100)), days, measured: r.measured, closed: !!known && !o.open.length && !o.part.length && !o.plan.length && o.closed.length > 0, price: p || null });
+    ROWS.push({ d: r.d, z: Math.round(z / 10) * 10, cm: Math.round(r.cm[1]), low: Math.round(r.cm[0]), lz: Math.round(r.h[0] / 10) * 10, at: r.d.villages.map(v => [v.lat, v.lon].map(x => Math.round(x * 100) / 100)), days: keep, measured: r.measured, closed: !!known && !o.open.length && !o.part.length && !o.plan.length && o.closed.length > 0, price: p || null });
   }
   return ROWS;
 }
@@ -47,12 +49,12 @@ const TOWNS = {
   AT: [['Bregenz', 47.5, 9.75], ['Graz', 47.07, 15.44], ['Innsbruck', 47.27, 11.39], ['Klagenfurt', 46.62, 14.31], ['Linz', 48.31, 14.29], ['Salzburg', 47.8, 13.05, { fr: 'Salzbourg', it: 'Salisburgo' }], ['Wien', 48.21, 16.37, { fr: 'Vienne', en: 'Vienna', it: 'Vienna', nl: 'Wenen' }]],
 };
 
-export function finderSection({ esc, lang, link, snow }) {
+export function finderSection({ esc, lang, link, snow, compare }) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), rows = finderRows(snow); if (rows.length < 20) return '';
   const land = c => new Intl.DisplayNames([LOCALE[lang]], { type: 'region' }).of(c), c = r => r.d.country || 'FR';
   const byName = (a, b) => a[1].localeCompare(b[1], lang), towns = Object.entries(TOWNS).map(([k, v]) => [k, land(k), v.map(x => [x[0], x[3]?.[lang] || x[0], x[1], x[2]]).sort(byName)]).sort(byName);
   const data = { loc: LOCALE[lang], land: Object.fromEntries(rows.map(r => [c(r), land(c(r))])), towns: Object.fromEntries(towns.flatMap(x => x[2].map(v => [v[0], v.slice(1)]))),
-    rows: rows.map(r => ({ name: r.d.name, land: c(r), urls: link(r.d), at: r.at, cm: r.cm, low: r.low, lz: r.lz, shut: r.closed ? 1 : 0, ...(r.measured ? {} : { model: 1 }), eur: r.price ? Math.round(r.price.eur * 10) / 10 : null, ...(r.price?.cur ? { own: [r.price.cur, r.price.own] } : {}), days: r.days })), t: {
+    cmp: compare, rows: rows.map(r => ({ id: r.d.id, name: r.d.name, land: c(r), urls: link(r.d), at: r.at, cm: r.cm, low: r.low, lz: r.lz, shut: r.closed ? 1 : 0, ...(r.measured ? {} : { model: 1 }), eur: r.price ? Math.round(r.price.eur * 10) / 10 : null, ...(r.price?.cur ? { own: [r.price.cur, r.price.own] } : {}), days: r.days })), t: {
     today: L('Aujourd’hui', 'Today'), tomorrow: L('Demain', 'Tomorrow'),
     sun: L('Du soleil', 'Sunny'), part: L('Des éclaircies', 'Sunny spells'), cloud: L('Nuageux', 'Cloudy'), snow: L('Il neige', 'Snowfall'), mixed: L('Neige et pluie mêlées', 'Snow and rain mixed'),
     calm: L('peu de vent', 'little wind'), windy: L('du vent en haut, rafales à {0} km/h', 'windy at the top, gusts of {0} km/h'), storm: L('vent très fort en haut, rafales à {0} km/h : des remontées peuvent fermer', 'very strong wind at the top, gusts of {0} km/h: lifts may close'),
@@ -64,16 +66,18 @@ export function finderSection({ esc, lang, link, snow }) {
     model: L('modèle seul, sans station proche', 'model only, no station nearby'),
     line: L('{0} km en ligne droite', '{0} km in a straight line'),
     within: L('À moins de {0} km', 'Within {0} km'), wait: L('Recherche de votre position…', 'Finding your position…'), nopos: L('Position non disponible : choisissez une ville.', 'Position not available: choose a town.'),
-    more: L('En voir plus', 'Show more') } };
+    more: L('En voir plus', 'Show more'), we: L('Ce week-end', 'This weekend'), far: L('Samedi est dans {0} jours : la prévision peut encore changer.', 'Saturday is {0} days away: the forecast can still change.'), compare: L('Comparer ces stations', 'Compare these resorts') } };
   const chip = (k, t) => `<button type="button" data-k="${k}" aria-pressed="false">${esc(t)}</button>`;
-  return `<section class="finder" id="ski" hidden><h2>${esc(L('Où skier demain ?', 'Where to ski tomorrow?'))}</h2>
+  return `<section class="finder" id="ski" hidden><h2>${esc(L('Où skier demain ou ce week-end ?', 'Where to ski tomorrow or this weekend?'))}</h2>
       <div class="fd-c"><div class="fd-g" id="fd-day" role="group" aria-label="${esc(L('Le jour', 'The day'))}"></div>
       <div class="fd-g" id="fd-want" role="group" aria-label="${esc(L('Ce qui compte pour vous', 'What matters to you'))}">${chip('fresh', L('Neige fraîche', 'Fresh snow'))}${chip('sun', L('Soleil', 'Sun'))}${chip('calm', L('Peu de vent', 'Little wind'))}${chip('low', L('Neige jusqu’en bas', 'Snow to the bottom'))}</div>
       <label>${esc(L('Au départ de', 'From'))} <select id="fd-from"><option value="">${esc(L('Toutes les Alpes', 'All the Alps'))}</option><option value="me">${esc(L('Ma position', 'My position'))}</option>${towns.map(x => `<optgroup label="${esc(x[1])}">${x[2].map(v => `<option value="${esc(v[0])}">${esc(v[1])}</option>`).join('')}</optgroup>`).join('')}</select></label></div>
       <details class="fd-x"><summary>${esc(L('Plus de filtres', 'More filters'))}</summary><div class="fd-c">
       <label>${esc(L('Distance', 'Distance'))} <select id="fd-km">${[50, 100, 150, 200, 300].map(v => `<option value="${v}">${esc(L('jusqu’à {0} km', 'up to {0} km', v))}</option>`).join('')}</select></label>
-      <label>${esc(L('Forfait', 'Day pass'))} <select id="fd-max"><option value="">${esc(L('Tous les prix', 'Any price'))}</option>${[50, 60, 70, 80].map(v => `<option value="${v}">${esc(L('jusqu’à {0} €', 'up to €{0}', v))}</option>`).join('')}</select></label></div></details>
-      <p class="fd-n" id="fd-n" aria-live="polite"></p><ol class="fd-r" id="fd-r"></ol><button type="button" class="fd-m" id="fd-m" hidden></button>
+      <label>${esc(L('Forfait', 'Day pass'))} <select id="fd-max"><option value="">${esc(L('Tous les prix', 'Any price'))}</option>${[50, 60, 70, 80].map(v => `<option value="${v}">${esc(L('jusqu’à {0} €', 'up to €{0}', v))}</option>`).join('')}</select></label>
+      <label>${esc(L('Pays', 'Country'))} <select id="fd-land"><option value="">${esc(L('Tous', 'All'))}</option>${[...new Set(rows.map(c))].map(k => [k, land(k)]).sort(byName).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select></label>
+      <label>${esc(L('Bas des pistes', 'Bottom of the runs'))} <select id="fd-alt"><option value="">${esc(L('Toutes les altitudes', 'Any altitude'))}</option>${[1000, 1200, 1500, 1800].map(v => `<option value="${v}">${esc(L('à {0} m ou plus', 'at {0} m or more', new Intl.NumberFormat(LOCALE[lang]).format(v)))}</option>`).join('')}</select></label></div></details>
+      <p class="fd-n" id="fd-n" aria-live="polite"></p><ol class="fd-r" id="fd-r"></ol><button type="button" class="fd-m" id="fd-m" hidden></button> <a class="fd-cmp" id="fd-cmp" hidden></a>
       <details class="fd-x"><summary>${esc(L('À propos de ces chiffres', 'About these figures'))}</summary>
       <p class="fd-h">${esc(L('Météo prévue à mi-pistes. La neige au sol est une estimation de la neige naturelle, sans la neige de culture : en bas, les pistes enneigées artificiellement peuvent être ouvertes même à 0 cm. Neige fraîche : de maintenant au soir du jour choisi. « Neige jusqu’en bas » : au moins 10 cm en bas des pistes.', 'Weather forecast half-way up the runs. Snow on the ground is an estimate of natural snow, without artificial snow: at the bottom, runs with snowmaking can be open even at 0 cm. Fresh snow: from now to the evening of the chosen day. “Snow to the bottom”: at least 10 cm at the foot of the runs.'))}</p>
       <p class="fd-h">${esc(L('Ne sont pas montrées : les stations où il pleut à mi-pistes, celles qui y ont moins de 10 cm de neige et celles que nous savons fermées. Prix : forfait adulte d’une journée en haute saison. Distances à vol d’oiseau : la route est plus longue. Votre position reste sur votre appareil.', 'Not shown: resorts with rain or less than 10 cm of snow half-way up, and those we know to be closed. Prices: adult day pass in high season. Distances are in a straight line: the road is longer. Your position stays on your device.'))}</p></details>

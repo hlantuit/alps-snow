@@ -144,7 +144,7 @@ function about(area, S, mode, lang, run, R) {
   const near = others.slice(0, 6);
   out.push(`<p>${esc(mode === 'meteo' ? Lin(l, 'Enneigement et météo des stations voisines :', 'Snow reports and weather of nearby resorts:') : Lin(l, 'Pistes des domaines voisins :', 'Ski runs of nearby areas:'))} ${
     near.map(({ d, v }) => mode === 'meteo' ? `<a href="${R}${pagePath(v.v.id, 'meteo', l)}">${esc(v.v.name)}</a>` : `<a href="${R}${pagePath(d.id, 'pistes', l)}">${esc(d.name)}</a>`).join(', ')}.</p>`);
-  if (mode === 'meteo') out.push(`<p><a href="${R}${l === 'fr' ? '' : l + '/'}${RANK_PATH}">${esc(Lin(l, 'Où y a-t-il le plus de neige ? Le classement du jour des stations des Alpes', 'Where is the most snow? Today’s ranking of the Alpine resorts'))}</a></p>`);
+  if (mode === 'meteo') out.push(`<p><a href="${R}${l === 'fr' ? '' : l + '/'}${RANK_PATH}">${esc(Lin(l, 'Où y a-t-il le plus de neige ? Le classement du jour des stations des Alpes', 'Where is the most snow? Today’s ranking of the Alpine resorts'))}</a> · <a href="${R}${l === 'fr' ? '' : l + '/'}${CMP_PATH}?r=${dom.id}">${esc(Lin(l, 'Comparer avec d’autres stations', 'Compare with other resorts'))}</a></p>`);
   return `  <section class="about-resort"><div>\n    ${out.join('\n    ')}\n  </div></section>`;
 }
 
@@ -211,6 +211,7 @@ const ranked = {}; const rankedRuns = id => (ranked[id] ??= (readJson(`${id}/pis
 const { footLine, buildContact } = await import('./contact.mjs');
 const { RANK_PATH, buildSnowRanking, snowRows } = await import('./snow-ranking.mjs');
 const { finderSection } = await import('./ski-finder.mjs');
+const { CMP_PATH, buildCompare } = await import('./compare.mjs');
 const { avaOpen } = await import('../assets/js/ava-open.js');
 // today's typical error of the modelled snow on the runs (the /precision/ test, scripts/accuracy.mjs), for the quiet method
 // lines on the resort pages and under the home page's "Today in the Alps". Today's tests when there are enough, else the last
@@ -465,7 +466,7 @@ function todayStrip(lang, R, p) {
   return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small><a class="go-ski" id="go-ski" href="#ski" hidden>${esc(L('Où skier demain ?', 'Where to ski tomorrow?'))} ↓</a></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div>${ACC.medAbs != null && ACC.stations ? `<p class="today-m">${esc(L('Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
 }
 // "Where to ski tomorrow?" under the home map (scripts/ski-finder.mjs)
-function finder(lang, R, p) { return todayRows() ? finderSection({ esc, lang, snow: TODAY, link: d => d.villages.map(v => R + pagePath(v.id, 'meteo', lang)) }) : ''; }
+function finder(lang, R, p) { return todayRows() ? finderSection({ esc, lang, snow: TODAY, compare: `${R}${p}${CMP_PATH}`, link: d => d.villages.map(v => R + pagePath(v.id, 'meteo', lang)) }) : ''; }
 function notFound() {
   const T = Object.fromEntries(LANGS.map(l => { const L = (fr, en, ...a) => Lin(l, fr, en, ...a); return [l, {
     t: L('Cette page n’existe pas', 'This page does not exist'), p: L('L’adresse a peut-être changé, ou la page a été retirée.', 'The address may have changed, or the page was removed.'),
@@ -911,6 +912,7 @@ if (fs.existsSync('assets/data/pass-prices.json')) for (const lang of LANGS) pas
 // "Where is the snow?": the ski areas ranked by snow on the ground
 buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS, pagePath, acc: ACC });
 // "How accurate are our snow depths?": each station left out of the model in turn (scripts/accuracy-page.mjs)
+if (todayRows()) buildCompare({ esc, V, BASE, OGIMG, pages, stats, snow: TODAY, pagePath });
 await import('./accuracy-page.mjs').then(m => m.buildAccuracy({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS }));
 // the blog /analyses/ (scripts/analyses.mjs, posts in content/analyses/)
 await import('./analyses.mjs').then(m => m.buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, pages, pagePath }));

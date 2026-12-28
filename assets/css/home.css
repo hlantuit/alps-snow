@@ -276,5 +276,6 @@ a.tday:hover { background: #1d2833; }
 .finder .fd-o { display: block; margin-top: 8px; }
 .fd-m { margin-top: 12px; }
 @media (max-width: 760px) { .finder { scroll-margin-top: 112px; padding-top: 20px; } .fd-c { gap: 8px; } #fd-want { display: contents; } .finder h2 { margin-bottom: 10px; font-size: 24px; } .finder button, .finder select { padding: 7px 11px; } .fd-r span { font-size: 14px; } }
-.fd-m[hidden] { display: none; }
+.fd-m[hidden], .fd-cmp[hidden] { display: none; }
+.fd-cmp { display: inline-block; margin: 12px 0 0 8px; padding: 9px 4px; color: var(--ink); font-size: 15px; font-weight: 600; text-underline-offset: 3px; }
 .fd-h { max-width: 100ch; margin: 14px 0 0; color: var(--ink-3); font-size: 13px; }

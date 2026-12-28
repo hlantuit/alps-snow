@@ -1,0 +1,22 @@
+/* Up to three ski areas side by side (/comparer/): scripts/compare.mjs */
+.cmp { max-width: 980px; margin: 0 auto; padding: 32px 20px 60px; }
+.cmp h1 { font-size: 36px; line-height: 1.1; margin: 0 0 18px; }
+.cmp .picks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.cmp select, .cmp button { min-height: 44px; width: 100%; box-sizing: border-box; padding: 7px 10px; border: 1px solid var(--line); border-radius: 4px; background: #1b2530; color: var(--ink); font: 600 15px/1.25 var(--font); cursor: pointer; }
+.cmp button { width: auto; padding: 7px 14px; } .cmp button:hover { background: #2a3643; }
+.cmp select:focus-visible, .cmp button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cmp table { width: 100%; margin-top: 16px; border-collapse: collapse; table-layout: fixed; border-radius: 6px; background: #1b2530; font-size: 15px; line-height: 1.35; }
+.cmp th, .cmp td { padding: 11px 14px; text-align: left; vertical-align: top; font-weight: 400; border-top: 1px solid rgba(170, 190, 208, .14); overflow-wrap: anywhere; }
+.cmp thead > tr > * { border-top: 0; } .cmp tbody th { color: var(--ink-2); font-weight: 600; }
+.cmp thead a { font: 700 21px/1.2 var(--head); color: var(--ink); overflow-wrap: break-word; }
+.cmp td b { display: block; font: 700 19px/1.25 var(--head); color: var(--ink); overflow-wrap: break-word; } .cmp small { display: block; margin-top: 2px; color: var(--ink-3); font-size: 13.5px; overflow-wrap: break-word; }
+.cmp #cmp-send { margin: 14px 0; } .cmp .hint { margin-top: 18px; color: var(--ink-3); font-size: 14px; max-width: 760px; } .cmp .hint a { color: inherit; }
+/* phones: the name of each figure on its own line, the resorts below it */
+@media (max-width: 700px) {
+  .cmp { padding: 22px 12px 44px; } .cmp h1 { font-size: 28px; margin-bottom: 14px; }
+  .cmp .picks { grid-template-columns: 1fr; }
+  .cmp table, .cmp thead, .cmp tbody { display: block; } .cmp tr { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 4px 10px; padding: 10px 12px; border-top: 1px solid rgba(170, 190, 208, .14); } .cmp thead tr { border-top: 0; }
+  .cmp th, .cmp td { padding: 0; border: 0; } .cmp .corner { display: none; } .cmp tbody th { grid-column: 1 / -1; font-size: 14px; }
+  .cmp thead a { font-size: 17px; } .cmp td b { font-size: 17px; } .cmp small { font-size: 13px; }
+}
+.cmp [hidden] { display: none; }
