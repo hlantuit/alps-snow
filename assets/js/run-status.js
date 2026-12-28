@@ -27,7 +27,7 @@ function read(j) {
   const count = { open: (j.open || []).length, part: (j.part || []).length, plan: (j.plan || []).length, closed: (j.closed || []).length };
   const running = count.open + count.part + count.plan > 0; // an area that is not open yet: nothing to sort out
   const early = count.plan > count.open + count.part; // in the morning a resort announces runs before it opens them
-  return { early, of: id => by.get(id) || null, isShut: id => running && by.get(id) === 'closed', running, count, when: when(at), source: j.source };
+  return { early, of: id => by.get(id) || null, isShut: id => running && by.get(id) === 'closed', running, count, today: day(at) === day(Date.now()), when: when(at), source: j.source };
 }
 const day = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
 function when(at) {
