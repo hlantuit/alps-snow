@@ -1,21 +1,15 @@
 {
- "generated": "2026-12-27T16:16:20.080Z",
- "key": "2026-12-27/sun",
- "kind": "stake",
+ "generated": "2026-12-28T16:13:56.579Z",
+ "key": "2026-12-28/mon",
+ "kind": "sun",
  "keys": [
-  "katschberg"
+  "livigno"
  ],
  "media": [
-  "sun.mp4"
+  "mon.mp4"
  ],
- "cover": "sun.jpg",
- "trial": true,
- "title": "Katschberg: 42 cm of snow in 23 hours",
- "caption": "Katschberg: 42 cm of snow in 23 hours. Watch the bench disappear.\n\nEvery hour as the snow station measured it, from Thursday 11:00 to Friday 10:00. The dashed line is the forecast of the day before: 38 cm.\n\nDid it snow more or less where you are?\n\n—\n\nKatschberg: 42 cm Schnee in 23 Stunden. Sehen Sie zu, wie die Bank verschwindet.\n\nStunde für Stunde, wie es die Schneestation gemessen hat, von Donnerstag 11 Uhr bis Freitag 10 Uhr. Die gestrichelte Linie ist die Prognose vom Vortag: 38 cm.\n\nHat es bei Ihnen mehr oder weniger geschneit?\n\nSnow and forecast for every resort: pistemeter.com, link in bio · Schnee und Prognose für jedes Skigebiet: Link in der Bio.\n📍 @katschberg.at\n🌍 Available in EN · FR · DE · NL · IT\nMeasured at Katschberg, 1,635 m: GeoSphere Austria. Forecast: Open-Meteo.\n\n#katschberg #neuschnee #skialpes #pistemeter",
- "posted": {
-  "id": "17974063701211946",
-  "at": "2026-12-27T16:40:33.398Z",
-  "kind": "trial reel",
-  "key": "2026-12-27/sun"
- }
+ "cover": "mon.jpg",
+ "title": "Where is the sun at Livigno?",
+ "caption": "Where is the sun at Livigno? Watch the shadows move across the mountain on 28 December.\n\nAt 9:00, 40 % of the runs are in the sun. The best moment is around 12:50, with 93 %. By 16:00 it is 16 %.\n\nShadows computed from the terrain every 10 minutes, for a clear sky, without the forests.\n\n—\n\nDov’è il sole a Livigno? Guardate le ombre attraversare la montagna. Data: 28 dicembre.\n\nPiste al sole alle 9:00: 40 %. Momento migliore: verso le 12:50, con 93 %. Alle 16:00: 16 %.\n\nOmbre calcolate dal rilievo ogni 10 minuti, con cielo sereno, senza i boschi.\n\nEvery run, measured: pistemeter.com, link in bio · Tutte le piste, misurate: link in bio\n📍 @livigno\n🌍 Available in EN · FR · DE · NL · IT\nTerrain: Mapterhorn. Runs: © OpenStreetMap contributors.\n\n#livigno #skisoleil #skialpes #pistemeter",
+ "posted": null
 }
