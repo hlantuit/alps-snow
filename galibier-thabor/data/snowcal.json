@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T14:59:41.395Z",
+ "generated": "2026-12-28T06:59:35.734Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 1.2,
-  "dT": -0.563,
+  "dT": 0,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 5.875,
-  "twMid": -0.594,
-  "tauCold": 93.75,
-  "rhoCold": 430
+  "ddfS": 5,
+  "twMid": 0,
+  "tauCold": 82.5,
+  "rhoCold": 420
  },
  "defaults": {
   "k": 1,
@@ -131,19 +131,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 337,
-   "stations": 6
+   "observations": 397,
+   "stations": 7
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 33.7,
-    "calibrated": 26.2
+    "default": 33.6,
+    "calibrated": 25.9
    },
    "live": {
-    "default": 23.4,
-    "calibrated": 23.4
+    "default": 23.3,
+    "calibrated": 23.2
    }
   },
   "heldOut": [
@@ -159,14 +159,14 @@
      "calibrated": 14.4
     },
     "params": {
-     "k": 1.225,
+     "k": 1.212,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.125,
+     "ddfS": 5,
      "twMid": -0.063,
-     "tauCold": 90,
-     "rhoCold": 440
+     "tauCold": 86.25,
+     "rhoCold": 432.5
     }
    },
    {
@@ -174,21 +174,21 @@
     "n": 1565,
     "free": {
      "default": 37.2,
-     "calibrated": 33.4
+     "calibrated": 32.8
     },
     "live": {
      "default": 28.3,
-     "calibrated": 29.1
+     "calibrated": 29
     },
     "params": {
-     "k": 1.212,
-     "dT": -0.563,
+     "k": 1.175,
+     "dT": -1,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 7.375,
-     "twMid": 0.219,
+     "ddfS": 7.875,
+     "twMid": -0.219,
      "tauCold": 75,
-     "rhoCold": 400
+     "rhoCold": 395
     }
    },
    {
@@ -196,7 +196,7 @@
     "n": 1590,
     "free": {
      "default": 29.8,
-     "calibrated": 24
+     "calibrated": 23.9
     },
     "live": {
      "default": 22.5,
@@ -204,13 +204,13 @@
     },
     "params": {
      "k": 1.15,
-     "dT": -0.938,
+     "dT": -0.813,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.75,
-     "twMid": -0.719,
-     "tauCold": 95.25,
-     "rhoCold": 440
+     "ddfS": 5.5,
+     "twMid": -0.625,
+     "tauCold": 91.5,
+     "rhoCold": 435
     }
    },
    {
@@ -222,7 +222,7 @@
     },
     "live": {
      "default": 24.4,
-     "calibrated": 24.5
+     "calibrated": 24.4
     },
     "params": {
      "k": 1.2,
@@ -230,21 +230,21 @@
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 4.875,
-     "twMid": -0.094,
-     "tauCold": 46.5,
+     "twMid": -0.156,
+     "tauCold": 50.25,
      "rhoCold": 417.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 337,
+    "n": 397,
     "free": {
-     "default": 15.5,
-     "calibrated": 15.7
+     "default": 15.9,
+     "calibrated": 15.5
     },
     "live": {
-     "default": 11.2,
-     "calibrated": 11.4
+     "default": 11.3,
+     "calibrated": 11.3
     },
     "params": {
      "k": 1.2,
@@ -269,16 +269,16 @@
      "name": "Valloire",
      "z": 2295,
      "n": 118,
-     "rmse": 10,
-     "bias": 4.4
+     "rmse": 9.5,
+     "bias": 4
     },
     {
      "id": "73307400",
      "name": "Valmeinier",
      "z": 1788,
      "n": 131,
-     "rmse": 12.9,
-     "bias": 1.3
+     "rmse": 12.6,
+     "bias": 0.7
     },
     {
      "id": "73013002",
@@ -293,32 +293,32 @@
      "name": "Les Karellis",
      "z": 1603,
      "n": 108,
-     "rmse": 19.7,
-     "bias": -15.5
+     "rmse": 20.1,
+     "bias": -16
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 148,
-     "rmse": 19.4,
-     "bias": -17.5
+     "rmse": 19.9,
+     "bias": -18.1
     },
     {
      "id": "05181002",
      "name": "Villar-d'Arène",
      "z": 1665,
      "n": 216,
-     "rmse": 15.3,
-     "bias": -10.1
+     "rmse": 15.7,
+     "bias": -10.5
     },
     {
      "id": "05079400",
      "name": "Serre Chevalier – Le Monêtier",
      "z": 2185,
      "n": 119,
-     "rmse": 30,
-     "bias": -27.4
+     "rmse": 30.3,
+     "bias": -27.9
     }
    ]
   },
@@ -330,7 +330,7 @@
      "name": "Valloire",
      "z": 2295,
      "n": 107,
-     "rmse": 19,
+     "rmse": 18.8,
      "bias": 16.9
     },
     {
@@ -338,64 +338,64 @@
      "name": "Valmeinier",
      "z": 1788,
      "n": 114,
-     "rmse": 14.9,
-     "bias": 9.7
+     "rmse": 14.1,
+     "bias": 8.7
     },
     {
      "id": "73306401",
      "name": "Les Rochilles (nivose)",
      "z": 2444,
      "n": 252,
-     "rmse": 34.4,
-     "bias": 24.1
+     "rmse": 34.3,
+     "bias": 24.8
     },
     {
      "id": "05079402",
      "name": "Galibier (nivose)",
      "z": 2559,
      "n": 258,
-     "rmse": 62.2,
-     "bias": 11.3
+     "rmse": 61.7,
+     "bias": 11.7
     },
     {
      "id": "73013002",
      "name": "Albiez-Montrond",
      "z": 1633,
      "n": 258,
-     "rmse": 4.4,
-     "bias": 0.1
+     "rmse": 4.6,
+     "bias": -0.5
     },
     {
      "id": "73173400",
      "name": "Les Karellis",
      "z": 1603,
      "n": 96,
-     "rmse": 9.4,
-     "bias": -3.6
+     "rmse": 9.8,
+     "bias": -4.5
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 118,
-     "rmse": 13.3,
-     "bias": 4.3
+     "rmse": 12.4,
+     "bias": 4.2
     },
     {
      "id": "05181002",
      "name": "Villar-d'Arène",
      "z": 1665,
      "n": 246,
-     "rmse": 24.2,
-     "bias": -13.4
+     "rmse": 24.7,
+     "bias": -13.9
     },
     {
      "id": "05079400",
      "name": "Serre Chevalier – Le Monêtier",
      "z": 2185,
      "n": 116,
-     "rmse": 51.8,
-     "bias": -45.4
+     "rmse": 52.3,
+     "bias": -45.9
     }
    ]
   },
@@ -407,32 +407,32 @@
      "name": "Valloire",
      "z": 2295,
      "n": 112,
-     "rmse": 21.2,
-     "bias": -19.2
+     "rmse": 21.4,
+     "bias": -19.6
     },
     {
      "id": "73307400",
      "name": "Valmeinier",
      "z": 1788,
      "n": 116,
-     "rmse": 19.2,
-     "bias": 7.1
+     "rmse": 18.7,
+     "bias": 6.2
     },
     {
      "id": "73306401",
      "name": "Les Rochilles (nivose)",
      "z": 2444,
      "n": 257,
-     "rmse": 21.7,
-     "bias": 17.3
+     "rmse": 21.6,
+     "bias": 17.2
     },
     {
      "id": "05079402",
      "name": "Galibier (nivose)",
      "z": 2559,
      "n": 257,
-     "rmse": 36.8,
-     "bias": 27.4
+     "rmse": 36.7,
+     "bias": 27.2
     },
     {
      "id": "73013002",
@@ -440,7 +440,7 @@
      "z": 1633,
      "n": 257,
      "rmse": 5.8,
-     "bias": 0.4
+     "bias": 0.1
     },
     {
      "id": "73173400",
@@ -448,31 +448,31 @@
      "z": 1603,
      "n": 105,
      "rmse": 13.3,
-     "bias": 1.1
+     "bias": 0.4
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 130,
-     "rmse": 31,
-     "bias": -29
+     "rmse": 31.4,
+     "bias": -29.5
     },
     {
      "id": "05181002",
      "name": "Villar-d'Arène",
      "z": 1665,
      "n": 226,
-     "rmse": 5.6,
-     "bias": -2.7
+     "rmse": 5.8,
+     "bias": -3.1
     },
     {
      "id": "05079400",
      "name": "Serre Chevalier – Le Monêtier",
      "z": 2185,
      "n": 130,
-     "rmse": 51.5,
-     "bias": -46.3
+     "rmse": 51.9,
+     "bias": -46.8
     }
    ]
   },
@@ -484,72 +484,72 @@
      "name": "Valloire",
      "z": 2295,
      "n": 105,
-     "rmse": 20.1,
-     "bias": -11.7
+     "rmse": 20.5,
+     "bias": -12
     },
     {
      "id": "73307400",
      "name": "Valmeinier",
      "z": 1788,
      "n": 102,
-     "rmse": 16.6,
-     "bias": -9.1
+     "rmse": 17.7,
+     "bias": -10.1
     },
     {
      "id": "73306401",
      "name": "Les Rochilles (nivose)",
      "z": 2444,
      "n": 257,
-     "rmse": 21.6,
-     "bias": 16.2
+     "rmse": 21.8,
+     "bias": 16.5
     },
     {
      "id": "05079402",
      "name": "Galibier (nivose)",
      "z": 2559,
      "n": 257,
-     "rmse": 41.2,
-     "bias": 30.6
+     "rmse": 41.3,
+     "bias": 30.7
     },
     {
      "id": "73013002",
      "name": "Albiez-Montrond",
      "z": 1633,
      "n": 254,
-     "rmse": 12.6,
-     "bias": -7.6
+     "rmse": 13,
+     "bias": -8
     },
     {
      "id": "73173400",
      "name": "Les Karellis",
      "z": 1603,
      "n": 99,
-     "rmse": 30.5,
-     "bias": -25.5
+     "rmse": 31.6,
+     "bias": -26.4
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
      "n": 143,
-     "rmse": 29.7,
-     "bias": -27.5
+     "rmse": 29.9,
+     "bias": -27.6
     },
     {
      "id": "05181002",
      "name": "Villar-d'Arène",
      "z": 1665,
      "n": 244,
-     "rmse": 25.2,
-     "bias": -17.3
+     "rmse": 25.8,
+     "bias": -17.7
     },
     {
      "id": "05079400",
      "name": "Serre Chevalier – Le Monêtier",
      "z": 2185,
      "n": 121,
-     "rmse": 37.3,
-     "bias": -29.4
+     "rmse": 37.8,
+     "bias": -29.8
     }
    ]
   },
@@ -560,49 +560,57 @@
      "id": "73307400",
      "name": "Valmeinier",
      "z": 1788,
-     "n": 13,
-     "rmse": 14.8,
-     "bias": -13.6
+     "n": 20,
+     "rmse": 13.8,
+     "bias": -12.4
     },
     {
      "id": "73306401",
      "name": "Les Rochilles (nivose)",
      "z": 2444,
-     "n": 78,
-     "rmse": 22.7,
-     "bias": 15.1
+     "n": 86,
+     "rmse": 23.7,
+     "bias": 16.7
     },
     {
      "id": "05079402",
      "name": "Galibier (nivose)",
      "z": 2559,
-     "n": 77,
-     "rmse": 21.8,
-     "bias": 11
+     "n": 85,
+     "rmse": 21.2,
+     "bias": 11.5
     },
     {
      "id": "73013002",
      "name": "Albiez-Montrond",
      "z": 1633,
-     "n": 77,
-     "rmse": 3.3,
-     "bias": -1
+     "n": 85,
+     "rmse": 3.4,
+     "bias": -1.4
     },
     {
      "id": "73194401",
      "name": "Orelle",
      "z": 2356,
-     "n": 16,
-     "rmse": 6.9,
-     "bias": -3.5
+     "n": 24,
+     "rmse": 7.2,
+     "bias": -0.4
     },
     {
      "id": "05181002",
      "name": "Villar-d'Arène",
      "z": 1665,
-     "n": 76,
-     "rmse": 2.3,
-     "bias": -0.6
+     "n": 82,
+     "rmse": 2.5,
+     "bias": -1.1
+    },
+    {
+     "id": "05079400",
+     "name": "Serre Chevalier – Le Monêtier",
+     "z": 2185,
+     "n": 15,
+     "rmse": 10.1,
+     "bias": -6.5
     }
    ]
   }
