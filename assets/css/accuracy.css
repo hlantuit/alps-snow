@@ -21,6 +21,11 @@
 .acc figure { margin: 14px 0 6px; padding: 12px; border-radius: 6px; background: #1b2530; }
 .acc figure svg { display: block; width: 100%; height: auto; }
 .acc figcaption { margin-top: 8px; font-size: 14px; color: var(--ink-3); }
+.acc thead .n { white-space: normal; }
+.acc .lead { max-width: 640px; box-sizing: border-box; } .acc .lead figcaption span { display: block; margin-top: 4px; color: var(--ink-2); } .acc .lead i { display: inline-block; width: 14px; height: 14px; margin-right: 8px; vertical-align: -2px; }
+.acc .lead i.dot { box-sizing: border-box; border: 2px solid #11181f; border-radius: 50%; background: #f3f5f6; } .acc .lead i.dash { height: 0; border-top: 2px dashed #e8c98a; vertical-align: 4px; }
+.acc .m { margin: 12px 0; color: var(--ink-2); font-size: 15px; } .acc .m summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; } .acc .m p { margin-top: 8px; }
+.acc h2[id] { scroll-margin-top: 20px; }
 @media (max-width: 640px) {
   .acc { padding: 22px 12px 44px; } .acc h1 { font-size: 28px; } .acc .lede { font-size: 17px; }
   .acc th, .acc td { padding: 8px 9px; font-size: 15px; } .acc .figs div { min-width: 0; flex: 1 1 40%; }
