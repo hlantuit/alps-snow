@@ -116,6 +116,7 @@ select { padding-right: 28px; }
 .mapbar .search { position: relative; flex: 1 1 240px; max-width: 360px; }
 .mapbar input[type=search] { width: 100%; background: var(--glass-strong); }
 .mapbar select { background: var(--glass-strong); }
+.mapbar #b3d { min-width: 44px; min-height: 44px; box-sizing: border-box; justify-content: center; background: var(--glass-strong); }
 .chips { display: inline-flex; gap: 4px; background: var(--glass-strong); border: 1px solid var(--line-2); border-radius: 4px; padding: 4px; }
 .chips button { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; padding: 4px 9px; border-radius: 4px; cursor: pointer; color: var(--ink-3); font-weight: 700; font-size: 13px; }
 .chips button.on { color: var(--ink); background: rgba(255, 255, 255, 0.07); }

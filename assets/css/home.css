@@ -169,6 +169,7 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
   .list.reads { padding-top: 14px; }
 }
 .btn-3d { font: 700 13px var(--font) !important; color: var(--ink) !important; }
+@media (pointer: coarse), (max-width: 760px) { .maplibregl-ctrl-group button.btn-3d { width: 44px; height: 44px; font-size: 15px !important; } }
 .btn-3d[aria-pressed="true"] { background: var(--accent) !important; color: #11181f !important; }
 .snow-legend .rt { color: var(--ink); font-variant-numeric: tabular-nums; }
 .snow-legend .rt.old { color: var(--ink-3); }

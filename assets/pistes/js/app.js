@@ -101,7 +101,7 @@ function home() {
       <div class="search"><input type="search" id="q" placeholder="${L('Chercher une piste ou une remontée…', 'Search a run or a lift…')}" autocomplete="off" aria-label="${L('Chercher', 'Search')}"><div class="suggest" hidden></div></div>
       <div class="chips" id="chips">${['green', 'blue', 'red', 'black'].map(c => `<button data-c="${c}" class="${filt.colours.has(c) ? 'on' : ''}" title="${colourName(c, true)}">${dot(c)}<span class="sr-only">${colourName(c)}</span></button>`).join('')}</div>
       <select id="resort" aria-label="${RES ? L('Station', 'Resort') : L('Secteur', 'Sector')}"><option value="">${RES ? L('Toutes les stations', 'All resorts') : L('Tous les secteurs', 'All sectors')}</option>${D.resorts.map(r => `<option value="${r.id}" ${filt.resort === r.id ? 'selected' : ''}>${esc(r.name)}</option>`).join('')}</select>
-      <button class="btn" id="b3d" aria-pressed="false">3D</button>
+      <button class="btn" id="b3d" type="button">3D</button>
     </div>
     <div class="legend"><span>${dot('green')}${L('verte', 'green')}</span><span>${dot('blue')}${L('bleue', 'blue')}</span><span>${dot('red')}${L('rouge', 'red')}</span><span>${dot('black')}${L('noire', 'black')}</span><span>${liftKey('chair')}${L('télésiège', 'chairlift')}</span><span>${liftKey('gondola')}${L('télécabine', 'gondola')}</span><span>${liftKey('drag')}${L('téléski', 'drag lift')}</span></div>
     <div class="mapcard" id="mapcard" hidden></div>
@@ -142,7 +142,8 @@ function home() {
   mapApi = createMap($('#map'), { onClick: showCard, onReady: api => { api.map.once('idle', () => { const el = $('#map-loading'); if (el) el.style.opacity = 0; }); setTimeout(() => { const el = $('#map-loading'); if (el) el.style.opacity = 0; }, 6000); applyFilter(); runStatus().then(st => { if (st?.running) api.shut(st.isShut); }); } });
   $$('#chips button').forEach(b => b.onclick = () => { const c = b.dataset.c; filt.colours.has(c) ? filt.colours.delete(c) : filt.colours.add(c); b.classList.toggle('on'); applyFilter(); });
   $('#resort').onchange = e => { filt.resort = e.target.value; applyFilter(); const r = D.resortById.get(filt.resort); if (r && mapApi) { const rr = D.named.filter(x => x.resort === r.id); mapApi.map.flyTo({ center: r.village, zoom: 13.2 }); } };
-  let on3d = false; $('#b3d').onclick = () => { on3d = !on3d; $('#b3d').setAttribute('aria-pressed', on3d); $('#b3d').classList.toggle('primary', on3d); mapApi.set3d(on3d); };
+  let on3d = false; const b3 = $('#b3d'), name3D = () => { b3.textContent = on3d ? '2D' : '3D'; b3.title = on3d ? L('Revenir à la carte à plat', 'Back to the flat map') : L('Relief en 3D : incliner et tourner la carte', '3D terrain: tilt and turn the map'); b3.setAttribute('aria-label', `${b3.textContent}. ${b3.title}`); };
+  name3D(); b3.onclick = () => { on3d = !on3d; name3D(); b3.classList.toggle('primary', on3d); mapApi.set3d(on3d); };
   searchBox($('#q'), $('.suggest'), r => { showCard(r.id); });
 }
 function applyFilter() { if (!mapApi?.ready) return; mapApi.filter(p => { const r = D.byId.get(p.id); return r && filt.colours.has(r.colour === 'unknown' ? 'blue' : r.colour) && (!filt.resort || r.resort === filt.resort); }); }

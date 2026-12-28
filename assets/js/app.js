@@ -782,10 +782,14 @@ function initMap() {
   if (!HAS_SHADE) $('lyr-lidar').closest('.toggle').hidden = true; // no relief shading service in this country
   [['lyr-buildings', 'buildings'], ['lyr-lifts', 'lifts'], ['lyr-pistes', 'pistes'], ['lyr-lidar', 'lidar']].forEach(([id, l]) => $(id).addEventListener('change', e => { S.map && S.map.setVisible(l, e.target.checked); e.target.closest('.toggle').classList.toggle('on', e.target.checked); }));
   $('lyr-sat').addEventListener('change', e => { S.map.setSatellite(e.target.checked); e.target.closest('.toggle').classList.toggle('on', e.target.checked); });
-  $('btn-3d').addEventListener('click', e => { const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', String(on)); S.map.set3D(on); if (!on) { $('btn-orbit').setAttribute('aria-pressed', 'false'); S.map.orbit(false); } });
+  // on the map itself: 3D, then 2D to come back; flying around only makes sense in 3D and shows up there
+  const b3 = $('btn-3d'), orb = $('btn-orbit'); let on3d = false;
+  const name3D = () => { b3.textContent = on3d ? '2D' : '3D'; b3.title = on3d ? L('Revenir à la carte à plat', 'Back to the flat map') : L('Relief en 3D : incliner et tourner la carte', '3D terrain: tilt and turn the map'); b3.setAttribute('aria-label', `${b3.textContent}. ${b3.title}`); };
+  name3D(); window.addEventListener('langchange', name3D);
+  b3.addEventListener('click', () => { on3d = !on3d; name3D(); b3.classList.toggle('on', on3d); S.map.set3D(on3d); orb.hidden = !on3d; if (!on3d) { orb.setAttribute('aria-pressed', 'false'); S.map.orbit(false); } });
   $('btn-orbit').addEventListener('click', e => {
     const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', String(on));
-    if (on && $('btn-3d').getAttribute('aria-pressed') !== 'true') { $('btn-3d').setAttribute('aria-pressed', 'true'); S.map.set3D(true); setTimeout(() => S.map.orbit(true), 1800); } else S.map.orbit(on);
+    S.map.orbit(on);
   });
 }
 function markMode() {

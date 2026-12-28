@@ -8,7 +8,7 @@ import { runStatus } from './run-status.js';
 
 const $ = id => document.getElementById(id);
 const COLS = ['green', 'blue', 'red', 'black'];
-const PHONE = matchMedia('(max-width: 760px)');
+const PHONE = matchMedia('(max-width: 760px)'), NARROW = matchMedia('(max-width: 960px)');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fold = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const isRun = h => h.startsWith('#/piste/');
@@ -113,10 +113,12 @@ function mapTools() {
   };
   q.onkeydown = e => { if (e.key === 'Enter') hits.querySelector('a')?.click(); else if (e.key === 'Escape') { q.value = ''; hits.hidden = true; } };
   hits.addEventListener('click', () => { hits.hidden = true; q.value = ''; });
-  // phones: the long list of layers folds away under its title
-  const h = panel.querySelector('h3'), b = document.createElement('button'); b.type = 'button'; b.className = 'layers-btn';
-  b.textContent = h.textContent; h.removeAttribute('data-i18n'); h.replaceChildren(b);
-  const unfold = open => { panel.classList.toggle('folded', !open); b.setAttribute('aria-expanded', String(open)); };
-  b.onclick = () => { if (PHONE.matches) unfold(panel.classList.contains('folded')); };
-  unfold(!PHONE.matches); PHONE.addEventListener('change', () => unfold(!PHONE.matches));
+  // narrow screens: the layers open over the map from the button on it; elsewhere they stay in the panel
+  const layers = $('layers'), btn = $('btn-layers'), box = $('map-box');
+  const show = open => { layers.hidden = !open; btn.setAttribute('aria-expanded', String(open)); };
+  const place = () => { if (NARROW.matches) { box.append(layers); show(false); } else { panel.append(layers); layers.hidden = false; } };
+  btn.onclick = () => show(layers.hidden);
+  document.addEventListener('pointerdown', e => { if (NARROW.matches && !layers.hidden && !layers.contains(e.target) && !btn.contains(e.target)) show(false); });
+  layers.addEventListener('keydown', e => { if (e.key === 'Escape' && NARROW.matches) { show(false); btn.focus(); } });
+  place(); NARROW.addEventListener('change', place);
 }

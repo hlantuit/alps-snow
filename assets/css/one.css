@@ -58,16 +58,10 @@
 .run-cols button { all: unset; cursor: pointer; display: grid; place-items: center; height: 34px; border-radius: 4px; background: #2a3643; }
 .run-cols button[aria-pressed="false"] { background: none; opacity: .35; }
 .run-cols button:focus-visible { outline: 2px solid var(--glacier); outline-offset: 1px; }
+@media (max-width: 960px) { .run-find { margin: 0; padding: 0; border: 0; } .run-cols button { height: 44px; } }
 .run-shut { margin: 8px 0 0; } .run-shut small { display: block; font-weight: 500; font-size: 12.5px; color: var(--ink-3); }
-.layers-btn { all: unset; display: flex; width: 100%; }
 @media (max-width: 760px) {
-  .map-panel { z-index: 7; }
   .run-find input[type=search] { font-size: 17px; } /* iPhones zoom in on smaller fields */
-  .layers-btn { cursor: pointer; justify-content: space-between; padding: 6px 0; }
-  .layers-btn::after { content: '▾'; font-size: 14px; transition: transform .2s; }
-  .layers-btn[aria-expanded="true"]::after { transform: rotate(180deg); }
-  .map-panel.folded .layer-list { display: none; }
-  .map-panel.folded h3 { margin-bottom: 2px; }
   .one-villages b { display: none; }
   .one-villages { padding: 5px 8px; }
 }
