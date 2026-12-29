@@ -1,0 +1,422 @@
+{
+ "generated": "2026-12-29T22:02:31.195Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "params": {
+  "k": 1.225,
+  "dT": -0.5,
+  "grad": 0.237,
+  "ddfW": 0.313,
+  "ddfS": 5.125,
+  "twMid": -0.625,
+  "tauCold": 50.25,
+  "rhoCold": 392.5
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Engelberg-Titlis 1000 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "ENG",
+   "name": "Engelberg",
+   "z": 1036,
+   "slope": 0,
+   "aspect": null,
+   "km": 0.5,
+   "weight": 0.96
+  },
+  {
+   "id": "TIT2",
+   "name": "Titlisboden",
+   "z": 2149,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.8,
+   "weight": 0.73
+  },
+  {
+   "id": "GAD2",
+   "name": "Gschletteregg",
+   "z": 2063,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.4,
+   "weight": 0.49
+  },
+  {
+   "id": "MEI2",
+   "name": "Laucheren",
+   "z": 2220,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.3,
+   "weight": 0.3
+  },
+  {
+   "id": "GUT2",
+   "name": "Homad",
+   "z": 2115,
+   "slope": 0,
+   "aspect": null,
+   "km": 18.1,
+   "weight": 0.22
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 217,
+   "stations": 1
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1290,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1285,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1285,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 436,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 52,
+    "calibrated": 39.4
+   },
+   "live": {
+    "default": 33.3,
+    "calibrated": 31.3
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 217,
+    "free": {
+     "default": 2.9,
+     "calibrated": 2.7
+    },
+    "live": {
+     "default": 2.7,
+     "calibrated": 2.7
+    },
+    "params": {
+     "k": 1.225,
+     "dT": -0.5,
+     "grad": 0.237,
+     "ddfW": 0.313,
+     "ddfS": 5.125,
+     "twMid": -0.625,
+     "tauCold": 50.25,
+     "rhoCold": 392.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1290,
+    "free": {
+     "default": 75.1,
+     "calibrated": 49.4
+    },
+    "live": {
+     "default": 50.7,
+     "calibrated": 46.7
+    },
+    "params": {
+     "k": 1.25,
+     "dT": 1.563,
+     "grad": 0.287,
+     "ddfW": 0.1,
+     "ddfS": 3.5,
+     "twMid": 0.125,
+     "tauCold": 146.25,
+     "rhoCold": 412.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1285,
+    "free": {
+     "default": 20.8,
+     "calibrated": 33.9
+    },
+    "live": {
+     "default": 15.7,
+     "calibrated": 18.2
+    },
+    "params": {
+     "k": 1.238,
+     "dT": 0.813,
+     "grad": 0.512,
+     "ddfW": 0.1,
+     "ddfS": 3.625,
+     "twMid": -0.75,
+     "tauCold": 50.25,
+     "rhoCold": 395
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1285,
+    "free": {
+     "default": 58.1,
+     "calibrated": 42.1
+    },
+    "live": {
+     "default": 32.1,
+     "calibrated": 30
+    },
+    "params": {
+     "k": 1.262,
+     "dT": -0.688,
+     "grad": 0.075,
+     "ddfW": 2.063,
+     "ddfS": 5,
+     "twMid": 0.313,
+     "tauCold": 24,
+     "rhoCold": 385
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 436,
+    "free": {
+     "default": 10.3,
+     "calibrated": 14.6
+    },
+    "live": {
+     "default": 9.1,
+     "calibrated": 8.7
+    },
+    "params": {
+     "k": 1.225,
+     "dT": -0.625,
+     "grad": 0.237,
+     "ddfW": 0.438,
+     "ddfS": 5.25,
+     "twMid": -0.688,
+     "tauCold": 90,
+     "rhoCold": 407.5
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "ENG",
+     "name": "Engelberg",
+     "z": 1036,
+     "n": 217,
+     "rmse": 2.7,
+     "bias": -0.5
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "ENG",
+     "name": "Engelberg",
+     "z": 1036,
+     "n": 258,
+     "rmse": 5.8,
+     "bias": 0.7
+    },
+    {
+     "id": "TIT2",
+     "name": "Titlisboden",
+     "z": 2149,
+     "n": 258,
+     "rmse": 55.1,
+     "bias": -37.5
+    },
+    {
+     "id": "GAD2",
+     "name": "Gschletteregg",
+     "z": 2063,
+     "n": 258,
+     "rmse": 22.2,
+     "bias": -10.4
+    },
+    {
+     "id": "MEI2",
+     "name": "Laucheren",
+     "z": 2220,
+     "n": 258,
+     "rmse": 41.5,
+     "bias": 34.7
+    },
+    {
+     "id": "GUT2",
+     "name": "Homad",
+     "z": 2115,
+     "n": 258,
+     "rmse": 113.1,
+     "bias": 100.8
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "ENG",
+     "name": "Engelberg",
+     "z": 1036,
+     "n": 257,
+     "rmse": 8.5,
+     "bias": 4.6
+    },
+    {
+     "id": "TIT2",
+     "name": "Titlisboden",
+     "z": 2149,
+     "n": 257,
+     "rmse": 17.6,
+     "bias": 8.6
+    },
+    {
+     "id": "GAD2",
+     "name": "Gschletteregg",
+     "z": 2063,
+     "n": 257,
+     "rmse": 22.2,
+     "bias": 5.1
+    },
+    {
+     "id": "MEI2",
+     "name": "Laucheren",
+     "z": 2220,
+     "n": 257,
+     "rmse": 44.1,
+     "bias": 20.6
+    },
+    {
+     "id": "GUT2",
+     "name": "Homad",
+     "z": 2115,
+     "n": 257,
+     "rmse": 54.5,
+     "bias": 41.5
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "ENG",
+     "name": "Engelberg",
+     "z": 1036,
+     "n": 257,
+     "rmse": 5,
+     "bias": 1.2
+    },
+    {
+     "id": "TIT2",
+     "name": "Titlisboden",
+     "z": 2149,
+     "n": 257,
+     "rmse": 53.1,
+     "bias": -35.5
+    },
+    {
+     "id": "GAD2",
+     "name": "Gschletteregg",
+     "z": 2063,
+     "n": 257,
+     "rmse": 42.2,
+     "bias": -27.8
+    },
+    {
+     "id": "MEI2",
+     "name": "Laucheren",
+     "z": 2220,
+     "n": 257,
+     "rmse": 22,
+     "bias": 1.8
+    },
+    {
+     "id": "GUT2",
+     "name": "Homad",
+     "z": 2115,
+     "n": 257,
+     "rmse": 44.4,
+     "bias": 37.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "ENG",
+     "name": "Engelberg",
+     "z": 1036,
+     "n": 89,
+     "rmse": 2.9,
+     "bias": -1.1
+    },
+    {
+     "id": "TIT2",
+     "name": "Titlisboden",
+     "z": 2149,
+     "n": 88,
+     "rmse": 16,
+     "bias": 11.5
+    },
+    {
+     "id": "GAD2",
+     "name": "Gschletteregg",
+     "z": 2063,
+     "n": 83,
+     "rmse": 9.6,
+     "bias": 0.2
+    },
+    {
+     "id": "MEI2",
+     "name": "Laucheren",
+     "z": 2220,
+     "n": 88,
+     "rmse": 15.8,
+     "bias": 10.3
+    },
+    {
+     "id": "GUT2",
+     "name": "Homad",
+     "z": 2115,
+     "n": 88,
+     "rmse": 23.3,
+     "bias": 17.7
+    }
+   ]
+  }
+ ]
+}
