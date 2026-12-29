@@ -12,7 +12,7 @@
   --radius: 6px; --radius-s: 5px;
   --shadow: none;
   --font: 'Sofia Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; --head: 'Sofia Sans Semi Condensed', 'Sofia Sans', 'Arial Narrow', system-ui, sans-serif; --sign: #f3f5f6; --shut: #ffd630;
-  --max: 1240px;
+  --max: 1240px; --edge: 32px;
   color-scheme: dark; }
 .runs-app a { color: var(--glacier); text-decoration: none; }
 .runs-app a:hover { text-decoration: underline; text-underline-offset: 3px; }

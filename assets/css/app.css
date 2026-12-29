@@ -33,6 +33,7 @@
   color-scheme: dark;
 }
 
+@media (min-width: 1800px) { :root { --max: 1560px; } }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html, body { overflow-x: hidden; }
@@ -396,7 +397,7 @@ h2 { font-size: clamp(28px, 3vw, 34px); line-height: 1.1; font-weight: 800; marg
 
 /* Footer */
 footer { border-top: 1px solid var(--line); margin-top: 60px; padding: 40px clamp(16px, 3vw, 36px) 60px; color: var(--ink-2); font-size: 14px; }
-footer .wrap { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; }
+footer .wrap { max-width: calc(var(--max) - 72px); margin: 0 auto; display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; }
 footer h4 { color: var(--ink); font-size: 13px; margin: 0 0 10px; }
 footer ul { margin: 0; padding-left: 18px; }
 footer li { margin: 4px 0; }

@@ -152,3 +152,8 @@
   .sitebar .villages > div { left: 8px; right: 8px; top: 54px; width: auto; max-height: 75vh; max-height: 75svh; }
   .sitebar .villages .vq { font-size: 16px; } /* below 16 px iPhones zoom in on the field */
 }
+
+/* Very large screens: the header, the summary and the bulletin keep to the same column as the sections below (--max) */
+@media (min-width: 1321px) {
+  .sitebar, .sitebar + .one-villages, .sum, .bulletin { padding-left: max(36px, calc((100% - var(--max, 1320px)) / 2 + var(--edge, 36px))); padding-right: max(36px, calc((100% - var(--max, 1320px)) / 2 + var(--edge, 36px))); }
+}

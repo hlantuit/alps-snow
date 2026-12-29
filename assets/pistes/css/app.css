@@ -20,7 +20,7 @@
   --radius: 6px; --radius-s: 5px;
   --shadow: none;
   --font: 'Sofia Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; --head: 'Sofia Sans Semi Condensed', 'Sofia Sans', 'Arial Narrow', system-ui, sans-serif; --sign: #f3f5f6; --shut: #ffd630;
-  --max: 1240px;
+  --max: 1240px; --edge: 32px;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
