@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T12:31:02.376Z",
+ "generated": "2026-12-29T13:42:41.798Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.225,
-  "dT": -0.125,
-  "grad": 0.275,
+  "k": 1.175,
+  "dT": -0.313,
+  "grad": 0.3,
   "ddfW": 0.1,
-  "ddfS": 4.125,
+  "ddfS": 4.375,
   "twMid": -0.75,
-  "tauCold": 26.25,
-  "rhoCold": 312.5
+  "tauCold": 24,
+  "rhoCold": 310
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 352,
+   "observations": 441,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 35.1,
-    "calibrated": 29.1
+    "default": 34.8,
+    "calibrated": 27.3
    },
    "live": {
     "default": 12.3,
-    "calibrated": 11.3
+    "calibrated": 11.2
    }
   },
   "heldOut": [
@@ -120,17 +120,17 @@
     },
     "live": {
      "default": 7.9,
-     "calibrated": 7.7
+     "calibrated": 7.6
     },
     "params": {
      "k": 1.375,
-     "dT": -0.125,
-     "grad": 0.15,
+     "dT": -0.063,
+     "grad": 0.138,
      "ddfW": 0.1,
-     "ddfS": 4.5,
+     "ddfS": 4.25,
      "twMid": -0.75,
      "tauCold": 24,
-     "rhoCold": 317.5
+     "rhoCold": 312.5
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1290,
     "free": {
      "default": 40.8,
-     "calibrated": 48.8
+     "calibrated": 45.6
     },
     "live": {
      "default": 16.2,
-     "calibrated": 15.4
+     "calibrated": 15.3
     },
     "params": {
      "k": 1.587,
-     "dT": -0.063,
-     "grad": 0.3,
-     "ddfW": 1.625,
-     "ddfS": 5.25,
-     "twMid": 0,
+     "dT": -0.375,
+     "grad": 0.237,
+     "ddfW": 2.063,
+     "ddfS": 5.375,
+     "twMid": -0.156,
      "tauCold": 24,
-     "rhoCold": 342.5
+     "rhoCold": 337.5
     }
    },
    {
@@ -160,21 +160,21 @@
     "n": 1285,
     "free": {
      "default": 35.9,
-     "calibrated": 17.4
+     "calibrated": 17
     },
     "live": {
      "default": 11.5,
-     "calibrated": 9.3
+     "calibrated": 8.9
     },
     "params": {
      "k": 1.325,
-     "dT": 0.25,
-     "grad": 0.188,
+     "dT": 0.125,
+     "grad": 0.175,
      "ddfW": 0.1,
-     "ddfS": 3.75,
+     "ddfS": 3.875,
      "twMid": -0.75,
-     "tauCold": 52.5,
-     "rhoCold": 325
+     "tauCold": 27.75,
+     "rhoCold": 315
     }
    },
    {
@@ -182,33 +182,33 @@
     "n": 1281,
     "free": {
      "default": 35.2,
-     "calibrated": 16.7
+     "calibrated": 16.8
     },
     "live": {
      "default": 11.2,
      "calibrated": 10.4
     },
     "params": {
-     "k": 1.375,
+     "k": 1.413,
      "dT": -0.125,
-     "grad": 0.125,
-     "ddfW": 0.1,
+     "grad": 0.1,
+     "ddfW": 0.163,
      "ddfS": 4.5,
      "twMid": -0.75,
      "tauCold": 24,
-     "rhoCold": 317.5
+     "rhoCold": 320
     }
    },
    {
     "winter": "2026-27",
-    "n": 352,
+    "n": 441,
     "free": {
-     "default": 6.5,
-     "calibrated": 5.9
+     "default": 8.6,
+     "calibrated": 7.9
     },
     "live": {
-     "default": 5.4,
-     "calibrated": 5.3
+     "default": 6.5,
+     "calibrated": 7.1
     },
     "params": {
      "k": 1.2,
@@ -234,15 +234,15 @@
      "z": 1709,
      "n": 218,
      "rmse": 5.7,
-     "bias": -2
+     "bias": -1.9
     },
     {
      "id": "JUL2",
      "name": "Vairana",
      "z": 2426,
      "n": 212,
-     "rmse": 23.3,
-     "bias": -20.7
+     "rmse": 23.8,
+     "bias": -21.2
     }
    ]
   },
@@ -254,40 +254,40 @@
      "name": "Samedan",
      "z": 1709,
      "n": 258,
-     "rmse": 4.7,
-     "bias": 0.5
+     "rmse": 4.8,
+     "bias": 1.4
     },
     {
      "id": "LAG2",
      "name": "Tscheppa",
      "z": 2730,
      "n": 258,
-     "rmse": 24.4,
-     "bias": 15.6
+     "rmse": 24.2,
+     "bias": 15.5
     },
     {
      "id": "JUL2",
      "name": "Vairana",
      "z": 2426,
      "n": 258,
-     "rmse": 12.6,
-     "bias": 4.8
+     "rmse": 13,
+     "bias": 4.3
     },
     {
      "id": "LAG3",
      "name": "Materdell",
      "z": 2300,
      "n": 258,
-     "rmse": 18.7,
-     "bias": 1
+     "rmse": 18.8,
+     "bias": -0.7
     },
     {
      "id": "BEV2",
      "name": "Valetta",
      "z": 2512,
      "n": 258,
-     "rmse": 19.5,
-     "bias": 14.1
+     "rmse": 19.8,
+     "bias": 14.5
     }
    ]
   },
@@ -299,40 +299,40 @@
      "name": "Samedan",
      "z": 1709,
      "n": 257,
-     "rmse": 6.3,
-     "bias": -0.6
+     "rmse": 6.1,
+     "bias": -0.3
     },
     {
      "id": "LAG2",
      "name": "Tscheppa",
      "z": 2730,
      "n": 257,
-     "rmse": 22.5,
-     "bias": -11.6
+     "rmse": 21.6,
+     "bias": -9.6
     },
     {
      "id": "JUL2",
      "name": "Vairana",
      "z": 2426,
      "n": 257,
-     "rmse": 14.5,
-     "bias": -10.3
+     "rmse": 14.8,
+     "bias": -10.6
     },
     {
      "id": "LAG3",
      "name": "Materdell",
      "z": 2300,
      "n": 257,
-     "rmse": 22.2,
-     "bias": -13.6
+     "rmse": 22.7,
+     "bias": -14.1
     },
     {
      "id": "BEV2",
      "name": "Valetta",
      "z": 2512,
      "n": 257,
-     "rmse": 11.8,
-     "bias": -7.4
+     "rmse": 12.2,
+     "bias": -7.7
     }
    ]
   },
@@ -345,31 +345,31 @@
      "z": 1709,
      "n": 257,
      "rmse": 8.3,
-     "bias": -3.1
+     "bias": -3.2
     },
     {
      "id": "LAG2",
      "name": "Tscheppa",
      "z": 2730,
      "n": 257,
-     "rmse": 19.8,
-     "bias": -4.1
+     "rmse": 20.3,
+     "bias": -4.8
     },
     {
      "id": "JUL2",
      "name": "Vairana",
      "z": 2426,
      "n": 253,
-     "rmse": 19.2,
-     "bias": -13.4
+     "rmse": 19.7,
+     "bias": -13.8
     },
     {
      "id": "LAG3",
      "name": "Materdell",
      "z": 2300,
      "n": 257,
-     "rmse": 12,
-     "bias": -5.4
+     "rmse": 12.1,
+     "bias": -5.7
     },
     {
      "id": "BEV2",
@@ -377,7 +377,7 @@
      "z": 2512,
      "n": 257,
      "rmse": 17,
-     "bias": -12.8
+     "bias": -12.6
     }
    ]
   },
@@ -388,41 +388,41 @@
      "id": "SAM",
      "name": "Samedan",
      "z": 1709,
-     "n": 72,
-     "rmse": 3.3,
-     "bias": -1.6
+     "n": 89,
+     "rmse": 4.2,
+     "bias": -2.3
     },
     {
      "id": "LAG2",
      "name": "Tscheppa",
      "z": 2730,
-     "n": 70,
-     "rmse": 8.2,
-     "bias": 1.2
+     "n": 88,
+     "rmse": 11,
+     "bias": 3.4
     },
     {
      "id": "JUL2",
      "name": "Vairana",
      "z": 2426,
-     "n": 70,
-     "rmse": 7.7,
-     "bias": 5.9
+     "n": 88,
+     "rmse": 8,
+     "bias": 6
     },
     {
      "id": "LAG3",
      "name": "Materdell",
      "z": 2300,
-     "n": 70,
-     "rmse": 6.1,
-     "bias": 4.6
+     "n": 88,
+     "rmse": 9.1,
+     "bias": 2.5
     },
     {
      "id": "BEV2",
      "name": "Valetta",
      "z": 2512,
-     "n": 70,
-     "rmse": 4.3,
-     "bias": 2.9
+     "n": 88,
+     "rmse": 6.6,
+     "bias": 4.3
     }
    ]
   }
