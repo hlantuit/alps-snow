@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-20T23:52:01.054Z",
+ "generated": "2026-12-29T12:23:56.382Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 2,
-  "dT": 0,
-  "grad": 0.1,
+  "dT": -0.188,
+  "grad": 0.087,
   "ddfW": 0.1,
-  "ddfS": 3.125,
-  "twMid": 0.25,
-  "tauCold": 146.25,
-  "rhoCold": 362.5
+  "ddfS": 3.25,
+  "twMid": 0.281,
+  "tauCold": 123.75,
+  "rhoCold": 355
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 355,
+   "observations": 420,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 82.2,
-    "calibrated": 44.3
+    "default": 81.8,
+    "calibrated": 44
    },
    "live": {
-    "default": 34.3,
-    "calibrated": 34.5
+    "default": 34.1,
+    "calibrated": 34.2
    }
   },
   "heldOut": [
@@ -116,21 +116,21 @@
     "n": 218,
     "free": {
      "default": 109.1,
-     "calibrated": 69.8
+     "calibrated": 69.6
     },
     "live": {
      "default": 59.4,
-     "calibrated": 52.9
+     "calibrated": 53.4
     },
     "params": {
-     "k": 1.8,
-     "dT": -1.5,
-     "grad": 0.125,
+     "k": 1.825,
+     "dT": -1.438,
+     "grad": 0.1,
      "ddfW": 0.1,
-     "ddfS": 5,
-     "twMid": 1.594,
-     "tauCold": 112.5,
-     "rhoCold": 355
+     "ddfS": 4.875,
+     "twMid": 1.656,
+     "tauCold": 108.75,
+     "rhoCold": 352.5
     }
    },
    {
@@ -138,20 +138,20 @@
     "n": 1004,
     "free": {
      "default": 113.6,
-     "calibrated": 68.2
+     "calibrated": 68.3
     },
     "live": {
      "default": 49,
-     "calibrated": 50.4
+     "calibrated": 50.1
     },
     "params": {
      "k": 2,
-     "dT": 0.063,
-     "grad": 0.425,
+     "dT": -0.5,
+     "grad": 0.388,
      "ddfW": 0.1,
-     "ddfS": 3.625,
-     "twMid": 0.313,
-     "tauCold": 35.25,
+     "ddfS": 4.25,
+     "twMid": 0.5,
+     "tauCold": 24,
      "rhoCold": 350
     }
    },
@@ -160,18 +160,18 @@
     "n": 1020,
     "free": {
      "default": 66.3,
-     "calibrated": 26.8
+     "calibrated": 26.9
     },
     "live": {
      "default": 25.6,
-     "calibrated": 26.6
+     "calibrated": 26.7
     },
     "params": {
      "k": 2,
-     "dT": -0.375,
-     "grad": 0.025,
+     "dT": -0.5,
+     "grad": 0.013,
      "ddfW": 0.1,
-     "ddfS": 3,
+     "ddfS": 3.125,
      "twMid": 0.094,
      "tauCold": 131.25,
      "rhoCold": 352.5
@@ -182,33 +182,33 @@
     "n": 1269,
     "free": {
      "default": 68.7,
-     "calibrated": 28.5
+     "calibrated": 28.6
     },
     "live": {
      "default": 23,
      "calibrated": 23.2
     },
     "params": {
-     "k": 1.725,
+     "k": 1.712,
      "dT": -2.875,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 6.125,
      "twMid": 0.469,
-     "tauCold": 78.75,
-     "rhoCold": 305
+     "tauCold": 82.5,
+     "rhoCold": 302.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 355,
+    "n": 420,
     "free": {
-     "default": 17.6,
-     "calibrated": 15.5
+     "default": 25.2,
+     "calibrated": 16.3
     },
     "live": {
-     "default": 9.1,
-     "calibrated": 8.4
+     "default": 11.4,
+     "calibrated": 10.9
     },
     "params": {
      "k": 1.925,
@@ -233,8 +233,8 @@
      "name": "Chüebodensee",
      "z": 2058,
      "n": 218,
-     "rmse": 72.2,
-     "bias": -61.8
+     "rmse": 71.5,
+     "bias": -61.3
     }
    ]
   },
@@ -246,32 +246,32 @@
      "name": "La Fuorcla",
      "z": 2325,
      "n": 258,
-     "rmse": 50.2,
-     "bias": 41.6
+     "rmse": 50.6,
+     "bias": 41.7
     },
     {
      "id": "ELM2",
      "name": "Chüebodensee",
      "z": 2058,
      "n": 230,
-     "rmse": 61.2,
-     "bias": -55.9
+     "rmse": 60.1,
+     "bias": -54.8
     },
     {
      "id": "MUT2",
      "name": "Mutten",
      "z": 2481,
      "n": 258,
-     "rmse": 35.8,
-     "bias": -24
+     "rmse": 35.2,
+     "bias": -23.8
     },
     {
      "id": "TUM2",
      "name": "Val Miez",
      "z": 2191,
      "n": 258,
-     "rmse": 45.5,
-     "bias": 33.6
+     "rmse": 46.2,
+     "bias": 34.5
     }
    ]
   },
@@ -283,15 +283,15 @@
      "name": "La Fuorcla",
      "z": 2325,
      "n": 257,
-     "rmse": 21,
-     "bias": -12
+     "rmse": 21.3,
+     "bias": -12.4
     },
     {
      "id": "ELM2",
      "name": "Chüebodensee",
      "z": 2058,
      "n": 249,
-     "rmse": 21.2,
+     "rmse": 21.7,
      "bias": -8
     },
     {
@@ -299,15 +299,15 @@
      "name": "Mutten",
      "z": 2481,
      "n": 257,
-     "rmse": 33.6,
-     "bias": -25.4
+     "rmse": 33.2,
+     "bias": -24.6
     },
     {
      "id": "TUM2",
      "name": "Val Miez",
      "z": 2191,
      "n": 257,
-     "rmse": 29.7,
+     "rmse": 30,
      "bias": 20.7
     }
    ]
@@ -321,39 +321,39 @@
      "z": 698,
      "n": 242,
      "rmse": 2.7,
-     "bias": -0.3
+     "bias": -0.1
     },
     {
      "id": "CMA2",
      "name": "La Fuorcla",
      "z": 2325,
      "n": 257,
-     "rmse": 22.3,
-     "bias": -10.5
+     "rmse": 22.5,
+     "bias": -10.7
     },
     {
      "id": "ELM2",
      "name": "Chüebodensee",
      "z": 2058,
      "n": 256,
-     "rmse": 29.7,
-     "bias": -21.3
+     "rmse": 29.6,
+     "bias": -21
     },
     {
      "id": "MUT2",
      "name": "Mutten",
      "z": 2481,
      "n": 257,
-     "rmse": 44.7,
-     "bias": -33.2
+     "rmse": 45.2,
+     "bias": -33.6
     },
     {
      "id": "TUM2",
      "name": "Val Miez",
      "z": 2191,
      "n": 257,
-     "rmse": 19.9,
-     "bias": 12.5
+     "rmse": 20,
+     "bias": 12.6
     }
    ]
   },
@@ -364,7 +364,7 @@
      "id": "ILZ",
      "name": "Ilanz",
      "z": 698,
-     "n": 80,
+     "n": 89,
      "rmse": 0.7,
      "bias": -0.2
     },
@@ -372,33 +372,33 @@
      "id": "CMA2",
      "name": "La Fuorcla",
      "z": 2325,
-     "n": 54,
-     "rmse": 16.4,
-     "bias": 15.1
+     "n": 68,
+     "rmse": 17.5,
+     "bias": 15.6
     },
     {
      "id": "ELM2",
      "name": "Chüebodensee",
      "z": 2058,
-     "n": 73,
-     "rmse": 8.7,
-     "bias": 1.6
+     "n": 87,
+     "rmse": 15,
+     "bias": -2.8
     },
     {
      "id": "MUT2",
      "name": "Mutten",
      "z": 2481,
-     "n": 74,
-     "rmse": 15.1,
-     "bias": 10.1
+     "n": 88,
+     "rmse": 14.2,
+     "bias": 7.3
     },
     {
      "id": "TUM2",
      "name": "Val Miez",
      "z": 2191,
-     "n": 74,
-     "rmse": 11.5,
-     "bias": 7.8
+     "n": 88,
+     "rmse": 14.9,
+     "bias": 10.3
     }
    ]
   }
