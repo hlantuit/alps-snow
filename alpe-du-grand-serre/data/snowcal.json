@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-21T06:14:40.485Z",
+ "generated": "2026-12-29T16:05:52.896Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 1.45,
   "dT": -0.063,
   "grad": 0.275,
-  "ddfW": 2.063,
-  "ddfS": 5.875,
-  "twMid": 0.156,
-  "tauCold": 75,
-  "rhoCold": 377.5
+  "ddfW": 2.5,
+  "ddfS": 5.75,
+  "twMid": 0.531,
+  "tauCold": 90,
+  "rhoCold": 380
  },
  "defaults": {
   "k": 1,
@@ -86,19 +86,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 158,
-   "stations": 2
+   "observations": 189,
+   "stations": 3
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 35.3,
-    "calibrated": 28.6
+    "default": 35.8,
+    "calibrated": 28.4
    },
    "live": {
     "default": 21.5,
-    "calibrated": 21.4
+    "calibrated": 20.6
    }
   },
   "heldOut": [
@@ -107,21 +107,21 @@
     "n": 618,
     "free": {
      "default": 27.5,
-     "calibrated": 18.4
+     "calibrated": 18.5
     },
     "live": {
      "default": 16.5,
-     "calibrated": 17.3
+     "calibrated": 17.6
     },
     "params": {
-     "k": 1.425,
-     "dT": -0.188,
-     "grad": 0.313,
-     "ddfW": 2.313,
+     "k": 1.375,
+     "dT": -0.375,
+     "grad": 0.338,
+     "ddfW": 2.625,
      "ddfS": 6.125,
-     "twMid": 0.219,
-     "tauCold": 78.75,
-     "rhoCold": 392.5
+     "twMid": 0.25,
+     "tauCold": 97.5,
+     "rhoCold": 385
     }
    },
    {
@@ -129,21 +129,21 @@
     "n": 717,
     "free": {
      "default": 27.9,
-     "calibrated": 30.3
+     "calibrated": 29.8
     },
     "live": {
      "default": 17,
-     "calibrated": 15.4
+     "calibrated": 15.7
     },
     "params": {
-     "k": 1.725,
-     "dT": 0.188,
-     "grad": 0.175,
-     "ddfW": 4.063,
-     "ddfS": 5.625,
-     "twMid": 2.094,
-     "tauCold": 24,
-     "rhoCold": 370
+     "k": 1.538,
+     "dT": -0.063,
+     "grad": 0.287,
+     "ddfW": 3.5,
+     "ddfS": 5.875,
+     "twMid": 1.719,
+     "tauCold": 45,
+     "rhoCold": 365
     }
    },
    {
@@ -151,21 +151,21 @@
     "n": 696,
     "free": {
      "default": 26.4,
-     "calibrated": 27.4
+     "calibrated": 27.5
     },
     "live": {
      "default": 19.9,
-     "calibrated": 21.2
+     "calibrated": 21.3
     },
     "params": {
-     "k": 1.988,
+     "k": 1.925,
      "dT": -0.375,
-     "grad": 0,
-     "ddfW": 5.563,
-     "ddfS": 5.5,
-     "twMid": 0.031,
+     "grad": 0.037,
+     "ddfW": 5.5,
+     "ddfS": 5.375,
+     "twMid": 0.125,
      "tauCold": 24,
-     "rhoCold": 375
+     "rhoCold": 365
     }
    },
    {
@@ -173,33 +173,33 @@
     "n": 688,
     "free": {
      "default": 55,
-     "calibrated": 37.4
+     "calibrated": 37.1
     },
     "live": {
      "default": 31.5,
-     "calibrated": 30.7
+     "calibrated": 28
     },
     "params": {
-     "k": 1.375,
-     "dT": 0.563,
-     "grad": 0.287,
-     "ddfW": 0.75,
-     "ddfS": 4.75,
-     "twMid": -0.094,
-     "tauCold": 41.25,
-     "rhoCold": 367.5
+     "k": 1.25,
+     "dT": 0.188,
+     "grad": 0.425,
+     "ddfW": 1.688,
+     "ddfS": 5.25,
+     "twMid": 0.469,
+     "tauCold": 120,
+     "rhoCold": 372.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 158,
+    "n": 189,
     "free": {
-     "default": 3.7,
-     "calibrated": 2
+     "default": 26.5,
+     "calibrated": 12.3
     },
     "live": {
-     "default": 2.1,
-     "calibrated": 2
+     "default": 7.9,
+     "calibrated": 7.3
     },
     "params": {
      "k": 1.475,
@@ -224,7 +224,7 @@
      "name": "L’Alpe du Grand Serre",
      "z": 1382,
      "n": 73,
-     "rmse": 23.4,
+     "rmse": 23.5,
      "bias": -21.1
     },
     {
@@ -232,23 +232,23 @@
      "name": "Chamrousse",
      "z": 1730,
      "n": 218,
-     "rmse": 12.1,
-     "bias": 7.8
+     "rmse": 12.8,
+     "bias": 8.4
     },
     {
      "id": "38567407",
      "name": "Chamrousse (Niverolles)",
      "z": 2022,
      "n": 109,
-     "rmse": 16.2,
-     "bias": -8.1
+     "rmse": 16.6,
+     "bias": -8.2
     },
     {
      "id": "38269004",
      "name": "La Mure (Radôme)",
      "z": 885,
      "n": 218,
-     "rmse": 1,
+     "rmse": 1.2,
      "bias": 0
     }
    ]
@@ -261,31 +261,31 @@
      "name": "L’Alpe du Grand Serre",
      "z": 1382,
      "n": 86,
-     "rmse": 11.5,
-     "bias": -9.6
+     "rmse": 11.4,
+     "bias": -9.3
     },
     {
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
      "n": 258,
-     "rmse": 27.7,
-     "bias": 17.6
+     "rmse": 28,
+     "bias": 18.1
     },
     {
      "id": "38567407",
      "name": "Chamrousse (Niverolles)",
      "z": 2022,
      "n": 115,
-     "rmse": 22.7,
-     "bias": 10.3
+     "rmse": 27,
+     "bias": 16.3
     },
     {
      "id": "38269004",
      "name": "La Mure (Radôme)",
      "z": 885,
      "n": 258,
-     "rmse": 1.5,
+     "rmse": 1.7,
      "bias": -0.1
     }
    ]
@@ -298,32 +298,32 @@
      "name": "L’Alpe du Grand Serre",
      "z": 1382,
      "n": 79,
-     "rmse": 15.1,
-     "bias": -8.2
+     "rmse": 16.2,
+     "bias": -9.2
     },
     {
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
      "n": 257,
-     "rmse": 38.3,
-     "bias": 23.6
+     "rmse": 38.7,
+     "bias": 24.3
     },
     {
      "id": "38567407",
      "name": "Chamrousse (Niverolles)",
      "z": 2022,
      "n": 103,
-     "rmse": 22.8,
-     "bias": 14.5
+     "rmse": 23,
+     "bias": 14
     },
     {
      "id": "38269004",
      "name": "La Mure (Radôme)",
      "z": 885,
      "n": 257,
-     "rmse": 5.3,
-     "bias": -1.5
+     "rmse": 5.4,
+     "bias": -1.4
     }
    ]
   },
@@ -335,24 +335,24 @@
      "name": "L’Alpe du Grand Serre",
      "z": 1382,
      "n": 71,
-     "rmse": 25.7,
-     "bias": -22.3
+     "rmse": 24.3,
+     "bias": -20.5
     },
     {
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
      "n": 257,
-     "rmse": 35.3,
-     "bias": 21.2
+     "rmse": 32.7,
+     "bias": 19.4
     },
     {
      "id": "38567407",
      "name": "Chamrousse (Niverolles)",
      "z": 2022,
      "n": 103,
-     "rmse": 57.2,
-     "bias": -52.1
+     "rmse": 57,
+     "bias": -51.2
     },
     {
      "id": "38269004",
@@ -360,7 +360,7 @@
      "z": 885,
      "n": 257,
      "rmse": 3.2,
-     "bias": -0.7
+     "bias": -0.6
     }
    ]
   },
@@ -371,16 +371,24 @@
      "id": "38567002",
      "name": "Chamrousse",
      "z": 1730,
-     "n": 79,
-     "rmse": 3,
-     "bias": -0.2
+     "n": 88,
+     "rmse": 4.9,
+     "bias": 1.3
+    },
+    {
+     "id": "38567407",
+     "name": "Chamrousse (Niverolles)",
+     "z": 2022,
+     "n": 13,
+     "rmse": 15.3,
+     "bias": -12.1
     },
     {
      "id": "38269004",
      "name": "La Mure (Radôme)",
      "z": 885,
-     "n": 79,
-     "rmse": 0,
+     "n": 88,
+     "rmse": 0.2,
      "bias": 0
     }
    ]
