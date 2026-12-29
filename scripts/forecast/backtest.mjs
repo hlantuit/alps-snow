@@ -28,9 +28,10 @@ for (const s of JSON.parse(fs.readFileSync(`${dir}/obs.json`, 'utf8'))) {
       }
       const ids = Object.keys(raw); if (ids.length < 3) continue;
       const old = Object.fromEntries(Object.entries(series).map(([k, x]) => [k, { ...x, temperature_2m: x.tCorr }]));
-      const cm = (ser, w) => { const c = D.consensus({ time, series: ser }, SITE.elev, w, t0); return c.reduce((a, x) => a + (x.cm || 0), 0); };
+      const cm = (ser, w, trim = false) => { const c = D.consensus({ time, series: ser }, SITE.elev, w, t0, { trim }); return c.reduce((a, x) => a + (x.cm || 0), 0); };
       const some = l => Object.fromEntries(Object.entries(raw).filter(([k]) => l.includes(k))), one = () => 1;
-      const r = { id: `${s.src}:${s.id}`, src: s.src, z: s.z, L, day: d, o: s.days[d], us: cm(series, (id, _l, k) => calib.weight(id, L, k)), mean: cm(raw, one),
+      const r = { id: `${s.src}:${s.id}`, src: s.src, z: s.z, L, day: d, o: s.days[d], us: cm(series, (id, _l, k) => calib.weight(id, L, k), L <= 3), nt: cm(series, (id, _l, k) => calib.weight(id, L, k)), mean: cm(raw, one),
+        // nt: with the wettest and driest models, as the page did before 29 Dec 2026
         // the snowfall computed from corrected temperatures, as the page did before 23 Dec 2026
         old: cm(old, (id, _l, k) => calib.weight(id, L, k)), n: ids.length };
       if (raw.ecmwf_ifs) r.ec = cm(some(['ecmwf_ifs']), one);

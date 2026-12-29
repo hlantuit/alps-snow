@@ -218,10 +218,26 @@ export function derivedAt(s, i, z) {
   return { t, ts, p, f, swe, cm: swe === null ? null : sweToCm(swe, ts), line: snowLine({ sfh, fzl, t: s0, rh, z0: SITE.elev }) };
 }
 
-// Hourly consensus + spread at elevation z. weighter(modelId, leadDay, 't'|'p') -> weight
-export function consensus(fc, z, weighter, now = Date.now(), { hiResOnly = false } = {}) {
+// The wettest and the driest model of each day (06 to 06 UTC, like the snow measured by hand) are left out of the precipitation, to three
+// days ahead and with three models or more. Tested on 75 stations and three winters (29 Dec 2026): less error at days 1 and 3 in every
+// winter, days of 10 and 20 cm found as well as before; at day 5 it would miss more of them. Set of 'model day' keys.
+const TRIM_DAYS = 3.5, TRIM_MIN = 3, dayBlock = t => Math.floor((t - 7 * HOUR) / (24 * HOUR));
+export function outliers(fc, ids, now, force) {
+  const out = new Set(), days = new Map(); if (force === false) return out;
+  fc.time.forEach((t, i) => { const b = dayBlock(t); if (!days.has(b)) days.set(b, []); days.get(b).push(i); });
+  for (const [b, ix] of days) {
+    const t0 = b * 24 * HOUR + 6 * HOUR; if (!force && (t0 + 24 * HOUR <= now || t0 > now + TRIM_DAYS * 24 * HOUR)) continue;
+    const sums = ids.map(id => { const p = fc.series[id].precipitation; let n = 0, v = 0; if (p) for (const i of ix) if (p[i] !== null && p[i] !== undefined) { n++; v += p[i]; } return { id, n, v }; });
+    const full = Math.max(...sums.map(x => x.n)), all = sums.filter(x => x.n && x.n === full).sort((a, c) => a.v - c.v);
+    if (all.length >= TRIM_MIN && all[all.length - 1].v > 0) { out.add(`${all[0].id} ${b}`); out.add(`${all[all.length - 1].id} ${b}`); }
+  }
+  return out;
+}
+
+// Hourly consensus + spread at elevation z. weighter(modelId, leadDay, 't'|'p') -> weight; trim: true / false = always / never leave out the outliers
+export function consensus(fc, z, weighter, now = Date.now(), { hiResOnly = false, trim } = {}) {
   const out = [];
-  const ids = Object.keys(fc.series).filter(id => !hiResOnly || (MODELS.find(m => m.id === id) || {}).hiRes);
+  const ids = Object.keys(fc.series).filter(id => !hiResOnly || (MODELS.find(m => m.id === id) || {}).hiRes), off = outliers(fc, ids, now, trim);
   for (let i = 0; i < fc.time.length; i++) {
     const lead = Math.floor((fc.time[i] - now) / (24 * HOUR));
     let wt = 0, wp = 0, sT = 0, sTs = 0, sP = 0, sF = 0, sL = 0, wl = 0, sWS = 0, sWG = 0, ww = 0;
@@ -231,7 +247,7 @@ export function consensus(fc, z, weighter, now = Date.now(), { hiResOnly = false
       const s = fc.series[id]; const d = derivedAt(s, i, z); if (!d) continue;
       const a = weighter(id, Math.max(0, lead), 't'); const b = weighter(id, Math.max(0, lead), 'p');
       sT += a * d.t; sTs += a * d.ts; wt += a; vals.t.push(d.t);
-      if (d.p !== null && d.p !== undefined) { sP += b * d.p; sF += b * d.p * d.f; wp += b; vals.p.push(d.p); vals.cm.push(d.cm); }
+      if (d.p !== null && d.p !== undefined) { if (!off.has(`${id} ${dayBlock(fc.time[i])}`)) { sP += b * d.p; sF += b * d.p * d.f; wp += b; } vals.p.push(d.p); vals.cm.push(d.cm); }
       if (d.line !== null && d.line !== undefined) { sL += a * d.line; wl += a; vals.line.push(d.line); }
       const ws = s.wind_speed_10m && s.wind_speed_10m[i]; const wg = s.wind_gusts_10m && s.wind_gusts_10m[i]; const wd = s.wind_direction_10m && s.wind_direction_10m[i];
       if (ws !== null && ws !== undefined) { sWS += ws; sWG += (wg ?? ws); ww++; if (wd !== null && wd !== undefined) { wdx += ws * Math.sin(wd * Math.PI / 180); wdy += ws * Math.cos(wd * Math.PI / 180); } }

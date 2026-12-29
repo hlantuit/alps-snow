@@ -3,6 +3,7 @@
 //                  measurements, per 200 m of height, as the page shows it (`us`) and from the ECMWF model alone,
 //                  uncorrected (`ec`, the baseline), and as the plain mean of the uncorrected models (`mn`: do our weights help?)
 //                  and with the snowfall computed from corrected temperatures, as before 23 Dec 2026 (`tc`). Only forecasts issued before 06 UTC count: day 1 is then the first 24 h.
+//                  `nt` (since 29 Dec 2026): our blend with the wettest and driest model of the day left in, as before that date.
 //                  `w2` (since 28 Dec 2026): days 8 to 14 from the 51 scenarios, their mean (cm, corrected like the page's totals) and the share
 //                  of them with 5 cm or more; `cm`: the snow on the ground that morning. Kept, not scored yet: for the test by lead time.
 //   withPrev()     keeps the morning before beside it (`prev`), for "what changed since yesterday".
@@ -28,8 +29,8 @@ export function nightRecord({ fc, cons, bands, now, derivedAt, consensus, weight
   // 24 hourly values or nothing: a day a model does not cover must not read as a dry day
   const sum = (time, val, L) => { let n = 0, s = 0; time.forEach((t, i) => { if (t > from + L * DAY && t <= from + (L + 1) * DAY) { const v = val(i); if (v !== null && v !== undefined && Number.isFinite(v)) { n++; s += v; } } }); return n === 24 ? r1(s) : null; };
   const leads = [...Array(LEADS).keys()], ecS = fc.series.ecmwf_ifs && { ...fc.series.ecmwf_ifs, tCorr: null };
-  const raw = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, tCorr: null }])) }, mn = zs.map(z => consensus(raw, z, () => 1, now));
-  const old = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, temperature_2m: x.tCorr || x.temperature_2m }])) }, tc = zs.map(z => consensus(old, z, weight, now));
+  const raw = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, tCorr: null }])) }, mn = zs.map(z => consensus(raw, z, () => 1, now, { trim: false }));
+  const old = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, temperature_2m: x.tCorr || x.temperature_2m }])) }, tc = zs.map(z => consensus(old, z, weight, now, { trim: false })), nt = zs.map(z => consensus(fc, z, weight, now, { trim: false }));
   // the scenarios' days run from midnight in Paris: seven hours earlier, 06-06 UTC days fall into them
   const day = L => new Date(from + L * DAY).toISOString().slice(0, 10), shifted = scenarios && { ...scenarios.ens, time: scenarios.ens.time.map(t => t - 7 * HOUR) };
   const w2 = shifted ? zs.map(z => { const st = scenarios.stats(shifted, z); return leads.map(L => { const i = st.days.indexOf(day(L + LEADS)), v = i < 0 ? [] : st.memberDaily.map(m => m[i]).filter(x => x !== null);
@@ -39,6 +40,7 @@ export function nightRecord({ fc, cons, bands, now, derivedAt, consensus, weight
     ec: ecS ? leads.map(L => zs.map(z => sum(fc.time, i => derivedAt(ecS, i, z)?.cm, L))) : null,
     mn: leads.map(L => mn.map(c => sum(fc.time, i => (c[i].n ? c[i].cm : null), L))),
     tc: leads.map(L => tc.map(c => sum(fc.time, i => (c[i].n ? c[i].cm : null), L))),
+    nt: leads.map(L => nt.map(c => sum(fc.time, i => (c[i].n ? c[i].cm : null), L))),
     ...(w2 ? { w2: { cm: leads.map(L => w2.map(d => d[L]?.[0] ?? null)), p5: leads.map(L => w2.map(d => d[L]?.[1] ?? null)) } } : {}), ...(depth ? { cm: zs.map(z => r1(depth[z])) } : {}) };
 }
 // rec = this morning's record or null (after 06 UTC, or it failed); old = the profile's record so far
@@ -65,7 +67,7 @@ async function save(now) {
   const day = {};
   for (const s of stations()) {
     const rec = vill[s.village] && readJson(vill[s.village])?.rec; if (!rec || rec.from !== today) continue;
-    day[`${s.src}:${s.id}`] = { us: rec.us.map(v => atZ(v, rec.z0, s.z)), ec: rec.ec ? rec.ec.map(v => atZ(v, rec.z0, s.z)) : null, mn: rec.mn.map(v => atZ(v, rec.z0, s.z)), tc: rec.tc ? rec.tc.map(v => atZ(v, rec.z0, s.z)) : null,
+    day[`${s.src}:${s.id}`] = { us: rec.us.map(v => atZ(v, rec.z0, s.z)), ec: rec.ec ? rec.ec.map(v => atZ(v, rec.z0, s.z)) : null, mn: rec.mn.map(v => atZ(v, rec.z0, s.z)), tc: rec.tc ? rec.tc.map(v => atZ(v, rec.z0, s.z)) : null, ...(rec.nt ? { nt: rec.nt.map(v => atZ(v, rec.z0, s.z)) } : {}),
       ...(rec.w2 ? { w2: { cm: rec.w2.cm.map(v => atZ(v, rec.z0, s.z)), p5: rec.w2.p5.map(v => at2(v, rec.z0, s.z)) } } : {}) };
   }
   const n = Object.keys(day).length;
@@ -83,13 +85,14 @@ async function grade(now) {
   const rows = [];
   for (const k of keys) for (const id in days[k]) for (let L = 0; L < LEADS; L++) {
     const t0 = Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, +k.slice(6, 8)), end = key(t0 + (L + 1) * DAY), o = obs[id]?.[end];
-    const { us, ec, mn, tc } = days[k][id];
+    const { us, ec, mn, tc, nt } = days[k][id];
     if (o === undefined || us[L] === null || !ec || ec[L] === null || mn[L] === null || !tc || tc[L] === null) continue; // the same cases for all, so that they compare
-    rows.push({ id, L: L + 1, day: end, o, us: us[L], ec: ec[L], mn: mn[L], tc: tc[L] });
+    rows.push({ id, L: L + 1, day: end, o, us: us[L], ec: ec[L], mn: mn[L], tc: tc[L], nt: nt?.[L] ?? null });
   }
   // how often the measured snow fell in the range the page shows (3 cm or more forecast; 8 in 10 is the promise)
   const held = (r, L) => { const x = r.filter(y => y.us >= 3).map(y => { const g = snowRange(y.us, L - 1); return g && y.o >= g[0] && y.o <= g[1]; }).filter(y => y !== null); return { n: x.length, share: x.length ? Math.round(x.filter(Boolean).length / x.length * 1000) / 1000 : null }; };
-  const leads = Object.fromEntries([...Array(LEADS).keys()].map(i => i + 1).map(L => { const r = rows.filter(x => x.L === L); return [L, { us: score(r, 'us'), ec: score(r, 'ec'), mn: score(r, 'mn'), tc: score(r, 'tc'), held: held(r, L) }]; }));
+  const without = r => { const x = r.filter(y => y.nt !== null); return x.length ? { trim: { new: score(x, 'us'), old: score(x, 'nt') } } : {}; }; // the same days for both
+  const leads = Object.fromEntries([...Array(LEADS).keys()].map(i => i + 1).map(L => { const r = rows.filter(x => x.L === L); return [L, { us: score(r, 'us'), ec: score(r, 'ec'), mn: score(r, 'mn'), tc: score(r, 'tc'), ...without(r), held: held(r, L) }]; }));
   // the last seven days of first-day forecasts beside what was measured [station, day, forecast, measured], for the weekly snow reel (scripts/social/snow-reel.mjs)
   const ago = key(now - 7 * DAY), pairs = rows.filter(r => r.L === 1 && r.day > ago).map(r => [r.id, r.day, r.us, r.o]);
   const out = { updated: new Date(now).toISOString(), first: keys[0], daysKept: keys.length, stations: new Set(rows.map(r => r.id)).size, failed: failed.length, leads, pairs };
