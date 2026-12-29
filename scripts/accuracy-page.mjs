@@ -3,6 +3,7 @@
 // correction (scripts/accuracy.mjs). Today's tests, the same by country, the largest misses, and the typical error of
 // every day since 21 December 2026 (snowmap/accuracy.json, one line a day, written by snow-map.yml). Only how it was
 // measured and how far off it is, then the snowfall forecast by days ahead and its ranges (forecast/lead-times.json, and the live record snowmap/forecasts/scores.json): no claim, no comparison with other sites (owner, 17 Dec 2026).
+import { CONTACT } from './contact.mjs';
 import fs from 'node:fs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 import { accuracyNow, MIN_CM } from './accuracy.mjs';
@@ -114,7 +115,13 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
     ${tidy(forecast)}
     <p class="src">${esc(L('Mesures de neige : Météo-France, MétéoSuisse, SLF, GeoSphere Austria, DWD, provinces de Bolzano et de Trente, Land Tirol, Arpa Piémont, Arpal, Arpav', 'Snow measurements: Météo-France, MeteoSwiss, SLF, GeoSphere Austria, DWD, provinces of Bolzano and Trento, Land Tirol, Arpa Piemonte, Arpal, Arpav'))} · ${esc(L('prévisions', 'forecasts'))} <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)</p>
     <p><a href="${R}${pre(lang)}${RANK_PATH}">${esc(L('Où y a-t-il de la neige dans les Alpes ?', 'Where is the snow in the Alps?'))} →</a></p>
+    <h2 id="who">${esc(L('Qui fait Pistemeter', 'Who makes Pistemeter'))}</h2>
+    <p>${esc(L('Je m’appelle {0} et suis professeur à l’université de Potsdam. J’étudie le pergélisol, ce sol qui reste gelé toute l’année, à l’institut Alfred Wegener, l’institut polaire allemand.', 'My name is {0} and I am a professor at the University of Potsdam. I study permafrost, the ground that stays frozen all year, at the Alfred Wegener Institute, Germany’s polar research institute.', CONTACT.name))}</p>
+    <p>${esc(L('Dans mon métier, une prévision ne vaut quelque chose qu’une fois vérifiée. Chaque matin, nos prévisions de neige sont donc comparées à la neige fraîche mesurée à la main dans les Alpes. Cette page montre les résultats, erreurs comprises.', 'In my work, a forecast is only worth something once it has been checked. So every morning, our snowfall forecasts are compared with fresh snow measured by hand in the Alps. This page shows the results, including our mistakes.'))}</p>
+    <p>${esc(L('Pistemeter est un projet personnel, indépendant de mon travail à l’université et à l’institut. Il est gratuit, sans publicité, et repose sur des données ouvertes.', 'Pistemeter is a personal project, separate from my work at the university and the institute. It is free, has no ads, and uses open data.'))}</p>
+    <p>${esc(L('Une erreur ? Écrivez à', 'Found an error? Write to'))} <a class="mail" data-u="${CONTACT.user}" data-d="${CONTACT.domain}" href="${R}${pre(lang)}contact/">${CONTACT.user} [at] ${CONTACT.domain}</a>.</p>
   </main>
+  <script>document.querySelectorAll('a.mail').forEach(a => { const m = a.dataset.u + '@' + a.dataset.d; a.href = 'mailto:' + m; a.textContent = m; });</script>
 </body>
 </html>
 `;
