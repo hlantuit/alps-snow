@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-20T22:44:06.680Z",
+ "generated": "2026-12-29T10:15:10.606Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.475,
+  "k": 1.413,
   "dT": -0.375,
-  "grad": 0.25,
+  "grad": 0.313,
   "ddfW": 0.1,
-  "ddfS": 4.5,
-  "twMid": 0.25,
-  "tauCold": 35.25,
+  "ddfS": 4.625,
+  "twMid": 0.469,
+  "tauCold": 24,
   "rhoCold": 317.5
  },
  "defaults": {
@@ -86,19 +86,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 302,
+   "observations": 353,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 62.6,
-    "calibrated": 17
+    "default": 62.3,
+    "calibrated": 17.7
    },
    "live": {
     "default": 13.5,
-    "calibrated": 12.8
+    "calibrated": 12.6
    }
   },
   "heldOut": [
@@ -107,21 +107,21 @@
     "n": 218,
     "free": {
      "default": 17.5,
-     "calibrated": 10.6
+     "calibrated": 10.5
     },
     "live": {
      "default": 11.8,
      "calibrated": 10.3
     },
     "params": {
-     "k": 1.4,
-     "dT": -0.438,
-     "grad": 0.325,
+     "k": 1.488,
+     "dT": -0.375,
+     "grad": 0.263,
      "ddfW": 0.1,
-     "ddfS": 4.625,
-     "twMid": 0.281,
-     "tauCold": 35.25,
-     "rhoCold": 320
+     "ddfS": 4.75,
+     "twMid": 0.438,
+     "tauCold": 24,
+     "rhoCold": 325
     }
    },
    {
@@ -129,21 +129,21 @@
     "n": 1032,
     "free": {
      "default": 88.6,
-     "calibrated": 22.4
+     "calibrated": 23.2
     },
     "live": {
      "default": 14.9,
-     "calibrated": 15.9
+     "calibrated": 15.1
     },
     "params": {
-     "k": 1.375,
+     "k": 1.563,
      "dT": -0.313,
-     "grad": 0.525,
-     "ddfW": 0.1,
+     "grad": 0.35,
+     "ddfW": 0.225,
      "ddfS": 5.25,
-     "twMid": 1,
+     "twMid": 1.094,
      "tauCold": 24,
-     "rhoCold": 352.5
+     "rhoCold": 360
     }
    },
    {
@@ -151,21 +151,21 @@
     "n": 1028,
     "free": {
      "default": 51.6,
-     "calibrated": 16.8
+     "calibrated": 17.2
     },
     "live": {
      "default": 14.2,
-     "calibrated": 11.6
+     "calibrated": 11.8
     },
     "params": {
-     "k": 1.413,
-     "dT": 0.063,
-     "grad": 0.375,
+     "k": 1.462,
+     "dT": 0.313,
+     "grad": 0.325,
      "ddfW": 0.1,
-     "ddfS": 4.75,
-     "twMid": 0.844,
-     "tauCold": 48.75,
-     "rhoCold": 350
+     "ddfS": 4.5,
+     "twMid": 1.156,
+     "tauCold": 31.5,
+     "rhoCold": 340
     }
    },
    {
@@ -173,33 +173,33 @@
     "n": 1028,
     "free": {
      "default": 55.8,
-     "calibrated": 12.7
+     "calibrated": 14
     },
     "live": {
      "default": 12.8,
-     "calibrated": 12
+     "calibrated": 12.1
     },
     "params": {
-     "k": 1.375,
-     "dT": -0.438,
-     "grad": 0.3,
+     "k": 1.238,
+     "dT": -1.188,
+     "grad": 0.4,
      "ddfW": 0.1,
-     "ddfS": 4.5,
-     "twMid": 0.594,
-     "tauCold": 35.25,
-     "rhoCold": 310
+     "ddfS": 5.75,
+     "twMid": 0.938,
+     "tauCold": 24,
+     "rhoCold": 312.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 302,
+    "n": 353,
     "free": {
-     "default": 12.6,
-     "calibrated": 11.9
+     "default": 17.1,
+     "calibrated": 13.4
     },
     "live": {
-     "default": 8.2,
-     "calibrated": 8.6
+     "default": 8.9,
+     "calibrated": 9.4
     },
     "params": {
      "k": 1.288,
@@ -224,8 +224,8 @@
      "name": "Davos",
      "z": 1594,
      "n": 218,
-     "rmse": 10.5,
-     "bias": -1.8
+     "rmse": 10.6,
+     "bias": -2.1
     }
    ]
   },
@@ -237,32 +237,32 @@
      "name": "Davos",
      "z": 1594,
      "n": 258,
-     "rmse": 14.7,
-     "bias": -0.4
+     "rmse": 14.5,
+     "bias": -1.4
     },
     {
      "id": "ROT3",
      "name": "Plang Bi",
      "z": 2495,
      "n": 258,
-     "rmse": 16.7,
-     "bias": 1.5
+     "rmse": 17.1,
+     "bias": 2.1
     },
     {
      "id": "DAV3",
      "name": "Hanengretji",
      "z": 2455,
      "n": 258,
-     "rmse": 18,
-     "bias": -0.6
+     "rmse": 18.1,
+     "bias": -0.3
     },
     {
      "id": "TAM3",
      "name": "Schaftäli",
      "z": 2166,
      "n": 258,
-     "rmse": 13.2,
-     "bias": 0.5
+     "rmse": 12.9,
+     "bias": -1.4
     }
    ]
   },
@@ -274,8 +274,8 @@
      "name": "Davos",
      "z": 1594,
      "n": 257,
-     "rmse": 16.4,
-     "bias": 9.5
+     "rmse": 15,
+     "bias": 8.3
     },
     {
      "id": "ROT3",
@@ -283,23 +283,23 @@
      "z": 2495,
      "n": 257,
      "rmse": 15,
-     "bias": -7.4
+     "bias": -7.5
     },
     {
      "id": "DAV3",
      "name": "Hanengretji",
      "z": 2455,
      "n": 257,
-     "rmse": 14.4,
-     "bias": -6.5
+     "rmse": 14.3,
+     "bias": -6.6
     },
     {
      "id": "TAM3",
      "name": "Schaftäli",
      "z": 2166,
      "n": 257,
-     "rmse": 12.9,
-     "bias": -0.6
+     "rmse": 12.7,
+     "bias": -1.8
     }
    ]
   },
@@ -311,32 +311,32 @@
      "name": "Davos",
      "z": 1594,
      "n": 257,
-     "rmse": 12.4,
-     "bias": 1.5
+     "rmse": 11.3,
+     "bias": 0.3
     },
     {
      "id": "ROT3",
      "name": "Plang Bi",
      "z": 2495,
      "n": 257,
-     "rmse": 12.1,
-     "bias": -1.4
+     "rmse": 12.3,
+     "bias": -2.1
     },
     {
      "id": "DAV3",
      "name": "Hanengretji",
      "z": 2455,
      "n": 257,
-     "rmse": 12.6,
-     "bias": -2.3
+     "rmse": 12.5,
+     "bias": -3.1
     },
     {
      "id": "TAM3",
      "name": "Schaftäli",
      "z": 2166,
      "n": 257,
-     "rmse": 12,
-     "bias": 2.9
+     "rmse": 11.9,
+     "bias": 1.4
     }
    ]
   },
@@ -347,33 +347,33 @@
      "id": "DAV",
      "name": "Davos",
      "z": 1594,
-     "n": 80,
-     "rmse": 7.4,
+     "n": 89,
+     "rmse": 7.8,
      "bias": -3.1
     },
     {
      "id": "ROT3",
      "name": "Plang Bi",
      "z": 2495,
-     "n": 74,
-     "rmse": 10.8,
-     "bias": 9.1
+     "n": 88,
+     "rmse": 10.4,
+     "bias": 8.6
     },
     {
      "id": "DAV3",
      "name": "Hanengretji",
      "z": 2455,
-     "n": 74,
-     "rmse": 10.8,
-     "bias": 8.5
+     "n": 88,
+     "rmse": 10.9,
+     "bias": 7.2
     },
     {
      "id": "TAM3",
      "name": "Schaftäli",
      "z": 2166,
-     "n": 74,
-     "rmse": 8.8,
-     "bias": -4
+     "n": 88,
+     "rmse": 12.2,
+     "bias": -4.1
     }
    ]
   }
