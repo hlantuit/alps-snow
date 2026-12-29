@@ -151,7 +151,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   stay small (site ≈ 800 MB, Pages limit 1 GB). `sitemap.xml` is an index (`sitemap-pages.xml`, `sitemap-runs-<lang>.xml`;
   50 000 addresses max per file). robots.txt in /alps-snow/ is not read by crawlers: the sitemap must be submitted in
   Google Search Console. `ONLY=id1,id2 node scripts/build-pages.mjs` builds those areas only (tests).
-- **Install button** (15 Dec 2026): `assets/js/install.js` on the home and weather pages (Chrome / Edge prompt; steps on iPhone;
+- **Install button** (15 Dec 2026): `assets/js/install.js` on the home and weather pages (there under "Your ski day" since 29 Dec 2026, no longer at the foot of the page; Chrome / Edge prompt; steps on iPhone;
   hidden elsewhere and in the installed app); the manifest starts on the home page. **Open-Meteo terms** (read 15 Dec 2026): free use
   is for sites without ads or subscriptions; tip-jar donations are allowed; product promotion counts as commercial; a link to
   Open-Meteo.com must sit by the weather data (`WEATHERATTRIB` under the map). No ads, no paid app without a paid plan.
