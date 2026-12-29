@@ -223,8 +223,11 @@ function renderNow() {
   else $('now-hs').innerHTML = lastObs ? `${fmt(lastObs.cm, 0)}<small>cm</small>` : '–';
   const high = (s, n) => (s.elev ? `${n}, ${fmt(s.elev, 0)} m` : n); // a station named after the village can stand 900 m above it
   const last = rows => (rows ? [...rows].reverse().find(o => o.hs !== null && o.hs !== undefined && recent(o)) : null), seen = [[SITE.nivo, last(S.obsC)], [SITE.auto, last(S.obs)]].filter((x, i, a) => x[1] && !(i && a[0][1] && x[0].name === a[0][0].name));
+  // one station here: the resort's own, unless it stands more than 300 m above or below the village and the other does not; the other opens with the details
+  const told = seen.map(([s, o]) => [Math.abs((s.elev ?? BZ) - BZ) > 300 ? 1 : 0, L('mesuré à {0} : {1} cm, {2}', 'measured at {0}: {1} cm, {2}', high(s, s.name), fmt(o.hs, 0), ago(o.time))]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+  $('now-other').hidden = keep || !g || !told[1]; $('now-other').textContent = told[1] ? `${told[1][0].toUpperCase()}${told[1].slice(1)}.` : '';
   if (keep) ;
-  else if (g) $('now-hs-hint').textContent = [S.pack.fit?.stations.length === 0 ? L('village / en haut, modèle seul, sans station proche', 'village / top, model only, no station nearby') : L('village / en haut, estimation', 'village / top, estimate'), ...seen.map(([s, o]) => L('mesuré à {0} : {1} cm, {2}', 'measured at {0}: {1} cm, {2}', high(s, s.name), fmt(o.hs, 0), ago(o.time)))].join('\n');
+  else if (g) $('now-hs-hint').textContent = [S.pack.fit?.stations.length === 0 ? L('village / en haut, modèle seul, sans station proche', 'village / top, model only, no station nearby') : L('village / en haut, estimation', 'village / top, estimate'), ...told.slice(0, 1)].join('\n');
   else $('now-hs-hint').textContent = !lastObs || (!S.packTried && !S.hsLate) ? '' : lastObs.corbier
     ? `${high(SITE.nivo, SITE.nivo.name)} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
     : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
@@ -240,12 +243,12 @@ function renderNow() {
   $('now-foot').textContent = lastT ? `${t('now.observed')} : ${fmt(lastT.t, 1)} °C ${lastT.where} (${ago(lastT.time)}). ${L('Prévision établie avec {0} modèles météo.', 'Forecast made from {0} weather models.', Object.keys(S.fc.series).length)}` : '';
   const ev = nextSnowEvent(), note = $('next-snow-note'); note.hidden = true;
   if (ev) {
-    const kind = eventKind((ev.t0 - S.now) / HOUR, (ev.t1 - S.now) / HOUR), amt = v => { const r = kind === null ? null : snowRange(v, kind); return `${fmt(v, 0)} cm${r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''}`; };
+    const kind = eventKind((ev.t0 - S.now) / HOUR, (ev.t1 - S.now) / HOUR), amt = v => { const r = kind === null ? null : snowRange(v, kind); return `<b>${fmt(v, 0)}\u00a0cm</b>${r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''}`; };
     const same = parisDay(ev.t0) === parisDay(ev.t1), at = o => new Intl.DateTimeFormat(locale(), { timeZone: 'Europe/Paris', ...o }).format(new Date(ev.t1));
     $('next-snow-v').textContent = new Intl.DateTimeFormat(locale(), { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ev.t0));
     $('next-snow-t1').textContent = ev.open ? L('jusqu’à {0} au moins', 'until {0} at least', at({ weekday: 'long', day: 'numeric' }))
       : same ? L('jusqu’à {0}', 'until {0}', at({ hour: '2-digit', minute: '2-digit' })) : L('jusqu’à {0}', 'until {0}', dayTime(ev.t1));
-    $('next-snow-t2').textContent = L('≈ {0} en haut, ≈ {1} au village', '≈ {0} at the top, ≈ {1} in the village', amt(ev.top), amt(ev.base))
+    $('next-snow-t2').innerHTML = L('≈ {0} en haut, ≈ {1} au village', '≈ {0} at the top, ≈ {1} in the village', amt(ev.top), amt(ev.base)).replaceAll('≈ ', '≈\u00a0')
       + (ev.before >= 1 ? ` · ${L('d’ici là, {0} cm environ en haut', 'until then, about {0} cm at the top', fmt(ev.before, 0))}` : '');
     if (kind !== null) { note.hidden = false; note.textContent = L('Prochaine neige, entre parenthèses : la fourchette tenue 8 fois sur 10.', 'Next snowfall, in brackets: the range that holds 8 times in 10.'); }
   } else { $('next-snow-v').innerHTML = '0<small>cm</small>'; $('next-snow-t1').textContent = t('now.none7d'); $('next-snow-t2').textContent = ''; }
@@ -304,7 +307,7 @@ function renderResort() {
 
 // The exact terms of a section, under its plain first sentence: one closed "Details" line per section.
 function how(id, ...parts) {
-  const lead = document.querySelector(`#${id} > .lead, #${id} > details > .lead`); if (!lead) return;
+  const lead = document.querySelector(`#${id} > .lead, #${id} > details > .lead`) || document.querySelector(`#${id} > .sh`); if (!lead) return;
   let d = document.querySelector(`#${id} > .how, #${id} > details > .how`);
   if (!d) { d = document.createElement('details'); d.className = 'how'; d.append(document.createElement('summary'), document.createElement('div')); lead.after(d); }
   d.firstChild.textContent = L('Détails', 'Details');
@@ -347,10 +350,11 @@ function renderKpis48() {
 }
 
 function render48() {
-  $('h48-sub').textContent = L('Zone grisée : écart entre les {0} modèles météo. Bandes sombres : nuit.', 'Shaded: range of the {0} weather models. Dark bands: night.', Object.keys(S.fc.series).length);
-  how('h48', S.verif ? t('h48.how') : verifMethods().replace(/<[^>]+>/g, ''), t('alt.how'));
+  how('h48', L('Zone grisée : écart entre les {0} modèles météo. Bandes sombres : nuit.', 'Shaded: range of the {0} weather models. Dark bands: night.', Object.keys(S.fc.series).length), S.verif ? t('h48.how') : verifMethods().replace(/<[^>]+>/g, ''), t('alt.how'));
   C.legend('leg-48', [{ color: COLORS.consensus, label: zm(BZ) }, { color: '#9dc8f7', label: zm(TZ) }, { color: '#2370cd', label: zm(LZ) }, { color: COLORS.snow, label: t('leg.snow'), shape: 'sq' }, { color: COLORS.rain, label: t('leg.rain'), shape: 'sq' }, { color: COLORS.obs, label: L('Mesuré ({0}, {1})', 'Measured ({0}, {1})', SITE.auto.short, zm(SITE.auto.elev)), shape: 'dot' }]);
-  C.meteogram('chart-48', { base: S.cons[BZ], top: S.cons[TZ], low: S.cons[LZ], z: { base: BZ, top: TZ, low: LZ }, names: { base: SITE.base.name, top: SITE.top.short }, now: S.now, obs: S.obs });
+  C.meteogram('chart-48', { base: S.cons[BZ], top: S.cons[TZ], low: S.cons[LZ], z: { base: BZ, top: TZ, low: LZ }, names: { base: SITE.base.name, top: SITE.top.short }, now: S.now, obs: S.obs, more: S.more48 });
+  const b = $('more-48'); b.hidden = false; b.setAttribute('aria-expanded', String(!!S.more48)); b.textContent = S.more48 ? L('Moins de courbes', 'Fewer charts') : L('Plus de courbes : limite pluie-neige, vent, nuages', 'More charts: rain–snow line, wind, clouds');
+  b.onclick = () => { S.more48 = !S.more48; render48(); };
   renderAltitude();
 }
 
@@ -393,13 +397,14 @@ async function render15() {
       k(L('Neige attendue en 7 jours', 'Snow expected in 7 days'), fmt(q7 ? q7.p50 : null, 0), 'cm', q7 ? likely(q7) : '') +
       k(L('Neige attendue en 14 jours', 'Snow expected in 14 days'), fmt(last ? last.p50 : null, 0), 'cm', last ? likely(last) : '');
     const past = observedDaily(7);
-    $('d15-daily-sub').textContent = L('Ligne blanche : quantité attendue · barre haute : quantité incertaine · en haut : chance d’avoir au moins 1 cm.', 'White line: expected amount · tall bar: uncertain amount · on top: chance of at least 1 cm.')
-      + (past.length ? (L(' À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', ' Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name)) : '');
-    $('d15-temp-sub').textContent = L('Ligne : température attendue · bande : fourchette probable.', 'Line: expected temperature · band: likely range.');
+    $('d15-daily-sub').textContent = L('Ligne blanche : quantité attendue. En haut : chance d’avoir au moins 1 cm.', 'White line: expected amount. On top: chance of at least 1 cm.');
+    C.legend('leg-d15-daily', past.length ? [{ color: COLORS.obs, label: t('leg.obs'), shape: 'sq' }] : []);
+    $('more-15').querySelector('summary').textContent = L('Plus de courbes : température, cumul de neige', 'More charts: temperature, accumulated snow');
     $('d15-cum-sub').textContent = L('Plus l’éventail s’ouvre, moins c’est sûr.', 'The wider the fan, the less certain.');
     how('d15', t('d15.how'), L('Quantité attendue : notre prévision, celle des jours sous la carte, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : elle tient 8 fois sur 10 ; apprise de nos propres prévisions pour les 7 premiers jours, puis des scénarios, élargis (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).', 'Expected amount: our own forecast, the one of the days under the map, for the first 7 days, then the median of the 51 scenarios. Likely range of the totals: it holds 8 times in 10; learned from our own forecasts for the first 7 days, then from the scenarios, widened (tested on 33 past forecasts and the snow measured by hand at 236 stations).'),
       L('Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 1 cm.', 'Box: 25–75 % of scenarios · whisker: 10–90 % · white line: median · on top: chance of at least 1 cm.'),
-      L('Corrigée du biais local de l’IFS. Fines lignes : chaque scénario ; bande : 10–90 %.', 'Corrected for IFS’s local bias. Thin lines: each scenario; band: 10–90 %.'));
+      L('Corrigée du biais local de l’IFS. Fines lignes : chaque scénario ; bande : 10–90 %.', 'Corrected for IFS’s local bias. Thin lines: each scenario; band: 10–90 %.'),
+      past.length && L('À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', 'Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name));
     C.legend('leg-d15-temp', [{ color: COLORS.consensus, label: t('leg.median') }, { color: 'rgba(127,212,255,.45)', label: t('leg.p1090'), shape: 'sq' }]);
     C.legend('leg-d15-cum', [{ color: COLORS.snow, label: t('leg.median') }, { color: 'rgba(127,212,255,.5)', label: t('leg.p2575'), shape: 'sq' }, { color: 'rgba(127,212,255,.25)', label: t('leg.p1090'), shape: 'sq' }]);
     C.ensembleDaily('chart-d15-daily', st, S.now, past);
@@ -987,7 +992,7 @@ function paintWeek2() {
   const el = $('tl-week2'), w = S.week2; if (!el || !w?.base || !w.top) return;
   const r = v => fmt(v < 10 ? v : Math.round(v / 5) * 5, 0), rg = q => `${r(q.p10)}–${r(q.p90)}`;
   const span = new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', timeZone: 'UTC' }).formatRange(new Date(S.days[OWN_DAYS].label), new Date(S.days[TO - 1].label));
-  el.innerHTML = L('<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour des centimètres par jour : au-dessus, la chance d’au moins {5} cm, en haut puis au village.', '<b>{0}</b>, in all: about <b>{1} cm</b> of fresh snow at the top ({2}), {3} cm in the village ({4}). Too far ahead for centimetres per day: above, the chance of {5} cm or more, at the top, then in the village.',
+  el.innerHTML = L('<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour des centimètres par jour : les % sont la chance d’au moins {5} cm.', '<b>{0}</b>, in all: about <b>{1} cm</b> of fresh snow at the top ({2}), {3} cm in the village ({4}). Too far ahead for centimetres per day: the % are the chance of {5} cm or more.',
     span, r(w.top.p50), rg(w.top), r(w.base.p50), rg(w.base), DAY_CM);
   paintFar(w); el.hidden = false; fitHero();
 }

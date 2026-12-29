@@ -12,7 +12,7 @@ export function buildCompare({ esc, V, BASE, OGIMG, pages, stats, snow, pagePath
   const F = Object.fromEntries(finderRows(snow).map(r => [r.d.id, r]));
   const areas = snow.rows.map(r => {
     const f = F[r.d.id], runs = (read(`${r.d.id}/pistes/data/runs.json`)?.runs || []).filter(x => !x.liaison), v = versusNormal({ ...r.d.villages[0], domain: r.d.id });
-    return { r, f, o: { cm: r.cm.map(Math.round), h: r.h.map(x => Math.round(x / 10) * 10), fresh: r.fresh === null ? null : Math.round(r.fresh), days: f?.days || [], ...(r.measured ? {} : { model: 1 }), ...(f?.closed ? { shut: 1 } : {}),
+    return { r, f, o: { cm: r.cm.map(Math.round), h: r.h.map(x => Math.round(x / 10) * 10), fresh: r.fresh === null ? null : Math.round(r.fresh), days: (f?.days || []).map(x => (f.tops[x[0]] ? [...x, f.tops[x[0]]] : x)), ...(f?.week ? { week: f.week } : {}), ...(r.measured ? {} : { model: 1 }), ...(f?.closed ? { shut: 1 } : {}),
       runs: runs.length, km: Math.round(runs.reduce((t, x) => t + x.len, 0) / 1000), alt: [Math.min(...runs.map(x => x.zmin)), Math.max(...runs.map(x => x.zmax))], ...(v ? { nrm: [Math.round(v.q * 10) * 10, new Date(v.last).toISOString().slice(0, 10)] } : {}),
       ...(f?.price ? { price: f.price.cur ? [f.price.own, f.price.cur, Math.round(f.price.eur)] : [f.price.eur, 'EUR'] } : {}) } };
   });
@@ -28,7 +28,7 @@ export function buildCompare({ esc, V, BASE, OGIMG, pages, stats, snow, pagePath
     const data = { loc: LOCALE[lang], time: snow.time, areas: Object.fromEntries(areas.map(({ r, o }) => [r.d.id, { name: r.d.name, land: land(r.d.country || 'FR'), url: R + pagePath(r.d.villages[0].id, 'meteo', lang), ...o }])), t: {
       ground: L('Neige au sol (estimation)', 'Snow on the ground (estimate)'), low: L('en bas', 'bottom'), mid: L('à mi-pistes', 'half-way up'), top: L('en haut', 'top'), model: L('modèle seul, sans station proche', 'model only, no station nearby'),
       normal: L('Neige tombée depuis le 1ᵉʳ novembre (calcul)', 'Snow fallen since 1 November (calculated)'), pct: L('≈ {0} % de la normale', '≈ {0} % of normal'), upto: L('en haut, jusqu’au {0}', 'at the top, up to {0}'),
-      fresh: L('Neige fraîche prévue d’ici {0} soir', 'Fresh snow forecast by {0} evening', snow.days.length ? day(snow.days.at(-1)) : ''), atmid: L('à mi-pistes', 'half-way up'),
+      fresh: L('Neige fraîche prévue d’ici {0} soir', 'Fresh snow forecast by {0} evening', snow.days.length ? day(snow.days.at(-1)) : ''), week: L('Neige fraîche prévue d’ici {0} soir', 'Fresh snow forecast by {0} evening', '{0}'), less: L('moins sûr', 'less certain'), atmid: L('à mi-pistes', 'half-way up'),
       today: L('Aujourd’hui (prévision)', 'Today (forecast)'), tomorrow: L('Demain (prévision)', 'Tomorrow (forecast)'), on: L('{0} (prévision)', '{0} (forecast)'), gust: L('rafales {0} km/h en haut', 'gusts {0} km/h at the top'),
       sun: L('Du soleil', 'Sunny'), part: L('Des éclaircies', 'Sunny spells'), cloud: L('Nuageux', 'Cloudy'), snow: L('Il neige', 'Snowfall'), mixed: L('Neige et pluie mêlées', 'Snow and rain mixed'), rain: L('Pluie', 'Rain'),
       runs: L('Pistes', 'Runs'), nruns: L('{0} pistes, de {1} à {2} m', '{0} runs, {1} to {2} m'), pass: L('Forfait adulte, une journée, haute saison', 'Adult day pass, high season'),

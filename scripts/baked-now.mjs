@@ -54,13 +54,14 @@ export function bakedNow(S, lang) {
   // What changed since yesterday: this morning's forecast and yesterday morning's (rec, rec.prev: forecast/record.mjs) for the same six days
   // at the top of the runs, and the snow on the ground of the two mornings. Nothing without both, or when neither sees snow.
   function since() {
-    const r = p.rec, q = r?.prev, ms = k => Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, +k.slice(6, 8)); if (!q?.us || r.from !== new Date().toISOString().slice(0, 10).replaceAll('-', '') || ms(r.from) - ms(q.from) !== 24 * HOUR) return '';
-    const at = v => atElev(v, r.z0, r.dz, S.top.z), sum = (us, a, b) => { let s = 0; for (let i = a; i <= b; i++) { if (!us[i] || us[i].some(x => x === null)) return null; s += at(us[i]); } return s; };
-    const a = sum(q.us, 1, 6), b = sum(r.us, 0, 5), out = [];
-    const until = fmt(ms(r.from) + 6 * 24 * HOUR, { weekday: 'long', day: 'numeric', month: 'long' });
-    if (a !== null && b !== null && Math.max(a, b) >= 3) out.push(Math.abs(a - b) < Math.max(3, 0.1 * a) ? L('Neige attendue en haut d’ici {0} : ≈ {1} cm, presque comme dans la prévision d’hier.', 'Snow expected at the top by {0}: ≈ {1} cm, almost the same as in yesterday’s forecast.', until, n(b))
-      : L('Neige attendue en haut d’ici {0} : ≈ {1} cm ce matin, ≈ {2} cm dans la prévision d’hier.', 'Snow expected at the top by {0}: ≈ {1} cm this morning, ≈ {2} cm in yesterday’s forecast.', until, n(b), n(a)));
-    const h = r.cm && q.cm ? Math.round(at(r.cm) - at(q.cm)) : 0;
+    const rec = p.rec, q = rec?.prev, ms = k => Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, +k.slice(6, 8)); if (!q?.us || rec.from !== new Date().toISOString().slice(0, 10).replaceAll('-', '') || ms(rec.from) - ms(q.from) !== 24 * HOUR) return '';
+    const at = v => atElev(v, rec.z0, rec.dz, S.top.z), sum = (us, a, b) => { let s = 0; for (let i = a; i <= b; i++) { if (!us[i] || us[i].some(x => x === null)) return null; s += at(us[i]); } return s; }, r = v => n(v < 10 ? v : Math.round(v / 5) * 5);
+    const a = sum(q.us, 1, 6), b = sum(rec.us, 0, 5), out = [];
+    const until = fmt(ms(rec.from) + 6 * 24 * HOUR, { weekday: 'long', day: 'numeric', month: 'long' });
+    if (a !== null && b !== null && Math.max(a, b) >= 3) out.push(Math.abs(a - b) < Math.max(3, 0.1 * a) ? L('Prévision de neige en haut jusqu’à {0} : presque la même qu’hier.', 'Snow forecast for the top until {0}: almost the same as yesterday’s.', until)
+      : b > a ? L('Prévision de neige en haut jusqu’à {0} : environ {1} cm de plus que celle d’hier.', 'Snow forecast for the top until {0}: about {1} cm more than yesterday’s.', until, r(b - a))
+        : L('Prévision de neige en haut jusqu’à {0} : environ {1} cm de moins que celle d’hier.', 'Snow forecast for the top until {0}: about {1} cm less than yesterday’s.', until, r(a - b))); // the change only: a second total beside "next snowfall" confused readers
+    const h = rec.cm && q.cm ? Math.round(at(rec.cm) - at(q.cm)) : 0;
     if (Math.abs(h) >= 2) out.push(L('Neige au sol en haut depuis hier matin : {0} cm (estimation).', 'Snow on the ground at the top since yesterday morning: {0} cm (estimate).', `${h > 0 ? '+' : '−'}${Math.abs(h)}`));
     return out.join(' ');
   }

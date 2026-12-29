@@ -32,10 +32,12 @@ export function finderRows(snow, now = Date.now()) {
       // gusts at the top, to 5 km/h; when that forecast is missing, estimated from the village's (line fitted at 25 summit stations)
       return [date, often, Math.round(Math.max(...D.map(d => d.peak ?? d.gust * 1.5 + 14)) / 5) * 5, Math.round(mean(D.map((d, i) => fcAt(ps[i].fc, d.t1, z)))), Math.round(mean(sum))]; // fresh snow: from now to the end of that day
     });
+    // where the strongest gusts are, above which village, when the area has several; and the snow to the end of the week (compare page)
+    const tops = {}; if (ps.length > 1) for (const date of dates) { const g = week.map(w => { const d = w.find(x => x.date === date); return d.peak ?? d.gust * 1.5 + 14; }); tops[date] = ps[g.indexOf(Math.max(...g))].name; }
     // the next three days, and the first Saturday and Sunday when the week's forecast reaches both
     const sat = days.findIndex((x, i) => new Date(x[0] + 'T12:00Z').getUTCDay() === 6 && days[i + 1]), keep = days.filter((_, i) => i < 3 || (sat >= 0 && (i === sat || i === sat + 1)));
     const o = read(`${r.d.id}/data/open.json`), known = o && now - Date.parse(o.at) < 30 * HOUR, p = P[r.d.id];
-    ROWS.push({ d: r.d, z: Math.round(z / 10) * 10, cm: Math.round(r.cm[1]), low: Math.round(r.cm[0]), lz: Math.round(r.h[0] / 10) * 10, at: r.d.villages.map(v => [v.lat, v.lon].map(x => Math.round(x * 100) / 100)), days: keep, measured: r.measured, closed: !!known && !o.open.length && !o.part.length && !o.plan.length && o.closed.length > 0, price: p || null });
+    ROWS.push({ d: r.d, z: Math.round(z / 10) * 10, cm: Math.round(r.cm[1]), low: Math.round(r.cm[0]), lz: Math.round(r.h[0] / 10) * 10, at: r.d.villages.map(v => [v.lat, v.lon].map(x => Math.round(x * 100) / 100)), days: keep, tops, week: days.length > 3 ? [days.at(-1)[0], days.at(-1)[4]] : null, measured: r.measured, closed: !!known && !o.open.length && !o.part.length && !o.plan.length && o.closed.length > 0, price: p || null });
   }
   return ROWS;
 }

@@ -41,6 +41,7 @@
     {{B_NOTES}}
     {{METHOD}}
     <details class="sum-more" id="sum-more" hidden><summary>{{MORE}}</summary>
+      <p class="method" id="now-other" hidden></p>
       <p class="method" id="yday" hidden></p>
       <p class="method" id="now-foot"></p>
       <p class="method" id="next-snow-note" hidden></p>
@@ -54,8 +55,7 @@
     <div class="b-inner">
       <div class="b-tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg><span id="b-label">Bulletin</span></div>
       <div id="b-short"></div>
-      <div class="b-foot"><details id="b-more"><summary id="b-sum"></summary><p id="b-text"></p><p class="b-meta" id="b-range"></p></details>
-      <div class="b-meta" id="b-meta"></div></div>
+      <div class="b-foot"><details id="b-more"><summary id="b-sum"></summary><p id="b-text"></p><p class="b-meta" id="b-range"></p><div class="b-meta" id="b-meta"></div></details></div>
     </div>
     <div class="b-side"><div class="day-table" id="day-table" hidden></div>
     <a class="open-line" id="open-line" href="#runs" hidden></a></div>
@@ -65,16 +65,15 @@
     <!-- ======================= 48 h ======================= -->
     <section class="block" id="h48">
       <div class="sh"><h2 data-i18n="h48.title">Les 48 prochaines heures</h2><span class="overline">0 – 48 h</span></div>
-      <p class="lead" data-i18n="h48.lead"></p>
       <div class="kpis" id="kpis-48"></div>
       <div class="grid cols-12">
         <div class="card span-8">
-          <div class="card-head"><div><h3 data-i18n="h48.temp">Température</h3><p class="sub" id="h48-sub"></p></div><div class="legend" id="leg-48"></div></div>
+          <div class="card-head"><div><h3 data-i18n="h48.temp">Température</h3></div><div class="legend" id="leg-48"></div></div>
           <div class="chart" id="chart-48"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
+          <button type="button" class="more-btn" id="more-48" aria-expanded="false" aria-controls="chart-48" hidden></button>
         </div>
         <div class="card span-4">
           <h3 data-i18n="alt.title">Neige fraîche par altitude</h3>
-          <p class="sub" data-i18n="alt.lead"></p>
           <div class="seg" id="alt-horizon" role="group"></div>
           <div class="chart" id="chart-alt" style="margin-top:12px"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
         </div>
@@ -91,14 +90,16 @@
           <div class="card-head"><div><h3 data-i18n="d15.daily">Neige fraîche par jour à 1 550 m</h3><p class="sub" id="d15-daily-sub"></p></div><div class="legend" id="leg-d15-daily"></div></div>
           <div class="chart" id="chart-d15-daily"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
         </div>
+        <details class="span-12 more-charts" id="more-15"><summary></summary><div class="grid cols-12">
         <div class="card span-7">
-          <div class="card-head"><div><h3 data-i18n="d15.temp">Température à 1 550 m</h3><p class="sub" id="d15-temp-sub"></p></div><div class="legend" id="leg-d15-temp"></div></div>
+          <div class="card-head"><div><h3 data-i18n="d15.temp">Température à 1 550 m</h3></div><div class="legend" id="leg-d15-temp"></div></div>
           <div class="chart" id="chart-d15-temp"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
         </div>
         <div class="card span-5">
           <div class="card-head"><div><h3 data-i18n="d15.cum">Cumul de neige fraîche</h3><p class="sub" id="d15-cum-sub"></p></div><div class="legend" id="leg-d15-cum"></div></div>
           <div class="chart" id="chart-d15-cum"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
         </div>
+        </div></details>
       </div>
     </section>
 
@@ -223,12 +224,12 @@
 {{ABOUT}}
   <footer>
     <div class="wrap">
-      <div>
-        <h4 data-i18n="foot.method">Méthodes</h4>
+      <details>
+        <summary><h4 data-i18n="foot.method">Méthodes</h4></summary>
         <div id="methods"></div>
-      </div>
-      <div>
-        <h4 data-i18n="foot.sources">Sources</h4>
+      </details>
+      <details>
+        <summary><h4 data-i18n="foot.sources">Sources</h4></summary>
         <ul id="sources">
           <li><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> — Météo-France, MétéoSuisse, DWD, ItaliaMeteo, ECMWF, Met Office, NOAA (CC BY 4.0)</li>
           {{SRCNATIONAL}}
@@ -238,7 +239,7 @@
           <li>{{CREDITS}}</li>
         </ul>
         <p style="margin-top:14px" id="build-info"></p>
-      </div>
+      </details>
     </div>
   </footer>
 

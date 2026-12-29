@@ -166,9 +166,16 @@ export function writeShort(g, lang = 'fr') {
       : Lin(l, 'Environ {0} en haut.', 'About {0} at the top.', Lin(l, '{0} et {1}', '{0} and {1}', sn.slice(0, -1).map(on).join(', '), on(sn.at(-1)))),
     b >= 1 ? Lin(l, 'Au village, environ {0} cm en tout.', 'In the village, about {0} cm in all.', round5(b)) : !wet ? Lin(l, 'Presque rien au village.', 'Hardly any in the village.')
       : line ? Lin(l, 'Pluie au village, neige au-dessus de {0} m environ.', 'Rain in the village, snow above about {0} m.', num(line, l)) : Lin(l, 'Pluie au village.', 'Rain in the village.')].join(' ');
+    // strong wind up there closes lifts just when it snows: the days of the ski day table (to day 4), the strongest gust and every day with 60 km/h
+    const wind = () => {
+      const bl = mid.filter(x => x.d <= 4 && x.ski?.gust_top != null && round5(x.ski.gust_top) >= STRONG); if (!bl.length) return '';
+      const v = Math.max(...bl.map(x => round5(x.ski.gust_top)));
+      return v >= STORM ? Lin(l, 'Vent très fort en haut ({0}), rafales jusqu’à {1} km/h : des remontées peuvent fermer.', 'Very strong wind at the top ({0}), gusts up to {1} km/h: lifts may close.', list(bl), v)
+        : Lin(l, 'Vent fort en haut ({0}), rafales jusqu’à {1} km/h : les remontées les plus hautes peuvent fermer.', 'Strong wind at the top ({0}), gusts up to {1} km/h: the highest lifts may close.', list(bl), v);
+    };
     const far = sn.find(x => x.d > RANGE_DAYS); // no tested range that far
     const text = !sn.length ? Lin(l, 'Pas de neige notable en vue.', 'No real snowfall in sight.') : sn.length > 1 ? each() : b >= 1 ? amounts(b, t, 10, 40) : wet ? rainy(t, line) : high(t);
-    out.push({ k: sn.length === 1 || sn.length > 3 ? cap(list(sn)) : Lin(l, 'Jusqu’à {0}', 'Until {0}', name(sn.length ? sn.at(-1) : mid.at(-1))), t: [text, far ? Lin(l, 'Quantité de {0} encore très incertaine.', 'The amount on {0} is still very uncertain.', name(far)) : '', turn].filter(Boolean).join(' ') });
+    out.push({ k: sn.length === 1 || sn.length > 3 ? cap(list(sn)) : Lin(l, 'Jusqu’à {0}', 'Until {0}', name(sn.length ? sn.at(-1) : mid.at(-1))), t: [text, wind(), far ? Lin(l, 'Quantité de {0} encore très incertaine.', 'The amount on {0} is still very uncertain.', name(far)) : '', turn].filter(Boolean).join(' ') });
   }
   // 3. the two weeks ahead
   const e = g.ensemble_totals_base_cm;

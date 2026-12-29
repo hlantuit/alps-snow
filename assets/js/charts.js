@@ -97,7 +97,7 @@ function nightBands(g, x, t0, t1, y0, y1) {
 // ========== 1. 48-hour meteogram (stacked panels sharing a time axis) ==========
 export function meteogram(el, data) {
   mount(el, (node, W) => {
-    const { base, top, low, z: Z, names, now, obs } = data;
+    const { base, top, low, z: Z, names, now, obs, more } = data; // more: rain-snow line, wind and clouds too (folded by default, owner, 29 Dec 2026)
     const zl = z => `${fmt(z, 0)} m`;
     const O = (obs || []).filter(o => o.time >= now - 24 * HOUR && o.time <= now);
     const t0 = now - (O.length ? 24 : 2) * HOUR; const t1 = now + 48 * HOUR;
@@ -112,7 +112,7 @@ export function meteogram(el, data) {
       { key: 'line', h: 120, title: t('h48.snowline') + ' (m)' },
       { key: 'wind', h: 86, title: `${t('h48.wind')} (${L('km/h', 'km/h')})` },
       { key: 'cloud', h: 46, title: t('h48.cloud') },
-    ];
+    ].filter(p => more || p.key === 'temp' || p.key === 'precip');
     const gap = 26; const H = m.t + panels.reduce((s, p) => s + p.h + gap, 0) + m.b;
     const svg = svgIn(node, W, H);
     const x = d3.scaleUtc().domain([paris(t0), paris(t1)]).range([m.l, W - m.r]);

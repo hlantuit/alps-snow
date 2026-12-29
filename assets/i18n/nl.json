@@ -4466,5 +4466,22 @@
  "environ {0} de plus qu’entre 1961 et 1990": "ongeveer {0} meer dan in 1961–1990",
  "Jours par hiver avec {0} cm de neige naturelle ou plus, du 1ᵉʳ décembre au 15 avril (136 jours). En moyenne {1} jours de {2} à {3}, {4}.": "Dagen per winter met {0} cm natuursneeuw of meer, 1 december tot 15 april (136 dagen). Gemiddeld {1} dagen van {2} tot {3}, {4}.",
  "Aucune semaine n’a assez de neige naturelle à mi-hauteur 8 hivers sur 10 : la neige naturelle seule y suffit rarement.": "Geen enkele week heeft halverwege in 8 van de 10 winters genoeg natuursneeuw: natuursneeuw alleen is hier zelden genoeg.",
- "Pas encore de relevé aujourd’hui : ces pistes étaient ouvertes {0}.": "Vandaag nog geen meting: deze pistes waren {0} open."
+ "Pas encore de relevé aujourd’hui : ces pistes étaient ouvertes {0}.": "Vandaag nog geen meting: deze pistes waren {0} open.",
+ "Moins de courbes": "Minder grafieken",
+ "Plus de courbes : limite pluie-neige, vent, nuages": "Meer grafieken: sneeuwgrens, wind, wolken",
+ "Plus de courbes : température, cumul de neige": "Meer grafieken: temperatuur, totale sneeuwval",
+ "Ligne blanche : quantité attendue. En haut : chance d’avoir au moins 1 cm.": "Witte lijn: verwachte hoeveelheid. Bovenaan: kans op minstens 1 cm.",
+ "À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).": "Links, in amber: verse sneeuw gemeten op de afgelopen dagen ({0} in het seizoen, anders {1}).",
+ "<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour des centimètres par jour : les % sont la chance d’au moins {5} cm.": "<b>{0}</b>, in totaal: ongeveer <b>{1} cm</b> verse sneeuw boven ({2}), {3} cm in het dorp ({4}). Te ver vooruit voor centimeters per dag: de % zijn de kans op minstens {5} cm.",
+ "Vent très fort en haut ({0}), rafales jusqu’à {1} km/h : des remontées peuvent fermer.": "Zeer harde wind boven ({0}), windstoten tot {1} km/u: liften kunnen sluiten.",
+ "Vent fort en haut ({0}), rafales jusqu’à {1} km/h : les remontées les plus hautes peuvent fermer.": "Harde wind boven ({0}), windstoten tot {1} km/u: de hoogste liften kunnen sluiten.",
+ "De {0} {1} h à {2} h : {3} cm de neige fraîche en haut, {4} cm au village.": "Van {0} {1} uur tot {2} uur: {3} cm verse sneeuw boven, {4} cm in het dorp.",
+ "En tout {0}, de minuit à minuit : {1} cm en haut, {2} cm au village.": "In totaal op {0}, van middernacht tot middernacht: {1} cm boven, {2} cm in het dorp.",
+ "Dont {0} cm en haut après {1} h.": "Waarvan {0} cm boven na {1} uur.",
+ "Neige au sol : écart typique de {0} cm avec les stations de mesure.": "Sneeuw op de grond: wijkt doorgaans {0} cm af van de meetstations.",
+ "Neige au sol : calcul testé chaque jour contre les stations de mesure.": "Sneeuw op de grond: berekend en elke dag getoetst aan meetstations.",
+ "Prévision de neige en haut jusqu’à {0} : presque la même qu’hier.": "Sneeuwverwachting voor boven tot en met {0}: bijna gelijk aan gisteren.",
+ "Prévision de neige en haut jusqu’à {0} : environ {1} cm de plus que celle d’hier.": "Sneeuwverwachting voor boven tot en met {0}: ongeveer {1} cm meer dan gisteren.",
+ "Prévision de neige en haut jusqu’à {0} : environ {1} cm de moins que celle d’hier.": "Sneeuwverwachting voor boven tot en met {0}: ongeveer {1} cm minder dan gisteren.",
+ "moins sûr": "minder zeker"
 }

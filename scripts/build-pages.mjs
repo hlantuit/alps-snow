@@ -228,8 +228,8 @@ const ACC = await (async () => {
 const accN = (lang, v) => new Intl.NumberFormat(LOCALE[lang], { maximumFractionDigits: 0 }).format(v);
 function methodLine(lang, R) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), p = lang === 'fr' ? '' : lang + '/';
-  const t = L('Neige sur les pistes : modèle corrigé par les stations de mesure voisines et testé contre elles chaque jour.', 'Snow on the runs: a model corrected with nearby measuring stations and tested against them every day.')
-    + (ACC.medAbs != null ? ' ' + L('Écart typique : {0} cm.', 'Typical error: {0} cm.', accN(lang, ACC.medAbs)) : '');
+  const t = ACC.medAbs != null ? L('Neige au sol : écart typique de {0} cm avec les stations de mesure.', 'Snow on the ground: typically {0} cm off what the measuring stations report.', accN(lang, ACC.medAbs))
+    : L('Neige au sol : calcul testé chaque jour contre les stations de mesure.', 'Snow on the ground: a calculation tested every day against measuring stations.');
   return `<p class="method">${esc(t)} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>`;
 }
 // every page: GoatCounter tag + the one-line footer (personal project · contact and legal notice, scripts/contact.mjs)

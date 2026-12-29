@@ -4466,5 +4466,22 @@
  "environ {0} de plus qu’entre 1961 et 1990": "etwa {0} mehr als 1961–1990",
  "Jours par hiver avec {0} cm de neige naturelle ou plus, du 1ᵉʳ décembre au 15 avril (136 jours). En moyenne {1} jours de {2} à {3}, {4}.": "Tage pro Winter mit {0} cm Naturschnee oder mehr, 1. Dezember bis 15. April (136 Tage). Im Mittel {1} Tage von {2} bis {3}, {4}.",
  "Aucune semaine n’a assez de neige naturelle à mi-hauteur 8 hivers sur 10 : la neige naturelle seule y suffit rarement.": "Keine Woche hat auf halber Höhe in 8 von 10 Wintern genug Naturschnee: Naturschnee allein reicht hier selten.",
- "Pas encore de relevé aujourd’hui : ces pistes étaient ouvertes {0}.": "Heute noch keine Abfrage: Diese Pisten waren {0} offen."
+ "Pas encore de relevé aujourd’hui : ces pistes étaient ouvertes {0}.": "Heute noch keine Abfrage: Diese Pisten waren {0} offen.",
+ "Moins de courbes": "Weniger Kurven",
+ "Plus de courbes : limite pluie-neige, vent, nuages": "Mehr Kurven: Schneefallgrenze, Wind, Wolken",
+ "Plus de courbes : température, cumul de neige": "Mehr Kurven: Temperatur, Schneesumme",
+ "Ligne blanche : quantité attendue. En haut : chance d’avoir au moins 1 cm.": "Weisse Linie: erwartete Menge. Oben: Chance auf mindestens 1 cm.",
+ "À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).": "Links, in Bernstein: an vergangenen Tagen gemessener Neuschnee ({0} in der Saison, sonst {1}).",
+ "<b>{0}</b>, en tout : environ <b>{1} cm</b> de neige fraîche en haut ({2}), {3} cm au village ({4}). Trop loin pour des centimètres par jour : les % sont la chance d’au moins {5} cm.": "<b>{0}</b>, insgesamt: oben rund <b>{1} cm</b> Neuschnee ({2}), im Ort {3} cm ({4}). Zu weit weg für Zentimeter pro Tag: Die % sind die Chance auf mindestens {5} cm.",
+ "Vent très fort en haut ({0}), rafales jusqu’à {1} km/h : des remontées peuvent fermer.": "Oben sehr starker Wind ({0}), Böen bis {1} km/h: Lifte können schliessen.",
+ "Vent fort en haut ({0}), rafales jusqu’à {1} km/h : les remontées les plus hautes peuvent fermer.": "Oben starker Wind ({0}), Böen bis {1} km/h: Die höchsten Lifte können schliessen.",
+ "De {0} {1} h à {2} h : {3} cm de neige fraîche en haut, {4} cm au village.": "Von {0} {1} Uhr bis {2} Uhr: {3} cm Neuschnee oben, {4} cm im Ort.",
+ "En tout {0}, de minuit à minuit : {1} cm en haut, {2} cm au village.": "Insgesamt am {0}, von Mitternacht bis Mitternacht: {1} cm oben, {2} cm im Ort.",
+ "Dont {0} cm en haut après {1} h.": "Davon {0} cm oben nach {1} Uhr.",
+ "Neige au sol : écart typique de {0} cm avec les stations de mesure.": "Schnee am Boden: typische Abweichung von den Messstationen {0} cm.",
+ "Neige au sol : calcul testé chaque jour contre les stations de mesure.": "Schnee am Boden: berechnet und täglich an Messstationen geprüft.",
+ "Prévision de neige en haut jusqu’à {0} : presque la même qu’hier.": "Schneeprognose für oben bis {0}: fast gleich wie gestern.",
+ "Prévision de neige en haut jusqu’à {0} : environ {1} cm de plus que celle d’hier.": "Schneeprognose für oben bis {0}: rund {1} cm mehr als gestern.",
+ "Prévision de neige en haut jusqu’à {0} : environ {1} cm de moins que celle d’hier.": "Schneeprognose für oben bis {0}: rund {1} cm weniger als gestern.",
+ "moins sûr": "weniger sicher"
 }
