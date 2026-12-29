@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T07:54:18.485Z",
+ "generated": "2026-12-29T06:04:35.026Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.825,
-  "dT": 1.75,
-  "grad": 0.175,
+  "k": 1.65,
+  "dT": 1.375,
+  "grad": 0.25,
   "ddfW": 0.1,
-  "ddfS": 4.125,
-  "twMid": -0.125,
+  "ddfS": 4.25,
+  "twMid": -0.469,
   "tauCold": 24,
-  "rhoCold": 380
+  "rhoCold": 375
  },
  "defaults": {
   "k": 1,
@@ -86,19 +86,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 282,
+   "observations": 353,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 52.8,
-    "calibrated": 24.5
+    "default": 52.4,
+    "calibrated": 24.4
    },
    "live": {
-    "default": 22,
-    "calibrated": 19.6
+    "default": 21.8,
+    "calibrated": 19.3
    }
   },
   "heldOut": [
@@ -114,14 +114,14 @@
      "calibrated": 4.2
     },
     "params": {
-     "k": 1.738,
-     "dT": 1.25,
+     "k": 1.775,
+     "dT": 1.5,
      "grad": 0.188,
      "ddfW": 0.1,
-     "ddfS": 4.375,
-     "twMid": -0.594,
+     "ddfS": 4.25,
+     "twMid": -0.375,
      "tauCold": 24,
-     "rhoCold": 370
+     "rhoCold": 380
     }
    },
    {
@@ -129,21 +129,21 @@
     "n": 1032,
     "free": {
      "default": 68.7,
-     "calibrated": 22.2
+     "calibrated": 22
     },
     "live": {
      "default": 27.7,
-     "calibrated": 22.1
+     "calibrated": 21.8
     },
     "params": {
      "k": 2,
-     "dT": 1.875,
+     "dT": 1.688,
      "grad": 0.037,
      "ddfW": 0.1,
-     "ddfS": 3.75,
-     "twMid": 0.094,
+     "ddfS": 3.875,
+     "twMid": -0.094,
      "tauCold": 24,
-     "rhoCold": 342.5
+     "rhoCold": 350
     }
    },
    {
@@ -151,21 +151,21 @@
     "n": 1026,
     "free": {
      "default": 39.1,
-     "calibrated": 21.6
+     "calibrated": 21.5
     },
     "live": {
      "default": 16.5,
-     "calibrated": 16.9
+     "calibrated": 16.6
     },
     "params": {
-     "k": 1.65,
+     "k": 1.663,
      "dT": 1.063,
      "grad": 0.275,
      "ddfW": 0.1,
      "ddfS": 4.625,
      "twMid": -0.563,
-     "tauCold": 39,
-     "rhoCold": 390
+     "tauCold": 31.5,
+     "rhoCold": 392.5
     }
    },
    {
@@ -173,32 +173,32 @@
     "n": 1028,
     "free": {
      "default": 58.1,
-     "calibrated": 33.1
+     "calibrated": 33.5
     },
     "live": {
      "default": 25,
      "calibrated": 23.5
     },
     "params": {
-     "k": 1.488,
-     "dT": 0.438,
-     "grad": 0.2,
+     "k": 1.425,
+     "dT": 0.188,
+     "grad": 0.237,
      "ddfW": 0.1,
-     "ddfS": 5.75,
-     "twMid": 1.156,
+     "ddfS": 6.125,
+     "twMid": 1.063,
      "tauCold": 24,
-     "rhoCold": 380
+     "rhoCold": 382.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 282,
+    "n": 353,
     "free": {
-     "default": 10.5,
-     "calibrated": 4.8
+     "default": 12.5,
+     "calibrated": 6.7
     },
     "live": {
-     "default": 4.9,
+     "default": 5,
      "calibrated": 4.8
     },
     "params": {
@@ -224,8 +224,8 @@
      "name": "Zermatt",
      "z": 1638,
      "n": 203,
-     "rmse": 11,
-     "bias": -7
+     "rmse": 11.1,
+     "bias": -7.1
     }
    ]
   },
@@ -237,32 +237,32 @@
      "name": "Zermatt",
      "z": 1638,
      "n": 258,
-     "rmse": 21.1,
-     "bias": -13.4
+     "rmse": 21.3,
+     "bias": -13.6
     },
     {
      "id": "GOR2",
      "name": "Gornergratsee",
      "z": 2953,
      "n": 258,
-     "rmse": 25.2,
-     "bias": -6.9
+     "rmse": 25.4,
+     "bias": -7
     },
     {
      "id": "ZER4",
      "name": "Stafelalp",
      "z": 2408,
      "n": 258,
-     "rmse": 17.7,
-     "bias": 12.1
+     "rmse": 16.2,
+     "bias": 10.2
     },
     {
      "id": "ZER2",
      "name": "Triftchumme",
      "z": 2752,
      "n": 258,
-     "rmse": 12.4,
-     "bias": 6.7
+     "rmse": 11.8,
+     "bias": 5.6
     }
    ]
   },
@@ -274,32 +274,32 @@
      "name": "Zermatt",
      "z": 1638,
      "n": 257,
-     "rmse": 12.9,
-     "bias": -7.9
+     "rmse": 14.1,
+     "bias": -8.8
     },
     {
      "id": "GOR2",
      "name": "Gornergratsee",
      "z": 2953,
      "n": 257,
-     "rmse": 27.5,
-     "bias": 22.8
+     "rmse": 29,
+     "bias": 24.4
     },
     {
      "id": "ZER4",
      "name": "Stafelalp",
      "z": 2408,
      "n": 257,
-     "rmse": 8.6,
-     "bias": -5.4
+     "rmse": 9.8,
+     "bias": -6.7
     },
     {
      "id": "ZER2",
      "name": "Triftchumme",
      "z": 2752,
      "n": 255,
-     "rmse": 17.2,
-     "bias": 2.2
+     "rmse": 17.3,
+     "bias": 1.8
     }
    ]
   },
@@ -311,32 +311,32 @@
      "name": "Zermatt",
      "z": 1638,
      "n": 257,
-     "rmse": 13.2,
-     "bias": -8
+     "rmse": 14.3,
+     "bias": -8.7
     },
     {
      "id": "GOR2",
      "name": "Gornergratsee",
      "z": 2953,
      "n": 257,
-     "rmse": 13.2,
-     "bias": 7.8
+     "rmse": 13.6,
+     "bias": 7.9
     },
     {
      "id": "ZER4",
      "name": "Stafelalp",
      "z": 2408,
      "n": 257,
-     "rmse": 11,
-     "bias": -7.5
+     "rmse": 12.3,
+     "bias": -8.5
     },
     {
      "id": "ZER2",
      "name": "Triftchumme",
      "z": 2752,
      "n": 257,
-     "rmse": 50.9,
-     "bias": -36.6
+     "rmse": 51.4,
+     "bias": -36.9
     }
    ]
   },
@@ -347,33 +347,33 @@
      "id": "ZER",
      "name": "Zermatt",
      "z": 1638,
-     "n": 72,
-     "rmse": 3.4,
-     "bias": -1.8
+     "n": 89,
+     "rmse": 5.4,
+     "bias": -3.4
     },
     {
      "id": "GOR2",
      "name": "Gornergratsee",
      "z": 2953,
-     "n": 70,
-     "rmse": 5,
-     "bias": 2
+     "n": 88,
+     "rmse": 9.2,
+     "bias": 5.2
     },
     {
      "id": "ZER4",
      "name": "Stafelalp",
      "z": 2408,
-     "n": 70,
-     "rmse": 5,
+     "n": 88,
+     "rmse": 5.2,
      "bias": -3.4
     },
     {
      "id": "ZER2",
      "name": "Triftchumme",
      "z": 2752,
-     "n": 70,
-     "rmse": 5.5,
-     "bias": 1.4
+     "n": 88,
+     "rmse": 6.6,
+     "bias": 2.9
     }
    ]
   }
