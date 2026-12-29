@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-21T08:06:14.258Z",
+ "generated": "2026-12-29T17:03:08.629Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.05,
+  "k": 1.075,
   "dT": -0.188,
-  "grad": 0.113,
-  "ddfW": 0.35,
+  "grad": 0.087,
+  "ddfW": 0.412,
   "ddfS": 4.375,
-  "twMid": -0.438,
-  "tauCold": 142.5,
+  "twMid": -0.5,
+  "tauCold": 146.25,
   "rhoCold": 380
  },
  "defaults": {
@@ -95,18 +95,18 @@
   },
   {
    "winter": "2026-27",
-   "observations": 370,
+   "observations": 406,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 32.7,
-    "calibrated": 32.4
+    "default": 32.6,
+    "calibrated": 32.3
    },
    "live": {
-    "default": 22.4,
+    "default": 22.5,
     "calibrated": 21.8
    }
   },
@@ -116,21 +116,21 @@
     "n": 613,
     "free": {
      "default": 48,
-     "calibrated": 36.2
+     "calibrated": 36
     },
     "live": {
      "default": 11.9,
-     "calibrated": 11.9
+     "calibrated": 11.7
     },
     "params": {
-     "k": 1.075,
+     "k": 1.05,
      "dT": -0.188,
-     "grad": 0,
-     "ddfW": 0.375,
-     "ddfS": 4.625,
-     "twMid": -0.375,
-     "tauCold": 172.5,
-     "rhoCold": 395
+     "grad": 0.013,
+     "ddfW": 0.438,
+     "ddfS": 4.5,
+     "twMid": -0.25,
+     "tauCold": 165,
+     "rhoCold": 377.5
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1285,
     "free": {
      "default": 35.1,
-     "calibrated": 47
+     "calibrated": 47.1
     },
     "live": {
      "default": 32.3,
-     "calibrated": 30.3
+     "calibrated": 30.4
     },
     "params": {
-     "k": 1.125,
+     "k": 1.137,
      "dT": -0.063,
-     "grad": 0.325,
+     "grad": 0.313,
      "ddfW": 0.5,
-     "ddfS": 5,
-     "twMid": 0.156,
-     "tauCold": 101.25,
-     "rhoCold": 417.5
+     "ddfS": 5.125,
+     "twMid": 0.188,
+     "tauCold": 105,
+     "rhoCold": 422.5
     }
    },
    {
@@ -167,14 +167,14 @@
      "calibrated": 16.6
     },
     "params": {
-     "k": 1.175,
-     "dT": 0,
-     "grad": 0.025,
+     "k": 1.137,
+     "dT": -0.063,
+     "grad": 0.063,
      "ddfW": 0.313,
      "ddfS": 4.125,
      "twMid": -0.75,
      "tauCold": 142.5,
-     "rhoCold": 382.5
+     "rhoCold": 380
     }
    },
    {
@@ -182,33 +182,33 @@
     "n": 1282,
     "free": {
      "default": 35.4,
-     "calibrated": 26.5
+     "calibrated": 26.4
     },
     "live": {
      "default": 21.9,
-     "calibrated": 21.6
+     "calibrated": 21.7
     },
     "params": {
-     "k": 1.05,
-     "dT": -0.313,
-     "grad": 0.087,
-     "ddfW": 1.063,
-     "ddfS": 4.375,
-     "twMid": -0.125,
+     "k": 1.012,
+     "dT": -0.188,
+     "grad": 0.15,
+     "ddfW": 0.938,
+     "ddfS": 4.25,
+     "twMid": 0,
      "tauCold": 112.5,
-     "rhoCold": 377.5
+     "rhoCold": 372.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 370,
+    "n": 406,
     "free": {
-     "default": 14.7,
-     "calibrated": 14.2
+     "default": 16.6,
+     "calibrated": 15.6
     },
     "live": {
-     "default": 13.6,
-     "calibrated": 13.6
+     "default": 14.8,
+     "calibrated": 14.8
     },
     "params": {
      "k": 1.012,
@@ -233,7 +233,7 @@
      "name": "Adelboden",
      "z": 1321,
      "n": 218,
-     "rmse": 3,
+     "rmse": 3.1,
      "bias": 0.5
     },
     {
@@ -241,8 +241,8 @@
      "name": "Färmel",
      "z": 1971,
      "n": 218,
-     "rmse": 17.5,
-     "bias": -14
+     "rmse": 17.9,
+     "bias": -14.4
     },
     {
      "id": "ADE2",
@@ -250,7 +250,7 @@
      "z": 2304,
      "n": 177,
      "rmse": 58.6,
-     "bias": -53.5
+     "bias": -53.4
     }
    ]
   },
@@ -262,16 +262,16 @@
      "name": "Adelboden",
      "z": 1321,
      "n": 256,
-     "rmse": 8.4,
-     "bias": 3.8
+     "rmse": 7.9,
+     "bias": 3.5
     },
     {
      "id": "FAE2",
      "name": "Färmel",
      "z": 1971,
      "n": 257,
-     "rmse": 10.3,
-     "bias": -4.6
+     "rmse": 10.5,
+     "bias": -4.7
     },
     {
      "id": "ADE2",
@@ -279,23 +279,23 @@
      "z": 2304,
      "n": 257,
      "rmse": 18.3,
-     "bias": -4.3
+     "bias": -4.5
     },
     {
      "id": "OTT2",
      "name": "Ottere",
      "z": 2017,
      "n": 257,
-     "rmse": 9.7,
-     "bias": 4.8
+     "rmse": 9.8,
+     "bias": 4.7
     },
     {
      "id": "ELS2",
      "name": "Elsige",
      "z": 2143,
      "n": 258,
-     "rmse": 82.2,
-     "bias": 71.8
+     "rmse": 82.5,
+     "bias": 72.1
     }
    ]
   },
@@ -307,40 +307,40 @@
      "name": "Adelboden",
      "z": 1321,
      "n": 256,
-     "rmse": 8,
-     "bias": 3.2
+     "rmse": 7.4,
+     "bias": 2.7
     },
     {
      "id": "FAE2",
      "name": "Färmel",
      "z": 1971,
      "n": 257,
-     "rmse": 11.2,
-     "bias": -3.3
+     "rmse": 11,
+     "bias": -3
     },
     {
      "id": "ADE2",
      "name": "Engstligenalp",
      "z": 2304,
      "n": 257,
-     "rmse": 12,
-     "bias": 0.2
+     "rmse": 11.9,
+     "bias": 0.6
     },
     {
      "id": "OTT2",
      "name": "Ottere",
      "z": 2017,
      "n": 257,
-     "rmse": 10.6,
-     "bias": -3.3
+     "rmse": 10.3,
+     "bias": -3
     },
     {
      "id": "ELS2",
      "name": "Elsige",
      "z": 2143,
      "n": 257,
-     "rmse": 36.3,
-     "bias": 29.7
+     "rmse": 36.9,
+     "bias": 30.3
     }
    ]
   },
@@ -352,8 +352,8 @@
      "name": "Adelboden",
      "z": 1321,
      "n": 257,
-     "rmse": 4.6,
-     "bias": 2.5
+     "rmse": 4.3,
+     "bias": 2.3
     },
     {
      "id": "FAE2",
@@ -368,8 +368,8 @@
      "name": "Engstligenalp",
      "z": 2304,
      "n": 254,
-     "rmse": 27.4,
-     "bias": -9.9
+     "rmse": 27.3,
+     "bias": -9.7
     },
     {
      "id": "OTT2",
@@ -384,7 +384,7 @@
      "name": "Elsige",
      "z": 2143,
      "n": 257,
-     "rmse": 23.3,
+     "rmse": 23.4,
      "bias": 17.5
     }
    ]
@@ -396,41 +396,41 @@
      "id": "ABO",
      "name": "Adelboden",
      "z": 1321,
-     "n": 81,
+     "n": 89,
      "rmse": 1,
-     "bias": -0.3
+     "bias": -0.2
     },
     {
      "id": "FAE2",
      "name": "Färmel",
      "z": 1971,
-     "n": 81,
-     "rmse": 10.4,
-     "bias": -6
+     "n": 88,
+     "rmse": 12.5,
+     "bias": -7.6
     },
     {
      "id": "ADE2",
      "name": "Engstligenalp",
      "z": 2304,
-     "n": 79,
-     "rmse": 10.2,
-     "bias": 6.4
+     "n": 86,
+     "rmse": 9.7,
+     "bias": 5.5
     },
     {
      "id": "OTT2",
      "name": "Ottere",
      "z": 2017,
-     "n": 48,
-     "rmse": 24.4,
-     "bias": -15.4
+     "n": 55,
+     "rmse": 27.2,
+     "bias": -18.7
     },
     {
      "id": "ELS2",
      "name": "Elsige",
      "z": 2143,
-     "n": 81,
-     "rmse": 15.9,
-     "bias": 9.7
+     "n": 88,
+     "rmse": 15.8,
+     "bias": 10.1
     }
    ]
   }
