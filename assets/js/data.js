@@ -1,5 +1,6 @@
 // Data access and processing. All network calls go to free, open, CORS-enabled services.
 import { SITE, MODELS, API, LAPSE } from './config.js';
+import { SNOW_LOCAL } from './snow-local.js';
 import * as OBS from './obs.js';
 export const srcName = OBS.srcName;
 import { dataUrl } from './site.js';
@@ -234,10 +235,11 @@ export function outliers(fc, ids, now, force) {
   return out;
 }
 
-// Hourly consensus + spread at elevation z. weighter(modelId, leadDay, 't'|'p') -> weight; trim: true / false = always / never leave out the outliers
-export function consensus(fc, z, weighter, now = Date.now(), { hiResOnly = false, trim } = {}) {
+// Hourly consensus + spread at elevation z. weighter(modelId, leadDay, 't'|'p') -> weight; trim: true / false = always / never leave out the outliers.
+// local: false = without the village's own factor on the snow (snow-local.js), used to three days ahead like the outliers.
+export function consensus(fc, z, weighter, now = Date.now(), { hiResOnly = false, trim, local = true } = {}) {
   const out = [];
-  const ids = Object.keys(fc.series).filter(id => !hiResOnly || (MODELS.find(m => m.id === id) || {}).hiRes), off = outliers(fc, ids, now, trim);
+  const ids = Object.keys(fc.series).filter(id => !hiResOnly || (MODELS.find(m => m.id === id) || {}).hiRes), off = outliers(fc, ids, now, trim), own = local ? SNOW_LOCAL[SITE.id] ?? 1 : 1;
   for (let i = 0; i < fc.time.length; i++) {
     const lead = Math.floor((fc.time[i] - now) / (24 * HOUR));
     let wt = 0, wp = 0, sT = 0, sTs = 0, sP = 0, sF = 0, sL = 0, wl = 0, sWS = 0, sWG = 0, ww = 0;
@@ -255,8 +257,9 @@ export function consensus(fc, z, weighter, now = Date.now(), { hiResOnly = false
       if (l !== null && l !== undefined) { cl += l; cm += s.cloud_cover_mid[i] ?? 0; ch += s.cloud_cover_high[i] ?? 0; cn++; }
     }
     if (!wt) { out.push({ time: fc.time[i], n: 0 }); continue; }
-    const T = sT / wt, Ts = sTs / wt; const P = wp ? sP / wp : null; const F = wp && sP > 0 ? sF / sP : (Ts < 0 ? 1 : 0);
-    const swe = P === null ? null : P * F;
+    const T = sT / wt, Ts = sTs / wt; const P0 = wp ? sP / wp : null; const F0 = wp && sP > 0 ? sF / sP : (Ts < 0 ? 1 : 0);
+    const near = own !== 1 && dayBlock(fc.time[i]) * 24 * HOUR + 6 * HOUR <= now + TRIM_DAYS * 24 * HOUR ? own : 1; // the snow only, the rain stays
+    const swe = P0 === null ? null : P0 * F0 * near, P = P0 === null ? null : P0 * (1 - F0) + swe, F = P0 > 0 && P > 0 ? swe / P : F0;
     out.push({
       time: fc.time[i], n: vals.t.length, lead,
       t: T, tMin: Math.min(...vals.t), tMax: Math.max(...vals.t),

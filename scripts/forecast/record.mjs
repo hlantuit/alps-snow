@@ -3,7 +3,7 @@
 //                  measurements, per 200 m of height, as the page shows it (`us`) and from the ECMWF model alone,
 //                  uncorrected (`ec`, the baseline), and as the plain mean of the uncorrected models (`mn`: do our weights help?)
 //                  and with the snowfall computed from corrected temperatures, as before 23 Dec 2026 (`tc`). Only forecasts issued before 06 UTC count: day 1 is then the first 24 h.
-//                  `nt` (since 29 Dec 2026): our blend with the wettest and driest model of the day left in, as before that date.
+//                  `nt` (since 29 Dec 2026): our blend as before that date: the wettest and driest model of the day left in, no local factor.
 //                  `w2` (since 28 Dec 2026): days 8 to 14 from the 51 scenarios, their mean (cm, corrected like the page's totals) and the share
 //                  of them with 5 cm or more; `cm`: the snow on the ground that morning. Kept, not scored yet: for the test by lead time.
 //   withPrev()     keeps the morning before beside it (`prev`), for "what changed since yesterday".
@@ -29,8 +29,8 @@ export function nightRecord({ fc, cons, bands, now, derivedAt, consensus, weight
   // 24 hourly values or nothing: a day a model does not cover must not read as a dry day
   const sum = (time, val, L) => { let n = 0, s = 0; time.forEach((t, i) => { if (t > from + L * DAY && t <= from + (L + 1) * DAY) { const v = val(i); if (v !== null && v !== undefined && Number.isFinite(v)) { n++; s += v; } } }); return n === 24 ? r1(s) : null; };
   const leads = [...Array(LEADS).keys()], ecS = fc.series.ecmwf_ifs && { ...fc.series.ecmwf_ifs, tCorr: null };
-  const raw = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, tCorr: null }])) }, mn = zs.map(z => consensus(raw, z, () => 1, now, { trim: false }));
-  const old = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, temperature_2m: x.tCorr || x.temperature_2m }])) }, tc = zs.map(z => consensus(old, z, weight, now, { trim: false })), nt = zs.map(z => consensus(fc, z, weight, now, { trim: false }));
+  const raw = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, tCorr: null }])) }, mn = zs.map(z => consensus(raw, z, () => 1, now, { trim: false, local: false }));
+  const old = { time: fc.time, series: Object.fromEntries(Object.entries(fc.series).map(([k, x]) => [k, { ...x, temperature_2m: x.tCorr || x.temperature_2m }])) }, tc = zs.map(z => consensus(old, z, weight, now, { trim: false, local: false })), nt = zs.map(z => consensus(fc, z, weight, now, { trim: false, local: false }));
   // the scenarios' days run from midnight in Paris: seven hours earlier, 06-06 UTC days fall into them
   const day = L => new Date(from + L * DAY).toISOString().slice(0, 10), shifted = scenarios && { ...scenarios.ens, time: scenarios.ens.time.map(t => t - 7 * HOUR) };
   const w2 = shifted ? zs.map(z => { const st = scenarios.stats(shifted, z); return leads.map(L => { const i = st.days.indexOf(day(L + LEADS)), v = i < 0 ? [] : st.memberDaily.map(m => m[i]).filter(x => x !== null);

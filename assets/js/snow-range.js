@@ -1,15 +1,15 @@
 // How far the snowfall forecast can be off: the range the measured snow fell in 8 times in 10, learned from the page's own
-// forecasts of the past two winters at 40 stations where fresh snow is measured by hand (scripts/forecast/ranges.py,
-// 23 Dec 2026). Learned on one winter and tested on the other, it held 84-87 % of the time for 3 cm or more (day 5: halves of one
-// winter, 85-91 %); less often in storms of 30 cm or more. For a forecast of F cm: the 10 % and 90 % quantiles.
+// forecasts of the past winters at 148 stations where fresh snow is measured by hand (scripts/forecast/ranges.py,
+// 29 Dec 2026). Learned on one winter and tested on the other, it held 84-88 % of the time for 3 cm or more (day 5: halves of one
+// winter, 86-92 %); less often in storms of 30 cm or more. For a forecast of F cm: the 10 % and 90 % quantiles.
 const F = [0, 0.5, 1, 2, 3, 5, 7.5, 10, 15, 20, 30, 45, 60, 80]; // 60 and 80: totals only
 const Q = { // by day ahead (1 = tomorrow); '2d' = the next 48 hours together; 'near' = totals of 3 to 6 days from now; 'mid' = totals over days 2 to 6
-  1: [[0, 0], [0, 1], [0, 2.9], [0, 5.1], [0, 6.7], [0, 10.8], [0.8, 13.9], [1.6, 16], [4, 24.2], [5.5, 29.9], [10, 40.4], [15.7, 51.9]],
-  3: [[0, 0], [0, 1.1], [0, 3.2], [0, 5.3], [0, 7.6], [0, 12.1], [0, 15.5], [0, 17.9], [2.1, 26.2], [3.3, 30], [3.7, 38.7], [6, 50]],
-  5: [[0, 0], [0, 1.3], [0, 3.5], [0, 5.9], [0, 8.8], [0, 13.2], [0, 18.4], [0, 21.8], [1, 29.8], [2.3, 35.8], [8.6, 50.1], [14.9, 50.4]],
-  '2d': [[0, 0], [0, 1], [0, 2.9], [0, 5], [0, 6.6], [0, 10.8], [1.1, 14.6], [2.1, 17.1], [4.5, 24.1], [6.4, 29.6], [10.1, 42.6], [17.5, 57.9]],
-  near: [[0, 0], [0, 1.3], [0, 2.9], [0, 5.2], [0, 7.1], [0, 11.4], [0, 14.8], [1, 18.5], [2.9, 25.4], [5.4, 32.8], [9.5, 48.6], [17.5, 65.7], [24.1, 82.7], [29.4, 95.9]],
-  mid: [[0, 0], [0, 1.4], [0, 3.3], [0, 5.5], [0, 7.4], [0, 11.9], [0, 16.3], [0, 19.9], [1.9, 28.4], [4.1, 36.8], [7.6, 52.9], [15.9, 69.1], [23.2, 84.3], [26.8, 94.1]],
+  1: [[0, 0], [0, 1], [0, 3.1], [0, 5.3], [0, 7], [0, 10.3], [0.9, 14.1], [1.8, 17.3], [4.1, 23.9], [6.3, 30.1], [10.7, 39.8], [17, 50.4]],
+  3: [[0, 0], [0, 1.4], [0, 4.2], [0, 6.4], [0, 8.4], [0, 11.9], [0, 15.4], [0, 18.6], [2.2, 25.3], [4.6, 31.6], [8, 40], [12.3, 49.6]],
+  5: [[0, 0], [0, 1.1], [0, 3.3], [0, 5.8], [0, 8.4], [0, 12.4], [0, 17.5], [0, 21.9], [0, 30.4], [1.8, 37.1], [7.4, 48.3], [14.9, 50.4]],
+  '2d': [[0, 0], [0, 1.1], [0, 3.1], [0, 5.2], [0, 6.7], [0, 10.5], [0.9, 14.3], [1.8, 17.7], [4.3, 24.5], [6.7, 30.4], [11.5, 41.4], [17.9, 57.3]],
+  near: [[0, 0], [0, 1.4], [0, 3.3], [0, 6], [0, 7.9], [0, 11.8], [0, 15.3], [1, 18.8], [3.1, 26.1], [5.5, 33.4], [10.2, 47], [18.1, 63.9], [24.9, 81.5], [33.9, 97]],
+  mid: [[0, 0], [0, 1.5], [0, 3.5], [0, 6.4], [0, 8.5], [0, 12.4], [0, 16.1], [0, 19.9], [1.8, 28.7], [3.9, 35.6], [8.6, 51.7], [15.9, 68.6], [23, 82.2], [31.4, 97]],
 };
 export const RANGE_DAYS = 5; // no range further ahead: not tested
 const at = (T, cm, j) => {
