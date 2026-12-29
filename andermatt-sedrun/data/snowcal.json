@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-21T14:56:30.088Z",
+ "generated": "2026-12-29T22:52:32.228Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 0.813,
-  "dT": 0.063,
+  "k": 0.838,
+  "dT": 0.125,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 6,
-  "twMid": 0.094,
-  "tauCold": 90,
-  "rhoCold": 397.5
+  "ddfS": 6.25,
+  "twMid": 0.188,
+  "tauCold": 93.75,
+  "rhoCold": 412.5
  },
  "defaults": {
   "k": 1,
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 405,
+   "observations": 441,
    "stations": 5
   }
  ],
@@ -103,11 +103,11 @@
   "rmseCm": {
    "free": {
     "default": 38,
-    "calibrated": 31
+    "calibrated": 30.9
    },
    "live": {
     "default": 29.2,
-    "calibrated": 28.4
+    "calibrated": 28.5
    }
   },
   "heldOut": [
@@ -160,7 +160,7 @@
     "n": 984,
     "free": {
      "default": 40.2,
-     "calibrated": 29.1
+     "calibrated": 29
     },
     "live": {
      "default": 26.2,
@@ -168,13 +168,13 @@
     },
     "params": {
      "k": 0.9,
-     "dT": 0.313,
+     "dT": 0.25,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 6,
-     "twMid": 0.344,
-     "tauCold": 56.25,
-     "rhoCold": 412.5
+     "ddfS": 6.125,
+     "twMid": 0.281,
+     "tauCold": 60,
+     "rhoCold": 417.5
     }
    },
    {
@@ -186,29 +186,29 @@
     },
     "live": {
      "default": 26.9,
-     "calibrated": 25.9
+     "calibrated": 26.3
     },
     "params": {
-     "k": 0.838,
-     "dT": 0.313,
+     "k": 0.813,
+     "dT": 0.125,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.625,
-     "twMid": 0.375,
-     "tauCold": 75,
-     "rhoCold": 407.5
+     "ddfS": 6,
+     "twMid": 1.469,
+     "tauCold": 63.75,
+     "rhoCold": 402.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 405,
+    "n": 441,
     "free": {
-     "default": 17.7,
-     "calibrated": 12.7
+     "default": 19.5,
+     "calibrated": 14.2
     },
     "live": {
-     "default": 11.9,
-     "calibrated": 11.6
+     "default": 13.8,
+     "calibrated": 13.3
     },
     "params": {
      "k": 0.838,
@@ -233,8 +233,8 @@
      "name": "Rientallücke",
      "z": 2325,
      "n": 218,
-     "rmse": 16.8,
-     "bias": 6.6
+     "rmse": 17,
+     "bias": 6.7
     }
    ]
   },
@@ -246,24 +246,24 @@
      "name": "Nual",
      "z": 2211,
      "n": 258,
-     "rmse": 38.7,
-     "bias": -31.6
+     "rmse": 38.2,
+     "bias": -31.3
     },
     {
      "id": "TUJ2",
      "name": "Culmatsch",
      "z": 2262,
      "n": 258,
-     "rmse": 38.6,
-     "bias": -32.9
+     "rmse": 38,
+     "bias": -32.4
     },
     {
      "id": "GOS2",
      "name": "Rientallücke",
      "z": 2325,
      "n": 258,
-     "rmse": 45.6,
-     "bias": 26.7
+     "rmse": 45.8,
+     "bias": 27.1
     }
    ]
   },
@@ -275,16 +275,16 @@
      "name": "Nual",
      "z": 2211,
      "n": 257,
-     "rmse": 33.1,
-     "bias": -25.8
+     "rmse": 33,
+     "bias": -25.7
     },
     {
      "id": "TUJ2",
      "name": "Culmatsch",
      "z": 2262,
      "n": 257,
-     "rmse": 27.2,
-     "bias": -15.9
+     "rmse": 27.1,
+     "bias": -15.8
     },
     {
      "id": "GOS2",
@@ -292,15 +292,15 @@
      "z": 2325,
      "n": 257,
      "rmse": 19.7,
-     "bias": 13.6
+     "bias": 13.7
     },
     {
      "id": "RNZ3",
      "name": "Rienzenstock",
      "z": 2390,
      "n": 213,
-     "rmse": 32,
-     "bias": 27.2
+     "rmse": 32.1,
+     "bias": 27.3
     }
    ]
   },
@@ -312,7 +312,7 @@
      "name": "Nual",
      "z": 2211,
      "n": 257,
-     "rmse": 28.1,
+     "rmse": 27.9,
      "bias": -20.1
     },
     {
@@ -320,16 +320,16 @@
      "name": "Culmatsch",
      "z": 2262,
      "n": 257,
-     "rmse": 32.8,
-     "bias": -21.5
+     "rmse": 32.5,
+     "bias": -21.4
     },
     {
      "id": "GOS2",
      "name": "Rientallücke",
      "z": 2325,
      "n": 257,
-     "rmse": 29.6,
-     "bias": 22.6
+     "rmse": 29.7,
+     "bias": 22.7
     },
     {
      "id": "RNZ3",
@@ -337,7 +337,7 @@
      "z": 2390,
      "n": 256,
      "rmse": 13.3,
-     "bias": 2
+     "bias": 2.2
     }
    ]
   },
@@ -348,41 +348,41 @@
      "id": "ANT",
      "name": "Andermatt",
      "z": 1435,
-     "n": 81,
-     "rmse": 7.4,
-     "bias": -4.2
+     "n": 89,
+     "rmse": 7.3,
+     "bias": -4.4
     },
     {
      "id": "TUJ3",
      "name": "Nual",
      "z": 2211,
-     "n": 81,
-     "rmse": 6.8,
-     "bias": -1.3
+     "n": 88,
+     "rmse": 9.1,
+     "bias": -2.9
     },
     {
      "id": "TUJ2",
      "name": "Culmatsch",
      "z": 2262,
-     "n": 81,
-     "rmse": 5,
-     "bias": 1.3
+     "n": 88,
+     "rmse": 4.8,
+     "bias": 1.2
     },
     {
      "id": "GOS2",
      "name": "Rientallücke",
      "z": 2325,
-     "n": 81,
-     "rmse": 21.1,
-     "bias": 14.5
+     "n": 88,
+     "rmse": 24.1,
+     "bias": 17.1
     },
     {
      "id": "RNZ3",
      "name": "Rienzenstock",
      "z": 2390,
-     "n": 81,
-     "rmse": 10.7,
-     "bias": 1.4
+     "n": 88,
+     "rmse": 11.9,
+     "bias": -0.1
     }
    ]
   }
