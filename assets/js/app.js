@@ -17,7 +17,7 @@ import { ONE } from './site.js';
 const BAKED = Date.parse(document.getElementById('now')?.dataset.at || ''), hasBaked = () => Date.now() - BAKED < 36 * 3600e3;
 import { snowRange, eventKind, RANGE_DAYS } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
-import { avaText, avaSource } from './ava-text.js';
+import { avaText, avaSource, avaWho } from './ava-text.js';
 import { twoWeeks, secondWeek, dayChances, dayIcons, shown, OWN_DAYS, TO, DAY_CM } from './two-weeks.js';
 import { renderDayTable, skiDay } from './day-table.js';
 
@@ -90,9 +90,11 @@ function snowProfile(hours) {
   }
   return out;
 }
+// The end of our own seven days (today and six more), the same for the strip, the tiles, the chart by height and the next snowfall
+const weekEnd = () => S.days?.[OWN_DAYS - 1]?.end ?? S.now + 7 * 24 * HOUR;
 // The next snowfall at the top of the runs (3 cm in a day or 2 cm in 12 hours), with what the village gets of it
 function nextSnowEvent() {
-  const fut = S.cons[TZ].filter(d => d.time > S.now && d.time < S.now + 7 * 24 * HOUR && d.n);
+  const fut = S.cons[TZ].filter(d => d.time > S.now && d.time <= weekEnd() && d.n);
   const sum = (i, h) => fut.reduce((a, d, j) => a + (j >= i && d.time < fut[i].time + h * HOUR ? d.cm || 0 : 0), 0), snows = d => (d.cm || 0) > 0.1;
   const start = fut.findIndex((d, i) => snows(d) && (sum(i, 12) >= 2 || sum(i, 24) >= 3));
   if (start < 0) return null;
@@ -156,7 +158,7 @@ function renderBulletin() {
   $('b-short').replaceChildren(...rows.map(r => { const p = document.createElement('p'), b = document.createElement('b'), s = document.createElement('span'); b.textContent = r.k; s.textContent = r.t; p.append(b, ' ', s); return p; }));
   $('b-sum').textContent = L('Le détail, avec les fourchettes', 'Details, with the ranges'); $('b-sum').hidden = !rows.length; if (!rows.length) $('b-more').open = true;
   $('b-more').ontoggle = fitHero;
-  $('b-text').textContent = text; fitHero();
+  $('b-text').textContent = text; renderResort(); fitHero();
   const at = new Intl.DateTimeFormat(locale(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ai ? Date.parse(ai.generated) : S.now));
   $('b-label').textContent = L('Bulletin', 'Bulletin');
   $('b-meta').innerHTML = ai
@@ -270,18 +272,24 @@ const AVA_FEED = {
     title: () => L('Bulletin d’avalanches du {0} (format européen EAWS), {1}, publié chaque jour vers 17 h pour le lendemain', 'Avalanche bulletin of the {0} (European EAWS format), {1}, issued daily around 5 pm for the next day', SITE.ava.service, P(SITE.ava)),
   },
 };
+// no level to show: the way to the official bulletin, said as such
+function avaLink(box, title, more = '') {
+  $('ava').className = 'ava'; $('ava-n').textContent = '–'; $('resort-t1').textContent = L('Risque d’avalanche : voir le bulletin officiel', 'Avalanche danger: see the official bulletin');
+  $('resort-t2').textContent = [L('Niveau non disponible ici', 'Level not available here'), avaWho(L, P, SITE.ava), more].filter(Boolean).join(' · ');
+  box.href = SITE.ava.url; box.title = title; box.hidden = false; fitHero();
+}
+// the level is today's: said again when much snow is on its way
+const avaRise = () => { const ev = S.fc && S.cons && S.days ? nextSnowEvent() : null; return ev && ev.top >= 20 ? L('peut monter avec la neige prévue', 'can rise with the snow forecast') : ''; };
 function renderAvaFeed(box) {
   const a = S.ava?.regions?.[SITE.ava.region], F = AVA_FEED[SITE.ava.provider];
   if (F && !avaOpen(SITE.ava.region)) { // no open licence: the way to the bulletin, without the level
-    $('ava').className = 'ava'; $('ava-n').textContent = '–';
-    $('resort-t1').textContent = L('Bulletin d’avalanches officiel', 'Official avalanche bulletin'); $('resort-t2').textContent = `${SITE.ava.service}, ${P(SITE.ava)}`;
-    box.href = SITE.ava.url; box.title = F.title(); box.hidden = false; fitHero(); return;
+    avaLink(box, F.title()); return;
   }
   if (S.ava === undefined || (S.ava === null && hasBaked())) return; // not read yet, or no answer: the level written in the page stays
-  if (!a || !F || (a.validTo && Date.parse(a.validTo) < Date.now() - 12 * HOUR)) { box.hidden = true; return; }
+  if (!a || !F || (a.validTo && Date.parse(a.validTo) < Date.now() - 12 * HOUR)) { avaLink(box, F ? F.title() : ''); return; }
   const x = avaText(L, zm, a);
   $('ava').className = `ava l${x.top}`; $('ava-n').textContent = x.badge; $('resort-t1').textContent = x.title;
-  $('resort-t2').textContent = avaSource(L, P, SITE.ava) + (a.validTo ? ` · ${L('valable jusqu’à {0}', 'valid until {0}', dayTime(Date.parse(a.validTo)))}` : '');
+  $('resort-t2').textContent = [avaSource(L, P, SITE.ava), a.validTo ? L('valable jusqu’à {0}', 'valid until {0}', dayTime(Date.parse(a.validTo))) : '', avaRise()].filter(Boolean).join(' · ');
   box.href = SITE.ava.url; box.title = F.title();
   box.hidden = false; fitHero();
 }
@@ -289,19 +297,19 @@ function renderResort() {
   const R = S.resort, box = $('resort'); if (!box) return;
   if (SITE.ava?.region) { renderAvaFeed(box); return; }
   if (SITE.avaMassif && (R === undefined || (R === null && hasBaked()))) return;
-  if (!SITE.avaMassif || !R || !R.stations || !R.stations.length || Date.now() - Date.parse(R.fetched) > 2 * 24 * HOUR) { box.hidden = true; return; }
-  const st = R.stations; const lvl = st.map(s => s.avalancheLevel).find(v => v);
-  $('ava').className = 'ava' + (lvl ? ` l${lvl}` : ''); $('ava-n').textContent = lvl || '–';
-  $('resort-t1').textContent = lvl
-    ? avaText(L, zm, { level: lvl }).title
-    : (L('Bulletin de la station', 'Resort report'));
+  const title = L('Bulletin d’estimation du risque d’avalanche (BERA) de Météo-France, {0}, publié chaque jour à 16 h pour le lendemain', 'Météo-France avalanche bulletin (BERA), {0}, issued daily at 4 pm for the next day', P(SITE.ava));
+  // a level read more than a day ago is no longer today's
+  const lvl = SITE.avaMassif && R?.stations && Date.now() - Date.parse(R.fetched) < 24 * HOUR ? R.stations.map(s => s.avalancheLevel).find(v => v) : null;
+  if (!lvl) { avaLink(box, title); return; }
+  $('ava').className = `ava l${lvl}`; $('ava-n').textContent = lvl;
+  $('resort-t1').textContent = avaText(L, zm, { level: lvl }).title;
   // The resort's snow depths are not shown: they carry no measurement time and no documented site (Lumiplan feed),
   // so they would contradict the dated Météo-France measurement above. Only the danger level and open runs are kept.
   const pv = S.open ? [] : SITE.report || SITE.feedRuns || SITE.domain === SITE.id ? Object.values(R.pistes || {}) : []; const open = pv.reduce((a, p) => a + p.open, 0), tot = pv.reduce((a, p) => a + p.total, 0);
-  $('resort-t2').textContent = [avaSource(L, P, SITE.ava), tot ? (L('{0}/{1} pistes ouvertes', '{0}/{1} runs open', open, tot)) : ''].filter(Boolean).join(' · ');
+  $('resort-t2').textContent = [avaSource(L, P, SITE.ava), L('niveau relevé {0}', 'level as of {0}', dayTime(Date.parse(R.fetched))), avaRise(), tot ? (L('{0}/{1} pistes ouvertes', '{0}/{1} runs open', open, tot)) : ''].filter(Boolean).join(' · ');
   // the card opens Météo-France's page for the massif, with its avalanche bulletin (BERA, issued daily at 16 h)
   box.href = AVA_URL;
-  box.title = L('Bulletin d’estimation du risque d’avalanche (BERA) de Météo-France, {0}, publié chaque jour à 16 h pour le lendemain', 'Météo-France avalanche bulletin (BERA), {0}, issued daily at 4 pm for the next day', P(SITE.ava));
+  box.title = title;
   box.hidden = false; fitHero();
 }
 
@@ -363,7 +371,7 @@ function renderAltitude() {
   const hs = [24, 48, 72, 168];
   seg.innerHTML = hs.map(h => `<button type="button" data-h="${h}" aria-pressed="${h === S.horizon}">${h === 168 ? (L('7 j', '7 d')) : h + ' h'}</button>`).join('');
   seg.querySelectorAll('button').forEach(b => b.onclick = () => { S.horizon = +b.dataset.h; renderAltitude(); });
-  const t1 = S.now + S.horizon * HOUR;
+  const t1 = S.horizon === 168 ? weekEnd() : S.now + S.horizon * HOUR;
   const rows = SITE.levels.map(lv => {
     const z = lv.z; const per = D.snowTotals(S.fc, z, S.now, t1);
     const complete = Object.entries(per).filter(([, v]) => v.complete);

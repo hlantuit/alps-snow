@@ -1,9 +1,10 @@
 // "Your ski day": one day at a glance beside the bulletin, morning / midday / afternoon, at the top and in the village: weather, temperature,
 // new snow, gusts in both places (owner, 26-27 Dec 2026; peak = the gusts at the top, summit-wind.js). Same blended forecast as the rest of the page; the hours of a slot are those ending in it.
 import { L, fmt, zm, locale } from './i18n.js';
+import { snowRange } from './snow-range.js';
 import { dayWx, rainOf, SKI_FROM, SKI_TO, peakGust, STRONG, STORM } from './run-weather.js';
 
-const HOUR = 3600e3, DAYS = 5, SLOTS = [[SKI_FROM, 12], [12, 14], [14, SKI_TO]];
+const HOUR = 3600e3, DAYS = 6, SLOTS = [[SKI_FROM, 12], [12, 14], [14, SKI_TO]];
 const sum = (rows, k) => rows.reduce((a, x) => a + (x[k] || 0), 0);
 const round5 = v => Math.round(v / 5) * 5;
 const deg = v => `${fmt(Math.round(v) || 0, 0)} °C`; // || 0: no '-0'
@@ -29,6 +30,7 @@ export function renderDayTable(el, { now, cons, days, top, base, icon, name, clo
   const label = x => (x.d === 0 ? L('Aujourd’hui', 'Today') : x.d === 1 ? L('Demain', 'Tomorrow') : new Intl.DateTimeFormat(locale(), { weekday: 'short', timeZone: 'UTC' }).format(new Date(x.label)).replace('.', ''));
   const night = z => sum(rows(z, SKI_TO - 24, SKI_FROM), 'cm'), nT = Math.round(night(top)), nB = Math.round(night(base)), eve = z => Math.round(sum(rows(z, SKI_TO, 24), 'cm')), eT = eve(top);
   const whole = z => Math.round(sum(rows(z, 0, 24), 'cm')), dT = whole(top), wday = ms => new Intl.DateTimeFormat(locale(), { weekday: 'long', timeZone: 'UTC' }).format(new Date(ms));
+  const range = (z, v) => { const r = snowRange(v, w.d); return r && v >= 3 ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''; }; // 8 times in 10, as in the strip's read-out
   const long = new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(w.label));
   // rain the bulletin speaks of but no box shows: too little in each of them, or outside ski hours
   const wet = (a, b) => rows(base, a, b).filter(x => x.time > w.from).reduce((t, x) => t + rainOf(x), 0), parts = [wet(0, SKI_FROM), wet(SKI_FROM, SKI_TO), wet(SKI_TO, 24)], most = parts.indexOf(Math.max(...parts));
@@ -36,7 +38,7 @@ export function renderDayTable(el, { now, cons, days, top, base, icon, name, clo
   const cloud = cloudNote(w), notes = [
     !drops ? '' : most === 0 ? L('Pluie au village avant 9 h.', 'Rain in the village before 9:00.') : most === 1 ? L('Un peu de pluie par moments au village.', 'A little rain at times in the village.') : L('Pluie au village le soir, après 17 h.', 'Rain in the village in the evening, after 17:00.'),
     nT >= 1 ? `<b>${L('De {0} {1} h à {2} h : {3} cm de neige fraîche en haut, {4} cm au village.', 'From {0} {1}:00 to {2}:00: {3} cm of fresh snow at the top, {4} cm in the village.', wday(w.label - 24 * HOUR), SKI_TO, SKI_FROM, fmt(nT, 0), fmt(nB, 0))}</b>` : '',
-    w.d > 0 ? (dT >= 1 ? `${L('En tout {0}, de minuit à minuit : {1} cm en haut, {2} cm au village.', 'In all on {0}, midnight to midnight: {1} cm at the top, {2} cm in the village.', wday(w.label), fmt(dT, 0), fmt(whole(base), 0))}${eT >= 1 ? ` ${L('Dont {0} cm en haut après {1} h.', 'Of which {0} cm at the top after {1}:00.', fmt(eT, 0), SKI_TO)}` : ''}` : '')
+    w.d > 0 ? (dT >= 1 ? `${L('En tout {0}, de minuit à minuit : {1} cm{3} en haut, {2} cm{4} au village.', 'In all on {0}, midnight to midnight: {1} cm{3} at the top, {2} cm{4} in the village.', wday(w.label), fmt(dT, 0), fmt(whole(base), 0), range(top, dT), range(base, whole(base)))}${eT >= 1 ? ` ${L('Dont {0} cm en haut après {1} h.', 'Of which {0} cm at the top after {1}:00.', fmt(eT, 0), SKI_TO)}` : ''}` : '')
       : eT >= 1 ? `<b>${L('Le soir, après 17 h : {0} cm en haut, {1} cm au village.', 'In the evening, after 17:00: {0} cm at the top, {1} cm in the village.', fmt(eT, 0), fmt(eve(base), 0))}</b>` : '',
     cloud ? `${cloud.charAt(0).toUpperCase()}${cloud.slice(1)}.` : '',
     blow >= STORM ? `<b>${L('Vent très fort en haut : des remontées peuvent fermer.', 'Very strong wind at the top: lifts may close.')}</b>` : blow >= STRONG ? `<b>${L('Vent fort en haut : les remontées les plus hautes peuvent fermer.', 'Strong wind at the top: the highest lifts may close.')}</b>` : '',

@@ -68,7 +68,7 @@ export function finderSection({ esc, lang, link, snow, compare }) {
     model: L('modèle seul, sans station proche', 'model only, no station nearby'),
     line: L('{0} km en ligne droite', '{0} km in a straight line'),
     within: L('À moins de {0} km', 'Within {0} km'), wait: L('Recherche de votre position…', 'Finding your position…'), nopos: L('Position non disponible : choisissez une ville.', 'Position not available: choose a town.'),
-    more: L('En voir plus', 'Show more'), we: L('Ce week-end', 'This weekend'), far: L('Samedi est dans {0} jours : la prévision peut encore changer.', 'Saturday is {0} days away: the forecast can still change.'), compare: L('Comparer ces stations', 'Compare these resorts') } };
+    more: L('En voir plus', 'Show more'), we: L('Ce week-end', 'This weekend'), far: L('{0} est dans {1} jours : la prévision peut encore changer.', '{0} is {1} days away: the forecast can still change.'), compare: L('Comparer ces stations', 'Compare these resorts') } };
   const chip = (k, t) => `<button type="button" data-k="${k}" aria-pressed="false">${esc(t)}</button>`;
   return `<section class="finder" id="ski" hidden><h2>${esc(L('Où skier demain ou ce week-end ?', 'Where to ski tomorrow or this weekend?'))}</h2>
       <div class="fd-c"><div class="fd-g" id="fd-day" role="group" aria-label="${esc(L('Le jour', 'The day'))}"></div>

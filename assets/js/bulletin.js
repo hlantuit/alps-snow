@@ -98,7 +98,12 @@ const round5 = v => (v < 10 ? Math.round(v) : Math.round(v / 5) * 5);
 // '60 cm (25–80)': the amount with the range that holds 8 times in 10; k: day ahead or kind of total (snow-range.js)
 const cmR = (v, k) => { const r = snowRange(v, k); return `${round5(v)} cm${r ? ` (${round5(r[0])}–${round5(r[1])})` : ''}`; };
 const num = (v, lang) => new Intl.NumberFormat(LOCALE[lang]).format(v || 0).replace('-', '−'); // || 0: no '-0'
-const sky = (c, l) => (c === null ? '' : c < 30 ? Lin(l, 'sous le soleil', 'with sunshine') : c < 65 ? Lin(l, 'avec des éclaircies', 'with sunny spells') : Lin(l, 'sous un ciel gris', 'under grey skies'));
+// the sky of the dry days ahead, from the weather of the ski hours like the short version, so that the two never disagree
+const sky = (days, l) => {
+  const r = days.map(x => (x.ski ? { sun: 0, part: 1 }[x.ski.wx] ?? 2 : x.cloud_pct_daytime === null ? null : x.cloud_pct_daytime < 30 ? 0 : x.cloud_pct_daytime < 65 ? 1 : 2)).filter(v => v !== null), a = r[0], b = r.at(-1);
+  return !r.length ? '' : a < b ? Lin(l, 'avec de plus en plus de nuages', 'with more and more cloud') : a > b ? Lin(l, 'avec de plus en plus de soleil', 'with more and more sun')
+    : a === 0 ? Lin(l, 'sous le soleil', 'with sunshine') : a === 1 ? Lin(l, 'avec des éclaircies', 'with sunny spells') : Lin(l, 'sous un ciel gris', 'under grey skies');
+};
 
 // Names of days in a sentence: name(day), list(days) = 'Monday and Thursday' or 'from Wednesday to Friday'
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
@@ -166,9 +171,9 @@ export function writeShort(g, lang = 'fr') {
       : Lin(l, 'Environ {0} en haut.', 'About {0} at the top.', Lin(l, '{0} et {1}', '{0} and {1}', sn.slice(0, -1).map(on).join(', '), on(sn.at(-1)))),
     b >= 1 ? Lin(l, 'Au village, environ {0} cm en tout.', 'In the village, about {0} cm in all.', round5(b)) : !wet ? Lin(l, 'Presque rien au village.', 'Hardly any in the village.')
       : line ? Lin(l, 'Pluie au village, neige au-dessus de {0} m environ.', 'Rain in the village, snow above about {0} m.', num(line, l)) : Lin(l, 'Pluie au village.', 'Rain in the village.')].join(' ');
-    // strong wind up there closes lifts just when it snows: the days of the ski day table (to day 4), the strongest gust and every day with 60 km/h
+    // strong wind up there closes lifts just when it snows: the days of the ski day table (to day 5), the strongest gust and every day with 60 km/h
     const wind = () => {
-      const bl = mid.filter(x => x.d <= 4 && x.ski?.gust_top != null && round5(x.ski.gust_top) >= STRONG); if (!bl.length) return '';
+      const bl = mid.filter(x => x.d <= 5 && x.ski?.gust_top != null && round5(x.ski.gust_top) >= STRONG); if (!bl.length) return '';
       const v = Math.max(...bl.map(x => round5(x.ski.gust_top)));
       return v >= STORM ? Lin(l, 'Vent très fort en haut ({0}), rafales jusqu’à {1} km/h : des remontées peuvent fermer.', 'Very strong wind at the top ({0}), gusts up to {1} km/h: lifts may close.', list(bl), v)
         : Lin(l, 'Vent fort en haut ({0}), rafales jusqu’à {1} km/h : les remontées les plus hautes peuvent fermer.', 'Strong wind at the top ({0}), gusts up to {1} km/h: the highest lifts may close.', list(bl), v);
@@ -199,10 +204,9 @@ export function writeBulletin(g, lang = 'fr') {
   const near = D.filter(x => x.d <= 1);
   const snowy = near.filter(x => x.fresh_cm.top >= 2);
   if (!snowy.length) {
-    const ref = near[near.length - 1];
     const when = near.length > 1 ? Lin(l, "aujourd'hui et demain", 'today and tomorrow') : Lin(l, "aujourd'hui", 'today');
     const damp = near.some(x => x.fresh_cm.top >= 1 || x.rain_mm_base >= 1);
-    out.push((damp ? (...a) => Lin(l, '{0}, temps presque sec {1}, de {2} à {3} °C {4}.', '{0}: mostly dry {1}, {2} to {3} °C {4}.', ...a) : (...a) => Lin(l, '{0}, temps sec {1}, de {2} à {3} °C {4}.', '{0}: dry {1}, {2} to {3} °C {4}.', ...a))(cap(when), sky(ref.cloud_pct_daytime, l), num(ref.t_min, l), num(ref.t_max, l), at));
+    out.push((damp ? (...a) => Lin(l, '{0}, temps presque sec {1}, de {2} à {3} °C {4}.', '{0}: mostly dry {1}, {2} to {3} °C {4}.', ...a) : (...a) => Lin(l, '{0}, temps sec {1}, de {2} à {3} °C {4}.', '{0}: dry {1}, {2} to {3} °C {4}.', ...a))(cap(when), sky(near, l), num(Math.min(...near.map(x => x.t_min)), l), num(Math.max(...near.map(x => x.t_max)), l), at));
   } else {
     const b = snowy.reduce((a, x) => a + x.fresh_cm.base, 0), t = snowy.reduce((a, x) => a + x.fresh_cm.top, 0);
     const k = snowy.length > 1 ? '2d' : snowy[0].d;
@@ -237,12 +241,11 @@ export function writeBulletin(g, lang = 'fr') {
   // 4. 14-day trend (always)
   const e = g.ensemble_totals_base_cm;
   if (e && e.d14) {
-    const q = e.d14; const spread = (q.p90 - q.p10) / (q.p50 + 5);
-    const conf = spread > 3 ? Lin(l, 'signal très incertain', 'a very uncertain signal') : spread > 1.5 ? Lin(l, 'signal incertain', 'an uncertain signal') : Lin(l, 'signal assez net', 'a fairly clear signal');
+    const q = e.d14;
     const late = D.find(x => x.d >= 7 && x.ensemble_base_cm && x.ensemble_base_cm.chance_1cm_pct >= 50 && x.ensemble_base_cm.p50 >= 2);
-    out.push(Lin(l, 'Tendance à 14 jours : {0} ({1} à {2} cm, 8 fois sur 10), {3} de chances de dépasser 30 cm{4} — {5}.', '14-day trend: {0} ({1} to {2} cm, 8 times in 10), {3} chance of more than 30 cm{4} — {5}.',
+    out.push(Lin(l, 'Tendance à 14 jours : {0} ({1} à {2} cm, 8 fois sur 10), {3} de chances de dépasser 30 cm{4}.', '14-day trend: {0} ({1} to {2} cm, 8 times in 10), {3} chance of more than 30 cm{4}.',
       q.p50 < 1 ? Lin(l, 'pas de neige notable en médiane {0}', 'no significant snow {0} in the median', at) : Lin(l, '≈ {0} cm de neige fraîche {1} en médiane', 'about {0} cm of fresh snow {1} in the median', round5(q.p50), at),
-      q.p10, q.p90, `${e.chance_30cm_in_14d_pct > 95 ? '> 95' : e.chance_30cm_in_14d_pct < 5 ? '< 5' : e.chance_30cm_in_14d_pct} %`, late ? Lin(l, ' ; neige probable vers {0}', '; snow likely around {0}', name(late)) : '', conf));
+      q.p10, q.p90, `${e.chance_30cm_in_14d_pct > 95 ? '> 95' : e.chance_30cm_in_14d_pct < 5 ? '< 5' : e.chance_30cm_in_14d_pct} %`, late ? Lin(l, ' ; encore un peu de neige possible vers {0}', '; a little more snow possible around {0}', name(late)) : ''));
   } else {
     const far = D.filter(x => x.d >= 7); const t = far.reduce((a, x) => a + x.fresh_cm.base, 0);
     if (far.length) out.push(Lin(l, 'Tendance à 14 jours (modèles déterministes, peu fiables à cette échéance) : ≈ {0} cm {1} entre {2} et {3}.', '14-day trend (deterministic models, low skill at this range): about {0} cm {1} between {2} and {3}.', round5(t), at, name(far[0]), name(far[far.length - 1])));

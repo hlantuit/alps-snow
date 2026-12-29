@@ -4483,5 +4483,15 @@
  "Prévision de neige en haut jusqu’à {0} : presque la même qu’hier.": "Sneeuwverwachting voor boven tot en met {0}: bijna gelijk aan gisteren.",
  "Prévision de neige en haut jusqu’à {0} : environ {1} cm de plus que celle d’hier.": "Sneeuwverwachting voor boven tot en met {0}: ongeveer {1} cm meer dan gisteren.",
  "Prévision de neige en haut jusqu’à {0} : environ {1} cm de moins que celle d’hier.": "Sneeuwverwachting voor boven tot en met {0}: ongeveer {1} cm minder dan gisteren.",
- "moins sûr": "minder zeker"
+ "moins sûr": "minder zeker",
+ "Risque d’avalanche : voir le bulletin officiel": "Lawinegevaar: zie het officiële bulletin",
+ "Niveau non disponible ici": "Niveau hier niet beschikbaar",
+ "peut monter avec la neige prévue": "kan stijgen door de verwachte sneeuw",
+ "niveau relevé {0}": "stand van {0}",
+ "avec de plus en plus de nuages": "met steeds meer wolken",
+ "avec de plus en plus de soleil": "met steeds meer zon",
+ "Tendance à 14 jours : {0} ({1} à {2} cm, 8 fois sur 10), {3} de chances de dépasser 30 cm{4}.": "Trend voor 14 dagen: {0} ({1} tot {2} cm, 8 van de 10 keer), {3} kans op meer dan 30 cm{4}.",
+ " ; encore un peu de neige possible vers {0}": "; rond {0} mogelijk nog wat sneeuw",
+ "En tout {0}, de minuit à minuit : {1} cm{3} en haut, {2} cm{4} au village.": "In totaal op {0}, van middernacht tot middernacht: {1} cm{3} boven, {2} cm{4} in het dorp.",
+ "{0} est dans {1} jours : la prévision peut encore changer.": "{0} is over {1} dagen: de verwachting kan nog veranderen."
 }

@@ -28,7 +28,7 @@ export function snowRange(cm, d) {
 export function eventKind(h0, h1) {
   if (h1 <= 24) return 0;
   if (h1 <= 48) return '2d';
-  if (h0 < 48) return h1 <= 144 ? 'near' : null;
+  if (h0 < 48) return h1 <= 144 ? 'near' : h1 <= 168 ? 'mid' : null; // the week's total: held 81-86 % of the time (lead-times.json)
   if (h1 - h0 <= 24 && h1 <= 24 * (RANGE_DAYS + 1)) return Math.floor(h0 / 24);
   return h1 <= 168 ? 'mid' : null;
 }

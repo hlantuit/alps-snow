@@ -4483,5 +4483,15 @@
  "Prévision de neige en haut jusqu’à {0} : presque la même qu’hier.": "Schneeprognose für oben bis {0}: fast gleich wie gestern.",
  "Prévision de neige en haut jusqu’à {0} : environ {1} cm de plus que celle d’hier.": "Schneeprognose für oben bis {0}: rund {1} cm mehr als gestern.",
  "Prévision de neige en haut jusqu’à {0} : environ {1} cm de moins que celle d’hier.": "Schneeprognose für oben bis {0}: rund {1} cm weniger als gestern.",
- "moins sûr": "weniger sicher"
+ "moins sûr": "weniger sicher",
+ "Risque d’avalanche : voir le bulletin officiel": "Lawinengefahr: siehe das offizielle Bulletin",
+ "Niveau non disponible ici": "Stufe hier nicht verfügbar",
+ "peut monter avec la neige prévue": "kann mit dem erwarteten Schnee steigen",
+ "niveau relevé {0}": "Stand {0}",
+ "avec de plus en plus de nuages": "mit immer mehr Wolken",
+ "avec de plus en plus de soleil": "mit immer mehr Sonne",
+ "Tendance à 14 jours : {0} ({1} à {2} cm, 8 fois sur 10), {3} de chances de dépasser 30 cm{4}.": "14-Tage-Trend: {0} ({1} bis {2} cm, 8 von 10 Mal), {3} Wahrscheinlichkeit für mehr als 30 cm{4}.",
+ " ; encore un peu de neige possible vers {0}": "; gegen {0} noch etwas Schnee möglich",
+ "En tout {0}, de minuit à minuit : {1} cm{3} en haut, {2} cm{4} au village.": "Insgesamt am {0}, von Mitternacht bis Mitternacht: {1} cm{3} oben, {2} cm{4} im Ort.",
+ "{0} est dans {1} jours : la prévision peut encore changer.": "Bis {0} sind es {1} Tage: Die Prognose kann sich noch ändern."
 }

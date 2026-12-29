@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import { Lin, Pin, LOCALE } from '../assets/i18n/index.js';
 import { depthAt, fcAt, atElev } from '../assets/js/run-weather.js';
-import { avaText, avaSource } from '../assets/js/ava-text.js';
+import { avaText, avaSource, avaWho } from '../assets/js/ava-text.js';
 import { avaOpen } from '../assets/js/ava-open.js';
 
 const read = {}, json = f => { if (!(f in read)) { try { read[f] = JSON.parse(fs.readFileSync(f, 'utf8')); } catch { read[f] = null; } } return read[f]; };
@@ -72,16 +72,17 @@ export function bakedNow(S, lang) {
         <div class="ava${cls}" id="ava" aria-hidden="true"><b id="ava-n">${badge}</b></div>
         <div><div class="t1" id="resort-t1">${esc(t1)}</div><div class="t2" id="resort-t2">${esc(t2)}</div></div>
       </a>`;
+    const link = () => (S.ava?.url ? box('', '–', L('Risque d’avalanche : voir le bulletin officiel', 'Avalanche danger: see the official bulletin'), `${L('Niveau non disponible ici', 'Level not available here')} · ${avaWho(L, P, S.ava)}`) : box('', '–', '', ''));
     if (S.ava?.region) {
-      if (!avaOpen(S.ava.region)) return box('', '–', L('Bulletin d’avalanches officiel', 'Official avalanche bulletin'), `${S.ava.service}, ${P(S.ava)}`);
+      if (!avaOpen(S.ava.region)) return link();
       const a = json(`${dir}avalanche.json`)?.regions?.[S.ava.region];
-      if (!a || (a.validTo && Date.parse(a.validTo) < Date.now())) return box('', '–', '', '');
+      if (!a || (a.validTo && Date.parse(a.validTo) < Date.now())) return link();
       const x = avaText(L, zm, a);
       return box(` l${x.top}`, x.badge, x.title, avaSource(L, P, S.ava) + (a.validTo ? ` · ${L('valable jusqu’à {0}', 'valid until {0}', fmt(a.validTo, hm))}` : ''));
     }
-    const R = S.avaMassif && json(`${dir}${S.report ? S.dataDir || '' : ''}resort.json`), lvl = R && Date.now() - Date.parse(R.fetched) < 48 * HOUR && R.stations?.map(s => s.avalancheLevel).find(v => v);
-    if (!lvl) return box('', '–', '', '');
+    const R = S.avaMassif && json(`${dir}${S.report ? S.dataDir || '' : ''}resort.json`), lvl = R && Date.now() - Date.parse(R.fetched) < 24 * HOUR && R.stations?.map(s => s.avalancheLevel).find(v => v);
+    if (!lvl) return link();
     const x = avaText(L, zm, { level: lvl });
-    return box(` l${lvl}`, x.badge, x.title, avaSource(L, P, S.ava));
+    return box(` l${lvl}`, x.badge, x.title, `${avaSource(L, P, S.ava)} · ${L('niveau relevé {0}', 'level as of {0}', fmt(R.fetched, hm))}`);
   }
 }

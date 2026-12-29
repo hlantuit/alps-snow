@@ -11,6 +11,8 @@ export function avaText(L, zm, a) {
       : L('Risque d’avalanche {0}/5 · {1} au-dessus de {2}', 'Avalanche danger {0}/5 · {1} above {2}', a.levelHigh, R(a.levelHigh), zm(a.bound))
     : L('Risque d’avalanche {0}/5 · {1}', 'Avalanche danger {0}/5 · {1}', a.level + sub, R(a.level)) };
 }
+// who publishes the bulletin, for a page that shows no level
+export const avaWho = (L, P, ava) => `${ava.provider === 'slf' ? 'SLF' : ava.region ? ava.service : 'Météo-France'}, ${P(ava)}`;
 // where the level comes from
 export const avaSource = (L, P, ava) => (ava.provider === 'slf' ? L('Bulletin d’avalanches SLF, {0}', 'SLF avalanche bulletin, {0}', P(ava))
   : ava.region ? L('Bulletin d’avalanches {0}, {1}', 'Avalanche bulletin {0}, {1}', ava.service, P(ava)) : L('Bulletin Météo-France, {0}, relayé par la station', 'Météo-France bulletin, {0}, via the resort', P(ava)));

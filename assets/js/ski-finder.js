@@ -12,7 +12,7 @@ if (el) {
   // "This weekend": Saturday and Sunday together [sunday, weather, strongest gust, colder day, fresh snow to Sunday evening, [saturday, sunday]]; both must fit the wishes
   const sat = days.find(d => new Date(d + 'T12:00Z').getUTCDay() === 6 && days.includes(paris(Date.parse(d + 'T12:00Z') + 864e5))), sun = sat && paris(Date.parse(sat + 'T12:00Z') + 864e5), BAD = ['rain', 'mixed', 'snow', 'cloud', 'part', 'sun'];
   if (sat) for (const r of rows) { const w = [sat, sun].map(d => r.days.find(x => x[0] === d)); if (w[0] && w[1]) r.we = [sun, BAD.find(k => w.some(x => x[1] === k)), Math.max(w[0][2], w[1][2]), Math.min(w[0][3], w[1][3]), w[1][4], w]; }
-  const single = days.filter((d, i) => i < 3), choices = [...single, ...(sat ? ['we'] : [])], on = (r, d) => (d === 'we' ? r.we : r.days.find(x => x[0] === d));
+  const single = days.filter((d, i) => i < 3), choices = [...single, ...(sat ? [sat, sun].filter(d => !single.includes(d)) : []), ...(sat ? ['we'] : [])], on = (r, d) => (d === 'we' ? r.we : r.days.find(x => x[0] === d));
   const S = { land: '', alt: '', day: single.includes(tomorrow) ? tomorrow : single[0], want: new Set(), from: '', pos: null, km: 150, max: '', n: STEP };
   const town = k => (Object.hasOwn(towns, k) ? towns[k].slice(1) : null);
   try { const o = JSON.parse(localStorage.getItem(KEY)); if (o) { if (town(o.from)) { S.from = o.from; S.pos = town(o.from); } if ([50, 100, 150, 200, 300].includes(o.km)) S.km = o.km; if (['50', '60', '70', '80'].includes(o.max)) S.max = o.max; if (Object.hasOwn(land, o.land)) S.land = o.land; if (['1000', '1200', '1500', '1800'].includes(o.alt)) S.alt = o.alt; } } catch (e) { /* private window */ }
@@ -49,7 +49,7 @@ if (el) {
     $('fd-want').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', S.want.has(b.dataset.k)));
     $('fd-km').disabled = !S.pos;
     out.textContent = (S.pos ? say(t.within, S.km) + colon : '') + (!list.length ? t.none : `${n(list.length)} ${S.want.has('sun') ? t.bySun : S.want.has('fresh') ? t.byFresh : t.byDepth}`);
-    const ahead = S.day === 'we' ? Math.round((Date.parse(sat) - Date.parse(today)) / 864e5) : 0; if (ahead >= 4 && list.length) out.append(` ${say(t.far, ahead)}`);
+    const first = S.day === 'we' ? sat : S.day, ahead = Math.round((Date.parse(first) - Date.parse(today)) / 864e5); if (ahead >= 4 && list.length) out.append(` ${say(t.far, cap(weekday(first)), ahead)}`);
     const go = $('fd-cmp'); go.hidden = shown.length < 2; go.textContent = `${t.compare} →`; go.href = `${cmp}?r=${shown.slice(0, 3).map(x => x.r.id).join(',')}`;
     if (!list.length) {
       const offer = (text, set) => { const b = node('button', 'fd-o', text); b.type = 'button'; b.onclick = () => { set(); again(); }; out.append(b); };
