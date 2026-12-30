@@ -153,7 +153,7 @@ function about(area, S, mode, lang, run, R) {
   const near = others.slice(0, 6);
   out.push(`<p>${esc(mode === 'meteo' ? Lin(l, 'Enneigement et météo des stations voisines :', 'Snow reports and weather of nearby resorts:') : Lin(l, 'Pistes des domaines voisins :', 'Ski runs of nearby areas:'))} ${
     near.map(({ d, v }) => mode === 'meteo' ? `<a href="${R}${pagePath(v.v.id, 'meteo', l)}">${esc(v.v.name)}</a>` : `<a href="${R}${pagePath(d.id, 'pistes', l)}">${esc(d.name)}</a>`).join(', ')}.</p>`);
-  if (mode === 'meteo') out.push(`<p><a href="${R}${l === 'fr' ? '' : l + '/'}${RANK_PATH}">${esc(Lin(l, 'Où y a-t-il le plus de neige ? Le classement du jour des stations des Alpes', 'Where is the most snow? Today’s ranking of the Alpine resorts'))}</a> · <a href="${R}${l === 'fr' ? '' : l + '/'}${CMP_PATH}?r=${dom.id}">${esc(Lin(l, 'Comparer avec d’autres stations', 'Compare with other resorts'))}</a></p>`);
+  if (mode === 'meteo') out.push(`<p><a href="${R}${l === 'fr' ? '' : l + '/'}${RANK_PATH}">${esc(Lin(l, 'Où y a-t-il le plus de neige ? Le classement du jour des stations des Alpes', 'Where is the most snow? Today’s ranking of the Alpine resorts'))}</a> · <a href="${R}${l === 'fr' ? '' : l + '/'}${CMP_PATH}?r=${dom.id}">${esc(Lin(l, 'Comparer avec d’autres stations', 'Compare with other resorts'))}</a> · <a href="${R}${l === 'fr' ? '' : l + '/'}${FC_PATH}">${esc(Lin(l, 'Prévisions de neige dans les Alpes', 'Snow forecast for the Alps'))}</a></p>`);
   return `  <section class="about-resort"><div>\n    ${out.join('\n    ')}\n  </div></section>`;
 }
 
@@ -221,6 +221,7 @@ let HOL; const crowdOf = id => { HOL ??= holidays(readJson); const a = HOL.areas
 const ranked = {}; const rankedRuns = id => (ranked[id] ??= (readJson(`${id}/pistes/data/runs.json`)?.runs || []).filter(rankable).length); // "runs today" block: enough named runs?
 const { footLine, buildContact } = await import('./contact.mjs');
 const { RANK_PATH, buildSnowRanking, snowRows } = await import('./snow-ranking.mjs');
+const { FC_PATH, buildForecast } = await import('./forecast-page.mjs');
 const { finderSection } = await import('./ski-finder.mjs');
 const { CMP_PATH, buildCompare } = await import('./compare.mjs');
 const { avaOpen } = await import('../assets/js/ava-open.js');
@@ -475,7 +476,7 @@ function todayStrip(lang, R, p) {
       : `<div class="tday"><span class="k">${esc(L('Neige fraîche d’ici {0}', 'Fresh snow by {0}', until))}</span><b class="v">0<i> cm</i></b><span class="nm">${esc(L('Pas de chute prévue', 'No snowfall forecast'))}</span></div>`,
     low ? card(esc(L('Le plus de neige en bas des pistes', 'Most snow at the bottom of the runs')), low, `${n(low.cm[0])}<i> cm</i>`, esc(L('en bas des pistes, {0} m', 'bottom of the runs, {0} m', n(Math.round(low.h[0] / 10) * 10)))) : '',
   ].join('');
-  return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small><a class="go-ski" id="go-ski" href="#ski" hidden>${esc(L('Où skier demain ?', 'Where to ski tomorrow?'))} ↓</a></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div>${ACC.medAbs != null && ACC.stations ? `<p class="today-m">${esc(L('Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
+  return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour à {0}', 'updated at {0}', fmt({ hour: '2-digit', minute: '2-digit' }, time)))}</small><a class="go-ski" id="go-ski" href="#ski" hidden>${esc(L('Où skier demain ?', 'Where to ski tomorrow?'))} ↓</a><a class="go-ski" href="${R}${p}${FC_PATH}">${esc(L('Prévisions et cartes météo', 'Forecast and weather maps'))} →</a></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div>${ACC.medAbs != null && ACC.stations ? `<p class="today-m">${esc(L('Ces hauteurs sont testées chaque jour contre {0} stations de mesure : écart typique {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
 }
 // "Where to ski tomorrow?" under the home map (scripts/ski-finder.mjs)
 function finder(lang, R, p) { return todayRows() ? finderSection({ esc, lang, snow: TODAY, compare: `${R}${p}${CMP_PATH}`, link: d => d.villages.map(v => R + pagePath(v.id, 'meteo', lang)) }) : ''; }
@@ -923,6 +924,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
 if (fs.existsSync('assets/data/pass-prices.json')) for (const lang of LANGS) passes(lang);
 // "Where is the snow?": the ski areas ranked by snow on the ground
 buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS, pagePath, acc: ACC });
+if (todayRows()) { const [nw, se] = readJson('assets/data/alps-geo.json').corners; buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow: TODAY, pagePath, relief: [nw[0], nw[1], se[0], se[1]] }); }
 // "How accurate are our snow depths?": each station left out of the model in turn (scripts/accuracy-page.mjs)
 if (todayRows()) buildCompare({ esc, V, BASE, OGIMG, pages, stats, snow: TODAY, pagePath });
 await import('./accuracy-page.mjs').then(m => m.buildAccuracy({ esc, V, BASE, OGIMG, pages, stats, domains: ALL_DOMAINS }));

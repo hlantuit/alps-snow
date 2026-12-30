@@ -33,5 +33,6 @@ index.html
 /snowmap/sun-*.png
 /snowmap/accuracy.json
 /snowmap/forecasts/
+/snowmap/wx/
 /social/**/*.mp4
 /social/**/*.jpg

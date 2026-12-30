@@ -19,7 +19,7 @@ for (const c of commits) for (const f of [...(c.added || []), ...(c.modified || 
 }
 // daily pages
 const hour = Number(process.env.HOUR ?? new Date().getUTCHours());
-if (hour === 6 || process.env.DAILY) for (const l of LANGS) for (const p of ['', RANK_PATH, 'precision/']) urls.add(`${BASE}${pre(l)}${p}`);
+if (hour === 6 || process.env.DAILY) for (const l of LANGS) for (const p of ['', RANK_PATH, 'previsions-neige/', 'precision/']) urls.add(`${BASE}${pre(l)}${p}`);
 
 if (!urls.size) { console.log('IndexNow: nothing to send'); process.exit(0); }
 try {

@@ -39,8 +39,12 @@ jobs:
           if [ "${{ inputs.force }}" = "true" ] || { [ "$OLD" != "$TODAY" ] && [ $H -ge 6 ]; }; then echo "run=1" >> $GITHUB_OUTPUT; echo "wind=1" >> $GITHUB_OUTPUT
           elif [ $H -ge 6 ] && ! grep -q '"gust":' snowmap/snow-map.json; then echo "wind=1" >> $GITHUB_OUTPUT  # MeteoSwiss did not answer earlier today
           else echo "Not due (map of $OLD, $H h Paris)"; fi
+          # weather maps of /previsions-neige/: ECMWF's 00 and 12 UTC runs are online about 7:30 and 19:30 UTC
+          U=$(date -u +%-H); W=$(date -u +%F)T00; [ $U -ge 19 ] && W=$(date -u +%F)T12
+          HAVE=$(grep -o '"run":"[0-9T-]*"' snowmap/wx/wx.json 2>/dev/null | cut -d'"' -f4) || true
+          if { [ $U -ge 7 ] && [ "$HAVE" != "$W" ]; } || [ -z "$HAVE" ]; then echo "wx=1" >> $GITHUB_OUTPUT; fi
       - uses: actions/setup-python@v5
-        if: steps.due.outputs.wind == '1'
+        if: steps.due.outputs.wind == '1' || steps.due.outputs.wx == '1'
         with:
           python-version: '3.12'
       - name: Make the map
@@ -55,6 +59,14 @@ jobs:
         run: |
           pip install --quiet numpy scipy pillow eccodes
           if timeout 600 python scripts/make-wind-sun-map.py; then echo "ok=1" >> $GITHUB_OUTPUT; else echo "::warning::wind and sun maps failed"; fi
+      - name: Weather maps (pressure, jet stream)
+        id: wx
+        if: steps.due.outputs.wx == '1'
+        continue-on-error: true # the snow map and the tests of the day never wait for these maps
+        run: |
+          pip install --quiet numpy scipy contourpy eccodes shapely
+          M=$(md5sum snowmap/wx/wx.json 2>/dev/null || true)
+          if timeout 600 python scripts/make-weather-maps.py && [ "$M" != "$(md5sum snowmap/wx/wx.json)" ]; then echo "ok=1" >> $GITHUB_OUTPUT; else echo "::notice::no new weather maps"; fi
       - uses: actions/setup-node@v4
         if: steps.due.outputs.run == '1'
         with:
@@ -71,7 +83,7 @@ jobs:
           node scripts/forecast/record.mjs save || echo "::warning::forecast record failed"
           timeout 420 node scripts/forecast/record.mjs grade || echo "::warning::forecast grading failed"
       - name: Save and publish
-        if: steps.due.outputs.run == '1' || steps.wind.outputs.ok == '1'
+        if: steps.due.outputs.run == '1' || steps.wind.outputs.ok == '1' || steps.wx.outputs.ok == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

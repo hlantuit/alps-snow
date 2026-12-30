@@ -1,0 +1,52 @@
+/* "Snow forecast for the Alps" (/previsions-neige/, scripts/forecast-page.mjs), on top of snow-ranking.css */
+.fcp { max-width: 1180px; }
+.fcp h1 { font-size: 24px; color: var(--ink-2); margin-bottom: 2px; }
+.fcp .hl { font-size: clamp(30px, 4.6vw, 52px); line-height: 1.04; margin: 22px 0 12px; max-width: 20em; text-wrap: balance; }
+.fcp .lede { font-size: 20px; margin-bottom: 26px; }
+/* weather maps */
+.wx { margin: 0 0 30px; }
+.wx-t, .spans { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; }
+.fcp .wx-t button, .fcp .spans button { padding: 8px 14px; border-radius: 4px; background: #1b2530; color: var(--ink-2); font-size: 16px; font-weight: 600; }
+.fcp .wx button[aria-pressed="true"], .fcp .spans button[aria-pressed="true"] { background: var(--ink); color: #11181f; }
+.wx-m { position: relative; overflow: hidden; border-radius: 6px; background: #1c2f3f; aspect-ratio: 16 / 10; }
+.wx-i, .wx-i img, .wx-i .lab { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.wx-i img { transition: opacity .45s; }
+.wx-i .lab[hidden] { display: none; }
+.lab text { font-family: var(--head); text-anchor: middle; paint-order: stroke; stroke: #11181f; stroke-linejoin: round; }
+.lab .v { font-size: 20px; fill: #f3f5f6; stroke-width: 5; stroke-opacity: .7; } .lab .p { font-size: 24px; font-weight: 600; fill: #fff; stroke-width: 5; }
+.lab .L, .lab .H { font-size: 66px; font-weight: 800; stroke-width: 7; } .lab .L { fill: #cfe9ff; } .lab .H { fill: #ffd9a3; }
+.wx-d { display: flex; gap: 4px; margin-top: 8px; }
+.fcp .wx-d button { flex: 1 1 0; padding: 8px 4px; border-radius: 4px; background: #1b2530; color: var(--ink-2); font-size: 15px; line-height: 1.2; } .wx-d b { font: 700 18px/1.2 var(--head); }
+.fcp .wx-d button:hover, .fcp .wx-t button:hover, .fcp .spans button:hover { background: #2a3643; } .fcp .wx button[aria-pressed="true"]:hover, .fcp .spans button[aria-pressed="true"]:hover { background: var(--ink); }
+.fcp .wx-d .play { flex: 0 0 52px; } .play::before { content: ''; display: inline-block; width: 13px; height: 16px; background: var(--ink); clip-path: polygon(0 0, 100% 50%, 0 100%); } .play.on::before { clip-path: polygon(0 0, 35% 0, 35% 100%, 65% 100%, 65% 0, 100% 0, 100% 100%, 0 100%); }
+.fcp .wx-c { max-width: none; margin: 12px 0 10px; color: var(--ink); min-height: 3.1em; } .wx-c b { margin-right: 6px; } .wx-c[hidden], .wx-l[hidden] { display: none !important; }
+.wx-l { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; font-size: 14px; color: var(--ink-2); } .wx-l i { font-style: normal; } .wx-l > span { display: inline-flex; align-items: center; gap: 7px; }
+.wx-l .bar { width: 170px; height: 10px; border-radius: 2px; } .wx-l .bar.t { background: linear-gradient(90deg, #7fb2e3, #478abf 18%, #2f678e 33%, #264a63 45%, #303f4d 55%, #6b5148 65%, #a66a4a 75%, #d68c54 88%, #f2c384); } .wx-l .bar.w { background: linear-gradient(90deg, #1c2f3f, #245672 32%, #3a86a3 54%, #8cc3c9 76%, #f4ecd2); }
+.wx-l .bar + .lbl { margin-left: -10px; } .wx-l .lbl i:nth-child(2) { color: var(--ink); }
+.wx-l .ds, .wx-l .dr { width: 22px; height: 6px; background: radial-gradient(circle, #fff 2.6px, transparent 3px) 0 0 / 7.3px 6px; } .wx-l .dr { background-image: radial-gradient(circle, #7fd0e6 2.6px, transparent 3px); }
+.wx-l .ln { width: 22px; height: 2px; background: #fff; } .wx-l .al { width: 18px; height: 10px; border: 2px solid #ffd630; border-radius: 4px; }
+/* the explanation */
+.say { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px 36px; margin: 0 0 8px; }
+.fcp h3 { font-size: 21px; margin: 0 0 6px; } .fcp .say p { margin-bottom: 10px; color: var(--ink); }
+/* the week by region */
+.wk { min-width: 640px; padding: 4px 16px 8px; } .wk > div { display: grid; grid-template-columns: minmax(170px, 1.7fr) repeat(6, 1fr) 74px; align-items: end; border-top: 1px solid rgba(170, 190, 208, 0.14); }
+.wk > .h { border: 0; } .wk > .h span { padding: 10px 0; text-align: center; font-size: 15px; color: var(--ink-2); } .wk > div > b { align-self: center; font-weight: 600; line-height: 1.25; }
+.wk [role="cell"] { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; min-height: 104px; padding: 6px 0; }
+.wk [role="cell"] i { width: 62%; background: linear-gradient(#e8f4fc, #6ea0d6); border-radius: 3px 3px 0 0; margin-bottom: 4px; } .wk strong { font: 700 20px/1.1 var(--head); } .fcp .wk small { font-size: 13px; line-height: 1.3; }
+.fcp .wk .sum { justify-content: center; } .fcp .wk .sum strong { font-size: 26px; }
+/* snow on the relief */
+.spans .key { display: inline-flex; align-items: center; gap: 14px; margin-left: auto; font-size: 14px; color: var(--ink-2); } .key span { display: inline-flex; align-items: center; gap: 5px; } .key circle, .amap circle { fill: #eaf5fd; fill-opacity: .82; stroke: #11181f; stroke-width: 1; }
+.amap { overflow: hidden; border-radius: 6px; } .amap > div { position: relative; } .amap img { display: block; width: 100%; height: auto; } .amap svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.amap circle { transition: r .4s; } .amap circle.no { fill: #8694a1; } .amap a:hover circle, .amap a:focus-visible circle { fill: #ffd630; }
+@media (max-width: 640px) {
+  .fcp h1 { font-size: 19px; } .fcp .hl { margin-top: 14px; } .fcp .lede { font-size: 18px; }
+  /* the maps keep Europe and the near Atlantic */
+  .wx, .amap { margin-left: -12px; margin-right: -12px; } .wx-m, .amap { border-radius: 0; } .wx-m { aspect-ratio: 1 / 1; } .wx-i { width: 160%; left: -42%; right: auto; }
+  .lab .v { font-size: 29px; } .lab .p { font-size: 34px; } .lab .L, .lab .H { font-size: 84px; }
+  .wx-t, .wx-c, .wx-l { padding: 0 12px; } .wx-d { padding: 0 6px; gap: 3px; } .fcp .wx-d button { font-size: 13px; min-height: 48px; } .fcp .wx-d .play { flex-basis: 40px; }
+  .wx-t { align-items: stretch; } .wx-l .bar + .lbl { margin-left: 0; } .wx-l .bar { width: 100%; }
+  .fcp .wx-t button { flex: 1; padding: 10px 6px; font-size: 15px; } .fcp .wx-c { min-height: 6.2em; }
+  .wk { min-width: 0; padding: 0 10px 6px; } .wk > div { grid-template-columns: repeat(6, 1fr) 48px; } .wk > .h span:first-child { display: none; } .wk > div > b { grid-column: 1 / -1; padding-top: 10px; } .wk [role="cell"] { min-height: 92px; } .fcp .wk small { font-size: 12px; } .fcp .wk .sum strong { font-size: 22px; }
+  .spans .key { margin-left: 0; gap: 10px; } .amap > div { width: 125%; left: -8%; }
+}
+@media (prefers-reduced-motion: reduce) { .wx-i img, .amap circle { transition: none; } }

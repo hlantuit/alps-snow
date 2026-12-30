@@ -242,6 +242,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   stands in for a missing 06 UTC one: before 17 Dec 2026 both were dropped without a word (La Thuile ran on none). Every area was checked that day.
   Tyrol has its own provider `tirol` (Land Tirol `ogd.geojson`, CC BY 4.0, fixed credit wording in `credits`): present values only, so the depths of past mornings
   build up in obs.json. Test a change by hiding a station from the model (76 tests in Tyrol: typical error 11 cm, 17 cm before these stations).
+- **Snow forecast for the Alps** (`/previsions-neige/`, 30 Dec 2026, owner): `scripts/forecast-page.mjs` writes the page and its text from the figures at every publication (five languages; headline, situation, by day 3, what comes next: rules, no AI),
+  with our own blend for the snow (`snowRows()`), never cm after day 6. "A typical ski area" is the median of its region, half-way up the runs. Weather maps: `scripts/make-weather-maps.py` (ECMWF open data, CC BY 4.0; pressure, 1500 m temperature,
+  rain or snow dots; jet stream) → `snowmap/wx/` (branch live), twice a day by `snow-map.yml`; without maps younger than 40 h the page is built without them. Outlines: `assets/data/weather-map-base.json` (`--base`). Skipass was the model for the structure only.
 - **Accuracy test** (`/precision/`, 20 Dec 2026): `scripts/accuracy.mjs` leaves each station out of the snow model's correction in turn
   (from `check` in snowprofile.json: id, z, measured, modelled before correction, distance weight, time) and compares with its reading;
   `accuracy-page.mjs` builds the page with every publication; `snow-map.yml` appends one line a day to `snowmap/accuracy.json` (live branch).
