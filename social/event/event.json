@@ -1,34 +1,28 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-30",
  "ev": "big",
- "key": "event/2026-12-22",
- "keys": [
-  "tauplitz"
- ],
+ "lang": "en",
+ "key": "event/2026-12-30",
  "media": [
-  "2026-12-22/ev-1.jpg",
-  "2026-12-22/ev-2.jpg"
+  "2026-12-30/ev.mp4"
  ],
- "title": "Up to 73 cm of fresh snow in 48 hours at Tauplitz – Bad Mitterndorf",
- "alt": [
-  "Up to 73 cm of fresh snow in 48 hours at Tauplitz – Bad Mitterndorf, Wednesday–Thursday: forecast fresh snow at the top lift of the ten snowiest ski areas.",
-  "Day by day forecast of fresh snow for the five snowiest ski areas, with the height above which it falls as snow."
+ "cover": "2026-12-30/ev.jpg",
+ "keys": [
+  "la-rosiere"
  ],
- "caption": "Tauplitz – Bad Mitterndorf, Dachstein West, Schladming 4-Berge: up to 73 cm of fresh snow in 48 hours at Tauplitz – Bad Mitterndorf, Wednesday–Thursday.\n\n1. Tauplitz – Bad Mitterndorf: 73 cm\n2. Dachstein West: 64 cm\n3. Schladming 4-Berge: 61 cm\n4. Almenwelt Lofer: 58 cm\n5. Hochkönig: 54 cm\n\nForecast at the top lift of each area, for the 48 hours with the most snow.\n\n—\n\nJusqu’à 73 cm de neige fraîche en 48 heures à Tauplitz – Bad Mitterndorf, mercredi–jeudi.\n\n1. Tauplitz – Bad Mitterndorf : 73 cm\n2. Dachstein West : 64 cm\n3. Schladming 4-Berge : 61 cm\n4. Almenwelt Lofer : 58 cm\n5. Hochkönig : 54 cm\n\nPrévision au sommet de chaque domaine, sur les 48 heures les plus neigeuses.\n\n—\n\nBis zu 73 cm Neuschnee in 48 Stunden in Tauplitz – Bad Mitterndorf, Mittwoch–Donnerstag.\n\n1. Tauplitz – Bad Mitterndorf: 73 cm\n2. Dachstein West: 64 cm\n3. Schladming 4-Berge: 61 cm\n4. Almenwelt Lofer: 58 cm\n5. Hochkönig: 54 cm\n\nPrognose an der Bergstation jedes Skigebiets, für die 48 Stunden mit dem meisten Schnee.\n\nSnow forecast for every resort: pistemeter.com, link in bio · Prévisions de toutes les stations : lien en bio · Prognosen für jedes Skigebiet: Link in der Bio.\n🌍 Available in EN · FR · DE · NL · IT\nForecast: Pistemeter, from Open-Meteo models (ECMWF, Météo-France, MeteoSwiss, DWD…).\n\n#tauplitzbadmitterndorf #dachsteinwest #schladming4berge #neige #skialpes",
+ "title": "Up to 194 cm of snow for New Year?",
+ "caption": "La Rosière, Tignes – Val d'Isère, Arêches-Beaufort: up to 194 cm of snow for New Year? ❄️\n\nNew snow forecast at the top of the runs, 31 Dec – 4 Jan, with the likely range:\n1. La Rosière: 194 cm (82 to 235)\n2. Tignes – Val d'Isère: 186 cm (79 to 226)\n3. Arêches-Beaufort: 178 cm (76 to 216)\n4. Les 3 Vallées: 163 cm (69 to 198)\n5. Les Contamines-Montjoie: 152 cm (65 to 185)\n\nHow sure is that? The ranges come from two winters of our own forecasts, compared with fresh snow measured by hand at 148 stations. They hold about 8 times out of 10, less often in the largest storms.\n\nLast week, 44 of our 66 forecasts for the next day were within 5 cm (days with 3 cm or more). Largest miss: Sonnblick, 59 cm forecast, 115 measured.\n\nSo much new snow raises the avalanche danger: read the bulletin before you leave the marked runs.\n\nForecast for every resort: pistemeter.com, link in bio\n📍 @larosiere1850 @tignesofficiel @arechesbeaufort @les3vallees_officiel @lescontamines\n🌍 Available in EN · FR · DE · NL · IT\nForecast: Pistemeter, from Open-Meteo models (ECMWF, Météo-France, MeteoSwiss, DWD…). Snow measured by Météo-France, SLF, GeoSphere Austria and DWD.\n\n#larosiere #tignesvaldisere #arechesbeaufort #enneigement #skialpes",
  "ok": null,
- "posted": {
-  "id": "17925253668529376",
-  "at": "2026-12-22T12:14:36.157Z",
-  "kind": "2 pictures",
-  "key": "event/2026-12-22"
- },
- "made": "2026-12-22T09:14:12.960Z",
+ "posted": null,
+ "made": "2026-12-30T06:16:20.358Z",
  "history": [
   {
    "id": "17925253668529376",
    "at": "2026-12-22T12:14:36.157Z",
    "kind": "2 pictures",
-   "key": "event/2026-12-22"
+   "key": "event/2026-12-22",
+   "date": "2026-12-22",
+   "ev": "big"
   }
  ]
 }
