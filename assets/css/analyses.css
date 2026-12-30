@@ -67,25 +67,35 @@
 .cb { position: relative; display: flex; height: 14px; }
 .cb i { display: block; height: 100%; } .cb em { position: absolute; top: 6px; height: 2px; background: var(--ink); box-shadow: 0 0 0 1px rgba(17, 24, 31, 0.85); }
 @media (max-width: 640px) { .cform { grid-template-columns: 1fr; } .post .crows li { grid-template-columns: 1fr auto; gap: 3px 10px; } .cb { grid-column: 1 / -1; grid-row: 2; } }
-/* the figures come to life (assets/js/figures.js): the row under the pointer stands out, its figures in a small box */
+/* the figures (scripts/figures.mjs): `wide`, and `nar` on phones; assets/js/figures.js animates them */
 .post figure { position: relative; }
-.bars.live .dim { opacity: 0.32; }
-.bars.live rect, .bars.live circle, .bars.live text, .bars.live .r { transition: opacity 0.15s; }
-.ctip { position: absolute; z-index: 3; left: 0; top: 0; max-width: 260px; padding: 7px 11px; border-radius: 4px; background: #f3f5f6; color: #11181f; font: 600 13.5px/1.3 var(--font); pointer-events: none; opacity: 0; transition: opacity 0.12s; }
-.ctip b { display: block; font: 800 17px/1.2 var(--head); }
+.fg .ttl { fill: var(--ink); font: 800 17px var(--head); }
+.fg .l { font: 700 14.5px var(--head); }
+.fg .l.sub { font-weight: 500; fill: var(--ink-2); }
+.fg .ar { fill: var(--ink-2); font-weight: 500; }
+.fg .v { fill: var(--ink); font: 700 14.5px var(--head); font-variant-numeric: tabular-nums; }
+.fg .mo { font-weight: 700; fill: var(--ink-2); }
+.fg .hv { font: 700 11px var(--head); }
+.fg .hv.dk { fill: #11181f; }
+.fg .hl { fill: rgba(159, 208, 242, 0.13); }
+.fg .best .v { fill: var(--accent); }
+.fg .tr { opacity: 0.5; }
+.fg .tr.c-black { opacity: 1; }
+.fg .dot, .fg .ring { stroke: #1b2530; stroke-width: 2; }
+.fg .dot.c-black { stroke: #f3f5f6; stroke-width: 1.6; }
+.fg .tk { stroke: var(--ink-3); stroke-width: 4; stroke-linecap: round; opacity: 0.6; }
+.fg .kd { fill: var(--ink); }
+.bars .k-range { fill: #7fd4ff; opacity: 0.5; }
+.zbox .fg .sky { fill: rgba(159, 208, 242, 0.06); } /* the copy cannot reach the gradient of a hidden drawing */
+.fg.live .dim { opacity: 0.32; }
+.fg.live .r, .fg.live circle { transition: opacity 0.15s; }
+.ctip { position: absolute; z-index: 3; left: 0; top: 0; max-width: 280px; padding: 7px 11px; border-radius: 4px; background: #f3f5f6; color: #11181f; font: 600 13.5px/1.35 var(--font); pointer-events: none; opacity: 0; transition: opacity 0.12s; }
+.ctip b, .ctip span { display: block; }
+.ctip b { font: 800 17px/1.2 var(--head); }
+.ctip i { display: block; font-style: normal; font-weight: 500; }
+.ctip svg { width: 10px; height: 10px; display: inline-block; margin-right: 6px; }
 .ctip.on { opacity: 1; }
-/* runs on a scale of heights (scripts/starts.mjs) */
-.alt .l { font-size: 14.5px; font-weight: 700; font-family: var(--head); }
-.alt .ar { fill: var(--ink-2); font-weight: 500; }
-.alt .v { fill: var(--ink); font: 700 14.5px var(--head); font-variant-numeric: tabular-nums; }
-.alt .tr { opacity: 0.5; }
-.alt .tr.c-black { opacity: 1; }
-.alt .dot { stroke: #1b2530; stroke-width: 2; }
-.alt .dot.c-black { stroke: #f3f5f6; stroke-width: 1.6; }
-.alt .hl { fill: rgba(159, 208, 242, 0.13); }
-.alt .best .v { fill: var(--accent); }
-.alt .tk { stroke: var(--ink-3); stroke-width: 4; stroke-linecap: round; opacity: 0.6; }
-.alt .kd { fill: var(--ink); }
-.alt.nar { display: none; }
-@media (max-width: 640px) { .alt.wide { display: none; } .alt.nar { display: block; } .zbox .alt.wide { display: block; } .post figure:has(> .alt) { padding: 12px 8px; } }
-.zbox .alt .sky { fill: rgba(159, 208, 242, 0.06); } /* the copy cannot reach the gradient of a hidden drawing */
+.fgmore { display: block; margin: 12px 0 2px; padding: 9px 16px; border: 1px solid rgba(170, 190, 208, 0.35); border-radius: 4px; background: #11181f; color: var(--ink); font: 700 15px var(--font); cursor: pointer; }
+.fgmore:hover, .fgmore:focus-visible { border-color: var(--accent); }
+.fg.nar, .fgmore.nar { display: none; }
+@media (max-width: 640px) { .fg.wide, .fgmore.wide { display: none; } .fg.nar, .fgmore.nar { display: block; } .zbox .fg.wide { display: block; } .post figure:has(> .fg) { padding: 12px 8px; } }

@@ -7,6 +7,7 @@
 // Austrians by state; South Tyrol: Italians by region), else by population × exp(−distance / D_KM). Countries without
 // holiday data ('other') and foreign guests not split by country (France, most of Italy) are left out: the index is then
 // that of the guests it can follow (coverage in h-cover-*). Says nothing about weekends, day skiers or snow.
+import { heatFig, rowsFig } from './figures.mjs';
 import { ALL_DOMAINS } from '../assets/js/config.js';
 
 export const D_KM = 300, D_ALT = [150, 600];
@@ -114,33 +115,19 @@ export function holidayFacts(D, n, lang) {
 
 export function holidayFigs(D, { esc, fmtN, Lin }) {
   const COLS = { FR: '#3e8bff', DE: '#ffd27f', NL: '#ff9f7f', BE: '#e5534b', CH: '#c58cff', AT: '#3fae6e', IT: '#7fd4ff', GB: '#d0d6e0', LU: '#8aa0c8', PL: '#b0803f', CZ: '#6a7f9e', SK: '#4f6a5a', DK: '#e88fbf' };
-  const heat = (lang, rows, aria, { lw = 210, fmtCell }) => {
-    const W = 760, cw = (W - lw - 6) / D.nw, row = 20, top = 40, H = top + rows.length * row + 8, M = MON[lang] || MON.en;
+  const heat = (lang, rows, title, { lw = 210, fmtCell }) => { const M = MON[lang] || MON.en;
     // two header lines: the month where it changes, the day of the Saturday each week starts
-    const head = D.weeks.map((w, k) => { const [, m, d] = w.split('-').map(Number), x = (lw + k * cw + cw / 2).toFixed(1), newM = !k || +D.weeks[k - 1].split('-')[1] !== m;
-      return (newM ? `<text x="${(lw + k * cw + 2).toFixed(1)}" y="${top - 22}" class="t" font-size="10.5">${esc(M[m - 1])}</text>` : '') + `<text x="${x}" y="${top - 8}" class="t" text-anchor="middle" font-size="10">${d}</text>`; }).join('');
-    const head2 = D.weeks.map((w, k) => k % 2 ? '' : `<rect x="${(lw + k * cw).toFixed(1)}" y="${top - 18}" width="${cw.toFixed(1)}" height="${H - top + 10}" fill="rgba(148,180,255,0.04)"/>`).join('');
-    const body = rows.map((o, i) => { const y = top + i * row;
-      return `<text x="${lw - 8}" y="${y + 14}" class="l s" text-anchor="end">${esc(o.label)}<title>${esc(o.title || o.label)}</title></text>` +
-        o.v.map((v, k) => `<rect x="${(lw + k * cw + 1).toFixed(1)}" y="${y + 2}" width="${(cw - 2).toFixed(1)}" height="${row - 4}" rx="2" class="hm" fill-opacity="${(0.06 + 0.94 * Math.min(1, v / (o.max || 1))).toFixed(2)}"><title>${esc(`${o.title || o.label} · ${weekLabel(D.weeks[k], lang)}: ${fmtCell(v)}`)}</title></rect>` +
-          (fmtCell && cw > 22 ? `<text x="${(lw + k * cw + cw / 2).toFixed(1)}" y="${y + 14}" class="hv" text-anchor="middle">${esc(fmtCell(v, true))}</text>` : '')).join(''); }).join('\n');
-    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(aria)}">${head2}${head}${body}</svg>`;
-  };
+    return heatFig({ title, lw, cols: D.weeks.map((w, k) => { const [, m, d] = w.split('-').map(Number); return { month: !k || +D.weeks[k - 1].split('-')[1] !== m ? M[m - 1] : '', day: d }; }),
+      rows: rows.map(o => ({ name: o.label, full: o.title, cells: o.v.map((v, k) => ({ o: 0.06 + 0.94 * Math.min(1, v / (o.max || 1)), text: fmtCell(v, true), tip: `${weekLabel(D.weeks[k], lang)}|${fmtCell(v)}` })) })) }, { esc }); };
   return {
     // millions of people on school holiday each week, stacked by country
     'holidays-weeks': lang => {
       const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
       const order = [...D.countries].sort((p, q) => D.popC[q] - D.popC[p]);
-      const W = 760, lw = 70, rw = 60, row = 20, top = 58, H = top + D.nw * row + 30;
-      const max = Math.ceil(Math.max(...D.total) / 1e6 / 50) * 50, X = v => lw + v / 1e6 / max * (W - lw - rw), ticks = [];
-      for (let v = 0; v <= max; v += 50) ticks.push(v);
-      const legend = order.map((c, i) => `<rect x="${lw + (i % 7) * 96}" y="${6 + Math.floor(i / 7) * 18}" width="10" height="10" rx="2" fill="${COLS[c] || '#888'}"/><text x="${lw + (i % 7) * 96 + 14}" y="${15 + Math.floor(i / 7) * 18}" class="t">${esc(countryName(c, lang))}</text>`).join('');
-      const bars = D.weeks.map((w, k) => { const y = top + k * row; let x = lw;
-        return `<text x="${lw - 8}" y="${y + 14}" class="l s" text-anchor="end">${esc(weekLabel(w, lang))}</text>` + order.map(c => { const v = D.byC[c][k], wd = X(v) - lw; const o = `<rect x="${x.toFixed(1)}" y="${y + 3}" width="${Math.max(0, wd).toFixed(1)}" height="${row - 6}" fill="${COLS[c] || '#888'}"><title>${esc(`${countryName(c, lang)} · ${weekLabel(w, lang)}: ${fmtN(v / 1e6, lang, 1)} M`)}</title></rect>`; x += wd; return o; }).join('') +
-          `<text x="${(x + 5).toFixed(1)}" y="${y + 14}" class="v">${fmtN(D.total[k] / 1e6, lang)} M</text>`; }).join('\n');
-      return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Millions de personnes en vacances scolaires chaque semaine, par pays', 'Millions of people on school holiday each week, by country'))}">
-${legend}${ticks.map(v => `<line x1="${X(v * 1e6)}" x2="${X(v * 1e6)}" y1="${top - 4}" y2="${H - 26}" class="g"/><text x="${X(v * 1e6)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} M</text>`).join('')}
-${bars}</svg>`;
+      const M = v => `${fmtN(v / 1e6, lang, 1)} M`, off = D.weeks.map((w, k) => order.map(c => [c, D.byC[c][k]]).filter(x => x[1] > 0));
+      return rowsFig({ title: L('Millions de personnes en vacances scolaires chaque semaine, par pays', 'Millions of people on school holiday each week, by country'), legend: order.map(c => [COLS[c] || '#888888', countryName(c, lang)]), max: Math.ceil(Math.max(...D.total) / 1e6 / 50) * 50, step: 50, tick: v => `${fmtN(v, lang)} M`, lw: 80,
+        rows: D.weeks.map((w, k) => { let x = 0; return { name: weekLabel(w, lang), segs: off[k].length ? off[k].map(([c, v]) => { const s = [x, x + v / 1e6, COLS[c] || '#888888']; x += v / 1e6; return s; }) : [[0, 0, '#888888']], value: `${fmtN(D.total[k] / 1e6, lang)} M`,
+          tip: `${weekLabel(w, lang)}|${M(D.total[k])}|${[...off[k]].sort((p, q) => q[1] - p[1]).slice(0, 6).map(([c, v]) => `${COLS[c] || '#888888'}~${countryName(c, lang)}: ${M(v)}`).join('|')}` }; }) }, { esc });
     },
     // the calendar: which regions are off which week (regions with the same calendar on one row, largest first)
     'holidays-calendar': lang => {
@@ -150,7 +137,7 @@ ${bars}</svg>`;
       const rows = keep.sort((p, q) => p.c === q.c ? q.pop - p.pop : D.popC[q.c] - D.popC[p.c]).map(g => {
         const nm = g.names.length > 2 ? `${g.names.slice(0, 2).join(', ')} +${g.names.length - 2}` : g.names.join(', ');
         const lbl = `${countryName(g.c, lang)} · ${nm}`;
-        return { label: lbl.length > 32 ? lbl.slice(0, 31) + '…' : lbl, title: `${countryName(g.c, lang)}: ${g.names.join(', ')} (${fmtN(g.pop / 1e6, lang, 1)} M)`, v: g.off, max: 1 }; });
+        return { label: lbl, title: `${countryName(g.c, lang)}: ${g.names.join(', ')} (${fmtN(g.pop / 1e6, lang, 1)} M)`, v: g.off, max: 1 }; });
       return heat(lang, rows, L('Semaines de vacances scolaires par région', 'School holiday weeks by region'), { lw: 230, fmtCell: (v, short) => short ? (v >= 0.99 ? '' : v > 0 ? `${Math.round(v * 5)}/5` : '') : L('{0} jours d’école sur 5 en vacances', '{0} of 5 school days off', fmtN(v * 5, lang)) });
     },
     // crowd index per week: the ski areas of each country (mean) and Les Sybelles

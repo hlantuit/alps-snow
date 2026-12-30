@@ -1,6 +1,7 @@
 // Records of the ski areas, for the records post (/analyses/records/). Alps: the runs and lifts of every portal domain
 // (runs.json, LiDAR / national terrain models); world: assets/data/world-records.json (scripts/passes-world/records.py,
 // one OpenStreetMap + 30 m terrain method for the world areas of /forfaits/).
+import { rowsFig } from './figures.mjs';
 import { ALL_DOMAINS } from '../assets/js/config.js';
 
 // a run shared by two portal domains (Sellaronda, Zermatt–Cervinia, Grand Massif runs inside the Chamonix box) is
@@ -142,25 +143,17 @@ export function recordFacts(R, n) {
 
 // three bar charts; Les Sybelles always has its row, in the same style as the others
 export function recordFigs(R, { esc, fmtN, Lin }) {
-  const bars = (lang, rows, { aria, unit, max, step, value, legend = '' }) => {
-    const W = 760, lw = 300, rw = 110, row = 19, top = legend ? 30 : 8, H = top + rows.length * row + 30, X = v => lw + v / max * (W - lw - rw);
-    const ticks = []; for (let v = 0; v <= max + 1e-9; v += step) ticks.push(v);
-    const cut = s => s.length > 44 ? s.slice(0, 43).trimEnd() + '…' : s;
-    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(aria)}">${legend}
-${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top - 4}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)}${unit}</text>`).join('')}
-${rows.map((o, i) => { const y = top + i * row;
-      return `<text x="${lw - 8}" y="${y + 13}" class="l s" text-anchor="end">${esc(cut(o.label))} <tspan class="cc">${o.cc}</tspan><title>${esc(o.label)}</title></text><rect x="${lw}" y="${y + 3}" width="${Math.max(1, X(o.v) - lw).toFixed(1)}" height="${row - 6}" rx="3" class="${o.cls}"><title>${esc(o.label)}</title></rect><text x="${(X(o.v) + 5).toFixed(1)}" y="${y + 13}" class="v">${esc(value(o))}</text>`; }).join('\n')}
-</svg>`;
-  };
+  const bars = (lang, rows, { aria, unit, max, step, value, legend }) => rowsFig({ title: aria, legend, max, step, tick: v => `${fmtN(v, lang)}${unit}`, lw: 300, rw: 40,
+    rows: rows.map((o, i) => ({ name: o.name, area: o.area, cc: o.cc, segs: [[0, o.v, o.cls]], value: value(o), tip: `${o.label}|${o.tip || value(o)}`, best: legend && i === rows.findIndex(q => q.cls !== 'k-sch') })) }, { esc });
   const add = (rows, x) => rows.some(o => o.id === x.id) ? rows : [...rows, x];
-  const rl = r => ({ id: r.id + r.aid, label: `${r.name} — ${r.area}`, cc: r.cc, cls: `c-${r.colour}`, r });
+  const rl = r => ({ id: r.id + r.aid, name: r.name, area: r.area, label: `${r.name} — ${r.area}`, cc: r.cc, cls: `c-${r.colour}`, r });
   return {
     'records-longest': lang => {
       const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
       let rows = R.longest.slice(0, 12).map(r => ({ ...rl(r), v: r.len / 1000 }));
       rows = add(rows, { ...rl(R.syb.longest), v: R.syb.longest.len / 1000 });
-      rows = [...rows, ...R.world.runs.slice(0, 5).map(r => ({ id: 'w' + r.osm[0], label: `${r.name} — ${r.area}`, cc: r.cc, cls: 'k-sch', v: r.len / 1000 }))].sort((a, b) => b.v - a.v);
-      const legend = `<rect x="300" y="6" width="10" height="10" rx="2" class="k-sch"/><text x="314" y="15" class="t">${esc(L('Hors des Alpes (OpenStreetMap, même méthode pour tous)', 'Outside the Alps (OpenStreetMap, one method for all)'))}</text>`;
+      rows = [...rows, ...R.world.runs.slice(0, 5).map(r => ({ id: 'w' + r.osm[0], name: r.name, area: r.area, label: `${r.name} — ${r.area}`, cc: r.cc, cls: 'k-sch', v: r.len / 1000 }))].sort((a, b) => b.v - a.v);
+      const legend = [['k-sch', L('Hors des Alpes (OpenStreetMap, même méthode pour tous)', 'Outside the Alps (OpenStreetMap, one method for all)')]];
       return bars(lang, rows, { aria: L('Les plus longues pistes mesurées', 'The longest runs, measured'), unit: ' km', max: Math.ceil(rows[0].v * 1.2 / 2) * 2, step: 2, legend, value: o => `${fmtN(o.v, lang, 1)} km` });
     },
     'records-steepest': lang => {
@@ -171,8 +164,8 @@ ${rows.map((o, i) => { const y = top + i * row;
     },
     'records-descent': lang => {
       const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
-      let rows = R.descents.slice(0, 14).map(a => ({ id: a.id, label: a.name, cc: a.cc, cls: 'h', v: a.descent.km, a }));
-      rows = add(rows, (a => ({ id: a.id, label: a.name, cc: a.cc, cls: 'h', v: a.descent.km, a }))(R.syb.area));
+      let rows = R.descents.slice(0, 14).map(a => ({ id: a.id, name: a.name, label: a.name, cc: a.cc, cls: 'h', v: a.descent.km, a }));
+      rows = add(rows, (a => ({ id: a.id, name: a.name, label: a.name, cc: a.cc, cls: 'h', v: a.descent.km, a }))(R.syb.area));
       return bars(lang, rows, { aria: L('La plus longue descente de chaque domaine, pistes enchaînées', 'The longest descent of each ski area, runs chained'), unit: ' km', max: Math.ceil(rows[0].v * 1.3 / 5) * 5, step: 5,
         value: o => `${fmtN(o.v, lang, 1)} km · ${fmtN(o.a.descent.drop, lang)} m` });
     },

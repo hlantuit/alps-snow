@@ -3,6 +3,7 @@
 // Counts follow observers as much as animals: the post compares species with the number of records (a log-log
 // trend), so an area is "rich" when it has more species than its number of records predicts.
 
+import { rowsFig, wrap } from './figures.mjs';
 const SYB = 'les-sybelles';
 const MONTHS = { fr: ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'],
   en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
@@ -79,39 +80,34 @@ export function wildlifeFacts(D, n) {
 }
 
 export function wildlifeFigs(D, { esc, fmtN, Lin }) {
-  const bars = (lang, rows, { aria, unit, max, step, value }) => {
-    const W = 760, lw = 300, rw = 110, row = 19, top = 8, H = top + rows.length * row + 30, X = v => lw + v / max * (W - lw - rw);
-    const ticks = []; for (let v = 0; v <= max + 1e-9; v += step) ticks.push(v);
-    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(aria)}">
-${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top - 4}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)}${unit}</text>`).join('')}
-${rows.map((o, i) => { const y = top + i * row;
-      return `<text x="${lw - 8}" y="${y + 13}" class="l s" text-anchor="end">${o.html || esc(o.label)}${o.cc ? ` <tspan class="cc">${o.cc}</tspan>` : ''}</text><rect x="${lw}" y="${y + 3}" width="${Math.max(1, X(o.v) - lw).toFixed(1)}" height="${row - 6}" rx="3" class="${o.cls || 'h'}"/><text x="${(X(o.v) + 5).toFixed(1)}" y="${y + 13}" class="v">${esc(value(o))}</text>`; }).join('\n')}
-</svg>`;
-  };
+  const bars = (lang, rows, { aria, unit, max, step, value }) => rowsFig({ title: aria, max, step, tick: v => `${fmtN(v, lang)}${unit}`, lw: 190, rw: 90,
+    rows: rows.map(o => ({ name: o.label, segs: [[0, o.v, o.cls || 'h']], value: value(o), tip: `${o.label}|${value(o)}` })) }, { esc });
   return {
     // species against records, log-log, with the trend: labels for the richest, the poorest and Les Sybelles
     'wildlife-effort': lang => {
       const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
-      const W = 760, H = 460, l = 64, r = 44, t = 14, b = 48;
+      const draw = nar => { const W = nar ? 360 : 760, H = nar ? 470 : 500, l = nar ? 52 : 58, r = nar ? 12 : 44, t = nar ? 82 : 54, b = 48;
       const lx = D.areas.map(a => Math.log10(a.records)), ly = D.areas.map(a => Math.log10(a.species));
       const x0 = Math.floor(Math.min(...lx) * 2) / 2, x1 = Math.ceil(Math.max(...lx) * 2) / 2, y0 = Math.floor(Math.min(...ly) * 4) / 4, y1 = Math.ceil(Math.max(...ly) * 4) / 4;
       const X = v => l + (Math.log10(v) - x0) / (x1 - x0) * (W - l - r), Y = v => H - b - (Math.log10(v) - y0) / (y1 - y0) * (H - t - b);
       const grid = [], ax = [];
-      for (let e = Math.ceil(x0); e <= x1; e++) for (const m of [1, 2, 5]) { const v = m * 10 ** e; if (Math.log10(v) < x0 || Math.log10(v) > x1) continue;
-        grid.push(`<line x1="${X(v)}" x2="${X(v)}" y1="${t}" y2="${H - b}" class="g"/>`); ax.push(`<text x="${X(v)}" y="${H - b + 16}" class="t" text-anchor="middle">${fmtN(v, lang)}</text>`); }
+      for (let e = Math.ceil(x0); e <= x1; e++) for (const m of [1, 2, 5]) { const v = m * 10 ** e; if (Math.log10(v) < x0 || Math.log10(v) > x1 || (nar && m > 1)) continue;
+        grid.push(`<line x1="${X(v)}" x2="${X(v)}" y1="${t}" y2="${H - b}" class="g"/>`); ax.push(`<text x="${X(v)}" y="${H - b + 16}" class="t" text-anchor="${X(v) > W - 30 ? 'end' : 'middle'}">${fmtN(v, lang)}</text>`); }
       for (let e = Math.floor(y0); e <= y1; e++) for (const m of [1, 2, 5]) { const v = m * 10 ** e; if (Math.log10(v) < y0 || Math.log10(v) > y1) continue;
         grid.push(`<line x1="${l}" x2="${W - r}" y1="${Y(v)}" y2="${Y(v)}" class="g"/>`); ax.push(`<text x="${l - 6}" y="${Y(v) + 4}" class="t" text-anchor="end">${fmtN(v, lang)}</text>`); }
       const lo = D.areas.reduce((m, a) => a.records < m.records ? a : m), hi = D.areas.reduce((m, a) => a.records > m.records ? a : m);
       const trend = `<line x1="${X(lo.records)}" y1="${Y(lo.expected)}" x2="${X(hi.records)}" y2="${Y(hi.expected)}" class="w"/>`;
       const named = new Set([...D.byRatio.slice(0, 3), ...D.byRatio.slice(-2), D.bySpecies[0], D.syb].filter(Boolean).map(a => a.id));
-      const dots = D.areas.map(a => `<circle cx="${X(a.records).toFixed(1)}" cy="${Y(a.species).toFixed(1)}" r="${named.has(a.id) ? 4 : 3}" class="h" opacity="${named.has(a.id) ? 1 : 0.55}"><title>${esc(a.name)}: ${fmtN(a.species, lang)} / ${fmtN(a.records, lang)}</title></circle>`).join('');
-      const labels = D.areas.filter(a => named.has(a.id)).map(a => { const x = X(a.records), right = x < W - 170;
+      const dots = D.areas.map(a => `<circle cx="${X(a.records).toFixed(1)}" cy="${Y(a.species).toFixed(1)}" r="${named.has(a.id) ? 4 : 3}" class="h" opacity="${named.has(a.id) ? 1 : 0.55}">${nar ? '' : `<title>${esc(`${a.name}|${L('{0} espèces', '{0} species', fmtN(a.species, lang))}|${L('{0} observations', '{0} records', fmtN(a.records, lang))}`)}</title>`}</circle>`).join('');
+      const put = []; // on a phone only the labels that have room
+      const labels = [D.bySpecies[0], ...D.byRatio].filter((a, i, A) => named.has(a.id) && A.indexOf(a) === i).filter(a => { if (!nar) return true; const x = X(a.records), y = Y(a.species); if (put.some(([p, q]) => Math.abs(p - x) < 140 && Math.abs(q - y) < 16)) return false; put.push([x, y]); return true; }).map(a => { const x = X(a.records), right = x < W - (nar ? 110 : 170);
         return `<text x="${(x + (right ? 7 : -7)).toFixed(1)}" y="${(Y(a.species) + 4).toFixed(1)}" class="l s" text-anchor="${right ? 'start' : 'end'}">${esc(a.name.split(' – ')[0])}</text>`; }).join('');
-      return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Espèces observées selon le nombre d’observations, par domaine', 'Species recorded against the number of records, per ski area'))}">
+      return `<svg class="bars fg ${nar ? 'nar' : 'wide'}" data-anim="dots" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Espèces observées selon le nombre d’observations, par domaine', 'Species recorded against the number of records, per ski area'))}">${wrap(L('Espèces observées selon le nombre d’observations, par domaine', 'Species recorded against the number of records, per ski area'), nar ? 38 : 84).map((l, i) => `<text x="0" y="${18 + i * 20}" class="ttl">${esc(l)}</text>`).join('')}
 ${grid.join('')}${ax.join('')}${trend}${dots}${labels}
 <text x="${(l + W - r) / 2}" y="${H - 8}" class="t" text-anchor="middle">${esc(L('Observations GBIF depuis 2000 (échelle log)', 'GBIF records since 2000 (log scale)'))}</text>
-<text transform="translate(14 ${(t + H - b) / 2}) rotate(-90)" class="t" text-anchor="middle">${esc(L('Espèces (échelle log)', 'Species (log scale)'))}</text>
-</svg>`;
+<text ${nar ? `x="0" y="${t - 14}"` : `transform="translate(${nar ? 10 : 14} ${(t + H - b) / 2}) rotate(-90)" text-anchor="middle"`} class="t">${esc(L('Espèces (échelle log)', 'Species (log scale)'))}</text>
+</svg>`; };
+      return draw(false) + draw(true);
     },
     'wildlife-months': lang => {
       const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const M = MONTHS[lang] || MONTHS.en;

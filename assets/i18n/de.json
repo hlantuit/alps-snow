@@ -4684,5 +4684,8 @@
  "Voir le retour": "Rückweg zeigen",
  "Copier le lien": "Link kopieren",
  "Durée : ski à allure tranquille, remontées avec 3 min d’attente. Vérifiez sur place les ouvertures et l’heure des dernières remontées.": "Zeit: gemütliches Fahren, Bahnen mit 3 Min. Wartezeit. Prüfen Sie vor Ort, was offen ist und wann die letzten Bahnen fahren.",
- "Niveau": "Schwierigkeit"
+ "Niveau": "Schwierigkeit",
+ "{0} espèces": "{0} Arten",
+ "{0} observations": "{0} Beobachtungen",
+ "Ski en voiture (trait : médiane)": "Ski mit dem Auto (Strich: Median)"
 }

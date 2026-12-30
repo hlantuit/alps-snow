@@ -14,6 +14,7 @@
 // on the index card and as og:image: { file (served path), w, h, author, license, source (page of the file), site, alt: {lang} }.
 import fs from 'node:fs'; import path from 'node:path';
 import { zoomButton } from './chart-zoom.mjs';
+import { rowsFig } from './figures.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 import { ALL_DOMAINS } from '../assets/js/config.js';
 import { starts, startFacts, startFigs } from './starts.mjs';
@@ -196,57 +197,33 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const FIGS = {
     // each area's price above / below the size trend, all labelled (Les Sybelles among them, same style)
     'size-trend': lang => {
-      const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = fit.res, W = 760, lw = 190, rw = 70, row = 19, top = 8, H = top + r.length * row + 34;
-      const lim = Math.ceil(Math.max(...r.map(o => Math.abs(o.r))) / 5) * 5, X = v => lw + (v + lim) / (2 * lim) * (W - lw - rw);
-      const ticks = []; for (let v = -lim; v <= lim; v += lim / 2) ticks.push(v);
-      return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Prix du forfait au-dessus ou au-dessous de la tendance selon la taille', 'Pass price above or below the size trend'))}">
-${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${H - 26}" class="${v ? 'g' : 'z'}"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${v > 0 ? '+' : v < 0 ? '−' : ''}${fmtN(Math.abs(v), lang)} €</text>`).join('')}
-${r.map((o, i) => { const y = top + i * row; const a = X(Math.min(0, o.r)), b = X(Math.max(0, o.r));
-        return `<text x="${lw - 8}" y="${y + 13}" class="l" text-anchor="end">${esc(o.x.d.name)}</text><rect x="${a.toFixed(1)}" y="${y + 3}" width="${Math.max(1, b - a).toFixed(1)}" height="${row - 6}" rx="3" class="${o.r < 0 ? 'lo' : 'hi'}"><title>${esc(`${o.x.d.name}: ${fmtN(o.x.price, lang)} € · ${fmtN(o.x.km, lang)} km`)}</title></rect><text x="${(o.r < 0 ? a - 5 : b + 5).toFixed(1)}" y="${y + 13}" class="v"${o.r < 0 ? ' text-anchor="end"' : ''}>${o.r > 0 ? '+' : '−'}${fmtN(Math.abs(o.r), lang)} €</text>`; }).join('\n')}
-</svg>`;
+      const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), r = fit.res, lim = Math.ceil(Math.max(...r.map(o => Math.abs(o.r))) / 5) * 5, sg = v => `${v > 0 ? '+' : v < 0 ? '−' : ''}${fmtN(Math.abs(v), lang)} €`;
+      return rowsFig({ title: L('Prix du forfait au-dessus ou au-dessous de la tendance selon la taille', 'Pass price above or below the size trend'), min: -lim, max: lim, step: lim / 2, tick: sg, rw: 40, lw: 230,
+        rows: r.map(o => ({ name: o.x.d.name, segs: [[Math.min(0, o.r), Math.max(0, o.r), o.r < 0 ? 'lo' : 'hi']], value: `${o.r > 0 ? '+' : '−'}${fmtN(Math.abs(o.r), lang)} €`, tip: `${o.x.d.name}|${o.r > 0 ? '+' : '−'}${fmtN(Math.abs(o.r), lang)} €|${fmtN(o.x.price, lang)} € · ${fmtN(o.x.km, lang)} km` })) }, { esc });
     },
     // hours to ride every run once, against one and two ski weeks
     'ride-all': lang => {
-      const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = rows.map(x => ({ x, h: ride.get(x.id) })).filter(o => o.h).sort((a, b) => b.h.hours - a.h.hours);
-      const W = 760, lw = 190, rw = 50, row = 19, top = 26, H = top + r.length * row + 30;
-      const max = Math.ceil(Math.max(...r.map(o => o.h.hours), 2 * WEEK_H) / 10) * 10, X = v => lw + v / max * (W - lw - rw);
-      const ticks = []; for (let v = 0; v <= max; v += 10) ticks.push(v);
-      const wk = [[WEEK_H, L('1 semaine', '1 week')], [2 * WEEK_H, L('2 semaines', '2 weeks')]];
-      return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Heures pour parcourir chaque piste une fois', 'Hours to ride every run once'))}">
-${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} h</text>`).join('')}
-${wk.map(([v, t]) => `<line x1="${X(v)}" x2="${X(v)}" y1="${top - 6}" y2="${H - 26}" class="w"/><text x="${X(v)}" y="${top - 10}" class="wt" text-anchor="middle">${esc(t)}</text>`).join('')}
-${r.map((o, i) => { const y = top + i * row;
-        return `<text x="${lw - 8}" y="${y + 13}" class="l" text-anchor="end">${esc(o.x.d.name)}</text><rect x="${lw}" y="${y + 3}" width="${(X(o.h.hours) - lw).toFixed(1)}" height="${row - 6}" rx="3" class="h"><title>${esc(`${o.x.d.name}: ${fmtN(o.h.runs, lang)} ${L('pistes', 'runs')} · ${fmtN(o.x.km, lang)} km`)}</title></rect><text x="${(X(o.h.hours) + 5).toFixed(1)}" y="${y + 13}" class="v">${fmtN(o.h.hours, lang)} h</text>`; }).join('\n')}
-</svg>`;
+      const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), r = rows.map(x => ({ x, h: ride.get(x.id) })).filter(o => o.h).sort((a, b) => b.h.hours - a.h.hours);
+      return rowsFig({ title: L('Heures pour parcourir chaque piste une fois', 'Hours to ride every run once'), lw: 210, max: Math.ceil(Math.max(...r.map(o => o.h.hours), 2 * WEEK_H) / 10) * 10, step: 10, tick: v => `${fmtN(v, lang)} h`,
+        refs: [[WEEK_H, L('1 semaine', '1 week')], [2 * WEEK_H, L('2 semaines', '2 weeks')]],
+        rows: r.map(o => ({ name: o.x.d.name, segs: [[0, o.h.hours, 'h']], value: `${fmtN(o.h.hours, lang)} h`, tip: `${o.x.d.name}|${fmtN(o.h.hours, lang)} h|${fmtN(o.h.runs, lang)} ${L('pistes', 'runs')} · ${fmtN(o.x.km, lang)} km` })) }, { esc });
     },
   };
 
   // advertised km, Schrahe's measurement and ours (and ours with the +30 % rule), per area of piste-audits.json
   FIGS['km-claims'] = lang => {
-    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const W = 760, lw = 150, rw = 60, bh = 11, gap = 3, top = 48;
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
     const S = [['ours', L('Notre mesure (axe des pistes)', 'Our measurement (centre line)'), a => a.net.net], ['x13', L('Notre mesure + 30 %', 'Our measurement + 30 %'), a => a.net.net * F13],
       ['sch', L('Christoph Schrahe (dernier chiffre publié)', 'Christoph Schrahe (latest published figure)'), a => a.sch?.km, a => a.sch?.year], ['adv', L('Annoncé par la station', 'Advertised by the resort'), a => a.advertised?.km, a => a.advertised?.year]];
-    const blk = S.length * (bh + gap) + 14, H = top + audits.length * blk + 26;
-    const max = Math.ceil(Math.max(...audits.flatMap(a => S.map(s => s[2](a) || 0))) / 100) * 100, X = v => lw + v / max * (W - lw - rw);
-    const ticks = []; for (let v = 0; v <= max; v += 100) ticks.push(v);
-    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Kilomètres de pistes : annoncés, mesurés par Christoph Schrahe et par nous', 'Kilometres of runs: advertised, measured by Christoph Schrahe and by us'))}">
-${S.map((s, i) => `<rect x="${lw + (i % 2) * 290}" y="${4 + Math.floor(i / 2) * 17}" width="10" height="10" rx="2" class="k-${s[0]}"/><text x="${lw + (i % 2) * 290 + 14}" y="${13 + Math.floor(i / 2) * 17}" class="t">${esc(s[1])}</text>`).join('')}
-${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} km</text>`).join('')}
-${audits.map((a, i) => { const y0 = top + i * blk; return `<text x="${lw - 8}" y="${y0 + 2 * (bh + gap)}" class="l" text-anchor="end">${esc(a.d.name)}</text>` + S.map((s, k) => { const v = s[2](a); const y = y0 + k * (bh + gap);
-      return v ? `<rect x="${lw}" y="${y}" width="${(X(v) - lw).toFixed(1)}" height="${bh}" rx="2" class="k-${s[0]}"/><text x="${(X(v) + 5).toFixed(1)}" y="${y + 10}" class="v">${fmtN(v, lang)}${s[3]?.(a) ? ` (${s[3](a)})` : ''}</text>` : `<text x="${lw + 4}" y="${y + 10}" class="v">—</text>`; }).join(''); }).join('\n')}
-</svg>`;
+    return rowsFig({ title: L('Kilomètres de pistes : annoncés, mesurés par Christoph Schrahe et par nous', 'Kilometres of runs: advertised, measured by Christoph Schrahe and by us'), legend: S.map(s => [`k-${s[0]}`, s[1]]),
+      max: Math.ceil(Math.max(...audits.flatMap(a => S.map(s => s[2](a) || 0))) / 100) * 100, step: 100, tick: v => `${fmtN(v, lang)} km`, lw: 120, rw: 90,
+      rows: audits.flatMap(a => [{ group: a.d.name, n: S.length }, ...S.map(s => { const v = s[2](a), t = v ? `${fmtN(v, lang)}${s[3]?.(a) ? ` (${s[3](a)})` : ''}` : '—'; return { segs: v ? [[0, v, `k-${s[0]}`]] : [], value: t, tip: `${a.d.name}|${v ? `${fmtN(v, lang)} km` : '—'}|k-${s[0]}~${s[1]}` }; })]) }, { esc });
   };
   // every compared area: named runs and links, stacked
   FIGS['km-network'] = lang => {
-    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = [...nets].sort((p, q) => q.n.net - p.n.net);
-    const W = 760, lw = 190, rw = 50, row = 19, top = 26, H = top + r.length * row + 30;
-    const max = Math.ceil(Math.max(...r.map(o => o.n.net)) / 50) * 50, X = v => lw + v / max * (W - lw - rw);
-    const ticks = []; for (let v = 0; v <= max; v += 50) ticks.push(v);
-    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Kilomètres de pistes et de liaisons par domaine', 'Kilometres of runs and links per ski area'))}">
-<rect x="${lw}" y="6" width="10" height="10" rx="2" class="k-ours"/><text x="${lw + 14}" y="15" class="t">${esc(L('Pistes nommées', 'Named runs'))}</text><rect x="${lw + 150}" y="6" width="10" height="10" rx="2" class="k-link"/><text x="${lw + 164}" y="15" class="t">${esc(L('Liaisons et pistes hors plan officiel', 'Links and pistes off the official map'))}</text>
-${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)}</text>`).join('')}
-${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y + 13}" class="l" text-anchor="end">${esc(o.x.d.name)}</text><rect x="${lw}" y="${y + 3}" width="${(X(o.n.named) - lw).toFixed(1)}" height="${row - 6}" rx="2" class="k-ours"/><rect x="${X(o.n.named).toFixed(1)}" y="${y + 3}" width="${(X(o.n.net) - X(o.n.named)).toFixed(1)}" height="${row - 6}" rx="2" class="k-link"/><text x="${(X(o.n.net) + 5).toFixed(1)}" y="${y + 13}" class="v">${fmtN(o.n.net, lang)}</text>`; }).join('\n')}
-</svg>`;
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), r = [...nets].sort((p, q) => q.n.net - p.n.net), K = [L('Pistes nommées', 'Named runs'), L('Liaisons et pistes hors plan officiel', 'Links and pistes off the official map')];
+    return rowsFig({ title: L('Kilomètres de pistes et de liaisons par domaine', 'Kilometres of runs and links per ski area'), legend: [['k-ours', K[0]], ['k-link', K[1]]], lw: 210, max: Math.ceil(Math.max(...r.map(o => o.n.net)) / 50) * 50, step: 50, tick: v => fmtN(v, lang),
+      rows: r.map(o => ({ name: o.x.d.name, segs: [[0, o.n.named, 'k-ours'], [o.n.named, o.n.net, 'k-link']], value: fmtN(o.n.net, lang), tip: `${o.x.d.name}|${fmtN(o.n.net, lang)} km|k-ours~${K[0]}: ${fmtN(o.n.named, lang)} km|k-link~${K[1]}: ${fmtN(o.n.net - o.n.named, lang)} km` })) }, { esc });
   };
 
   // every area of the site: share of its network in each measured class, hardest first (country after the name)
@@ -255,51 +232,26 @@ ${r.map((o, i) => { const y = top + i * row; return `<text x="${lw - 8}" y="${y 
   Object.assign(FIGS, wildlifeFigs(WL, { esc, fmtN, Lin }));
   Object.assign(FIGS, holidayFigs(HL, { esc, fmtN, Lin }));
   Object.assign(FIGS, carbonFigs(CB, { esc, fmtN, Lin }));
-  FIGS['difficulty'] = lang => {
-    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = DF.areas, W = 760, lw = 250, rw = 44, row = 15, top = 52, H = top + r.length * row + 30;
-    const X = v => lw + v / 100 * (W - lw - rw), lim = DIFF_LIMITS.map(v => fmtN(v, lang));
+  const classes = (lang, r, km) => { // the four classes of steepness, hardest first; km: in kilometres, else in % of the network
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), lim = DIFF_LIMITS.map(v => fmtN(v, lang));
     const K = [L('Facile (< {0}°)', 'Easy (< {0}°)', lim[0]), L('Moyen ({0}–{1}°)', 'Intermediate ({0}–{1}°)', lim[0], lim[1]), L('Difficile ({0}–{1}°)', 'Difficult ({0}–{1}°)', lim[1], lim[2]), L('Très difficile (≥ {0}°)', 'Very difficult (≥ {0}°)', lim[2])];
-    const cut = s => s.length > 34 ? s.slice(0, 33).trimEnd() + '…' : s;
-    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Part des pistes de chaque domaine selon leur pente mesurée', 'Share of each ski area’s runs by measured steepness'))}">
-${[3, 2, 1, 0].map((k, i) => `<rect x="${lw + (i % 2) * 210}" y="${6 + Math.floor(i / 2) * 18}" width="10" height="10" rx="2" class="d${k}"/><text x="${lw + (i % 2) * 210 + 14}" y="${15 + Math.floor(i / 2) * 18}" class="t">${esc(K[k])}</text>`).join('')}
-${[0, 25, 50, 75, 100].map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top - 4}" y2="${H - 26}" class="${v === 50 ? 'z' : 'g'}"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} %</text>`).join('')}
-${r.map((a, i) => { const y = top + i * row; let x = lw;
-      return `<text x="${lw - 8}" y="${y + 11}" class="l s" text-anchor="end">${esc(cut(a.name))} <tspan class="cc">${a.cc}</tspan><title>${esc(a.name)}</title></text>` +
-        [3, 2, 1, 0].map(k => { const w = a.sh[k] / 100 * (W - lw - rw); const out = `<rect x="${x.toFixed(1)}" y="${y + 2}" width="${Math.max(0, w).toFixed(1)}" height="${row - 4}" class="d${k}"><title>${esc(`${a.name}: ${K[k]} ${fmtN(a.sh[k], lang)} %`)}</title></rect>`; x += w; return out; }).join('') +
-        `<text x="${(W - rw + 5).toFixed(1)}" y="${y + 11}" class="v">${fmtN(a.hard, lang)} %</text>`; }).join('\n')}
-</svg>`;
+    return { legend: [3, 2, 1, 0].map(k => [`d${k}`, K[k]]), lw: 280, rw: 54, crop: { rows: 30, text: L('Afficher les {0} domaines', 'Show all {0} ski areas', fmtN(r.length, lang)) },
+      rows: r.map(a => { let x = 0; const f = km ? a.km / 100 : 1; return { name: a.name, cc: a.cc, segs: [3, 2, 1, 0].map(k => { const v = a.sh[k] * f, s = [x, x + v, `d${k}`]; x += v; return s; }), value: km ? fmtN(a.hkm, lang) : `${fmtN(a.hard, lang)} %`,
+        tip: `${a.name}|${km ? `${fmtN(a.km, lang)} km` : ''}|${[3, 2, 1, 0].map(k => `d${k}~${K[k]}: ${fmtN(a.sh[k] * f, lang)} ${km ? 'km' : '%'}`).join('|')}` }; }) };
   };
+  FIGS['difficulty'] = lang => { const L = (fr, en, ...a) => Lin(lang, fr, en, ...a);
+    return rowsFig({ ...classes(lang, DF.areas, false), title: L('Part des pistes de chaque domaine selon leur pente mesurée', 'Share of each ski area’s runs by measured steepness'), max: 100, step: 25, tick: v => `${fmtN(v, lang)} %`, valueAt: 100 }, { esc }); };
   // the same classes in kilometres: what a skier actually has to ride, largest network of difficult runs first
-  FIGS['difficulty-km'] = lang => {
-    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const r = [...DF.areas].sort((p, q) => q.hkm - p.hkm), W = 760, lw = 250, rw = 50, row = 15, top = 52, H = top + r.length * row + 30;
-    const max = Math.ceil(Math.max(...r.map(a => a.km)) / 100) * 100, X = v => lw + v / max * (W - lw - rw), lim = DIFF_LIMITS.map(v => fmtN(v, lang));
-    const K = [L('Facile (< {0}°)', 'Easy (< {0}°)', lim[0]), L('Moyen ({0}–{1}°)', 'Intermediate ({0}–{1}°)', lim[0], lim[1]), L('Difficile ({0}–{1}°)', 'Difficult ({0}–{1}°)', lim[1], lim[2]), L('Très difficile (≥ {0}°)', 'Very difficult (≥ {0}°)', lim[2])];
-    const cut = s => s.length > 34 ? s.slice(0, 33).trimEnd() + '…' : s, ticks = []; for (let v = 0; v <= max; v += max > 400 ? 100 : 50) ticks.push(v);
-    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Kilomètres de pistes de chaque domaine selon leur pente mesurée', 'Kilometres of each ski area’s runs by measured steepness'))}">
-${[3, 2, 1, 0].map((k, i) => `<rect x="${lw + (i % 2) * 210}" y="${6 + Math.floor(i / 2) * 18}" width="10" height="10" rx="2" class="d${k}"/><text x="${lw + (i % 2) * 210 + 14}" y="${15 + Math.floor(i / 2) * 18}" class="t">${esc(K[k])}</text>`).join('')}
-${ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top - 4}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} km</text>`).join('')}
-${r.map((a, i) => { const y = top + i * row; let x = lw;
-      return `<text x="${lw - 8}" y="${y + 11}" class="l s" text-anchor="end">${esc(cut(a.name))} <tspan class="cc">${a.cc}</tspan><title>${esc(a.name)}</title></text>` +
-        [3, 2, 1, 0].map(k => { const w = a.sh[k] / 100 * a.km / max * (W - lw - rw); const out = `<rect x="${x.toFixed(1)}" y="${y + 2}" width="${Math.max(0, w).toFixed(1)}" height="${row - 4}" class="d${k}"><title>${esc(`${a.name}: ${K[k]} ${fmtN(a.sh[k] * a.km / 100, lang)} km`)}</title></rect>`; x += w; return out; }).join('') +
-        `<text x="${(x + 5).toFixed(1)}" y="${y + 11}" class="v">${fmtN(a.hkm, lang)}</text>`; }).join('\n')}
-</svg>`;
-  };
+  FIGS['difficulty-km'] = lang => { const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), r = [...DF.areas].sort((p, q) => q.hkm - p.hkm), max = Math.ceil(Math.max(...r.map(a => a.km)) / 100) * 100;
+    return rowsFig({ ...classes(lang, r, true), title: L('Kilomètres de pistes de chaque domaine selon leur pente mesurée', 'Kilometres of each ski area’s runs by measured steepness'), max, step: max > 400 ? 100 : 50, tick: v => `${fmtN(v, lang)} km` }, { esc }); };
   // the same colour is not the same slope everywhere: median steepness of the green / blue / red / black runs per country
   FIGS['colour-steepness'] = lang => {
     const L = (fr, en, ...a) => Lin(lang, fr, en, ...a); const CN = { FR: L('France', 'France'), CH: L('Suisse', 'Switzerland'), AT: L('Autriche', 'Austria'), IT: L('Italie', 'Italy') };
     const COL = [['green', L('Vertes', 'Green runs')], ['blue', L('Bleues', 'Blue runs')], ['red', L('Rouges', 'Red runs')], ['black', L('Noires', 'Black runs')]];
     const syb = DF.areas.find(a => a.id === 'les-sybelles');
     const groups = COL.map(([c, t]) => ({ c, t, bars: [...Object.keys(CN).filter(cc => DF.cols[cc]?.[c]).map(cc => [CN[cc], DF.cols[cc][c].deg]), ...(syb?.col[c] != null ? [['Les Sybelles', syb.col[c]]] : [])] }));
-    const W = 760, lw = 190, rw = 50, row = 17, gh = 26, top = 8; let H = top + groups.reduce((t, g) => t + gh + g.bars.length * row, 0) + 30;
-    const max = 35, X = v => lw + v / max * (W - lw - rw); let y = top, out = '';
-    for (const g of groups) {
-      out += `<text x="${lw - 8}" y="${y + 17}" class="l" text-anchor="end">${esc(g.t)}</text>`; y += gh;
-      for (const [name, v] of g.bars) { out += `<text x="${lw - 8}" y="${y + 12}" class="t" text-anchor="end">${esc(name)}</text><rect x="${lw}" y="${y + 2}" width="${(X(v) - lw).toFixed(1)}" height="${row - 5}" rx="2" class="c-${g.c}"/><text x="${(X(v) + 5).toFixed(1)}" y="${y + 12}" class="v">${fmtN(v, lang, 1)}°</text>`; y += row; }
-    }
-    return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('Pente médiane des pistes de chaque couleur, par pays', 'Median steepness of the runs of each colour, by country'))}">
-${[0, 5, 10, 15, 20, 25, 30, 35].map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)}°</text>`).join('')}
-${out}
-</svg>`;
+    return rowsFig({ title: L('Pente médiane des pistes de chaque couleur, par pays', 'Median steepness of the runs of each colour, by country'), max: 35, step: 5, tick: v => `${fmtN(v, lang)}°`, lw: 130,
+      rows: groups.flatMap(g => [{ head: g.t }, ...g.bars.map(([name, v]) => ({ name, sub: 1, segs: [[0, v, `c-${g.c}`]], value: `${fmtN(v, lang, 1)}°`, tip: `${g.t} · ${name}|${fmtN(v, lang, 1)}°` }))]) }, { esc });
   };
 
   const md = (src, lang, R) => {

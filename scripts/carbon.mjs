@@ -1,5 +1,6 @@
 // The CO2 of a ski week (/analyses/co2-semaine-de-ski/): values c-*, figures co2-*, and the calculator {{app:carbon}}.
 // Model in assets/js/carbon-model.js; distances and emission factors in assets/data/carbon.json (scripts/carbon/build.mjs).
+import { marksFig, rowsFig } from './figures.mjs';
 import { trip, result, r10, SHOWN } from '../assets/js/carbon-model.js';
 import { ALL_DOMAINS } from '../assets/js/config.js';
 const SYB = 'les-sybelles', PEOPLE = 3, LX = ['fr', 'en', 'de', 'it', 'nl'];
@@ -37,27 +38,21 @@ export function carbonFigs(K, { esc, fmtN, Lin }) {
   return {
     // every city: the ski week by car over all ski areas (range and median), by train, and two beach weeks
     'co2-cities': lang => {
-      const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), W = 760, lw = 130, rw = 20, row = 21, top = 62, H = top + K.rows.length * row + 30, max = 1000, X = v => lw + v / max * (W - lw - rw);
-      const key = [['line', L('Ski en voiture : du domaine le plus proche au plus lointain (trait : médiane)', 'Skiing by car: from the nearest ski area to the farthest (bar: median)'), 0, 0], ['train', L('Ski en train (médiane)', 'Skiing by train (median)'), 0, 1], ['sea', L('Plage en voiture', 'Beach by car'), 190, 1], ['mal', L('Majorque en avion', 'Mallorca by plane'), 340, 1]];
-      const mark = (k, x, y) => k === 'train' ? `<circle cx="${x}" cy="${y}" r="4.5" fill="#3fae6e"/>` : k === 'sea' ? `<rect x="${x - 4}" y="${y - 4}" width="8" height="8" transform="rotate(45 ${x} ${y})" fill="#ffd27f"/>` : k === 'mal' ? `<circle cx="${x}" cy="${y}" r="5" fill="#ff9f7f"/>` : `<line x1="${x - 8}" x2="${x + 8}" y1="${y}" y2="${y}" stroke="#7fd4ff" stroke-width="6" stroke-linecap="round" opacity=".55"/><rect x="${x - 1.5}" y="${y - 7}" width="3" height="14" fill="#e6f0ff"/>`;
-      return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('CO₂ d’une semaine de ski et d’une semaine à la plage au départ de chaque ville', 'CO₂ of a ski week and of a beach week from each city'))}">
-${key.map(([k, t, dx, l]) => mark(k, lw + 8 + dx, 12 + l * 20) + `<text x="${lw + 22 + dx}" y="${16 + l * 20}" class="t">${esc(t)}</text>`).join('')}
-${[0, 200, 400, 600, 800, 1000].map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top - 8}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="${v === max ? 'end' : 'middle'}">${fmtN(v, lang)} kg</text>`).join('')}
-${K.rows.map((r, i) => { const y = top + i * row + 8, f = v => X(v).toFixed(1), kg = v => fmtN(r10(v), lang);
-        return `<g><title>${esc(`${cname(r.c, lang)} · ${L('ski en voiture', 'skiing by car')}: ${kg(r.car.lo)}–${kg(r.car.hi)} kg · ${L('ski en train', 'skiing by train')}: ${kg(r.train.med)} kg · ${L('plage en voiture', 'beach by car')}: ${kg(r.sea)} kg · ${L('Majorque', 'Mallorca')}: ${kg(r.mal)} kg`)}</title><text x="${lw - 8}" y="${y + 4}" class="l" text-anchor="end">${esc(cname(r.c, lang))}</text><line x1="${f(r.car.lo)}" x2="${f(r.car.hi)}" y1="${y}" y2="${y}" stroke="#7fd4ff" stroke-width="6" stroke-linecap="round" opacity=".55"/><rect x="${(X(r.car.med) - 1.5).toFixed(1)}" y="${y - 7}" width="3" height="14" fill="#e6f0ff"/>${mark('train', +f(r.train.med), y)}${mark('sea', +f(r.sea), y)}${mark('mal', +f(r.mal), y)}</g>`; }).join('\n')}
-</svg>`;
+      const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), kg = v => fmtN(r10(v), lang), T = { car: L('ski en voiture', 'skiing by car'), train: L('ski en train', 'skiing by train'), sea: L('plage en voiture', 'beach by car'), mal: L('Majorque', 'Mallorca') };
+      const M = { med: '<rect x="-1.5" y="-7" width="3" height="14" fill="#f3f5f6"/>', train: '<circle r="5" fill="#3fae6e" class="ring"/>', sea: '<rect x="-4.5" y="-4.5" width="9" height="9" transform="rotate(45)" fill="#ffd27f" class="ring"/>', mal: '<circle r="5.5" fill="#ff9f7f" class="ring"/>' };
+      const k = (m, line) => (x, y) => `<g transform="translate(${x} ${y})">${line ? '<rect x="-10" y="-3" width="20" height="6" rx="3" class="k-range"/>' : ''}${M[m]}</g>`;
+      return marksFig({ title: L('CO₂ d’une semaine de ski et d’une semaine à la plage au départ de chaque ville', 'CO₂ of a ski week and of a beach week from each city'), max: 1000, step: 200, tick: v => `${fmtN(v, lang)} kg`,
+        legend: [[k('med', 1), L('Ski en voiture (trait : médiane)', 'Skiing by car (bar: median)'), 20], [k('train'), L('Ski en train (médiane)', 'Skiing by train (median)')], [k('sea'), L('Plage en voiture', 'Beach by car')], [k('mal'), L('Majorque en avion', 'Mallorca by plane')]],
+        rows: K.rows.map(r => ({ name: cname(r.c, lang), range: [r.car.lo, r.car.hi], marks: [[r.car.med, M.med], [r.train.med, M.train], [r.sea, M.sea], [r.mal, M.mal]],
+          tip: `${cname(r.c, lang)}||k-range~${T.car}: ${kg(r.car.lo)}–${kg(r.car.hi)} kg|#3fae6e~${T.train}: ${kg(r.train.med)} kg|#ffd27f~${T.sea}: ${kg(r.sea)} kg|#ff9f7f~${T.mal}: ${kg(r.mal)} kg` })) }, { esc });
     },
     // the published check: Umweltbundesamt (Austria) 2018, kg per person and day
     'co2-uba': lang => {
       const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), N = { 'ski-train': L('Ski en Autriche, train', 'Skiing in Austria, train'), 'ski-car': L('Ski en Autriche, voiture', 'Skiing in Austria, car'), 'summer-train': L('Été en Autriche, train', 'Summer in Austria, train'), 'summer-car': L('Été en Autriche, voiture', 'Summer in Austria, car'), 'italy-car': L('Été en Italie, voiture', 'Summer in Italy, car'), 'spain-plane': L('Été en Espagne, avion', 'Summer in Spain, plane'), 'maldives-plane': L('Maldives, avion', 'Maldives, plane') };
-      const W = 760, lw = 200, rw = 60, row = 24, top = 34, H = top + D.uba2018.length * row + 30, max = 500, X = v => lw + v / max * (W - lw - rw);
       const S = [['travel', L('Trajet', 'Journey')], ['stay', L('Hébergement', 'Accommodation')], ['play', L('Activités', 'Activities')]];
-      return `<svg class="bars" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L('CO₂ par personne et par jour de sept types de vacances', 'CO₂ per person and day of seven types of holiday'))}">
-${S.map(([k, t], i) => `<rect x="${lw + i * 140}" y="6" width="10" height="10" rx="2" fill="${C[k]}"/><text x="${lw + 14 + i * 140}" y="15" class="t">${esc(t)}</text>`).join('')}
-${[0, 100, 200, 300, 400, 500].map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${top - 6}" y2="${H - 26}" class="g"/><text x="${X(v)}" y="${H - 10}" class="t" text-anchor="middle">${fmtN(v, lang)} kg</text>`).join('')}
-${D.uba2018.map(([k, t, b, p, T], i) => { const v = [t, b, p], y = top + i * row; let x = lw; // T: the published total, not the sum of the rounded parts
-        return `<text x="${lw - 8}" y="${y + 14}" class="l" text-anchor="end">${esc(N[k])}</text>` + v.map((q, j) => { const w = q / max * (W - lw - rw), o = `<rect x="${x.toFixed(1)}" y="${y + 3}" width="${w.toFixed(1)}" height="${row - 8}" fill="${C[S[j][0]]}"><title>${esc(`${N[k]} · ${S[j][1]}: ${fmtN(q, lang)} kg`)}</title></rect>`; x += w; return o; }).join('') + `<text x="${(x + 6).toFixed(1)}" y="${y + 15}" class="v">${fmtN(T, lang)} kg</text>`; }).join('\n')}
-</svg>`;
+      return rowsFig({ title: L('CO₂ par personne et par jour de sept types de vacances', 'CO₂ per person and day of seven types of holiday'), legend: S.map(([k, t]) => [C[k], t]), max: 500, step: 100, tick: v => `${fmtN(v, lang)} kg`, lw: 200,
+        rows: D.uba2018.map(([k, t, b, p, T]) => ({ name: N[k], segs: [[0, t, C.travel], [t, t + b, C.stay], [t + b, t + b + p, C.play]], value: `${fmtN(T, lang)} kg`, // T: the published total, not the sum of the rounded parts
+          tip: `${N[k]}|${fmtN(T, lang)} kg|${[t, b, p].map((q, j) => `${C[S[j][0]]}~${S[j][1]}: ${fmtN(q, lang)} kg`).join('|')}` })) }, { esc });
     },
   };
 }
