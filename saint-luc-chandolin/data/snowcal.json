@@ -1,0 +1,438 @@
+{
+ "generated": "2026-12-30T09:36:33.270Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "params": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "defaults": {
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
+ },
+ "stationSlopes": true,
+ "forcing": "Open-Meteo historical forecasts at Saint-Luc – Chandolin 1641 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
+ "observations": "MeteoSwiss SwissMetNet hourly snow depth at 06 UTC (htoauths), opendata.swiss, CC BY 4.0; SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0",
+ "stations": [
+  {
+   "id": "ZER",
+   "name": "Zermatt",
+   "z": 1638,
+   "slope": 0,
+   "aspect": null,
+   "km": 24.5,
+   "weight": 0.13
+  },
+  {
+   "id": "ANV2",
+   "name": "Orzival",
+   "z": 2640,
+   "slope": 0,
+   "aspect": null,
+   "km": 6,
+   "weight": 0.61
+  },
+  {
+   "id": "ANV3",
+   "name": "Tracuit",
+   "z": 2589,
+   "slope": 0,
+   "aspect": null,
+   "km": 11.9,
+   "weight": 0.37
+  },
+  {
+   "id": "STN2",
+   "name": "Oberer Stelligletscher",
+   "z": 2914,
+   "slope": 0,
+   "aspect": null,
+   "km": 13.4,
+   "weight": 0.33
+  },
+  {
+   "id": "ARO3",
+   "name": "Bréona",
+   "z": 2602,
+   "slope": 0,
+   "aspect": null,
+   "km": 15,
+   "weight": 0.29
+  }
+ ],
+ "winters": [
+  {
+   "winter": "2022-23",
+   "observations": 637,
+   "stations": 3
+  },
+  {
+   "winter": "2023-24",
+   "observations": 1279,
+   "stations": 5
+  },
+  {
+   "winter": "2024-25",
+   "observations": 1247,
+   "stations": 5
+  },
+  {
+   "winter": "2025-26",
+   "observations": 1282,
+   "stations": 5
+  },
+  {
+   "winter": "2026-27",
+   "observations": 440,
+   "stations": 5
+  }
+ ],
+ "skill": {
+  "rmseCm": {
+   "free": {
+    "default": 42,
+    "calibrated": 43.8
+   },
+   "live": {
+    "default": 31.8,
+    "calibrated": 30.4
+   }
+  },
+  "heldOut": [
+   {
+    "winter": "2022-23",
+    "n": 637,
+    "free": {
+     "default": 22,
+     "calibrated": 15.6
+    },
+    "live": {
+     "default": 14.8,
+     "calibrated": 12.3
+    },
+    "params": {
+     "k": 1.275,
+     "dT": 3,
+     "grad": 0.237,
+     "ddfW": 0.1,
+     "ddfS": 2.125,
+     "twMid": -0.75,
+     "tauCold": 97.5,
+     "rhoCold": 422.5
+    }
+   },
+   {
+    "winter": "2023-24",
+    "n": 1279,
+    "free": {
+     "default": 46.5,
+     "calibrated": 66.1
+    },
+    "live": {
+     "default": 46.1,
+     "calibrated": 43.2
+    },
+    "params": {
+     "k": 1.2,
+     "dT": -0.688,
+     "grad": 0.05,
+     "ddfW": 0.287,
+     "ddfS": 4.5,
+     "twMid": -0.125,
+     "tauCold": 27.75,
+     "rhoCold": 342.5
+    }
+   },
+   {
+    "winter": "2024-25",
+    "n": 1247,
+    "free": {
+     "default": 39,
+     "calibrated": 28.6
+    },
+    "live": {
+     "default": 25.1,
+     "calibrated": 24.7
+    },
+    "params": {
+     "k": 1.225,
+     "dT": 1.063,
+     "grad": 0.037,
+     "ddfW": 0.1,
+     "ddfS": 3.125,
+     "twMid": -0.719,
+     "tauCold": 80.25,
+     "rhoCold": 400
+    }
+   },
+   {
+    "winter": "2025-26",
+    "n": 1282,
+    "free": {
+     "default": 51.5,
+     "calibrated": 42.7
+    },
+    "live": {
+     "default": 29,
+     "calibrated": 28.6
+    },
+    "params": {
+     "k": 1,
+     "dT": -0.688,
+     "grad": 0,
+     "ddfW": 0.1,
+     "ddfS": 3.25,
+     "twMid": -0.75,
+     "tauCold": 35.25,
+     "rhoCold": 335
+    }
+   },
+   {
+    "winter": "2026-27",
+    "n": 440,
+    "free": {
+     "default": 22.8,
+     "calibrated": 24.6
+    },
+    "live": {
+     "default": 22.3,
+     "calibrated": 22.7
+    },
+    "params": {
+     "k": 1.225,
+     "dT": 3,
+     "grad": 0.3,
+     "ddfW": 0.1,
+     "ddfS": 2.25,
+     "twMid": -0.75,
+     "tauCold": 97.5,
+     "rhoCold": 440
+    }
+   }
+  ],
+  "note": "RMSE (cm) of daily snow depth, each winter predicted with constants fitted on the other winters; \"live\" refits k and dT to the winter itself"
+ },
+ "perStation": [
+  {
+   "winter": "2022-23",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 203,
+     "rmse": 9,
+     "bias": -5.3
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 217,
+     "rmse": 31.2,
+     "bias": -19
+    },
+    {
+     "id": "ARO3",
+     "name": "Bréona",
+     "z": 2602,
+     "n": 217,
+     "rmse": 10.3,
+     "bias": -2.1
+    }
+   ]
+  },
+  {
+   "winter": "2023-24",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 258,
+     "rmse": 22.9,
+     "bias": -13.5
+    },
+    {
+     "id": "ANV2",
+     "name": "Orzival",
+     "z": 2640,
+     "n": 254,
+     "rmse": 52.6,
+     "bias": -41.8
+    },
+    {
+     "id": "ANV3",
+     "name": "Tracuit",
+     "z": 2589,
+     "n": 251,
+     "rmse": 58.2,
+     "bias": 53.1
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 258,
+     "rmse": 34.9,
+     "bias": 7
+    },
+    {
+     "id": "ARO3",
+     "name": "Bréona",
+     "z": 2602,
+     "n": 258,
+     "rmse": 33.6,
+     "bias": 24.3
+    }
+   ]
+  },
+  {
+   "winter": "2024-25",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 257,
+     "rmse": 17.2,
+     "bias": -11.2
+    },
+    {
+     "id": "ANV2",
+     "name": "Orzival",
+     "z": 2640,
+     "n": 257,
+     "rmse": 58,
+     "bias": -49.3
+    },
+    {
+     "id": "ANV3",
+     "name": "Tracuit",
+     "z": 2589,
+     "n": 255,
+     "rmse": 9.8,
+     "bias": -6.1
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 222,
+     "rmse": 37.7,
+     "bias": -26
+    },
+    {
+     "id": "ARO3",
+     "name": "Bréona",
+     "z": 2602,
+     "n": 256,
+     "rmse": 11.5,
+     "bias": -1.7
+    }
+   ]
+  },
+  {
+   "winter": "2025-26",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 257,
+     "rmse": 19.6,
+     "bias": -12.1
+    },
+    {
+     "id": "ANV2",
+     "name": "Orzival",
+     "z": 2640,
+     "n": 257,
+     "rmse": 75.1,
+     "bias": -64.3
+    },
+    {
+     "id": "ANV3",
+     "name": "Tracuit",
+     "z": 2589,
+     "n": 255,
+     "rmse": 15.5,
+     "bias": -9.1
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 256,
+     "rmse": 47.3,
+     "bias": -35.5
+    },
+    {
+     "id": "ARO3",
+     "name": "Bréona",
+     "z": 2602,
+     "n": 257,
+     "rmse": 30.2,
+     "bias": -21.1
+    }
+   ]
+  },
+  {
+   "winter": "2026-27",
+   "stations": [
+    {
+     "id": "ZER",
+     "name": "Zermatt",
+     "z": 1638,
+     "n": 90,
+     "rmse": 3.1,
+     "bias": 0.9
+    },
+    {
+     "id": "ANV2",
+     "name": "Orzival",
+     "z": 2640,
+     "n": 88,
+     "rmse": 26.8,
+     "bias": -18.1
+    },
+    {
+     "id": "ANV3",
+     "name": "Tracuit",
+     "z": 2589,
+     "n": 88,
+     "rmse": 23.6,
+     "bias": 17.7
+    },
+    {
+     "id": "STN2",
+     "name": "Oberer Stelligletscher",
+     "z": 2914,
+     "n": 88,
+     "rmse": 17.6,
+     "bias": 13.9
+    },
+    {
+     "id": "ARO3",
+     "name": "Bréona",
+     "z": 2602,
+     "n": 86,
+     "rmse": 22.7,
+     "bias": 18.2
+    }
+   ]
+  }
+ ]
+}
