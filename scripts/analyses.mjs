@@ -357,7 +357,7 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
   <main class="post">
 ${body}
   </main>
-  <script type="module" src="${R}assets/js/chartzoom.js?v=${V}"></script>${body.includes('class="ccalc"') ? `\n  <script type="module" src="${R}assets/js/carbon.js?v=${V}"></script>` : ''}
+  <script type="module" src="${R}assets/js/chartzoom.js?v=${V}"></script>\n  <script type="module" src="${R}assets/js/figures.js?v=${V}"></script>${body.includes('class="ccalc"') ? `\n  <script type="module" src="${R}assets/js/carbon.js?v=${V}"></script>` : ''}
 </body>
 </html>
 `;

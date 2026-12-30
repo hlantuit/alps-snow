@@ -52,7 +52,7 @@ const rows = o => {
   return { pick: pick.map(l => ({ ...l, label: l.label.replace(/ (FR|CH|AT|IT|DE|LI|US|CA|AD|ES|JP|NO|SE|IN|IR|AR|FI)$/, ''), value: o.value ? l.value.match(new RegExp(o.value))[0] : l.value })), all: out.map(l => l.label + ': ' + l.value), cap: o.cap ? fig.querySelector('figcaption').textContent.match(new RegExp(o.cap))[1] : '' };
 };
 const read = async (lang, shot) => {
-  const pg = await b.newPage({ viewport: { width: shot && photo.social ? 660 : 900, height: 1400 }, deviceScaleFactor: 2 });
+  const pg = await b.newPage({ viewport: { width: shot && photo.social ? 660 : 900, height: 1400 }, deviceScaleFactor: 2, reducedMotion: 'reduce' }); // the figures at rest: assets/js/figures.js animates them
   const url = `${SITE}/${lang === 'fr' ? '' : lang + '/'}analyses/${post.slug}/`;
   const r = await pg.goto(url, { waitUntil: 'networkidle' });
   if (!r.ok()) throw new Error(`${url}: ${r.status()}`);
