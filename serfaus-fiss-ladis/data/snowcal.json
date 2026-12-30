@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T13:03:41.589Z",
+ "generated": "2026-12-30T20:28:59.697Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.113,
+  "k": 1.125,
   "dT": -0.75,
   "grad": 0,
   "ddfW": 0.625,
-  "ddfS": 5,
+  "ddfS": 5.125,
   "twMid": 0.781,
-  "tauCold": 116.25,
+  "tauCold": 112.5,
   "rhoCold": 350
  },
  "defaults": {
@@ -149,7 +149,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 304,
+   "observations": 336,
    "stations": 4
   }
  ],
@@ -157,7 +157,7 @@
   "rmseCm": {
    "free": {
     "default": 6.7,
-    "calibrated": 3.7
+    "calibrated": 3.6
    },
    "live": {
     "default": 2.7,
@@ -177,13 +177,13 @@
      "calibrated": 2.2
     },
     "params": {
-     "k": 1.137,
-     "dT": -0.875,
+     "k": 1.125,
+     "dT": -0.625,
      "grad": 0,
-     "ddfW": 0.688,
+     "ddfW": 0.5,
      "ddfS": 5.25,
-     "twMid": 0.719,
-     "tauCold": 116.25,
+     "twMid": 0.781,
+     "tauCold": 120,
      "rhoCold": 350
     }
    },
@@ -199,12 +199,12 @@
      "calibrated": 3
     },
     "params": {
-     "k": 1.163,
-     "dT": -0.75,
+     "k": 1.15,
+     "dT": -0.875,
      "grad": 0,
-     "ddfW": 0.563,
+     "ddfW": 0.625,
      "ddfS": 4.5,
-     "twMid": 0.844,
+     "twMid": 0.813,
      "tauCold": 112.5,
      "rhoCold": 352.5
     }
@@ -218,15 +218,15 @@
     },
     "live": {
      "default": 2.2,
-     "calibrated": 1.8
+     "calibrated": 1.7
     },
     "params": {
-     "k": 1.087,
-     "dT": -0.75,
+     "k": 1.1,
+     "dT": -0.688,
      "grad": 0,
      "ddfW": 0.625,
      "ddfS": 5.125,
-     "twMid": 0.781,
+     "twMid": 0.813,
      "tauCold": 112.5,
      "rhoCold": 350
     }
@@ -236,33 +236,33 @@
     "n": 812,
     "free": {
      "default": 6.1,
-     "calibrated": 4.6
+     "calibrated": 4.5
     },
     "live": {
      "default": 3.2,
      "calibrated": 2.9
     },
     "params": {
-     "k": 1.125,
-     "dT": -0.75,
+     "k": 1.1,
+     "dT": -0.688,
      "grad": 0,
-     "ddfW": 0.75,
-     "ddfS": 5.125,
-     "twMid": 0.844,
+     "ddfW": 0.625,
+     "ddfS": 5.25,
+     "twMid": 0.813,
      "tauCold": 112.5,
      "rhoCold": 350
     }
    },
    {
     "winter": "2026-27",
-    "n": 304,
+    "n": 336,
     "free": {
-     "default": 4.4,
+     "default": 5.3,
      "calibrated": 2.2
     },
     "live": {
-     "default": 2.4,
-     "calibrated": 2.2
+     "default": 2.3,
+     "calibrated": 2.1
     },
     "params": {
      "k": 1.087,
@@ -287,7 +287,7 @@
      "name": "Nauders",
      "z": 1330,
      "n": 188,
-     "rmse": 3.9,
+     "rmse": 4,
      "bias": 1.4
     },
     {
@@ -295,7 +295,7 @@
      "name": "Nauders",
      "z": 1330,
      "n": 188,
-     "rmse": 3.9,
+     "rmse": 4,
      "bias": 1.4
     },
     {
@@ -325,7 +325,7 @@
      "z": 1330,
      "n": 205,
      "rmse": 4.6,
-     "bias": 1.7
+     "bias": 1.9
     },
     {
      "id": "17102",
@@ -333,7 +333,7 @@
      "z": 1330,
      "n": 205,
      "rmse": 4.6,
-     "bias": 1.7
+     "bias": 1.9
     },
     {
      "id": "50",
@@ -361,16 +361,16 @@
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 4,
-     "bias": -2.2
+     "rmse": 3.9,
+     "bias": -2.1
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 4,
-     "bias": -2.2
+     "rmse": 3.9,
+     "bias": -2.1
     },
     {
      "id": "50",
@@ -434,32 +434,32 @@
      "id": "121",
      "name": "Nauders",
      "z": 1330,
-     "n": 76,
+     "n": 84,
      "rmse": 1.8,
-     "bias": -0.5
+     "bias": -0.2
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
-     "n": 76,
+     "n": 84,
      "rmse": 1.8,
-     "bias": -0.5
+     "bias": -0.2
     },
     {
      "id": "50",
      "name": "Landeck",
      "z": 796,
-     "n": 76,
-     "rmse": 2.4,
+     "n": 84,
+     "rmse": 2.3,
      "bias": -0.5
     },
     {
      "id": "14403",
      "name": "Landeck",
      "z": 796,
-     "n": 76,
-     "rmse": 2.4,
+     "n": 84,
+     "rmse": 2.3,
      "bias": -0.5
     }
    ]
