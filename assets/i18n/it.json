@@ -4671,5 +4671,18 @@
  "Nos prévisions de neige comparées à la neige mesurée à la main dans {0} stations des Alpes : {1} % des journées de 5 cm et plus prévues la veille. Et chaque jour, le test de la neige au sol.": "Le nostre previsioni neve confrontate con la neve misurata a mano in {0} stazioni delle Alpi: {1} % delle giornate con 5 cm o più previste il giorno prima. E ogni giorno il test della neve al suolo.",
  "Quelle est la précision de nos prévisions de neige ?": "Quanto sono precise le nostre previsioni neve?",
  "Un jour à l’avance, nous avons vu venir {0} % des journées de 5 cm de neige et plus dans les Alpes ; {1} % de celles que nous annoncions n’ont pas eu lieu. À cinq jours : {2} % et {3} %. Mesuré à la main dans {4} stations.": "Con un giorno di anticipo abbiamo previsto il {0} % delle giornate con 5 cm di neve o più nelle Alpi; il {1} % di quelle annunciate non si è verificato. A cinque giorni: {2} % e {3} %. Misurato a mano in {4} stazioni.",
- "Et la neige déjà au sol ?": "E la neve già al suolo?"
+ "Et la neige déjà au sol ?": "E la neve già al suolo?",
+ "Jusqu’à": "A",
+ "D’un point à l’autre": "Da un punto all'altro",
+ "Bas des secteurs": "Fondo dei settori",
+ "Sommets": "Cime",
+ "Haut des remontées": "Stazioni a monte",
+ "Le départ et l’arrivée sont au même endroit.": "Partenza e arrivo sono nello stesso punto.",
+ "Pas d’itinéraire trouvé entre ces deux points : il manque peut-être une liaison sur la carte OSM.": "Nessun itinerario trovato tra questi due punti: forse sulla mappa OSM manca un collegamento.",
+ "Impossible en « {0} » seulement : il faut aussi prendre {1} ({2}). Voici le trajet qui en demande le moins.": "Non è possibile solo con «{0}»: bisogna prendere anche {1} ({2}). Questo è il percorso che ne richiede meno.",
+ "Fermée au dernier relevé ({0}) : {1}.": "Chiusa all'ultimo rilevamento ({0}): {1}.",
+ "Voir le retour": "Vedi il ritorno",
+ "Copier le lien": "Copia il link",
+ "Durée : ski à allure tranquille, remontées avec 3 min d’attente. Vérifiez sur place les ouvertures et l’heure des dernières remontées.": "Tempo: sci tranquillo, impianti con 3 min di attesa. Verificate sul posto le aperture e l'orario delle ultime corse.",
+ "Niveau": "Livello"
 }

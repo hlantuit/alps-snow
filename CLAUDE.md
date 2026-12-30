@@ -213,6 +213,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   `scripts/search-runs.json` (searched for, race and famous runs, the longest and steepest of each area; made by `node scripts/search-runs.mjs`, by hand, when areas are added) stay in search with a lasting text from the run's own figures
   (`scripts/run-text.mjs`: ranks, slope, sun, snow of the day, neighbours, comparable runs). All other run pages are still built and linked, with `noindex, follow`, outside the sitemaps. Do not block them in robots.txt (Google must read the noindex).
   To undo: make `inSearch()` return true. Look at Search Console from February 2027.
+- **Route planner** (30 Dec 2026, owner; asked in a forum: "can you ski from l'Ouillon to Saint-Colomban on a blue run?"): #/itineraires starts and ends at villages, summits (a lift top within 500 m) or lift tops, with a link per route
+  (`#/itineraires?de=l-ouillon&a=saint-colomban&c=2`: keep these ids stable). Without a route on the wished colour it shows the one that needs the least of harder runs and names them. `assets/pistes/js/planner.js`; `joins.js` joins junctions 25 m apart or less
+  on flat ground, in the browser and in build.mjs (about 480 of 7 800 test trips had no route before). A trip without a route is most often a link missing in OSM.
 - **Snapshots for later features** (28 Dec 2026, `record.mjs`): `rec` also keeps days 8-14 from the scenarios (`w2`), the morning's snow depth (`cm`) and the morning before (`prev`); not scored or shown yet.
 - **Which runs are open** (owner, 26 Dec 2026): the line `#open-line` under the day table: the count where we have a reading, else a link to the resort's own page of open lifts, `official.open` in the area file
   (114 areas, read on 26 Dec 2026; a new area needs one), else `official.url`. Resorts move these pages: check them each autumn.

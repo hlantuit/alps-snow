@@ -213,6 +213,18 @@ select { padding-right: 28px; }
 .splits li.lift { color: var(--ink-2); }
 .routecard .board { margin: 12px 0; }
 .routemap { height: 280px; border-radius: var(--radius-s); overflow: hidden; position: relative; border: 1px solid var(--line); margin-bottom: 12px; }
+.plan-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-top: 12px; }
+.plan-form label { flex: 1 1 240px; min-width: 0; }
+.plan-form .seg { max-width: 100%; }
+.plan-form label span { display: block; font-size: 14px; color: var(--ink-2); margin-bottom: 4px; }
+.plan-form select { width: 100%; min-height: 44px; }
+.plan-form .seg button, .plan-form .btn, .plan-acts .btn { box-sizing: border-box; height: 44px; padding-top: 0; padding-bottom: 0; }
+#pres .board { margin-top: 12px; }
+#pres .warnline .dot { vertical-align: middle; }
+.plan-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+#planner { margin-bottom: 14px; }
+#psteps .card { margin-top: 12px; }
+#psteps h3 { margin: 0 0 6px; }
 .warnline { font-size: 14px; color: var(--sun); margin-top: 8px; }
 
 /* ---------- tabs ---------- */

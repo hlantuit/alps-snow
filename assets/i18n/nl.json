@@ -4671,5 +4671,18 @@
  "Nos prévisions de neige comparées à la neige mesurée à la main dans {0} stations des Alpes : {1} % des journées de 5 cm et plus prévues la veille. Et chaque jour, le test de la neige au sol.": "Onze sneeuwverwachtingen vergeleken met sneeuw die met de hand is gemeten op {0} stations in de Alpen: {1} % van de dagen met 5 cm of meer een dag vooraf voorzien. En elke dag de test van de sneeuw op de grond.",
  "Quelle est la précision de nos prévisions de neige ?": "Hoe nauwkeurig zijn onze sneeuwverwachtingen?",
  "Un jour à l’avance, nous avons vu venir {0} % des journées de 5 cm de neige et plus dans les Alpes ; {1} % de celles que nous annoncions n’ont pas eu lieu. À cinq jours : {2} % et {3} %. Mesuré à la main dans {4} stations.": "Eén dag vooruit zagen we {0} % van de dagen met 5 cm sneeuw of meer in de Alpen aankomen; {1} % van de aangekondigde dagen bleef uit. Vijf dagen vooruit: {2} % en {3} %. Met de hand gemeten op {4} stations.",
- "Et la neige déjà au sol ?": "En de sneeuw die er al ligt?"
+ "Et la neige déjà au sol ?": "En de sneeuw die er al ligt?",
+ "Jusqu’à": "Naar",
+ "D’un point à l’autre": "Van de ene plek naar de andere",
+ "Bas des secteurs": "Onderaan de sectoren",
+ "Sommets": "Toppen",
+ "Haut des remontées": "Bergstations",
+ "Le départ et l’arrivée sont au même endroit.": "Vertrek en aankomst zijn op dezelfde plek.",
+ "Pas d’itinéraire trouvé entre ces deux points : il manque peut-être une liaison sur la carte OSM.": "Geen route gevonden tussen deze twee plekken: misschien ontbreekt er een verbinding op de OSM-kaart.",
+ "Impossible en « {0} » seulement : il faut aussi prendre {1} ({2}). Voici le trajet qui en demande le moins.": "Niet mogelijk met alleen ‘{0}’: ook {1} hoort erbij ({2}). Dit is de weg die daar het minst van nodig heeft.",
+ "Fermée au dernier relevé ({0}) : {1}.": "Gesloten bij de laatste meting ({0}): {1}.",
+ "Voir le retour": "Bekijk de terugweg",
+ "Copier le lien": "Link kopiëren",
+ "Durée : ski à allure tranquille, remontées avec 3 min d’attente. Vérifiez sur place les ouvertures et l’heure des dernières remontées.": "Tijd: rustig skiën, liften met 3 min wachttijd. Controleer ter plaatse wat open is en wanneer de laatste liften gaan.",
+ "Niveau": "Niveau"
 }

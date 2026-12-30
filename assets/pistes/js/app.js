@@ -6,11 +6,12 @@ import { L, P, getLang, setLang, fmt, m, len, deg, pct, degPct, dur, monthName, 
 import { D, init, load, runName, unnamedNote, resortName, liftName, liftLabel, sunWord, winterSun, summary, slopeFeel, similar, runUrl } from './data.js';
 import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
+import { joined, placesOf, planRoute } from './planner.js';
 import { RUN, ROOT, ONE, pageUrl, dataUrl } from '../../js/site.js';
 import { fcAt, wxAt, depthAt, villageFor, snowProfileOf } from '../../js/run-weather.js';
 import { snowRange } from '../../js/snow-range.js';
 import { runStatus, statusWord, statusSource, openBoard, OPEN_PISTE } from '../../js/run-status.js';
-import { DOMAIN_INFO, ALL_DOMAINS } from '../../js/config.js';
+import { DOMAIN_INFO, ALL_DOMAINS, SITE } from '../../js/config.js';
 import { A, RES, COUNTRY, OFFICIAL_LIST } from './area.js';
 // the terrain source named in the footer (HTML)
 const TERRAIN_SRC = () => (COUNTRY === 'FR' ? L('<a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD et RGE ALTI (Licence ouverte)', '<a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD and RGE ALTI (Etalab Open Licence)') : COUNTRY === 'AT' ? '<a href="https://www.bev.gv.at/">BEV</a> ALS DTM (CC BY 4.0)' : COUNTRY === 'DE' ? '<a href="https://mapterhorn.com/attribution">Mapterhorn</a>' : COUNTRY === 'IT' ? L('<a href="https://geoservices.buergernetz.bz.it/">Province de Bolzano</a> DTM 2,5 m (CC0) et <a href="https://tinitaly.pi.ingv.it/">INGV TINITALY</a> 10 m (CC BY 4.0)', '<a href="https://geoservices.buergernetz.bz.it/">Province of Bolzano</a> DTM 2.5 m (CC0) and <a href="https://tinitaly.pi.ingv.it/">INGV TINITALY</a> 10 m (CC BY 4.0)') : '<a href="https://www.swisstopo.admin.ch/">swisstopo</a> swissALTI3D');
@@ -58,7 +59,7 @@ async function route() {
   const q = new URLSearchParams(h.split('?')[1] || '');
   shell(); $('.tip')?.setAttribute('hidden', '');
   document.title = TITLE;
-  const views = { '': home, piste: () => runPage(arg), classements: () => rankings(q), itineraires: routesPage, stations: () => stations(q), comparer: () => compare(q), trouver: finder, methode: method };
+  const views = { '': home, piste: () => runPage(arg), classements: () => rankings(q), itineraires: () => routesPage(q), stations: () => stations(q), comparer: () => compare(q), trouver: finder, methode: method };
   const v = views[page] || home;
   if (v !== home) { if (mapApi) { mapApi.map.remove(); mapApi = null; } window.scrollTo(0, 0); }
   try { await v(); } catch (e) { console.warn(e); app.innerHTML = `<div class="wrap empty">${L('Page introuvable.', 'Page not found.')} <a href="#/">${L('Retour à la carte', 'Back to the map')}</a></div>`; }
@@ -81,7 +82,7 @@ async function routeOne() {
   const tab = $('#runs-nav .on'); if (tab) tab.parentNode.scrollLeft = tab.offsetLeft - tab.parentNode.offsetLeft - 40; // phones: the row scrolls sideways
   if (mapApi) { mapApi.map.remove(); mapApi = null; }
   app.style.minHeight = `${app.offsetHeight}px`; // keeps the page from jumping while a view loads
-  const views = { classements: () => rankings(q), itineraires: routesPage, stations: () => stations(q), comparer: () => compare(q), trouver: finder, methode: method };
+  const views = { classements: () => rankings(q), itineraires: () => routesPage(q), stations: () => stations(q), comparer: () => compare(q), trouver: finder, methode: method };
   try { await (views[page] || home)(); } catch (e) { console.warn(e); app.innerHTML = `<p class="empty">${L('Page introuvable.', 'Page not found.')}</p>`; }
   app.style.minHeight = '';
   if (move) $('#runs').scrollIntoView({ block: 'start' });
@@ -345,7 +346,7 @@ function rankings(q) {
 
 // ---------- routes ----------
 let G = null;
-const stepIco = s => (s.kind === 'lift' ? liftIco : dot(D.byId.get(s.ref)?.colour || 'unknown'));
+const stepIco = s => (s.kind === 'lift' ? liftIco : dot(D.byId.get(s.ref)?.colour || 'unknown', s.ref));
 function routeFeatures(rt) {
   return rt.edges.map(i => ({ type: 'Feature', properties: { k: G.edges[i][2] }, geometry: { type: 'LineString', coordinates: G.geom[i] } }));
 }
@@ -364,8 +365,15 @@ function routeCard(id, kick, title, rt, desc) {
   <details style="margin-top:8px"><summary class="caps" style="cursor:pointer">${L('Étapes', 'Steps')} (${rt.steps.length})</summary>${stepsHtml(rt)}</details>
   <button class="btn" data-show="${id}" style="margin-top:10px">${L('Voir sur la carte', 'Show on the map')} ↑</button></div>`;
 }
-async function routesPage() {
-  const [routes, graph] = await Promise.all([load('routes.json'), load('graph.json')]); G = graph;
+async function routesPage(asked) {
+  const [routes, graph] = await Promise.all([load('routes.json'), load('graph.json')]); G = joined(graph);
+  const places = placesOf(G, D.lifts, routes.villages, (SITE.places || []).filter(p => p.kind === 'peak'), D.resorts);
+  const placeById = new Map([...places.villages, ...places.summits, ...places.lifts].map(p => [p.id, p]));
+  const options = on => [[RES ? L('Villages', 'Villages') : L('Bas des secteurs', 'Bottom of the sectors'), places.villages], [L('Sommets', 'Summits'), places.summits], [L('Haut des remontées', 'Tops of the lifts'), places.lifts]].filter(g => g[1].length)
+    .map(([t, l]) => `<optgroup label="${t}">${l.map(p => `<option value="${p.id}" ${p.id === on ? 'selected' : ''}>${esc(p.name)} (${p.lift ? liftType(D.liftById.get(p.lift).type) + ', ' : ''}${m(p.z)})</option>`).join('')}</optgroup>`).join('');
+  const first = places.villages.length > 1 ? places.villages : [...placeById.values()];
+  const wish = k => (placeById.has(asked?.get(k)) ? asked.get(k) : null), level = +asked?.get('c');
+  const pre = { from: wish('de') || first[0]?.id, to: wish('a') || (first[4] || first.at(-1))?.id, cap: level >= 1 && level <= 4 ? level : 2, asked: !!(wish('de') && wish('a')) };
   const R = {}; const reg = (id, rt) => { R[id] = rt; return id; };
   const vr = routes.villages.filter(v => !v.missing);
   const cards = [
@@ -380,19 +388,19 @@ async function routesPage() {
   const missingTour = D.resorts.filter(r => routes.tour && !routes.tour.order.includes(r.id));
   app.innerHTML = `<div class="wrap section"><div class="sh"><h1>${L('Les grandes descentes du domaine', 'The great descents of the area')}</h1><span class="kicker">${L('Itinéraires', 'Routes')}</span></div>
   <p class="lead">${L('Le domaine vu comme un réseau : les pistes descendent, les remontées montent. Voici les records, les tours et un calculateur d’itinéraire.', 'The ski area as a network: runs go down, lifts go up. Here are the records, the tours and a route planner.')}</p></div>
-  <div class="wrap"><div class="minimap" id="rmap" style="height:min(56vh,520px)"></div><p class="note" id="rmap-note">${L('Choisissez un itinéraire ci-dessous. Trait plein : piste ; pointillé : remontée. Points jaunes : fins de piste qui ne rejoignent rien sur OSM.', 'Pick a route below. Solid: run; dotted: lift. Yellow dots: run ends that join nothing on OSM.')}</p></div>
-  <section class="wrap section"><div class="sh"><h2>${RES ? L('D’une station à l’autre', 'From one resort to another') : L('D’un secteur à l’autre', 'From one sector to another')}</h2><span class="kicker">${L('Calculateur', 'Planner')}</span></div>
-    <div class="card" style="margin-top:12px"><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-      <label>${L('De', 'From')} <select id="pf">${D.resorts.map(r => `<option value="${r.id}">${esc(r.name)}</option>`).join('')}</select></label>
-      <label>${L('à', 'to')} <select id="pt">${D.resorts.map((r, i) => `<option value="${r.id}" ${i === 4 ? 'selected' : ''}>${esc(r.name)}</option>`).join('')}</select></label>
-      <div class="seg" id="pc">${[1, 2, 3, 4].map(c => `<button data-c="${c}" class="${c === 2 ? 'on' : ''}">${[null, dot('green'), dot('blue'), dot('red'), dot('black')][c]} ${[null, L('vertes', 'greens'), L('≤ bleues', '≤ blues'), L('≤ rouges', '≤ reds'), L('toutes', 'all')][c]}</button>`).join('')}</div>
-      <button class="btn primary" id="pgo">${L('Calculer', 'Plan')}</button></div><div id="pres" style="margin-top:12px"></div></div></section>
+  <div class="wrap"><div class="card" id="planner"><div class="sh"><h2>${L('D’un point à l’autre', 'From one place to another')}</h2><span class="kicker">${L('Calculateur', 'Planner')}</span></div>
+    <div class="plan-form">
+      <label><span>${L('De', 'From')}</span><select id="pf">${options(pre.from)}</select></label>
+      <label><span>${L('Jusqu’à', 'To')}</span><select id="pt">${options(pre.to)}</select></label>
+      <div class="seg" id="pc" role="group" aria-label="${L('Niveau', 'Level')}">${[1, 2, 3, 4].map(c => `<button data-c="${c}" class="${c === pre.cap ? 'on' : ''}">${[null, dot('green'), dot('blue'), dot('red'), dot('black')][c]} ${[null, L('vertes', 'greens'), L('≤ bleues', '≤ blues'), L('≤ rouges', '≤ reds'), L('toutes', 'all')][c]}</button>`).join('')}</div>
+      <button class="btn primary" id="pgo">${L('Calculer', 'Plan')}</button></div><div id="pres" aria-live="polite"></div></div></div>
+  <div class="wrap"><div class="minimap" id="rmap" style="height:min(56vh,520px)"></div><p class="note" id="rmap-note">${L('Choisissez un itinéraire ci-dessous. Trait plein : piste ; pointillé : remontée. Points jaunes : fins de piste qui ne rejoignent rien sur OSM.', 'Pick a route below. Solid: run; dotted: lift. Yellow dots: run ends that join nothing on OSM.')}</p><div id="psteps"></div></div>
   <section class="wrap section"><div class="head"><div><div class="sh"><h2>${L('Records et tours', 'Records and tours')}</h2><span class="kicker">${L('Records', 'Records')}</span></div></div></div><div class="grid g2">${cards}</div>
   ${missingTour.length ? `<p class="note">${L('Non atteintes par le tour : ', 'Not reached by the tour: ')}${missingTour.map(r => esc(r.name)).join(', ')} ${L('— sur OSM, les liaisons manquent ou ne se rejoignent pas (vérifier la carte).', '— on OSM the links are missing or do not join (map to check).')}</p>` : ''}</section>
   <section class="wrap section"><div class="sh"><h2>${RES ? L('Du sommet au front de neige', 'From the top to the village') : L('Du sommet au bas de chaque secteur', 'From the top to the bottom of each sector')}</h2><span class="kicker">${RES ? L('Retour au village', 'Back to the village') : L('Retour en bas', 'Back down')}</span></div><div class="grid g2" style="margin-top:12px">${vcards}</div></section>`;
   const q = await load('quality.json');
   const looseMarks = q.loose.filter(l => l.end).map(l => ({ type: 'Feature', properties: { k: 'loose' }, geometry: { type: 'Point', coordinates: l.at } }));
-  const map = createMap($('#rmap'), { mini: true, onClick: openRun, onReady: api => { api.marks(looseMarks); show('longest', false); } });
+  const map = createMap($('#rmap'), { mini: true, onClick: openRun, onReady: api => { api.marks(looseMarks); show(R.plan ? 'plan' : 'longest', false); } });
   mapApi = map;
   const show = (id, scroll = true) => {
     const rt = R[id]; if (!rt || !map.ready) return; const f = routeFeatures(rt); const all = f.flatMap(x => x.geometry.coordinates);
@@ -403,28 +411,27 @@ async function routesPage() {
   };
   Object.entries(R).forEach(([id, rt]) => { const el = $(`[data-prof="${id}"]`); if (el && rt?.edges?.length) C.profile(el, routeProfile(rt), { splits: false, h: 200 }); });
   $$('[data-show]').forEach(b => b.onclick = () => show(b.dataset.show));
-  let cap = 2; $$('#pc button').forEach(b => b.onclick = () => { cap = +b.dataset.c; $$('#pc button').forEach(x => x.classList.toggle('on', x === b)); });
-  $('#pgo').onclick = () => {
-    const from = routes.villages.find(v => v.resort === $('#pf').value), to = routes.villages.find(v => v.resort === $('#pt').value);
-    const out = $('#pres'); if (!from?.at || !to?.at) { out.innerHTML = `<p class="note">${RES ? L('Village introuvable dans le réseau OSM.', 'Village not found in the OSM network.') : L('Bas du secteur introuvable dans le réseau OSM.', 'Sector bottom not found in the OSM network.')}</p>`; return; }
-    const ni = ll => G.nodes.findIndex(n => n[0] === ll[0] && n[1] === ll[1] && n[2] === ll[2]);
-    const rt = plan(ni(from.at), ni(to.at), cap);
-    if (!rt) { out.innerHTML = `<p class="warnline">${L('Pas d’itinéraire trouvé à ce niveau. Essayez une couleur plus difficile — ou c’est une lacune de la carte OSM.', 'No route found at this level. Try a harder colour — or it is a gap in the OSM map.')}</p>`; return; }
+  let cap = pre.cap;
+  const setCap = c => { cap = c; $$('#pc button').forEach(x => x.classList.toggle('on', +x.dataset.c === c)); };
+  $$('#pc button').forEach(b => b.onclick = () => setCap(+b.dataset.c));
+  const go = (scroll = true) => {
+    const from = placeById.get($('#pf').value), to = placeById.get($('#pt').value), out = $('#pres'), list = $('#psteps'); list.innerHTML = '';
+    history.replaceState(null, '', `#/itineraires?de=${from.id}&a=${to.id}&c=${cap}`); if (ONE) shown = location.hash.slice(2);
+    const rt = planRoute(G, from.nodes, to.nodes, cap);
+    if (!rt) { out.innerHTML = `<p class="warnline">${from.id === to.id || from.nodes.some(n => to.nodes.includes(n)) ? L('Le départ et l’arrivée sont au même endroit.', 'Start and finish are the same place.') : L('Pas d’itinéraire trouvé entre ces deux points : il manque peut-être une liaison sur la carte OSM.', 'No route found between these two places: a link may be missing on the OSM map.')}</p>`; return; }
     R.plan = rt;
-    out.innerHTML = `<div class="board"><div><span>${L('Ski', 'Skiing')}</span><b>${fmt(rt.ski / 1000, 1)}<small>km</small></b></div><div><span>${L('Remontées', 'Lifts')}</span><b>${rt.lifts}</b></div><div><span>${L('Durée estimée', 'Estimated time')}</span><b class="t">${dur(rt.time)}</b></div></div><div style="margin-top:10px">${stepsHtml(rt, 80)}</div><p class="note">${L('Durée : ski à allure tranquille, remontées avec 3 min d’attente. Aucune information d’ouverture : vérifiez sur place.', 'Time: relaxed skiing, lifts with a 3-min wait. No opening information: check on site.')}</p>`;
-    show('plan');
+    const names = l => l.map(id => { const r = D.byId.get(id); return r ? runA(r) : ''; }).join(', ');
+    const shut = [...new Set(rt.steps.filter(s => s.kind === 'run' && ST?.isShut(s.ref)).map(s => s.ref))];
+    out.innerHTML = `${rt.hard.length ? `<p class="warnline">${L('Impossible en « {0} » seulement : il faut aussi prendre {1} ({2}). Voici le trajet qui en demande le moins.', 'Not possible on “{0}” only: you also have to take {1} ({2}). This is the way that needs the least of it.', capName(cap), names(rt.hard.map(h => h[0])), len(rt.hard.reduce((t, h) => t + h[1], 0)))}</p>` : ''}${shut.length ? `<p class="warnline">${L('Fermée au dernier relevé ({0}) : {1}.', 'Closed at the last reading ({0}): {1}.', ST.when, names(shut))}</p>` : ''}
+    <div class="board"><div><span>${L('Ski', 'Skiing')}</span><b>${fmt(rt.ski / 1000, 1)}<small>km</small></b></div><div><span>${L('Dénivelé', 'Drop')}</span><b>${fmt(rt.drop)}<small>m</small></b></div><div><span>${L('Remontées', 'Lifts')}</span><b>${rt.lifts}</b></div><div><span>${L('Durée estimée', 'Estimated time')}</span><b class="t">${dur(rt.time)}</b></div></div>
+    <div class="plan-acts"><button class="btn" id="pback">⇄ ${L('Voir le retour', 'See the way back')}</button><button class="btn" id="pcopy">${L('Copier le lien', 'Copy the link')}</button></div>`;
+    list.innerHTML = `<div class="card"><h3>${esc(from.name)} → ${esc(to.name)}</h3>${stepsHtml(rt, 80)}<p class="note">${L('Durée : ski à allure tranquille, remontées avec 3 min d’attente. Vérifiez sur place les ouvertures et l’heure des dernières remontées.', 'Time: relaxed skiing, lifts with a 3-min wait. Check on site what is open and when the last lifts run.')}</p></div>`;
+    $('#pback').onclick = () => { $('#pf').value = to.id; $('#pt').value = from.id; go(false); };
+    $('#pcopy').onclick = async e => { const b = e.currentTarget, was = b.textContent; try { await navigator.clipboard.writeText(location.href); b.textContent = L('Lien copié', 'Link copied'); setTimeout(() => { b.textContent = was; }, 2000); } catch { prompt(L('Copier le lien', 'Copy the link'), location.href); } };
+    show('plan', scroll);
   };
-}
-function plan(src, dst, cap) {
-  if (src < 0 || dst < 0) return null;
-  const out = new Map(); G.edges.forEach((e, i) => { if (e[2] === 0 && e[6] > cap) return; (out.get(e[0]) || out.set(e[0], []).get(e[0])).push(i); });
-  const dist = new Map([[src, 0]]), prev = new Map(); const q = [[0, src]]; const seen = new Set();
-  while (q.length) { q.sort((a, b) => a[0] - b[0]); const [d, u] = q.shift(); if (seen.has(u)) continue; seen.add(u); if (u === dst) break; for (const i of out.get(u) || []) { const e = G.edges[i]; const nd = d + e[5]; if (nd < (dist.get(e[1]) ?? Infinity)) { dist.set(e[1], nd); prev.set(e[1], i); q.push([nd, e[1]]); } } }
-  if (!dist.has(dst)) return null;
-  const edges = []; let v = dst; while (v !== src) { const i = prev.get(v); edges.unshift(i); v = G.edges[i][0]; }
-  const steps = []; let ski = 0, time = 0, lifts = 0;
-  edges.forEach(i => { const e = G.edges[i]; time += e[5]; if (e[2] === 0) ski += e[4]; if (e[2] === 1) lifts++; if (e[2] === 2) return; const last = steps.at(-1); if (last && last.ref === e[3]) { last.len += e[4]; last.zTo = G.nodes[e[1]][2]; } else steps.push({ kind: e[2] === 1 ? 'lift' : 'run', ref: e[3], len: e[4], zTo: G.nodes[e[1]][2] }); });
-  return { edges, steps, ski, time, lifts };
+  $('#pgo').onclick = () => go(false);
+  if (pre.asked) go(false);
 }
 
 // ---------- resorts ----------

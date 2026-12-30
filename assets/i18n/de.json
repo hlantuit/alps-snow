@@ -4671,5 +4671,18 @@
  "Nos prévisions de neige comparées à la neige mesurée à la main dans {0} stations des Alpes : {1} % des journées de 5 cm et plus prévues la veille. Et chaque jour, le test de la neige au sol.": "Unsere Schneeprognosen im Vergleich mit dem von Hand gemessenen Schnee an {0} Stationen der Alpen: {1} % der Tage mit 5 cm und mehr am Vortag erkannt. Dazu jeden Tag der Test der Schneehöhe am Boden.",
  "Quelle est la précision de nos prévisions de neige ?": "Wie genau sind unsere Schneeprognosen?",
  "Un jour à l’avance, nous avons vu venir {0} % des journées de 5 cm de neige et plus dans les Alpes ; {1} % de celles que nous annoncions n’ont pas eu lieu. À cinq jours : {2} % et {3} %. Mesuré à la main dans {4} stations.": "Einen Tag im Voraus haben wir {0} % der Tage mit 5 cm Schnee und mehr in den Alpen erkannt; {1} % der angekündigten blieben aus. Fünf Tage im Voraus: {2} % und {3} %. Von Hand gemessen an {4} Stationen.",
- "Et la neige déjà au sol ?": "Und der Schnee, der schon liegt?"
+ "Et la neige déjà au sol ?": "Und der Schnee, der schon liegt?",
+ "Jusqu’à": "Nach",
+ "D’un point à l’autre": "Von einem Ort zum anderen",
+ "Bas des secteurs": "Unten in den Sektoren",
+ "Sommets": "Gipfel",
+ "Haut des remontées": "Bergstationen",
+ "Le départ et l’arrivée sont au même endroit.": "Start und Ziel sind am selben Ort.",
+ "Pas d’itinéraire trouvé entre ces deux points : il manque peut-être une liaison sur la carte OSM.": "Keine Route zwischen diesen beiden Orten gefunden: Auf der OSM-Karte fehlt vielleicht eine Verbindung.",
+ "Impossible en « {0} » seulement : il faut aussi prendre {1} ({2}). Voici le trajet qui en demande le moins.": "Nur mit «{0}» nicht möglich: Dazu gehört auch {1} ({2}). Das ist der Weg, der am wenigsten davon braucht.",
+ "Fermée au dernier relevé ({0}) : {1}.": "Beim letzten Stand geschlossen ({0}): {1}.",
+ "Voir le retour": "Rückweg zeigen",
+ "Copier le lien": "Link kopieren",
+ "Durée : ski à allure tranquille, remontées avec 3 min d’attente. Vérifiez sur place les ouvertures et l’heure des dernières remontées.": "Zeit: gemütliches Fahren, Bahnen mit 3 Min. Wartezeit. Prüfen Sie vor Ort, was offen ist und wann die letzten Bahnen fahren.",
+ "Niveau": "Schwierigkeit"
 }

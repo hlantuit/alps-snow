@@ -1,8 +1,5 @@
 {
 "_about": "OSM ways left out of the runs as ski routes, abandoned runs or roads; made by audit/osm-pistes/make-not-pistes.py (same rule as the ski-atlas book; see audit/osm-pistes/REPORT.md)",
-"les-sybelles": {
-"723789600": "abandoned"
-},
 "portes-du-soleil": {
 "30964122": "ski route (name)",
 "49511431": "abandoned",

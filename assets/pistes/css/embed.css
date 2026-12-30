@@ -171,6 +171,18 @@
 .runs-app .splits li.lift { color: var(--ink-2); }
 .runs-app .routecard .board { margin: 12px 0; }
 .runs-app .routemap { height: 280px; border-radius: var(--radius-s); overflow: hidden; position: relative; border: 1px solid var(--line); margin-bottom: 12px; }
+.runs-app .plan-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-top: 12px; }
+.runs-app .plan-form label { flex: 1 1 240px; min-width: 0; }
+.runs-app .plan-form .seg { max-width: 100%; }
+.runs-app .plan-form label span { display: block; font-size: 14px; color: var(--ink-2); margin-bottom: 4px; }
+.runs-app .plan-form select { width: 100%; min-height: 44px; }
+.runs-app .plan-form .seg button, .runs-app .plan-form .btn, .runs-app .plan-acts .btn { box-sizing: border-box; height: 44px; padding-top: 0; padding-bottom: 0; }
+.runs-app #pres .board { margin-top: 12px; }
+.runs-app #pres .warnline .dot { vertical-align: middle; }
+.runs-app .plan-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.runs-app #planner { margin-bottom: 14px; }
+.runs-app #psteps .card { margin-top: 12px; }
+.runs-app #psteps h3 { margin: 0 0 6px; }
 .runs-app .warnline { font-size: 14px; color: var(--sun); margin-top: 8px; }
 .runs-app .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 16px; }
 .runs-app .tabs button { padding: 7px 13px; border-radius: 4px; border: 1px solid var(--line-2); background: none; color: var(--ink-2); font-weight: 700; font-size: 14px; cursor: pointer; }

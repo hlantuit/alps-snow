@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import { EXCLUDE_DIFFICULTY, NOT_PISTES, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN } from './config.mjs';
 import { updateMoved } from './lib/moved.mjs';
+import { shortJoins, walkTime } from '../../assets/pistes/js/joins.js';
 import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS, BZDTM, TINITALY } from './lib/geo.mjs';
 
 const t0 = Date.now(); const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0)} s]`, ...a);
@@ -461,6 +462,7 @@ const edgeGeom = [];
 segs.forEach(s => { edges.push([s.a, s.b, 0, s.run, r0(s.len), r0(s.len / (SKI_SPEED[s.colour] || 6)), s.rank]); edgeGeom.push(simplify(s.coords).map(p => [r5(p[0]), r5(p[1])])); s.e = edges.length - 1; });
 lifts.forEach(l => { edges.push([G(l.nb).id, G(l.nt).id, 1, l.id, r0(l.len), r0(l.time + LIFT_WAIT_S), 0]); edgeGeom.push([l.bottom, l.top]); });
 walk.forEach(w => { const A = G(w.a), B = G(w.b); if (A.id === B.id) return; edges.push([A.id, B.id, 2, null, r0(w.len), r0(w.len / 1.2 + 10), 0]); edgeGeom.push([A.ll, B.ll]); });
+for (const [a, b, m] of shortJoins(nodesOut, edges)) { edges.push([a, b, 2, null, m, walkTime(m), 0]); edgeGeom.push([nodesOut[a].slice(0, 2), nodesOut[b].slice(0, 2)]); }
 const outE = new Map(), inE = new Map(); edges.forEach((e, i) => { (outE.get(e[0]) || outE.set(e[0], []).get(e[0])).push(i); (inE.get(e[1]) || inE.set(e[1], []).get(e[1])).push(i); });
 function dij(src, { reverse = false, allow = () => true, w = e => e[4], max = Infinity } = {}) {
   const dist = new Map([[src, 0]]); const prev = new Map(); const q = [[0, src]];
