@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-13T04:06:06.014Z",
+ "generated": "2026-12-30T03:58:25.643Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.038,
-  "dT": -0.063,
-  "grad": 0.375,
+  "k": 1.063,
+  "dT": 0,
+  "grad": 0.35,
   "ddfW": 0.1,
-  "ddfS": 4.25,
-  "twMid": -0.344,
+  "ddfS": 4.375,
+  "twMid": -0.25,
   "tauCold": 161.25,
-  "rhoCold": 397.5
+  "rhoCold": 405
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 352,
+   "observations": 441,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 45.5,
-    "calibrated": 44.1
+    "default": 45.2,
+    "calibrated": 43.7
    },
    "live": {
-    "default": 31.8,
-    "calibrated": 30.1
+    "default": 31.5,
+    "calibrated": 29.8
    }
   },
   "heldOut": [
@@ -120,17 +120,17 @@
     },
     "live": {
      "default": 15.1,
-     "calibrated": 17
+     "calibrated": 16.9
     },
     "params": {
-     "k": 1.025,
-     "dT": 0,
-     "grad": 0.438,
+     "k": 1.05,
+     "dT": -0.125,
+     "grad": 0.4,
      "ddfW": 0.1,
-     "ddfS": 4.375,
-     "twMid": -0.25,
-     "tauCold": 157.5,
-     "rhoCold": 400
+     "ddfS": 4.625,
+     "twMid": -0.375,
+     "tauCold": 150,
+     "rhoCold": 405
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1282,
     "free": {
      "default": 46.5,
-     "calibrated": 60.4
+     "calibrated": 60.7
     },
     "live": {
      "default": 43.2,
-     "calibrated": 40.1
+     "calibrated": 39.8
     },
     "params": {
-     "k": 1.1,
-     "dT": 0.625,
+     "k": 1.113,
+     "dT": 0.125,
      "grad": 0.637,
      "ddfW": 0.1,
-     "ddfS": 4.375,
-     "twMid": 1.125,
-     "tauCold": 97.5,
-     "rhoCold": 375
+     "ddfS": 5,
+     "twMid": 0.563,
+     "tauCold": 86.25,
+     "rhoCold": 390
     }
    },
    {
@@ -160,21 +160,21 @@
     "n": 1284,
     "free": {
      "default": 39.4,
-     "calibrated": 30.5
+     "calibrated": 30.6
     },
     "live": {
      "default": 30.6,
-     "calibrated": 30.2
+     "calibrated": 30.3
     },
     "params": {
-     "k": 1.038,
+     "k": 1.113,
      "dT": -0.125,
-     "grad": 0.325,
+     "grad": 0.263,
      "ddfW": 0.1,
-     "ddfS": 4.25,
-     "twMid": -0.406,
-     "tauCold": 168.75,
-     "rhoCold": 397.5
+     "ddfS": 4.625,
+     "twMid": -0.375,
+     "tauCold": 176.25,
+     "rhoCold": 435
     }
    },
    {
@@ -182,33 +182,33 @@
     "n": 1236,
     "free": {
      "default": 59.1,
-     "calibrated": 47.7
+     "calibrated": 47.3
     },
     "live": {
      "default": 27.1,
-     "calibrated": 24.8
+     "calibrated": 24.9
     },
     "params": {
-     "k": 1.113,
-     "dT": -0.063,
+     "k": 1.087,
+     "dT": 0,
      "grad": 0.15,
-     "ddfW": 1.688,
-     "ddfS": 4,
-     "twMid": 0.531,
-     "tauCold": 105,
-     "rhoCold": 412.5
+     "ddfW": 1.625,
+     "ddfS": 3.75,
+     "twMid": 0.594,
+     "tauCold": 116.25,
+     "rhoCold": 395
     }
    },
    {
     "winter": "2026-27",
-    "n": 352,
+    "n": 441,
     "free": {
-     "default": 13.4,
-     "calibrated": 11.5
+     "default": 15.9,
+     "calibrated": 12.2
     },
     "live": {
-     "default": 10.1,
-     "calibrated": 11.1
+     "default": 10.6,
+     "calibrated": 11.8
     },
     "params": {
      "k": 1.1,
@@ -233,16 +233,16 @@
      "name": "Färmel",
      "z": 1971,
      "n": 218,
-     "rmse": 18.1,
-     "bias": 14.4
+     "rmse": 18.5,
+     "bias": 14.6
     },
     {
      "id": "JAU2",
      "name": "Fochsen",
      "z": 1707,
      "n": 218,
-     "rmse": 21.6,
-     "bias": -12.1
+     "rmse": 21.5,
+     "bias": -11.7
     }
    ]
   },
@@ -255,22 +255,22 @@
      "z": 1028,
      "n": 256,
      "rmse": 4.6,
-     "bias": -0.4
+     "bias": -0.3
     },
     {
      "id": "LAU2",
      "name": "Trüttlisbergpass",
      "z": 1970,
      "n": 255,
-     "rmse": 77.6,
-     "bias": 68.1
+     "rmse": 78.2,
+     "bias": 68.5
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
      "n": 256,
-     "rmse": 24,
+     "rmse": 23.9,
      "bias": -12.2
     },
     {
@@ -278,16 +278,16 @@
      "name": "Färmel",
      "z": 1971,
      "n": 257,
-     "rmse": 33.8,
-     "bias": 28.8
+     "rmse": 34.2,
+     "bias": 29.2
     },
     {
      "id": "JAU2",
      "name": "Fochsen",
      "z": 1707,
      "n": 258,
-     "rmse": 35.2,
-     "bias": -26.4
+     "rmse": 34.1,
+     "bias": -25.3
     }
    ]
   },
@@ -300,7 +300,7 @@
      "z": 1028,
      "n": 256,
      "rmse": 7.2,
-     "bias": -0.7
+     "bias": -0.5
     },
     {
      "id": "LAU2",
@@ -315,15 +315,15 @@
      "name": "Obere Meiel",
      "z": 2097,
      "n": 257,
-     "rmse": 39.3,
-     "bias": -32.6
+     "rmse": 39.6,
+     "bias": -32.9
     },
     {
      "id": "FAE2",
      "name": "Färmel",
      "z": 1971,
      "n": 257,
-     "rmse": 19.2,
+     "rmse": 19,
      "bias": 13.9
     },
     {
@@ -331,8 +331,8 @@
      "name": "Fochsen",
      "z": 1707,
      "n": 257,
-     "rmse": 29.8,
-     "bias": -20.5
+     "rmse": 28.8,
+     "bias": -19.8
     }
    ]
   },
@@ -345,14 +345,14 @@
      "z": 1028,
      "n": 209,
      "rmse": 4.9,
-     "bias": 0.8
+     "bias": 1
     },
     {
      "id": "LAU2",
      "name": "Trüttlisbergpass",
      "z": 1970,
      "n": 257,
-     "rmse": 13.4,
+     "rmse": 12.9,
      "bias": -4.3
     },
     {
@@ -360,24 +360,24 @@
      "name": "Obere Meiel",
      "z": 2097,
      "n": 256,
-     "rmse": 63.7,
-     "bias": -51.8
+     "rmse": 63.8,
+     "bias": -52.1
     },
     {
      "id": "FAE2",
      "name": "Färmel",
      "z": 1971,
      "n": 257,
-     "rmse": 12.2,
-     "bias": 2.7
+     "rmse": 11.7,
+     "bias": 2.6
     },
     {
      "id": "JAU2",
      "name": "Fochsen",
      "z": 1707,
      "n": 257,
-     "rmse": 49.9,
-     "bias": -36.7
+     "rmse": 49.4,
+     "bias": -36.4
     }
    ]
   },
@@ -388,41 +388,41 @@
      "id": "CHD",
      "name": "Château-d'Oex",
      "z": 1028,
-     "n": 72,
-     "rmse": 0,
-     "bias": 0
+     "n": 89,
+     "rmse": 0.3,
+     "bias": 0.1
     },
     {
      "id": "LAU2",
      "name": "Trüttlisbergpass",
      "z": 1970,
-     "n": 70,
-     "rmse": 10.6,
-     "bias": 5.2
+     "n": 88,
+     "rmse": 10.5,
+     "bias": 5.7
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
-     "n": 70,
-     "rmse": 12,
-     "bias": -2.7
+     "n": 88,
+     "rmse": 11.1,
+     "bias": -3.9
     },
     {
      "id": "FAE2",
      "name": "Färmel",
      "z": 1971,
-     "n": 70,
-     "rmse": 7.6,
-     "bias": 4.6
+     "n": 88,
+     "rmse": 7.2,
+     "bias": 3.4
     },
     {
      "id": "JAU2",
      "name": "Fochsen",
      "z": 1707,
-     "n": 70,
-     "rmse": 20.1,
-     "bias": -10
+     "n": 88,
+     "rmse": 24.7,
+     "bias": -15.5
     }
    ]
   }
