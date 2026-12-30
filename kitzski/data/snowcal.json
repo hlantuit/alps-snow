@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:37:48.802Z",
+ "generated": "2026-12-30T20:08:40.943Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -122,7 +122,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 330,
+   "observations": 370,
    "stations": 5
   }
  ],
@@ -130,11 +130,11 @@
   "rmseCm": {
    "free": {
     "default": 9.1,
-    "calibrated": 9.8
+    "calibrated": 10
    },
    "live": {
     "default": 5.3,
-    "calibrated": 4.7
+    "calibrated": 4.8
    }
   },
   "heldOut": [
@@ -147,17 +147,17 @@
     },
     "live": {
      "default": 6.1,
-     "calibrated": 5.1
+     "calibrated": 5
     },
     "params": {
-     "k": 1.012,
-     "dT": 0.063,
+     "k": 0.975,
+     "dT": 0,
      "grad": 0,
-     "ddfW": 0.563,
-     "ddfS": 3.875,
+     "ddfW": 0.5,
+     "ddfS": 3.75,
      "twMid": 0.313,
-     "tauCold": 131.25,
-     "rhoCold": 347.5
+     "tauCold": 105,
+     "rhoCold": 345
     }
    },
    {
@@ -165,20 +165,20 @@
     "n": 1077,
     "free": {
      "default": 5.2,
-     "calibrated": 14.7
+     "calibrated": 15
     },
     "live": {
      "default": 4.9,
-     "calibrated": 4.9
+     "calibrated": 5.5
     },
     "params": {
-     "k": 1.15,
-     "dT": 0.188,
-     "grad": 0,
-     "ddfW": 0.188,
-     "ddfS": 3.25,
-     "twMid": 0.313,
-     "tauCold": 71.25,
+     "k": 1.2,
+     "dT": 0.313,
+     "grad": 0.013,
+     "ddfW": 0.125,
+     "ddfS": 3.375,
+     "twMid": 0.25,
+     "tauCold": 24,
      "rhoCold": 352.5
     }
    },
@@ -187,21 +187,21 @@
     "n": 991,
     "free": {
      "default": 10.3,
-     "calibrated": 7.4
+     "calibrated": 7.5
     },
     "live": {
      "default": 4.4,
-     "calibrated": 3.3
+     "calibrated": 3.1
     },
     "params": {
-     "k": 1,
-     "dT": -0.125,
+     "k": 0.963,
+     "dT": -0.25,
      "grad": 0,
-     "ddfW": 1.375,
-     "ddfS": 3.25,
-     "twMid": 0.625,
-     "tauCold": 135,
-     "rhoCold": 360
+     "ddfW": 1.188,
+     "ddfS": 3.375,
+     "twMid": 0.594,
+     "tauCold": 112.5,
+     "rhoCold": 355
     }
    },
    {
@@ -209,33 +209,33 @@
     "n": 1078,
     "free": {
      "default": 12.1,
-     "calibrated": 9.7
+     "calibrated": 9.9
     },
     "live": {
      "default": 6.2,
-     "calibrated": 5.8
+     "calibrated": 5.5
     },
     "params": {
      "k": 0.95,
-     "dT": -0.188,
-     "grad": 0.025,
-     "ddfW": 0.938,
+     "dT": 0,
+     "grad": 0,
+     "ddfW": 0.688,
      "ddfS": 3.5,
      "twMid": 0.469,
-     "tauCold": 127.5,
-     "rhoCold": 350
+     "tauCold": 97.5,
+     "rhoCold": 345
     }
    },
    {
     "winter": "2026-27",
-    "n": 330,
+    "n": 370,
     "free": {
-     "default": 2.4,
-     "calibrated": 2.5
+     "default": 4.1,
+     "calibrated": 4.8
     },
     "live": {
-     "default": 2.4,
-     "calibrated": 2.2
+     "default": 3.1,
+     "calibrated": 2.8
     },
     "params": {
      "k": 1.012,
@@ -439,31 +439,31 @@
      "id": "12216",
      "name": "Hahnenkamm-Sonnenrast",
      "z": 1667,
-     "n": 74,
-     "rmse": 4.4,
-     "bias": -0.6
+     "n": 82,
+     "rmse": 8.2,
+     "bias": 1.2
     },
     {
      "id": "118",
      "name": "Kitzbühel",
      "z": 772,
-     "n": 74,
-     "rmse": 1.5,
-     "bias": -0.7
+     "n": 82,
+     "rmse": 1.4,
+     "bias": -0.6
     },
     {
      "id": "12203",
      "name": "Kitzbühel",
      "z": 772,
-     "n": 74,
-     "rmse": 1.5,
-     "bias": -0.7
+     "n": 82,
+     "rmse": 1.4,
+     "bias": -0.6
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
-     "n": 54,
+     "n": 62,
      "rmse": 1.1,
      "bias": -0.1
     },
@@ -471,7 +471,7 @@
      "id": "12231",
      "name": "Mittersill",
      "z": 783,
-     "n": 54,
+     "n": 62,
      "rmse": 1.1,
      "bias": -0.1
     }
