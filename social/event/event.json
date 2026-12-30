@@ -13,7 +13,12 @@
  "title": "Up to 194 cm of snow for New Year?",
  "caption": "La Rosière, Tignes – Val d'Isère, Arêches-Beaufort: up to 194 cm of snow for New Year? ❄️\n\nNew snow forecast at the top of the runs, 31 Dec – 4 Jan, with the likely range:\n1. La Rosière: 194 cm (82 to 235)\n2. Tignes – Val d'Isère: 186 cm (79 to 226)\n3. Arêches-Beaufort: 178 cm (76 to 216)\n4. Les 3 Vallées: 163 cm (69 to 198)\n5. Les Contamines-Montjoie: 152 cm (65 to 185)\n\nHow sure is that? The ranges come from two winters of our own forecasts, compared with fresh snow measured by hand at 148 stations. They hold about 8 times out of 10, less often in the largest storms.\n\nLast week, 44 of our 66 forecasts for the next day were within 5 cm (days with 3 cm or more). Largest miss: Sonnblick, 59 cm forecast, 115 measured.\n\nSo much new snow raises the avalanche danger: read the bulletin before you leave the marked runs.\n\nForecast for every resort: pistemeter.com, link in bio\n📍 @larosiere1850 @tignesofficiel @arechesbeaufort @les3vallees_officiel @lescontamines\n🌍 Available in EN · FR · DE · NL · IT\nForecast: Pistemeter, from Open-Meteo models (ECMWF, Météo-France, MeteoSwiss, DWD…). Snow measured by Météo-France, SLF, GeoSphere Austria and DWD.\n\n#larosiere #tignesvaldisere #arechesbeaufort #enneigement #skialpes",
  "ok": null,
- "posted": null,
+ "posted": {
+  "id": "18149611693611779",
+  "at": "2026-12-30T09:16:06.816Z",
+  "kind": "reel",
+  "key": "event/2026-12-30"
+ },
  "made": "2026-12-30T06:16:20.358Z",
  "history": [
   {
@@ -23,6 +28,12 @@
    "key": "event/2026-12-22",
    "date": "2026-12-22",
    "ev": "big"
+  },
+  {
+   "id": "18149611693611779",
+   "at": "2026-12-30T09:16:06.816Z",
+   "kind": "reel",
+   "key": "event/2026-12-30"
   }
  ]
 }
