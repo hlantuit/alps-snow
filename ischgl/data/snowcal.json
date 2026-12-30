@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-13T20:56:45.161Z",
- "used": true,
- "verdict": "calibrated constants beat the hand-set ones out of sample",
+ "generated": "2026-12-30T21:54:51.517Z",
+ "used": false,
+ "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
-  "k": 1.35,
-  "dT": -1.063,
-  "grad": 0.45,
-  "ddfW": 0.1,
-  "ddfS": 7.5,
-  "twMid": -0.75,
-  "tauCold": 198.75,
-  "rhoCold": 250
+  "k": 1,
+  "dT": 0,
+  "grad": 0,
+  "ddfW": 2,
+  "ddfS": 5,
+  "twMid": 0.75,
+  "tauCold": 120,
+  "rhoCold": 350
  },
  "defaults": {
   "k": 1,
@@ -24,8 +24,26 @@
  },
  "stationSlopes": true,
  "forcing": "Open-Meteo historical forecasts at Silvretta Arena Ischgl – Samnaun 1377 m (mean of icon_seamless, meteofrance_seamless, ecmwf_ifs025)",
- "observations": "GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
+ "observations": "SLF IMIS snow depth at 06 UTC, WSL Institute for Snow and Avalanche Research SLF, CC BY 4.0; GeoSphere Austria hourly snow depth at 06 UTC (klima-v2-1h, sh), data.hub.geosphere.at, CC BY 4.0",
  "stations": [
+  {
+   "id": "SMN2",
+   "name": "Ravaischer Salaas",
+   "z": 2512,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.2,
+   "weight": 0.55
+  },
+  {
+   "id": "VIN2",
+   "name": "Alpetta",
+   "z": 2729,
+   "slope": 0,
+   "aspect": null,
+   "km": 14.9,
+   "weight": 0.29
+  },
   {
    "id": "14305",
    "name": "Galzig",
@@ -70,6 +88,78 @@
    "aspect": null,
    "km": 13.4,
    "weight": 0.33
+  },
+  {
+   "id": "pischgraben",
+   "name": "Pischgraben",
+   "z": 2292,
+   "slope": 0,
+   "aspect": null,
+   "km": 2,
+   "weight": 0.85
+  },
+  {
+   "id": "nachtweide",
+   "name": "Nachtweide",
+   "z": 2030,
+   "slope": 0,
+   "aspect": null,
+   "km": 3.5,
+   "weight": 0.75
+  },
+  {
+   "id": "kappl",
+   "name": "Kappl Sinsenergampen",
+   "z": 2012,
+   "slope": 0,
+   "aspect": null,
+   "km": 6.6,
+   "weight": 0.58
+  },
+  {
+   "id": "amadamsberg",
+   "name": "Am Adamsberg",
+   "z": 2303,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.7,
+   "weight": 0.53
+  },
+  {
+   "id": "rendl",
+   "name": "Rendl Riffel 1",
+   "z": 1895,
+   "slope": 0,
+   "aspect": null,
+   "km": 7.6,
+   "weight": 0.53
+  },
+  {
+   "id": "predigberg",
+   "name": "Predigberg",
+   "z": 2354,
+   "slope": 0,
+   "aspect": null,
+   "km": 8,
+   "weight": 0.51
+  },
+  {
+   "id": "adamsberg",
+   "name": "Adamsberg",
+   "z": 2431,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.5,
+   "weight": 0.49
+  },
+  {
+   "id": "dias",
+   "name": "Dias",
+   "z": 2380,
+   "slope": 0,
+   "aspect": null,
+   "km": 8.6,
+   "weight": 0.49
   }
  ],
  "winters": [
@@ -80,34 +170,34 @@
   },
   {
    "winter": "2023-24",
-   "observations": 1054,
-   "stations": 5
+   "observations": 1566,
+   "stations": 7
   },
   {
    "winter": "2024-25",
-   "observations": 1097,
-   "stations": 5
+   "observations": 1611,
+   "stations": 7
   },
   {
    "winter": "2025-26",
-   "observations": 1102,
-   "stations": 5
+   "observations": 1616,
+   "stations": 7
   },
   {
    "winter": "2026-27",
-   "observations": 287,
-   "stations": 5
+   "observations": 549,
+   "stations": 7
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 44.5,
-    "calibrated": 37.5
+    "default": 40.1,
+    "calibrated": 43.3
    },
    "live": {
-    "default": 18,
-    "calibrated": 12.8
+    "default": 23.5,
+    "calibrated": 23.3
    }
   },
   "heldOut": [
@@ -116,109 +206,109 @@
     "n": 897,
     "free": {
      "default": 50,
-     "calibrated": 23.8
+     "calibrated": 36
     },
     "live": {
      "default": 15.6,
-     "calibrated": 12.9
+     "calibrated": 17.1
     },
     "params": {
-     "k": 1.563,
-     "dT": -0.063,
-     "grad": 0.237,
-     "ddfW": 0.1,
-     "ddfS": 6.5,
-     "twMid": -0.188,
-     "tauCold": 232.5,
-     "rhoCold": 250
+     "k": 1.2,
+     "dT": -1.188,
+     "grad": 0,
+     "ddfW": 0.438,
+     "ddfS": 5.75,
+     "twMid": 0,
+     "tauCold": 198.75,
+     "rhoCold": 417.5
     }
    },
    {
     "winter": "2023-24",
-    "n": 1054,
+    "n": 1566,
     "free": {
-     "default": 45.5,
-     "calibrated": 67
+     "default": 39.1,
+     "calibrated": 69.6
     },
     "live": {
-     "default": 16.6,
-     "calibrated": 14.2
+     "default": 23.9,
+     "calibrated": 24.5
     },
     "params": {
-     "k": 1.712,
-     "dT": -0.375,
-     "grad": 0.738,
-     "ddfW": 0.163,
-     "ddfS": 6.625,
-     "twMid": 0.125,
-     "tauCold": 161.25,
-     "rhoCold": 317.5
+     "k": 1.625,
+     "dT": -1.25,
+     "grad": 0,
+     "ddfW": 0.75,
+     "ddfS": 6.25,
+     "twMid": -0.188,
+     "tauCold": 97.5,
+     "rhoCold": 375
     }
    },
    {
     "winter": "2024-25",
-    "n": 1097,
+    "n": 1611,
     "free": {
-     "default": 39.6,
-     "calibrated": 18.5
+     "default": 34.7,
+     "calibrated": 25.1
     },
     "live": {
-     "default": 17.4,
-     "calibrated": 9.4
+     "default": 23,
+     "calibrated": 21.9
     },
     "params": {
-     "k": 1.3,
+     "k": 1.2,
      "dT": -1.063,
-     "grad": 0.463,
-     "ddfW": 0.1,
-     "ddfS": 7.25,
-     "twMid": -0.719,
-     "tauCold": 202.5,
-     "rhoCold": 250
+     "grad": 0,
+     "ddfW": 0.375,
+     "ddfS": 5.375,
+     "twMid": 0.063,
+     "tauCold": 213.75,
+     "rhoCold": 420
     }
    },
    {
     "winter": "2025-26",
-    "n": 1102,
+    "n": 1616,
     "free": {
-     "default": 47.9,
-     "calibrated": 23.3
+     "default": 41.8,
+     "calibrated": 30.8
     },
     "live": {
-     "default": 22.6,
-     "calibrated": 15.4
+     "default": 27,
+     "calibrated": 26.3
     },
     "params": {
-     "k": 1.4,
-     "dT": -0.313,
-     "grad": 0.438,
-     "ddfW": 0.1,
-     "ddfS": 6.875,
-     "twMid": -0.094,
-     "tauCold": 206.25,
-     "rhoCold": 252.5
+     "k": 1.2,
+     "dT": -1.563,
+     "grad": 0,
+     "ddfW": 1.25,
+     "ddfS": 6.375,
+     "twMid": 0.313,
+     "tauCold": 210,
+     "rhoCold": 425
     }
    },
    {
     "winter": "2026-27",
-    "n": 287,
+    "n": 549,
     "free": {
-     "default": 19.8,
-     "calibrated": 8.6
+     "default": 33.3,
+     "calibrated": 27
     },
     "live": {
-     "default": 10.5,
-     "calibrated": 5.9
+     "default": 23.3,
+     "calibrated": 23.2
     },
     "params": {
-     "k": 1.363,
-     "dT": -0.938,
-     "grad": 0.45,
-     "ddfW": 0.1,
-     "ddfS": 7.25,
-     "twMid": -0.75,
-     "tauCold": 176.25,
-     "rhoCold": 250
+     "k": 1.2,
+     "dT": -1.438,
+     "grad": 0,
+     "ddfW": 0.375,
+     "ddfS": 5.75,
+     "twMid": -0.594,
+     "tauCold": 153.75,
+     "rhoCold": 405
     }
    }
   ],
@@ -233,40 +323,40 @@
      "name": "Galzig",
      "z": 2079,
      "n": 173,
-     "rmse": 39.7,
-     "bias": -33.9
+     "rmse": 101.8,
+     "bias": -92.6
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 188,
-     "rmse": 7.6,
-     "bias": 4.7
+     "rmse": 3.4,
+     "bias": -1.3
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 188,
-     "rmse": 7.6,
-     "bias": 4.7
+     "rmse": 3.4,
+     "bias": -1.3
     },
     {
      "id": "119",
      "name": "St.Anton am Arlberg",
      "z": 1304,
      "n": 174,
-     "rmse": 4.2,
-     "bias": 1.1
+     "rmse": 8.3,
+     "bias": -4.3
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
      "n": 174,
-     "rmse": 4.2,
-     "bias": 1.1
+     "rmse": 8.3,
+     "bias": -4.3
     }
    ]
   },
@@ -274,44 +364,60 @@
    "winter": "2023-24",
    "stations": [
     {
+     "id": "SMN2",
+     "name": "Ravaischer Salaas",
+     "z": 2512,
+     "n": 254,
+     "rmse": 28.4,
+     "bias": -14.2
+    },
+    {
+     "id": "VIN2",
+     "name": "Alpetta",
+     "z": 2729,
+     "n": 258,
+     "rmse": 20.7,
+     "bias": 1.6
+    },
+    {
      "id": "14305",
      "name": "Galzig",
      "z": 2079,
      "n": 214,
-     "rmse": 43.6,
-     "bias": 33.2
+     "rmse": 85.7,
+     "bias": -76.2
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 205,
-     "rmse": 12.5,
-     "bias": 8.8
+     "rmse": 14.4,
+     "bias": -7
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 205,
-     "rmse": 12.5,
-     "bias": 8.8
+     "rmse": 14.4,
+     "bias": -7
     },
     {
      "id": "119",
      "name": "St.Anton am Arlberg",
      "z": 1304,
      "n": 215,
-     "rmse": 10.2,
-     "bias": -0.2
+     "rmse": 22.9,
+     "bias": -13.1
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
      "n": 215,
-     "rmse": 10.2,
-     "bias": -0.2
+     "rmse": 22.9,
+     "bias": -13.1
     }
    ]
   },
@@ -319,44 +425,60 @@
    "winter": "2024-25",
    "stations": [
     {
+     "id": "SMN2",
+     "name": "Ravaischer Salaas",
+     "z": 2512,
+     "n": 257,
+     "rmse": 24.6,
+     "bias": -15.9
+    },
+    {
+     "id": "VIN2",
+     "name": "Alpetta",
+     "z": 2729,
+     "n": 257,
+     "rmse": 26.2,
+     "bias": -19
+    },
+    {
      "id": "14305",
      "name": "Galzig",
      "z": 2079,
      "n": 251,
-     "rmse": 34.1,
-     "bias": -25.5
+     "rmse": 76.1,
+     "bias": -58.9
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 6.4,
-     "bias": 2.8
+     "rmse": 12,
+     "bias": -7.5
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 6.4,
-     "bias": 2.8
+     "rmse": 12,
+     "bias": -7.5
     },
     {
      "id": "119",
      "name": "St.Anton am Arlberg",
      "z": 1304,
      "n": 225,
-     "rmse": 6.4,
-     "bias": -2.3
+     "rmse": 17.5,
+     "bias": -10.6
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
      "n": 225,
-     "rmse": 6.4,
-     "bias": -2.3
+     "rmse": 17.5,
+     "bias": -10.6
     }
    ]
   },
@@ -364,44 +486,60 @@
    "winter": "2025-26",
    "stations": [
     {
+     "id": "SMN2",
+     "name": "Ravaischer Salaas",
+     "z": 2512,
+     "n": 257,
+     "rmse": 27.8,
+     "bias": -17.5
+    },
+    {
+     "id": "VIN2",
+     "name": "Alpetta",
+     "z": 2729,
+     "n": 257,
+     "rmse": 33.9,
+     "bias": -28.5
+    },
+    {
      "id": "14305",
      "name": "Galzig",
      "z": 2079,
      "n": 256,
-     "rmse": 40.5,
-     "bias": -33.2
+     "rmse": 93.8,
+     "bias": -78.9
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 202,
-     "rmse": 9.6,
-     "bias": 5.2
+     "rmse": 8.2,
+     "bias": -3.4
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 202,
-     "rmse": 9.6,
-     "bias": 5.2
+     "rmse": 8.2,
+     "bias": -3.4
     },
     {
      "id": "119",
      "name": "St.Anton am Arlberg",
      "z": 1304,
      "n": 221,
-     "rmse": 10,
-     "bias": -3.6
+     "rmse": 19,
+     "bias": -10.7
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
      "n": 221,
-     "rmse": 10,
-     "bias": -3.6
+     "rmse": 19,
+     "bias": -10.7
     }
    ]
   },
@@ -409,44 +547,60 @@
    "winter": "2026-27",
    "stations": [
     {
+     "id": "SMN2",
+     "name": "Ravaischer Salaas",
+     "z": 2512,
+     "n": 88,
+     "rmse": 8.1,
+     "bias": 0.2
+    },
+    {
+     "id": "VIN2",
+     "name": "Alpetta",
+     "z": 2729,
+     "n": 88,
+     "rmse": 28.1,
+     "bias": -16.9
+    },
+    {
      "id": "14305",
      "name": "Galzig",
      "z": 2079,
-     "n": 17,
-     "rmse": 15.8,
-     "bias": -9.3
+     "n": 35,
+     "rmse": 81.5,
+     "bias": -67.2
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
-     "n": 67,
-     "rmse": 2.4,
-     "bias": 0.8
+     "n": 84,
+     "rmse": 8.2,
+     "bias": -4.5
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
-     "n": 67,
-     "rmse": 2.4,
-     "bias": 0.8
+     "n": 84,
+     "rmse": 8.2,
+     "bias": -4.5
     },
     {
      "id": "119",
      "name": "St.Anton am Arlberg",
      "z": 1304,
-     "n": 68,
-     "rmse": 3,
-     "bias": 1.4
+     "n": 85,
+     "rmse": 5.7,
+     "bias": -2.7
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
-     "n": 68,
-     "rmse": 3,
-     "bias": 1.4
+     "n": 85,
+     "rmse": 5.7,
+     "bias": -2.7
     }
    ]
   }
