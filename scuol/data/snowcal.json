@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-21T22:32:10.877Z",
+ "generated": "2026-12-30T07:33:38.452Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.25,
-  "dT": 0.438,
+  "k": 1.262,
+  "dT": 0.375,
   "grad": 0.8,
   "ddfW": 0.1,
-  "ddfS": 3.625,
-  "twMid": -0.625,
+  "ddfS": 3.75,
+  "twMid": -0.688,
   "tauCold": 61.5,
-  "rhoCold": 362.5
+  "rhoCold": 367.5
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 405,
+   "observations": 442,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 59.2,
-    "calibrated": 35.3
+    "default": 59.1,
+    "calibrated": 34
    },
    "live": {
     "default": 28.6,
-    "calibrated": 19.3
+    "calibrated": 20.7
    }
   },
   "heldOut": [
@@ -123,14 +123,14 @@
      "calibrated": 2.7
     },
     "params": {
-     "k": 1.25,
-     "dT": 0.438,
+     "k": 1.262,
+     "dT": 0.375,
      "grad": 0.8,
      "ddfW": 0.1,
-     "ddfS": 3.625,
-     "twMid": -0.625,
+     "ddfS": 3.75,
+     "twMid": -0.688,
      "tauCold": 61.5,
-     "rhoCold": 362.5
+     "rhoCold": 367.5
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1284,
     "free": {
      "default": 87.9,
-     "calibrated": 59
+     "calibrated": 56.6
     },
     "live": {
      "default": 46.9,
-     "calibrated": 31.1
+     "calibrated": 34.2
     },
     "params": {
-     "k": 1.825,
-     "dT": 0.25,
-     "grad": 0.563,
-     "ddfW": 3.125,
-     "ddfS": 3.25,
-     "twMid": 0.219,
+     "k": 1.762,
+     "dT": -0.25,
+     "grad": 0.512,
+     "ddfW": 1.563,
+     "ddfS": 4.25,
+     "twMid": 0.438,
      "tauCold": 41.25,
-     "rhoCold": 380
+     "rhoCold": 385
     }
    },
    {
@@ -160,7 +160,7 @@
     "n": 1283,
     "free": {
      "default": 45.3,
-     "calibrated": 14.1
+     "calibrated": 14
     },
     "live": {
      "default": 14,
@@ -173,8 +173,8 @@
      "ddfW": 0.1,
      "ddfS": 3.625,
      "twMid": -0.531,
-     "tauCold": 72.75,
-     "rhoCold": 365
+     "tauCold": 67.5,
+     "rhoCold": 362.5
     }
    },
    {
@@ -182,33 +182,33 @@
     "n": 1285,
     "free": {
      "default": 47.6,
-     "calibrated": 24.8
+     "calibrated": 24.6
     },
     "live": {
      "default": 20.5,
-     "calibrated": 12.2
+     "calibrated": 12.1
     },
     "params": {
-     "k": 1.238,
-     "dT": -1.563,
+     "k": 1.212,
+     "dT": -1.313,
      "grad": 0.8,
-     "ddfW": 3.25,
-     "ddfS": 8.875,
-     "twMid": 0.781,
-     "tauCold": 31.5,
-     "rhoCold": 405
+     "ddfW": 2.625,
+     "ddfS": 8,
+     "twMid": 0.969,
+     "tauCold": 42.75,
+     "rhoCold": 400
     }
    },
    {
     "winter": "2026-27",
-    "n": 405,
+    "n": 442,
     "free": {
-     "default": 21.4,
-     "calibrated": 9.8
+     "default": 24.6,
+     "calibrated": 11
     },
     "live": {
-     "default": 9.8,
-     "calibrated": 9
+     "default": 11.7,
+     "calibrated": 10.5
     },
     "params": {
      "k": 1.25,
@@ -246,7 +246,7 @@
      "name": "Scuol",
      "z": 1304,
      "n": 258,
-     "rmse": 16.7,
+     "rmse": 16.6,
      "bias": -10.1
     },
     {
@@ -254,32 +254,32 @@
      "name": "Schlivèra",
      "z": 2350,
      "n": 258,
-     "rmse": 52.9,
-     "bias": 43.9
+     "rmse": 53.2,
+     "bias": 44.2
     },
     {
      "id": "VSC2",
      "name": "Trigl",
      "z": 2914,
      "n": 256,
-     "rmse": 29.3,
-     "bias": -17
+     "rmse": 28.5,
+     "bias": -16.5
     },
     {
      "id": "SMN2",
      "name": "Ravaischer Salaas",
      "z": 2512,
      "n": 254,
-     "rmse": 17.3,
-     "bias": -8.1
+     "rmse": 16.9,
+     "bias": -7.5
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 258,
-     "rmse": 40.1,
-     "bias": 29.2
+     "rmse": 41,
+     "bias": 29.8
     }
    ]
   },
@@ -291,7 +291,7 @@
      "name": "Scuol",
      "z": 1304,
      "n": 257,
-     "rmse": 12.8,
+     "rmse": 12.7,
      "bias": -7
     },
     {
@@ -299,7 +299,7 @@
      "name": "Schlivèra",
      "z": 2350,
      "n": 257,
-     "rmse": 6.4,
+     "rmse": 6.3,
      "bias": 0.5
     },
     {
@@ -307,24 +307,24 @@
      "name": "Trigl",
      "z": 2914,
      "n": 255,
-     "rmse": 18.9,
-     "bias": -6.7
+     "rmse": 18.6,
+     "bias": -6.5
     },
     {
      "id": "SMN2",
      "name": "Ravaischer Salaas",
      "z": 2512,
      "n": 257,
-     "rmse": 14.7,
-     "bias": -10.5
+     "rmse": 14.6,
+     "bias": -10.4
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 257,
-     "rmse": 13.5,
-     "bias": 1.5
+     "rmse": 13.7,
+     "bias": 1.8
     }
    ]
   },
@@ -336,7 +336,7 @@
      "name": "Scuol",
      "z": 1304,
      "n": 257,
-     "rmse": 9.2,
+     "rmse": 9.1,
      "bias": -4.4
     },
     {
@@ -344,7 +344,7 @@
      "name": "Schlivèra",
      "z": 2350,
      "n": 257,
-     "rmse": 8.9,
+     "rmse": 8.8,
      "bias": -1.5
     },
     {
@@ -353,7 +353,7 @@
      "z": 2914,
      "n": 257,
      "rmse": 27.4,
-     "bias": -20.4
+     "bias": -20.3
     },
     {
      "id": "SMN2",
@@ -361,15 +361,15 @@
      "z": 2512,
      "n": 257,
      "rmse": 25.6,
-     "bias": -13.6
+     "bias": -13.5
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 257,
-     "rmse": 27.1,
-     "bias": -20.7
+     "rmse": 26.9,
+     "bias": -20.6
     }
    ]
   },
@@ -380,41 +380,41 @@
      "id": "SCU",
      "name": "Scuol",
      "z": 1304,
-     "n": 81,
-     "rmse": 7.3,
-     "bias": -4.2
+     "n": 90,
+     "rmse": 8.8,
+     "bias": -5.4
     },
     {
      "id": "NAS2",
      "name": "Schlivèra",
      "z": 2350,
-     "n": 81,
-     "rmse": 7,
-     "bias": -0.4
+     "n": 88,
+     "rmse": 9.9,
+     "bias": 1.5
     },
     {
      "id": "VSC2",
      "name": "Trigl",
      "z": 2914,
-     "n": 81,
-     "rmse": 6.6,
-     "bias": -1.4
+     "n": 88,
+     "rmse": 7.4,
+     "bias": -2.1
     },
     {
      "id": "SMN2",
      "name": "Ravaischer Salaas",
      "z": 2512,
-     "n": 81,
-     "rmse": 9.2,
-     "bias": 4
+     "n": 88,
+     "rmse": 9.4,
+     "bias": 4.3
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
-     "n": 81,
-     "rmse": 23.4,
-     "bias": -9.4
+     "n": 88,
+     "rmse": 23.8,
+     "bias": -10.8
     }
    ]
   }
