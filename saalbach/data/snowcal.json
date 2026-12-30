@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-22T08:15:56.332Z",
+ "generated": "2026-12-30T17:28:51.204Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
   "k": 1.05,
   "dT": -1,
-  "grad": 0,
-  "ddfW": 0.875,
+  "grad": 0.037,
+  "ddfW": 1,
   "ddfS": 4.5,
-  "twMid": 0.219,
+  "twMid": 0.5,
   "tauCold": 146.25,
-  "rhoCold": 350
+  "rhoCold": 352.5
  },
  "defaults": {
   "k": 1,
@@ -113,19 +113,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 304,
+   "observations": 344,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 11.7,
-    "calibrated": 10.6
+    "default": 11.9,
+    "calibrated": 10.7
    },
    "live": {
-    "default": 5.5,
-    "calibrated": 5
+    "default": 5.8,
+    "calibrated": 5.3
    }
   },
   "heldOut": [
@@ -156,20 +156,20 @@
     "n": 1079,
     "free": {
      "default": 9.3,
-     "calibrated": 13.2
+     "calibrated": 12.9
     },
     "live": {
      "default": 4.6,
-     "calibrated": 4.6
+     "calibrated": 4.5
     },
     "params": {
-     "k": 1.087,
-     "dT": -0.938,
+     "k": 1.15,
+     "dT": -1,
      "grad": 0,
-     "ddfW": 0.563,
+     "ddfW": 0.625,
      "ddfS": 5.75,
-     "twMid": 0.594,
-     "tauCold": 108.75,
+     "twMid": 0.344,
+     "tauCold": 101.25,
      "rhoCold": 362.5
     }
    },
@@ -185,14 +185,14 @@
      "calibrated": 4.4
     },
     "params": {
-     "k": 1.063,
-     "dT": -0.938,
+     "k": 1.075,
+     "dT": -1,
      "grad": 0,
-     "ddfW": 1.875,
+     "ddfW": 1.938,
      "ddfS": 4.25,
-     "twMid": 0.75,
-     "tauCold": 138.75,
-     "rhoCold": 352.5
+     "twMid": 0.656,
+     "tauCold": 135,
+     "rhoCold": 355
     }
    },
    {
@@ -207,26 +207,26 @@
      "calibrated": 6.2
     },
     "params": {
-     "k": 1,
+     "k": 1.025,
      "dT": -1,
-     "grad": 0.025,
+     "grad": 0.063,
      "ddfW": 0.938,
      "ddfS": 4.75,
      "twMid": 0.5,
-     "tauCold": 146.25,
+     "tauCold": 142.5,
      "rhoCold": 350
     }
    },
    {
     "winter": "2026-27",
-    "n": 304,
+    "n": 344,
     "free": {
-     "default": 10,
-     "calibrated": 9.1
+     "default": 13,
+     "calibrated": 11.8
     },
     "live": {
-     "default": 6,
-     "calibrated": 5.7
+     "default": 8.7,
+     "calibrated": 8.4
     },
     "params": {
      "k": 1.15,
@@ -267,23 +267,23 @@
      "name": "Hochfilzen",
      "z": 971,
      "n": 184,
-     "rmse": 5.4,
-     "bias": 2.4
+     "rmse": 5.3,
+     "bias": 2.5
     },
     {
      "id": "12351",
      "name": "Hochfilzen",
      "z": 971,
      "n": 184,
-     "rmse": 5.4,
-     "bias": 2.4
+     "rmse": 5.3,
+     "bias": 2.5
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 168,
-     "rmse": 8.1,
+     "rmse": 8.2,
      "bias": 4
     }
    ]
@@ -296,32 +296,32 @@
      "name": "Saalbach",
      "z": 975,
      "n": 211,
-     "rmse": 8.4,
-     "bias": 4.5
+     "rmse": 8.8,
+     "bias": 4.7
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
      "n": 211,
-     "rmse": 8.4,
-     "bias": 4.5
+     "rmse": 8.8,
+     "bias": 4.7
     },
     {
      "id": "178",
      "name": "Hochfilzen",
      "z": 971,
      "n": 219,
-     "rmse": 6.7,
-     "bias": 3.2
+     "rmse": 6.9,
+     "bias": 3.4
     },
     {
      "id": "12351",
      "name": "Hochfilzen",
      "z": 971,
      "n": 219,
-     "rmse": 6.7,
-     "bias": 3.2
+     "rmse": 6.9,
+     "bias": 3.4
     },
     {
      "id": "195",
@@ -329,7 +329,7 @@
      "z": 783,
      "n": 219,
      "rmse": 6.3,
-     "bias": 2.9
+     "bias": 3
     }
    ]
   },
@@ -341,16 +341,16 @@
      "name": "Saalbach",
      "z": 975,
      "n": 154,
-     "rmse": 7.8,
-     "bias": -5.1
+     "rmse": 8.2,
+     "bias": -5.3
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
      "n": 154,
-     "rmse": 7.8,
-     "bias": -5.1
+     "rmse": 8.2,
+     "bias": -5.3
     },
     {
      "id": "178",
@@ -358,7 +358,7 @@
      "z": 971,
      "n": 210,
      "rmse": 4.2,
-     "bias": -2.2
+     "bias": -2.3
     },
     {
      "id": "12351",
@@ -366,7 +366,7 @@
      "z": 971,
      "n": 210,
      "rmse": 4.2,
-     "bias": -2.2
+     "bias": -2.3
     },
     {
      "id": "195",
@@ -374,7 +374,7 @@
      "z": 783,
      "n": 189,
      "rmse": 2.6,
-     "bias": 0.4
+     "bias": 0.3
     }
    ]
   },
@@ -386,16 +386,16 @@
      "name": "Saalbach",
      "z": 975,
      "n": 209,
-     "rmse": 12.4,
-     "bias": -6.9
+     "rmse": 12.5,
+     "bias": -7
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
      "n": 209,
-     "rmse": 12.4,
-     "bias": -6.9
+     "rmse": 12.5,
+     "bias": -7
     },
     {
      "id": "178",
@@ -403,7 +403,7 @@
      "z": 971,
      "n": 209,
      "rmse": 7.2,
-     "bias": -1.5
+     "bias": -1.7
     },
     {
      "id": "12351",
@@ -411,15 +411,15 @@
      "z": 971,
      "n": 209,
      "rmse": 7.2,
-     "bias": -1.5
+     "bias": -1.7
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 211,
-     "rmse": 4.2,
-     "bias": -0.2
+     "rmse": 4.3,
+     "bias": -0.3
     }
    ]
   },
@@ -430,41 +430,41 @@
      "id": "83",
      "name": "Saalbach",
      "z": 975,
-     "n": 54,
-     "rmse": 2.3,
-     "bias": -0.4
+     "n": 62,
+     "rmse": 5.4,
+     "bias": 1.8
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
-     "n": 54,
-     "rmse": 2.3,
-     "bias": -0.4
+     "n": 62,
+     "rmse": 5.4,
+     "bias": 1.8
     },
     {
      "id": "178",
      "name": "Hochfilzen",
      "z": 971,
-     "n": 71,
-     "rmse": 11.1,
-     "bias": -5.3
+     "n": 79,
+     "rmse": 13.4,
+     "bias": -7.2
     },
     {
      "id": "12351",
      "name": "Hochfilzen",
      "z": 971,
-     "n": 71,
-     "rmse": 11.1,
-     "bias": -5.3
+     "n": 79,
+     "rmse": 13.4,
+     "bias": -7.2
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
-     "n": 54,
-     "rmse": 2.9,
-     "bias": 0.1
+     "n": 62,
+     "rmse": 2.8,
+     "bias": 0.2
     }
    ]
   }
