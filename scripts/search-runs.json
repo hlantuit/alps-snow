@@ -1,0 +1,1821 @@
+{
+ "made": "2026-12-30",
+ "searched": {
+  "4-vallees": [
+   "greppon-blanc-1-2-sup-nendaz-red",
+   "les-chottes-veysonnaz-thyon-red",
+   "les-cretes-veysonnaz-thyon-black",
+   "mont-fort-verbier-black",
+   "petit-vallon-veysonnaz-thyon-blue",
+   "piste-de-l-ours-veysonnaz-thyon-red",
+   "plan-du-fou-fontaines-prarion-nendaz-black"
+  ],
+  "adelboden-lenk": [
+   "lavey-hahnenmoos-adelboden-red",
+   "sillerenbuhl-aebi-adelboden-red"
+  ],
+  "aletsch-arena": [
+   "jungfrau-fiescheralp-blue",
+   "tunnelpiste-bettmeralp-black"
+  ],
+  "alta-badia": [
+   "gardenaccia-nera-la-villa-black",
+   "gran-risa-la-villa-black"
+  ],
+  "andermatt-sedrun": [
+   "mandli-rennpiste-gemsstock-red",
+   "osterreicherloch-gemsstock-black"
+  ],
+  "aprica": [
+   "c-del-palabione-aprica-black",
+   "direttissima-aprica-black"
+  ],
+  "arosa-lenzerheide": [
+   "black-diamond-slope-arosa-black",
+   "permanente-rennstrecke-pedra-grossa-lenzerheide-red",
+   "weltcup-strecke-silvano-beltrametti-lenzerheide-black"
+  ],
+  "auron": [
+   "combe-armand-sauma-longue-red",
+   "haute-plane-sauma-longue-red",
+   "la-croix-lieuson-red"
+  ],
+  "bad-kleinkirchheim": [
+   "buckelpiste-hirschsprung-bad-kleinkirchheim-black",
+   "fis-k70-bad-kleinkirchheim-red",
+   "klammerstich-bad-kleinkirchheim-black",
+   "priedrofabfahrt-st-oswald-red",
+   "skiroute-6-fis-k70-bad-kleinkirchheim-red"
+  ],
+  "brandnertal": [
+   "schedlerhoflift-berg-schedlerhoflift-tal-brand-blue"
+  ],
+  "campiglio": [
+   "70-spinale-direttissima-campiglio-black",
+   "belvedere-folgarida-red",
+   "canalino-5-laghi-campiglio-black"
+  ],
+  "cervinia": [
+   "gran-pista-di-valtournenche-valtournenche-red",
+   "ventina-bardoney-1-breuil-red"
+  ],
+  "chamrousse": [
+   "bachat-bouloud-roche-beranger-green",
+   "berangere-roche-beranger-blue",
+   "boardercross-roche-beranger-red",
+   "couloir-de-casserousse-recoin-black",
+   "liaison-roche-recoin-roche-beranger-blue"
+  ],
+  "cortina": [
+   "armentarola-cinque-torri-red"
+  ],
+  "courmayeur": [
+   "federica-brignone-ex-aretu-courmayeur-red"
+  ],
+  "crans-montana": [
+   "cry-d-er-crans-red",
+   "gina-aminona-black"
+  ],
+  "dachstein-west": [
+   "bockleit-n-gosau-black"
+  ],
+  "damuels-mellau": [
+   "steilhang-wannen-mellau-black"
+  ],
+  "davos-klosters": [
+   "jakobshorn-nord-jakobshorn-black"
+  ],
+  "engelberg-titlis": [
+   "6-talabfahrt-kanonenrohr-trubsee-engelberg-brunni-blue",
+   "9a-graustock-jochpass-trubsee-titlis-black"
+  ],
+  "espace-killy": [
+   "anemone-tignes-le-lac-blue",
+   "digues-tignes-le-lac-green",
+   "double-m-val-claret-red",
+   "golf-tignes-le-lac-black",
+   "lys-tignes-le-lac-blue",
+   "melezes-brevieres-red",
+   "ok-la-daille-red",
+   "perce-neige-tignes-le-lac-blue",
+   "piste-aiguille-percee-tignes-le-lac-black",
+   "sache-brevieres-black",
+   "traversee-du-rogoney-bellevarde-blue",
+   "tunnel-le-fornet-black"
+  ],
+  "espace-lumiere": [
+   "bosse-a-jugy-pra-loup-red",
+   "la-noire-pra-loup-black"
+  ],
+  "flims-laax": [
+   "crap-masegn-plaun-laax-red",
+   "crap-sogn-gion-crap-lift-laax-blue",
+   "curnius-laax-laax-red",
+   "la-siala-vorab-laax-blue",
+   "spalegna-lift-foppa-flims-blue"
+  ],
+  "flumserberg": [
+   "grueb-seebenpiste-flumserberg-red",
+   "spigapiste-flumserberg-red-4",
+   "tannenboden-gafrida-flumserberg-blue"
+  ],
+  "galibier-thabor": [
+   "coterieux-crey-du-quart-black",
+   "escargot-crey-du-quart-green"
+  ],
+  "garmisch-classic": [
+   "kandahar-abfahrt-hausberg-black",
+   "olympia-abfahrt-hausberg-red",
+   "osterfelder-abfahrt-kreuzeck-red"
+  ],
+  "gerlitzen": [
+   "klosterleabfahrt-i-gerlitzen-red"
+  ],
+  "grand-domaine-alpe-d-huez": [
+   "breche-alpe-d-huez-black",
+   "sarenne-alpe-d-huez-black",
+   "tunnel-alpe-d-huez-black"
+  ],
+  "grand-domaine": [
+   "la-lauziere-saint-francois-longchamp-black"
+  ],
+  "grimentz-zinal": [
+   "chamois-grimentz-black"
+  ],
+  "grossarl-dorfgastein": [
+   "finstergrube-grossarl-red"
+  ],
+  "hinterstoder": [
+   "inferno-piste-hoess-black",
+   "weltcupabfahrt-hannes-trinkl-hoess-red"
+  ],
+  "hochoetz-kuehtai": [
+   "balbach-ochsengarten-hochoetz-black",
+   "skiroute-4-hochoetz-black"
+  ],
+  "hochzillertal": [
+   "8er-jet-berg-zu-tal-hochfuegen-blue",
+   "sonnenjet-zur-marendalm-hochzillertal-red",
+   "stephan-eberharter-goldpiste-hochzillertal-red"
+  ],
+  "ischgl": [
+   "1-mittelstation-silvrettabahn-a1-ischgl-ischgl-red-2",
+   "37-ischgl-red"
+  ],
+  "jungfrau": [
+   "winteregg-oberberg-muerren-red"
+  ],
+  "kaprun": [
+   "black-mamba-kitzsteinhorn-black"
+  ],
+  "kaunertal": [
+   "black-ibex-kaunertal-black"
+  ],
+  "kitzski": [
+   "resterkogel-resterhoehe-blue"
+  ],
+  "klausberg": [
+   "5b-abendleite-almboden-klausberg-blue"
+  ],
+  "kronplatz": [
+   "2d-weiden-olang-blue",
+   "olang-2-olang-blue",
+   "piculin-st-vigil-black",
+   "sylvester-reischach-black"
+  ],
+  "la-clusaz": [
+   "coeur-du-village-beauregard-blue",
+   "eterlou-merdassier-black",
+   "le-bossonnet-aiguille-blue",
+   "le-mur-edgar-aiguille-black",
+   "le-plateau-beauregard-green",
+   "torchere-balme-red",
+   "var-aiguille-blue"
+  ],
+  "la-foret-blanche": [
+   "chemin-des-italiens-vars-green",
+   "evasion-vars-black",
+   "sibieres-vars-red"
+  ],
+  "la-norma": [
+   "chalets-la-norma-red",
+   "clot-la-norma-red"
+  ],
+  "la-rosiere": [
+   "elan-traversette-red",
+   "marmottes-les-eucherts-red"
+  ],
+  "la-thuile": [
+   "muret-la-thuile-black",
+   "tre-bassa-la-thuile-black"
+  ],
+  "latemar": [
+   "naturale-allenamento-pampeago-black",
+   "pampeago-pampeago-blue",
+   "verbindung-eben-obereggen-talstation-sessellift-obereggen-blue"
+  ],
+  "le-grand-bornand": [
+   "la-noire-de-lachat-chinaillon-black",
+   "les-eglantines-chinaillon-green",
+   "les-envers-village-red"
+  ],
+  "le-sauze": [
+   "tete-dure-super-sauze-black"
+  ],
+  "les-2-alpes": [
+   "les-whoops-de-bellecombe-diable-blue",
+   "valentin-vallee-blanche-black"
+  ],
+  "les-3-vallees": [
+   "aiglon-les-menuires-red",
+   "armoise-val-thorens-black",
+   "bettex-les-menuires-blue",
+   "bosses-meribel-black",
+   "boyes-les-menuires-blue",
+   "combe-de-caron-val-thorens-black",
+   "combe-du-vallon-mottaret-red",
+   "corniche-val-thorens-red",
+   "deviation-1550-courchevel-red",
+   "grand-couloir-courchevel-black",
+   "jean-blanc-courchevel-black",
+   "lac-noir-les-menuires-black",
+   "leo-lacroix-les-menuires-black",
+   "masse-les-menuires-black",
+   "mur-courchevel-black",
+   "plan-de-l-eau-les-menuires-red",
+   "roches-grises-mottaret-black",
+   "sanglier-mottaret-black",
+   "telephone-courchevel-black"
+  ],
+  "les-contamines": [
+   "olympique-signal-black"
+  ],
+  "les-sybelles": [
+   "bartavelle-saint-sorlin-black",
+   "bellard-saint-sorlin-red",
+   "combe-balme-saint-sorlin-blue",
+   "grande-vadrouille-corbier-blue",
+   "la-cote-du-bois-toussuire-red",
+   "les-retenues-toussuire-blue",
+   "mur-saint-sorlin-black",
+   "stephane-laurence-toussuire-red",
+   "vachers-saint-sorlin-green"
+  ],
+  "livigno": [
+   "larici-carosello-black"
+  ],
+  "lofer": [
+   "10-lofer-black"
+  ],
+  "mayrhofen": [
+   "ahorn-talabfahrt-ahorn-black",
+   "black-attack-penken-black",
+   "harakiri-penken-black",
+   "harakiri-penken-red"
+  ],
+  "monterosa": [
+   "moos-gressoney-black"
+  ],
+  "nassfeld": [
+   "the-snake-nassfeld-red"
+  ],
+  "obersaxen": [
+   "kartitschastrasse-mundaun-blue",
+   "piz-sezner-vella-obersaxen-blue",
+   "stein-schweinestall-obersaxen-black"
+  ],
+  "oberstdorf-kleinwalsertal": [
+   "hexenschuss-soellereck-black",
+   "ifen-abfahrt-ifen-red",
+   "obere-geren-piste-kanzelwand-fellhorn-blue",
+   "olympia-abfahrt-ifen-black",
+   "schwandlift-piste-kanzelwand-fellhorn-red-2",
+   "ski-gleitweg-kuren-ifen-blue",
+   "talabfahrt-kanzelwand-kanzelwand-fellhorn-red",
+   "talabfahrt-nebelhorn-red",
+   "talabfahrt-walmendingerhorn-walmendingerhorn-red"
+  ],
+  "obertauern": [
+   "gamsleiten-1-obertauern-red",
+   "gamsleiten-2-obertauern-black",
+   "gamsleiten-2-obertauern-black-2",
+   "gamsleiten-2-obertauern-red",
+   "monte-flu-obertauern-blue-2",
+   "plattenkar-obertauern-black"
+  ],
+  "paradiski": [
+   "aiguille-rouge-arc-2000-black",
+   "aiguille-rouge-villaroger-red",
+   "bellecote-plagne-bellecote-black",
+   "etroits-plagne-centre-black",
+   "grande-pente-plagne-centre-black",
+   "hara-kiri-champagny-red",
+   "mira-plagne-centre-blue",
+   "morbleu-plagne-centre-black"
+  ],
+  "pila": [
+   "resselin-pila-black"
+  ],
+  "portes-du-soleil": [
+   "aigle-rouge-nyon-red",
+   "arete-des-intrets-avoriaz-black",
+   "bleue-d-arare-avoriaz-unknown",
+   "choucas-nyon-green",
+   "combe-du-machon-avoriaz-black",
+   "coupe-du-monde-avoriaz-black",
+   "francoise-macchi-linga-black",
+   "jean-vuarnet-avoriaz-red",
+   "la-combe-chatel-red-2",
+   "le-linga-linga-red",
+   "proclou-1re-glisse-avoriaz-green",
+   "sautenailles-nyon-red"
+  ],
+  "praz-de-lys-sommand": [
+   "le-velard-sommand-black"
+  ],
+  "saalbach": [
+   "reichkendlabfahrt-saalbach-hinterglemm-black",
+   "schonleiten-talstation-leogang-red",
+   "schonleiten-talstation-saalbach-hinterglemm-red",
+   "skiroute-207-leogang-red",
+   "skiroute-eibing-saalbach-hinterglemm-blue",
+   "skiroute-leogang-leogang-red",
+   "von-leogang-nach-saalbach-leogang-blue"
+  ],
+  "san-martino": [
+   "scandola-san-martino-blue-2"
+  ],
+  "san-pellegrino": [
+   "col-margherita-san-pellegrino-black",
+   "fiamme-oro-i-lusia-black",
+   "la-volata-san-pellegrino-black",
+   "le-buse-molino-rossignol-falcade-black"
+  ],
+  "schladming": [
+   "die-schonste-hauser-kaibling-black",
+   "gasselhohe-abfahrt-3a-black-power-reiteralm-black",
+   "hahnl-piste-black-rose-reiteralm-black",
+   "skiweg-finale-grande-reiteralm-blue",
+   "uber-die-freien-wiesen-planai-black"
+  ],
+  "schmitten": [
+   "tannwaldabfahrt-schmitten-black",
+   "trassabfahrt-schmitten-black"
+  ],
+  "serfaus-fiss-ladis": [
+   "direttissima-fiss-ladis-black",
+   "extrem-fiss-ladis-black",
+   "frommesabfahrt-fiss-ladis-red",
+   "gampleabfahrt-serfaus-blue",
+   "lange-abfahrt-fiss-ladis-red",
+   "langwieseabfahrt-fiss-ladis-red",
+   "pezid-abfahrt-serfaus-black",
+   "plansegg-direkt-serfaus-red",
+   "schonjochabfahrt-fiss-ladis-black",
+   "seableabfahrt-serfaus-red",
+   "tscheinabfahrt-serfaus-black"
+  ],
+  "serre-chevalier": [
+   "bez-villeneuve-red-2",
+   "casse-du-boeuf-villeneuve-black",
+   "cucumelle-villeneuve-red",
+   "luc-alphand-chantemerle-black"
+  ],
+  "silvretta-montafon": [
+   "35-nova-black",
+   "44-nova-black",
+   "60b-talabfahrt-gaschurn-nova-black",
+   "60b-talabfahrt-gaschurn-nova-red",
+   "60c-talabfahrt-gaschurn-nova-red"
+  ],
+  "ski-arlberg": [
+   "gampberg-st-anton-red",
+   "kandahar-galzig-st-anton-black",
+   "langer-zug-lech-zuers-black",
+   "langer-zug-lech-zuers-black-2",
+   "madloch-lech-lech-zuers-red",
+   "madloch-zug-lech-zuers-red",
+   "nasserein-st-anton-black",
+   "osthang-einfahrt-st-anton-blue",
+   "rendl-talabfahrt-st-anton-red",
+   "salober-warth-schroecken-black",
+   "sudhang-lech-zuers-red"
+  ],
+  "ski-juwel": [
+   "schatzberg-wildschoenau-red"
+  ],
+  "skiwelt": [
+   "alpe-seite-brixen-westendorf-black",
+   "alpenrosenabfahrt-brixen-westendorf-red",
+   "black-eagle-soell-ellmau-black",
+   "black-pipe-soell-ellmau-black",
+   "brandstadl-talabfahrt-soell-ellmau-black",
+   "hartkaiserbahn-talabfahrt-soell-ellmau-black",
+   "ki-west-abfahrt-brixen-westendorf-black",
+   "ubungswiese-sammerfeld-brixen-westendorf-blue",
+   "verbindung-eiberg-ellmau-going-soell-ellmau-blue"
+  ],
+  "snow-space-salzburg": [
+   "12-abfahrt-rote-8er-flachau-red",
+   "abfahrt-rote-8er-flachau-red",
+   "hexenschuss-alpendorf-black",
+   "spacejet-1-flachau-red",
+   "starjet-3-flachau-red",
+   "steilhang-mulde-top-liner-flachau-black"
+  ],
+  "soelden": [
+   "11-soelden-red",
+   "3b-soelden-blue",
+   "5-soelden-red",
+   "gletscher-skitunnel-gletscher-blue"
+  ],
+  "st-johann-in-tirol": [
+   "5-stanglalm-st-johann-red"
+  ],
+  "st-moritz": [
+   "engiadina-muot-alpina-dh-women-corviglia-black",
+   "gluna-corviglia-black",
+   "thomas-run-corviglia-black"
+  ],
+  "steinplatte": [
+   "nordhang-abfahrt-steinplatte-black"
+  ],
+  "tonale": [
+   "contrabbandieri-tonale-red",
+   "valbione-i-ponte-di-legno-red"
+  ],
+  "tre-cime": [
+   "11-helm-sexten-helm-red",
+   "13b-raut-vierschach-helm-black",
+   "19a-haunold-west-haunold-blue",
+   "holzriese-ii-helm-black"
+  ],
+  "val-gardena": [
+   "collegamento-saslong-b-santa-cristina-red",
+   "falk-selva-red",
+   "la-ciampinoi-selva-black",
+   "la-longia-furnes-ortisei-red",
+   "paprika-selva-black",
+   "saslong-b-santa-cristina-red",
+   "saslong-santa-cristina-black"
+  ],
+  "vallee-de-chamonix": [
+   "bochard-grands-montets-red-2",
+   "chamois-grands-montets-black",
+   "col-de-voza-les-houches-red",
+   "francois-bonlieu-flegere-black",
+   "kandahar-intermediaire-les-houches-black",
+   "les-posettes-balme-blue",
+   "liaison-balme-balme-blue",
+   "nants-brevent-black",
+   "pierre-a-ric-grands-montets-red",
+   "point-de-vue-grands-montets-black",
+   "savoy-chamonix-green"
+  ],
+  "villard-de-lans-correncon": [
+   "carole-montillet-villard-de-lans-black",
+   "e-allais-villard-de-lans-black"
+  ],
+  "wildkogel": [
+   "neukichen-talabfahrt-neukirchen-black",
+   "neukichen-talabfahrt-neukirchen-blue-2"
+  ],
+  "zauchensee": [
+   "beginner-area-flachauwinkl-flachauwinkl-blue",
+   "kuchlberg-leit-n-zauchensee-black"
+  ],
+  "zermatt": [
+   "furggsattel-glacier-paradise-red",
+   "hornli-glacier-paradise-black",
+   "obere-national-sunnegga-black"
+  ],
+  "zillertal-arena": [
+   "10-talabfahrt-zell-am-ziller-zell-black",
+   "19-zell-red",
+   "35-gerlos-red",
+   "36-gerlos-red",
+   "36a-gerlos-black",
+   "abfahrt-dorfbahn-koenigsleiten-red",
+   "sportabfahrt-zell-red",
+   "talabfahrt-zell-am-ziller-zell-black"
+  ]
+ },
+ "runs": {
+  "4-vallees": [
+   "fis-verbier-black",
+   "gentianes-la-chaux-verbier-red",
+   "greppon-blanc-1-2-sup-nendaz-red",
+   "la-nationale-nendaz-red",
+   "la-pasay-fis-verbier-black",
+   "les-chottes-veysonnaz-thyon-red",
+   "les-cretes-veysonnaz-thyon-black",
+   "les-mayens-veysonnaz-thyon-red",
+   "mont-fort-verbier-black",
+   "petit-vallon-veysonnaz-thyon-blue",
+   "piste-de-l-ours-veysonnaz-thyon-red",
+   "plan-du-fou-fontaines-prarion-nendaz-black",
+   "route-des-ruinettes-verbier-blue"
+  ],
+  "adelboden-lenk": [
+   "fis-lenk-red",
+   "lagerpiste-adelboden-black",
+   "lavey-aebi-reharti-adelboden-red",
+   "lavey-hahnenmoos-adelboden-red",
+   "sillerenbuhl-aebi-adelboden-red",
+   "tschuggen-lenk-red",
+   "weltcup-adelboden-black"
+  ],
+  "aletsch-arena": [
+   "abfahrtsroute-nach-fiesch-fiescheralp-black",
+   "blausee-trail-riederalp-unknown",
+   "eggishorn-fiescheralp-black",
+   "jungfrau-fiescheralp-blue",
+   "tunnelpiste-bettmeralp-black"
+  ],
+  "alpe-du-grand-serre": [
+   "marmottes-grand-serre-blue",
+   "rifs-grand-serre-black",
+   "roue-grand-serre-black",
+   "serriou-grand-serre-red",
+   "vallons-grand-serre-red"
+  ],
+  "alta-badia": [
+   "altin-la-villa-red",
+   "boe-corvara-red",
+   "gardenaccia-nera-la-villa-black",
+   "gran-risa-la-villa-black",
+   "piz-sorega-b-san-cassiano-blue"
+  ],
+  "andermatt-sedrun": [
+   "bernhard-russi-run-gemsstock-black",
+   "gletscherchele-gemsstock-black",
+   "mandli-rennpiste-gemsstock-red",
+   "osterreicherloch-gemsstock-black",
+   "passstrasse-gemsstock-blue",
+   "sonnenpiste-gemsstock-red",
+   "val-segnas-disentis-blue"
+  ],
+  "anzere": [
+   "les-chardons-anzere-black",
+   "les-masques-inferieur-anzere-black",
+   "les-rousses-anzere-red"
+  ],
+  "aprica": [
+   "benedetti-aprica-black",
+   "c-del-palabione-aprica-black",
+   "direttissima-aprica-black",
+   "superpanoramica-aprica-blue",
+   "valscesa-est-aprica-black"
+  ],
+  "arabba": [
+   "bellunese-marmolada-red",
+   "boe-arabba-red",
+   "fodoma-arabba-black",
+   "ornella-arabba-red",
+   "salere-arabba-red"
+  ],
+  "areches-beaufort": [
+   "combe-de-perche-planay-red",
+   "grand-mont-areches-black",
+   "sarrazine-areches-blue"
+  ],
+  "arosa-lenzerheide": [
+   "alte-fis-lenzerheide-red",
+   "black-diamond-slope-arosa-black",
+   "crapera-lenzerheide-blue",
+   "fis-lenzerheide-red",
+   "permanente-rennstrecke-pedra-grossa-lenzerheide-red",
+   "weisshorngipfel-sattelhutte-law-mitte-arosa-red",
+   "weltcup-strecke-silvano-beltrametti-lenzerheide-black",
+   "zundholzli-lenzerheide-black"
+  ],
+  "auron": [
+   "bouchiet-sauma-longue-blue",
+   "combe-armand-sauma-longue-red",
+   "courtils-demandols-blue",
+   "face-las-donnas-black",
+   "fausse-olympique-las-donnas-red",
+   "gaudissart-lieuson-blue",
+   "haute-plane-sauma-longue-red",
+   "la-croix-lieuson-red",
+   "olympique-las-donnas-black"
+  ],
+  "aussois": [
+   "l-armoise-aussois-blue",
+   "la-roche-aussois-black",
+   "les-balmes-aussois-black"
+  ],
+  "autrans-meaudre": [
+   "chamois-meaudre-red",
+   "chevreuils-autrans-black",
+   "petits-loups-meaudre-green"
+  ],
+  "axamer-lizum": [
+   "axamer-abfahrt-axamer-lizum-red",
+   "familienabfahrt-gotzens-axamer-lizum-red",
+   "fis-abfahrt-muttereralm-red",
+   "olympia-riesenslalom-birgitzkopfl-axamer-lizum-black",
+   "olympia-riesenslalom-damen-axamer-lizum-red",
+   "olympia-riesenslalom-herren-axamer-lizum-red",
+   "olympiaabfahrt-damen-axamer-lizum-blue",
+   "olympiaslalom-birgitzkopfl-axamer-lizum-black"
+  ],
+  "bad-kleinkirchheim": [
+   "buckelpiste-hirschsprung-bad-kleinkirchheim-black",
+   "fis-k70-bad-kleinkirchheim-red",
+   "kaiserburgabfahrt-bad-kleinkirchheim-red",
+   "klammerstich-bad-kleinkirchheim-black",
+   "maibrunn-weltcupabfahrt-bad-kleinkirchheim-red",
+   "maibrunnabfahrt-bad-kleinkirchheim-red",
+   "mallnockabfahrt-st-oswald-red",
+   "priedrofabfahrt-st-oswald-red",
+   "skiroute-17-priedrofabfahrt-st-oswald-blue",
+   "skiroute-6-fis-k70-bad-kleinkirchheim-red",
+   "weltcupabfahrt-franz-klammer-bad-kleinkirchheim-black",
+   "wiesernockabfahrt-st-oswald-red"
+  ],
+  "bardonecchia": [
+   "chapelle-campo-smith-blue",
+   "gialla-jafferau-red",
+   "ripert-jafferau-red",
+   "vallon-cros-melezet-black"
+  ],
+  "belalp": [
+   "aletsch-belalp-blue",
+   "tola-unten-belalp-black",
+   "tunnel-westseite-belalp-black"
+  ],
+  "bormio": [
+   "bimbi-al-sole-3-bormio-red",
+   "bosco-basso-bormio-blue",
+   "heaven-3000-bormio-red",
+   "muro-heaven-3000-bormio-black",
+   "stelvio-1-bormio-red",
+   "stelvio-2-bormio-black",
+   "stelvio-3-bormio-black",
+   "stelvio-4-bormio-red"
+  ],
+  "brandnertal": [
+   "einhornbahn-i-berg-tal-buerserberg-red",
+   "einhornbahn-ii-berg-tal-buerserberg-black",
+   "lorenzital-brand-red",
+   "schedlerhoflift-berg-schedlerhoflift-tal-brand-blue"
+  ],
+  "campiglio": [
+   "5-laghi-campiglio-blue",
+   "70-spinale-direttissima-campiglio-black",
+   "belvedere-folgarida-red",
+   "canalino-5-laghi-campiglio-black",
+   "fis-3-tre-campiglio-red",
+   "graffer-campiglio-blue",
+   "little-grizzly-folgarida-black",
+   "plaza-pinzolo-unknown",
+   "spinale-direttissima-campiglio-black",
+   "tulot-pinzolo-black"
+  ],
+  "cervinia": [
+   "cieloalto-1-breuil-black",
+   "gran-pista-di-valtournenche-valtournenche-red",
+   "ventina-bardoney-1-breuil-red",
+   "ventina-ghiacciaio-breuil-red"
+  ],
+  "chamrousse": [
+   "bachat-bouloud-roche-beranger-green",
+   "berangere-roche-beranger-blue",
+   "boardercross-roche-beranger-red",
+   "couloir-de-casserousse-recoin-black",
+   "liaison-roche-recoin-roche-beranger-blue",
+   "marmottes-recoin-black",
+   "olympique-dames-recoin-red",
+   "olympique-hommes-recoin-black"
+  ],
+  "civetta": [
+   "21-salere-palafavera-red",
+   "civetta-palafavera-red",
+   "pian-dei-sec-palafavera-blue",
+   "rientro-alleghe-red"
+  ],
+  "cortina": [
+   "armentarola-cinque-torri-red",
+   "canalone-franchetti-faloria-black",
+   "forcella-rossa-tofane-black",
+   "olympia-pocol-tofane-blue",
+   "stratofana-olimpia-delle-tofane-tofane-red",
+   "tofanina-tofane-blue",
+   "vertigine-bianca-tofane-black"
+  ],
+  "courmayeur": [
+   "checrouit-courmayeur-red",
+   "dolonne-courmayeur-red",
+   "federica-brignone-ex-aretu-courmayeur-red",
+   "val-veny-courmayeur-blue",
+   "youla-courmayeur-red"
+  ],
+  "crans-montana": [
+   "ancienne-nationale-aminona-red",
+   "cry-d-er-crans-red",
+   "derupe-aminona-black",
+   "gina-aminona-black",
+   "kandahar-aminona-black",
+   "piste-nationale-aminona-red",
+   "route-des-mayens-aminona-red"
+  ],
+  "dachstein-west": [
+   "bockleit-n-gosau-black",
+   "kanonenrohr-gosau-black",
+   "talabfahrt-astauwinkel-annaberg-red",
+   "talabfahrt-ru-bach-russbach-red"
+  ],
+  "damuels-mellau": [
+   "fis-rennstrecke-ulfern-mellau-red",
+   "skiroute-hahnenkopf-nord-damuels-black",
+   "skiroute-hochegg-mellau-mellau-black",
+   "skiroute-sunnegg-steilhang-damuels-black",
+   "skiroute-sunserjoch-damuels-black",
+   "steilhang-wannen-mellau-black",
+   "talabfahrt-zufahrt-mellau-black"
+  ],
+  "davos-klosters": [
+   "jakobshorn-nord-jakobshorn-black",
+   "kreuzweg-gauder-schifer-parsenn-red",
+   "kreuzweg-klosters-madrisa-red",
+   "meierhof-wolfgang-parsenn-black",
+   "schifer-kublis-parsenn-red"
+  ],
+  "engelberg-titlis": [
+   "2-stand-rindertitlis-titlis-red",
+   "4a-erika-laubersgrat-rindertitlis-titlis-black",
+   "5-talabfahrt-standard-trubsee-engelberg-brunni-blue",
+   "6-talabfahrt-kanonenrohr-trubsee-engelberg-brunni-blue",
+   "9a-graustock-jochpass-trubsee-titlis-black"
+  ],
+  "espace-diamant": [
+   "kamikaze-les-saisies-black",
+   "la-belette-notre-dame-de-bellecombe-green",
+   "planay-les-saisies-blue"
+  ],
+  "espace-killy": [
+   "anemone-tignes-le-lac-blue",
+   "arcelle-solaise-red",
+   "campanules-tignes-le-lac-black",
+   "criterium-la-daille-blue",
+   "diebold-la-daille-blue",
+   "digues-tignes-le-lac-green",
+   "double-m-val-claret-red",
+   "epaule-charvet-bellevarde-black",
+   "face-bellevarde-black",
+   "genepy-val-claret-blue",
+   "golf-tignes-le-lac-black",
+   "lys-tignes-le-lac-blue",
+   "marmottons-solaise-black",
+   "melezes-brevieres-red",
+   "ok-la-daille-red",
+   "perce-neige-tignes-le-lac-blue",
+   "piste-aiguille-percee-tignes-le-lac-black",
+   "sache-brevieres-black",
+   "signal-le-fornet-black",
+   "traversee-du-rogoney-bellevarde-blue",
+   "tunnel-le-fornet-black"
+  ],
+  "espace-lumiere": [
+   "bosse-a-jugy-pra-loup-red",
+   "buse-val-d-allos-black",
+   "genepy-val-d-allos-black",
+   "honore-bonnet-pra-loup-red",
+   "la-noire-pra-loup-black",
+   "seolane-pra-loup-black",
+   "sources-du-verdon-val-d-allos-red",
+   "surf-pra-loup-black"
+  ],
+  "evasion-mont-blanc": [
+   "chamois-saint-nicolas-black",
+   "chevreuil-saint-nicolas-red",
+   "mandarines-mont-d-arbois-green",
+   "olympique-rochebrune-red",
+   "treffleannaise-la-giettaz-blue"
+  ],
+  "flims-laax": [
+   "crap-masegn-plaun-laax-red",
+   "crap-sogn-gion-crap-lift-laax-blue",
+   "curnius-laax-laax-red",
+   "la-siala-vorab-laax-blue",
+   "muletg-grond-laax-murschetg-fis-laax-black",
+   "spalegna-lift-foppa-flims-blue",
+   "vorab-sattel-lavandinas-laax-black"
+  ],
+  "flumserberg": [
+   "chuewegpiste-flumserberg-black",
+   "grueb-seebenpiste-flumserberg-red",
+   "haldenpiste-flumserberg-black",
+   "spigapiste-flumserberg-red-4",
+   "stellitalipiste-flumserberg-blue",
+   "tannenboden-gafrida-flumserberg-blue"
+  ],
+  "folgaria": [
+   "francolini-folgaria-red",
+   "martinella-nord-folgaria-black",
+   "serrada-folgaria-blue"
+  ],
+  "galibier-thabor": [
+   "armera-valmeinier-1500-blue",
+   "combe-orsiere-valmeinier-1800-blue",
+   "coterieux-crey-du-quart-black",
+   "escargot-crey-du-quart-green",
+   "lutins-crey-du-quart-blue",
+   "olympique-setaz-black",
+   "selles-crey-du-quart-blue"
+  ],
+  "garmisch-classic": [
+   "kandahar-abfahrt-hausberg-black",
+   "kochelberg-abfahrt-hausberg-red",
+   "olympia-abfahrt-hausberg-red",
+   "osterfelder-abfahrt-kreuzeck-red"
+  ],
+  "gastein": [
+   "hamburger-schlossalm-blue",
+   "heimalm-graukogel-red",
+   "kleine-scharte-schlossalm-red",
+   "talblick-abfahrt-stubnerkogel-black"
+  ],
+  "gerlitzen": [
+   "klosterleabfahrt-i-gerlitzen-red",
+   "talabfahrt-bodensdorf-skiroute-29-gerlitzen-black"
+  ],
+  "gitschberg-jochtal": [
+   "family-slope-gitschberg-blue",
+   "jochl-jochtal-black",
+   "jochtal-talabfahrt-jochtal-red"
+  ],
+  "grand-domaine-alpe-d-huez": [
+   "balcons-alpe-d-huez-black",
+   "balme-alpe-d-huez-black",
+   "bartavelles-oz-red",
+   "breche-alpe-d-huez-black",
+   "combe-charbonniere-alpe-d-huez-black",
+   "fare-vaujany-black",
+   "olympique-alpe-d-huez-red",
+   "pre-rond-auris-blue",
+   "sarenne-alpe-d-huez-black",
+   "tunnel-alpe-d-huez-black"
+  ],
+  "grand-domaine": [
+   "chantemerle-doucy-green",
+   "freeride-de-la-procureuse-saint-francois-longchamp-black",
+   "freeride-du-mottet-valmorel-black",
+   "freeride-du-riondet-saint-francois-longchamp-black",
+   "la-lauziere-saint-francois-longchamp-black",
+   "la-madeleine-saint-francois-longchamp-blue",
+   "reverdy-saint-francois-longchamp-red"
+  ],
+  "grand-massif": [
+   "aigle-noir-samoens-black",
+   "cascades-samoens-red",
+   "combe-de-veret-flaine-black",
+   "corne-samoens-black",
+   "diamant-noir-flaine-black",
+   "faust-flaine-red",
+   "la-peuf-flaine-blue",
+   "onyx-flaine-black",
+   "serpentine-flaine-blue"
+  ],
+  "grimentz-zinal": [
+   "avoin-grimentz-blue",
+   "chamois-grimentz-black",
+   "coupe-du-monde-zinal-red",
+   "le-col-zinal-black",
+   "lona-inferieure-grimentz-black"
+  ],
+  "grossarl-dorfgastein": [
+   "bergstra-e-grossarl-blue",
+   "familienabfahrt-brandlalm-dorfgastein-blue",
+   "finstergrube-grossarl-red",
+   "fis-wengeralm-dorfgastein-red",
+   "heimalm-dorfgastein-black"
+  ],
+  "grosseck-speiereck": [
+   "10-petersbrundl-trainingspiste-grosseck-speiereck-red",
+   "almabfahrt-st-michael-grosseck-speiereck-blue",
+   "s1-talabfahrt-stranach-grosseck-speiereck-red"
+  ],
+  "gstaad": [
+   "chalen-rinderberg-black",
+   "stillgelegt-blaue-41-hornberg-blue",
+   "talabfahrt-zweisimmen-rinderberg-blue",
+   "tiger-run-hornberg-black"
+  ],
+  "heiligenblut": [
+   "schareck-heiligenblut-blue",
+   "skiroute-flei-tal-heiligenblut-black",
+   "skiroute-kasereck-heiligenblut-red"
+  ],
+  "hinterstoder": [
+   "familienabfahrt-hoess-blue",
+   "hosskogelabfahrt-hoess-black",
+   "inferno-piste-hoess-black",
+   "talabfahrt-hoess-red-2",
+   "weltcupabfahrt-hannes-trinkl-hoess-red"
+  ],
+  "hintertux": [
+   "schwarze-pfanne-hintertux-red",
+   "sonnenhang-hintertux-black",
+   "spannagelabfahrt-hintertux-red",
+   "unterm-eisbruch-hintertux-red"
+  ],
+  "hirmentaz": [
+   "les-airelles-hirmentaz-red",
+   "les-aralles-haberes-red",
+   "les-grands-pres-hirmentaz-blue"
+  ],
+  "hoch-ybrig": [
+   "fis-piste-hoch-ybrig-red",
+   "skisafari-laucherenstockli-illgau-hoch-ybrig-red",
+   "talabfahrt-weglosen-hoch-ybrig-black"
+  ],
+  "hochkoenig": [
+   "familienabfahrt-aberg-maria-alm-blue",
+   "hintermoosabfahrt-maria-alm-red",
+   "ostabfahrt-muehlbach-black",
+   "schreinerlochabfahrt-maria-alm-black",
+   "skiroute-knappensteig-muehlbach-red"
+  ],
+  "hochoetz-kuehtai": [
+   "abfahrtsvariante-kuehtai-red",
+   "balbach-ochsengarten-hochoetz-black",
+   "dreiseen-kuehtai-red",
+   "hoch-alter-kuehtai-red",
+   "skiroute-4-hochoetz-black",
+   "wetterkreuz-couloir-hochoetz-red"
+  ],
+  "hochzeiger": [
+   "familienabfahrt-hochzeiger-blue",
+   "fis-abfahrt-hochzeiger-red",
+   "panorama-abfahrt-hochzeiger-red",
+   "zirbenfall-abfahrt-hochzeiger-black"
+  ],
+  "hochzillertal": [
+   "6-ksb-holzalm-berg-zu-tal-hochfuegen-red",
+   "8er-jet-berg-zu-tal-hochfuegen-blue",
+   "krossbichl-zur-talstation-schnee-express-hochzillertal-black",
+   "obitraudi-zillertal-shuttle-berg-zu-tal-hochfuegen-black",
+   "sonnenjet-zur-marendalm-hochzillertal-red",
+   "stephan-eberharter-goldpiste-hochzillertal-red"
+  ],
+  "ischgl": [
+   "1-idalp-mittelstation-silvrettabahn-a1-ischgl-red",
+   "1-mittelstation-silvrettabahn-a1-ischgl-ischgl-red-2",
+   "37-ischgl-red",
+   "60-alp-trida-samnaun-laret-samnaun-blue"
+  ],
+  "isola-2000": [
+   "chamois-chapland-pelevos-blue",
+   "clairiere-saint-sauveur-blue",
+   "lou-mesclun-saint-sauveur-black",
+   "super-vallon-saint-sauveur-black"
+  ],
+  "jungfrau": [
+   "27-gimmeln-gimmelwald-muerren-black",
+   "kandahar-muerren-black",
+   "lauberhorn-kleine-scheidegg-red",
+   "lauberhorn-weltcup-abfahrt-kleine-scheidegg-black",
+   "lauberhorn-weltcup-slalom-kleine-scheidegg-black",
+   "stepfi-first-red",
+   "variante-inferno-muerren-black",
+   "winteregg-oberberg-muerren-red"
+  ],
+  "kals-matrei": [
+   "talabfahrt-goldriedbahn-matrei-red"
+  ],
+  "kappl": [
+   "oberhaus-hof-kappl-red",
+   "skiroute-20-kappl-red",
+   "skiroute-20a-kappl-red"
+  ],
+  "kaprun": [
+   "black-mamba-kitzsteinhorn-black",
+   "easy-run-kitzsteinhorn-blue",
+   "schaufelberg-abfahrt-maiskogel-blue"
+  ],
+  "katschberg": [
+   "abfahrt-vom-aineck-katschberg-red",
+   "direttissima-katschberg-black",
+   "s1-talabfahrt-stranach-aineck-red"
+  ],
+  "kaunertal": [
+   "black-ibex-kaunertal-black",
+   "kanonenrohr-kaunertal-red",
+   "schmugglerin-kaunertal-red",
+   "vronitunnel-kaunertal-black"
+  ],
+  "kitzski": [
+   "asten-hahnenkamm-blue",
+   "bichlalm-standard-kitzbueheler-horn-blue",
+   "breitmoos-resterhoehe-red",
+   "brunn-hahnenkamm-blue",
+   "direttissima-hahnenkamm-black",
+   "fleck-hahnenkamm-blue",
+   "hagstein-kitzbueheler-horn-blue",
+   "hornkopfl-direkt-kitzbueheler-horn-black",
+   "kaser-hahnenkamm-blue",
+   "larchenhang-kitzbueheler-horn-black",
+   "pass-thurn-direktabfahrt-resterhoehe-blue",
+   "raintal-kitzbueheler-horn-black",
+   "resterkogel-resterhoehe-blue",
+   "streif-familienabfahrt-hahnenkamm-red",
+   "streif-rennstrecke-hahnenkamm-black-3",
+   "wagstatt-wurzhohe-hahnenkamm-red",
+   "zweitausender-resterhoehe-black-2"
+  ],
+  "klausberg": [
+   "5b-abendleite-almboden-klausberg-blue",
+   "dureck-k2-klausberg-red",
+   "klaussee-ii-k2-klausberg-red",
+   "sattelhorn-k2-klausberg-black",
+   "talabfahrt-klausberg-blue"
+  ],
+  "kreischberg": [
+   "safari-kreischberg-blue"
+  ],
+  "kronplatz": [
+   "2d-weiden-olang-blue",
+   "gassl-olang-red",
+   "herrnegg-reischach-black",
+   "olang-2-olang-blue",
+   "piculin-st-vigil-black",
+   "ried-reischach-red",
+   "sylvester-reischach-black"
+  ],
+  "la-clusaz": [
+   "coeur-du-village-beauregard-blue",
+   "eterlou-merdassier-black",
+   "guy-perillat-beauregard-blue",
+   "la-noire-beauregard-black",
+   "lapiaz-aiguille-black",
+   "le-bossonnet-aiguille-blue",
+   "le-mur-edgar-aiguille-black",
+   "le-plateau-beauregard-green",
+   "le-tetras-etale-black",
+   "les-prises-croix-fry-blue",
+   "regine-cavagnoud-etale-red",
+   "roualle-balme-red",
+   "torchere-balme-red",
+   "var-aiguille-blue",
+   "vraille-balme-black"
+  ],
+  "la-foret-blanche": [
+   "casse-sainte-marie-black",
+   "chardons-risoul-green",
+   "chemin-des-italiens-vars-green",
+   "coni-vars-black",
+   "evasion-vars-black",
+   "grand-vallon-sainte-marie-blue",
+   "peynier-sainte-marie-blue",
+   "sibieres-vars-red",
+   "vautours-risoul-black"
+  ],
+  "la-norma": [
+   "arcosses-la-norma-black",
+   "chalets-la-norma-red",
+   "clot-la-norma-red",
+   "piniers-la-norma-blue",
+   "sainte-anne-la-norma-green"
+  ],
+  "la-rosiere": [
+   "elan-traversette-red",
+   "fontaine-froide-la-rosiere-red-2",
+   "freeride-du-mont-valaisan-traversette-black",
+   "marmottes-les-eucherts-red"
+  ],
+  "la-thuile": [
+   "arnouvaz-la-thuile-red",
+   "muret-la-thuile-black",
+   "nouva-la-thuile-red",
+   "san-bernardo-la-thuile-red",
+   "tre-bassa-la-thuile-black"
+  ],
+  "latemar": [
+   "absam-obereggen-red",
+   "cinque-nazioni-pampeago-red",
+   "naturale-allenamento-pampeago-black",
+   "pala-di-santa-pampeago-red",
+   "pampeago-pampeago-blue",
+   "torre-di-pisa-pampeago-black",
+   "verbindung-eben-obereggen-talstation-sessellift-obereggen-blue"
+  ],
+  "le-grand-bornand": [
+   "couloir-de-la-sonnerie-chinaillon-black",
+   "l-abondance-chinaillon-blue",
+   "la-freeride-maroly-black",
+   "la-noire-de-lachat-chinaillon-black",
+   "la-noire-des-pylones-chinaillon-black",
+   "la-piste-des-dames-chinaillon-black",
+   "la-piste-du-lac-chinaillon-green",
+   "les-eglantines-chinaillon-green",
+   "les-envers-village-red",
+   "les-myrtilles-maroly-green",
+   "piste-2000-maroly-red"
+  ],
+  "le-sauze": [
+   "accroland-super-sauze-black",
+   "les-3-canards-super-sauze-blue",
+   "soudane-super-sauze-blue",
+   "tete-dure-super-sauze-black"
+  ],
+  "le-seignus": [
+   "combe-leo-lacroix-seignus-black",
+   "l-adret-seignus-green",
+   "la-clappe-seignus-black",
+   "prelong-seignus-red",
+   "valcibiere-seignus-red"
+  ],
+  "les-2-alpes": [
+   "bellecombe-5-diable-black",
+   "demoiselles-vallee-blanche-green",
+   "diable-1-venosc-black",
+   "les-whoops-de-bellecombe-diable-blue",
+   "pierre-grosse-diable-black",
+   "super-diable-diable-black",
+   "valentin-vallee-blanche-black",
+   "vallee-blanche-1-pied-moutet-blue",
+   "vallons-du-diable-venosc-red"
+  ],
+  "les-3-vallees": [
+   "aiglon-les-menuires-red",
+   "armoise-val-thorens-black",
+   "bettex-les-menuires-blue",
+   "bosses-meribel-black",
+   "boyes-les-menuires-blue",
+   "campagnol-mottaret-black",
+   "chamois-meribel-blue",
+   "col-de-l-audzin-val-thorens-red",
+   "combe-de-caron-val-thorens-black",
+   "combe-du-vallon-mottaret-red",
+   "corniche-val-thorens-red",
+   "creux-courchevel-blue",
+   "deviation-1550-courchevel-red",
+   "dou-des-lanches-la-tania-black",
+   "dou-du-midi-courchevel-red",
+   "eclipse-la-tania-black",
+   "face-meribel-black",
+   "grand-couloir-courchevel-black",
+   "ibex-mottaret-black",
+   "jean-blanc-courchevel-black",
+   "lac-de-la-chambre-bleue-mottaret-blue",
+   "lac-noir-les-menuires-black",
+   "leo-lacroix-les-menuires-black",
+   "masse-les-menuires-black",
+   "mauriennaise-orelle-red",
+   "mur-courchevel-black",
+   "plan-de-l-eau-les-menuires-red",
+   "roc-de-fer-meribel-blue",
+   "roches-grises-mottaret-black",
+   "sanglier-mottaret-black",
+   "telephone-courchevel-black",
+   "tetras-la-tania-black",
+   "tetras-les-menuires-blue"
+  ],
+  "les-7-laux": [
+   "jasse-prapoutel-black",
+   "rhodos-pipay-black",
+   "rosee-des-pres-le-pleynet-blue",
+   "vallons-du-pra-le-pleynet-black"
+  ],
+  "les-contamines": [
+   "coins-signal-blue",
+   "grevettaz-signal-black",
+   "olympique-signal-black",
+   "route-col-ruelle-col-du-joly-green"
+  ],
+  "les-karellis": [
+   "mottes-les-karellis-red",
+   "ponsonniere-les-karellis-green",
+   "vinouve-les-karellis-blue",
+   "vordaches-les-karellis-red"
+  ],
+  "les-orres": [
+   "edelweiss-2-les-orres-1650-green",
+   "grand-cabane-les-orres-1800-red",
+   "horrible-les-orres-1800-black"
+  ],
+  "les-sybelles": [
+   "bartavelle-saint-sorlin-black",
+   "bellard-saint-sorlin-red",
+   "boulevards-saint-sorlin-green",
+   "combe-balme-saint-sorlin-blue",
+   "grande-vadrouille-corbier-blue",
+   "la-cote-du-bois-toussuire-red",
+   "les-retenues-toussuire-blue",
+   "les-trios-toussuire-black",
+   "mur-saint-sorlin-black",
+   "panoramique-saint-sorlin-blue",
+   "perdrix-saint-sorlin-black",
+   "stephane-laurence-toussuire-red",
+   "vachers-saint-sorlin-green",
+   "vallons-saint-sorlin-blue"
+  ],
+  "leukerbad": [
+   "alter-stafel-fis-torrent-black-2",
+   "feuillerette-torrent-black",
+   "flaschenhalde-torrent-black",
+   "planedri-torrent-red",
+   "waldpiste-fis-torrent-red"
+  ],
+  "leysin": [
+   "route-du-fer-leysin-blue"
+  ],
+  "lienz": [
+   "faschingalm-zettersfeld-blue",
+   "mittelhang-zettersfeld-black",
+   "skiroute-zettersfeld-red"
+  ],
+  "livigno": [
+   "blesaccia-carosello-red",
+   "centrale-carosello-red",
+   "larici-carosello-black",
+   "sponda-fis-mottolino-red",
+   "zuelli-carosello-black"
+  ],
+  "lofer": [
+   "10-lofer-black"
+  ],
+  "malbun": [
+   "haita-malbun-blue",
+   "mulde-malbun-red",
+   "turna-malbun-red"
+  ],
+  "mayrhofen": [
+   "ahorn-talabfahrt-ahorn-black",
+   "black-attack-penken-black",
+   "harakiri-penken-black",
+   "harakiri-penken-red",
+   "rastkogel-panoramaabfahrt-penken-red"
+  ],
+  "mondole": [
+   "21-poglolia-fis-artesina-red",
+   "22-libera-fis-artesina-black",
+   "7-seirasso-prato-nevoso-black",
+   "a23-rastello-artesina-red"
+  ],
+  "montclar": [
+   "belvedere-montclar-blue",
+   "fort-montclar-black",
+   "vallon-du-loup-montclar-blue"
+  ],
+  "monterosa": [
+   "alagna-alagna-black",
+   "moos-gressoney-black",
+   "olen-alagna-black",
+   "salati-gressoney-red",
+   "sarezza-contenery-champoluc-black"
+  ],
+  "montgenevre": [
+   "baisses-chalvet-blue",
+   "la-reserve-gondrans-black",
+   "pharo-chalvet-blue",
+   "tetras-chalvet-black"
+  ],
+  "mythenregion": [
+   "skisafari-laucherenstockli-illgau-rotenflue-red",
+   "skisafari-oberiberg-laucheren-rotenflue-red",
+   "talabfahrt-rickenbach-rotenflue-black"
+  ],
+  "nassfeld": [
+   "carnia-talabfahrt-nassfeld-red",
+   "fis-abfahrt-nassfeld-red",
+   "schnittlauchkofel-abfahrt-nassfeld-red",
+   "skiroute-61-nassfeld-black",
+   "the-snake-nassfeld-red"
+  ],
+  "nauders": [
+   "almtaler-abfahrt-nauders-black",
+   "avagrassabfahrt-nauders-blue",
+   "die-schwarze-nauders-black",
+   "talabfahrt-bergkastel-nauders-red",
+   "tscheyeckabfahrt-nauders-red",
+   "wiegenabfahrt-nauders-red"
+  ],
+  "obergurgl": [
+   "12-festkogl-talabfahrt-obergurgl-red",
+   "familienabfahrt-obergurgl-blue",
+   "weltcuphang-hochgurgl-black"
+  ],
+  "obersaxen": [
+   "kartitschastrasse-mundaun-blue",
+   "piz-mundaun-cuolm-sura-mundaun-black",
+   "piz-sezner-lumbrein-obersaxen-red",
+   "piz-sezner-vella-obersaxen-blue",
+   "piz-sezner-vignogn-mundaun-red",
+   "stein-schweinestall-obersaxen-black"
+  ],
+  "oberstdorf-kleinwalsertal": [
+   "hexenschuss-soellereck-black",
+   "ifen-abfahrt-ifen-red",
+   "obere-geren-piste-kanzelwand-fellhorn-blue",
+   "olympia-abfahrt-ifen-black",
+   "schwandlift-piste-kanzelwand-fellhorn-red-2",
+   "ski-gleitweg-gottesacke-ifen-blue",
+   "ski-gleitweg-kuren-ifen-blue",
+   "sonnengehren-nebelhorn-black",
+   "talabfahrt-kanzelwand-kanzelwand-fellhorn-red",
+   "talabfahrt-nebelhorn-red",
+   "talabfahrt-walmendingerhorn-walmendingerhorn-red"
+  ],
+  "obertauern": [
+   "gamsleiten-1-obertauern-red",
+   "gamsleiten-2-obertauern-black",
+   "gamsleiten-2-obertauern-black-2",
+   "gamsleiten-2-obertauern-red",
+   "hundskogel-obertauern-red",
+   "monte-flu-obertauern-blue-2",
+   "plattenkar-obertauern-black",
+   "schaidberg-obertauern-blue",
+   "zehnerkar-obertauern-blue"
+  ],
+  "orcieres-merlette": [
+   "chamois-rocherousse-black",
+   "les-vallons-merlette-blue",
+   "sirenes-rocherousse-blue"
+  ],
+  "paganella": [
+   "cacciatori-1-andalo-blue",
+   "nuvola-rossa-fai-red",
+   "olimpionica-2-h-andalo-black"
+  ],
+  "paradiski": [
+   "aiguille-rouge-arc-2000-black",
+   "aiguille-rouge-villaroger-red",
+   "bellecote-plagne-bellecote-black",
+   "bois-de-l-ours-arc-2000-black",
+   "bozelet-champagny-blue",
+   "clair-blanc-arc-1800-red",
+   "coqs-montalbert-black",
+   "cretes-arc-2000-black",
+   "dou-de-homme-arc-2000-black",
+   "droset-arc-2000-black",
+   "etroits-plagne-centre-black",
+   "genepi-arc-2000-black",
+   "grande-pente-plagne-centre-black",
+   "hara-kiri-champagny-red",
+   "java-plagne-centre-red",
+   "les-bois-champagny-black",
+   "levasset-champagny-blue",
+   "mio-plagne-bellecote-black",
+   "mira-plagne-centre-blue",
+   "mont-blanc-montchavin-blue",
+   "mont-de-la-guerre-champagny-red",
+   "morbleu-plagne-centre-black",
+   "ours-peisey-vallandry-red",
+   "palsembleu-montalbert-black",
+   "robert-blanc-arc-2000-black",
+   "rochette-plagne-centre-black",
+   "rochu-plagne-bellecote-black"
+  ],
+  "pila": [
+   "chamole-pila-red",
+   "grimod-pila-blue",
+   "platta-de-grevon-pila-black",
+   "resselin-pila-black"
+  ],
+  "pizol": [
+   "arvenegg-bad-ragaz-black",
+   "fis-piste-bad-ragaz-black",
+   "see-egg-bad-ragaz-blue",
+   "zanuz-bad-ragaz-red"
+  ],
+  "portes-du-soleil": [
+   "aigle-rouge-nyon-red",
+   "aller-chavanette-avoriaz-blue",
+   "arete-des-intrets-avoriaz-black",
+   "bleue-d-arare-avoriaz-unknown",
+   "bleue-de-chavanette-avoriaz-blue",
+   "bouquetin-les-gets-black",
+   "choucas-nyon-green",
+   "combe-du-machon-avoriaz-black",
+   "coupe-du-monde-avoriaz-black",
+   "francoise-macchi-linga-black",
+   "jean-vuarnet-avoriaz-red",
+   "la-belette-linga-green",
+   "la-combe-chatel-red-2",
+   "le-linga-linga-red",
+   "les-renards-lindarets-black",
+   "les-rhododendrons-lindarets-black",
+   "olympique-morzine-black",
+   "proclou-1re-glisse-avoriaz-green",
+   "retour-chavanette-avoriaz-green",
+   "sautenailles-nyon-red",
+   "snowcross-crosats-avoriaz-black"
+  ],
+  "praz-de-lys-sommand": [
+   "le-velard-sommand-black",
+   "les-tetras-praz-de-lys-blue",
+   "piste-du-haut-fleury-sommand-black",
+   "piste-du-lac-praz-de-lys-blue"
+  ],
+  "puy-saint-vincent": [
+   "bois-des-coqs-psv-1600-red",
+   "carmen-psv-1600-black",
+   "pendine-psv-1600-black",
+   "vallouise-psv-1400-blue"
+  ],
+  "riserva-bianca": [
+   "cabanaira-cresta-limone-black",
+   "seggiovia-sole-limone-red",
+   "strada-forti-limonetto-blue",
+   "vallone-dei-pastori-limone-red"
+  ],
+  "saalbach": [
+   "abfahrt-viehhofen-leogang-blue",
+   "asterabfahrt-wm-abfahrt-saalbach-hinterglemm-red",
+   "barnkogelabfahrt-saalbach-saalbach-hinterglemm-blue",
+   "familienabfahrt-saalbach-hinterglemm-blue-2",
+   "jausernabfahrt-saalbach-hinterglemm-blue",
+   "reichkendlabfahrt-saalbach-hinterglemm-black",
+   "schonleiten-talstation-leogang-red",
+   "schonleiten-talstation-saalbach-hinterglemm-red",
+   "skiroute-207-leogang-red",
+   "skiroute-eibing-saalbach-hinterglemm-blue",
+   "skiroute-leogang-leogang-red",
+   "vierstadlalm-fieberbrunn-red",
+   "von-leogang-nach-saalbach-leogang-blue",
+   "westabfahrt-saalbach-hinterglemm-red",
+   "worldcup-zwolferkogel-saalbach-hinterglemm-red",
+   "zwolferkogel-nordabfahrt-saalbach-hinterglemm-red"
+  ],
+  "saas-fee": [
+   "allalin-fis-saas-fee-red",
+   "allalin-sommer-saas-fee-blue",
+   "egginer-saas-fee-blue",
+   "panorama-saas-fee-red",
+   "waldweg-saas-fee-blue"
+  ],
+  "saint-luc-chandolin": [
+   "funiculaire-saint-luc-black",
+   "prilet-saint-luc-red",
+   "rothorn-chandolin-red"
+  ],
+  "sainte-foy-tarentaise": [
+   "chapelle-sainte-foy-blue",
+   "grand-solliet-sainte-foy-blue",
+   "natur-crystal-dark-sainte-foy-black",
+   "natur-morion-sainte-foy-black"
+  ],
+  "san-martino": [
+   "cristiania-san-martino-red",
+   "paradiso-2-rolle-black",
+   "scandola-san-martino-blue-2",
+   "tognola-uno-san-martino-red"
+  ],
+  "san-pellegrino": [
+   "col-margherita-san-pellegrino-black",
+   "fiamme-oro-i-lusia-black",
+   "innamorati-falcade-blue",
+   "la-volata-san-pellegrino-black",
+   "le-buse-molino-rossignol-falcade-black",
+   "le-caviette-san-pellegrino-red",
+   "piavac-lusia-black"
+  ],
+  "savognin": [
+   "crest-ota-savognin-black",
+   "fis-piste-fugna-savognin-red",
+   "martegnas-savognin-red",
+   "somtgant-savognin-blue",
+   "traumpiste-savognin-blue"
+  ],
+  "schladming": [
+   "abfahrt-pichl-reiteralm-red",
+   "die-schonste-hauser-kaibling-black",
+   "fis-abfahrt-hauser-kaibling-red",
+   "fis-abfahrt-hochwurzen-red",
+   "fis-talabfahrt-hauser-kaibling-red",
+   "gasselhohe-abfahrt-3a-black-power-reiteralm-black",
+   "gasselhohe-piste-weltcupstrecke-reiteralm-red",
+   "hahnl-piste-black-rose-reiteralm-black",
+   "hofi-abfahrt-hauser-kaibling-blue",
+   "holzerabfahrt-reiteralm-red",
+   "ostabfahrt-hochwurzen-red",
+   "prenner-talabfahrt-hauser-kaibling-red",
+   "skiweg-finale-grande-reiteralm-blue",
+   "uber-die-freien-wiesen-planai-black",
+   "weltcup-abfahrt-hauser-kaibling-blue",
+   "wm-herrenstrecke-oben-planai-red"
+  ],
+  "schmitten": [
+   "hirschkogelpiste-schmitten-blue",
+   "tannwaldabfahrt-schmitten-black",
+   "trassabfahrt-schmitten-black"
+  ],
+  "schoeneben": [
+   "hollental-schoeneben-red",
+   "talabfahrt-haideralm-haideralm-red",
+   "talabfahrt-schoneben-schoeneben-red"
+  ],
+  "scuol": [
+   "1-derby-motta-naluns-red",
+   "17-mot-motta-naluns-black",
+   "24-costera-fis-motta-naluns-black",
+   "33-pista-dal-sommi-motta-naluns-red",
+   "crap-alb-fis-motta-naluns-black",
+   "spi-fis-motta-naluns-red"
+  ],
+  "see-paznaun": [
+   "familien-talabfahrt-see-red",
+   "panoramaabfahrt-see-black",
+   "talabfahrt-see-red"
+  ],
+  "serfaus-fiss-ladis": [
+   "direttissima-fiss-ladis-black",
+   "extrem-fiss-ladis-black",
+   "frommesabfahrt-fiss-ladis-red",
+   "gampleabfahrt-serfaus-blue",
+   "hohe-pleis-abfahrt-serfaus-black",
+   "lange-abfahrt-fiss-ladis-red",
+   "langwieseabfahrt-fiss-ladis-red",
+   "lazid-nord-abfahrt-serfaus-black",
+   "pezid-abfahrt-serfaus-black",
+   "plansegg-direkt-serfaus-red",
+   "schonjochabfahrt-fiss-ladis-black",
+   "seableabfahrt-serfaus-red",
+   "sudabfahrt-serfaus-blue",
+   "tscheinabfahrt-serfaus-black",
+   "zwolfer-sportiv-fiss-ladis-black"
+  ],
+  "serre-chevalier": [
+   "aravet-chantemerle-green",
+   "bez-villeneuve-red-2",
+   "casse-du-boeuf-villeneuve-black",
+   "chemin-briancon-blue",
+   "clos-gaillard-monetier-red",
+   "cucumelle-villeneuve-red",
+   "grande-gargouille-briancon-red",
+   "isolee-villeneuve-black",
+   "luc-alphand-chantemerle-black",
+   "marteau-villeneuve-blue",
+   "rochamout-monetier-blue",
+   "route-frejus-villeneuve-green",
+   "tabuc-monetier-black"
+  ],
+  "silvretta-montafon": [
+   "35-nova-black",
+   "44-nova-black",
+   "60b-talabfahrt-gaschurn-nova-black",
+   "60b-talabfahrt-gaschurn-nova-red",
+   "60c-talabfahrt-gaschurn-nova-red",
+   "garfescha-nova-blue",
+   "r2-kalbersee-hochjoch-black",
+   "skiroute-66-zigjam-nova-red",
+   "skiroute-r1e-hochjoch-blue"
+  ],
+  "ski-arlberg": [
+   "gampberg-st-anton-red",
+   "jazzi-lech-zuers-red",
+   "kandahar-galzig-st-anton-black",
+   "kandahar-kapall-st-anton-black",
+   "langer-zug-lech-zuers-black",
+   "langer-zug-lech-zuers-black-2",
+   "madloch-lech-lech-zuers-red",
+   "madloch-zug-lech-zuers-red",
+   "muggengrat-tali-lech-zuers-red",
+   "nasserein-st-anton-black",
+   "ochsakopf-warth-schroecken-black",
+   "osthang-einfahrt-st-anton-blue",
+   "rendl-talabfahrt-st-anton-red",
+   "salober-warth-schroecken-black",
+   "stallmahder-fang-st-anton-blue",
+   "sudhang-lech-zuers-red",
+   "valfagehr-st-anton-blue",
+   "walserschuss-warth-schroecken-black-2"
+  ],
+  "ski-juwel": [
+   "baumgarten-alpbach-red",
+   "schatzberg-wildschoenau-red"
+  ],
+  "skiwelt": [
+   "alpe-seite-brixen-westendorf-black",
+   "alpenrosenabfahrt-brixen-westendorf-red",
+   "black-eagle-soell-ellmau-black",
+   "black-pipe-soell-ellmau-black",
+   "brandstadl-talabfahrt-soell-ellmau-black",
+   "hartkaiserbahn-talabfahrt-soell-ellmau-black",
+   "kandleralm-abfahrt-brixen-westendorf-red",
+   "ki-west-abfahrt-brixen-westendorf-black",
+   "skiabfahrt-windau-brixen-westendorf-blue",
+   "talabfahrt-itter-soell-ellmau-red",
+   "tanzer-abfahrt-brixen-westendorf-blue",
+   "ubungswiese-sammerfeld-brixen-westendorf-blue",
+   "verbindung-eiberg-ellmau-going-soell-ellmau-blue"
+  ],
+  "snow-space-salzburg": [
+   "12-abfahrt-rote-8er-flachau-red",
+   "abfahrt-flying-mozart-wagrain-red",
+   "abfahrt-rote-8er-flachau-red",
+   "achterjet-flachau-red",
+   "hermann-maier-weltcupstrecke-flachau-red",
+   "hexenschuss-alpendorf-black",
+   "schiweg-8-er-highliner-i-flachau-blue",
+   "spacejet-1-flachau-red",
+   "starjet-3-flachau-red",
+   "steilhang-mulde-top-liner-flachau-black",
+   "talabfahrt-alpendorf-blue",
+   "vordere-widmoos-fis-strecke-wagrain-red"
+  ],
+  "soelden": [
+   "11-soelden-red",
+   "3b-soelden-blue",
+   "5-soelden-red",
+   "gaislachalm-soelden-red",
+   "gletscher-skitunnel-gletscher-blue",
+   "notwegabfahrt-gletscher-red"
+  ],
+  "soerenberg": [
+   "12-stillgelegt-soerenberg-red",
+   "stillgelegt-soerenberg-blue-2"
+  ],
+  "st-johann-in-tirol": [
+   "5-stanglalm-st-johann-red",
+   "5a-harschbichlabfahrt-st-johann-blue",
+   "6-penzing-st-johann-blue",
+   "7a-saureggabfahrt-oberndorf-red"
+  ],
+  "st-moritz": [
+   "corviglia-run-corviglia-red",
+   "engiadina-muot-alpina-dh-women-corviglia-black",
+   "fis-corviglia-blue",
+   "gluna-corviglia-black",
+   "hahnensee-corviglia-black",
+   "lanigiro-corviglia-black",
+   "olympia-corviglia-black",
+   "schlattain-corviglia-red",
+   "standard-corviglia-blue",
+   "thomas-run-corviglia-black"
+  ],
+  "steinplatte": [
+   "nordhang-abfahrt-steinplatte-black",
+   "ro-almabfahrt-steinplatte-blue",
+   "scheiblberg-steinplatte-blue"
+  ],
+  "stubai": [
+   "daunferner-stubai-blue",
+   "skiroute-fernau-mauer-stubai-red",
+   "skiroute-wilde-grub-n-stubai-red"
+  ],
+  "superdevoluy": [
+   "draille-superdevoluy-red",
+   "mur-superdevoluy-black",
+   "sommarel-superdevoluy-blue"
+  ],
+  "tauplitz": [
+   "mitterstein-piste-tauplitzalm-blue-2",
+   "talabfahrt-bad-mitterndorf-tauplitzalm-blue"
+  ],
+  "toggenburg": [
+   "39-letzi-chueweid-alt-st-johann-red",
+   "chaserrugg-chaeserrugg-red",
+   "surenboden-chaeserrugg-black"
+  ],
+  "tonale": [
+   "alpino-tonale-red",
+   "contrabbandieri-tonale-red",
+   "corno-d-aola-ponte-di-legno-black",
+   "paradiso-tonale-black",
+   "tonalina-tonale-blue",
+   "valbione-i-ponte-di-legno-red"
+  ],
+  "tre-cime": [
+   "11-helm-sexten-helm-red",
+   "13-helm-vierschach-13-elmo-versciaco-helm-red",
+   "13b-raut-vierschach-helm-black",
+   "19a-haunold-west-haunold-blue",
+   "drei-zinnen-tre-cime-helm-red",
+   "holzriese-ii-helm-black",
+   "ii-popera-rotwand-blue",
+   "ii-popera-verlangerung-rotwand-blue"
+  ],
+  "unterbaech-eischoll": [
+   "brandegg-eischoll-black",
+   "brandstrasse-unterbaech-blue",
+   "ginalsstrasse-eischoll-blue",
+   "lusegga-buerchen-black"
+  ],
+  "val-cenis": [
+   "escargot-lanslebourg-green",
+   "familiale-lanslevillard-blue",
+   "l-arcelle-lanslevillard-red",
+   "la-forestiere-termignon-blue",
+   "le-goulet-lanslebourg-red"
+  ],
+  "val-di-fassa": [
+   "3-tre-belvedere-red",
+   "3-tre-variante-agonistica-belvedere-red",
+   "buffaure-panorama-ciampac-red",
+   "pian-frataces-belvedere-red",
+   "vulcano-ciampac-black"
+  ],
+  "val-gardena": [
+   "3-tre-selva-red",
+   "3-tre-variante-agonistica-selva-red",
+   "collegamento-saslong-b-santa-cristina-red",
+   "falk-selva-red",
+   "florian-zallinger-floralpina-seiser-alm-red",
+   "la-ciampinoi-selva-black",
+   "la-longia-furnes-ortisei-red",
+   "paprika-selva-black",
+   "pilat-ortisei-red",
+   "saslong-b-santa-cristina-red",
+   "saslong-santa-cristina-black",
+   "sotsaslong-selva-blue"
+  ],
+  "valberg": [
+   "aigles-valberg-red",
+   "chamois-valberg-black",
+   "chemin-des-fouines-beuil-green",
+   "combe-sainte-marie-valberg-blue"
+  ],
+  "valfrejus": [
+   "combe-valfrejus-blue",
+   "corniche-valfrejus-black",
+   "jeu-valfrejus-blue",
+   "pas-du-roc-valfrejus-red",
+   "punta-bagna-valfrejus-black"
+  ],
+  "vallee-de-chamonix": [
+   "bechat-esserts-vallorcine-black",
+   "belle-place-bas-vallorcine-red",
+   "blanchots-grands-montets-black",
+   "bochard-grands-montets-red-2",
+   "chamois-grands-montets-black",
+   "col-de-voza-les-houches-red",
+   "francois-bonlieu-flegere-black",
+   "kandahar-inferieur-schuss-battendier-les-houches-black",
+   "kandahar-intermediaire-les-houches-black",
+   "kandahar-superieur-la-cassure-les-houches-black",
+   "lachenal-flegere-red",
+   "les-posettes-balme-blue",
+   "les-praz-flegere-black",
+   "liaison-balme-balme-blue",
+   "nants-brevent-black",
+   "pierre-a-ric-grands-montets-red",
+   "point-de-vue-grands-montets-black",
+   "point-de-vue-sometimes-groomed-grands-montets-black",
+   "pylones-haut-grands-montets-black",
+   "remuaz-grands-montets-black",
+   "savoy-chamonix-green",
+   "stade-fis-les-houches-red",
+   "variante-hotel-grands-montets-black"
+  ],
+  "via-lattea": [
+   "12-bassa-sauze-red",
+   "caro-sello-sauze-red",
+   "kandahar-agnelli-sestriere-black",
+   "kandahar-nasi-alta-sestriere-black",
+   "kandahar-nasi-bassa-sestriere-black",
+   "strada-comunale-di-sagna-longa-claviere-blue",
+   "strada-militare-del-colle-dell-assietta-sestriere-blue"
+  ],
+  "villard-de-lans-correncon": [
+   "carole-montillet-villard-de-lans-black",
+   "e-allais-villard-de-lans-black",
+   "grand-couloir-correncon-black",
+   "retour-villard-village-villard-de-lans-green",
+   "rhodo-correncon-black",
+   "salamandre-villard-de-lans-green"
+  ],
+  "villars-diablerets": [
+   "06-loveresse-col-de-soud-gare-villars-gryon-blue",
+   "abandonne-piste-diablerets-blue-6"
+  ],
+  "wildkogel": [
+   "14b-talabfahrt-bramberg-bramberg-blue-2",
+   "neukichen-talabfahrt-neukirchen-black",
+   "neukichen-talabfahrt-neukirchen-blue-2",
+   "pfeifferkopfl-route-bramberg-black",
+   "wildkogelbahn-mitte-neukichen-talabfahrt-neukirchen-blue"
+  ],
+  "zauchensee": [
+   "beginner-area-flachauwinkl-flachauwinkl-blue",
+   "champion-piste-kleinarl-black",
+   "family-run-absolut-family-flachauwinkl-blue",
+   "family-run-kleinarl-kleinarl-blue",
+   "gamskogel-ostabfahrt-zauchensee-blue",
+   "gamskogel-weltcup-abfahrt-kalberloch-zauchensee-red",
+   "gamskogel-weltcup-abfahrt-oberer-teil-zauchensee-red",
+   "kuchlberg-leit-n-zauchensee-black"
+  ],
+  "zermatt": [
+   "furggsattel-glacier-paradise-red",
+   "hornli-glacier-paradise-black",
+   "matterhorn-glacier-paradise-red",
+   "obere-national-sunnegga-black",
+   "tuftern-sunnegga-red"
+  ],
+  "zillertal-arena": [
+   "10-talabfahrt-zell-am-ziller-zell-black",
+   "18-sportabfahrt-zell-blue",
+   "19-zell-red",
+   "35-gerlos-red",
+   "36-gerlos-red",
+   "36a-gerlos-black",
+   "abfahrt-dorfbahn-koenigsleiten-red",
+   "sportabfahrt-zell-red",
+   "talabfahrt-zell-am-ziller-zell-black"
+  ]
+ }
+}

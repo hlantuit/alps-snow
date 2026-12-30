@@ -42,7 +42,8 @@ const COLOUR = (c, l) => ({ green: Lin(l, 'verte', 'green'), blue: Lin(l, 'bleue
 // 'piste verte' / 'green run' as one phrase
 const RUN_KIND = (c, l) => ({ green: Lin(l, 'piste verte', 'green run'), blue: Lin(l, 'piste bleue', 'blue run'), red: Lin(l, 'piste rouge', 'red run'), black: Lin(l, 'piste noire', 'black run'), off: Lin(l, 'itinéraire', 'route') })[c] || c;
 const RUN_KINDS = (c, l) => ({ green: Lin(l, 'pistes vertes', 'green runs'), blue: Lin(l, 'pistes bleues', 'blue runs'), red: Lin(l, 'pistes rouges', 'red runs'), black: Lin(l, 'pistes noires', 'black runs') })[c];
-const pages = [];
+const pages = []; let hidden = 0; // pages written with noindex, outside the sitemaps
+import { inSearch, runText, villageFor } from './run-text.mjs'; // the ~1 000 runs search engines may list, and their text
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null; // test builds: these domains only, no sitemap
 
 async function areaInfo(area) {
@@ -113,12 +114,19 @@ function prerender(area, S, mode, lang, tx, run = null) {
 // without it a rendered page had no text on the resort and no link to its runs or neighbours): the ski area in
 // numbers, its longest runs (weather pages) or every run (runs pages), and the nearest resorts.
 const kmBetween = (a, b) => Math.hypot((a.lat - b.lat) * 111.2, (a.lon - b.lon) * 111.2 * Math.cos(a.lat * Math.PI / 180));
+const SPOTS = {}; // domain → resort → its front de neige [lon, lat]
 const runsOf = {}; // what this needs of each domain's runs.json, read once (the whole files would fill the memory)
-const slimRuns = id => { const j = readJson(`${id}/pistes/data/runs.json`); return { built: j?.meta?.built || '', resorts: (j?.resorts || []).map(s => ({ id: s.id, name: s.name })),
-  runs: (j?.runs || []).filter(x => !x.liaison).map(({ id, name, colour, resort, len, drop, zmin, zmax }) => ({ id, name, colour, resort, len, drop, zmin, zmax })) }; };
+const slimRuns = id_ => { const j = readJson(`${id_}/pistes/data/runs.json`); return { built: j?.meta?.built || '', resorts: (j?.resorts || []).map(s => ({ id: s.id, name: s.name })),
+  runs: (j?.runs || []).filter(x => !x.liaison).map(({ id, name, colour, resort, len, drop, zmin, zmax, slope }) => ({ id, name, colour, resort, len, drop, zmin, zmax, s100: slope.s100, dom: id_, area: ALL_DOMAINS.find(d => d.id === id_)?.name })) }; };
+let ALPS; // every measured run of the Alps, for the ranks and the comparable runs
+const alpsRuns = () => ALPS ??= ALL_DOMAINS.flatMap(d => (runsOf[d.id] ??= slimRuns(d.id)).runs);
 function about(area, S, mode, lang, run, R) {
-  if (run) return ''; // the ~48 000 run pages stay small (GitHub Pages limit: 1 GB)
   const l = lang; const dom = ALL_DOMAINS.find(d => d.id === S.domain); const out = [];
+  if (run) { // only the runs in search have a text: the other ~45 000 run pages stay small (GitHub Pages limit: 1 GB)
+    if (!inSearch(dom.id, run.id)) return '';
+    const all = alpsRuns(), j = runsOf[dom.id], at = SPOTS[dom.id]?.[run.resort];
+    return runText({ run, dom: dom.id, here: j.runs, alps: all, village: villageFor(dom.villages, at), lang, esc, fmtN, link: (d, id) => R + pagePath(d, 'pistes', l, id), weather: v => R + pagePath(v, 'meteo', l) });
+  }
   const j = runsOf[dom.id] ??= slimRuns(dom.id);
   const runs = j.runs; const runsUrl = `${R}${pagePath(dom.id, 'pistes', l)}`;
   const runLink = x => `<a href="${runsUrl}${encodeURIComponent(x.id)}/">${esc(x.name)}</a>`;
@@ -160,7 +168,7 @@ function head(area, S, mode, lang, tx, run = null) {
     about: { '@type': 'SkiResort', name: mode === 'pistes' ? S.D.name : S.name, address: { '@type': 'PostalAddress', addressRegion: Pin(lang, S.region), addressCountry: S.D.country || 'FR' },
       geo: { '@type': 'GeoCoordinates', latitude: S.lat, longitude: S.lon, elevation: S.base.z } } }, crumbs] };
   return [
-    `  <link rel="canonical" href="${url}">`, alt, `  <link rel="alternate" hreflang="x-default" href="${BASE}${pagePath(area, mode, 'fr', run)}">`,
+    ...(run && !inSearch(area, run) ? ['  <meta name="robots" content="noindex, follow">'] : []), `  <link rel="canonical" href="${url}">`, alt, `  <link rel="alternate" hreflang="x-default" href="${BASE}${pagePath(area, mode, 'fr', run)}">`,
     `  <meta property="og:type" content="website">`, `  <meta property="og:title" content="${esc(tx.title)}">`, `  <meta property="og:description" content="${esc(tx.desc)}">`,
     `  <meta property="og:url" content="${url}">`, `  <meta property="og:locale" content="${OG_LOCALE[lang]}">${ogImg(S.domain)}`,
     `  <script type="application/ld+json">${JSON.stringify(ld)}</script>`,
@@ -302,7 +310,7 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
     ...now })[k] ?? `{{${k}}}`);
   if (/\{\{\w+\}\}/.test(html)) throw new Error(`unfilled placeholder in ${p}: ${html.match(/\{\{\w+\}\}/)[0]}`);
   fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), stats(html));
-  pages.push({ p, area, mode, lang, run: run?.id });
+  if (!run || inSearch(area, run.id)) pages.push({ p, area, mode, lang, run: run?.id }); else hidden++;
 }
 
 // The old address of a run: forwards at once to its page now (search engines read this as a move). Not in the sitemap.
@@ -323,7 +331,7 @@ for (const dom of ALL_DOMAINS) {
   // one page per named run; pages of runs that no longer exist are removed, or forward to the run they were joined to
   const j = readJson(`${dom.id}/pistes/data/runs.json`);
   const runs = (j?.runs || []).filter(r => r.name);
-  const sectors = Object.fromEntries((j?.resorts || []).map(s => [s.id, s.name]));
+  const sectors = Object.fromEntries((j?.resorts || []).map(s => [s.id, s.name])); SPOTS[dom.id] = Object.fromEntries((j?.resorts || []).map(s => [s.id, s.village]));
   for (const lang of LANGS) {
     const dir = pagePath(dom.id, 'pistes', lang); const ids = new Set(runs.map(r => r.id)), moved = Object.entries(readJson(`${dom.id}/pistes/data/moved.json`) || {}).filter(([o, n]) => !ids.has(o) && ids.has(n)); const keep = new Set([...ids, ...moved.map(m => m[0])]);
     if (fs.existsSync(dir)) for (const e of fs.readdirSync(dir, { withFileTypes: true }))
@@ -936,12 +944,13 @@ for (const lang of LANGS) {
 }
 // Sitemaps: one file may hold 50 000 addresses at most, so sitemap.xml is an index: the main pages with their language
 // versions, then the run pages, one file per language (their language versions are in the pages themselves). A run
-// page's date is that of its area's run data, so crawlers see what really changed.
+// page's date is that of its area's run data, so crawlers see what really changed (30 Dec 2026: the day the run pages got their text).
+// Only the runs of scripts/search-runs.json are there; the others are noindex.
 if (!ONLY) {
   const set = (f, xs) => fs.writeFileSync(f, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${xs.join('\n')}\n</urlset>\n`);
   set('sitemap-pages.xml', pages.filter(x => !x.run).map(x => `  <url><loc>${BASE}${x.p}</loc><lastmod>${today}</lastmod>${LANGS.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${x.area ? pagePath(x.area, x.mode, l) : `${l === 'fr' ? '' : l + '/'}${x.landing}`}"/>`).join('')}</url>`));
   const built = Object.fromEntries(ALL_DOMAINS.map(d => [d.id, (runsOf[d.id]?.built || '').slice(0, 10)]));
-  for (const l of LANGS) set(`sitemap-runs-${l}.xml`, pages.filter(x => x.run && x.lang === l).map(x => `  <url><loc>${BASE}${x.p}</loc>${built[x.area] ? `<lastmod>${built[x.area]}</lastmod>` : ''}</url>`));
+  for (const l of LANGS) set(`sitemap-runs-${l}.xml`, pages.filter(x => x.run && x.lang === l).map(x => `  <url><loc>${BASE}${x.p}</loc>${built[x.area] ? `<lastmod>${built[x.area] > '2026-12-30' ? built[x.area] : '2026-12-30'}</lastmod>` : ''}</url>`));
   fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['sitemap-pages', ...LANGS.map(l => `sitemap-runs-${l}`)].map(f => `  <sitemap><loc>${BASE}${f}.xml</loc></sitemap>`).join('\n')}\n</sitemapindex>\n`);
 }
 // 404.html: GitHub Pages shows it, with the status 404, at every address without a page. Runs taken out of our lists on purpose (ski
@@ -951,4 +960,4 @@ fs.writeFileSync('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${BASE}sitemap
 const man = JSON.parse(fs.readFileSync('templates/manifest.webmanifest', 'utf8'));
 Object.assign(man, { name: 'Pistemeter', short_name: 'Pistemeter', description: 'Neige, météo et pistes des Alpes', start_url: './', scope: './', id: './' });
 fs.writeFileSync('manifest.webmanifest', JSON.stringify(man, null, 2) + '\n');
-console.log(`${pages.length} pages, version ${V}`);
+console.log(`${pages.length} pages and ${hidden} run pages outside search, version ${V}`);
