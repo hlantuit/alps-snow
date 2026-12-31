@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-23T06:36:26.729Z",
+ "generated": "2026-12-31T12:32:22.713Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.425,
-  "dT": -0.875,
+  "k": 1.438,
+  "dT": -0.125,
   "grad": 0,
-  "ddfW": 1.063,
-  "ddfS": 6,
-  "twMid": 0.844,
-  "tauCold": 142.5,
-  "rhoCold": 325
+  "ddfW": 0.1,
+  "ddfS": 5.75,
+  "twMid": 0.813,
+  "tauCold": 146.25,
+  "rhoCold": 330
  },
  "defaults": {
   "k": 1,
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 375,
+   "observations": 415,
    "stations": 5
   }
  ],
@@ -103,11 +103,11 @@
   "rmseCm": {
    "free": {
     "default": 12.1,
-    "calibrated": 5.7
+    "calibrated": 6
    },
    "live": {
     "default": 5.2,
-    "calibrated": 5.1
+    "calibrated": 5.2
    }
   },
   "heldOut": [
@@ -116,21 +116,21 @@
     "n": 1090,
     "free": {
      "default": 16.6,
-     "calibrated": 7.9
+     "calibrated": 8.4
     },
     "live": {
      "default": 7.1,
-     "calibrated": 7.6
+     "calibrated": 8.1
     },
     "params": {
-     "k": 1.4,
-     "dT": -0.125,
+     "k": 1.475,
+     "dT": 0.188,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.25,
-     "twMid": 0.688,
+     "ddfS": 4.75,
+     "twMid": 0.594,
      "tauCold": 135,
-     "rhoCold": 330
+     "rhoCold": 332.5
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1166,
     "free": {
      "default": 12.7,
-     "calibrated": 5.5
+     "calibrated": 4.8
     },
     "live": {
      "default": 5,
-     "calibrated": 4.5
+     "calibrated": 4.6
     },
     "params": {
-     "k": 1.425,
-     "dT": -0.5,
+     "k": 1.438,
+     "dT": -0.188,
      "grad": 0,
-     "ddfW": 0.188,
-     "ddfS": 6.25,
-     "twMid": 1.094,
-     "tauCold": 146.25,
-     "rhoCold": 325
+     "ddfW": 0.1,
+     "ddfS": 5.625,
+     "twMid": 0.781,
+     "tauCold": 153.75,
+     "rhoCold": 330
     }
    },
    {
@@ -164,17 +164,17 @@
     },
     "live": {
      "default": 3.6,
-     "calibrated": 3.2
+     "calibrated": 3
     },
     "params": {
-     "k": 1.425,
-     "dT": -0.688,
+     "k": 1.413,
+     "dT": -0.188,
      "grad": 0,
-     "ddfW": 0.75,
-     "ddfS": 6.125,
-     "twMid": 0.938,
-     "tauCold": 142.5,
-     "rhoCold": 322.5
+     "ddfW": 0.1,
+     "ddfS": 5.75,
+     "twMid": 0.75,
+     "tauCold": 153.75,
+     "rhoCold": 330
     }
    },
    {
@@ -182,29 +182,29 @@
     "n": 1099,
     "free": {
      "default": 10.9,
-     "calibrated": 5.5
+     "calibrated": 5.2
     },
     "live": {
      "default": 5,
-     "calibrated": 4.7
+     "calibrated": 4.3
     },
     "params": {
-     "k": 1.387,
-     "dT": -0.688,
+     "k": 1.4,
+     "dT": -0.188,
      "grad": 0,
-     "ddfW": 0.75,
-     "ddfS": 6,
-     "twMid": 0.938,
-     "tauCold": 150,
-     "rhoCold": 322.5
+     "ddfW": 0.1,
+     "ddfS": 5.875,
+     "twMid": 0.781,
+     "tauCold": 153.75,
+     "rhoCold": 330
     }
    },
    {
     "winter": "2026-27",
-    "n": 375,
+    "n": 415,
     "free": {
-     "default": 3.9,
-     "calibrated": 5.3
+     "default": 3.8,
+     "calibrated": 8.5
     },
     "live": {
      "default": 3.6,
@@ -233,40 +233,40 @@
      "name": "Kanzelhöhe",
      "z": 1520,
      "n": 218,
-     "rmse": 6.8,
-     "bias": -2.7
+     "rmse": 5.9,
+     "bias": -2.4
     },
     {
      "id": "20101",
      "name": "Kanzelhöhe",
      "z": 1520,
      "n": 218,
-     "rmse": 6.8,
-     "bias": -2.7
+     "rmse": 5.9,
+     "bias": -2.4
     },
     {
      "id": "20105",
      "name": "Arriach",
      "z": 890,
      "n": 218,
-     "rmse": 4.2,
-     "bias": -1.7
+     "rmse": 5,
+     "bias": -2.2
     },
     {
      "id": "203",
      "name": "Fresach",
      "z": 683,
      "n": 218,
-     "rmse": 8.1,
-     "bias": -4.2
+     "rmse": 9.5,
+     "bias": -4.8
     },
     {
      "id": "20011",
      "name": "Fresach",
      "z": 683,
      "n": 218,
-     "rmse": 8.1,
-     "bias": -4.2
+     "rmse": 9.5,
+     "bias": -4.8
     }
    ]
   },
@@ -278,23 +278,23 @@
      "name": "Kanzelhöhe",
      "z": 1520,
      "n": 256,
-     "rmse": 8.2,
-     "bias": 2
+     "rmse": 7.5,
+     "bias": 1.9
     },
     {
      "id": "20101",
      "name": "Kanzelhöhe",
      "z": 1520,
      "n": 256,
-     "rmse": 8.2,
-     "bias": 2
+     "rmse": 7.5,
+     "bias": 1.9
     },
     {
      "id": "20105",
      "name": "Arriach",
      "z": 890,
      "n": 194,
-     "rmse": 2.8,
+     "rmse": 3.1,
      "bias": -1.2
     },
     {
@@ -323,31 +323,31 @@
      "name": "Kanzelhöhe",
      "z": 1520,
      "n": 257,
-     "rmse": 5.6,
-     "bias": -1.2
+     "rmse": 5.3,
+     "bias": -1.9
     },
     {
      "id": "20101",
      "name": "Kanzelhöhe",
      "z": 1520,
      "n": 257,
-     "rmse": 5.6,
-     "bias": -1.2
+     "rmse": 5.3,
+     "bias": -1.9
     },
     {
      "id": "20105",
      "name": "Arriach",
      "z": 890,
      "n": 220,
-     "rmse": 1.1,
-     "bias": 0.4
+     "rmse": 1.5,
+     "bias": 0.7
     },
     {
      "id": "203",
      "name": "Fresach",
      "z": 683,
      "n": 219,
-     "rmse": 0.9,
+     "rmse": 0.8,
      "bias": -0.2
     },
     {
@@ -355,7 +355,7 @@
      "name": "Fresach",
      "z": 683,
      "n": 219,
-     "rmse": 0.9,
+     "rmse": 0.8,
      "bias": -0.2
     }
    ]
@@ -368,40 +368,40 @@
      "name": "Kanzelhöhe",
      "z": 1520,
      "n": 257,
-     "rmse": 7.2,
-     "bias": -1.9
+     "rmse": 6.9,
+     "bias": -2.4
     },
     {
      "id": "20101",
      "name": "Kanzelhöhe",
      "z": 1520,
      "n": 257,
-     "rmse": 7.2,
-     "bias": -1.9
+     "rmse": 6.9,
+     "bias": -2.4
     },
     {
      "id": "20105",
      "name": "Arriach",
      "z": 890,
      "n": 185,
-     "rmse": 2.9,
-     "bias": -0.8
+     "rmse": 2.6,
+     "bias": -0.5
     },
     {
      "id": "203",
      "name": "Fresach",
      "z": 683,
      "n": 200,
-     "rmse": 5,
-     "bias": -2.3
+     "rmse": 4.5,
+     "bias": -1.9
     },
     {
      "id": "20011",
      "name": "Fresach",
      "z": 683,
      "n": 200,
-     "rmse": 5,
-     "bias": -2.3
+     "rmse": 4.5,
+     "bias": -1.9
     }
    ]
   },
@@ -412,41 +412,41 @@
      "id": "122",
      "name": "Kanzelhöhe",
      "z": 1520,
-     "n": 83,
-     "rmse": 8.2,
-     "bias": 2.1
+     "n": 91,
+     "rmse": 8.4,
+     "bias": 3
     },
     {
      "id": "20101",
      "name": "Kanzelhöhe",
      "z": 1520,
-     "n": 83,
-     "rmse": 8.2,
-     "bias": 2.1
+     "n": 91,
+     "rmse": 8.4,
+     "bias": 3
     },
     {
      "id": "20105",
      "name": "Arriach",
      "z": 890,
-     "n": 61,
-     "rmse": 1.8,
-     "bias": -0.5
+     "n": 69,
+     "rmse": 2.9,
+     "bias": -1
     },
     {
      "id": "203",
      "name": "Fresach",
      "z": 683,
-     "n": 74,
-     "rmse": 2.5,
-     "bias": -1.2
+     "n": 82,
+     "rmse": 2.4,
+     "bias": -1.1
     },
     {
      "id": "20011",
      "name": "Fresach",
      "z": 683,
-     "n": 74,
-     "rmse": 2.5,
-     "bias": -1.2
+     "n": 82,
+     "rmse": 2.4,
+     "bias": -1.1
     }
    ]
   }
