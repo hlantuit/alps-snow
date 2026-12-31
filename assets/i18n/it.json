@@ -4700,5 +4700,11 @@
  "Les moins chers et les plus chers de chaque pays pour leur taille": "I meno cari e i più cari di ogni paese per la loro grandezza",
  "Moins cher que la tendance du pays": "Meno caro della tendenza del paese",
  "Heures qu’il faut au moins pour descendre chaque piste une fois": "Ore che servono almeno per scendere ogni pista una volta",
- "Plus cher": "Più caro"
+ "Plus cher": "Più caro",
+ "en ce moment": "adesso",
+ "Encore à venir aujourd’hui : {0} cm en haut, {1} cm au village.": "Oggi ancora in arrivo: {0} cm in quota, {1} cm in paese.",
+ "Rafales max au village en 48 h": "Raffiche massime in paese in 48 h",
+ "Rafales max en haut en 48 h": "Raffiche massime in quota in 48 h",
+ "Ligne blanche : quantité attendue. En haut : chance d’avoir {0} cm ou plus. Après une semaine, seulement cette chance : c’est trop loin pour des centimètres par jour.": "Linea bianca: quantità attesa. Sopra: probabilità di almeno {0} cm. Oltre la settimana resta solo questa probabilità: troppo presto per indicare i centimetri giorno per giorno.",
+ "Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 5 cm.": "Box: 25–75 % degli scenari · baffi: 10–90 % · linea bianca: mediana · in alto: probabilità di almeno 5 cm."
 }

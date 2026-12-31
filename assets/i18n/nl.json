@@ -4700,5 +4700,11 @@
  "Les moins chers et les plus chers de chaque pays pour leur taille": "De goedkoopste en duurste van elk land voor hun grootte",
  "Moins cher que la tendance du pays": "Goedkoper dan de trend van het land",
  "Heures qu’il faut au moins pour descendre chaque piste une fois": "Uren die je minstens nodig hebt om elke piste één keer te skiën",
- "Plus cher": "Duurder"
+ "Plus cher": "Duurder",
+ "en ce moment": "nu",
+ "Encore à venir aujourd’hui : {0} cm en haut, {1} cm au village.": "Vandaag nog te verwachten: {0} cm boven, {1} cm in het dorp.",
+ "Rafales max au village en 48 h": "Zwaarste windstoten in het dorp in 48 uur",
+ "Rafales max en haut en 48 h": "Zwaarste windstoten boven in 48 uur",
+ "Ligne blanche : quantité attendue. En haut : chance d’avoir {0} cm ou plus. Après une semaine, seulement cette chance : c’est trop loin pour des centimètres par jour.": "Witte lijn: verwachte hoeveelheid. Erboven: kans op {0} cm of meer. Na een week staat er alleen nog die kans: te ver vooruit voor centimeters per dag.",
+ "Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 5 cm.": "Box: 25–75 % van de scenario's · snorharen: 10–90 % · witte lijn: mediaan · bovenaan: kans op minstens 5 cm."
 }

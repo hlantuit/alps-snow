@@ -292,19 +292,22 @@ export function altitudeChart(el, rows) {
 }
 
 // ========== 3. Ensemble: daily fresh snow boxes ==========
-export function ensembleDaily(el, st, now, past = []) {
+// far = { keys, p }: the days beyond our own forecast and their chance of `cm` or more: hatched bars, no centimetres (as in the strip under the map)
+export function ensembleDaily(el, st, now, past = [], far = null, cm = 5) {
   mount(el, (node, W) => {
     const m = { l: 40, r: 16, t: 26, b: 40 };
     const H = 240; const svg = svgIn(node, W, H);
-    const days = st.days.map((d, i) => ({ d, i, q: st.dq[i] })).filter(o => o.q);
+    const days = st.days.map((d, i) => ({ d, i, q: st.dq[i], f: far ? far.keys.indexOf(d) : -1 })).filter(o => o.q && !(far && o.f < 0 && o.d > far.keys[0]));
     const obs = past.filter(p => days.length && p.d < days[0].d);
     const x = d3.scaleBand().domain([...obs.map(o => o.d), ...days.map(o => o.d)]).range([m.l, W - m.r]).padding(0.38);
-    const maxV = Math.max(10, d3.max(days, o => o.q.p90), d3.max(obs, o => o.cm) || 0);
+    const maxV = Math.max(10, d3.max(days.filter(o => o.f < 0), o => o.q.p90), d3.max(obs, o => o.cm) || 0);
     const y = d3.scaleLinear().domain([0, maxV]).nice().range([H - m.b, m.t]);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat(''));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(0).tickPadding(8).tickFormat(yFmt(y, 4))).call(s => s.select('.domain').remove());
     svg.append('text').attr('class', 'ref-text').attr('x', m.l).attr('y', 12).text('cm');
     const bw = Math.min(24, x.bandwidth());
+    const hx = days.find(o => o.f === 0), xFar = hx ? x(hx.d) - x.step() * x.paddingInner() / 2 - 1 : null;
+    if (hx) svg.select('.grid').selectAll('line').attr('x2', xFar - m.l); // no centimetre lines behind the chances
     const g = svg.append('g');
     const narrowAll = x.bandwidth() < 30;
     const dayText = (cx, dt, k) => {
@@ -330,20 +333,36 @@ export function ensembleDaily(el, st, now, past = []) {
       g.append('line').attr('x1', xs).attr('x2', xs).attr('y1', m.t - 2).attr('y2', H - m.b + 6).attr('stroke', COLORS.ink3).attr('stroke-dasharray', '3 3');
       g.append('text').attr('class', 'ref-text').attr('x', xs - 6).attr('y', m.t - 8).attr('text-anchor', 'end').attr('fill', COLORS.obs).text(L('mesuré', 'measured'));
     }
+    if (hx) { // from here on chances: a line, and the hatching of the bars
+      g.append('line').attr('x1', xFar).attr('x2', xFar).attr('y1', m.t - 2).attr('y2', H - m.b + 6).attr('stroke', COLORS.ink3).attr('stroke-dasharray', '3 3');
+      const pt = svg.append('defs').append('pattern').attr('id', 'far-hatch').attr('width', 5).attr('height', 5).attr('patternUnits', 'userSpaceOnUse').attr('patternTransform', 'rotate(45)');
+      pt.append('rect').attr('width', 2).attr('height', 5).attr('fill', 'rgba(127,212,255,.7)');
+    }
+    const pctOf = v => { const r = Math.round(v * 20) * 5; return v > 0.95 ? '> 95' : r < 5 ? '< 5' : r; }; // to 5, as in the strip
     days.forEach(o => {
       const cx = x(o.d) + x.bandwidth() / 2; const q = o.q;
+      if (o.f >= 0) {
+        const p = far.p[o.f], k = days.indexOf(o), dt = new Date(o.d + 'T12:00:00Z'); dayText(cx, dt, k); if (p === null) return;
+        const h = Math.max(1.5, p * (H - m.t - m.b));
+        g.append('rect').attr('x', cx - bw / 2).attr('width', bw).attr('y', y(0) - h).attr('height', h).attr('fill', 'url(#far-hatch)');
+        if (k % Math.ceil(34 / x.step()) === 0) g.append('text').attr('class', 'tick').attr('x', cx).attr('y', m.t - 8).attr('text-anchor', 'middle').attr('fill', p >= 0.5 ? COLORS.snow : COLORS.ink3).style('font-weight', p >= 0.5 ? 700 : 400).text(`${pctOf(p)}%`);
+        g.append('rect').attr('x', x(o.d)).attr('width', x.bandwidth()).attr('y', m.t).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+          .on('pointermove', evt => showTip(evt, `<div class="tt-title">${fmtUtc(+dt, { weekday: 'long', day: 'numeric', month: 'long' })}</div>` + row(`${t('misc.prob')} ≥ ${cm} cm`, `${pctOf(p)} %`)))
+          .on('pointerleave', hideTip);
+        return;
+      }
       g.append('line').attr('x1', cx).attr('x2', cx).attr('y1', y(q.p10)).attr('y2', y(q.p90)).attr('stroke', COLORS.glacier || '#7fd4ff').attr('stroke-width', 1.5).attr('opacity', .8);
       g.append('rect').attr('x', cx - bw / 2).attr('width', bw).attr('y', y(q.p75)).attr('height', Math.max(1.5, y(q.p25) - y(q.p75))).attr('rx', 4).attr('fill', 'rgba(127,212,255,.35)');
       g.append('line').attr('x1', cx - bw / 2).attr('x2', cx + bw / 2).attr('y1', y(q.p50)).attr('y2', y(q.p50)).attr('stroke', COLORS.snow).attr('stroke-width', 2.5).attr('stroke-linecap', 'round');
-      // probability of ≥1 cm as a small pill above
-      const pr = Math.round(q.pAny * 100); const prT = pr > 95 ? '>95' : pr; const narrow = narrowAll; const k = days.indexOf(o);
+      // chance of `cm` or more, above
+      const pr = Math.round((q.pDay ?? q.pAny) * 100); const prT = pctOf(pr / 100); const narrow = narrowAll; const k = days.indexOf(o);
       if (k % Math.ceil(34 / x.step()) === 0 && !(obs.length && k === 0 && narrow)) g.append('text').attr('class', 'tick').attr('x', cx).attr('y', m.t - 8).attr('text-anchor', 'middle').attr('fill', pr >= 50 ? COLORS.snow : COLORS.ink3).style('font-weight', pr >= 50 ? 800 : 600).text(`${prT}%`);
       const dt = new Date(o.d + 'T12:00:00Z');
       dayText(cx, dt, k);
       g.append('rect').attr('x', x(o.d)).attr('width', x.bandwidth()).attr('y', m.t).attr('height', H - m.t - m.b).attr('fill', 'transparent')
         .on('pointermove', evt => showTip(evt, `<div class="tt-title">${fmtUtc(+dt, { weekday: 'long', day: 'numeric', month: 'long' })}</div>` +
           row(t('leg.median'), `${fmt(q.p50, 0)} cm`, COLORS.snow) + row(t('leg.p2575'), `${fmt(q.p25, 0)} – ${fmt(q.p75, 0)} cm`) + row(t('leg.p1090'), `${fmt(q.p10, 0)} – ${fmt(q.p90, 0)} cm`) +
-          row(t('misc.prob') + ' ≥ 1 cm', `${prT} %`)))
+          row(`${t('misc.prob')} ≥ ${q.pDay === undefined ? 1 : cm} cm`, `${prT} %`)))
         .on('pointerleave', hideTip);
     });
   });

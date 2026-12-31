@@ -234,10 +234,10 @@ function renderNow() {
     ? `${high(SITE.nivo, SITE.nivo.name)} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
     : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
   $('now-line').innerHTML = d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)}<small>m</small>` : '–';
-  $('now-line-hint').textContent = d.lineMin !== null ? `${fmt(Math.round(d.lineMin / 50) * 50)} – ${fmt(Math.round(d.lineMax / 50) * 50)} m` : '';
+  $('now-line-hint').textContent = d.lineMin !== null ? `${L('en ce moment', 'now')} · ${fmt(Math.round(d.lineMin / 50) * 50)} – ${fmt(Math.round(d.lineMax / 50) * 50)} m` : '';
   const pkNow = peakGust(S.peak, [d]);
   $('now-wind').innerHTML = d.wind !== null ? `${L('{0}<small>km/h</small>', '{0}<small>km/h</small>', fmt(d.wind, 0))}` : '–';
-  $('now-wind-hint').textContent = d.dir !== null ? `${dirName(d.dir)} · ${L('rafales', 'gusts')} ${L('{0} km/h', '{0} km/h', fmt(d.gust, 0))}${pkNow === null ? '' : ` · ${L('en haut {0} km/h', 'at the top {0} km/h', fmt(Math.round(pkNow / 5) * 5, 0))}`}` : '';
+  $('now-wind-hint').textContent = d.dir !== null ? `${L('en ce moment', 'now')} · ${dirName(d.dir)} · ${L('rafales', 'gusts')} ${L('{0} km/h', '{0} km/h', fmt(d.gust, 0))}${pkNow === null ? '' : ` · ${L('en haut {0} km/h', 'at the top {0} km/h', fmt(Math.round(pkNow / 5) * 5, 0))}`}` : '';
   $('now-summit').textContent = sum ? `${fmt(sum.t, 0)} °C` : '–';
   const lastTC = S.obsC ? [...S.obsC].reverse().find(o => o.t !== null && o.t !== undefined) : null;
   const lastTJ = S.obs ? [...S.obs].reverse().find(o => o.t !== null && o.t !== undefined) : null;
@@ -354,7 +354,7 @@ function renderKpis48() {
     k(fs(24, BZ), fmt(a.cm, 0), 'cm', rg(a, 0) + split(a)) +
     k(fs(48, BZ), fmt(b.cm, 0), 'cm', rg(b, '2d') + split(b)) +
     k(fs(48, TZ), fmt(c.cm, 0), 'cm', rg(c, '2d') + split(c)) +
-    k(L('Limite pluie-neige 48 h', 'Rain–snow line 48 h'), lines.length ? `${fmt(Math.round(Math.min(...lines) / 50) * 50)}–${fmt(Math.round(Math.max(...lines) / 50) * 50)}` : '–', 'm', `${pk === null ? L('Rafales max au village', 'Max gusts in the village') : L('Rafales max en haut', 'Max gusts at the top')} ${L('{0} km/h', '{0} km/h', fmt(Math.round(gust / 5) * 5, 0))}`);
+    k(L('Limite pluie-neige 48 h', 'Rain–snow line 48 h'), lines.length ? `${fmt(Math.round(Math.min(...lines) / 50) * 50)}–${fmt(Math.round(Math.max(...lines) / 50) * 50)}` : '–', 'm', `${pk === null ? L('Rafales max au village en 48 h', 'Max gusts in the village in 48 h') : L('Rafales max en haut en 48 h', 'Max gusts at the top in 48 h')} ${L('{0} km/h', '{0} km/h', fmt(Math.round(gust / 5) * 5, 0))}`);
 }
 
 function render48() {
@@ -405,17 +405,17 @@ async function render15() {
       k(L('Neige attendue en 7 jours', 'Snow expected in 7 days'), fmt(q7 ? q7.p50 : null, 0), 'cm', q7 ? likely(q7) : '') +
       k(L('Neige attendue en 14 jours', 'Snow expected in 14 days'), fmt(last ? last.p50 : null, 0), 'cm', last ? likely(last) : '');
     const past = observedDaily(7);
-    $('d15-daily-sub').textContent = L('Ligne blanche : quantité attendue. En haut : chance d’avoir au moins 1 cm.', 'White line: expected amount. On top: chance of at least 1 cm.');
+    $('d15-daily-sub').textContent = L('Ligne blanche : quantité attendue. En haut : chance d’avoir {0} cm ou plus. Après une semaine, seulement cette chance : c’est trop loin pour des centimètres par jour.', 'White line: expected amount. On top: chance of {0} cm or more. After a week only that chance: too far ahead for centimetres per day.', DAY_CM);
     C.legend('leg-d15-daily', past.length ? [{ color: COLORS.obs, label: t('leg.obs'), shape: 'sq' }] : []);
     $('more-15').querySelector('summary').textContent = L('Plus de courbes : température, cumul de neige', 'More charts: temperature, accumulated snow');
     $('d15-cum-sub').textContent = L('Plus l’éventail s’ouvre, moins c’est sûr.', 'The wider the fan, the less certain.');
     how('d15', t('d15.how'), L('Quantité attendue : notre prévision, celle des jours sous la carte, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : elle tient 8 fois sur 10 ; apprise de nos propres prévisions pour les 7 premiers jours, puis des scénarios, élargis (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).', 'Expected amount: our own forecast, the one of the days under the map, for the first 7 days, then the median of the 51 scenarios. Likely range of the totals: it holds 8 times in 10; learned from our own forecasts for the first 7 days, then from the scenarios, widened (tested on 33 past forecasts and the snow measured by hand at 236 stations).'),
-      L('Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 1 cm.', 'Box: 25–75 % of scenarios · whisker: 10–90 % · white line: median · on top: chance of at least 1 cm.'),
+      L('Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 5 cm.', 'Box: 25–75 % of scenarios · whisker: 10–90 % · white line: median · on top: chance of at least 5 cm.'),
       L('Corrigée du biais local de l’IFS. Fines lignes : chaque scénario ; bande : 10–90 %.', 'Corrected for IFS’s local bias. Thin lines: each scenario; band: 10–90 %.'),
       past.length && L('À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', 'Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name));
     C.legend('leg-d15-temp', [{ color: COLORS.consensus, label: t('leg.median') }, { color: 'rgba(127,212,255,.45)', label: t('leg.p1090'), shape: 'sq' }]);
     C.legend('leg-d15-cum', [{ color: COLORS.snow, label: t('leg.median') }, { color: 'rgba(127,212,255,.5)', label: t('leg.p2575'), shape: 'sq' }, { color: 'rgba(127,212,255,.25)', label: t('leg.p1090'), shape: 'sq' }]);
-    C.ensembleDaily('chart-d15-daily', st, S.now, past);
+    C.ensembleDaily('chart-d15-daily', st, S.now, past, S.week2 && { keys: S.days.slice(OWN_DAYS, TO).map(w => w.key), p: S.week2.pBase }, DAY_CM);
     C.ensembleTemp('chart-d15-temp', S.ens, st);
     C.ensembleCum('chart-d15-cum', st);
     renderBulletin();

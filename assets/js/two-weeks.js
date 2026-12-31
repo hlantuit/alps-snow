@@ -8,6 +8,7 @@ import { quantile } from './data.js';
 import { snowRange } from './snow-range.js';
 import { parisHour } from './run-weather.js';
 export const OWN_DAYS = 7, TO = 14; // days 0..6, then 7..13
+export const DAY_CM = 5; // the chances of a day are about this much snow or more, everywhere on the page
 const STRETCH = [2, 1.5];
 // Centimetres of the second week: the scenarios give too many, the lower the more (same 33 forecasts, 6065 station weeks: 6.1 cm for 3.9 measured
 // below 700 m, 28.2 for 25.8 above 2000 m). Times this, dates left out in turn: 3.8 and 26.4; error 12.5 cm instead of 13.2, better on 27 of the 33.
@@ -38,8 +39,8 @@ export function twoWeeks(st, days, own) {
   let ours = 0, first = null;
   days.forEach((w, d) => {
     const i = st.days.indexOf(w.key); if (i < 0 || !st.dq[i]) return;
-    const v = st.memberDaily.map(m => (m[i] || 0) * (d < OWN_DAYS ? 1 : amount(st.z))), mine = d < OWN_DAYS ? own(d) : null, shift = mine === null ? 0 : mine - med(v), one = v.map(x => zero(x + shift));
-    dq[i] = { ...qs(one, mine ?? med(v)), pAny: one.filter(x => x >= 1).length / one.length, n: one.length };
+    const v = st.memberDaily.map(m => (m[i] || 0) * (d < OWN_DAYS ? 1 : amount(st.z))), mine = d < OWN_DAYS ? own(d) : null, shift = mine === null ? 0 : mine - med(v), rd = mine === null ? null : snowRange(mine, d), one = rd ? ranked(v, mine, rd) : v.map(x => zero(x + shift)); // to day 5 the range of the strip and the table
+    dq[i] = { ...qs(one, mine ?? med(v)), pAny: one.filter(x => x >= 1).length / one.length, pDay: one.filter(x => x >= DAY_CM).length / one.length, n: one.length };
     let mid, tot;
     if (d < OWN_DAYS) { ours += mine; const s = sum(st, days, 0, d, STRETCH[0]), r = snowRange(ours, KIND(d)); mid = ours; tot = first = r ? ranked(s.members, ours, r) : s.members.map(x => zero(x - s.mid + ours)); }
     else { const s = sum(st, days, OWN_DAYS, d, STRETCH[1]); mid = ours + s.mid; tot = s.members.map((x, m) => (first ? first[m] : 0) + zero(x)); }
@@ -48,7 +49,6 @@ export function twoWeeks(st, days, own) {
   const prob = (n, thr) => { const i = st.days.indexOf(days[n - 1]?.key); const v = i < 0 ? [] : cum.map(c => c[i]).filter(x => x !== null); return v.length ? v.filter(x => x >= thr).length / v.length : null; };
   return { ...st, dq, cq, cum, prob, joined: true };
 }
-export const DAY_CM = 5;
 // Chance (0..1) of DAY_CM of fresh snow or more at z metres on each day of the second week; null without scenarios. The share of the scenarios
 // is too sure of itself: corrected by a line in the share, the day (the further, the less it counts) and, lightly, the height. Learned on the
 // page's own calculation replayed on 33 past forecasts (47 276 station days, snow measured by hand); dates left out in turn, below 700 m

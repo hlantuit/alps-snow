@@ -156,7 +156,7 @@ export function writeShort(g, lang = 'fr') {
     } else if (s.gust >= 80) say.push(Lin(l, 'Vent très fort, rafales à {0} km/h : des remontées peuvent fermer.', 'Very strong wind, gusts of {0} km/h: lifts may close.', round5(s.gust)));
     else if (s.gust >= 50) say.push(Lin(l, 'Du vent, rafales à {0} km/h.', 'Windy, gusts of {0} km/h.', round5(s.gust)));
     else if (s.gust !== null && s.gust < 30) say.push(Lin(l, 'Peu de vent.', 'Little wind.'));
-    out.push({ k: cap(name(x)), t: say.join(' ') });
+    out.push({ k: x.d === 0 ? Lin(l, 'Reste de la journée', 'Rest of today') : cap(name(x)), t: say.join(' ') }); // its amounts start now, like the strip's
   }
   // 2. days 3 to 7
   const mid = D.filter(x => x.d >= 2 && x.d <= 6);

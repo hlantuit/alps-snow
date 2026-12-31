@@ -4700,5 +4700,11 @@
  "Les moins chers et les plus chers de chaque pays pour leur taille": "Die günstigsten und teuersten jedes Landes für ihre Grösse",
  "Moins cher que la tendance du pays": "Günstiger als der Trend des Landes",
  "Heures qu’il faut au moins pour descendre chaque piste une fois": "Stunden, die es mindestens braucht, um jede Piste einmal zu fahren",
- "Plus cher": "Teurer"
+ "Plus cher": "Teurer",
+ "en ce moment": "jetzt",
+ "Encore à venir aujourd’hui : {0} cm en haut, {1} cm au village.": "Heute kommen noch {0} cm oben und {1} cm im Dorf dazu.",
+ "Rafales max au village en 48 h": "Stärkste Böen im Dorf in 48 h",
+ "Rafales max en haut en 48 h": "Stärkste Böen oben in 48 h",
+ "Ligne blanche : quantité attendue. En haut : chance d’avoir {0} cm ou plus. Après une semaine, seulement cette chance : c’est trop loin pour des centimètres par jour.": "Weisse Linie: erwartete Menge. Darüber: Chance auf {0} cm oder mehr. Nach einer Woche steht nur noch diese Chance: Für Zentimeter pro Tag ist es zu weit voraus.",
+ "Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 5 cm.": "Box: 25–75 % der Szenarien · Whisker: 10–90 % · weisse Linie: Median · oben: Wahrscheinlichkeit für mindestens 5 cm."
 }
