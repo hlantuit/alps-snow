@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:59:31.996Z",
+ "generated": "2026-12-31T15:59:13.831Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -122,7 +122,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 162,
+   "observations": 172,
    "stations": 2
   }
  ],
@@ -150,14 +150,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.363,
+     "k": 1.313,
      "dT": -0.188,
-     "grad": 0.2,
-     "ddfW": 2.75,
+     "grad": 0.237,
+     "ddfW": 2.875,
      "ddfS": 4.875,
-     "twMid": 1,
+     "twMid": 1.219,
      "tauCold": 24,
-     "rhoCold": 250
+     "rhoCold": 252.5
     }
    },
    {
@@ -228,14 +228,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 162,
+    "n": 172,
     "free": {
-     "default": 14,
-     "calibrated": 14
+     "default": 15.1,
+     "calibrated": 15.1
     },
     "live": {
-     "default": 7.4,
-     "calibrated": 7.4
+     "default": 7.5,
+     "calibrated": 7.5
     },
     "params": {
      "k": 1,
@@ -326,17 +326,17 @@
      "id": "184",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 81,
-     "rmse": 14,
-     "bias": -9.2
+     "n": 86,
+     "rmse": 15.1,
+     "bias": -10.2
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 81,
-     "rmse": 14,
-     "bias": -9.2
+     "n": 86,
+     "rmse": 15.1,
+     "bias": -10.2
     }
    ]
   }
