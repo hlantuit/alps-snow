@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import { EXCLUDE_DIFFICULTY, NOT_PISTES, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN, COLOUR_FIX } from './config.mjs';
 import { updateMoved } from './lib/moved.mjs';
+import { ringsOf } from './lib/rings.mjs';
 import { shortJoins, walkTime } from '../../assets/pistes/js/joins.js';
 import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS, BZDTM, TINITALY } from './lib/geo.mjs';
 
@@ -16,7 +17,6 @@ const r1 = x => Math.round(x * 10) / 10, r0 = Math.round, r5 = x => Math.round(x
 
 // ---------- 1. select elements ----------
 const inRing = (p, r) => { let c = false; for (let i = 0, k = r.length - 1; i < r.length; k = i++) { const a = r[i], b = r[k]; if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; };
-const ringsOf = e => (e.type === 'way' ? [e.geometry] : (e.members || []).filter(m => m.role === 'outer' && m.geometry).map(m => m.geometry)).map(g => g.map(p => [p.lon, p.lat]));
 const others = osm.elements.filter(e => e.tags?.landuse === 'winter_sports' && OTHER_AREAS.test(e.tags.name || '')).flatMap(ringsOf);
 const coordsOf = e => e.geometry.map(p => [r5(p.lon), r5(p.lat)]);
 const mid = c => c[Math.floor(c.length / 2)];
