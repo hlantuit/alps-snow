@@ -10,6 +10,8 @@ if (!DOMAIN_INFO.runs) throw new Error(`no runs settings for ${DOMAIN_INFO.id}: 
 if (process.env.DOMAIN ? process.env.DOMAIN !== DOMAIN_INFO.id : !process.cwd().split(/[\\/]/).includes(DOMAIN_INFO.id))
   throw new Error(`runs pipeline resolved domain ${DOMAIN_INFO.id}, but runs from ${process.cwd()} (env DOMAIN=${process.env.DOMAIN || ''}): is the area in assets/js/areas/index.js?`);
 export const BBOX = DOMAIN_INFO.bbox;
+// OWN: outlines that are this area's even where a neighbour's outline overlaps them
+export const OWN = DOMAIN_INFO.runs.OWN || /(?!)/;
 export const { KEEP, OTHER_AREAS, EXCLUDE_NAMES, RESORTS, OFFICIAL, MELT_POINT } = DOMAIN_INFO.runs;
 export const DROP = DOMAIN_INFO.runs.DROP || []; // boxes {s, w, n, e}: ways lying wholly in one are left out (neighbour without OSM outline)
 export const SECTOR_OF = DOMAIN_INFO.runs.SECTOR_OF || {}; // run name -> sector id, where the nearest reference point is wrong

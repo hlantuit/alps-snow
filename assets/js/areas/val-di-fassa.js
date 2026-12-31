@@ -15,6 +15,7 @@ export const DOMAIN = { id: 'val-di-fassa', name: 'Val di Fassa', country: 'IT',
     KEEP: {},
     // neighbouring ski areas whose OSM outline lies inside the box
     OTHER_AREAS: /arabba|marmolada|gardena|gröden|seiser|siusi|carezza|latemar|san pellegrino|lusia/i,
+    OWN: /belvedere/i, // OSM's outline of Arabba lies over it
     EXCLUDE_NAMES: /(?!)/, // keep unnamed OSM runs: shown as links
     SECTOR_OF: {},
     RESORTS: [

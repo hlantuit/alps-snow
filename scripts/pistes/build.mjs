@@ -1,7 +1,7 @@
 // Builds every statistic of the site from cache/osm.json (OpenStreetMap) and the IGN RGE ALTI (fetched and cached in
 // cache/dem). Writes data/*.json. Usage: node scripts/fetch-osm.mjs && node scripts/build.mjs
 import fs from 'node:fs';
-import { EXCLUDE_DIFFICULTY, NOT_PISTES, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN, COLOUR_FIX } from './config.mjs';
+import { EXCLUDE_DIFFICULTY, NOT_PISTES, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, OWN, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN, COLOUR_FIX } from './config.mjs';
 import { updateMoved } from './lib/moved.mjs';
 import { ringsOf } from './lib/rings.mjs';
 import { shortJoins, walkTime } from '../../assets/pistes/js/joins.js';
@@ -18,12 +18,13 @@ const r1 = x => Math.round(x * 10) / 10, r0 = Math.round, r5 = x => Math.round(x
 // ---------- 1. select elements ----------
 const inRing = (p, r) => { let c = false; for (let i = 0, k = r.length - 1; i < r.length; k = i++) { const a = r[i], b = r[k]; if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; };
 const others = osm.elements.filter(e => e.tags?.landuse === 'winter_sports' && OTHER_AREAS.test(e.tags.name || '')).flatMap(ringsOf);
+const own = osm.elements.filter(e => e.tags?.landuse === 'winter_sports' && OWN.test(e.tags.name || '')).flatMap(ringsOf);
 const coordsOf = e => e.geometry.map(p => [r5(p.lon), r5(p.lat)]);
 const mid = c => c[Math.floor(c.length / 2)];
 // DROP: boxes {s, w, n, e} of a neighbouring area that no OSM outline covers; a way lying wholly in one is left out
 const inBox = (p, b) => !(b.s != null && p[1] < b.s) && !(b.n != null && p[1] > b.n) && !(b.w != null && p[0] < b.w) && !(b.e != null && p[0] > b.e);
 const dropped = c => DROP.some(b => c.every(p => inBox(p, b)));
-const inside = c => { const m = mid(c); return !(KEEP.s && m[1] < KEEP.s) && !(KEEP.n && m[1] > KEEP.n) && !(KEEP.w && m[0] < KEEP.w) && !(KEEP.e && m[0] > KEEP.e) && !others.some(r => inRing(m, r)) && !dropped(c); };
+const inside = c => { const m = mid(c); return !(KEEP.s && m[1] < KEEP.s) && !(KEEP.n && m[1] > KEEP.n) && !(KEEP.w && m[0] < KEEP.w) && !(KEEP.e && m[0] > KEEP.e) && !(others.some(r => inRing(m, r)) && !own.some(r => inRing(m, r))) && !dropped(c); };
 const ways = [], areas = [], lifts = [], notPistes = [];
 for (const e of osm.elements) {
   if (e.type !== 'way' || !e.geometry || !e.tags) continue;
