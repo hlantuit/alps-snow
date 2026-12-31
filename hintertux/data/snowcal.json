@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-23T20:43:46.574Z",
+ "generated": "2026-12-31T21:59:10.279Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.387,
-  "dT": -0.125,
-  "grad": 0.163,
-  "ddfW": 0.188,
-  "ddfS": 7.625,
-  "twMid": 0.344,
+  "k": 1.375,
+  "dT": 0.063,
+  "grad": 0.15,
+  "ddfW": 0.1,
+  "ddfS": 7.25,
+  "twMid": 0.406,
   "tauCold": 24,
   "rhoCold": 325
  },
@@ -131,7 +131,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 411,
+   "observations": 451,
    "stations": 5
   }
  ],
@@ -139,11 +139,11 @@
   "rmseCm": {
    "free": {
     "default": 22.3,
-    "calibrated": 8.8
+    "calibrated": 8.4
    },
    "live": {
     "default": 9.9,
-    "calibrated": 7.8
+    "calibrated": 7.9
    }
   },
   "heldOut": [
@@ -152,21 +152,21 @@
     "n": 725,
     "free": {
      "default": 15.6,
-     "calibrated": 7.4
+     "calibrated": 6.1
     },
     "live": {
      "default": 8.6,
-     "calibrated": 5.4
+     "calibrated": 5.2
     },
     "params": {
-     "k": 1.462,
-     "dT": -0.125,
-     "grad": 0.175,
-     "ddfW": 0.5,
-     "ddfS": 7.375,
-     "twMid": 0.563,
+     "k": 1.425,
+     "dT": 0.063,
+     "grad": 0.188,
+     "ddfW": 0.25,
+     "ddfS": 7.125,
+     "twMid": 0.469,
      "tauCold": 24,
-     "rhoCold": 327.5
+     "rhoCold": 325
     }
    },
    {
@@ -174,20 +174,20 @@
     "n": 1039,
     "free": {
      "default": 32,
-     "calibrated": 13.2
+     "calibrated": 12.1
     },
     "live": {
      "default": 13.7,
-     "calibrated": 11.4
+     "calibrated": 11.8
     },
     "params": {
-     "k": 1.325,
-     "dT": -0.125,
-     "grad": 0.125,
+     "k": 1.375,
+     "dT": 0.25,
+     "grad": 0.1,
      "ddfW": 0.1,
-     "ddfS": 7.125,
-     "twMid": 0.688,
-     "tauCold": 27.75,
+     "ddfS": 6.25,
+     "twMid": 0.531,
+     "tauCold": 31.5,
      "rhoCold": 345
     }
    },
@@ -196,21 +196,21 @@
     "n": 1071,
     "free": {
      "default": 22.8,
-     "calibrated": 8
+     "calibrated": 8.3
     },
     "live": {
      "default": 8.8,
      "calibrated": 7.5
     },
     "params": {
-     "k": 1.35,
+     "k": 1.288,
      "dT": -0.125,
-     "grad": 0.087,
+     "grad": 0.125,
      "ddfW": 0.1,
-     "ddfS": 7.875,
-     "twMid": 0.281,
+     "ddfS": 7.5,
+     "twMid": 0.375,
      "tauCold": 24,
-     "rhoCold": 325
+     "rhoCold": 312.5
     }
    },
    {
@@ -218,33 +218,33 @@
     "n": 1145,
     "free": {
      "default": 18.1,
-     "calibrated": 6.2
+     "calibrated": 6.3
     },
     "live": {
      "default": 8.9,
-     "calibrated": 6.2
+     "calibrated": 6.3
     },
     "params": {
-     "k": 1.413,
-     "dT": -0.688,
-     "grad": 0.1,
-     "ddfW": 0.688,
-     "ddfS": 8,
-     "twMid": 0.094,
+     "k": 1.363,
+     "dT": -0.125,
+     "grad": 0.15,
+     "ddfW": 0.1,
+     "ddfS": 7.5,
+     "twMid": 0.188,
      "tauCold": 24,
-     "rhoCold": 320
+     "rhoCold": 317.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 411,
+    "n": 451,
     "free": {
-     "default": 5.8,
-     "calibrated": 3.4
+     "default": 7.2,
+     "calibrated": 5.7
     },
     "live": {
-     "default": 3.7,
-     "calibrated": 2.9
+     "default": 4.5,
+     "calibrated": 3.4
     },
     "params": {
      "k": 1.425,
@@ -269,24 +269,24 @@
      "name": "Schmirn",
      "z": 1464,
      "n": 177,
-     "rmse": 5.7,
-     "bias": 0.1
+     "rmse": 5.6,
+     "bias": 0.4
     },
     {
      "id": "16",
      "name": "Brenner",
      "z": 1412,
      "n": 176,
-     "rmse": 7.4,
-     "bias": -4.5
+     "rmse": 7,
+     "bias": -4.1
     },
     {
      "id": "14802",
      "name": "Brenner",
      "z": 1412,
      "n": 176,
-     "rmse": 7.4,
-     "bias": -4.5
+     "rmse": 7,
+     "bias": -4.1
     },
     {
      "id": "61",
@@ -306,16 +306,16 @@
      "name": "Hintertux",
      "z": 1505,
      "n": 219,
-     "rmse": 11.3,
-     "bias": -4.7
+     "rmse": 11.8,
+     "bias": -5.4
     },
     {
      "id": "14825",
      "name": "Schmirn",
      "z": 1464,
      "n": 202,
-     "rmse": 14.1,
-     "bias": 7.4
+     "rmse": 13.7,
+     "bias": 6.9
     },
     {
      "id": "16",
@@ -323,7 +323,7 @@
      "z": 1412,
      "n": 200,
      "rmse": 10.4,
-     "bias": 4.6
+     "bias": 4.5
     },
     {
      "id": "14802",
@@ -331,7 +331,7 @@
      "z": 1412,
      "n": 200,
      "rmse": 10.4,
-     "bias": 4.6
+     "bias": 4.5
     },
     {
      "id": "61",
@@ -339,7 +339,7 @@
      "z": 640,
      "n": 218,
      "rmse": 5.7,
-     "bias": -1.7
+     "bias": -1.6
     }
    ]
   },
@@ -351,16 +351,16 @@
      "name": "Hintertux",
      "z": 1505,
      "n": 211,
-     "rmse": 9.9,
-     "bias": -7.2
+     "rmse": 10.3,
+     "bias": -7.5
     },
     {
      "id": "14825",
      "name": "Schmirn",
      "z": 1464,
      "n": 217,
-     "rmse": 7.1,
-     "bias": 3.9
+     "rmse": 6.8,
+     "bias": 3.7
     },
     {
      "id": "16",
@@ -368,7 +368,7 @@
      "z": 1412,
      "n": 216,
      "rmse": 5.4,
-     "bias": 1.6
+     "bias": 1.5
     },
     {
      "id": "14802",
@@ -376,15 +376,15 @@
      "z": 1412,
      "n": 216,
      "rmse": 5.4,
-     "bias": 1.6
+     "bias": 1.5
     },
     {
      "id": "61",
      "name": "Mayrhofen",
      "z": 640,
      "n": 211,
-     "rmse": 1.6,
-     "bias": 0.2
+     "rmse": 1.8,
+     "bias": 0.3
     }
    ]
   },
@@ -396,7 +396,7 @@
      "name": "Hintertux",
      "z": 1505,
      "n": 242,
-     "rmse": 6.6,
+     "rmse": 6.5,
      "bias": -4.4
     },
     {
@@ -404,31 +404,31 @@
      "name": "Schmirn",
      "z": 1464,
      "n": 226,
-     "rmse": 6.1,
-     "bias": 2.8
+     "rmse": 6.3,
+     "bias": 3
     },
     {
      "id": "16",
      "name": "Brenner",
      "z": 1412,
      "n": 225,
-     "rmse": 6.9,
-     "bias": 4.3
+     "rmse": 7.2,
+     "bias": 4.5
     },
     {
      "id": "14802",
      "name": "Brenner",
      "z": 1412,
      "n": 225,
-     "rmse": 6.9,
-     "bias": 4.3
+     "rmse": 7.2,
+     "bias": 4.5
     },
     {
      "id": "61",
      "name": "Mayrhofen",
      "z": 640,
      "n": 227,
-     "rmse": 3.6,
+     "rmse": 3.5,
      "bias": -0.9
     }
    ]
@@ -440,40 +440,40 @@
      "id": "14912",
      "name": "Hintertux",
      "z": 1505,
-     "n": 81,
-     "rmse": 2.9,
-     "bias": 0
+     "n": 89,
+     "rmse": 4.2,
+     "bias": 0.7
     },
     {
      "id": "14825",
      "name": "Schmirn",
      "z": 1464,
-     "n": 83,
-     "rmse": 2,
-     "bias": 1
+     "n": 91,
+     "rmse": 2.9,
+     "bias": 1.4
     },
     {
      "id": "16",
      "name": "Brenner",
      "z": 1412,
-     "n": 83,
-     "rmse": 4.8,
-     "bias": 1.4
+     "n": 91,
+     "rmse": 4.5,
+     "bias": 0.9
     },
     {
      "id": "14802",
      "name": "Brenner",
      "z": 1412,
-     "n": 83,
-     "rmse": 4.8,
-     "bias": 1.4
+     "n": 91,
+     "rmse": 4.5,
+     "bias": 0.9
     },
     {
      "id": "61",
      "name": "Mayrhofen",
      "z": 640,
-     "n": 81,
-     "rmse": 0.3,
+     "n": 89,
+     "rmse": 0.4,
      "bias": -0.1
     }
    ]
