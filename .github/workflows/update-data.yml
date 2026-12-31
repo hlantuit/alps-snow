@@ -20,7 +20,7 @@ permissions:
   actions: write  # to start publish.yml
 
 concurrency:
-  group: update-data
+  group: hourly-data
   cancel-in-progress: false
 
 jobs:

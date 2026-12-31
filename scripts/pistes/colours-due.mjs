@@ -1,4 +1,4 @@
-// The areas where a colour of colours.json is not in the runs data yet, one line of ids: update-pistes.yml rebuilds only these when the list changes.
+// The areas where a colour of colours.json is not in the runs data yet, one line of ids: update-pistes.yml rebuilds only these when the list or this file changes.
 import fs from 'node:fs';
 const all = JSON.parse(fs.readFileSync(new URL('./colours.json', import.meta.url), 'utf8'));
 console.log(Object.entries(all).filter(([d, fixes]) => {

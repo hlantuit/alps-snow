@@ -335,7 +335,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
      commit these files with `git add -f`. A new kind of fast-changing file goes into `scripts/live.sh` and `.gitignore`.
 - Workflows: `heartbeat.yml` (hourly) → `update-data.yml` (4 parallel parts of every 4th domain, each saving its own
   folders, then one `pages` job that starts `publish.yml`) + `snow-map.yml` + `backfill.yml` (climate / verification / snowcal for the few domains
-  whose file is oldest, picked by `scripts/backfill-pick.mjs`, attempts in `backfill-state.json`); `update-pistes.yml` monthly. Each loops over the domains
+  whose file is oldest, picked by `scripts/backfill-pick.mjs`, attempts in `backfill-state.json`); `update-pistes.yml` monthly, in 8 parallel parts with its own queue (since 31 Dec 2026: in one job it would have passed its 3 hours and saved nothing, and it held up the hourly data). Each loops over the domains
   (list from `ALL_DOMAINS` in config.js) in one job, then rebuilds the pages. `social.yml` (Thu 16:13 UTC, started by the heartbeat): weekly
   "Snow radar" carousel (four 10 s videos 1080×1350: Alps, France, CH + DE, AT + IT; Chromium frames + ffmpeg; a 1080×1920 reel is the fallback) + FR/EN caption (`scripts/social/snow-radar.mjs` → `social/`), posted to Instagram @pistemeter by
   `scripts/social/post-instagram.mjs` with the repo secret `IG_TOKEN` (owner pastes it; never print it).

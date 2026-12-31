@@ -1,5 +1,6 @@
-# Monthly refresh of the runs data: OpenStreetMap runs and lifts, statistics, routes. IGN terrain tiles and
-# Sentinel-2 results are cached between runs. By hand: Actions → Update runs → Run workflow (meltout: also redo Sentinel-2).
+# Monthly refresh of the runs data: OpenStreetMap runs and lifts, statistics, routes. Every area downloads its terrain again (about 200 MB each:
+# far over GitHub's 10 GB of cache for 160 areas), so the work is cut in 8 parts side by side, and each part saves what it has done before its
+# time is up. By hand: Actions → Update runs → Run workflow (meltout: also redo Sentinel-2).
 name: Update runs
 on:
   schedule:
@@ -7,7 +8,7 @@ on:
     - cron: '23 4 * 1-4,12 1' # Mondays in winter: the resorts' own run lists; only the areas whose list changed are rebuilt
   push: # a colour added to our own list: only the areas where it is not applied yet
     branches: [main]
-    paths: [scripts/pistes/colours.json]
+    paths: [scripts/pistes/colours.json, scripts/pistes/colours-due.mjs]
   workflow_dispatch:
     inputs:
       meltout:
@@ -17,13 +18,17 @@ on:
 permissions:
   contents: write
   actions: write  # to start publish.yml
-concurrency:
-  group: update-data
+concurrency: # its own queue: this takes an hour or more and must not hold up the hourly data (update-data.yml)
+  group: update-pistes
   cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 290
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
     # The scripts read and write data/ and cache/ relative to the working directory: each domain's runs folder
     # (<domain>/pistes/) in turn; one domain's failure does not stop the others.
     steps:
@@ -31,12 +36,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - uses: actions/cache@v4
-        with:
-          path: |
-            */pistes/cache
-          key: pistes-cache-${{ github.run_id }}
-          restore-keys: pistes-cache-
       - name: Fast-changing data (branch "live")
         run: bash scripts/live.sh load
       - run: npm install --no-audit --no-fund
@@ -45,27 +44,41 @@ jobs:
           MELTOUT: ${{ inputs.meltout }}
           LISTS_ONLY: ${{ github.event.schedule == '23 4 * 1-4,12 1' && '1' || '' }}
           COLOURS: ${{ github.event_name == 'push' && '1' || '' }}
+          PART: ${{ matrix.part }}
         run: |
           if [ -n "$COLOURS" ]; then areas=$(node scripts/pistes/colours-due.mjs); else areas=$(node -e "import('./assets/js/config.js').then(m => console.log(m.ALL_DOMAINS.map(d => d.id).join(' ')))"); fi
+          n=-1
           for d in $areas; do
+            n=$((n + 1)); [ $((n % 8)) = "$PART" ] || continue
+            # four hours at most, then save; an area that hangs is given up after 40 minutes
+            if [ $SECONDS -gt 14400 ]; then echo "::warning::no time left for $d"; continue; fi
             echo "::group::$d"
             (cd $d/pistes && mkdir -p cache data \
               && node ../../scripts/pistes/fetch-official.mjs \
               && if [ -n "$LISTS_ONLY" ] && [ ! -f cache/official-changed ]; then echo 'list unchanged'; exit 0; fi \
               && node ../../scripts/pistes/fetch-osm.mjs \
               && { [ "$MELTOUT" != "true" ] || node ../../scripts/pistes/meltout.mjs; } \
-              && if [ -f cache/skip ]; then echo 'no fresh OSM data, build skipped'; else node ../../scripts/pistes/build.mjs && node ../../scripts/pistes/guard.mjs && rm -f cache/official-changed; fi) \
-              || echo "::warning::runs update failed for $d"
+              && [ ! -f cache/skip ] && timeout 2400 node ../../scripts/pistes/build.mjs && node ../../scripts/pistes/guard.mjs) \
+              || { echo "::warning::runs update failed for $d (or no fresh OSM data): old data kept"; git checkout -q -- $d/pistes/data || true; } # the list too, so that its change is seen again
+            rm -rf $d/pistes/cache
+            echo "$d done after $((SECONDS / 60)) min"
             echo "::endgroup::"
           done
-      - name: Commit and publish
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Commit
         run: |
           git config user.name 'alps-snow bot'
           git config user.email 'actions@users.noreply.github.com'
-          git add -A
+          git add -- */pistes/data
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
-          git commit -m "Runs data: refresh $(date -u +%F)"
-          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && gh workflow run publish.yml --ref main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          git commit -m "Runs data: refresh $(date -u +%F), part ${{ matrix.part }}"
+          # the parts touch different folders; retry if the pushes race
+          for i in 1 2 3 4 5 6; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20)); done
           exit 1
+  pages:
+    needs: build
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref main --repo ${{ github.repository }}
