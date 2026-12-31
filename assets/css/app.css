@@ -98,7 +98,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .sum { padding: 16px clamp(16px, 3vw, 36px) 14px; border-bottom: 1px solid var(--line); }
 .sum-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 26px; } .sum-head > * { margin: 0; }
 .sum .eyebrow { color: var(--ink); font-size: 21px; font-weight: 700; justify-content: flex-start !important; }
-.now-line { font-size: 15.5px; color: var(--ink); } .now-line b { font: 700 28px/1.2 var(--head); } .now-line small { font-size: 13px; color: var(--ink-3); } .now-top { margin-left: 14px; }
+.now-line { font-size: 15.5px; color: var(--ink); } .now-line b { font: 700 clamp(32px, 3vw, 40px)/1.15 var(--head); } .now-line small { font-size: 13px; color: var(--ink-3); } .now-top { margin-left: 14px; }
 .now-updated.late { color: var(--ink); font-weight: 600; }
 .sum-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px 26px; margin-top: 12px; }
 .sum .stat .hint { color: var(--ink-2); line-height: 1.4; } .sum .stat .value { font-size: clamp(32px, 3vw, 40px); line-height: 1.15; margin: 2px 0 3px; } .sum .stat .value small { font-size: 17px; } .sum .stat .label, .sum .stat .hint { font-size: 15px; }
