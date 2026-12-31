@@ -98,10 +98,11 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .sum { padding: 16px clamp(16px, 3vw, 36px) 14px; border-bottom: 1px solid var(--line); }
 .sum-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 26px; } .sum-head > * { margin: 0; }
 .sum .eyebrow { color: var(--ink); font-size: 21px; font-weight: 700; justify-content: flex-start !important; }
-.now-line { font-size: 15.5px; color: var(--ink); } .now-line b { font: 700 21px/1.2 var(--head); } .now-line small { font-size: 13px; color: var(--ink-3); } .now-top { margin-left: 14px; }
+.now-line { font-size: 15.5px; color: var(--ink); } .now-line b { font: 700 28px/1.2 var(--head); } .now-line small { font-size: 13px; color: var(--ink-3); } .now-top { margin-left: 14px; }
 .now-updated.late { color: var(--ink); font-weight: 600; }
 .sum-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px 26px; margin-top: 12px; }
-.sum .stat .hint { color: var(--ink-2); line-height: 1.4; } #next-snow-t2 { font-size: 15.5px; margin-top: 2px; } #next-snow-t2 b { color: var(--ink); }
+.sum .stat .hint { color: var(--ink-2); line-height: 1.4; } .sum .stat .value { font-size: clamp(32px, 3vw, 40px); line-height: 1.15; margin: 2px 0 3px; } .sum .stat .value small { font-size: 17px; } .sum .stat .label, .sum .stat .hint { font-size: 15px; }
+#next-snow-t2.hint { font-size: 16px; margin-top: 4px; } #next-snow-t2 b { color: var(--ink); font: 700 24px/1.3 var(--head); }
 .sum .resort { margin: 0; align-self: start; padding: 9px 12px; }
 .sum-more { margin-top: 4px; } .sum-more summary { cursor: pointer; width: fit-content; color: var(--ink-2); font-size: 14px; line-height: 1.7; } .sum-more summary:hover { color: var(--ink); } .sum .sum-more .method { font-size: 14px; margin: 4px 0; max-width: 110ch; }
 @media (max-width: 1100px) { .sum-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

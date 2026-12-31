@@ -274,7 +274,7 @@ function renderNow() {
     $('next-snow-v').textContent = new Intl.DateTimeFormat(locale(), { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ev.t0));
     $('next-snow-t1').textContent = ev.open ? L('jusqu’à {0} au moins', 'until {0} at least', at({ weekday: 'long', day: 'numeric' }))
       : same ? L('jusqu’à {0}', 'until {0}', at({ hour: '2-digit', minute: '2-digit' })) : L('jusqu’à {0}', 'until {0}', dayTime(ev.t1));
-    $('next-snow-t2').innerHTML = L('≈ {0} en haut, ≈ {1} au village', '≈ {0} at the top, ≈ {1} in the village', amt(ev.top), amt(ev.base)).replaceAll('≈ ', '≈\u00a0')
+    $('next-snow-t2').innerHTML = L('≈ {0} en haut, ≈ {1} au village', '≈ {0} at the top, ≈ {1} in the village', amt(ev.top), amt(ev.base)).replaceAll('≈ ', '≈\u00a0').replace(', ≈', '<br>≈')
       + (ev.before >= 1 ? ` · ${L('d’ici là, {0} cm environ en haut', 'until then, about {0} cm at the top', fmt(ev.before, 0))}` : '');
     if (kind !== null) { note.hidden = false; note.textContent = L('Prochaine neige, entre parenthèses : la fourchette tenue 8 fois sur 10.', 'Next snowfall, in brackets: the range that holds 8 times in 10.'); }
   } else { $('next-snow-v').innerHTML = '0<small>cm</small>'; $('next-snow-t1').textContent = t('now.none7d'); $('next-snow-t2').textContent = ''; }
