@@ -4712,8 +4712,6 @@
  "Quantité attendue : notre prévision, celle des jours en haut de la page, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : 10–90 % des scénarios, élargie pour tenir 8 fois sur 10 (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).": "Verwachte hoeveelheid: voor de eerste 7 dagen onze eigen verwachting, dezelfde als bij de dagen bovenaan de pagina, daarna de mediaan van de 51 scenario’s. Waarschijnlijke marge van de totalen: 10–90 % van de scenario’s, zo verbreed dat ze 8 van de 10 keer klopt (getest op 33 eerdere verwachtingen en de met de hand gemeten sneeuw op 236 stations).",
  "Quantité attendue : notre prévision, celle des jours en haut de la page, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : elle tient 8 fois sur 10 ; apprise de nos propres prévisions pour les 7 premiers jours, puis des scénarios, élargis (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).": "Verwachte hoeveelheid: voor de eerste 7 dagen onze eigen verwachting, dezelfde als bij de dagen bovenaan de pagina, daarna de mediaan van de 51 scenario’s. Waarschijnlijke marge van de totalen: ze klopt 8 van de 10 keer; voor de eerste 7 dagen geleerd uit onze eigen verwachtingen, daarna uit de verbrede scenario’s (getest op 33 eerdere verwachtingen en de met de hand gemeten sneeuw op 236 stations).",
  "14 jours": "14 dagen",
- "Courbes et bulletin": "Grafieken en bericht",
- "heure par heure · neige par altitude · 15 jours · bulletin complet": "uur per uur · sneeuw per hoogte · 15 dagen · volledig bericht",
  "Neige fraîche par jour en cm : en gras à {0}, dessous à {1}. Touchez un jour pour voir son détail.": "Verse sneeuw per dag in cm: vet op {0}, eronder op {1}. Tik op een dag voor de details.",
  "Pas de neige fraîche à venir aujourd’hui.": "Vandaag geen verse sneeuw meer.",
  "Encore à venir aujourd’hui : <b>{0} cm</b>{2} en haut, <b>{1} cm</b>{3} au village": "Vandaag nog te verwachten: <b>{0} cm</b>{2} boven, <b>{1} cm</b>{3} in het dorp",
@@ -4730,5 +4728,15 @@
  "pas de neige fraîche": "geen verse sneeuw",
  "<b>Jusqu’à {0} :</b> {1}.": "<b>Tot en met {0}:</b> {1}.",
  "<b>{0} :</b> {1}.": "<b>{0}:</b> {1}.",
- "Tombé avant l’ouverture ({0} {1} h – {2} h) : environ {3} cm en haut, {4} cm au village.": "Gevallen voor de liften opengingen ({0} {1} uur tot {2} uur): ongeveer {3} cm boven, {4} cm in het dorp."
+ "Tombé avant l’ouverture ({0} {1} h – {2} h) : environ {3} cm en haut, {4} cm au village.": "Gevallen voor de liften opengingen ({0} {1} uur tot {2} uur): ongeveer {3} cm boven, {4} cm in het dorp.",
+ "Avant {0} h": "Voor {0} uur",
+ "Après {0} h": "Na {0} uur",
+ "De {0} h à {1} h": "{0} tot {1} uur",
+ "Neige fraîche encore à venir": "Verse sneeuw die nog komt",
+ "D’ici minuit": "Tot middernacht",
+ "Toute la journée": "Hele dag",
+ "{0} cm": "{0} cm",
+ "Tombé la nuit dernière, avant 9 h : environ {0} cm en haut, {1} cm au village.": "Vannacht voor 9 uur gevallen: ongeveer {0} cm boven, {1} cm in het dorp.",
+ "Courbes": "Grafieken",
+ "heure par heure · neige par altitude · 15 jours": "uur per uur · sneeuw per hoogte · 15 dagen"
 }

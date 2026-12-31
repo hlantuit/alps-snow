@@ -171,24 +171,19 @@ function paintStrip() {
   el.querySelectorAll('button.day').forEach(b => b.onclick = () => pickDay(S.days[+b.dataset.d]));
   paintTotals();
 }
+// the word 'estimate' leads to today's test of the estimates, whose sentence is under Details (owner, 31 Dec 2026)
+function linkTest() {
+  const el = $('now-hs-hint'), href = document.querySelector('#sum-more .method a[href]')?.href, [first, ...rest] = el.textContent.split('\n'), i = first.lastIndexOf(', '); if (!href || i < 0 || first !== L('village / en haut, estimation', 'village / top, estimate')) return;
+  el.replaceChildren(first.slice(0, i + 2), Object.assign(document.createElement('a'), { href, textContent: first.slice(i + 2) }), rest.length ? `\n${rest.join('\n')}` : '');
+}
 function renderBulletin() {
   if (!S.fc || !S.days) return;
   paintStrip(); paintTable();
   try {
     S.digest = B.buildDigest({ now: S.now, cons: S.cons, days: S.days, freshAt: (z, d) => atZ(freshProfile(d, false), z), interp: atZ, ens: S.ensStats, pack: S.pack, obsHs: latestDepth(), peak: S.peak, sea: seaTop });
   } catch (e) { console.error('bulletin', e); return; }
-  const ai = S.ai && S.ai[getLang()] && Date.now() - Date.parse(S.ai.generated) < 3 * HOUR ? S.ai : null;
   try { $('fc-say').textContent = writeOutlook(S.digest, getLang()); } catch (e) { console.error('outlook', e); }
-  const text = ai ? ai[getLang()] : B.writeBulletin(S.digest, getLang());
-  if (!text) return;
-  $('bulletin').hidden = false;
-  $('b-text').textContent = text; renderResort(); fitHero();
-  const at = new Intl.DateTimeFormat(locale(), { weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ai ? Date.parse(ai.generated) : S.now));
-  $('b-label').textContent = L('Bulletin', 'Bulletin');
-  $('b-meta').innerHTML = ai
-    ? (L('Rédigé par IA ({0}, via {1}) à partir des données de cette page · {2}', "Written by AI ({0}, via {1}) from this page's data · {2}", ai.model, ai.provider || 'GitHub Models', at))
-    : (L('Rédigé automatiquement à partir des prévisions de cette page · {0}', 'Written automatically from this page’s forecasts · {0}', at));
-  $('b-range').textContent = !ai && / cm \(\d+–\d+\)/.test(text) ? L('entre parenthèses : fourchette tenue 8 fois sur 10', 'in brackets: the range that holds 8 times in 10') : '';
+  renderResort(); fitHero();
 }
 
 // ---------- renderers ----------
@@ -229,7 +224,7 @@ function renderNow() {
   // condition from the best km-scale model available now
   const pick = ['meteofrance_arome_france_hd', 'meteoswiss_icon_seamless', 'icon_d2'].map(id => S.fc.series[id]).find(s => s && s.weather_code && s.weather_code[i] !== null);
   const code = pick ? pick.weather_code[i] : null;
-  $('now-main').hidden = $('sum-more').hidden = false;
+  $('now-main').hidden = false;
   $('now-temp').textContent = `${fmt(d.t, 0)} °C`;
   // when the page last fetched the forecasts (refreshed every 30 minutes while it is open), in the Alps' time
   const upd = $('now-updated'); upd.classList.remove('late'); upd.textContent = L('Mis à jour à {0} · actualisé toutes les 30 min', 'Updated at {0} · refreshed every 30 min',
@@ -253,7 +248,7 @@ function renderNow() {
   const told = seen.map(([s, o]) => [Math.abs((s.elev ?? BZ) - BZ) > 300 ? 1 : 0, L('mesuré à {0} : {1} cm, {2}', 'measured at {0}: {1} cm, {2}', high(s, s.name), fmt(o.hs, 0), ago(o.time))]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
   $('now-other').hidden = keep || !g || !told[1]; $('now-other').textContent = told[1] ? `${told[1][0].toUpperCase()}${told[1].slice(1)}.` : '';
   if (keep) ;
-  else if (g) $('now-hs-hint').textContent = [S.pack.fit?.stations.length === 0 ? L('village / en haut, modèle seul, sans station proche', 'village / top, model only, no station nearby') : L('village / en haut, estimation', 'village / top, estimate'), ...told.slice(0, 1)].join('\n');
+  else if (g) { $('now-hs-hint').textContent = [S.pack.fit?.stations.length === 0 ? L('village / en haut, modèle seul, sans station proche', 'village / top, model only, no station nearby') : L('village / en haut, estimation', 'village / top, estimate'), ...told.slice(0, 1)].join('\n'); linkTest(); }
   else $('now-hs-hint').textContent = !lastObs || (!S.packTried && !S.hsLate) ? '' : lastObs.corbier
     ? `${high(SITE.nivo, SITE.nivo.name)} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
     : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
@@ -431,7 +426,7 @@ async function render15() {
     C.legend('leg-d15-daily', past.length ? [{ color: COLORS.obs, label: t('leg.obs'), shape: 'sq' }] : []);
     $('more-15').querySelector('summary').textContent = L('Plus de courbes : température, cumul de neige', 'More charts: temperature, accumulated snow');
     $('d15-cum-sub').textContent = L('Plus l’éventail s’ouvre, moins c’est sûr.', 'The wider the fan, the less certain.');
-    how('d15', t('d15.how'), L('Quantité attendue : notre prévision, celle des jours en haut de la page, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : elle tient 8 fois sur 10 ; apprise de nos propres prévisions pour les 7 premiers jours, puis des scénarios, élargis (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).', 'Expected amount: our own forecast, the one of the days at the top of the page, for the first 7 days, then the median of the 51 scenarios. Likely range of the totals: it holds 8 times in 10; learned from our own forecasts for the first 7 days, then from the scenarios, widened (tested on 33 past forecasts and the snow measured by hand at 236 stations).'),
+    how('d15', t('d15.lead'), t('d15.how'), L('Quantité attendue : notre prévision, celle des jours en haut de la page, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : elle tient 8 fois sur 10 ; apprise de nos propres prévisions pour les 7 premiers jours, puis des scénarios, élargis (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).', 'Expected amount: our own forecast, the one of the days at the top of the page, for the first 7 days, then the median of the 51 scenarios. Likely range of the totals: it holds 8 times in 10; learned from our own forecasts for the first 7 days, then from the scenarios, widened (tested on 33 past forecasts and the snow measured by hand at 236 stations).'),
       L('Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 5 cm.', 'Box: 25–75 % of scenarios · whisker: 10–90 % · white line: median · on top: chance of at least 5 cm.'),
       L('Corrigée du biais local de l’IFS. Fines lignes : chaque scénario ; bande : 10–90 %.', 'Corrected for IFS’s local bias. Thin lines: each scenario; band: 10–90 %.'),
       past.length && L('À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', 'Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name));
@@ -1064,6 +1059,7 @@ function initSite() {
 
 async function main() {
   if (!hasBaked()) document.querySelectorAll('.sum-note').forEach(p => p.remove()); // an old copy of the page
+  linkTest();
   document.getElementById('prerender')?.remove(); // static summary written by build-pages.mjs, for search engines
   { const u = $('now-updated');
     if (hasBaked()) u.textContent += ` · ${L('mise à jour en cours…', 'updating…')}`;
@@ -1079,7 +1075,6 @@ async function main() {
   initRunsToday($('runs-today'), S, WX_NAME);
   if (ONE) import('./one.js').then(m => m.initOne(S)).catch(e => console.error('one page', e));
   renderCams(); renderMethods();
-  D.fetchBaked('bulletin.json').then(b => { S.ai = b; renderBulletin(); });
   D.fetchBaked('resort.json').then(r => { S.resort = r; renderResort(); });
   // how many runs are open, where the resort says it: a line of its own under the day table, instead of the report's count; else a link to the resort's own page
   runStatus().then(st => {
@@ -1138,8 +1133,8 @@ async function refresh() {
   try {
     const now = Date.now(); const start = SP.seasonStart(now);
     const histP = D.fetchHistory(start, now), snowP = D.fetchSnowObs(start, now);
-    const [fc, obs, obsC, ai] = await Promise.all([D.fetchModels(), D.fetchObs(SITE.auto, 168).catch(() => S.obs), D.fetchObs(SITE.nivo, 8).catch(() => S.obsC), D.fetchBaked('bulletin.json')]);
-    S.now = now; S.obs = obs; S.obsC = obsC; if (ai) S.ai = ai;
+    const [fc, obs, obsC] = await Promise.all([D.fetchModels(), D.fetchObs(SITE.auto, 168).catch(() => S.obs), D.fetchObs(SITE.nivo, 8).catch(() => S.obsC)]);
+    S.now = now; S.obs = obs; S.obsC = obsC;
     D.fetchBaked('resort.json').then(r => { if (r) { S.resort = r; renderResort(); } });
     if (SITE.ava?.region && avaOpen(SITE.ava.region)) D.fetchBaked('avalanche.json').then(a => { if (a) { S.ava = a; renderResort(); } });
     D.fetchCloudLayers().then(c => { S.clouds = c; renderBulletin(); if (document.querySelector('#tl-control .day')) paintDay(); }).catch(e => console.warn('clouds', e));

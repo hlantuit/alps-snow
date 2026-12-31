@@ -104,7 +104,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .sum .stat .hint { color: var(--ink-2); line-height: 1.4; } .sum .stat .value { font-size: clamp(32px, 3vw, 40px); line-height: 1.15; margin: 2px 0 3px; } .sum .stat .value small { font-size: 17px; } .sum .stat .label, .sum .stat .hint { font-size: 15px; }
 #next-snow-t2.hint { font-size: 16px; margin-top: 4px; } #next-snow-t2 b { color: var(--ink); font: 700 24px/1.3 var(--head); }
 .sum .resort { margin: 0; align-self: start; padding: 9px 12px; }
-.sum-more { margin-top: 4px; } .sum-more summary { cursor: pointer; width: fit-content; color: var(--ink-2); font-size: 14px; line-height: 1.7; } .sum-more summary:hover { color: var(--ink); } .sum .sum-more .method { font-size: 14px; margin: 4px 0; max-width: 110ch; }
+.sum-more { margin-top: 10px; } .sum-more summary { cursor: pointer; width: fit-content; color: var(--ink-2); font-size: 14px; line-height: 1.7; } .sum-more summary:hover { color: var(--ink); } .sum .sum-more .method { font-size: 14px; margin: 4px 0; max-width: 110ch; }
 @media (max-width: 1100px) { .sum-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .sum-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; } .sum .resort { grid-column: 1 / -1; } .now-top { margin-left: 0; display: block; } .sum-head > * { flex-basis: 100%; } }
 .sum .eyebrow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
@@ -444,30 +444,34 @@ footer p { margin: 0 0 8px; }
 #fc-days .day[aria-pressed="true"] { border-radius: 4px 4px 0 0; }
 .fc-day { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 14px 44px; border-top: 4px solid var(--sign); padding: 18px 0 0; }
 .day-say h3 { margin: 0 0 6px; font-size: 22px; } .day-say h3::first-letter { text-transform: uppercase; }
-.day-say p { margin: 0 0 8px; font-size: 15.5px; line-height: 1.5; color: var(--ink-2); } .day-say p b { color: var(--ink); } .day-say .big { font-size: 18px; color: var(--ink); }
+/* one size and one colour for the whole day; bold for the figures only */
+.day-say p, .day-say ul { margin: 0 0 12px; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: var(--ink); } .day-say li { padding: 3px 0; } .day-say table { margin-bottom: 14px; }
+.day-say .open-line { margin: 0; padding: 0; background: none; font-size: 16px; color: var(--ink); text-decoration: underline; text-decoration-color: rgba(170, 190, 208, .45); text-underline-offset: 3px; } .day-say .open-line b { font: inherit; font-weight: 700; }
 .fc-tot { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line-2); font-size: 15px; line-height: 1.5; color: var(--ink-2); } .fc-tot p { margin: 0 0 3px; } .fc-tot b { color: var(--ink); } .fc-tot .q { font-size: 14px; }
 /* the bar of days under the map */
 .bar7 { padding-top: 0; margin-top: 0; grid-auto-columns: minmax(52px, 110px); } .bar7 .day { min-height: 36px; align-content: center; background: rgba(170, 190, 208, .11); } .bar7 .day[aria-pressed="true"] { background: var(--sign); }
 /* charts and full bulletin, under one title */
 .part { padding-top: 26px; } .part .sh h3 { font-size: 24px; }
-#b-text { margin: 4px 0 6px; font-size: 16px; line-height: 1.6; color: var(--ink-2); max-width: 90ch; text-wrap: pretty; }
-.b-meta { color: var(--ink-3); font-size: 13.5px; margin: 0; }
 #kpis-15 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 900px) { .fc-day { grid-template-columns: minmax(0, 1fr); } }
+#now-hs-hint a { color: inherit; text-decoration: underline; text-decoration-color: rgba(170, 190, 208, .45); text-underline-offset: 2px; }
 @media (max-width: 760px) { .fc-say { font-size: 16.5px; } .fc-box { padding: 12px 14px 14px; } .bar7 { grid-auto-columns: minmax(46px, 1fr); } #kpis-15 { grid-template-columns: minmax(0, 1fr); } #kpis-15 .kpi { border-left: 0; } #kpis-15 .kpi + .kpi { border-top: 1px solid var(--line); } }
 /* what the map shows and for which day */
 .map-day { max-width: var(--max); margin: 0 auto 14px; padding: 0 clamp(16px, 3vw, 36px); font-size: clamp(20px, 2vw, 24px); }
 
 #now-hs-hint { white-space: pre-line; }
 #now-hs i { font-style: normal; font-weight: 400; color: var(--ink-3); margin: 0 .22em; }
-.day-table table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 14.5px; line-height: 1.3; }
-.day-table caption { text-align: left; padding: 0 0 6px; font-size: 14.5px; color: var(--ink-2); } .day-table caption::first-letter { text-transform: uppercase; }
+.day-table table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 16px; line-height: 1.3; color: var(--ink); }
+.day-table caption { text-align: left; padding: 0 0 6px; font-size: 16px; color: var(--ink); } .day-table caption::first-letter { text-transform: uppercase; }
 .day-table th, .day-table td { text-align: left; vertical-align: top; padding: 6px 8px 6px 0; font-weight: 400; }
-.day-table th { font-weight: 700; } .day-table small { display: block; font-size: 13.5px; font-weight: 400; color: var(--ink-2); }
+.day-table th { font-weight: 700; } .day-table small { display: block; font-size: 14.5px; font-weight: 400; color: var(--ink-2); }
 .day-table tbody tr { border-top: 1px solid var(--line); }
+#day-table th:first-child, #day-table td:first-child { width: 24%; } .day-table .rg { white-space: nowrap; }
 .day-table .wx { width: 22px; height: 22px; margin: -2px 6px -5px 0; fill: none; stroke: var(--ink-2); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
 .day-table .wx .a { stroke: #e8c25a; } .day-table .wx path.a:not(.r)[stroke-width] { stroke: #fff; } .day-table .wx .a.r { stroke: #79aef0; }
 .day-table .cm { color: var(--ink); font-weight: 700; white-space: nowrap; } .day-table .hard { font-weight: 700; } .day-table .past { opacity: .45; }
+@media (max-width: 760px) { .day-table table { font-size: 14.5px; } #day-table th:first-child, #day-table td:first-child { width: 28%; } #day-table th, #day-table td { padding-right: 4px; } .day-table small { font-size: 14px; } #fc-days .dw { font-size: 12.5px; } }
+@media (max-width: 420px) { #day-table:lang(it) thead th { font-size: 12.5px; } }
 .day-table p { margin: 6px 0 0; font-size: 14.5px; line-height: 1.45; color: var(--ink-2); } .day-table p b { color: var(--ink); }
 /* The map's block, one thing under the other: phones, also held sideways (up to 932 px wide) */
 @media (min-width: 961px) { .map-btns { justify-content: flex-start; } #btn-layers { display: none; } }

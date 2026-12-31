@@ -38,9 +38,9 @@
       <div class="stat"><div class="label" data-i18n="now.wind">Vent</div><div class="value num" id="now-wind">{{B_WIND}}</div><div class="hint" id="now-wind-hint">{{B_WINDHINT}}</div></div>
       {{B_AVA}}
     </div>
+    <details class="sum-more" id="sum-more"><summary>{{MORE}}</summary>
     {{B_NOTES}}
     {{METHOD}}
-    <details class="sum-more" id="sum-more" hidden><summary>{{MORE}}</summary>
       <p class="method" id="now-other" hidden></p>
       <p class="method" id="yday" hidden></p>
       <p class="method" id="now-foot"></p>
@@ -52,7 +52,7 @@
 {{PRE}}
   <main>
     <!-- ======================= Forecast: the outlook, the day strip and the day chosen in it (owner, 31 Dec 2026) ======================= -->
-    <section class="block" id="fc">
+    <section class="block" id="fc"><span id="bulletin"></span>
       <div class="sh"><h2 data-i18n="fc.title">Prévisions</h2><span class="overline" data-i18n="fc.span">14 jours</span></div>
       <p class="fc-say" id="fc-say" aria-live="polite"></p>
       <div class="fc-box">
@@ -63,9 +63,9 @@
       </div>
     </section>
 
-    <!-- ======================= Charts and the full bulletin, opened on demand ======================= -->
+    <!-- ======================= Charts, opened on demand ======================= -->
     <section class="block fold" id="charts">
-      <details><summary class="sh"><h2 data-i18n="charts.title">Courbes et bulletin</h2><span class="overline" data-i18n="charts.what">heure par heure · neige par altitude · 15 jours · bulletin complet</span></summary>
+      <details><summary class="sh"><h2 data-i18n="charts.title">Courbes</h2><span class="overline" data-i18n="charts.what">heure par heure · neige par altitude · 15 jours</span></summary>
     <!-- ======================= 48 h ======================= -->
     <section class="part" id="h48">
       <div class="sh"><h3 data-i18n="h48.title">Les 48 prochaines heures</h3></div>
@@ -87,7 +87,6 @@
     <!-- ======================= 15 days ======================= -->
     <section class="part" id="d15">
       <div class="sh"><h3 data-i18n="d15.title">Les 15 prochains jours</h3></div>
-      <p class="lead" data-i18n="d15.lead"></p>
       <div class="kpis" id="kpis-15"></div>
       <div class="grid cols-12">
         <div class="card span-12">
@@ -107,10 +106,6 @@
       </div>
     </section>
 
-    <section class="part" id="bulletin" hidden>
-      <div class="sh"><h3 id="b-label">Bulletin</h3></div>
-      <p id="b-text"></p><p class="b-meta" id="b-range"></p><div class="b-meta" id="b-meta"></div>
-    </section>
       </details>
     </section>
 

@@ -4712,8 +4712,6 @@
  "Quantité attendue : notre prévision, celle des jours en haut de la page, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : 10–90 % des scénarios, élargie pour tenir 8 fois sur 10 (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).": "Quantità attesa: per i primi 7 giorni la nostra previsione, quella dei giorni in cima alla pagina, poi la mediana dei 51 scenari. Forbice probabile dei totali: 10–90 % degli scenari, allargata perché valga 8 volte su 10 (verificata su 33 previsioni passate e sulla neve misurata a mano in 236 stazioni).",
  "Quantité attendue : notre prévision, celle des jours en haut de la page, pour les 7 premiers jours, puis la médiane des 51 scénarios. Fourchette probable des totaux : elle tient 8 fois sur 10 ; apprise de nos propres prévisions pour les 7 premiers jours, puis des scénarios, élargis (testée sur 33 prévisions passées et la neige mesurée à la main à 236 stations).": "Quantità attesa: per i primi 7 giorni la nostra previsione, quella dei giorni in cima alla pagina, poi la mediana dei 51 scenari. Forbice probabile dei totali: vale 8 volte su 10; per i primi 7 giorni ricavata dalle nostre previsioni, poi dagli scenari, allargati (verificata su 33 previsioni passate e sulla neve misurata a mano in 236 stazioni).",
  "14 jours": "14 giorni",
- "Courbes et bulletin": "Grafici e bollettino",
- "heure par heure · neige par altitude · 15 jours · bulletin complet": "ora per ora · neve per quota · 15 giorni · bollettino completo",
  "Neige fraîche par jour en cm : en gras à {0}, dessous à {1}. Touchez un jour pour voir son détail.": "Neve fresca al giorno in cm: in grassetto a {0}, sotto a {1}. Toccate un giorno per vederne i dettagli.",
  "Pas de neige fraîche à venir aujourd’hui.": "Oggi non è prevista altra neve fresca.",
  "Encore à venir aujourd’hui : <b>{0} cm</b>{2} en haut, <b>{1} cm</b>{3} au village": "Ancora in arrivo oggi: <b>{0} cm</b>{2} in alto, <b>{1} cm</b>{3} in paese",
@@ -4730,5 +4728,15 @@
  "pas de neige fraîche": "niente neve fresca",
  "<b>Jusqu’à {0} :</b> {1}.": "<b>Fino a {0}:</b> {1}.",
  "<b>{0} :</b> {1}.": "<b>{0}:</b> {1}.",
- "Tombé avant l’ouverture ({0} {1} h – {2} h) : environ {3} cm en haut, {4} cm au village.": "Caduta prima dell’apertura ({0} ore {1} – ore {2}): circa {3} cm in alto, {4} cm in paese."
+ "Tombé avant l’ouverture ({0} {1} h – {2} h) : environ {3} cm en haut, {4} cm au village.": "Caduta prima dell’apertura ({0} ore {1} – ore {2}): circa {3} cm in alto, {4} cm in paese.",
+ "Avant {0} h": "Prima delle {0}",
+ "Après {0} h": "Dopo le {0}",
+ "De {0} h à {1} h": "Dalle {0} alle {1}",
+ "Neige fraîche encore à venir": "Neve fresca ancora in arrivo",
+ "D’ici minuit": "Entro mezzanotte",
+ "Toute la journée": "Tutto il giorno",
+ "{0} cm": "{0} cm",
+ "Tombé la nuit dernière, avant 9 h : environ {0} cm en haut, {1} cm au village.": "Caduta la notte scorsa, prima delle 9: circa {0} cm in alto, {1} cm in paese.",
+ "Courbes": "Grafici",
+ "heure par heure · neige par altitude · 15 jours": "ora per ora · neve per quota · 15 giorni"
 }
