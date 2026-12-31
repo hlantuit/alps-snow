@@ -4,6 +4,7 @@
 // maps the page goes without them); 3 the week by region; 4 every area on the relief of the Alps; 5 the table, sorted by snow-ranking.js.
 // Snow: the resort pages' own forecast half-way up the runs, tomorrow to the sixth day (snowRows); ranges of snow-range.js.
 import fs from 'node:fs';
+import { LOGO } from './logo.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin, Pin } from '../assets/i18n/index.js';
 import { fcAt } from '../assets/js/run-weather.js';
 import { snowRange } from '../assets/js/snow-range.js';
@@ -165,8 +166,8 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
   <link rel="alternate" hreflang="x-default" href="${BASE}${FC_PATH}">
   <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
   <meta name="theme-color" content="#0c1217">
-  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="${R}assets/img/favicon-96.png" sizes="96x96" type="image/png">
+  <link rel="icon" href="${R}assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="${R}assets/img/favicon-96.png?v=2" sizes="96x96" type="image/png">
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/snow-ranking.css?v=${V}">
@@ -174,7 +175,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
 </head>
 <body>
   <header class="top">
-    <a class="brand" translate="no" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" translate="no" href="${R}${pre(lang)}">${LOGO}<b>Pistemeter</b></a>
     <span class="pick"></span>
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>

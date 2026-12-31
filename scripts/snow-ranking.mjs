@@ -5,6 +5,7 @@
 // out the lowest / highest 5 % of the km. An area with several villages takes the mean of their profiles.
 // Profiles over 48 h old are left out.
 import fs from 'node:fs';
+import { LOGO } from './logo.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin, Pin } from '../assets/i18n/index.js';
 import { depthAt, fcAt } from '../assets/js/run-weather.js';
 export const RANK_PATH = 'enneigement/';
@@ -67,15 +68,15 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
   <link rel="alternate" hreflang="x-default" href="${BASE}${RANK_PATH}">
   <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
   <meta name="theme-color" content="#0c1217">
-  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="${R}assets/img/favicon-96.png" sizes="96x96" type="image/png">
+  <link rel="icon" href="${R}assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="${R}assets/img/favicon-96.png?v=2" sizes="96x96" type="image/png">
   <script type="application/ld+json">${JSON.stringify(ld[0]).replace(/</g, '\\u003c')}</script>
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/snow-ranking.css?v=${V}">
 </head>
 <body>
   <header class="top">
-    <a class="brand" translate="no" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" translate="no" href="${R}${pre(lang)}">${LOGO}<b>Pistemeter</b></a>
     <span class="pick"></span>
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>

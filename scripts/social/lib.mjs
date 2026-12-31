@@ -2,6 +2,7 @@
 // in the run's colour), the run data, the terrain engine's loader, and the film / still writers (Chromium frames + ffmpeg).
 // Rules: no text ever on a map, a 3D view or a photo; Les Sybelles only where a post needs it, like any other area (owner, 21 Dec 2026).
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
+import { LOGO } from '../logo.mjs';
 import { ALL_DOMAINS } from '../../assets/js/config.js';
 
 export const FPS = 30, W = 1080;
@@ -30,7 +31,7 @@ h1{font:800 84px/1 var(--head)} h1 small,.fr{color:var(--ink-2);font-weight:600}
 .foot{font:500 23px/1.35 var(--font);color:var(--ink-3)}.foot b{font-weight:600;color:var(--ink-2)}
 .stat b{display:block;font:800 66px/1 var(--head)} .stat b i{font-style:normal;font-size:36px;font-weight:700;color:var(--ink-2);margin-left:6px} .stat span{display:block;font-size:26px;line-height:1.25;color:var(--ink-2);margin-top:8px}
 `;
-export const MARK = `<div class="mark"><svg viewBox="0 0 34 34"><rect width="34" height="34" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe3f8"/></svg>Pistemeter</div>`;
+export const MARK = `<div class="mark">${LOGO}Pistemeter</div>`;
 export const tidy = n => n.replace(/\s*\.$/, ''); // "Genepy." in OpenStreetMap
 export const plate = (colour, text, small) => `<span class="plate${small ? ' s' : ''}" style="--s:${COLOUR[colour]}">${esc(tidy(text))}</span>`;
 export const place = text => `<span class="place">${esc(text)}</span>`;

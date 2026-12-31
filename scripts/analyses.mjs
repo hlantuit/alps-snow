@@ -13,6 +13,7 @@
 // photo.json next to the texts (optional): the post's photo, free of rights (CC0 / public domain), shown under the title,
 // on the index card and as og:image: { file (served path), w, h, author, license, source (page of the file), site, alt: {lang} }.
 import fs from 'node:fs'; import path from 'node:path';
+import { LOGO } from './logo.mjs';
 import { zoomButton } from './chart-zoom.mjs';
 import { rowsFig } from './figures.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
@@ -292,8 +293,8 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
   <link rel="alternate" hreflang="x-default" href="${BASE}${rel('fr') || p}">
   <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}"><meta property="og:site_name" content="Pistemeter">${image ? `\n  <meta property="og:image" content="${BASE}${image}"><meta name="twitter:card" content="summary_large_image">` : ''}
   <meta name="theme-color" content="#0c1217">
-  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="${R}assets/img/favicon-96.png" sizes="96x96" type="image/png">
+  <link rel="icon" href="${R}assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="${R}assets/img/favicon-96.png?v=2" sizes="96x96" type="image/png">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/analyses.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/chartzoom.css?v=${V}">
@@ -302,7 +303,7 @@ ${LANGS.filter(l => rel(l)).map(l => `  <link rel="alternate" hreflang="${l}" hr
 </head>
 <body>
   <header class="top">
-    <a class="brand" translate="no" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" translate="no" href="${R}${lang === 'fr' ? '' : lang + '/'}">${LOGO}<b>Pistemeter</b></a>
     <a class="pick blog" href="${R}${lang === 'fr' ? '' : lang + '/'}analyses/">${esc(L('Analyses', 'Analyses'))}</a>
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>

@@ -4,6 +4,7 @@
 // every day since 21 December 2026 (snowmap/accuracy.json, one line a day, written by snow-map.yml). Only how it was
 // measured and how far off it is, then the snowfall forecast by days ahead and its ranges (forecast/lead-times.json, and the live record snowmap/forecasts/scores.json): no claim, no comparison with other sites (owner, 17 Dec 2026).
 import { CONTACT } from './contact.mjs';
+import { LOGO } from './logo.mjs';
 import fs from 'node:fs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 import { accuracyNow, MIN_CM } from './accuracy.mjs';
@@ -96,14 +97,14 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
   <link rel="alternate" hreflang="x-default" href="${BASE}${ACC_PATH}">
   <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
   <meta name="theme-color" content="#0c1217">
-  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="${R}assets/img/favicon-96.png" sizes="96x96" type="image/png">
+  <link rel="icon" href="${R}assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="${R}assets/img/favicon-96.png?v=2" sizes="96x96" type="image/png">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/accuracy.css?v=${V}">
 </head>
 <body>
   <header class="top">
-    <a class="brand" translate="no" href="${R}${pre(lang)}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" translate="no" href="${R}${pre(lang)}">${LOGO}<b>Pistemeter</b></a>
     <span class="pick"></span>
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>

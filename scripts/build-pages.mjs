@@ -12,6 +12,7 @@
 // Run from the repo root after any change to templates/ or assets/, and by the data workflows after new data.
 // Usage: node scripts/build-pages.mjs
 import { zoomButton } from './chart-zoom.mjs';
+import { LOGO } from './logo.mjs';
 import fs from 'node:fs';
 import { holidays } from './holidays.mjs'; import path from 'node:path'; import crypto from 'node:crypto';
 
@@ -204,7 +205,7 @@ function header(area, S, mode, lang, run, R) {
   // the logo leads to the home page (map of every resort); the resort's name next to it to its weather page
   return `  <header class="sitebar">
     <a class="home" href="${R}${lang === 'fr' ? '' : lang + '/'}" aria-label="${esc(L('Pistemeter : toutes les stations', 'Pistemeter: all resorts'))}" title="${esc(L('Toutes les stations', 'All resorts'))}">
-      <svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset="1" stop-color="#7fd4ff"/></linearGradient></defs><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="url(#lg)" opacity=".95"/></svg><span class="home-t">Pistemeter</span></a>
+      ${LOGO}<span class="home-t">Pistemeter</span></a>
     <a class="brand" id="brand" href="${weather}"${wAttr} aria-label="${esc(name)}">
       <span><b id="brand-name" translate="no">${esc(name)}</b><small>${esc(sub)}</small></span>
     </a>${villages}
@@ -370,8 +371,8 @@ function landing(lang, dom = null) {
 ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${alt(l)}">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${alt('fr')}">
   <meta name="theme-color" content="#0c1217">
-  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="${R}assets/img/favicon-96.png" sizes="96x96" type="image/png">
+  <link rel="icon" href="${R}assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="${R}assets/img/favicon-96.png?v=2" sizes="96x96" type="image/png">
 ${!dom && lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|facebookexternalhit/i.test(navigator.userAgent))return;var L=${JSON.stringify(LANGS)},s=localStorage.getItem('alps-snow.lang'),n=(navigator.languages||[navigator.language||''])[0].slice(0,2).toLowerCase(),l=L.indexOf(s)>=0?s:L.indexOf(n)>=0?n:'fr';if(l!=='fr')location.replace(l+'/');}catch(e){}})();</script>
 ` : ''}  <style>body{margin:0;background:#11181f;color:#f3f5f6;font:16px/1.6 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:48px 20px}a{color:#7fd4ff}h1{font-size:28px;margin:0 0 8px}p{color:#b9c6d8}li{margin:8px 0}.lang a{margin-right:10px}</style>
 </head>
@@ -575,11 +576,11 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
   <link rel="alternate" hreflang="x-default" href="${BASE}">
   <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
   <meta name="theme-color" content="#0c1217">
-  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="${R}assets/img/favicon-96.png" sizes="96x96" type="image/png">
+  <link rel="icon" href="${R}assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="${R}assets/img/favicon-96.png?v=2" sizes="96x96" type="image/png">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Pistemeter', url: `${BASE}${p}`, description: desc, inLanguage: lang })}</script>
   <link rel="manifest" href="${R}manifest.webmanifest">
-  <link rel="apple-touch-icon" href="${R}assets/img/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="${R}assets/img/apple-touch-icon.png?v=2">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Pistemeter">
 ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|facebookexternalhit/i.test(navigator.userAgent))return;var L=${JSON.stringify(LANGS)},s=localStorage.getItem('alps-snow.lang'),n=(navigator.languages||[navigator.language||''])[0].slice(0,2).toLowerCase(),l=L.indexOf(s)>=0?s:L.indexOf(n)>=0?n:'fr';if(l!=='fr')location.replace(l+'/');}catch(e){}})();</script>\n` : ''}  <link rel="stylesheet" href="${R}vendor/maplibre-gl.css?v=${V}">
@@ -587,7 +588,7 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
 </head>
 <body>
   <header class="top">
-    <a class="brand" translate="no" href="${R}${p}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" translate="no" href="${R}${p}">${LOGO}<b>Pistemeter</b></a>
     <div class="pick" role="search"><label class="sr" for="pick">${esc(L('Chercher une station', 'Search a resort'))}</label><input id="pick" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="pick-list" aria-autocomplete="list" placeholder="${esc(L('Chercher une station, un village…', 'Search a resort, a village…'))}"><ul id="pick-list" role="listbox" hidden></ul></div>
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>
@@ -889,15 +890,15 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${l === '
   <link rel="alternate" hreflang="x-default" href="${BASE}forfaits/">
   <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
   <meta name="theme-color" content="#0c1217">
-  <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="${R}assets/img/favicon-96.png" sizes="96x96" type="image/png">
+  <link rel="icon" href="${R}assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="${R}assets/img/favicon-96.png?v=2" sizes="96x96" type="image/png">
   <link rel="stylesheet" href="${R}assets/css/home.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/passes.css?v=${V}">
   <link rel="stylesheet" href="${R}assets/css/chartzoom.css?v=${V}">
 </head>
 <body>
   <header class="top">
-    <a class="brand" translate="no" href="${R}${lang === 'fr' ? '' : lang + '/'}"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="0.5" y="0.5" width="33" height="33" rx="5" fill="#1b2530"/><path d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe6ff"/></svg><b>Pistemeter</b></a>
+    <a class="brand" translate="no" href="${R}${lang === 'fr' ? '' : lang + '/'}">${LOGO}<b>Pistemeter</b></a>
     <span class="pick"></span>
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>

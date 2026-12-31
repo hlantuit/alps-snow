@@ -18,7 +18,7 @@ export function buildWidget({ V, BASE, domains, pagePath }) {
   <meta name="description" content="La neige de votre station sur votre site : un cadre gratuit, sans publicité ni cookie, mis à jour toutes les heures. · Your resort’s snow on your website: a free frame, without ads or cookies, updated every hour.">
   <link rel="canonical" href="${BASE}widget/">
   <meta name="theme-color" content="#0c1217">
-  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/img/favicon.svg?v=2" type="image/svg+xml">
   <style>
     @font-face { font-family: 'Sofia Sans'; src: url(../assets/fonts/sofia-sans-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
     :root { color-scheme: dark; --ink: #f3f5f6; --ink-2: #c3cfdb; --ink-3: #8a97ab; }

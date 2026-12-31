@@ -15,6 +15,7 @@
 // forecasts. The chart below is what goes out in a dry week, or when that reel cannot be made; RADAR_OLD=1 forces it.
 // Usage: node scripts/social/snow-radar.mjs [--fixture file.json]   (env PLAYWRIGHT_DIR: where the playwright package is; FFMPEG: ffmpeg binary)
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { createRequire } from 'node:module'; import { spawnSync } from 'node:child_process';
+import { tile } from '../logo.mjs';
 import { ALL_DOMAINS } from '../../assets/js/config.js';
 import { FONTS, short, mention } from './lib.mjs'; import { snowReel, snowCaption } from './snow-reel.mjs'; // the site's look (piste signs): flat slate, Sofia Sans, a direction sign for the place
 
@@ -156,7 +157,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 </defs>
 <rect width="${W}" height="${H}" fill="#11181f"/>
 <g class="an" data-s="0" data-dy="24">
-  <g transform="translate(${x0} 250)"><rect width="46" height="46" rx="6" fill="#1b2530"/><path transform="scale(1.353)" d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe3f8"/></g><text x="${x0 + 60}" y="284" class="k">Pistemeter</text>
+  <g transform="translate(${x0} 250) scale(.46)">${tile()}</g><text x="${x0 + 60}" y="284" class="k">Pistemeter</text>
   <text x="${x0}" y="390" class="t">Snow radar</text>
 </g>
 <g class="an" data-s="0.35" data-dy="16">
@@ -210,7 +211,7 @@ const pageSvg = pg => {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${SH}" viewBox="0 0 ${W} ${SH}">
 ${svg.match(/<defs>[\s\S]*?<\/defs>/)[0].replace('</style>', `.gh{font:700 30px 'Sofia Sans Semi Condensed';fill:#b3bec8}</style>`)}
 <rect width="${W}" height="${SH}" fill="#11181f"/>
-<g class="an" data-s="0" data-dy="24"><g transform="translate(${x0} 56)"><rect width="46" height="46" rx="6" fill="#1b2530"/><path transform="scale(1.353)" d="M5 25 L13 13 L17 18 L21 11 L29 25 Z" fill="#bfe3f8"/></g><text x="${x0 + 60}" y="90" class="k">Pistemeter${pg.title === 'Snow radar' ? '' : ' · Snow radar'}</text>
+<g class="an" data-s="0" data-dy="24"><g transform="translate(${x0} 56) scale(.46)">${tile()}</g><text x="${x0 + 60}" y="90" class="k">Pistemeter${pg.title === 'Snow radar' ? '' : ' · Snow radar'}</text>
   <text x="${x0}" y="190" class="t" style="font-size:80px">${esc(pg.title)}</text></g>
 <g class="an" data-s="0.35" data-dy="16"><text x="${x0}" y="242" class="s">${esc(span('en'))} · ${DAYS} days</text>
   <g transform="translate(${x0} 272)"><rect width="34" height="18" fill="#f3f5f6"/><text x="46" y="16" class="lg">top</text>

@@ -51,6 +51,14 @@ def km(d):
     except FileNotFoundError: return None
     return round(sum(r.get('lenAll', r.get('len', 0)) for r in j.get('runs', [])) / 1000)
 
+def logo(img, x, y, n=46):
+    """The logo of scripts/logo.mjs (small version), n pixels wide."""
+    k = 8; im = Image.new('RGBA', (n * k, n * k)); d = ImageDraw.Draw(im); u = n * k / 100
+    d.rounded_rectangle([0, 0, n * k - 1, n * k - 1], radius=14 * u, fill='#ffffff')
+    for y0, y1 in ((38, 70), (80, 94)): d.rectangle([20 * u, y0 * u, 38 * u, y1 * u], fill='#11181f')
+    for r, c in ((31, '#e2231a'), (12, '#ffffff')): d.ellipse([(51 - r) * u, (37 - r) * u, (51 + r) * u, (37 + r) * u], fill=c)
+    im = im.resize((n, n), Image.LANCZOS); img.paste(im, (int(x), int(y)), im)
+
 def card(d):
     runs = list(lines(d))
     if not runs: print(d['id'], 'no runs'); return
@@ -123,8 +131,7 @@ def card(d):
     dr.text((X, y + 4), {'FR': 'France', 'CH': 'Schweiz · Suisse · Svizzera', 'AT': 'Österreich', 'IT': 'Italia', 'DE': 'Deutschland', 'LI': 'Liechtenstein'}.get(d['country'], d['country']), font=small, fill=MUTED)
     # the logo and name at the bottom
     lx, ly = X, H - 92
-    dr.rounded_rectangle([lx, ly, lx + 46, ly + 46], radius=6, fill=BG)
-    dr.polygon([(lx + 7, ly + 34), (lx + 18, ly + 18), (lx + 23, ly + 25), (lx + 29, ly + 15), (lx + 40, ly + 34)], fill=(191, 230, 255))
+    logo(img, lx, ly)
     dr.text((lx + 60, ly + 23), 'Pistemeter', font=font(HEAD, 34, 800), fill=SIGN, anchor='lm')
     img.save(f"{OUT}/{d['id']}.jpg", quality=84, optimize=True, progressive=True)
     print(d['id'], z, f"{os.path.getsize(f'{OUT}/' + d['id'] + '.jpg') // 1024} KB")
