@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-23T12:11:14.575Z",
+ "generated": "2026-12-31T17:03:59.219Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.25,
+  "k": 1.262,
   "dT": -0.438,
   "grad": 0,
   "ddfW": 0.1,
   "ddfS": 4.75,
-  "twMid": 0.062,
-  "tauCold": 150,
+  "twMid": 0.031,
+  "tauCold": 146.25,
   "rhoCold": 347.5
  },
  "defaults": {
@@ -86,7 +86,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 220,
+   "observations": 252,
    "stations": 4
   }
  ],
@@ -94,11 +94,11 @@
   "rmseCm": {
    "free": {
     "default": 11.8,
-    "calibrated": 9.2
+    "calibrated": 8.2
    },
    "live": {
     "default": 4.8,
-    "calibrated": 4.6
+    "calibrated": 4.7
    }
   },
   "heldOut": [
@@ -111,15 +111,15 @@
     },
     "live": {
      "default": 5.2,
-     "calibrated": 3.5
+     "calibrated": 3.4
     },
     "params": {
      "k": 1.288,
-     "dT": -0.438,
+     "dT": -0.563,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.5,
-     "twMid": 0.031,
+     "ddfS": 4.625,
+     "twMid": -0.125,
      "tauCold": 157.5,
      "rhoCold": 345
     }
@@ -129,21 +129,21 @@
     "n": 860,
     "free": {
      "default": 8.1,
-     "calibrated": 12.8
+     "calibrated": 10.8
     },
     "live": {
      "default": 3.7,
-     "calibrated": 5.2
+     "calibrated": 5.3
     },
     "params": {
-     "k": 1.325,
-     "dT": -0.688,
+     "k": 1.387,
+     "dT": -0.563,
      "grad": 0,
-     "ddfW": 0.375,
+     "ddfW": 0.188,
      "ddfS": 4.625,
-     "twMid": 0.5,
+     "twMid": 0.094,
      "tauCold": 123.75,
-     "rhoCold": 347.5
+     "rhoCold": 345
     }
    },
    {
@@ -151,19 +151,19 @@
     "n": 686,
     "free": {
      "default": 16.4,
-     "calibrated": 8.7
+     "calibrated": 8.3
     },
     "live": {
      "default": 4.8,
-     "calibrated": 4.1
+     "calibrated": 4.2
     },
     "params": {
      "k": 1.175,
-     "dT": -0.875,
+     "dT": -0.688,
      "grad": 0,
-     "ddfW": 0.5,
+     "ddfW": 0.313,
      "ddfS": 4.125,
-     "twMid": -0.156,
+     "twMid": -0.125,
      "tauCold": 157.5,
      "rhoCold": 350
     }
@@ -173,33 +173,33 @@
     "n": 840,
     "free": {
      "default": 13.9,
-     "calibrated": 9.1
+     "calibrated": 8.5
     },
     "live": {
      "default": 5.6,
-     "calibrated": 5.4
+     "calibrated": 5.5
     },
     "params": {
-     "k": 1.25,
+     "k": 1.238,
      "dT": -0.688,
      "grad": 0,
-     "ddfW": 0.563,
-     "ddfS": 4.5,
-     "twMid": 0.094,
+     "ddfW": 0.375,
+     "ddfS": 4.625,
+     "twMid": -0.063,
      "tauCold": 153.75,
-     "rhoCold": 342.5
+     "rhoCold": 345
     }
    },
    {
     "winter": "2026-27",
-    "n": 220,
+    "n": 252,
     "free": {
      "default": 6.1,
-     "calibrated": 5.6
+     "calibrated": 5.4
     },
     "live": {
-     "default": 2.7,
-     "calibrated": 2.5
+     "default": 3.7,
+     "calibrated": 3.6
     },
     "params": {
      "k": 1.462,
@@ -241,7 +241,7 @@
      "z": 783,
      "n": 168,
      "rmse": 4.4,
-     "bias": 2
+     "bias": 1.9
     },
     {
      "id": "12231",
@@ -249,7 +249,7 @@
      "z": 783,
      "n": 168,
      "rmse": 4.4,
-     "bias": 2
+     "bias": 1.9
     }
    ]
   },
@@ -262,7 +262,7 @@
      "z": 975,
      "n": 211,
      "rmse": 9,
-     "bias": 3.6
+     "bias": 3.5
     },
     {
      "id": "12302",
@@ -270,14 +270,14 @@
      "z": 975,
      "n": 211,
      "rmse": 9,
-     "bias": 3.6
+     "bias": 3.5
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 219,
-     "rmse": 6.8,
+     "rmse": 6.7,
      "bias": 2.8
     },
     {
@@ -285,7 +285,7 @@
      "name": "Mittersill",
      "z": 783,
      "n": 219,
-     "rmse": 6.8,
+     "rmse": 6.7,
      "bias": 2.8
     }
    ]
@@ -299,7 +299,7 @@
      "z": 975,
      "n": 154,
      "rmse": 8,
-     "bias": -5.3
+     "bias": -5.2
     },
     {
      "id": "12302",
@@ -307,7 +307,7 @@
      "z": 975,
      "n": 154,
      "rmse": 8,
-     "bias": -5.3
+     "bias": -5.2
     },
     {
      "id": "195",
@@ -335,7 +335,7 @@
      "name": "Saalbach",
      "z": 975,
      "n": 209,
-     "rmse": 9,
+     "rmse": 8.9,
      "bias": -4.3
     },
     {
@@ -343,7 +343,7 @@
      "name": "Saalbach",
      "z": 975,
      "n": 209,
-     "rmse": 9,
+     "rmse": 8.9,
      "bias": -4.3
     },
     {
@@ -371,33 +371,33 @@
      "id": "83",
      "name": "Saalbach",
      "z": 975,
-     "n": 55,
-     "rmse": 4.7,
-     "bias": -2.7
+     "n": 63,
+     "rmse": 4.6,
+     "bias": -2.4
     },
     {
      "id": "12302",
      "name": "Saalbach",
      "z": 975,
-     "n": 55,
-     "rmse": 4.7,
-     "bias": -2.7
+     "n": 63,
+     "rmse": 4.6,
+     "bias": -2.4
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
-     "n": 55,
-     "rmse": 2.1,
-     "bias": -0.4
+     "n": 63,
+     "rmse": 2,
+     "bias": -0.3
     },
     {
      "id": "12231",
      "name": "Mittersill",
      "z": 783,
-     "n": 55,
-     "rmse": 2.1,
-     "bias": -0.4
+     "n": 63,
+     "rmse": 2,
+     "bias": -0.3
     }
    ]
   }
