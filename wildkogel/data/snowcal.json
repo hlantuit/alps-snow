@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-23T08:36:33.165Z",
- "used": false,
- "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
+ "generated": "2026-12-31T14:53:52.591Z",
+ "used": true,
+ "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1,
-  "dT": 0,
-  "grad": 0,
-  "ddfW": 2,
-  "ddfS": 5,
-  "twMid": 0.75,
-  "tauCold": 120,
-  "rhoCold": 350
+  "k": 1.087,
+  "dT": 0.125,
+  "grad": 0.037,
+  "ddfW": 0.5,
+  "ddfS": 3,
+  "twMid": 0.125,
+  "tauCold": 146.25,
+  "rhoCold": 342.5
  },
  "defaults": {
   "k": 1,
@@ -95,15 +95,15 @@
   },
   {
    "winter": "2026-27",
-   "observations": 295,
+   "observations": 335,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 10.2,
-    "calibrated": 10.3
+    "default": 10.1,
+    "calibrated": 10
    },
    "live": {
     "default": 5.6,
@@ -116,20 +116,20 @@
     "n": 882,
     "free": {
      "default": 9.6,
-     "calibrated": 5.5
+     "calibrated": 5.6
     },
     "live": {
      "default": 6.2,
-     "calibrated": 5.2
+     "calibrated": 5.1
     },
     "params": {
      "k": 1.1,
-     "dT": 0,
+     "dT": 0.125,
      "grad": 0,
-     "ddfW": 0.75,
-     "ddfS": 3.625,
-     "twMid": 0.188,
-     "tauCold": 161.25,
+     "ddfW": 0.625,
+     "ddfS": 3.5,
+     "twMid": 0.125,
+     "tauCold": 153.75,
      "rhoCold": 335
     }
    },
@@ -138,20 +138,20 @@
     "n": 1069,
     "free": {
      "default": 8.1,
-     "calibrated": 15.6
+     "calibrated": 14.8
     },
     "live": {
      "default": 5.3,
-     "calibrated": 5.8
+     "calibrated": 6
     },
     "params": {
-     "k": 1.387,
-     "dT": 0.313,
+     "k": 1.35,
+     "dT": 0.25,
      "grad": 0.138,
-     "ddfW": 0.625,
+     "ddfW": 0.563,
      "ddfS": 2.5,
-     "twMid": 0.219,
-     "tauCold": 120,
+     "twMid": 0.094,
+     "tauCold": 90,
      "rhoCold": 345
     }
    },
@@ -160,21 +160,21 @@
     "n": 975,
     "free": {
      "default": 11.6,
-     "calibrated": 8.6
+     "calibrated": 8.5
     },
     "live": {
      "default": 5,
-     "calibrated": 4
+     "calibrated": 4.1
     },
     "params": {
-     "k": 1.075,
-     "dT": 0,
-     "grad": 0,
-     "ddfW": 0.938,
-     "ddfS": 3.125,
-     "twMid": 0.375,
+     "k": 1.025,
+     "dT": 0.125,
+     "grad": 0.05,
+     "ddfW": 0.438,
+     "ddfS": 3,
+     "twMid": 0.125,
      "tauCold": 153.75,
-     "rhoCold": 347.5
+     "rhoCold": 342.5
     }
    },
    {
@@ -186,29 +186,29 @@
     },
     "live": {
      "default": 6.5,
-     "calibrated": 5.3
+     "calibrated": 5.2
     },
     "params": {
-     "k": 1.075,
-     "dT": 0,
+     "k": 1.063,
+     "dT": 0.063,
      "grad": 0,
-     "ddfW": 0.875,
-     "ddfS": 3.25,
-     "twMid": 0.344,
-     "tauCold": 146.25,
-     "rhoCold": 345
+     "ddfW": 0.688,
+     "ddfS": 3.125,
+     "twMid": 0.156,
+     "tauCold": 142.5,
+     "rhoCold": 342.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 295,
+    "n": 335,
     "free": {
-     "default": 4.1,
-     "calibrated": 4.2
+     "default": 4.8,
+     "calibrated": 5.9
     },
     "live": {
-     "default": 2.5,
-     "calibrated": 2.3
+     "default": 3.2,
+     "calibrated": 3.1
     },
     "params": {
      "k": 1.1,
@@ -233,40 +233,40 @@
      "name": "Hahnenkamm-Sonnenrast",
      "z": 1667,
      "n": 196,
-     "rmse": 26,
-     "bias": -16
+     "rmse": 12.2,
+     "bias": -4.3
     },
     {
      "id": "47",
      "name": "Krimml",
      "z": 1009,
      "n": 175,
-     "rmse": 3.7,
-     "bias": -1.7
+     "rmse": 2.6,
+     "bias": 0.8
     },
     {
      "id": "15105",
      "name": "Krimml",
      "z": 1009,
      "n": 175,
-     "rmse": 3.7,
-     "bias": -1.7
+     "rmse": 2.6,
+     "bias": 0.8
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 168,
-     "rmse": 1.7,
-     "bias": 0
+     "rmse": 2.1,
+     "bias": 0.4
     },
     {
      "id": "12231",
      "name": "Mittersill",
      "z": 783,
      "n": 168,
-     "rmse": 1.7,
-     "bias": 0
+     "rmse": 2.1,
+     "bias": 0.4
     }
    ]
   },
@@ -278,40 +278,40 @@
      "name": "Hahnenkamm-Sonnenrast",
      "z": 1667,
      "n": 217,
-     "rmse": 11.7,
-     "bias": -4
+     "rmse": 17.5,
+     "bias": 13.9
     },
     {
      "id": "47",
      "name": "Krimml",
      "z": 1009,
      "n": 207,
-     "rmse": 8.8,
-     "bias": -3.9
+     "rmse": 4.4,
+     "bias": 0.8
     },
     {
      "id": "15105",
      "name": "Krimml",
      "z": 1009,
      "n": 207,
-     "rmse": 8.8,
-     "bias": -3.9
+     "rmse": 4.4,
+     "bias": 0.8
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 219,
-     "rmse": 3.4,
-     "bias": -0.6
+     "rmse": 4.1,
+     "bias": -0.5
     },
     {
      "id": "12231",
      "name": "Mittersill",
      "z": 783,
      "n": 219,
-     "rmse": 3.4,
-     "bias": -0.6
+     "rmse": 4.1,
+     "bias": -0.5
     }
    ]
   },
@@ -323,40 +323,40 @@
      "name": "Hahnenkamm-Sonnenrast",
      "z": 1667,
      "n": 227,
-     "rmse": 28.2,
-     "bias": -20.6
+     "rmse": 19.5,
+     "bias": -14.4
     },
     {
      "id": "47",
      "name": "Krimml",
      "z": 1009,
      "n": 185,
-     "rmse": 7.3,
-     "bias": -4.3
+     "rmse": 4.7,
+     "bias": -2
     },
     {
      "id": "15105",
      "name": "Krimml",
      "z": 1009,
      "n": 185,
-     "rmse": 7.3,
-     "bias": -4.3
+     "rmse": 4.7,
+     "bias": -2
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 189,
-     "rmse": 4.2,
-     "bias": -2.2
+     "rmse": 3.5,
+     "bias": -1.8
     },
     {
      "id": "12231",
      "name": "Mittersill",
      "z": 783,
      "n": 189,
-     "rmse": 4.2,
-     "bias": -2.2
+     "rmse": 3.5,
+     "bias": -1.8
     }
    ]
   },
@@ -368,40 +368,40 @@
      "name": "Hahnenkamm-Sonnenrast",
      "z": 1667,
      "n": 238,
-     "rmse": 32.2,
-     "bias": -20.7
+     "rmse": 22.5,
+     "bias": -14.7
     },
     {
      "id": "47",
      "name": "Krimml",
      "z": 1009,
      "n": 211,
-     "rmse": 4.4,
-     "bias": -2.3
+     "rmse": 2.7,
+     "bias": 0.1
     },
     {
      "id": "15105",
      "name": "Krimml",
      "z": 1009,
      "n": 211,
-     "rmse": 4.4,
-     "bias": -2.3
+     "rmse": 2.7,
+     "bias": 0.1
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
      "n": 211,
-     "rmse": 5,
-     "bias": -2.4
+     "rmse": 4.3,
+     "bias": -1.9
     },
     {
      "id": "12231",
      "name": "Mittersill",
      "z": 783,
      "n": 211,
-     "rmse": 5,
-     "bias": -2.4
+     "rmse": 4.3,
+     "bias": -1.9
     }
    ]
   },
@@ -412,41 +412,41 @@
      "id": "12216",
      "name": "Hahnenkamm-Sonnenrast",
      "z": 1667,
-     "n": 75,
-     "rmse": 8.9,
-     "bias": -5.6
+     "n": 83,
+     "rmse": 7.5,
+     "bias": -1.8
     },
     {
      "id": "47",
      "name": "Krimml",
      "z": 1009,
-     "n": 55,
+     "n": 63,
      "rmse": 3.4,
-     "bias": 1.1
+     "bias": 1.8
     },
     {
      "id": "15105",
      "name": "Krimml",
      "z": 1009,
-     "n": 55,
+     "n": 63,
      "rmse": 3.4,
-     "bias": 1.1
+     "bias": 1.8
     },
     {
      "id": "195",
      "name": "Mittersill",
      "z": 783,
-     "n": 55,
-     "rmse": 1,
-     "bias": -0.4
+     "n": 63,
+     "rmse": 0.8,
+     "bias": -0.3
     },
     {
      "id": "12231",
      "name": "Mittersill",
      "z": 783,
-     "n": 55,
-     "rmse": 1,
-     "bias": -0.4
+     "n": 63,
+     "rmse": 0.8,
+     "bias": -0.3
     }
    ]
   }
