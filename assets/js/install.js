@@ -15,7 +15,7 @@ let prompt = null, button = null;
 
 const STYLE = `.install-app{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:4px;border:1px solid rgba(170,190,208,.32);background:rgba(15,23,38,.72);color:#dff3ff;font:600 14px/1 inherit;font-family:inherit;cursor:pointer}
 .install-app:hover{border-color:#9fd0f2}.install-app:focus-visible{outline:2px solid #9fd0f2;outline-offset:2px}.install-app svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.install-row{margin:0 0 14px}.b-side .install-row{margin:12px 0 0}
+.install-row{margin:0 0 14px}.day-say .install-row{margin:12px 0 0}
 .install-how{max-width:340px;border:1px solid rgba(170,190,208,.25);border-radius:6px;background:#1b2530;color:#f3f5f6;padding:22px;font:15px/1.5 inherit;font-family:inherit}.install-how::backdrop{background:rgba(3,6,12,.7)}
 .install-how b{font-size:17px}.install-how ol{margin:12px 0 18px;padding-left:22px}.install-how li{margin:8px 0}`;
 
@@ -27,9 +27,9 @@ function how() {
 }
 function show() {
   if (button || !T) return;
-  // home page: just below the map (on the map, its credits would cover the button); resort pages: under "Your ski day", near the top
+  // home page: just below the map (on the map, its credits would cover the button); resort pages: under the day chosen, near the top
   // (at the foot of the page, where it used to be, nobody found it)
-  const side = document.querySelector('.b-side'), at = document.querySelector('.list.reads') || side || document.querySelector('.about-resort > div'); if (!at) return;
+  const side = document.querySelector('.day-say'), at = document.querySelector('.list.reads') || side || document.querySelector('.about-resort > div'); if (!at) return;
   document.head.append(Object.assign(document.createElement('style'), { textContent: STYLE }));
   button = document.createElement('button'); button.type = 'button'; button.className = 'install-app';
   button.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg>${T[0]}`;

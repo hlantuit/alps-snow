@@ -185,7 +185,7 @@ function header(area, S, mode, lang, run, R) {
   const weather = `${R}${pagePath(mode === 'meteo' ? area : dom.villages[0].id, 'meteo', lang)}`; const wAttr = mode === 'pistes' ? ' data-weather' : '';
   // one menu for both kinds of page; on a runs or run page its links lead to the village page (data-weather, see site.js)
   const at = mode === 'meteo' ? '' : weather;
-  const sections = [['now', L('Aujourd’hui', 'Today'), 'now'], ['h48', L('Prévisions', 'Forecast'), 'h48 d15'], ['runs', L('Pistes', 'Runs'), 'map-sec runs-today runs'], ...(S.hasCams ? [['cams', 'Webcams']] : []), ['season', L('Saison', 'Season'), 'models season'], ['archive', L('Quand partir', 'When to go')]]
+  const sections = [['now', L('Aujourd’hui', 'Today'), 'now'], ['fc', L('Prévisions', 'Forecast'), 'fc charts'], ['runs', L('Pistes', 'Runs'), 'map-sec runs-today runs'], ...(S.hasCams ? [['cams', 'Webcams']] : []), ['season', L('Saison', 'Season'), 'models season'], ['archive', L('Quand partir', 'When to go')]]
     .map(([id, t, ids]) => `<a href="${at}#${id}"${ids && !at ? ` data-ids="${ids}"` : ''}${at ? wAttr : ''}${at && id === 'runs' ? ' class="on"' : ''}>${esc(t)}</a>`).join('');
   const name = mode === 'meteo' ? S.name : S.D.name; const sub = mode === 'meteo' && many ? S.D.name : Pin(lang, S.region);
   // every resort, grouped by domain (weather pages: the villages; runs pages: each domain's runs), and the map of the

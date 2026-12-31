@@ -57,7 +57,8 @@ if (process.env.TEXT) fs.writeFileSync(`${out}/text.txt`, await page.evaluate(()
 await page.screenshot({ path: `${out}/hero.png` });
 if (!process.env.HERO_ONLY) {
   await page.screenshot({ path: `${out}/full.png`, fullPage: true, timeout: 180000 });
-  for (const id of ['h48', 'd15', 'models', 'season', 'archive']) { const el = await page.$('#' + id); if (el) await el.screenshot({ path: `${out}/${id}.png`, timeout: 20000 }).catch(e => console.log('shot ' + id + ': ' + e.message.split('\n')[0])); }
+  await page.evaluate(() => { const d = document.querySelector('#charts details'); if (d) d.open = true; }); await page.waitForTimeout(800);
+  for (const id of ['fc', 'h48', 'd15', 'models', 'season', 'archive']) { const el = await page.$('#' + id); if (el) await el.screenshot({ path: `${out}/${id}.png`, timeout: 20000 }).catch(e => console.log('shot ' + id + ': ' + e.message.split('\n')[0])); }
 }
 console.log(`AREA FILES: ${areaFiles.length} requests, ${new Set(areaFiles).size} files`);
 console.log('ERRORS:\n' + errors.slice(0, 30).join('\n')); console.log('MISSES:\n' + [...misses].join('\n'));

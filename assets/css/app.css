@@ -213,8 +213,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .day.far .bar i { background: repeating-linear-gradient(135deg, #8fa9c4 0 2px, transparent 2px 5px); }
 .day.far .hi { color: var(--ink-2); font-weight: 700; white-space: nowrap; } .day.far .lo { white-space: nowrap; min-height: 1.2em; } .day.far .hi { min-height: 1.2em; }
 .day.far:hover { background: none; color: var(--ink-2); }
-.week2 { margin: 8px 0 0; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
-.week2 b { color: var(--ink); }
 .day.first-trend::before { content: attr(data-trend); position: absolute; top: -11px; left: 6px; font-size: 12px; color: var(--ink-2); white-space: nowrap; }
 .day.first-trend { border-left: 1px dashed var(--line-2); border-radius: 0 4px 4px 0; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -438,31 +436,31 @@ footer p { margin: 0 0 8px; }
 .legend.interactive .k { cursor: pointer; padding: 2px 7px; margin: -2px -1px; border-radius: 4px; transition: background .15s; }
 .legend.interactive .k:hover, .legend .k.pinned { background: rgba(243, 245, 246, 0.1); color: var(--ink); }
 
-/* Bulletin under the header */
-.bulletin { padding: 12px clamp(16px, 3vw, 36px) 13px; border-bottom: 1px solid var(--line); }
-.b-inner { max-width: 1400px; display: grid; grid-template-columns: auto 1fr; column-gap: 16px; row-gap: 4px; align-items: start; }
-.b-tag { grid-row: span 2; color: var(--ink); font-size: 16px; line-height: 1.5; font-weight: 700; } .b-tag svg { display: none; }
-#b-short { display: grid; grid-template-columns: max-content 1fr; gap: 3px 18px; font-size: 16px; line-height: 1.45; color: var(--ink); }
-#b-short p { display: contents; } #b-short b { font-weight: 700; }
-#b-more summary { cursor: pointer; width: fit-content; color: var(--ink-2); font-size: 14px; line-height: 1.6; } #b-more summary:hover { color: var(--ink); }
-#b-text { margin: 4px 0 2px; font-size: 15.5px; line-height: 1.55; color: var(--ink-2); max-width: 150ch; text-wrap: pretty; }
+/* The forecast (owner, 31 Dec 2026): the outlook, the strip of 14 days, and under it, in the same box, the day chosen: the white tab opens on it */
+.fc-say { margin: 4px 0 18px; max-width: 62em; font-size: 18px; line-height: 1.5; color: var(--ink); text-wrap: pretty; }
+.fc-box { background: var(--surface); border-radius: var(--radius); padding: 14px 18px 16px; }
+.fc-hint { margin: 0 0 14px; font-size: 14.5px; line-height: 1.45; color: var(--ink-2); }
+#fc-days .day[aria-pressed="true"] { border-radius: 4px 4px 0 0; }
+.fc-day { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 14px 44px; border-top: 4px solid var(--sign); padding: 18px 0 0; }
+.day-say h3 { margin: 0 0 6px; font-size: 22px; } .day-say h3::first-letter { text-transform: uppercase; }
+.day-say p { margin: 0 0 8px; font-size: 15.5px; line-height: 1.5; color: var(--ink-2); } .day-say p b { color: var(--ink); } .day-say .big { font-size: 18px; color: var(--ink); }
+.fc-tot { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line-2); font-size: 15px; line-height: 1.5; color: var(--ink-2); } .fc-tot p { margin: 0 0 3px; } .fc-tot b { color: var(--ink); } .fc-tot .q { font-size: 14px; }
+/* the bar of days under the map */
+.bar7 { padding-top: 0; margin-top: 0; grid-auto-columns: minmax(52px, 110px); } .bar7 .day { min-height: 36px; align-content: center; background: rgba(170, 190, 208, .11); } .bar7 .day[aria-pressed="true"] { background: var(--sign); }
+/* charts and full bulletin, under one title */
+.part { padding-top: 26px; } .part .sh h3 { font-size: 24px; }
+#b-text { margin: 4px 0 6px; font-size: 16px; line-height: 1.6; color: var(--ink-2); max-width: 90ch; text-wrap: pretty; }
 .b-meta { color: var(--ink-3); font-size: 13.5px; margin: 0; }
-.b-foot { display: flex; flex-wrap: wrap; gap: 0 18px; align-items: baseline; } #b-more[open] { flex-basis: 100%; }
-@media (max-width: 760px) {
-  .b-inner { grid-template-columns: 1fr; }
-  .b-tag { grid-row: auto; justify-self: start; }
-  #b-short { display: block; } #b-short p { display: block; margin: 0 0 7px; } #b-short b { display: block; }
-}
+#kpis-15 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .fc-day { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) { .fc-say { font-size: 16.5px; } .fc-box { padding: 12px 14px 14px; } .bar7 { grid-auto-columns: minmax(46px, 1fr); } #kpis-15 { grid-template-columns: minmax(0, 1fr); } #kpis-15 .kpi { border-left: 0; } #kpis-15 .kpi + .kpi { border-top: 1px solid var(--line); } }
 /* what the map shows and for which day */
 .map-day { max-width: var(--max); margin: 0 auto 14px; padding: 0 clamp(16px, 3vw, 36px); font-size: clamp(20px, 2vw, 24px); }
 
 #now-hs-hint { white-space: pre-line; }
 #now-hs i { font-style: normal; font-weight: 400; color: var(--ink-3); margin: 0 .22em; }
-/* Your ski day: right of the bulletin on a wide screen, under it elsewhere */
-.b-side { max-width: 620px; margin-top: 16px; } .b-side .open-line strong { color: var(--ink); }
-.dt-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; } .dt-head h2 { font-size: 18px; margin: 0; }
-.day-table table { width: 100%; border-collapse: collapse; margin-top: 8px; table-layout: fixed; font-size: 14.5px; line-height: 1.3; }
-.day-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.day-table table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 14.5px; line-height: 1.3; }
+.day-table caption { text-align: left; padding: 0 0 6px; font-size: 14.5px; color: var(--ink-2); } .day-table caption::first-letter { text-transform: uppercase; }
 .day-table th, .day-table td { text-align: left; vertical-align: top; padding: 6px 8px 6px 0; font-weight: 400; }
 .day-table th { font-weight: 700; } .day-table small { display: block; font-size: 13.5px; font-weight: 400; color: var(--ink-2); }
 .day-table tbody tr { border-top: 1px solid var(--line); }
@@ -470,11 +468,6 @@ footer p { margin: 0 0 8px; }
 .day-table .wx .a { stroke: #e8c25a; } .day-table .wx path.a:not(.r)[stroke-width] { stroke: #fff; } .day-table .wx .a.r { stroke: #79aef0; }
 .day-table .cm { color: var(--ink); font-weight: 700; white-space: nowrap; } .day-table .hard { font-weight: 700; } .day-table .past { opacity: .45; }
 .day-table p { margin: 6px 0 0; font-size: 14.5px; line-height: 1.45; color: var(--ink-2); } .day-table p b { color: var(--ink); }
-@media (min-width: 1200px) {
-  .bulletin:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); column-gap: 48px; align-items: start; }
-  .b-side { margin-top: 0; }
-}
-
 /* The map's block, one thing under the other: phones, also held sideways (up to 932 px wide) */
 @media (min-width: 961px) { .map-btns { justify-content: flex-start; } #btn-layers { display: none; } }
 @media (max-width: 960px) {

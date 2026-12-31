@@ -50,21 +50,25 @@
   </section>
 
 {{PRE}}
-  <!-- ======================= BULLETIN ======================= -->
-  <section class="bulletin" id="bulletin" aria-live="polite" hidden>
-    <div class="b-inner">
-      <div class="b-tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg><span id="b-label">Bulletin</span></div>
-      <div id="b-short"></div>
-      <div class="b-foot"><details id="b-more"><summary id="b-sum"></summary><p id="b-text"></p><p class="b-meta" id="b-range"></p><div class="b-meta" id="b-meta"></div></details></div>
-    </div>
-    <div class="b-side"><div class="day-table" id="day-table" hidden></div>
-    <a class="open-line" id="open-line" href="#runs" hidden></a></div>
-  </section>
-
   <main>
+    <!-- ======================= Forecast: the outlook, the day strip and the day chosen in it (owner, 31 Dec 2026) ======================= -->
+    <section class="block" id="fc">
+      <div class="sh"><h2 data-i18n="fc.title">Prévisions</h2><span class="overline" data-i18n="fc.span">14 jours</span></div>
+      <p class="fc-say" id="fc-say" aria-live="polite"></p>
+      <div class="fc-box">
+        <p class="fc-hint" id="fc-hint"></p>
+        <div id="fc-days"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
+        <div class="fc-day" id="fc-day" hidden><div class="day-say"><div id="day-say"></div><a class="open-line" id="open-line" href="#runs" hidden></a></div><div class="day-table" id="day-table"></div></div>
+        <div class="fc-tot" id="fc-tot" hidden></div>
+      </div>
+    </section>
+
+    <!-- ======================= Charts and the full bulletin, opened on demand ======================= -->
+    <section class="block fold" id="charts">
+      <details><summary class="sh"><h2 data-i18n="charts.title">Courbes et bulletin</h2><span class="overline" data-i18n="charts.what">heure par heure · neige par altitude · 15 jours · bulletin complet</span></summary>
     <!-- ======================= 48 h ======================= -->
-    <section class="block" id="h48">
-      <div class="sh"><h2 data-i18n="h48.title">Les 48 prochaines heures</h2><span class="overline">0 – 48 h</span></div>
+    <section class="part" id="h48">
+      <div class="sh"><h3 data-i18n="h48.title">Les 48 prochaines heures</h3></div>
       <div class="kpis" id="kpis-48"></div>
       <div class="grid cols-12">
         <div class="card span-8">
@@ -81,8 +85,8 @@
     </section>
 
     <!-- ======================= 15 days ======================= -->
-    <section class="block" id="d15">
-      <div class="sh"><h2 data-i18n="d15.title">Les 15 prochains jours</h2></div>
+    <section class="part" id="d15">
+      <div class="sh"><h3 data-i18n="d15.title">Les 15 prochains jours</h3></div>
       <p class="lead" data-i18n="d15.lead"></p>
       <div class="kpis" id="kpis-15"></div>
       <div class="grid cols-12">
@@ -101,6 +105,13 @@
         </div>
         </div></details>
       </div>
+    </section>
+
+    <section class="part" id="bulletin" hidden>
+      <div class="sh"><h3 id="b-label">Bulletin</h3></div>
+      <p id="b-text"></p><p class="b-meta" id="b-range"></p><div class="b-meta" id="b-meta"></div>
+    </section>
+      </details>
     </section>
 
     <!-- ======================= Map ======================= -->
