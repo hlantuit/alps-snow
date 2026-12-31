@@ -69,7 +69,7 @@ const DATA = JSON.parse(document.getElementById('home-data').textContent);
 
 const geo = await (await fetch(DATA.geo)).json();
 const [nw, se] = geo.corners;
-const ALPS = [[4.9, 43.6], [15.6, 48.2]]; // opening view: the whole arc
+const PHONE = matchMedia('(max-width: 640px)').matches, ALPS = PHONE ? [[5.2, 43.85], [14.75, 48]] : [[4.9, 43.6], [15.6, 48.2]]; // opening view: the whole arc, closer on a phone
 // a few cities, for bearings (names as on the spot)
 const CITIES = [['Genève', 6.143, 46.204], ['Lyon', 4.835, 45.764], ['Grenoble', 5.724, 45.188], ['Annecy', 6.129, 45.899], ['Nice', 7.262, 43.71],
   ['Torino', 7.686, 45.07], ['Milano', 9.19, 45.464], ['Bern', 7.447, 46.948], ['Zürich', 8.541, 47.377], ['Innsbruck', 11.404, 47.269],
@@ -101,7 +101,7 @@ const map = new maplibregl.Map({
       { id: 'borders', type: 'line', source: 'geo', filter: ['==', ['get', 'k'], 'border'], paint: { 'line-color': 'rgba(210,225,250,0.38)', 'line-width': 1, 'line-dasharray': [3, 2] } },
     ],
   },
-  bounds: ALPS, fitBoundsOptions: { padding: 10 },
+  bounds: ALPS, fitBoundsOptions: { padding: PHONE ? 6 : 10 },
   // on a phone the map is taller than the Alps are: limits as narrow as the arc would zoom in until its ends (28 areas
   // at its two ends) fall off the screen
   maxBounds: matchMedia('(max-width: 640px)').matches ? [[nw[0], 38], [se[0], 53]] : [[nw[0], se[1]], [se[0], nw[1]]], minZoom: 4, maxZoom: 14, maxPitch: 75,

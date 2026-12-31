@@ -138,7 +138,7 @@ export function meteogram(el, data) {
         g.append('line').attr('class', 'ref-line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', yy(0)).attr('y2', yy(0)).attr('stroke', '#5aa9ff').attr('opacity', .6);
         g.append('path').datum(A).attr('fill', 'rgba(234,241,251,.10)').attr('d', d3.area().x(px).y0(d => yy(d.tMin)).y1(d => yy(d.tMax)).curve(d3.curveMonotoneX));
         const line = d3.line().x(px).y(d => yy(d.t)).curve(d3.curveMonotoneX).defined(d => d.t !== null);
-        const series = [{ d: V, c: '#2370cd', w: 1.6, lab: zl(Z.low) }, { d: S, c: '#9dc8f7', w: 1.6, lab: zl(Z.top) }, { d: A, c: COLORS.consensus, w: 2.4, lab: zl(Z.base) }];
+        const series = [...(Z.low === Z.base ? [] : [{ d: V, c: '#2370cd', w: 1.6, lab: zl(Z.low) }]), { d: S, c: '#9dc8f7', w: 1.6, lab: zl(Z.top) }, { d: A, c: COLORS.consensus, w: 2.4, lab: zl(Z.base) }];
         series.forEach(s => g.append('path').datum(s.d).attr('fill', 'none').attr('stroke', s.c).attr('stroke-width', s.w).attr('stroke-linejoin', 'round').attr('stroke-linecap', 'round').attr('d', line));
         g.selectAll('circle.obs').data(OT).join('circle').attr('class', 'obs').attr('cx', d => x(paris(d.time))).attr('cy', d => yy(d.t)).attr('r', 2.6).attr('fill', COLORS.obs).attr('stroke', '#0b1220').attr('stroke-width', 1);
         // end labels with collision avoidance
@@ -230,7 +230,7 @@ export function meteogram(el, data) {
         const s = S[Math.min(i, S.length - 1)], v = V[Math.min(i, V.length - 1)];
         const o = d.time <= now ? O.find(r => r.time === d.time) : null;
         showTip(evt, `<div class="tt-title">${dayLabel(paris(d.time))} · ${hourLabel(paris(d.time))}</div>` +
-          row(zl(Z.base), `${fmt(d.t, 1)} °C`, COLORS.consensus) + row(zl(Z.top), `${fmt(s && s.t, 1)} °C`, '#9dc8f7') + row(zl(Z.low), `${fmt(v && v.t, 1)} °C`, '#2370cd') +
+          row(zl(Z.base), `${fmt(d.t, 1)} °C`, COLORS.consensus) + row(zl(Z.top), `${fmt(s && s.t, 1)} °C`, '#9dc8f7') + (Z.low === Z.base ? '' : row(zl(Z.low), `${fmt(v && v.t, 1)} °C`, '#2370cd')) +
           row(t('leg.snow'), `${fmt(d.cm, 1)} cm`, COLORS.snow) + row(t('leg.rain'), `${fmt(d.rain, 1)} mm`, COLORS.rain) +
           row(t('now.snowline'), d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)} m` : '–') +
           row(t('now.wind'), `${fmt(d.wind, 0)} / ${L('{0} km/h', '{0} km/h', fmt(d.gust, 0))}`) +

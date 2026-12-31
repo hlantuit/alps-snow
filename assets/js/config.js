@@ -53,6 +53,7 @@ export const ALL_DOMAINS = DOMAINS.map(d => ({ ...d.DOMAIN, villages: Object.val
 export const SITE = {
   ...D.COMMON,
   ...R,
+  low: R.low || R.base, // a village without a lower hamlet: five pages never started until 31 Dec 2026
   domain: D.DOMAIN.id,
   region: R.region || D.DOMAIN.region,
   tz: 'Europe/Paris',

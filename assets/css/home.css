@@ -44,10 +44,11 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 
 .hero { position: relative; }
 #alps-map { isolation: isolate; /* its labels stay under the title card */ height: calc(100vh - 57px); min-height: 460px; max-height: 1000px; background: var(--bg); }
-.intro { position: absolute; left: 22px; bottom: 26px; max-width: 420px; padding: 18px 20px; background: var(--bg); border-radius: 6px; pointer-events: none; }
+/* under the map, not on it: it hid resort names (owner, 31 Dec 2026) */
+.intro { max-width: 1240px; margin: 0 auto; padding: 24px 22px 0; }
 .intro h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.12; }
 .intro p { margin: 0 0 6px; color: var(--ink-2); font-size: 15px; }
-.intro .hint { color: var(--accent); margin: 0; font-size: 14px; font-weight: 600; }
+.intro .hint { color: var(--ink); margin: 0; font-size: 14px; font-weight: 600; }
 
 .city { color: rgba(220, 230, 245, 0.55); font: 500 12px var(--font); pointer-events: none; text-shadow: 0 1px 3px #000; white-space: nowrap; }
 /* major mountains (assets/js/major-peaks.js): a triangle on the summit and the name in italics, never hidden */
@@ -162,8 +163,8 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
   .top .langs { margin-left: auto; }
   /* The map leaves the bottom third of the screen to the page: a map as tall as the screen hid that anything follows
      (svh: the height with the browser's bars shown). The title stands under it, not on it. */
-  #alps-map { height: calc(66vh - 94px); height: calc(66svh - 94px); min-height: 340px; }
-  .intro { position: static; max-width: none; padding: 14px 20px 0; background: none; border: 0; border-radius: 0; }
+  #alps-map { height: clamp(300px, 92vw, 66vh); height: clamp(300px, 92vw, 66svh); min-height: 0; } /* as tall as the Alps need at this width */
+  .intro { padding: 14px 20px 0; }
   .intro h1 { font-size: 19px; }
   .intro p:not(.hint) { display: none; }
   .list.reads { padding-top: 14px; }
@@ -237,13 +238,13 @@ a.tday:hover { background: #1d2833; }
 .tday .nm { grid-area: nm; font-size: 14.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; align-self: end; }
 .tday small { grid-area: s; font-size: 12px; color: var(--ink-3, #7f8ba3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tday.more { grid-template-areas: "k" "nm"; grid-template-columns: auto; align-content: center; }
-.tday.more .nm { color: #9fc9ff; font-weight: 600; font-size: 13.5px; }
+.tday.more .nm { color: var(--ink); text-decoration: underline; text-decoration-color: rgba(170, 190, 208, .45); text-underline-offset: 3px; font-weight: 600; font-size: 13.5px; }
 @media (max-width: 760px) {
-  .today-c { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 82%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
-  .today-c::-webkit-scrollbar { display: none; }
-  .tday { scroll-snap-align: start; }
+  /* one under the other: in a row to swipe, the second was cut and the third unseen */
+  .today-c { grid-template-columns: minmax(0, 1fr); gap: 5px; }
+  .tday { grid-template-columns: 92px 1fr; grid-template-areas: "v k" "v nm" "v s"; padding: 6px 12px; }
   .tday .nm, .tday small { white-space: normal; }
-  .tday.more { grid-auto-columns: auto; min-width: 150px; }
+  .tday.more { grid-template-columns: auto 1fr; grid-template-areas: "k nm"; padding: 10px 12px; } .tday.more .nm { justify-self: end; }
 }
 
 /* "Where to ski tomorrow?" (assets/js/ski-finder.js), under the map; the button in the "Today" line leads to it */
@@ -283,3 +284,4 @@ a.tday:hover { background: #1d2833; }
 .fd-m[hidden], .fd-cmp[hidden] { display: none; }
 .fd-cmp { display: inline-block; margin: 12px 0 0 8px; padding: 9px 4px; color: var(--ink); font-size: 15px; font-weight: 600; text-underline-offset: 3px; }
 .fd-h { max-width: 100ch; margin: 14px 0 0; color: var(--ink-3); font-size: 13px; }
+@media (max-width: 760px) { .today-h { gap: 6px; } .today-h small { flex: 1 1 60%; } .go-ski, .go-ski + .go-ski { flex: 1 1 0; margin: 0; display: flex; align-items: center; justify-content: center; min-height: 40px; padding: 4px 8px; text-align: center; line-height: 1.2; } }

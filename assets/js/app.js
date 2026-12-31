@@ -385,7 +385,7 @@ function renderKpis48() {
 
 function render48() {
   how('h48', L('Zone grisée : écart entre les {0} modèles météo. Bandes sombres : nuit.', 'Shaded: range of the {0} weather models. Dark bands: night.', Object.keys(S.fc.series).length), S.verif ? t('h48.how') : verifMethods().replace(/<[^>]+>/g, ''), t('alt.how'));
-  C.legend('leg-48', [{ color: COLORS.consensus, label: zm(BZ) }, { color: '#9dc8f7', label: zm(TZ) }, { color: '#2370cd', label: zm(LZ) }, { color: COLORS.snow, label: t('leg.snow'), shape: 'sq' }, { color: COLORS.rain, label: t('leg.rain'), shape: 'sq' }, { color: COLORS.obs, label: L('Mesuré ({0}, {1})', 'Measured ({0}, {1})', SITE.auto.short, zm(SITE.auto.elev)), shape: 'dot' }]);
+  C.legend('leg-48', [{ color: COLORS.consensus, label: zm(BZ) }, { color: '#9dc8f7', label: zm(TZ) }, ...(LZ === BZ ? [] : [{ color: '#2370cd', label: zm(LZ) }]), { color: COLORS.snow, label: t('leg.snow'), shape: 'sq' }, { color: COLORS.rain, label: t('leg.rain'), shape: 'sq' }, { color: COLORS.obs, label: L('Mesuré ({0}, {1})', 'Measured ({0}, {1})', SITE.auto.short, zm(SITE.auto.elev)), shape: 'dot' }]);
   C.meteogram('chart-48', { base: S.cons[BZ], top: S.cons[TZ], low: S.cons[LZ], z: { base: BZ, top: TZ, low: LZ }, names: { base: SITE.base.name, top: SITE.top.short }, now: S.now, obs: S.obs, more: S.more48 });
   const b = $('more-48'); b.hidden = false; b.setAttribute('aria-expanded', String(!!S.more48)); b.textContent = S.more48 ? L('Moins de courbes', 'Fewer charts') : L('Plus de courbes : limite pluie-neige, vent, nuages', 'More charts: rain–snow line, wind, clouds');
   b.onclick = () => { S.more48 = !S.more48; render48(); };
