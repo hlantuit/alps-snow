@@ -71,8 +71,8 @@ jobs:
           git add -- */pistes/data
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
           git commit -m "Runs data: refresh $(date -u +%F), part ${{ matrix.part }}"
-          # the parts touch different folders; retry if the pushes race
-          for i in 1 2 3 4 5 6; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20)); done
+          # the parts touch different folders; retry if the pushes race. autostash: npm install changes package-lock.json, and the pull then refuses
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash -X theirs && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((5 + RANDOM % 20)); done
           exit 1
   pages:
     needs: build

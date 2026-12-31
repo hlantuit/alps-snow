@@ -159,7 +159,7 @@ jobs:
           # fresher file wins (in a rebase, "theirs" is the commit being replayed); retry if the pushes race
           for i in 1 2 3 4 5 6; do
             git pull --rebase -X theirs && git push && exit 0
-            git rebase --abort 2>/dev/null; sleep $((5 + RANDOM % 20))
+            git rebase --abort 2>/dev/null || true; sleep $((5 + RANDOM % 20))
           done
           exit 1
 
