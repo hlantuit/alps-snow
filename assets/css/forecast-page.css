@@ -22,7 +22,7 @@
 .fcp .wx-c { max-width: none; margin: 12px 0 10px; color: var(--ink); min-height: 3.1em; } .wx-c b { margin-right: 6px; } .wx-c[hidden], .wx-l[hidden] { display: none !important; }
 .wx-l { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; font-size: 14px; color: var(--ink-2); } .wx-l i { font-style: normal; } .wx-l > span { display: inline-flex; align-items: center; gap: 7px; }
 .wx-l .bar { width: 170px; height: 10px; border-radius: 2px; } .wx-l .bar.t { background: linear-gradient(90deg, #7fb2e3, #478abf 18%, #2f678e 33%, #264a63 45%, #303f4d 55%, #6b5148 65%, #a66a4a 75%, #d68c54 88%, #f2c384); } .wx-l .bar.w { background: linear-gradient(90deg, #1c2f3f, #245672 32%, #3a86a3 54%, #8cc3c9 76%, #f4ecd2); }
-.wx-l .bar + .lbl { margin-left: -10px; } .wx-l .lbl i:nth-child(2) { color: var(--ink); }
+.wx-l .scale b { color: var(--ink); font-weight: 600; white-space: nowrap; }
 .wx-l .ds, .wx-l .dr { width: 22px; height: 6px; background: radial-gradient(circle, #fff 2.6px, transparent 3px) 0 0 / 7.3px 6px; } .wx-l .dr { background-image: radial-gradient(circle, #7fd0e6 2.6px, transparent 3px); }
 .wx-l .ln { width: 22px; height: 2px; background: #fff; } .wx-l .al { width: 18px; height: 10px; border: 2px solid #ffd630; border-radius: 4px; }
 /* the explanation */
@@ -32,7 +32,8 @@
 .wk { min-width: 640px; padding: 4px 16px 8px; } .wk > div { display: grid; grid-template-columns: minmax(170px, 1.7fr) repeat(6, 1fr) 74px; align-items: end; border-top: 1px solid rgba(170, 190, 208, 0.14); }
 .wk > .h { border: 0; } .wk > .h span { padding: 10px 0; text-align: center; font-size: 15px; color: var(--ink-2); } .wk > div > b { align-self: center; font-weight: 600; line-height: 1.25; }
 .wk [role="cell"] { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; min-height: 104px; padding: 6px 0; }
-.wk [role="cell"] i { width: 62%; background: linear-gradient(#e8f4fc, #6ea0d6); border-radius: 3px 3px 0 0; margin-bottom: 4px; } .wk strong { font: 700 20px/1.1 var(--head); } .fcp .wk small { font-size: 13px; line-height: 1.3; }
+.wk [role="cell"] i { width: 62%; background: #cfe4fa; margin-bottom: 4px; } .wk strong { font: 700 20px/1.1 var(--head); color: #9fd0f2; } .wk .z { color: var(--ink-3); font-weight: 600; } .fcp .wk small { font-size: 13px; line-height: 1.3; color: var(--ink-2); }
+.fcp td b { color: #9fd0f2; } .fcp p a { color: var(--ink); text-decoration: underline; text-decoration-color: rgba(170, 190, 208, .45); text-underline-offset: 3px; } .fcp p.wx-l { display: block; margin: 10px 0 0; font-size: 16px; color: var(--ink); }
 .fcp .wk .sum { justify-content: center; } .fcp .wk .sum strong { font-size: 26px; }
 /* snow on the relief */
 .spans .key { display: inline-flex; align-items: center; gap: 14px; margin-left: auto; font-size: 14px; color: var(--ink-2); } .key span { display: inline-flex; align-items: center; gap: 5px; } .key circle, .amap circle { fill: #eaf5fd; fill-opacity: .82; stroke: #11181f; stroke-width: 1; }
@@ -44,7 +45,7 @@
   .wx, .amap { margin-left: -12px; margin-right: -12px; } .wx-m, .amap { border-radius: 0; } .wx-m { aspect-ratio: 1 / 1; } .wx-i { width: 160%; left: -42%; right: auto; }
   .lab .v { font-size: 29px; } .lab .p { font-size: 34px; } .lab .L, .lab .H { font-size: 84px; }
   .wx-t, .wx-c, .wx-l { padding: 0 12px; } .wx-d { padding: 0 6px; gap: 3px; } .fcp .wx-d button { font-size: 13px; min-height: 48px; } .fcp .wx-d .play { flex-basis: 40px; }
-  .wx-t { align-items: stretch; } .wx-l .bar + .lbl { margin-left: 0; } .wx-l .bar { width: 100%; }
+  .wx-t { align-items: stretch; } .wx-l .scale { flex: 1 0 100%; } .wx-l .bar { flex: 1 1 60px; width: auto; }
   .fcp .wx-t button { flex: 1; padding: 10px 6px; font-size: 15px; } .fcp .wx-c { min-height: 6.2em; }
   .wk { min-width: 0; padding: 0 10px 6px; } .wk > div { grid-template-columns: repeat(6, 1fr) 48px; } .wk > .h span:first-child { display: none; } .wk > div > b { grid-column: 1 / -1; padding-top: 10px; } .wk [role="cell"] { min-height: 92px; } .fcp .wk small { font-size: 12px; } .fcp .wk .sum strong { font-size: 22px; }
   .spans .key { margin-left: 0; gap: 10px; } .amap > div { width: 125%; left: -8%; }

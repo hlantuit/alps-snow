@@ -35,9 +35,12 @@ if (el) {
   function card({ r, d }) {
     const li = node('li'), a = node('a'), wind = d[2] <= 30 ? t.calm : d[2] >= 80 ? say(t.storm, num(d[2])) : d[2] >= 60 ? say(t.strong, num(d[2])) : d[2] >= 45 ? say(t.windy, num(d[2])) : '';
     a.href = r.urls[S.pos ? r.at.reduce((b, v, i) => (line(S.pos, v) < line(S.pos, r.at[b]) ? i : b), 0) : 0]; // the village nearest to the start: an area's own page has no forecast
-    const nm = node('b', '', r.name); nm.translate = false; a.append(nm, node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
-      node('span', 'wx', [...(d[5] ? d[5].map(x => `${cap(weekday(x[0]))}${loc.startsWith('fr') ? ' ' : ''}: ${loc.startsWith('de') ? t[x[1]] : t[x[1]]?.toLowerCase()}, ${num(x[3])} °C`) : [t[d[1]], `${num(d[3])} °C`]), wind].filter(Boolean).join(' · ')),
-      node('span', '', say(t.ground, num(r.cm), num(r.low), num(r.lz)) + (d[4] >= 1 ? `, ${say(d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : t.fresh, num(d[4]), weekday(d[0]))}` : '') + (r.model ? ` · ${t.model}` : '')));
+    // fresh snow large beside the name (owner, 31 Dec 2026), the wind that may close lifts in orange on its own line
+    const nm = node('b', '', r.name), head = node('span', 'hd'), blow = d[2] >= 60; nm.translate = false; head.append(nm);
+    if (d[4] >= 1) { const f = node('span', 'new'); f.append(node('strong', '', `+${num(d[4])}\u00a0cm`), node('small', '', d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : say(t.fresh, weekday(d[0])))); head.append(f); }
+    a.append(head, node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
+      node('span', 'wx', [...(d[5] ? d[5].map(x => `${cap(weekday(x[0]))}${loc.startsWith('fr') ? ' ' : ''}: ${loc.startsWith('de') ? t[x[1]] : t[x[1]]?.toLowerCase()}, ${num(x[3])} °C`) : [t[d[1]], `${num(d[3])} °C`]), blow ? '' : wind].filter(Boolean).join(' · ')),
+      ...(blow ? [node('span', 'warn', cap(wind))] : []), node('span', '', say(t.ground, num(r.cm), num(r.low), num(r.lz)) + (r.model ? ` · ${t.model}` : '')));
     li.append(a); return li;
   }
   // what the day is good for, until the visitor chooses: fresh snow when it falls in a few places within reach, else sun, else no wish

@@ -264,7 +264,11 @@ a.tday:hover { background: #1d2833; }
 .fd-r { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
 .fd-r a { display: block; height: 100%; box-sizing: border-box; padding: 10px 14px; border-radius: 6px; background: #1b2530; color: var(--ink-2); font-size: 15px; line-height: 1.45; text-decoration: none; }
 .fd-r a:hover { background: #24313f; }
-.fd-r b { margin-right: 8px; color: var(--ink); font: 700 19px/1.25 var(--head); }
+.fd-r b { color: var(--ink); font: 700 19px/1.25 var(--head); }
+.fd-r .hd { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin: 0; } .fd-r .new { flex: none; margin: 0; text-align: right; } .fd-r .new strong { display: block; color: #9fd0f2; font: 700 28px/1 var(--head); white-space: nowrap; } .fd-r .new small { color: var(--ink-2); }
+/* pale blue = amounts of snow, orange = wind that may close lifts, always with words (owner, 31 Dec 2026) */
+.sn { color: #9fd0f2; font-weight: 700; } .warn, .fd-r .warn, .fcp .say .warn { color: #ff7a59; font-weight: 700; }
+.warn::before { content: '!'; display: inline-block; width: 1.05em; margin-right: .35em; background: #ff7a59; color: #11181f; clip-path: polygon(50% 0, 100% 100%, 0 100%); font: 800 .8em/1.15 var(--head); text-align: center; vertical-align: .06em; }
 .fd-r small { color: var(--ink-3); font-size: 13px; }
 .fd-r span { display: block; margin-top: 3px; }
 .fd-r .wx { color: var(--ink); font-weight: 600; }

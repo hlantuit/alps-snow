@@ -89,17 +89,10 @@ export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePat
     const lede = [even ? L('À mi-pistes, comptez environ {0} cm d’un bout à l’autre des Alpes.', 'Half-way up the runs, expect about {0} cm from one end of the Alps to the other.', n5(med(rows.map(r => r.s3)))) : best.s3 >= 2 && Z.s3 < 1 ? L('À mi-pistes, comptez environ {0} cm {1}, et presque rien {2}.', 'Half-way up the runs, expect about {0} cm {1}, and next to nothing {2}.', n5(a3), IN, NM[Z.g][1]) : best.s3 >= 2 ? L('À mi-pistes, comptez environ {0} cm {1}, contre {2} cm {3}.', 'Half-way up the runs, expect about {0} cm {1}, against {2} cm {3}.', n5(a3), IN, n5(Z.s3), NM[Z.g][1]) : L('D’ici {0} soir, il ne tombera nulle part plus de 2 cm.', 'By {0} evening, no ski area gets more than 2 cm.', d3),
       best.s3 >= 5 ? L('Domaine le mieux servi : {0}, avec {1} cm (sans doute entre {2} et {3}).', 'Most of all at {0}: {1} cm, probably between {2} and {3}.', best.d.name, n(best.s3), ...snowRange(best.s3, 'near').map(v => n(v))) : ''].filter(Boolean).join(' ');
 
-    // the situation, from the maps
-    const say = [];
+    // the explanation. Lows, highs and wind are said once, under each map; the jet stream with its own map (owner, 31 Dec 2026)
+    const say = []; let jet = '';
     if (frames.length >= 3) {
-      const f0 = frames[0], s0 = steer(f0), one = [], d0 = wd(f0.date), at = m => near(PL, m.lon, m.lat);
-      if (s0.low) one.push(L('{0}, une dépression ({1} hPa) est centrée {2}.', 'On {0}, a low ({1} hPa) lies {2}.', d0, s0.low.p, at(s0.low)));
-      if (s0.high) one.push(azores(s0.high) ? (s0.low ? L('L’anticyclone des Açores, lui, culmine à {0} hPa.', 'The Azores high stands at {0} hPa.', s0.high.p) : L('{0}, l’anticyclone des Açores culmine à {1} hPa.', 'On {0}, the Azores high stands at {1} hPa.', d0, s0.high.p))
-        : s0.low ? L('Un anticyclone ({0} hPa) s’étend {1}.', 'A high ({0} hPa) lies {1}.', s0.high.p, at(s0.high)) : L('{0}, un anticyclone ({1} hPa) s’étend {2}.', 'On {0}, a high ({1} hPa) lies {2}.', d0, s0.high.p, at(s0.high)));
-      if (one.length > 1) one.splice(0, 2, one.slice(0, 2).map(cap).join(' '));
-      one.push(f0.w500[1] >= 25 ? L('En altitude, un {0} souffle à {1} km/h sur les Alpes.', 'High up, the wind over the Alps is {0}, at {1} km/h.', WD[oct(f0.w500[0])], Math.round(f0.w500[1] / 10) * 10) : L('En altitude, il n’y a presque pas de vent sur les Alpes.', 'High up, there is little wind over the Alps.'));
-      const soon = frames.filter(f => dates.indexOf(f.date) < 3); if (Math.max(...soon.map(f => f.jet)) >= 180) { const j = soon.reduce((x, y) => (y.jet > x.jet ? y : x)); one.push(L('Le courant-jet, ce fleuve d’air qui file vers 9 km d’altitude et guide les perturbations, passe au-dessus des Alpes {0}, à {1} km/h.', 'The jet stream, the ribbon of very fast winds about 9 km up that steers the weather systems, crosses the range on {0} at {1} km/h.', wd(j.date), Math.round(j.jet / 10) * 10)); }
-      say.push([L('La situation', 'The situation'), one]);
+      const soon = frames.filter(f => dates.indexOf(f.date) < 3); if (Math.max(...soon.map(f => f.jet)) >= 180) { const j = soon.reduce((x, y) => (y.jet > x.jet ? y : x)); jet = (L('Le courant-jet, ce fleuve d’air qui file vers 9 km d’altitude et guide les perturbations, passe au-dessus des Alpes {0}, à {1} km/h.', 'The jet stream, the ribbon of very fast winds about 9 km up that steers the weather systems, crosses the range on {0} at {1} km/h.', wd(j.date), Math.round(j.jet / 10) * 10)); }
       // which side gets the snow: said only when our own amounts agree with the wind
       const first = frames.filter(f => dates.indexOf(f.date) < 3), side = g => mean(reg.filter(r => g.includes(r.g)).map(r => r.s3)), dom = first.map(f => oct(f.w700[0])), many = q => dom.filter(x => q.includes(x)).length >= 2, two = [];
       const gap = (a, b) => (a + 1) / (b + 1), we = gap(side(WEST), side(EAST)), ns = gap(side(NORTH), side(SOUTH)), far = Math.max(we, 1 / we), up = Math.max(ns, 1 / ns);
@@ -110,7 +103,7 @@ export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePat
         else two.push(many([3, 4, 5]) ? L('L’air humide de la Méditerranée bute sur le versant sud des Alpes, s’élève et y lâche l’essentiel de sa neige. Côté nord, le foehn assèche l’air.', 'Moist air from the Mediterranean meets the southern side of the Alps, rises and leaves most of its snow there. In the north, the foehn dries the air.') : L('Le versant sud des Alpes est nettement mieux servi que le versant nord.', 'The southern side of the Alps gets clearly more snow than the northern side.'));
       }
       const wetL = rows.filter(r => r.rain).map(r => r.rain); if (wetL.length > rows.length / 3) { const q = [...wetL].sort((x, y) => x - y), lo = Math.round(q[Math.floor(q.length * .1)] / 100) * 100, hi = Math.round(q[Math.floor(q.length * .9)] / 100) * 100; two.push(L('Au plus haut, la limite pluie-neige grimpe entre {0} et {1} m selon les massifs. Plus bas, la pluie s’en mêle.', 'At its highest, the rain-snow line climbs to between {0} and {1} m depending on the area: below it, some of this falls as rain.', lo, hi)); }
-      const gust = rows.filter(r => Math.max(...r.peak.slice(0, 3).map(x => x || 0)) >= 80).length; if (gust >= rows.length * .15) two.push(L('Ça va souffler fort sur les sommets : des rafales à plus de 80 km/h dans {0} domaines sur {1}. Des remontées mécaniques pourraient rester fermées.', 'The wind will be very strong at the top: gusts above 80 km/h at the summit of {0} of {1} ski areas. Lifts may close.', gust, rows.length));
+      const gust = rows.filter(r => Math.max(...r.peak.slice(0, 3).map(x => x || 0)) >= 80).length; if (gust >= rows.length * .15) two.push('!' + L('Ça va souffler fort sur les sommets : des rafales à plus de 80 km/h dans {0} domaines sur {1}. Des remontées mécaniques pourraient rester fermées.', 'The wind will be very strong at the top: gusts above 80 km/h at the summit of {0} of {1} ski areas. Lifts may close.', gust, rows.length));
       if (two.length) say.push([L('D’ici {0} soir', 'By {0} evening', d3), two]);
       // the rest of the week
       const T = frames.map(f => f.t850), drop = T.slice(1).map((t, i) => t - T[i]), k = drop.reduce((b, x, i) => (Math.abs(x) > Math.abs(drop[b]) ? i : b), 0), three = [], late = reg.map(r => ({ g: r.g, cm: r.s6 - r.s3 })).sort((x, y) => y.cm - x.cm);
@@ -118,6 +111,8 @@ export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePat
       three.push(late[0].cm >= 5 ? L('D’ici {0} soir, on attend encore environ {1} cm {2}. Mais à cette échéance, la prévision est moins sûre.', 'By {0} evening, expect about {1} cm more {2}. This part of the forecast is less certain.', d6, n5(late[0].cm), NM[late[0].g][1]) : L('Ensuite, peu ou pas de neige jusqu’à {0} soir.', 'After that, little or no snow until {0} evening.', d6));
       say.push([L('La tendance', 'What comes next'), three]);
     }
+
+    const tidy = s => ((lang === 'fr' ? s.replace(/ (?=[?:;!»%])/g, '\u00a0') : s)).replace(/(\d) (?=(?:cm|m|km\/[hu]|°C|hPa|%)(?![a-z]))/g, '$1\u00a0');
 
     // under each map, its day in one line
     const capOf = f => { const s = steer(f), i = dates.indexOf(f.date), m = med(rows.map(r => r.cm[i])); return [s.low && L('Dépression {0} ({1} hPa)', 'Low {0} ({1} hPa)', near(PL, s.low.lon, s.low.lat), s.low.p), s.high && (azores(s.high) ? L('anticyclone des Açores ({0} hPa)', 'Azores high ({0} hPa)', s.high.p) : L('anticyclone {0} ({1} hPa)', 'high {0} ({1} hPa)', near(PL, s.high.lon, s.high.lat), s.high.p)), L('{0} à {1} km/h en altitude', '{0} wind at {1} km/h high above the Alps', WD[oct(f.w500[0])], Math.round(f.w500[1] / 10) * 10), L('{0} à 1500 m', '{0} at 1500 m', deg(f.t850)), m < 1 ? L('moins de 1 cm de neige dans plus de la moitié des domaines', 'less than 1 cm of snow in more than half of the ski areas') : L('au moins {0} cm de neige dans un domaine sur deux', '{0} cm of snow or more in half of the ski areas', n(m))].filter(Boolean).join(' · '); };
@@ -129,13 +124,14 @@ export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePat
       <div class="wx-m" data-p="${esc(JSON.stringify(frames.map(f => src('p', f))))}" data-j="${esc(JSON.stringify(frames.map(f => src('j', f))))}"><div class="wx-i"><img src="${src('p', frames[0])}" width="${wx.w}" height="${wx.h}" alt="${esc(L('Carte de la pression, de la température et des précipitations en Europe, {0}', 'Map of pressure, temperature and precipitation over Europe, {0}', D({ weekday: 'long', day: 'numeric', month: 'long' }, frames[0].date)))}">${frames.map(labels).join('')}</div></div>
       <div class="wx-d" role="group" aria-label="${esc(L('Le jour', 'The day'))}"><button type="button" class="play" aria-label="${esc(L('Faire défiler les jours', 'Play the days'))}"></button>${frames.map((f, i) => `<button type="button" data-i="${i}" aria-pressed="${!i}">${dayTag(f.date)}</button>`).join('')}</div>
       ${frames.map((f, i) => `<p class="wx-c" data-i="${i}"${i ? ' hidden' : ''}><b>${esc(cap(D({ weekday: 'long', day: 'numeric', month: 'long' }, f.date)))}</b> ${esc(capOf(f))}</p>`).join('')}
-      <div class="wx-l" data-k="p"><span class="bar t"></span><span class="lbl"><i>${deg(-20)}</i><i>${esc(L('température vers 1500 m', 'temperature at about 1500 m'))}</i><i>${deg(20)}</i></span><span><i class="ds"></i>${esc(L('neige', 'snow'))}</span><span><i class="dr"></i>${esc(L('pluie', 'rain'))}</span><span><i class="ln"></i>${esc(L('pression, tous les 5 hPa', 'pressure, every 5 hPa'))}</span><span><i class="al"></i>${esc(L('les Alpes', 'the Alps'))}</span></div>
-      <div class="wx-l" data-k="j" hidden><span class="bar w"></span><span class="lbl"><i>40</i><i>${esc(L('vent à 9 km d’altitude, en km/h', 'wind 9 km up, in km/h'))}</i><i>280</i></span><span><i class="al"></i>${esc(L('les Alpes', 'the Alps'))}</span></div>
+      <div class="wx-l" data-k="p"><span class="scale">${esc(L('température vers 1500 m', 'temperature at about 1500 m'))}<b>${deg(-20)}</b><i class="bar t"></i><b>${deg(20)}</b></span><span><i class="ds"></i>${esc(L('neige', 'snow'))}</span><span><i class="dr"></i>${esc(L('pluie', 'rain'))}</span><span><i class="ln"></i>${esc(L('pression, tous les 5 hPa', 'pressure, every 5 hPa'))}</span><span><i class="al"></i>${esc(L('les Alpes', 'the Alps'))}</span></div>
+      <div class="wx-l" data-k="j" hidden><span class="scale">${esc(L('vent à 9 km d’altitude, en km/h', 'wind 9 km up, in km/h'))}<b>40</b><i class="bar w"></i><b>280</b></span><span><i class="al"></i>${esc(L('les Alpes', 'the Alps'))}</span></div>${jet ? `
+      <p class="wx-l" data-k="j" hidden>${esc(tidy(cap(jet)))}</p>` : ''}
     </section>` : '';
 
     // the week by region
     const top = Math.max(20, ...reg.flatMap(r => r.cm));
-    const week = `<div class="wk" role="table" aria-label="${esc(L('La semaine, région par région', 'The week, region by region'))}"><div role="row" class="h"><span role="columnheader"></span>${dates.map(d => `<span role="columnheader">${dayTag(d)}</span>`).join('')}<span role="columnheader" class="sum">${esc(L('Total', 'Total'))}</span></div>${reg.map(r => `<div role="row"><b role="rowheader">${esc(NM[r.g][0])}</b>${r.cm.map((v, i) => `<span role="cell"><i style="height:${v < .5 ? 0 : Math.max(3, Math.round(58 * Math.sqrt(v / top)))}px"></i><strong>${v < .5 ? '0' : v < 1 ? '&lt; 1' : n(v)}</strong>${r.line[i] != null && v >= .5 ? `<small>${n(Math.round(r.line[i] / 50) * 50)} m</small>` : '<small>&nbsp;</small>'}</span>`).join('')}<span role="cell" class="sum"><strong>${n(r.s6)}</strong><small>cm</small></span></div>`).join('')}</div>`;
+    const week = `<div class="wk" role="table" aria-label="${esc(L('La semaine, région par région', 'The week, region by region'))}"><div role="row" class="h"><span role="columnheader"></span>${dates.map(d => `<span role="columnheader">${dayTag(d)}</span>`).join('')}<span role="columnheader" class="sum">${esc(L('Total', 'Total'))}</span></div>${reg.map(r => `<div role="row"><b role="rowheader">${esc(NM[r.g][0])}</b>${r.cm.map((v, i) => `<span role="cell"><i style="height:${v < .5 ? 0 : Math.max(3, Math.round(58 * Math.sqrt(v / top)))}px"></i><strong${v < .5 ? ' class="z"' : ''}>${v < .5 ? '0' : v < 1 ? '&lt; 1' : n(v)}</strong>${r.line[i] != null && v >= .5 ? `<small>${n(Math.round(r.line[i] / 50) * 50)} m</small>` : '<small>&nbsp;</small>'}</span>`).join('')}<span role="cell" class="sum"><strong>${n(r.s6)}</strong><small>cm</small></span></div>`).join('')}</div>`;
 
     // every area on the relief of the Alps (Mercator, corners of the picture in home.js)
     const [w0, n0, e0, s0_] = relief, my = la => Math.log(Math.tan(Math.PI / 4 + la * Math.PI / 360)), X = lo => (lo - w0) / (e0 - w0) * 1000, Y = la => (my(n0) - my(la)) / (my(n0) - my(s0_)) * 1000 * 1536 / 2304, rad = v => (v < 1 ? 2.2 : Math.min(21, 1.65 * Math.sqrt(v)));
@@ -153,7 +149,7 @@ export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePat
     const when = first(fmt({ day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }, snow.time));
     const langs = LANGS.map(l => `<a href="${R}${pre(l)}${FC_PATH}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
     const ld = { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: desc, url: BASE + p, inLanguage: lang, dateModified: new Date(snow.time).toISOString() };
-    const tidy = s => ((lang === 'fr' ? s.replace(/ (?=[?:;!»%])/g, '\u00a0') : s)).replace(/(\d) (?=(?:cm|m|km\/[hu]|°C|hPa|%)(?![a-z]))/g, '$1\u00a0');
+    const snowy = s => s.replace(/\d+\u00a0cm(?![a-z])/g, '<b class="sn">$&</b>'); // amounts of snow in pale blue
     const html = `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
@@ -185,9 +181,9 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
     <p class="old" hidden>${esc(L('Ces chiffres ont plus de deux jours : la mise à jour est interrompue. Les pages des stations calculent la neige en direct.', 'These figures are more than two days old: updates have stopped. The resort pages compute the snow live.'))} <a href="${R}${pre(lang)}">${esc(L('Choisir une station', 'Choose a resort'))}</a></p>
     <div class="now">
     <h2 class="hl">${esc(tidy(head))}</h2>
-    <p class="lede">${esc(tidy(lede))}</p>
+    <p class="lede">${snowy(esc(tidy(lede)))}</p>
     ${maps}
-    ${say.length ? `<div class="say">${say.map(([h, t]) => `<div><h3>${esc(h)}</h3>${t.map(x => `<p>${esc(tidy(cap(x)))}</p>`).join('')}</div>`).join('')}</div>` : ''}
+    ${say.length ? `<div class="say">${say.map(([h, t]) => `<div><h3>${esc(h)}</h3>${t.map(x => (x[0] === '!' ? `<p class="warn">${esc(tidy(x.slice(1)))}</p>` : `<p>${snowy(esc(tidy(cap(x))))}</p>`)).join('')}</div>`).join('')}</div>` : ''}
     <h2>${esc(L('La semaine, région par région', 'The week, region by region'))}</h2>
     <p>${esc(L('Neige fraîche de chaque jour à mi-pistes, en cm : la moitié des domaines de la région en reçoit plus, l’autre moitié moins. En petit, l’altitude jusqu’où il peut pleuvoir.', 'Fresh snow each day half-way up the runs, in cm: half of the region’s ski areas get more, half get less. In small, the height up to which it may rain.'))}</p>
     <div class="wrap">${week}</div>
