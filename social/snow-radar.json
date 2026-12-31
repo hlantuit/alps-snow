@@ -1,10 +1,11 @@
 {
- "generated": "2026-12-28T21:28:33.968Z",
+ "generated": "2026-12-31T16:17:31.613Z",
  "days": [
-  "2026-12-30",
-  "2026-12-31",
   "2027-01-01",
-  "2027-01-02"
+  "2027-01-02",
+  "2027-01-03",
+  "2027-01-04",
+  "2027-01-05"
  ],
  "posted": {
   "id": "17885515560548646",
@@ -22,89 +23,97 @@
   ]
  },
  "slides": [],
- "title": "Up to 127 cm of snow for New Year?",
+ "title": "Up to 165 cm of snow for New Year?",
  "rows": [
   {
-   "id": "grand-massif",
-   "name": "Le Grand Massif",
-   "top": 2478,
-   "cm": 127,
+   "id": "la-rosiere",
+   "name": "La Rosière",
+   "top": 2800,
+   "cm": 165,
    "range": [
-    47,
-    153
+    70,
+    200
+   ]
+  },
+  {
+   "id": "espace-killy",
+   "name": "Tignes – Val d'Isère",
+   "top": 3456,
+   "cm": 147,
+   "range": [
+    62,
+    178
    ]
   },
   {
    "id": "areches-beaufort",
    "name": "Arêches-Beaufort",
    "top": 2339,
-   "cm": 126,
+   "cm": 145,
    "range": [
-    46,
-    151
+    61,
+    176
    ]
   },
   {
    "id": "grand-domaine-alpe-d-huez",
    "name": "Alpe d'Huez Grand Domaine",
    "top": 3318,
-   "cm": 121,
+   "cm": 142,
    "range": [
-    45,
-    145
+    60,
+    173
    ]
   },
   {
-   "id": "la-clusaz",
-   "name": "La Clusaz",
-   "top": 2480,
-   "cm": 120,
+   "id": "les-3-vallees",
+   "name": "Les 3 Vallées",
+   "top": 3191,
+   "cm": 142,
    "range": [
-    44,
-    144
+    60,
+    172
    ]
   },
   {
-   "id": "evasion-mont-blanc",
-   "name": "Évasion Mont-Blanc",
-   "top": 2378,
-   "cm": 120,
+   "id": "orcieres-merlette",
+   "name": "Orcières Merlette",
+   "top": 2733,
+   "cm": 139,
    "range": [
-    44,
-    144
+    59,
+    169
    ]
   },
   {
-   "id": "grand-domaine",
-   "name": "Le Grand Domaine",
-   "top": 2523,
-   "cm": 117,
+   "id": "espace-lumiere",
+   "name": "Espace Lumière",
+   "top": 2579,
+   "cm": 130,
    "range": [
-    43,
-    140
+    55,
+    158
    ]
   },
   {
-   "id": "la-rosiere",
-   "name": "La Rosière",
-   "top": 2800,
-   "cm": 117,
+   "id": "vallee-de-chamonix",
+   "name": "Vallée de Chamonix",
+   "top": 2765,
+   "cm": 129,
    "range": [
-    43,
-    140
-   ]
-  },
-  {
-   "id": "nassfeld",
-   "name": "Nassfeld",
-   "top": 1999,
-   "cm": 117,
-   "range": [
-    43,
-    140
+    55,
+    156
    ]
   }
  ],
- "last": null,
- "caption": "Le Grand Massif, Arêches-Beaufort, Alpe d'Huez Grand Domaine: up to 127 cm of snow for New Year? ❄️\n\nNew snow forecast at the top of the runs, 30 Dec – 2 Jan, with the likely range:\n1. Le Grand Massif: 127 cm (47 to 153)\n2. Arêches-Beaufort: 126 cm (46 to 151)\n3. Alpe d'Huez Grand Domaine: 121 cm (45 to 145)\n4. La Clusaz: 120 cm (44 to 144)\n5. Évasion Mont-Blanc: 120 cm (44 to 144)\n\nHow sure is that? The ranges come from two winters of our own forecasts, compared with fresh snow measured by hand at 40 stations. They hold about 8 times out of 10, less often in the largest storms.\n\nSo much new snow raises the avalanche danger: read the bulletin before you leave the marked runs.\n\nForecast for every resort: pistemeter.com, link in bio\n📍 @grand_massif @arechesbeaufort @alpedhuez @laclusazofficiel @megeve_officiel\n🌍 Available in EN · FR · DE · NL · IT\nForecast: Pistemeter, from Open-Meteo models (ECMWF, Météo-France, MeteoSwiss, DWD…). Snow measured by Météo-France, SLF, GeoSphere Austria and DWD.\n\n#legrandmassif #arechesbeaufort #alpedhuezgranddomaine #enneigement #skialpes"
+ "last": {
+  "n": 68,
+  "near5": 45,
+  "miss": {
+   "name": "Sonnblick",
+   "said": 59,
+   "got": 115
+  }
+ },
+ "caption": "La Rosière, Tignes – Val d'Isère, Arêches-Beaufort: up to 165 cm of snow for New Year? ❄️\n\nNew snow forecast at the top of the runs, 1 Jan – 5 Jan, with the likely range:\n1. La Rosière: 165 cm (70 to 200)\n2. Tignes – Val d'Isère: 147 cm (62 to 178)\n3. Arêches-Beaufort: 145 cm (61 to 176)\n4. Alpe d'Huez Grand Domaine: 142 cm (60 to 173)\n5. Les 3 Vallées: 142 cm (60 to 172)\n\nHow sure is that? The ranges come from two winters of our own forecasts, compared with fresh snow measured by hand at 148 stations. They hold about 8 times out of 10, less often in the largest storms.\n\nLast week, 45 of our 68 forecasts for the next day were within 5 cm (days with 3 cm or more). Largest miss: Sonnblick, 59 cm forecast, 115 measured.\n\nSo much new snow raises the avalanche danger: read the bulletin before you leave the marked runs.\n\nForecast for every resort: pistemeter.com, link in bio\n📍 @larosiere1850 @tignesofficiel @arechesbeaufort @alpedhuez @les3vallees_officiel\n🌍 Available in EN · FR · DE · NL · IT\nForecast: Pistemeter, from Open-Meteo models (ECMWF, Météo-France, MeteoSwiss, DWD…). Snow measured by Météo-France, SLF, GeoSphere Austria and DWD.\n\n#larosiere #tignesvaldisere #arechesbeaufort #enneigement #skialpes"
 }
