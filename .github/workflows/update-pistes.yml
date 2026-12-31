@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: '23 4 3 * *'
     - cron: '23 4 * 1-4,12 1' # Mondays in winter: the resorts' own run lists; only the areas whose list changed are rebuilt
+  push: # a colour added to our own list: only the areas where it is not applied yet
+    branches: [main]
+    paths: [scripts/pistes/colours.json]
   workflow_dispatch:
     inputs:
       meltout:
@@ -41,8 +44,10 @@ jobs:
         env:
           MELTOUT: ${{ inputs.meltout }}
           LISTS_ONLY: ${{ github.event.schedule == '23 4 * 1-4,12 1' && '1' || '' }}
+          COLOURS: ${{ github.event_name == 'push' && '1' || '' }}
         run: |
-          for d in $(node -e "import('./assets/js/config.js').then(m => console.log(m.ALL_DOMAINS.map(d => d.id).join(' ')))"); do
+          if [ -n "$COLOURS" ]; then areas=$(node scripts/pistes/colours-due.mjs); else areas=$(node -e "import('./assets/js/config.js').then(m => console.log(m.ALL_DOMAINS.map(d => d.id).join(' ')))"); fi
+          for d in $areas; do
             echo "::group::$d"
             (cd $d/pistes && mkdir -p cache data \
               && node ../../scripts/pistes/fetch-official.mjs \
@@ -61,6 +66,6 @@ jobs:
           git config user.email 'actions@users.noreply.github.com'
           git add -A
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
-          git commit -m "Runs data: monthly refresh $(date -u +%F)"
+          git commit -m "Runs data: refresh $(date -u +%F)"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && gh workflow run publish.yml --ref main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
           exit 1

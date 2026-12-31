@@ -1,4 +1,84 @@
 {
+ "4-vallees": [
+  {
+   "ways": [
+    29288692
+   ],
+   "name": "Crêtes",
+   "was": "red",
+   "colour": "black",
+   "source": "https://infosnow.ch/~apgmontagne/?id=45&lang=en&tab=map-wi",
+   "note": "Interactive map: line from the top of the Etherolla lift to the top of Cheminee is black (Les Cretes); red starts only at Cheminee",
+   "read": "2026-12-31"
+  }
+ ],
+ "aprica": [
+  {
+   "ways": [
+    151169524
+   ],
+   "name": "Valscesa Est",
+   "was": "black",
+   "colour": "red",
+   "source": "https://www.apricaonline.com/files/01-Aprica_WEB.jpg",
+   "note": "V, eastern run from Piana dei Galli down to the Superpanoramica; the black one is W Valscesa Ovest (map dated 01/21, resort list 2026-27 also red)",
+   "read": "2026-12-31"
+  }
+ ],
+ "arabba": [
+  {
+   "ways": [
+    32547910,
+    32547911,
+    135176815,
+    331117757,
+    476057389
+   ],
+   "name": "Alpenrose",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "note": "Run 46, 1985-1853 m, 1324 m, at the Alpenrose chairlift: difficulty 4 = red; the only run of that name",
+   "read": "2026-12-31"
+  }
+ ],
+ "areches-beaufort": [
+  {
+   "ways": [
+    48440644
+   ],
+   "name": "Le Grand Rognoux",
+   "was": "red",
+   "colour": "black",
+   "source": "https://areches-beaufort.digisnow.app/img/map/6/original.jpg",
+   "note": "2026 map: Grand Rognoux from the top of La Forclaz is black down to the top of the Rognoux lift",
+   "read": "2026-12-31"
+  }
+ ],
+ "axamer-lizum": [
+  {
+   "ways": [
+    93697072
+   ],
+   "name": "Pleisen Steilhang",
+   "was": "black",
+   "colour": "red",
+   "source": "https://winter.intermaps.com/axamer_lizum",
+   "note": "Run 17, short cut on the Pleisenabfahrt beside the Pleisen lift, drawn red",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    1586575549
+   ],
+   "name": "Damen Zielschuss",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://winter.intermaps.com/axamer_lizum",
+   "note": "Run 1b, direct line between the two ends of the blue Skiweg 1a, drawn red",
+   "read": "2026-12-31"
+  }
+ ],
  "bardonecchia": [
   {
    "ways": [
@@ -9,6 +89,50 @@
    "colour": "red",
    "source": "https://www.bardonecchiaski.com/files/getbyid/2418",
    "note": "Map 2025-26: 27 \"variante bosco\" is red, crossing from below the Bosco lift top to run 26 Seba, as this run does.",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    44410252
+   ],
+   "name": "Seba",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418",
+   "note": "Run 26 \"seba\" from Cresta Seba is red all the way to the Sellette run",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    520798131
+   ],
+   "name": "Roccette",
+   "was": "black",
+   "colour": "red",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418",
+   "note": "Run 4 \"roccette\", red, beside the Clos lift, joins 3 Rapillion; the only black there is \"6 alta\" on the other side of the lift",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    520798974
+   ],
+   "name": "Genzianella",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418",
+   "note": "\"6 genzianella bassa\" from Clos to Les Arnauds is red",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    44410251
+   ],
+   "name": "Selletta",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418",
+   "note": "Run 25 \"sellette\" from the top of the Sellette lift to Chesal is red",
    "read": "2026-12-31"
   }
  ],
@@ -25,6 +149,422 @@
    "read": "2026-12-31"
   }
  ],
+ "bormio": [
+  {
+   "ways": [
+    32488471
+   ],
+   "name": "Ortles",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://www.bormioski.eu/wp-content/uploads/2025/11/Mappa_2025.pdf",
+   "note": "E Ortles: Cimino to Conca Valbella, past the end of black D Cevedale; blue",
+   "read": "2026-12-31"
+  }
+ ],
+ "campiglio": [
+  {
+   "ways": [
+    908011732
+   ],
+   "name": "Skiweg Malghetto",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://www.ski.it/ski/documenti-file/live/Ski_Map_Skiarea.pdf",
+   "note": "No 39, short run at the 1370 m middle station of the Daolasa gondola; list and line both red (map 2026-27)",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    1561504846
+   ],
+   "name": "Plaza",
+   "was": "unknown",
+   "colour": "black",
+   "source": "https://www.ski.it/ski/documenti-file/live/Ski_Map_Skiarea.pdf",
+   "note": "No 120, new run under gondola 70 Puza dai Fo - Plaza; list and line both black (map 2026-27)",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    107041757
+   ],
+   "name": "Skiweg Orti",
+   "was": "blue",
+   "colour": "black",
+   "source": "https://www.ski.it/ski/documenti-file/live/Ski_Map_Skiarea.pdf",
+   "note": "No 35: summit down towards Orti (No 25) and back to the bottom of lift 19, same loop as our line; drawn black though gentle. Blue No 21 beside it is another run",
+   "read": "2026-12-31"
+  }
+ ],
+ "chamrousse": [
+  {
+   "ways": [
+    210617631
+   ],
+   "name": "Bascule",
+   "was": "red",
+   "colour": "black",
+   "source": "https://chamrousse.digisnow.app/img/map/15/original.jpg",
+   "note": "Short black line from Cretes down to Niverolles / Gaboureaux",
+   "read": "2026-12-31"
+  }
+ ],
+ "cortina": [
+  {
+   "ways": [
+    32127095,
+    49436048,
+    49436052,
+    850618475
+   ],
+   "name": "Limedes",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://www.dolomitisuperski.com/dam/jcr:b588ab66-e995-4fc6-8c8f-541aad80eb23/01_Cortina_DSS_Karte_fuer_web_2025-2026.pdf",
+   "note": "Winter 2026-27 map: run 7 from the top of Col Gallina to the foot of the Falzarego chairlift is red; Open Data Hub Limedes no. 7 also red",
+   "read": "2026-12-31"
+  }
+ ],
+ "galibier-thabor": [
+  {
+   "ways": [
+    48520830,
+    666534829
+   ],
+   "name": "Primevère",
+   "was": "blue",
+   "colour": "green",
+   "source": "https://lumiplay.link/application/interactive_map/7faeba8c-3285-422a-86b0-0f8d37c81c2e",
+   "note": "Below the crossing with Selles down to the Sea: official line PRIMEVERE, green; our 480 m side branch to the Grand Plateau lift base is not on the map",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    904581567
+   ],
+   "name": "Les Airelles",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://lumiplay.link/application/interactive_map/7faeba8c-3285-422a-86b0-0f8d37c81c2e",
+   "note": "AIRELLES is red for the upper 1005 m to JB Grange; the last 570 m (below about 1740 m) are on the map as VERNEYS, green",
+   "read": "2026-12-31"
+  }
+ ],
+ "grand-massif": [
+  {
+   "ways": [
+    32451314
+   ],
+   "name": "La Peuf",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks",
+   "note": "One line from the Gers lift top (same start as Onyx and Jaspe), level red",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    55792206
+   ],
+   "name": "Saphir",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://api.itinemap.com/app/48/48/get-tracks",
+   "note": "One line of 301 m between Almandine and Minos, level red",
+   "read": "2026-12-31"
+  }
+ ],
+ "hinterstoder": [
+  {
+   "ways": [
+    466976347
+   ],
+   "name": "Carvingpiste",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://winter.intermaps.com/image/hinterstoder_srm/svg/R.svg",
+   "note": "6a: leaves the blue Familienabfahrt and joins it again lower down; red line all along, feed says mittel",
+   "read": "2026-12-31"
+  }
+ ],
+ "hirmentaz": [
+  {
+   "ways": [
+    903187850
+   ],
+   "name": "Liaison Les Crêtes",
+   "was": "green",
+   "colour": "blue",
+   "source": "https://hirmentaz-bellevaux.com/files/130/BLVX_HirmentHaberes_plan2024-2025.pdf",
+   "note": "Low link from the top of Darandet to the base of the Cretes chair: drawn blue (No 8 Les Routes and an unnumbered blue link); No 15 Les Cretes is another run, higher up; map 2024-25, still the current one",
+   "read": "2026-12-31"
+  }
+ ],
+ "hochoetz-kuehtai": [
+  {
+   "ways": [
+    93716245,
+    201629814,
+    704826460,
+    704826461,
+    704826462,
+    764208091,
+    1578277673
+   ],
+   "name": "Ochsengarten",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://maps.oetztal.com/panorama/en/-1/2d/pano_oetz/default/14/-1/-1/30778,30779/-1/",
+   "note": "Run 9 Talabfahrt Ochsengarten, red all the way on the interactive map; the piece meets black 14 as ours does",
+   "read": "2026-12-31"
+  }
+ ],
+ "isola-2000": [
+  {
+   "ways": [
+    767402348
+   ],
+   "name": "Le Lac",
+   "was": "green",
+   "colour": "blue",
+   "source": "https://isola2000.com/wp-content/uploads/2023/10/isola-2000-v10-2023-2024-hd.pdf",
+   "note": "Map (2023-24) and the live list of 31 Dec 2026 both blue; from the top of the Roubines drag lift",
+   "read": "2026-12-31"
+  }
+ ],
+ "jungfrau": [
+  {
+   "ways": [
+    208114568
+   ],
+   "name": "Allmi",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://cdn.jungfrau.ch/Prospekte_und_Broschueren/JSR-Pocket-Guide-25-26.pdf",
+   "note": "Allmendhubel to Muerren: both official runs there, 6 and 7 (7 = Allmi, \"easy\" in the live feed), are blue",
+   "read": "2026-12-31"
+  }
+ ],
+ "kaunertal": [
+  {
+   "ways": [
+    60925608
+   ],
+   "name": "Nörder Ost",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://www.kaunertaler-gletscher.at/media/2025_2026_kt_fo_winter_de_kleiner_lo8.pdf",
+   "note": "Run 4 beside the Noerderjoch lift, blue on the 2025/26 map; live list 30 Dec 2026: Leicht",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    324583682
+   ],
+   "name": "Wiesejaggl",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://www.kaunertaler-gletscher.at/media/2025_2026_kt_fo_winter_de_kleiner_lo8.pdf",
+   "note": "Run 18 is the only line from the Vroni side to the Karlesjochbahn base, red on the 2025/26 map; live list 30 Dec 2026: Mittel",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    473585190
+   ],
+   "name": "Nörder West",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://www.kaunertaler-gletscher.at/media/2025_2026_kt_fo_winter_de_kleiner_lo8.pdf",
+   "note": "Run 3 beside the Noerderjoch lift, blue on the 2025/26 map; live list 30 Dec 2026: Leicht",
+   "read": "2026-12-31"
+  }
+ ],
+ "kitzski": [
+  {
+   "ways": [
+    150132246
+   ],
+   "name": "Obwiesen",
+   "was": "black",
+   "colour": "red",
+   "source": "https://winter.intermaps.com/kitzski",
+   "note": "Run 39 from the Kaser / Ochsalm junction down to the valley, drawn red; the black line ends at that junction",
+   "read": "2026-12-31"
+  }
+ ],
+ "la-norma": [
+  {
+   "ways": [
+    145484194,
+    837596933,
+    1509499653,
+    1509499656
+   ],
+   "name": "Clot",
+   "was": "red",
+   "colour": "black",
+   "source": "https://la-norma.digisnow.app/img/map/1/original.jpg",
+   "note": "Black from the top of the Clot chair to the crossing with Cretes/Piniers; our last ~250 m to the Arlette chair top follow the red link (map 2026-27)",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    467294055
+   ],
+   "name": "Chalets",
+   "was": "red",
+   "colour": "black",
+   "source": "https://la-norma.digisnow.app/img/map/1/original.jpg",
+   "note": "Black, along the Repose chair from 1800 m to the village (map 2026-27)",
+   "read": "2026-12-31"
+  }
+ ],
+ "latemar": [
+  {
+   "ways": [
+    203462715
+   ],
+   "name": "Variante Bosco",
+   "was": "black",
+   "colour": "red",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "note": "No 21, difficulty 4 = red, 2120-1970 m, start point 200 m from ours; checked by position in the feed only, line file refused (403); black 20a Variante Muro Pala Santa is another run",
+   "read": "2026-12-31"
+  }
+ ],
+ "mondole": [
+  {
+   "ways": [
+    44365178
+   ],
+   "name": "11 Alpet bis",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf",
+   "note": "No 11 from Punta Alpet towards the A24 saddle; both branches drawn red",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    44376928
+   ],
+   "name": "17 Primavera",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf",
+   "note": "A2 Primavera, middle one of the three runs from La Baita between blue A1 and A3",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    697273025
+   ],
+   "name": "19 Mirafiori",
+   "was": "red",
+   "colour": "black",
+   "source": "https://mondole.it/wp-content/uploads/mondole-2026-27/mappa-piste-2026-27.pdf",
+   "note": "A7 Mirafiori (FIS), valley run left of the A4 lift; upper link above it is blue",
+   "read": "2026-12-31"
+  }
+ ],
+ "orcieres-merlette": [
+  {
+   "ways": [
+    1157443175
+   ],
+   "name": "Rochasson",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://woody.cloudly.space/app/uploads/orcieres/2026/11/Plan-des-pistes-Orcieres-HIVER-26-27_Interieur.jpg",
+   "note": "2026-27 map: Rochasson from the top of Les Estaris to Rocherousse is blue; Stade Rochasson beside it is red",
+   "read": "2026-12-31"
+  }
+ ],
+ "paganella": [
+  {
+   "ways": [
+    91036485
+   ],
+   "name": "Gaggia",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://www.paganella.net/files/getbyid/3062",
+   "note": "Lower end near Laghet: S / K (return of L, I, S), both blue on the map; list: S Gaggia 1333-1030 m blue",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    91036790
+   ],
+   "name": "Gaggia",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://www.paganella.net/files/getbyid/3062",
+   "note": "Run S from Prati di Gaggia (1333 m) is blue on the map and in the list",
+   "read": "2026-12-31"
+  }
+ ],
+ "portes-du-soleil": [
+  {
+   "ways": [
+    32310289
+   ],
+   "name": "Choucas",
+   "was": "green",
+   "colour": "blue",
+   "source": "https://winter.intermaps.com/portes_du_soleil",
+   "note": "Official map: \"Les Choucas\" from the Ranfoilly side past the Chamossiere lift to the Charniaz lift, blue all the way",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    45726069
+   ],
+   "name": "Tour de Don",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://winter.intermaps.com/portes_du_soleil",
+   "note": "Red on both sides of the Tour de Don drag lift; also red on the Chatel 2026/27 map",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    286275369
+   ],
+   "name": "Piste C/Hermine",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://winter.intermaps.com/portes_du_soleil",
+   "note": "Piece below the Corbeau crossing, between Olympique and Daguet: Hermine is red from the Pleney top to Morzine; the blue Hermine is at La Chapelle d'Abondance",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    763210751
+   ],
+   "name": "Retour Chavanette",
+   "was": "green",
+   "colour": "blue",
+   "source": "https://winter.intermaps.com/portes_du_soleil",
+   "note": "Whole line from the Chavanette lifts to the Tour / Lac-Intrets lifts is blue",
+   "read": "2026-12-31"
+  }
+ ],
+ "riserva-bianca": [
+  {
+   "ways": [
+    401804209
+   ],
+   "name": "Pancani agonistica",
+   "was": "red",
+   "colour": "black",
+   "source": "https://riservabianca.it/img/skimap-2026-2027.jpg",
+   "note": "No 22, short run beside the top of lift L8 down to the start of 26; list and line black (map 2026-27)",
+   "read": "2026-12-31"
+  }
+ ],
  "san-martino": [
   {
    "ways": [
@@ -35,6 +575,31 @@
    "colour": "blue",
    "source": "https://www.sanmartino.com/sanmartino/documenti-files/mappe/skimap-2026-ski-area-san-martino-di-castrozza-p-rolle.pdf",
    "note": "Run 31 Col Verde: only a short top variant is red, the lower part down to the valley station is blue; this is the lower part",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    1024634309
+   ],
+   "name": "Ferrari II",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "note": "Run 7, start point 30 m from ours, 2011-1927 m, difficulty 2 = blue",
+   "read": "2026-12-31"
+  }
+ ],
+ "serfaus-fiss-ladis": [
+  {
+   "ways": [
+    209217320,
+    1014122476
+   ],
+   "name": "Genussabfahrt",
+   "was": "black",
+   "colour": "red",
+   "source": "https://www.serfaus-fiss-ladis.at/Celum/03%20%C3%B6ffentlich/Website/PDFs/pistenplan-de.pdf",
+   "note": "Run 16 is red; only the top part of our piece (about 500 m, shared with 17 Sportabfahrt) is black",
    "read": "2026-12-31"
   }
  ],
@@ -48,6 +613,165 @@
    "colour": "red",
    "source": "https://skiarlberg.intermaps.com/skiarlberg/data?lang=en",
    "note": "\"274 Rennstrecke Wartherhorn\", medium, 600 m; line drawn red and at the same place on the interactive map.",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    197647385,
+    1382287752
+   ],
+   "name": "Waldabfahrt-Oberlech",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://skiarlberg.intermaps.com/skiarlberg",
+   "note": "Run 208 from the Kriegerhorn lift to Oberlech is blue; only a short link from run 200 is red",
+   "read": "2026-12-31"
+  }
+ ],
+ "skiwelt": [
+  {
+   "ways": [
+    30743158
+   ],
+   "name": "Verbindung Eiberg - Aualm",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://skimap.skiwelt.at/de/map-winter.html",
+   "note": "Map data: 71a Verbindung Eiberg - Aualm, 728 m long, 115 m drop, blue line, same position",
+   "read": "2026-12-31"
+  }
+ ],
+ "snow-space-salzburg": [
+  {
+   "ways": [
+    151643563
+   ],
+   "name": "Skiweg \"Rote 8er\"",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://www.snow-space.com/PDF/Pistenpanorama/web_Skipanorama_SSPS_26_27.jpg",
+   "note": "2026-27 map: the short link from run 7 (Spacejet 3) across to run 12 is red, numbered 12; blue 10 just above it runs the other way",
+   "read": "2026-12-31"
+  }
+ ],
+ "val-cenis": [
+  {
+   "ways": [
+    48199274,
+    232578181,
+    232578182
+   ],
+   "name": "Les Cupules",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf",
+   "note": "From the top of Plan Cardinal (2520 m) round to its bottom station; red all along",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    243513851
+   ],
+   "name": "Grand Coin",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf",
+   "note": "Grand coin blue; red Grande Combe and Petite Combe on either side are other runs",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    243513853
+   ],
+   "name": "Sangliers",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://hmvt.download/VC_SEM/SEM-VC-Plan-des-pistes.pdf",
+   "note": "Sanglier: ridge traverse from the 2465 m top blue all along; red Relais starts where our piece ends",
+   "read": "2026-12-31"
+  }
+ ],
+ "val-gardena": [
+  {
+   "ways": [
+    1213013909
+   ],
+   "name": "Charly",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "note": "Same start point, 3600 m, 2025-1600 m: difficulty 4 = red; track file not readable. Alpha (black, 1800 m) has the same start and end",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    699932220,
+    1483642121
+   ],
+   "name": "Col Raiser - Plan de Tieja",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&pagesize=2000",
+   "note": "Official track passes within 11 m of our piece, 1557-1501 m, difficulty 2 = blue",
+   "read": "2026-12-31"
+  }
+ ],
+ "vallee-de-chamonix": [
+  {
+   "ways": [
+    52124029,
+    325489440
+   ],
+   "name": "Alpages",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/48/43/43395888/Plan_Hiver_BLM_27.pdf",
+   "note": "Winter 2027 map: Les Alpages, next to the Plan des Reines drag lift on the Solonges side, is red; the live list too",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    52127550
+   ],
+   "name": "Béchat",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/48/43/43395888/Plan_Hiver_BLM_27.pdf",
+   "note": "Winter 2027 map: Bechat, on the Vallorcine side of the Plan des Reines drag lift, is blue; the live list too",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    252860375,
+    252862482
+   ],
+   "name": "Chosalets",
+   "was": "green",
+   "colour": "blue",
+   "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&region=alpes&pays=france&lang=fr",
+   "note": "Live list has the three Chosalets runs apart: Baby and Foret green, Chosalets (along the big drag lift, this piece) blue; no map with lines found",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    946362118
+   ],
+   "name": "Croix de Lognan",
+   "was": "blue",
+   "colour": "green",
+   "source": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/29/62/43400733/Plan_Hiver_AGM-2027.pdf",
+   "note": "Winter 2027 map, beginner inset: Croix de Lognan beside the Marmotton drag lift is green; the live list too",
+   "read": "2026-12-31"
+  },
+  {
+   "ways": [
+    275728494
+   ],
+   "name": "Mur des Épines Inférieur",
+   "was": "black",
+   "colour": "red",
+   "source": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/206/159/43687886/Plan_Hiver_HCH-2027.pdf",
+   "note": "Winter 2027 map: Mur des Epines is red down to the Maisonneuve chairlift (1220 m), beside the black Kandahar; live list: Inferieur red",
    "read": "2026-12-31"
   }
  ]
