@@ -1,12 +1,24 @@
 ---
 title: Alpine records, measured: the longest, the steepest, the highest
-description: The longest run, the longest descent without a lift, the steepest 100 metres, the steepest green, the gentlest black, the longest flat… We measured the Alpine runs one by one and compared them with the rest of the world.
+description: The longest way down without a lift, the longest run, the steepest 100 metres, the steepest green, the gentlest black, the longest flat… We measured the Alpine runs one by one and compared them with the rest of the world.
 ---
 ## Records measured, not advertised
 
 Every resort has its record: the longest run, the steepest, the biggest vertical. We took the {{n:r-runs}} named runs and {{n:r-lifts}} lifts of the site’s {{n:r-areas}} Alpine ski areas, measured on precise terrain models, and looked for the extremes. Then, to see how the Alps compare, we measured {{n:r-world-n}} large ski areas in the rest of the world the same way: North America, Japan, the Andes, Australia and New Zealand, Scandinavia and the Pyrenees.
 
-## The longest run
+## The longest descent without a lift
+
+A run’s name often stops where the skiing does not. At Alpe d’Huez, the Sarenne carries on into the {{n:r-sar-last}}: from {{n:r-sar-top}} down to {{n:r-sar-bottom}}, that is {{n:r-sar-km}}, against {{n:r-black-km}} for the line that bears its name. So the fairest comparison is not between names: it is the longest way down you can ski in each ski area without taking a lift.
+
+{{fig:records-descent | The longest descent of each ski area without taking a lift: named runs and links chained, length along their centre lines and drop between the highest and the lowest point.}}
+
+**{{n:r-desc1-area}}** wins: **{{n:r-desc1-km}}** and a drop of {{n:r-desc1-drop}}, over {{n:r-desc1-legs}} runs from {{n:r-desc1-first}} to {{n:r-desc1-last}}, about {{n:r-desc1-min}} at an easy pace. Then come **{{n:r-desc2-area}}** ({{n:r-desc2-km}}, {{n:r-desc2-drop}}) and **{{n:r-desc3-area}}** ({{n:r-desc3-km}}).
+
+We follow the network of runs and links from junction to junction, so a run joined half-way counts only from there. Where two areas are linked on skis, as Zermatt and Cervinia are, the way down may cross from one to the other.
+
+*Corrected on 31 December 2026.* Until then we added up whole runs, even those one joins or leaves half-way, and most figures were far too long: Paradiski had 22.7 km.
+
+## The longest named run
 
 **{{n:r-long-name}}** ({{n:r-long-area}}) is the longest run in the Alps among the named runs as we measured them: **{{n:r-long-km}}** along its centre line, from {{n:r-long-top}} down to {{n:r-long-bottom}}, a drop of {{n:r-long-drop}} and about {{n:r-long-min}} at an easy pace. The Grand Massif [advertises it at 14 km](https://www.grand-massif.com/) from the Grandes Platières; the longest descent we can chain down to the bottom of this run is {{n:r-long-chain-km}}. We measure along the centre line of the run, which nearly always gives a little less than the resorts’ figures.
 
@@ -19,17 +31,9 @@ Behind it, the longest of each colour:
 - **red**: **{{n:r-red-name}}** ({{n:r-red-area}}), {{n:r-red-km}};
 - **black**: **{{n:r-black-name}}** ({{n:r-black-area}}), {{n:r-black-km}} from {{n:r-black-top}} to {{n:r-black-bottom}}, a drop of {{n:r-black-drop}}. The resort [advertises it at 16 km](https://skipass.alpedhuez.com/hiver/discover-alpe-dhuez-ski-resort/legendary-slopes/), down to 1,510 m; the line named Sarenne in OpenStreetMap stops at {{n:r-black-bottom}}.
 
-## The longest descent without a lift
-
-The longest descent is not one run: you chain them. We linked every run that starts where another ends, and looked in each ski area for the longest chain you can ski without taking a lift.
-
-{{fig:records-descent | The longest descent of each ski area without taking a lift: named runs and links chained, length along their centre lines and drop between the highest and the lowest point.}}
-
-**{{n:r-desc1-area}}** wins: **{{n:r-desc1-km}}** and a drop of {{n:r-desc1-drop}}, over {{n:r-desc1-legs}} runs from {{n:r-desc1-first}} to {{n:r-desc1-last}}, about {{n:r-desc1-min}} at an easy pace. Then come **{{n:r-desc2-area}}** ({{n:r-desc2-km}}, {{n:r-desc2-drop}}) and **{{n:r-desc3-area}}** ({{n:r-desc3-km}}).
-
 ## The biggest drop on one run
 
-Among the named runs as we measured them, the record goes to **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Next are **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} over {{n:r-drop2-km}}) and **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). The Parsenn, above Davos, is longer and drops further: the resort [presents it as one 12 km run](https://www.davos.ch/en/discover/mountains/parsenn), from the Weissfluhgipfel to Küblis. OpenStreetMap maps it as several runs with different names, so we count it as a chain: 12.8 km and a drop of 2,018 m.
+Among the named runs as we measured them, the record goes to **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Next are **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} over {{n:r-drop2-km}}) and **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). The Parsenn, above Davos, is longer and drops further: the resort [presents it as one 12 km run](https://www.davos.ch/en/discover/mountains/parsenn), from the Weissfluhgipfel to Küblis. OpenStreetMap maps it as several runs with different names, so it counts among the descents above.
 
 ## The steepest 100 metres
 
@@ -94,4 +98,4 @@ The Alps keep the records for vertical and lifts; North America has the longest 
 
 ## Method
 
-Alps: the OpenStreetMap runs and lifts of each ski area on the site, matched to the official map where there is one, on IGN LiDAR HD (France), swissALTI3D (Switzerland), BEV ALS 1 m (Austria), the Bolzano 2.5 m model and TINITALY 10 m (Italy), Mapterhorn (Germany). Named runs only, without links, tunnels, bridges and closed runs; a run shared by two ski areas is counted once. Length along the run’s centre line; time at an easy pace, as on the runs pages; slope over ±10 m; wall: at least 30 m in a row at 25° or more; flat: at least 60 m under 2.5°. Chained descents: one run follows another when it starts where the other ends. Sun: hours of direct sun in mid-December, surrounding terrain included. Lifts: length along the cable, from the bottom station to the top one. Rest of the world: OpenStreetMap and the Mapterhorn terrain (Copernicus 30 m, and LiDAR where it is open), one method for all; pieces of one run are joined when they touch; no steepness record, too smoothed at 30 m. All figures are recomputed at every data update.
+Alps: the OpenStreetMap runs and lifts of each ski area on the site, matched to the official map where there is one, on IGN LiDAR HD (France), swissALTI3D (Switzerland), BEV ALS 1 m (Austria), the Bolzano 2.5 m model and TINITALY 10 m (Italy), Mapterhorn (Germany). Named runs only, without links, tunnels, bridges and closed runs; a run shared by two ski areas is counted once. Length along the run’s centre line; time at an easy pace, as on the runs pages; slope over ±10 m; wall: at least 30 m in a row at 25° or more; flat: at least 60 m under 2.5°. Longest descent: the longest way down on the network of runs and links, cut at every junction; ends less than 25 m apart on level ground are joined. Sun: hours of direct sun in mid-December, surrounding terrain included. Lifts: length along the cable, from the bottom station to the top one. Rest of the world: OpenStreetMap and the Mapterhorn terrain (Copernicus 30 m, and LiDAR where it is open), one method for all; pieces of one run are joined when they touch; no steepness record, too smoothed at 30 m. All figures are recomputed at every data update.

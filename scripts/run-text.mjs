@@ -6,7 +6,8 @@ import { Lin } from '../assets/i18n/index.js';
 import { villageFor, depthAt } from '../assets/js/run-weather.js';
 const read = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return null; } };
 const LIST = read('scripts/search-runs.json') || { runs: {} };
-const listed = Object.fromEntries(Object.entries(LIST.runs).map(([d, r]) => [d, new Set(r)]));
+// a run that got another id since (joined, or another colour) keeps its place: data/moved.json
+const listed = Object.fromEntries(Object.entries(LIST.runs).map(([d, r]) => { const m = read(`${d}/pistes/data/moved.json`) || {}; return [d, new Set(r.map(id => m[id] || id))]; }));
 export const inSearch = (dom, id) => !!listed[dom]?.has(id);
 
 const snows = {}, lifts = {};

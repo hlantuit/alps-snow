@@ -1,12 +1,24 @@
 ---
 title: Record delle Alpi, misurati: la più lunga, la più ripida, la più alta
-description: La pista più lunga, la discesa più lunga senza impianti, i 100 metri più ripidi, la verde più ripida, la nera più dolce, il falsopiano più lungo… Abbiamo misurato le piste delle Alpi una per una e le abbiamo confrontate con il resto del mondo.
+description: La discesa più lunga senza impianti, la pista più lunga, i 100 metri più ripidi, la verde più ripida, la nera più dolce, il falsopiano più lungo… Abbiamo misurato le piste delle Alpi una per una e le abbiamo confrontate con il resto del mondo.
 ---
 ## Record misurati, non annunciati
 
 Ogni stazione ha il suo record: la pista più lunga, la più ripida, il dislivello più grande. Abbiamo preso le {{n:r-runs}} piste con un nome e i {{n:r-lifts}} impianti dei {{n:r-areas}} comprensori alpini del sito, misurati su modelli del terreno precisi, e cercato gli estremi. Poi, per vedere come se la cavano le Alpi, abbiamo misurato allo stesso modo {{n:r-world-n}} grandi comprensori nel resto del mondo: Nord America, Giappone, Ande, Australia e Nuova Zelanda, Scandinavia e Pirenei.
 
-## La pista più lunga
+## La discesa più lunga senza impianti
+
+Spesso il nome di una pista finisce prima della discesa. All’Alpe d’Huez la Sarenne prosegue nella {{n:r-sar-last}}: da {{n:r-sar-top}} a {{n:r-sar-bottom}} sono {{n:r-sar-km}}, contro i {{n:r-black-km}} del tracciato che porta il suo nome. Per confrontare i comprensori conviene quindi lasciar perdere i nomi e cercare la discesa più lunga che si può fare senza riprendere un impianto.
+
+{{fig:records-descent | La discesa più lunga di ogni comprensorio senza prendere impianti: piste con un nome e collegamenti concatenati, lunghezza lungo il loro asse e dislivello tra il punto più alto e il più basso.}}
+
+Vince **{{n:r-desc1-area}}**: **{{n:r-desc1-km}}** e {{n:r-desc1-drop}} di dislivello, su {{n:r-desc1-legs}} piste da {{n:r-desc1-first}} a {{n:r-desc1-last}}, circa {{n:r-desc1-min}} a passo tranquillo. Seguono **{{n:r-desc2-area}}** ({{n:r-desc2-km}}, {{n:r-desc2-drop}}) e **{{n:r-desc3-area}}** ({{n:r-desc3-km}}).
+
+Seguiamo la rete di piste e collegamenti da un incrocio all’altro: una pista imboccata a metà conta solo da quel punto in giù. Quando due comprensori sono collegati sci ai piedi, come Zermatt e Cervinia, la discesa può passare dall’uno all’altro.
+
+*Corretto il 31 dicembre 2026.* Fino ad allora sommavamo piste intere, anche quelle che si prendono o si lasciano a metà, e quasi tutte le cifre erano troppo alte: 22,7 km per Paradiski.
+
+## La pista più lunga con un nome
 
 **{{n:r-long-name}}** ({{n:r-long-area}}) è la pista più lunga delle Alpi tra le piste con un nome, così come le abbiamo misurate: **{{n:r-long-km}}** lungo il suo asse, da {{n:r-long-top}} a {{n:r-long-bottom}}, cioè {{n:r-long-drop}} di dislivello e circa {{n:r-long-min}} a passo tranquillo. Il Grand Massif [la annuncia di 14 km](https://www.grand-massif.com/) dalle Grandes Platières; la discesa più lunga che possiamo concatenare fino in fondo a questa pista misura {{n:r-long-chain-km}}. Misuriamo lungo l’asse della pista, il che dà quasi sempre un po’ meno delle cifre delle stazioni.
 
@@ -19,17 +31,9 @@ Dietro di lei, la più lunga di ogni colore:
 - **rossa**: **{{n:r-red-name}}** ({{n:r-red-area}}), {{n:r-red-km}};
 - **nera**: **{{n:r-black-name}}** ({{n:r-black-area}}), {{n:r-black-km}} da {{n:r-black-top}} a {{n:r-black-bottom}}, con {{n:r-black-drop}} di dislivello. La stazione [la annuncia di 16 km](https://skipass.alpedhuez.com/hiver/discover-alpe-dhuez-ski-resort/legendary-slopes/), fino a 1510 m; la linea chiamata Sarenne in OpenStreetMap si ferma a {{n:r-black-bottom}}.
 
-## La discesa più lunga senza impianti
-
-La discesa più lunga non è una sola pista: le si concatena. Abbiamo collegato ogni pista che parte dove un’altra finisce, e cercato in ogni comprensorio la catena più lunga che si può sciare senza prendere un impianto.
-
-{{fig:records-descent | La discesa più lunga di ogni comprensorio senza prendere impianti: piste con un nome e collegamenti concatenati, lunghezza lungo il loro asse e dislivello tra il punto più alto e il più basso.}}
-
-Vince **{{n:r-desc1-area}}**: **{{n:r-desc1-km}}** e {{n:r-desc1-drop}} di dislivello, su {{n:r-desc1-legs}} piste da {{n:r-desc1-first}} a {{n:r-desc1-last}}, circa {{n:r-desc1-min}} a passo tranquillo. Seguono **{{n:r-desc2-area}}** ({{n:r-desc2-km}}, {{n:r-desc2-drop}}) e **{{n:r-desc3-area}}** ({{n:r-desc3-km}}).
-
 ## Il dislivello più grande di una pista
 
-Tra le piste con un nome, così come le abbiamo misurate, il record va a **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Poi vengono **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} su {{n:r-drop2-km}}) e **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). La Parsenn, sopra Davos, è più lunga e scende di più: la stazione [la presenta come un’unica pista di 12 km](https://www.davos.ch/en/discover/mountains/parsenn), dal Weissfluhgipfel a Küblis. OpenStreetMap la divide in più piste con nomi diversi, quindi la contiamo come una catena: 12,8 km e 2018 m di dislivello.
+Tra le piste con un nome, così come le abbiamo misurate, il record va a **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Poi vengono **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} su {{n:r-drop2-km}}) e **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). La Parsenn, sopra Davos, è più lunga e scende di più: la stazione [la presenta come un’unica pista di 12 km](https://www.davos.ch/en/discover/mountains/parsenn), dal Weissfluhgipfel a Küblis. OpenStreetMap la divide in più piste con nomi diversi, quindi rientra tra le discese qui sopra.
 
 ## I 100 metri più ripidi
 
@@ -94,4 +98,4 @@ Le Alpi tengono dunque i record di dislivello e di impianti; il Nord America ha 
 
 ## Metodo
 
-Alpi: le piste e gli impianti OpenStreetMap di ogni comprensorio del sito, confrontati con la mappa ufficiale dove esiste, su IGN LiDAR HD (Francia), swissALTI3D (Svizzera), BEV ALS 1 m (Austria), il modello della Provincia di Bolzano a 2,5 m e TINITALY a 10 m (Italia), Mapterhorn (Germania). Solo piste con un nome, senza collegamenti, gallerie, ponti e piste chiuse; una pista condivisa da due comprensori conta una volta. Lunghezza lungo l’asse della pista; tempo a passo tranquillo, come nelle pagine delle piste; pendenza su ±10 m; muro: almeno 30 m di fila a 25° o più; falsopiano: almeno 60 m sotto 2,5°. Discese concatenate: una pista ne segue un’altra quando parte dove l’altra finisce. Sole: ore di sole diretto a metà dicembre, rilievo circostante compreso. Impianti: lunghezza lungo la fune, dalla stazione a valle a quella a monte. Resto del mondo: OpenStreetMap e il terreno Mapterhorn (Copernicus a 30 m e LiDAR dove è aperto), un unico metodo per tutti; i tratti di una stessa pista vengono riuniti quando si toccano; nessun record di pendenza, troppo smussata a 30 m. Tutte le cifre sono ricalcolate a ogni aggiornamento dei dati.
+Alpi: le piste e gli impianti OpenStreetMap di ogni comprensorio del sito, confrontati con la mappa ufficiale dove esiste, su IGN LiDAR HD (Francia), swissALTI3D (Svizzera), BEV ALS 1 m (Austria), il modello della Provincia di Bolzano a 2,5 m e TINITALY a 10 m (Italia), Mapterhorn (Germania). Solo piste con un nome, senza collegamenti, gallerie, ponti e piste chiuse; una pista condivisa da due comprensori conta una volta. Lunghezza lungo l’asse della pista; tempo a passo tranquillo, come nelle pagine delle piste; pendenza su ±10 m; muro: almeno 30 m di fila a 25° o più; falsopiano: almeno 60 m sotto 2,5°. Discesa più lunga: il percorso più lungo verso valle sulla rete di piste e collegamenti, divisa a ogni incrocio; due estremità a meno di 25 m l’una dall’altra in piano si considerano unite. Sole: ore di sole diretto a metà dicembre, rilievo circostante compreso. Impianti: lunghezza lungo la fune, dalla stazione a valle a quella a monte. Resto del mondo: OpenStreetMap e il terreno Mapterhorn (Copernicus a 30 m e LiDAR dove è aperto), un unico metodo per tutti; i tratti di una stessa pista vengono riuniti quando si toccano; nessun record di pendenza, troppo smussata a 30 m. Tutte le cifre sono ricalcolate a ogni aggiornamento dei dati.

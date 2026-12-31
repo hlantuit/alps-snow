@@ -26,7 +26,14 @@ try {
   }));
   const lifts = items.filter(d => d.type === 'LIFT').map(d => ({ id: d.id, name: d.name.trim(), paths: (d.gps?.paths || []).map(p => p.points.map(([lon, lat]) => [+lon.toFixed(6), +lat.toFixed(6)])) }));
   if (trails.length < OFFICIAL.min) throw new Error('only ' + trails.length + ' trails');
-  fs.mkdirSync('data/sources', { recursive: true });
+  fs.mkdirSync('data/sources', { recursive: true }); fs.mkdirSync('cache', { recursive: true });
+  const old = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT)) : null;
+  // a run the resort renamed keeps its number in the list: `was` holds its earlier names (and their colour), since OpenStreetMap still has them
+  // (Praz de Lys renamed twenty runs in December 2026, which dropped six kilometres)
+  for (const t of trails) { const o = old?.trails.find(x => x.id === t.id); if (!o) continue;
+    const was = [...(o.was || []), ...(o.name.toLowerCase() !== t.name.toLowerCase() ? [[o.name, o.colour]] : [])].filter(([n], i, a) => n !== t.name && a.findIndex(x => x[0] === n) === i); if (was.length) t.was = was; }
+  if (old && JSON.stringify([old.trails, old.lifts]) === JSON.stringify([trails, lifts])) { console.log('official: no change since', old.fetched); process.exit(0); }
+  fs.writeFileSync('cache/official-changed', '1'); // the weekly run rebuilds these areas only (update-pistes.yml)
   fs.writeFileSync(OUT, JSON.stringify({ fetched: new Date().toISOString(), source: OFFICIAL.source, trails, lifts }));
   console.log('official:', trails.length, 'runs,', trails.filter(t => t.paths.length).length, 'with GPS,', lifts.length, 'lifts');
 } catch (e) {

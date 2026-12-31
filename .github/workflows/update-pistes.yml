@@ -4,6 +4,7 @@ name: Update runs
 on:
   schedule:
     - cron: '23 4 3 * *'
+    - cron: '23 4 * 1-4,12 1' # Mondays in winter: the resorts' own run lists; only the areas whose list changed are rebuilt
   workflow_dispatch:
     inputs:
       meltout:
@@ -39,10 +40,17 @@ jobs:
       - name: Runs data, domain by domain
         env:
           MELTOUT: ${{ inputs.meltout }}
+          LISTS_ONLY: ${{ github.event.schedule == '23 4 * 1-4,12 1' && '1' || '' }}
         run: |
           for d in $(node -e "import('./assets/js/config.js').then(m => console.log(m.ALL_DOMAINS.map(d => d.id).join(' ')))"); do
             echo "::group::$d"
-            (cd $d/pistes && mkdir -p cache data               && node ../../scripts/pistes/fetch-official.mjs               && node ../../scripts/pistes/fetch-osm.mjs               && { [ "$MELTOUT" != "true" ] || node ../../scripts/pistes/meltout.mjs; }               && if [ -f cache/skip ]; then echo 'no fresh OSM data, build skipped'; else node ../../scripts/pistes/build.mjs; fi)               || echo "::warning::runs update failed for $d"
+            (cd $d/pistes && mkdir -p cache data \
+              && node ../../scripts/pistes/fetch-official.mjs \
+              && if [ -n "$LISTS_ONLY" ] && [ ! -f cache/official-changed ]; then echo 'list unchanged'; exit 0; fi \
+              && node ../../scripts/pistes/fetch-osm.mjs \
+              && { [ "$MELTOUT" != "true" ] || node ../../scripts/pistes/meltout.mjs; } \
+              && if [ -f cache/skip ]; then echo 'no fresh OSM data, build skipped'; else node ../../scripts/pistes/build.mjs && node ../../scripts/pistes/guard.mjs && rm -f cache/official-changed; fi) \
+              || echo "::warning::runs update failed for $d"
             echo "::endgroup::"
           done
       - name: Commit and publish

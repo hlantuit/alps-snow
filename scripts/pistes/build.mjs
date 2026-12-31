@@ -1,7 +1,7 @@
 // Builds every statistic of the site from cache/osm.json (OpenStreetMap) and the IGN RGE ALTI (fetched and cached in
 // cache/dem). Writes data/*.json. Usage: node scripts/fetch-osm.mjs && node scripts/build.mjs
 import fs from 'node:fs';
-import { EXCLUDE_DIFFICULTY, NOT_PISTES, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN } from './config.mjs';
+import { EXCLUDE_DIFFICULTY, NOT_PISTES, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_AREAS, RESORTS, FAMOUS, COLOUR, RANK, SNAP_M, LIFT_SNAP_M, STEP_M, DEM_RES, COARSE_RES, HORIZON_KM, SKI_SPEED, LIFT_SPEED, LIFT_WAIT_S, COUNTRY, SECTOR_OF, NOT_A_LIFT, UNNAMED_AS_RUNS, UNNAMED_MIN_M, ALIAS, WHOLE, CHAIN, COLOUR_FIX } from './config.mjs';
 import { updateMoved } from './lib/moved.mjs';
 import { shortJoins, walkTime } from '../../assets/pistes/js/joins.js';
 import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS, BZDTM, TINITALY } from './lib/geo.mjs';
@@ -34,6 +34,8 @@ for (const e of osm.elements) {
     const closed = e.nodes[0] === e.nodes.at(-1);
     const d = e.tags['piste:difficulty'] || '';
     const rec = { osm: e.id, name: (e.tags.name || e.tags['piste:name'] || '').trim(), d, colour: COLOUR[d] || 'unknown', coords: c, nodes: e.nodes, groomed: e.tags['piste:grooming'] || '', lit: e.tags.lit === 'yes' || e.tags['piste:lit'] === 'yes' };
+    const fix = COLOUR_FIX.get(e.id); // the resort's colour, while OSM still has the one we compared
+    if (fix && rec.colour === fix.was) { rec.colour = fix.colour; rec.d = { green: 'novice', blue: 'easy', red: 'intermediate', black: 'advanced' }[fix.colour]; }
     if (e.tags.area === 'yes' || (closed && e.tags.area !== 'no' && c.length > 4 && !e.tags.oneway)) areas.push(rec); else ways.push(rec);
   } else if (e.tags.aerialway && !NOT_A_LIFT.has(e.tags.aerialway) && e.nodes.length >= 2) {
     lifts.push({ osm: e.id, name: (e.tags.name || '').trim(), type: e.tags.aerialway, coords: c, nodes: e.nodes, dur: parseDur(e.tags['aerialway:duration']), cap: +e.tags['aerialway:capacity'] || null, seats: +e.tags['aerialway:occupancy'] || null, bubble: e.tags['aerialway:bubble'] === 'yes', heated: e.tags['aerialway:heating'] === 'yes' });
@@ -53,7 +55,9 @@ if (OFFICIAL) {
   const base = s => strip(s).replace(/\b(haut|bas|inferieur|superieur)\b/g, '').replace(/\b(grand|petit)e\b/g, '$1').replace(/\b([a-z]{3,})s\b/g, '$1').replace(/\s+/g, ' ').trim();
   const SMALL = new Set(['de', 'du', 'des', 'la', 'le', 'les', 'et', 'à', 'a']);
   const title = s => s.toLowerCase().split(/(\s+|-)/).map((w, i) => (i && SMALL.has(w) ? w : w.replace(/^(l'|d')?(\p{L})/u, (m, p, c) => (p ? p : '') + c.toUpperCase()))).join('').replace(/^(l'|d')(\p{L})/u, (m, p, c) => p.toUpperCase() + c.toUpperCase()).replace(/\bJ-n\b/, 'J.-N.').replace(/\bJ-p\b/, 'J.-P.');
-  const O = OFFICIAL.trails.map(t => ({ ...t, pts: t.paths.flatMap(p => p.pts), b: base(t.name), title: title(t.name) }));
+  // "Lanches partie haute" is "Lanches haut"; "Les Tétras depuis haut TSF Praz l'Evêque" is "Les Tétras"
+  const plain = n => n.replace(/\s+partie\s+haute$/i, ' haut').replace(/\s+partie\s+basse$/i, ' bas').replace(/\s+depuis\s.*$/i, '');
+  const O = OFFICIAL.trails.map(t => ({ ...t, name: plain(t.name) })).map(t => ({ ...t, pts: t.paths.flatMap(p => p.pts), b: base(t.name), title: title(t.name) }));
   const CELL = 40; const og = new Map(); const ok = (x, y) => `${Math.floor(x / CELL)},${Math.floor(y / CELL)}`;
   O.forEach((t, ti) => t.pts.forEach(p => { const [x, y] = LF.fwd(...p); const k = ok(x, y); if (!og.has(k)) og.set(k, []); og.get(k).push([ti, x, y]); }));
   const nearOfficial = (p, R = 40) => { const [x, y] = LF.fwd(...p); const out = new Set(); const cx = Math.floor(x / CELL), cy = Math.floor(y / CELL); for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) for (const [ti, X, Y] of og.get(`${cx + i},${cy + j}`) || []) if (Math.hypot(X - x, Y - y) <= R) out.add(ti); return out; };
@@ -78,6 +82,10 @@ if (OFFICIAL) {
       const nearby = o => !o.pts.length || o.pts.some(p => hav(p, m) < 1500); // a same-name run in another resort is not this one
       const exact = O.filter(o => strip(o.name) === ns && nearby(o));
       t = exact.length === 1 ? exact[0] : c[0] || null;
+      // two official runs of one name in two colours, one of them without a line: the list may have hung the line on the wrong one
+      // (Renard, La Toussuire, until Dec 2026: the line of the red run on the green one of Saint-Jean). OSM's colour decides.
+      const twins = O.filter(o => strip(o.name) === ns);
+      if (twins.some(o => !o.pts.length) && new Set(twins.map(o => o.colour)).size > 1) { const k = twins.filter(o => o.colour === w.colour); if (k.length === 1) t = k[0]; }
     }
     if (process.env.DBG && new RegExp(process.env.DBG, 'i').test(w.name)) console.log('DBG', w.name, base(w.name), sameBase.map(o => o.name + ':' + o.b + ':' + share(o).toFixed(2) + ':' + o.pts.length), t?.name, bs.toFixed(2), O[best]?.name);
     if (!t && bs >= 0.5) t = O[best];
@@ -93,6 +101,10 @@ if (OFFICIAL) {
       if (c.length === 1) t = c[0];
     }
     const len = P.length * 10;
+    // 5. an earlier name of an official run: the same colour then and now, it is that run under its new name; another colour now, we
+    // cannot tell what the resort did (renamed, or the entry used again): the OSM run stays as it is
+    if (!t && w.name) { const c = O.filter(o => (o.was || []).some(([n]) => strip(n) === strip(w.name)));
+      const k = c.filter(o => o.was.some(([n, col]) => strip(n) === strip(w.name) && col === o.colour)); if (k.length === 1) t = k[0]; else if (c.length) { keep.push(w); continue; } }
     if (!t) { if (!w.name && len < 400) { keep.push(w); continue; } officialReport.dropped.push({ name: w.name || null, colour: w.colour, osm: w.osm, len, at: w.coords[Math.floor(w.coords.length / 2)] }); continue; }
     // an OSM way without "haut"/"bas" in its name that stands for both official halves (it covers the other half's line,
     // or the halves have no line) keeps the shared name: "Boulevards", not "Boulevards Bas"

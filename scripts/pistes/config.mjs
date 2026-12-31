@@ -65,3 +65,7 @@ export const HORIZON_KM = 9;
 export const SKI_SPEED = { green: 4.5, blue: 6, red: 7, black: 7, off: 5, unknown: 6 }; // relaxed pace incl. short stops
 export const LIFT_SPEED = { chair_lift: 2.3, gondola: 5, cable_car: 8, drag_lift: 2.8, 't-bar': 2.8, 'j-bar': 2.5, platter: 2.6, rope_tow: 1.5, magic_carpet: 0.6, mixed_lift: 4 };
 export const LIFT_WAIT_S = 180;
+// Colours the resort gives where OpenStreetMap has another one: way -> { was, colour } (colours.json, with the source of each; made by
+// scripts/pistes/make-colours.py). Not copied into OSM: its rules need the resort's permission for that.
+const CF = JSON.parse(fs.readFileSync(new URL('./colours.json', import.meta.url), 'utf8'));
+export const COLOUR_FIX = new Map((CF[DOMAIN_INFO.id] || []).flatMap(r => r.ways.map(w => [w, r])));

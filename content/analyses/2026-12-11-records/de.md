@@ -1,12 +1,24 @@
 ---
 title: Rekorde der Alpen, gemessen: die längste, die steilste, die höchste
-description: Die längste Piste, die längste Abfahrt ohne Lift, die steilsten 100 Meter, die steilste grüne, die sanfteste schwarze, das längste Flachstück… Wir haben die Alpenpisten einzeln gemessen und mit dem Rest der Welt verglichen.
+description: Die längste Abfahrt ohne Lift, die längste Piste, die steilsten 100 Meter, die steilste grüne, die sanfteste schwarze, das längste Flachstück… Wir haben die Alpenpisten einzeln gemessen und mit dem Rest der Welt verglichen.
 ---
 ## Gemessene Rekorde, nicht beworbene
 
 Jedes Skigebiet hat seinen Rekord: die längste Piste, die steilste, die grösste Höhendifferenz. Wir haben die {{n:r-runs}} benannten Pisten und {{n:r-lifts}} Lifte der {{n:r-areas}} Alpen-Skigebiete dieser Seite genommen, auf genauen Geländemodellen gemessen, und nach den Extremen gesucht. Um zu sehen, wie die Alpen abschneiden, haben wir dann {{n:r-world-n}} grosse Skigebiete im Rest der Welt gleich gemessen: Nordamerika, Japan, die Anden, Australien und Neuseeland, Skandinavien und die Pyrenäen.
 
-## Die längste Piste
+## Die längste Abfahrt ohne Lift
+
+Der Name einer Piste hört oft auf, bevor die Abfahrt zu Ende ist. In Alpe d’Huez geht die Sarenne in die Piste {{n:r-sar-last}} über: Von {{n:r-sar-top}} bis {{n:r-sar-bottom}} sind es {{n:r-sar-km}}, die Linie mit dem Namen Sarenne misst nur {{n:r-black-km}}. Wer Skigebiete vergleichen will, vergleicht deshalb besser nicht die Namen, sondern die längste Abfahrt, die ohne Lift möglich ist.
+
+{{fig:records-descent | Die längste Abfahrt jedes Skigebiets ohne Lift: benannte Pisten und Verbindungen aneinandergereiht, Länge entlang ihrer Mittellinien und Höhendifferenz zwischen höchstem und tiefstem Punkt.}}
+
+**{{n:r-desc1-area}}** gewinnt: **{{n:r-desc1-km}}** und {{n:r-desc1-drop}} Höhendifferenz, über {{n:r-desc1-legs}} Pisten von {{n:r-desc1-first}} bis {{n:r-desc1-last}}, etwa {{n:r-desc1-min}} in gemütlichem Tempo. Es folgen **{{n:r-desc2-area}}** ({{n:r-desc2-km}}, {{n:r-desc2-drop}}) und **{{n:r-desc3-area}}** ({{n:r-desc3-km}}).
+
+Wir folgen dem Netz der Pisten und Verbindungen von Kreuzung zu Kreuzung: Wer erst auf halber Höhe in eine Piste einbiegt, bekommt nur den Rest angerechnet. Sind zwei Skigebiete auf Ski verbunden wie Zermatt und Cervinia, darf die Abfahrt vom einen ins andere führen.
+
+*Korrigiert am 31. Dezember 2026.* Bis dahin zählten wir ganze Pisten zusammen, auch solche, in die man erst unterwegs einbiegt. Die meisten Werte waren deshalb viel zu hoch: 22.7 km für Paradiski.
+
+## Die längste Piste mit eigenem Namen
 
 **{{n:r-long-name}}** ({{n:r-long-area}}) ist die längste Piste der Alpen unter den benannten Pisten, so wie wir sie gemessen haben: **{{n:r-long-km}}** entlang ihrer Mittellinie, von {{n:r-long-top}} bis {{n:r-long-bottom}}, also {{n:r-long-drop}} Höhendifferenz und etwa {{n:r-long-min}} in gemütlichem Tempo. Das Grand Massif [gibt sie mit 14 km an](https://www.grand-massif.com/), ab den Grandes Platières; die längste Abfahrt, die wir bis zum Ende dieser Piste aneinanderreihen können, misst {{n:r-long-chain-km}}. Wir messen entlang der Mittellinie der Piste, was fast immer etwas weniger ergibt als die Zahlen der Skigebiete.
 
@@ -19,17 +31,9 @@ Dahinter die längste jeder Farbe:
 - **rot**: **{{n:r-red-name}}** ({{n:r-red-area}}), {{n:r-red-km}};
 - **schwarz**: **{{n:r-black-name}}** ({{n:r-black-area}}), {{n:r-black-km}} von {{n:r-black-top}} bis {{n:r-black-bottom}}, {{n:r-black-drop}} Höhendifferenz. Das Skigebiet [gibt sie mit 16 km an](https://skipass.alpedhuez.com/hiver/discover-alpe-dhuez-ski-resort/legendary-slopes/), bis auf 1510 m; die in OpenStreetMap Sarenne genannte Linie endet auf {{n:r-black-bottom}}.
 
-## Die längste Abfahrt ohne Lift
-
-Die längste Abfahrt ist nicht eine Piste: Man reiht sie aneinander. Wir haben jede Piste verbunden, die dort beginnt, wo eine andere endet, und in jedem Skigebiet die längste Kette gesucht, die man ohne Lift fahren kann.
-
-{{fig:records-descent | Die längste Abfahrt jedes Skigebiets ohne Lift: benannte Pisten und Verbindungen aneinandergereiht, Länge entlang ihrer Mittellinien und Höhendifferenz zwischen höchstem und tiefstem Punkt.}}
-
-**{{n:r-desc1-area}}** gewinnt: **{{n:r-desc1-km}}** und {{n:r-desc1-drop}} Höhendifferenz, über {{n:r-desc1-legs}} Pisten von {{n:r-desc1-first}} bis {{n:r-desc1-last}}, etwa {{n:r-desc1-min}} in gemütlichem Tempo. Es folgen **{{n:r-desc2-area}}** ({{n:r-desc2-km}}, {{n:r-desc2-drop}}) und **{{n:r-desc3-area}}** ({{n:r-desc3-km}}).
-
 ## Die grösste Höhendifferenz einer Piste
 
-Unter den benannten Pisten, so wie wir sie gemessen haben, geht der Rekord an **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Danach kommen **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} auf {{n:r-drop2-km}}) und **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). Die Parsenn-Abfahrt oberhalb von Davos ist länger und überwindet mehr Höhe: Das Skigebiet [stellt sie als eine einzige Piste von 12 km vor](https://www.davos.ch/en/discover/mountains/parsenn), vom Weissfluhgipfel bis Küblis. In OpenStreetMap besteht sie aus mehreren Pisten mit verschiedenen Namen; wir zählen sie deshalb als Kette: 12.8 km und 2'018 m Höhendifferenz.
+Unter den benannten Pisten, so wie wir sie gemessen haben, geht der Rekord an **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Danach kommen **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} auf {{n:r-drop2-km}}) und **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). Die Parsenn-Abfahrt oberhalb von Davos ist länger und überwindet mehr Höhe: Das Skigebiet [stellt sie als eine einzige Piste von 12 km vor](https://www.davos.ch/en/discover/mountains/parsenn), vom Weissfluhgipfel bis Küblis. In OpenStreetMap besteht sie aus mehreren Pisten mit verschiedenen Namen; sie zählt deshalb zu den Abfahrten weiter oben.
 
 ## Die steilsten 100 Meter
 
@@ -94,4 +98,4 @@ Die Alpen behalten also die Rekorde für Höhendifferenz und Lifte; Nordamerika 
 
 ## Methode
 
-Alpen: die OpenStreetMap-Pisten und -Lifte jedes Skigebiets der Seite, mit dem offiziellen Pistenplan abgeglichen, wo es einen gibt, auf IGN LiDAR HD (Frankreich), swissALTI3D (Schweiz), BEV ALS 1 m (Österreich), dem Modell der Provinz Bozen mit 2,5 m und TINITALY mit 10 m (Italien), Mapterhorn (Deutschland). Nur benannte Pisten, ohne Verbindungen, Tunnel, Brücken und geschlossene Pisten; eine Piste, die zwei Skigebiete teilen, zählt einmal. Länge entlang der Mittellinie der Piste; Zeit in gemütlichem Tempo wie auf den Pistenseiten; Neigung über ±10 m; Steilhang: mindestens 30 m am Stück mit 25° oder mehr; Flachstück: mindestens 60 m unter 2,5°. Aneinandergereihte Abfahrten: Eine Piste folgt einer anderen, wenn sie dort beginnt, wo die andere endet. Sonne: Stunden direkter Sonne Mitte Dezember, umliegendes Gelände eingerechnet. Lifte: Länge entlang des Seils, von der Tal- zur Bergstation. Rest der Welt: OpenStreetMap und das Mapterhorn-Gelände (Copernicus 30 m und LiDAR, wo es offen ist), eine Methode für alle; Teilstücke einer Piste werden verbunden, wenn sie sich berühren; kein Steilheitsrekord, bei 30 m zu stark geglättet. Alle Zahlen werden bei jeder Datenaktualisierung neu berechnet.
+Alpen: die OpenStreetMap-Pisten und -Lifte jedes Skigebiets der Seite, mit dem offiziellen Pistenplan abgeglichen, wo es einen gibt, auf IGN LiDAR HD (Frankreich), swissALTI3D (Schweiz), BEV ALS 1 m (Österreich), dem Modell der Provinz Bozen mit 2,5 m und TINITALY mit 10 m (Italien), Mapterhorn (Deutschland). Nur benannte Pisten, ohne Verbindungen, Tunnel, Brücken und geschlossene Pisten; eine Piste, die zwei Skigebiete teilen, zählt einmal. Länge entlang der Mittellinie der Piste; Zeit in gemütlichem Tempo wie auf den Pistenseiten; Neigung über ±10 m; Steilhang: mindestens 30 m am Stück mit 25° oder mehr; Flachstück: mindestens 60 m unter 2,5°. Längste Abfahrt: der längste Weg nach unten im Netz der Pisten und Verbindungen, an jeder Kreuzung getrennt; Enden, die auf flachem Gelände weniger als 25 m auseinanderliegen, gelten als verbunden. Sonne: Stunden direkter Sonne Mitte Dezember, umliegendes Gelände eingerechnet. Lifte: Länge entlang des Seils, von der Tal- zur Bergstation. Rest der Welt: OpenStreetMap und das Mapterhorn-Gelände (Copernicus 30 m und LiDAR, wo es offen ist), eine Methode für alle; Teilstücke einer Piste werden verbunden, wenn sie sich berühren; kein Steilheitsrekord, bei 30 m zu stark geglättet. Alle Zahlen werden bei jeder Datenaktualisierung neu berechnet.

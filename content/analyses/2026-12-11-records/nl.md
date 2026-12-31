@@ -1,12 +1,24 @@
 ---
 title: Records van de Alpen, gemeten: de langste, de steilste, de hoogste
-description: De langste piste, de langste afdaling zonder lift, de steilste 100 meter, de steilste groene, de zachtste zwarte, het langste vlakke stuk… We hebben de Alpenpistes één voor één gemeten en vergeleken met de rest van de wereld.
+description: De langste afdaling zonder lift, de langste piste, de steilste 100 meter, de steilste groene, de zachtste zwarte, het langste vlakke stuk… We hebben de Alpenpistes één voor één gemeten en vergeleken met de rest van de wereld.
 ---
 ## Gemeten records, geen aangekondigde
 
 Elk skigebied heeft zijn record: de langste piste, de steilste, het grootste hoogteverschil. We namen de {{n:r-runs}} pistes met een naam en de {{n:r-lifts}} liften van de {{n:r-areas}} Alpengebieden van de site, gemeten op nauwkeurige terreinmodellen, en zochten de uitersten. Om te zien hoe de Alpen het doen, hebben we daarna {{n:r-world-n}} grote skigebieden in de rest van de wereld op dezelfde manier gemeten: Noord-Amerika, Japan, de Andes, Australië en Nieuw-Zeeland, Scandinavië en de Pyreneeën.
 
-## De langste piste
+## De langste afdaling zonder lift
+
+De naam van een piste houdt vaak eerder op dan de afdaling. In Alpe d’Huez loopt de Sarenne door in de {{n:r-sar-last}}: van {{n:r-sar-top}} tot {{n:r-sar-bottom}} is dat {{n:r-sar-km}}, tegen {{n:r-black-km}} voor de lijn die haar naam draagt. Wie skigebieden wil vergelijken, kijkt dus beter niet naar namen, maar naar de langste afdaling die zonder lift mogelijk is.
+
+{{fig:records-descent | De langste afdaling van elk skigebied zonder lift: pistes met een naam en verbindingen aan elkaar geregen, lengte langs hun middellijn en hoogteverschil tussen het hoogste en het laagste punt.}}
+
+**{{n:r-desc1-area}}** wint: **{{n:r-desc1-km}}** en {{n:r-desc1-drop}} hoogteverschil, over {{n:r-desc1-legs}} pistes van {{n:r-desc1-first}} tot {{n:r-desc1-last}}, ongeveer {{n:r-desc1-min}} in een rustig tempo. Daarna komen **{{n:r-desc2-area}}** ({{n:r-desc2-km}}, {{n:r-desc2-drop}}) en **{{n:r-desc3-area}}** ({{n:r-desc3-km}}).
+
+We volgen het net van pistes en verbindingen van kruising tot kruising: een piste waar je halverwege op komt, telt pas vanaf dat punt mee. Zijn twee gebieden op ski’s verbonden, zoals Zermatt en Cervinia, dan mag de afdaling van het ene naar het andere lopen.
+
+*Gecorrigeerd op 31 december 2026.* Tot dan telden we hele pistes op, ook als je er pas halverwege op komt, en de meeste cijfers waren daardoor veel te hoog: 22,7 km voor Paradiski.
+
+## De langste piste met een naam
 
 **{{n:r-long-name}}** ({{n:r-long-area}}) is de langste piste van de Alpen onder de pistes met een naam, zoals wij ze hebben gemeten: **{{n:r-long-km}}** langs haar middellijn, van {{n:r-long-top}} tot {{n:r-long-bottom}}, dus {{n:r-long-drop}} hoogteverschil en ongeveer {{n:r-long-min}} in een rustig tempo. Het Grand Massif [geeft haar op als 14 km](https://www.grand-massif.com/) vanaf de Grandes Platières; de langste afdaling die we tot onderaan deze piste aan elkaar kunnen rijgen, meet {{n:r-long-chain-km}}. We meten langs de middellijn van de piste, wat bijna altijd iets minder geeft dan de cijfers van de skigebieden.
 
@@ -19,17 +31,9 @@ Daarachter de langste van elke kleur:
 - **rood**: **{{n:r-red-name}}** ({{n:r-red-area}}), {{n:r-red-km}};
 - **zwart**: **{{n:r-black-name}}** ({{n:r-black-area}}), {{n:r-black-km}} van {{n:r-black-top}} tot {{n:r-black-bottom}}, {{n:r-black-drop}} hoogteverschil. Het skigebied [geeft haar op als 16 km](https://skipass.alpedhuez.com/hiver/discover-alpe-dhuez-ski-resort/legendary-slopes/), tot 1510 m; de lijn die in OpenStreetMap Sarenne heet, stopt op {{n:r-black-bottom}}.
 
-## De langste afdaling zonder lift
-
-De langste afdaling is niet één piste: je rijgt ze aan elkaar. We verbonden elke piste die begint waar een andere eindigt, en zochten in elk skigebied de langste keten die je zonder lift kunt skiën.
-
-{{fig:records-descent | De langste afdaling van elk skigebied zonder lift: pistes met een naam en verbindingen aan elkaar geregen, lengte langs hun middellijn en hoogteverschil tussen het hoogste en het laagste punt.}}
-
-**{{n:r-desc1-area}}** wint: **{{n:r-desc1-km}}** en {{n:r-desc1-drop}} hoogteverschil, over {{n:r-desc1-legs}} pistes van {{n:r-desc1-first}} tot {{n:r-desc1-last}}, ongeveer {{n:r-desc1-min}} in een rustig tempo. Daarna komen **{{n:r-desc2-area}}** ({{n:r-desc2-km}}, {{n:r-desc2-drop}}) en **{{n:r-desc3-area}}** ({{n:r-desc3-km}}).
-
 ## Het grootste hoogteverschil van één piste
 
-Onder de pistes met een naam, zoals wij ze hebben gemeten, is het record voor **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Daarna komen **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} over {{n:r-drop2-km}}) en **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). De Parsenn, boven Davos, is langer en daalt verder: het skigebied [stelt haar voor als één piste van 12 km](https://www.davos.ch/en/discover/mountains/parsenn), van de Weissfluhgipfel naar Küblis. OpenStreetMap verdeelt haar over meerdere pistes met verschillende namen; daarom tellen we haar als een keten: 12,8 km en 2.018 m hoogteverschil.
+Onder de pistes met een naam, zoals wij ze hebben gemeten, is het record voor **{{n:r-drop1-name}}** ({{n:r-drop1-area}}): {{n:r-drop1-m}}. Daarna komen **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} over {{n:r-drop2-km}}) en **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). De Parsenn, boven Davos, is langer en daalt verder: het skigebied [stelt haar voor als één piste van 12 km](https://www.davos.ch/en/discover/mountains/parsenn), van de Weissfluhgipfel naar Küblis. OpenStreetMap verdeelt haar over meerdere pistes met verschillende namen; daarom telt ze mee bij de afdalingen hierboven.
 
 ## De steilste 100 meter
 
@@ -94,4 +98,4 @@ De Alpen houden dus de records voor hoogteverschil en liften; Noord-Amerika heef
 
 ## Methode
 
-Alpen: de OpenStreetMap-pistes en -liften van elk skigebied van de site, vergeleken met de officiële pistekaart waar die er is, op IGN LiDAR HD (Frankrijk), swissALTI3D (Zwitserland), BEV ALS 1 m (Oostenrijk), het model van de provincie Bolzano van 2,5 m en TINITALY van 10 m (Italië), Mapterhorn (Duitsland). Alleen pistes met een naam, zonder verbindingen, tunnels, bruggen en gesloten pistes; een piste die twee skigebieden delen, telt één keer. Lengte langs de middellijn van de piste; tijd in een rustig tempo, zoals op de pistepagina's; helling over ±10 m; steile wand: minstens 30 m aan één stuk op 25° of meer; vlak stuk: minstens 60 m onder 2,5°. Aaneengeregen afdalingen: een piste volgt een andere als ze begint waar de andere eindigt. Zon: uren directe zon half december, omliggend reliëf inbegrepen. Liften: lengte langs de kabel, van dal- tot bergstation. Rest van de wereld: OpenStreetMap en het Mapterhorn-terrein (Copernicus 30 m en LiDAR waar het open is), één methode voor allemaal; stukken van één piste worden samengevoegd als ze elkaar raken; geen steilheidsrecord, te veel afgevlakt bij 30 m. Alle cijfers worden bij elke data-update opnieuw berekend.
+Alpen: de OpenStreetMap-pistes en -liften van elk skigebied van de site, vergeleken met de officiële pistekaart waar die er is, op IGN LiDAR HD (Frankrijk), swissALTI3D (Zwitserland), BEV ALS 1 m (Oostenrijk), het model van de provincie Bolzano van 2,5 m en TINITALY van 10 m (Italië), Mapterhorn (Duitsland). Alleen pistes met een naam, zonder verbindingen, tunnels, bruggen en gesloten pistes; een piste die twee skigebieden delen, telt één keer. Lengte langs de middellijn van de piste; tijd in een rustig tempo, zoals op de pistepagina's; helling over ±10 m; steile wand: minstens 30 m aan één stuk op 25° of meer; vlak stuk: minstens 60 m onder 2,5°. Langste afdaling: de langste weg naar beneden in het net van pistes en verbindingen, opgedeeld bij elke kruising; uiteinden die op vlak terrein minder dan 25 m van elkaar liggen, gelden als verbonden. Zon: uren directe zon half december, omliggend reliëf inbegrepen. Liften: lengte langs de kabel, van dal- tot bergstation. Rest van de wereld: OpenStreetMap en het Mapterhorn-terrein (Copernicus 30 m en LiDAR waar het open is), één methode voor allemaal; stukken van één piste worden samengevoegd als ze elkaar raken; geen steilheidsrecord, te veel afgevlakt bij 30 m. Alle cijfers worden bij elke data-update opnieuw berekend.

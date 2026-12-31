@@ -3,6 +3,7 @@
 // one OpenStreetMap + 30 m terrain method for the world areas of /forfaits/).
 import { rowsFig } from './figures.mjs';
 import { ALL_DOMAINS } from '../assets/js/config.js';
+import { longestDescent, joinAreas } from './longest-descent.mjs';
 
 // a run shared by two portal domains (Sellaronda, Zermatt–Cervinia, Grand Massif runs inside the Chamonix box) is
 // counted once, in the first domain of ALL_DOMAINS that holds all its OSM ways
@@ -10,40 +11,45 @@ export const NOT_A_RUN = /tunnel|br[üu]cke|bridge|stillgelegt|closed|projekt|pr
 const LIFT_OK = new Set(['chair_lift', 'gondola', 'cable_car', 'mixed_lift', 'drag_lift', 't-bar', 'j-bar', 'platter']);
 const COLOURS = ['green', 'blue', 'red', 'black'];
 
-// colours the official piste map gives where OSM's differs (OSM 'intermediate' reads red in France):
-// Cascades, Flaine–Sixt, is blue (grand-massif.com)
-const COLOUR = { 'grand-massif:Cascades': 'blue' };
+// ski routes and emergency ways among the runs: not candidates for the longest named run
+const SKI_ROUTE = /ski-?ro?ute|notweg/i;
+const CLOSED_RUN = /stillgelegt|closed|projekt|proposed/i;
+// ski areas with a runs network each, linked on skis, where the longest descent crosses the border
+const LINKED = [['zermatt', 'cervinia']];
+const by = (a, k, dir = -1) => [...a].sort((p, q) => dir * (k(p) - k(q)));
+// `runs`: the named runs it follows, each once, in order; pieces under 50 m (a junction) are not worth a name
+function descentOf(d) {
+  const runs = []; for (const l of d?.legs || []) if (!l.link && l.len >= 50 && !runs.some(r => r.name === l.name)) runs.push(l);
+  return { km: (d?.len || 0) / 1000, legs: runs.length, drop: d?.drop || 0, top: d?.top, bottom: d?.bottom, names: runs.map(r => r.name), runs, time: d?.time || 0 };
+}
 
 export function records(readJson) {
-  const seen = new Set(), seenLift = new Set(), runs = [], lifts = [], areas = [];
+  const seen = new Set(), seenLift = new Set(), runs = [], lifts = [], areas = [], nets = [], notPistes = readJson('scripts/pistes/not-pistes.json') || {};
   for (const d of ALL_DOMAINS) {
     const j = readJson(`${d.id}/pistes/data/runs.json`); if (!j?.runs?.length) continue;
     const cc = d.country || 'FR', A = { id: d.id, name: d.name, cc };
     const own = j.runs.filter(r => { const k = r.osm || []; const dup = k.length && k.some(o => seen.has(o)); k.forEach(o => seen.add(o)); return !dup; });
-    for (const r of own) if (r.name && !r.liaison && !NOT_A_RUN.test(r.name) && r.slope) runs.push({ ...r, colour: COLOUR[`${d.id}:${r.name}`] || r.colour, area: d.name, aid: d.id, cc });
+    for (const r of own) if (r.name && !r.liaison && !NOT_A_RUN.test(r.name) && r.slope) runs.push({ ...r, area: d.name, aid: d.id, cc });
     for (const l of j.lifts || []) {
       if (!LIFT_OK.has(l.type) || NOT_A_RUN.test(l.name || '') || seenLift.has(l.osm) || l.zt == null || l.zb == null) continue;
       seenLift.add(l.osm); lifts.push({ ...l, rise: Math.abs(l.zt - l.zb), len3: Math.round(Math.hypot(l.len, l.zt - l.zb)), area: d.name, aid: d.id, cc });
     }
-    // the longest descent: runs chained by their `next` links (end of one, start of the next), liaisons included
-    const byId = new Map(own.map(r => [r.id, r])), memo = new Map();
-    const best = (id, path) => {
-      if (memo.has(id)) return memo.get(id);
-      const r = byId.get(id); if (!r || path.has(id)) return { len: 0, ids: [] };
-      path.add(id); let b = { len: 0, ids: [] };
-      for (const n of r.next || []) { const x = best(n, path); if (x.len > b.len) b = x; }
-      path.delete(id); const o = { len: r.len + b.len, ids: [id, ...b.ids] }; memo.set(id, o); return o;
-    };
-    let top = { len: 0, ids: [] };
-    for (const r of own) { const x = best(r.id, new Set()); if (x.len > top.len) top = x; }
-    const ch = top.ids.map(id => byId.get(id));
-    A.descent = { km: top.len / 1000, legs: ch.filter(r => !r.liaison).length, drop: ch.length ? Math.max(...ch.map(r => r.zmax)) - Math.min(...ch.map(r => r.zmin)) : 0,
-      names: ch.filter(r => !r.liaison && r.name).map(r => r.name), time: ch.reduce((t, r) => t + (r.time?.relax || 0), 0) };
+    const G = readJson(`${d.id}/pistes/data/graph.json`), np = notPistes[d.id] || {}, use = r => !CLOSED_RUN.test(r.name || '') && !((r.osm || []).length && r.osm.every(w => np[w]));
+    nets.push({ id: d.id, G, runs: j.runs.filter(use) }); A.descent = descentOf(G ? longestDescent(G, nets.at(-1).runs) : null);
     const zs = own.filter(r => r.zmax != null && !r.liaison && !NOT_A_RUN.test(r.name || "")); A.top = Math.max(...zs.map(r => r.zmax)); A.bottom = Math.min(...zs.map(r => r.zmin)); A.vert = A.top - A.bottom;
     areas.push(A);
   }
-  const by = (a, k, dir = -1) => [...a].sort((p, q) => dir * (k(p) - k(q)));
-  const long = runs.filter(r => r.len >= 300); // short pieces carry DEM edge effects
+  // ski areas linked on skis (Zermatt and Cervinia): the way down may cross from one to the other
+  const descents = by(areas.map(a => ({ ...a })), a => a.descent.km);
+  for (const ids of LINKED) {
+    const N = ids.map(id => nets.find(x => x.id === id)).filter(x => x?.G), own = ids.map(id => descents.find(a => a.id === id)).filter(Boolean); if (N.length < 2) continue;
+    const { G, runs: R } = joinAreas(N), D = descentOf(longestDescent(G, R)), best = own[0].descent.km > own[1].descent.km ? own[0] : own[1];
+    if (D.km <= best.descent.km + 0.2) continue; // nothing gained by crossing over
+    for (const a of own) descents.splice(descents.indexOf(a), 1);
+    descents.push({ ...best, id: D.runs[0].area, cc: own.map(a => a.cc).join(' / '), name: own.map(a => a.name.replace(/^Breuil-/, '')).join(' – '), linked: ids, descent: D });
+  }
+  descents.sort((p, q) => q.descent.km - p.descent.km);
+  const named = runs.filter(r => !SKI_ROUTE.test(r.name)), long = runs.filter(r => r.len >= 300); // short pieces carry DEM edge effects
   const W = readJson('assets/data/world-records.json')?.areas || {}, WS = readJson('assets/data/pass-world-size.json')?.areas || {};
   const ALPS = new Set(['CH', 'AT', 'IT', 'FR', 'DE', 'LI', 'SI']);
   const world = Object.entries(W).map(([id, a]) => ({ id, ...a, alps: ALPS.has(a.country), vert: WS[id]?.vert }));
@@ -53,9 +59,9 @@ export function records(readJson) {
   const wLifts = world.filter(a => !a.alps).flatMap(a => a.lifts.map(l => ({ ...l, area: a.name, cc: a.country })));
   return {
     nAreas: areas.length, nRuns: runs.length, nLifts: lifts.length, nWorld: world.filter(a => !a.alps && a.runs.length).length,
-    longest: by(runs, r => r.len), drop: by(runs, r => r.drop),
+    longest: by(named, r => r.len), drop: by(runs, r => r.drop),
     // the longest of each colour after the overall record (which has its own paragraph)
-    longestBy: (() => { const top = by(runs, r => r.len)[0]; return Object.fromEntries(COLOURS.map(c => [c, by(runs.filter(r => r.colour === c && r !== top), r => r.len)[0]])); })(),
+    longestBy: (() => { const top = by(named, r => r.len)[0]; return Object.fromEntries(COLOURS.map(c => [c, by(named.filter(r => r.colour === c && r !== top), r => r.len)[0]])); })(),
     steepest: by(long, r => r.slope.s100),
     steepestBy: Object.fromEntries(COLOURS.map(c => [c, by(long.filter(r => r.colour === c), r => r.slope.s100)[0]])),
     gentlestBlack: by(runs.filter(r => r.colour === 'black' && r.len >= 500), r => r.slope.s100, 1)[0],
@@ -66,7 +72,7 @@ export function records(readJson) {
     sunny: by(runs.filter(r => r.sun?.hours && r.len >= 500), r => r.sun.hours[0]),
     dark: runs.filter(r => r.sun?.hours && r.len >= 500 && r.sun.hours[0] === 0),
     runsOf: id => runs.filter(r => r.aid === id),
-    descents: by(areas, a => a.descent.km), verts: by(areas, a => a.vert), areas,
+    descents, verts: by(areas, a => a.vert), areas,
     lifts: by(lifts, l => l.len3), rise: by(lifts, l => l.rise), liftTop: by(lifts, l => l.zt),
     world: { runs: by(wRuns, r => r.len), drop: by(wRuns, r => r.drop), high: wHigh.length ? wHigh : by(wRuns, r => r.top), lifts: by(wLifts, l => l.len), rise: by(wLifts, l => l.rise),
       verts: by(world.filter(a => !a.alps && a.vert), a => a.vert), areas: world },
@@ -84,8 +90,8 @@ export function recordFacts(R, n) {
   // '<key>@href': the page a name links to, relative to the language root (run page, or the area's runs map)
   const area = a => `${a}/pistes/`, run = (p, r) => ({ [`${p}-name`]: r.name, [`${p}-area`]: r.area,
     ...(r.aid ? { [`${p}-name@href`]: `${area(r.aid)}${r.id}/`, [`${p}-area@href`]: area(r.aid) } : {}) });
-  const byName = (a, name) => { const r = R.runsOf(a.id).find(x => x.name === name); return r ? `${area(a.id)}${r.id}/` : area(a.id); };
-  const [d1, d2, d3] = R.descents, S = R.syb, W = R.world, f = {
+  const byName = (a, name) => { const x = a.descent.runs.find(x => x.name === name); return x ? `${area(x.area || a.id)}${x.id}/` : area(a.id); };
+  const [d1, d2, d3] = R.descents, sar = R.areas.find(a => a.id === 'grand-domaine-alpe-d-huez'), S = R.syb, W = R.world, f = {
     'r-areas': n(R.nAreas), 'r-runs': n(R.nRuns), 'r-lifts': n(R.nLifts), 'r-world-n': n(R.nWorld),
     ...run('r-long', R.longest[0]), 'r-long-km': km(R.longest[0].len), 'r-long-drop': m(R.longest[0].drop), 'r-long-min': min(R.longest[0].time.relax),
     ...run('r-long2', R.longest[1]), 'r-long2-km': km(R.longest[1].len),
@@ -96,6 +102,7 @@ export function recordFacts(R, n) {
     'r-black-top': m(R.longestBy.black.zmax), 'r-black-bottom': m(R.longestBy.black.zmin),
     ...run('r-red', R.longestBy.red), 'r-red-km': km(R.longestBy.red.len), 'r-long-col': R.longest[0].colour,
     ...run('r-black', R.longestBy.black), 'r-black-km': km(R.longestBy.black.len), 'r-black-drop': m(R.longestBy.black.drop),
+    'r-sar-km': km(sar.descent.km * 1000), 'r-sar-last': sar.descent.names.at(-1), 'r-sar-top': m(sar.descent.top), 'r-sar-bottom': m(sar.descent.bottom),
     'r-desc1-area': d1.name, 'r-desc1-km': km(d1.descent.km * 1000), 'r-desc1-drop': m(d1.descent.drop), 'r-desc1-legs': n(d1.descent.legs), 'r-desc1-min': min(d1.descent.time),
     'r-desc1-first': d1.descent.names[0], 'r-desc1-last': d1.descent.names.at(-1),
     'r-desc2-area': d2.name, 'r-desc2-km': km(d2.descent.km * 1000), 'r-desc2-drop': m(d2.descent.drop), 'r-desc3-area': d3.name, 'r-desc3-km': km(d3.descent.km * 1000),

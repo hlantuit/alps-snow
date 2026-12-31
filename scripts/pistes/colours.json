@@ -1,0 +1,54 @@
+{
+ "bardonecchia": [
+  {
+   "ways": [
+    520798114
+   ],
+   "name": "Bosco",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://www.bardonecchiaski.com/files/getbyid/2418",
+   "note": "Map 2025-26: 27 \"variante bosco\" is red, crossing from below the Bosco lift top to run 26 Seba, as this run does.",
+   "read": "2026-12-31"
+  }
+ ],
+ "belalp": [
+  {
+   "ways": [
+    23602735
+   ],
+   "name": "Häx unten",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=54&tab=map-wi",
+   "note": "Run 4 is red down to the junction with runs 1 and 16, and this piece lies above it; the pale blue band behind it is a highlight, the line and number are red",
+   "read": "2026-12-31"
+  }
+ ],
+ "san-martino": [
+  {
+   "ways": [
+    60638438
+   ],
+   "name": "Col Verde",
+   "was": "red",
+   "colour": "blue",
+   "source": "https://www.sanmartino.com/sanmartino/documenti-files/mappe/skimap-2026-ski-area-san-martino-di-castrozza-p-rolle.pdf",
+   "note": "Run 31 Col Verde: only a short top variant is red, the lower part down to the valley station is blue; this is the lower part",
+   "read": "2026-12-31"
+  }
+ ],
+ "ski-arlberg": [
+  {
+   "ways": [
+    32567824
+   ],
+   "name": "Rennstrecke Wartherhorn",
+   "was": "blue",
+   "colour": "red",
+   "source": "https://skiarlberg.intermaps.com/skiarlberg/data?lang=en",
+   "note": "\"274 Rennstrecke Wartherhorn\", medium, 600 m; line drawn red and at the same place on the interactive map.",
+   "read": "2026-12-31"
+  }
+ ]
+}
