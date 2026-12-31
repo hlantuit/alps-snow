@@ -35,7 +35,7 @@
       <div class="stat"><div class="label" data-i18n="now.snowDepth">Neige au sol</div><div class="value num" id="now-hs">{{B_HS}}</div><div class="hint" id="now-hs-hint">{{B_HSHINT}}</div></div>
       <div class="stat" id="next-snow"><div class="label" data-i18n="now.next">Prochaine neige</div><div class="value num" id="next-snow-v">{{B_NEXT}}</div><div class="hint" id="next-snow-t1">{{B_NEXTHINT}}</div><div class="hint" id="next-snow-t2"></div></div>
       <div class="stat"><div class="label" data-i18n="now.snowline">Limite pluie-neige</div><div class="value num" id="now-line">{{B_LINE}}</div><div class="hint" id="now-line-hint">{{B_LINEHINT}}</div></div>
-      <div class="stat"><div class="label" data-i18n="now.wind">Vent</div><div class="value num" id="now-wind">{{B_WIND}}</div><div class="hint" id="now-wind-hint">{{B_WINDHINT}}</div></div>
+      <div class="stat"><div class="label" data-i18n="now.wind">Vent</div><div class="value num{{B_WINDCLS}}" id="now-wind">{{B_WIND}}</div><div class="hint" id="now-wind-hint">{{B_WINDHINT}}</div></div>
       {{B_AVA}}
     </div>
     <details class="sum-more" id="sum-more"><summary>{{MORE}}</summary>
@@ -151,7 +151,6 @@
     </div>
     </section>
 
-{{RUNSTODAY}}
 {{ONERUNS}}    <!-- ======================= Webcams ======================= -->
     <section class="block" id="cams"{{NOCAMS}}>
       <div class="sh"><h2 data-i18n="cams.title">Webcams</h2><span class="overline">Live</span></div>

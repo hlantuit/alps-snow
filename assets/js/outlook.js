@@ -1,6 +1,6 @@
 // The outlook above the day strip (owner, 31 Dec 2026): the week in a few sentences and no centimetre, since each amount is said once, in the strip
 // or with the day chosen. When it snows and when most of it falls, rain in the village, the dry days, the wind that may close lifts, milder or colder.
-// Each language has its own sentences here, written and not translated. g = buildDigest() of bulletin.js; '' when there is nothing to go by.
+// Each language has its own sentences here, written and not translated. g = buildDigest() of bulletin.js; '' when there is nothing to go by. HTML: b.sn = snow, b.warn = wind that may close lifts.
 import { LOCALE } from './i18n.js';
 import { STRONG, STORM } from './run-weather.js';
 import { OWN_DAYS } from './two-weeks.js';
@@ -55,11 +55,12 @@ export function writeOutlook(g, lang = 'fr') {
   if (snow.length) {
     const t = sum(snow, top), big = [...snow].sort((a, b) => top(b) - top(a)), n = top(big[0]);
     const most = snow.length > 1 && n >= 0.55 * t ? [big[0]] : snow.length > 2 && n + top(big[1]) >= 0.75 * t ? big.slice(0, 2).sort((a, b) => a.d - b.d) : null;
-    out.push(p.snow(n >= 25 ? 2 : n >= 8 ? 1 : 0, when(snow), most ? when(most) : ''));
+    const k = n >= 25 ? 2 : n >= 8 ? 1 : 0, lead = p.snow(k, when(snow), '').slice(0, -1); out.push(`<b class="sn">${lead}</b>${p.snow(k, when(snow), most ? when(most) : '').slice(lead.length)}`);
   } else out.push(p.none(p.until(bare(D.at(-1)))));
   if (rain) out.push(p.rain); else if (snow.length && sum(snow, x => x.fresh_cm.base) < 1) out.push(p.few);
   const blow = v => D.filter(x => x.ski?.gust_top != null && v(round5(x.ski.gust_top))), storm = blow(x => x >= STORM), strong = blow(x => x >= STRONG && x < STORM);
-  if (storm.length) { out.push(p.storm(when(storm))); if (strong.length) out.push(p.also(when(strong))); } else if (strong.length) out.push(p.strong(when(strong)));
+  const warn = s => `<b class="warn">${s}</b>`;
+  if (storm.length) { out.push(warn(p.storm(when(storm)))); if (strong.length) out.push(p.also(when(strong))); } else if (strong.length) out.push(warn(p.strong(when(strong))));
   // the sky of the dry days: 0 sun, 1 sun and cloud, 2 grey
   const dry = D.filter(x => x.ski && top(x) < 1 && x.rain_mm_base < 1), m = sum(dry, x => ({ sun: 0, part: 1 })[x.ski.wx] ?? 2) / dry.length, n = m < 0.5 ? 0 : m <= 1.3 ? 1 : 2;
   if (dry.length) out.push(!snow.length && dry.length >= D.length - 1 ? p.all[n] : p.dry(n, when(dry)));

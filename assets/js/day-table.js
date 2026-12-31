@@ -24,7 +24,7 @@ export function renderDayTable(el, say, { now, cons, days, top, base, icon, name
   };
   const gust = s => { const v = rows(base, ...s).map(x => x.gust).filter(x => x !== null && x !== undefined); return v.length ? Math.max(...v) : null; }, gusts = SLOTS.map(gust);
   const high = SLOTS.map(s => peakGust(peak, rows(top, ...s))), hs = SLOTS.map((s, i) => (past(s) ? null : high[i])).filter(v => v !== null), blow = hs.length ? round5(Math.max(...hs)) : 0;
-  const gustRow = (place, v, hard) => `<tr class="w"><th scope="row">${L('Rafales', 'Gusts')}<small>${place}</small></th>${v.map((x, i) => `<td${cls(x !== null && round5(x) >= hard && 'hard', past(SLOTS[i]) && 'past')}>${x === null ? '–' : L('{0} km/h', '{0} km/h', fmt(round5(x), 0))}</td>`).join('')}</tr>`;
+  const gustRow = (place, v, hard, cl) => `<tr class="w"><th scope="row">${L('Rafales', 'Gusts')}<small>${place}</small></th>${v.map((x, i) => `<td${cls(x !== null && round5(x) >= hard && cl, past(SLOTS[i]) && 'past')}>${x === null ? '–' : L('{0} km/h', '{0} km/h', fmt(round5(x), 0))}</td>`).join('')}</tr>`;
   const cmOf = (z, a, b) => Math.round(sum(rows(z, a, b), 'cm'));
   const f = fresh(w), dT = Math.round(f.top), dB = Math.round(f.base), wday = ms => new Intl.DateTimeFormat(locale(), { weekday: 'long', timeZone: 'UTC' }).format(new Date(ms));
   const range = v => { const r = snowRange(v, w.d); return r ? ` <span class="rg">(${fmt(r[0], 0)}–${fmt(r[1], 0)})</span>` : ''; }; // 8 times in 10
@@ -45,18 +45,18 @@ export function renderDayTable(el, say, { now, cons, days, top, base, icon, name
   const part = ([a, b]) => (a === 0 ? L('Avant {0} h', 'Before {0}:00', b) : b === 24 ? L('Après {0} h', 'After {0}:00', a) : L('De {0} h à {1} h', '{0}:00 to {1}:00', a, b));
   const table = !some ? `<p>${w.d === 0 ? L('Pas de neige fraîche à venir aujourd’hui.', 'No fresh snow to come today.') : Math.max(f.top, f.base) >= 0.2 ? L('Presque pas de neige fraîche.', 'Hardly any fresh snow.') : L('Pas de neige fraîche.', 'No fresh snow.')}</p>`
     : `<table><caption>${w.d === 0 ? L('Neige fraîche encore à venir', 'Fresh snow still to come') : L('Neige fraîche', 'Fresh snow')}</caption><thead><tr><td></td><th scope="col">${L('En haut', 'At the top')}<small>${zm(top)}</small></th><th scope="col">${L('Au village', 'In the village')}<small>${zm(base)}</small></th></tr></thead>
-    <tbody><tr><th scope="row">${w.d === 0 ? L('D’ici minuit', 'By midnight') : L('Toute la journée', 'Whole day')}</th><td><b>${cm(dT)}</b>${range(f.top)}</td><td><b>${cm(dB)}</b>${range(f.base)}</td></tr>
+    <tbody><tr><th scope="row">${w.d === 0 ? L('D’ici minuit', 'By midnight') : L('Toute la journée', 'Whole day')}</th><td><b class="sn">${cm(dT)}</b>${range(f.top)}</td><td><b class="sn">${cm(dB)}</b>${range(f.base)}</td></tr>
     ${CUT.length > 1 ? CUT.map((x, i) => (pT[i] || pB[i] ? `<tr><td>${part(x)}</td><td>${cm(pT[i])}</td><td>${cm(pB[i])}</td></tr>` : '')).join('') : ''}</tbody></table>`;
   const nT = cmOf(top, SKI_TO - 24, SKI_FROM), nB = cmOf(base, SKI_TO - 24, SKI_FROM);
+  const wind = blow >= STORM ? L('Vent très fort en haut : des remontées peuvent fermer.', 'Very strong wind at the top: lifts may close.') : blow >= STRONG ? L('Vent fort en haut : les remontées les plus hautes peuvent fermer.', 'Strong wind at the top: the highest lifts may close.') : '';
   const lines = [
-    blow >= STORM ? L('Vent très fort en haut : des remontées peuvent fermer.', 'Very strong wind at the top: lifts may close.') : blow >= STRONG ? L('Vent fort en haut : les remontées les plus hautes peuvent fermer.', 'Strong wind at the top: the highest lifts may close.') : '',
     w.d === 0 && now >= w.start + SKI_FROM * HOUR && nT >= 1 ? L('Tombé la nuit dernière, avant 9 h : environ {0} cm en haut, {1} cm au village.', 'Fell last night, before 9:00: about {0} cm at the top, {1} cm in the village.', fmt(nT, 0), fmt(nB, 0)) : '',
     !drops ? '' : most === 0 ? L('Pluie au village avant 9 h.', 'Rain in the village before 9:00.') : most === 1 ? L('Un peu de pluie par moments au village.', 'A little rain at times in the village.') : L('Pluie au village le soir, après 17 h.', 'Rain in the village in the evening, after 17:00.'),
     line !== null ? L('Limite pluie-neige vers {0} m.', 'Rain–snow line at about {0} m.', fmt(Math.round(line / 100) * 100)) : '', cloud ? `${cloud.charAt(0).toUpperCase()}${cloud.slice(1)}.` : '',
     w.d > RANGE_DAYS && some ? L('Quantité encore très incertaine.', 'The amount is still very uncertain.') : w.d >= 3 ? L('À cette échéance, les heures peuvent encore changer.', 'This far ahead, the hours can still change.') : ''].filter(Boolean);
-  say.innerHTML = `<h3>${long}</h3><div class="day-table">${table}</div>${lines.length ? `<ul>${lines.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}`;
+  say.innerHTML = `<h3>${long}</h3><div class="day-table">${table}</div>${wind || lines.length ? `<ul>${wind ? `<li class="warn">${wind}</li>` : ''}${lines.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}`;
   el.innerHTML = `<table><caption>${w.d === 0 ? L('Aujourd’hui, du matin au soir', 'Today, by time of day') : L('{0}, du matin au soir', '{0}, by time of day', wday(w.label))}</caption><thead><tr><td></td>${[L('Matin', 'Morning'), L('Midi', 'Midday'), L('Après-midi', 'Afternoon')].map((x, i) => `<th scope="col">${x}<small>${L('{0}–{1} h', '{0}:00–{1}:00', ...SLOTS[i])}</small></th>`).join('')}</tr></thead>
     <tbody><tr><th scope="row">${L('En haut', 'At the top')}<small>${zm(top)}</small></th>${SLOTS.map(s => cell(top, s)).join('')}</tr>
     <tr><th scope="row">${L('Au village', 'In the village')}<small>${zm(base)}</small></th>${SLOTS.map(s => cell(base, s)).join('')}</tr>
-    ${high.some(v => v !== null) ? gustRow(L('en haut', 'at the top'), high, STRONG) : ''}${gustRow(L('au village', 'in the village'), gusts, 50)}</tbody></table>`;
+    ${high.some(v => v !== null) ? gustRow(L('en haut', 'at the top'), high, STRONG, 'warn-n') : ''}${gustRow(L('au village', 'in the village'), gusts, 50, 'hard')}</tbody></table>`;
 }

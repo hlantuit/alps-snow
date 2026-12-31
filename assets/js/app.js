@@ -7,7 +7,7 @@ import { createMap, SNOW_RAMP, SNOW_CLASSES, DEPTH_RAMP, BARE_COLOR, sunPos } fr
 import * as SP from './snowpack.js';
 import * as B from './bulletin.js';
 import { HAS_SHADE } from './basemap.js';
-import { dayWx, peakGust, parisHour, rainOf, SKI_FROM, SKI_TO } from './run-weather.js';
+import { dayWx, peakGust, parisHour, rainOf, SKI_FROM, SKI_TO, STRONG } from './run-weather.js';
 import { fetchSummitGust } from './summit-wind.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
 import { renderWhen, daysText, heights } from './when.js';
@@ -157,7 +157,7 @@ function pickDay(w, from) {
 // The 14 days of fresh snow: our own forecast for seven days, then the chance of 5 cm or more (two-weeks.js). Always per day and new snow; the bar under the map has the other views.
 function paintStrip() {
   const el = $('fc-days'); if (!el || !S.fresh) return;
-  $('fc-hint').textContent = L('Neige fraîche par jour en cm : en gras à {0}, dessous à {1}. Touchez un jour pour voir son détail.', 'Fresh snow per day in cm: bold at {0}, below it at {1}. Tap a day to see its details.', zm(TZ), zm(BZ));
+  $('fc-hint').textContent = L('Neige fraîche par jour en cm : en gras à {0}, dessous à {1}.', 'Fresh snow per day in cm: bold at {0}, below it at {1}.', zm(TZ), zm(BZ));
   const vals = S.days.slice(0, OWN_DAYS).map(freshOf), scale = Math.max(20, ...vals.map(v => v.top)), left = el.querySelector('.days')?.scrollLeft || 0;
   el.innerHTML = `<div class="days" role="group" aria-label="${L('Jours', 'Days')}">${S.days.slice(0, TO).map((w, i) => {
     const v = vals[i], k = v && dayWeather(w);
@@ -182,7 +182,7 @@ function renderBulletin() {
   try {
     S.digest = B.buildDigest({ now: S.now, cons: S.cons, days: S.days, freshAt: (z, d) => atZ(freshProfile(d, false), z), interp: atZ, ens: S.ensStats, pack: S.pack, obsHs: latestDepth(), peak: S.peak, sea: seaTop });
   } catch (e) { console.error('bulletin', e); return; }
-  try { $('fc-say').textContent = writeOutlook(S.digest, getLang()); } catch (e) { console.error('outlook', e); }
+  try { $('fc-say').innerHTML = writeOutlook(S.digest, getLang()); } catch (e) { console.error('outlook', e); }
   renderResort(); fitHero();
 }
 
@@ -227,7 +227,7 @@ function renderNow() {
   $('now-main').hidden = false;
   $('now-temp').textContent = `${fmt(d.t, 0)} °C`;
   // when the page last fetched the forecasts (refreshed every 30 minutes while it is open), in the Alps' time
-  const upd = $('now-updated'); upd.classList.remove('late'); upd.textContent = L('Mis à jour à {0} · actualisé toutes les 30 min', 'Updated at {0} · refreshed every 30 min',
+  const upd = $('now-updated'); upd.classList.remove('late'); upd.textContent = L('Mis à jour à {0}', 'Updated at {0}',
     new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(S.now)));
   $('now-cond').textContent = code !== null ? wmoText(code) : '';
   $('now-where').textContent = `${SITE.base.name}, ${zm(BZ)} · ${L('prévision', 'forecast')}`;
@@ -253,10 +253,15 @@ function renderNow() {
     ? `${high(SITE.nivo, SITE.nivo.name)} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
     : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
   $('now-line').innerHTML = d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)}<small>m</small>` : '–';
-  $('now-line-hint').textContent = d.lineMin !== null ? `${L('en ce moment', 'now')} · ${fmt(Math.round(d.lineMin / 50) * 50)} – ${fmt(Math.round(d.lineMax / 50) * 50)} m` : '';
-  const pkNow = peakGust(S.peak, [d]);
-  $('now-wind').innerHTML = d.wind !== null ? `${L('{0}<small>km/h</small>', '{0}<small>km/h</small>', fmt(d.wind, 0))}` : '–';
-  $('now-wind-hint').textContent = d.dir !== null ? `${L('en ce moment', 'now')} · ${dirName(d.dir)} · ${L('rafales', 'gusts')} ${L('{0} km/h', '{0} km/h', fmt(d.gust, 0))}${pkNow === null ? '' : ` · ${L('en haut {0} km/h', 'at the top {0} km/h', fmt(Math.round(pkNow / 5) * 5, 0))}`}` : '';
+  $('now-line-hint').textContent = d.lineMin !== null ? L('en ce moment ; {0} à {1} m selon les modèles', 'now; {0} to {1} m depending on the model', fmt(Math.round(d.lineMin / 50) * 50), fmt(Math.round(d.lineMax / 50) * 50)) : '';
+  // the strongest gust at the top in the ski hours of the next ski day, the figure written in the page by baked-now.mjs (skiDays): the wind of the moment in the village stands under it
+  const hrs = S.days ? S.days.map(w => [w, S.cons[TZ].filter(x => x.n && x.time > w.from && x.time <= w.end && parisHour(x.time) >= SKI_FROM && parisHour(x.time) <= SKI_TO)]).find(x => x[1].length >= 3) : null, pk = hrs ? peakGust(S.peak, hrs[1]) : null;
+  const here = d.wind === null ? '' : L('au village : {0} km/h, rafales {1} km/h{2}', 'in the village: {0} km/h, gusts {1} km/h{2}', fmt(d.wind, 0), fmt(d.gust, 0), d.dir === null ? '' : ` (${dirName(d.dir)})`);
+  if (pk !== null || S.peak !== undefined || !hasBaked()) { // the gusts at the top come on their own: until then the figure written in the page stays
+    const v = pk === null ? null : Math.round(pk / 5) * 5; $('now-wind').className = `value num${v >= STRONG ? ' warn-n' : ''}`;
+    $('now-wind').innerHTML = v !== null ? L('{0}<small>km/h</small>', '{0}<small>km/h</small>', fmt(v, 0)) : d.wind !== null ? L('{0}<small>km/h</small>', '{0}<small>km/h</small>', fmt(d.wind, 0)) : '–';
+    $('now-wind-hint').textContent = v === null ? (here && `${L('en ce moment', 'now')} · ${here}`) : [L('rafales en haut, {0}', 'gusts at the top, {0}', new Intl.DateTimeFormat(locale(), { weekday: 'long', timeZone: 'UTC' }).format(new Date(hrs[0].label))), here && `${L('en ce moment', 'now')} ${here}`].filter(Boolean).join('\n');
+  }
   $('now-summit').textContent = sum ? `${fmt(sum.t, 0)} °C` : '–';
   const lastTC = S.obsC ? [...S.obsC].reverse().find(o => o.t !== null && o.t !== undefined) : null;
   const lastTJ = S.obs ? [...S.obs].reverse().find(o => o.t !== null && o.t !== undefined) : null;
@@ -266,7 +271,8 @@ function renderNow() {
   if (ev) {
     const kind = eventKind((ev.t0 - S.now) / HOUR, (ev.t1 - S.now) / HOUR), amt = v => { const r = kind === null ? null : snowRange(v, kind); return `<b>${fmt(v, 0)}\u00a0cm</b>${r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''}`; };
     const same = parisDay(ev.t0) === parisDay(ev.t1), at = o => new Intl.DateTimeFormat(locale(), { timeZone: 'Europe/Paris', ...o }).format(new Date(ev.t1));
-    $('next-snow-v').textContent = new Intl.DateTimeFormat(locale(), { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ev.t0));
+    $('next-snow-v').textContent = parisDay(ev.t0) === parisDay(S.now) ? L('auj. {0}', 'Today {0}', new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ev.t0)))
+      : new Intl.DateTimeFormat(locale(), { weekday: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(ev.t0));
     $('next-snow-t1').textContent = ev.open ? L('jusqu’à {0} au moins', 'until {0} at least', at({ weekday: 'long', day: 'numeric' }))
       : same ? L('jusqu’à {0}', 'until {0}', at({ hour: '2-digit', minute: '2-digit' })) : L('jusqu’à {0}', 'until {0}', dayTime(ev.t1));
     $('next-snow-t2').innerHTML = L('≈ {0} en haut, ≈ {1} au village', '≈ {0} at the top, ≈ {1} in the village', amt(ev.top), amt(ev.base)).replaceAll('≈ ', '≈\u00a0').replace(', ≈', '<br>≈')
@@ -343,7 +349,8 @@ function how(id, ...parts) {
 
 // The gusts at the top come on their own: the page does not wait for them
 function loadPeak() {
-  fetchSummitGust(SITE.top).then(p => { if (!p) return; S.peak = p; if (S.fc && S.days) { renderNow(); renderKpis48(); renderBulletin(); } }).catch(e => console.warn('summit wind', e));
+  const done = p => { S.peak = p || null; if (S.fc && S.days) { renderNow(); if (p) { renderKpis48(); renderBulletin(); } } };
+  fetchSummitGust(SITE.top).then(done).catch(e => { console.warn('summit wind', e); done(null); });
 }
 
 // What the share picture shows (share.js asks for it): the figures of this page, or nothing before they are there
@@ -661,7 +668,7 @@ function camButtons(c, live) {
 function renderCams() {
   const grid = $('cam-grid'), credit = CAMS.some(c => c.credit);
   if (credit || !CAMS.length) $('cams').querySelector('.lead').textContent = credit
-    ? L('La dernière image de chaque caméra, mise à jour toutes les 10 minutes. Un clic sur l’image ouvre la caméra.', 'The latest image from each camera, refreshed every 10 minutes. Click a picture to open the camera.')
+    ? L('La dernière image de chaque caméra, mise à jour toutes les 10 minutes.', 'The latest image from each camera, refreshed every 10 minutes.')
     : L('Les caméras en direct sont sur le site de la station ou de la vallée.', 'The live cameras are on the website of the resort or the valley.');
   if (SITE.camsPage) {
     let a = $('cams-page');
@@ -1008,8 +1015,8 @@ function paintTotals() {
   const rq = q => (q.p90 < 0.5 ? '' : ` (${r(q.p10)}–${r(q.p90)})`), dry = L('pas de neige fraîche', 'no fresh snow'); // no '0 cm (0–0)'
   const span = new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', timeZone: 'UTC' }).formatRange(new Date(S.days[OWN_DAYS].label), new Date(S.days[TO - 1].label));
   el.innerHTML = `<p>${Math.max(t, b) < 0.5 ? L('<b>Jusqu’à {0} :</b> {1}.', '<b>Until {0}:</b> {1}.', last, dry) : L('<b>Jusqu’à {0} :</b> {1} cm{2} en haut, {3} cm{4} au village.', '<b>Until {0}:</b> {1} cm{2} at the top, {3} cm{4} in the village.', last, r(t), rg(t), r(b), rg(b))}</p>`
-    + (w?.base && w.top ? `<p>${Math.max(w.top.p90, w.base.p90) < 0.5 ? L('<b>{0} :</b> {1}.', '<b>{0}:</b> {1}.', span, dry) : L('<b>{0} :</b> environ {1} cm{2} en haut, {3} cm{4} au village. Trop loin pour des centimètres par jour : les % sont la chance d’au moins {5} cm.', '<b>{0}:</b> about {1} cm{2} at the top, {3} cm{4} in the village. Too far ahead for centimetres per day: the % are the chance of {5} cm or more.',
-      span, r(w.top.p50), rq(w.top), r(w.base.p50), rq(w.base), DAY_CM)}</p>` : '')
+    + (w?.base && w.top ? `<p>${Math.max(w.top.p90, w.base.p90) < 0.5 ? L('<b>{0} :</b> {1}.', '<b>{0}:</b> {1}.', span, dry) : L('<b>{0} :</b> environ {1} cm{2} en haut, {3} cm{4} au village.', '<b>{0}:</b> about {1} cm{2} at the top, {3} cm{4} in the village.',
+      span, r(w.top.p50), rq(w.top), r(w.base.p50), rq(w.base))}</p>` : '')
     + (Math.max(t, b, w?.top?.p90 || 0) < 0.5 ? '' : `<p class="q">${L('Entre parenthèses : fourchette tenue 8 fois sur 10.', 'In brackets: the range that holds 8 times in 10.')}</p>`);
   if (w?.base && w.top) paintFar(w);
   el.hidden = false;

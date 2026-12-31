@@ -8,7 +8,7 @@
 
 /* runs section */
 .runs-nav { display: flex; gap: 6px; margin: 0 0 22px; overflow-x: auto; scrollbar-width: none; }
-.runs-nav a { flex: none; padding: 8px 14px; border: 1px solid var(--line-2); border-radius: 4px; color: var(--ink-2); font-size: 14.5px; font-weight: 700; }
+.runs-nav a { flex: none; padding: 8px 14px; border: 1px solid var(--line-2); border-radius: 4px; color: var(--ink-2); font-size: 15px; font-weight: 700; }
 .runs-nav a:hover { color: var(--ink); text-decoration: none; }
 .runs-nav a.on { color: #11181f; background: var(--sign); border-color: var(--sign); }
 .runs-app .wrap { padding: 0; max-width: none; }
@@ -52,7 +52,7 @@
 .run-find input[type=search]:focus { border-color: var(--glacier); }
 .run-find input[type=search]::placeholder { color: var(--ink-2); }
 .run-hits { position: absolute; z-index: 9; top: 44px; left: 0; right: 0; padding: 6px; background: #1b2530; border: 1px solid var(--line-2); border-radius: 6px; box-shadow: 0 12px 30px rgba(0, 0, 0, .5); }
-.run-hits a { display: flex; align-items: center; gap: 9px; padding: 9px 10px; border-radius: 4px; font-size: 14.5px; font-weight: 600; color: var(--ink); }
+.run-hits a { display: flex; align-items: center; gap: 9px; padding: 9px 10px; border-radius: 4px; font-size: 15px; font-weight: 600; color: var(--ink); }
 .run-hits a:hover { background: rgba(170, 190, 208, 0.14); text-decoration: none; }
 .run-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
 .run-cols button { all: unset; cursor: pointer; display: grid; place-items: center; height: 34px; border-radius: 4px; background: #2a3643; }
@@ -65,3 +65,4 @@
   .one-villages b { display: none; }
   .one-villages { padding: 5px 8px; }
 }
+.runs-app .how .section { color: var(--ink); }

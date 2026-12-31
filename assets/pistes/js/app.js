@@ -78,6 +78,7 @@ async function routeOne() {
   const want = !run && h.startsWith('#/') ? h.slice(2) : shown ?? ''; if (want === shown) return;
   const page = want.split('?')[0].split('/')[0], move = (want !== '' || shown !== null) && !run && shown?.split('?')[0] !== page;
   const q = new URLSearchParams(want.split('?')[1] || ''); shown = want;
+  $('#runs').dataset.view = page; // the lists of the day (#runs-today) belong to the first view
   $('#runs-nav').innerHTML = ONE_NAV.map(k => `<a href="#/${k}" class="${k === page ? 'on' : ''}">${k ? NAV.find(n => n[0] === k)[1]() : L('Vue d’ensemble', 'Overview')}</a>`).join('');
   const tab = $('#runs-nav .on'); if (tab) tab.parentNode.scrollLeft = tab.offsetLeft - tab.parentNode.offsetLeft - 40; // phones: the row scrolls sideways
   if (mapApi) { mapApi.map.remove(); mapApi = null; }
@@ -96,6 +97,18 @@ function home() {
   const top = Math.max(...counted.map(r => r.zmax)); const bottom = Math.min(...counted.map(r => r.zmin));
   const longest = [...named].sort((a, b) => b.len - a.len), steep = [...named].filter(r => r.colour !== 'off').sort((a, b) => b.slope.s100 - a.slope.s100), sunny = [...named].filter(r => r.len >= 300).sort((a, b) => winterSun(b) - winterSun(a));
   const podium = (arr, val) => `<ol class="results">${arr.slice(0, 3).map((r, i) => `<li>${bib(i + 1)}<div class="who">${runA(r)}<small>${rs(r.resort)}</small></div><div class="val">${val(r)}</div><div class="gap"></div></li>`).join('')}</ol>`;
+  const records = () => `<section class="wrap section">
+    <div class="head"><div><div class="sh"><h2>${L('Les records du domaine', 'Ski-area records')}</h2><span class="kicker">${L('Podiums', 'Podiums')}</span></div></div><a class="btn" href="#/classements">${L('Tous les classements', 'All rankings')} →</a></div>
+    <div class="grid g3">
+      <div class="card"><h3>${L('Les plus longues', 'Longest')}</h3>${podium(longest, r => len(r.len))}</div>
+      <div class="card"><h3>${L('Les plus raides', 'Steepest')}</h3>${podium(steep, r => deg(r.slope.s100))}<p class="note">${L('Pente moyenne du passage de 100 m le plus raide.', 'Mean slope of the steepest 100 m.')}</p></div>
+      <div class="card"><h3>${L('Les plus ensoleillées', 'Sunniest')}</h3>${podium(sunny, r => `${fmt(winterSun(r), 1)} h`)}<p class="note">${L('Heures de soleil par jour clair, de décembre à février.', 'Hours of sun on a clear day, December to February.')}</p></div>
+    </div>
+  </section>`;
+  const sectors = () => `<section class="wrap section">
+    <div class="head"><div><div class="sh"><h2>${D.resorts.length < 2 ? (RES ? L('Un domaine, un village', 'One ski area, one village') : L('Un domaine, un secteur', 'One ski area, one sector')) : RES ? L('Un domaine, {0} villages', 'One ski area, {0} villages', D.resorts.length) : L('Un domaine, {0} secteurs', 'One ski area, {0} sectors', D.resorts.length)}</h2><span class="kicker">${D.resorts.length < 2 ? (RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')) : RES ? L('{0} stations', '{0} resorts', D.resorts.length) : L('{0} secteurs', '{0} sectors', D.resorts.length)}</span></div></div><a class="btn" href="#/stations">${RES ? L('Détail par station', 'Resort details') : L('Détail par secteur', 'Sector details')} →</a></div>
+    <div class="grid g3">${D.resorts.map(r => `<a class="card" href="#/stations?r=${r.id}" style="color:inherit;text-decoration:none"><h3>${esc(r.name)}</h3><div class="muted num" style="font-size:13px">${fmt(r.runs)} ${L('pistes', 'runs')} · ${fmt(r.km, 1)} km · ${fmt(r.bottom)}–${fmt(r.top)} m</div><div style="margin-top:10px" data-bar="${r.id}"></div></a>`).join('')}</div>
+  </section>`;
   app.innerHTML = `${ONE ? '' : `
   <section class="hero"><div class="map-wrap"><div id="map"></div><div class="map-loading" id="map-loading">${L('Chargement du relief…', 'Loading terrain…')}</div>
     <div class="mapbar">
@@ -107,7 +120,11 @@ function home() {
     <div class="legend"><span>${dot('green')}${L('verte', 'green')}</span><span>${dot('blue')}${L('bleue', 'blue')}</span><span>${dot('red')}${L('rouge', 'red')}</span><span>${dot('black')}${L('noire', 'black')}</span><span>${liftKey('chair')}${L('télésiège', 'chairlift')}</span><span>${liftKey('gondola')}${L('télécabine', 'gondola')}</span><span>${liftKey('drag')}${L('téléski', 'drag lift')}</span></div>
     <div class="mapcard" id="mapcard" hidden></div>
   </div></section>`}
-  <section class="wrap section">
+${ONE ? `<section class="wrap section">
+    ${$('#runs-today') ? '' : '<div id="open-now" hidden></div>'}
+    <p class="in-short">${[`<b>${fmt(counted.length)}</b> ${counted.length < 2 ? L('piste', 'run') : L('pistes', 'runs')}`, `<b>${fmt(km / 1000)}</b> km`, `${fmt(bottom)} – ${fmt(top)} m`, `<b>${fmt(D.lifts.length)}</b> ${L('remontées', 'lifts')}`].join(' · ')}</p>
+    <details class="how"><summary>${RES ? L('Records et villages', 'Records and villages') : L('Records et secteurs', 'Records and sectors')}</summary>${unnamed ? `<p class="note">${unnamedNote()}</p>` : ''}${records()}${sectors()}</details>
+  </section>` : `<section class="wrap section">
     <div class="sh"><h1>${L('Toutes les pistes, mesurées une à une', 'Every run, measured one by one')}</h1><span class="kicker">${esc(T(A.kicker))}</span></div>
     <p class="lead">${esc(T(A.lead))}</p>
     <div class="board" style="margin-top:18px">
@@ -121,18 +138,7 @@ function home() {
     <p class="note">${unnamedNote()}</p>` : ''}
     <div id="open-now" hidden></div>
   </section>
-  <section class="wrap section">
-    <div class="head"><div><div class="sh"><h2>${L('Les records du domaine', 'Ski-area records')}</h2><span class="kicker">${L('Podiums', 'Podiums')}</span></div></div><a class="btn" href="#/classements">${L('Tous les classements', 'All rankings')} →</a></div>
-    <div class="grid g3">
-      <div class="card"><h3>${L('Les plus longues', 'Longest')}</h3>${podium(longest, r => len(r.len))}</div>
-      <div class="card"><h3>${L('Les plus raides', 'Steepest')}</h3>${podium(steep, r => deg(r.slope.s100))}<p class="note">${L('Pente moyenne du passage de 100 m le plus raide.', 'Mean slope of the steepest 100 m.')}</p></div>
-      <div class="card"><h3>${L('Les plus ensoleillées', 'Sunniest')}</h3>${podium(sunny, r => `${fmt(winterSun(r), 1)} h`)}<p class="note">${L('Heures de soleil par jour clair, de décembre à février.', 'Hours of sun on a clear day, December to February.')}</p></div>
-    </div>
-  </section>
-  <section class="wrap section">
-    <div class="head"><div><div class="sh"><h2>${D.resorts.length < 2 ? (RES ? L('Un domaine, un village', 'One ski area, one village') : L('Un domaine, un secteur', 'One ski area, one sector')) : RES ? L('Un domaine, {0} villages', 'One ski area, {0} villages', D.resorts.length) : L('Un domaine, {0} secteurs', 'One ski area, {0} sectors', D.resorts.length)}</h2><span class="kicker">${D.resorts.length < 2 ? (RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors')) : RES ? L('{0} stations', '{0} resorts', D.resorts.length) : L('{0} secteurs', '{0} sectors', D.resorts.length)}</span></div></div><a class="btn" href="#/stations">${RES ? L('Détail par station', 'Resort details') : L('Détail par secteur', 'Sector details')} →</a></div>
-    <div class="grid g3">${D.resorts.map(r => `<a class="card" href="#/stations?r=${r.id}" style="color:inherit;text-decoration:none"><h3>${esc(r.name)}</h3><div class="muted num" style="font-size:13px">${fmt(r.runs)} ${L('pistes', 'runs')} · ${fmt(r.km, 1)} km · ${fmt(r.bottom)}–${fmt(r.top)} m</div><div style="margin-top:10px" data-bar="${r.id}"></div></a>`).join('')}</div>
-  </section>`;
+  ${records()}${sectors()}`}`;
   D.resorts.forEach(r => C.colourBar($(`[data-bar="${r.id}"]`), r.byColour, r.km));
   runStatus().then(st => {
     const p = $('#open-now'); if (!p || !st) return; p.hidden = false;

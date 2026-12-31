@@ -105,8 +105,8 @@
 .about-resort h3 { color: #f3f5f6; font-size: 15px; margin: 16px 0 4px; }
 .about-resort p { margin: 0 0 8px; }
 .about-resort .ranks { overflow-x: auto; } .about-resort table { border-collapse: collapse; } .about-resort th, .about-resort td { padding: 6px 20px 6px 0; text-align: left; vertical-align: bottom; font-weight: 400; border-bottom: 1px solid rgba(170, 190, 208, 0.14); } @media (max-width: 480px) { .about-resort th, .about-resort td { padding-right: 12px; } } .about-resort td { white-space: nowrap; color: #f3f5f6; font-variant-numeric: tabular-nums; }
-.about-resort a { color: #9fd0f2; }
-.about-resort summary { cursor: pointer; color: #9fd0f2; padding: 6px 0; }
+.about-resort a { color: #f3f5f6; text-decoration: underline; text-decoration-color: rgba(170, 190, 208, .45); text-underline-offset: 3px; }
+.about-resort summary { cursor: pointer; color: #f3f5f6; padding: 6px 0; }
 .about-resort ul { margin: 0; padding-left: 18px; columns: 280px; column-gap: 28px; }
 .sum h1.eyebrow { margin: 0; line-height: 1.4; }
 

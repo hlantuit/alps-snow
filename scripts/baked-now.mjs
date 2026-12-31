@@ -2,7 +2,7 @@
 // avalanche bulletin: what a reader sees before the live forecast answers, when it does not, or without JavaScript. Always dated.
 import fs from 'node:fs';
 import { Lin, Pin, LOCALE } from '../assets/i18n/index.js';
-import { depthAt, fcAt, atElev } from '../assets/js/run-weather.js';
+import { depthAt, fcAt, atElev, STRONG } from '../assets/js/run-weather.js';
 import { avaText, avaSource, avaWho } from '../assets/js/ava-text.js';
 import { avaOpen } from '../assets/js/ava-open.js';
 
@@ -22,7 +22,7 @@ export function bakedNow(S, lang) {
   const fmt = (t, o) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
   const day = d => fmt(`${d.date}T12:00Z`, { weekday: 'long' }), hm = { weekday: 'long', hour: '2-digit', minute: '2-digit' };
   const p = json(`${dir}${S.dataDir || ''}snowprofile.json`), ok = p?.cm?.length && Date.now() - Date.parse(p.time) < 48 * HOUR;
-  const out = { BAKEDAT: '', BAKEDNOTE: '', B_HS: '–', B_HSHINT: '', B_NEXT: '–', B_NEXTHINT: '', B_LINE: '–', B_LINEHINT: '', B_WIND: '–', B_WINDHINT: '', B_AVA: ava(), B_NOTES: '' };
+  const out = { BAKEDAT: '', BAKEDNOTE: '', B_HS: '–', B_HSHINT: '', B_NEXT: '–', B_NEXTHINT: '', B_LINE: '–', B_LINEHINT: '', B_WIND: '–', B_WINDHINT: '', B_WINDCLS: '', B_AVA: ava(), B_NOTES: '' };
   if (!ok) return { ...out, BAKEDNOTE: esc(L('Pas de valeurs récentes pour ce village.', 'No recent values for this village.')) };
   out.B_NOTES = [normal(), since()].filter(Boolean).map(x => `<p class="sum-note">${esc(x)}</p>`).join('\n    ');
   const r5 = z => { const v = depthAt(p, z); return n(v < 10 ? v : Math.round(v / 5) * 5); };
@@ -39,7 +39,7 @@ export function bakedNow(S, lang) {
   if (wet) { out.B_LINE = `${n(Math.round((wet.line[0] + wet.line[1]) / 100) * 50)}<small>m</small>`; out.B_LINEHINT = esc(`${day(wet)}${wet.line[0] === wet.line[1] ? '' : ` · ${n(wet.line[0])} – ${zm(wet.line[1])}`}`); }
   else out.B_LINEHINT = esc(L('temps sec d’ici {0}', 'dry until {0}', day(days.at(-1))));
   const g = windy.peak ?? windy.gust;
-  if (g != null) { out.B_WIND = `${n(Math.round(g / 5) * 5)}<small>km/h</small>`; out.B_WINDHINT = esc(windy.peak == null ? L('rafales au village, {0}', 'gusts in the village, {0}', day(windy)) : L('rafales en haut, {0}', 'gusts at the top, {0}', day(windy))); }
+  if (g != null) { out.B_WIND = `${n(Math.round(g / 5) * 5)}<small>km/h</small>`; out.B_WINDCLS = windy.peak != null && Math.round(g / 5) * 5 >= STRONG ? ' warn-n' : ''; out.B_WINDHINT = esc(windy.peak == null ? L('rafales au village, {0}', 'gusts in the village, {0}', day(windy)) : L('rafales en haut, {0}', 'gusts at the top, {0}', day(windy))); }
   return out;
 
   // Snowfall since 1 November at the top of the runs against 1991-2020: the same calculation for every winter (climate.json top, update-climate.mjs).

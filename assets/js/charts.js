@@ -162,7 +162,7 @@ export function meteogram(el, data) {
         if (O.length) {
           const hs = O.filter(o => o.hs !== null && o.hs !== undefined); let lo = hs.length ? hs[0].hs : 0, rise = 0; hs.forEach(o => { lo = Math.min(lo, o.hs); rise = Math.max(rise, o.hs - lo); });
           const rr = d3.sum(O, o => o.rr || 0);
-          g.append('text').attr('class', 'tick').attr('x', x(paris(t0)) + 6).attr('y', p.y0 + 10).attr('fill', COLORS.obs)
+          g.append('text').attr('class', 'tick').attr('x', x(paris(t0)) + 6).attr('y', p.y0 - 6).attr('dx', () => g.selectAll('.panel-title').nodes().at(-1)?.getComputedTextLength() + 8 || 0).attr('fill', COLORS.obs)
             .text(L('mesuré : {0} mm{1}', 'measured: {0} mm{1}', fmt(rr, 0), rise >= 2 ? ` · +${fmt(rise, 0)} cm` : ''));
         }
         g.selectAll('rect.rain').data(bars).join('rect').attr('x', d => px(d) - bw).attr('width', bw).attr('y', d => yy(d.rain)).attr('height', d => Math.max(0, yy(0) - yy(d.rain))).attr('fill', COLORS.rain).attr('rx', 1.5);
@@ -273,7 +273,7 @@ export function altitudeChart(el, rows) {
     bg.append('stop').attr('offset', 0).attr('stop-color', '#dcebfa');
     bg.append('stop').attr('offset', 1).attr('stop-color', '#dff3ff');
     svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(4).tickSize(-(H - m.t - m.b)).tickFormat(''));
-    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(4).tickSize(0).tickPadding(8).tickFormat(d => `${fmt(d)} cm`)).call(s => s.select('.domain').remove());
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(3).tickSize(0).tickPadding(8).tickFormat(d => `${fmt(d)} cm`)).call(s => s.select('.domain').remove());
     const g = svg.append('g');
     rows.forEach(r => {
       const yy = y(r.z), bh = y.bandwidth();

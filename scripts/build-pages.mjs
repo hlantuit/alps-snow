@@ -132,6 +132,7 @@ function about(area, S, mode, lang, run, R) {
   const runs = j.runs; const runsUrl = `${R}${pagePath(dom.id, 'pistes', l)}`;
   const runLink = x => `<a href="${runsUrl}${encodeURIComponent(x.id)}/">${esc(x.name)}</a>`;
   out.push(`<h2>${esc(mode === 'meteo' ? Lin(l, '{0} : la station et ses pistes', '{0}: the resort and its runs', S.name) : Lin(l, 'Les pistes {0} en bref', '{1} ski runs at a glance', S.D.of.fr, S.D.name))}</h2>`);
+  const at0 = out.length;
   if (runs.length) {
     const km = runs.reduce((t, x) => t + x.len, 0) / 1000, by = k => runs.filter(x => x.colour === k).length;
     out.push(`<p>${esc(Lin(l, '{0} ({1}) : {2} pistes de ski, {3} km mesurés, entre {4} et {5} m d’altitude.', '{0} ({1}): {2} ski runs, {3} km measured, between {4} and {5} m.', S.D.name, Pin(l, S.D.region).replace(`${S.D.name}, `, ''), runs.length, fmtN(km, l), fmtN(Math.min(...runs.map(x => x.zmin)), l), fmtN(Math.max(...runs.map(x => x.zmax)), l)))} ${
@@ -140,6 +141,7 @@ function about(area, S, mode, lang, run, R) {
   if (mode === 'meteo') {
     const top = runs.filter(x => x.name).sort((a, b) => b.len - a.len).slice(0, 6);
     if (top.length) out.push(`<p>${esc(Lin(l, 'Les plus longues pistes :', 'The longest runs:'))} ${top.map(x => `${runLink(x)} (${fmtN(x.len, l)} m)`).join(', ')}.</p>`);
+    if (out.length > at0) out.push(`<details><summary>${esc(Lin(l, 'Détails', 'Details'))}</summary>${out.splice(at0).join('')}</details>`); // folded (owner, 31 Dec 2026): the same figures stand in the runs section
   } else {
     out.push(`<p>${esc(Lin(l, 'Météo et enneigement :', 'Snow report and weather:'))} ${dom.villages.map(v => `<a href="${R}${pagePath(v.id, 'meteo', l)}">${esc(v.name)}</a>`).join(', ')}.</p>`);
     out.push(`<details><summary>${esc(Lin(l, 'Liste de toutes les pistes', 'List of all the runs'))}</summary>`);
@@ -253,9 +255,8 @@ const villageRow = (area, S, lang, R) => {
 };
 const oneRuns = (S, lang) => `    <!-- ======================= Runs: assets/js/one.js mounts the runs app here ======================= -->
     <section class="block" id="runs">
-      <div class="sh"><h2>${esc(Lin(lang, 'Toutes les pistes', 'All runs'))}</h2><span class="overline">${esc(S.D.name)}</span></div>
-      <p class="lead">${esc(Lin(lang, 'Chaque piste ouvre sa fiche sans quitter la page : neige, soleil, pente et météo.', 'Each run opens its card without leaving the page: snow, sun, slope and weather.'))}</p>
-      <nav class="runs-nav" id="runs-nav" aria-label="${esc(Lin(lang, 'Pistes', 'Runs'))}"></nav>
+      <div class="sh"><h2>${esc(Lin(lang, 'Pistes', 'Runs'))}</h2><span class="overline">${esc(S.D.name)}</span></div>
+      <nav class="runs-nav" id="runs-nav" aria-label="${esc(Lin(lang, 'Pistes', 'Runs'))}"></nav>${rankedRuns(S.domain) >= MIN_RANKED ? '\n      <div id="runs-today"></div><!-- the open runs and the lists of the day, first tab: assets/js/runs-today.js -->' : ''}
       <div class="runs-app" id="app"><p class="empty">${esc(Lin(lang, 'Chargement…', 'Loading…'))}</p></div>
     </section>
 
@@ -288,7 +289,6 @@ function writePage(area, S, mode, lang, run = null, sector = '') {
     TREEATTRIB: S.D.trees !== false ? Lin(lang, ' · arbres <a href="https://esa-worldcover.org/" target="_blank" rel="noopener">ESA WorldCover</a> (CC BY 4.0)', ' · trees <a href="https://esa-worldcover.org/" target="_blank" rel="noopener">ESA WorldCover</a> (CC BY 4.0)') : '',
     LOADREL: Lin(lang, 'Chargement du relief…', 'Loading terrain…'),
     CROWD: mode === 'meteo' ? crowdOf(S.domain) : '',
-    RUNSTODAY: mode === 'meteo' && rankedRuns(S.domain) >= MIN_RANKED ? '\n    <!-- runs today: assets/js/runs-today.js -->\n    <section class="block" id="runs-today"></section>' : '',
     MAPATTRIB: ((S.D.country || 'FR') === 'FR' ? Lin(lang, 'Relief, bâtiments, remontées © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>',
       'Terrain, buildings, lifts © <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">IGN</a> · runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : S.D.country === 'AT' ? Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, ombrage © <a href="https://basemap.at/" target="_blank" rel="noopener">basemap.at</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, shading © <a href="https://basemap.at/" target="_blank" rel="noopener">basemap.at</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : S.D.country === 'IT' || S.D.country === 'DE' ? Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>') : Lin(lang, 'Relief © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, ombrage © <a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> · remontées, bâtiments, pistes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>', 'Terrain © <a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">Mapterhorn</a>, shading © <a href="https://www.swisstopo.admin.ch/" target="_blank" rel="noopener">swisstopo</a> · lifts, buildings, runs © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · image <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Sentinel-2</a>')),
     SRCNATIONAL: (S.D.country || 'FR') === 'FR'
