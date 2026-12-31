@@ -3,7 +3,7 @@
 // one OpenStreetMap + 30 m terrain method for the world areas of /forfaits/).
 import { rowsFig } from './figures.mjs';
 import { ALL_DOMAINS } from '../assets/js/config.js';
-import { longestDescent, joinAreas } from './longest-descent.mjs';
+import { longestDescent, joinAreas, usable } from './longest-descent.mjs';
 
 // a run shared by two portal domains (Sellaronda, Zermatt–Cervinia, Grand Massif runs inside the Chamonix box) is
 // counted once, in the first domain of ALL_DOMAINS that holds all its OSM ways
@@ -13,7 +13,6 @@ const COLOURS = ['green', 'blue', 'red', 'black'];
 
 // ski routes and emergency ways among the runs: not candidates for the longest named run
 const SKI_ROUTE = /ski-?ro?ute|notweg/i;
-const CLOSED_RUN = /stillgelegt|closed|projekt|proposed/i;
 // ski areas with a runs network each, linked on skis, where the longest descent crosses the border
 const LINKED = [['zermatt', 'cervinia']];
 const by = (a, k, dir = -1) => [...a].sort((p, q) => dir * (k(p) - k(q)));
@@ -34,7 +33,7 @@ export function records(readJson) {
       if (!LIFT_OK.has(l.type) || NOT_A_RUN.test(l.name || '') || seenLift.has(l.osm) || l.zt == null || l.zb == null) continue;
       seenLift.add(l.osm); lifts.push({ ...l, rise: Math.abs(l.zt - l.zb), len3: Math.round(Math.hypot(l.len, l.zt - l.zb)), area: d.name, aid: d.id, cc });
     }
-    const G = readJson(`${d.id}/pistes/data/graph.json`), np = notPistes[d.id] || {}, use = r => !CLOSED_RUN.test(r.name || '') && !((r.osm || []).length && r.osm.every(w => np[w]));
+    const G = readJson(`${d.id}/pistes/data/graph.json`), np = notPistes[d.id] || {}, use = usable(np);
     nets.push({ id: d.id, G, runs: j.runs.filter(use) }); A.descent = descentOf(G ? longestDescent(G, nets.at(-1).runs) : null);
     const zs = own.filter(r => r.zmax != null && !r.liaison && !NOT_A_RUN.test(r.name || "")); A.top = Math.max(...zs.map(r => r.zmax)); A.bottom = Math.min(...zs.map(r => r.zmin)); A.vert = A.top - A.bottom;
     areas.push(A);

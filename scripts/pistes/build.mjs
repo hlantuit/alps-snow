@@ -5,6 +5,7 @@ import { EXCLUDE_DIFFICULTY, NOT_PISTES, EXCLUDE_NAMES, BBOX, KEEP, DROP, OTHER_
 import { updateMoved } from './lib/moved.mjs';
 import { ringsOf } from './lib/rings.mjs';
 import { shortJoins, walkTime } from '../../assets/pistes/js/joins.js';
+import { descentRoutes } from '../longest-descent.mjs';
 import { hav, localFrame, tiledDem, sunPos, writeJSON, D2R, R2D, LIDAR, RGEALTI, SWISSALTI3D, TERRARIUM, BEVALS, BZDTM, TINITALY } from './lib/geo.mjs';
 
 const t0 = Date.now(); const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0)} s]`, ...a);
@@ -506,17 +507,6 @@ for (const run of runs) {
 // ---------- 9. routes across the ski area ----------
 const nN = nodesOut.length;
 const order = [...Array(nN).keys()].sort((a, b) => zOfNode[b] - zOfNode[a] || a - b);
-const runEdges = edges.map((e, i) => i).filter(i => edges[i][2] === 0);
-function dagBest(cap, score) { // best downhill path without lifts, edges with rank ≤ cap. score: 'len' | 'drop'
-  const ok = i => edges[i][6] <= cap;
-  const len = new Float64Array(nN).fill(0), src = Int32Array.from({ length: nN }, (_, i) => i), prv = new Int32Array(nN).fill(-1);
-  for (const u of order) for (const i of outE.get(u) || []) { if (edges[i][2] !== 0 || !ok(i)) continue; const v = edges[i][1]; const cand = len[u] + edges[i][4];
-    const better = score === 'len' ? cand > len[v] : (zOfNode[src[u]] > zOfNode[src[v]] || (zOfNode[src[u]] === zOfNode[src[v]] && cand > len[v]));
-    if (better) { len[v] = cand; src[v] = src[u]; prv[v] = i; } }
-  let end = 0, bv = -1; for (let v = 0; v < nN; v++) { const val = score === 'len' ? len[v] : zOfNode[src[v]] - zOfNode[v] + len[v] * 1e-6; if (prv[v] >= 0 && val > bv) { bv = val; end = v; } }
-  const path = []; let v = end; let guard = 0; while (prv[v] >= 0 && guard++ < 5000) { path.unshift(prv[v]); v = edges[prv[v]][0]; }
-  return path;
-}
 function describe(path, extra = {}) {
   const e = path.map(i => edges[i]); let len = 0, ski = 0, drop = 0, time = 0, nl = 0; const steps = [];
   e.forEach((x, k) => { time += x[5]; if (x[2] === 0) { len += x[4]; ski += x[4]; drop += Math.max(0, zOfNode[x[0]] - zOfNode[x[1]]); } if (x[2] === 1) nl++;
@@ -527,11 +517,8 @@ function describe(path, extra = {}) {
   return { edges: path, steps, ski: r0(ski), drop: r0(drop), time: r0(time), lifts: nl, top: r0(zOfNode[first]), bottom: r0(zOfNode[last]), resorts: visited, maybeLonger: loose.some(l => G(l.node).id === last && !l.nearLift), maxRank: Math.max(0, ...e.filter(x => x[2] === 0).map(x => x[6])), ...extra };
 }
 const routes = {};
-routes.longest = describe(dagBest(4, 'len'), { kind: 'longest', cap: 4 });
-routes.mostDrop = describe(dagBest(4, 'drop'), { kind: 'drop', cap: 4 });
-routes.byColour = [1, 2, 3].map(cap => describe(dagBest(cap, 'len'), { kind: 'longest', cap }));
 // top to village for each resort
-// longest descent (no lift) ending at a node: back-propagate from low to high
+// which arrival junction a village gets: the one the longest way straight down reaches (back-propagated from low to high)
 function backDP(target, cap = 4) {
   const back = new Float64Array(nN).fill(-1), prv = new Int32Array(nN).fill(-1); back[target] = 0;
   for (const u of [...order].reverse()) { if (back[u] < 0) continue; for (const i of inE.get(u) || []) { if (edges[i][2] !== 0 || edges[i][6] > cap) continue; const a = edges[i][0]; if (back[u] + edges[i][4] > back[a]) { back[a] = back[u] + edges[i][4]; prv[a] = i; } } }
@@ -545,14 +532,15 @@ const VN = new Map(RESORTS.map(r => [r.id, villageNode(r)]));
 const liftRes = l => nearestResort(l.top);
 routes.villages = RESORTS.map(r => {
   const target = VN.get(r.id); if (target < 0) return { resort: r.id, missing: true };
-  const pathL = backDP(target).path;
   // easiest way down from the resort's highest lift
   const tops = lifts.filter(l => liftRes(l).id === r.id).sort((a, b) => b.zt - a.zt); let easy = null;
   for (const top of tops.slice(0, 3)) { const src = G(top.nt).id;
     for (const cap of [1, 2, 3, 4]) { const d = dij(src, { allow: e => e[2] === 2 || (e[2] === 0 && e[6] <= cap) }); if (d.dist.has(target)) { const p = []; let v = target; while (v !== src) { const i = d.prev.get(v); p.unshift(i); v = edges[i][0]; } easy = describe(p, { cap, fromLift: top.id }); break; } }
     if (easy) break; }
-  return { resort: r.id, at: nodesOut[target], longest: describe(pathL, { kind: 'village' }), easiest: easy };
+  return { resort: r.id, at: nodesOut[target], easiest: easy };
 });
+// the long descents: one search for the records, the book and this tab (scripts/longest-descent.mjs)
+Object.assign(routes, descentRoutes({ nodes: nodesOut, edges }, runs, routes.villages, Object.fromEntries(RESORTS.map(r => [r.id, r.village]))));
 // tour of the ski area: visit as many sectors as possible and come back, red or easier, shortest time
 function tour(cap) {
   const pen = e => (e[2] === 0 && e[6] === 4 ? 1.4 : 1);

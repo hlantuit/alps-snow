@@ -20,30 +20,35 @@ function parts(E) {
 const LEVEL_DZ = 3, LEVEL_M = 300;
 
 const STEPS = 60000; // ways tried from one junction of a circle before keeping the best so far
-function search(G, use, join) {
+// `cap`: no run harder than this rank; `score`: 'len' the longest way, 'drop' the one that loses most height (then the longest); `to`: junctions it must end at
+function search(G, use, join, { cap = Infinity, score = 'len', to = null } = {}) {
   const N = G.nodes, parent = N.map((_, i) => i), f = i => { while (parent[i] !== i) i = parent[i] = parent[parent[i]]; return i; };
   if (join) { for (const [a, b] of shortJoins(N, G.edges)) parent[f(a)] = f(b);
     for (const e of G.edges) if (e[2] === 2 && e[4] <= JOIN_FLAT_M && Math.abs(N[e[0]][2] - N[e[1]][2]) <= JOIN_FLAT_DZ) parent[f(e[0])] = f(e[1]); }
-  const E = G.edges.map((e, i) => ({ i, a: f(e[0]), b: f(e[1]), kind: e[2], run: e[3], len: e[4] })).filter(e => e.kind === 0 && e.a !== e.b && use(e.run));
+  const E = G.edges.map((e, i) => ({ i, a: f(e[0]), b: f(e[1]), kind: e[2], run: e[3], len: e[4] })).filter(e => e.kind === 0 && e.a !== e.b && G.edges[e.i][6] <= cap && use(e.run));
   for (const e of [...E]) if (e.len <= LEVEL_M && Math.abs(N[G.edges[e.i][0]][2] - N[G.edges[e.i][1]][2]) <= LEVEL_DZ) E.push({ ...e, a: e.b, b: e.a });
   const { out, comp, topo } = parts(E), members = new Map(); for (const [v, c] of comp) (members.get(c) || members.set(c, []).get(c)).push(v);
+  // the value of stopping at junction v after `len` metres; a longer way always wins between equal values
+  const goal = to && new Set(to.map(f)), stop = (v, len) => (goal && !goal.has(v) ? -Infinity : score === 'drop' ? -N[v][2] : len);
+  const better = (val, len, t) => val > t.val || (val === t.val && len > t.len);
   // best way down from every junction, from the bottom up; inside a circle no junction is passed twice
   const best = new Map();
   for (const c of topo.reverse()) for (const s of members.get(c)) {
-    let top = { len: 0, path: [] }, steps = 0; const on = new Set([s]), path = [];
+    let top = { val: -Infinity, len: 0, path: [] }, steps = 0; const on = new Set([s]), path = [];
     const go = (v, len) => {
-      if (len > top.len) top = { len, path: [...path] };
+      const w = stop(v, len); if (better(w, len, top)) top = { val: w, len, path: [...path] };
       for (const e of out.get(v) || []) {
-        if (comp.get(e.b) !== c) { const r = len + e.len + best.get(e.b).len; if (r > top.len) top = { len: r, path: [...path, e] }; continue; }
+        if (comp.get(e.b) !== c) { const B = best.get(e.b), r = len + e.len + B.len, w = score === 'drop' ? B.val : B.val + len + e.len; if (better(w, r, top)) top = { val: w, len: r, path: [...path, e] }; continue; }
         if (on.has(e.b) || ++steps > STEPS) continue;
         on.add(e.b); path.push(e); go(e.b, len + e.len); path.pop(); on.delete(e.b);
       }
     };
     go(s, 0); best.set(s, top);
   }
-  let s = null; for (const [v, b] of best) if (s == null || b.len > best.get(s).len) s = v;
+  const worth = v => best.get(v).val + (score === 'drop' ? N[v][2] : 0);
+  let s = null; for (const [v, b] of best) if (b.val > -Infinity && (s == null || worth(v) > worth(s) || (worth(v) === worth(s) && b.len > best.get(s).len))) s = v;
   const edges = []; for (let v = s; v != null && best.get(v)?.path.length;) { const p = best.get(v).path, l = p.at(-1); edges.push(...p); if (comp.get(l.b) === comp.get(v)) break; v = l.b; }
-  return { len: s == null ? 0 : best.get(s).len, edges, circle: Math.max(0, ...[...members.values()].map(m => m.length)) };
+  return { len: s == null ? 0 : best.get(s).len, val: s == null ? 0 : worth(s), edges, circle: Math.max(0, ...[...members.values()].map(m => m.length)) };
 }
 
 // → { len (m), drop, top, bottom, legs: [{ id, name, colour, len }], edges: [index in graph.edges] }; `use(run)` leaves runs out
@@ -60,4 +65,24 @@ export function joinAreas(list) {
   const G = { nodes: [], edges: [] }, runs = [];
   for (const { id, G: g, runs: R } of list) { const o = G.nodes.length; G.nodes.push(...g.nodes); G.edges.push(...g.edges.map(e => [e[0] + o, e[1] + o, e[2], `${id}|${e[3]}`, ...e.slice(4)])); runs.push(...R.map(r => ({ ...r, own: r.id, area: id, id: `${id}|${r.id}` }))); }
   return { G, runs };
+}
+// The descents of the "Routes" tab (routes.json), with the same search: until 31 Dec 2026 they had one of their own, which followed only pieces that
+// go down and share a point, and gave 6.8 km at Les Sybelles where 7.9 can be skied. Runs left out as in the records: closed ones and those of not-pistes.json.
+export const CLOSED_RUN = /stillgelegt|closed|projekt|proposed/i;
+export const usable = np => r => !CLOSED_RUN.test(r.name || '') && !((r.osm || []).length && r.osm.every(w => np[w]));
+export function descentRoutes(G, runs, villages, spots = {}, np = {}) { // spots: { village id: [lon, lat] of its front de neige }
+  const byId = new Map(runs.map(r => [r.id, r])), fine = usable(np), ok = id => { const r = byId.get(id); return !!r && fine(r); }, r0 = Math.round;
+  const make = (opt, extra) => {
+    const [p, q] = [search(G, ok, false, opt), search(G, ok, true, opt)], D = q.val >= p.val ? q : p, steps = [], z = n => G.nodes[n][2];
+    let time = 0, ski = 0; for (const e of D.edges) { time += G.edges[e.i][5]; ski += e.len; const [a, b] = G.edges[e.i], l = steps.at(-1); if (l?.ref === e.run) { l.len += e.len; l.to = b; } else steps.push({ kind: 'run', ref: e.run, len: e.len, from: a, to: b }); }
+    steps.forEach(s => { s.zFrom = z(s.from); s.zTo = z(s.to); s.len = r0(s.len); });
+    const hs = D.edges.flatMap(e => [z(G.edges[e.i][0]), z(G.edges[e.i][1])]), top = hs.length ? Math.max(...hs) : null, bottom = hs.length ? Math.min(...hs) : null, last = steps.at(-1), R = last && byId.get(last.ref);
+    return { edges: D.edges.map(e => e.i), steps, ski: r0(ski), drop: hs.length ? top - bottom : 0, time: r0(time), lifts: 0, top, bottom, resorts: [...new Set(steps.map(s => byId.get(s.ref)?.resort))],
+      maybeLonger: !!R?.looseEnd && R.end === last.to, maxRank: Math.max(0, ...D.edges.map(e => G.edges[e.i][6])), ...extra };
+  };
+  // a village's descent ends within 450 m of its front de neige; under 300 m it is no descent worth a card
+  const near = v => { const p = spots[v.resort] || v.at, kx = 111320 * Math.cos(p[1] * Math.PI / 180), n = []; G.nodes.forEach((q, i) => { if (Math.hypot((q[0] - p[0]) * kx, (q[1] - p[1]) * 111320) <= 450) n.push(i); }); return n; };
+  const home = v => { const d = make({ to: near(v) }, { kind: 'village' }); return d.ski < 300 ? null : d; };
+  return { longest: make({}, { kind: 'longest', cap: 4 }), mostDrop: make({ score: 'drop' }, { kind: 'drop', cap: 4 }), byColour: [1, 2, 3].map(cap => make({ cap }, { kind: 'longest', cap })),
+    villages: villages.map(v => (v.missing ? v : { ...v, longest: home(v) })) };
 }
