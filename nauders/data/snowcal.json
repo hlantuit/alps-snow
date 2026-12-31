@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-24T00:37:00.922Z",
+ "generated": "2026-12-31T23:02:45.755Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.55,
-  "dT": -0.875,
-  "grad": 0.2,
-  "ddfW": 1.188,
+  "k": 1.563,
+  "dT": -1,
+  "grad": 0.188,
+  "ddfW": 1.313,
   "ddfS": 3.25,
-  "twMid": 0.188,
+  "twMid": 0.094,
   "tauCold": 142.5,
   "rhoCold": 345
  },
@@ -131,7 +131,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 316,
+   "observations": 346,
    "stations": 4
   }
  ],
@@ -143,7 +143,7 @@
    },
    "live": {
     "default": 10.5,
-    "calibrated": 9.5
+    "calibrated": 9.6
    }
   },
   "heldOut": [
@@ -159,14 +159,14 @@
      "calibrated": 4.1
     },
     "params": {
-     "k": 1.563,
-     "dT": -1,
-     "grad": 0.188,
-     "ddfW": 1.313,
-     "ddfS": 3.25,
-     "twMid": 0.063,
-     "tauCold": 142.5,
-     "rhoCold": 345
+     "k": 1.55,
+     "dT": -0.813,
+     "grad": 0.2,
+     "ddfW": 1.063,
+     "ddfS": 3.125,
+     "twMid": 0.094,
+     "tauCold": 138.75,
+     "rhoCold": 342.5
     }
    },
    {
@@ -181,14 +181,14 @@
      "calibrated": 12.9
     },
     "params": {
-     "k": 1.675,
+     "k": 1.65,
      "dT": -0.375,
-     "grad": 0.225,
-     "ddfW": 0.625,
+     "grad": 0.237,
+     "ddfW": 0.5,
      "ddfS": 3.25,
-     "twMid": 0.469,
-     "tauCold": 168.75,
-     "rhoCold": 380
+     "twMid": 0.406,
+     "tauCold": 157.5,
+     "rhoCold": 377.5
     }
    },
    {
@@ -206,9 +206,9 @@
      "k": 1.55,
      "dT": -0.875,
      "grad": 0.2,
-     "ddfW": 1.188,
+     "ddfW": 1.25,
      "ddfS": 2.875,
-     "twMid": -0.062,
+     "twMid": 0.031,
      "tauCold": 138.75,
      "rhoCold": 335
     }
@@ -218,33 +218,33 @@
     "n": 918,
     "free": {
      "default": 34.3,
-     "calibrated": 14.5
+     "calibrated": 14.4
     },
     "live": {
      "default": 12.1,
-     "calibrated": 8.6
+     "calibrated": 8.7
     },
     "params": {
-     "k": 1.538,
-     "dT": -0.875,
-     "grad": 0.2,
-     "ddfW": 1.25,
-     "ddfS": 4,
-     "twMid": 0.406,
-     "tauCold": 127.5,
-     "rhoCold": 342.5
+     "k": 1.613,
+     "dT": -0.125,
+     "grad": 0.188,
+     "ddfW": 0.813,
+     "ddfS": 3.5,
+     "twMid": 0.813,
+     "tauCold": 138.75,
+     "rhoCold": 352.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 316,
+    "n": 346,
     "free": {
-     "default": 20,
-     "calibrated": 10.8
+     "default": 22.6,
+     "calibrated": 11.1
     },
     "live": {
-     "default": 10.4,
-     "calibrated": 9
+     "default": 10.7,
+     "calibrated": 9.7
     },
     "params": {
      "k": 1.6,
@@ -270,7 +270,7 @@
      "z": 1330,
      "n": 188,
      "rmse": 3.9,
-     "bias": -0.8
+     "bias": -0.7
     },
     {
      "id": "17102",
@@ -278,7 +278,7 @@
      "z": 1330,
      "n": 188,
      "rmse": 3.9,
-     "bias": -0.8
+     "bias": -0.7
     }
    ]
   },
@@ -290,16 +290,16 @@
      "name": "Ravaischer Salaas",
      "z": 2512,
      "n": 254,
-     "rmse": 25.2,
-     "bias": -9.7
+     "rmse": 25.1,
+     "bias": -9.1
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 258,
-     "rmse": 20.6,
-     "bias": 9.9
+     "rmse": 20.9,
+     "bias": 10
     },
     {
      "id": "121",
@@ -307,7 +307,7 @@
      "z": 1330,
      "n": 205,
      "rmse": 4.6,
-     "bias": 1.5
+     "bias": 1.7
     },
     {
      "id": "17102",
@@ -315,7 +315,7 @@
      "z": 1330,
      "n": 205,
      "rmse": 4.6,
-     "bias": 1.5
+     "bias": 1.7
     }
    ]
   },
@@ -328,31 +328,31 @@
      "z": 2512,
      "n": 257,
      "rmse": 10.1,
-     "bias": -1.4
+     "bias": -1.1
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 257,
-     "rmse": 15.1,
-     "bias": 9.5
+     "rmse": 15.3,
+     "bias": 9.7
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 5.1,
-     "bias": -2.6
+     "rmse": 5,
+     "bias": -2.5
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 5.1,
-     "bias": -2.6
+     "rmse": 5,
+     "bias": -2.5
     }
    ]
   },
@@ -364,32 +364,32 @@
      "name": "Ravaischer Salaas",
      "z": 2512,
      "n": 257,
-     "rmse": 20,
-     "bias": -4.3
+     "rmse": 19.6,
+     "bias": -4
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 257,
-     "rmse": 21.5,
-     "bias": -15.2
+     "rmse": 21.2,
+     "bias": -15
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 202,
-     "rmse": 5.3,
-     "bias": -1.8
+     "rmse": 5.2,
+     "bias": -1.7
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 202,
-     "rmse": 5.3,
-     "bias": -1.8
+     "rmse": 5.2,
+     "bias": -1.7
     }
    ]
   },
@@ -400,33 +400,33 @@
      "id": "SMN2",
      "name": "Ravaischer Salaas",
      "z": 2512,
-     "n": 81,
-     "rmse": 10.8,
-     "bias": 7.2
+     "n": 88,
+     "rmse": 12.6,
+     "bias": 8.3
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
-     "n": 81,
-     "rmse": 20.2,
-     "bias": -7.5
+     "n": 88,
+     "rmse": 20.3,
+     "bias": -8.4
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
-     "n": 77,
-     "rmse": 2.7,
-     "bias": -0.5
+     "n": 85,
+     "rmse": 2.5,
+     "bias": -0.2
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
-     "n": 77,
-     "rmse": 2.7,
-     "bias": -0.5
+     "n": 85,
+     "rmse": 2.5,
+     "bias": -0.2
     }
    ]
   }
