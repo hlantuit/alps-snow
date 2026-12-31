@@ -19,6 +19,7 @@ import { rowsFig } from './figures.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
 import { ALL_DOMAINS } from '../assets/js/config.js';
 import { starts, startFacts, startFigs } from './starts.mjs';
+import { passAlps, passAlpsFacts, passAlpsFigs } from './passes-alps.mjs';
 import { records, recordFacts, recordFigs } from './records.mjs';
 import { wildlife, wildlifeFacts, wildlifeFigs } from './wildlife.mjs';
 import { holidays, holidayFacts, holidayFigs } from './holidays.mjs';
@@ -26,25 +27,7 @@ import { carbon, carbonFacts, carbonFigs, carbonApp } from './carbon.mjs';
 import { CONTACT } from './contact.mjs';
 
 const SRC = 'content/analyses';
-const WEEK_H = 36; // a ski week: 6 days of 6 hours on the slopes
-const QUEUE_S = 240, NO_LIFT_S = 300; // per lap: queue and boarding; lift time when no lift is linked to the run
 
-// Time a fast skier needs to ride every run of what the pass covers once: the run itself (the runs pipeline's
-// "sport" time), plus the quickest lift that serves it (ride + the glide from its top to the run, runs.json access),
-// plus a queue. Moving between sectors and valleys is not counted, so it is a lower bound.
-function rideAll(x, readJson) {
-  const j = readJson(`${x.d.id}/pistes/data/runs.json`); if (!j) return null;
-  const L = new Map((j.lifts || []).map(l => [l.id, l]));
-  const runs = j.runs.filter(r => !r.liaison && (!x.sectors || x.sectors.includes(r.resort)));
-  let s = 0, km = { green: 0, blue: 0, red: 0, black: 0 };
-  for (const r of runs) {
-    const ds = (r.access || []).map(([id, t]) => { const l = L.get(id); return l ? (l.dur || l.time || 0) + (t || 0) : null; }).filter(v => v != null);
-    s += (r.time?.sport || 0) + (ds.length ? Math.min(...ds) : NO_LIFT_S) + QUEUE_S;
-    if (km[r.colour] != null) km[r.colour] += (r.lenAll ?? r.len) / 1000;
-  }
-  const tot = km.green + km.blue + km.red + km.black;
-  return { hours: s / 3600, runs: runs.length, easyKm: km.green + km.blue, hardShare: tot ? (km.red + km.black) / tot * 100 : null };
-}
 
 // The piste network of a domain from runs.json: named runs (every piece once) and links (unnamed links plus the OSM
 // pistes the official map does not list), in km
@@ -87,14 +70,6 @@ export function difficulty(readJson) {
   return { areas, cols, all };
 }
 
-// Least-squares fit of the pass price on log2(km of runs), passes that cover exactly the measured area only: the
-// slope is the price of one doubling in size; the residual is each area's price above (+) or below (−) the trend
-function sizeFit(rows) {
-  const fit = rows.filter(x => x.covers !== 'wider'); if (fit.length < 5) return null;
-  const xs = fit.map(x => Math.log2(x.km)), mx = xs.reduce((a, b) => a + b) / xs.length, my = fit.reduce((a, x) => a + x.price, 0) / fit.length;
-  const b = fit.reduce((a, x, i) => a + (xs[i] - mx) * (x.price - my), 0) / xs.reduce((a, v) => a + (v - mx) ** 2, 0), a0 = my - b * mx;
-  return { b, a0, res: fit.map((x, i) => ({ x, r: x.price - (a0 + b * xs[i]) })).sort((p, q) => p.r - q.r) };
-}
 
 export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, pages, pagePath }) {
   if (!fs.existsSync(SRC)) return;
@@ -115,7 +90,7 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
 
   // the data every post may quote
   const all = passFacts(); const rows = all.filter(x => x.perKm != null).sort((a, b) => a.perKm - b.perKm);
-  const fit = sizeFit(rows); const ride = new Map(rows.map(x => [x.id, rideAll(x, readJson)]));
+  const PA = passAlps(readJson), PF = new Map();
   const AUD = readJson('assets/data/piste-audits.json'); const F13 = AUD?.rule?.factor ?? 1.3;
   const audits = (AUD?.areas || []).map(a => ({ ...a, net: network(a.id, readJson), d: rows.find(r => r.id === a.id)?.d || { name: a.id }, sch: a.schrahe?.at(-1) || null })).filter(a => a.net);
   const nets = rows.map(x => ({ x, n: network(x.id, readJson) })).filter(o => o.n);
@@ -125,18 +100,15 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
   const WL = wildlife(readJson), WF = new Map();
   const HL = holidays(readJson), HF = new Map();
   const CB = carbon(readJson), CF = new Map();
-  // the world comparison on /forfaits/ (one OSM method): the size of each country sample (how many areas, median km),
-  // to warn that averages should not be compared across countries
-  const WS = readJson('assets/data/pass-world-size.json'), WP = readJson('assets/data/pass-prices-world.json');
-  const kms = c => (c === 'FR' ? Object.values(WS?.fr || {}) : (WP?.passes || []).filter(r => r.country === c).map(r => WS?.areas?.[r.id])).map(o => o?.km).filter(v => v != null).sort((p, q) => p - q);
-  const med = a => a.length ? a[a.length >> 1] : null;
-  const world = { 'fr-n': kms('FR').length, 'fr-median': med(kms('FR')), 'ch-n': kms('CH').length, 'ch-median': med(kms('CH')), 'at-n': kms('AT').length, 'at-median': med(kms('AT')),
-    'min-km': Math.min(...rows.map(x => x.km)), 'min-name': rows.reduce((m, x) => x.km < m.km ? x : m).d.name };
   const byId = id => { const x = rows.find(r => r.id === id); if (!x) throw new Error(`analyses: no compared area ${id}`); return x; };
 
   const values = (lang, key) => {
     const n = (v, k = 0) => fmtN(v, lang, k); const e = v => `${n(v, 0)} €`;
     const [k, id] = key.split(':');
+    if (k.startsWith('p-')) { // the pass prices post
+      if (!PF.has(lang)) PF.set(lang, passAlpsFacts(PA, n)); const v = PF.get(lang)(key);
+      if (v == null || /NaN|undefined/.test(v)) throw new Error(`analyses: no value ${key}`); return v;
+    }
     if (k.startsWith('w-')) { // the wildlife post
       if (!WF.has(lang)) WF.set(lang, wildlifeFacts(WL, n)); const v = WF.get(lang)[k];
       if (v == null || /NaN|undefined/.test(v)) throw new Error(`analyses: no value ${key}`); return v;
@@ -180,36 +152,14 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
       if (v == null) throw new Error(`analyses: no value ${key}`); return v;
     }
     if (id) {
-      const x = byId(id), h = ride.get(id);
-      const f = { name: x.d.name, km: n(x.km), price: e(x.price), perkm: n(x.perKm, 2), vert: n(x.vert), runs: n(h.runs), hours: n(h.hours), weeks: n(h.hours / WEEK_H, 1),
-        hard: n(h.hardShare), easykm: n(h.easyKm), trend: (r => r == null ? null : `${r < 0 ? '−' : '+'}${e(Math.abs(r))}`)(fit.res.find(o => o.x.id === id)?.r) }[k];
+      const x = byId(id), f = { name: x.d.name, km: n(x.km) }[k];
       if (f == null || /NaN/.test(f)) throw new Error(`analyses: no value ${key}`); return f;
     }
-    const lo = fit.res[0], hi = fit.res[fit.res.length - 1];
-    const g = { areas: n(rows.length), best: rows[0].d.name, 'best-perkm': n(rows[0].perKm, 2), worst: rows.at(-1).d.name, 'worst-perkm': n(rows.at(-1).perKm, 2),
-      slope: n(fit.b), under: lo.x.d.name, 'under-eur': e(-lo.r), over: hi.x.d.name, 'over-eur': e(hi.r), 'week-h': n(WEEK_H),
-      within5: n(fit.res.filter(o => Math.abs(o.r) <= 5).length), fitted: n(fit.res.length), 'over-week': n([...ride.values()].filter(h => h && h.hours > WEEK_H).length), 'queue-min': n(QUEUE_S / 60) }[k];
-    if (g == null && k === 'net-median') { const v = nets.map(o => o.n.links / o.n.net).sort((p, q) => p - q); return n(v[Math.floor(v.length / 2)] * 100); }
-    if (g == null && k === 'nets') return n(nets.length);
-    if (g == null && k in world) { const w = world[k]; if (w == null || w === '' || Number.isNaN(w)) throw new Error(`analyses: no value ${key}`); return typeof w === 'number' ? n(w) : w; }
+    let g; if (k === 'net-median') { const v = nets.map(o => o.n.links / o.n.net).sort((p, q) => p - q); g = n(v[Math.floor(v.length / 2)] * 100); } else if (k === 'nets') g = n(nets.length);
     if (g == null) throw new Error(`analyses: no value ${key}`); return g;
   };
 
-  const FIGS = {
-    // each area's price above / below the size trend, all labelled (Les Sybelles among them, same style)
-    'size-trend': lang => {
-      const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), r = fit.res, lim = Math.ceil(Math.max(...r.map(o => Math.abs(o.r))) / 5) * 5, sg = v => `${v > 0 ? '+' : v < 0 ? '−' : ''}${fmtN(Math.abs(v), lang)} €`;
-      return rowsFig({ title: L('Prix du forfait au-dessus ou au-dessous de la tendance selon la taille', 'Pass price above or below the size trend'), min: -lim, max: lim, step: lim / 2, tick: sg, rw: 40, lw: 230,
-        rows: r.map(o => ({ name: o.x.d.name, segs: [[Math.min(0, o.r), Math.max(0, o.r), o.r < 0 ? 'lo' : 'hi']], value: `${o.r > 0 ? '+' : '−'}${fmtN(Math.abs(o.r), lang)} €`, tip: `${o.x.d.name}|${o.r > 0 ? '+' : '−'}${fmtN(Math.abs(o.r), lang)} €|${fmtN(o.x.price, lang)} € · ${fmtN(o.x.km, lang)} km` })) }, { esc });
-    },
-    // hours to ride every run once, against one and two ski weeks
-    'ride-all': lang => {
-      const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), r = rows.map(x => ({ x, h: ride.get(x.id) })).filter(o => o.h).sort((a, b) => b.h.hours - a.h.hours);
-      return rowsFig({ title: L('Heures pour parcourir chaque piste une fois', 'Hours to ride every run once'), lw: 210, max: Math.ceil(Math.max(...r.map(o => o.h.hours), 2 * WEEK_H) / 10) * 10, step: 10, tick: v => `${fmtN(v, lang)} h`,
-        refs: [[WEEK_H, L('1 semaine', '1 week')], [2 * WEEK_H, L('2 semaines', '2 weeks')]],
-        rows: r.map(o => ({ name: o.x.d.name, segs: [[0, o.h.hours, 'h']], value: `${fmtN(o.h.hours, lang)} h`, tip: `${o.x.d.name}|${fmtN(o.h.hours, lang)} h|${fmtN(o.h.runs, lang)} ${L('pistes', 'runs')} · ${fmtN(o.x.km, lang)} km` })) }, { esc });
-    },
-  };
+  const FIGS = passAlpsFigs(PA, { esc, fmtN, Lin });
 
   // advertised km, Schrahe's measurement and ours (and ours with the +30 % rule), per area of piste-audits.json
   FIGS['km-claims'] = lang => {

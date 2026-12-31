@@ -4691,5 +4691,14 @@
  "Grosses chutes de neige sur toutes les Alpes d’ici {0} soir": "Viel Neuschnee im ganzen Alpenraum bis {0}abend",
  "De la neige fraîche sur toutes les Alpes d’ici {0} soir": "Neuschnee im ganzen Alpenraum bis {0}abend",
  "À mi-pistes, comptez environ {0} cm d’un bout à l’autre des Alpes.": "Auf halber Höhe der Pisten fallen von den West- bis zu den Ostalpen rund {0} cm.",
- "À mi-pistes, comptez environ {0} cm {1}, et presque rien {2}.": "Auf halber Höhe der Pisten fallen {1} rund {0} cm Neuschnee, {2} dagegen fast nichts."
+ "À mi-pistes, comptez environ {0} cm {1}, et presque rien {2}.": "Auf halber Höhe der Pisten fallen {1} rund {0} cm Neuschnee, {2} dagegen fast nichts.",
+ "Prix d’un forfait 1 jour pour {0} km de pistes": "Preis eines Tagespasses für {0} km Piste",
+ "fourchette probable : {0} à {1}": "wahrscheinliche Spanne: {0} bis {1}",
+ "Prix du forfait 1 jour selon les kilomètres de pistes, pays par pays": "Preis des Tagespasses nach Pistenkilometern, Land für Land",
+ "{0} par rapport à la tendance du pays": "{0} gegenüber dem Trend des Landes",
+ "km de pistes (échelle qui double)": "Pistenkilometer (Verdopplungsskala)",
+ "Les moins chers et les plus chers de chaque pays pour leur taille": "Die günstigsten und teuersten jedes Landes für ihre Grösse",
+ "Moins cher que la tendance du pays": "Günstiger als der Trend des Landes",
+ "Heures qu’il faut au moins pour descendre chaque piste une fois": "Stunden, die es mindestens braucht, um jede Piste einmal zu fahren",
+ "Plus cher": "Teurer"
 }

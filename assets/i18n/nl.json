@@ -4691,5 +4691,14 @@
  "Grosses chutes de neige sur toutes les Alpes d’ici {0} soir": "Tot {0}avond valt er in de hele Alpen veel sneeuw",
  "De la neige fraîche sur toutes les Alpes d’ici {0} soir": "Tot {0}avond valt er in de hele Alpen verse sneeuw",
  "À mi-pistes, comptez environ {0} cm d’un bout à l’autre des Alpes.": "Halverwege de pistes valt overal in de Alpen zo’n {0} cm.",
- "À mi-pistes, comptez environ {0} cm {1}, et presque rien {2}.": "Halverwege de pistes valt {1} zo’n {0} cm, en {2} bijna niets."
+ "À mi-pistes, comptez environ {0} cm {1}, et presque rien {2}.": "Halverwege de pistes valt {1} zo’n {0} cm, en {2} bijna niets.",
+ "Prix d’un forfait 1 jour pour {0} km de pistes": "Prijs van een dagpas voor {0} km piste",
+ "fourchette probable : {0} à {1}": "waarschijnlijke marge: {0} tot {1}",
+ "Prix du forfait 1 jour selon les kilomètres de pistes, pays par pays": "Prijs van de dagpas naar pistekilometers, land per land",
+ "{0} par rapport à la tendance du pays": "{0} ten opzichte van de trend van het land",
+ "km de pistes (échelle qui double)": "km piste (verdubbelende schaal)",
+ "Les moins chers et les plus chers de chaque pays pour leur taille": "De goedkoopste en duurste van elk land voor hun grootte",
+ "Moins cher que la tendance du pays": "Goedkoper dan de trend van het land",
+ "Heures qu’il faut au moins pour descendre chaque piste une fois": "Uren die je minstens nodig hebt om elke piste één keer te skiën",
+ "Plus cher": "Duurder"
 }

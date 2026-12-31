@@ -1,55 +1,69 @@
 ---
-title: Quanto costa un chilometro di pista, e cosa i chilometri non dicono
-description: Più il comprensorio è grande, meno costa ogni chilometro di pista. Un buon indicatore, ma non tutto: paesaggio, servizi per i bambini, neve… e bisogna anche riuscire a sciare tutti quei chilometri.
+title: Quanto costa un chilometro di pista nelle Alpi
+description: Per gli stessi 60 km di piste, una giornata di sci costa molto di più in Svizzera che in Francia; Italia e Austria stanno in mezzo. Gli skipass delle Alpi confrontati a parità di dimensioni, e i chilometri che si possono davvero sciare.
 ---
+## Stesse piste, conto diverso
+
+Abbiamo letto il prezzo dello skipass giornaliero per adulti di {{n:p-n}} comprensori in Francia, Svizzera, Austria, Italia e Germania sul sito di ogni stazione e lo abbiamo messo a confronto con i chilometri di piste, misurati ovunque allo stesso modo. Confrontare semplici medie sarebbe ingiusto: un paese con comprensori più grandi sembrerebbe più caro. Confrontiamo quindi a parità di dimensioni: quanto costa una giornata dove ci sono {{n:p-size}} km di piste?
+
+{{fig:alps-60 | Prezzo abituale di uno skipass giornaliero per adulti, alta stagione 2026-27, per un comprensorio con {{n:p-size}} km di piste. Prezzi svizzeri convertiti dai franchi. {{n:p-n}} comprensori confrontati.}}
+
+Circa **{{n:p-at:FR}} in Francia, {{n:p-at:IT}} in Italia, {{n:p-at:AT}} in Austria e {{n:p-at:CH}} in Svizzera**. Per la stessa lunghezza di piste, uno skipass svizzero costa il {{n:p-ratio}} % in più di uno francese. Italia e Austria sono troppo vicine per decidere: la differenza tra loro è più piccola dell’incertezza dei dati.
+
 ## Il prezzo della grandezza
 
-Abbiamo rilevato il prezzo dello skipass giornaliero adulti di {{n:areas}} comprensori francesi sul sito di ciascuna stazione e lo abbiamo diviso per i chilometri di piste misurati su questo sito. La differenza è enorme: il chilometro più economico è a **{{n:best}}** ({{n:best-perkm}} €/km), il più caro a **{{n:worst}}** ({{n:worst-perkm}} €/km).
+In ogni paese lo skipass costa di più quando il comprensorio è più grande, ma di poco: **ogni volta che i chilometri raddoppiano, lo skipass costa circa {{n:p-slope}} in più.** Il paese conta molto di più. Passare dalla Francia alla Svizzera aggiunge {{n:p-diff}}, quanto un comprensorio circa {{n:p-times}} volte più grande.
 
-Il motivo è semplice: il prezzo dello skipass segue molto poco la grandezza del comprensorio. **Ogni volta che un comprensorio raddoppia, il suo skipass costa solo circa {{n:slope}} € in più.** Un comprensorio quattro volte più grande costa quindi solo circa 2 × {{n:slope}} € in più, e lì ogni chilometro di pista costa molto meno. La classifica completa, ordinabile, è nella pagina [Skipass]({{root}}forfaits/).
+{{fig:alps-cloud | Ogni punto è un comprensorio: il suo prezzo e i suoi chilometri di piste. Blu: i comprensori del paese; grigio: tutti gli altri; tratteggio: la tendenza del paese. Passate su un punto per vederne il nome.}}
 
-## Più caro o più economico della sua grandezza
+Per questo il chilometro costa meno nei comprensori molto grandi. Costa {{n:p-perkm:les-3-vallees}} € a {{n:p-name:les-3-vallees}}, {{n:p-perkm:paradiski}} € a {{n:p-name:paradiski}} e {{n:p-perkm:via-lattea}} € nella {{n:p-name:via-lattea}}. Quasi la stessa somma compra cose molto diverse: {{n:p-price:via-lattea}} aprono {{n:p-km:via-lattea}} km nella {{n:p-name:via-lattea}}, sul lato italiano del confine francese, e {{n:p-price:toggenburg}} aprono {{n:p-km:toggenburg}} km al {{n:p-name:toggenburg}}, nella Svizzera orientale.
 
-Tenuto conto della grandezza, resta la distanza di ogni comprensorio dalla tendenza: quanto costa in più o in meno di un comprensorio della stessa grandezza.
+## Buoni affari e grandi nomi
 
-{{fig:size-trend | Scarto dello skipass giornaliero dalla tendenza prezzo–grandezza (prezzo rispetto al logaritmo dei km di piste). Blu: più economico del previsto per la sua grandezza; arancione: più caro. Sono confrontati solo gli skipass che coprono esattamente il comprensorio misurato.}}
+Si può anche confrontare ogni comprensorio con gli altri del suo paese, a parità di dimensioni.
 
-{{n:within5}} comprensori su {{n:fitted}} restano entro 5 € dalla tendenza: i prezzi sono vicini. Per la sua grandezza, **{{n:under}}** è il più conveniente ({{n:under-eur}} sotto la tendenza) e **{{n:over}}** il più caro ({{n:over-eur}} sopra).
+{{fig:alps-gap | Differenza tra il prezzo dello skipass e il prezzo abituale nello stesso paese per la stessa lunghezza di piste.}}
 
-## Cosa i chilometri non dicono
+{{n:p-in10}} comprensori su {{n:p-main}} restano a meno di 10 € dalla tendenza del loro paese. Le grandi differenze dicono molto. In Svizzera lo skipass comune di **{{n:p-name:zermatt}}** costa {{n:p-gap:zermatt}} in più di quanto suggerisca la sua grandezza e **{{n:p-name:st-moritz}}** {{n:p-gap:st-moritz}} in più, mentre la **{{n:p-name:mythenregion}}**, vicino a Svitto, costa {{n:p-gap:mythenregion}} in meno. In Francia spicca la **{{n:p-name:vallee-de-chamonix}}**, {{n:p-gap:vallee-de-chamonix}} sopra la tendenza, e l’**{{n:p-name:espace-diamant}}** è l’affare migliore, {{n:p-gap:espace-diamant}} sotto. In Austria i prezzi si somigliano di più.
 
-Il prezzo al chilometro è un buon modo per confrontare i comprensori, ma una giornata sugli sci non si riduce a una lunghezza di piste. I chilometri non dicono nulla su:
+## Si possono sciare tutti quei chilometri?
 
-- **il paesaggio**: sciare davanti al Monte Bianco o alla Meije non ha un prezzo al chilometro;
-- **i bambini**: asilo, giardino della neve, scuola di sci, skipass famiglia, gratuità per i più piccoli;
-- **la neve**: quota, esposizione e innevamento programmato decidono se un comprensorio è ancora sciabile a marzo;
-- **il comfort**: impianti veloci o vecchi skilift, code nelle ore di punta;
-- **il paese**: sci ai piedi, prezzi di alloggi e pasti, atmosfera.
+Uno skipass giornaliero vale un giorno. Abbiamo calcolato quanto tempo serve, come minimo, a uno **sciatore veloce** per scendere ogni pista una volta: sciare senza fermarsi, poi risalire ogni metro sceso, con {{n:p-queue}} minuti di coda e imbarco per ogni impianto. I passaggi da una valle all’altra e le piste sciate due volte non sono contati.
 
-## Si possono davvero sciare tutti quei chilometri?
+{{fig:alps-hours | Ore che servono almeno a uno sciatore veloce per scendere ogni pista una volta. Un giorno: {{n:p-dayh}} ore sulle piste; una settimana: 6 di questi giorni.}}
 
-Un grande comprensorio è un buon affare solo se si sfrutta la sua grandezza. Con i dati del sito abbiamo stimato quanto tempo serve a uno **sciatore veloce** per percorrere ogni pista una volta: ogni pista sciata senza fermarsi, più l’impianto più rapido che vi conduce, più {{n:queue-min}} minuti di coda e imbarco per risalita. Gli spostamenti da un settore o da una valle all’altra non sono contati: è un minimo.
+In {{n:p-dayh}} ore uno sciatore così percorre circa {{n:p-daykm}} km di piste in un comprensorio tipico. **In {{n:p-moreday}} dei {{n:p-n}} comprensori un giorno non basta per sciare tutto**, nemmeno a quel ritmo. {{n:p-name:les-3-vallees}} richiederebbero almeno {{n:p-hours:les-3-vallees}} ore, più di sei giornate piene.
 
-{{fig:ride-all | Ore necessarie per percorrere una volta ogni pista del comprensorio, per uno sciatore veloce. Una settimana bianca: 6 giorni di 6 ore sulle piste.}}
+Il chilometro più economico non è quindi sempre l’affare migliore. Per un giorno, un comprensorio di {{n:p-daykm}} km offre già più di quanto la maggior parte delle persone scierà; pagare di più per un gigante dà più scelta, non più sci. Per una settimana, la grandezza comincia a contare.
 
-Nel comprensorio **{{n:name:les-3-vallees}}**, con {{n:runs:les-3-vallees}} piste e {{n:km:les-3-vallees}} km, servono circa **{{n:hours:les-3-vallees}} ore**, cioè {{n:weeks:les-3-vallees}} settimane di sci, senza contare i passaggi tra le valli. E il {{n:hard:les-3-vallees}} % di quei chilometri sono piste rosse o nere: solo un buon sciatore può sfruttare tutto il comprensorio in una settimana, e nemmeno lui ci riesce davvero. Uno sciatore principiante o medio ha «solo» {{n:easykm:les-3-vallees}} km di piste verdi e blu.
+## Che cosa non dicono i chilometri
 
-All’altro estremo, un comprensorio di media grandezza come **{{n:name:les-sybelles}}** ({{n:km:les-sybelles}} km) si percorre in circa {{n:hours:les-sybelles}} ore: più o meno una settimana. In tutto, {{n:over-week}} comprensori richiedono più di una settimana per essere sciati interamente.
+- **Il paesaggio**: sciare davanti al Monte Bianco, al Cervino o al Sella non ha un prezzo al chilometro.
+- **I bambini**: asilo, giardino sulla neve, scuola di sci, skipass famiglia, gratuità per i più piccoli.
+- **La neve**: quota, esposizione e innevamento artificiale decidono se un comprensorio è ancora sciabile a marzo.
+- **Il comfort**: impianti veloci o vecchi skilift, code nelle ore di punta.
+- **Il paese**: alloggio sulle piste, prezzi di alloggi e pasti, atmosfera.
 
-## Due limiti di questi numeri
+## Quanto sono sicuri questi dati?
 
-**Solo i grandi comprensori.** Questi {{n:areas}} comprensori sono i più grandi della Francia, su diverse centinaia di stazioni francesi; il più piccolo, {{n:min-name}}, ha {{n:min-km}} km. Le piccole stazioni di paese, spesso molto più economiche e a volte gestite dal comune, non ci sono. La tendenza prezzo–grandezza vale quindi solo per i comprensori medi e grandi; non dice nulla di una stazione di 10 km.
+**La Francia è la meno cara e la Svizzera la più cara, qualunque comprensorio si scelga.** Abbiamo estratto di nuovo a sorte i comprensori 1000 volte, per vedere quanto il risultato dipenda da quelli che abbiamo rilevato. Il prezzo per {{n:p-size}} km resta tra {{n:p-lo:FR}} e {{n:p-hi:FR}} in Francia, {{n:p-lo:IT}} e {{n:p-hi:IT}} in Italia, {{n:p-lo:AT}} e {{n:p-hi:AT}} in Austria, {{n:p-lo:CH}} e {{n:p-hi:CH}} in Svizzera (nel 95 % delle estrazioni).
 
-**Campioni di grandezza diversa da un paese all’altro.** Nella pagina [Skipass]({{root}}forfaits/) la Francia conta {{n:fr-n}} comprensori, la Svizzera {{n:ch-n}} e l’Austria {{n:at-n}}. Il comprensorio mediano ha {{n:fr-median}} km in Francia, {{n:ch-median}} km in Svizzera e {{n:at-median}} km in Austria. Ogni paese mescola comprensori grandi e piccoli in proporzioni diverse, a seconda delle stazioni che abbiamo rilevato: una media «Francia», «Svizzera» o «Austria» dipende quindi soprattutto da questo campione, il che falsa ogni confronto tra medie nazionali. Confrontate comprensori di grandezza simile, non medie nazionali.
+**Prezzi che cambiano ogni giorno.** Alcune stazioni, soprattutto svizzere, non hanno più un prezzo fisso. Lì abbiamo preso il più alto mostrato per un giorno di punta. Senza questi comprensori la Svizzera arriva a {{n:p-ch-fixed}} invece di {{n:p-at:CH}}, e resta la più cara. Prenotare presto costa spesso meno.
 
-**Uno skipass di un giorno, non di una settimana.** Tutti i prezzi sono quelli dello skipass giornaliero adulti. Uno skipass di 6 giorni non costa sei volte tanto, e lo sconto varia molto da una stazione all’altra; a questo si aggiungono prezzi online, offerte di inizio e fine stagione, skipass famiglia e stagionali. Per una settimana di sci la classifica può quindi essere diversa. Non abbiamo ancora raccolto i prezzi degli skipass di 6 giorni.
+**Il franco.** I prezzi svizzeri sono convertiti al cambio della Banca centrale europea dell’8 dicembre 2026 (1 franco = {{n:p-chf}} €). Se il franco si muove, si muove anche la differenza.
+
+**Solo comprensori grandi.** Abbiamo escluso quelli sotto i {{n:p-min}} km. Le stazioni di paese, spesso molto meno care, non ci sono, e nemmeno i comprensori il cui skipass apre anche altre montagne che non abbiamo potuto contare, come Portes du Soleil o Saalbach.
+
+**La mappa.** Le lunghezze vengono da OpenStreetMap. Dove sulla mappa manca un quinto delle piste, il confronto si sposta di circa {{n:p-err}}.
+
+**Un giorno, non una settimana.** Uno skipass di 6 giorni non costa sei volte il prezzo di un giorno, e lo sconto cambia da una stazione all’altra. Questi prezzi non li abbiamo ancora raccolti.
 
 ## In breve
 
-- Il prezzo al chilometro è un **buon indicatore**: i grandi comprensori offrono molte più piste per uno skipass di poco più caro.
-- Ma per una settimana, **un comprensorio che si può sciare per intero** vale spesso più di uno enorme di cui si vedrà solo una parte, soprattutto in famiglia o con principianti.
-- I comprensori molto grandi sono fatti per sciatori bravi e veloci, o per chi ci torna più volte.
+- A parità di dimensioni, un giorno costa circa {{n:p-at:FR}} in Francia, poco più di 70 € in Italia e in Austria, e {{n:p-at:CH}} in Svizzera.
+- Il doppio dei chilometri costa solo circa {{n:p-slope}} in più.
+- Per un giorno, circa {{n:p-daykm}} km bastano e avanzano. I comprensori molto grandi valgono il loro prezzo per una settimana, o per chi ritorna.
 
 ## Metodo
 
-Prezzo: skipass giornaliero adulti a tariffa piena, alta stagione 2026-27, letto sul sito di ciascuna stazione (link «prezzi» nella pagina [Skipass]({{root}}forfaits/)). Piste: OpenStreetMap, ogni tratto contato una volta lungo l’asse della pista, collegamenti inclusi; lunghezze e pendenze misurate sul rilievo LiDAR dell’IGN; per i comprensori transfrontalieri è misurato solo il versante francese. Tempo di discesa: la lunghezza della pista a una media di 13 m/s (47 km/h), il ritmo di un buon sciatore senza soste; impianti: durata del tragitto da OpenStreetMap, altrimenti stimata dalla lunghezza e dal tipo. Tutte le cifre di questo articolo vengono ricalcolate a ogni aggiornamento dei dati.
+Prezzo: skipass giornaliero per adulti a prezzo pieno, alta stagione 2026-27, letto sul sito di ogni stazione; i link e la tabella ordinabile sono alla pagina [Skipass]({{root}}forfaits/), la cui tabella delle Alpi misura le piste con un metodo più semplice: i suoi chilometri sono quindi un po’ diversi. Piste: OpenStreetMap, ogni tratto contato una volta lungo l’asse della pista, collegamenti compresi, lunghezze e quote misurate sui modelli nazionali del terreno. Sono confrontati solo gli skipass che aprono esattamente le piste misurate. Tendenza: un livello di prezzo per paese e una pendenza comune, prezzo rispetto al logaritmo dei chilometri. Tempo di sci: 13 m/s (47 km/h) senza fermarsi; per ogni pista, l’impianto vicino che sale più in fretta, coda compresa, contato solo per il dislivello della pista. Una versione precedente di questo articolo riguardava solo la Francia e contava una risalita intera per ogni pista, il che dava tempi più lunghi. Tutti i dati sono ricalcolati a ogni aggiornamento.

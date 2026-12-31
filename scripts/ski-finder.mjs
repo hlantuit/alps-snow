@@ -8,7 +8,7 @@ import { fcAt, wxAt } from '../assets/js/run-weather.js';
 const read = p => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
 const mean = a => a.reduce((t, x) => t + x, 0) / a.length, HOUR = 3600e3;
 // price list id → id of the area here, where they differ
-const SAME = { 'verbier-4-vallees': '4-vallees', laax: 'flims-laax', engelberg: 'engelberg-titlis', kitzbuehel: 'kitzski', serfaus: 'serfaus-fiss-ladis', garmisch: 'garmisch-classic', oberstdorf: 'oberstdorf-kleinwalsertal' };
+export const SAME = { 'verbier-4-vallees': '4-vallees', laax: 'flims-laax', engelberg: 'engelberg-titlis', kitzbuehel: 'kitzski', serfaus: 'serfaus-fiss-ladis', garmisch: 'garmisch-classic', oberstdorf: 'oberstdorf-kleinwalsertal' };
 
 function prices() {
   const out = {}, F = read('assets/data/pass-prices.json')?.passes || [], W = read('assets/data/pass-prices-world.json');

@@ -4691,5 +4691,14 @@
  "Grosses chutes de neige sur toutes les Alpes d’ici {0} soir": "Nevicate abbondanti su tutto l’arco alpino fino a {0} sera",
  "De la neige fraîche sur toutes les Alpes d’ici {0} soir": "Neve fresca su tutto l’arco alpino entro {0} sera",
  "À mi-pistes, comptez environ {0} cm d’un bout à l’autre des Alpes.": "A metà piste sono attesi circa {0} cm, da un capo all’altro delle Alpi.",
- "À mi-pistes, comptez environ {0} cm {1}, et presque rien {2}.": "A metà piste sono attesi circa {0} cm {1}, e quasi niente {2}."
+ "À mi-pistes, comptez environ {0} cm {1}, et presque rien {2}.": "A metà piste sono attesi circa {0} cm {1}, e quasi niente {2}.",
+ "Prix d’un forfait 1 jour pour {0} km de pistes": "Prezzo di uno skipass giornaliero per {0} km di piste",
+ "fourchette probable : {0} à {1}": "intervallo probabile: da {0} a {1}",
+ "Prix du forfait 1 jour selon les kilomètres de pistes, pays par pays": "Prezzo dello skipass giornaliero secondo i chilometri di piste, paese per paese",
+ "{0} par rapport à la tendance du pays": "{0} rispetto alla tendenza del paese",
+ "km de pistes (échelle qui double)": "km di piste (scala che raddoppia)",
+ "Les moins chers et les plus chers de chaque pays pour leur taille": "I meno cari e i più cari di ogni paese per la loro grandezza",
+ "Moins cher que la tendance du pays": "Meno caro della tendenza del paese",
+ "Heures qu’il faut au moins pour descendre chaque piste une fois": "Ore che servono almeno per scendere ogni pista una volta",
+ "Plus cher": "Più caro"
 }

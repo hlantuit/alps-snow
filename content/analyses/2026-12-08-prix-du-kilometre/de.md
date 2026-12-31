@@ -1,55 +1,69 @@
 ---
-title: Was ein Pistenkilometer kostet, und was die Kilometer nicht verraten
-description: Je grösser das Skigebiet, desto günstiger der Pistenkilometer. Ein guter Anhaltspunkt, aber nicht alles: Landschaft, Kinderbetreuung, Schnee… und man muss all diese Kilometer auch fahren können.
+title: Was ein Pistenkilometer in den Alpen kostet
+description: Für dieselben 60 km Piste kostet ein Skitag in der Schweiz viel mehr als in Frankreich; Italien und Österreich liegen dazwischen. Die Tagespässe der Alpen bei gleicher Grösse verglichen, und die Kilometer, die man wirklich fahren kann.
 ---
+## Gleiche Pisten, andere Rechnung
+
+Wir haben den Preis des Tagespasses für Erwachsene von {{n:p-n}} Skigebieten in Frankreich, der Schweiz, Österreich, Italien und Deutschland auf der Website jeder Station abgelesen und den überall gleich gemessenen Pistenkilometern gegenübergestellt. Einfache Durchschnitte wären unfair: Ein Land mit grösseren Gebieten sähe teurer aus. Wir vergleichen deshalb bei gleicher Grösse: Was kostet ein Tag dort, wo es {{n:p-size}} km Piste gibt?
+
+{{fig:alps-60 | Üblicher Preis eines Tagespasses für Erwachsene, Hochsaison 2026-27, für ein Gebiet mit {{n:p-size}} km Piste. Schweizer Preise aus Franken umgerechnet. {{n:p-n}} Skigebiete verglichen.}}
+
+Rund **{{n:p-at:FR}} in Frankreich, {{n:p-at:IT}} in Italien, {{n:p-at:AT}} in Österreich und {{n:p-at:CH}} in der Schweiz**. Für dieselbe Pistenlänge kostet ein Schweizer Pass {{n:p-ratio}} % mehr als ein französischer. Italien und Österreich lassen sich nicht trennen: Der Abstand zwischen ihnen ist kleiner als die Unsicherheit der Zahlen.
+
 ## Der Preis der Grösse
 
-Wir haben den Preis des Tagespasses für Erwachsene von {{n:areas}} französischen Skigebieten auf der eigenen Website jedes Skigebiets abgelesen und durch die auf dieser Website gemessenen Pistenkilometer geteilt. Der Unterschied ist enorm: Der günstigste Kilometer liegt in **{{n:best}}** ({{n:best-perkm}} €/km), der teuerste in **{{n:worst}}** ({{n:worst-perkm}} €/km).
+In jedem Land kostet ein Pass mehr, wenn das Gebiet grösser ist, aber nur wenig: **Jedes Mal, wenn sich die Kilometer verdoppeln, kostet der Pass etwa {{n:p-slope}} mehr.** Das Land zählt viel stärker. Von Frankreich in die Schweiz kommen {{n:p-diff}} dazu, so viel wie bei einem etwa {{n:p-times}}-mal grösseren Gebiet.
 
-Der Grund ist einfach: Der Passpreis folgt der Grösse des Gebiets nur sehr lose. **Jedes Mal, wenn sich ein Gebiet verdoppelt, kostet sein Pass nur etwa {{n:slope}} € mehr.** Ein viermal so grosses Gebiet kostet also nur rund 2 × {{n:slope}} € mehr, und der Pistenkilometer ist dort viel günstiger. Die vollständige, sortierbare Rangliste steht auf der Seite [Skipässe]({{root}}forfaits/).
+{{fig:alps-cloud | Jeder Punkt ist ein Skigebiet: sein Preis und seine Pistenkilometer. Blau: die Gebiete des Landes; grau: alle anderen; gestrichelt: der Trend des Landes. Zeigen Sie auf einen Punkt, um den Namen zu sehen.}}
 
-## Teurer oder günstiger als seine Grösse
+Deshalb ist der Kilometer in den sehr grossen Gebieten am billigsten. Er kostet {{n:p-perkm:les-3-vallees}} € in {{n:p-name:les-3-vallees}}, {{n:p-perkm:paradiski}} € in {{n:p-name:paradiski}} und {{n:p-perkm:via-lattea}} € in der {{n:p-name:via-lattea}}. Fast derselbe Betrag kauft sehr Verschiedenes: {{n:p-price:via-lattea}} öffnen {{n:p-km:via-lattea}} km in der {{n:p-name:via-lattea}}, auf der italienischen Seite der Grenze zu Frankreich, und {{n:p-price:toggenburg}} öffnen {{n:p-km:toggenburg}} km am {{n:p-name:toggenburg}} in der Ostschweiz.
 
-Rechnet man die Grösse heraus, bleibt der Abstand jedes Gebiets zum Trend: wie viel mehr oder weniger es kostet als ein gleich grosses Gebiet.
+## Gute Angebote und grosse Namen
 
-{{fig:size-trend | Abstand des Tagespasses zum Preis-Grösse-Trend (Preis gegen den Logarithmus der Pistenkilometer). Blau: günstiger als für seine Grösse erwartet; orange: teurer. Verglichen werden nur Pässe, die genau das gemessene Gebiet abdecken.}}
+Man kann jedes Gebiet auch mit den anderen seines Landes vergleichen, bei gleicher Grösse.
 
-{{n:within5}} von {{n:fitted}} Gebieten liegen weniger als 5 € vom Trend entfernt: Die Preise liegen eng beieinander. Für seine Grösse ist **{{n:under}}** am günstigsten ({{n:under-eur}} unter dem Trend) und **{{n:over}}** am teuersten ({{n:over-eur}} darüber).
+{{fig:alps-gap | Abstand zwischen dem Preis des Passes und dem üblichen Preis im selben Land für dieselbe Pistenlänge.}}
 
-## Was die Kilometer nicht verraten
+{{n:p-in10}} von {{n:p-main}} Gebieten liegen weniger als 10 € vom Trend ihres Landes entfernt. Die grossen Abstände sagen viel aus. In der Schweiz kostet der gemeinsame Pass von **{{n:p-name:zermatt}}** {{n:p-gap:zermatt}} mehr, als seine Grösse erwarten lässt, und **{{n:p-name:st-moritz}}** {{n:p-gap:st-moritz}} mehr, während die **{{n:p-name:mythenregion}}** bei Schwyz {{n:p-gap:mythenregion}} weniger kostet. In Frankreich sticht die **{{n:p-name:vallee-de-chamonix}}** mit {{n:p-gap:vallee-de-chamonix}} über dem Trend heraus, und **{{n:p-name:espace-diamant}}** ist mit {{n:p-gap:espace-diamant}} darunter das beste Angebot. Am ähnlichsten sind sich die Preise in Österreich.
 
-Der Preis pro Kilometer ist ein guter Massstab, um Skigebiete zu vergleichen, doch ein Skitag ist mehr als eine Pistenlänge. Die Kilometer sagen nichts über:
+## Kann man all diese Kilometer fahren?
 
-- **die Landschaft**: Skifahren mit Blick auf den Mont Blanc oder die Meije hat keinen Kilometerpreis;
-- **die Kinder**: Kinderbetreuung, Kinderland, Skischule, Familienpässe, Gratispässe für die Kleinsten;
-- **den Schnee**: Höhe, Exposition und Beschneiung entscheiden, ob ein Gebiet im März noch befahrbar ist;
-- **den Komfort**: schnelle Bahnen oder alte Schlepplifte, Wartezeiten zu Spitzenzeiten;
-- **das Dorf**: Ski-in/Ski-out, Preise für Unterkunft und Essen, Stimmung.
+Ein Tagespass gilt einen Tag. Wir haben berechnet, wie lange ein **schneller Skifahrer** mindestens braucht, um jede Piste einmal zu fahren: ohne Halt fahren, dann jeden abgefahrenen Höhenmeter wieder hinauf, mit {{n:p-queue}} Minuten Anstehen und Einsteigen pro Lift. Wechsel von einem Tal ins andere und doppelt gefahrene Pisten sind nicht mitgezählt.
 
-## Kann man all diese Kilometer überhaupt fahren?
+{{fig:alps-hours | Stunden, die ein schneller Skifahrer mindestens braucht, um jede Piste einmal zu fahren. Ein Tag: {{n:p-dayh}} Stunden auf der Piste; eine Woche: 6 solche Tage.}}
 
-Ein grosses Gebiet lohnt sich nur, wenn man seine Grösse auch nutzt. Mit den Daten dieser Website haben wir geschätzt, wie lange ein **schneller Skifahrer** braucht, um jede Piste einmal zu fahren: jede Piste ohne Halt, dazu die schnellste Bahn, die zu ihr führt, dazu {{n:queue-min}} Minuten Warten und Einsteigen pro Fahrt. Die Wege von einem Sektor oder Tal ins andere sind nicht gezählt: Das ist ein Minimum.
+In {{n:p-dayh}} Stunden schafft er in einem typischen Gebiet etwa {{n:p-daykm}} km Piste. **In {{n:p-moreday}} der {{n:p-n}} Gebiete reicht ein Tag nicht, um alles zu fahren**, selbst bei diesem Tempo. {{n:p-name:les-3-vallees}} würden mindestens {{n:p-hours:les-3-vallees}} Stunden verlangen, mehr als sechs volle Tage.
 
-{{fig:ride-all | Stunden, um jede Piste des Gebiets einmal zu fahren, für einen schnellen Skifahrer. Eine Skiwoche: 6 Tage mit 6 Stunden auf der Piste.}}
+Der billigste Kilometer ist also nicht immer das beste Angebot. Für einen Tag bietet ein Gebiet mit {{n:p-daykm}} km schon mehr, als die meisten fahren werden; wer für einen Riesen mehr bezahlt, bekommt mehr Auswahl, nicht mehr Skifahren. Für eine Woche beginnt die Grösse zu zählen.
 
-In **{{n:name:les-3-vallees}}** mit {{n:runs:les-3-vallees}} Pisten und {{n:km:les-3-vallees}} km braucht man rund **{{n:hours:les-3-vallees}} Stunden**, also {{n:weeks:les-3-vallees}} Skiwochen, ohne die Übergänge zwischen den Tälern. Und {{n:hard:les-3-vallees}} % dieser Kilometer sind rote oder schwarze Pisten: Nur ein guter Skifahrer kann das ganze Gebiet in einer Woche nutzen, und selbst er schafft es nicht wirklich. Einem Anfänger oder durchschnittlichen Skifahrer bleiben «nur» {{n:easykm:les-3-vallees}} km grüne und blaue Pisten.
+## Was Kilometer nicht sagen
 
-Am anderen Ende lässt sich ein mittelgrosses Gebiet wie **{{n:name:les-sybelles}}** ({{n:km:les-sybelles}} km) in etwa {{n:hours:les-sybelles}} Stunden abfahren: ungefähr eine Woche. Insgesamt brauchen {{n:over-week}} Gebiete mehr als eine Woche, um sie ganz zu fahren.
+- **Die Landschaft**: Skifahren vor dem Mont Blanc, dem Matterhorn oder der Sella hat keinen Kilometerpreis.
+- **Die Kinder**: Kinderhort, Schneegarten, Skischule, Familienpässe, Gratispässe für die Kleinsten.
+- **Der Schnee**: Höhe, Ausrichtung und Beschneiung entscheiden, ob ein Gebiet im März noch befahrbar ist.
+- **Der Komfort**: schnelle Bahnen oder alte Schlepplifte, Anstehen zu Spitzenzeiten.
+- **Das Dorf**: Unterkunft an der Piste, Preise für Unterkunft und Essen, Stimmung.
 
-## Zwei Grenzen dieser Zahlen
+## Wie sicher sind diese Zahlen?
 
-**Nur die grossen Gebiete.** Diese {{n:areas}} Gebiete sind die grössten Frankreichs, von mehreren hundert französischen Skiorten; das kleinste, {{n:min-name}}, hat {{n:min-km}} km. Kleine Dorfskigebiete, oft viel günstiger und manchmal von der Gemeinde betrieben, fehlen. Der Preis-Grösse-Trend gilt daher nur für mittlere und grosse Gebiete; über ein Gebiet mit 10 km sagt er nichts.
+**Frankreich ist am günstigsten und die Schweiz am teuersten, egal welche Gebiete man nimmt.** Wir haben die Gebiete 1000-mal neu ausgelost, um zu sehen, wie stark das Ergebnis von unserer Auswahl abhängt. Der Preis für {{n:p-size}} km bleibt zwischen {{n:p-lo:FR}} und {{n:p-hi:FR}} in Frankreich, {{n:p-lo:IT}} und {{n:p-hi:IT}} in Italien, {{n:p-lo:AT}} und {{n:p-hi:AT}} in Österreich sowie {{n:p-lo:CH}} und {{n:p-hi:CH}} in der Schweiz (in 95 % der Ziehungen).
 
-**Stichproben unterschiedlicher Grösse je Land.** Auf der Seite [Skipässe]({{root}}forfaits/) zählt Frankreich {{n:fr-n}} Gebiete, die Schweiz {{n:ch-n}} und Österreich {{n:at-n}}. Das mittlere Gebiet (Median) hat {{n:fr-median}} km in Frankreich, {{n:ch-median}} km in der Schweiz und {{n:at-median}} km in Österreich. Jedes Land mischt grosse und kleine Gebiete in anderen Anteilen, je nachdem, welche Skiorte wir erfasst haben: Ein Durchschnitt «Frankreich», «Schweiz» oder «Österreich» hängt also vor allem von dieser Stichprobe ab, was jeden Vergleich von Länderdurchschnitten verzerrt. Vergleichen Sie Gebiete ähnlicher Grösse, nicht Landesdurchschnitte.
+**Preise, die sich täglich ändern.** Einige Stationen, vor allem in der Schweiz, haben keinen festen Preis mehr. Dort haben wir den höchsten für einen Spitzentag angezeigten Preis genommen. Ohne diese Gebiete kommt die Schweiz auf {{n:p-ch-fixed}} statt {{n:p-at:CH}} und bleibt am teuersten. Frühes Buchen ist oft günstiger.
 
-**Ein Tagespass, keine Woche.** Alle Preise gelten für den Tagespass für Erwachsene. Ein 6-Tage-Pass kostet nicht das Sechsfache, und der Rabatt ist von Ort zu Ort sehr verschieden; dazu kommen Online-Preise, Vor- und Nachsaisonangebote, Familien- und Saisonpässe. Für eine Skiwoche kann die Rangliste daher anders aussehen. Die Preise der 6-Tage-Pässe haben wir noch nicht erhoben.
+**Der Franken.** Schweizer Preise sind zum Kurs der Europäischen Zentralbank vom 8. Dezember 2026 umgerechnet (1 Franken = {{n:p-chf}} €). Bewegt sich der Franken, bewegt sich auch der Abstand.
+
+**Nur grosse Gebiete.** Gebiete unter {{n:p-min}} km haben wir weggelassen. Dorfstationen, oft viel günstiger, fehlen hier, ebenso Gebiete, deren Pass auch andere Berge öffnet, die wir nicht mitzählen konnten, etwa Portes du Soleil oder Saalbach.
+
+**Die Karte.** Die Längen stammen aus OpenStreetMap. Fehlt dort ein Fünftel der Pisten, verschiebt sich der Vergleich um etwa {{n:p-err}}.
+
+**Ein Tag, keine Woche.** Ein 6-Tage-Pass kostet nicht sechsmal so viel wie ein Tag, und der Rabatt ist von Station zu Station verschieden. Diese Preise haben wir noch nicht erhoben.
 
 ## Kurz gesagt
 
-- Der Preis pro Kilometer ist ein **guter Anhaltspunkt**: Grosse Gebiete bieten viel mehr Pisten für einen nur wenig teureren Pass.
-- Für eine Woche ist aber **ein Gebiet, das man ganz fahren kann**, oft mehr wert als ein riesiges, von dem man nur einen Teil sieht, besonders mit Familie oder Anfängern.
-- Sehr grosse Gebiete sind für gute, schnelle Skifahrer gemacht, oder für alle, die mehrmals wiederkommen.
+- Bei gleicher Grösse kostet ein Tag etwa {{n:p-at:FR}} in Frankreich, etwas über 70 € in Italien und Österreich und {{n:p-at:CH}} in der Schweiz.
+- Doppelt so viele Kilometer kosten nur etwa {{n:p-slope}} mehr.
+- Für einen Tag sind etwa {{n:p-daykm}} km schon reichlich. Sehr grosse Gebiete sind ihren Preis für eine Woche wert, oder für alle, die wiederkommen.
 
 ## Methode
 
-Preis: Tagespass für Erwachsene zum vollen Tarif, Hochsaison 2026-27, auf der eigenen Website jedes Skigebiets abgelesen (Link «Preise» auf der Seite [Skipässe]({{root}}forfaits/)). Pisten: OpenStreetMap, jeder Abschnitt einmal entlang der Pistenmitte gezählt, Verbindungswege eingeschlossen; Längen und Neigungen auf dem LiDAR-Gelände der IGN gemessen; bei grenzüberschreitenden Gebieten wird nur die französische Seite gemessen. Fahrzeit: Pistenlänge bei durchschnittlich 13 m/s (47 km/h), das Tempo eines guten Skifahrers ohne Halt; Bahnen: Fahrzeit aus OpenStreetMap, sonst aus Länge und Bahntyp geschätzt. Alle Zahlen dieses Artikels werden bei jeder Datenaktualisierung neu berechnet.
+Preis: Tagespass für Erwachsene zum vollen Preis, Hochsaison 2026-27, auf der Website jeder Station abgelesen; die Links und die sortierbare Tabelle stehen auf der Seite [Skipässe]({{root}}forfaits/). Deren Alpentabelle misst die Pisten mit einer einfacheren Methode, ihre Kilometer weichen deshalb etwas ab. Pisten: OpenStreetMap, jeder Abschnitt einmal entlang der Pistenachse gezählt, Verbindungen inbegriffen, Längen und Höhen auf den nationalen Geländemodellen gemessen. Verglichen werden nur Pässe, die genau die gemessenen Pisten öffnen. Trend: ein Preisniveau pro Land und eine gemeinsame Steigung, Preis gegen den Logarithmus der Kilometer. Fahrzeit: 13 m/s (47 km/h) ohne Halt; für jede Piste der nahe Lift, der am schnellsten steigt, Anstehen inbegriffen, nur für die Höhe der Piste selbst gezählt. Eine frühere Fassung dieses Artikels behandelte nur Frankreich und zählte für jede Piste eine ganze Liftfahrt, was längere Zeiten ergab. Alle Zahlen werden bei jeder Datenaktualisierung neu berechnet.

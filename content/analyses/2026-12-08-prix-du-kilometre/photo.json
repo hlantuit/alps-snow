@@ -16,9 +16,9 @@
  "reel": {
   "fig": 0,
   "first": 4,
-  "last": 4,
-  "skip": "Sybelles",
-  "head": "Day pass: cheaper or dearer than its size suggests?",
-  "note": "France. Gap to the usual price for the same length of runs."
+  "last": 0,
+  "cap": "(\\d+) ski areas",
+  "head": "A day on 60 km of runs: what the pass costs",
+  "note": "Usual adult day pass, high season 2026-27, at equal length of runs. {0} ski areas measured the same way."
  }
 }
