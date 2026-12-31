@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T17:51:45.205Z",
+ "generated": "2026-12-31T02:23:25.407Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.212,
-  "dT": -0.438,
-  "grad": 0.037,
-  "ddfW": 1.25,
+  "k": 1.15,
+  "dT": -0.313,
+  "grad": 0.025,
+  "ddfW": 0.813,
   "ddfS": 5.25,
-  "twMid": 0.688,
-  "tauCold": 116.25,
+  "twMid": 0.625,
+  "tauCold": 87.75,
   "rhoCold": 332.5
  },
  "defaults": {
@@ -122,7 +122,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 262,
+   "observations": 294,
    "stations": 4
   }
  ],
@@ -130,11 +130,11 @@
   "rmseCm": {
    "free": {
     "default": 10.5,
-    "calibrated": 8
+    "calibrated": 8.4
    },
    "live": {
     "default": 5.1,
-    "calibrated": 5.4
+    "calibrated": 5.5
    }
   },
   "heldOut": [
@@ -143,20 +143,20 @@
     "n": 373,
     "free": {
      "default": 4.2,
-     "calibrated": 3.5
+     "calibrated": 3.1
     },
     "live": {
      "default": 3.1,
-     "calibrated": 3
+     "calibrated": 2.7
     },
     "params": {
-     "k": 1.212,
-     "dT": -0.5,
+     "k": 1.15,
+     "dT": -0.375,
      "grad": 0.013,
-     "ddfW": 1.313,
+     "ddfW": 0.875,
      "ddfS": 5.375,
-     "twMid": 0.625,
-     "tauCold": 127.5,
+     "twMid": 0.656,
+     "tauCold": 91.5,
      "rhoCold": 330
     }
    },
@@ -165,20 +165,20 @@
     "n": 639,
     "free": {
      "default": 12.6,
-     "calibrated": 11.4
+     "calibrated": 11.6
     },
     "live": {
      "default": 6.8,
-     "calibrated": 7.9
+     "calibrated": 8.3
     },
     "params": {
-     "k": 1.337,
-     "dT": -0.063,
+     "k": 1.313,
+     "dT": -0.375,
      "grad": 0.063,
-     "ddfW": 0.563,
-     "ddfS": 5,
-     "twMid": 0.656,
-     "tauCold": 90,
+     "ddfW": 0.688,
+     "ddfS": 4.875,
+     "twMid": 0.625,
+     "tauCold": 24,
      "rhoCold": 345
     }
    },
@@ -187,20 +187,20 @@
     "n": 639,
     "free": {
      "default": 12.8,
-     "calibrated": 8.9
+     "calibrated": 9.2
     },
     "live": {
      "default": 5.3,
-     "calibrated": 5.1
+     "calibrated": 5
     },
     "params": {
-     "k": 1.137,
-     "dT": -0.688,
+     "k": 1.063,
+     "dT": -0.813,
      "grad": 0.037,
-     "ddfW": 1.563,
+     "ddfW": 1.313,
      "ddfS": 5.125,
      "twMid": 0.75,
-     "tauCold": 120,
+     "tauCold": 87.75,
      "rhoCold": 335
     }
    },
@@ -209,33 +209,33 @@
     "n": 695,
     "free": {
      "default": 10.3,
-     "calibrated": 6.5
+     "calibrated": 6.9
     },
     "live": {
      "default": 4.9,
-     "calibrated": 4.8
+     "calibrated": 4.7
     },
     "params": {
      "k": 1.2,
-     "dT": -0.563,
-     "grad": 0.025,
-     "ddfW": 1.563,
-     "ddfS": 5.375,
-     "twMid": 0.656,
-     "tauCold": 108.75,
-     "rhoCold": 332.5
+     "dT": -0.375,
+     "grad": 0.013,
+     "ddfW": 1.25,
+     "ddfS": 5.5,
+     "twMid": 0.719,
+     "tauCold": 37.5,
+     "rhoCold": 325
     }
    },
    {
     "winter": "2026-27",
-    "n": 262,
+    "n": 294,
     "free": {
-     "default": 1.4,
-     "calibrated": 2.1
+     "default": 2.8,
+     "calibrated": 5.3
     },
     "live": {
-     "default": 1.4,
-     "calibrated": 1.3
+     "default": 2,
+     "calibrated": 1.9
     },
     "params": {
      "k": 1.212,
@@ -260,16 +260,16 @@
      "name": "Schmirn",
      "z": 1464,
      "n": 177,
-     "rmse": 7.9,
-     "bias": 4.3
+     "rmse": 7.1,
+     "bias": 3.5
     },
     {
      "id": "61",
      "name": "Mayrhofen",
      "z": 640,
      "n": 196,
-     "rmse": 1.9,
-     "bias": 0.6
+     "rmse": 1.7,
+     "bias": 0.5
     }
    ]
   },
@@ -281,24 +281,24 @@
      "name": "Hintertux",
      "z": 1505,
      "n": 219,
-     "rmse": 8.2,
-     "bias": 0.1
+     "rmse": 9.1,
+     "bias": -1.5
     },
     {
      "id": "14825",
      "name": "Schmirn",
      "z": 1464,
      "n": 202,
-     "rmse": 19.5,
-     "bias": 15
+     "rmse": 18.8,
+     "bias": 13.8
     },
     {
      "id": "61",
      "name": "Mayrhofen",
      "z": 640,
      "n": 218,
-     "rmse": 2.9,
-     "bias": -0.3
+     "rmse": 3.4,
+     "bias": -0.4
     }
    ]
   },
@@ -310,23 +310,23 @@
      "name": "Hintertux",
      "z": 1505,
      "n": 211,
-     "rmse": 17.5,
-     "bias": -13
+     "rmse": 17.8,
+     "bias": -13.4
     },
     {
      "id": "14825",
      "name": "Schmirn",
      "z": 1464,
      "n": 217,
-     "rmse": 5.2,
-     "bias": -0.7
+     "rmse": 5.3,
+     "bias": -1
     },
     {
      "id": "61",
      "name": "Mayrhofen",
      "z": 640,
      "n": 211,
-     "rmse": 1.4,
+     "rmse": 1.3,
      "bias": 0
     }
    ]
@@ -339,16 +339,16 @@
      "name": "Hintertux",
      "z": 1505,
      "n": 242,
-     "rmse": 11.2,
-     "bias": -7.8
+     "rmse": 11.7,
+     "bias": -8.2
     },
     {
      "id": "14825",
      "name": "Schmirn",
      "z": 1464,
      "n": 226,
-     "rmse": 5.2,
-     "bias": -0.5
+     "rmse": 5,
+     "bias": -0.7
     },
     {
      "id": "61",
@@ -356,7 +356,7 @@
      "z": 640,
      "n": 227,
      "rmse": 3.3,
-     "bias": -0.8
+     "bias": -0.9
     }
    ]
   },
@@ -367,31 +367,31 @@
      "id": "14912",
      "name": "Hintertux",
      "z": 1505,
-     "n": 80,
-     "rmse": 4.1,
-     "bias": 1.2
+     "n": 88,
+     "rmse": 9.5,
+     "bias": 2.4
     },
     {
      "id": "14825",
      "name": "Schmirn",
      "z": 1464,
-     "n": 82,
-     "rmse": 4,
-     "bias": 2.1
+     "n": 90,
+     "rmse": 9.7,
+     "bias": 3.6
     },
     {
      "id": "61",
      "name": "Mayrhofen",
      "z": 640,
-     "n": 80,
-     "rmse": 0.9,
+     "n": 88,
+     "rmse": 0.7,
      "bias": 0.2
     },
     {
      "id": "15003",
      "name": "Mayrhofen",
      "z": 640,
-     "n": 20,
+     "n": 28,
      "rmse": 0.5,
      "bias": 0.2
     }
