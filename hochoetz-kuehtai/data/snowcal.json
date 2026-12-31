@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:12:54.334Z",
+ "generated": "2026-12-31T18:04:58.518Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 154,
+   "observations": 170,
    "stations": 2
   }
  ],
@@ -145,10 +145,10 @@
      "calibrated": 2.4
     },
     "params": {
-     "k": 1.025,
+     "k": 1.038,
      "dT": -0.375,
      "grad": 0,
-     "ddfW": 1.625,
+     "ddfW": 1.688,
      "ddfS": 5,
      "twMid": 0.844,
      "tauCold": 108.75,
@@ -167,14 +167,14 @@
      "calibrated": 4.2
     },
     "params": {
-     "k": 1.075,
+     "k": 1.063,
      "dT": -0.25,
      "grad": 0,
-     "ddfW": 2,
+     "ddfW": 1.938,
      "ddfS": 5,
      "twMid": 0.688,
      "tauCold": 123.75,
-     "rhoCold": 350
+     "rhoCold": 347.5
     }
    },
    {
@@ -195,16 +195,16 @@
      "ddfW": 2,
      "ddfS": 5,
      "twMid": 0.875,
-     "tauCold": 127.5,
+     "tauCold": 123.75,
      "rhoCold": 347.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 154,
+    "n": 170,
     "free": {
-     "default": 2.4,
-     "calibrated": 2.1
+     "default": 2.3,
+     "calibrated": 2
     },
     "live": {
      "default": 1.7,
@@ -316,17 +316,17 @@
      "id": "136",
      "name": "Umhausen",
      "z": 1035,
-     "n": 77,
-     "rmse": 2.4,
-     "bias": -1.1
+     "n": 85,
+     "rmse": 2.3,
+     "bias": -1
     },
     {
      "id": "14631",
      "name": "Umhausen",
      "z": 1035,
-     "n": 77,
-     "rmse": 2.4,
-     "bias": -1.1
+     "n": 85,
+     "rmse": 2.3,
+     "bias": -1
     }
    ]
   }
