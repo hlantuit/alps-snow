@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-24T02:34:43.791Z",
+ "generated": "2027-01-01T00:41:25.018Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.238,
-  "dT": 0,
-  "grad": 0.2,
+  "k": 1.2,
+  "dT": -0.25,
+  "grad": 0.212,
   "ddfW": 0.1,
-  "ddfS": 5.125,
-  "twMid": -0.344,
-  "tauCold": 75,
-  "rhoCold": 282.5
+  "ddfS": 5.375,
+  "twMid": -0.5,
+  "tauCold": 63.75,
+  "rhoCold": 277.5
  },
  "defaults": {
   "k": 1,
@@ -149,19 +149,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 244,
+   "observations": 262,
    "stations": 3
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 55,
-    "calibrated": 18.5
+    "default": 54.8,
+    "calibrated": 18.7
    },
    "live": {
     "default": 15.2,
-    "calibrated": 13.3
+    "calibrated": 13.1
    }
   },
   "heldOut": [
@@ -170,21 +170,21 @@
     "n": 182,
     "free": {
      "default": 2.6,
-     "calibrated": 2.4
+     "calibrated": 2.3
     },
     "live": {
      "default": 2.6,
      "calibrated": 2.4
     },
     "params": {
-     "k": 1.238,
-     "dT": 0,
+     "k": 1.2,
+     "dT": -0.625,
      "grad": 0.2,
      "ddfW": 0.1,
-     "ddfS": 5.125,
-     "twMid": -0.375,
-     "tauCold": 78.75,
-     "rhoCold": 282.5
+     "ddfS": 6.25,
+     "twMid": -0.563,
+     "tauCold": 67.5,
+     "rhoCold": 280
     }
    },
    {
@@ -192,20 +192,20 @@
     "n": 718,
     "free": {
      "default": 77,
-     "calibrated": 19.5
+     "calibrated": 20.1
     },
     "live": {
      "default": 19,
-     "calibrated": 16.6
+     "calibrated": 16.3
     },
     "params": {
      "k": 1.2,
-     "dT": -0.625,
-     "grad": 0.225,
-     "ddfW": 1.688,
-     "ddfS": 6.125,
-     "twMid": -0.438,
-     "tauCold": 75,
+     "dT": -0.813,
+     "grad": 0.237,
+     "ddfW": 1.938,
+     "ddfS": 6.75,
+     "twMid": -0.625,
+     "tauCold": 52.5,
      "rhoCold": 270
     }
    },
@@ -214,21 +214,21 @@
     "n": 730,
     "free": {
      "default": 46.4,
-     "calibrated": 13.4
+     "calibrated": 13.3
     },
     "live": {
      "default": 16.4,
      "calibrated": 12.3
     },
     "params": {
-     "k": 1.2,
-     "dT": -0.438,
-     "grad": 0.212,
+     "k": 1.225,
+     "dT": -0.313,
+     "grad": 0.2,
      "ddfW": 0.1,
-     "ddfS": 5.625,
-     "twMid": -0.375,
-     "tauCold": 71.25,
-     "rhoCold": 282.5
+     "ddfS": 5.5,
+     "twMid": -0.25,
+     "tauCold": 56.25,
+     "rhoCold": 280
     }
    },
    {
@@ -240,29 +240,29 @@
     },
     "live": {
      "default": 13.8,
-     "calibrated": 14
+     "calibrated": 13.8
     },
     "params": {
-     "k": 1.175,
-     "dT": -0.5,
+     "k": 1.2,
+     "dT": -0.438,
      "grad": 0.2,
-     "ddfW": 1,
-     "ddfS": 7.25,
-     "twMid": 1.219,
+     "ddfW": 0.688,
+     "ddfS": 7.75,
+     "twMid": 1.25,
      "tauCold": 26.25,
-     "rhoCold": 280
+     "rhoCold": 287.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 244,
+    "n": 262,
     "free": {
-     "default": 9.8,
-     "calibrated": 13
+     "default": 11,
+     "calibrated": 14.6
     },
     "live": {
-     "default": 5,
-     "calibrated": 4.7
+     "default": 5.1,
+     "calibrated": 4.9
     },
     "params": {
      "k": 1.238,
@@ -300,24 +300,24 @@
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 258,
-     "rmse": 22.3,
-     "bias": 1.1
+     "rmse": 22.4,
+     "bias": 0.7
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 258,
-     "rmse": 22.3,
-     "bias": 1.1
+     "rmse": 22.4,
+     "bias": 0.7
     },
     {
      "id": "14701",
      "name": "Neustift/Milders",
      "z": 1007,
      "n": 202,
-     "rmse": 5.7,
-     "bias": -0.7
+     "rmse": 5.6,
+     "bias": -0.6
     }
    ]
   },
@@ -329,23 +329,23 @@
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 16.3,
-     "bias": 0.6
+     "rmse": 16.5,
+     "bias": 1.6
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 16.3,
-     "bias": 0.6
+     "rmse": 16.5,
+     "bias": 1.6
     },
     {
      "id": "14701",
      "name": "Neustift/Milders",
      "z": 1007,
      "n": 216,
-     "rmse": 7,
+     "rmse": 6.9,
      "bias": -2.2
     }
    ]
@@ -358,23 +358,23 @@
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 24.7,
-     "bias": -17.5
+     "rmse": 25,
+     "bias": -17.7
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
      "n": 257,
-     "rmse": 24.7,
-     "bias": -17.5
+     "rmse": 25,
+     "bias": -17.7
     },
     {
      "id": "14701",
      "name": "Neustift/Milders",
      "z": 1007,
      "n": 227,
-     "rmse": 8.5,
+     "rmse": 8.4,
      "bias": -1.9
     }
    ]
@@ -386,25 +386,25 @@
      "id": "184",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 81,
-     "rmse": 13.3,
-     "bias": 10.5
+     "n": 86,
+     "rmse": 13.2,
+     "bias": 10.4
     },
     {
      "id": "17315",
      "name": "Pitztaler Gletscher",
      "z": 2864,
-     "n": 81,
-     "rmse": 13.3,
-     "bias": 10.5
+     "n": 86,
+     "rmse": 13.2,
+     "bias": 10.4
     },
     {
      "id": "14701",
      "name": "Neustift/Milders",
      "z": 1007,
-     "n": 82,
-     "rmse": 2.4,
-     "bias": -0.9
+     "n": 90,
+     "rmse": 2.6,
+     "bias": -1.1
     }
    ]
   }
