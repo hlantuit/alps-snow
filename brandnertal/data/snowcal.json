@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-24T04:04:13.906Z",
+ "generated": "2027-01-01T01:56:04.886Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.113,
+  "k": 1.1,
   "dT": -1,
-  "grad": 0.037,
-  "ddfW": 1.188,
+  "grad": 0.05,
+  "ddfW": 1.125,
   "ddfS": 4,
   "twMid": -0.031,
   "tauCold": 168.75,
-  "rhoCold": 350
+  "rhoCold": 347.5
  },
  "defaults": {
   "k": 1,
@@ -68,7 +68,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 155,
+   "observations": 171,
    "stations": 2
   }
  ],
@@ -76,11 +76,11 @@
   "rmseCm": {
    "free": {
     "default": 16.4,
-    "calibrated": 9.7
+    "calibrated": 10.3
    },
    "live": {
     "default": 6.4,
-    "calibrated": 5.9
+    "calibrated": 6.1
    }
   },
   "heldOut": [
@@ -89,21 +89,21 @@
     "n": 385,
     "free": {
      "default": 17.7,
-     "calibrated": 8.1
+     "calibrated": 8.2
     },
     "live": {
      "default": 7.4,
      "calibrated": 6.8
     },
     "params": {
-     "k": 1.113,
+     "k": 1.1,
      "dT": -0.938,
      "grad": 0.013,
      "ddfW": 1.063,
      "ddfS": 4.25,
-     "twMid": -0.156,
+     "twMid": -0.094,
      "tauCold": 180,
-     "rhoCold": 345
+     "rhoCold": 340
     }
    },
    {
@@ -111,20 +111,20 @@
     "n": 411,
     "free": {
      "default": 20.6,
-     "calibrated": 15
+     "calibrated": 16.6
     },
     "live": {
      "default": 7.9,
-     "calibrated": 6.8
+     "calibrated": 7.4
     },
     "params": {
-     "k": 1.238,
-     "dT": -0.938,
-     "grad": 0.163,
-     "ddfW": 1.563,
-     "ddfS": 3.875,
-     "twMid": 0.563,
-     "tauCold": 146.25,
+     "k": 1.288,
+     "dT": -1,
+     "grad": 0.188,
+     "ddfW": 2,
+     "ddfS": 3.75,
+     "twMid": 0.594,
+     "tauCold": 138.75,
      "rhoCold": 355
     }
    },
@@ -133,21 +133,21 @@
     "n": 435,
     "free": {
      "default": 11.2,
-     "calibrated": 5.6
+     "calibrated": 6
     },
     "live": {
      "default": 4.8,
      "calibrated": 4.9
     },
     "params": {
-     "k": 1.137,
-     "dT": -0.938,
+     "k": 1.163,
+     "dT": -1,
      "grad": 0,
-     "ddfW": 1,
-     "ddfS": 3.875,
-     "twMid": -0.281,
-     "tauCold": 176.25,
-     "rhoCold": 347.5
+     "ddfW": 0.938,
+     "ddfS": 4.125,
+     "twMid": -0.438,
+     "tauCold": 168.75,
+     "rhoCold": 352.5
     }
    },
    {
@@ -155,7 +155,7 @@
     "n": 444,
     "free": {
      "default": 17.2,
-     "calibrated": 9.1
+     "calibrated": 9
     },
     "live": {
      "default": 6.2,
@@ -169,19 +169,19 @@
      "ddfS": 3.875,
      "twMid": 0.156,
      "tauCold": 161.25,
-     "rhoCold": 347.5
+     "rhoCold": 345
     }
    },
    {
     "winter": "2026-27",
-    "n": 155,
+    "n": 171,
     "free": {
-     "default": 8.6,
-     "calibrated": 5.3
+     "default": 9.2,
+     "calibrated": 5.5
     },
     "live": {
-     "default": 3.7,
-     "calibrated": 3.6
+     "default": 4,
+     "calibrated": 3.8
     },
     "params": {
      "k": 1.137,
@@ -206,7 +206,7 @@
      "name": "Brand",
      "z": 1029,
      "n": 181,
-     "rmse": 5.2,
+     "rmse": 5.1,
      "bias": -0.6
     },
     {
@@ -215,7 +215,7 @@
      "z": 1559,
      "n": 204,
      "rmse": 13.9,
-     "bias": -5.2
+     "bias": -5.1
     }
    ]
   },
@@ -227,7 +227,7 @@
      "name": "Brand",
      "z": 1029,
      "n": 202,
-     "rmse": 4.8,
+     "rmse": 4.9,
      "bias": 0.4
     },
     {
@@ -235,8 +235,8 @@
      "name": "Laterns-Gapfohl",
      "z": 1559,
      "n": 209,
-     "rmse": 14.1,
-     "bias": 11.2
+     "rmse": 13.7,
+     "bias": 10.8
     }
    ]
   },
@@ -249,14 +249,14 @@
      "z": 1029,
      "n": 209,
      "rmse": 4.5,
-     "bias": 0.9
+     "bias": 1.1
     },
     {
      "id": "11116",
      "name": "Laterns-Gapfohl",
      "z": 1559,
      "n": 226,
-     "rmse": 7.3,
+     "rmse": 7.4,
      "bias": 0.6
     }
    ]
@@ -289,17 +289,17 @@
      "id": "14115",
      "name": "Brand",
      "z": 1029,
-     "n": 78,
+     "n": 86,
      "rmse": 3.1,
-     "bias": -1.5
+     "bias": -1.6
     },
     {
      "id": "11116",
      "name": "Laterns-Gapfohl",
      "z": 1559,
-     "n": 77,
-     "rmse": 9.9,
-     "bias": -3.4
+     "n": 85,
+     "rmse": 10.5,
+     "bias": -4.2
     }
    ]
   }
