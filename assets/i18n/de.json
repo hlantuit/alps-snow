@@ -4755,5 +4755,8 @@
  "En ce moment": "Jetzt",
  "Rafales les plus fortes": "Stärkste Böen",
  "Vent en ce moment {0}.": "Wind jetzt {0}.",
- "estimation": "Schätzung"
+ "estimation": "Schätzung",
+ "rafales {0} km/h": "Böen {0} km/h",
+ "Neige d’ici minuit": "Schnee bis Mitternacht",
+ "Neige du jour": "Schnee an diesem Tag"
 }

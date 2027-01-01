@@ -4755,5 +4755,8 @@
  "En ce moment": "Adesso",
  "Rafales les plus fortes": "Raffiche più forti",
  "Vent en ce moment {0}.": "Vento adesso {0}.",
- "estimation": "stima"
+ "estimation": "stima",
+ "rafales {0} km/h": "raffiche {0} km/h",
+ "Neige d’ici minuit": "Neve entro le 24",
+ "Neige du jour": "Neve della giornata"
 }

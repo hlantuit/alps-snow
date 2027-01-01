@@ -36,17 +36,29 @@ export function renderDayTable(el, say, { now, cons, days, top, base, icon, name
   const cloud = cloudNote(w), some = dT >= 1 || dB >= 1;
   // the day's snow in the three parts of the day, which add up to the total of the strip (owner, 31 Dec 2026: one small table instead of sentences in five styles)
   const CUT = [[0, SKI_FROM], [SKI_FROM, SKI_TO], [SKI_TO, 24]].filter(([, b]) => w.from < w.start + b * HOUR);
-  const split = (z, total) => { // whole centimetres with the right sum
-    const v = CUT.map(([a, b]) => sum((cons[z] || []).filter(x => x.n && x.time > Math.max(w.from, w.start + a * HOUR) && x.time <= w.start + b * HOUR), 'cm')), all = v.reduce((x, y) => x + y, 0) || 1, q = v.map(x => x / all * total), n = q.map(Math.floor);
+  const share = (v, total) => { // whole centimetres with the right sum
+    const all = v.reduce((x, y) => x + y, 0) || 1, q = v.map(x => x / all * total), n = q.map(Math.floor);
     for (let miss = total - n.reduce((x, y) => x + y, 0); miss > 0; miss--) { const i = q.map((x, k) => x - n[k]).reduce((m, x, k, r) => (x > r[m] ? k : m), 0); n[i]++; q[i] = n[i]; }
     return n;
   };
+  const split = (z, total) => share(CUT.map(([a, b]) => sum((cons[z] || []).filter(x => x.n && x.time > Math.max(w.from, w.start + a * HOUR) && x.time <= w.start + b * HOUR), 'cm')), total);
   const pT = split(top, dT), pB = split(base, dB), cm = v => L('{0} cm', '{0} cm', fmt(v, 0));
   const part = ([a, b]) => (a === 0 ? L('Avant {0} h', 'Before {0}:00', b) : b === 24 ? L('Après {0} h', 'After {0}:00', a) : L('De {0} h à {1} h', '{0}:00 to {1}:00', a, b));
   const table = !some ? `<p>${w.d === 0 ? L('Pas de neige fraîche à venir aujourd’hui.', 'No fresh snow to come today.') : Math.max(f.top, f.base) >= 0.2 ? L('Presque pas de neige fraîche.', 'Hardly any fresh snow.') : L('Pas de neige fraîche.', 'No fresh snow.')}</p>`
     : `<table><caption>${w.d === 0 ? L('Neige fraîche encore à venir', 'Fresh snow still to come') : L('Neige fraîche', 'Fresh snow')}</caption><thead><tr><td></td><th scope="col">${L('En haut', 'At the top')}<small>${zm(top)}</small></th><th scope="col">${L('Au village', 'In the village')}<small>${zm(base)}</small></th></tr></thead>
     <tbody><tr><th scope="row">${w.d === 0 ? L('D’ici minuit', 'By midnight') : L('Toute la journée', 'Whole day')}</th><td><b class="sn">${cm(dT)}</b>${range(f.top)}</td><td><b class="sn">${cm(dB)}</b>${range(f.base)}</td></tr>
     ${CUT.length > 1 ? CUT.map((x, i) => (pT[i] || pB[i] ? `<tr><td>${part(x)}</td><td>${cm(pT[i])}</td><td>${cm(pB[i])}</td></tr>` : '')).join('') : ''}</tbody></table>`;
+  // phones: one table in the order of the day, a place per column, so that the day's weather stands right under the days to tap (owner, 1 Jan 2027: it was a screen further down)
+  const spread = (z, total) => { const part = ([a, b]) => sum(rows(z, a, b).filter(x => x.time > w.from), 'cm'); return share([[0, SKI_FROM], ...SLOTS, [SKI_TO, 24]].map(part), total); }, aT = spread(top, dT), aB = spread(base, dB);
+  const small = (z, s, i, n, gusts, hard, cl) => {
+    const r = rows(z, ...s), over = past(s); if (!r.length) return `<td${cls(over && 'past')}>–</td>`;
+    const c = over ? Math.round(sum(r, 'cm')) : n[i + 1], v = dayWx(r, 0.5), sky = grey && z === base && (v === 'sun' || v === 'part') ? 'cloud' : v, k = c < 1 || sky === 'snow' ? sky : sky === 'rain' || sky === 'mixed' ? 'mixed' : 'snow', g = gusts[i];
+    return `<td${cls(over && 'past')}><span class="wl">${k ? `<svg class="wx" viewBox="0 0 16 16" role="img" aria-label="${name(k)}">${icon(k)}</svg>` : ''}<b>${fmt(Math.round(sum(r, 't') / r.length) || 0, 0)}°</b>${c >= 1 ? ` <span class="cm">+${fmt(c, 0)} cm</span>` : ''}</span>${g === null ? '' : `<small${cls(round5(g) >= hard && cl)}>${L('rafales {0} km/h', 'gusts {0} km/h', fmt(round5(g), 0))}</small>`}</td>`;
+  };
+  const edge = (i, label) => (aT[i] || aB[i] ? `<tr><th scope="row">${label}</th>${[aT[i], aB[i]].map(v => `<td>${v ? `<span class="cm">+${fmt(v, 0)} cm</span>` : '–'}</td>`).join('')}</tr>` : '');
+  const phone = `${some ? '' : table}<table><thead><tr><td></td><th scope="col">${L('En haut', 'At the top')}<small>${zm(top)}</small></th><th scope="col">${L('Au village', 'In the village')}<small>${zm(base)}</small></th></tr></thead><tbody>${edge(0, part([0, SKI_FROM]))}
+    ${SLOTS.map((s, i) => `<tr><th scope="row"${cls(past(s) && 'past')}>${L('{0}–{1} h', '{0}:00–{1}:00', ...s)}</th>${small(top, s, i, aT, high, STRONG, 'warn-n')}${small(base, s, i, aB, gusts, 50, 'hard')}</tr>`).join('')}${edge(4, part([SKI_TO, 24]))}
+    ${some ? `<tr class="all"><th scope="row">${w.d === 0 ? L('Neige d’ici minuit', 'Snow by midnight') : L('Neige du jour', 'Snow that day')}</th><td><b class="sn">${cm(dT)}</b>${range(f.top)}</td><td><b class="sn">${cm(dB)}</b>${range(f.base)}</td></tr>` : ''}</tbody></table>`;
   const nT = cmOf(top, SKI_TO - 24, SKI_FROM), nB = cmOf(base, SKI_TO - 24, SKI_FROM);
   const wind = blow >= STORM ? L('Vent très fort en haut : des remontées peuvent fermer.', 'Very strong wind at the top: lifts may close.') : blow >= STRONG ? L('Vent fort en haut : les remontées les plus hautes peuvent fermer.', 'Strong wind at the top: the highest lifts may close.') : '';
   const lines = [
@@ -54,7 +66,7 @@ export function renderDayTable(el, say, { now, cons, days, top, base, icon, name
     !drops ? '' : most === 0 ? L('Pluie au village avant 9 h.', 'Rain in the village before 9:00.') : most === 1 ? L('Un peu de pluie par moments au village.', 'A little rain at times in the village.') : L('Pluie au village le soir, après 17 h.', 'Rain in the village in the evening, after 17:00.'),
     line !== null ? L('Limite pluie-neige vers {0} m.', 'Rain–snow line at about {0} m.', fmt(Math.round(line / 100) * 100)) : '', cloud ? `${cloud.charAt(0).toUpperCase()}${cloud.slice(1)}.` : '',
     w.d > RANGE_DAYS && some ? L('Quantité encore très incertaine.', 'The amount is still very uncertain.') : w.d >= 3 ? L('À cette échéance, les heures peuvent encore changer.', 'This far ahead, the hours can still change.') : ''].filter(Boolean);
-  say.innerHTML = `<h3>${long}</h3><div class="day-table">${table}</div>${wind || lines.length ? `<ul>${wind ? `<li class="warn">${wind}</li>` : ''}${lines.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}`;
+  say.innerHTML = `<h3>${long}</h3><div class="day-table wide">${table}</div><div class="day-table phone">${phone}</div>${wind || lines.length ? `<ul>${wind ? `<li class="warn">${wind}</li>` : ''}${lines.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}`;
   el.innerHTML = `<table><caption>${w.d === 0 ? L('Aujourd’hui, du matin au soir', 'Today, by time of day') : L('{0}, du matin au soir', '{0}, by time of day', wday(w.label))}</caption><thead><tr><td></td>${[L('Matin', 'Morning'), L('Midi', 'Midday'), L('Après-midi', 'Afternoon')].map((x, i) => `<th scope="col">${x}<small>${L('{0}–{1} h', '{0}:00–{1}:00', ...SLOTS[i])}</small></th>`).join('')}</tr></thead>
     <tbody><tr><th scope="row">${L('En haut', 'At the top')}<small>${zm(top)}</small></th>${SLOTS.map(s => cell(top, s)).join('')}</tr>
     <tr><th scope="row">${L('Au village', 'In the village')}<small>${zm(base)}</small></th>${SLOTS.map(s => cell(base, s)).join('')}</tr>

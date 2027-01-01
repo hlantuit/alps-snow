@@ -4755,5 +4755,8 @@
  "En ce moment": "Nu",
  "Rafales les plus fortes": "Zwaarste windstoten",
  "Vent en ce moment {0}.": "Wind nu {0}.",
- "estimation": "schatting"
+ "estimation": "schatting",
+ "rafales {0} km/h": "stoten {0} km/u",
+ "Neige d’ici minuit": "Sneeuw tot middernacht",
+ "Neige du jour": "Sneeuw die dag"
 }
