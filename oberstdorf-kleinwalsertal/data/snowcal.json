@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-24T15:13:55.149Z",
+ "generated": "2027-01-01T08:27:31.695Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 0.95,
-  "dT": -0.125,
+  "k": 0.875,
+  "dT": -0.438,
   "grad": 0,
   "ddfW": 0.1,
-  "ddfS": 5.875,
-  "twMid": 0.313,
-  "tauCold": 198.75,
-  "rhoCold": 315
+  "ddfS": 6,
+  "twMid": 0.156,
+  "tauCold": 210,
+  "rhoCold": 310
  },
  "defaults": {
   "k": 1,
@@ -95,14 +95,14 @@
   },
   {
    "winter": "2026-27",
-   "observations": 321,
+   "observations": 350,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 23.1,
+    "default": 23,
     "calibrated": 16.4
    },
    "live": {
@@ -116,21 +116,21 @@
     "n": 885,
     "free": {
      "default": 14.8,
-     "calibrated": 11.3
+     "calibrated": 11.4
     },
     "live": {
      "default": 11.7,
      "calibrated": 10.6
     },
     "params": {
-     "k": 0.9,
-     "dT": -0.5,
+     "k": 0.938,
+     "dT": -0.313,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 7.125,
-     "twMid": 0.094,
+     "twMid": 0.219,
      "tauCold": 206.25,
-     "rhoCold": 287.5
+     "rhoCold": 295
     }
    },
    {
@@ -138,21 +138,21 @@
     "n": 1027,
     "free": {
      "default": 34.6,
-     "calibrated": 23.8
+     "calibrated": 23.9
     },
     "live": {
      "default": 22.6,
      "calibrated": 23.5
     },
     "params": {
-     "k": 0.95,
+     "k": 0.963,
      "dT": -0.063,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 4.5,
+     "ddfS": 4.625,
      "twMid": 0.281,
      "tauCold": 183.75,
-     "rhoCold": 340
+     "rhoCold": 345
     }
    },
    {
@@ -160,21 +160,21 @@
     "n": 1025,
     "free": {
      "default": 17.4,
-     "calibrated": 12.1
+     "calibrated": 11.9
     },
     "live": {
      "default": 10.3,
-     "calibrated": 10.5
+     "calibrated": 10.1
     },
     "params": {
-     "k": 0.9,
-     "dT": -0.563,
+     "k": 0.963,
+     "dT": -0.313,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5,
-     "twMid": -0.125,
-     "tauCold": 198.75,
-     "rhoCold": 317.5
+     "ddfS": 5.625,
+     "twMid": 0.094,
+     "tauCold": 206.25,
+     "rhoCold": 342.5
     }
    },
    {
@@ -182,33 +182,33 @@
     "n": 1079,
     "free": {
      "default": 23.1,
-     "calibrated": 17.2
+     "calibrated": 17.1
     },
     "live": {
      "default": 15.1,
-     "calibrated": 11.1
+     "calibrated": 11.3
     },
     "params": {
-     "k": 0.625,
-     "dT": -1.188,
+     "k": 0.65,
+     "dT": -0.938,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 7.5,
-     "twMid": 0.688,
-     "tauCold": 217.5,
-     "rhoCold": 295
+     "ddfS": 7,
+     "twMid": 0.781,
+     "tauCold": 213.75,
+     "rhoCold": 290
     }
    },
    {
     "winter": "2026-27",
-    "n": 321,
+    "n": 350,
     "free": {
-     "default": 4.1,
-     "calibrated": 5.1
+     "default": 5.3,
+     "calibrated": 5.6
     },
     "live": {
-     "default": 4.1,
-     "calibrated": 4.1
+     "default": 5.1,
+     "calibrated": 4.9
     },
     "params": {
      "k": 0.85,
@@ -233,8 +233,8 @@
      "name": "Warth",
      "z": 1478,
      "n": 175,
-     "rmse": 17.8,
-     "bias": 13.2
+     "rmse": 17.1,
+     "bias": 12.8
     },
     {
      "id": "174",
@@ -242,7 +242,7 @@
      "z": 1204,
      "n": 180,
      "rmse": 8.4,
-     "bias": -2.4
+     "bias": -2.2
     },
     {
      "id": "11311",
@@ -250,23 +250,23 @@
      "z": 1204,
      "n": 180,
      "rmse": 8.4,
-     "bias": -2.4
+     "bias": -2.2
     },
     {
      "id": "173",
      "name": "Schröcken",
      "z": 1244,
      "n": 175,
-     "rmse": 9.4,
-     "bias": -3.8
+     "rmse": 9.5,
+     "bias": -3.9
     },
     {
      "id": "11301",
      "name": "Schröcken",
      "z": 1244,
      "n": 175,
-     "rmse": 9.4,
-     "bias": -3.8
+     "rmse": 9.5,
+     "bias": -3.9
     }
    ]
   },
@@ -278,40 +278,40 @@
      "name": "Warth",
      "z": 1478,
      "n": 215,
-     "rmse": 41.7,
-     "bias": 29
+     "rmse": 40,
+     "bias": 27.6
     },
     {
      "id": "174",
      "name": "Mittelberg",
      "z": 1204,
      "n": 191,
-     "rmse": 15.5,
-     "bias": -11.3
+     "rmse": 15.4,
+     "bias": -11.2
     },
     {
      "id": "11311",
      "name": "Mittelberg",
      "z": 1204,
      "n": 191,
-     "rmse": 15.5,
-     "bias": -11.3
+     "rmse": 15.4,
+     "bias": -11.2
     },
     {
      "id": "173",
      "name": "Schröcken",
      "z": 1244,
      "n": 215,
-     "rmse": 20.6,
-     "bias": -13.1
+     "rmse": 20.9,
+     "bias": -13.2
     },
     {
      "id": "11301",
      "name": "Schröcken",
      "z": 1244,
      "n": 215,
-     "rmse": 20.6,
-     "bias": -13.1
+     "rmse": 20.9,
+     "bias": -13.2
     }
    ]
   },
@@ -323,24 +323,24 @@
      "name": "Warth",
      "z": 1478,
      "n": 221,
-     "rmse": 18.4,
-     "bias": 11.6
+     "rmse": 16.9,
+     "bias": 10.3
     },
     {
      "id": "174",
      "name": "Mittelberg",
      "z": 1204,
      "n": 207,
-     "rmse": 7.2,
-     "bias": -0.3
+     "rmse": 7.4,
+     "bias": -0.4
     },
     {
      "id": "11311",
      "name": "Mittelberg",
      "z": 1204,
      "n": 207,
-     "rmse": 7.2,
-     "bias": -0.3
+     "rmse": 7.4,
+     "bias": -0.4
     },
     {
      "id": "173",
@@ -348,7 +348,7 @@
      "z": 1244,
      "n": 195,
      "rmse": 11.6,
-     "bias": 0.9
+     "bias": 0.6
     },
     {
      "id": "11301",
@@ -356,7 +356,7 @@
      "z": 1244,
      "n": 195,
      "rmse": 11.6,
-     "bias": 0.9
+     "bias": 0.6
     }
    ]
   },
@@ -368,40 +368,40 @@
      "name": "Warth",
      "z": 1478,
      "n": 233,
-     "rmse": 12.2,
-     "bias": 2.4
+     "rmse": 11.9,
+     "bias": 1.4
     },
     {
      "id": "174",
      "name": "Mittelberg",
      "z": 1204,
      "n": 190,
-     "rmse": 16.4,
-     "bias": -9.3
+     "rmse": 16.5,
+     "bias": -9.6
     },
     {
      "id": "11311",
      "name": "Mittelberg",
      "z": 1204,
      "n": 190,
-     "rmse": 16.4,
-     "bias": -9.3
+     "rmse": 16.5,
+     "bias": -9.6
     },
     {
      "id": "173",
      "name": "Schröcken",
      "z": 1244,
      "n": 233,
-     "rmse": 11.7,
-     "bias": -4.5
+     "rmse": 12,
+     "bias": -4.8
     },
     {
      "id": "11301",
      "name": "Schröcken",
      "z": 1244,
      "n": 233,
-     "rmse": 11.7,
-     "bias": -4.5
+     "rmse": 12,
+     "bias": -4.8
     }
    ]
   },
@@ -412,41 +412,41 @@
      "id": "11305",
      "name": "Warth",
      "z": 1478,
-     "n": 79,
-     "rmse": 7.9,
-     "bias": 4.5
+     "n": 84,
+     "rmse": 8.7,
+     "bias": 5
     },
     {
      "id": "174",
      "name": "Mittelberg",
      "z": 1204,
-     "n": 42,
-     "rmse": 1.4,
-     "bias": 0.4
+     "n": 46,
+     "rmse": 2.5,
+     "bias": 1.2
     },
     {
      "id": "11311",
      "name": "Mittelberg",
      "z": 1204,
-     "n": 42,
-     "rmse": 1.4,
-     "bias": 0.4
+     "n": 46,
+     "rmse": 2.5,
+     "bias": 1.2
     },
     {
      "id": "173",
      "name": "Schröcken",
      "z": 1244,
-     "n": 79,
-     "rmse": 5,
-     "bias": -2.1
+     "n": 87,
+     "rmse": 6,
+     "bias": -2.8
     },
     {
      "id": "11301",
      "name": "Schröcken",
      "z": 1244,
-     "n": 79,
-     "rmse": 5,
-     "bias": -2.1
+     "n": 87,
+     "rmse": 6,
+     "bias": -2.8
     }
    ]
   }
