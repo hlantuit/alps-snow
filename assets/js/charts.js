@@ -663,20 +663,6 @@ export function archiveTotals(el, clim) {
   });
 }
 // Days per winter with enough natural snow at one height (climate.json rel), with an 11-winter mean
-export function archiveDays(el, rel, i) {
-  mount(el, (node, W) => {
-    const m = { l: 36, r: 12, t: 18, b: 28 }, H = 230, svg = svgIn(node, W, H), d = rel.days[i].map((v, k) => ({ y: rel.y0 + k, v }));
-    const x = d3.scaleBand().domain(d.map(w => w.y)).range([m.l, W - m.r]).padding(0.18), y = d3.scaleLinear().domain([0, 136]).range([H - m.b, m.t]), T = [0, 45, 90, 136];
-    svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(T).tickSize(-(W - m.l - m.r)).tickFormat(''));
-    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(T).tickFormat(d3.format('d')).tickSize(0).tickPadding(8)).call(s => s.select('.domain').remove());
-    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b + 4})`).call(d3.axisBottom(x).tickValues(d.map(w => w.y).filter(v => v % (W < 480 ? 20 : 10) === 0)).tickSize(0).tickPadding(6)).call(s => s.select('.domain').remove());
-    svg.append('text').attr('class', 'ref-text').attr('x', m.l).attr('y', m.t - 6).text(L('jours', 'days'));
-    svg.append('g').selectAll('rect').data(d).join('rect').attr('x', w => x(w.y)).attr('width', x.bandwidth()).attr('y', w => y(w.v)).attr('height', w => y(0) - y(w.v)).attr('fill', '#338ced').attr('opacity', 0.9)
-      .on('pointermove', (e, w) => showTip(e, `<div class="tt-title">${L('Hiver', 'Winter')} ${w.y - 1}-${String(w.y).slice(2)}</div>` + row(L('Jours', 'Days'), fmt(w.v, 0), '#338ced'))).on('pointerleave', hideTip);
-    const run = d.slice(5, -5).map((w, k) => ({ y: w.y, v: d3.mean(d.slice(k, k + 11), q => q.v) }));
-    svg.append('path').attr('d', d3.line().x(w => x(w.y) + x.bandwidth() / 2).y(w => y(w.v))(run)).attr('fill', 'none').attr('stroke', COLORS.warm).attr('stroke-width', 2.5);
-  });
-}
 function linreg(xs, ys) {
   const n = xs.length; const mx = d3.mean(xs), my = d3.mean(ys);
   let sxy = 0, sxx = 0; for (let i = 0; i < n; i++) { sxy += (xs[i] - mx) * (ys[i] - my); sxx += (xs[i] - mx) ** 2; }

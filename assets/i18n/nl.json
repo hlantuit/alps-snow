@@ -4435,7 +4435,6 @@
  "{0} hivers sur 10": "{0} van de 10 winters",
  "Vacances scolaires": "Schoolvakanties",
  "{0} % des visiteurs en vacances": "{0}% van de bezoekers heeft vakantie",
- "Une case par semaine, du samedi au vendredi. Bleu clair : {0} cm de neige naturelle ou plus au sol presque tous les hivers ; sombre : rarement. Calculé pour les {1} derniers hivers, sans neige de culture ni damage. Orange : part des visiteurs habituels dont les écoles sont fermées, saison {2}.": "Eén vakje per week, zaterdag tot vrijdag. Lichtblauw: bijna elke winter {0} cm natuursneeuw of meer op de grond; donker: zelden. Berekend voor de laatste {1} winters, zonder kunstsneeuw of pistebewerking. Oranje: aandeel van de gebruikelijke bezoekers met schoolvakantie, seizoen {2}.",
  "La neige est-elle fiable ?": "Is de sneeuw betrouwbaar?",
  "Un hiver": "Eén winter",
  "Moyenne sur 11 hivers": "Gemiddelde over 11 winters",
@@ -4446,10 +4445,6 @@
  "Nous ne savons pas quelles pistes sont ouvertes.": "We weten niet welke pistes open zijn.",
  "Ces listes indiquent où trouver la neige et le soleil, pas quelles pistes sont ouvertes.": "Deze lijsten tonen waar sneeuw en zon zijn, niet wat open is.",
  "Neige au sol : précipitations et températures d’ERA5 ramenées à l’altitude voulue, puis chutes, tassement et fonte calculés jour par jour, sur terrain plat et dégagé. Par rapport à 11 postes de mesure français (18 à 34 hivers), l’erreur est d’environ 17 jours par hiver. Sur 12 séries de 34 à 65 hivers, les bons et les mauvais hivers ressortent bien, mais la baisse est exagérée dans trois vallées sèches (Bessans, Les Orres, Arvieux). Nous n’avons pu vérifier ni les années 1950, ni les autres pays.": "Sneeuw op de grond: neerslag en temperatuur van ERA5 omgerekend naar de hoogte, daarna sneeuwval, inzakking en smelt per dag, op vlak open terrein. Vergeleken met 11 Franse stations (18 tot 34 winters) is de fout ongeveer 17 dagen per winter. Bij 12 reeksen van 34 tot 65 winters komen goede en slechte winters goed uit, maar de afname is overdreven in drie droge valleien (Bessans, Les Orres, Arvieux). De jaren vijftig en andere landen konden niet worden gecontroleerd.",
- "à peu près autant qu’entre 1961 et 1990": "ongeveer evenveel als in 1961–1990",
- "environ {0} de moins qu’entre 1961 et 1990": "ongeveer {0} minder dan in 1961–1990",
- "environ {0} de plus qu’entre 1961 et 1990": "ongeveer {0} meer dan in 1961–1990",
- "Jours par hiver avec {0} cm de neige naturelle ou plus, du 1ᵉʳ décembre au 15 avril (136 jours). En moyenne {1} jours de {2} à {3}, {4}.": "Dagen per winter met {0} cm natuursneeuw of meer, 1 december tot 15 april (136 dagen). Gemiddeld {1} dagen van {2} tot {3}, {4}.",
  "Aucune semaine n’a assez de neige naturelle à mi-hauteur 8 hivers sur 10 : la neige naturelle seule y suffit rarement.": "Geen enkele week heeft halverwege in 8 van de 10 winters genoeg natuursneeuw: natuursneeuw alleen is hier zelden genoeg.",
  "Pas encore de relevé aujourd’hui : ces pistes étaient ouvertes {0}.": "Vandaag nog geen meting: deze pistes waren {0} open.",
  "Moins de courbes": "Minder grafieken",
@@ -4781,5 +4776,7 @@
  "À gauche, en ambre : neige fraîche mesurée les jours passés ({0}).": "Links, in amber: verse sneeuw gemeten op de afgelopen dagen ({0}).",
  "pas toujours damée : vérifiez qu’elle est ouverte": "niet altijd geprepareerd: kijk of ze open is",
  "Impossible pour le moment : une piste de ce trajet est fermée ({0}).": "Nu niet mogelijk: één piste op deze route is gesloten ({0}).",
- "Voici le trajet habituel, quand elle est ouverte.": "Dit is de gewone route, als ze open is."
+ "Voici le trajet habituel, quand elle est ouverte.": "Dit is de gewone route, als ze open is.",
+ "Entre le 1er décembre et le 15 avril (136 jours), on compte en moyenne {1} jours avec au moins {0} cm de neige naturelle au sol en bas des pistes ({2}), {3} à mi-hauteur ({4}) et {5} en haut ({6}). Calcul sur les 30 derniers hivers.": "Tussen 1 december en 15 april (136 dagen) ligt er onderaan de pistes ({2}) gemiddeld {1} dagen minstens {0} cm natuursneeuw, halverwege ({4}) {3} dagen en boven ({6}) {5} dagen. Berekend over de laatste 30 winters.",
+ "Une case par semaine, du samedi au vendredi. Le chiffre : sur 10 hivers, combien ont eu cette semaine-là au moins {0} cm de neige naturelle au sol ; plus le bleu est clair, plus c’est fréquent. Calculé pour les {1} derniers hivers, sans neige de culture ni damage. Orange : part des visiteurs habituels dont les écoles sont fermées, saison {2}.": "Eén vakje per week, van zaterdag tot en met vrijdag. Het cijfer: in hoeveel van de 10 winters er die week minstens {0} cm natuursneeuw lag; hoe lichter het blauw, hoe vaker. Berekend voor de laatste {1} winters, zonder kunstsneeuw of pistebewerking. Oranje: aandeel van de gebruikelijke bezoekers met schoolvakantie, seizoen {2}."
 }

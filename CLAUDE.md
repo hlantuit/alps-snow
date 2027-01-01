@@ -221,6 +221,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Rain or snow in the icons follows `rainOf()` (no rain at 0 °C or below). Small buttons answer on about 44 px on touch screens (end of site.css). The week's sentence names "a lot of snow" only for the spell it is true of.
   **Day 6 has a range**, hatched in the strip: learned on 184 past runs of ECMWF's IFS and AIFS against 143 hand-measured stations, held 85 and 94 % on the half winter it was not learned from; its low end is always 0.
   Hand-measured stations: 143, not 148 (GeoSphere lists some under two numbers: drop series that are equal day for day before any test; no published figure moved by more than 0.1 cm or 1 point).
+- **Snow fallen per winter is the chart of the past winters** (owner, 1 Jan 2027): the chart of days with 30 cm or more had replaced it on 29 Dec and said little (all 136 days in nearly every winter at the top). Those days are one line under it (`daysText()`).
+  "When to go?": five plain blues and the number of winters out of 10 in each box, rounded down.
 - **One runs section** (owner, same day: "Which runs tomorrow?" and "All runs" were two): `#runs`, tabs first; the first tab holds `#runs-today` (count of open runs, lists of the day, three runs per list on narrow screens) and, from the runs app, one line of figures with records and sectors folded.
   The other tabs hide `#runs-today` (`data-view` on `#runs`).
 - **Outlying models left out** (29 Dec 2026): `outliers()` in data.js drops the wettest and the driest model of each 06-06 UTC day from the precipitation, to three days ahead (day 5: it would miss 10 cm days). 82 hand-measured stations, three

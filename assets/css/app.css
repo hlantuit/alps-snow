@@ -376,9 +376,9 @@ h2 { font-size: clamp(28px, 3vw, 34px); line-height: 1.1; font-weight: 800; marg
 .wh-row { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
 .wh-n { flex: 0 0 150px; font-weight: 700; font-size: 15px; line-height: 1.2; } .wh-n small { display: block; font-weight: 400; color: var(--ink-3); font-size: 13px; }
 .wh-c { flex: 1; display: flex; gap: 2px; min-width: 0; } .wh-c i { flex: 1; height: 30px; border-radius: 2px; }
-.wh-row.snow i { background: color-mix(in srgb, #bfe3ff calc(var(--v) * 100%), #22303d); } .wh-row.crowd i { background: color-mix(in srgb, #f0913a calc(var(--v) * 100%), #22303d); }
+.wh-row.snow i { font: 700 13px/30px var(--head); text-align: center; color: #10202e; } .wh-row.snow .w5 { background: #e2f2ff; } .wh-row.snow .w4 { background: #82c0f3; } .wh-row.snow .w3 { background: #3071b2; color: #fff; } .wh-row.snow .w2 { background: #284d74; color: #fff; } .wh-row.snow .w1 { background: #22303d; color: #c3d0db; } .wh-row.crowd i { background: color-mix(in srgb, #f0913a calc(var(--v) * 100%), #22303d); }
 .wh-m em { flex: 1; width: 0; font-style: normal; font-size: 13px; color: var(--ink-2); white-space: nowrap; overflow: visible; }
-@media (max-width: 700px) { .wh-row { display: block; margin-top: 12px; } .wh-row.wh-m { margin-top: 0; } .wh-n small { display: inline; margin-left: 8px; } .wh-c { margin-top: 5px; } .wh-m .wh-n { display: none; } #arch-days-z { flex-wrap: wrap; } }
+@media (max-width: 700px) { .wh-row { display: block; margin-top: 12px; } .wh-row.wh-m { margin-top: 0; } .wh-n small { display: inline; margin-left: 8px; } .wh-c { margin-top: 5px; } .wh-m .wh-n { display: none; } }
 .rt-all { margin: 14px 0 0; font-weight: 700; font-size: 15px; }
 
 /* Webcams */

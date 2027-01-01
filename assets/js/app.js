@@ -10,7 +10,7 @@ import { HAS_SHADE } from './basemap.js';
 import { dayWx, peakGust, parisHour, rainOf, SKI_FROM, SKI_TO, STRONG } from './run-weather.js';
 import { fetchSummitGust } from './summit-wind.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
-import { renderWhen, daysText, heights } from './when.js';
+import { renderWhen, daysText } from './when.js';
 import { runStatus, openLine, openLink } from './run-status.js';
 import { ONE } from './site.js';
 // The page comes with the last known values (scripts/baked-now.mjs): they stay until the live ones are there, and when these do not come
@@ -800,15 +800,8 @@ function renderArchive() {
   $('arch-tot-sub').textContent = L('De novembre à avril à {0} : {1} cm en moyenne. Chiffres calculés, pas mesurés : regardez surtout la tendance.', 'November to April at {0}: {1} cm on average. Calculated, not measured: look at the trend above all.', zm(BZ), fmt(mean, 0));
   C.legend('leg-arch-tot', [{ color: '#338ced', label: L('Hiver complet', 'Full winter'), shape: 'sq' }, { color: COLORS.warm, label: L('Tendance', 'Trend') }]);
   C.archiveTotals('chart-arch-totals', c);
-  // the new calculation, once climate.json has it: days with enough snow per winter instead of the centimetres fallen
   renderWhen($('when'), c.rel);
-  if (c.rel) {
-    const seg = $('arch-days-z'); S.archDays ??= 1; seg.hidden = false; $('arch-tot-title').textContent = L('La neige est-elle fiable ?', 'Is the snow reliable?');
-    const draw = () => { seg.innerHTML = heights().map((h, i) => `<button type="button" aria-pressed="${i === S.archDays}">${h} · ${zm(c.rel.z[i])}</button>`).join('');
-      [...seg.children].forEach((b, i) => { b.onclick = () => { S.archDays = i; draw(); seg.children[i].focus({ preventScroll: true }); }; });
-      $('arch-tot-sub').textContent = daysText(c.rel, S.archDays); C.archiveDays('chart-arch-totals', c.rel, S.archDays); };
-    C.legend('leg-arch-tot', [{ color: '#338ced', label: L('Un hiver', 'One winter'), shape: 'sq' }, { color: COLORS.warm, label: L('Moyenne sur 11 hivers', '11-winter average') }]); draw();
-  }
+  const days = $('arch-days'); if (days && c.rel) { days.textContent = daysText(c.rel); days.hidden = false; }
   const ref = full.filter(w => w.year >= 1971 && w.year <= 2000); const rec = full.slice(-10);
   const m = a => a.reduce((s, w) => s + w.tdjf, 0) / a.length;
   $('arch-stripes-sub').textContent = L('Température moyenne de décembre à février, comparée à 1971–2000. Les dix derniers hivers ont été plus doux de {0} °C.', 'Average December–February temperature, compared with 1971–2000. The last ten winters are {0} °C milder.', fmt(m(rec) - m(ref), 1));

@@ -4435,7 +4435,6 @@
  "{0} hivers sur 10": "{0} inverni su 10",
  "Vacances scolaires": "Vacanze scolastiche",
  "{0} % des visiteurs en vacances": "{0} % dei visitatori in vacanza",
- "Une case par semaine, du samedi au vendredi. Bleu clair : {0} cm de neige naturelle ou plus au sol presque tous les hivers ; sombre : rarement. Calculé pour les {1} derniers hivers, sans neige de culture ni damage. Orange : part des visiteurs habituels dont les écoles sont fermées, saison {2}.": "Una casella per settimana, da sabato a venerdì. Azzurro: {0} cm o più di neve naturale al suolo quasi ogni inverno; scuro: raramente. Calcolato per gli ultimi {1} inverni, senza innevamento artificiale né battitura. Arancione: quota dei visitatori abituali con le scuole chiuse, stagione {2}.",
  "La neige est-elle fiable ?": "La neve è affidabile?",
  "Un hiver": "Un inverno",
  "Moyenne sur 11 hivers": "Media su 11 inverni",
@@ -4446,10 +4445,6 @@
  "Nous ne savons pas quelles pistes sont ouvertes.": "Non sappiamo quali piste sono aperte.",
  "Ces listes indiquent où trouver la neige et le soleil, pas quelles pistes sont ouvertes.": "Questi elenchi dicono dove sono la neve e il sole, non cosa è aperto.",
  "Neige au sol : précipitations et températures d’ERA5 ramenées à l’altitude voulue, puis chutes, tassement et fonte calculés jour par jour, sur terrain plat et dégagé. Par rapport à 11 postes de mesure français (18 à 34 hivers), l’erreur est d’environ 17 jours par hiver. Sur 12 séries de 34 à 65 hivers, les bons et les mauvais hivers ressortent bien, mais la baisse est exagérée dans trois vallées sèches (Bessans, Les Orres, Arvieux). Nous n’avons pu vérifier ni les années 1950, ni les autres pays.": "Neve al suolo: precipitazioni e temperature ERA5 riportate alla quota, poi nevicate, assestamento e fusione giorno per giorno, su terreno piano e aperto. Rispetto a 11 stazioni francesi (da 18 a 34 inverni) l’errore è di circa 17 giorni per inverno. Su 12 serie da 34 a 65 inverni, gli inverni buoni e cattivi risultano bene, ma il calo è esagerato in tre valli secche (Bessans, Les Orres, Arvieux). Non è stato possibile verificare gli anni Cinquanta né gli altri paesi.",
- "à peu près autant qu’entre 1961 et 1990": "più o meno come nel 1961–1990",
- "environ {0} de moins qu’entre 1961 et 1990": "circa {0} in meno rispetto al 1961–1990",
- "environ {0} de plus qu’entre 1961 et 1990": "circa {0} in più rispetto al 1961–1990",
- "Jours par hiver avec {0} cm de neige naturelle ou plus, du 1ᵉʳ décembre au 15 avril (136 jours). En moyenne {1} jours de {2} à {3}, {4}.": "Giorni per inverno con {0} cm o più di neve naturale, dal 1° dicembre al 15 aprile (136 giorni). In media {1} giorni dal {2} al {3}, {4}.",
  "Aucune semaine n’a assez de neige naturelle à mi-hauteur 8 hivers sur 10 : la neige naturelle seule y suffit rarement.": "Nessuna settimana ha neve naturale sufficiente a metà quota in 8 inverni su 10: qui la sola neve naturale raramente basta.",
  "Pas encore de relevé aujourd’hui : ces pistes étaient ouvertes {0}.": "Ancora nessuna lettura oggi: queste piste erano aperte {0}.",
  "Moins de courbes": "Meno grafici",
@@ -4781,5 +4776,7 @@
  "À gauche, en ambre : neige fraîche mesurée les jours passés ({0}).": "A sinistra, in ambra: neve fresca misurata nei giorni passati ({0}).",
  "pas toujours damée : vérifiez qu’elle est ouverte": "non sempre battuta: verifica che sia aperta",
  "Impossible pour le moment : une piste de ce trajet est fermée ({0}).": "Al momento impossibile: una pista di questo percorso è chiusa ({0}).",
- "Voici le trajet habituel, quand elle est ouverte.": "Questo è il percorso abituale, quando è aperta."
+ "Voici le trajet habituel, quand elle est ouverte.": "Questo è il percorso abituale, quando è aperta.",
+ "Entre le 1er décembre et le 15 avril (136 jours), on compte en moyenne {1} jours avec au moins {0} cm de neige naturelle au sol en bas des pistes ({2}), {3} à mi-hauteur ({4}) et {5} en haut ({6}). Calcul sur les 30 derniers hivers.": "Tra il 1º dicembre e il 15 aprile (136 giorni) ci sono in media {1} giorni con almeno {0} cm di neve naturale al suolo in fondo alle piste ({2}), {3} a metà ({4}) e {5} in alto ({6}). Calcolo sugli ultimi 30 inverni.",
+ "Une case par semaine, du samedi au vendredi. Le chiffre : sur 10 hivers, combien ont eu cette semaine-là au moins {0} cm de neige naturelle au sol ; plus le bleu est clair, plus c’est fréquent. Calculé pour les {1} derniers hivers, sans neige de culture ni damage. Orange : part des visiteurs habituels dont les écoles sont fermées, saison {2}.": "Una casella per settimana, da sabato a venerdì. Il numero: su 10 inverni, in quanti c’erano quella settimana almeno {0} cm di neve naturale al suolo; più il blu è chiaro, più succede spesso. Calcolato sugli ultimi {1} inverni, senza innevamento artificiale né battitura. Arancione: quota dei visitatori abituali con le scuole chiuse, stagione {2}."
 }
