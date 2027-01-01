@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:08:52.290Z",
+ "generated": "2027-01-01T08:00:17.460Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
@@ -86,15 +86,15 @@
   },
   {
    "winter": "2026-27",
-   "observations": 198,
+   "observations": 230,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 6.5,
-    "calibrated": 5
+    "default": 6.4,
+    "calibrated": 4.8
    },
    "live": {
     "default": 4.7,
@@ -107,20 +107,20 @@
     "n": 668,
     "free": {
      "default": 3.2,
-     "calibrated": 4.6
+     "calibrated": 4
     },
     "live": {
      "default": 3.2,
      "calibrated": 2.3
     },
     "params": {
-     "k": 0.975,
-     "dT": -0.438,
-     "grad": 0,
-     "ddfW": 0.188,
-     "ddfS": 4,
-     "twMid": 0.813,
-     "tauCold": 110.25,
+     "k": 0.938,
+     "dT": -0.375,
+     "grad": 0.025,
+     "ddfW": 0.1,
+     "ddfS": 4.125,
+     "twMid": 0.75,
+     "tauCold": 114,
      "rhoCold": 352.5
     }
    },
@@ -180,26 +180,26 @@
      "calibrated": 3.5
     },
     "params": {
-     "k": 0.887,
-     "dT": -0.375,
+     "k": 0.9,
+     "dT": -0.313,
      "grad": 0.025,
      "ddfW": 0.1,
      "ddfS": 4.375,
-     "twMid": 0.75,
+     "twMid": 0.813,
      "tauCold": 120,
-     "rhoCold": 355
+     "rhoCold": 357.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 198,
+    "n": 230,
     "free": {
      "default": 2.3,
-     "calibrated": 2
+     "calibrated": 1.9
     },
     "live": {
      "default": 2.3,
-     "calibrated": 2
+     "calibrated": 1.9
     },
     "params": {
      "k": 0.863,
@@ -371,7 +371,7 @@
      "id": "73",
      "name": "Radstadt-Tandalier",
      "z": 835,
-     "n": 55,
+     "n": 63,
      "rmse": 1.4,
      "bias": -0.9
     },
@@ -379,7 +379,7 @@
      "id": "12616",
      "name": "Radstadt-Tandalier",
      "z": 835,
-     "n": 55,
+     "n": 63,
      "rmse": 1.4,
      "bias": -0.9
     },
@@ -387,17 +387,17 @@
      "id": "14",
      "name": "Bischofshofen",
      "z": 550,
-     "n": 44,
-     "rmse": 3.2,
-     "bias": -2.1
+     "n": 52,
+     "rmse": 3,
+     "bias": -1.8
     },
     {
      "id": "12504",
      "name": "Bischofshofen",
      "z": 550,
-     "n": 44,
-     "rmse": 3.2,
-     "bias": -2.1
+     "n": 52,
+     "rmse": 3,
+     "bias": -1.8
     }
    ]
   }
