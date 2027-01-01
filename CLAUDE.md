@@ -359,6 +359,7 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   adds routes, marks and "locate me".
 - **A point on the map follows the profile** (owner, 1 Jan 2027): `assets/pistes/js/run-line.js` finds the line of the profile again from `graph.json` (start, end, length, altitudes of the junctions), since a run on the map can have branches. Found for
   12 812 of 12 864 runs; the others, drawn with gaps in OSM, get no point rather than one on the wrong branch. `api.point()` in basemap.js; on village pages the event `run-spot` and `reveal()` in one.js bring the map into view once per run. Works for route profiles too.
+- **The map does not wait for its terrain** (1 Jan 2027): runs, lifts and routes are drawn on `style.load`; on `load` they waited for every terrain tile and the planner's map stayed empty while IGN refused requests (429). IGN tile refused or slower than 8 s: Mapterhorn's instead. Test: answer 429 to `data.geopf.fr/wms-r` or never.
 - **Major mountains** (owner, 17 Dec 2026): the 17 peaks of `assets/js/major-peaks.js` (same list as the ski atlas; do not add any) are named on
   every map whose view they fall in. Resort maps: `labelMajorPeaks` in basemap.js, never hidden, a colliding summit or lift-station label goes instead.
   Home map: `nameSummits` in home.js places them after Les Sybelles and before the other resorts. No names on mini maps.

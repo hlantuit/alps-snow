@@ -125,12 +125,12 @@ export function getDem(z, x, y) {
   }
   const b = tileBBox3857(z, x, y);
   const url = `${WMS}?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLES=&FORMAT=image/geotiff&CRS=EPSG:3857&BBOX=${b.join(',')}&WIDTH=${DEM_SIZE}&HEIGHT=${DEM_SIZE}`;
-  const p = fetch(url).then(async r => {
+  const p = fetch(url, { signal: AbortSignal.timeout?.(8000) }).then(async r => {
     if (!r.ok) throw new Error('DEM ' + r.status);
     const { W, H, data } = readTiffFloat32(await r.arrayBuffer());
     dedupe(data, W, H); blur(data, W, H, 2, 1);
     return { W, H, data };
-  });
+  }).catch(() => terrarium(z, x, y)); // IGN refuses or is too slow: the terrain used outside France
   p.catch(() => demCache.delete(key));
   demCache.set(key, p);
   if (demCache.size > 150) demCache.delete(demCache.keys().next().value);
@@ -265,7 +265,7 @@ export function createBaseMap(container, opts = {}) {
   if (!mini) labelMajorPeaks(map, tileBounds, fmt); // no names on mini maps
   const get = async (url, opt) => { try { const r = await fetch(url, opt); return r.ok ? r.json() : null; } catch (e) { return null; } };
   // runs and lifts first (small); buildings (several MB) only once someone zooms in far enough to see them
-  api.loaded = new Promise(resolve => map.on('load', async () => {
+  api.loaded = new Promise(resolve => map.once('style.load', async () => { // not 'load': that one waits for every terrain tile, and a slow server left the map without runs
     const [p, l] = await Promise.all([get(`${dataUrl('pistes')}pistes.geojson`), get(`${dataUrl()}lifts.geojson`)]);
     if (p) { api.pistes = p; map.getSource('pistes').setData(p); }
     if (l) { const fc = liftData(l); api.lifts = fc; map.getSource('lifts').setData(fc); map.getSource('lift-ends').setData(liftEnds(fc)); }
@@ -291,7 +291,7 @@ export function createBaseMap(container, opts = {}) {
 
   // lift icons (pylon tick across the cable, cabin on it), drawn once; the line placement turns them with the cable
   const icon = (name, w, h, draw) => { if (map.hasImage(name)) return; const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d')); map.addImage(name, c.getContext('2d').getImageData(0, 0, w, h), { pixelRatio: 2 }); };
-  map.on('load', () => {
+  map.once('style.load', () => {
     icon('lift-pylon', 6, 22, g => { g.fillStyle = LIFT_INK; g.fillRect(1.5, 1, 3, 20); });
     icon('lift-cabin', 14, 14, g => { g.fillStyle = '#0b121c'; g.strokeStyle = LIFT_INK; g.lineWidth = 2; g.beginPath(); g.roundRect(2, 2, 10, 10, 2.5); g.fill(); g.stroke(); });
   });
