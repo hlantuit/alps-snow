@@ -44,6 +44,7 @@ const COLOUR = (c, l) => ({ green: Lin(l, 'verte', 'green'), blue: Lin(l, 'bleue
 const RUN_KIND = (c, l) => ({ green: Lin(l, 'piste verte', 'green run'), blue: Lin(l, 'piste bleue', 'blue run'), red: Lin(l, 'piste rouge', 'red run'), black: Lin(l, 'piste noire', 'black run'), off: Lin(l, 'itinéraire', 'route') })[c] || c;
 const RUN_KINDS = (c, l) => ({ green: Lin(l, 'pistes vertes', 'green runs'), blue: Lin(l, 'pistes bleues', 'blue runs'), red: Lin(l, 'pistes rouges', 'red runs'), black: Lin(l, 'pistes noires', 'black runs') })[c];
 const pages = []; let hidden = 0; // pages written with noindex, outside the sitemaps
+import { fcAt } from '../assets/js/run-weather.js'; import { snowRange } from '../assets/js/snow-range.js';
 import { inSearch, runText, villageFor } from './run-text.mjs'; // the ~1 000 runs search engines may list, and their text
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null; // test builds: these domains only, no sitemap
 
@@ -224,7 +225,7 @@ let HOL; const crowdOf = id => { HOL ??= holidays(readJson); const a = HOL.areas
 const ranked = {}; const rankedRuns = id => (ranked[id] ??= (readJson(`${id}/pistes/data/runs.json`)?.runs || []).filter(rankable).length); // "runs today" block: enough named runs?
 const { footLine, buildContact } = await import('./contact.mjs');
 const { RANK_PATH, buildSnowRanking, snowRows } = await import('./snow-ranking.mjs');
-const { FC_PATH, buildForecast } = await import('./forecast-page.mjs');
+const { FC_PATH, buildForecast, forecastRows, weekHead } = await import('./forecast-page.mjs');
 const { finderSection } = await import('./ski-finder.mjs');
 const { CMP_PATH, buildCompare } = await import('./compare.mjs');
 const { avaOpen } = await import('../assets/js/ava-open.js');
@@ -455,29 +456,45 @@ function readsMosaic(lang, R, p) {
   const rank = `<li${top ? ' class="big rk"' : ''}><a href="${R}${p}${RANK_PATH}"><span class="pic map"><span>${pic('assets/img/alps-relief.jpg')}${snow ? `<img class="sn" src="${R}snowmap/snow-map.png?d=${encodeURIComponent(snow)}" alt="" loading="lazy">` : ''}</span></span><b>${esc(L('Où y a-t-il de la neige ? Le classement des stations aujourd’hui', 'Where is the snow? Today’s ranking of the resorts'))}</b>${five}</a></li>`;
   return `<section class="list reads"><div class="rh"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2>${fs.existsSync('content/analyses') ? `<a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a>` : ''}</div><ul>${top ? rank : ''}${first ? tile(first, top ? '' : ' class="big"') : ''}${top ? '' : rank}${rest.slice(0, 7).map(x => tile(x)).join('')}</ul></section>`;
 }
-// "Today in the Alps": three figures above the home map, from the same snow profiles as the /enneigement/ ranking (built
-// once, all languages): the area with the most snow half-way up, the most fresh snow over the next three days, and the
-// most snow at the bottom of the runs (skiing back to the village; another area than the first card). Nothing when fewer
-// than 20 areas have fresh profiles.
-var TODAY; // var: home() runs above this line
+// The top of the home page (owner, 1 Jan 2027): the week's headline, from the same rules as /previsions-neige/, then "My resorts"
+// (filled by home.js from the stars kept in the browser; an invitation until there are some). The three records of the day stand under the map.
+// Nothing when fewer than 20 areas have fresh profiles.
+var TODAY, WEEK, MINE; // var: home() runs above this line
 function todayRows() { if (TODAY === undefined) { const t = snowRows(ALL_DOMAINS); TODAY = t.rows.length >= 20 ? t : null; } return TODAY; }
-function todayStrip(lang, R, p) {
+function week() { if (WEEK === undefined) { const w = todayRows() && forecastRows(TODAY); WEEK = w && w.rows.length >= 20 && w.dates.length >= 6 ? w : null; } return WEEK; }
+// tomorrow at the top of every village, for "My resorts": [date, fresh snow, strongest gust in ski hours], and the runs open at the last reading
+function mineData() {
+  if (MINE) return MINE;
+  MINE = { v: {}, open: {} };
+  for (const d of ALL_DOMAINS) {
+    for (const v of d.villages) { const p = readJson(`${d.id}/data/${v.dataDir}snowprofile.json`); if (p?.fc?.days?.length && Date.now() - Date.parse(p.time) < 48 * 36e5) MINE.v[v.id] = [d.id, p.fc.days.map(x => [x.date, Math.round(fcAt(p.fc, x.cm, v.top) * 10) / 10, x.peak == null ? null : Math.round(x.peak / 5) * 5])]; }
+    const o = readJson(`${d.id}/data/open.json`), k = x => (o[x] || []).length; if (!o || o.held) continue;
+    const early = k('plan') > k('open') + k('part'), on = k('open') + k('part') + (early ? k('plan') : 0), all = k('open') + k('part') + k('plan') + k('closed'); // as openSum() in run-status.js
+    if (all) MINE.open[d.id] = [on, all, Date.parse(o.at), early ? 1 : 0];
+  }
+  return MINE;
+}
+function homeTop(lang, R, p) {
   if (!todayRows()) return '';
-  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), { rows, days, time } = TODAY;
-  const n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)).replace(/\u202f/g, '\u00a0');
-  const link = d => R + pagePath(d.villages[0].id, 'meteo', lang); // a page with a forecast, not the area's list of villages
-  const fmt = (o, t) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
-  const mid = r => L('à mi-pistes, {0} m', 'halfway up, {0} m', n(Math.round(r.h[1] / 10) * 10));
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), w = week(), h = w && weekHead(w, lang);
+  const when = new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', weekday: 'short', hour: '2-digit', minute: '2-digit' }).format(new Date(TODAY.time));
+  const text = h ? esc(h.lines[0]).replace(/(\d+)[ \u00a0]cm/g, '<b class="sn">$1\u00a0cm</b>') : '';
+  return `<section class="lead"><div class="story"><h2>${esc(h ? h.head : L('Où y a-t-il de la neige dans les Alpes ?', 'Where is the snow in the Alps?'))}</h2>${text ? `<p>${text}</p>` : ''}<div class="row"><a class="go-ski" id="go-ski" href="#ski" hidden>${esc(L('Où skier demain ?', 'Where to ski tomorrow?'))} ↓</a><a href="${R}${p}${FC_PATH}">${esc(L('Prévisions et cartes météo', 'Forecast and weather maps'))} →</a><small>${esc(L('mis à jour {0}', 'updated {0}', when))}</small></div></div>
+      <div class="mine" id="favs"><p class="invite"><b>${esc(L('☆ Vos stations, ici chaque matin.', '☆ Your resorts, here every morning.'))}</b> ${esc(L('Touchez l’étoile sur la page d’une station : sa neige fraîche, son vent et ses pistes ouvertes s’afficheront ici.', 'Tap the star on a resort’s page: its fresh snow, wind and open runs will appear here.'))} <a href="#pick">${esc(L('Choisir une station', 'Choose a resort'))}</a></p></div><script>try{var f=JSON.parse(localStorage.getItem('alps-snow.favs')||'[]').length;if(f)document.getElementById('favs').innerHTML='<div class="box" style="min-height:'+(138+68*Math.min(f,3))+'px"></div>'}catch(e){}</script></section>`;
+}
+// the area with the most snow half-way up, the most fresh snow over three days, and the most snow at the bottom of the runs (another area than the first)
+function records(lang, R, p) {
+  if (!todayRows()) return '';
+  const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), { rows, days } = TODAY;
+  const n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)).replace(/\u202f/g, '\u00a0'), m = z => n(Math.round(z / 10) * 10);
   const deep = rows[0], fresh = rows.filter(r => r.fresh != null).sort((a, b) => b.fresh - a.fresh)[0], low = [...rows].sort((a, b) => b.cm[0] - a.cm[0]).find(r => r !== deep);
-  const card = (k, r, big, sub) => `<a class="tday" href="${link(r.d)}"><span class="k">${k}</span><b class="v">${big}</b><span class="nm" translate="no">${esc(r.d.name)}</span><small>${sub}${r.measured ? '' : ` · ${esc(L('modèle seul, aucun poste proche', 'model only, no station nearby'))}`}</small></a>`;
-  const until = days.length ? fmt({ weekday: 'long' }, days.at(-1) + 'T12:00Z') : '';
-  const cards = [
-    card(esc(L('Le plus de neige au sol', 'Most snow on the ground')), deep, `${n(deep.cm[1])}<i> cm</i>`, esc(mid(deep))),
-    fresh && fresh.fresh >= 1 ? card(esc(L('Le plus de neige fraîche d’ici {0}', 'Most fresh snow by {0}', until)), fresh, `+${n(fresh.fresh)}<i> cm</i>`, esc(mid(fresh)))
-      : `<div class="tday"><span class="k">${esc(L('Neige fraîche d’ici {0}', 'Fresh snow by {0}', until))}</span><b class="v">0<i> cm</i></b><span class="nm">${esc(L('Pas de neige prévue', 'No snowfall forecast'))}</span></div>`,
-    low ? card(esc(L('Le plus de neige en bas des pistes', 'Most snow at the bottom of the runs')), low, `${n(low.cm[0])}<i> cm</i>`, esc(L('en bas des pistes, {0} m', 'bottom of the runs, {0} m', n(Math.round(low.h[0] / 10) * 10)))) : '',
-  ].join('');
-  return `<section class="today" aria-label="${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}"><h2 class="today-h">${esc(L('Aujourd’hui dans les Alpes', 'Today in the Alps'))}<small>${esc(L('mis à jour {0}', 'updated {0}', fmt({ weekday: 'short', hour: '2-digit', minute: '2-digit' }, time)))}</small><a class="go-ski" id="go-ski" href="#ski" hidden>${esc(L('Où skier demain ?', 'Where to ski tomorrow?'))} ↓</a><a class="go-ski" href="${R}${p}${FC_PATH}">${esc(L('Prévisions et cartes météo', 'Forecast and weather maps'))} →</a></h2><div class="today-c">${cards}<a class="tday more" href="${R}${p}${RANK_PATH}"><span class="k">${esc(L('Toutes les stations', 'All resorts'))}</span><span class="nm">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</span></a></div>${ACC.medAbs != null && ACC.stations ? `<p class="today-m">${esc(L('Ces hauteurs sont comparées chaque jour à {0} postes de mesure : écart typique de {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
+  const until = days.length ? new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', weekday: 'long' }).format(new Date(days.at(-1) + 'T12:00Z')) : '';
+  const line = (k, r, cm, where, range) => `<li><span>${esc(k)}<br><a href="${R}${pagePath(r.d.villages[0].id, 'meteo', lang)}" translate="no">${esc(r.d.name)}</a>, ${esc(where)}${r.measured ? '' : ` · ${esc(L('modèle seul, aucun poste proche', 'model only, no station nearby'))}`}</span><b class="sn">${n(cm)}\u00a0cm${range ? ` <small>(${range.map(n).join('–')})</small>` : ''}</b></li>`;
+  const mid = r => L('à mi-pistes, {0} m', 'halfway up, {0} m', m(r.h[1]));
+  const list = [line(L('Le plus de neige au sol', 'Most snow on the ground'), deep, deep.cm[1], mid(deep)),
+    fresh && fresh.fresh >= 1 ? line(L('Le plus de neige fraîche d’ici {0}', 'Most fresh snow by {0}', until), fresh, fresh.fresh, mid(fresh), snowRange(fresh.fresh, 'near')) : `<li><span>${esc(L('Neige fraîche d’ici {0}', 'Fresh snow by {0}', until))}<br>${esc(L('Pas de neige prévue', 'No snowfall forecast'))}</span><b class="sn">0\u00a0cm</b></li>`,
+    low ? line(L('Le plus de neige en bas des pistes', 'Most snow at the bottom of the runs'), low, low.cm[0], `${m(low.h[0])}\u00a0m`) : ''].join('');
+  return `<section class="high"><h2>${esc(L('Les records du jour', 'Highest today'))}</h2><ul>${list}</ul><p><a href="${R}${p}${RANK_PATH}">${esc(L('Le classement de l’enneigement', 'The snow ranking'))} →</a></p>${ACC.medAbs != null && ACC.stations ? `<p>${esc(L('Ces hauteurs sont comparées chaque jour à {0} postes de mesure : écart typique de {1} cm.', 'These depths are tested every day against {0} measuring stations: typical error {1} cm.', accN(lang, ACC.stations), accN(lang, ACC.medAbs)))} <a href="${R}${p}${ACC.path}">${esc(L('Le test du jour', 'Today’s test'))} →</a></p>` : ''}</section>`;
 }
 // "Where to ski tomorrow?" under the home map (scripts/ski-finder.mjs)
 function finder(lang, R, p) { return todayRows() ? finderSection({ esc, lang, snow: TODAY, compare: `${R}${p}${CMP_PATH}`, link: d => d.villages.map(v => R + pagePath(v.id, 'meteo', lang)) }) : ''; }
@@ -558,7 +575,9 @@ function home(lang) {
       note: L('Carte européenne des radars météo EUMETNET OPERA (pluie ou neige en mm/h d’eau, maille de 2 km, toutes les 15 minutes) : la dernière heure en boucle, sur la même zone que la carte de neige. L’image est lissée entre les mailles. Aucun radar autrichien ni italien n’y contribue : le Tyrol et une partie des Dolomites sont vus de loin et apparaissent plus pâles. Les faibles chutes de neige échappent souvent au radar.',
         'The EUMETNET OPERA European weather-radar map (rain or snow in mm/h of water, 2 km grid, every 15 minutes), the last hour as a loop, over the same area as the snow map. The picture is smoothed between the grid cells. No Austrian or Italian radar feeds it: Tyrol and part of the Dolomites are seen from far away, and paler on the map. Light snowfall often escapes the radar.'),
       credit: L('Radar : <a href="https://www.eumetnet.eu/observations/opera-radar-animation/" target="_blank" rel="noopener">EUMETNET OPERA</a> (CC BY 4.0)', 'Radar: <a href="https://www.eumetnet.eu/observations/opera-radar-animation/" target="_blank" rel="noopener">EUMETNET OPERA</a> (CC BY 4.0)') },
-    recent: L('Vues récemment', 'Recently viewed'), gest: L('Deux doigts pour déplacer la carte', 'Use two fingers to move the map'), favs: L('Mes stations', 'My resorts'), none: L('Aucune station trouvée', 'No resort found') };
+    recent: L('Vues récemment', 'Recently viewed'), gest: L('Deux doigts pour déplacer la carte', 'Use two fingers to move the map'), favs: L('Mes stations', 'My resorts'), big: !!week() && weekHead(WEEK, lang).A.s3 >= 25, mine: { ...mineData(), loc: LOCALE[lang], t: {
+      when: L('demain, au sommet', 'tomorrow, at the top'), snow: L('Neige fraîche', 'Fresh snow'), gust: L('Rafales', 'Gusts'), runs: L('Pistes ouvertes', 'Runs open'), due: L('annoncées', 'due to open'),
+      now: L('aujourd’hui à {0}', 'today at {0}'), was: L('hier à {0}', 'yesterday at {0}'), unknown: L('non connu', 'not known'), range: L('Sous la neige : la fourchette, fiable 8 fois sur 10.', 'Under the snow: the likely range, right 8 times in 10.'), add: L('Ajouter une station', 'Add a resort'), all: L('Tout afficher ({0})', 'Show all ({0})') } }, none: L('Aucune station trouvée', 'No resort found') };
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
   const facts = Object.fromEntries(areas.map(a => [a.d.id, a]));
   const list = countries.map(g => `<details class="ctry"><summary><h3>${esc(g.name)}</h3> <small>${esc(howMany(lang, g))}</small></summary><ul>${g.areas.map(d => { const { f } = facts[d.id], t = d.villages.length < 2 ? (TOWNS[d.villages[0].id]?.t || []).join(', ') : '';
@@ -593,12 +612,12 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>
   <main>
-    <nav class="favs" id="favs" hidden></nav>
-    ${todayStrip(lang, R, p)}
+    ${homeTop(lang, R, p)}
     <section class="hero">
       <div id="alps-map" role="region" aria-label="${esc(L('Carte des stations', 'Map of the resorts'))}"></div>
       <div class="intro"><h1>${esc(L('Météo, neige et pistes des stations de ski des Alpes', 'Snow, weather and ski runs of the Alpine ski resorts'))}</h1><p>${esc(desc)}</p><p class="hint">${esc(L('Touchez un point pour ouvrir la station.', 'Tap a dot to open the resort.'))}</p></div>
     </section>
+    ${records(lang, R, p)}
     ${finder(lang, R, p)}
     ${readsMosaic(lang, R, p)}
     <section class="list resorts"><h2>${esc(L('Les stations', 'The resorts'))}</h2>${list}</section>

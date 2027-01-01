@@ -69,6 +69,23 @@ export function forecastRows(snow) {
   return { dates, rows, reg };
 }
 
+// the headline of the week and its first lines, on this page and at the top of the home page
+export function weekHead({ dates, rows, reg }, lang) {
+    const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), NM = names(L), wd = s => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', weekday: 'long' }).format(new Date(s + 'T12:00Z'));
+    const n = v => new Intl.NumberFormat(LOCALE[lang], { maximumFractionDigits: 0 }).format(v).replace(/\u202f/g, '\u00a0'), n5 = v => n(v < 12 ? Math.round(v) : Math.round(v / 5) * 5);
+    const d3 = wd(dates[2]), byS3 = [...reg].sort((a, b) => b.s3 - a.s3), A = byS3[0], Z = byS3.at(-1), best = rows[0];
+    // both parts of the French Alps first, and close to each other: named together
+    const FRA = ['fn', 'fs'], both = FRA.includes(A.g) && FRA.includes(byS3[1].g) && byS3[1].s3 > A.s3 * .75, IN = both ? L('dans les Alpes françaises', 'in the French Alps') : NM[A.g][1], a3 = both ? (A.s3 + byS3[1].s3) / 2 : A.s3;
+
+    // the headline and the first lines
+    const even = A.s3 >= 2 && (A.s3 + 1) / (Z.s3 + 1) < 1.5;
+    const head = even && A.s3 >= 8 ? (A.s3 >= 25 ? L('Grosses chutes de neige sur toutes les Alpes d’ici {0} soir', 'Heavy snowfall across the Alps by {0} evening', d3) : L('De la neige fraîche sur toutes les Alpes d’ici {0} soir', 'Fresh snow across the Alps by {0} evening', d3)) : A.s3 >= 50 ? L('Très grosses chutes de neige d’ici {0} soir, surtout {1}', 'Very heavy snowfall by {0} evening, above all {1}', d3, IN) : A.s3 >= 25 ? L('Grosses chutes de neige d’ici {0} soir, surtout {1}', 'Heavy snowfall by {0} evening, above all {1}', d3, IN)
+      : A.s3 >= 8 ? L('De la neige fraîche d’ici {0} soir, surtout {1}', 'Fresh snow by {0} evening, above all {1}', d3, IN) : A.s3 >= 2 ? L('Peu de neige d’ici {0} soir', 'Little snow by {0} evening', d3) : A.s6 >= 5 ? L('Pas de neige avant {0}', 'No snow before {0}', wd(dates[3])) : L('Aucune vraie chute de neige à l’horizon', 'No real snowfall in sight');
+    const lines = [even ? L('À mi-pistes, comptez environ {0} cm d’un bout à l’autre des Alpes.', 'Halfway up the runs, expect about {0} cm from one end of the Alps to the other.', n5(med(rows.map(r => r.s3)))) : best.s3 >= 2 && Z.s3 < 1 ? L('À mi-pistes, comptez environ {0} cm {1}, et presque rien {2}.', 'Halfway up the runs, expect about {0} cm {1}, and next to nothing {2}.', n5(a3), IN, NM[Z.g][1]) : best.s3 >= 2 ? L('À mi-pistes, comptez environ {0} cm {1}, contre {2} cm {3}.', 'Halfway up the runs, expect about {0} cm {1}, against {2} cm {3}.', n5(a3), IN, n5(Z.s3), NM[Z.g][1]) : L('D’ici {0} soir, il ne tombera nulle part plus de 2 cm.', 'By {0} evening, no ski area gets more than 2 cm.', d3),
+      best.s3 >= 5 ? L('Domaine le mieux servi : {0}, avec {1} cm (sans doute entre {2} et {3}).', 'The most: {0}, with {1} cm (likely range {2} to {3}).', best.d.name, n(best.s3), ...snowRange(best.s3, 'near').map(v => n(v))) : ''].filter(Boolean);
+    return { head, lines, d3, A, Z, best };
+}
+
 export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePath, relief }) {
   const { dates, rows, reg } = forecastRows(snow); if (rows.length < 20 || dates.length < SPAN) { console.warn('snow forecast page: not enough fresh forecasts, page not written'); return; }
   let wx = read('snowmap/wx/wx.json'); if (wx && (Date.now() - Date.parse(wx.run + ':00Z') > 40 * HOUR || !dates.some(d => wx.frames.some(f => f.date === d)))) wx = null;
@@ -78,16 +95,7 @@ export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePat
     const n = (v, d = 0) => new Intl.NumberFormat(LOCALE[lang], { minimumFractionDigits: d, maximumFractionDigits: d }).format(v).replace(/\u202f/g, '\u00a0'), n5 = v => n(v < 12 ? Math.round(v) : Math.round(v / 5) * 5), deg = v => (Math.round(v) < 0 ? '−' : '') + Math.abs(Math.round(v)) + ' °C';
     const fmt = (o, t) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t)), first = t => (lang === 'fr' ? t.replace(/(^| )1 (?=\p{L})/u, '$11er ') : lang === 'it' ? t.replace(/(^| )1 (?=\p{L})/u, '$11º ') : t), D = (o, s) => first(fmt(o, s + 'T12:00Z')), wd = s => D({ weekday: 'long' }, s), cap = s => s[0].toUpperCase() + s.slice(1);
     const land = c => new Intl.DisplayNames([LOCALE[lang]], { type: 'region' }).of(c), NM = names(L), PL = places(L), WD = winds(L), link = d => R + pagePath(d.villages[0].id, 'meteo', lang);
-    const d3 = wd(dates[2]), d6 = wd(dates.at(-1)), byS3 = [...reg].sort((a, b) => b.s3 - a.s3), A = byS3[0], Z = byS3.at(-1), best = rows[0];
-    // both parts of the French Alps first, and close to each other: named together
-    const FRA = ['fn', 'fs'], both = FRA.includes(A.g) && FRA.includes(byS3[1].g) && byS3[1].s3 > A.s3 * .75, IN = both ? L('dans les Alpes françaises', 'in the French Alps') : NM[A.g][1], a3 = both ? (A.s3 + byS3[1].s3) / 2 : A.s3;
-
-    // the headline and the first lines
-    const even = A.s3 >= 2 && (A.s3 + 1) / (Z.s3 + 1) < 1.5;
-    const head = even && A.s3 >= 8 ? (A.s3 >= 25 ? L('Grosses chutes de neige sur toutes les Alpes d’ici {0} soir', 'Heavy snowfall across the Alps by {0} evening', d3) : L('De la neige fraîche sur toutes les Alpes d’ici {0} soir', 'Fresh snow across the Alps by {0} evening', d3)) : A.s3 >= 50 ? L('Très grosses chutes de neige d’ici {0} soir, surtout {1}', 'Very heavy snowfall by {0} evening, above all {1}', d3, IN) : A.s3 >= 25 ? L('Grosses chutes de neige d’ici {0} soir, surtout {1}', 'Heavy snowfall by {0} evening, above all {1}', d3, IN)
-      : A.s3 >= 8 ? L('De la neige fraîche d’ici {0} soir, surtout {1}', 'Fresh snow by {0} evening, above all {1}', d3, IN) : A.s3 >= 2 ? L('Peu de neige d’ici {0} soir', 'Little snow by {0} evening', d3) : A.s6 >= 5 ? L('Pas de neige avant {0}', 'No snow before {0}', wd(dates[3])) : L('Aucune vraie chute de neige à l’horizon', 'No real snowfall in sight');
-    const lede = [even ? L('À mi-pistes, comptez environ {0} cm d’un bout à l’autre des Alpes.', 'Halfway up the runs, expect about {0} cm from one end of the Alps to the other.', n5(med(rows.map(r => r.s3)))) : best.s3 >= 2 && Z.s3 < 1 ? L('À mi-pistes, comptez environ {0} cm {1}, et presque rien {2}.', 'Halfway up the runs, expect about {0} cm {1}, and next to nothing {2}.', n5(a3), IN, NM[Z.g][1]) : best.s3 >= 2 ? L('À mi-pistes, comptez environ {0} cm {1}, contre {2} cm {3}.', 'Halfway up the runs, expect about {0} cm {1}, against {2} cm {3}.', n5(a3), IN, n5(Z.s3), NM[Z.g][1]) : L('D’ici {0} soir, il ne tombera nulle part plus de 2 cm.', 'By {0} evening, no ski area gets more than 2 cm.', d3),
-      best.s3 >= 5 ? L('Domaine le mieux servi : {0}, avec {1} cm (sans doute entre {2} et {3}).', 'The most: {0}, with {1} cm (likely range {2} to {3}).', best.d.name, n(best.s3), ...snowRange(best.s3, 'near').map(v => n(v))) : ''].filter(Boolean).join(' ');
+    const { head, lines, d3, A, Z, best } = weekHead({ dates, rows, reg }, lang), lede = lines.join(' '), d6 = wd(dates.at(-1));
 
     // the explanation. Lows, highs and wind are said once, under each map; the jet stream with its own map (owner, 31 Dec 2026)
     const say = []; let jet = '';

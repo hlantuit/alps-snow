@@ -17,6 +17,8 @@ function prices() {
   return out;
 }
 
+// runs of each colour (green, blue, red, black), links between runs left out
+const counts = id => { const c = [0, 0, 0, 0]; for (const r of read(`${id}/pistes/data/runs.json`)?.runs || []) { const k = ['green', 'blue', 'red', 'black'].indexOf(r.colour); if (!r.liaison && k >= 0) c[k]++; } return c; };
 // the day's weather at height z: rain or snow by the rain-snow line of the wet hours, as the profile's own weather is the village's or the top's
 const weather = (fc, d, z, whole) => { const w = wxAt(fc, d, z, whole); return !d.line || !['snow', 'mixed', 'rain'].includes(w) ? w : d.line[1] <= z ? 'snow' : d.line[0] > z ? 'rain' : 'mixed'; };
 let ROWS;
@@ -37,7 +39,7 @@ export function finderRows(snow, now = Date.now()) {
     // the next three days, and the first Saturday and Sunday when the week's forecast reaches both
     const sat = days.findIndex((x, i) => new Date(x[0] + 'T12:00Z').getUTCDay() === 6 && days[i + 1]), keep = days.filter((_, i) => i < 3 || (sat >= 0 && (i === sat || i === sat + 1)));
     const o = read(`${r.d.id}/data/open.json`), known = o && now - Date.parse(o.at) < 30 * HOUR, p = P[r.d.id];
-    ROWS.push({ d: r.d, z: Math.round(z / 10) * 10, cm: Math.round(r.cm[1]), low: Math.round(r.cm[0]), lz: Math.round(r.h[0] / 10) * 10, at: r.d.villages.map(v => [v.lat, v.lon].map(x => Math.round(x * 100) / 100)), days: keep, tops, week: days.length > 3 ? [days.at(-1)[0], days.at(-1)[4]] : null, measured: r.measured, closed: !!known && !o.open.length && !o.part.length && !o.plan.length && o.closed.length > 0, price: p || null });
+    ROWS.push({ d: r.d, z: Math.round(z / 10) * 10, cm: Math.round(r.cm[1]), low: Math.round(r.cm[0]), lz: Math.round(r.h[0] / 10) * 10, at: r.d.villages.map(v => [v.lat, v.lon].map(x => Math.round(x * 100) / 100)), days: keep, tops, week: days.length > 3 ? [days.at(-1)[0], days.at(-1)[4]] : null, measured: r.measured, runs: counts(r.d.id), closed: !!known && !o.open.length && !o.part.length && !o.plan.length && o.closed.length > 0, price: p || null });
   }
   return ROWS;
 }
@@ -56,12 +58,21 @@ export function finderSection({ esc, lang, link, snow, compare }) {
   const land = c => new Intl.DisplayNames([LOCALE[lang]], { type: 'region' }).of(c), c = r => r.d.country || 'FR';
   const byName = (a, b) => a[1].localeCompare(b[1], lang), towns = Object.entries(TOWNS).map(([k, v]) => [k, land(k), v.map(x => [x[0], x[3]?.[lang] || x[0], x[1], x[2]]).sort(byName)]).sort(byName);
   const data = { loc: LOCALE[lang], land: Object.fromEntries(rows.map(r => [c(r), land(c(r))])), towns: Object.fromEntries(towns.flatMap(x => x[2].map(v => [v[0], v.slice(1)]))),
-    cmp: compare, rows: rows.map(r => ({ id: r.d.id, name: r.d.name, land: c(r), urls: link(r.d), at: r.at, cm: r.cm, low: r.low, lz: r.lz, shut: r.closed ? 1 : 0, ...(r.measured ? {} : { model: 1 }), eur: r.price ? Math.round(r.price.eur * 10) / 10 : null, ...(r.price?.cur ? { own: [r.price.cur, r.price.own] } : {}), days: r.days })), t: {
+    cmp: compare, rows: rows.map(r => ({ id: r.d.id, name: r.d.name, land: c(r), urls: link(r.d), ...(r.d.villages.length > 1 ? { v: r.d.villages.map(x => x.name) } : {}), pl: r.runs, at: r.at, cm: r.cm, low: r.low, lz: r.lz, shut: r.closed ? 1 : 0, ...(r.measured ? {} : { model: 1 }), eur: r.price ? Math.round(r.price.eur * 10) / 10 : null, ...(r.price?.cur ? { own: [r.price.cur, r.price.own] } : {}), days: r.days })), t: {
     today: L('Aujourd’hui', 'Today'), tomorrow: L('Demain', 'Tomorrow'),
     sun: L('Du soleil', 'Sunny'), part: L('Des éclaircies', 'Sunny spells'), cloud: L('Nuageux', 'Cloudy'), snow: L('Il neige', 'Snowfall'), mixed: L('Neige et pluie mêlées', 'Snow and rain mixed'),
     calm: L('peu de vent', 'little wind'), windy: L('du vent en haut, rafales à {0} km/h', 'windy at the top, gusts of {0} km/h'), storm: L('vent très fort en haut, rafales à {0} km/h : des remontées peuvent fermer', 'very strong wind at the top, gusts of {0} km/h: lifts may close'),
     strong: L('vent fort en haut, rafales à {0} km/h : les remontées les plus hautes peuvent fermer', 'strong wind at the top, gusts of {0} km/h: the highest lifts may close'),
     ground: L('Au sol : {0} cm à mi-pistes, {1} cm en bas ({2} m)', 'On the ground: {0} cm halfway up, {1} cm at the bottom ({2} m)'), fresh: L('d’ici {0} soir', 'by {0} evening'), fresh0: L('d’ici ce soir', 'by this evening'), fresh1: L('d’ici demain soir', 'by tomorrow evening'),
+    gust: L('rafales à {0} km/h en haut', 'gusts of {0} km/h at the top'), opens: L('page de {0}', 'page of {0}'),
+    pl: [L('{0} vertes', '{0} green'), L('{0} bleues', '{0} blue'), L('{0} rouges', '{0} red'), L('{0} noires', '{0} black')], pl1: [L('{0} verte', '{0} green run'), L('{0} bleue', '{0} blue run'), L('{0} rouge', '{0} red run'), L('{0} noire', '{0} black run')],
+    // when nothing matches: why, then what comes closest (owner, 1 Jan 2027)
+    on: { today: L('aujourd’hui', 'today'), tomorrow: L('demain', 'tomorrow'), we: L('ce week-end', 'this weekend'), day: L('{0}', 'on {0}') },
+    near: L('à moins de {0} km {1}', 'within {0} km of {1}'), nearMe: L('à moins de {0} km de vous', 'within {0} km of you'), alps: L('dans les Alpes', 'anywhere in the Alps'),
+    noSun: L('Pas de soleil {0} {1}.', 'No sun {0} {1}.'), noFresh: L('Aucune station ne recevra 5 cm de neige fraîche {0} {1}.', 'No resort gets 5 cm of fresh snow {0} {1}.'), noCalm: L('Pas de sommet à l’abri du vent {0} {1} : rafales de {2} km/h au moins.', 'No resort has little wind at the top {0} {1}: gusts of at least {2} km/h.'), noLow: L('Aucune station n’a 10 cm de neige naturelle en bas des pistes {0}.', 'No resort has 10 cm of natural snow at the bottom of the runs {0}.'),
+    allSnow: L('Il neige dans les {0} stations.', 'Snow is forecast at all {0} resorts.'), noneAll: L('Aucune station ne réunit tout cela {0}.', 'No resort has all of this {0}.'),
+    fits: L('Un jour qui convient : {0}', 'A day that fits: {0}'), fitsFar: L('Plus loin, la plus proche qui convient : {0}', 'Farther away, the nearest that fits: {0}'),
+    orCalm: L('Ou {0}, avec le moins de vent', 'Or {0}, with the least wind'), orDeep: L('Ou {0}, avec le plus de neige au sol', 'Or {0}, with the most snow on the ground'),
     price: L('forfait {0}', 'day pass {0}'), noprice: L('prix du forfait inconnu', 'pass price not known'),
     byFresh: L('Le plus de neige fraîche d’abord.', 'Most fresh snow first.'), byDepth: L('Le plus de neige au sol d’abord.', 'Most snow on the ground first.'), bySun: L('Les plus ensoleillées d’abord, puis selon la neige.', 'The sunniest first, then by snow.'),
     count: L('{0} stations correspondent.', '{0} resorts match.'), one: L('Une station correspond.', 'One resort matches.'), none: L('Aucune station ne réunit tout cela ce jour-là. Retirez un critère, ou essayez un autre jour.', 'No resort has all of this on that day. Remove a wish, or try another day.'),

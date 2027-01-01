@@ -4,6 +4,7 @@
 /* global maplibregl */
 import { searchResorts, fold, recent, favs } from './resort-search.js';
 import { MAJOR_PEAKS } from './major-peaks.js';
+import { snowRange } from './snow-range.js';
 const DATA = JSON.parse(document.getElementById('home-data').textContent);
 // resort search (resort-search.js): type part of a resort, town, ski area, region or country name; arrows + Enter or
 // click open the page. Empty field: the resorts seen lately, then the countries; a country unfolds its resorts A-Z.
@@ -54,16 +55,24 @@ const DATA = JSON.parse(document.getElementById('home-data').textContent);
   list.addEventListener('mousemove', ev => { const li = ev.target.closest('li[role=option]'); if (li && +li.dataset.k !== sel) { sel = +li.dataset.k; mark(false); } });
   input.addEventListener('blur', () => setTimeout(close, 120));
 }
-// "My resorts" (starred on a resort page, kept in the browser): a row of links above the map
+// "My resorts" (starred on a resort page, kept in the browser): tomorrow's fresh snow with its range, the strongest gusts and the open runs,
+// three resorts first (owner, 1 Jan 2027). Without a star the invitation written in the page stays
 {
-  const nav = document.getElementById('favs'), byId = {};
+  const box = document.getElementById('favs'), M = DATA.mine, byId = {}, MAX = 3;
   for (const g of (DATA.search[0]?.items ? DATA.search : [])) for (const e of g.items) byId[e.id] ||= e;
-  const mine = favs().map(id => byId[id]).filter(Boolean);
-  if (nav && mine.length && DATA.favs) {
-    nav.setAttribute('aria-label', DATA.favs);
-    const h = document.createElement('span'); h.className = 'favs-h'; h.textContent = DATA.favs;
-    nav.append(h, ...mine.map(e => { const a = document.createElement('a'); a.href = e.u; a.textContent = e.n; return a; }));
-    nav.hidden = false;
+  const mine = favs().map(id => byId[id]).filter(Boolean), pick = ev => { ev.preventDefault(); const i = document.getElementById('pick'); i.focus(); i.scrollIntoView({ block: 'center' }); };
+  if (box && M) {
+    const T = M.t, day = ms => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(ms), now = Date.now(), today = day(now), next = day(Date.parse(today + 'T12:00Z') + 864e5);
+    const nf = v => new Intl.NumberFormat(M.loc).format(v), fill = (t, x) => t.replace('{0}', x), esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const runs = o => { if (!o || now - o[2] > 26 * 36e5) return ['–', T.unknown]; const h = new Intl.DateTimeFormat(M.loc, { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(o[2]); return [`${nf(o[0])}/${nf(o[1])}`, (o[3] ? T.due + ', ' : '') + fill(day(o[2]) === today ? T.now : T.was, h)]; };
+    const row = e => { const v = M.v[e.id], d = v?.[1].find(x => x[0] === next), r = d && snowRange(d[1], 1), o = runs(M.open[v?.[0]]);
+      return `<tr><th scope="row"><a href="${esc(e.u)}" translate="no">${esc(e.n)}</a></th><td>${d ? `<b class="sn">${nf(Math.round(d[1]))}\u00a0cm</b>${r ? `<small>${r.join('–')}</small>` : ''}` : '–'}</td><td>${d && d[2] != null ? `<span class="${d[2] >= 60 ? 'warn-n' : ''}">${nf(d[2])}\u00a0km/h</span>` : '–'}</td><td>${o[0]}<small>${esc(o[1])}</small></td></tr>`; };
+    const draw = all => {
+      const list = all ? mine : mine.slice(0, MAX);
+      box.innerHTML = `<div class="box"><h2>★ ${esc(DATA.favs)} <small>${esc(T.when)}</small></h2><table><thead><tr><td></td><th scope="col">${esc(T.snow)}</th><th scope="col">${esc(T.gust)}</th><th scope="col">${esc(T.runs)}</th></tr></thead><tbody>${list.map(row).join('')}</tbody></table><p class="ft"><small>${esc(T.range)}</small>${mine.length > list.length ? `<button type="button">${esc(fill(T.all, mine.length))}</button>` : ''}<a href="#pick">${esc(T.add)}</a></p></div>`;
+      box.querySelector('button')?.addEventListener('click', () => draw(true)); box.querySelector('a[href="#pick"]').onclick = pick;
+    };
+    if (mine.length) draw(false); else { const a = box.querySelector('a[href="#pick"]'); if (a) a.onclick = pick; else box.hidden = true; }
   }
 }
 
@@ -133,7 +142,7 @@ class Toggle3D {
 }
 map.addControl(new Toggle3D(), 'bottom-right');
 
-// The map's layers, one at a time, chosen in the panel top left: snow on the ground (shown first), new snow, rain or snow, and
+// The map's layers, one at a time, chosen in the panel top left: snow on the ground (shown first unless a lot of snow is coming), new snow, rain or snow, and
 // wind gusts, sunshine, avalanche danger and the radar. All but the last two are pictures made once a day by scripts/make-snow-map.py
 // and make-wind-sun-map.py (snowmap/*.png, zoom-9 terrain grid) and share
 // one image source: each is up to a 4608 × 2816 texture, too heavy for a phone to keep them all. Mountains too far from any
@@ -171,7 +180,7 @@ class LayerMenu {
     // forecasts whose time is over are not offered: a map made yesterday morning still has its next days
     const fresh = (s.fresh?.maps || []).filter(x => Date.parse(x.end) > now + 3 * 3600e3);
     if (fresh.length) this.defs.fresh = { name: D.fresh, title: D.freshTitle, key: ramp(s.fresh.classes) + nod, more: more(DATA.snow.how, D.freshNote),
-      times: fresh.map(x => ({ url: url(x.png), tab: D.spans[x.days], when: D.until.replace('{0}', fmtT({ weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }, new Date(x.end))) })) };
+      times: fresh.map(x => ({ url: url(x.png), days: x.days, tab: D.spans[x.days], when: D.until.replace('{0}', fmtT({ weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }, new Date(x.end))) })) };
     const today = parisDay(now), tomorrow = parisDay(now + 864e5), rain = (s.rain?.maps || []).filter(x => x.date >= today);
     const days = (maps, dry) => maps.map(x => { const d = new Date(x.date + 'T12:00:00Z'); return { url: url(x.png), dry: dry(x), tab: x.date === today ? D.today : x.date === tomorrow ? D.tomorrow : fmtT({ weekday: 'long' }, d), when: fmtT({ weekday: 'short', day: 'numeric', month: 'short' }, d) }; });
     if (rain.length) this.defs.rain = { name: D.rain, title: D.rainTitle, opacity: RAIN_OPACITY, more: more(DATA.snow.how, D.rainNote),
@@ -191,7 +200,9 @@ class LayerMenu {
       if (!this.m.hasImage(HATCH)) this.m.addImage(HATCH, hatchImage(), { pixelRatio: 2 });
       this.m.addLayer({ id: 'snow-nodata', type: 'fill', source: 'snow-nodata', paint: { 'fill-pattern': HATCH, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.8, 10, 0.5], 'fill-antialias': false } }, 'lakes');
     }
-    this.el.hidden = false; this.pick('depth');
+    this.el.hidden = false;
+    // opens on the new snow of three days when a lot is coming (the week's headline says so too), else on the snow on the ground
+    const k = DATA.big && this.defs.fresh ? this.defs.fresh.times.findIndex(x => x.days === 3) : -1; if (k >= 0) this.pick('fresh', k); else this.pick('depth');
   }
   see(id, on) { if (this.m.getLayer(id)) this.m.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'); }
   async pick(lay, t = 0) { // lay null: no layer

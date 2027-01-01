@@ -215,41 +215,39 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 .snow-legend.strip .ramp { max-width: 300px; }
 .snow-legend.strip .ramp span { flex: 1; }
 
-/* "My resorts": the visitor's starred resorts, a row above the map */
-.favs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 8px clamp(12px, 3vw, 28px); border-bottom: 1px solid var(--line, #2a3542); }
-.favs[hidden] { display: none; }
-.favs-h { color: var(--ink-3); font-size: 13px; margin-right: 4px; }
-.favs-h::before { content: '★ '; color: #f2c94c; }
-.favs a { color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 600; padding: 4px 10px; border-radius: 4px; background: #1b2530; }
-.favs a:hover { background: #24313f; }
+/* The top of the page (owner, 1 Jan 2027): the week's headline, "My resorts" beside it (under it on phones), the day's records under the map */
+.lead { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px clamp(20px, 4vw, 56px); align-items: start; max-width: 1560px; margin: 0 auto; box-sizing: border-box; padding: 20px clamp(12px, 3vw, 28px) 20px; }
+.story h2 { margin: 0; color: var(--ink); font: 800 36px/1.12 var(--head); text-wrap: balance; }
+.story p { margin: 10px 0 0; max-width: 60ch; color: var(--ink-2); font-size: 16px; line-height: 1.45; }
+.story .row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 14px; }
+.story .row a:not(.go-ski) { padding: 10px 0; color: var(--ink); font-size: 16px; text-underline-offset: 3px; }
+.story small { color: var(--ink-3); font-size: 13px; }
+.go-ski { padding: 11px 16px; border-radius: 4px; background: var(--ink); color: #11181f; font: 700 16px/1.25 var(--font); text-decoration: none; }
+.mine .box { padding: 12px 14px 6px; border-radius: 6px; background: #1b2530; box-sizing: border-box; }
+.mine h2 { margin: 0; color: var(--ink); font: 700 18px/1.25 var(--head); } .mine h2 small { margin-left: 8px; color: var(--ink-3); font: 400 13px/1.25 var(--font); }
+.mine table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+.mine th, .mine td { padding: 10px 0 10px 8px; text-align: right; vertical-align: top; color: var(--ink); font-weight: 400; }
+.mine thead th { padding: 6px 0 6px 8px; color: var(--ink-3); font-size: 13px; }
+.mine tbody tr > * { border-top: 1px solid var(--line); }
+.mine tbody th { padding-left: 0; text-align: left; font-weight: 700; } .mine tbody th a { color: inherit; text-underline-offset: 3px; }
+.mine td b { font: 700 20px/1 var(--head); } .mine td b, .mine td span { white-space: nowrap; }
+.mine td small { display: block; margin-top: 3px; color: var(--ink-3); font-size: 13px; }
+.mine .ft { display: flex; flex-wrap: wrap; align-items: center; gap: 0 18px; margin: 0; padding: 4px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.mine .ft small { flex: 1 1 100%; padding-top: 6px; color: var(--ink-3); font-size: 13px; }
+.mine .ft a, .mine .ft button { padding: 10px 0; border: 0; background: none; color: var(--ink); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.mine .invite { margin: 0; padding: 14px; border-radius: 6px; background: #1b2530; color: var(--ink-2); font-size: 15px; line-height: 1.45; } .mine .invite b, .mine .invite a { color: var(--ink); }
+.warn-n { color: #ff7a59; font-weight: 700; }
+.high { max-width: 1240px; margin: 0 auto; padding: 24px 22px 0; }
+.high h2 { margin: 0 0 8px; font-size: 22px; }
+.high ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; margin: 0; padding: 0; list-style: none; }
+.high li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 15px; line-height: 1.45; }
+.high li a { color: var(--ink); font-weight: 700; text-underline-offset: 3px; } .high .sn { white-space: nowrap; } .high .sn small { color: var(--ink-3); font-size: 13px; font-weight: 400; }
+.high p { margin: 6px 0 0; color: var(--ink-3); font-size: 15px; line-height: 1.45; } .high p a { color: var(--ink); text-underline-offset: 3px; }
+@media (max-width: 860px) { .lead { grid-template-columns: minmax(0, 1fr); padding: 16px 12px; } .story h2 { font-size: 26px; line-height: 1.15; } .high { padding: 20px 20px 0; } .high ul { grid-template-columns: minmax(0, 1fr); } }
+/* phone: the map's layers on one line to swipe */
+@media (max-width: 640px) { .snow-legend .lay-tabs { flex-wrap: nowrap; overflow-x: auto; margin-right: -12px; padding-right: 12px; scrollbar-width: none; } .snow-legend .lay-tabs button { flex: none; } }
 
-/* "Today in the Alps": three figures above the map, quiet tiles in the site's dark palette */
-.today { padding: 10px clamp(12px, 3vw, 28px) 12px; border-bottom: 1px solid var(--line, #2a3542); }
-.today-h { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--ink-2, #aab6c4); letter-spacing: .02em; }
-.today-h small { margin-left: 8px; font-weight: 400; color: var(--ink-3, #7f8ba3); }
-.today-m { margin: 8px 0 0; font-size: 14px; line-height: 1.45; color: var(--ink-3, #7f8ba3); }
-.today-m a { color: inherit; text-decoration: underline; text-decoration-color: rgba(170,190,208,.35); text-underline-offset: 2px; white-space: nowrap; }
-.today-c { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 8px; }
-.tday { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "k k" "v nm" "v s"; column-gap: 12px; align-items: baseline; padding: 8px 12px; border-radius: 6px; background: #151e27; color: var(--ink, #e8edf2); text-decoration: none; min-width: 0; }
-a.tday:hover { background: #1d2833; }
-.tday .k { grid-area: k; font-size: 12px; color: var(--ink-3, #7f8ba3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.tday .v { grid-area: v; font-size: 26px; font-weight: 800; color: #bfe6ff; font-variant-numeric: tabular-nums; line-height: 1.15; align-self: center; }
-.tday .v i { font-style: normal; font-size: 14px; font-weight: 600; color: var(--ink-2, #aab6c4); }
-.tday .nm { grid-area: nm; font-size: 14.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; align-self: end; }
-.tday small { grid-area: s; font-size: 12px; color: var(--ink-3, #7f8ba3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.tday.more { grid-template-areas: "k" "nm"; grid-template-columns: auto; align-content: center; }
-.tday.more .nm { color: var(--ink); text-decoration: underline; text-decoration-color: rgba(170, 190, 208, .45); text-underline-offset: 3px; font-weight: 600; font-size: 13.5px; }
-@media (max-width: 760px) {
-  /* one under the other: in a row to swipe, the second was cut and the third unseen */
-  .today-c { grid-template-columns: minmax(0, 1fr); gap: 5px; }
-  .tday { grid-template-columns: 92px 1fr; grid-template-areas: "v k" "v nm" "v s"; padding: 6px 12px; }
-  .tday .nm, .tday small { white-space: normal; }
-  .tday.more { grid-template-columns: auto 1fr; grid-template-areas: "k nm"; padding: 10px 12px; } .tday.more .nm { justify-self: end; }
-}
-
-/* "Where to ski tomorrow?" (assets/js/ski-finder.js), under the map; the button in the "Today" line leads to it */
-.today-h { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; }
-.go-ski { margin-left: auto; padding: 5px 12px; border-radius: 4px; background: var(--ink); color: #11181f; font: 700 14px/1.3 var(--font); letter-spacing: 0; }
+/* "Where to ski tomorrow?" (assets/js/ski-finder.js), under the map; the button under the headline leads to it */
 .go-ski[hidden], .finder[hidden] { display: none; }
 .finder { max-width: 1240px; margin: 0 auto; padding: 30px 22px 6px; scroll-margin-top: 60px; }
 .finder h2 { margin: 0 0 14px; font-size: 28px; line-height: 1.15; }
@@ -284,7 +282,13 @@ a.tday:hover { background: #1d2833; }
 .fd-m[hidden], .fd-cmp[hidden] { display: none; }
 .fd-cmp { display: inline-block; margin: 12px 0 0 8px; padding: 9px 4px; color: var(--ink); font-size: 15px; font-weight: 600; text-underline-offset: 3px; }
 .fd-h { max-width: 100ch; margin: 14px 0 0; color: var(--ink-3); font-size: 13px; }
-@media (max-width: 760px) { .today-h { gap: 6px; } .today-h small { flex: 1 1 60%; } .go-ski, .go-ski + .go-ski { flex: 1 1 0; margin: 0; display: flex; align-items: center; justify-content: center; min-height: 40px; padding: 4px 8px; text-align: center; line-height: 1.2; } }
+/* when nothing matches: the reason, then what comes closest */
+.fd-n.ans { color: var(--ink); font-size: 18px; font-weight: 700; line-height: 1.35; }
+.fd-r .sub { grid-column: 1 / -1; margin-top: 8px; color: var(--ink); font: 700 16px/1.3 var(--head); } .fd-r .sub button { margin-left: 10px; }
+.fd-r .pl { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--ink); } .fd-r .pl span { margin: 0; white-space: nowrap; }
+/* run plates as on the resort pages (site.css .dot) */
+.fd-r .pl i { display: inline-block; position: relative; width: 19px; height: 13px; margin-right: 6px; vertical-align: -1px; background: #fff; clip-path: polygon(0 0, 65% 0, 100% 50%, 65% 100%, 0 100%); }
+.fd-r .pl i::before { content: ''; position: absolute; inset: 1.5px 2.5px 1.5px 1.5px; background: var(--c); clip-path: inherit; }
 /* Gloves and cold fingers (1 Jan 2027): larger buttons on touch screens */
 @media (pointer: coarse) {
   .maplibregl-ctrl-group button { width: 44px; height: 44px; }

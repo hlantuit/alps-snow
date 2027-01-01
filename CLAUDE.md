@@ -330,6 +330,9 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   Gaussian, applies it on the zoom-9 terrarium grid (≈ 215 m, twice the relief image) and writes `snowmap/snow-map.png` (palette,
   classes 1/10/30/60/100/150/250 cm, blank > 65 km from a village) + `snow-map.json`. home.js shows it under the lakes
   with a legend top left (checkbox, method note); hidden when older than 4 days.
+- **Top of the home page** (owner, 1 Jan 2027, from a mockup): the week's headline and first sentence (`weekHead()` in forecast-page.mjs, the same rules as `/previsions-neige/`: a change there shows in both), then "My resorts" (`#favs`, home.js: tomorrow at the top of each starred
+  village: fresh snow with its range, gusts, open runs; three, the rest on demand; an invitation without a star, never resorts chosen by us), then the map. It opens on the new snow of three days when the snowiest region gets 25 cm or more (`DATA.big`), else on the snow depth.
+  The three records of the day stand under the map (`records()`). The finder always answers: `nothing()` in ski-finder.js says why no resort fits, then offers a day that fits or the nearest farther away, and the same day without the wish that fails. Cards name the village page they open and count the runs by colour.
 - `templates/meteo.html`, `templates/pistes.html` → `scripts/build-pages.mjs` writes one static page per
   village / domain × mode × language: `/<village>/` (weather, FR), `/<domain>/pistes/` (runs, FR),
   `/<domain>/pistes/<run-id>/` (one page per named run, `<html data-run>`; old `#/piste/<id>` links forward there),

@@ -33,15 +33,38 @@ if (el) {
     return say(t.price, r.own ? money(r.own[1], r.own[0]) + (S.max ? ` (≈ ${money(Math.round(r.eur), 'EUR')})` : '') : money(r.eur, 'EUR'));
   }
   function card({ r, d }) {
-    const li = node('li'), a = node('a'), wind = d[2] <= 30 ? t.calm : d[2] >= 80 ? say(t.storm, num(d[2])) : d[2] >= 60 ? say(t.strong, num(d[2])) : d[2] >= 45 ? say(t.windy, num(d[2])) : '';
-    a.href = r.urls[S.pos ? r.at.reduce((b, v, i) => (line(S.pos, v) < line(S.pos, r.at[b]) ? i : b), 0) : 0]; // the village nearest to the start: an area's own page has no forecast
+    const li = node('li'), a = node('a'), wind = d[2] <= 30 ? t.calm : d[2] >= 80 ? say(t.storm, num(d[2])) : d[2] >= 60 ? say(t.strong, num(d[2])) : d[2] >= 45 ? say(t.windy, num(d[2])) : say(t.gust, num(d[2]));
+    const k = S.pos ? r.at.reduce((b, v, i) => (line(S.pos, v) < line(S.pos, r.at[b]) ? i : b), 0) : 0; a.href = r.urls[k]; // the village nearest to the start: an area's own page has no forecast
     // fresh snow large beside the name (owner, 31 Dec 2026), the wind that may close lifts in orange on its own line
     const nm = node('b', '', r.name), head = node('span', 'hd'), blow = d[2] >= 60; nm.translate = false; head.append(nm);
     if (d[4] >= 1) { const f = node('span', 'new'); f.append(node('strong', '', `+${num(d[4])}\u00a0cm`), node('small', '', d[0] === today ? t.fresh0 : d[0] === tomorrow ? t.fresh1 : say(t.fresh, weekday(d[0])))); head.append(f); }
-    a.append(head, node('small', '', [land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
+    a.append(head, node('small', '', [r.v && r.v[k] !== r.name ? say(t.opens, r.v[k]) : '', land[r.land], r.km === null ? '' : say(t.line, num(Math.round(r.km))), price(r)].filter(Boolean).join(' · ')),
       node('span', 'wx', [...(d[5] ? d[5].map(x => `${cap(weekday(x[0]))}${loc.startsWith('fr') ? ' ' : ''}: ${loc.startsWith('de') ? t[x[1]] : t[x[1]]?.toLowerCase()}, ${num(x[3])} °C`) : [t[d[1]], `${num(d[3])} °C`]), blow ? '' : wind].filter(Boolean).join(' · ')),
       ...(blow ? [node('span', 'warn', cap(wind))] : []), node('span', '', say(t.ground, num(r.cm), num(r.low), num(r.lz)) + (r.model ? ` · ${t.model}` : '')));
+    if (r.pl?.some(Boolean)) { const pl = node('span', 'pl'); r.pl.forEach((n, i) => { if (!n) return; const s = node('span'), dot = node('i'); dot.style.setProperty('--c', ['#12934b', '#1f6fe0', '#e02f34', '#000'][i]); s.append(dot, say((n === 1 ? t.pl1 : t.pl)[i], num(n))); pl.append(s); }); a.append(pl); }
     li.append(a); return li;
+  }
+  // nothing matches: say why, then the best of another day or the nearest farther away, then the same day without the wish that fails
+  const on_ = d => (d === 'we' ? t.on.we : d === today ? t.on.today : d === tomorrow ? t.on.tomorrow : say(t.on.day, weekday(d)));
+  const which = d => (d === today || d === tomorrow ? on_(d) : weekday(d)); // after a colon: "Sunday", not "on Sunday"
+  const place = () => { if (!S.pos) return t.alps; if (S.from === 'me') return say(t.nearMe, S.km); const n = towns[S.from][0]; return say(t.near, S.km, loc.startsWith('fr') ? (/^[AEIOUYÉÈ]/.test(n) ? `d’${n}` : `de ${n}`) : n); };
+  function nothing() {
+    const base = pick(new Set()), sub = text => node('li', 'sub', text), out = [], limits = S.max || S.land || S.alt;
+    const bad = ['sun', 'calm', 'fresh', 'low'].find(k => S.want.has(k) && !pick(new Set([k])).length), d = S.day === 'we' ? sun : S.day;
+    let why = t.none;
+    if (base.length && !limits) {
+      const until = d === today ? t.fresh0 : d === tomorrow ? t.fresh1 : say(t.fresh, weekday(d)), here = place();
+      why = bad === 'sun' ? say(t.noSun, on_(S.day), here) : bad === 'fresh' ? say(t.noFresh, until, here) : bad === 'calm' ? say(t.noCalm, on_(S.day), here, num(Math.min(...base.map(x => x.d[2])))) : bad === 'low' ? say(t.noLow, here) : say(t.noneAll, on_(S.day));
+      const all = rows.filter(r => (r.km === null || r.km <= S.km) && on(r, S.day)); // every area within reach, those with rain too
+      if (bad === 'sun' && S.day !== 'we' && all.length > 1 && all.every(r => on(r, S.day)[1] === 'snow')) why += ` ${say(t.allSnow, all.length)}`;
+    }
+    const other = choices.filter(x => x !== S.day && x !== 'we'), near = (day, km) => pick(S.want, { day, km }), byKm = l => [...l].sort((a, b) => a.r.km - b.r.km)[0];
+    const day = other.find(x => near(x).length), far = !day && S.pos ? [S.day, ...other].find(x => near(x, FAR).length) : null;
+    const go = (text, set) => { const b = node('button', '', text); b.type = 'button'; b.onclick = () => { set(); again(); }; return b; }, colon = loc.startsWith('fr') ? ' : ' : ': ', many = n => (n === 1 ? t.one : say(t.count, n));
+    if (day) { const l = near(day), h = sub(say(t.fits, which(day))); if (l.length > 1) h.append(go(name(day) + colon + many(l.length), () => { S.day = day; })); out.push(h, card(l[0])); }
+    else if (far) out.push(sub(say(t.fitsFar, which(far))), card(byKm(near(far, FAR))));
+    if (base.length && bad) { const wind = S.want.has('sun') || S.want.has('calm'); out.push(sub(say(wind ? t.orCalm : t.orDeep, on_(S.day))), ...[...base].sort((a, b) => (wind ? a.d[2] - b.d[2] : 0) || b.r.cm - a.r.cm).slice(0, 2).map(card)); }
+    return [why, out];
   }
   // what the day is good for, until the visitor chooses: fresh snow when it falls in a few places within reach, else sun, else no wish
   const suit = () => { if (S.chosen) return; S.want.clear(); const k = ['fresh', 'sun'].find(x => pick(new Set([x])).length >= (S.pos ? STEP : 6)); if (k) S.want.add(k); };
@@ -51,15 +74,11 @@ if (el) {
     $('fd-day').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.d === S.day));
     $('fd-want').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', S.want.has(b.dataset.k)));
     $('fd-km').disabled = !S.pos;
-    out.textContent = (S.pos ? say(t.within, S.km) + colon : '') + (!list.length ? t.none : `${n(list.length)} ${S.want.has('sun') ? t.bySun : S.want.has('fresh') ? t.byFresh : t.byDepth}`);
+    out.textContent = (S.pos ? say(t.within, S.km) + colon : '') + (list.length ? `${n(list.length)} ${S.want.has('sun') ? t.bySun : S.want.has('fresh') ? t.byFresh : t.byDepth}` : '');
     const first = S.day === 'we' ? sat : S.day, ahead = Math.round((Date.parse(first) - Date.parse(today)) / 864e5); if (ahead >= 4 && list.length) out.append(` ${say(t.far, cap(weekday(first)), ahead)}`);
     const go = $('fd-cmp'); go.hidden = shown.length < 2; go.textContent = `${t.compare} →`; go.href = `${cmp}?r=${shown.slice(0, 3).map(x => x.r.id).join(',')}`;
-    if (!list.length) {
-      const offer = (text, set) => { const b = node('button', 'fd-o', text); b.type = 'button'; b.onclick = () => { set(); again(); }; out.append(b); };
-      for (const d of choices) { const k = d === S.day ? 0 : pick(S.want, { day: d }).length; if (k) offer(name(d) + colon + n(k), () => { S.day = d; }); }
-      const k = S.pos && S.km < FAR ? pick(S.want, { km: FAR }).length : 0; if (k) offer(say(t.within, FAR) + colon + n(k), () => { S.km = FAR; $('fd-km').value = FAR; save(); });
-    }
-    $('fd-r').replaceChildren(...shown.map(card)); $('fd-m').hidden = list.length <= S.n;
+    const [why, closest] = list.length ? ['', []] : nothing(); if (why) out.textContent = why; out.classList.toggle('ans', !!why);
+    $('fd-r').replaceChildren(...(list.length ? shown.map(card) : closest)); $('fd-m').hidden = list.length <= S.n;
   }
   function from(k) {
     S.from = k; S.pos = town(k); measure(); save();
