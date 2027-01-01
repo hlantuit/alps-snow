@@ -7,6 +7,7 @@ import { D, init, load, runName, unnamedNote, resortName, liftName, liftLabel, s
 import { createMap, BOUNDS } from './map.js';
 import * as C from './charts.js';
 import { joined, placesOf, planRoute } from './planner.js';
+import { runLine, routeLineOf, pointAt } from './run-line.js';
 import { RUN, ROOT, ONE, pageUrl, dataUrl } from '../../js/site.js';
 import { fcAt, wxAt, depthAt, villageFor, snowProfileOf } from '../../js/run-weather.js';
 import { snowRange } from '../../js/snow-range.js';
@@ -222,6 +223,17 @@ function forecastCard(r, s, v) {
 }
 const pctRank = (r, f) => { const pool = D.named.filter(x => x.colour === r.colour && x.len >= 150); return Math.round(pool.filter(x => f(x) < f(r)).length / Math.max(1, pool.length - 1) * 100); };
 let runShown = null;
+// a point on the map goes along with the reader on the run's profile. On a village page the map belongs to the page: one.js listens
+const spotOnMap = ll => (ONE ? document.dispatchEvent(new CustomEvent('run-spot', { detail: ll })) : mapApi?.point(ll));
+function followRun(r, P) {
+  let line, at = null, asked = false; // the network is fetched when the reader first touches the profile
+  const put = () => { if (runShown === r.id || at === null) spotOnMap(at === null || !line ? null : pointAt(line, at)); };
+  return d => {
+    at = d; if (line !== undefined || d === null) return put();
+    if (asked) return; asked = true;
+    load('graph.json').then(g => { line = runLine(g, r, P); put(); }).catch(e => { line = null; console.warn('run line', e); });
+  };
+}
 async function runPage(id) {
   const r = D.byId.get(id); if (!r) throw new Error('no run ' + id);
   const [profiles, famous] = await Promise.all([load('profiles.json'), load('famous.json')]);
@@ -241,6 +253,15 @@ async function runPage(id) {
   ].join('');
   const linkList = (arr, kind) => arr.length ? `<ul class="links">${arr.map(([lid, d]) => `<li>${liftIco}<span>${esc(liftLabel(lid))}</span><small>${d < 30 ? L('directement', 'directly') : L('{0} de piste', '{0} of skiing', len(d))}</small></li>`).join('')}</ul>` : `<p class="note">${kind}</p>`;
   const runList = ids => ids.map(i => D.byId.get(i)).filter(Boolean).map(x => `<li>${dot(x.colour, x.id)}<a href="${runUrl(x.id)}">${esc(runName(x))}</a><small>${len(x.len)}</small></li>`).join('');
+  const hard = `<div class="card"><h3>${L('Difficulté', 'Difficulty')}</h3>
+      <div class="scorebar">${rng ? `<i class="rng" style="left:${rng[0] * 10}%;width:${(rng[1] - rng[0]) * 10}%"></i>` : ''}<i class="mk" style="left:${r.score * 10}%"><b class="t">${fmt(r.score, 1)}</b></i><div class="ticks"><span>0</span><span>5</span><span>10</span></div></div>
+      <p style="margin:0;font-size:14px">${r.liaison ? '' : steeperThan !== null ? L('Son passage le plus raide dépasse celui de <b>{0} %</b> des {1} du domaine.', 'Its steepest pitch is steeper than that of <b>{0} %</b> of the area’s {1}.', steeperThan, colourPlural(r.colour)) : ''}</p>
+      <dl class="kv" style="margin-top:12px">
+        <dt>${L('Part au-dessus de 15°', 'Share above 15°')}</dt><dd>${pct(r.share[15])}</dd><dt>${L('au-dessus de 25°', 'above 25°')}</dt><dd>${pct(r.share[25])}</dd><dt>${L('au-dessus de 30°', 'above 30°')}</dt><dd>${pct(r.share[30])}</dd><dt>${L('au-dessus de 35°', 'above 35°')}</dt><dd>${pct(r.share[35])}</dd>
+        <dt>${L('Régularité', 'Evenness')}</dt><dd>${r.regularity < 3 ? L('très régulière', 'very even') : r.regularity < 5 ? L('assez régulière', 'fairly even') : L('variée', 'varied')} <span class="faint">(σ ${fmt(r.regularity, 1)}°)</span></dd>
+        <dt>${L('Sinuosité', 'Winding')}</dt><dd>× ${fmt(r.sinuosity, 2)}</dd>
+      </dl>
+      <p class="note">${L('Bande claire : plage habituelle d’une ', 'Light band: usual range for a ')}${colourName(r.colour)}. ${L('L’indice ne tient compte que de la pente, pas de la largeur, des bosses, de la glace ni de l’affluence.', 'The index only sees slope: not width, moguls, ice or crowds.')} ${slopeFeel(r.slope.s100)[0].toUpperCase() + slopeFeel(r.slope.s100).slice(1)} ${L('dans sa partie la plus raide.', 'at its steepest.')}</p></div>`; // beside the profile in the panel; on the run's own page the map stands there
   (ONE ? $('#run-body') : app).innerHTML = `<div class="wrap">
   <div class="runhead"><div class="flag ${r.colour}" style="--c:var(--${r.colour === 'unknown' ? 'ink-3' : r.colour})">${flagIco}</div>
     <div style="flex:1;min-width:240px"><div class="sh"><h1>${esc(runName(r))}</h1><span class="kicker">${L('Fiche piste', 'Run card')}</span></div><div class="meta"><span id="run-open" hidden></span>${pillsHtml}</div></div>
@@ -260,15 +281,7 @@ async function runPage(id) {
       <p class="note">${L('Couleur = pente sur 50 m, mesurée dans le sens de la descente. INT 1–3 : points intermédiaires à 25, 50 et 75 % de la longueur ; cercle : début du passage de 100 m le plus raide.', 'Colour = slope over 50 m, measured in the direction of travel. INT 1–3: split points at 25, 50 and 75 % of the length; circle: start of the steepest 100 m.')}
       ${r.walls.length === 1 ? L(' 1 mur (≥ 25° sur au moins 30 m).', ' 1 steep pitch (≥ 25° over at least 30 m).') : r.walls.length ? L(' {0} murs (≥ 25° sur au moins 30 m).', ' {0} steep pitches (≥ 25° over at least 30 m).', r.walls.length) : ''}
       ${r.flats.length === 1 ? L(' 1 replat de plus de 60 m (moins de 2,5°) : gardez de la vitesse.', ' 1 flat stretch over 60 m (under 2.5°): keep your speed.') : r.flats.length ? L(' {0} replats de plus de 60 m (moins de 2,5°) : gardez de la vitesse.', ' {0} flat stretches over 60 m (under 2.5°): keep your speed.', r.flats.length) : ''}</p></div>
-    <div class="card"><h3>${L('Difficulté', 'Difficulty')}</h3>
-      <div class="scorebar">${rng ? `<i class="rng" style="left:${rng[0] * 10}%;width:${(rng[1] - rng[0]) * 10}%"></i>` : ''}<i class="mk" style="left:${r.score * 10}%"><b class="t">${fmt(r.score, 1)}</b></i><div class="ticks"><span>0</span><span>5</span><span>10</span></div></div>
-      <p style="margin:0;font-size:14px">${r.liaison ? '' : steeperThan !== null ? L('Son passage le plus raide dépasse celui de <b>{0} %</b> des {1} du domaine.', 'Its steepest pitch is steeper than that of <b>{0} %</b> of the area’s {1}.', steeperThan, colourPlural(r.colour)) : ''}</p>
-      <dl class="kv" style="margin-top:12px">
-        <dt>${L('Part au-dessus de 15°', 'Share above 15°')}</dt><dd>${pct(r.share[15])}</dd><dt>${L('au-dessus de 25°', 'above 25°')}</dt><dd>${pct(r.share[25])}</dd><dt>${L('au-dessus de 30°', 'above 30°')}</dt><dd>${pct(r.share[30])}</dd><dt>${L('au-dessus de 35°', 'above 35°')}</dt><dd>${pct(r.share[35])}</dd>
-        <dt>${L('Régularité', 'Evenness')}</dt><dd>${r.regularity < 3 ? L('très régulière', 'very even') : r.regularity < 5 ? L('assez régulière', 'fairly even') : L('variée', 'varied')} <span class="faint">(σ ${fmt(r.regularity, 1)}°)</span></dd>
-        <dt>${L('Sinuosité', 'Winding')}</dt><dd>× ${fmt(r.sinuosity, 2)}</dd>
-      </dl>
-      <p class="note">${L('Bande claire : plage habituelle d’une ', 'Light band: usual range for a ')}${colourName(r.colour)}. ${L('L’indice ne tient compte que de la pente, pas de la largeur, des bosses, de la glace ni de l’affluence.', 'The index only sees slope: not width, moguls, ice or crowds.')} ${slopeFeel(r.slope.s100)[0].toUpperCase() + slopeFeel(r.slope.s100).slice(1)} ${L('dans sa partie la plus raide.', 'at its steepest.')}</p></div>
+    ${ONE ? hard : `<div class="card"><h3>${L('Sur la carte', 'On the map')}</h3><div class="minimap" id="mini"></div></div>`}
   </section>
   <section class="grid g3 section">
     <div class="card"><h3>${L('Répartition des pentes', 'Slope distribution')}</h3><div class="chart" id="c-hist"></div><p class="note">${L('Part de la longueur par classe de 5°. Pointillé : la ', 'Share of the length per 5° class. Dotted: the typical ')}${colourName(r.colour)} ${L('typique du domaine.', 'of the area.')}</p></div>
@@ -281,7 +294,7 @@ async function runPage(id) {
       <p class="note">${L('Indice donné à titre indicatif (altitude et soleil d’hiver) : sur le terrain, la neige de culture et le damage changent beaucoup les choses. Fonte : images Sentinel-2.', 'Indicative index (elevation and winter sun); snowmaking and grooming change a lot in reality. Melt-out: Sentinel-2 images.')}</p></div>
   </section>
   <section class="grid g2 section">
-    ${ONE ? '' : `<div class="card"><h3>${L('Sur la carte', 'On the map')}</h3><div class="minimap" id="mini"></div></div>`}
+    ${ONE ? '' : hard}
     <div class="card"><h3>${L('Comment y aller, et après ?', 'How to get there, and then?')}</h3>
       <div class="caps" style="margin:6px 0 2px">${L('Pour rejoindre le départ', 'To reach the start')}</div>${linkList(r.access, L('Aucune remontée trouvée (lacune possible de la carte).', 'No lift found upstream (possible map gap).'))}
       <div class="caps" style="margin:12px 0 2px">${L('En bas de la piste', 'At the bottom')}</div>${linkList(r.below, L('Pas de remontée à proximité de l’arrivée.', 'No lift near the finish.'))}
@@ -301,7 +314,7 @@ async function runPage(id) {
     p.className = `pill st ${k}`; p.hidden = false; p.textContent = `${statusWord(k)[0].toUpperCase()}${statusWord(k).slice(1)} · ${st.when}`;
     p.title = L('État donné par la station à ce moment-là ; il peut changer dans la journée.', 'As reported by the resort at that time; it can change during the day.');
   });
-  if (P) { C.profile($('#c-prof'), P, { walls: r.walls, s100at: r.slope.s100at }); C.slopeScale($('#c-scale')); }
+  if (P) { C.profile($('#c-prof'), P, { walls: r.walls, s100at: r.slope.s100at, onMove: followRun(r, P) }); C.slopeScale($('#c-scale')); }
   const ref = r.colour in D.colourStats ? (() => { const pool = D.named.filter(x => x.colour === r.colour && x.len >= 150); return r.hist.map((_, i) => pool.reduce((t, x) => t + x.hist[i], 0) / pool.length); })() : null;
   C.slopeHist($('#c-hist'), r.hist, ref);
   C.compass($('#c-comp'), r.aspect, r.aspectStrength); C.sunGrid($('#c-sun'), r.sun.grid, D.meta.months, D.meta.hours);
@@ -358,6 +371,7 @@ const stepIco = s => (s.kind === 'lift' ? liftIco : dot(D.byId.get(s.ref)?.colou
 function routeFeatures(rt) {
   return rt.edges.map(i => ({ type: 'Feature', properties: { k: G.edges[i][2] }, geometry: { type: 'LineString', coordinates: G.geom[i] } }));
 }
+const routeLine = rt => (rt.line ||= routeLineOf(G, rt.edges));
 function routeProfile(rt) { let d = 0; const P = [[0, G.nodes[G.edges[rt.edges[0]][0]][2], 0]]; rt.edges.forEach(i => { const e = G.edges[i]; d += e[4]; const z0 = G.nodes[e[0]][2], z1 = G.nodes[e[1]][2]; P.push([d, z1, e[2] === 0 && e[4] > 0 ? Math.max(0, Math.atan((z0 - z1) / e[4]) * 180 / Math.PI) : 0]); }); return P; }
 const capName = c => [null, L('verte', 'green'), L('bleue ou plus facile', 'blue or easier'), L('rouge ou plus facile', 'red or easier'), L('toutes couleurs', 'any colour')][c];
 function stepsHtml(rt, max = 60) {
@@ -410,14 +424,15 @@ async function routesPage(asked) {
   const looseMarks = q.loose.filter(l => l.end).map(l => ({ type: 'Feature', properties: { k: 'loose' }, geometry: { type: 'Point', coordinates: l.at } }));
   const map = createMap($('#rmap'), { mini: true, onClick: openRun, onReady: api => { api.marks(looseMarks); show(R.plan ? 'plan' : 'longest', false); } });
   mapApi = map;
+  let shown = null; // the route drawn on the map: only its own profile moves the point
   const show = (id, scroll = true) => {
-    const rt = R[id]; if (!rt || !map.ready) return; const f = routeFeatures(rt); const all = f.flatMap(x => x.geometry.coordinates);
+    const rt = R[id]; if (!rt || !map.ready) return; shown = id; map.point(null); const f = routeFeatures(rt); const all = f.flatMap(x => x.geometry.coordinates);
     const ends = [{ type: 'Feature', properties: { k: 'start' }, geometry: { type: 'Point', coordinates: all[0] } }, { type: 'Feature', properties: { k: 'end' }, geometry: { type: 'Point', coordinates: all.at(-1) } }];
     map.route(f, [...looseMarks, ...ends]); map.fit([[Math.min(...all.map(p => p[0])), Math.min(...all.map(p => p[1]))], [Math.max(...all.map(p => p[0])), Math.max(...all.map(p => p[1]))]], 40);
     $$('.routecard').forEach(c => c.style.outline = c.id === 'rc-' + id ? '1px solid rgba(255,200,97,.5)' : '');
     if (scroll) $('#rmap').scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
-  Object.entries(R).forEach(([id, rt]) => { const el = $(`[data-prof="${id}"]`); if (el && rt?.edges?.length) C.profile(el, routeProfile(rt), { splits: false, h: 200 }); });
+  Object.entries(R).forEach(([id, rt]) => { const el = $(`[data-prof="${id}"]`); if (el && rt?.edges?.length) C.profile(el, routeProfile(rt), { splits: false, h: 200, onMove: d => map.point(d === null || shown !== id ? null : pointAt(routeLine(rt), d)) }); });
   $$('[data-show]').forEach(b => b.onclick = () => show(b.dataset.show));
   let cap = pre.cap;
   const setCap = c => { cap = c; $$('#pc button').forEach(x => { x.classList.toggle('on', +x.dataset.c === c); x.setAttribute('aria-pressed', String(+x.dataset.c === c)); }); };
@@ -425,7 +440,7 @@ async function routesPage(asked) {
   const go = (scroll = true) => {
     const from = placeById.get($('#pf').value), to = placeById.get($('#pt').value), out = $('#pres'), list = $('#psteps'); list.innerHTML = '';
     history.replaceState(null, '', `#/itineraires?de=${from.id}&a=${to.id}&c=${cap}`); if (ONE) shown = location.hash.slice(2);
-    const empty = text => { R.plan = null; map.route?.([], looseMarks); out.innerHTML = `<p class="warnline">${text}</p>`; }; // no old route left on the map
+    const empty = text => { R.plan = null; map.point(null); map.route?.([], looseMarks); out.innerHTML = `<p class="warnline">${text}</p>`; }; // no old route left on the map
     if (from.id === to.id || from.nodes.some(n => to.nodes.includes(n))) return empty(L('Le départ et l’arrivée sont au même endroit.', 'Start and finish are the same place.'));
     // first a way on runs not reported closed, on the wished colour; else the usual way, said to be closed
     const isShut = id => !!ST?.isShut(id), usual = planRoute(G, from.nodes, to.nodes, cap), now = usual && planRoute(G, from.nodes, to.nodes, cap, isShut), rt = now || usual;

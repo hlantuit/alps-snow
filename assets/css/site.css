@@ -166,3 +166,5 @@
   .cam .play::before { content: none; }
   .maplibregl-ctrl-group button { width: 44px !important; height: 44px !important; }
 }
+/* the point that follows the reader along a run's profile (basemap.js, api.point) */
+.run-spot { width: 20px; height: 20px; box-sizing: border-box; border-radius: 50%; background: #fff; border: 5px solid #11181f; outline: 2px solid #fff; pointer-events: none; z-index: 5; }

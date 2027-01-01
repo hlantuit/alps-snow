@@ -26,6 +26,7 @@ export function initOne(state) {
   new IntersectionObserver((es, io) => { if (es.some(e => e.isIntersecting)) { io.disconnect(); runsApp(); } }, { rootMargin: '700px 0px' }).observe($('runs'));
   mapTools();
   document.addEventListener('click', links);
+  document.addEventListener('run-spot', e => { base()?.point(openId ? e.detail : null); if (openId && e.detail) reveal(e.detail); }); // the reader goes along the run's profile
   $('run-close').onclick = close;
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && openId) close(); });
   addEventListener('hashchange', e => { const was = new URL(e.oldURL).hash; if (runOf() && !isRun(was)) before = was; sync(); });
@@ -52,6 +53,7 @@ function sync() {
   if (location.hash.startsWith('#/')) runsApp();
   const id = runOf(), p = $('run-panel');
   if (id === openId) return;
+  base()?.point(null);
   if (id) {
     if (!openId) opener = document.activeElement;
     $('run-full').href = pageUrl('pistes', id);
@@ -63,7 +65,20 @@ function sync() {
       b.focus(id, PHONE.matches ? 50 : { top: 90, bottom: 90, left: Math.min(440, innerWidth * 0.3), right: Math.min(540, innerWidth * 0.42) });
     });
   } else { p.hidden = true; base()?.select(null); opener?.focus?.({ preventScroll: true }); opener = null; }
-  openId = id;
+  openId = id; shownFor = null;
+  if (!id && wasAt !== null) { scrollTo({ top: wasAt, behavior: 'instant' }); wasAt = null; }
+}
+// the reader goes along the profile but the point is off the screen or under the panel: the page behind brings the map, and the
+// run into the part left free. Once per run; closing it puts the page back
+let shownFor = null, wasAt = null;
+function reveal(ll) {
+  const b = base(); if (!b?.ready || shownFor === openId) return; shownFor = openId;
+  const box = b.map.getContainer().getBoundingClientRect(), pan = $('run-panel').getBoundingClientRect(), q = b.map.project(ll), low = PHONE.matches;
+  const x = box.left + q.x, y = box.top + q.y, right = low ? innerWidth : pan.left, bottom = low ? pan.top : innerHeight;
+  if (x > 15 && x < right - 15 && y > 15 && y < bottom - 15 && q.y > 0 && q.y < box.height) return;
+  wasAt ??= scrollY; scrollBy({ top: box.top, behavior: 'instant' });
+  const free = Math.max(0, box.height - bottom);
+  b.focus(openId, low ? { top: 30, bottom: free + 30, left: 40, right: 40 } : { top: 90, bottom: free + 60, left: Math.min(440, innerWidth * 0.3), right: Math.min(540, innerWidth * 0.42) });
 }
 // back to the address the reader had before opening a run, without moving the page
 function close() { history.pushState(null, '', location.pathname + location.search + before); sync(); }

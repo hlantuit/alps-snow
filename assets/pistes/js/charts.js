@@ -17,7 +17,7 @@ function showTip(ev, html) { const t = tip(); t.innerHTML = html; t.hidden = fal
 const hideTip = () => { tip().hidden = true; };
 
 // Elevation profile coloured by slope (50 m window). Optional markers: walls, steepest 100 m, split points.
-export function profile(el, P, { walls = [], s100at = null, splits = true, h = 270 } = {}) {
+export function profile(el, P, { walls = [], s100at = null, splits = true, h = 270, onMove = () => {} } = {}) {
   const narrow = el.clientWidth < 560;
   const F = frame(el, { w: narrow ? 520 : 760, h: narrow ? 300 : h, m: { t: 18, r: 12, b: 32, l: 46 } });
   const x = d3.scaleLinear().domain([0, P.at(-1)[0]]).range([0, F.iw]);
@@ -41,10 +41,12 @@ export function profile(el, P, { walls = [], s100at = null, splits = true, h = 2
   F.g.append('text').attr('x', -40).attr('y', -6).style('font-size', '10px').text(L('altitude (m)', 'elevation (m)'));
   // hover
   const cur = F.g.append('g').style('display', 'none'); cur.append('line').attr('y1', 0).attr('y2', F.ih).attr('stroke', '#b3bec8').attr('stroke-dasharray', '2 3'); cur.append('circle').attr('r', 4).attr('fill', '#f3f5f6');
-  F.g.append('rect').attr('width', F.iw).attr('height', F.ih).attr('fill', 'transparent')
-    .on('mousemove touchmove', ev => { const [mx] = d3.pointer(ev); const d = x.invert(mx); const p = P.reduce((b, q) => (Math.abs(q[0] - d) < Math.abs(b[0] - d) ? q : b)); cur.style('display', null).attr('transform', `translate(${x(p[0])},0)`); cur.select('circle').attr('cy', y(p[1]));
+  // onMove(distance): the point on the map follows (null: gone). Pointer events: a finger works too, sideways; up and down still scrolls
+  el.style.touchAction = 'pan-y'; let gone = 0; const leave = () => { cur.style('display', 'none'); hideTip(); onMove(null); };
+  F.g.append('rect').attr('width', F.iw).attr('height', F.ih).attr('fill', 'transparent').style('touch-action', 'pan-y')
+    .on('pointermove pointerdown', ev => { const [mx] = d3.pointer(ev); const d = x.invert(mx); const p = P.reduce((b, q) => (Math.abs(q[0] - d) < Math.abs(b[0] - d) ? q : b)); cur.style('display', null).attr('transform', `translate(${x(p[0])},0)`); cur.select('circle').attr('cy', y(p[1])); clearTimeout(gone); onMove(p[0]);
       showTip(ev, `${len(p[0])} · ${fmt(p[1])} m<br>${L('pente', 'slope')} <b>${deg(p[2])}</b> (${fmt(Math.tan(p[2] * Math.PI / 180) * 100)} %)`); })
-    .on('mouseleave touchend', () => { cur.style('display', 'none'); hideTip(); });
+    .on('pointerleave pointercancel', ev => { if (ev.pointerType === 'mouse') leave(); else gone = setTimeout(leave, 2500); });
 }
 export function slopeScale(el) {
   el.innerHTML = SLOPE_BINS.map(([lo, c], i) => `<span><i style="background:${c}"></i>${i === SLOPE_BINS.length - 1 ? '≥ ' + lo : lo + '–' + SLOPE_BINS[i + 1][0]}°</span>`).join('') + `<span><i style="background:rgba(226,101,63,.25)"></i>${L('mur (≥ 25° sur 30 m)', 'steep pitch (≥ 25° over 30 m)')}</span>`;

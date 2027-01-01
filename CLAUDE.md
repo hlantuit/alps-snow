@@ -346,6 +346,8 @@ The owner is a permafrost / Arctic scientist (AWI): technical is fine, keep mess
   buildings loaded only from zoom 12.5 and never on mini maps, the runs from `<area>/pistes/data/pistes.geojson`,
   hover halo, click). `assets/js/map.js` adds the snow layers (a run click opens its page); `assets/pistes/js/map.js`
   adds routes, marks and "locate me".
+- **A point on the map follows the profile** (owner, 1 Jan 2027): `assets/pistes/js/run-line.js` finds the line of the profile again from `graph.json` (start, end, length, altitudes of the junctions), since a run on the map can have branches. Found for
+  12 812 of 12 864 runs; the others, drawn with gaps in OSM, get no point rather than one on the wrong branch. `api.point()` in basemap.js; on village pages the event `run-spot` and `reveal()` in one.js bring the map into view once per run. Works for route profiles too.
 - **Major mountains** (owner, 17 Dec 2026): the 17 peaks of `assets/js/major-peaks.js` (same list as the ski atlas; do not add any) are named on
   every map whose view they fall in. Resort maps: `labelMajorPeaks` in basemap.js, never hidden, a colliding summit or lift-station label goes instead.
   Home map: `nameSummits` in home.js places them after Les Sybelles and before the other resorts. No names on mini maps.

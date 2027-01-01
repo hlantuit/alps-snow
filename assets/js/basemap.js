@@ -315,6 +315,14 @@ export function createBaseMap(container, opts = {}) {
   const fidOf = id => api.pistes ? api.pistes.features.findIndex(f => f.properties.id === id) : -1;
   api.select = id => { if (selId !== null && selId >= 0) map.setFeatureState({ source: 'pistes', id: selId }, { sel: false }); selId = id ? fidOf(id) : null; if (selId !== null && selId >= 0) map.setFeatureState({ source: 'pistes', id: selId }, { sel: true }); };
   api.bboxOf = id => { const f = api.pistes.features[fidOf(id)]; const c = f.geometry.coordinates.flat(); return [[Math.min(...c.map(p => p[0])), Math.min(...c.map(p => p[1]))], [Math.max(...c.map(p => p[0])), Math.max(...c.map(p => p[1]))]]; };
+  // the point that follows the reader along a run's profile; null takes it away
+  let spot = null;
+  api.point = ll => {
+    if (!ll) { spot?.remove(); spot = null; return; }
+    if (spot) { spot.setLngLat(ll); return; }
+    const el = document.createElement('div'); el.className = 'run-spot'; el.setAttribute('aria-hidden', 'true');
+    spot = new maplibregl.Marker({ element: el }).setLngLat(ll).addTo(map);
+  };
   api.fit = (b, padding = 60) => map.fitBounds(b, { padding, duration: 700, maxZoom: 15.2 });
   api.focus = (id, padding) => { api.select(id); api.fit(api.bboxOf(id), padding); };
   // dim every run that does not pass the filter
