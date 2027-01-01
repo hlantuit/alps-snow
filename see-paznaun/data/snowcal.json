@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-24T22:02:52.896Z",
+ "generated": "2027-01-01T15:04:11.295Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.212,
-  "dT": -0.813,
-  "grad": 0.2,
-  "ddfW": 0.5,
+  "k": 1.325,
+  "dT": -0.438,
+  "grad": 0.138,
+  "ddfW": 0.438,
   "ddfS": 3.5,
-  "twMid": 0.219,
-  "tauCold": 131.25,
-  "rhoCold": 360
+  "twMid": 0.25,
+  "tauCold": 127.5,
+  "rhoCold": 365
  },
  "defaults": {
   "k": 1,
@@ -185,18 +185,18 @@
   },
   {
    "winter": "2026-27",
-   "observations": 554,
+   "observations": 606,
    "stations": 7
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 27.7,
-    "calibrated": 13
+    "default": 27.8,
+    "calibrated": 12.9
    },
    "live": {
-    "default": 9.1,
+    "default": 9.2,
     "calibrated": 9.6
    }
   },
@@ -206,21 +206,21 @@
     "n": 895,
     "free": {
      "default": 6.5,
-     "calibrated": 5.5
+     "calibrated": 5.2
     },
     "live": {
      "default": 5.9,
-     "calibrated": 5.3
+     "calibrated": 4.7
     },
     "params": {
-     "k": 1.212,
-     "dT": -1.25,
-     "grad": 0.188,
-     "ddfW": 0.875,
-     "ddfS": 3.875,
-     "twMid": 0.063,
-     "tauCold": 135,
-     "rhoCold": 360
+     "k": 1.35,
+     "dT": -0.625,
+     "grad": 0.113,
+     "ddfW": 0.625,
+     "ddfS": 3.5,
+     "twMid": 0.156,
+     "tauCold": 131.25,
+     "rhoCold": 365
     }
    },
    {
@@ -235,13 +235,13 @@
      "calibrated": 12.5
     },
     "params": {
-     "k": 1.425,
-     "dT": -0.063,
-     "grad": 0.2,
-     "ddfW": 0.125,
-     "ddfS": 3.5,
-     "twMid": 0.313,
-     "tauCold": 97.5,
+     "k": 1.45,
+     "dT": 0.125,
+     "grad": 0.188,
+     "ddfW": 0.1,
+     "ddfS": 3.375,
+     "twMid": 0.344,
+     "tauCold": 101.25,
      "rhoCold": 380
     }
    },
@@ -262,8 +262,8 @@
      "grad": 0.2,
      "ddfW": 0.563,
      "ddfS": 3.5,
-     "twMid": 0.094,
-     "tauCold": 131.25,
+     "twMid": 0.063,
+     "tauCold": 138.75,
      "rhoCold": 355
     }
    },
@@ -272,33 +272,33 @@
     "n": 1564,
     "free": {
      "default": 28.5,
-     "calibrated": 15.1
+     "calibrated": 15
     },
     "live": {
      "default": 9.7,
-     "calibrated": 9.5
+     "calibrated": 9.6
     },
     "params": {
-     "k": 1.413,
+     "k": 1.337,
      "dT": -0.75,
-     "grad": 0.063,
-     "ddfW": 1.25,
-     "ddfS": 4.125,
-     "twMid": 0.688,
-     "tauCold": 108.75,
-     "rhoCold": 365
+     "grad": 0.1,
+     "ddfW": 1.063,
+     "ddfS": 4,
+     "twMid": 0.625,
+     "tauCold": 127.5,
+     "rhoCold": 362.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 554,
+    "n": 606,
     "free": {
-     "default": 13.1,
-     "calibrated": 9
+     "default": 15.1,
+     "calibrated": 9.5
     },
     "live": {
-     "default": 8.8,
-     "calibrated": 8.9
+     "default": 9.2,
+     "calibrated": 9.3
     },
     "params": {
      "k": 1.438,
@@ -323,32 +323,32 @@
      "name": "St.Anton am Arlberg",
      "z": 1304,
      "n": 174,
-     "rmse": 6.9,
-     "bias": -1.4
+     "rmse": 7,
+     "bias": -1.7
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
      "n": 174,
-     "rmse": 6.9,
-     "bias": -1.4
+     "rmse": 7,
+     "bias": -1.7
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 188,
-     "rmse": 3.6,
-     "bias": 2
+     "rmse": 3.4,
+     "bias": 1.8
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 188,
-     "rmse": 3.6,
-     "bias": 2
+     "rmse": 3.4,
+     "bias": 1.8
     },
     {
      "id": "50",
@@ -356,7 +356,7 @@
      "z": 796,
      "n": 171,
      "rmse": 0.7,
-     "bias": 0
+     "bias": 0.1
     }
    ]
   },
@@ -368,55 +368,55 @@
      "name": "Ravaischer Salaas",
      "z": 2512,
      "n": 254,
-     "rmse": 18.8,
-     "bias": -3.4
+     "rmse": 17.4,
+     "bias": -2.5
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 258,
-     "rmse": 20.7,
-     "bias": 12.4
+     "rmse": 21,
+     "bias": 12.6
     },
     {
      "id": "119",
      "name": "St.Anton am Arlberg",
      "z": 1304,
      "n": 215,
-     "rmse": 12.7,
-     "bias": -2.6
+     "rmse": 12.3,
+     "bias": -3
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
      "n": 215,
-     "rmse": 12.7,
-     "bias": -2.6
+     "rmse": 12.3,
+     "bias": -3
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 205,
-     "rmse": 9.3,
-     "bias": 5.4
+     "rmse": 8.7,
+     "bias": 5
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 205,
-     "rmse": 9.3,
-     "bias": 5.4
+     "rmse": 8.7,
+     "bias": 5
     },
     {
      "id": "50",
      "name": "Landeck",
      "z": 796,
      "n": 215,
-     "rmse": 2.3,
+     "rmse": 2.4,
      "bias": -0.1
     }
    ]
@@ -429,48 +429,48 @@
      "name": "Ravaischer Salaas",
      "z": 2512,
      "n": 257,
-     "rmse": 12.3,
-     "bias": -3.8
+     "rmse": 12.5,
+     "bias": -4.9
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 257,
-     "rmse": 12,
-     "bias": 6.1
+     "rmse": 11.4,
+     "bias": 4.4
     },
     {
      "id": "119",
      "name": "St.Anton am Arlberg",
      "z": 1304,
      "n": 225,
-     "rmse": 9.4,
-     "bias": -4
+     "rmse": 9.2,
+     "bias": -4.1
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
      "n": 225,
-     "rmse": 9.4,
-     "bias": -4
+     "rmse": 9.2,
+     "bias": -4.1
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 3.7,
-     "bias": 0.9
+     "rmse": 3.5,
+     "bias": 0.8
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 198,
-     "rmse": 3.7,
-     "bias": 0.9
+     "rmse": 3.5,
+     "bias": 0.8
     },
     {
      "id": "50",
@@ -478,7 +478,7 @@
      "z": 796,
      "n": 205,
      "rmse": 0.7,
-     "bias": 0.1
+     "bias": 0
     }
    ]
   },
@@ -491,47 +491,47 @@
      "z": 2512,
      "n": 257,
      "rmse": 17.8,
-     "bias": -4.4
+     "bias": -4
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
      "n": 257,
-     "rmse": 21.6,
-     "bias": -16.3
+     "rmse": 22,
+     "bias": -16.6
     },
     {
      "id": "119",
      "name": "St.Anton am Arlberg",
      "z": 1304,
      "n": 221,
-     "rmse": 14.6,
-     "bias": -7.3
+     "rmse": 14.1,
+     "bias": -6.9
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
      "n": 221,
-     "rmse": 14.6,
-     "bias": -7.3
+     "rmse": 14.1,
+     "bias": -6.9
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
      "n": 202,
-     "rmse": 3.9,
-     "bias": 0.7
+     "rmse": 4,
+     "bias": 1.2
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
      "n": 202,
-     "rmse": 3.9,
-     "bias": 0.7
+     "rmse": 4,
+     "bias": 1.2
     },
     {
      "id": "50",
@@ -539,7 +539,7 @@
      "z": 796,
      "n": 204,
      "rmse": 2.7,
-     "bias": -0.4
+     "bias": -0.3
     }
    ]
   },
@@ -550,57 +550,57 @@
      "id": "SMN2",
      "name": "Ravaischer Salaas",
      "z": 2512,
-     "n": 81,
-     "rmse": 14.2,
-     "bias": 10.4
+     "n": 88,
+     "rmse": 14.3,
+     "bias": 10.5
     },
     {
      "id": "VIN2",
      "name": "Alpetta",
      "z": 2729,
-     "n": 81,
-     "rmse": 18.4,
-     "bias": -4.7
+     "n": 88,
+     "rmse": 19.8,
+     "bias": -7
     },
     {
      "id": "119",
      "name": "St.Anton am Arlberg",
      "z": 1304,
-     "n": 79,
-     "rmse": 2.8,
+     "n": 86,
+     "rmse": 3,
      "bias": 1.1
     },
     {
      "id": "14302",
      "name": "St. Anton am Arlberg",
      "z": 1304,
-     "n": 79,
-     "rmse": 2.8,
+     "n": 86,
+     "rmse": 3,
      "bias": 1.1
     },
     {
      "id": "121",
      "name": "Nauders",
      "z": 1330,
-     "n": 78,
-     "rmse": 2.2,
-     "bias": 0.3
+     "n": 86,
+     "rmse": 2.6,
+     "bias": -0.4
     },
     {
      "id": "17102",
      "name": "Nauders",
      "z": 1330,
-     "n": 78,
-     "rmse": 2.2,
-     "bias": 0.3
+     "n": 86,
+     "rmse": 2.6,
+     "bias": -0.4
     },
     {
      "id": "50",
      "name": "Landeck",
      "z": 796,
-     "n": 78,
-     "rmse": 2.6,
-     "bias": -0.6
+     "n": 86,
+     "rmse": 2.5,
+     "bias": -0.5
     }
    ]
   }
