@@ -94,7 +94,7 @@ function mapTools() {
   runStatus().then(async st => {
     if (!st?.running) return;
     const t = document.createElement('label'); t.className = 'toggle on run-shut';
-    t.innerHTML = `<input type="checkbox" checked><span>${esc(L('Pistes fermées en pâle', 'Closed runs pale'))}<small>${esc(st.when)}</small></span>`;
+    t.innerHTML = `<input type="checkbox" checked><span>${esc(L('Pistes fermées estompées', 'Closed runs pale'))}<small>${esc(st.when)}</small></span>`;
     find.append(t); const box = t.querySelector('input'), m = await base()?.loaded;
     const draw = () => { t.classList.toggle('on', box.checked); m?.shut(id => box.checked && st.isShut(id)); };
     box.onchange = draw; draw();

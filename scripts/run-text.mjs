@@ -38,8 +38,8 @@ export function runText({ run: r, dom, here, alps, village, lang, esc, fmtN, lin
   else if (r.share[25] >= 1) s.push(L('La pente dépasse 25° sur {0} % de la longueur.', 'The slope exceeds 25° over {0}% of the length.', n(r.share[25])));
   else s.push(L('La pente dépasse 15° sur {0} % de la longueur.', 'The slope exceeds 15° over {0}% of the length.', n(r.share[15])));
   if (w.length > 1) s.push(L('{0} passages restent au-dessus de 25° sur au moins 30 m ; le plus long fait {1} m.', '{0} pitches stay above 25° for at least 30 m; the longest is {1} m.', w.length, n(Math.max(...w))));
-  if (r.flats.length === 1) s.push(L('Un replat de {0} m demande de garder de la vitesse.', 'One flat stretch of {0} m calls for keeping your speed.', n(r.flats[0][1] - r.flats[0][0])));
-  else if (r.flats.length) s.push(L('{0} replats de plus de 60 m demandent de garder de la vitesse.', '{0} flat stretches of over 60 m call for keeping your speed.', r.flats.length));
+  if (r.flats.length === 1) s.push(L('Gardez de la vitesse pour franchir un replat de {0} m.', 'One flat stretch of {0} m calls for keeping your speed.', n(r.flats[0][1] - r.flats[0][0])));
+  else if (r.flats.length) s.push(L('Gardez de la vitesse : elle compte {0} replats de plus de 60 m.', '{0} flat stretches of over 60 m call for keeping your speed.', r.flats.length));
   else if (r.len >= 1000) s.push(L('Elle n’a aucun replat de plus de 60 m.', 'It has no flat stretch of over 60 m.'));
   if (r.flag > 0) s.push(L('D’après la pente seule, elle est plus difficile que sa couleur.', 'Judging by slope alone, it is harder than its colour.'));
   else if (r.flag < 0) s.push(L('D’après la pente seule, elle est plus facile que sa couleur.', 'Judging by slope alone, it is easier than its colour.'));
@@ -57,9 +57,9 @@ export function runText({ run: r, dom, here, alps, village, lang, esc, fmtN, lin
 
   h(L('La neige', 'Snow')); const q = [];
   q.push(`${[L('Enneigement fragile', 'Fragile snow cover'), L('Enneigement plutôt fragile', 'Rather fragile snow cover'), L('Enneigement moyen', 'Average snow cover'), L('Enneigement plutôt sûr', 'Rather reliable snow cover'), L('Enneigement très sûr', 'Very reliable snow cover')][r.snow.idx - 1]}.`);
-  q.push(L('Le bas de la piste ({0} m) se comporte comme un terrain plat à <b>{1} m</b> une fois son exposition au soleil prise en compte.', 'The lower part ({0} m) behaves like flat ground at <b>{1} m</b> once its sun exposure is accounted for.', n(r.snow.zLow), n(r.snow.effZ)));
+  q.push(L('Compte tenu de son ensoleillement, le bas de la piste ({0} m) se comporte comme un terrain plat à <b>{1} m</b>.', 'The lower part ({0} m) behaves like flat ground at <b>{1} m</b> once its sun exposure is accounted for.', n(r.snow.zLow), n(r.snow.effZ)));
   const sp = village && snowOf(dom, village), c5 = z => { const v = depthAt(sp, z); return n(v < 10 ? Math.round(v) : Math.round(v / 5) * 5); };
-  if (sp) q.push(esc(L('Notre modèle donne, le {0}, environ {1} cm de neige au sol à {2} m et {3} cm à {4} m, sur terrain plat et sans neige de culture.', 'Our model gives about {1} cm of snow on the ground at {2} m and {3} cm at {4} m on {0}, on flat ground and without snowmaking.',
+  if (sp) q.push(esc(L('Le {0}, notre modèle estime la neige au sol à environ {1} cm à {2} m et {3} cm à {4} m, sur terrain plat et sans neige de culture.', 'Our model gives about {1} cm of snow on the ground at {2} m and {3} cm at {4} m on {0}, on flat ground and without snowmaking.',
     new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang === 'de' ? 'de-CH' : lang, { day: 'numeric', month: 'long', timeZone: 'Europe/Paris' }).format(new Date(sp.time)), c5(r.top), n(r.top), c5(r.bottom), n(r.bottom))));
   p(q);
 

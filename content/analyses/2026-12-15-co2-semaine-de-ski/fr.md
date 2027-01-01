@@ -5,7 +5,7 @@ time: 21:00
 ---
 ## Moins qu’une semaine de plage en avion
 
-Le ski a mauvaise réputation pour le climat : canons à neige, dameuses, remontées qui tournent toute la journée. Nous avons donc additionné une semaine entière pour une personne, avec le trajet, sept nuits et les remontées. De Paris aux Sybelles en voiture, à trois, on arrive à environ **{{n:c-paris-car}} kg de CO₂e**. En train, environ **{{n:c-paris-train}} kg**. Une semaine à Majorque en avion : environ **{{n:c-paris-mallorca}} kg**, soit {{n:c-ratio-car}} semaines de ski en voiture.
+Le ski a mauvaise réputation pour le climat : canons à neige, dameuses, remontées qui tournent toute la journée. Nous avons donc fait le compte d’une semaine entière pour une personne : le trajet, sept nuits et les remontées. De Paris aux Sybelles en voiture, à trois, on arrive à environ **{{n:c-paris-car}} kg de CO₂e**. En train, environ **{{n:c-paris-train}} kg**. Une semaine à Majorque en avion : environ **{{n:c-paris-mallorca}} kg**, soit {{n:c-ratio-car}} semaines de ski en voiture.
 
 Choisissez votre ville et votre domaine :
 
@@ -15,9 +15,9 @@ Nous avons fait le calcul pour {{n:c-cities}} villes et {{n:c-areas}} domaines s
 
 ## C’est l’avion, pas le ski
 
-Les remontées, le damage et la neige de culture font environ {{n:c-play}} kg pour la semaine, {{n:c-play-share}} du total depuis Paris en voiture. Le trajet pèse trois fois plus.
+Les remontées, le damage et la neige de culture représentent environ {{n:c-play}} kg pour la semaine, {{n:c-play-share}} du total depuis Paris en voiture. Le trajet pèse trois fois plus.
 
-La plage n’est pas coupable non plus. Aller de Paris à la Méditerranée en voiture donne environ {{n:c-paris-sea-car}} kg pour la semaine, à peu près comme la semaine de ski en voiture. Ce qui change tout, c’est l’avion : {{n:c-paris-mallorca-travel}} kg pour les vols vers Majorque, {{n:c-paris-canaries-travel}} kg pour les Canaries, {{n:c-paris-maldives-travel}} kg pour les Maldives. Une semaine aux Maldives vaut environ {{n:c-ratio-maldives}} semaines de ski en voiture.
+La plage n’est pas coupable non plus. Une semaine au bord de la Méditerranée, en voiture depuis Paris, revient à environ {{n:c-paris-sea-car}} kg, à peu près autant que la semaine de ski en voiture. Ce qui change tout, c’est l’avion : {{n:c-paris-mallorca-travel}} kg pour les vols vers Majorque, {{n:c-paris-canaries-travel}} kg pour les Canaries, {{n:c-paris-maldives-travel}} kg pour les Maldives. Une semaine aux Maldives équivaut à environ {{n:c-ratio-maldives}} semaines de ski en voiture.
 
 C’est vrai aussi pour ceux qui prennent l’avion pour aller skier. De Londres aux Sybelles, la semaine passe de {{n:c-london-train}} kg en train à {{n:c-london-plane}} kg en avion.
 
@@ -25,11 +25,11 @@ C’est vrai aussi pour ceux qui prennent l’avion pour aller skier. De Londres
 
 ## Trois choses qui comptent
 
-- **Remplir la voiture.** Seul au volant depuis Paris, la semaine passe de {{n:c-paris-car}} à {{n:c-paris-alone}} kg. L’avantage sur Majorque ne tient alors plus que dans {{n:c-win-car1}} des cas, au lieu de presque tous.
+- **Remplir la voiture.** Si vous partez seul de Paris, la semaine passe de {{n:c-paris-car}} à {{n:c-paris-alone}} kg. L’avantage sur Majorque ne tient alors plus que dans {{n:c-win-car1}} des cas, au lieu de presque tous.
 - **Prendre le train ou le car.** Depuis Paris, le trajet passe de {{n:c-paris-car-travel}} kg en voiture à environ {{n:c-paris-train-travel}} kg en train, ou {{n:c-paris-coach-travel}} kg en car.
 - **Rester plus longtemps, partir moins souvent.** Le trajet ne compte qu’une fois, pour un week-end comme pour quinze jours.
 
-## Un autre calcul, le même ordre
+## Un autre calcul, le même classement
 
 En 2018, l’agence autrichienne de l’environnement a comparé sept types de vacances pour des vacanciers autrichiens. Elle trouve 20 kg par jour pour le ski en train, 33 en voiture, et 159 pour des vacances en Espagne en avion. L’étude a été commandée par l’association des remontées mécaniques autrichiennes, mais un été en Autriche en voiture y arrive au même niveau que le ski en voiture. Nous reprenons ses chiffres d’hébergement et d’activités pour une partie de nos valeurs basses et hautes : ce n’est donc pas une vérification tout à fait indépendante.
 
@@ -41,7 +41,7 @@ La nourriture, les skis et les vêtements, et les services de la station (routes
 
 ## Limites
 
-- **Les facteurs changent selon le pays.** Nous prenons le plus bas et le plus haut des chiffres officiels français, allemands, autrichiens et britanniques, et montrons le milieu. Avec le plus haut pour le ski et le plus bas pour Majorque, le résultat tient encore dans {{n:c-win-car3worst}} des cas, à trois dans la voiture.
+- **Les facteurs changent selon le pays.** Nous prenons le plus bas et le plus haut des chiffres officiels français, allemands, autrichiens et britanniques, et affichons la valeur du milieu. Avec le plus haut pour le ski et le plus bas pour Majorque, le résultat tient encore dans {{n:c-win-car3worst}} des cas, à trois dans la voiture.
 - **L’avion réchauffe aussi le climat autrement que par le CO₂**, avec ses traînées et ses oxydes d’azote. Les chiffres officiels en tiennent compte, avec des multiplicateurs différents et encore incertains.
 - **Le train** est supposé parcourir la même distance que la route, avec 40 km de car à la fin. Nous n’avons pas vérifié que chaque trajet en train ou chaque vol existe.
 - **L’hébergement** varie beaucoup : de 3 à 11 kg par nuit et par personne à la montagne, selon le chauffage et l’hôtel.

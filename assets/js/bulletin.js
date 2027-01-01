@@ -147,7 +147,7 @@ export function writeBulletin(g, lang = 'fr') {
   if (mid.length) {
     const sn = mid.filter(x => x.fresh_cm.top >= 3);
     const tNear = near.reduce((a, x) => a + x.t_max, 0) / near.length, tMid = mid.reduce((a, x) => a + x.t_max, 0) / mid.length;
-    const trend = tMid - tNear > 2.5 ? Lin(l, ', en se radoucissant', ', turning milder') : tNear - tMid > 2.5 ? Lin(l, ', en se refroidissant', ', turning colder') : '';
+    const trend = tMid - tNear > 2.5 ? Lin(l, ', avec un redoux', ', turning milder') : tNear - tMid > 2.5 ? Lin(l, ', avec un refroidissement', ', turning colder') : '';
     if (!sn.length) out.push(Lin(l, "Rien de notable ensuite jusqu'à {0}{1}.", 'Nothing significant after that until {0}{1}.', name(mid[mid.length - 1]), trend));
     else {
       const t = sn.reduce((a, x) => a + x.fresh_cm.top, 0), b = sn.reduce((a, x) => a + x.fresh_cm.base, 0);
@@ -168,7 +168,7 @@ export function writeBulletin(g, lang = 'fr') {
     const q = e.d14;
     const late = D.find(x => x.d >= 7 && x.ensemble_base_cm && x.ensemble_base_cm.chance_1cm_pct >= 50 && x.ensemble_base_cm.p50 >= 2);
     out.push(Lin(l, 'Tendance à 14 jours : {0} ({1} à {2} cm, 8 fois sur 10), {3} de chances de dépasser 30 cm{4}.', '14-day trend: {0} ({1} to {2} cm, 8 times in 10), {3} chance of more than 30 cm{4}.',
-      q.p50 < 1 ? Lin(l, 'pas de neige notable en médiane {0}', 'no significant snow {0} in the median', at) : Lin(l, '≈ {0} cm de neige fraîche {1} en médiane', 'about {0} cm of fresh snow {1} in the median', round5(q.p50), at),
+      q.p50 < 1 ? Lin(l, 'pas de neige notable {0} en médiane', 'no significant snow {0} in the median', at) : Lin(l, '≈ {0} cm de neige fraîche {1} en médiane', 'about {0} cm of fresh snow {1} in the median', round5(q.p50), at),
       q.p10, q.p90, `${e.chance_30cm_in_14d_pct > 95 ? '> 95' : e.chance_30cm_in_14d_pct < 5 ? '< 5' : e.chance_30cm_in_14d_pct} %`, late ? Lin(l, ' ; encore un peu de neige possible vers {0}', '; a little more snow possible around {0}', name(late)) : ''));
   } else {
     const far = D.filter(x => x.d >= 7); const t = far.reduce((a, x) => a + x.fresh_cm.base, 0);

@@ -35,7 +35,7 @@ function when(at) {
   return day(at) === day(Date.now()) ? L('aujourd’hui à {0}', 'today at {0}', h) : L('hier à {0}', 'yesterday at {0}', h);
 }
 export const statusWord = k => ({ open: L('ouverte', 'open'), part: L('partiellement ouverte', 'partly open'), plan: L('ouverture prévue', 'due to open'), closed: L('fermée', 'closed') })[k] || '';
-const openWords = s => (s.early ? L('Pistes annoncées pour la journée, relevé {0}', 'Runs due to open, read {0}', s.when) : s.running ? L('Pistes ouvertes {0}', 'Runs open {0}', s.when) : L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', s.when));
+const openWords = s => (s.early ? L('pistes annoncées pour la journée, relevé {0}', 'Runs due to open, read {0}', s.when) : s.running ? L('pistes ouvertes {0}', 'Runs open {0}', s.when) : L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', s.when));
 const openSum = s => [s.count.open + s.count.part + (s.early ? s.count.plan : 0), s.count.open + s.count.part + s.count.plan + s.count.closed];
 // how many runs are open, for the weather card
 export const openLine = s => (s.running ? `<b class="num">${openSum(s).map(n => fmt(n)).join('/')}</b> ${openWords(s)}` : openWords(s));

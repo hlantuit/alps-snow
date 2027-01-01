@@ -10,7 +10,7 @@ En vol, la cabine d’un avion est maintenue à la pression qui règne vers 2 40
 
 Il se trouve au **Matterhorn Glacier Paradise**, entre Zermatt et Cervinia. La piste bleue **{{n:s-h1-name}}** part à **{{n:s-h1-top}}** et la rouge **{{n:s-z-name}}**, juste à côté, à {{n:s-z-top}}. Au départ, l’air contient {{n:s-air}} de l’oxygène disponible au niveau de la mer.
 
-{{fig:starts-high | La piste qui part le plus haut dans chaque domaine. Le bout droit de la barre est le départ, le bout gauche l’arrivée. Couleur de la barre : celle de la piste ; en jaune, hors des Alpes, les pistes qui partent du haut d’une remontée. Pistes d’au moins 300 m, sans les pistes d’été ni d’entraînement.}}
+{{fig:starts-high | La piste qui part le plus haut dans chaque domaine. L’extrémité droite de la barre marque le départ, la gauche l’arrivée. Couleur de la barre : celle de la piste ; en jaune, hors des Alpes, les pistes qui partent du haut d’une remontée. Pistes d’au moins 300 m, sans les pistes d’été ni d’entraînement.}}
 
 Viennent ensuite **{{n:s-saas-fee-area}}** ({{n:s-saas-fee-name}}, {{n:s-saas-fee-top}}), **{{n:s-les-2-alpes-area}}** ({{n:s-les-2-alpes-name}}, {{n:s-les-2-alpes-top}}) et **{{n:s-espace-killy-area}}** ({{n:s-espace-killy-name}}, {{n:s-espace-killy-top}}). Toutes partent d’un glacier. Des pistes aussi hautes sont rares : {{n:s-3000}} seulement partent au-dessus de 3 000 m, soit {{n:s-3000-pct}} du total, dans {{n:s-3000-areas}} domaines.
 
@@ -27,21 +27,21 @@ Les stations donnent l’altitude de leur point le plus haut. Ce n’est pas tou
 
 Oui, mais de peu. Nous avons mesuré {{n:s-world-n}} domaines hors des Alpes et gardé les pistes qui partent du haut d’une remontée.
 
-- **{{n:s-gulmarg-area}}**, au Cachemire indien, arrive en tête : du haut de sa télécabine, une piste sans nom part à **{{n:s-gulmarg-top}}**, {{n:s-gul-over}} plus haut qu’à Zermatt. Presque tout le terrain autour n’est pas damé.
+- **{{n:s-gulmarg-area}}**, au Cachemire indien, arrive en tête : du haut de sa télécabine, une piste sans nom part à **{{n:s-gulmarg-top}}**, {{n:s-gul-over}} plus haut qu’à Zermatt. Autour, presque rien n’est damé.
 - **{{n:s-breckenridge-area}}**, dans le Colorado, suit : **{{n:s-breckenridge-name}}** part à **{{n:s-breckenridge-top}}**, {{n:s-breck-over}} plus haut qu’à Zermatt. La station donne [12 840 pieds](https://www.breckenridge.com/the-mountain/about-the-mountain/mountain-info.aspx), soit 3 914 m, pour le haut du télésiège.
-- **{{n:s-loveland-area}}** ({{n:s-loveland-top}}), aussi dans le Colorado, **{{n:s-tochal-area}}** ({{n:s-tochal-top}}), au-dessus de Téhéran, et **{{n:s-telluride-area}}** ({{n:s-telluride-top}}) suivent de près. À Telluride, des pistes nommées partent encore plus haut, jusqu’à {{n:s-senior}}, mais il faut y monter à pied.
+- **{{n:s-loveland-area}}** ({{n:s-loveland-top}}), également dans le Colorado, **{{n:s-tochal-area}}** ({{n:s-tochal-top}}), au-dessus de Téhéran, et **{{n:s-telluride-area}}** ({{n:s-telluride-top}}) suivent de près. À Telluride, des pistes nommées partent encore plus haut, jusqu’à {{n:s-senior}}, mais il faut y monter à pied.
 
-Les stations chiliennes au-dessus de Santiago manquent : OpenStreetMap n’a pas leurs pistes. En Chine, des téléphériques montent au-delà de 4 500 m, mais nous n’avons rien trouvé qui montre qu’ils desservent des pistes de ski.
+Les stations chiliennes au-dessus de Santiago manquent : leurs pistes ne figurent pas dans OpenStreetMap. En Chine, des téléphériques montent au-delà de 4 500 m, mais nous n’avons rien trouvé qui montre qu’ils desservent des pistes de ski.
 
 ## Et le plus bas ?
 
-Dans les Alpes, la piste qui finit le plus bas est la **{{n:s-l1-name}}** de **{{n:s-l1-area}}**, en Suisse : elle s’arrête à **{{n:s-l1-low}}**, au village de Wangs. Viennent ensuite {{n:s-l2-area}} ({{n:s-l2-low}}) et {{n:s-l3-area}} ({{n:s-l3-low}}), en Autriche. Entre le départ le plus haut et l’arrivée la plus basse, il y a {{n:s-gap}}, soit environ {{n:s-gap-deg}} d’écart un jour moyen.
+Dans les Alpes, la piste qui finit le plus bas est la **{{n:s-l1-name}}** de **{{n:s-l1-area}}**, en Suisse : elle s’arrête à **{{n:s-l1-low}}**, au village de Wangs. Viennent ensuite {{n:s-l2-area}} ({{n:s-l2-low}}) et {{n:s-l3-area}} ({{n:s-l3-low}}), en Autriche. Entre le départ le plus haut et l’arrivée la plus basse, il y a {{n:s-gap}}, soit environ {{n:s-gap-deg}} d’écart en moyenne.
 
-{{fig:starts-low | La piste qui finit le plus bas dans chaque domaine. Le bout gauche de la barre est l’arrivée, le bout droit le départ (les barres s’arrêtent à 1 500 m). Couleur de la barre : celle de la piste ; en jaune, hors des Alpes.}}
+{{fig:starts-low | La piste qui finit le plus bas dans chaque domaine. L’extrémité gauche de la barre marque l’arrivée, la droite le départ (les barres s’arrêtent à 1 500 m). Couleur de la barre : celle de la piste ; en jaune, hors des Alpes.}}
 
-Le départ le plus bas est plus difficile à désigner, car beaucoup de petits bouts de piste commencent juste au-dessus d’un village. Parmi les pistes d’au moins 1 km, c’est la piste **{{n:s-ls-name}}** de {{n:s-ls-area}}, en Autriche : elle part à {{n:s-ls-top}} et finit à {{n:s-ls-low}}. Le domaine dont le sommet est le plus bas est **{{n:s-peak-area}}**, en Suisse, à {{n:s-peak-m}}.
+Le départ le plus bas est plus difficile à désigner, car beaucoup de petits bouts de piste commencent juste au-dessus d’un village. Parmi les pistes d’au moins 1 km, c’est la piste **{{n:s-ls-name}}** ({{n:s-ls-area}}, en Autriche) : elle part à {{n:s-ls-top}} et finit à {{n:s-ls-low}}. Le domaine dont le sommet est le plus bas est **{{n:s-peak-area}}**, en Suisse, à {{n:s-peak-m}}.
 
-Hors des Alpes, tout peut être plus bas. À {{n:s-wl1-area}}, en Alaska, la piste la plus basse finit à {{n:s-wl1-low}}, presque au niveau de la mer. À Levi, en Laponie finlandaise, la plus haute piste part à {{n:s-levi-top}} : le haut de Levi est à peu près à l’altitude du bas de Pizol. Plus on va vers le nord, plus la neige tient bas.
+Hors des Alpes, on trouve plus bas encore. À {{n:s-wl1-area}}, en Alaska, la piste la plus basse finit à {{n:s-wl1-low}}, presque au niveau de la mer. À Levi, en Laponie finlandaise, la plus haute piste part à {{n:s-levi-top}} : le haut de Levi est à peu près à l’altitude du bas de Pizol. Plus on va vers le nord, plus la neige tient à basse altitude.
 
 ## Méthode
 

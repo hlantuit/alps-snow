@@ -1,5 +1,5 @@
 ---
-title: Records des Alpes : la plus longue, la plus raide, la plus haute, mesurées
+title: Records des Alpes, mesurés : la piste la plus longue, la plus raide, la plus haute
 description: La plus longue descente sans remonter, la plus longue piste, les 100 mètres les plus raides, la verte la plus pentue, la noire la plus douce, le plus long faux plat… Nous avons mesuré les pistes des Alpes une à une, et comparé avec le reste du monde.
 ---
 ## Des records mesurés, pas annoncés
@@ -8,7 +8,7 @@ Chaque station a son record : la plus longue piste, la plus raide, le plus grand
 
 ## La plus longue descente sans remonter
 
-Le nom d’une piste s’arrête souvent avant la descente. À l’Alpe d’Huez, la Sarenne se prolonge par la {{n:r-sar-last}} : de {{n:r-sar-top}} à {{n:r-sar-bottom}}, cela fait {{n:r-sar-km}}, contre {{n:r-black-km}} pour le tracé qui porte son nom. Pour comparer les domaines, mieux vaut donc oublier les noms et chercher la plus longue descente possible sans reprendre de remontée.
+Une piste change souvent de nom avant la fin de la descente. À l’Alpe d’Huez, la Sarenne se prolonge par la {{n:r-sar-last}} : de {{n:r-sar-top}} à {{n:r-sar-bottom}}, cela fait {{n:r-sar-km}}, contre {{n:r-black-km}} pour le tracé qui porte son nom. Pour comparer les domaines, mieux vaut donc oublier les noms et chercher la plus longue descente possible sans reprendre de remontée.
 
 {{fig:records-descent | La plus longue descente de chaque domaine sans prendre de remontée : pistes nommées et liaisons enchaînées, longueur le long de leur axe et dénivelé entre le point le plus haut et le plus bas.}}
 
@@ -20,7 +20,7 @@ Nous suivons le réseau des pistes et des liaisons de croisement en croisement :
 
 ## La plus longue piste nommée
 
-**{{n:r-long-name}}** ({{n:r-long-area}}) est la plus longue piste des Alpes parmi les pistes nommées, telles que nous les avons mesurées : **{{n:r-long-km}}** sur son axe, de {{n:r-long-top}} à {{n:r-long-bottom}}, soit {{n:r-long-drop}} de dénivelé et environ {{n:r-long-min}} à allure tranquille. Le Grand Massif [l’annonce à 14 km](https://www.grand-massif.com/) depuis les Grandes Platières ; la plus longue descente que nous pouvons enchaîner jusqu’au bas de cette piste fait {{n:r-long-chain-km}}. Nous mesurons le long de l’axe de la piste, ce qui donne presque toujours un peu moins que les chiffres des stations.
+**{{n:r-long-name}}** ({{n:r-long-area}}) est, d’après nos mesures, la plus longue piste nommée des Alpes : **{{n:r-long-km}}** sur son axe, de {{n:r-long-top}} à {{n:r-long-bottom}}, soit {{n:r-long-drop}} de dénivelé et environ {{n:r-long-min}} à allure tranquille. Le Grand Massif [l’annonce à 14 km](https://www.grand-massif.com/) depuis les Grandes Platières ; la plus longue descente que nous trouvons jusqu’au bas de cette piste fait {{n:r-long-chain-km}}. Nous mesurons le long de l’axe de la piste, ce qui donne presque toujours un peu moins que les chiffres des stations.
 
 {{fig:records-longest | Les plus longues pistes : longueur mesurée le long de l’axe de chaque piste nommée. Couleur de la barre : couleur de la piste. En jaune, les plus longues hors des Alpes, mesurées sur OpenStreetMap et un relief à 30 m. Code du pays après le nom.}}
 
@@ -33,21 +33,21 @@ Derrière elle, la plus longue de chaque couleur :
 
 ## Le plus grand dénivelé d’une piste
 
-Parmi les pistes nommées, telles que nous les avons mesurées, le record revient à **{{n:r-drop1-name}}** ({{n:r-drop1-area}}) : {{n:r-drop1-m}}. Viennent ensuite **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} en {{n:r-drop2-km}}) et **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). La Parsenn, au-dessus de Davos, est plus longue et descend davantage : la station [la présente comme une seule piste de 12 km](https://www.davos.ch/en/discover/mountains/parsenn), du Weissfluhgipfel à Küblis. OpenStreetMap la découpe en plusieurs pistes de noms différents ; elle compte donc parmi les descentes ci-dessus.
+Parmi les pistes nommées, et d’après nos mesures, le record revient à **{{n:r-drop1-name}}** ({{n:r-drop1-area}}) : {{n:r-drop1-m}}. Viennent ensuite **{{n:r-drop2-name}}** ({{n:r-drop2-area}}, {{n:r-drop2-m}} en {{n:r-drop2-km}}) et **{{n:r-drop3-name}}** ({{n:r-drop3-area}}, {{n:r-drop3-m}}). La Parsenn, au-dessus de Davos, est plus longue et descend davantage : la station [la présente comme une seule piste de 12 km](https://www.davos.ch/en/discover/mountains/parsenn), du Weissfluhgipfel à Küblis. OpenStreetMap la découpe en plusieurs pistes de noms différents ; elle compte donc parmi les descentes ci-dessus.
 
 ## Les 100 mètres les plus raides
 
-Pour la raideur, nous gardons les 100 mètres les plus raides de chaque piste d’au moins 300 m. Le record des Alpes est **{{n:r-steep1-name}}** ({{n:r-steep1-area}}) : **{{n:r-steep1-deg}}** sur 100 m. Les premiers par pays :
+Pour la raideur, nous retenons les 100 mètres les plus raides de chaque piste d’au moins 300 m. Le record des Alpes revient à **{{n:r-steep1-name}}** ({{n:r-steep1-area}}) : **{{n:r-steep1-deg}}** sur 100 m. Les plus raides par pays :
 
 - France : **{{n:r-steepfr-name}}** ({{n:r-steepfr-area}}), {{n:r-steepfr-deg}} ;
 - Suisse : **{{n:r-steepch-name}}** ({{n:r-steepch-area}}), {{n:r-steepch-deg}} ;
 - Italie : **{{n:r-steepit-name}}** ({{n:r-steepit-area}}), {{n:r-steepit-deg}}.
 
-{{n:r-over35}} pistes dépassent 35° sur 100 m. À ces pentes, la neige ne tient pas toujours et beaucoup ne sont pas damées : ce sont des itinéraires, des couloirs, des murs de compétition.
+{{n:r-over35}} pistes dépassent 35° sur 100 m. Sur de telles pentes, la neige ne tient pas toujours, et beaucoup de ces pistes ne sont pas damées : ce sont des itinéraires, des couloirs, des murs de compétition.
 
-{{fig:records-steepest | Les pistes des Alpes dont les 100 mètres les plus raides sont les plus pentus (pistes d’au moins 300 m). Couleur de la barre : couleur de la piste. Les Sybelles : leur piste la plus raide.}}
+{{fig:records-steepest | Les pistes des Alpes les plus raides sur 100 mètres (pistes d’au moins 300 m). Couleur de la barre : couleur de la piste. Les Sybelles : leur piste la plus raide.}}
 
-Une pente mesurée sur un tracé OpenStreetMap peut être un peu forcée quand le trait passe à côté de la piste damée, sur un talus. Les records ci-dessus restent cohérents sur 50 m et sur 100 m, mais quelques degrés de moins sur le terrain ne seraient pas une surprise.
+Une pente mesurée sur un tracé OpenStreetMap peut être un peu surestimée quand le tracé passe à côté de la piste damée, sur un talus. Les records ci-dessus restent cohérents sur 50 m et sur 100 m, mais il ne serait pas surprenant de trouver quelques degrés de moins sur le terrain.
 
 ## Les couleurs qui trompent
 
@@ -72,7 +72,7 @@ Mi-décembre, **{{n:r-sun-name}}** ({{n:r-sun-area}}) reçoit {{n:r-sun-h}} de s
 
 ## Les remontées
 
-- La plus longue : **{{n:r-lift1-name}}** ({{n:r-lift1-area}}), {{n:r-lift1-km}} le long du câble pour {{n:r-lift1-rise}} de montée.
+- La plus longue : **{{n:r-lift1-name}}** ({{n:r-lift1-area}}), {{n:r-lift1-km}} le long du câble pour {{n:r-lift1-rise}} de dénivelé.
 - Celle qui monte le plus : **{{n:r-rise1-name}}** ({{n:r-rise1-area}}), {{n:r-rise1-m}}.
 
 ## Et dans le reste du monde ?
@@ -81,8 +81,8 @@ Hors des Alpes, sur les {{n:r-world-n}} domaines mesurés :
 
 - La plus longue piste est au Canada : **{{n:r-w-long-name}}** ({{n:r-w-long-area}}), **{{n:r-w-long-km}}** pour {{n:r-w-long-drop}} de dénivelé, plus longue que {{n:r-long-name}}. Derrière elle, **{{n:r-w-long2-name}}** ({{n:r-w-long2-area}}, {{n:r-w-long2-cc}}), {{n:r-w-long2-km}}.
 - La piste qui part le plus haut est aux États-Unis : **{{n:r-w-high-name}}** ({{n:r-w-high-area}}), à {{n:r-w-high-m}}, plus haut que {{n:r-high-name}} ({{n:r-high-m}}).
-- Le plus grand dénivelé d’un domaine reste alpin : {{n:r-w-vert-area}} atteint {{n:r-w-vert-m}} et {{n:r-w-vert2-area}} {{n:r-w-vert2-m}}, loin des plus de 2 000 m de plusieurs domaines des Alpes.
-- Les remontées aussi : la plus longue hors des Alpes, **{{n:r-w-lift-name}}** ({{n:r-w-lift-area}}), fait {{n:r-w-lift-km}} ; celle qui monte le plus, **{{n:r-w-rise-name}}** ({{n:r-w-rise-area}}), {{n:r-w-rise-m}}.
+- Le plus grand dénivelé d’un domaine reste alpin : {{n:r-w-vert-area}} atteint {{n:r-w-vert-m}} et {{n:r-w-vert2-area}} {{n:r-w-vert2-m}}, alors que plusieurs domaines des Alpes dépassent 2 000 m.
+- De même pour les remontées : la plus longue hors des Alpes, **{{n:r-w-lift-name}}** ({{n:r-w-lift-area}}), fait {{n:r-w-lift-km}} ; celle qui monte le plus, **{{n:r-w-rise-name}}** ({{n:r-w-rise-area}}), {{n:r-w-rise-m}}.
 
 Les Alpes gardent donc les records de dénivelé et de remontées ; l’Amérique du Nord a la plus longue piste et les départs les plus hauts. Quelques domaines manquent à cette comparaison, faute de pistes dans OpenStreetMap (le Chili notamment).
 

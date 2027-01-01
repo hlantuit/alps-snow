@@ -1,5 +1,6 @@
 // The summary at the top of a resort page, written into the HTML at each publication from the village's snow profile (hourly) and the
 // avalanche bulletin: what a reader sees before the live forecast answers, when it does not, or without JavaScript. Always dated.
+import { firstDay } from '../assets/js/first-day.js';
 import fs from 'node:fs';
 import { Lin, Pin, LOCALE } from '../assets/i18n/index.js';
 import { depthAt, fcAt, atElev, STRONG } from '../assets/js/run-weather.js';
@@ -19,7 +20,7 @@ export function versusNormal(S) {
 export function bakedNow(S, lang) {
   const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), P = o => Pin(lang, o), dir = `${S.domain}/data/`;
   const n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)), zm = z => `${n(z)} m`;
-  const fmt = (t, o) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
+  const fmt = (t, o) => firstDay(new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t)), lang);
   const day = d => fmt(`${d.date}T12:00Z`, { weekday: 'long' }), hm = { weekday: 'long', hour: '2-digit', minute: '2-digit' };
   const p = json(`${dir}${S.dataDir || ''}snowprofile.json`), ok = p?.cm?.length && Date.now() - Date.parse(p.time) < 48 * HOUR;
   const out = { BAKEDAT: '', BAKEDNOTE: '', B_HS: '–', B_HSHINT: '', B_NEXT: '–', B_NEXTHINT: '', B_LINE: '–', B_LINEHINT: '', B_WIND: '–', B_WINDHINT: '', B_WINDCLS: '', B_AVA: ava(), B_NOTES: '' };
@@ -30,8 +31,8 @@ export function bakedNow(S, lang) {
   out.BAKEDAT = p.time;
   out.BAKEDNOTE = esc(L('Valeurs du {0}', 'Values from {0}', fmt(p.time, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })));
   out.B_HS = `${r5(S.base.z)}<i>/</i>${r5(S.top.z)}<small>cm</small>`;
-  out.B_HSHINT = esc(p.stations === 0 ? L('village / en haut, modèle seul, sans station proche', 'village / top, model only, no station nearby') : L('village / en haut, estimation', 'village / top, estimate'));
-  T.hs = [cell(r5(S.base.z), 'cm'), cell(r5(S.top.z), 'cm'), esc(p.stations === 0 ? L('modèle seul, sans station proche', 'model only, no station nearby') : L('estimation', 'estimate')), ''];
+  out.B_HSHINT = esc(p.stations === 0 ? L('village / en haut, modèle seul, aucun poste proche', 'village / top, model only, no station nearby') : L('village / en haut, estimation', 'village / top, estimate'));
+  T.hs = [cell(r5(S.base.z), 'cm'), cell(r5(S.top.z), 'cm'), esc(p.stations === 0 ? L('modèle seul, aucun poste proche', 'model only, no station nearby') : L('estimation', 'estimate')), ''];
   const days = (p.fc?.days || []).filter(d => Date.parse(`${d.date}T17:00Z`) > Date.now()); if (!days.length) return done(out);
   const snow = days.find(d => fcAt(p.fc, d.cm, S.top.z) >= 3), wet = days.find(d => d.line), windy = days[0];
   if (snow) {
@@ -67,7 +68,7 @@ export function bakedNow(S, lang) {
     const v = versusNormal(S); if (!v) return '';
     const { q, last } = v, word = q < 0.6 ? L('beaucoup moins que d’habitude', 'much less than usual') : q < 0.8 ? L('moins que d’habitude', 'less than usual') : q <= 1.2 ? L('à peu près comme d’habitude', 'about as usual')
       : q <= 1.5 ? L('plus que d’habitude', 'more than usual') : L('beaucoup plus que d’habitude', 'much more than usual');
-    return L('Neige tombée en haut du 1ᵉʳ novembre au {0} : {1} (≈ {2} % de la normale 1991–2020, calculée et non mesurée).', 'Snow fallen at the top from 1 November to {0}: {1} (≈ {2} % of the 1991–2020 normal, calculated, not measured).', fmt(last, { day: 'numeric', month: 'long' }), word, n(Math.round(q * 10) * 10));
+    return L('Neige tombée en haut des pistes entre le 1ᵉʳ novembre et le {0} : {1} (≈ {2} % de la normale 1991–2020, calculée et non mesurée).', 'Snow fallen at the top from 1 November to {0}: {1} (≈ {2} % of the 1991–2020 normal, calculated, not measured).', fmt(last, { day: 'numeric', month: 'long' }), word, n(Math.round(q * 10) * 10));
   }
 
   // What changed since yesterday: this morning's forecast and yesterday morning's (rec, rec.prev: forecast/record.mjs) for the same six days

@@ -1,6 +1,7 @@
 // "Compare up to three resorts" (/comparer/, every language, owner's brief 28 Dec 2026): one page, its figures baked with every publication
 // from the same source as the ranking and the finder (snowRows, finderRows); assets/js/compare.js shows the chosen ones side by side. The
 // choice is in the address (?r=la-clusaz,zermatt), so a comparison can be sent. No score and no winner.
+import { firstDay } from '../assets/js/first-day.js';
 import fs from 'node:fs';
 import { LOGO } from './logo.mjs';
 import { LANGS, LOCALE, OG_LOCALE, LANG_NAME, Lin } from '../assets/i18n/index.js';
@@ -20,14 +21,14 @@ export function buildCompare({ esc, V, BASE, OGIMG, pages, stats, snow, pagePath
   for (const lang of LANGS) {
     const L = (fr, en, ...a) => Lin(lang, fr, en, ...a), pre = l => (l === 'fr' ? '' : l + '/'), p = pre(lang) + CMP_PATH, R = '../'.repeat(p.split('/').filter(Boolean).length);
     const land = c => new Intl.DisplayNames([LOCALE[lang]], { type: 'region' }).of(c), day = s => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'UTC', weekday: 'long' }).format(new Date(s + 'T12:00Z'));
-    const when = new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(snow.time));
+    const when = firstDay(new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(snow.time)), lang);
     const title = L('Comparer les stations de ski : neige, météo, pistes et forfait', 'Compare ski resorts: snow, weather, runs and pass price');
     const desc = L('Jusqu’à trois stations des Alpes côte à côte : neige au sol, neige attendue, météo de demain et du week-end, kilomètres de pistes et prix du forfait.', 'Up to three Alpine resorts side by side: snow on the ground, snow to come, weather tomorrow and at the weekend, kilometres of runs and pass price.');
     const by = {}; for (const { r } of areas) (by[r.d.country || 'FR'] ??= []).push(r.d);
     const list = Object.entries(by).map(([c, ds]) => [land(c), ds.sort((a, b) => a.name.localeCompare(b.name, lang))]).sort((a, b) => a[0].localeCompare(b[0], lang));
     const opts = list.map(([c, ds]) => `<optgroup label="${esc(c)}">${ds.map(d => `<option value="${d.id}">${esc(d.name)}</option>`).join('')}</optgroup>`).join('');
     const data = { loc: LOCALE[lang], time: snow.time, areas: Object.fromEntries(areas.map(({ r, o }) => [r.d.id, { name: r.d.name, land: land(r.d.country || 'FR'), url: R + pagePath(r.d.villages[0].id, 'meteo', lang), ...o }])), t: {
-      ground: L('Neige au sol (estimation)', 'Snow on the ground (estimate)'), low: L('en bas', 'bottom'), mid: L('à mi-pistes', 'half-way up'), top: L('en haut', 'top'), model: L('modèle seul, sans station proche', 'model only, no station nearby'),
+      ground: L('Neige au sol (estimation)', 'Snow on the ground (estimate)'), low: L('en bas', 'bottom'), mid: L('à mi-pistes', 'half-way up'), top: L('en haut', 'top'), model: L('modèle seul, aucun poste proche', 'model only, no station nearby'),
       normal: L('Neige tombée depuis le 1ᵉʳ novembre (calcul)', 'Snow fallen since 1 November (calculated)'), pct: L('≈ {0} % de la normale', '≈ {0} % of normal'), upto: L('en haut, jusqu’au {0}', 'at the top, up to {0}'),
       fresh: L('Neige fraîche prévue d’ici {0} soir', 'Fresh snow forecast by {0} evening', snow.days.length ? day(snow.days.at(-1)) : ''), week: L('Neige fraîche prévue d’ici {0} soir', 'Fresh snow forecast by {0} evening', '{0}'), less: L('moins sûr', 'less certain'), atmid: L('à mi-pistes', 'half-way up'),
       today: L('Aujourd’hui (prévision)', 'Today (forecast)'), tomorrow: L('Demain (prévision)', 'Tomorrow (forecast)'), on: L('{0} (prévision)', '{0} (forecast)'), gust: L('rafales {0} km/h en haut', 'gusts {0} km/h at the top'),

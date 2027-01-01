@@ -1,12 +1,13 @@
 // "When to go" and "Is the snow reliable?" in the past-winters section: weeks of the season with enough natural snow half-way up and at the
 // bottom, beside the school holidays; days with enough snow per winter since 1950-51 at three heights. Figures: `rel` in climate.json
 // (snow-days.js); holidays: data-crowd, baked by build-pages.mjs from the crowd index of scripts/holidays.mjs. No score, no "best".
+import { firstDay } from './first-day.js';
 import { L, fmt, zm, locale } from './i18n.js';
 import { SKI_CM } from './snow-days.js';
 import { SITE } from './config.js';
 const mean = a => a.reduce((s, v) => s + v, 0) / a.length;
 const DAY = 864e5;
-const date = ms => new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(ms);
+const date = ms => firstDay(new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(ms), locale());
 export const heights = () => [L('Bas des pistes', 'Bottom of the runs'), L('Mi-hauteur', 'Half-way up'), L('Haut du domaine', 'Top of the area')];
 
 // runs of consecutive weeks: [[first, last], …]

@@ -12,6 +12,7 @@
 // An unknown key stops the build: a missing number must never print as a blank or a zero.
 // photo.json next to the texts (optional): the post's photo, free of rights (CC0 / public domain), shown under the title,
 // on the index card and as og:image: { file (served path), w, h, author, license, source (page of the file), site, alt: {lang} }.
+import { firstDay } from '../assets/js/first-day.js';
 import fs from 'node:fs'; import path from 'node:path';
 import { LOGO } from './logo.mjs';
 import { zoomButton } from './chart-zoom.mjs';
@@ -266,7 +267,7 @@ ${body}
 `;
     fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(path.join(p, 'index.html'), stats(html));
   };
-  const dfmt = (s, lang) => new Intl.DateTimeFormat(LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(s));
+  const dfmt = (s, lang) => firstDay(new Intl.DateTimeFormat(LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(s)), lang);
   const pre = l => l === 'fr' ? '' : l + '/';
 
   for (const lang of LANGS) {
