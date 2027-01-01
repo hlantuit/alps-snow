@@ -108,5 +108,14 @@
   ],
   "title": "Where is the sun at Serre Chevalier?",
   "id": "17948021376402798"
+ },
+ {
+  "key": "2027-01-01/fri",
+  "kind": "sun",
+  "keys": [
+   "ischgl"
+  ],
+  "title": "Where is the sun at Silvretta Arena Ischgl?",
+  "id": "18380967946210759"
  }
 ]
