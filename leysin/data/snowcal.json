@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-25T08:44:16.208Z",
+ "generated": "2027-01-01T22:46:44.283Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.587,
-  "dT": 1,
+  "k": 1.563,
+  "dT": 0.813,
   "grad": 0,
   "ddfW": 0.1,
   "ddfS": 3,
-  "twMid": -0.531,
-  "tauCold": 217.5,
-  "rhoCold": 427.5
+  "twMid": -0.75,
+  "tauCold": 210,
+  "rhoCold": 420
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 408,
+   "observations": 443,
    "stations": 5
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 47.6,
-    "calibrated": 44.6
+    "default": 47.4,
+    "calibrated": 44.3
    },
    "live": {
-    "default": 24,
-    "calibrated": 21.1
+    "default": 24.2,
+    "calibrated": 21.7
    }
   },
   "heldOut": [
@@ -116,21 +116,21 @@
     "n": 218,
     "free": {
      "default": 20,
-     "calibrated": 23.8
+     "calibrated": 22.8
     },
     "live": {
      "default": 12.3,
-     "calibrated": 10.7
+     "calibrated": 10.8
     },
     "params": {
-     "k": 1.575,
-     "dT": 0.75,
+     "k": 1.6,
+     "dT": 0.813,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 3.125,
-     "twMid": -0.719,
-     "tauCold": 225,
-     "rhoCold": 432.5
+     "twMid": -0.75,
+     "tauCold": 213.75,
+     "rhoCold": 437.5
     }
    },
    {
@@ -138,20 +138,20 @@
     "n": 1029,
     "free": {
      "default": 40.9,
-     "calibrated": 68.6
+     "calibrated": 68.1
     },
     "live": {
      "default": 34,
      "calibrated": 26.8
     },
     "params": {
-     "k": 1.35,
-     "dT": 0.25,
-     "grad": 0.438,
+     "k": 1.288,
+     "dT": 0.188,
+     "grad": 0.512,
      "ddfW": 0.1,
      "ddfS": 3.875,
-     "twMid": 0.188,
-     "tauCold": 127.5,
+     "twMid": 0.25,
+     "tauCold": 116.25,
      "rhoCold": 380
     }
    },
@@ -160,21 +160,21 @@
     "n": 1194,
     "free": {
      "default": 38.3,
-     "calibrated": 21.8
+     "calibrated": 23.8
     },
     "live": {
      "default": 22.4,
-     "calibrated": 21.4
+     "calibrated": 22.4
     },
     "params": {
-     "k": 1.563,
-     "dT": 0.875,
+     "k": 1.512,
+     "dT": 1.125,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 2.75,
-     "twMid": -0.75,
-     "tauCold": 266.25,
-     "rhoCold": 430
+     "ddfS": 2.375,
+     "twMid": -0.625,
+     "tauCold": 127.5,
+     "rhoCold": 297.5
     }
    },
    {
@@ -182,7 +182,7 @@
     "n": 1281,
     "free": {
      "default": 66.4,
-     "calibrated": 44.7
+     "calibrated": 43.8
     },
     "live": {
      "default": 20.3,
@@ -190,25 +190,25 @@
     },
     "params": {
      "k": 1.337,
-     "dT": 0.375,
+     "dT": 0.563,
      "grad": 0,
-     "ddfW": 0.563,
-     "ddfS": 3.25,
+     "ddfW": 0.313,
+     "ddfS": 3.125,
      "twMid": -0.438,
-     "tauCold": 172.5,
-     "rhoCold": 402.5
+     "tauCold": 165,
+     "rhoCold": 397.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 408,
+    "n": 443,
     "free": {
-     "default": 18.4,
-     "calibrated": 16
+     "default": 19.2,
+     "calibrated": 17.9
     },
     "live": {
-     "default": 9.3,
-     "calibrated": 9.8
+     "default": 14.8,
+     "calibrated": 16.6
     },
     "params": {
      "k": 1.625,
@@ -233,8 +233,8 @@
      "name": "Chenau",
      "z": 1708,
      "n": 218,
-     "rmse": 22.5,
-     "bias": 16.7
+     "rmse": 22.2,
+     "bias": 16.5
     }
    ]
   },
@@ -247,31 +247,31 @@
      "z": 1412,
      "n": 258,
      "rmse": 6.4,
-     "bias": 2.2
+     "bias": 2
     },
     {
      "id": "CHA2",
      "name": "Pierres Fendues",
      "z": 2218,
      "n": 258,
-     "rmse": 59,
-     "bias": 52.6
+     "rmse": 58,
+     "bias": 51.4
     },
     {
      "id": "ALI2",
      "name": "Chenau",
      "z": 1708,
      "n": 257,
-     "rmse": 20,
-     "bias": 14.9
+     "rmse": 19.4,
+     "bias": 14.2
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
      "n": 256,
-     "rmse": 20,
-     "bias": -3.8
+     "rmse": 20.4,
+     "bias": -4.9
     }
    ]
   },
@@ -284,39 +284,39 @@
      "z": 1412,
      "n": 257,
      "rmse": 4.8,
-     "bias": 1
+     "bias": 0.9
     },
     {
      "id": "CHA3",
      "name": "Col de Bretaye",
      "z": 1780,
      "n": 198,
-     "rmse": 12.9,
-     "bias": -6.5
+     "rmse": 13.3,
+     "bias": -6.8
     },
     {
      "id": "CHA2",
      "name": "Pierres Fendues",
      "z": 2218,
      "n": 225,
-     "rmse": 33.1,
-     "bias": 26.1
+     "rmse": 32.9,
+     "bias": 25.8
     },
     {
      "id": "ALI2",
      "name": "Chenau",
      "z": 1708,
      "n": 257,
-     "rmse": 7.9,
-     "bias": -1.8
+     "rmse": 8.4,
+     "bias": -2.1
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
      "n": 257,
-     "rmse": 39.6,
-     "bias": -33.7
+     "rmse": 39.9,
+     "bias": -34
     }
    ]
   },
@@ -328,7 +328,7 @@
      "name": "Col des Mosses",
      "z": 1412,
      "n": 255,
-     "rmse": 12.4,
+     "rmse": 12.5,
      "bias": -5.4
     },
     {
@@ -336,32 +336,32 @@
      "name": "Col de Bretaye",
      "z": 1780,
      "n": 257,
-     "rmse": 25.9,
-     "bias": -19.2
+     "rmse": 26.1,
+     "bias": -19.3
     },
     {
      "id": "CHA2",
      "name": "Pierres Fendues",
      "z": 2218,
      "n": 257,
-     "rmse": 47.2,
-     "bias": -33.1
+     "rmse": 47.7,
+     "bias": -33.4
     },
     {
      "id": "ALI2",
      "name": "Chenau",
      "z": 1708,
      "n": 256,
-     "rmse": 23.7,
-     "bias": -17.9
+     "rmse": 23.9,
+     "bias": -18
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
      "n": 256,
-     "rmse": 64.3,
-     "bias": -54.3
+     "rmse": 64.4,
+     "bias": -54.4
     }
    ]
   },
@@ -372,41 +372,41 @@
      "id": "CDM",
      "name": "Col des Mosses",
      "z": 1412,
-     "n": 85,
-     "rmse": 15,
-     "bias": -9.3
+     "n": 92,
+     "rmse": 16,
+     "bias": -10.5
     },
     {
      "id": "CHA3",
      "name": "Col de Bretaye",
      "z": 1780,
-     "n": 80,
-     "rmse": 14.7,
-     "bias": -9.2
+     "n": 87,
+     "rmse": 19.4,
+     "bias": 1.5
     },
     {
      "id": "CHA2",
      "name": "Pierres Fendues",
      "z": 2218,
-     "n": 81,
-     "rmse": 18.2,
-     "bias": -5.3
+     "n": 88,
+     "rmse": 20.1,
+     "bias": -7.6
     },
     {
      "id": "ALI2",
      "name": "Chenau",
      "z": 1708,
-     "n": 81,
-     "rmse": 8.4,
-     "bias": -4.5
+     "n": 88,
+     "rmse": 9.2,
+     "bias": -5.3
     },
     {
      "id": "OBM2",
      "name": "Obere Meiel",
      "z": 2097,
-     "n": 81,
-     "rmse": 15,
-     "bias": -9.3
+     "n": 88,
+     "rmse": 15.3,
+     "bias": -9.9
     }
    ]
   }
