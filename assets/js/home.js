@@ -236,7 +236,7 @@ class LayerMenu {
 const AVA_COLORS = ['#ccff66', '#ffff00', '#ff9900', '#ff0000', '#8a0000'];
 class Avalanche {
   constructor(m, say) { this.m = m; this.say = say; this.on = false; }
-  see(on) { for (const id of ['ava', 'ava-none', 'ava-line']) if (this.m.getLayer(id)) this.m.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'); }
+  see(on) { this.m.getContainer().classList.toggle('ava-on', on); for (const id of ['ava', 'ava-none', 'ava-line', 'ava-num']) if (this.m.getLayer(id)) this.m.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'); }
   stop() { this.on = false; this.see(false); this.pop?.remove(); }
   async start() {
     const A = DATA.ava, line = t => this.say(`<div class="lay-t"><b>${escT(A.title)}</b> · ${escT(t)}</div>`); this.on = true;
@@ -266,12 +266,21 @@ class Avalanche {
   }
   draw() {
     const src = this.m.getSource('ava'), vis = { visibility: this.on ? 'visible' : 'none' };
-    if (src) { src.setData(this.geo); this.see(this.on); return; }
+    // the level in figures, for those who do not tell the colours apart: on the largest piece of a region, the highest levels first, where there is room
+    const mid = f => { const g = f.geometry, P = (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).map(p => { let a = 0, x = 0, y = 0; const c = p[0]; for (let i = 1; i < c.length; i++) { const k = c[i - 1][0] * c[i][1] - c[i][0] * c[i - 1][1]; a += k; x += (c[i - 1][0] + c[i][0]) * k; y += (c[i - 1][1] + c[i][1]) * k; } return [Math.abs(a), x / (3 * a), y / (3 * a)]; }).sort((a, b) => b[0] - a[0])[0]; return { type: 'Feature', properties: { l: f.properties.l, o: -f.properties.l * 100 - P[0] * 10 }, geometry: { type: 'Point', coordinates: [P[1], P[2]] } }; };
+    const nums = { type: 'FeatureCollection', features: this.geo.features.filter(f => f.properties.l > 0).map(mid) };
+    if (src) { src.setData(this.geo); this.m.getSource('ava-num')?.setData(nums); this.see(this.on); return; }
     if (!this.m.hasImage(HATCH)) this.m.addImage(HATCH, hatchImage(), { pixelRatio: 2 });
     this.m.addSource('ava', { type: 'geojson', data: this.geo });
     this.m.addLayer({ id: 'ava', type: 'fill', source: 'ava', filter: ['>', ['get', 'l'], 0], layout: vis, paint: { 'fill-color': ['match', ['get', 'l'], ...AVA_COLORS.flatMap((c, i) => [i + 1, c]), '#888'], 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.68, 10, 0.42, 12, 0.25], 'fill-antialias': false } }, 'lakes');
     this.m.addLayer({ id: 'ava-none', type: 'fill', source: 'ava', filter: ['==', ['get', 'l'], 0], layout: vis, paint: { 'fill-pattern': HATCH, 'fill-opacity': 0.6, 'fill-antialias': false } }, 'lakes');
     this.m.addLayer({ id: 'ava-line', type: 'line', source: 'ava', layout: vis, paint: { 'line-color': '#11181f', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.4, 9, 1.4], 'line-opacity': 0.7 } }, 'lakes');
+    for (let l = 1; l <= 5; l++) { // drawn here: the map has no text font of its own
+      const c = document.createElement('canvas'); c.width = c.height = 40; const g = c.getContext('2d', { willReadFrequently: true }); g.font = '800 30px "Sofia Sans", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.lineJoin = 'round'; g.lineWidth = 8; g.strokeStyle = '#fff'; g.strokeText(l, 20, 31); g.fillStyle = '#11181f'; g.fillText(l, 20, 31);
+      if (!this.m.hasImage(`lev${l}`)) this.m.addImage(`lev${l}`, g.getImageData(0, 0, 40, 40), { pixelRatio: 2 });
+    }
+    this.m.addSource('ava-num', { type: 'geojson', data: nums });
+    this.m.addLayer({ id: 'ava-num', type: 'symbol', source: 'ava-num', layout: { ...vis, 'icon-image': ['concat', 'lev', ['get', 'l']], 'icon-padding': ['interpolate', ['linear'], ['zoom'], 5, 7, 9, 12], 'symbol-sort-key': ['get', 'o'] } });
     for (const id of ['ava', 'ava-none']) {
       this.m.on('click', id, e => this.card(e));
       this.m.on('mouseenter', id, () => { this.m.getCanvas().style.cursor = 'pointer'; }); this.m.on('mouseleave', id, () => { this.m.getCanvas().style.cursor = ''; });
@@ -296,7 +305,7 @@ class Radar {
   stop() { this.on = false; clearTimeout(this.timer); this.see(false); }
   async start() {
     const R = DATA.radar, line = t => this.say(`<div class="lay-t"><b>${escT(R.title)}</b> · ${escT(t)}</div>`); this.on = true;
-    if (this.frames.length) { this.see(true); this.show(); this.play(); return; }
+    if (this.frames.length) { this.see(true); this.show(); if (!this.still) this.play(); return; }
     line(R.loading); if (this.loading) return;
     this.loading = true;
     try {
@@ -306,7 +315,7 @@ class Radar {
       const grid = await loadGrid(this.s.cover, `${base}${this.s.cover.png}?d=${encodeURIComponent(this.s.generated)}`);
       const fr = await loadFrames(grid, fr => { if (!this.m.getSource('radar') && fr.length) this.add(grid, fr[0]); });
       if (!fr.length) { line(R.none); return; }
-      this.frames = fr; this.k = fr.length - 1; if (this.on) { this.show(); this.play(); }
+      this.frames = fr; this.k = fr.length - 1; this.still ??= matchMedia('(prefers-reduced-motion: reduce)').matches; if (this.on) { this.show(); if (!this.still) this.play(); } // less movement asked for: the newest picture, still
     } catch (e) { console.warn('radar:', e.message); line(R.none); } finally { this.loading = false; }
   }
   add(grid, f) {
@@ -319,9 +328,10 @@ class Radar {
     const time = document.querySelector('.lay-body .rt'), hhmm = fmtT({ hour: '2-digit', minute: '2-digit' }, f.time);
     if (time) { time.textContent = hhmm; time.classList.toggle('old', !last); return; } // only the time changes: the note stays open
     const sw = this.classes.map(([v, c]) => `<span><i style="background:${c}"></i>${v.toLocaleString(LANG)}</span>`).join('');
-    this.say(`<div class="lay-t"><b>${escT(R.title)}</b> · <span class="rt${last ? '' : ' old'}" aria-live="off">${escT(hhmm)}</span></div>`
+    this.say(`<div class="lay-t"><b>${escT(R.title)}</b> · <span class="rt${last ? '' : ' old'}" aria-live="off">${escT(hhmm)}</span>${this.frames.length > 1 ? ` <button type="button" class="rt-play" aria-label="${escT(this.still ? R.play : R.pause)}">${this.still ? '▶' : '❚❚'}</button>` : ''}</div>`
       + `<div class="ramp">${sw}<em>mm/h</em></div><div class="cr">${R.credit}</div>`
       + `<details><summary>${escT(R.how)}</summary><p>${escT(R.note)}</p></details>`);
+    const b = document.querySelector('.lay-body .rt-play'); if (b) b.onclick = () => { this.still = !this.still; b.textContent = this.still ? '▶' : '❚❚'; b.setAttribute('aria-label', this.still ? R.play : R.pause); if (this.still) { clearTimeout(this.timer); this.k = this.frames.length - 1; this.show(); } else this.play(); };
   }
   play() {
     clearTimeout(this.timer);
@@ -344,14 +354,14 @@ map.on('load', async () => {
 });
 
 for (const [name, lon, lat] of CITIES) {
-  const el = document.createElement('div'); el.className = 'city'; el.textContent = name;
+  const el = document.createElement('div'); el.className = 'city'; el.textContent = name; el.setAttribute('aria-hidden', 'true');
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([lon, lat]).addTo(map);
 }
 
 // the major mountains: a small triangle on the summit and its name, always shown (declutter() only picks the side); the
 // height from zoom 8, where there is room for it
 const summits = MAJOR_PEAKS.map(p => {
-  const el = document.createElement('div'); el.className = 'summit';
+  const el = document.createElement('div'); el.className = 'summit'; el.setAttribute('aria-hidden', 'true');
   el.innerHTML = `<i></i><span>${p.name}<small> ${new Intl.NumberFormat(document.documentElement.lang || 'fr').format(p.z)} m</small></span>`;
   new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([p.lon, p.lat]).addTo(map);
   return el;
@@ -361,8 +371,8 @@ let open = null; const marks = []; const HOME = 'les-sybelles';
 const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '300px', offset: 14, className: 'area-pop' });
 popup.on('close', () => { open?.classList.remove('on'); open = null; });
 for (const a of DATA.areas) {
-  const el = document.createElement('button'); el.type = 'button'; el.className = 'area';
-  const r = Math.round(9 + Math.min(7, Math.sqrt(a.km || 20) * 0.45)); el.style.setProperty('--r', `${r}px`);
+  const el = document.createElement('button'); el.type = 'button'; el.className = 'area'; el.tabIndex = -1; // 160 stops for the keyboard: the search and the lists lead to the same pages
+  const r = Math.round(7 + Math.min(4, Math.sqrt(a.km || 20) * 0.26)); el.style.setProperty('--r', `${r}px`);
   el.innerHTML = `<i></i><span>${a.name.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]))}</span>`;
   el.setAttribute('aria-label', a.name);
   el.addEventListener('click', e => {

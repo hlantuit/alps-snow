@@ -39,8 +39,8 @@ const openWords = s => (s.early ? L('pistes annoncées pour la journée, relevé
 export const colourWord = c => ({ green: L('verte', 'green'), blue: L('bleue', 'blue'), red: L('rouge', 'red'), black: L('noire', 'black') })[c] || '';
 export const unknownRuns = (s, runs) => runs.filter(r => r.name && !r.liaison && r.colour !== 'off' && s.isUnknown(r.id)).length;
 const openSum = s => [s.count.open + s.count.part + (s.early ? s.count.plan : 0), s.count.open + s.count.part + s.count.plan + s.count.closed];
-// how many runs are open, for the weather card
-export const openLine = s => (s.running ? `<b class="num">${openSum(s).map(n => fmt(n)).join('/')}</b> ${openWords(s)}` : openWords(s));
+// how many runs are open, for the summary
+export const openTile = s => (s.running ? `<b class="num">${fmt(openSum(s)[0])}<small>/${fmt(openSum(s)[1])}</small></b><span>${openWords(s)}</span>` : `<span>${openWords(s)}</span>`);
 // without a reading: the resort's own page of open lifts and runs (`runsApp.official.open` in the area file), else its site
 export function openLink(a, official) {
   const url = official?.open || official?.url; if (!url) return false;

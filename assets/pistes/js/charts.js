@@ -17,9 +17,10 @@ function showTip(ev, html) { const t = tip(); t.innerHTML = html; t.hidden = fal
 const hideTip = () => { tip().hidden = true; };
 
 // Elevation profile coloured by slope (50 m window). Optional markers: walls, steepest 100 m, split points.
-export function profile(el, P, { walls = [], s100at = null, splits = true, h = 270, onMove = () => {} } = {}) {
+export function profile(el, P, { walls = [], s100at = null, splits = true, h = 270, bands = null, onMove = () => {} } = {}) {
   const narrow = el.clientWidth < 560;
   const F = frame(el, { w: narrow ? 520 : 760, h: narrow ? 300 : h, m: { t: 18, r: 12, b: 32, l: 46 } });
+  F.svg.attr('aria-label', L('Profil : de {0} à {1} m d’altitude sur {2}', 'Profile: from {0} to {1} m over {2}', fmt(P[0][1], 0), fmt(P.at(-1)[1], 0), len(P.at(-1)[0])));
   const x = d3.scaleLinear().domain([0, P.at(-1)[0]]).range([0, F.iw]);
   const zmin = d3.min(P, p => p[1]), zmax = d3.max(P, p => p[1]); const pad = Math.max(20, (zmax - zmin) * 0.12);
   const y = d3.scaleLinear().domain([zmin - pad, zmax + pad * 0.6]).nice().range([F.ih, 0]);
@@ -29,6 +30,7 @@ export function profile(el, P, { walls = [], s100at = null, splits = true, h = 2
   // area, then the line coloured by slope segment
   F.g.append('path').datum(P).attr('fill', 'rgba(127,212,255,0.06)').attr('d', d3.area().x(p => x(p[0])).y0(F.ih).y1(p => y(p[1])));
   for (let i = 1; i < P.length; i++) F.g.append('line').attr('x1', x(P[i - 1][0])).attr('x2', x(P[i][0])).attr('y1', y(P[i - 1][1])).attr('y2', y(P[i][1])).attr('stroke', slopeColour(P[i][2])).attr('stroke-width', 3.2).attr('stroke-linecap', 'round');
+  if (bands) bands.forEach(([a, b, c]) => F.g.append('rect').attr('x', x(a)).attr('width', Math.max(1, x(b) - x(a) - 1)).attr('y', F.ih - 7).attr('height', 7).attr('fill', c)); // the colour of each run along the way
   // split points like race intermediate times: 25 / 50 / 75 % of the length
   if (splits && P.at(-1)[0] > 600) [0.25, 0.5, 0.75].forEach((f, k) => {
     const d = P.at(-1)[0] * f; const p = P.reduce((b, q) => (Math.abs(q[0] - d) < Math.abs(b[0] - d) ? q : b));

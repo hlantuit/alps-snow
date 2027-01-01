@@ -16,3 +16,5 @@ export const avaWho = (L, P, ava) => `${ava.provider === 'slf' ? 'SLF' : ava.reg
 // where the level comes from
 export const avaSource = (L, P, ava) => (ava.provider === 'slf' ? L('Bulletin d’avalanches SLF, {0}', 'SLF avalanche bulletin, {0}', P(ava))
   : ava.region ? L('Bulletin d’avalanches {0}, {1}', 'Avalanche bulletin {0}, {1}', ava.service, P(ava)) : L('Bulletin Météo-France, {0}, relayé par la station', 'Météo-France bulletin, {0}, via the resort', P(ava)));
+// what the level is about: the slopes beside the runs, not the runs the resort has opened
+export const avaOff = L => L('Hors des pistes ouvertes', 'Away from the open runs');

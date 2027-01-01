@@ -71,6 +71,11 @@ jobs:
         if: steps.due.outputs.run == '1'
         with:
           node-version: '22'
+      - name: Picture of the day for shared links
+        if: steps.due.outputs.run == '1'
+        run: |
+          pip install --quiet numpy pillow requests
+          { node scripts/day-heads.mjs > /tmp/heads.json && python scripts/make-day-card.py /tmp/heads.json; } || echo "::warning::picture of the day failed"
       - name: Accuracy test of the day
         if: steps.due.outputs.run == '1'
         # each station left out of the snow model in turn; one line a day in snowmap/accuracy.json (page /precision/)

@@ -239,7 +239,7 @@ export function createMap(container, { onReady, onRunClick } = {}) {
   const api = {
     map, base,
     // Paint the terrain by fresh snow amount as a function of elevation: amounts = [[z, cm], ...]
-    setFreshSnow(amounts) {
+    setFreshSnow(amounts, near = () => null) { // near(place): the amount from the village nearest to it, null = from `amounts`
       leaveSun(); state.mode = 'fresh'; map.setLayoutProperty('snowgrid', 'visibility', 'none');
       // classes: walk up in 5 m steps; each class boundary becomes a 5 m-wide colour step, below 1 cm the terrain tint
       const colorAt = z => { const k = snowClass(interp(amounts, z)); return k < 0 ? baseAt(z) : SNOW_CLASSES[k][1]; };
@@ -252,7 +252,7 @@ export function createMap(container, { onReady, onRunClick } = {}) {
       }
       if (stops[stops.length - 1][0] !== 3600) stops.push([3600, colorAt(3600)]);
       map.setPaintProperty('relief', 'color-relief-color', reliefExpr(stops));
-      updateLabelValues(state, z => `+${fmt(interp(amounts, z), 0)} cm`); // '+': new snow, not the depth ('≈')
+      updateLabelValues(state, (z, p) => `+${fmt(near(p) ?? interp(amounts, z), 0)} cm`); // '+': new snow, not the depth ('≈')
     },
     // Snow on the ground (cm) as a function of elevation: amounts = [[z, cm], ...]
     // grid (optional): depth by band × slope × aspect from the snowpack model, drawn pixel by pixel
@@ -340,7 +340,7 @@ function interp(pairs, z) {
 function addLabels(map, state) {
   for (const p of SITE.places) {
     const el = document.createElement('div');
-    el.className = `map-label ${p.kind}`;
+    el.className = `map-label ${p.kind}`; el.setAttribute('aria-hidden', 'true'); // drawn names: no 'Map marker' buttons for screen readers
     el.innerHTML = `<div class="n">${p.name}</div><div class="z">${fmt(p.z)} m</div><div class="v" hidden></div>`;
     const mk = new maplibregl.Marker({ element: el, anchor: p.kind === 'peak' ? 'bottom' : 'center' }).setLngLat([p.lon, p.lat]).addTo(map);
     state.labels.push({ p, el, mk });
@@ -349,7 +349,7 @@ function addLabels(map, state) {
 function updateLabelValues(state, fn) {
   state.labels.forEach(({ p, el }) => {
     // values are modelled at the label's elevation, never measurements: shown with ≈, and not at all where flagged
-    const v = el.querySelector('.v'); const txt = p.noValue ? null : fn(p.z);
+    const v = el.querySelector('.v'); const txt = p.noValue ? null : fn(p.z, p);
     if (txt === null || txt === undefined) { v.hidden = true; return; }
     v.hidden = false; v.textContent = /^\d/.test(txt) ? `≈ ${txt}` : txt;
   });

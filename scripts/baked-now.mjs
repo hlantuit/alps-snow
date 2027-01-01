@@ -4,7 +4,8 @@ import { firstDay } from '../assets/js/first-day.js';
 import fs from 'node:fs';
 import { Lin, Pin, LOCALE } from '../assets/i18n/index.js';
 import { depthAt, fcAt, atElev, STRONG } from '../assets/js/run-weather.js';
-import { avaText, avaSource, avaWho } from '../assets/js/ava-text.js';
+import { avaText, avaSource, avaWho, avaOff } from '../assets/js/ava-text.js';
+import { prices } from './ski-finder.mjs';
 import { avaOpen } from '../assets/js/ava-open.js';
 
 const read = {}, json = f => { if (!(f in read)) { try { read[f] = JSON.parse(fs.readFileSync(f, 'utf8')); } catch { read[f] = null; } } return read[f]; };
@@ -23,10 +24,12 @@ export function bakedNow(S, lang) {
   const fmt = (t, o) => firstDay(new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t)), lang);
   const day = d => fmt(`${d.date}T12:00Z`, { weekday: 'long' }), hm = { weekday: 'long', hour: '2-digit', minute: '2-digit' };
   const p = json(`${dir}${S.dataDir || ''}snowprofile.json`), ok = p?.cm?.length && Date.now() - Date.parse(p.time) < 48 * HOUR;
-  const out = { BAKEDAT: '', BAKEDNOTE: '', B_HS: '–', B_HSHINT: '', B_NEXT: '–', B_NEXTHINT: '', B_LINE: '–', B_LINEHINT: '', B_WIND: '–', B_WINDHINT: '', B_WINDCLS: '', B_AVA: ava(), B_NOTES: '' };
+  const out = { BAKEDAT: '', BAKEDNOTE: '', B_HS: '–', B_HSHINT: '', B_NEXT: '–', B_NEXTHINT: '', B_LINE: '–', B_LINEHINT: '', B_WIND: '–', B_WINDHINT: '', B_WINDCLS: '', B_AVA: ava(), B_NOTES: '', B_PRICE: price() };
+  let change = null; // a large change since yesterday: said in the table, not under Details
   const T = { now: ['…', '…', ''], hs: ['–', '–', '', ''], next: ['–', '–', ''], wind: ['–', '–', ''], line: ['–', ''] }, cell = (v, u) => `${v}<small>${u}</small>`, done = o => ({ ...o, B_TAB: table() });
   if (!ok) return done({ ...out, BAKEDNOTE: esc(L('Pas de valeurs récentes pour ce village.', 'No recent values for this village.')) });
-  out.B_NOTES = [normal(), since()].filter(Boolean).map(x => `<p class="sum-note">${esc(x)}</p>`).join('\n    ');
+  const diff = since();
+  out.B_NOTES = [normal(), diff].filter(Boolean).map(x => `<p class="sum-note">${esc(x)}</p>`).join('\n    ');
   const r5 = z => { const v = depthAt(p, z); return n(v < 10 ? v : Math.round(v / 5) * 5); };
   out.BAKEDAT = p.time;
   out.BAKEDNOTE = esc(L('Valeurs du {0}', 'Values from {0}', fmt(p.time, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })));
@@ -48,15 +51,16 @@ export function bakedNow(S, lang) {
   if (g != null) { out.B_WIND = `${n(Math.round(g / 5) * 5)}<small>km/h</small>`; out.B_WINDCLS = windy.peak != null && Math.round(g / 5) * 5 >= STRONG ? ' warn-n' : ''; out.B_WINDHINT = esc(windy.peak == null ? L('rafales au village, {0}', 'gusts in the village, {0}', day(windy)) : L('rafales en haut, {0}', 'gusts at the top, {0}', day(windy))); }
   return done(out);
 
-  // the same figures on phones: village and top in two columns (app.js fills the cells by their ids)
+  // one table for every screen: top and village in two columns, the top first like the day table (app.js fills the cells by their ids)
   function table() {
-    const row = (id, label, [b, t, sub], cls = '', warn = '') => `<tr id="nt-${id}"${cls}><th scope="row">${label}<small id="nt-${id}-s">${sub}</small></th><td class="num" id="nt-${id}-b">${b}</td><td class="num${warn}" id="nt-${id}-t">${t}</td></tr>`;
+    const row = (id, label, [b, t, sub], cls = '', warn = '') => `<tr id="nt-${id}"${cls}><th scope="row">${label}<small id="nt-${id}-s">${sub}</small></th><td class="num${warn}" id="nt-${id}-t">${t}</td><td class="num" id="nt-${id}-b">${b}</td></tr>`;
     return `<table class="now-tab" id="now-tab">
-      <thead><tr><td></td><th scope="col">${esc(L('Village', 'Village'))}<small>${zm(S.base.z)}</small></th><th scope="col">${esc(L('En haut', 'Top'))}<small>${zm(S.top.z)}</small></th></tr></thead>
+      <thead><tr><td></td><th scope="col">${esc(L('En haut', 'Top'))}<small>${zm(S.top.z)}</small></th><th scope="col">${esc(L('Village', 'Village'))}<small>${zm(S.base.z)}</small></th></tr></thead>
       <tbody>${row('now', esc(L('En ce moment', 'Right now')), T.now)}
       ${row('hs', esc(L('Neige au sol', 'Snow on the ground')), T.hs, ' class="snow"')}
       <tr class="note" id="nt-hs-n"${T.hs[3] ? '' : ' hidden'}><td colspan="3">${T.hs[3] || ''}</td></tr>
       ${row('next', esc(L('Prochaine neige', 'Next snowfall')), T.next, ' class="snow"')}
+      ${change ? `<tr class="chg"><td colspan="3"><span>${change.up ? '▲' : '▼'} ${esc(change.t)}</span></td></tr>` : ''}
       ${row('wind', esc(L('Rafales les plus fortes', 'Strongest gusts')), T.wind, '', out.B_WINDCLS)}
       <tr id="nt-line"><th scope="row">${esc(L('Limite pluie-neige', 'Rain–snow line'))}<small id="nt-line-s">${T.line[1]}</small></th><td class="num" colspan="2" id="nt-line-t">${T.line[0]}</td></tr></tbody>
     </table>`;
@@ -78,12 +82,21 @@ export function bakedNow(S, lang) {
     const at = v => atElev(v, rec.z0, rec.dz, S.top.z), sum = (us, a, b) => { let s = 0; for (let i = a; i <= b; i++) { if (!us[i] || us[i].some(x => x === null)) return null; s += at(us[i]); } return s; }, r = v => n(v < 10 ? v : Math.round(v / 5) * 5);
     const a = sum(q.us, 1, 6), b = sum(rec.us, 0, 5), out = [];
     const until = fmt(ms(rec.from) + 6 * 24 * HOUR, { weekday: 'long', day: 'numeric', month: 'long' });
-    if (a !== null && b !== null && Math.max(a, b) >= 3) out.push(Math.abs(a - b) < Math.max(3, 0.1 * a) ? L('Prévision de neige en haut jusqu’à {0} : presque la même qu’hier.', 'Snow forecast for the top until {0}: almost the same as yesterday’s.', until)
+    const day6 = fmt(ms(rec.from) + 6 * 24 * HOUR, { weekday: 'long' });
+    if (a !== null && b !== null && Math.abs(a - b) >= Math.max(15, 0.3 * a)) change = { up: b > a, t: b > a ? L('{0} cm de plus en haut d’ici {1} matin que dans la prévision d’hier', '{0} cm more at the top by {1} morning than in yesterday’s forecast', r(b - a), day6) : L('{0} cm de moins en haut d’ici {1} matin que dans la prévision d’hier', '{0} cm less at the top by {1} morning than in yesterday’s forecast', r(a - b), day6) };
+    else if (a !== null && b !== null && Math.max(a, b) >= 3) out.push(Math.abs(a - b) < Math.max(3, 0.1 * a) ? L('Prévision de neige en haut jusqu’à {0} : presque la même qu’hier.', 'Snow forecast for the top until {0}: almost the same as yesterday’s.', until)
       : b > a ? L('Prévision de neige en haut jusqu’à {0} : environ {1} cm de plus que celle d’hier.', 'Snow forecast for the top until {0}: about {1} cm more than yesterday’s.', until, r(b - a))
         : L('Prévision de neige en haut jusqu’à {0} : environ {1} cm de moins que celle d’hier.', 'Snow forecast for the top until {0}: about {1} cm less than yesterday’s.', until, r(a - b))); // the change only: a second total beside "next snowfall" confused readers
     const h = rec.cm && q.cm ? Math.round(at(rec.cm) - at(q.cm)) : 0;
     if (Math.abs(h) >= 2) out.push(L('Neige au sol en haut depuis hier matin : {0} cm (estimation).', 'Snow on the ground at the top since yesterday morning: {0} cm (estimate).', `${h > 0 ? '+' : '−'}${Math.abs(h)}`));
     return out.join(' ');
+  }
+
+  // the adult day pass in high season, the price of /forfaits/
+  function price() {
+    const x = prices()[S.domain]; if (!x) return '';
+    const v = x.cur ? x.own : x.eur, m = new Intl.NumberFormat(LOCALE[lang], { style: 'currency', currency: x.cur || 'EUR', minimumFractionDigits: v % 1 ? 2 : 0 }).format(v);
+    return `<div class="tile"><b class="num">${esc(m)}</b><span>${esc(L('forfait adulte, 1 jour en haute saison', 'adult day pass, high season'))}</span></div>`;
   }
 
   // same rules as renderResort() in app.js, which replaces it
@@ -98,11 +111,11 @@ export function bakedNow(S, lang) {
       const a = json(`${dir}avalanche.json`)?.regions?.[S.ava.region];
       if (!a || (a.validTo && Date.parse(a.validTo) < Date.now())) return link();
       const x = avaText(L, zm, a);
-      return box(` l${x.top}`, x.badge, x.title, avaSource(L, P, S.ava) + (a.validTo ? ` · ${L('valable jusqu’à {0}', 'valid until {0}', fmt(a.validTo, hm))}` : ''));
+      return box(` l${x.top}`, x.badge, x.title, avaOff(L) + ' · ' + avaSource(L, P, S.ava) + (a.validTo ? ` · ${L('valable jusqu’à {0}', 'valid until {0}', fmt(a.validTo, hm))}` : ''));
     }
     const R = S.avaMassif && json(`${dir}${S.report ? S.dataDir || '' : ''}resort.json`), lvl = R && Date.now() - Date.parse(R.fetched) < 24 * HOUR && R.stations?.map(s => s.avalancheLevel).find(v => v);
     if (!lvl) return link();
     const x = avaText(L, zm, { level: lvl });
-    return box(` l${lvl}`, x.badge, x.title, `${avaSource(L, P, S.ava)} · ${L('affiché par la station, lu {0} ; l’heure du bulletin n’est pas donnée', 'shown by the resort, read {0}; the bulletin’s own time is not given', fmt(R.fetched, hm))}`);
+    return box(` l${lvl}`, x.badge, x.title, `${avaOff(L)} · ${avaSource(L, P, S.ava)} · ${L('lu {0}', 'read {0}', fmt(R.fetched, hm))}`);
   }
 }

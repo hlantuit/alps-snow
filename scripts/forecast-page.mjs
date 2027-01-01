@@ -86,7 +86,7 @@ export function weekHead({ dates, rows, reg }, lang) {
     return { head, lines, d3, A, Z, best };
 }
 
-export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePath, relief }) {
+export function buildForecast({ esc, V, BASE, dayImg, dayFile, shareBtn, pages, stats, snow, pagePath, relief }) {
   const { dates, rows, reg } = forecastRows(snow); if (rows.length < 20 || dates.length < SPAN) { console.warn('snow forecast page: not enough fresh forecasts, page not written'); return; }
   let wx = read('snowmap/wx/wx.json'); if (wx && (Date.now() - Date.parse(wx.run + ':00Z') > 40 * HOUR || !dates.some(d => wx.frames.some(f => f.date === d)))) wx = null;
   const F = lead(), frames = (wx?.frames || []).filter(f => dates.includes(f.date)), fileNo = f => wx.frames.indexOf(f) + 1;
@@ -139,7 +139,7 @@ export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePat
 
     // the week by region
     const top = Math.max(20, ...reg.flatMap(r => r.cm));
-    const week = `<div class="wk" role="table" aria-label="${esc(L('La semaine, région par région', 'The week, region by region'))}"><div role="row" class="h"><span role="columnheader"></span>${dates.map(d => `<span role="columnheader">${dayTag(d)}</span>`).join('')}<span role="columnheader" class="sum">${esc(L('Cumul', 'Cumul'))}</span></div>${reg.map(r => `<div role="row"><b role="rowheader">${esc(NM[r.g][0])}</b>${r.cm.map((v, i) => `<span role="cell"><i style="height:${v < .5 ? 0 : Math.max(3, Math.round(58 * Math.sqrt(v / top)))}px"></i><strong${v < .5 ? ' class="z"' : ''}>${v < .5 ? '0' : v < 1 ? '&lt; 1' : n(v)}</strong>${r.line[i] != null && v >= .5 ? `<small>${n(Math.round(r.line[i] / 50) * 50)} m</small>` : '<small>&nbsp;</small>'}</span>`).join('')}<span role="cell" class="sum"><strong>${n(r.s6)}</strong><small>cm</small></span></div>`).join('')}</div>`;
+    const week = `<div class="wk" role="table" aria-label="${esc(L('La semaine, région par région', 'The week, region by region'))}"><div role="row" class="h"><span role="columnheader"></span>${dates.map(d => `<span role="columnheader">${dayTag(d)}</span>`).join('')}<span role="columnheader" class="sum">${esc(L('Cumul', 'Total'))}</span></div>${reg.map(r => `<div role="row"><b role="rowheader">${esc(NM[r.g][0])}</b>${r.cm.map((v, i) => `<span role="cell"><i style="height:${v < .5 ? 0 : Math.max(2, Math.round(58 * v / top))}px"></i><strong${v < .5 ? ' class="z"' : ''}>${v < .5 ? '0' : v < 1 ? '&lt; 1' : n(v)}</strong>${r.line[i] != null && v >= .5 ? `<small>${n(Math.round(r.line[i] / 50) * 50)} m</small>` : '<small>&nbsp;</small>'}</span>`).join('')}<span role="cell" class="sum"><strong>${n(r.s6)}</strong><small>cm</small></span></div>`).join('')}</div>`;
 
     // every area on the relief of the Alps (Mercator, corners of the picture in home.js)
     const [w0, n0, e0, s0_] = relief, my = la => Math.log(Math.tan(Math.PI / 4 + la * Math.PI / 360)), X = lo => (lo - w0) / (e0 - w0) * 1000, Y = la => (my(n0) - my(la)) / (my(n0) - my(s0_)) * 1000 * 1536 / 2304, rad = v => (v < 1 ? 2.2 : Math.min(21, 1.65 * Math.sqrt(v)));
@@ -168,7 +168,7 @@ export function buildForecast({ esc, V, BASE, OGIMG, pages, stats, snow, pagePat
   <link rel="canonical" href="${BASE}${p}">
 ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}${FC_PATH}">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}${FC_PATH}">
-  <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
+  <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${dayImg(lang)}
   <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="${R}assets/img/favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="${R}assets/img/favicon-96.png?v=2" sizes="96x96" type="image/png">
@@ -184,7 +184,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>
   <main class="snowrank fcp" data-time="${snow.time}">
-    <h1>${esc(L('Prévisions de neige dans les Alpes', 'Snow forecast for the Alps'))}</h1>
+    <h1>${esc(L('Prévisions de neige dans les Alpes', 'Snow forecast for the Alps'))} ${shareBtn(R, dayFile(lang))}</h1>
     <p class="when">${esc(L('Mis à jour le {0} (heure de Paris)', 'Updated on {0} (Paris time)', when))}</p>
     <p class="old" hidden>${esc(L('Ces chiffres ont plus de deux jours : la mise à jour est interrompue. Les pages des stations calculent la neige en direct.', 'These figures are more than two days old: updates have stopped. The resort pages compute the snow live.'))} <a href="${R}${pre(lang)}">${esc(L('Choisir une station', 'Choose a resort'))}</a></p>
     <div class="now">

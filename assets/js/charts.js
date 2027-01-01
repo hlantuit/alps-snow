@@ -402,8 +402,8 @@ export function ensembleCum(el, st) {
   mount(el, (node, W) => {
     const m = { l: 40, r: 50, t: 12, b: 28 };
     const H = 270; const svg = svgIn(node, W, H);
-    const D = st.days.map(d => Date.parse(d + 'T12:00:00Z'));
-    const data = st.cq.map((q, i) => ({ q, x: D[i] })).filter(o => o.q);
+    const D = st.days.slice(0, 14).map(d => Date.parse(d + 'T12:00:00Z')); // 14 days, as in the tile and the text: the 15th day made a third total
+    const data = st.cq.slice(0, 14).map((q, i) => ({ q, x: D[i] })).filter(o => o.q);
     const x = d3.scaleUtc().domain(d3.extent(D)).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([0, Math.max(20, d3.max(data, o => o.q.p90))]).nice().range([H - m.b, m.t]);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));

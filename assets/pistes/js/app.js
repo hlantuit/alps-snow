@@ -24,7 +24,7 @@ const app = $('#app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // legend keys drawn like the map's lifts (basemap.js): cable + pylon ticks, cable + cabin, dashed cable; stations at the ends
 const liftKey = c => `<svg class="lift" viewBox="0 0 22 10" aria-hidden="true"><line x1="3" y1="5" x2="19" y2="5" stroke="#e9f1fb" stroke-width="${c === 'gondola' ? 1.8 : 1.3}"${c === 'drag' ? ' stroke-dasharray="3 2"' : ''}/>${c === 'chair' ? '<line x1="9" y1="2.5" x2="9" y2="7.5" stroke="#e9f1fb"/><line x1="13" y1="2.5" x2="13" y2="7.5" stroke="#e9f1fb"/>' : c === 'gondola' ? '<rect x="8.5" y="2.5" width="5" height="5" rx="1" fill="#0b121c" stroke="#e9f1fb"/>' : ''}<circle cx="2.5" cy="5" r="1.8" fill="#0b121c" stroke="#e9f1fb"/><circle cx="19.5" cy="5" r="1.8" fill="#0b121c" stroke="#e9f1fb"/></svg>`;
-const dot = (c, id) => `<i class="dot ${c}${id && ST?.isShut(id) ? ' shut' : ''}"${id && ST?.isShut(id) ? ` title="${statusWord('closed')}"` : ''}></i>`;
+const dot = (c, id) => `<i class="dot ${c}${id && ST?.isShut(id) ? ' shut' : ''}"${id && ST?.isShut(id) ? ` title="${statusWord('closed')}"` : ''} role="img" aria-label="${colourName(c)}"></i>`; // the plate's colour in words for screen readers
 let ST = null; // the resort's last reading: a closed run's plate is crossed wherever the run is listed
 const runA = r => r.name ? `<a href="${runUrl(r.id)}">${dot(r.colour, r.id)}${esc(r.name)}</a>` : `<span class="norun">${dot(r.colour)}${esc(runName(r))}</span>`; // unnamed runs have no page
 const bib = (n, cls = '') => `<span class="bib ${n <= 3 ? 'p' + n : ''} ${cls}">${n}</span>`;
@@ -46,7 +46,7 @@ if (FWD) document.addEventListener('click', e => {
 let mapApi = null; // the home map is kept alive between visits
 
 // ---------- shell ----------
-const NAV = [['', () => L('Carte', 'Map')], ['classements', () => L('Classements', 'Rankings')], ['itineraires', () => L('Itinéraires', 'Routes')], ['stations', () => (RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors'))], ['comparer', () => L('Comparer', 'Compare')], ['trouver', () => L('Trouver une piste', 'Find me a run')], ['methode', () => L('Méthode', 'Method')]];
+const NAV = [['', () => L('Carte', 'Map')], ['classements', () => L('Classements', 'Rankings')], ['itineraires', () => L('Calculateur d’itinéraire', 'Route planner')], ['stations', () => (RES ? L('Stations', 'Resorts') : L('Secteurs', 'Sectors'))], ['comparer', () => L('Comparer', 'Compare')], ['trouver', () => L('Trouver une piste', 'Find me a run')], ['methode', () => L('Méthode', 'Method')]];
 function shell() {
   $$('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === getLang()));
   $('#foot').innerHTML = (OFFICIAL_LIST ? L('Données libres : liste officielle des pistes <a href="{0}">{1}</a> (Lumiplan), tracés et remontées <a href="https://www.openstreetmap.org/copyright">© contributeurs OpenStreetMap</a> (ODbL), relief <a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD et RGE ALTI (Licence ouverte), neige Copernicus Sentinel-2. Site indépendant, sans lien avec les stations. Valeurs calculées : elles ne remplacent ni le plan officiel ni le balisage. <a href="{2}">{3} →</a>', 'Data: official run list <a href="{0}">{1}</a> (Lumiplan), lines and lifts <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL), terrain <a href="https://geoservices.ign.fr/">IGN</a> LiDAR HD and RGE ALTI (Etalab Open Licence), snow Copernicus Sentinel-2. Independent site, not affiliated with the resorts. Computed values: they do not replace the official map or the markers on the slopes. <a href="{2}">{3} →</a>', A.official.url, A.official.host, pageUrl('meteo'), esc(T(A.weather))) : L('Données libres : tracés et remontées <a href="https://www.openstreetmap.org/copyright">© contributeurs OpenStreetMap</a> (ODbL), relief {0}, neige Copernicus Sentinel-2. Site indépendant, sans lien avec les stations. Valeurs calculées : elles ne remplacent ni le plan officiel ni le balisage. <a href="{1}">{2} →</a>', 'Data: lines and lifts <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL), terrain {0}, snow Copernicus Sentinel-2. Independent site, not affiliated with the resorts. Computed values: they do not replace the official map or the markers on the slopes. <a href="{1}">{2} →</a>', TERRAIN_SRC(), pageUrl('meteo'), esc(T(A.weather))));
@@ -248,9 +248,10 @@ async function runPage(id) {
     r.sector ? `<span class="pill">${L('secteur', 'sector')} ${esc(r.sector)}</span>` : '',
     r.flag > 0 ? `<span class="pill hard">${L('plus dure que sa couleur', 'harder than its colour')}</span>` : r.flag < 0 ? `<span class="pill easy">${L('plus facile que sa couleur', 'easier than its colour')}</span>` : '',
     r.lit ? `<span class="pill">${L('éclairée', 'floodlit')}</span>` : '', r.colour === 'off' ? `<span class="pill warn">${L('non damée, non sécurisée', 'not groomed, not patrolled')}</span>` : '',
-    /sometimes groomed|parfois damée/i.test(r.name || '') ? `<span class="pill warn">${L('pas toujours damée : vérifiez qu’elle est ouverte', 'not always groomed: check that it is open')}</span>` : '',
     r.looseEnd ? `<span class="pill warn" title="${L('La fin de cette piste ne rejoint rien sur OSM (lacune probable de la carte)', 'This run’s end joins nothing on OSM (probably a map gap)')}">${L('connexion incertaine (OSM)', 'uncertain connection (OSM)')}</span>` : '',
   ].join('');
+  // neither OpenStreetMap nor the resort's list says that it is a groomed, patrolled run: a black, or a run whose name says so
+  const ask = r.colour !== 'off' && !r.liaison && (/sometimes groomed|parfois damée|non damée|itin[ée]raire|skiroute|freeride|ungroomed|nicht präpariert/i.test(r.name || '') || ['extreme', 'freeride'].includes(r.d) || (r.colour === 'black' && !r.groomed && !r.official));
   const linkList = (arr, kind) => arr.length ? `<ul class="links">${arr.map(([lid, d]) => `<li>${liftIco}<span>${esc(liftLabel(lid))}</span><small>${d < 30 ? L('directement', 'directly') : L('{0} de piste', '{0} of skiing', len(d))}</small></li>`).join('')}</ul>` : `<p class="note">${kind}</p>`;
   const runList = ids => ids.map(i => D.byId.get(i)).filter(Boolean).map(x => `<li>${dot(x.colour, x.id)}<a href="${runUrl(x.id)}">${esc(runName(x))}</a><small>${len(x.len)}</small></li>`).join('');
   const hard = `<div class="card"><h3>${L('Difficulté', 'Difficulty')}</h3>
@@ -264,7 +265,7 @@ async function runPage(id) {
       <p class="note">${L('Bande claire : plage habituelle d’une ', 'Light band: usual range for a ')}${colourName(r.colour)}. ${L('L’indice ne tient compte que de la pente, pas de la largeur, des bosses, de la glace ni de l’affluence.', 'The index only sees slope: not width, moguls, ice or crowds.')} ${slopeFeel(r.slope.s100)[0].toUpperCase() + slopeFeel(r.slope.s100).slice(1)} ${L('dans sa partie la plus raide.', 'at its steepest.')}</p></div>`; // beside the profile in the panel; on the run's own page the map stands there
   (ONE ? $('#run-body') : app).innerHTML = `<div class="wrap">
   <div class="runhead"><div class="flag ${r.colour}" style="--c:var(--${r.colour === 'unknown' ? 'ink-3' : r.colour})">${flagIco}</div>
-    <div style="flex:1;min-width:240px"><div class="sh"><h1>${esc(runName(r))}</h1><span class="kicker">${L('Fiche piste', 'Run card')}</span></div><div class="meta"><span id="run-open" hidden></span>${pillsHtml}</div></div>
+    <div style="flex:1;min-width:240px"><div class="sh"><h1>${esc(runName(r))}</h1><span class="kicker">${L('Fiche piste', 'Run card')}</span></div><div class="meta"><span id="run-open" hidden></span>${pillsHtml}</div>${ask ? `<p class="askline">${L('Rien ne confirme que cette piste est damée et surveillée : demandez au service des pistes.', 'Not confirmed as groomed or patrolled: ask the ski patrol.')}</p>` : ''}</div>
     <div class="startfinish"><div><i>START</i><br>${fmt(r.top)} m</div><span class="faint">→</span><div><i>${L('ARRIVÉE', 'FINISH')}</i><br>${fmt(r.bottom)} m</div></div></div>
   <p class="summary">${summary(r)}</p>
   <section class="section"><div class="board">
@@ -372,7 +373,23 @@ function routeFeatures(rt) {
   return rt.edges.map(i => ({ type: 'Feature', properties: { k: G.edges[i][2] }, geometry: { type: 'LineString', coordinates: G.geom[i] } }));
 }
 const routeLine = rt => (rt.line ||= routeLineOf(G, rt.edges));
-function routeProfile(rt) { let d = 0; const P = [[0, G.nodes[G.edges[rt.edges[0]][0]][2], 0]]; rt.edges.forEach(i => { const e = G.edges[i]; d += e[4]; const z0 = G.nodes[e[0]][2], z1 = G.nodes[e[1]][2]; P.push([d, z1, e[2] === 0 && e[4] > 0 ? Math.max(0, Math.atan((z0 - z1) / e[4]) * 180 / Math.PI) : 0]); }); return P; }
+// The profile of a route: each run's own LiDAR profile between the two heights where the route takes it, stretched to the length skied, so that the
+// slopes are the real ones; a run whose profile does not fit (a branch) keeps one straight line between its junctions, without a slope colour
+function routeProfile(rt, profs = {}) {
+  const P = [[0, G.nodes[G.edges[rt.edges[0]][0]][2], 0]], parts = []; let d = 0;
+  for (const i of rt.edges) { const e = G.edges[i], last = parts.at(-1), z = G.nodes[e[1]][2]; if (last && e[2] === 0 && last.ref === e[3]) { last.len += e[4]; last.z1 = z; last.ends.push([last.len, z]); } else parts.push({ ref: e[2] === 0 ? e[3] : null, len: e[4], z0: G.nodes[e[0]][2], z1: z, ends: [[e[4], z]] }); }
+  for (const s of parts) {
+    const p = s.ref && profs[s.ref]; let q = null;
+    if (p && s.len >= 60) {
+      let a = 0, b = p.length - 1; p.forEach((x, k) => { if (Math.abs(x[1] - s.z0) < Math.abs(p[a][1] - s.z0)) a = k; }); b = a; for (let k = a; k < p.length; k++) if (Math.abs(p[k][1] - s.z1) < Math.abs(p[b][1] - s.z1)) b = k;
+      const L0 = p[b][0] - p[a][0]; if (b - a >= 2 && L0 / s.len > 0.6 && L0 / s.len < 1.6 && Math.abs(p[a][1] - s.z0) < 25 && Math.abs(p[b][1] - s.z1) < 25) q = p.slice(a + 1, b + 1).map(x => [d + (x[0] - p[a][0]) * s.len / L0, x[1], x[2]]);
+    }
+    P.push(...(q || s.ends.map(([x, z], k) => { const [x0, z0] = k ? s.ends[k - 1] : [0, s.z0]; return [d + x, z, s.ref && x > x0 ? Math.max(0, Math.atan((z0 - z) / (x - x0)) * 180 / Math.PI) : 0]; }))); d += s.len;
+  }
+  return P;
+}
+const RUN_HEX = { green: '#1f9d5c', blue: '#2f74e0', red: '#e0383e', black: '#000' };
+function routeBands(rt) { let d = 0; const out = []; for (const i of rt.edges) { const e = G.edges[i], c = e[2] === 0 ? RUN_HEX[D.byId.get(e[3])?.colour] || '#7b8894' : e[2] === 1 ? '#3a4754' : null, k = e[2] + '|' + e[3], last = out.at(-1); if (c && last?.[3] === k) last[1] += e[4]; else if (c) out.push([d, d + e[4], c, k]); d += e[4]; } return out; }
 const capName = c => [null, L('verte', 'green'), L('bleue ou plus facile', 'blue or easier'), L('rouge ou plus facile', 'red or easier'), L('toutes couleurs', 'any colour')][c];
 function stepsHtml(rt, max = 60) {
   const st = rt.steps; const cut = st.length > max;
@@ -388,7 +405,7 @@ function routeCard(id, kick, title, rt, desc) {
   <button class="btn" data-show="${id}" style="margin-top:10px">${L('Voir sur la carte', 'Show on the map')} ↑</button></div>`;
 }
 async function routesPage(asked) {
-  const [routes, graph] = await Promise.all([load('routes.json'), load('graph.json')]); G = joined(graph);
+  const [routes, graph, profs] = await Promise.all([load('routes.json'), load('graph.json'), load('profiles.json').catch(() => ({}))]); G = joined(graph);
   const places = placesOf(G, D.lifts, routes.villages, (SITE.places || []).filter(p => p.kind === 'peak'), D.resorts);
   const placeById = new Map([...places.villages, ...places.summits, ...places.lifts].map(p => [p.id, p]));
   const options = on => [[RES ? L('Villages', 'Villages') : L('Bas des secteurs', 'Bottom of the sectors'), places.villages], [L('Sommets', 'Summits'), places.summits], [L('Haut des remontées', 'Tops of the lifts'), places.lifts]].filter(g => g[1].length)
@@ -408,21 +425,20 @@ async function routesPage(asked) {
   const vcards = vr.map(v => [routeCard(reg('vl-' + v.resort, v.longest), '', [rs(v.resort), RES ? L('La plus longue descente jusqu’au village', 'The longest descent to the village') : L('La plus longue descente jusqu’en bas du secteur', 'The longest descent to the bottom of the sector')], v.longest, RES ? L('Arrivée au front de neige ({0} m).', 'Finish at the foot of the slopes, in the village ({0} m).', fmt(v.longest?.bottom ?? v.at[2])) : L('Arrivée en bas du secteur ({0} m).', 'Finish at the bottom of the sector ({0} m).', fmt(v.longest?.bottom ?? v.at[2]))),
     v.easiest ? routeCard(reg('ve-' + v.resort, v.easiest), 'blue', [rs(v.resort), RES ? L('Redescendre au village le plus facilement', 'The easiest way back to the village') : L('Redescendre en bas le plus facilement', 'The easiest way back down')], v.easiest, L('Du haut de {0}, {1}.', 'From the top of {0}, on {1} runs.', liftLabel(v.easiest.fromLift), capName(v.easiest.cap))) : ''].join('')).join('');
   const missingTour = D.resorts.filter(r => routes.tour && !routes.tour.order.includes(r.id));
-  app.innerHTML = `<div class="wrap section"><div class="sh"><h1>${L('Les grandes descentes du domaine', 'The great descents of the area')}</h1><span class="kicker">${L('Itinéraires', 'Routes')}</span></div>
-  <p class="lead">${L('Le domaine vu comme un réseau : les pistes descendent, les remontées montent. Voici les records, les tours et un calculateur d’itinéraire.', 'The ski area as a network: runs go down, lifts go up. Here are the records, the tours and a route planner.')}</p></div>
-  <div class="wrap"><div class="card" id="planner"><div class="sh"><h2>${L('D’un point à l’autre', 'From one place to another')}</h2><span class="kicker">${L('Calculateur', 'Planner')}</span></div>
+  app.innerHTML = `<div class="wrap section" style="padding-bottom:0"><div class="sh"><h1>${L('Calculateur d’itinéraire', 'Route planner')}</h1></div></div>
+  <div class="wrap"><div class="card" id="planner">
     <div class="plan-form">
       <label><span>${L('De', 'From')}</span><select id="pf">${options(pre.from)}</select></label>
       <label><span>${L('Jusqu’à', 'To')}</span><select id="pt">${options(pre.to)}</select></label>
       <div class="seg" id="pc" role="group" aria-label="${L('Niveau', 'Level')}">${[1, 2, 3, 4].map(c => `<button data-c="${c}" aria-pressed="${c === pre.cap}" class="${c === pre.cap ? 'on' : ''}">${[null, dot('green'), dot('blue'), dot('red'), dot('black')][c]} ${[null, L('vert seulement', 'Green only'), L('jusqu’au bleu', 'Up to blue'), L('jusqu’au rouge', 'Up to red'), L('toutes', 'Any colour')][c]}</button>`).join('')}</div>
       <button class="btn primary" id="pgo">${L('Calculer', 'Plan')}</button></div><div id="pres" aria-live="polite"></div></div></div>
-  <div class="wrap"><div class="minimap" id="rmap" style="height:min(56vh,520px)"></div><p class="note" id="rmap-note">${L('Choisissez un itinéraire ci-dessous. Trait plein : piste ; pointillé : remontée. Points jaunes : fins de piste qui ne rejoignent rien sur OSM.', 'Pick a route below. Solid: run; dotted: lift. Yellow dots: run ends that join nothing on OSM.')}</p><div id="psteps"></div></div>
-  <section class="wrap section"><div class="head"><div><div class="sh"><h2>${L('Records et tours', 'Records and tours')}</h2><span class="kicker">${L('Records', 'Records')}</span></div></div></div><div class="grid g2">${cards}</div>
+  <div class="wrap"><div class="minimap" id="rmap" style="height:min(56vh,520px)"></div><p class="note" id="rmap-note">${L('Trait plein : piste ; pointillé : remontée. Points jaunes : fins de piste qui ne rejoignent rien sur OpenStreetMap.', 'Solid: run; dotted: lift. Yellow dots: run ends that join nothing on OpenStreetMap.')}</p><div id="psteps"></div></div>
+  <section class="wrap section"><div class="head"><div><div class="sh"><h2>${L('Les grandes descentes du domaine', 'The great descents of the area')}</h2></div></div></div><div class="grid g2">${cards}</div>
   ${missingTour.length ? `<p class="note">${L('Hors du tour : ', 'Not reached by the tour: ')}${missingTour.map(r => esc(r.name)).join(', ')} ${L('— sur OSM, les liaisons manquent ou ne se rejoignent pas (vérifier la carte).', '— on OSM the links are missing or do not join (map to check).')}</p>` : ''}</section>
-  <section class="wrap section"><div class="sh"><h2>${RES ? L('Du sommet au front de neige', 'From the top to the village') : L('Du sommet au bas de chaque secteur', 'From the top to the bottom of each sector')}</h2><span class="kicker">${RES ? L('Retour au village', 'Back to the village') : L('Retour en bas', 'Back down')}</span></div><div class="grid g2" style="margin-top:12px">${vcards}</div></section>`;
+  <section class="wrap section"><details class="card" id="vdesc"><summary><b>${RES ? L('Du sommet au front de neige', 'From the top to the village') : L('Du sommet au bas de chaque secteur', 'From the top to the bottom of each sector')}</b></summary><div class="grid g2" style="margin-top:12px">${vcards}</div></details></section>`;
   const q = await load('quality.json');
   const looseMarks = q.loose.filter(l => l.end).map(l => ({ type: 'Feature', properties: { k: 'loose' }, geometry: { type: 'Point', coordinates: l.at } }));
-  const map = createMap($('#rmap'), { mini: true, onClick: openRun, onReady: api => { api.marks(looseMarks); show(R.plan ? 'plan' : 'longest', false); } });
+  const map = createMap($('#rmap'), { mini: true, onClick: openRun, onReady: api => { api.marks(looseMarks); if (R.plan) show('plan', false); } }); // no route on the map before one is asked for
   mapApi = map;
   let shown = null; // the route drawn on the map: only its own profile moves the point
   const show = (id, scroll = true) => {
@@ -432,7 +448,9 @@ async function routesPage(asked) {
     $$('.routecard').forEach(c => c.style.outline = c.id === 'rc-' + id ? '1px solid rgba(255,200,97,.5)' : '');
     if (scroll) $('#rmap').scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
-  Object.entries(R).forEach(([id, rt]) => { const el = $(`[data-prof="${id}"]`); if (el && rt?.edges?.length) C.profile(el, routeProfile(rt), { splits: false, h: 200, onMove: d => map.point(d === null || shown !== id ? null : pointAt(routeLine(rt), d)) }); });
+  const draw = id => { const rt = R[id], el = $(`[data-prof="${id}"]`); if (el && !el.firstChild && rt?.edges?.length) C.profile(el, routeProfile(rt, profs), { splits: false, h: 200, bands: routeBands(rt), onMove: d => map.point(d === null || shown !== id ? null : pointAt(routeLine(rt), d)) }); };
+  const folded = $('#vdesc'), inFold = id => folded.contains($(`[data-prof="${id}"]`)); // drawn when opened: a closed fold has no width
+  Object.keys(R).filter(id => !inFold(id)).forEach(draw); folded.ontoggle = () => { if (folded.open) Object.keys(R).filter(inFold).forEach(draw); };
   $$('[data-show]').forEach(b => b.onclick = () => show(b.dataset.show));
   let cap = pre.cap;
   const setCap = c => { cap = c; $$('#pc button').forEach(x => { x.classList.toggle('on', +x.dataset.c === c); x.setAttribute('aria-pressed', String(+x.dataset.c === c)); }); };
@@ -449,12 +467,13 @@ async function routesPage(asked) {
     const names = l => l.map(id => { const r = D.byId.get(id); return r ? runA(r) : ''; }).join(', ');
     const runs = [...new Set(rt.steps.filter(s => s.kind === 'run').map(s => s.ref))], shut = runs.filter(isShut), unknown = ST?.running ? runs.filter(id => ST.isUnknown(id) && D.byId.get(id)?.name) : [];
     const avoided = now ? [...new Set(usual.steps.filter(s => s.kind === 'run' && isShut(s.ref)).map(s => s.ref))] : [];
-    const state = shut.length ? `<p class="warnline"><b>${shut.length === 1 ? L('Impossible pour le moment : une piste de ce trajet est fermée ({0}).', 'Not possible now: one run on this route is closed ({0}).', ST.when) : L('Impossible pour le moment : {0} pistes de ce trajet sur {1} sont fermées ({2}).', 'Not possible now: {0} of the {1} runs on this route are closed ({2}).', shut.length, runs.length, ST.when)}</b> ${names(shut)}. ${shut.length === 1 ? L('Voici le trajet habituel, quand elle est ouverte.', 'This is the usual route, when it is open.') : L('Voici le trajet habituel, quand elles sont ouvertes.', 'This is the usual route, when they are open.')}</p>`
+    const state = shut.length ? `<p class="warnline"><b>${shut.length === 1 ? L('Impossible pour le moment : une piste de ce trajet est fermée ({0}).', 'Not possible now: one run on this route is closed ({0}).', ST.when) : L('Impossible pour le moment : {0} pistes de ce trajet sur {1} sont fermées ({2}).', 'Not possible now: {0} of the {1} runs on this route are closed ({2}).', shut.length, runs.length, ST.when)}</b> ${shut.length > 3 ? '' : names(shut) + '. '}${shut.length === 1 ? L('Voici le trajet habituel, quand elle est ouverte.', 'This is the usual route, when it is open.') : L('Voici le trajet habituel, quand elles sont ouvertes.', 'This is the usual route, when they are open.')}</p>`
       : [avoided.length ? L('Ce trajet évite des pistes fermées ({0}) : {1}.', 'This route keeps off closed runs ({0}): {1}.', ST.when, names(avoided)) : '', unknown.length ? L('État inconnu : {0}.', 'State not known: {0}.', names(unknown)) : ''].filter(Boolean).map(x => `<p class="warnline">${x}</p>`).join('');
     out.innerHTML = `${state}${rt.hard.length ? `<p class="warnline">${L('Impossible de s’en tenir à « {0} » : il faut aussi prendre {1} ({2}). Voici le trajet qui en demande le moins.', 'There is no route on “{0}” runs only: you also have to take {1} ({2}). This one has the least harder skiing.', capName(cap), names(rt.hard.map(h => h[0])), len(rt.hard.reduce((t, h) => t + h[1], 0)))}</p>` : ''}
     <div class="board"><div><span>${L('Ski', 'Skiing')}</span><b>${fmt(rt.ski / 1000, 1)}<small>km</small></b></div><div><span>${L('Dénivelé', 'Drop')}</span><b>${fmt(rt.drop)}<small>m</small></b></div><div><span>${L('Remontées', 'Lifts')}</span><b>${rt.lifts}</b></div><div><span>${L('Durée estimée', 'Estimated time')}</span><b class="t">${dur(rt.time)}</b></div></div>
     <div class="plan-acts"><button class="btn" id="pback">⇄ ${L('Voir le retour', 'See the way back')}</button><button class="btn" id="pcopy">${L('Copier le lien', 'Copy the link')}</button></div>`;
-    list.innerHTML = `<div class="card"><h3>${esc(from.name)} → ${esc(to.name)}</h3>${stepsHtml(rt, 80)}<p class="note">${L('Durée : ski à allure tranquille, remontées avec 3 min d’attente. Nous ne savons pas quelles remontées tournent : vérifiez sur place, avec l’heure des dernières montées.', 'Time: relaxed skiing, lifts with a 3-min wait. We do not know which lifts are running: check on site, with the time of the last one.')}</p></div>`;
+    list.innerHTML = `<div class="card"><h3>${esc(from.name)} → ${esc(to.name)}</h3><div class="chart" data-prof="plan"></div><details class="steps"><summary>${L('Piste par piste', 'Run by run')} (${rt.steps.length})</summary>${stepsHtml(rt, 80)}</details><p class="note">${L('Durée : ski à allure tranquille, remontées avec 3 min d’attente. Nous ne savons pas quelles remontées tournent : vérifiez sur place, avec l’heure des dernières montées.', 'Time: relaxed skiing, lifts with a 3-min wait. We do not know which lifts are running: check on site, with the time of the last one.')}</p></div>`;
+    draw('plan');
     $('#pback').onclick = () => { $('#pf').value = to.id; $('#pt').value = from.id; go(false); };
     $('#pcopy').onclick = async e => { const b = e.currentTarget, was = b.textContent; try { await navigator.clipboard.writeText(location.href); b.textContent = L('Lien copié', 'Link copied'); setTimeout(() => { b.textContent = was; }, 2000); } catch { prompt(L('Copier le lien', 'Copy the link'), location.href); } };
     show('plan', scroll);

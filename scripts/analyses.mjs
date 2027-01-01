@@ -72,7 +72,7 @@ export function difficulty(readJson) {
 }
 
 
-export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, pages, pagePath }) {
+export function buildAnalyses({ shareBtn, passFacts, readJson, esc, fmtN, stats, V, BASE, pages, pagePath }) {
   if (!fs.existsSync(SRC)) return;
   const posts = fs.readdirSync(SRC).filter(d => /^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/.test(d)).sort().reverse().map(dir => {
     const langs = {};
@@ -86,7 +86,7 @@ export function buildAnalyses({ passFacts, readJson, esc, fmtN, stats, V, BASE, 
     }
     const pf = path.join(SRC, dir, 'photo.json'), photo = fs.existsSync(pf) ? JSON.parse(fs.readFileSync(pf, 'utf8')) : null;
     if (photo && (!fs.existsSync(photo.file) || !photo.author || !photo.license || !photo.source || !photo.alt?.fr)) throw new Error(`${pf}: file, author, license, source and alt.fr are required`);
-    return { dir, slug: dir.slice(11), date: langs.fr?.date || dir.slice(0, 10), time: langs.fr?.time || '', langs, photo };
+    return { dir, slug: dir.slice(11), date: langs.fr?.date || dir.slice(0, 10), time: langs.fr?.time || '', updated: langs.fr?.updated, langs, photo };
   }).sort((p, q) => (q.date + q.time).localeCompare(p.date + p.time)); // newest first; time: (hh:mm) orders posts of one day
 
   // the data every post may quote
@@ -278,7 +278,7 @@ ${body}
       const others = mine.filter(o => o !== x).slice(0, 5);
       const body = `    <p class="crumb"><a href="${R}${pre(lang)}analyses/">← ${esc(L('Toutes les analyses', 'All analyses'))}</a></p>
     <article>
-    <h1>${esc(t.title)}</h1>
+    <h1>${esc(t.title)} ${shareBtn(R)}</h1>
     <p class="meta"><time datetime="${x.date}">${esc(dfmt(x.date, lang))}</time> · ${esc(L('chiffres recalculés à chaque mise à jour des données', 'figures recomputed with every data update'))}</p>
     <p class="lede">${esc(t.description)}</p>
 ${x.photo ? `    <figure class="hero"><img src="${R}${x.photo.file}?v=${V}" width="${x.photo.w}" height="${x.photo.h}" alt="${esc(x.photo.alt[lang] || x.photo.alt.fr)}"><figcaption>${esc(L('Photo :', 'Photo:'))} <a href="${esc(x.photo.source)}" target="_blank" rel="noopener">${esc(x.photo.author)}</a>, ${esc(x.photo.license)}, ${esc(x.photo.site)}</figcaption></figure>\n` : ''}${md(t.body, lang, R)}
@@ -286,8 +286,8 @@ ${x.photo ? `    <figure class="hero"><img src="${R}${x.photo.file}?v=${V}" widt
     </article>
 ${others.length ? `    <h2>${esc(L('Autres analyses', 'More analyses'))}</h2><ul class="posts">${others.map(o => `<li><a href="${R}${pre(lang)}analyses/${o.slug}/">${esc(o.langs[lang].title)}</a></li>`).join('')}</ul>` : ''}`;
       page(lang, p, l => x.langs[l] ? `${pre(l)}analyses/${x.slug}/` : null, { title: `${t.title} — Pistemeter`, desc: t.description, body, type: 'article', image: x.photo?.file,
-        ld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: t.title, description: t.description, datePublished: x.date, dateModified: new Date().toISOString().slice(0, 10), inLanguage: lang, url: `${BASE}${p}`, publisher: { '@type': 'Organization', name: 'Pistemeter', url: BASE }, mainEntityOfPage: `${BASE}${p}`, ...(x.photo ? { image: `${BASE}${x.photo.file}` } : {}) } });
-      pages.push({ p, lang, landing: `analyses/${x.slug}/` });
+        ld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: t.title, description: t.description, datePublished: x.date, dateModified: x.updated || x.date, author: { '@type': 'Person', name: CONTACT.name, url: `${BASE}${pre(lang)}precision/#who` }, inLanguage: lang, url: `${BASE}${p}`, publisher: { '@type': 'Organization', name: 'Pistemeter', url: BASE }, mainEntityOfPage: `${BASE}${p}`, ...(x.photo ? { image: `${BASE}${x.photo.file}` } : {}) } });
+      pages.push({ p, lang, landing: `analyses/${x.slug}/`, date: x.updated || x.date });
     }
     // the index
     const p = `${pre(lang)}analyses/`, R = '../'.repeat(p.split('/').filter(Boolean).length);

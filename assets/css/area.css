@@ -1,0 +1,14 @@
+/* the page of a ski area with several villages (scripts/area-page.mjs) */
+.dom-page { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+.dom-page h1 { font-size: 36px; line-height: 1.1; margin: 0 0 6px; }
+.dom-page p { margin: 0 0 14px; color: var(--ink-2); } .dom-page .when { font-size: 15px; }
+.dom-page table { width: 100%; margin: 20px 0 10px; border-collapse: collapse; background: #1b2530; border-radius: 6px; font-size: 18px; line-height: 1.3; }
+.dom-page th, .dom-page td { padding: 13px 16px; text-align: left; font-weight: 400; border-bottom: 1px solid rgba(170, 190, 208, 0.14); } .dom-page tbody tr:last-child > * { border-bottom: 0; }
+.dom-page thead th { vertical-align: bottom; font-size: 15px; color: var(--ink-2); }
+.dom-page .n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; } .dom-page td.n { color: var(--ink-2); } .dom-page td b { font: 700 24px/1.1 var(--head); color: var(--ink); }
+.dom-page .sn, .dom-page td .sn { color: #9fd0f2; } .dom-page .warn-n, .dom-page .warn-n b { color: #ff7a59; }
+.dom-page tbody th a { font-weight: 700; color: var(--ink); } .dom-page tbody small { display: block; font-size: 15px; color: var(--ink-3); }
+.dom-page .figs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0; } .dom-page .figs div { padding: 14px 16px; border-radius: 6px; background: #1b2530; }
+.dom-page .figs b { display: block; font: 700 32px/1.1 var(--head); } .dom-page .figs b small { font-size: 18px; color: var(--ink-2); } .dom-page .figs span { font-size: 15px; color: var(--ink-2); }
+.dom-page a { color: var(--ink); text-underline-offset: 3px; } .dom-page summary { cursor: pointer; padding: 10px 0; color: var(--ink-2); } .dom-page details h2 { font-size: 22px; margin: 10px 0; }
+@media (max-width: 560px) { .dom-page { padding: 22px 12px 44px; } .dom-page h1 { font-size: 30px; } .dom-page th, .dom-page td { padding: 11px 8px; } .dom-page td b { font-size: 21px; } .dom-page table { font-size: 16px; } .dom-page thead th { font-size: 13px; } .dom-page tbody small { font-size: 13px; } }

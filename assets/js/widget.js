@@ -45,7 +45,7 @@ if (q.get('r')) {
   // the picker: resort, language, preview and code
   document.documentElement.lang = lang; document.title = `${T.title} · Pistemeter`;
   const ids = Object.keys(resorts).sort((a, b) => resorts[a][2].localeCompare(resorts[b][2], LOCALE));
-  const start = ids.includes('le-corbier') ? 'le-corbier' : ids[0];
+  const start = ids.includes(q.get('pick')) ? q.get('pick') : ids.includes('le-corbier') ? 'le-corbier' : ids[0];
   main.innerHTML = `<h1>${T.title}</h1><p class="lede">${T.lede}</p>
   <div class="w-pick"><label>${T.pick} <select id="w-r">${ids.map(i => `<option value="${i}"${i === start ? ' selected' : ''}>${esc(resorts[i][2])}</option>`).join('')}</select></label>
   <label>${T.lang} <select id="w-l">${LANGS.map(l => `<option${l === lang ? ' selected' : ''}>${l}</option>`).join('')}</select></label></div>

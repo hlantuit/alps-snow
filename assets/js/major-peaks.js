@@ -29,7 +29,7 @@ export function labelMajorPeaks(map, [w, s, e, n], fmt) {
   const peaks = MAJOR_PEAKS.filter(p => p.lon > w && p.lon < e && p.lat > s && p.lat < n);
   if (!peaks.length) return () => {};
   const marks = peaks.map(p => {
-    const el = document.createElement('div'); el.className = 'map-label peak major';
+    const el = document.createElement('div'); el.className = 'map-label peak major'; el.setAttribute('aria-hidden', 'true');
     const t = document.createElement('div'), name = document.createElement('div'), z = document.createElement('div');
     name.className = 'n'; name.textContent = p.also ? `${p.name} · ${p.also}` : p.name; z.className = 'z'; z.textContent = `${fmt(p.z)} m`;
     t.append(name, z); el.append(t);

@@ -213,6 +213,8 @@ select { padding-right: 28px; }
 .splits li.lift { color: var(--ink-2); }
 .routecard .board { margin: 12px 0; }
 .routemap { height: 280px; border-radius: var(--radius-s); overflow: hidden; position: relative; border: 1px solid var(--line); margin-bottom: 12px; }
+.askline { margin: 12px 0 0; padding: 2px 0 2px 12px; border-left: 4px solid #fff; font-size: 16px; line-height: 1.4; }
+#psteps .card, #vdesc { padding: 16px 18px; } #psteps .steps { margin-top: 12px; } #psteps summary, #vdesc summary { cursor: pointer; font-size: 16px; } #psteps .splits { margin-top: 8px; }
 .plan-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-top: 12px; }
 .plan-form label { flex: 1 1 240px; min-width: 0; }
 .plan-form .seg { max-width: 100%; }

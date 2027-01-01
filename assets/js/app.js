@@ -11,13 +11,14 @@ import { dayWx, peakGust, parisHour, rainOf, SKI_FROM, SKI_TO, STRONG } from './
 import { fetchSummitGust } from './summit-wind.js';
 import { initRunsToday, renderRunsToday } from './runs-today.js';
 import { renderWhen, daysText } from './when.js';
-import { runStatus, openLine, openLink } from './run-status.js';
+import { loadNear, nearestTo, freshNear } from './near-village.js';
+import { runStatus, openTile, openLink } from './run-status.js';
 import { ONE } from './site.js';
 // The page comes with the last known values (scripts/baked-now.mjs): they stay until the live ones are there, and when these do not come
 const BAKED = Date.parse(document.getElementById('now')?.dataset.at || ''), hasBaked = () => Date.now() - BAKED < 36 * 3600e3;
 import { snowRange, eventKind, RANGE_DAYS } from './snow-range.js';
 import { avaOpen } from './ava-open.js';
-import { avaText, avaSource, avaWho } from './ava-text.js';
+import { avaText, avaSource, avaWho, avaOff } from './ava-text.js';
 import { twoWeeks, secondWeek, dayChances, dayIcons, shown, OWN_DAYS, TO, DAY_CM } from './two-weeks.js';
 import { renderDayTable, skiDay } from './day-table.js';
 import { writeOutlook } from './outlook.js';
@@ -140,15 +141,12 @@ function latestDepth() {
 // one day for the whole page: a day tapped in the strip opens under it and moves the map, and the other way round
 function paintTable() {
   try {
-    renderDayTable($('day-table'), $('day-say'), { now: S.now, cons: S.cons, days: S.days, top: TZ, base: BZ, icon: k => WX_ICON[k], name: WX_NAME, cloudNote, seaTop, key: S.dayKey, peak: S.peak, fresh: freshOf });
+    renderDayTable($('day-say'), { now: S.now, cons: S.cons, days: S.days, top: TZ, base: BZ, icon: k => WX_ICON[k], name: WX_NAME, cloudNote, seaTop, key: S.dayKey, peak: S.peak, fresh: freshOf });
     $('fc-day').hidden = false;
     const w = skiDay(S.days, S.now, S.dayKey), d = $('fc-days'); d.querySelectorAll('button.day').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === w.d)));
     intoView(d.querySelector('button.day[aria-pressed="true"]'));
-    openFor(w);
   } catch (e) { console.error('day table', e); }
 }
-// the open runs are today's: under another day the line says so
-function openFor(w) { const a = $('open-line'); if (a && S.open) a.innerHTML = w.d > 0 ? L('Pistes ouvertes ce jour-là : pas encore connu.', 'Open runs that day: not known yet.') : openLine(S.open); }
 const freshOf = w => { const p = freshProfile(w.d, false); return { top: atZ(p, TZ), base: atZ(p, BZ) }; };
 // from: the bar under the map; what is above it may then change height: the map stays where it is on the screen
 function pickDay(w, from) {
@@ -160,12 +158,12 @@ function pickDay(w, from) {
 // The 14 days of fresh snow: our own forecast for seven days, then the chance of 5 cm or more (two-weeks.js). Always per day and new snow; the bar under the map has the other views.
 function paintStrip() {
   const el = $('fc-days'); if (!el || !S.fresh) return;
-  $('fc-hint').textContent = L('Neige fraîche par jour, en cm : à {0} en gras, à {1} en dessous.', 'Fresh snow per day in cm: bold at {0}, below it at {1}.', zm(TZ), zm(BZ));
+  $('fc-hint').textContent = L('Neige fraîche en cm : en haut, puis au village', 'Fresh snow in cm: top, then village');
   const vals = S.days.slice(0, OWN_DAYS).map(freshOf), scale = Math.max(20, ...vals.map(v => v.top)), left = el.querySelector('.days')?.scrollLeft || 0;
   el.innerHTML = `<div class="days" role="group" aria-label="${L('Jours', 'Days')}">${S.days.slice(0, TO).map((w, i) => {
     const v = vals[i], k = v && dayWeather(w);
     if (!v) return `<div class="day far${w.d === TREND_FROM ? ' first-trend' : ''}" data-far="${w.d - TREND_FROM}" data-trend="${L('chances d’au moins {0} cm de neige fraîche', 'chance of {0} cm or more of fresh snow', DAY_CM)}" title="${dayName(w, true)}"><span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span><svg class="wx" viewBox="0 0 16 16" aria-hidden="true"></svg><span class="bar"><i></i></span><span class="hi"></span><span class="lo"></span></div>`;
-    return `<button type="button" class="day${w.d > 5 ? ' unsure' : ''}" data-d="${w.d}" aria-controls="fc-day" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}">
+    return `<button type="button" class="day${w.d > 5 ? ' unsure' : ''}" data-d="${w.d}" aria-controls="fc-day" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}" aria-label="${dayName(w, true)}${k ? `, ${WX_NAME(k)}` : ''}, ${L('{0} cm de neige fraîche en haut, {1} cm au village', '{0} cm of fresh snow at the top, {1} cm in the village', cm0(v.top), cm0(v.base))}">
       <span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${WX_ICON[k]}</svg>` : '<span class="wx"></span>'}
       <span class="bar"><i style="--h:${Math.min(100, (v.top / scale) * 100).toFixed(0)}%"></i></span>
       <span class="hi${v.top < 0.5 ? ' zero' : ''}">${cm0(v.top)}</span><span class="lo">${cm0(v.base)}</span></button>`;
@@ -338,7 +336,7 @@ function renderAvaFeed(box) {
   if (!a || !F || (a.validTo && Date.parse(a.validTo) < Date.now() - 12 * HOUR)) { avaLink(box, F ? F.title() : ''); return; }
   const x = avaText(L, zm, a);
   $('ava').className = `ava l${x.top}`; $('ava-n').textContent = x.badge; $('resort-t1').textContent = x.title;
-  $('resort-t2').textContent = [avaSource(L, P, SITE.ava), a.validTo ? L('valable jusqu’à {0}', 'valid until {0}', dayTime(Date.parse(a.validTo))) : '', avaRise()].filter(Boolean).join(' · ');
+  $('resort-t2').textContent = [avaOff(L), avaSource(L, P, SITE.ava), a.validTo ? L('valable jusqu’à {0}', 'valid until {0}', dayTime(Date.parse(a.validTo))) : '', avaRise()].filter(Boolean).join(' · ');
   box.href = SITE.ava.url; box.title = F.title();
   box.hidden = false; fitHero();
 }
@@ -355,7 +353,7 @@ function renderResort() {
   // The resort's snow depths are not shown: they carry no measurement time and no documented site (Lumiplan feed),
   // so they would contradict the dated Météo-France measurement above. Only the danger level and open runs are kept.
   const pv = S.open ? [] : SITE.report || SITE.feedRuns || SITE.domain === SITE.id ? Object.values(R.pistes || {}) : []; const open = pv.reduce((a, p) => a + p.open, 0), tot = pv.reduce((a, p) => a + p.total, 0);
-  $('resort-t2').textContent = [avaSource(L, P, SITE.ava), L('affiché par la station, lu {0} ; l’heure du bulletin n’est pas donnée', 'shown by the resort, read {0}; the bulletin’s own time is not given', dayTime(Date.parse(R.fetched))), avaRise(), tot ? (L('{0}/{1} pistes ouvertes', '{0}/{1} runs open', open, tot)) : ''].filter(Boolean).join(' · ');
+  $('resort-t2').textContent = [avaOff(L), avaSource(L, P, SITE.ava), L('lu {0}', 'read {0}', dayTime(Date.parse(R.fetched))), avaRise(), tot ? (L('{0}/{1} pistes ouvertes', '{0}/{1} runs open', open, tot)) : ''].filter(Boolean).join(' · ');
   // the card opens Météo-France's page for the massif, with its avalanche bulletin (BERA, issued daily at 16 h)
   box.href = AVA_URL;
   box.title = title;
@@ -654,7 +652,10 @@ async function renderSeason() {
     });
     $('monthly-sub').textContent = S.c3s ? L('Barres : centre européen (ECMWF) · points : autres centres météo.', 'Bars: European centre (ECMWF) · dots: other weather centres.') : L('Une tendance pour toute la région, pas pour la station.', 'A trend for the whole region, not for the resort.');
     $('monthly-note').textContent = L('Dans les Alpes, ces tendances se trompent souvent, surtout pour la neige. Prenez-les comme une indication, pas comme une prévision.', 'In the Alps these trends are often wrong, especially for snow. Read them as a hint, not a forecast.');
-    C.anomalyBars('chart-monthly', items, { ...V });
+    const big = { temp: .5, snow: 5, precip: 10 }[moVar], list = f => new Intl.ListFormat(locale(), { type: 'conjunction' }).format(items.filter(f).map(x => x.title.replace(/ \d{4}$/, ''))), up = list(x => x.v >= big), down = list(x => x.v !== null && x.v <= -big);
+    const words = { temp: [L('Plus doux que d’habitude : {0}.', 'Milder than usual: {0}.', up), L('Plus froid que d’habitude : {0}.', 'Colder than usual: {0}.', down)], snow: [L('Plus de neige que d’habitude : {0}.', 'More snow than usual: {0}.', up), L('Moins de neige que d’habitude : {0}.', 'Less snow than usual: {0}.', down)], precip: [L('Plus humide que d’habitude : {0}.', 'Wetter than usual: {0}.', up), L('Plus sec que d’habitude : {0}.', 'Drier than usual: {0}.', down)] }[moVar];
+    $('monthly-say').textContent = [up && words[0], down && words[1]].filter(Boolean).join(' ') || L('Aucun mois ne s’écarte nettement de l’habitude.', 'No month stands out from the usual.');
+    const more = $('monthly-more'), draw = () => C.anomalyBars('chart-monthly', items, { ...V }); more.ontoggle = () => { if (more.open) draw(); }; if (more.open) draw();
   }
   how('season', S.sub && S.sub.weekly && L('Moyenne des 101 membres EC46, par rapport aux 20 dernières années du modèle. Grille de 36 km : à lire comme une tendance régionale.', 'Mean of the 101 EC46 members versus the model’s last 20 years. 36 km grid: read as a regional tendency.'),
     mo && (S.c3s ? (L('Barres : ECMWF SEAS5 · points : autres systèmes Copernicus C3S.', 'Bars: ECMWF SEAS5 · dots: other Copernicus C3S systems.')) : (L('ECMWF SEAS5, moyenne des 51 membres, grille de 36 km.', 'ECMWF SEAS5, mean of 51 members, 36 km grid.'))),
@@ -847,6 +848,7 @@ function initMap() {
     S.snowMode = r.value; S.modeChosen = true; stopPlay(); markMode(); syncMap();
   }));
   try {
+    loadNear().then(() => { if (S.days && S.snowMode !== 'depth') paintDay(); });
     S.map = createMap('map', { onReady: initSatToggle, onRunClick: ONE ? id => { location.hash = '#/piste/' + encodeURIComponent(id); } : null });
   } catch (e) { console.error(e); $('map-loading').textContent = t('misc.error'); return; }
   if (!HAS_SHADE) $('lyr-lidar').closest('.toggle').hidden = true; // no relief shading service in this country
@@ -1052,7 +1054,7 @@ function paintDay() {
   document.querySelectorAll('#tl-control button.day').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === S.day)));
   intoView(document.querySelector(`#tl-control .day[data-d="${S.day}"]`));
   const prof = depth ? depthProfile(S.day) : freshProfile(S.day, S.cumul);
-  if (depth) S.map?.setSnowDepth(prof, S.pack.grid(S.day)); else S.map?.setFreshSnow(prof);
+  if (depth) S.map?.setSnowDepth(prof, S.pack.grid(S.day)); else S.map?.setFreshSnow(prof, p => { const id = nearestTo([p.lon, p.lat]), v = S.days.slice(S.cumul ? 0 : S.day, S.day + 1).map(x => freshNear(id, x.key, p.z)); return v.includes(null) ? null : v.reduce((a, b) => a + b, 0); });
   const hi = fmt(atZ(prof, TZ), 0), lo = fmt(atZ(prof, BZ), 0);
   const aT = `${L('à', 'at')} ${zm(TZ)}`, aB = `${L('à', 'at')} ${zm(BZ)}`;
   const when = w.d === 0 ? (depth ? (L('Maintenant', 'Now')) : (L('Reste de la journée', 'Rest of today'))) : dayName(w, false);
@@ -1101,10 +1103,10 @@ async function main() {
   if (ONE) import('./one.js').then(m => m.initOne(S)).catch(e => console.error('one page', e));
   renderCams(); renderMethods();
   D.fetchBaked('resort.json').then(r => { S.resort = r; renderResort(); });
-  // how many runs are open, where the resort says it: a line of its own under the day table, instead of the report's count; else a link to the resort's own page
+  // how many runs are open, where the resort says it: a tile under the summary, instead of the report's count; else a link to the resort's own page
   runStatus().then(st => {
     const a = $('open-line'); if (!a) return;
-    if (st) { S.open = st; a.innerHTML = openLine(st); if (S.days) openFor(skiDay(S.days, S.now, S.dayKey)); renderResort(); } else if (!openLink(a, DOMAIN_INFO.runsApp?.official)) return;
+    if (st) { S.open = st; a.innerHTML = openTile(st); renderResort(); } else if (!openLink(a, DOMAIN_INFO.runsApp?.official)) return;
     a.hidden = false; fitHero();
   });
   if (SITE.ava?.region && avaOpen(SITE.ava.region)) D.fetchBaked('avalanche.json').then(a => { S.ava = a; renderResort(); });

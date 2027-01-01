@@ -34,7 +34,7 @@ export function snowRows(domains, now = Date.now()) {
   return { rows, days, time: last?.time || null };
 }
 
-export function buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains, pagePath, acc }) {
+export function buildSnowRanking({ esc, V, BASE, dayImg, dayFile, shareBtn, pages, stats, domains, pagePath, acc }) {
   const { rows, days, time } = snowRows(domains); if (rows.length < 20) { console.warn('snow ranking: only', rows.length, 'areas with fresh figures, page not written'); return; }
   const max = Math.max(50, rows[0].cm[1]), deep = rows.filter(r => r.cm[1] >= 30).length, best = rows[0];
   for (const lang of LANGS) {
@@ -66,7 +66,7 @@ export function buildSnowRanking({ esc, V, BASE, OGIMG, pages, stats, domains, p
   <link rel="canonical" href="${BASE}${p}">
 ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}${RANK_PATH}">`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${BASE}${RANK_PATH}">
-  <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${OGIMG}
+  <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${p}"><meta property="og:locale" content="${OG_LOCALE[lang]}">${dayImg(lang)}
   <meta name="theme-color" content="#0c1217">
   <link rel="icon" href="${R}assets/img/favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="${R}assets/img/favicon-96.png?v=2" sizes="96x96" type="image/png">
@@ -81,7 +81,7 @@ ${LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE}${pre(l)}
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>
   <main class="snowrank" data-time="${time}">
-    <h1>${esc(L('Où y a-t-il de la neige dans les Alpes ?', 'Where is the snow in the Alps?'))}</h1>
+    <h1>${esc(L('Où y a-t-il de la neige dans les Alpes ?', 'Where is the snow in the Alps?'))} ${shareBtn(R, dayFile(lang))}</h1>
     <p class="lede">${esc(best.cm[1] < 1 ? L('Aucun domaine n’a de neige à mi-pistes en ce moment.', 'No ski area has snow halfway up its runs at the moment.')
       : L('{0} est en tête : {1} cm de neige au sol à mi-pistes. {2} domaines sur {3} y ont au moins 30 cm.', '{0} comes first: {1} cm of snow on the ground halfway up the runs. {2} of {3} ski areas have at least 30 cm there.', best.d.name, n(best.cm[1]), deep, rows.length))}</p>
     <p class="when">${esc(L('Calculé le {0} (heure de Paris)', 'Computed on {0} (Paris time)', when))}</p>

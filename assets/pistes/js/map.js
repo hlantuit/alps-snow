@@ -27,7 +27,7 @@ export function createMap(container, { mini = false, center = A.center, zoom = A
   locate(map, api, container, onClick);
   // place names (villages, summits, lift tops), as on the weather map; not on mini maps
   if (!mini) for (const p of SITE.places || []) {
-    const el = document.createElement('div'); el.className = `map-label ${p.kind}`;
+    const el = document.createElement('div'); el.className = `map-label ${p.kind}`; el.setAttribute('aria-hidden', 'true');
     const n = document.createElement('div'); n.className = 'n'; n.textContent = p.name;
     const z = document.createElement('div'); z.className = 'z'; z.textContent = `${Math.round(p.z).toLocaleString(locale())} m`;
     el.append(n, z);

@@ -25,6 +25,7 @@
 {{HEADER}}
 
   <!-- ======================= SUMMARY: the last known values are written here by build-pages.mjs, then app.js keeps them live ======================= -->
+  <div class="top2">
   <section class="sum" id="now" data-at="{{BAKEDAT}}">
     <div class="sum-head">
       <h1 class="eyebrow"><span>{{H1}}</span><button type="button" class="fav-star" id="fav-star" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg></button><button type="button" class="share-btn" id="share-btn" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sh-a" d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6"/><path class="sh-b" d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></h1>
@@ -37,8 +38,9 @@
       <div class="stat" id="next-snow"><div class="label" data-i18n="now.next">Prochaine neige</div><div class="value num" id="next-snow-v">{{B_NEXT}}</div><div class="hint" id="next-snow-t1">{{B_NEXTHINT}}</div><div class="hint" id="next-snow-t2"></div></div>
       <div class="stat"><div class="label" data-i18n="now.snowline">Limite pluie-neige</div><div class="value num" id="now-line">{{B_LINE}}</div><div class="hint" id="now-line-hint">{{B_LINEHINT}}</div></div>
       <div class="stat"><div class="label" data-i18n="now.wind">Vent</div><div class="value num{{B_WINDCLS}}" id="now-wind">{{B_WIND}}</div><div class="hint" id="now-wind-hint">{{B_WINDHINT}}</div></div>
-      {{B_AVA}}
     </div>
+    {{B_AVA}}
+    <div class="tiles"><a class="tile" id="open-line" href="#runs" hidden></a>{{B_PRICE}}</div>
     <details class="sum-more" id="sum-more"><summary>{{MORE}}</summary>
     {{B_NOTES}}
     {{METHOD}}
@@ -51,8 +53,6 @@
     <noscript><p class="method">{{NOJS}}</p><style>.loading, .map-loading { display: none !important; }</style></noscript>
   </section>
 
-{{PRE}}
-  <main>
     <!-- ======================= Forecast: the outlook, the day strip and the day chosen in it (owner, 31 Dec 2026) ======================= -->
     <section class="block" id="fc"><span id="bulletin"></span>
       <div class="sh"><h2 data-i18n="fc.title">Prévisions</h2><span class="overline" data-i18n="fc.span">14 jours</span></div>
@@ -60,11 +60,14 @@
       <div class="fc-box">
         <p class="fc-hint" id="fc-hint"></p>
         <div id="fc-days"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
-        <div class="fc-day" id="fc-day" hidden><div class="day-say"><div id="day-say"></div><a class="open-line" id="open-line" href="#runs" hidden></a></div><div class="day-table" id="day-table"></div></div>
-        <div class="fc-tot" id="fc-tot" hidden></div>
+        <div class="fc-day" id="fc-day" hidden><div id="day-say"></div></div>
+        <details class="fc-more"><summary>{{TOTALS}}</summary><div class="fc-tot" id="fc-tot" hidden></div></details>
       </div>
     </section>
+  </div>
 
+{{PRE}}
+  <main>
     <!-- ======================= Charts, opened on demand ======================= -->
     <section class="block fold" id="charts">
       <details><summary class="sh"><h2 data-i18n="charts.title">Courbes</h2><span class="overline" data-i18n="charts.what">heure par heure · neige par altitude · 15 jours</span></summary>
@@ -195,8 +198,9 @@
         </div>
         <div class="card span-6">
           <div class="card-head"><div><h3 data-i18n="season.monthly">Mois à venir</h3><p class="sub" id="monthly-sub"></p></div><div class="seg" id="monthly-var" role="group"></div></div>
-          <div class="chart" id="chart-monthly"><div class="loading" data-i18n="misc.loading">Chargement…</div></div>
+          <p class="month-say" id="monthly-say"></p>
           <p class="note" id="monthly-note"></p>
+          <details class="sum-more" id="monthly-more"><summary>{{MORE}}</summary><div class="chart" id="chart-monthly"></div></details>
         </div>
       </div>
       </details>

@@ -30,3 +30,4 @@
   .acc { padding: 22px 12px 44px; } .acc h1 { font-size: 28px; } .acc .lede { font-size: 17px; }
   .acc th, .acc td { padding: 8px 9px; font-size: 15px; } .acc .figs div { min-width: 0; flex: 1 1 40%; }
 }
+.acc figure h2 { margin: 4px 0 0; font-size: 22px; } .acc figure p { margin: 2px 0 8px; } .acc .figs div { flex: 1 1 150px; box-sizing: border-box; } .acc .figs + p, .acc .lead + p { margin-top: 12px; }

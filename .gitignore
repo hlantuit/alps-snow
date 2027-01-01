@@ -27,6 +27,8 @@ index.html
 /*/data/**/s2-snow.png
 /snowmap/snow-map.*
 /snowmap/cover.png
+/snowmap/day-*.jpg
+/snowmap/day.json
 /snowmap/new-*.png
 /snowmap/line-*.png
 /snowmap/gust-*.png

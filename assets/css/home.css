@@ -69,6 +69,9 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
 .area i { width: var(--r); height: var(--r); border-radius: 50%; background: #fff; border: 2px solid #11181f; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); transition: transform 0.15s, background 0.15s; }
 .area span { position: absolute; left: calc(var(--r) + 6px); top: 50%; transform: translateY(-50%); white-space: nowrap; padding: 2px 8px; border-radius: 4px;
   background: #1b2530; border: 1px solid transparent; font: 600 14px/1.4 var(--head); color: var(--ink); transition: border-color 0.15s; }
+.area i { position: relative; } .area i::after { content: ''; position: absolute; inset: -8px; border-radius: 50%; } /* the finger's target stays larger than the dot */
+.ava-on .area i { width: 7px; height: 7px; border-width: 1px; } .ava-on .area span { display: none; } .ava-on .area:hover span, .ava-on .area.on span { display: block; z-index: 2; }
+.snow-legend .rt-play { margin-left: 6px; min-width: 34px; font-size: 11px; line-height: 1; }
 .area:hover i, .area.on i { transform: scale(1.2); background: var(--accent); }
 .area:hover span, .area.on span { border-color: var(--accent); }
 .area.left span { left: auto; right: calc(var(--r) + 6px); }
@@ -295,3 +298,17 @@ h1, h2, h3 { font-family: var(--head); font-weight: 800; }
   .snow-legend .lay-tabs button, .snow-legend .lay-times button { min-height: 40px; padding: 8px 12px; }
   .top .langs a { padding: 12px 10px; }
 }
+
+/* the share button and its dialog, as on the resort pages (app.css) */
+.share-btn { flex: none; margin: -3px -6px 0 2px; padding: 4px; background: none; border: 0; border-radius: 4px; cursor: pointer; line-height: 0; }
+.share-btn svg { fill: none; stroke: var(--ink-2); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.share-btn:hover svg { stroke: var(--ink); }
+.share-btn:focus-visible { outline: 2px solid var(--accent); }
+.share-btn .sh-b, .share-btn.done .sh-a { display: none; }
+.share-btn.done .sh-b { display: inline; stroke: var(--ink); }
+.share-box { width: min(720px, calc(100vw - 24px)); box-sizing: border-box; padding: 12px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--bg); color: var(--ink); } .share-box::backdrop { background: rgba(0, 0, 0, .65); }
+.share-box img { display: block; width: 100%; height: auto; border-radius: 4px; } .share-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.share-row .btn { flex: 1 1 140px; box-sizing: border-box; height: 46px; padding: 0 12px; justify-content: center; font-size: 15px; } .share-row .btn.main { background: var(--ink); color: #11181f; }
+
+.skip { position: absolute; left: -9999px; z-index: 99; padding: 12px 18px; background: #f3f5f6; color: #11181f; font-weight: 700; } .skip:focus { left: 8px; top: 8px; }
+.share-row .btn { border: 1px solid var(--line); border-radius: 4px; background: #1b2530; color: var(--ink); font-family: inherit; font-weight: 700; cursor: pointer; } .share-box { border-color: var(--line); }

@@ -10,8 +10,8 @@ const T = {
 }[document.documentElement.lang] || ['Share', 'Link copied', 'Send the picture', 'Save the picture', 'Copy the link', 'Close'];
 
 // the picture and its three buttons, in a dialog
-async function picture(d, url, title) {
-  const { shareCard } = await import('./share-card.js'), blob = await shareCard(d), file = new File([blob], d.file, { type: 'image/jpeg' }), src = URL.createObjectURL(blob);
+async function picture(d, url, title) { // d.src: a picture that is ready (the day's)
+  const blob = d.src ? await (await fetch(d.src)).blob() : await (await import('./share-card.js')).shareCard(d), file = new File([blob], d.file, { type: 'image/jpeg' }), src = URL.createObjectURL(blob);
   const box = document.createElement('dialog'); box.className = 'share-box'; box.setAttribute('aria-label', T[0]);
   const btn = (label, go, main) => { const x = document.createElement('button'); x.type = 'button'; x.className = main ? 'btn main' : 'btn'; x.textContent = label; x.onclick = () => go(x); return x; };
   const img = new Image(); img.src = src; img.alt = d.alt; img.width = 1200; img.height = 630;
@@ -32,6 +32,7 @@ if (b) {
     const url = full || document.querySelector('link[rel="canonical"]')?.href || location.href.split('#')[0];
     const title = full ? `${document.querySelector('#run-body h1, #run-body h2')?.textContent?.trim() || ''} · Pistemeter` : document.title;
     if (!full) { const e = new CustomEvent('share-data', { detail: {} }); document.dispatchEvent(e); if (e.detail.days) { b.disabled = true; try { await picture(e.detail, url, title); return; } catch (x) { console.warn('share picture', x); } finally { b.disabled = false; } } }
+    if (b.dataset.img) { b.disabled = true; try { await picture({ src: b.dataset.img, file: 'pistemeter.jpg', alt: document.title }, url, title); return; } catch (x) { console.warn('share picture', x); } finally { b.disabled = false; } }
     if (navigator.share) { try { await navigator.share({ title, url }); } catch { } return; }
     try { await navigator.clipboard.writeText(url); } catch { return; }
     b.classList.add('done'); b.title = T[1]; b.setAttribute('aria-label', T[1]);

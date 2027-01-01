@@ -3,7 +3,7 @@
 # over the map). One per domain, the same in every language (only names and numbers). Elevation: AWS Terrain Tiles
 # (Terrarium, open data), cached in .work/terrarium. Runs: <domain>/pistes/data/pistes.geojson.
 # Writes assets/img/share/<domain>.jpg. Rerun when ski areas are added or their runs change a lot.
-# Usage (repo root): python scripts/make-share-cards.py [domain ...]
+# Usage (repo root): python scripts/make-share-cards.py [--panel] [domain ...]
 import io, json, math, os, subprocess, sys
 import numpy as np, requests
 from PIL import Image, ImageDraw, ImageFont
@@ -46,10 +46,11 @@ def lines(d):
         for p in parts:
             if len(p) > 1: yield f['properties'].get('c', 'off'), p
 
-def km(d):
-    try: j = json.load(open(f"{d['id']}/pistes/data/runs.json", encoding='utf-8'))
+def figures(d):
+    """Length, lowest and highest point of the runs: those of the page's text (about() in build-pages.mjs)."""
+    try: rs = json.load(open(f"{d['id']}/pistes/data/runs.json", encoding='utf-8')).get('runs', [])
     except FileNotFoundError: return None
-    return round(sum(r.get('lenAll', r.get('len', 0)) for r in j.get('runs', [])) / 1000)
+    return (round(sum(r.get('len', 0) for r in rs) / 1000), round(min(r['zmin'] for r in rs)), round(max(r['zmax'] for r in rs))) if rs else None
 
 def logo(img, x, y, n=46):
     """The logo of scripts/logo.mjs (small version), n pixels wide."""
@@ -101,7 +102,11 @@ def card(d):
     for order in ('off', 'green', 'blue', 'red', 'black'):
         for c, p in runs:
             if c == order: dr.line(pts(p), fill=COL.get(c, COL['off']), width=lw, joint='curve')
-    # the panel
+    panel(d, img)
+
+def panel(d, img):
+    """The right half: name, heights, kilometres, country, logo."""
+    dr = ImageDraw.Draw(img)
     dr.rectangle([MAPW, 0, W, H], fill=PANEL)
     X = MAPW + 44; maxw = W - X - 40
     size = 54
@@ -123,9 +128,9 @@ def card(d):
         y += hh + 10
     y += 26
     small, big = font(FONT, 26, 500), font(HEAD, 40, 700)
-    k = km(d)
-    facts = [(f"{d['base']:,} – {d['top']:,} m".replace(',', ' '), None)]
-    if k: facts.append((f'{k:,} km'.replace(',', ' '), None))
+    k = figures(d); lo, hi = (k[1], k[2]) if k else (d['base'], d['top'])
+    facts = [(f"{lo:,} – {hi:,} m".replace(',', ' '), None)]
+    if k: facts.append((f'{k[0]:,} km'.replace(',', ' '), None))
     for t, _ in facts:
         dr.text((X, y), t, font=big, fill=SIGN); y += 56
     dr.text((X, y + 4), {'FR': 'France', 'CH': 'Schweiz · Suisse · Svizzera', 'AT': 'Österreich', 'IT': 'Italia', 'DE': 'Deutschland', 'LI': 'Liechtenstein'}.get(d['country'], d['country']), font=small, fill=MUTED)
@@ -134,11 +139,14 @@ def card(d):
     logo(img, lx, ly)
     dr.text((lx + 60, ly + 23), 'Pistemeter', font=font(HEAD, 34, 800), fill=SIGN, anchor='lm')
     img.save(f"{OUT}/{d['id']}.jpg", quality=84, optimize=True, progressive=True)
-    print(d['id'], z, f"{os.path.getsize(f'{OUT}/' + d['id'] + '.jpg') // 1024} KB")
+    print(d['id'], f"{os.path.getsize(f'{OUT}/' + d['id'] + '.jpg') // 1024} KB")
 
 if __name__ == '__main__':
-    want = set(sys.argv[1:])
+    args = sys.argv[1:]; text_only = '--panel' in args  # --panel: keep the map of the card, write its figures again
+    want = {a for a in args if a != '--panel'}
     for d in domains():
         if want and d['id'] not in want: continue
-        try: card(d)
+        try:
+            if text_only: panel(d, Image.open(f"{OUT}/{d['id']}.jpg").convert('RGB'))
+            else: card(d)
         except Exception as ex: print(d['id'], 'failed:', ex)

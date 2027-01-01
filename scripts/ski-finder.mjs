@@ -10,8 +10,10 @@ const mean = a => a.reduce((t, x) => t + x, 0) / a.length, HOUR = 3600e3;
 // price list id → id of the area here, where they differ
 export const SAME = { 'verbier-4-vallees': '4-vallees', laax: 'flims-laax', engelberg: 'engelberg-titlis', kitzbuehel: 'kitzski', serfaus: 'serfaus-fiss-ladis', garmisch: 'garmisch-classic', oberstdorf: 'oberstdorf-kleinwalsertal' };
 
-function prices() {
-  const out = {}, F = read('assets/data/pass-prices.json')?.passes || [], W = read('assets/data/pass-prices-world.json');
+let PRICES;
+export function prices() {
+  if (PRICES) return PRICES;
+  const out = PRICES = {}, F = read('assets/data/pass-prices.json')?.passes || [], W = read('assets/data/pass-prices-world.json');
   for (const x of W?.passes || []) { const r = x.currency === 'EUR' ? 1 : W.fx.rates[x.currency]; if (x.amount != null && r) out[SAME[x.id] || x.id] = { eur: x.amount / r, ...(x.currency === 'EUR' ? {} : { cur: x.currency, own: x.amount }) }; }
   for (const x of F) if (x.price != null) for (const id of [x.id, ...(x.also || [])]) out[id] = { eur: x.price };
   return out;

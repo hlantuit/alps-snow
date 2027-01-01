@@ -156,7 +156,7 @@
 
 /* Very large screens: the header, the summary and the bulletin keep to the same column as the sections below (--max) */
 @media (min-width: 1321px) {
-  .sitebar, .sitebar + .one-villages, .sum, .bulletin { padding-left: max(36px, calc((100% - var(--max, 1320px)) / 2 + var(--edge, 36px))); padding-right: max(36px, calc((100% - var(--max, 1320px)) / 2 + var(--edge, 36px))); }
+  .sitebar, .sitebar + .one-villages { padding-left: max(36px, calc((100% - var(--max, 1320px)) / 2 + var(--edge, 36px))); padding-right: max(36px, calc((100% - var(--max, 1320px)) / 2 + var(--edge, 36px))); }
 }
 .open-board li span em { display: block; margin-top: 3px; font: 500 13px/1 var(--font); color: var(--ink-2); }
 /* Gloves and cold fingers (1 Jan 2027): on touch screens every small button answers on about 44 px; the drawing stays as it is */
@@ -168,3 +168,5 @@
 }
 /* the point that follows the reader along a run's profile (basemap.js, api.point) */
 .run-spot { width: 20px; height: 20px; box-sizing: border-box; border-radius: 50%; background: #fff; border: 5px solid #11181f; outline: 2px solid #fff; pointer-events: none; z-index: 5; }
+
+.skip { position: absolute; left: -9999px; z-index: 99; padding: 12px 18px; background: #f3f5f6; color: #11181f; font-weight: 700; } .skip:focus { left: 8px; top: 8px; }
