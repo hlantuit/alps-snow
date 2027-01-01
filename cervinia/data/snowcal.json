@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-25T03:01:49.841Z",
+ "generated": "2027-01-01T17:27:18.913Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.225,
-  "dT": 1.125,
-  "grad": 0.025,
-  "ddfW": 0.688,
-  "ddfS": 5.375,
-  "twMid": 0.125,
+  "k": 1.238,
+  "dT": 0.813,
+  "grad": 0,
+  "ddfW": 0.938,
+  "ddfS": 5.625,
+  "twMid": -0.188,
   "tauCold": 24,
-  "rhoCold": 342.5
+  "rhoCold": 335
  },
  "defaults": {
   "k": 1,
@@ -95,19 +95,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 322,
+   "observations": 350,
    "stations": 4
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 27.1,
-    "calibrated": 26.1
+    "default": 27,
+    "calibrated": 26
    },
    "live": {
-    "default": 22.2,
-    "calibrated": 21.1
+    "default": 22.1,
+    "calibrated": 21.2
    }
   },
   "heldOut": [
@@ -123,12 +123,12 @@
      "calibrated": 6.9
     },
     "params": {
-     "k": 1.225,
-     "dT": 1.125,
-     "grad": 0.025,
-     "ddfW": 0.625,
-     "ddfS": 5.625,
-     "twMid": 0.125,
+     "k": 1.25,
+     "dT": 1.25,
+     "grad": 0.013,
+     "ddfW": 0.688,
+     "ddfS": 5.375,
+     "twMid": 0.281,
      "tauCold": 24,
      "rhoCold": 345
     }
@@ -138,21 +138,21 @@
     "n": 1032,
     "free": {
      "default": 27.9,
-     "calibrated": 28.7
+     "calibrated": 28.5
     },
     "live": {
      "default": 26.1,
-     "calibrated": 23.3
+     "calibrated": 23.7
     },
     "params": {
-     "k": 1.25,
-     "dT": 1,
+     "k": 1.225,
+     "dT": 0.875,
      "grad": 0,
      "ddfW": 0.1,
      "ddfS": 5.25,
-     "twMid": -0.156,
-     "tauCold": 26.25,
-     "rhoCold": 315
+     "twMid": -0.281,
+     "tauCold": 30,
+     "rhoCold": 312.5
     }
    },
    {
@@ -160,21 +160,21 @@
     "n": 1025,
     "free": {
      "default": 23,
-     "calibrated": 20.6
+     "calibrated": 20.9
     },
     "live": {
      "default": 19.3,
-     "calibrated": 19.6
+     "calibrated": 19.8
     },
     "params": {
-     "k": 1.225,
-     "dT": 1.125,
+     "k": 1.25,
+     "dT": 1.188,
      "grad": 0.05,
-     "ddfW": 0.75,
-     "ddfS": 5.25,
+     "ddfW": 0.688,
+     "ddfS": 5.375,
      "twMid": -0.063,
      "tauCold": 24,
-     "rhoCold": 347.5
+     "rhoCold": 355
     }
    },
    {
@@ -201,14 +201,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 322,
+    "n": 350,
     "free": {
-     "default": 8.1,
-     "calibrated": 8.3
+     "default": 8.3,
+     "calibrated": 8.6
     },
     "live": {
-     "default": 7.4,
-     "calibrated": 7.4
+     "default": 7.8,
+     "calibrated": 7.9
     },
     "params": {
      "k": 1.188,
@@ -233,8 +233,8 @@
      "name": "Bréona",
      "z": 2602,
      "n": 217,
-     "rmse": 26.6,
-     "bias": -17.9
+     "rmse": 25.7,
+     "bias": -17.1
     }
    ]
   },
@@ -246,32 +246,32 @@
      "name": "Gornergratsee",
      "z": 2953,
      "n": 258,
-     "rmse": 21.6,
-     "bias": 0.3
+     "rmse": 22.6,
+     "bias": -0.4
     },
     {
      "id": "ZER2",
      "name": "Triftchumme",
      "z": 2752,
      "n": 258,
-     "rmse": 24.9,
-     "bias": 4.2
+     "rmse": 25.4,
+     "bias": 4
     },
     {
      "id": "ZER4",
      "name": "Stafelalp",
      "z": 2408,
      "n": 258,
-     "rmse": 12.1,
-     "bias": 2.4
+     "rmse": 12.3,
+     "bias": 1.1
     },
     {
      "id": "ARO3",
      "name": "Bréona",
      "z": 2602,
      "n": 258,
-     "rmse": 29.5,
-     "bias": 11.7
+     "rmse": 29.8,
+     "bias": 11.4
     }
    ]
   },
@@ -283,32 +283,32 @@
      "name": "Gornergratsee",
      "z": 2953,
      "n": 257,
-     "rmse": 18.4,
-     "bias": 11.4
+     "rmse": 18.7,
+     "bias": 11.9
     },
     {
      "id": "ZER2",
      "name": "Triftchumme",
      "z": 2752,
      "n": 255,
-     "rmse": 20.1,
-     "bias": -5.4
+     "rmse": 20.3,
+     "bias": -5
     },
     {
      "id": "ZER4",
      "name": "Stafelalp",
      "z": 2408,
      "n": 257,
-     "rmse": 17.1,
-     "bias": -13.5
+     "rmse": 16,
+     "bias": -12.6
     },
     {
      "id": "ARO3",
      "name": "Bréona",
      "z": 2602,
      "n": 256,
-     "rmse": 24.9,
-     "bias": 14.3
+     "rmse": 25.8,
+     "bias": 14.9
     }
    ]
   },
@@ -320,8 +320,8 @@
      "name": "Gornergratsee",
      "z": 2953,
      "n": 257,
-     "rmse": 14.3,
-     "bias": 3.9
+     "rmse": 14.6,
+     "bias": 3.6
     },
     {
      "id": "ZER2",
@@ -329,23 +329,23 @@
      "z": 2752,
      "n": 257,
      "rmse": 53.1,
-     "bias": -38.1
+     "bias": -38
     },
     {
      "id": "ZER4",
      "name": "Stafelalp",
      "z": 2408,
      "n": 257,
-     "rmse": 16.9,
-     "bias": -13.3
+     "rmse": 16.8,
+     "bias": -13
     },
     {
      "id": "ARO3",
      "name": "Bréona",
      "z": 2602,
      "n": 257,
-     "rmse": 13.9,
-     "bias": -5.9
+     "rmse": 13.8,
+     "bias": -5.4
     }
    ]
   },
@@ -356,33 +356,33 @@
      "id": "GOR2",
      "name": "Gornergratsee",
      "z": 2953,
-     "n": 81,
-     "rmse": 5.8,
-     "bias": 1.7
+     "n": 88,
+     "rmse": 6.5,
+     "bias": 2.5
     },
     {
      "id": "ZER2",
      "name": "Triftchumme",
      "z": 2752,
-     "n": 81,
-     "rmse": 9.2,
-     "bias": -4.2
+     "n": 88,
+     "rmse": 8.9,
+     "bias": -4
     },
     {
      "id": "ZER4",
      "name": "Stafelalp",
      "z": 2408,
-     "n": 81,
-     "rmse": 9.9,
-     "bias": -7.1
+     "n": 88,
+     "rmse": 10.2,
+     "bias": -7.5
     },
     {
      "id": "ARO3",
      "name": "Bréona",
      "z": 2602,
-     "n": 79,
-     "rmse": 4.9,
-     "bias": 0.8
+     "n": 86,
+     "rmse": 5.2,
+     "bias": 1.4
     }
    ]
   }
