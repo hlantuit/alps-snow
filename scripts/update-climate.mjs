@@ -1,8 +1,10 @@
 // Daily: ERA5 archive at the resort's base elevation and Météo-France snow depth -> data/<resort>/climate.json
 // SITE_ID=<resort id> node scripts/update-climate.mjs for another resort (default: Le Corbier, data/climate.json).
+import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import { getJSON, log, writeJSON, fetchStationHourly } from './common.mjs';
 import { SITE } from '../assets/js/config.js';
+import { srcOf } from '../assets/js/obs.js';
 import { reliability } from '../assets/js/snow-days.js';
 const require = createRequire(import.meta.url);
 const Cc = require('./lib/climate-core.js');
@@ -44,6 +46,8 @@ if (!seasons.some(s => s.winter === curWinter)) {
 }
 seasons.forEach(s => { s.current = s.winter === curWinter; });
 C.station = { id: SITE.nivo.id, name: SITE.nivo.name, elev: SITE.nivo.elev, seasons: seasons.slice(-4) };
+// lowest, middle and highest depth of up to 30 winters, per day (scripts/make-depth-bands.py, once a year)
+const band = JSON.parse(fs.readFileSync(new URL('./depth-bands.json', import.meta.url)))[`${srcOf(SITE.nivo)}:${SITE.nivo.id}`]; if (band) C.station.band = band;
 
 const trim = a => a.slice(0, a.reduce((acc, v, i) => (v !== null ? i + 1 : acc), 0));
 C.current = trim(C.current); C.top.current = trim(C.top.current);

@@ -4892,5 +4892,9 @@
  "Le domaine en chiffres": "Het skigebied in cijfers",
  "Neige fraîche sur 3 jours, en cm": "Verse sneeuw in 3 dagen, in cm",
  "{0} cm de plus en haut d’ici {1} matin que dans la prévision d’hier": "Boven tot {1}ochtend {0} cm meer dan in de verwachting van gisteren",
- "{0} cm de moins en haut d’ici {1} matin que dans la prévision d’hier": "Boven tot {1}ochtend {0} cm minder dan in de verwachting van gisteren"
+ "{0} cm de moins en haut d’ici {1} matin que dans la prévision d’hier": "Boven tot {1}ochtend {0} cm minder dan in de verwachting van gisteren",
+ "Du plus bas au plus haut, {0} hivers ({1}–{2})": "Laagste tot hoogste waarde, {0} winters ({1}–{2})",
+ "{0} hivers": "{0} winters",
+ "{0} à {1} cm, normale {2}": "{0} tot {1} cm, normaal {2}",
+ "Hiver normal": "Normale winter"
 }

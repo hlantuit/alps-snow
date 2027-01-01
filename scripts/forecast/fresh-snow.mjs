@@ -8,9 +8,9 @@
 // readings(st, since)  -> { 'YYYYMMDD': cm } where the day is the one the 24 h ENDED on (06 UTC); 0 = no fresh snow,
 //                         a missing day was not read. Both throw when a source fails: a failure is never "no snow".
 import zlib from 'node:zlib';
+import { mfDailyFiles } from '../../assets/js/obs.js';
 const UA = { headers: { 'user-agent': 'alps-snow (forecast test)' } };
 const MF_DEPT = ['04', '05', '06', '26', '38', '73', '74'];
-const MF = 'https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/QUOT/';
 const GS = 'https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1d';
 const SLF = 'https://measurement-api.slf.ch/public/api/study-plot/stations';
 const DWD = 'https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/more_precip/';
@@ -29,10 +29,10 @@ const mfMemo = {};
 // The day in these files is the one the 24 h STARTED on (06-06 UTC): shifted by one to the day they ended on.
 async function mfRows(dept, since) {
   return mfMemo[dept + since] ??= (async () => {
-    const files = [`Q_${dept}_latest-2025-2026_autres-parametres.csv.gz`, ...(since < '20250101' ? [`Q_${dept}_previous-1950-2024_autres-parametres.csv.gz`] : [])];
+    const files = (await mfDailyFiles(dept, since)).reverse();
     const out = new Map();
     for (const f of files) {
-      const lines = zlib.gunzipSync(await get(MF + f)).toString('utf8').split('\n'), h = lines[0].trim().split(';');
+      const lines = zlib.gunzipSync(await get(f)).toString('utf8').split('\n'), h = lines[0].trim().split(';');
       const [iP, iN, iLa, iLo, iZ, iD, iH, iQ] = ['NUM_POSTE', 'NOM_USUEL', 'LAT', 'LON', 'ALTI', 'AAAAMMJJ', 'HNEIGEF', 'QHNEIGEF'].map(n => h.indexOf(n));
       if (iH < 0 || iD < 0) throw new Error(`${f}: unexpected columns`);
       for (let i = 1; i < lines.length; i++) {

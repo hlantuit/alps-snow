@@ -4892,5 +4892,9 @@
  "Le domaine en chiffres": "Il comprensorio in cifre",
  "Neige fraîche sur 3 jours, en cm": "Neve fresca in 3 giorni, in cm",
  "{0} cm de plus en haut d’ici {1} matin que dans la prévision d’hier": "In alto {0} cm in più entro {1} mattina rispetto alla previsione di ieri",
- "{0} cm de moins en haut d’ici {1} matin que dans la prévision d’hier": "In alto {0} cm in meno entro {1} mattina rispetto alla previsione di ieri"
+ "{0} cm de moins en haut d’ici {1} matin que dans la prévision d’hier": "In alto {0} cm in meno entro {1} mattina rispetto alla previsione di ieri",
+ "Du plus bas au plus haut, {0} hivers ({1}–{2})": "Dal valore più basso al più alto, {0} inverni ({1}–{2})",
+ "{0} hivers": "{0} inverni",
+ "{0} à {1} cm, normale {2}": "da {0} a {1} cm, normale {2}",
+ "Hiver normal": "Inverno normale"
 }

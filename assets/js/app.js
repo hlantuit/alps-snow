@@ -790,12 +790,14 @@ function renderArchive() {
   $('archive-over').textContent = `${full[0].year - 1} → ${new Date().getFullYear()}`;
   renderArchiveCum();
   if (c.station) {
-    const st = c.station; const isC = st.id === SITE.nivo.id;
+    const st = c.station, band = st.band || null; const isC = st.id === SITE.nivo.id;
     $('arch-depth-sub').textContent = isC
       ? (L('Relevés nivologiques {1} {0}, pendant la saison de ski.', '{1} snow observations {0}, during the ski season.', P(SITE.nivo.at), P(D.srcName(SITE.nivo)))) + (st.seasons.some(s => s.source === 'auto') ? (L(' Saison en cours : station {0} ({1}) en attendant les premiers relevés.', ' This season: {2} station ({1}) until the first observations.', P(SITE.auto.of), zm(SITE.auto.elev), SITE.auto.name)) : '')
       : (L('Maximum journalier de la hauteur de neige, station {0} ({1}).', 'Daily maximum snow depth, {2} station ({1}).', P(SITE.auto.of), zm(SITE.auto.elev), SITE.auto.name));
-    C.legend('leg-arch-depth', c.station.seasons.slice().reverse().map((s, k) => ({ color: s.current ? COLORS.snow : ['#9887ef', '#00a888', '#e24d8b', '#d28e05'][c.station.seasons.length - 1 - k] || '#9887ef', label: s.label })));
-    C.archiveDepth('chart-arch-depth', c.station.seasons);
+    C.legend('leg-arch-depth', c.station.seasons.slice().reverse().map((s, k) => ({ color: s.current ? COLORS.snow : ['#9887ef', '#00a888', '#e24d8b', '#d28e05'][c.station.seasons.length - 1 - k] || '#9887ef', label: s.label }))
+      .concat(band ? [{ color: 'rgba(147,163,184,.35)', label: L('Du plus bas au plus haut, {0} hivers ({1}–{2})', 'Lowest to highest, {0} winters ({1}–{2})', band.n, band.from, band.to), shape: 'sq' },
+        { color: COLORS.ink2, label: L('Hiver normal', 'Normal winter') }] : []));
+    C.archiveDepth('chart-arch-depth', c.station.seasons, band);
   }
   const mean = full.reduce((a, w) => a + w.snow, 0) / full.length;
   $('arch-tot-sub').textContent = L('De novembre à avril à {0} : {1} cm en moyenne. Chiffres calculés, pas mesurés : regardez surtout la tendance.', 'November to April at {0}: {1} cm on average. Calculated, not measured: look at the trend above all.', zm(BZ), fmt(mean, 0));

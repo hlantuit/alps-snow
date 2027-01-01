@@ -20,6 +20,16 @@ const MF_DEPT = {
   '04': { latest: '7d9c4e73-68b8-4e93-97a6-0f94feb21e50', previous: '47b1abb6-bd3a-4f1b-993d-79ea8b499044' },
 };
 const mfFile = (id, kind) => (MF_DEPT[String(id).slice(0, 2)] || MF_RESOURCES)?.[kind];
+// Daily files of a département that hold everything since `sinceDay` ('YYYYMMDD'). Their names change at New Year: "latest-2026-2027" takes the place of
+// "latest-2025-2026", and "previous-1950-2025" can follow weeks later. A missing year is an error, never "no snow". Scripts only.
+const MF_QUOT = 'https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/QUOT/';
+export async function mfDailyFiles(dept, sinceDay, get = fetch) {
+  const y = new Date().getUTCFullYear(), name = k => `${MF_QUOT}Q_${dept}_${k}_autres-parametres.csv.gz`, there = async k => { const r = await get(name(k), { method: 'HEAD' }); if (r.ok) return true; if (r.status === 404) return false; throw new Error(`${name(k)}: HTTP ${r.status}`); };
+  const from = (await there(`latest-${y - 1}-${y}`)) ? y - 1 : y - 2, out = [name(`latest-${from}-${from + 1}`)];
+  if (+sinceDay.slice(0, 4) >= from) return out;
+  if (!(await there(`previous-1950-${from - 1}`))) throw new Error(`Météo-France has not published the daily files of ${from - 1} yet (département ${dept})`);
+  return [name(`previous-1950-${from - 1}`), ...out];
+}
 const mf = {
   credit: { fr: 'Météo-France', en: 'Météo-France' },
   async recent(get, id, hours) {
@@ -74,11 +84,10 @@ const mf = {
   // "Données climatologiques de base - quotidiennes", open licence), since `sinceDay` ('YYYYMMDD'); scripts only
   daily06Source: 'Météo-France daily snow depth at 06 UTC (NEIGETOT06), daily climatological files per département, data.gouv.fr',
   async daily06(ids, sinceDay, log = () => {}) {
-    const QUOT = 'https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/BASE/QUOT/';
     const want = new Set(ids.map(String)); const rows = [];
-    const files = [...new Set([...want].map(id => id.slice(0, 2)))].flatMap(d => [`Q_${d}_previous-1950-2024_autres-parametres.csv.gz`, `Q_${d}_latest-2025-2026_autres-parametres.csv.gz`]);
+    const files = (await Promise.all([...new Set([...want].map(id => id.slice(0, 2)))].map(d => mfDailyFiles(d, sinceDay)))).flat();
     for (const f of files) {
-      const r = await fetch(QUOT + f); if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`);
+      const r = await fetch(f); if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`);
       const text = await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).text();
       const lines = text.split('\n'); const head = lines[0].split(';');
       const c = n => head.indexOf(n); const iP = c('NUM_POSTE'), iD = c('AAAAMMJJ'), iH = c('NEIGETOT06'), iQ = c('QNEIGETOT06');

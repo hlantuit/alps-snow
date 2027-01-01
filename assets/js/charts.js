@@ -585,14 +585,17 @@ export function archiveCum(el, clim) {
 }
 
 // ========== 10. Archive: station snow depth by season ==========
-export function archiveDepth(el, seasons) {
-  // seasons: [{ label, values: [cm per day since 1 Nov], current }]
+export function archiveDepth(el, seasons, band = null) {
+  // seasons: [{ label, values: [cm per day since 1 Nov], current }]; band: lowest, middle and highest reading of up to 30 winters, per day (make-depth-bands.py)
+  // a single reading 80 cm above both its neighbours is an error (Avoriaz, 10 April 2025: 105, 430, 97)
+  const beside = (a, i, d) => { for (let k = 1; k <= 5; k++) if (a[i + d * k] != null) return a[i + d * k]; return Infinity; };
+  seasons = seasons.map(s => ({ ...s, values: s.values.map((v, i, a) => (v != null && v > Math.max(beside(a, i, -1), beside(a, i, 1)) + 80 ? null : v)) }));
   mount(el, (node, W) => {
     const m = { l: 40, r: 24, t: 12, b: 28 };
     const H = 300; const svg = svgIn(node, W, H);
     const n = 181; const base = Date.UTC(2001, 10, 1); const X = i => base + i * 864e5;
     const x = d3.scaleUtc().domain([X(0), X(n - 1)]).range([m.l, W - m.r]);
-    const y = d3.scaleLinear().domain([0, Math.max(40, d3.max(seasons.flatMap(s => s.values.filter(v => v !== null))))]).nice().range([H - m.b, m.t]);
+    const y = d3.scaleLinear().domain([0, Math.max(40, d3.max(seasons.flatMap(s => s.values.filter(v => v !== null))), d3.max(band?.hi || [0]))]).nice().range([H - m.b, m.t]);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(0).tickPadding(8).tickFormat(yFmt(y, 5))).call(s => s.select('.domain').remove());
     svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b + 4})`).call(d3.axisBottom(x).ticks(d3.utcMonth.every(1)).tickSize(0).tickPadding(6).tickFormat(d => fmtUtc(+d, { month: 'short' }))).call(s => s.select('.domain').remove());
@@ -614,6 +617,11 @@ export function archiveDepth(el, seasons) {
       return out;
     };
     seasons.forEach(s => { s.filled = fillGaps(s.values); });
+    if (band) {
+      const idx = d3.range(n), has = i => band.mid[i] !== null;
+      svg.append('path').datum(idx).attr('class', 'depth-band').attr('fill', 'rgba(147,163,184,.17)').attr('d', d3.area().defined(has).x(i => x(X(i))).y0(i => y(band.lo[i])).y1(i => y(band.hi[i])).curve(d3.curveMonotoneX));
+      svg.append('path').datum(idx).attr('fill', 'none').attr('stroke', COLORS.ink2).attr('stroke-width', 1.4).attr('stroke-dasharray', '2 4').attr('d', d3.line().defined(has).x(i => x(X(i))).y(i => y(band.mid[i])).curve(d3.curveMonotoneX));
+    }
     const ends = [];
     seasons.forEach((s, k) => {
       const c = s.current ? COLORS.snow : pal[k % pal.length];
@@ -624,12 +632,13 @@ export function archiveDepth(el, seasons) {
     });
     ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) ends[i].y = ends[i - 1].y + 13;
     ends.forEach(e => {
-      if (e.cur) { svg.append('circle').attr('cx', e.xx).attr('cy', e.y).attr('r', 4.5).attr('fill', e.c).attr('stroke', COLORS.surface).attr('stroke-width', 2); svg.append('text').attr('class', 'tick').attr('x', e.xx + 8).attr('y', e.y - 8).attr('fill', COLORS.ink).style('font-weight', 800).text(`${fmt(e.v, 0)} cm`); }
+      if (e.cur) { svg.append('circle').attr('cx', e.xx).attr('cy', e.y).attr('r', 4.5).attr('fill', e.c).attr('stroke', COLORS.surface).attr('stroke-width', 2); svg.append('text').attr('class', 'tick').attr('x', e.xx + 8).attr('y', e.y - 8).attr('fill', COLORS.ink).style('font-weight', 800).style('fill', COLORS.ink).attr('stroke', COLORS.surface).attr('stroke-width', 4).style('paint-order', 'stroke').text(`${fmt(e.v, 0)} cm`); }
     });
     svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
       .on('pointermove', evt => {
         const [mx] = d3.pointer(evt); const i = Math.max(0, Math.min(n - 1, Math.round((+x.invert(mx) - base) / 864e5)));
-        showTip(evt, `<div class="tt-title">${fmtUtc(X(i), { day: 'numeric', month: 'long' })}</div>` + seasons.map((s, k) => row(s.label + (s.source === 'auto' ? ` (${SITE.auto.short})` : ''), s.values[i] !== null && s.values[i] !== undefined ? `${fmt(s.values[i], 0)} cm` : (s.filled[i] !== null ? `≈ ${fmt(s.filled[i], 0)} cm` : '–'), s.current ? COLORS.snow : pal[k % pal.length])).join(''));
+        showTip(evt, `<div class="tt-title">${fmtUtc(X(i), { day: 'numeric', month: 'long' })}</div>` + seasons.map((s, k) => row(s.label + (s.source === 'auto' ? ` (${SITE.auto.short})` : ''), s.values[i] !== null && s.values[i] !== undefined ? `${fmt(s.values[i], 0)} cm` : (s.filled[i] !== null && s.filled[i] !== undefined ? `≈ ${fmt(s.filled[i], 0)} cm` : '–'), s.current ? COLORS.snow : pal[k % pal.length])).join('')
+          + (band && band.mid[i] !== null ? row(L('{0} hivers', '{0} winters', band.n), L('{0} à {1} cm, normale {2}', '{0} to {1} cm, normal {2}', band.lo[i], band.hi[i], band.mid[i]), COLORS.ink2) : ''));
       }).on('pointerleave', hideTip);
   });
 }

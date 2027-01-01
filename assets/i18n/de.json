@@ -4892,5 +4892,9 @@
  "Le domaine en chiffres": "Das Skigebiet in Zahlen",
  "Neige fraîche sur 3 jours, en cm": "Neuschnee in 3 Tagen, in cm",
  "{0} cm de plus en haut d’ici {1} matin que dans la prévision d’hier": "Bis {1}morgen oben {0} cm mehr als in der Prognose von gestern",
- "{0} cm de moins en haut d’ici {1} matin que dans la prévision d’hier": "Bis {1}morgen oben {0} cm weniger als in der Prognose von gestern"
+ "{0} cm de moins en haut d’ici {1} matin que dans la prévision d’hier": "Bis {1}morgen oben {0} cm weniger als in der Prognose von gestern",
+ "Du plus bas au plus haut, {0} hivers ({1}–{2})": "Tiefster bis höchster Wert, {0} Winter ({1}–{2})",
+ "{0} hivers": "{0} Winter",
+ "{0} à {1} cm, normale {2}": "{0} bis {1} cm, normal {2}",
+ "Hiver normal": "Normaler Winter"
 }
