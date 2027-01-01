@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:10:48.973Z",
+ "generated": "2027-01-01T19:06:27.405Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 168,
+   "observations": 184,
    "stations": 2
   }
  ],
@@ -123,14 +123,14 @@
      "calibrated": null
     },
     "params": {
-     "k": 1.238,
-     "dT": -0.688,
+     "k": 1.225,
+     "dT": -0.875,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 7.5,
-     "twMid": 0.188,
-     "tauCold": 138.75,
-     "rhoCold": 312.5
+     "ddfS": 8,
+     "twMid": 0.094,
+     "tauCold": 131.25,
+     "rhoCold": 315
     }
    },
    {
@@ -201,10 +201,10 @@
    },
    {
     "winter": "2026-27",
-    "n": 168,
+    "n": 184,
     "free": {
-     "default": 9.5,
-     "calibrated": 9.5
+     "default": 11.5,
+     "calibrated": 11.5
     },
     "live": {
      "default": 6.4,
@@ -299,17 +299,17 @@
      "id": "61690SF",
      "name": "Badia Piz La Ila / Abtei Piz La Ila",
      "z": 2050,
-     "n": 84,
-     "rmse": 10.6,
-     "bias": -8.7
+     "n": 92,
+     "rmse": 12.7,
+     "bias": -10.2
     },
     {
      "id": "62270SF",
      "name": "Longiarù Passo Poma / Campill Kreuzkofeljoch",
      "z": 2297,
-     "n": 84,
-     "rmse": 7,
-     "bias": -4.7
+     "n": 92,
+     "rmse": 8.5,
+     "bias": -5.8
     }
    ]
   }
