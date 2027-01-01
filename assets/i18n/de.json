@@ -4751,5 +4751,9 @@
  "d’ici ce soir": "bis heute Abend",
  "d’ici demain soir": "bis morgen Abend",
  "Au sol : {0} cm à mi-pistes, {1} cm en bas ({2} m)": "Schneehöhe: {0} cm auf halber Höhe, {1} cm unten ({2} m)",
- "mis à jour {0}": "aktualisiert {0}"
+ "mis à jour {0}": "aktualisiert {0}",
+ "En ce moment": "Jetzt",
+ "Rafales les plus fortes": "Stärkste Böen",
+ "Vent en ce moment {0}.": "Wind jetzt {0}.",
+ "estimation": "Schätzung"
 }

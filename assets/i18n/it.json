@@ -4751,5 +4751,9 @@
  "d’ici ce soir": "entro stasera",
  "d’ici demain soir": "entro domani sera",
  "Au sol : {0} cm à mi-pistes, {1} cm en bas ({2} m)": "Al suolo: {0} cm a metà piste, {1} cm in basso ({2} m)",
- "mis à jour {0}": "aggiornato {0}"
+ "mis à jour {0}": "aggiornato {0}",
+ "En ce moment": "Adesso",
+ "Rafales les plus fortes": "Raffiche più forti",
+ "Vent en ce moment {0}.": "Vento adesso {0}.",
+ "estimation": "stima"
 }

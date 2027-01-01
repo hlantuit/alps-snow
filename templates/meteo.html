@@ -31,6 +31,7 @@
       <p class="now-line" id="now-main" hidden><b class="num" id="now-temp"></b> <span id="now-cond"></span> <small id="now-where"></small> <span class="now-top"><b class="num" id="now-summit"></b> <small id="now-summit-label">{{TOPLABEL}}</small></span></p>
       <p class="now-updated" id="now-updated" aria-live="polite">{{BAKEDNOTE}}</p>
     </div>
+    {{B_TAB}}
     <div class="sum-grid">
       <div class="stat"><div class="label" data-i18n="now.snowDepth">Neige au sol</div><div class="value num" id="now-hs">{{B_HS}}</div><div class="hint" id="now-hs-hint">{{B_HSHINT}}</div></div>
       <div class="stat" id="next-snow"><div class="label" data-i18n="now.next">Prochaine neige</div><div class="value num" id="next-snow-v">{{B_NEXT}}</div><div class="hint" id="next-snow-t1">{{B_NEXTHINT}}</div><div class="hint" id="next-snow-t2"></div></div>
@@ -42,6 +43,7 @@
     {{B_NOTES}}
     {{METHOD}}
       <p class="method" id="now-other" hidden></p>
+      <p class="method" id="now-here" hidden></p>
       <p class="method" id="yday" hidden></p>
       <p class="method" id="now-foot"></p>
       <p class="method" id="next-snow-note" hidden></p>

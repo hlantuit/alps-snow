@@ -113,6 +113,17 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .sum-more { margin-top: 10px; } .sum-more summary { cursor: pointer; width: fit-content; color: var(--ink-2); font-size: 15px; line-height: 1.7; } .sum-more summary:hover { color: var(--ink); } .sum .sum-more .method { font-size: 15px; margin: 4px 0; max-width: 110ch; }
 @media (max-width: 1100px) { .sum-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .sum-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; } .sum .resort { grid-column: 1 / -1; } .now-top { margin-left: 0; display: block; } .sum-head > * { flex-basis: 100%; } }
+.now-tab, #now-here { display: none; }
+/* phones: every figure in two columns, village and top (owner, 1 Jan 2027) */
+@media (max-width: 760px) {
+  .sum-head:has(~ .now-tab) .now-line, .now-tab ~ .sum-grid .stat { display: none; } .sum .eyebrow { font-size: 18px; } #now-here:not([hidden]) { display: block; }
+  .now-tab { display: table; width: 100%; margin-top: 8px; border-collapse: collapse; } .now-tab th { font-weight: 400; text-align: left; }
+  .now-tab thead th, .now-tab td.num { text-align: right; padding-left: 14px; white-space: nowrap; } .now-tab thead th { color: var(--ink); font-size: 15px; font-weight: 600; padding-bottom: 6px; }
+  .now-tab tbody th, .now-tab tbody td { border-top: 1px solid var(--line); padding-top: 8px; padding-bottom: 8px; vertical-align: top; } .now-tab tbody th { font-size: 15px; color: var(--ink); line-height: 1.35; }
+  .now-tab th small { display: block; font-size: 13px; font-weight: 400; color: var(--ink-2); } .now-tab th small:empty { display: none; }
+  .now-tab td.num { font: 700 28px/1.1 var(--head); color: var(--ink); } .now-tab td.num small { font-size: 13px; font-weight: 500; color: var(--ink-2); margin-left: 3px; } .now-tab td.num em { display: block; font: 500 13px/1.5 var(--font); color: var(--ink-2); }
+  .now-tab tr.snow td.num { color: var(--glacier); } .now-tab td.num.warn-n { color: var(--warn); } .now-tab tbody tr.note td { border-top: 0; padding-top: 0; font-size: 13px; color: var(--ink-2); } .now-tab small a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+}
 .sum .eyebrow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
 .fav-star { flex: none; margin: -3px -6px 0 0; padding: 4px; background: none; border: 0; border-radius: 4px; cursor: pointer; line-height: 0; }
 .fav-star svg { fill: none; stroke: var(--ink-2); stroke-width: 1.6; stroke-linejoin: round; }

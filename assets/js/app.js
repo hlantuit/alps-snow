@@ -173,6 +173,7 @@ function paintStrip() {
 }
 // the word 'estimate' leads to today's test of the estimates, whose sentence is under Details (owner, 31 Dec 2026)
 function linkTest() {
+  { const s = tab('nt-hs-s'), h = document.querySelector('#sum-more .method a[href]')?.href; if (h && s && !s.firstElementChild && s.textContent === L('estimation', 'estimate')) s.replaceChildren(Object.assign(document.createElement('a'), { href: h, textContent: s.textContent })); }
   const el = $('now-hs-hint'), href = document.querySelector('#sum-more .method a[href]')?.href, [first, ...rest] = el.textContent.split('\n'), i = first.lastIndexOf(', '); if (!href || i < 0 || first !== L('village / en haut, estimation', 'village / top, estimate')) return;
   el.replaceChildren(first.slice(0, i + 2), Object.assign(document.createElement('a'), { href, textContent: first.slice(i + 2) }), rest.length ? `\n${rest.join('\n')}` : '');
 }
@@ -216,6 +217,10 @@ function renderYesterday() {
   }
   el.textContent = txt; el.hidden = false;
 }
+// the same figures on phones, village and top in two columns: the table of baked-now.mjs
+const tab = id => $(id) || document.createElement('i'); // a copy of the page from before the table
+const unit = (v, u) => `${v}<small>${u}</small>`;
+function row(id, base, top, sub) { [['b', base], ['t', top]].forEach(([k, v]) => { tab(`nt-${id}-${k}`).innerHTML = v; }); tab(`nt-${id}-s`).textContent = sub; }
 function renderNow() {
   renderYesterday();
   const c = S.cons[BZ]; if (!c) return;
@@ -230,6 +235,7 @@ function renderNow() {
   const upd = $('now-updated'); upd.classList.remove('late'); upd.textContent = L('Mis à jour à {0}', 'Updated at {0}',
     new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(S.now)));
   $('now-cond').textContent = code !== null ? wmoText(code) : '';
+  row('now', unit(fmt(d.t, 0), '°C'), sum ? unit(fmt(sum.t, 0), '°C') : '–', code !== null ? wmoText(code) : '');
   $('now-where').textContent = `${SITE.base.name}, ${zm(BZ)} · ${L('prévision', 'forecast')}`;
   $('now-summit-label').textContent = `${SITE.top.name} ${zm(TZ)}`;
   // Snow on the ground: Le Corbier's own observation when there is a recent one (ski season),
@@ -252,8 +258,18 @@ function renderNow() {
   else $('now-hs-hint').textContent = !lastObs || (!S.packTried && !S.hsLate) ? '' : lastObs.corbier
     ? `${high(SITE.nivo, SITE.nivo.name)} · ${ago(lastObs.time)}${lastObs.hn ? (L(' · +{0} cm en 24 h', ' · +{0} cm in 24 h', fmt(lastObs.hn, 0))) : ''}`
     : (L('{0} · {1} ({2} : relevés en saison)', '{0} · {1} ({2}: in season only)', high(SITE.auto, SITE.auto.short), ago(lastObs.time), SITE.nivo.name));
+  { const note = tab('nt-hs-n'); // phones
+    if (keep) { if (S.packTried) tab('nt-hs-s').textContent = $('now-hs-hint').textContent; }
+    else {
+      const wait = !S.packTried && !S.hsLate;
+      if (g) row('hs', unit(r5(BZ), 'cm'), unit(r5(TZ), 'cm'), S.pack.fit?.stations.length === 0 ? L('modèle seul, sans station proche', 'model only, no station nearby') : L('estimation', 'estimate'));
+      else row('hs', wait ? '…' : '–', wait ? '…' : '–', '');
+      const say = g ? told[0] : lastObs && !wait ? `${unit(fmt(lastObs.cm, 0), ' cm')} · ${$('now-hs-hint').textContent}`.replace(/<[^>]+>/g, '') : '';
+      note.hidden = !say; (note.firstElementChild || note).textContent = say ? say[0].toUpperCase() + say.slice(1) : ''; linkTest();
+    } }
   $('now-line').innerHTML = d.line !== null ? `${fmt(Math.round(d.line / 50) * 50)}<small>m</small>` : '–';
   $('now-line-hint').textContent = d.lineMin !== null ? L('en ce moment ; {0} à {1} m selon les modèles', 'now; {0} to {1} m depending on the model', fmt(Math.round(d.lineMin / 50) * 50), fmt(Math.round(d.lineMax / 50) * 50)) : '';
+  tab('nt-line-t').innerHTML = $('now-line').innerHTML; tab('nt-line-s').textContent = $('now-line-hint').textContent;
   // the strongest gust at the top in the ski hours of the next ski day, the figure written in the page by baked-now.mjs (skiDays): the wind of the moment in the village stands under it
   const hrs = S.days ? S.days.map(w => [w, S.cons[TZ].filter(x => x.n && x.time > w.from && x.time <= w.end && parisHour(x.time) >= SKI_FROM && parisHour(x.time) <= SKI_TO)]).find(x => x[1].length >= 3) : null, pk = hrs ? peakGust(S.peak, hrs[1]) : null;
   const here = d.wind === null ? '' : L('au village : {0} km/h, rafales {1} km/h{2}', 'in the village: {0} km/h, gusts {1} km/h{2}', fmt(d.wind, 0), fmt(d.gust, 0), d.dir === null ? '' : ` (${dirName(d.dir)})`);
@@ -261,6 +277,9 @@ function renderNow() {
     const v = pk === null ? null : Math.round(pk / 5) * 5; $('now-wind').className = `value num${v >= STRONG ? ' warn-n' : ''}`;
     $('now-wind').innerHTML = v !== null ? L('{0}<small>km/h</small>', '{0}<small>km/h</small>', fmt(v, 0)) : d.wind !== null ? L('{0}<small>km/h</small>', '{0}<small>km/h</small>', fmt(d.wind, 0)) : '–';
     $('now-wind-hint').textContent = v === null ? (here && `${L('en ce moment', 'now')} · ${here}`) : [L('rafales en haut, {0}', 'gusts at the top, {0}', new Intl.DateTimeFormat(locale(), { weekday: 'long', timeZone: 'UTC' }).format(new Date(hrs[0].label))), here && `${L('en ce moment', 'now')} ${here}`].filter(Boolean).join('\n');
+    const low = hrs ? Math.max(...hrs[1].map(x => S.cons[BZ].find(y => y.time === x.time)?.gust || 0)) : d.gust, k5 = x => (x === null ? '–' : unit(fmt(Math.round(x / 5) * 5, 0), 'km/h'));
+    row('wind', k5(low), k5(v), hrs ? new Intl.DateTimeFormat(locale(), { weekday: 'long', timeZone: 'UTC' }).format(new Date(hrs[0].label)) : ''); tab('nt-wind-t').className = `num${v >= STRONG ? ' warn-n' : ''}`;
+    tab('now-here').hidden = !here; tab('now-here').textContent = here ? L('Vent en ce moment {0}.', 'Wind now {0}.', here) : '';
   }
   $('now-summit').textContent = sum ? `${fmt(sum.t, 0)} °C` : '–';
   const lastTC = S.obsC ? [...S.obsC].reverse().find(o => o.t !== null && o.t !== undefined) : null;
@@ -277,8 +296,10 @@ function renderNow() {
       : same ? L('jusqu’à {0}', 'until {0}', at({ hour: '2-digit', minute: '2-digit' })) : L('jusqu’à {0}', 'until {0}', dayTime(ev.t1));
     $('next-snow-t2').innerHTML = L('≈ {0} en haut, ≈ {1} au village', '≈ {0} at the top, ≈ {1} in the village', amt(ev.top), amt(ev.base)).replaceAll('≈ ', '≈\u00a0').replace(', ≈', '<br>≈')
       + (ev.before >= 1 ? ` · ${L('d’ici là, {0} cm environ en haut', 'until then, about {0} cm at the top', fmt(ev.before, 0))}` : '');
+    { const two = v => { const r = kind === null ? null : snowRange(v, kind); return `${unit(fmt(v, 0), 'cm')}${r ? `<em>${fmt(r[0], 0)}–${fmt(r[1], 0)}</em>` : ''}`; };
+      row('next', two(ev.base), two(ev.top), `${$('next-snow-v').textContent} ${$('next-snow-t1').textContent}${ev.before >= 1 ? ` · ${L('d’ici là, {0} cm environ en haut', 'until then, about {0} cm at the top', fmt(ev.before, 0))}` : ''}`); }
     if (kind !== null) { note.hidden = false; note.textContent = L('Prochaine neige, entre parenthèses : la fourchette tenue 8 fois sur 10.', 'Next snowfall, in brackets: the range that holds 8 times in 10.'); }
-  } else { $('next-snow-v').innerHTML = '0<small>cm</small>'; $('next-snow-t1').textContent = t('now.none7d'); $('next-snow-t2').textContent = ''; }
+  } else { $('next-snow-v').innerHTML = '0<small>cm</small>'; $('next-snow-t1').textContent = t('now.none7d'); $('next-snow-t2').textContent = ''; row('next', unit(0, 'cm'), unit(0, 'cm'), t('now.none7d')); }
 }
 
 // Resort report (baked hourly from the resort's Lumiplan bulletin): avalanche danger and open runs
@@ -1064,13 +1085,14 @@ function initSite() {
   sel.addEventListener('change', () => { location.href = './' + (sel.value === 'corbier' ? '' : `?site=${sel.value}`) + location.hash; });
 }
 
+const blank = c => { if (c === null) row('now', '–', '–', ''); else { ['now', 'hs', 'next', 'wind'].forEach(id => row(id, c, c, '')); tab('nt-line-t').textContent = c; tab('nt-line-s').textContent = ''; tab('nt-hs-n').hidden = true; } };
 async function main() {
   if (!hasBaked()) document.querySelectorAll('.sum-note').forEach(p => p.remove()); // an old copy of the page
   linkTest();
   document.getElementById('prerender')?.remove(); // static summary written by build-pages.mjs, for search engines
   { const u = $('now-updated');
     if (hasBaked()) u.textContent += ` · ${L('mise à jour en cours…', 'updating…')}`;
-    else { u.textContent = L('Chargement de la prévision…', 'Loading the forecast…'); ['now-hs', 'next-snow-v', 'now-line', 'now-wind'].forEach(id => { $(id).textContent = '…'; }); ['now-hs-hint', 'next-snow-t1', 'now-line-hint', 'now-wind-hint'].forEach(id => { $(id).textContent = ''; }); $('resort').hidden = true; } }
+    else { u.textContent = L('Chargement de la prévision…', 'Loading the forecast…'); ['now-hs', 'next-snow-v', 'now-line', 'now-wind'].forEach(id => { $(id).textContent = '…'; }); ['now-hs-hint', 'next-snow-t1', 'now-line-hint', 'now-wind-hint'].forEach(id => { $(id).textContent = ''; }); blank('…'); $('resort').hidden = true; } }
   // sections folded by default open when a link or the address points at them
   const unfold = id => { const e = id ? document.getElementById(id) : null, d = e?.querySelector(':scope > details:not(.how)') || e?.parentElement?.closest('.fold > details'); if (d) d.open = true; };
   unfold(location.hash.slice(1)); addEventListener('hashchange', () => unfold(location.hash.slice(1)));
@@ -1119,7 +1141,7 @@ async function main() {
     console.error(e);
     ['chart-48', 'chart-alt', 'chart-cmp', 'fc-days'].forEach(id => $(id).innerHTML = `<div class="error">${t('misc.error')}</div>`);
     $('now-updated').textContent = hasBaked() ? L('La prévision en direct ne répond pas : valeurs du {0}. Nouvel essai dans quelques minutes.', 'The live forecast is not answering: values from {0}. Trying again in a few minutes.', dayTime(BAKED)) : L('La prévision en direct ne répond pas. Nouvel essai dans quelques minutes.', 'The live forecast is not answering. Trying again in a few minutes.');
-    $('now-updated').classList.add('late'); if (!hasBaked()) ['now-hs', 'next-snow-v', 'now-line', 'now-wind'].forEach(id => { $(id).textContent = '–'; });
+    $('now-updated').classList.add('late'); if (!hasBaked()) ['now-hs', 'next-snow-v', 'now-line', 'now-wind'].forEach(id => { $(id).textContent = '–'; }); blank(hasBaked() ? null : '–');
     S.now = Date.now() - REFRESH + 5 * 60e3; // refresh() tries again in 5 minutes
   }
   render15();

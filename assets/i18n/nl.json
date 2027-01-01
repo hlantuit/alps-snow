@@ -4751,5 +4751,9 @@
  "d’ici ce soir": "tot vanavond",
  "d’ici demain soir": "tot morgenavond",
  "Au sol : {0} cm à mi-pistes, {1} cm en bas ({2} m)": "Op de grond: {0} cm halverwege, {1} cm onderaan ({2} m)",
- "mis à jour {0}": "bijgewerkt {0}"
+ "mis à jour {0}": "bijgewerkt {0}",
+ "En ce moment": "Nu",
+ "Rafales les plus fortes": "Zwaarste windstoten",
+ "Vent en ce moment {0}.": "Wind nu {0}.",
+ "estimation": "schatting"
 }

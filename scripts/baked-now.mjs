@@ -23,24 +23,43 @@ export function bakedNow(S, lang) {
   const day = d => fmt(`${d.date}T12:00Z`, { weekday: 'long' }), hm = { weekday: 'long', hour: '2-digit', minute: '2-digit' };
   const p = json(`${dir}${S.dataDir || ''}snowprofile.json`), ok = p?.cm?.length && Date.now() - Date.parse(p.time) < 48 * HOUR;
   const out = { BAKEDAT: '', BAKEDNOTE: '', B_HS: '–', B_HSHINT: '', B_NEXT: '–', B_NEXTHINT: '', B_LINE: '–', B_LINEHINT: '', B_WIND: '–', B_WINDHINT: '', B_WINDCLS: '', B_AVA: ava(), B_NOTES: '' };
-  if (!ok) return { ...out, BAKEDNOTE: esc(L('Pas de valeurs récentes pour ce village.', 'No recent values for this village.')) };
+  const T = { now: ['…', '…', ''], hs: ['–', '–', '', ''], next: ['–', '–', ''], wind: ['–', '–', ''], line: ['–', ''] }, cell = (v, u) => `${v}<small>${u}</small>`, done = o => ({ ...o, B_TAB: table() });
+  if (!ok) return done({ ...out, BAKEDNOTE: esc(L('Pas de valeurs récentes pour ce village.', 'No recent values for this village.')) });
   out.B_NOTES = [normal(), since()].filter(Boolean).map(x => `<p class="sum-note">${esc(x)}</p>`).join('\n    ');
   const r5 = z => { const v = depthAt(p, z); return n(v < 10 ? v : Math.round(v / 5) * 5); };
   out.BAKEDAT = p.time;
   out.BAKEDNOTE = esc(L('Valeurs du {0}', 'Values from {0}', fmt(p.time, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })));
   out.B_HS = `${r5(S.base.z)}<i>/</i>${r5(S.top.z)}<small>cm</small>`;
   out.B_HSHINT = esc(p.stations === 0 ? L('village / en haut, modèle seul, sans station proche', 'village / top, model only, no station nearby') : L('village / en haut, estimation', 'village / top, estimate'));
-  const days = (p.fc?.days || []).filter(d => Date.parse(`${d.date}T17:00Z`) > Date.now()); if (!days.length) return out;
+  T.hs = [cell(r5(S.base.z), 'cm'), cell(r5(S.top.z), 'cm'), esc(p.stations === 0 ? L('modèle seul, sans station proche', 'model only, no station nearby') : L('estimation', 'estimate')), ''];
+  const days = (p.fc?.days || []).filter(d => Date.parse(`${d.date}T17:00Z`) > Date.now()); if (!days.length) return done(out);
   const snow = days.find(d => fcAt(p.fc, d.cm, S.top.z) >= 3), wet = days.find(d => d.line), windy = days[0];
   if (snow) {
     out.B_NEXT = esc(day(snow));
     out.B_NEXTHINT = esc(L('≈ {0} en haut, ≈ {1} au village', '≈ {0} at the top, ≈ {1} in the village', `${n(fcAt(p.fc, snow.cm, S.top.z))} cm`, `${n(fcAt(p.fc, snow.cm, S.base.z))} cm`));
-  } else { out.B_NEXT = '0<small>cm</small>'; out.B_NEXTHINT = esc(L('pas de neige notable d’ici {0}', 'no notable snow by {0}', day(days.at(-1)))); }
+    T.next = [cell(n(fcAt(p.fc, snow.cm, S.base.z)), 'cm'), cell(n(fcAt(p.fc, snow.cm, S.top.z)), 'cm'), esc(day(snow))];
+  } else { out.B_NEXT = '0<small>cm</small>'; out.B_NEXTHINT = esc(L('pas de neige notable d’ici {0}', 'no notable snow by {0}', day(days.at(-1)))); T.next = [cell(0, 'cm'), cell(0, 'cm'), out.B_NEXTHINT]; }
   if (wet) { out.B_LINE = `${n(Math.round((wet.line[0] + wet.line[1]) / 100) * 50)}<small>m</small>`; out.B_LINEHINT = esc(`${day(wet)}${wet.line[0] === wet.line[1] ? '' : ` · ${n(wet.line[0])} – ${zm(wet.line[1])}`}`); }
   else out.B_LINEHINT = esc(L('temps sec d’ici {0}', 'dry until {0}', day(days.at(-1))));
-  const g = windy.peak ?? windy.gust;
+  T.line = [out.B_LINE, out.B_LINEHINT];
+  const g = windy.peak ?? windy.gust, k5 = v => (v == null ? '–' : cell(n(Math.round(v / 5) * 5), 'km/h'));
+  T.wind = [k5(windy.gust), k5(windy.peak), esc(day(windy))];
   if (g != null) { out.B_WIND = `${n(Math.round(g / 5) * 5)}<small>km/h</small>`; out.B_WINDCLS = windy.peak != null && Math.round(g / 5) * 5 >= STRONG ? ' warn-n' : ''; out.B_WINDHINT = esc(windy.peak == null ? L('rafales au village, {0}', 'gusts in the village, {0}', day(windy)) : L('rafales en haut, {0}', 'gusts at the top, {0}', day(windy))); }
-  return out;
+  return done(out);
+
+  // the same figures on phones: village and top in two columns (app.js fills the cells by their ids)
+  function table() {
+    const row = (id, label, [b, t, sub], cls = '', warn = '') => `<tr id="nt-${id}"${cls}><th scope="row">${label}<small id="nt-${id}-s">${sub}</small></th><td class="num" id="nt-${id}-b">${b}</td><td class="num${warn}" id="nt-${id}-t">${t}</td></tr>`;
+    return `<table class="now-tab" id="now-tab">
+      <thead><tr><td></td><th scope="col">${esc(L('Village', 'Village'))}<small>${zm(S.base.z)}</small></th><th scope="col">${esc(L('En haut', 'Top'))}<small>${zm(S.top.z)}</small></th></tr></thead>
+      <tbody>${row('now', esc(L('En ce moment', 'Right now')), T.now)}
+      ${row('hs', esc(L('Neige au sol', 'Snow on the ground')), T.hs, ' class="snow"')}
+      <tr class="note" id="nt-hs-n"${T.hs[3] ? '' : ' hidden'}><td colspan="3">${T.hs[3] || ''}</td></tr>
+      ${row('next', esc(L('Prochaine neige', 'Next snowfall')), T.next, ' class="snow"')}
+      ${row('wind', esc(L('Rafales les plus fortes', 'Strongest gusts')), T.wind, '', out.B_WINDCLS)}
+      <tr id="nt-line"><th scope="row">${esc(L('Limite pluie-neige', 'Rain–snow line'))}<small id="nt-line-s">${T.line[1]}</small></th><td class="num" colspan="2" id="nt-line-t">${T.line[0]}</td></tr></tbody>
+    </table>`;
+  }
 
   // Snowfall since 1 November at the top of the runs against 1991-2020: the same calculation for every winter (climate.json top, update-climate.mjs).
   // In words, and rounded to 10 %: the typical error against measured snow is about 20 points. The source runs about a week late, so the line gives its date.
