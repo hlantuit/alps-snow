@@ -8,7 +8,7 @@ import { SITE } from './config.js';
 const mean = a => a.reduce((s, v) => s + v, 0) / a.length;
 const DAY = 864e5;
 const date = ms => firstDay(new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(ms), locale());
-export const heights = () => [L('Bas des pistes', 'Bottom of the runs'), L('Mi-hauteur', 'Half-way up'), L('Haut du domaine', 'Top of the area')];
+export const heights = () => [L('Bas des pistes', 'Bottom of the runs'), L('Mi-hauteur', 'Halfway up'), L('Haut du domaine', 'Top of the area')];
 
 // runs of consecutive weeks: [[first, last], …]
 const spans = ks => ks.reduce((a, k) => { const l = a.at(-1); if (l && k === l[1] + 1) l[1] = k; else a.push([k, k]); return a; }, []);
@@ -19,9 +19,9 @@ export function renderWhen(box, rel) {
   const c = JSON.parse(box.dataset.crowd || 'null'), from = Date.parse(c.from), n = rel.wk[1].length;
   const list = s => new Intl.ListFormat(locale(), { type: 'conjunction' }).format(s.map(([a, b]) => L('du {0} au {1}', '{0} to {1}', date(from + a * 7 * DAY), date(from + b * 7 * DAY + 6 * DAY))));
   const all = [...Array(n).keys()], sure = all.filter(k => rel.wk[1][k] >= SURE), calm = sure.filter(k => c.v[k] <= QUIET);
-  const line = calm.length ? L('Assez de neige naturelle à mi-hauteur au moins 8 hivers sur 10, hors des grandes vacances scolaires : <b>{0}</b>.', 'Enough natural snow half-way up in at least 8 winters out of 10, outside the main school holidays: <b>{0}</b>.', list(spans(calm)))
-    : sure.length ? L('Assez de neige naturelle à mi-hauteur au moins 8 hivers sur 10 : <b>{0}</b>, mais pendant des vacances scolaires.', 'Enough natural snow half-way up in at least 8 winters out of 10: <b>{0}</b>, but during school holidays.', list(spans(sure)))
-    : L('Aucune semaine n’a assez de neige naturelle à mi-hauteur 8 hivers sur 10 : la neige naturelle seule y suffit rarement.', 'No week has enough natural snow half-way up in 8 winters out of 10: natural snow alone is rarely enough here.');
+  const line = calm.length ? L('Assez de neige naturelle à mi-hauteur au moins 8 hivers sur 10, hors des grandes vacances scolaires : <b>{0}</b>.', 'Enough natural snow halfway up in at least 8 winters out of 10, outside the main school holidays: <b>{0}</b>.', list(spans(calm)))
+    : sure.length ? L('Assez de neige naturelle à mi-hauteur au moins 8 hivers sur 10 : <b>{0}</b>, mais pendant des vacances scolaires.', 'Enough natural snow halfway up in at least 8 winters out of 10: <b>{0}</b>, but during school holidays.', list(spans(sure)))
+    : L('Aucune semaine n’a assez de neige naturelle à mi-hauteur 8 hivers sur 10 : la neige naturelle seule y suffit rarement.', 'No week has enough natural snow halfway up in 8 winters out of 10: natural snow alone is rarely enough here.');
   const row = (name, v, cls, word, k0 = 1) => `<div class="wh-row ${cls}"><span class="wh-n">${name}</span><span class="wh-c">${v.map((x, k) => `<i style="--v:${Math.min(1, x * k0 / 100)}" title="${date(from + k * 7 * DAY)} : ${word(x)}"></i>`).join('')}</span></div>`;
   const ten = x => L('{0} hivers sur 10', '{0} winters out of 10', fmt(x / 10, 0)), H = heights();
   // month names above the first week that starts in them

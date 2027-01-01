@@ -105,7 +105,7 @@ const map = new maplibregl.Map({
   // on a phone the map is taller than the Alps are: limits as narrow as the arc would zoom in until its ends (28 areas
   // at its two ends) fall off the screen
   maxBounds: matchMedia('(max-width: 640px)').matches ? [[nw[0], 38], [se[0], 53]] : [[nw[0], se[1]], [se[0], nw[1]]], minZoom: 4, maxZoom: 14, maxPitch: 75,
-  dragRotate: false, pitchWithRotate: false, touchPitch: false, cooperativeGestures: matchMedia('(pointer: coarse)').matches,
+  dragRotate: false, pitchWithRotate: false, touchPitch: false, cooperativeGestures: matchMedia('(pointer: coarse)').matches, locale: DATA.gest ? { 'CooperativeGesturesHandler.MobileHelpText': DATA.gest } : {},
   attributionControl: { compact: true, customAttribution: DATA.attrib },
 });
 map.touchZoomRotate.disableRotation();

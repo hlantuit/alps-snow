@@ -158,3 +158,11 @@
 @media (min-width: 1321px) {
   .sitebar, .sitebar + .one-villages, .sum, .bulletin { padding-left: max(36px, calc((100% - var(--max, 1320px)) / 2 + var(--edge, 36px))); padding-right: max(36px, calc((100% - var(--max, 1320px)) / 2 + var(--edge, 36px))); }
 }
+.open-board li span em { display: block; margin-top: 3px; font: 500 13px/1 var(--font); color: var(--ink-2); }
+/* Gloves and cold fingers (1 Jan 2027): on touch screens every small button answers on about 44 px; the drawing stays as it is */
+@media (pointer: coarse) {
+  .fav-star, .share-btn, .play, .how summary, .sum-more summary, .seg-mini button, .langs > summary, .villages > summary { position: relative; }
+  .fav-star::before, .share-btn::before, .play::before, .how summary::before, .sum-more summary::before, .seg-mini button::before, .langs > summary::before, .villages > summary::before { content: ''; position: absolute; inset: -9px -6px; }
+  .cam .play::before { content: none; }
+  .maplibregl-ctrl-group button { width: 44px !important; height: 44px !important; }
+}

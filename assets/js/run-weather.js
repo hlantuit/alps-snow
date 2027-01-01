@@ -11,8 +11,9 @@ export const rainOf = x => (x.t > 0 ? x.rain || 0 : 0);
 // Weather of a day (or of a part of it: smaller `wet`, mm) from the hourly consensus rows: 'sun' | 'part' | 'cloud' | 'snow' | 'rain' | 'mixed' | null
 export function dayWx(rows, wet = 1) {
   if (!rows.length) return null;
-  const PR = rows.reduce((a, x) => a + (x.p || 0), 0), SWE = rows.reduce((a, x) => a + (x.swe || 0), 0);
-  if (PR >= wet) { const f = SWE / PR; return f >= 0.7 ? 'snow' : f <= 0.3 ? 'rain' : 'mixed'; }
+  const PR = rows.reduce((a, x) => a + (x.p || 0), 0), RAIN = rows.reduce((a, x) => a + rainOf(x), 0);
+  if (PR >= wet) { const f = 1 - RAIN / PR; // the rain as it is told everywhere else: none at 0 °C or below
+    return f >= 0.7 ? 'snow' : f <= 0.3 ? 'rain' : 'mixed'; }
   const cloudy = rows.filter(x => x.cloudLow !== null && x.cloudLow !== undefined);
   let day = cloudy.filter(x => parisHour(x.time) >= 9 && parisHour(x.time) <= 17);
   if (!day.length) day = cloudy;
@@ -31,6 +32,10 @@ export const rankable = r => !r.liaison && !!r.name && r.len >= 300 && COLS.incl
 export const STRONG = 60, STORM = 80;
 // Strongest gust at the top over some hourly rows (peak = the map of summit-wind.js); null without data
 export const peakGust = (peak, rows) => { const v = peak ? rows.map(x => peak.get(x.time)).filter(x => x !== undefined) : []; return v.length ? Math.max(...v) : null; };
+
+// How cold it feels at the top with the wind (the usual wind-chill formula), lowest of the rows; the mean wind is taken as the gust / 1.6. null without the gusts
+export const FROST = -27; // from here bare skin can freeze within half an hour (Environment Canada)
+export const chill = (peak, rows) => { const v = peak ? rows.filter(x => peak.get(x.time) !== undefined).map(x => { const w = Math.max(5, peak.get(x.time) / 1.6) ** 0.16; return 13.12 + 0.6215 * x.t - 11.37 * w + 0.3965 * x.t * w; }) : []; return v.length ? Math.min(...v) : null; };
 
 // The next ski days: cons = { z: hourly consensus }, days = dayWindows(). Today counts until 3 ski hours are left.
 // Kept small, as it is committed every hour for every village. t0 / t1 = lowest / highest temperature in ski hours at

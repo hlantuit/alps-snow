@@ -144,12 +144,15 @@ function paintTable() {
     $('fc-day').hidden = false;
     const w = skiDay(S.days, S.now, S.dayKey), d = $('fc-days'); d.querySelectorAll('button.day').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.d === w.d)));
     intoView(d.querySelector('button.day[aria-pressed="true"]'));
+    openFor(w);
   } catch (e) { console.error('day table', e); }
 }
+// the open runs are today's: under another day the line says so
+function openFor(w) { const a = $('open-line'); if (a && S.open) a.innerHTML = w.d > 0 ? L('Pistes ouvertes ce jour-là : pas encore connu.', 'Open runs that day: not known yet.') : openLine(S.open); }
 const freshOf = w => { const p = freshProfile(w.d, false); return { top: atZ(p, TZ), base: atZ(p, BZ) }; };
 // from: the bar under the map; what is above it may then change height: the map stays where it is on the screen
 function pickDay(w, from) {
-  const html = document.documentElement, at = from?.getBoundingClientRect().top; if (from) html.style.overflowAnchor = 'none'; stopPlay(); S.dayKey = w.key; S.day = w.d; paintTable();
+  const html = document.documentElement, at = from?.getBoundingClientRect().top; if (from) html.style.overflowAnchor = 'none'; stopPlay(); S.dayKey = w.key; S.day = w.d; paintTable(); renderRunsToday();
   if ((S.snowMode === 'fresh' || S.snowMode === 'depth') && document.querySelector('#tl-control .day')) paintDay();
   fitHero(); if (!from) return;
   scrollBy({ top: from.getBoundingClientRect().top - at, behavior: 'instant' }); requestAnimationFrame(() => requestAnimationFrame(() => { html.style.overflowAnchor = ''; }));
@@ -162,7 +165,7 @@ function paintStrip() {
   el.innerHTML = `<div class="days" role="group" aria-label="${L('Jours', 'Days')}">${S.days.slice(0, TO).map((w, i) => {
     const v = vals[i], k = v && dayWeather(w);
     if (!v) return `<div class="day far${w.d === TREND_FROM ? ' first-trend' : ''}" data-far="${w.d - TREND_FROM}" data-trend="${L('chances d’au moins {0} cm de neige fraîche', 'chance of {0} cm or more of fresh snow', DAY_CM)}" title="${dayName(w, true)}"><span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span><svg class="wx" viewBox="0 0 16 16" aria-hidden="true"></svg><span class="bar"><i></i></span><span class="hi"></span><span class="lo"></span></div>`;
-    return `<button type="button" class="day" data-d="${w.d}" aria-controls="fc-day" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}">
+    return `<button type="button" class="day${w.d > 5 ? ' unsure' : ''}" data-d="${w.d}" aria-controls="fc-day" title="${dayName(w, true)}${k ? ` · ${WX_NAME(k)}` : ''}">
       <span class="dw">${wd(w)}</span><span class="dn">${dn(w)}</span>${k ? `<svg class="wx" viewBox="0 0 16 16" aria-hidden="true">${WX_ICON[k]}</svg>` : '<span class="wx"></span>'}
       <span class="bar"><i style="--h:${Math.min(100, (v.top / scale) * 100).toFixed(0)}%"></i></span>
       <span class="hi${v.top < 0.5 ? ' zero' : ''}">${cm0(v.top)}</span><span class="lo">${cm0(v.base)}</span></button>`;
@@ -285,7 +288,7 @@ function renderNow() {
   const lastTC = S.obsC ? [...S.obsC].reverse().find(o => o.t !== null && o.t !== undefined) : null;
   const lastTJ = S.obs ? [...S.obs].reverse().find(o => o.t !== null && o.t !== undefined) : null;
   const lastT = recent(lastTC) && (!lastTJ || lastTC.time >= lastTJ.time - 6 * HOUR) ? { ...lastTC, where: P(SITE.nivo.at) } : (lastTJ ? { ...lastTJ, where: P(SITE.auto.at) } : null);
-  $('now-foot').textContent = lastT ? `${t('now.observed')} : ${fmt(lastT.t, 1)} °C ${lastT.where} (${ago(lastT.time)}). ${L('Prévision établie avec {0} modèles météo.', 'Forecast made from {0} weather models.', Object.keys(S.fc.series).length)}` : '';
+  $('now-foot').textContent = lastT ? `${t('now.observed')}${getLang() === 'fr' ? ' :' : ':'} ${fmt(lastT.t, 1)} °C ${lastT.where} (${ago(lastT.time)}). ${L('Prévision établie avec {0} modèles météo.', 'Forecast made from {0} weather models.', Object.keys(S.fc.series).length)}` : '';
   const ev = nextSnowEvent(), note = $('next-snow-note'); note.hidden = true;
   if (ev) {
     const kind = eventKind((ev.t0 - S.now) / HOUR, (ev.t1 - S.now) / HOUR), amt = v => { const r = kind === null ? null : snowRange(v, kind); return `<b>${fmt(v, 0)}\u00a0cm</b>${r ? ` (${fmt(r[0], 0)}–${fmt(r[1], 0)})` : ''}`; };
@@ -352,7 +355,7 @@ function renderResort() {
   // The resort's snow depths are not shown: they carry no measurement time and no documented site (Lumiplan feed),
   // so they would contradict the dated Météo-France measurement above. Only the danger level and open runs are kept.
   const pv = S.open ? [] : SITE.report || SITE.feedRuns || SITE.domain === SITE.id ? Object.values(R.pistes || {}) : []; const open = pv.reduce((a, p) => a + p.open, 0), tot = pv.reduce((a, p) => a + p.total, 0);
-  $('resort-t2').textContent = [avaSource(L, P, SITE.ava), L('niveau relevé {0}', 'level as of {0}', dayTime(Date.parse(R.fetched))), avaRise(), tot ? (L('{0}/{1} pistes ouvertes', '{0}/{1} runs open', open, tot)) : ''].filter(Boolean).join(' · ');
+  $('resort-t2').textContent = [avaSource(L, P, SITE.ava), L('affiché par la station, lu {0} ; l’heure du bulletin n’est pas donnée', 'shown by the resort, read {0}; the bulletin’s own time is not given', dayTime(Date.parse(R.fetched))), avaRise(), tot ? (L('{0}/{1} pistes ouvertes', '{0}/{1} runs open', open, tot)) : ''].filter(Boolean).join(' · ');
   // the card opens Météo-France's page for the massif, with its avalanche bulletin (BERA, issued daily at 16 h)
   box.href = AVA_URL;
   box.title = title;
@@ -454,10 +457,10 @@ async function render15() {
     C.legend('leg-d15-daily', past.length ? [{ color: COLORS.obs, label: t('leg.obs'), shape: 'sq' }] : []);
     $('more-15').querySelector('summary').textContent = L('Plus de courbes : température, cumul de neige', 'More charts: temperature, accumulated snow');
     $('d15-cum-sub').textContent = L('Plus l’éventail s’ouvre, moins c’est sûr.', 'The wider the fan, the less certain.');
-    how('d15', t('d15.lead'), t('d15.how'), L('Quantité attendue : pour les 7 premiers jours, notre prévision, la même qu’en haut de la page ; ensuite, la médiane des 51 scénarios. Fourchette probable des cumuls : elle se vérifie 8 fois sur 10. Elle est tirée de nos propres prévisions pour les 7 premiers jours, puis des scénarios, élargis (test sur 33 prévisions passées et la neige mesurée à la main à 236 postes de mesure).', 'Expected amount: our own forecast, the one of the days at the top of the page, for the first 7 days, then the median of the 51 scenarios. Likely range of the totals: it holds 8 times in 10; learned from our own forecasts for the first 7 days, then from the scenarios, widened (tested on 33 past forecasts and the snow measured by hand at 236 stations).'),
+    how('d15', t('d15.lead'), t('d15.how'), L('Quantité attendue : pour les 7 premiers jours, notre prévision, la même qu’en haut de la page ; ensuite, la médiane des 51 scénarios. Fourchette probable des cumuls : elle se vérifie 8 fois sur 10. Elle est tirée de nos propres prévisions pour les 7 premiers jours, puis des scénarios, élargis (test sur 33 prévisions passées et la neige mesurée à la main à plus de 200 postes de mesure).', 'Expected amount: our own forecast, the one of the days at the top of the page, for the first 7 days, then the median of the 51 scenarios. Likely range of the totals: it holds 8 times in 10; learned from our own forecasts for the first 7 days, then from the scenarios, widened (tested on 33 past forecasts and the snow measured by hand at more than 200 stations).'),
       L('Boîte : 25–75 % des scénarios · trait : 10–90 % · ligne blanche : médiane · en haut : probabilité d’au moins 5 cm.', 'Box: 25–75 % of scenarios · whisker: 10–90 % · white line: median · on top: chance of at least 5 cm.'),
       L('Corrigée du biais local de l’IFS. Traits fins : les scénarios un par un ; bande : 10–90 %.', 'Corrected for IFS’s local bias. Thin lines: each scenario; band: 10–90 %.'),
-      past.length && L('À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', 'Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name));
+      past.length && (SITE.nivo.name === SITE.auto.name ? L('À gauche, en ambre : neige fraîche mesurée les jours passés ({0}).', 'Left, in amber: fresh snow measured on past days ({0}).', SITE.nivo.name) : L('À gauche, en ambre : neige fraîche mesurée les jours passés ({0} en saison, sinon {1}).', 'Left, in amber: fresh snow measured on past days ({0} in season, otherwise {1}).', SITE.nivo.name, SITE.auto.name)));
     C.legend('leg-d15-temp', [{ color: COLORS.consensus, label: t('leg.median') }, { color: 'rgba(127,212,255,.45)', label: t('leg.p1090'), shape: 'sq' }]);
     C.legend('leg-d15-cum', [{ color: COLORS.snow, label: t('leg.median') }, { color: 'rgba(127,212,255,.5)', label: t('leg.p2575'), shape: 'sq' }, { color: 'rgba(127,212,255,.25)', label: t('leg.p1090'), shape: 'sq' }]);
     C.ensembleDaily('chart-d15-daily', st, S.now, past, S.week2 && { keys: S.days.slice(OWN_DAYS, TO).map(w => w.key), p: S.week2.pBase }, DAY_CM);
@@ -834,7 +837,7 @@ function renderMethods() {
   $('methods').innerHTML = [
     L('<p><b>Prévision.</b> Douze modèles (AROME HD, ICON-CH1/CH2, ICON-D2, ICON-2I, ICON-EU, ARPEGE, IFS, AIFS, UKMO, GFS…) sont lus en direct via Open-Meteo pour le front de neige {0}. Chacun est d’abord corrigé de son biais de température propre, heure par heure et échéance par échéance, puis pondéré selon son score local : 1/erreur² pour la température, ETS² pour les précipitations. Jusqu’à J+3, le modèle le plus humide et le modèle le plus sec de chaque journée sont écartés pour les précipitations : un modèle qui s’égare ne pèse plus. La neige est aussi ajustée à chaque lieu, selon ce que les postes de mesure voisins relèvent d’habitude de plus ou de moins que la prévision. La neige fraîche, elle, est calculée avec la température d’origine des modèles : comparée à la neige mesurée à la main, la prévision était moins bonne avec la température corrigée.</p>', '<p><b>Forecast.</b> Twelve models (AROME HD, ICON-CH1/CH2, ICON-D2, ICON-2I, ICON-EU, ARPEGE, IFS, AIFS, UKMO, GFS…) are read live through Open-Meteo for the snow front {0}. Each one first has its own temperature bias removed, hour by hour and lead time by lead time. Each is then weighted by its local score: 1/error² for temperature, ETS² for precipitation. Up to three days ahead, the wettest and the driest model of each day are left out of the precipitation, so that one model going astray no longer counts. The snow is also adjusted to the place, by how much more or less than forecast the stations nearby usually measure. Fresh snow is computed from the models’ original temperatures: tested against snow measured by hand, this correction made the forecast worse.</p>', P(SITE.of)),
     L('<p><b>Neige.</b> La part de neige dans les précipitations se déduit de la limite pluie-neige du modèle quand il la fournit, sinon de son isotherme 0 °C, sinon de la température humide. La hauteur de neige fraîche utilise une densité qui dépend de la température (Hedstrom &amp; Pomeroy, 1998). On ne suppose pas de gradient de précipitations avec l’altitude.</p>', '<p><b>Snow.</b> The snow share of precipitation comes from the model’s rain–snow line when it provides one, otherwise from its freezing level, otherwise from wet-bulb temperature. Fresh snow depth uses a temperature-dependent density (Hedstrom &amp; Pomeroy, 1998). No precipitation gradient with elevation is assumed.</p>'),
-    L('<p><b>Fourchettes de neige fraîche.</b> Elles reposent sur les erreurs passées de cette prévision : deux hivers de cumuls prévus, comparés à la neige fraîche mesurée à la main à 148 postes de mesure des Alpes. La neige mesurée se situe dans la fourchette environ 8 fois sur 10. Établies sur un hiver et testées sur l’autre, elles se sont vérifiées 84 à 92 fois sur 100 dès 3 cm prévus, un peu moins souvent lors des plus grosses chutes. Les cumuls de plusieurs jours ont leur propre fourchette, vérifiée de la même façon jusqu’au septième jour. Au-delà, voir les scénarios à 15 jours.</p>', '<p><b>Fresh snow ranges.</b> They come from this forecast’s own past errors: two winters of forecast amounts compared with fresh snow measured by hand at 148 stations in the Alps. The measured snow falls inside the range about 8 times in 10. Learned on one winter and checked on the other, they held 84 to 92 times in 100 from 3 cm forecast, somewhat less often in the biggest snowfalls. Totals over several days have their own range, checked in the same way, up to the seventh day. Beyond that, see the 15-day scenarios.</p>'),
+    L('<p><b>Fourchettes de neige fraîche.</b> Elles reposent sur les erreurs passées de cette prévision : deux hivers de cumuls prévus, comparés à la neige fraîche mesurée à la main à 143 postes de mesure des Alpes. La neige mesurée se situe dans la fourchette environ 8 fois sur 10. Établies sur un hiver et testées sur l’autre, elles se sont vérifiées 84 à 92 fois sur 100 dès 3 cm prévus, un peu moins souvent lors des plus grosses chutes. Les cumuls de plusieurs jours ont leur propre fourchette, vérifiée de la même façon jusqu’au septième jour. Au-delà, voir les scénarios à 15 jours.</p>', '<p><b>Fresh snow ranges.</b> They come from this forecast’s own past errors: two winters of forecast amounts compared with fresh snow measured by hand at 143 stations in the Alps. The measured snow falls inside the range about 8 times in 10. Learned on one winter and checked on the other, they held 84 to 92 times in 100 from 3 cm forecast, somewhat less often in the biggest snowfalls. Totals over several days have their own range, checked in the same way, up to the seventh day. Beyond that, see the 15-day scenarios.</p>'),
     verifMethods(),
     L('<p><b>Nuages.</b> Pour les sept prochains jours, la couverture nuageuse des niveaux de pression de 1000 à 600 hPa (Open-Meteo) indique si le sommet du domaine est au soleil au-dessus d’une mer de nuages (couche nuageuse sous le sommet, ciel clair au sommet et au-dessus) ou dans les nuages (jour blanc), entre 9 h et 16 h ; la mention n’accompagne le jour choisi que si au moins cinq heures sur huit concordent.</p>',
       '<p><b>Clouds.</b> For the next seven days, the cloud cover of the pressure levels from 1000 to 600 hPa (Open-Meteo) tells whether the top of the ski area is in the sun above a sea of clouds (a cloud layer below the top, clear sky at the top and above) or in the cloud (flat light), between 9 am and 4 pm; the note only shows with the day chosen when at least five of the eight hours agree.</p>'),
@@ -926,7 +929,7 @@ function syncMap() {
   const hb = L('haut {0} · bas {1}', 'top {0} · base {1}', zm(TZ), zm(BZ));
   lab.innerHTML = depth ? `${L('Neige au sol', 'Snow on the ground')}<small>${hb}</small>`
     : `${L('Neige fraîche', 'Fresh snow')}${S.cumul ? `<small>cm · ${hb}</small>` : ''}`;
-  tools.innerHTML = (depth ? '' : `<div class="seg-mini" role="group"><button type="button" data-c="0" aria-pressed="${!S.cumul}">${L('Par jour', 'Daily')}</button><button type="button" data-c="1" aria-pressed="${S.cumul}">${L('Cumul', 'Cumul')}</button></div>`)
+  tools.innerHTML = (depth ? '' : `<div class="seg-mini" role="group"><button type="button" data-c="0" aria-pressed="${!S.cumul}">${L('Par jour', 'Daily')}</button><button type="button" data-c="1" aria-pressed="${S.cumul}">${L('Cumul', 'Total')}</button></div>`)
     + `<button class="play" type="button" aria-label="${L('Faire défiler les jours', 'Play through the days')}">${playTimer ? PAUSE_ICON : PLAY_ICON}</button>`;
   tools.querySelectorAll('.seg-mini button').forEach(b => b.onclick = () => { S.cumul = b.dataset.c === '1'; syncMap(); });
   tools.querySelector('.play').onclick = () => {
@@ -1108,7 +1111,7 @@ async function main() {
   // how many runs are open, where the resort says it: a line of its own under the day table, instead of the report's count; else a link to the resort's own page
   runStatus().then(st => {
     const a = $('open-line'); if (!a) return;
-    if (st) { S.open = st; a.innerHTML = openLine(st); renderResort(); } else if (!openLink(a, DOMAIN_INFO.runsApp?.official)) return;
+    if (st) { S.open = st; a.innerHTML = openLine(st); if (S.days) openFor(skiDay(S.days, S.now, S.dayKey)); renderResort(); } else if (!openLink(a, DOMAIN_INFO.runsApp?.official)) return;
     a.hidden = false; fitHero();
   });
   if (SITE.ava?.region && avaOpen(SITE.ava.region)) D.fetchBaked('avalanche.json').then(a => { S.ava = a; renderResort(); });

@@ -199,7 +199,7 @@ function header(area, S, mode, lang, run, R) {
   const LANG_R = `${R}${lang === 'fr' ? '' : lang + '/'}`;
   const villages = `
     <details class="villages" data-menu="${R}menu/${lang}-meteo.html?v=${V}"><summary aria-label="${esc(L('Stations', 'Resorts'))}">${esc(L('Stations', 'Resorts'))}</summary><div>`
-    + `<input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="${esc(L('Chercher une station…', 'Search a resort…'))}" aria-label="${esc(L('Chercher une station', 'Search a resort'))}">`
+    + `<input type="search" class="vq" autocomplete="off" spellcheck="false" placeholder="${esc(L('Chercher une station…', 'Search for a resort…'))}" aria-label="${esc(L('Chercher une station', 'Search for a resort'))}">`
     + `<a class="all" href="${LANG_R}">${esc(L('Toutes les stations (carte)', 'All resorts (map)'))}</a>`
     + `<p class="none" hidden>${esc(L('Aucune station trouvée', 'No resort found'))}</p>`
     + `<span class="dom" translate="no">Pistemeter</span><a class="own" href="${LANG_R}analyses/">${esc(L('Analyses', 'Analyses'))}</a>`
@@ -451,7 +451,7 @@ function readsMosaic(lang, R, p) {
   const tile = ([u, t, f], c = '') => `<li${c}><a href="${R}${p}${u}"><span class="pic">${pic(f)}</span><b>${esc(t)}</b></a></li>`;
   let snow = null; try { snow = JSON.parse(fs.readFileSync('snowmap/snow-map.json', 'utf8')).generated; } catch { /* no snow map: the relief alone */ } // same address as home.js, loaded once
   const t = todayRows(), n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)), top = t && t.rows[0].cm[1] >= 1 ? t.rows.slice(0, 5) : null;
-  const five = top ? `<ol>${top.map(r => `<li><span>${esc(r.d.name)}${r.measured ? '' : ' *'}</span><i><i style="width:${Math.round(100 * r.cm[1] / top[0].cm[1])}%"></i></i><em>${n(r.cm[1])} cm</em></li>`).join('')}</ol><small>${esc(L('Neige au sol à mi-pistes, {0}', 'Snow on the ground half-way up the runs, {0}', new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(t.time))))}${top.some(r => !r.measured) ? ` · * ${esc(L('modèle seul, aucun poste proche', 'model only, no station nearby'))}` : ''}</small>` : '';
+  const five = top ? `<ol>${top.map(r => `<li><span>${esc(r.d.name)}${r.measured ? '' : ' *'}</span><i><i style="width:${Math.round(100 * r.cm[1] / top[0].cm[1])}%"></i></i><em>${n(r.cm[1])} cm</em></li>`).join('')}</ol><small>${esc(L('Neige au sol à mi-pistes, {0}', 'Snow on the ground halfway up the runs, {0}', new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(t.time))))}${top.some(r => !r.measured) ? ` · * ${esc(L('modèle seul, aucun poste proche', 'model only, no station nearby'))}` : ''}</small>` : '';
   const rank = `<li${top ? ' class="big rk"' : ''}><a href="${R}${p}${RANK_PATH}"><span class="pic map"><span>${pic('assets/img/alps-relief.jpg')}${snow ? `<img class="sn" src="${R}snowmap/snow-map.png?d=${encodeURIComponent(snow)}" alt="" loading="lazy">` : ''}</span></span><b>${esc(L('Où y a-t-il de la neige ? Le classement des stations aujourd’hui', 'Where is the snow? Today’s ranking of the resorts'))}</b>${five}</a></li>`;
   return `<section class="list reads"><div class="rh"><h2>${esc(L('Analyses et comparaisons', 'Analyses and comparisons'))}</h2>${fs.existsSync('content/analyses') ? `<a href="${R}${p}analyses/">${esc(L('Toutes les analyses', 'All analyses'))} →</a>` : ''}</div><ul>${top ? rank : ''}${first ? tile(first, top ? '' : ' class="big"') : ''}${top ? '' : rank}${rest.slice(0, 7).map(x => tile(x)).join('')}</ul></section>`;
 }
@@ -467,7 +467,7 @@ function todayStrip(lang, R, p) {
   const n = v => new Intl.NumberFormat(LOCALE[lang]).format(Math.round(v)).replace(/\u202f/g, '\u00a0');
   const link = d => R + pagePath(d.villages[0].id, 'meteo', lang); // a page with a forecast, not the area's list of villages
   const fmt = (o, t) => new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'Europe/Paris', ...o }).format(new Date(t));
-  const mid = r => L('à mi-pistes, {0} m', 'half-way up, {0} m', n(Math.round(r.h[1] / 10) * 10));
+  const mid = r => L('à mi-pistes, {0} m', 'halfway up, {0} m', n(Math.round(r.h[1] / 10) * 10));
   const deep = rows[0], fresh = rows.filter(r => r.fresh != null).sort((a, b) => b.fresh - a.fresh)[0], low = [...rows].sort((a, b) => b.cm[0] - a.cm[0]).find(r => r !== deep);
   const card = (k, r, big, sub) => `<a class="tday" href="${link(r.d)}"><span class="k">${k}</span><b class="v">${big}</b><span class="nm" translate="no">${esc(r.d.name)}</span><small>${sub}${r.measured ? '' : ` · ${esc(L('modèle seul, aucun poste proche', 'model only, no station nearby'))}`}</small></a>`;
   const until = days.length ? fmt({ weekday: 'long' }, days.at(-1) + 'T12:00Z') : '';
@@ -558,7 +558,7 @@ function home(lang) {
       note: L('Carte européenne des radars météo EUMETNET OPERA (pluie ou neige en mm/h d’eau, maille de 2 km, toutes les 15 minutes) : la dernière heure en boucle, sur la même zone que la carte de neige. L’image est lissée entre les mailles. Aucun radar autrichien ni italien n’y contribue : le Tyrol et une partie des Dolomites sont vus de loin et apparaissent plus pâles. Les faibles chutes de neige échappent souvent au radar.',
         'The EUMETNET OPERA European weather-radar map (rain or snow in mm/h of water, 2 km grid, every 15 minutes), the last hour as a loop, over the same area as the snow map. The picture is smoothed between the grid cells. No Austrian or Italian radar feeds it: Tyrol and part of the Dolomites are seen from far away, and paler on the map. Light snowfall often escapes the radar.'),
       credit: L('Radar : <a href="https://www.eumetnet.eu/observations/opera-radar-animation/" target="_blank" rel="noopener">EUMETNET OPERA</a> (CC BY 4.0)', 'Radar: <a href="https://www.eumetnet.eu/observations/opera-radar-animation/" target="_blank" rel="noopener">EUMETNET OPERA</a> (CC BY 4.0)') },
-    recent: L('Vues récemment', 'Recently viewed'), favs: L('Mes stations', 'My resorts'), none: L('Aucune station trouvée', 'No resort found') };
+    recent: L('Vues récemment', 'Recently viewed'), gest: L('Deux doigts pour déplacer la carte', 'Use two fingers to move the map'), favs: L('Mes stations', 'My resorts'), none: L('Aucune station trouvée', 'No resort found') };
   const langs = LANGS.map(l => `<a href="${R}${l === 'fr' ? '' : l + '/'}" hreflang="${l}" lang="${l}" title="${LANG_NAME[l]}"${l === lang ? ' aria-current="true"' : ''} onclick="try{localStorage.setItem('alps-snow.lang','${l}')}catch(e){}">${l.toUpperCase()}</a>`).join('');
   const facts = Object.fromEntries(areas.map(a => [a.d.id, a]));
   const list = countries.map(g => `<details class="ctry"><summary><h3>${esc(g.name)}</h3> <small>${esc(howMany(lang, g))}</small></summary><ul>${g.areas.map(d => { const { f } = facts[d.id], t = d.villages.length < 2 ? (TOWNS[d.villages[0].id]?.t || []).join(', ') : '';
@@ -589,7 +589,7 @@ ${lang === 'fr' ? `  <script>(function(){try{if(/bot|crawl|spider|slurp|preview|
 <body>
   <header class="top">
     <a class="brand" translate="no" href="${R}${p}">${LOGO}<b>Pistemeter</b></a>
-    <div class="pick" role="search"><label class="sr" for="pick">${esc(L('Chercher une station', 'Search a resort'))}</label><input id="pick" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="pick-list" aria-autocomplete="list" placeholder="${esc(L('Chercher une station, un village…', 'Search a resort, a village…'))}"><ul id="pick-list" role="listbox" hidden></ul></div>
+    <div class="pick" role="search"><label class="sr" for="pick">${esc(L('Chercher une station', 'Search for a resort'))}</label><input id="pick" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="pick-list" aria-autocomplete="list" placeholder="${esc(L('Chercher une station, un village…', 'Search for a resort, a village…'))}"><ul id="pick-list" role="listbox" hidden></ul></div>
     <nav class="langs" translate="no" aria-label="Langue / Language">${langs}</nav>
   </header>
   <main>

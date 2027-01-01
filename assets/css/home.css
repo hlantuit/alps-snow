@@ -285,3 +285,9 @@ a.tday:hover { background: #1d2833; }
 .fd-cmp { display: inline-block; margin: 12px 0 0 8px; padding: 9px 4px; color: var(--ink); font-size: 15px; font-weight: 600; text-underline-offset: 3px; }
 .fd-h { max-width: 100ch; margin: 14px 0 0; color: var(--ink-3); font-size: 13px; }
 @media (max-width: 760px) { .today-h { gap: 6px; } .today-h small { flex: 1 1 60%; } .go-ski, .go-ski + .go-ski { flex: 1 1 0; margin: 0; display: flex; align-items: center; justify-content: center; min-height: 40px; padding: 4px 8px; text-align: center; line-height: 1.2; } }
+/* Gloves and cold fingers (1 Jan 2027): larger buttons on touch screens */
+@media (pointer: coarse) {
+  .maplibregl-ctrl-group button { width: 44px; height: 44px; }
+  .snow-legend .lay-tabs button, .snow-legend .lay-times button { min-height: 40px; padding: 8px 12px; }
+  .top .langs a { padding: 12px 10px; }
+}

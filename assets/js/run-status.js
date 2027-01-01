@@ -1,5 +1,5 @@
 // Which runs are open: the last reading of the resort's own run report (<domain>/data/open.json, written by
-// scripts/update-open.mjs during ski hours). A run without an entry is unknown and nothing is said about it.
+// scripts/update-open.mjs during ski hours). A run without an entry is unknown: said so, dashed on the map, never proposed as open.
 import { L, fmt, locale } from './i18n.js';
 import { DOMAIN_INFO } from './config.js';
 import { dataUrl } from './site.js';
@@ -27,7 +27,7 @@ function read(j) {
   const count = { open: (j.open || []).length, part: (j.part || []).length, plan: (j.plan || []).length, closed: (j.closed || []).length };
   const running = count.open + count.part + count.plan > 0; // an area that is not open yet: nothing to sort out
   const early = count.plan > count.open + count.part; // in the morning a resort announces runs before it opens them
-  return { early, of: id => by.get(id) || null, isShut: id => running && by.get(id) === 'closed', running, count, today: day(at) === day(Date.now()), when: when(at), source: j.source };
+  return { early, of: id => by.get(id) || null, isShut: id => running && by.get(id) === 'closed', isUnknown: id => running && !by.has(id), running, count, today: day(at) === day(Date.now()), when: when(at), source: j.source };
 }
 const day = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
 function when(at) {
@@ -36,6 +36,8 @@ function when(at) {
 }
 export const statusWord = k => ({ open: L('ouverte', 'open'), part: L('partiellement ouverte', 'partly open'), plan: L('ouverture prévue', 'due to open'), closed: L('fermée', 'closed') })[k] || '';
 const openWords = s => (s.early ? L('pistes annoncées pour la journée, relevé {0}', 'Runs due to open, read {0}', s.when) : s.running ? L('pistes ouvertes {0}', 'Runs open {0}', s.when) : L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', s.when));
+export const colourWord = c => ({ green: L('verte', 'green'), blue: L('bleue', 'blue'), red: L('rouge', 'red'), black: L('noire', 'black') })[c] || '';
+export const unknownRuns = (s, runs) => runs.filter(r => r.name && !r.liaison && r.colour !== 'off' && s.isUnknown(r.id)).length;
 const openSum = s => [s.count.open + s.count.part + (s.early ? s.count.plan : 0), s.count.open + s.count.part + s.count.plan + s.count.closed];
 // how many runs are open, for the weather card
 export const openLine = s => (s.running ? `<b class="num">${openSum(s).map(n => fmt(n)).join('/')}</b> ${openWords(s)}` : openWords(s));
@@ -49,6 +51,7 @@ export function openLink(a, official) {
 // the same with the count of each colour (runs: the area's run list) and the source
 export function openBoard(s, runs) {
   const by = ['green', 'blue', 'red', 'black'].map(c => { const k = runs.filter(r => r.colour === c).map(r => s.of(r.id)).filter(Boolean); return [c, k.filter(x => x === 'open' || x === 'part' || s.early && x === 'plan').length, k.length]; }).filter(x => x[2]);
-  return `<div class="open-board">${s.running ? `<span class="n">${fmt(openSum(s)[0])}<small>/${fmt(openSum(s)[1])}</small></span>` : ''}<span class="w"><b>${openWords(s)}</b>${s.count.plan && !s.early ? L('Ouverture prévue : {0}.', 'Due to open: {0}.', fmt(s.count.plan)) : ''}</span>${s.running ? `<ul>${by.map(([c, o, n]) => `<li><i class="dot ${c}"></i><span>${o}<small>/${n}</small></span></li>`).join('')}</ul>` : ''}</div><p class="note">${statusSource(s)}</p>`;
+  const un = s.running ? unknownRuns(s, runs) : 0;
+  return `<div class="open-board">${s.running ? `<span class="n">${fmt(openSum(s)[0])}<small>/${fmt(openSum(s)[1])}</small></span>` : ''}<span class="w"><b>${openWords(s)}</b>${s.count.plan && !s.early ? L('Ouverture prévue : {0}.', 'Due to open: {0}.', fmt(s.count.plan)) : ''}${un ? ` ${un === 1 ? L('1 piste : état inconnu.', '1 run: state not known.') : L('{0} pistes : état inconnu.', '{0} runs: state not known.', fmt(un))}` : ''}</span>${s.running ? `<ul>${by.map(([c, o, n]) => `<li><i class="dot ${c}"></i><span>${o}<small>/${n}</small><em>${colourWord(c)}</em></span></li>`).join('')}</ul>` : ''}</div><p class="note">${statusSource(s)}</p>`;
 }
 export const statusSource = s => (s.source === 'open-piste' ? L('Source : <a href="https://open-piste.raed.dev">open-piste</a> (CC BY 4.0), d’après les bulletins Lumiplan des stations.', 'Source: <a href="https://open-piste.raed.dev">open-piste</a> (CC BY 4.0), from the resorts’ Lumiplan reports.') : L('Source : plan interactif de la station (Lumiplan).', 'Source: the resort’s interactive map (Lumiplan).'));

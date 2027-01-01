@@ -1,12 +1,13 @@
 // "Runs today" on the weather page: which runs have the most snow, the sun, or cold snow in
 // the shade on the next ski day. Joins the runs app's baked data (<domain>/pistes/data/runs.json, loaded only when the
 // block comes near the screen), the villages' modelled snow profiles and the page's own forecast. Named runs only.
+import { skiDay } from './day-table.js';
 import { firstDay } from './first-day.js';
 import { L, fmt, zm, locale } from './i18n.js';
 import { SITE, DOMAIN_INFO, ALL_DOMAINS } from './config.js';
 import { dataUrl, pageUrl } from './site.js';
-import { runStatus, statusWord, openBoard, openLink } from './run-status.js';
-import { skiDays, fcAt, rankable, parisHour, SKI_FROM, SKI_TO, villageFor, snowProfileOf, depthAt, sunRow } from './run-weather.js';
+import { runStatus, statusWord, colourWord, openBoard, openLink } from './run-status.js';
+import { skiDays, fcAt, rankable, parisHour, SKI_FROM, SKI_TO, villageFor, snowProfileOf, depthAt, sunRow, STRONG, STORM } from './run-weather.js';
 
 const TOP = 5, COVER = 10;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -29,13 +30,13 @@ async function load() {
   renderRunsToday();
 }
 
-const list = (rows, val) => rows.length ? `<ol class="rt-list">${rows.map(x => `<li><a href="${pageUrl('pistes', x.r.id)}"><i class="rt-dot ${x.r.colour}"></i><span class="rt-n"><b>${esc(x.r.name)}</b><small>${st?.running && !stale && st.of(x.r.id) && st.of(x.r.id) !== 'open' ? `<em class="st ${st.of(x.r.id)}">${statusWord(st.of(x.r.id))}</em> · ` : ''}${esc(data.resorts[x.r.resort])} · ${fmt(x.r.top)} → ${zm(x.r.bottom)}</small></span>${val(x)}</a></li>`).join('')}</ol>` : `<p class="rt-none">${L('Aucune piste de cette couleur ne convient ce jour-là.', 'No run of this colour fits that day.')}</p>`;
+const list = (rows, val) => rows.length ? `<ol class="rt-list">${rows.map(x => `<li><a href="${pageUrl('pistes', x.r.id)}"><i class="rt-dot ${x.r.colour}"></i><span class="rt-n"><b>${esc(x.r.name)}</b><small>${st?.running && !stale && st.of(x.r.id) && st.of(x.r.id) !== 'open' ? `<em class="st ${st.of(x.r.id)}">${statusWord(st.of(x.r.id))}</em> · ` : ''}${colourWord(x.r.colour)} · ${esc(data.resorts[x.r.resort])} · ${fmt(x.r.top)} → ${zm(x.r.bottom)}</small></span>${val(x)}</a></li>`).join('')}</ol>` : `<p class="rt-none">${L('Aucune piste de cette couleur ne convient ce jour-là.', 'No run of this colour fits that day.')}</p>`;
 // the ski day hour by hour: how much of the run is in the sun
 const strip = x => `<span class="rt-sun" aria-hidden="true">${x.sun.map(p => `<i style="--p:${p / 100}"></i>`).join('')}</span>`;
 
 export function renderRunsToday() {
   if (!box || !near || !data || !S.bands || !S.days) return;
-  const fc = skiDays(S.bands, S.days, SITE.base.z, SITE.top.z, 1), day = fc.days[0];
+  const fc = skiDays(S.bands, S.days, SITE.base.z, SITE.top.z, 7, S.peak), pick = S.dayKey ? skiDay(S.days, S.now, S.dayKey).d : null, day = fc.days.find(x => x.d === pick) || fc.days[0]; // the day chosen in the strip
   if (!day) { box.hidden = true; return; }
   const mi = sunRow(data.meta, S.days[day.d].start);
   // during today's ski hours the lists are about now: runs in the sun at this hour, and until when; else about the whole day
@@ -59,10 +60,11 @@ export function renderRunsToday() {
   const date = firstDay(new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Paris' }).format(new Date(S.days[day.d].start + 12 * 36e5)), locale());
   const wx = (day.ski || day.wx)[1], grey = ['cloud', 'snow', 'rain', 'mixed'].includes(wx); // up on the runs
   const cm = v => `<span class="rt-v"><b class="sn">${fmt(v, 0)}</b> cm</span>`, hrs = x => `<span class="rt-v">${strip(x)}<b>${fmt(x.h, 1)}</b> h</span>`, tmp = x => `<span class="rt-v">${strip(x)}<b>${fmt(x.t1, 0)}</b> °C</span>`;
-  const head = now ? L('Quelles pistes maintenant ?', 'Which runs now?') : day.d === 0 ? L('Quelles pistes aujourd’hui ?', 'Which runs today?') : day.d === 1 ? L('Quelles pistes demain ?', 'Which runs tomorrow?') : L('Quelles pistes ?', 'Which runs?');
+  const head = now ? L('Quelles pistes maintenant ?', 'Which runs now?') : day.d === 0 ? L('Quelles pistes aujourd’hui ?', 'Which runs today?') : day.d === 1 ? L('Quelles pistes demain ?', 'Which runs tomorrow?') : L('Quelles pistes ce jour-là ?', 'Which runs that day?');
+  const g = Math.round((day.peak || 0) / 5) * 5, wind = g >= STORM ? L('Vent très fort en haut : des remontées peuvent fermer.', 'Very strong wind at the top: lifts may close.') : g >= STRONG ? L('Vent fort en haut : les remontées les plus hautes peuvent fermer.', 'Strong wind at the top: the highest lifts may close.') : '';
   const chip = (c, t) => `<button type="button" data-c="${c}" aria-pressed="${c === colour}">${c ? `<i class="rt-dot ${c}"></i>` : ''}${t}</button>`;
-  box.innerHTML = `${st ? openBoard(st, data.all) : ''}<div class="sh"><h3>${head}</h3><span class="overline">${esc(date)}</span></div>
-    <p class="rt-open${live ? '' : ' no'}">${live ? (stale ? L('Pas encore de relevé aujourd’hui : ces pistes étaient ouvertes {0}.', 'No reading yet today: these runs were open {0}.', st.when) : st.early || day.d > 0 ? L('Parmi les pistes ouvertes ou annoncées.', 'Among the runs open or due to open.') : L('Parmi les pistes ouvertes.', 'Among the open runs.')) : st ? L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', st.when) : `<b>${L('Nous ne savons pas quelles pistes sont ouvertes.', 'We do not know which runs are open.')}</b> ${L('Ces listes indiquent où trouver la neige et le soleil, pas quelles pistes sont ouvertes.', 'These lists tell where the snow and the sun are, not what is open.')} <a></a>`}</p>
+  box.innerHTML = `${st ? openBoard(st, data.all) : ''}<div class="sh"><h3>${head}</h3><span class="overline">${esc(date)}</span></div>${wind ? `<p class="warn">${wind}</p>` : ''}
+    <p class="rt-open${live ? '' : ' no'}">${live ? (stale ? L('Pas encore de relevé aujourd’hui : ces pistes étaient ouvertes {0}.', 'No reading yet today: these runs were open {0}.', st.when) : day.d > 0 ? L('Parmi les pistes ouvertes {0}. Celles de ce jour-là ne sont pas encore connues.', 'Among the runs open {0}. Those of that day are not known yet.', st.when) : st.early ? L('Parmi les pistes ouvertes ou annoncées.', 'Among the runs open or due to open.') : L('Parmi les pistes ouvertes.', 'Among the open runs.')) : st ? L('Aucune piste n’était ouverte au dernier relevé ({0}).', 'No run was open at the last reading ({0}).', st.when) : `<b>${L('Nous ne savons pas quelles pistes sont ouvertes.', 'We do not know which runs are open.')}</b> ${L('Ces listes indiquent où trouver la neige et le soleil, pas quelles pistes sont ouvertes.', 'These lists tell where the snow and the sun are, not what is open.')} <a></a>`}</p>
     <div class="seg rt-seg" role="group" aria-label="${L('Couleur des pistes', 'Run colour')}">${chip('', L('Toutes', 'All'))}${chip('green', L('Vertes', 'Green'))}${chip('blue', L('Bleues', 'Blue'))}${chip('red', L('Rouges', 'Red'))}${chip('black', L('Noires', 'Black'))}</div>
     <div class="grid cols-3">
       <div class="card"><h3>${L('Le plus de neige', 'Most snow')}</h3><p class="sub">${L('Calcul au point le plus bas de la piste.', 'At the run’s lowest point, calculated.')}</p>${list(snow, x => cm(x.low))}</div>

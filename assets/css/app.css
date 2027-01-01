@@ -227,7 +227,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .day .lo { font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .day .zero { color: var(--ink-3); font-weight: 600; }
 .day.far { cursor: default; align-content: start; }
-/* a chance, not centimetres: hatched */
+/* a chance, not centimetres: hatched; so is our own last day, whose amount is very uncertain */
+.day.unsure .bar i { background: repeating-linear-gradient(135deg, #cfe4fa 0 3px, transparent 3px 5px); } .day.unsure[aria-pressed="true"] .bar i { background: repeating-linear-gradient(135deg, #11181f 0 3px, transparent 3px 5px); }
 .day.far .bar i { background: repeating-linear-gradient(135deg, #8fa9c4 0 2px, transparent 2px 5px); }
 .day.far .hi { color: var(--ink-2); font-weight: 700; white-space: nowrap; } .day.far .lo { white-space: nowrap; min-height: 1.2em; } .day.far .hi { min-height: 1.2em; }
 .day.far:hover { background: none; color: var(--ink-2); }
@@ -364,7 +365,7 @@ h2 { font-size: clamp(28px, 3vw, 34px); line-height: 1.1; font-weight: 800; marg
 .rt-list a:hover { background: rgba(170, 190, 208, 0.1); }
 .rt-n { flex: 1; min-width: 0; }
 .rt-n b { display: block; font: 700 18px/1.25 var(--head); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.rt-n small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-3); font-size: 13px; font-variant-numeric: tabular-nums; }
+.rt-n small { display: block; line-height: 1.35; color: var(--ink-3); font-size: 13px; font-variant-numeric: tabular-nums; }
 .rt-v { flex: none; text-align: right; color: var(--ink-2); font-size: 13px; font-variant-numeric: tabular-nums; }
 .rt-v b:not(.sn) { color: var(--ink); } .rt-v b { font: 800 22px/1.1 var(--head); }
 .rt-sun { display: flex; gap: 2px; justify-content: flex-end; margin-bottom: 3px; }

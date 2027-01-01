@@ -217,7 +217,10 @@ export function createBaseMap(container, opts = {}) {
           'hillshade-method': 'igor', 'hillshade-exaggeration': 0.75, 'hillshade-illumination-direction': 315, 'hillshade-illumination-anchor': 'map',
           'hillshade-shadow-color': 'rgba(2,5,12,0.85)', 'hillshade-highlight-color': 'rgba(220,235,255,0.42)', 'hillshade-accent-color': 'rgba(0,0,0,0.25)' } },
         lidarLayer,
-        // Black runs get a light casing to stay visible on the dark map; the halo marks the hovered or selected run
+        // A dark edge keeps the run colours apart from the snow layers (1 Jan 2027: contrast 1 to 1.6 without it); black runs get a light one. The halo marks the hovered or selected run
+        { id: 'pistes-edge', type: 'line', source: 'pistes', filter: ['!=', ['get', 'c'], 'black'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: {
+          'line-color': '#11181f', 'line-width': ['interpolate', ['linear'], ['zoom'], 11, ['case', ['==', ['get', 'l'], 1], 1.2, 2.5], 14, ['case', ['==', ['get', 'l'], 1], 2.6, 4.6], 17, 7.5],
+          'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0, ['boolean', ['feature-state', 'shut'], false], 0.1, 0.8] } },
         { id: 'pistes-casing', type: 'line', source: 'pistes', filter: ['==', ['get', 'c'], 'black'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: {
           'line-color': 'rgba(235,242,255,.75)', 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2, 14, 4, 17, 7],
           'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.12, ['boolean', ['feature-state', 'shut'], false], 0.25, 1] } },
@@ -227,6 +230,9 @@ export function createBaseMap(container, opts = {}) {
         { id: 'pistes', type: 'line', source: 'pistes', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': PISTE_COLOUR,
           'line-width': ['interpolate', ['linear'], ['zoom'], 11, ['case', ['==', ['get', 'l'], 1], 0.6, 1.3], 14, ['case', ['==', ['get', 'l'], 1], 1.4, 2.6], 17, 4.5],
           'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0.12, ['boolean', ['feature-state', 'shut'], false], 0.25, 0.92] } },
+        // a run whose state the resort does not give is cut into dashes: it must not look open
+        { id: 'pistes-unknown', type: 'line', source: 'pistes', paint: { 'line-color': '#11181f', 'line-dasharray': [0.7, 1.1],
+          'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2.5, 14, 4.6, 17, 7.5], 'line-opacity': ['case', ['boolean', ['feature-state', 'dim'], false], 0, ['boolean', ['feature-state', 'unknown'], false], 1, 0] } },
         { id: 'pistes-hit', type: 'line', source: 'pistes', paint: { 'line-color': '#000', 'line-opacity': 0, 'line-width': 16 } },
         // lifts as on a piste map: a pale cable with a tick per pylon and a block at each station. The type shows in the
         // pattern: chairlift = cable + pylon ticks; gondola / cable car = thicker cable + cabins; drag lift = dashed
@@ -277,7 +283,7 @@ export function createBaseMap(container, opts = {}) {
     let treesAsked = false;
     const maybeTrees = () => {
       if (treesAsked || DOMAIN_INFO.trees === false || map.getZoom() < 12.8) return;
-      treesAsked = true; import('./trees.js').then(m => { api.loaded.then(() => api.trees?.rebuild()); api.trees = m.addTrees(map, { url: dataUrl(), getDem, lines: () => [api.pistes, api.lifts], beforeIds: ['buildings', 'pistes-casing'] }); })
+      treesAsked = true; import('./trees.js').then(m => { api.loaded.then(() => api.trees?.rebuild()); api.trees = m.addTrees(map, { url: dataUrl(), getDem, lines: () => [api.pistes, api.lifts], beforeIds: ['buildings', 'pistes-edge'] }); })
         .catch(e => { console.warn('trees', e); treesAsked = false; });
     };
     map.on('zoomend', maybeTrees); map.on('load', maybeTrees);
@@ -313,10 +319,10 @@ export function createBaseMap(container, opts = {}) {
   api.focus = (id, padding) => { api.select(id); api.fit(api.bboxOf(id), padding); };
   // dim every run that does not pass the filter
   // closed runs stay on the map, pale (assets/js/run-status.js)
-  api.shut = is => { if (api.pistes) api.pistes.features.forEach((f, i) => map.setFeatureState({ source: 'pistes', id: i }, { shut: is(f.properties.id) })); };
+  api.shut = (is, unknown = () => false) => { if (api.pistes) api.pistes.features.forEach((f, i) => map.setFeatureState({ source: 'pistes', id: i }, { shut: is(f.properties.id), unknown: f.properties.l !== 1 && unknown(f.properties.id) })); };
   api.filter = keep => { if (api.pistes) api.pistes.features.forEach((f, i) => map.setFeatureState({ source: 'pistes', id: i }, { dim: !keep(f.properties) })); };
   api.setVisible = (layer, on) => {
-    const ids = { buildings: ['buildings'], lifts: ['lifts', 'lifts-drag', 'lifts-marks', 'lifts-ends', 'lifts-hit'], pistes: ['pistes', 'pistes-casing', 'pistes-halo', 'pistes-hit'], lidar: ['lidar'] }[layer] || [layer];
+    const ids = { buildings: ['buildings'], lifts: ['lifts', 'lifts-drag', 'lifts-marks', 'lifts-ends', 'lifts-hit'], pistes: ['pistes', 'pistes-edge', 'pistes-casing', 'pistes-unknown', 'pistes-halo', 'pistes-hit'], lidar: ['lidar'] }[layer] || [layer];
     ids.forEach(id => map.getLayer(id) && map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'));
     if (layer === 'buildings' && on && api.loadBuildings) api.loadBuildings();
   };

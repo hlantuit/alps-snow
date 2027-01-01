@@ -2,7 +2,7 @@
 // new snow, gusts in both places (owner, 26-27 Dec 2026; peak = the gusts at the top, summit-wind.js). Same blended forecast as the rest of the page; the hours of a slot are those ending in it.
 import { L, fmt, zm, locale } from './i18n.js';
 import { snowRange, RANGE_DAYS } from './snow-range.js';
-import { dayWx, rainOf, SKI_FROM, SKI_TO, peakGust, STRONG, STORM } from './run-weather.js';
+import { dayWx, parisHour, rainOf, SKI_FROM, SKI_TO, peakGust, chill, FROST, STRONG, STORM } from './run-weather.js';
 
 const HOUR = 3600e3, DAYS = 7, SLOTS = [[SKI_FROM, 12], [12, 14], [14, SKI_TO]];
 const sum = (rows, k) => rows.reduce((a, x) => a + (x[k] || 0), 0);
@@ -29,7 +29,7 @@ export function renderDayTable(el, say, { now, cons, days, top, base, icon, name
   const f = fresh(w), dT = Math.round(f.top), dB = Math.round(f.base), wday = ms => new Intl.DateTimeFormat(locale(), { weekday: 'long', timeZone: 'UTC' }).format(new Date(ms));
   const range = v => { const r = snowRange(v, w.d); return r ? ` <span class="rg">(${fmt(r[0], 0)}–${fmt(r[1], 0)})</span>` : ''; }; // 8 times in 10
   const long = new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(w.label)).replace(/ 1 (?=janvier|février|mars|avril|mai|novembre|décembre)/, ' 1er ');
-  const wetH = (cons[base] || []).filter(x => x.n && x.time > w.from && x.time <= w.end && (x.p || 0) > 0.2 && x.line !== null), sp = wetH.reduce((t, x) => t + x.p, 0), line = sp ? wetH.reduce((t, x) => t + x.p * x.line, 0) / sp : null;
+  const wetH = (cons[base] || []).filter(x => x.n && x.time > w.from && x.time <= w.end && (x.p || 0) > 0.2 && x.line !== null), sp = wetH.reduce((t, x) => t + x.p, 0), h100 = v => Math.round(v / 100) * 100, [lo, hi] = sp ? [Math.min, Math.max].map(f => h100(f(...wetH.map(x => x.line)))) : [null, null], top1 = hi !== null && wetH.reduce((a, x) => (x.line > a.line ? x : a));
   // rain that no box shows: too little in each of them, or outside ski hours
   const wet = (a, b) => rows(base, a, b).filter(x => x.time > w.from).reduce((t, x) => t + rainOf(x), 0), parts = [wet(0, SKI_FROM), wet(SKI_FROM, SKI_TO), wet(SKI_TO, 24)], most = parts.indexOf(Math.max(...parts));
   const boxed = SLOTS.some(s => rows(base, ...s).length && ['rain', 'mixed'].includes(dayWx(rows(base, ...s), 0.5))), drops = Math.round(parts[0] + parts[1] + parts[2]) >= 1 && !boxed;
@@ -61,10 +61,15 @@ export function renderDayTable(el, say, { now, cons, days, top, base, icon, name
     ${some ? `<tr class="all"><th scope="row">${w.d === 0 ? L('Neige d’ici minuit', 'Snow by midnight') : L('Neige du jour', 'Snow that day')}</th><td><b class="sn">${cm(dT)}</b>${range(f.top)}</td><td><b class="sn">${cm(dB)}</b>${range(f.base)}</td></tr>` : ''}</tbody></table>`;
   const nT = cmOf(top, SKI_TO - 24, SKI_FROM), nB = cmOf(base, SKI_TO - 24, SKI_FROM);
   const wind = blow >= STORM ? L('Vent très fort en haut : des remontées peuvent fermer.', 'Very strong wind at the top: lifts may close.') : blow >= STRONG ? L('Vent fort en haut : les remontées les plus hautes peuvent fermer.', 'Strong wind at the top: the highest lifts may close.') : '';
-  const lines = [
+  // what makes a storm day dangerous up there: no visibility, and the cold with the wind
+  const up = SLOTS.filter(s => !past(s)).flatMap(s => rows(top, ...s)), cold = chill(peak, up), white = up.some(x => (x.cm || 0) >= 0.3 && (peak?.get(x.time) ?? 0) >= 50);
+  const risk = [white ? L('Neige et vent en haut : visibilité très mauvaise par moments.', 'Snow and wind at the top: very poor visibility at times.') : '',
+    cold !== null && cold <= FROST ? L('En haut, le vent donne une température ressentie de {0} °C : risque de gelures, couvrez-vous le visage.', 'At the top the wind makes it feel like {0} °C: risk of frostbite, cover your face.', fmt(round5(cold), 0)) : ''].filter(Boolean);
+  const lines = [...risk,
     w.d === 0 && now >= w.start + SKI_FROM * HOUR && nT >= 1 ? L('Chute de la nuit dernière, avant 9 h : environ {0} cm en haut, {1} cm au village.', 'Fell last night, before 9:00: about {0} cm at the top, {1} cm in the village.', fmt(nT, 0), fmt(nB, 0)) : '',
     !drops ? '' : most === 0 ? L('Pluie au village avant 9 h.', 'Rain in the village before 9:00.') : most === 1 ? L('Un peu de pluie par moments au village.', 'A little rain at times in the village.') : L('Pluie au village le soir, après 17 h.', 'Rain in the village in the evening, after 17:00.'),
-    line !== null ? L('Limite pluie-neige vers {0} m.', 'Rain–snow line at about {0} m.', fmt(Math.round(line / 100) * 100)) : '', cloud ? `${cloud.charAt(0).toUpperCase()}${cloud.slice(1)}.` : '',
+    // over the day, not one mean: the line of 9:00 and that of the evening can be 600 m apart
+    hi === null ? '' : hi - lo < 300 ? L('Limite pluie-neige vers {0} m.', 'Rain–snow line at about {0} m.', fmt(h100((lo + hi) / 2))) : L('Limite pluie-neige entre {0} et {1} m dans la journée, au plus haut vers {2} h.', 'Rain–snow line between {0} and {1} m during the day, highest around {2}:00.', fmt(lo), fmt(hi), parisHour(top1.time) || 24), cloud ? `${cloud.charAt(0).toUpperCase()}${cloud.slice(1)}.` : '',
     w.d > RANGE_DAYS && some ? L('Quantité encore très incertaine.', 'The amount is still very uncertain.') : w.d >= 3 ? L('À cette échéance, les horaires peuvent encore changer.', 'This far ahead, the hours can still change.') : ''].filter(Boolean);
   say.innerHTML = `<h3>${long}</h3><div class="day-table wide">${table}</div><div class="day-table phone">${phone}</div>${wind || lines.length ? `<ul>${wind ? `<li class="warn">${wind}</li>` : ''}${lines.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}`;
   el.innerHTML = `<table><caption>${w.d === 0 ? L('Aujourd’hui, du matin au soir', 'Today, by time of day') : L('{0}, du matin au soir', '{0}, by time of day', wday(w.label))}</caption><thead><tr><td></td>${[L('Matin', 'Morning'), L('Midi', 'Midday'), L('Après-midi', 'Afternoon')].map((x, i) => `<th scope="col">${x}<small>${L('{0}–{1} h', '{0}:00–{1}:00', ...SLOTS[i])}</small></th>`).join('')}</tr></thead>

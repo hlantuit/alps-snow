@@ -94,9 +94,9 @@ function mapTools() {
   runStatus().then(async st => {
     if (!st?.running) return;
     const t = document.createElement('label'); t.className = 'toggle on run-shut';
-    t.innerHTML = `<input type="checkbox" checked><span>${esc(L('Pistes fermées estompées', 'Closed runs pale'))}<small>${esc(st.when)}</small></span>`;
+    t.innerHTML = `<input type="checkbox" checked><span>${esc(L('Pistes fermées estompées', 'Closed runs pale'))}<small>${esc(st.when)}</small><small>${esc(L('Pointillé : état inconnu', 'Dashed: state not known'))}</small></span>`;
     find.append(t); const box = t.querySelector('input'), m = await base()?.loaded;
-    const draw = () => { t.classList.toggle('on', box.checked); m?.shut(id => box.checked && st.isShut(id)); };
+    const draw = () => { t.classList.toggle('on', box.checked); m?.shut(id => box.checked && st.isShut(id), id => box.checked && st.isUnknown(id)); };
     box.onchange = draw; draw();
   });
   // the run list, read here too: on a slow phone the map takes a while to have it

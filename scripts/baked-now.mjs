@@ -103,6 +103,6 @@ export function bakedNow(S, lang) {
     const R = S.avaMassif && json(`${dir}${S.report ? S.dataDir || '' : ''}resort.json`), lvl = R && Date.now() - Date.parse(R.fetched) < 24 * HOUR && R.stations?.map(s => s.avalancheLevel).find(v => v);
     if (!lvl) return link();
     const x = avaText(L, zm, { level: lvl });
-    return box(` l${lvl}`, x.badge, x.title, `${avaSource(L, P, S.ava)} · ${L('niveau relevé {0}', 'level as of {0}', fmt(R.fetched, hm))}`);
+    return box(` l${lvl}`, x.badge, x.title, `${avaSource(L, P, S.ava)} · ${L('affiché par la station, lu {0} ; l’heure du bulletin n’est pas donnée', 'shown by the resort, read {0}; the bulletin’s own time is not given', fmt(R.fetched, hm))}`);
   }
 }

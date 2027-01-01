@@ -16,14 +16,18 @@ export function placesOf(G, lifts, villages, peaks, resorts) {
   const ls = lifts.filter(l => l.name && l.type !== 'magic_carpet' && l.len >= MIN_LIFT_M && topNode.has(l.id)).sort((a, b) => b.zt - a.zt);
   const summits = peaks.map(p => { const at = ls.filter(l => dist(l.top, [p.lon, p.lat]) <= PEAK_M && Math.abs(p.z - l.zt) <= PEAK_DZ); return at.length ? { id: id(slug(p.name)), name: p.name, z: p.z, nodes: at.map(l => topNode.get(l.id)) } : null; }).filter(Boolean);
   const tops = []; for (const l of ls) { const same = tops.find(t => t.name === l.name && dist(t.at, l.top) < 150); if (same) same.nodes.push(topNode.get(l.id)); else tops.push({ name: l.name, z: l.zt, at: l.top, lift: l.id, nodes: [topNode.get(l.id)] }); }
+  // places that no marked run leaves (Aiguille du Midi, Montenvers): high mountain or a viewpoint, not somewhere to ski from or to
+  const back = new Map(); G.edges.forEach(e => { (back.get(e[1]) || back.set(e[1], []).get(e[1])).push(e[0]); });
+  const skis = new Set(G.edges.filter(e => e[2] === 0).map(e => e[0])); for (const q = [...skis]; q.length;) for (const n of back.get(q.pop()) || []) if (!skis.has(n)) { skis.add(n); q.push(n); }
+  const served = l => l.map(p => ({ ...p, nodes: p.nodes.filter(n => skis.has(n)) })).filter(p => p.nodes.length);
   const byName = (a, b) => a.name.localeCompare(b.name) || b.z - a.z;
-  return { villages: vs, summits: summits.sort(byName), lifts: tops.sort(byName).map(t => ({ ...t, id: id(slug(t.name)) })) };
+  return { villages: vs, summits: served(summits).sort(byName), lifts: served(tops).sort(byName).map(t => ({ ...t, id: id(slug(t.name)) })) };
 }
 
-// the quickest way on runs of colour `cap` or easier; without one, seconds are added per metre of harder run
-export function planRoute(G, from, to, cap) {
+// the quickest way on runs of colour `cap` or easier; without one, seconds are added per metre of harder run. shut(id): runs to keep off (closed at the last reading)
+export function planRoute(G, from, to, cap, shut = () => false) {
   const best = hard => {
-    const out = new Map(); G.edges.forEach((e, i) => { if (e[2] === 0 && e[6] > cap && !hard) return; (out.get(e[0]) || out.set(e[0], []).get(e[0])).push(i); });
+    const out = new Map(); G.edges.forEach((e, i) => { if (e[2] === 0 && (e[6] > cap && !hard || shut(e[3]))) return; (out.get(e[0]) || out.set(e[0], []).get(e[0])).push(i); });
     const cost = e => e[5] + (e[2] === 0 && e[6] > cap ? e[4] * 5 * 6 ** (e[6] - cap - 1) : 0);
     const dst = new Set(to), d0 = new Map(from.map(n => [n, 0])), prev = new Map(), seen = new Set(); const q = from.map(n => [0, n]); let end = -1;
     while (q.length) { q.sort((a, b) => a[0] - b[0]); const [d, u] = q.shift(); if (seen.has(u)) continue; seen.add(u); if (dst.has(u)) { end = u; break; } for (const i of out.get(u) || []) { const e = G.edges[i], nd = d + cost(e); if (nd < (d0.get(e[1]) ?? Infinity)) { d0.set(e[1], nd); prev.set(e[1], i); q.push([nd, e[1]]); } } }
