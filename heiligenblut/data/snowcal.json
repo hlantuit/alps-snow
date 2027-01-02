@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-25T15:49:14.572Z",
+ "generated": "2027-01-02T05:49:48.643Z",
  "used": true,
  "verdict": "calibrated constants beat the hand-set ones out of sample",
  "params": {
-  "k": 1.225,
+  "k": 1.238,
   "dT": -1.938,
   "grad": 0.2,
-  "ddfW": 3,
+  "ddfW": 3.125,
   "ddfS": 2.25,
-  "twMid": 0.563,
+  "twMid": 0.406,
   "tauCold": 24,
-  "rhoCold": 345
+  "rhoCold": 350
  },
  "defaults": {
   "k": 1,
@@ -77,19 +77,19 @@
   },
   {
    "winter": "2026-27",
-   "observations": 250,
+   "observations": 270,
    "stations": 3
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 45.8,
-    "calibrated": 22.6
+    "default": 45.7,
+    "calibrated": 22.7
    },
    "live": {
-    "default": 20.5,
-    "calibrated": 16
+    "default": 20.4,
+    "calibrated": 17.5
    }
   },
   "heldOut": [
@@ -98,21 +98,21 @@
     "n": 416,
     "free": {
      "default": 4.3,
-     "calibrated": 3.2
+     "calibrated": 3
     },
     "live": {
      "default": 3.2,
      "calibrated": 2.9
     },
     "params": {
-     "k": 1.325,
-     "dT": -1,
+     "k": 1.238,
+     "dT": -1.938,
      "grad": 0.2,
-     "ddfW": 2.063,
-     "ddfS": 2,
-     "twMid": 0.688,
+     "ddfW": 3.125,
+     "ddfS": 2.125,
+     "twMid": 0.25,
      "tauCold": 24,
-     "rhoCold": 375
+     "rhoCold": 350
     }
    },
    {
@@ -120,21 +120,21 @@
     "n": 720,
     "free": {
      "default": 57.5,
-     "calibrated": 28.4
+     "calibrated": 28.6
     },
     "live": {
      "default": 23.8,
-     "calibrated": 17.3
+     "calibrated": 17.4
     },
     "params": {
-     "k": 1.387,
-     "dT": -1.438,
-     "grad": 0.25,
+     "k": 1.525,
+     "dT": -0.813,
+     "grad": 0.2,
      "ddfW": 2.938,
-     "ddfS": 3.75,
-     "twMid": 0.469,
+     "ddfS": 3.125,
+     "twMid": 0.5,
      "tauCold": 24,
-     "rhoCold": 375
+     "rhoCold": 390
     }
    },
    {
@@ -142,19 +142,19 @@
     "n": 683,
     "free": {
      "default": 51.4,
-     "calibrated": 25.1
+     "calibrated": 25.2
     },
     "live": {
      "default": 22.5,
-     "calibrated": 16.7
+     "calibrated": 22
     },
     "params": {
-     "k": 1.225,
+     "k": 1.238,
      "dT": -1.938,
-     "grad": 0.212,
-     "ddfW": 2.938,
-     "ddfS": 2.25,
-     "twMid": 0.594,
+     "grad": 0.2,
+     "ddfW": 3.125,
+     "ddfS": 2,
+     "twMid": 0.375,
      "tauCold": 24,
      "rhoCold": 365
     }
@@ -164,33 +164,33 @@
     "n": 650,
     "free": {
      "default": 48.1,
-     "calibrated": 23.4
+     "calibrated": 23.5
     },
     "live": {
      "default": 23.8,
-     "calibrated": 20.5
+     "calibrated": 20.6
     },
     "params": {
-     "k": 1.225,
+     "k": 1.212,
      "dT": -1.438,
      "grad": 0.2,
-     "ddfW": 2.375,
-     "ddfS": 2.25,
-     "twMid": 0.563,
+     "ddfW": 2.438,
+     "ddfS": 2,
+     "twMid": 0.469,
      "tauCold": 24,
-     "rhoCold": 350
+     "rhoCold": 347.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 250,
+    "n": 270,
     "free": {
      "default": 7.7,
-     "calibrated": 9.7
+     "calibrated": 10.6
     },
     "live": {
-     "default": 7.5,
-     "calibrated": 6.5
+     "default": 7.6,
+     "calibrated": 6.6
     },
     "params": {
      "k": 1.3,
@@ -215,8 +215,8 @@
      "name": "Kals",
      "z": 1352,
      "n": 206,
-     "rmse": 3.1,
-     "bias": 1.1
+     "rmse": 3,
+     "bias": 1
     },
     {
      "id": "137",
@@ -224,7 +224,7 @@
      "z": 1071,
      "n": 210,
      "rmse": 3,
-     "bias": 0.3
+     "bias": 0.1
     }
    ]
   },
@@ -236,7 +236,7 @@
      "name": "Sonnblick",
      "z": 3109,
      "n": 241,
-     "rmse": 29.1,
+     "rmse": 29,
      "bias": 12.7
     },
     {
@@ -244,16 +244,16 @@
      "name": "Kals",
      "z": 1352,
      "n": 235,
-     "rmse": 5.7,
-     "bias": 2.2
+     "rmse": 5.5,
+     "bias": 1.8
     },
     {
      "id": "137",
      "name": "Döllach",
      "z": 1071,
      "n": 244,
-     "rmse": 2.4,
-     "bias": 0.8
+     "rmse": 2.2,
+     "bias": 0.7
     }
    ]
   },
@@ -265,24 +265,24 @@
      "name": "Sonnblick",
      "z": 3109,
      "n": 247,
-     "rmse": 38.1,
-     "bias": -3.8
+     "rmse": 38.2,
+     "bias": -4
     },
     {
      "id": "43",
      "name": "Kals",
      "z": 1352,
      "n": 219,
-     "rmse": 4.3,
-     "bias": 2.2
+     "rmse": 4,
+     "bias": 2
     },
     {
      "id": "137",
      "name": "Döllach",
      "z": 1071,
      "n": 217,
-     "rmse": 1.8,
-     "bias": 0.9
+     "rmse": 1.7,
+     "bias": 0.8
     }
    ]
   },
@@ -294,24 +294,24 @@
      "name": "Sonnblick",
      "z": 3109,
      "n": 251,
-     "rmse": 35.3,
-     "bias": -8
+     "rmse": 35.2,
+     "bias": -8.1
     },
     {
      "id": "43",
      "name": "Kals",
      "z": 1352,
      "n": 214,
-     "rmse": 5.9,
-     "bias": -0.3
+     "rmse": 5.8,
+     "bias": -0.5
     },
     {
      "id": "137",
      "name": "Döllach",
      "z": 1071,
      "n": 185,
-     "rmse": 3.1,
-     "bias": -0.3
+     "rmse": 3.2,
+     "bias": -0.4
     }
    ]
   },
@@ -322,23 +322,23 @@
      "id": "213",
      "name": "Sonnblick",
      "z": 3109,
-     "n": 85,
-     "rmse": 14.7,
-     "bias": 7.6
+     "n": 92,
+     "rmse": 15.4,
+     "bias": 8.5
     },
     {
      "id": "43",
      "name": "Kals",
      "z": 1352,
-     "n": 85,
-     "rmse": 3.9,
-     "bias": 1.4
+     "n": 92,
+     "rmse": 8.2,
+     "bias": 3.3
     },
     {
      "id": "137",
      "name": "Döllach",
      "z": 1071,
-     "n": 80,
+     "n": 86,
      "rmse": 3.5,
      "bias": 0.3
     }
