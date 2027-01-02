@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T03:19:34.075Z",
+ "generated": "2027-01-02T15:06:10.679Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -77,15 +77,15 @@
   },
   {
    "winter": "2026-27",
-   "observations": 46,
+   "observations": 62,
    "stations": 2
   }
  ],
  "skill": {
   "rmseCm": {
    "free": {
-    "default": 64.9,
-    "calibrated": 57
+    "default": 64.7,
+    "calibrated": 56.4
    },
    "live": {
     "default": 22.6,
@@ -98,21 +98,21 @@
     "n": 161,
     "free": {
      "default": 32.3,
-     "calibrated": 24.7
+     "calibrated": 26.7
     },
     "live": {
      "default": 18.1,
-     "calibrated": 19.7
+     "calibrated": 20.2
     },
     "params": {
-     "k": 1.375,
-     "dT": -0.125,
+     "k": 1.288,
+     "dT": -0.5,
      "grad": 0,
-     "ddfW": 0.125,
-     "ddfS": 3.875,
+     "ddfW": 0.563,
+     "ddfS": 3.625,
      "twMid": -0.75,
-     "tauCold": 138.75,
-     "rhoCold": 252.5
+     "tauCold": 168.75,
+     "rhoCold": 250
     }
    },
    {
@@ -120,21 +120,21 @@
     "n": 320,
     "free": {
      "default": 48.2,
-     "calibrated": 82.9
+     "calibrated": 83
     },
     "live": {
      "default": 22,
-     "calibrated": 16.8
+     "calibrated": 16.4
     },
     "params": {
-     "k": 1.663,
+     "k": 1.675,
      "dT": 0,
      "grad": 0,
      "ddfW": 0.1,
-     "ddfS": 5.25,
+     "ddfS": 5.5,
      "twMid": -0.188,
-     "tauCold": 93.75,
-     "rhoCold": 365
+     "tauCold": 105,
+     "rhoCold": 372.5
     }
    },
    {
@@ -142,21 +142,21 @@
     "n": 323,
     "free": {
      "default": 66.5,
-     "calibrated": 36.8
+     "calibrated": 37.2
     },
     "live": {
      "default": 19.3,
-     "calibrated": 24.7
+     "calibrated": 25.4
     },
     "params": {
-     "k": 1.288,
+     "k": 1.212,
      "dT": -0.313,
      "grad": 0,
-     "ddfW": 0.438,
-     "ddfS": 3.25,
+     "ddfW": 0.1,
+     "ddfS": 3.375,
      "twMid": -0.75,
-     "tauCold": 375,
-     "rhoCold": 365
+     "tauCold": 191.25,
+     "rhoCold": 252.5
     }
    },
    {
@@ -164,33 +164,33 @@
     "n": 327,
     "free": {
      "default": 88.3,
-     "calibrated": 56.6
+     "calibrated": 54.7
     },
     "live": {
      "default": 28.3,
-     "calibrated": 28.7
+     "calibrated": 28.6
     },
     "params": {
-     "k": 1.3,
+     "k": 1.325,
      "dT": 0,
      "grad": 0,
-     "ddfW": 1.25,
-     "ddfS": 3.5,
-     "twMid": 0.063,
+     "ddfW": 1.125,
+     "ddfS": 3.625,
+     "twMid": -0.094,
      "tauCold": 135,
-     "rhoCold": 300
+     "rhoCold": 297.5
     }
    },
    {
     "winter": "2026-27",
-    "n": 46,
+    "n": 62,
     "free": {
-     "default": 36.5,
-     "calibrated": 28.3
+     "default": 40,
+     "calibrated": 29.4
     },
     "live": {
-     "default": 17.2,
-     "calibrated": 19.8
+     "default": 17.3,
+     "calibrated": 19
     },
     "params": {
      "k": 1.425,
@@ -290,17 +290,17 @@
      "id": "73176400",
      "name": "La Rosière",
      "z": 1867,
-     "n": 30,
-     "rmse": 41.3,
-     "bias": -36.3
+     "n": 38,
+     "rmse": 45,
+     "bias": -40.6
     },
     {
      "id": "73054401",
      "name": "Les Arcs",
      "z": 2040,
-     "n": 16,
-     "rmse": 26.5,
-     "bias": -20.7
+     "n": 24,
+     "rmse": 29.7,
+     "bias": -25.5
     }
    ]
   }
