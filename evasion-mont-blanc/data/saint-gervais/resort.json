@@ -1,0 +1,26 @@
+{
+ "fetched": "2027-01-02T15:15:37.888Z",
+ "updated": "2027-01-02T16:15",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=saint-gervais&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Le Bettex",
+   "z": 1400,
+   "total": 80,
+   "quality": "Fraîche",
+   "lastSnowfall": 30,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Mont Arbois",
+   "z": 1840,
+   "total": 130,
+   "quality": "Fraîche",
+   "lastSnowfall": 40,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {}
+}

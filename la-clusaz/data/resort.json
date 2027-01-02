@@ -1,0 +1,35 @@
+{
+ "fetched": "2027-01-02T16:13:42.636Z",
+ "updated": "2027-01-02T17:13",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=la-clusaz&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Col Balme",
+   "z": 2500,
+   "total": 180,
+   "quality": "Fraîche",
+   "lastSnowfall": 30,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Bergerie",
+   "z": 1800,
+   "total": 130,
+   "quality": "Fraîche",
+   "lastSnowfall": 20,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "La Clusaz",
+   "z": 1040,
+   "total": 65,
+   "quality": "Fraîche",
+   "lastSnowfall": 10,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {}
+}

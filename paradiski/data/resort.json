@@ -1,0 +1,35 @@
+{
+ "fetched": "2027-01-02T16:13:46.416Z",
+ "updated": "2027-01-02T17:13",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=la-plagne&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Station",
+   "z": 2000,
+   "total": 135,
+   "quality": "Fraîche",
+   "lastSnowfall": 40,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Village",
+   "z": 1250,
+   "total": 50,
+   "quality": "Fraîche",
+   "lastSnowfall": 25,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "LIVE 3000",
+   "z": 3000,
+   "total": 194,
+   "quality": "Fraîche",
+   "lastSnowfall": 45,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {}
+}

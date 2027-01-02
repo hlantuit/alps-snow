@@ -1,0 +1,53 @@
+{
+ "fetched": "2027-01-02T16:13:46.860Z",
+ "updated": "2027-01-02T17:12",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=les-arcs&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "GRAND COL",
+   "z": 3000,
+   "total": 285,
+   "quality": "Neige damée",
+   "lastSnowfall": 40,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "ARC 2000",
+   "z": 2000,
+   "total": 168,
+   "quality": "Neige damée",
+   "lastSnowfall": 35,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "ARC 1800",
+   "z": 1800,
+   "total": 94,
+   "quality": "Neige damée",
+   "lastSnowfall": 35,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "ARC 1600",
+   "z": 1600,
+   "total": 93,
+   "quality": "Neige damée",
+   "lastSnowfall": 35,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "BOURG ST MAURICE",
+   "z": 800,
+   "total": 40,
+   "quality": null,
+   "lastSnowfall": 40,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": null
+  }
+ ],
+ "pistes": {}
+}

@@ -1,0 +1,17 @@
+{
+ "fetched": "2027-01-02T15:15:48.063Z",
+ "updated": "2027-01-02T16:15",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valberg&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "STATION",
+   "z": 1700,
+   "total": 37,
+   "quality": "Dure",
+   "lastSnowfall": 2,
+   "lastSnowfallDate": "31/12/2026",
+   "avalancheLevel": 1
+  }
+ ],
+ "pistes": {}
+}

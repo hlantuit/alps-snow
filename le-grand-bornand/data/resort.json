@@ -1,0 +1,44 @@
+{
+ "fetched": "2027-01-02T16:13:50.575Z",
+ "updated": "2027-01-02T17:13",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=grandbornand&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "VILLAGE",
+   "z": 1000,
+   "total": 30,
+   "quality": "Fraîche",
+   "lastSnowfall": 20,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "CHINAILLON",
+   "z": 1300,
+   "total": 95,
+   "quality": "Fraîche",
+   "lastSnowfall": 35,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "LES PLANS",
+   "z": 1150,
+   "total": 20,
+   "quality": "Fraîche",
+   "lastSnowfall": 15,
+   "lastSnowfallDate": "01/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "MONT-LACHAT",
+   "z": 2100,
+   "total": 180,
+   "quality": "Fraîche",
+   "lastSnowfall": 35,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {}
+}

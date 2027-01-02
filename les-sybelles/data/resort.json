@@ -1,0 +1,64 @@
+{
+ "fetched": "2027-01-02T15:15:35.955Z",
+ "source": "https://www.le-corbier.com/en/slope-snow-information/",
+ "stations": [
+  {
+   "name": "L'Ouillon",
+   "z": 2431,
+   "lastUpdate": null,
+   "lastSnowfall": "2027-01-02T08:43:00.000Z",
+   "quality": "FRESH",
+   "fresh": 85,
+   "total": 120,
+   "avalanche": "HIGH",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Le Corbier",
+   "z": 1550,
+   "lastUpdate": null,
+   "lastSnowfall": "2027-01-02T08:18:00.000Z",
+   "quality": "FRESH",
+   "fresh": 50,
+   "total": 50,
+   "avalanche": "HIGH",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {
+  "green": {
+   "open": 10,
+   "total": 12
+  },
+  "blue": {
+   "open": 13,
+   "total": 16
+  },
+  "red": {
+   "open": 12,
+   "total": 14
+  },
+  "black": {
+   "open": 2,
+   "total": 4
+  }
+ },
+ "lifts": {
+  "chairlift": {
+   "open": 5,
+   "total": 7
+  },
+  "draglift": {
+   "open": 6,
+   "total": 10
+  },
+  "carpet": {
+   "open": 6,
+   "total": 10
+  }
+ },
+ "nordic": {
+  "open": 0,
+  "total": 5.5
+ }
+}

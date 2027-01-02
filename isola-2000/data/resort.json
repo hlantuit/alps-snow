@@ -1,0 +1,26 @@
+{
+ "fetched": "2027-01-02T16:14:00.836Z",
+ "updated": "2027-01-02T17:13",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "STATION",
+   "z": 2000,
+   "total": 66,
+   "quality": "Fraîche",
+   "lastSnowfall": 9,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 3
+  },
+  {
+   "name": "ALTITUDE",
+   "z": 2603,
+   "total": 89,
+   "quality": "Fraîche",
+   "lastSnowfall": 12,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 3
+  }
+ ],
+ "pistes": {}
+}

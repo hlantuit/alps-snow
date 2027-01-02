@@ -1,0 +1,35 @@
+{
+ "fetched": "2027-01-02T16:13:52.758Z",
+ "updated": "2027-01-02T17:12",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sauze&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Sauze 1400",
+   "z": 1400,
+   "total": 40,
+   "quality": "Fraîche",
+   "lastSnowfall": 40,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Sauze 1700",
+   "z": 1700,
+   "total": 90,
+   "quality": "Fraîche",
+   "lastSnowfall": 60,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Col de Fours",
+   "z": 2400,
+   "total": 140,
+   "quality": "Fraîche",
+   "lastSnowfall": 80,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {}
+}

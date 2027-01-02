@@ -1,0 +1,26 @@
+{
+ "fetched": "2027-01-02T16:13:43.401Z",
+ "updated": "2027-01-02T17:13",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=courchevel&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "COURCHEVEL CROISETTE",
+   "z": 1850,
+   "total": 124,
+   "quality": "Fraîche",
+   "lastSnowfall": 50,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "SAULIRE",
+   "z": 2700,
+   "total": 185,
+   "quality": "Fraîche",
+   "lastSnowfall": 60,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {}
+}

@@ -1,0 +1,35 @@
+{
+ "fetched": "2027-01-02T16:13:44.424Z",
+ "updated": "2027-01-02T17:13",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=les-menuires&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "ST MARTIN",
+   "z": 1450,
+   "total": 20,
+   "quality": "Poudreuse",
+   "lastSnowfall": 14,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "LES MENUIRES",
+   "z": 1850,
+   "total": 97,
+   "quality": "Poudreuse",
+   "lastSnowfall": 71,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "ALTITUDE",
+   "z": 2800,
+   "total": 100,
+   "quality": "Poudreuse",
+   "lastSnowfall": 83,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {}
+}

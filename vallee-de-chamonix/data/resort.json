@@ -1,0 +1,80 @@
+{
+ "fetched": "2027-01-02T16:13:45.750Z",
+ "updated": "2027-01-02T17:13",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Chamonix",
+   "z": 1035,
+   "total": 30,
+   "quality": "Fraîche",
+   "lastSnowfall": 15,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Aiguille du Midi",
+   "z": 3842,
+   "total": 450,
+   "quality": "Fraîche",
+   "lastSnowfall": 150,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Montenvers",
+   "z": 1913,
+   "total": 170,
+   "quality": "Fraîche",
+   "lastSnowfall": 50,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Brévent",
+   "z": 2525,
+   "total": 214,
+   "quality": "Fraîche",
+   "lastSnowfall": 49,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Flégère",
+   "z": 2385,
+   "total": 200,
+   "quality": "Fraîche",
+   "lastSnowfall": 50,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Balme Tour-Vallorcine",
+   "z": 2270,
+   "total": 160,
+   "quality": "Fraîche",
+   "lastSnowfall": 50,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Les Houches",
+   "z": 1900,
+   "total": 120,
+   "quality": "Fraîche",
+   "lastSnowfall": 50,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Grands Montets",
+   "z": 2765,
+   "total": 320,
+   "quality": "Soufflée",
+   "lastSnowfall": 30,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {}
+}

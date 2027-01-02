@@ -1,0 +1,80 @@
+{
+ "fetched": "2027-01-02T16:13:48.391Z",
+ "updated": "2027-01-02T17:12",
+ "source": "https://bulletinv3.lumiplan.pro/bulletin.php?station=espace-diamant&lang=fr&isSoir=false",
+ "stations": [
+  {
+   "name": "Crest-Voland Village",
+   "z": 1230,
+   "total": 60,
+   "quality": "Fraîche",
+   "lastSnowfall": 30,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Sommet mont Lachat",
+   "z": 1650,
+   "total": 140,
+   "quality": "Fraîche",
+   "lastSnowfall": 40,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Sommet de Brichou",
+   "z": 1900,
+   "total": 164,
+   "quality": "Fraîche",
+   "lastSnowfall": 52,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Col des Saisies",
+   "z": 1650,
+   "total": 140,
+   "quality": "Fraîche",
+   "lastSnowfall": 29,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "ND de Bellecombe",
+   "z": 1150,
+   "total": 7,
+   "quality": "Humide",
+   "lastSnowfall": 7,
+   "lastSnowfallDate": "20/12/2026",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Val d Arly sommet",
+   "z": 2069,
+   "total": 120,
+   "quality": "Fraîche",
+   "lastSnowfall": 30,
+   "lastSnowfallDate": "31/12/2026",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Praz sur Arly",
+   "z": 1035,
+   "total": 120,
+   "quality": "Humide",
+   "lastSnowfall": 35,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  },
+  {
+   "name": "Flumet",
+   "z": 1030,
+   "total": 110,
+   "quality": "Humide",
+   "lastSnowfall": 35,
+   "lastSnowfallDate": "02/01/2027",
+   "avalancheLevel": 4
+  }
+ ],
+ "pistes": {}
+}
