@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:02:40.300Z",
+ "generated": "2027-01-02T14:04:19.802Z",
  "used": false,
  "verdict": "calibrated constants did not beat the hand-set ones out of sample: defaults kept",
  "params": {
@@ -95,7 +95,7 @@
   },
   {
    "winter": "2026-27",
-   "observations": 162,
+   "observations": 176,
    "stations": 2
   }
  ],
@@ -201,14 +201,14 @@
    },
    {
     "winter": "2026-27",
-    "n": 162,
+    "n": 176,
     "free": {
-     "default": 7.3,
-     "calibrated": 7.3
+     "default": 10.5,
+     "calibrated": 10.5
     },
     "live": {
-     "default": 6.3,
-     "calibrated": 6.3
+     "default": 7,
+     "calibrated": 7
     },
     "params": {
      "k": 1,
@@ -299,17 +299,17 @@
      "id": "BER2",
      "name": "Motta Bianca",
      "z": 2447,
-     "n": 81,
-     "rmse": 6.3,
-     "bias": -0.3
+     "n": 88,
+     "rmse": 8.6,
+     "bias": -1.9
     },
     {
      "id": "OFE2",
      "name": "Murtaröl",
      "z": 2359,
-     "n": 81,
-     "rmse": 8.3,
-     "bias": -5.4
+     "n": 88,
+     "rmse": 12.1,
+     "bias": -7.4
     }
    ]
   }
